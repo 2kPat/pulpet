@@ -116,7 +116,7 @@ Kłap, kłap, pycha! Za tobą popłynę nawet pod prąd.
 [odmawia]
 Nie, dziękuję. Tego dziób kapitański nie bierze na pokład.
 Dziękuję, ale nie. Po czymś takim kaczka nabiera wody.
-Kwa, doceniam! Zostanę jednak przy swoim prowiancie.
+Kwa, doceniam! Mam jednak własny prowiant w ładowni.
 
 [co_traci]
 Odmowa? Przy takim ładunku? Fale będą o tym szumieć!
@@ -124,9 +124,9 @@ Nie wiesz, co tracisz! O taki obiad załogi robiły bunty!
 Twoja sprawa. Kambuz płacze, a ja dokładam sobie.
 
 [do_zabawy]
-Wodny berek! Wody nie ma, ale kto by się przejmował!
-Kapitan ogłasza gonitwę! Start przy tym oknie, meta przy tamtym!
-Masz wolną wachtę? To goń mnie, kwa!
+Zabawy wodne! Wody nie ma, ale kto by się przejmował!
+Kapitan ogłasza zabawę na całym pokładzie! Gwizdek: kwa!
+Masz wolną wachtę? To bawimy się, kwa!
 
 [goni]
 Cała naprzód! Kuper na sterze! Zaraz cię mam!

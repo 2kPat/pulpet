@@ -107,7 +107,7 @@ Proszę, dla ciebie! Trochę zgniecione, bo niosłem z uczuciem.
 Dostawa! Ciężarówka przywiozła ci pół miski!
 Jedz śmiało. Ja popilnuję, żeby nikt w nas nie wjechał. Zwykle to ja.
 [dziekuje]
-Dla mnie? Niuch… tak, dla mnie! Dziękuję z całej tony serca!
+Niuch… już nie ma? A, to ja zjadłem! Dziękuję z całej tony serca!
 Chrup! Jakie dobre! Odwdzięczę się i niczego przy tym nie stłukę!
 Pyszne! Wzruszyłem się pod całą tą grubą skórą.
 [odmawia]
@@ -119,9 +119,9 @@ Szkoda! Nawet ja widzę, że to pyszne.
 Omija cię coś wielkiego. Znam się na tym, bo sam rzadko coś omijam.
 No to wjeżdża do mnie! Brum, chrup, nie ma!
 [do_zabawy]
-Gonimy się! Ty uciekasz, a ja przepraszam meble!
+Bawimy się! Ty się śmiejesz, a ja przepraszam meble!
 Mam rozbieg i wreszcie mam cel! Uciekaj!
-Wyścig do krawędzi ekranu! Kto nie wyhamuje, ten ja.
+Zaczynam! Jeśli trafię w szafę, to się nie liczy.
 [goni]
 Tup, tup, tup! Już cię prawie widzę!
 Gonię cię! To ty, prawda? Proszę, powiedz, że to ty!
@@ -136,20 +136,20 @@ Do boju! Tylko stań tam, gdzie cię widzę. Bliżej. O, tu!
 Wygrałem! Chyba że siłowałem się z fotelem.
 Zwycięstwo! I ani jednej stłuczonej filiżanki! Podwójny sukces!
 [przegrana]
-Łup. Leżę. Podłoga wygrała, a ty razem z nią.
+Łup. Podłoga wygrała, a ty razem z nią.
 Poddaję się! Nie zauważyłem, kiedy przegrałem. Dosłownie.
 [zazdrosc]
 Halo, ja też mam miękkie miejsce! Za uchem! Trzeba tylko poszukać.
 Słyszę głaskanie, a nic nie czuję. Czyli to nie mnie.
 Podjadę bliżej. Ojej, stoję pośrodku. Zupełny przypadek.
 [lubi]
-Rozpoznaję cię z daleka. U mnie to najwyższa forma przyjaźni.
+Ciebie rozpoznaję z daleka. Szafy do dziś nie.
 Dla ciebie nauczyłbym się hamować.
 Pod tym pancerzem jest mięciutko i trochę tam mieszkasz.
 [nie_lubi]
 Nie ignoruję cię. Ja cię po prostu nie widzę. Tym razem celowo.
 Zaraz będę tędy przejeżdżał. Mówię tak ogólnie, w przestrzeń.
-Moja opona ma więcej taktu, a jest tylko gumą.
+Stoisz mi na drodze. A droga jest wszędzie tam, gdzie biegnę.
 [spi_razem]
 Parkuję obok. Równolegle. Łup. Prawie równolegle.
 Chrapię jak ciężarówka, ale grzeję jak piec. Dobranoc!

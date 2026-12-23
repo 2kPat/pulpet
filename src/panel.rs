@@ -142,6 +142,9 @@ pub fn pokaz_otwarte() -> bool {
     })
 }
 
+fn nazwa(u: &Ustawienia) -> String {
+    if u.imie.trim().is_empty() { wybrany(u).nazwa.into() } else { u.imie.trim().into() }
+}
 fn postac(u: &Ustawienia, g: &'static Gatunek) -> &'static dyn Postac {
     g.odmiany[odmiana(u, g)].1
 }
@@ -149,10 +152,11 @@ fn postac(u: &Ustawienia, g: &'static Gatunek) -> &'static dyn Postac {
 /// Połączenie ze zwierzakiem; próby podstawiają własne, żeby nie ruszać pulpitu.
 pub struct Lacze {
     pub dziala: fn() -> bool,
-    pub wyslij: fn(Polecenie, usize) -> bool,
+    /// Pierwszy argument: czy to do drugiego zwierzaka.
+    pub wyslij: fn(bool, Polecenie, usize) -> bool,
 }
 impl Lacze {
-    const PRAWDZIWE: Lacze = Lacze { dziala: polecenia::zwierzak_dziala, wyslij: polecenia::wyslij };
+    const PRAWDZIWE: Lacze = Lacze { dziala: polecenia::zwierzak_dziala, wyslij: polecenia::wyslij_do };
 }
 
 type Rozkaz = (Polecenie, usize);
@@ -163,8 +167,12 @@ pub struct Okno {
     /// Wybrana grupa z `GRUPY`; None to wszystkie.
     grupa: Option<usize>,
     pokaz_wybranego: bool,
+    /// Ustawienia oczami zwierzaka, którego właśnie ustawiamy.
     pub u: Ustawienia,
     zapisane: Ustawienia,
+    /// Ustawiamy drugiego; wygląd pierwszego czeka wtedy w `pierwszy`.
+    ktory: bool,
+    pierwszy: Ustawienia,
     plik_czas: Option<SystemTime>,
     exe: PathBuf,
     exe_czas: Option<SystemTime>,
@@ -228,6 +236,8 @@ impl Okno {
             grupa: None,
             pokaz_wybranego: true,
             zapisane: u.clone(),
+            ktory: false,
+            pierwszy: u.clone(),
             u,
             plik_czas: czas_pliku(&plik_ustawien()),
             exe_czas: czas_pliku(&exe),
@@ -287,8 +297,7 @@ impl eframe::App for Okno {
         let czas = czas_pliku(&plik_ustawien());
         if czas != self.plik_czas && self.u == self.zapisane && let Some(u) = Ustawienia::sprobuj() {
             self.plik_czas = czas;
-            self.zapisane = u.clone();
-            self.u = u;
+            self.pokaz(u, self.ktory);
         }
         self.odswiez_przyjazn();
         let zajety = ctx.text_edit_focused() || !self.nowe_tekst.is_empty();
@@ -355,15 +364,38 @@ impl Okno {
     fn zapisz(&mut self, t: f64) {
         self.u.imie = self.u.imie.trim().to_owned();
         self.zapisane = self.u.clone();
-        if let Err(e) = self.u.zapisz() {
+        if let Err(e) = self.calosc().zapisz() {
             self.powiedz(t, format!("Nie udało się zapisać: {e}"));
         }
         self.plik_czas = czas_pliku(&plik_ustawien());
-        self.dziala = (self.lacze.wyslij)(Polecenie::Przeladuj, 0);
+        self.dziala = (self.lacze.wyslij)(false, Polecenie::Przeladuj, 0);
+    }
+
+    /// Ustawienia obu zwierzaków, tak jak leżą w pliku.
+    fn calosc(&self) -> Ustawienia {
+        let mut c = if self.ktory { self.pierwszy.clone() } else { return self.u.clone() };
+        c.zmien(true, |u| *u = self.u.clone());
+        c
+    }
+    fn pokaz(&mut self, calosc: Ustawienia, drugi: bool) {
+        let d = calosc.dla_drugiego().filter(|_| drugi);
+        self.ktory = d.is_some();
+        self.u = d.unwrap_or_else(|| calosc.clone());
+        self.zapisane = self.u.clone();
+        self.pierwszy = calosc;
+    }
+    /// Przełącza na pierwszego albo drugiego zwierzaka; `zmiana` zaprasza go albo żegna.
+    pub fn przelacz(&mut self, t: f64, drugi: bool, zmiana: impl FnOnce(&mut Ustawienia)) {
+        let mut c = self.calosc();
+        zmiana(&mut c);
+        self.pokaz(c, drugi);
+        self.zapisz(t);
+        self.pokaz_wybranego = true;
+        self.radosc_do = t + 1.0;
     }
 
     fn kaz(&mut self, t: f64, (p, ile): Rozkaz) {
-        self.dziala = (self.lacze.wyslij)(p, ile);
+        self.dziala = (self.lacze.wyslij)(self.ktory, p, ile);
         if self.dziala {
             self.ucieszy_sie(t);
         }
@@ -411,6 +443,9 @@ impl Okno {
 
     fn wybierz(&mut self, ctx: &egui::Context, g: &'static Gatunek, nr: usize, skad: Rect) {
         self.u.wybierz(g.id);
+        // Dwa takie same różnią się chociaż kolorem.
+        let inny = if self.ktory { Some(self.pierwszy.clone()) } else { self.u.dla_drugiego() };
+        let nr = if inny.is_some_and(|i| i.gatunek == g.id && odmiana(&i, g) == nr) { (nr + 1) % g.odmiany.len() } else { nr };
         if nr != odmiana(&self.u, g) {
             self.u.odmiany.insert(g.id.into(), nr);
         }
@@ -464,7 +499,51 @@ impl Okno {
         });
         self.scena(ui, scena, t);
         self.duzy_zwierzak(ui, scena, aktywne);
+        self.kto(ui, scena, t);
         self.dymek(ui, scena, t);
+    }
+
+    /// „Piesek i Kotek to rywale”; sam jeden nie ma z kim.
+    fn opis_pary(&self) -> Option<String> {
+        let c = self.calosc();
+        let d = c.dla_drugiego()?;
+        let k = crate::silnik::para::Para::klucz(&c.gatunek, &d.gatunek);
+        let r = self.stan.relacje.get(&k).copied().unwrap_or_else(|| crate::relacje::poczatkowa(&c.gatunek, &d.gatunek));
+        Some(format!("{} i {} to {}", nazwa(&c), nazwa(&d), crate::relacje::wiez(r).nazwa()))
+    }
+    /// Nad domkiem: drugi zwierzak do zaproszenia albo przełącznik między nimi.
+    fn kto(&mut self, ui: &mut Ui, scena: Rect, t: f64) {
+        let lewy = scena.min + vec2(16.0, 12.0);
+        if self.u.drugi.is_none() {
+            let r = Rect::from_min_size(lewy, vec2(152.0, 36.0));
+            if ui.scope_builder(UiBuilder::new().max_rect(r), |ui| guzik_szer(ui, "Zaproś drugiego", false, r.width(), r.height())).inner.on_hover_text("Dwa zwierzaki naraz: rozmawiają, bawią się i dzielą jedzeniem").clicked() {
+                self.przelacz(t, true, |u| u.zapros(crate::relacje::towarzysz(&u.gatunek)));
+            }
+            return;
+        }
+        let c = self.calosc();
+        let Some(d) = c.dla_drugiego() else { return };
+        const SZER: f32 = 106.0;
+        let r = Rect::from_min_size(lewy, vec2(2.0 * SZER + 6.0, 40.0));
+        let mut nowy = None;
+        ui.scope_builder(UiBuilder::new().max_rect(r), |ui| {
+            ui.horizontal(|ui| {
+                ui.spacing_mut().item_spacing.x = 6.0;
+                for (drugi, u) in [(false, &c), (true, &d)] {
+                    let (cale, mut n) = (nazwa(u), nazwa(u));
+                    while napis(ui, &n, 15.0, true, TUSZ, f32::INFINITY).size().x > SZER - 18.0 {
+                        n = n.trim_end_matches('…').chars().take(n.chars().count().saturating_sub(2)).collect::<String>() + "…";
+                    }
+                    let s = ui.push_id(drugi, |ui| segment(ui, &n, self.ktory == drugi, SZER)).inner;
+                    if (if n == cale { s } else { s.on_hover_text(cale) }).clicked() && self.ktory != drugi {
+                        nowy = Some(drugi);
+                    }
+                }
+            });
+        });
+        if let Some(drugi) = nowy {
+            self.przelacz(t, drugi, |_| {});
+        }
     }
 
     /// Wiadomości mówi zwierzak; scena się nie przewija, więc zawsze je widać.
@@ -556,6 +635,8 @@ impl Okno {
             ("Enter zapisuje imię".into(), CICHY)
         } else if p.hovered() {
             ("Kliknij, żeby nadać imię".into(), TUSZ)
+        } else if let Some(o) = self.opis_pary() {
+            (o, CICHY)
         } else if self.u.imie.is_empty() {
             (zycie.to_owned(), CICHY)
         } else {
@@ -566,10 +647,20 @@ impl Okno {
         ui.painter().galley(r.min, opis, kolor);
         let (r, _) = ui.allocate_exact_size(vec2(miejsce.width(), if self.dziala { 32.0 } else { 27.0 }), Sense::hover());
         self.serduszka(ui, r.left_center() - vec2(0.0, 7.5), 15.0);
-        if self.dziala {
+        if self.u.drugi.is_some() || self.ktory {
+            // Pod „to rywale” serduszka wyglądałyby na ich wspólne.
+            let n = napis(ui, "przyjaźń z tobą", 13.0, false, CICHY, f32::INFINITY);
+            ui.painter().galley(r.left_center() + vec2(176.0, -n.size().y / 2.0), n, CICHY);
+        }
+        if self.ktory {
+            let tu = r.with_min_x(r.right() - 142.0);
+            if ui.scope_builder(UiBuilder::new().max_rect(tu), |ui| guzik_szer(ui, "Pożegnaj", false, tu.width(), tu.height())).inner.clicked() {
+                self.przelacz(ui.ctx().time(), false, |u| u.drugi = None);
+            }
+        } else if self.dziala {
             let tu = r.with_min_x(r.right() - 142.0);
             if ui.scope_builder(UiBuilder::new().max_rect(tu), |ui| guzik_szer(ui, "Zabierz z ekranu", false, tu.width(), tu.height())).inner.clicked() {
-                (self.lacze.wyslij)(Polecenie::Zakoncz, 0);
+                (self.lacze.wyslij)(false, Polecenie::Zakoncz, 0);
                 self.dziala = false;
             }
         }

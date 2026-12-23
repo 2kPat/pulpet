@@ -109,7 +109,7 @@ Połowa dla ciebie! Gest sceniczny, ale szczery.
 Weź kęs. Magia najlepiej działa w duecie.
 
 [dziekuje]
-Dla mnie?! Dziękuję! Kłaniam się, aż brokat leci.
+Dziękuję! Kłaniam się, aż brokat leci.
 Przyjmuję z zachwytem. Taki bufet to ja rozumiem.
 Pyszne! Dziękuję. Następną tęczę dedykuję tobie.
 
@@ -124,8 +124,8 @@ Szkoda. To była porcja z autografem.
 Więcej dla legendy. A legenda nie narzeka.
 
 [do_zabawy]
-Gonimy się! Kto złapie tęczę, ten zaczyna.
-Berek w blasku reflektorów! Raz, dwa, kurtyna!
+Bawimy się! Zaczyna ten, kto bardziej błyszczy. Czyli ja.
+Reflektory na nas! Zabawę czas zacząć! Raz, dwa, kurtyna!
 Zabawa! Obiecuję trzymać róg do góry.
 
 [goni]

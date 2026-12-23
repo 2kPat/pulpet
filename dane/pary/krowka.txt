@@ -22,7 +22,7 @@ jez: Zawieja idzie. Schowaj się w moim futrze, jeżyku. | Wejdę. Ale jak się 
 kaczka: Po mnie woda nie spływa, tylko zostaje na tydzień. Jak ty to robisz? | Tłuste piórka! A w twoich kudłach woda rzuca kotwicę.
 kaczka: W Szkocji krowy przechodziły na ląd wpław. Płyniemy razem? | Kwa! Krowa morska na pokładzie! Ster na lewą grzywkę!
 kangur: Trenuję skok przez Księżyc. Masz jakieś rady? | Zaczniemy od krawężnika. Hop! I jeszcze tylne kopytka!
-kangur: Podobno macie torby na brzuchu. Zmieści się tam sianko? | Torby noszą nasze mamy! Ja mam tylko plan treningowy i apetyt.
+kangur: Co tak tupie po mojej hali? Burza? | To ja, trening! Na razie prowadzę z burzą dwa do jednego!
 kapibara: Siedzimy tu od godziny i nic. Cudownie się rozmawia. | Tak. A najlepsze było to, czego nie powiedziałaś.
 kapibara: Ptaszek mi usiadł na rogu. Co mam teraz zrobić? | Nic. Właśnie zostałaś ławką. Gratuluję.
 koala: Śpisz dwadzieścia godzin? Mnie wystarczają cztery, kochanie. | To kto… odsypia za ciebie… pozostałe szesnaście? A, ja.
@@ -82,7 +82,7 @@ surykatka: Stań mi na głowie, zobaczysz dalej. | Widzę całą okolicę! I okr
 swinka: Ty świnka, ja krówka. To gdzie nasza obora? | Łii… Ja nawet nie umiem chrumkać! Umiem popcorn. Hop!
 swinka: Wbiegłaś pode mnie. Co się stało, malutka? | Nic! Pod twoim brzuchem po prostu kończy się strach.
 szop: Chodzisz w masce. Wstydzisz się czegoś? | W tej branży liczy się dyskrecja. Ty masz grzywkę, rozumiemy się.
-szop: Ktoś mył jabłko w moim wiadrze. A jabłka nie ma. | Mycie było gratis. Jabłko poszło na koszty.
+szop: Ktoś mył jabłko w moim wiadrze. A jabłka nie ma. | Dziwne. Ogryzek twierdzi, że samo sobie poszło.
 tygrys: O, rudy kotek w paski! Kici, kici! | Grrr! Jestem groźny! Dobra, podrap za uchem i ani słowa nikomu.
 tygrys: Od godziny ktoś się skrada po moich plecach. | Skąd wiesz?! Rude na rudym, to był kamuflaż stulecia!
 wiewiorka: Zgubiłaś coś w moich kudłach, mała? | Orzech! Zakopałam go w krzaku, a krzak sobie poszedł!
@@ -109,9 +109,9 @@ Podsuwam ci nosem większy kawałek. Grzywka udaje, że to przypadek.
 Weź ode mnie trochę. W towarzystwie żuje się weselej.
 
 [dziekuje]
-Muu, dziękuję! Zjem to dwa razy: raz teraz i raz na leżąco.
+Muu, dziękuję! Zjadłam raz, a drugi raz przeżuję na leżąco.
 Dobre masz serce. I jakie dobre jedzenie!
-Biorę z wdzięcznością. Okruszki schowam w grzywce na później.
+Zjadłam z wdzięcznością. Okruszki schowałam w grzywce na później.
 
 [odmawia]
 Nie, dziękuję, kochanie. Cztery komory żołądka głosowały i wyszło „nie”.
@@ -120,13 +120,13 @@ Dziękuję, tego nie jadam. Ale posiedzę i pomuczę do towarzystwa.
 
 [co_traci]
 Nie? To więcej dla mnie. A potem jeszcze raz więcej dla mnie.
-Szkoda, kochanie. Takie dobre, że przeżuję też za ciebie.
+Szkoda, kochanie. Takie dobre, że będę żuć z zamkniętymi oczami.
 Omija cię pyszność. Opowiem, jak przełknę. Czyli wieczorem.
 
 [do_zabawy]
-Kto pierwszy na końcu hali? Uprzedzam, skręcam na wyczucie!
-Zagrajmy w berka! Ja gonię, tylko powiedz, gdzie stoisz.
-Kopytka mnie łaskoczą. Pobiegamy, zanim się rozmyślę?
+Zabawa na całą halę! Uprzedzam, celuję i skręcam na wyczucie!
+Zagrajmy! Ja zaczynam, tylko powiedz, gdzie stoisz.
+Kopytka mnie łaskoczą. Pobawimy się, zanim się rozmyślę?
 
 [goni]
 Muuu-szę cię złapać! Grzywka prowadzi!
@@ -146,7 +146,7 @@ Wygrałam! A teraz chodź, poprawię ci fryzurę językiem.
 Góra stoi, jak stała. Dziękuję za dzielną próbę!
 
 [przegrana]
-Leżę na plecach i nareszcie widzę niebo. Warto było!
+Grzywka mi odskoczyła i nareszcie coś widzę. Warto było!
 Poddaję się! Następnym razem zepnę grzywkę.
 
 [zazdrosc]

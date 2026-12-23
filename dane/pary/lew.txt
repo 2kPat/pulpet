@@ -120,13 +120,13 @@ Doceniam gest, lecz mój brzuch wydał zakaz wstępu.
 
 [co_traci]
 Odmówić dania z królewskiego stołu? Kronikarze będą kręcić głowami!
-Twoja strata, moja dokładka! Niech żyje król!
+Król weźmie i tę porcję. Korona ciężka, brzuch też będzie!
 Nie wiesz, co tracisz. Na sawannie ustawiłaby się po to kolejka.
 
 [do_zabawy]
-Królewskie igrzyska uważam za otwarte! Goń mnie albo uciekaj!
-Berek! Dotknięcie korony się nie liczy!
-Dosyć siedzenia na tronie. Kto ostatni przy kłębku, ten go zwija!
+Królewskie igrzyska uważam za otwarte! Rrr, zaczynam!
+Bawimy się! Trafienie w koronę się nie liczy!
+Dosyć siedzenia na tronie. Król życzy sobie poszaleć!
 
 [goni]
 Stój w imieniu korony! I w imieniu moich krótkich łapek!
@@ -143,10 +143,10 @@ Szykuj się, zaraz zobaczysz groźną minę numer cztery!
 
 [wygrana]
 Zwycięstwo! Proszę wpisać do kroniki i podkreślić dwa razy!
-Król górą! Dosłownie, bo siedzę na samym wierzchu!
+Król górą! Proszę o fanfary i dokładkę!
 
 [przegrana]
-Leżę, bo tak zarządziłem. To dekret o leżeniu.
+Siedzę na podłodze, bo tak zarządziłem. To nowy tron!
 Przegrałem po królewsku. A teraz proszę mi oddać ogon.
 
 [zazdrosc]
@@ -155,7 +155,7 @@ Kto zezwolił na głaskanie bez kolejki? Kolejka zaczyna się ode mnie!
 Przysuwam tron bliżej. Jeszcze bliżej. O, moja grzywa pod twoją ręką!
 
 [lubi]
-Gdybym miał dwa trony, drugi stałby tuż obok. Dla ciebie.
+Obok mojego tronu leży poduszka. Nikt na niej nie siada, tylko ty.
 Przy tobie nie muszę ryczeć. I tak czuję się wielki.
 Mianuję cię Najlepszym Towarzystwem Królestwa. Bezterminowo!
 
@@ -166,4 +166,4 @@ Nie gniewam się. Po prostu jesteś na końcu listy do audiencji.
 
 [spi_razem]
 Kładę się obok. Lwy śpią w stadzie, a dwoje to już stado.
-Posuń się troszkę. Król chrapie, ale za to świetnie grzeje.
+Król chrapie, ale za to świetnie grzeje. Coś za coś.

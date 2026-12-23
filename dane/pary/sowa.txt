@@ -3,7 +3,7 @@ pies: Po co przynosić patyk, skoro go wyrzucono? Proszę uzasadnić. | Żeby zn
 pies: Przekrzywiasz głowę, kiedy mówię. Badasz źródło dźwięku? | Nie, czekam, czy powiesz „piłka”. Powiesz?
 kot: Oboje świetnie widzimy w nocy. Co pan wtedy bada? | Echo w korytarzu. O czwartej rano, galopem.
 kot: Kolego, znowu zrzucił pan kubek. Badania nad grawitacją? | Wyniki się potwierdzają. Ale próba wciąż jest za mała.
-krolik: Proszę nie tupać na wykładzie. Słyszę to z trzech gałęzi. | Tup! To nie ocena. To alarm, że wykłada sowa.
+krolik: Proszę nie tupać na wykładzie. Słychać to trzy gałęzie dalej. | Tup! To nie ocena. To alarm, że wykłada sowa.
 krolik: Takie długie uszy, a słuchał pan nieuważnie. Dwója. | Słuchałem lewym. Prawe pisało ściągę.
 panda: Je pani czternaście godzin na dobę. Kiedy czas na naukę? | W przerwach. Mam dwie: przed bambusem i po.
 panda: Ma pani szósty palec! Fascynujące. Do czego służy? | Do trzymania bambusa. Pozostałe pięć też.
@@ -110,7 +110,7 @@ Oto stypendium dla zdolnych. Proszę zjeść na miejscu.
 
 [dziekuje]
 Dziękuję. Stawiam szóstkę, i to własnym piórem.
-O, materiał badawczy! Zbadam go do ostatniego kęsa.
+Cenny materiał badawczy! Zbadałam go do ostatniego kęsa.
 Hu-hu, dziękuję. Wymienię cię w przypisach.
 
 [odmawia]
@@ -124,9 +124,9 @@ Szkoda. To był najsmaczniejszy punkt wykładu.
 Nie wiesz, co tracisz. A chętnie bym wyjaśniła, w trzech punktach.
 
 [do_zabawy]
-Ogłaszam wychowanie fizyczne! Ty uciekasz, ja mierzę czas.
-Berek w celach naukowych? Zgłaszam się na ochotniczkę.
-Przerwa między wykładami! Kto ostatni, ten wyciera tablicę!
+Ogłaszam wychowanie fizyczne! Ćwiczymy w parach.
+Zabawa w celach naukowych? Zgłaszam się na ochotniczkę.
+Przerwa między wykładami! Kto przegra, ten wyciera tablicę!
 
 [goni]
 Obliczam tor ucieczki… poprawka… huu, znowu poprawka!
@@ -146,7 +146,7 @@ Teza obroniona. Dziękuję komisji.
 Zwycięstwo zgodne z obliczeniami. Nawet ja jestem pod wrażeniem.
 
 [przegrana]
-Wynik negatywny też jest wynikiem. Leżę i notuję.
+Wynik negatywny też jest wynikiem. Siedzę i notuję.
 Hipoteza, że jestem niepokonana, właśnie upadła. Ja z nią, hu.
 
 [zazdrosc]

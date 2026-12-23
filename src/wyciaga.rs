@@ -233,7 +233,7 @@ impl Silnik {
     /// Sam z siebie, w spokojnej chwili. Zwraca, czy poszedł.
     pub(super) fn sam_wyciagnie(&mut self, kursor_zywy: bool) -> bool {
         let u = &self.ust;
-        u.obrazki && !u.cisza && !u.ukryty && kursor_zywy && self.obrazki.za <= 0.0 && self.foch <= 0.0 && self.rzecz.is_none() && self.wyciagnij_obrazek()
+        u.obrazki && !u.cisza && !u.ukryty && !self.drugi_psoci && kursor_zywy && self.obrazki.za <= 0.0 && self.foch <= 0.0 && self.rzecz.is_none() && self.wyciagnij_obrazek()
     }
     /// Kliknięta odbitka wylatuje za ekran.
     pub fn klik_obrazka(&mut self) {
@@ -752,9 +752,9 @@ mod testy {
             return;
         }
         // Ktoś siedzi przy komputerze: rusza myszą co kilka sekund.
-        let ile = |ust: Ustawienia| {
+        let ile = |ust: Ustawienia, drugi_psoci: bool| {
             let (mut z, mut sw) = (silnik(), Atrapa::default());
-            z.ust = ust;
+            (z.ust, z.drugi_psoci) = (ust, drugi_psoci);
             (z.ust.domek, z.ust.snieg) = (false, false);
             let mut razy = 0;
             for i in 0..3600 {
@@ -765,9 +765,10 @@ mod testy {
             }
             razy
         };
-        let razy = ile(Ustawienia::default());
+        let razy = ile(Ustawienia::default(), false);
         assert!((2..=7).contains(&razy), "{razy} razy na godzinę");
-        assert_eq!(ile(Ustawienia { obrazki: false, ..Default::default() }), 0);
-        assert_eq!(ile(Ustawienia { cisza: true, ..Default::default() }), 0);
+        assert_eq!(ile(Ustawienia { obrazki: false, ..Default::default() }, false), 0);
+        assert_eq!(ile(Ustawienia { cisza: true, ..Default::default() }, false), 0);
+        assert_eq!(ile(Ustawienia::default(), true), 0);
     }
 }

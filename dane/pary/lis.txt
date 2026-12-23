@@ -51,7 +51,7 @@ lew: Królu, przyda ci się doradca. Chytry, ale tani. | Mianuję! Pierwsze pyta
 lew: W bajkach zawsze cię przechytrzam. | Wiem, mama czytała! Dlatego zatykam uszy! Co mówiłeś?
 lampart: Szukałem cię cały dzień. Gratuluję kryjówki. | Siedziałem nad twoją norą. Ładnie knujesz przez sen.
 lampart: Akcja „Skarpeta”. Potrzebny ktoś na wysokości. | Już tu jestem. Wisi na sznurku. Lewa, jeszcze mokra.
-zebra: To kod kreskowy? Ile kosztujesz? | Mój drogi, w tej kolekcji nie ma metek.
+zebra: W paskach trudno się skradać. Jak ty się chowasz? | Wcale, mój drogi. Takiego kroju się nie chowa.
 zebra: Mam dla ciebie skarpetki. W kropki. | Kropki do pasków? Nigdy! Pokaż jeszcze raz te kropki.
 zyrafa: Widać stamtąd moją norę? Pytam bez powodu. | Widać! Ślicznie układasz te skarpetki kolorami.
 zyrafa: Skradam się nisko, żeby mnie nikt nie zauważył. | Ojej, to ty? Myślałam, że jesienny liść idzie na spacer.
@@ -109,7 +109,7 @@ Miałem to na czarną godzinę, ale ty masz głodną. Bierz.
 Dzielę się bez haczyka. Sam szukam, gdzie jest haczyk, i nie ma!
 
 [dziekuje]
-Biorę, zanim ktoś powie, że to pomyłka. Dzięki!
+Zjadłem szybko, zanim ktoś powie, że to pomyłka. Dzięki!
 Pyszne! Mam u ciebie dług. Spłacę w skarpetkach.
 Za darmo i bez podstępu? Muszę usiąść. Mniam.
 
@@ -120,12 +120,12 @@ Nie, dziękuję. Mogę ci to za to ładnie zakopać.
 
 [co_traci]
 Nie chcesz? Świetnie poszło. To znaczy: ojej, jaka szkoda.
-Okazja przepadła, a dowody właśnie zjadłem.
+Okazja przepadła. Dowody zaraz zjem.
 Odmówić takiego smakołyku! Ktoś cię musiał przechytrzyć.
 
 [do_zabawy]
-Mam coś twojego! Albo nie mam. Goń mnie i sprawdź!
-Psst, berek! Zasady wymyślę po drodze.
+Nic nie knuję. Chcę się tylko pobawić. Naprawdę!
+Psst, bawimy się! Zasady wymyślę po drodze.
 Daję ci przewagę. Małą, krzywą i trochę podejrzaną.
 
 [goni]
@@ -147,7 +147,7 @@ Plan zadziałał! Szkoda, że nie pamiętam który.
 
 [przegrana]
 Przegrałem specjalnie. Dlaczego, zdradzę za kilka lat.
-Leżę, ale kita nadal stoi. Czyli prawie remis!
+Klapnąłem, ale kita nadal stoi. Czyli prawie remis!
 
 [zazdrosc]
 Czyli tak się teraz głaszcze? Bez lisa? Ciekawe, ciekawe.

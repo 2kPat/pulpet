@@ -20,6 +20,16 @@ pub struct Przyjazn {
     dzis: u32,
     dzien: u32,
 }
+/// Serduszka należą do gatunku, więc oba zwierzaki mają te same; punkty tylko rosną, więc liczy się większy wynik.
+pub fn zrownaj(a: &mut BTreeMap<String, Przyjazn>, b: &mut BTreeMap<String, Przyjazn>) {
+    for (gatunek, p) in b.iter().filter(|p| p.1.punkty > 0) {
+        let q = a.entry(gatunek.clone()).or_default();
+        if p.punkty > q.punkty {
+            q.clone_from(p);
+        }
+    }
+    b.clone_from(a);
+}
 /// Najwyżej tyle punktów dziennie: dziesiąty poziom po miesiącu zabaw.
 const LIMIT_DNIA: u32 = 30;
 /// Od ilu punktów zaczyna się poziom 1..=10.
@@ -1463,5 +1473,12 @@ mod testy {
         assert!(z.zabawy.awans.is_none());
         assert!(z.dymek.as_ref().is_none_or(|d| d.tekst.ends_with("(poziom 2)")));
         assert!(!z.zabawy.przyjazn.contains_key("kot"));
+    }
+    #[test]
+    fn serduszka_nie_gina_gdy_drugi_zmieni_gatunek() {
+        let serca = |s: &[(&str, u32)]| s.iter().map(|(g, punkty)| (g.to_string(), Przyjazn { punkty: *punkty, ..Default::default() })).collect::<BTreeMap<_, _>>();
+        let (mut a, mut b) = (serca(&[("pies", 40), ("kot", 5)]), serca(&[("pies", 10), ("kot", 70), ("lis", 1)]));
+        zrownaj(&mut a, &mut b);
+        assert_eq!((&a, &b), (&serca(&[("pies", 40), ("kot", 70), ("lis", 1)]), &a));
     }
 }

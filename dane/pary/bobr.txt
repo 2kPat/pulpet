@@ -109,7 +109,7 @@ Twoja porcja. Odgryziona równo, mierzyłem zębem.
 Częstuj się, zanim wbuduję to w ścianę.
 
 [dziekuje]
-Dziękuję. Zjem, a ogryzek wmuruję na pamiątkę.
+Dziękuję. Zjadłem, a resztki wmuruję na pamiątkę.
 No, to rozumiem! Drugie śniadanie z dostawą na budowę.
 Chrup. Masz u mnie półkę. Dosłownie, zrobię ci półkę.
 
@@ -119,13 +119,13 @@ Nie jadam, ale szanuję. Ładnie ułożone.
 Odmawiam z uśmiechem. Pomarańczowym.
 
 [co_traci]
-Twoja strata. Taki kęs to fundament całego dnia.
+Taki kęs to fundament całego dnia. No, ale jak kto woli.
 Takiego towaru się nie odrzuca! No nic, więcej dla ekipy.
-Spisuję protokół: pyszne, odmowa, zjadł majster.
+Spisuję protokół: pyszne, odmowa, zje majster.
 
 [do_zabawy]
-Przerwa w robocie! Berek! Kask na głowę i uciekaj!
-Kto ostatni przy tamie, ten nosi patyki!
+Przerwa w robocie! Kask na głowę i bawimy się!
+Kto się pierwszy zmęczy, ten nosi patyki!
 Plask ogonem to start. Plask! No, na co czekasz?
 
 [goni]
@@ -134,7 +134,7 @@ Trzydzieści kilo w ruchu! Z drogi, hamuję ogonem!
 
 [ucieka]
 Do wody! Na lądzie mam prędkość taczki!
-Zanurkowałem za okno! Cha, cha, szukaj bąbelków!
+Zaraz zanurkuję za okno! Cha, cha, szukaj bąbelków!
 
 [walka]
 Zapasy! Zęby odkładam na bok, bo poleciałyby wióry.
@@ -147,7 +147,7 @@ Zwycięstwo odebrane, protokół podpisany plaśnięciem!
 
 [przegrana]
 Runąłem. Fundament do poprawki, humor cały.
-Dobra, twoje. Ale leżę idealnie w poziomie, sprawdź!
+Dobra, twoje. Ale siedzę idealnie prosto, sprawdź!
 
 [zazdrosc]
 Tam głaszczą, a tu kto pracuje? No właśnie.

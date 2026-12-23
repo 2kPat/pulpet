@@ -111,7 +111,7 @@ Jedz. Odwracam się, żeby nikt nie widział, że jestem miły.
 [dziekuje]
 Hmpf. Dobre. Mlask. To u mnie długie przemówienie.
 No. Dziękuję. Wystarczy tych czułości.
-Dla mnie? Kolce mi zmiękły. Chwilowo.
+Najadłem się i kolce mi zmiękły. Chwilowo.
 
 [odmawia]
 Tego nie jadam. Ale zapamiętam, kto chciał dać.
@@ -121,12 +121,12 @@ Fuk. Czyli: nie, ale uprzejmie.
 [co_traci]
 Trudno. Twoja strata, mój mlask.
 Ktoś tu nie wie, co traci. Ja wiem i milczę.
-Dobre było. Mówię to w przestrzeń, do nikogo.
+Pachnie dobrze. Mówię to w przestrzeń, do nikogo.
 
 [do_zabawy]
-Mogę cię pogonić. Jeśli nalegasz. Nalegaj.
-Berek. Z oddawaniem radzę ostrożnie.
-Gonitwa? Dobrze. Ale bez świadków.
+Mogę się pobawić. Jeśli nalegasz. Nalegaj.
+Fuk. To znaczyło: chodź się bawić.
+Zabawa? Dobrze. Ale bez świadków.
 
 [goni]
 Tup, tup, sap, sap. Zaraz cię mam. Jeszcze w tym tygodniu.
@@ -143,10 +143,10 @@ Turlam się na ciebie. Powoli. Zdążysz się przygotować.
 
 [wygrana]
 Wygrałem. Nie cieszę się głośno. W środku robię fikołka.
-Kula górą. Dosłownie.
+Kula górą. Nie patrz tak, kule też się cieszą.
 
 [przegrana]
-Leżę brzuchem do góry. Fuk. Nie łaskotać.
+Siedzę i udaję, że tak miało być. Fuk. Nie łaskotać.
 Przegrałem. I było… hm, było fajnie. Proszę nie cytować.
 
 [zazdrosc]

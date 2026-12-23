@@ -109,13 +109,13 @@ Połówka dla ciebie, połówka dla mnie, okruszki dla podłogi!
 Masz! Dzielę się! Szybko, zanim się rozmyślę, hi hi!
 
 [dziekuje]
-Dla mnie?! Fikołek z radości! I drugi! Dzięki!
+Dzięki! Fikołek z radości! I drugi! I trzeci dla brzucha!
 Mniam, mniam! Za to wyiskam ci całe plecy!
 Hap! Już w brzuchu! Miało być powoli? Ojej!
 
 [odmawia]
 Ble-ojej! Znaczy: dziękuję, ale moja buzia mówi nie!
-Nie, dziękuję! Mogę za to tym pożonglować?
+Nie, dziękuję! A mogę to sobie założyć na głowę?
 A gdzie się to obiera? Nigdzie? To nie dla mnie!
 
 [co_traci]
@@ -124,9 +124,9 @@ Nie wiesz, co tracisz! Ja wiem! Pycha, pycha, pycha!
 Ostatnia szansa! Raz, dwa… hap! Po szansie!
 
 [do_zabawy]
-Berek! I nie ma oddawania! No dobrze, jest!
-Goń mnie! Po oknach, po ikonach, po suficie!
-Kto ostatni po drugiej stronie, ten buja huśtawkę! Start!
+Zaczynam! I nie ma oddawania! No dobrze, jest!
+Szalejemy! Po oknach, po ikonach, po suficie!
+Kto pierwszy się zasapie, ten buja huśtawkę! Start!
 
 [goni]
 Mam cię! Prawie! Teraz! Znowu prawie!
@@ -138,7 +138,7 @@ Nie złapiesz! Mam cztery ręce i każda ucieka!
 
 [walka]
 U-u-a-a! Bitwa na łaskotki! Kto się śmieje, ten przegrywa!
-Zapasy! Zaczynam z góry, bo już na tobie siedzę!
+Zapasy! Zaczynam z góry, bo z góry spada się śmieszniej!
 Broń się! Mam skórkę od banana i nie zawaham się poślizgnąć!
 
 [wygrana]
@@ -147,11 +147,11 @@ Zwycięstwo! Bum, bum w brzuszek! Kto chce rewanż?
 
 [przegrana]
 Przegrałam! Ale moja mina była śmieszniejsza!
-Leżę! Poddaję się! Ogon jeszcze walczy, ale zaraz mu powiem!
+Bęc! Poddaję się! Ogon jeszcze walczy, ale zaraz mu powiem!
 
 [zazdrosc]
 Ej! Ja też mam głowę! I nawet na niej stoję! Halo!
-A ja? A ja? Podstawiam ucho! I drugie! I brzuszek!
+Podstawiam ucho! I drugie! I brzuszek! Którędy idzie ta ręka?
 Wciskam się pod tę rękę! O, już! Jakby co, to byłam tu zawsze!
 
 [lubi]

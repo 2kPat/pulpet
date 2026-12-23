@@ -67,7 +67,7 @@ leniwiec: Jakie długie pazury! Kto ci robił manicure? | Jeszcze nikt… Zapisa
 leniwiec: Pokaz był wczoraj, a ty dopiero wychodzisz na wybieg. | Zdążyłem… na przyszły sezon. Jestem pierwszy.
 alpaka: Ta grzywka! Kto jest twoim fryzjerem? | Mmm, wiatr z Andów. Terminy ma zajęte do wiosny.
 alpaka: Stańmy razem przed lustrem. Wolisz lewy czy prawy profil? | Mam dwa lewe. To kwestia talentu. A ty zasłoń tę doniczkę.
-kangur: Torba na brzuchu to świetny dodatek. Gdzie twoja? | Chłopaki nie mają! Wszystko noszę w łapkach i stąd te mięśnie!
+kangur: Do tych skoków brakuje ci porządnych butów. | Na te stopy?! Musiałby je szyć ktoś od kajaków! Hop!
 kangur: Skaczesz przez moje paski jak przez płotki. | Trzydzieści i żadnego nie strąciłem! Stój tak, robię rewanż!
 lemur: Ogon w pierścienie! Mamy tego samego krawca? | Tobie szył wzdłuż, mnie dookoła! Razem to prawie szachy!
 lemur: Mam balonik i styl. Czego brakuje na imprezę? | Mnie! I światła! Mnie już masz, to zadzwoń po słońce!
@@ -96,7 +96,7 @@ bobr: Te gałęzie leżą krzywo. Ja dałabym równe pasy. | Pasy to się maluje
 kurczak: Puch od stóp do dzioba. Kto cię stylizował? | Jajko! Tam była tylko jedna przymierzalnia! Pi!
 kurczak: Jutro pokaz. Umiesz iść prosto i się nie potykać? | Pi! Iść już umiem! Prosto będzie jutro!
 mysz: Szarości są takie eleganckie. Skromnie i z tajemnicą. | Pip! To tryb prywatny. Nikt mnie w nim nie zapisze.
-mysz: Biegasz mi po boku z latarką. Czego szukasz? | Pip! Skanuję kod kreskowy. Wyszło: zebra, sztuk jeden.
+mysz: Biegasz mi po boku z latarką. Czego szukasz? | Pip! Kolorów. Chyba masz włączony tryb czarno-biały.
 
 [glodny]
 Zjadłabym coś. Dieta z samych pasków nie działa.
@@ -107,20 +107,20 @@ Proszę, częstuj się. Dzielenie się jest zawsze w modzie.
 Pasek dla mnie, pasek dla ciebie. To znaczy: kęs!
 Podano! Dla ciebie ta połowa, która jest ładniej ułożona.
 [dziekuje]
-Dla mnie? Cóż za gest! Chrup! Cóż za smak!
+Cóż za gest! Chrup! I cóż za smak!
 Dziękuję! Czarne paski mlaskają, białe proszą o przepis.
-Biorę z przyjemnością. Pasuje mi do wszystkiego, zwłaszcza do brzucha.
+Pyszne. Pasuje mi do wszystkiego, zwłaszcza do brzucha.
 [odmawia]
 Nie, dziękuję. To zupełnie nie mój fason.
-Dziękuję, takich dodatków nie jadam. Zostaję przy sianku.
+Dziękuję, takich dodatków nie jadam. Wolę klasykę: sianko.
 Kolor ładny, ale do środka nie wezmę. Dziękuję ślicznie!
 [co_traci]
-Cóż, nie każdy ma gust. Więcej dla pasków!
-Omija cię przebój sezonu. Chrup, chrup.
+Cóż, nie każdy ma gust. Ja mam i zaraz to udowodnię.
+Omija cię przebój sezonu. Zaraz go przymierzę, od środka.
 Szkoda! Za rok wszyscy będą to jedli, zobaczysz.
 [do_zabawy]
-Pościg ulicami pulpitu! Pasy mam swoje, startujemy!
-Dogoń mnie, zanim zamigam ci w oczach!
+Zabawa na środku pulpitu! Pasy mam swoje, więc wolno!
+Bawimy się, aż ci zamigam w oczach!
 Kopytka aż stukają. Kto w galop, ten ze mną!
 [goni]
 Nie uciekaj, przecież to ja mam tu pierwszeństwo!
@@ -136,8 +136,8 @@ Pojedynek w dobrym stylu? Ukłon, obrót i się siłujemy!
 Wygrałam i nawet grzywa mi się nie przekrzywiła!
 Zwycięstwo w czerni i bieli. Można robić zdjęcia!
 [przegrana]
-Leżę jak przejście dla pieszych. Proszę, przejdź zwycięskim krokiem!
-Przegrałam, ale w jakim stylu!
+Siedzę jak zebra na czerwonym świetle. Proszę, masz pierwszeństwo!
+Przegrałam. Za to ani jeden pasek nie zmienił miejsca.
 [zazdrosc]
 Rozumiem, że gładkie futra są dziś w promocji?
 Stoję tu pasek przy pasku, a ręka wybiera kogoś innego. Skandal!
@@ -147,7 +147,7 @@ Pasujesz do mnie bardziej niż moje własne paski.
 Gdyby przyjaciół szyto na miarę, dostałabym właśnie ciebie.
 Przy tobie nawet czarne paski robią się jaśniejsze.
 [nie_lubi]
-Mam dla ciebie radę stylistki: stań trochę dalej.
+Mam dla ciebie radę stylistki: zdejmij tę minę, nie pasuje.
 Mamy różne gusta. Mój na przykład istnieje.
 Z tobą to jak z kratą: najlepiej w małych ilościach.
 [spi_razem]

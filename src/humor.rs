@@ -66,7 +66,7 @@ mod testy {
         for _ in 0..6 {
             z.rzecz = None;
             z.daj(Rzecz::Sniezka, None);
-            z.oberwij();
+            z.oberwij(0.0);
             widziane.push((z.zly(), z.foch > 0.0));
             przez(&mut z, &mut sw, 1.0, (100.0, 100.0));
         }
@@ -123,7 +123,7 @@ mod testy {
         for _ in 0..9 {
             z.rzecz = None;
             z.daj(Rzecz::Sniezka, None);
-            z.oberwij();
+            z.oberwij(0.0);
         }
         assert!(!z.zly() && z.foch <= 0.0);
     }

@@ -1,5 +1,6 @@
 //! Zakładka „Zabawy” i serduszka przyjaźni. Moduł jest częścią `panel.rs` (widzi jego prywatne pola).
 use super::*;
+use crate::silnik::para::{SCENY, SNIEZKI};
 use crate::silnik::zabawy::{self, CHOINKA, CHOWANY, KUBKI, OBRAZEK, PREZENT, Przyjazn};
 use std::collections::BTreeMap;
 
@@ -8,6 +9,7 @@ use std::collections::BTreeMap;
 #[serde(default)]
 pub struct Stan {
     pub przyjazn: BTreeMap<String, Przyjazn>,
+    pub relacje: BTreeMap<String, f32>,
 }
 
 impl Okno {
@@ -105,6 +107,24 @@ impl Okno {
         }
         ui.allocate_space(vec2(szer, rzedy * (kom.y + PODPIS)));
         ui.add_space(6.0);
+        if self.u.drugi.is_some() {
+            let sniezki = self.u.snieg && zima();
+            grupa(ui, "We dwójkę", false, |ui| {
+                let sceny: Vec<_> = SCENY.iter().enumerate().filter(|(i, _)| *i != SNIEZKI || sniezki).collect();
+                let szer = (ui.available_width() - 16.0) / 3.0;
+                for rzad in sceny.chunks(3) {
+                    ui.horizontal(|ui| {
+                        ui.spacing_mut().item_spacing.x = 8.0;
+                        for (i, nazwa) in rzad {
+                            if ui.add_enabled_ui(self.dziala, |ui| guzik_szer(ui, nazwa, false, szer, 38.0)).inner.clicked() {
+                                self.kaz(t, (Polecenie::Para, *i));
+                            }
+                        }
+                    });
+                    ui.add_space(4.0);
+                }
+            });
+        }
         grupa(ui, "Przyjaźń", false, |ui| {
             let (p, lg) = (self.przyjazn(), ui.cursor().min);
             self.serduszka(ui, lg + vec2(0.0, 6.0), 22.0);

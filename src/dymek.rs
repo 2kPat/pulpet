@@ -1,5 +1,5 @@
 //! Dymek z tekstem w stylu naklejki.
-use crate::plotno::*;
+use crate::{plotno::*, silnik::Prostokat};
 use fontdue::{
     Font, FontSettings,
     layout::{CoordinateSystem, HorizontalAlign, Layout, LayoutSettings, TextStyle},
@@ -30,6 +30,17 @@ pub fn rysuj_slowa(tekst: &str, dpi: f32, ogonek_x: f32, spiew: Option<usize>) -
 /// `ogonek_x` = położenie czubka w ułamku szerokości. `spiew` = przyśpiewka: tyle pierwszych słów już wybrzmiało.
 pub fn rysuj(tekst: &str, dpi: f32, ogonek_x: f32, spiew: Option<usize>) -> Pixmap {
     maluj(tekst, dpi, ogonek_x, spiew, false)
+}
+/// Lewy bok i dół dymka `w`×`h` nad głową mówiącego. Gdy tuż obok wyżej sięga głowa drugiego zwierzaka,
+/// dymek odsuwa się od niej w bok, a przy krawędzi ekranu `e` staje ponad nią.
+pub fn miejsce((w, h): P, glowa: P, obok: Option<P>, e: &Prostokat, dpi: f32) -> P {
+    let na_ekranie = |x: f32| x.clamp(e.x0 + 4.0, (e.x1 - w - 4.0).max(e.x0 + 4.0));
+    let zaslania = |x: f32| obok.filter(|o| (x - 15.0 * dpi..x + w + 15.0 * dpi).contains(&o.0) && (glowa.1 - h - 60.0 * dpi..glowa.1 - 8.0 * dpi).contains(&o.1));
+    let x = na_ekranie(glowa.0 - w / 2.0);
+    let Some(o) = zaslania(x) else { return (x, glowa.1) };
+    // Bliżej rogu ogonek już się nie mieści.
+    let x = na_ekranie(if o.0 < glowa.0 { glowa.0 - 32.0 * dpi } else { glowa.0 + 32.0 * dpi - w });
+    (x, zaslania(x).map_or(glowa.1, |o| o.1))
 }
 fn maluj(tekst: &str, dpi: f32, ogonek_x: f32, spiew: Option<usize>, staly: bool) -> Pixmap {
     let (rozmiar, margines) = (15.5 * dpi, 15.0 * dpi);
@@ -95,4 +106,22 @@ fn maluj(tekst: &str, dpi: f32, ogonek_x: f32, spiew: Option<usize>, staly: bool
         }
     }
     pm
+}
+
+#[cfg(test)]
+mod testy {
+    use super::*;
+    #[test]
+    fn dymek_nie_zaslania_wyzszego_sasiada() {
+        let e = Prostokat { x0: 0.0, y0: 0.0, x1: 1920.0, y1: 1032.0 };
+        let gdzie = |x: f32, obok: Option<P>| miejsce((300.0, 70.0), (x, 900.0), obok, &e, 1.0);
+        assert_eq!(gdzie(800.0, None), (650.0, 900.0));
+        // Niższy i daleki nie przeszkadzają, wyższy odsuwa dymek na drugą stronę.
+        assert_eq!(gdzie(800.0, Some((715.0, 930.0))), (650.0, 900.0));
+        assert_eq!(gdzie(800.0, Some((500.0, 850.0))), (650.0, 900.0));
+        assert_eq!(gdzie(800.0, Some((715.0, 850.0))), (768.0, 900.0));
+        assert_eq!(gdzie(800.0, Some((885.0, 850.0))), (532.0, 900.0));
+        // Przy krawędzi nie ma dokąd uciec, więc dymek staje nad obiema głowami.
+        assert_eq!(gdzie(1850.0, Some((1765.0, 850.0))), (1616.0, 850.0));
+    }
 }

@@ -119,14 +119,14 @@ Nie, dziękuję. Mój brzuszek lubi tylko zielone niespodzianki.
 Łi… to bardzo miłe, ale ja zostanę przy sianku.
 
 [co_traci]
-Nie wiesz, co tracisz. A ja wiem, bo właśnie to chrupię.
+Nie wiesz, co tracisz. Zaraz będę piszczeć z zachwytu!
 Naprawdę nie? To będę dzielna i zjem wszystko sama.
-Szkoda, bo to dodaje odwagi. Patrz, już prawie nie drżę!
+Szkoda, bo to dodaje odwagi. Od samego zapachu mniej drżę!
 
 [do_zabawy]
-Gonimy się? Tylko na niby, bo na serio to ja zemdleję!
-Berek! Łiii! Dotknęłam kogoś i sama się nie wystraszyłam!
-Kto pierwszy w tunelu, ten wybiera kącik!
+Zabawa? Tylko na niby, bo na serio to ja zemdleję!
+Zebrałam całą odwagę i pytam: pobawimy się? Łiii!
+Dziś wyjątkowo nie siedzę w tunelu. Dziś się bawię!
 
 [goni]
 Łiii, gonię! Zawsze byłam po tej drugiej stronie!

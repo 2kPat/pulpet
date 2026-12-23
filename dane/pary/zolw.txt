@@ -104,13 +104,13 @@ Pusta miska też coś mówi. Moja mówi: sałata.
 Zgłodniałem w poniedziałek. Właśnie dochodzę do miski.
 
 [czestuje]
-Zostawiłem ci listek. Podzielony smakuje dwa razy dłużej.
+Odłożyłem ci kęs. Podzielony smakuje dwa razy dłużej.
 Częstuj się. Radość jest jak ogórek: najlepsza w plasterkach.
 Połowa dla ciebie. Nie spiesz się, jedzenie też się nie spieszy.
 
 [dziekuje]
 Dobroć przyszła krótką drogą, od ciebie do mnie. Dziękuję.
-Zjem powoli, żeby wdzięczność zdążyła za smakiem.
+Jadłem powoli. Dobroć trzeba dokładnie przeżuć.
 Właśnie na to czekałem. Możliwe, że od maja.
 
 [odmawia]
@@ -124,9 +124,9 @@ Szkoda. Takich smaków szuka się całe życie, a moje jest długie.
 Dobrze, zjem w ciszy. Cisza nigdy nie odmawia.
 
 [do_zabawy]
-Zagramy w berka? Zacznę uciekać teraz, a ty dołącz po obiedzie.
-Pościgajmy się. Zwycięzca czeka na mecie z kocykiem.
-Gonitwa uczy pokory. Chodź, udzielę ci powolnej lekcji.
+Zagramy? Zaczniemy teraz, a skończymy po obiedzie.
+Pobawmy się. Zwycięzca przynosi kocyk.
+Zabawa uczy mądrości. Chodź, udzielę ci powolnej lekcji.
 
 [goni]
 Gonię cię. Nie widać? Na tym polega podstęp.
@@ -146,8 +146,8 @@ Wygrałem, bo nie zdążyłem się ruszyć. Jest w tym nauka.
 Zwycięstwo to chwila. Moja potrwa ze trzy dni.
 
 [przegrana]
-Leżę na plecach. Nowa perspektywa, polecam. A teraz odwróć mnie, proszę.
-Przegrana też czegoś uczy. Na przykład, jak wygląda sufit.
+Przegrałem powoli. Dzięki temu dużo zdążyłem zobaczyć.
+Przegrana też czegoś uczy. Powiem czego, jak to przemyślę.
 
 [zazdrosc]
 Głaskanie minęło mnie o pół skorupy. Poczekam na następne.

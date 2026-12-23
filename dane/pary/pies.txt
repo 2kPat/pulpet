@@ -119,14 +119,14 @@ Nie, dziękuję! Rany, pierwszy raz w życiu to powiedziałem!
 Nie dla psa kiełbasa, a to nawet nie kiełbasa. Dziękuję!
 
 [co_traci]
-Naprawdę nie? To ja zjem za ciebie. Ktoś musi być dzielny!
+Naprawdę nie? To ja się zgłaszam! Ktoś musi być dzielny!
 Nie chcesz? To połóż na podłodze! Podłoga jest moja!
 Oj, szkoda! Czegoś takiego nie ma nawet pod stołem!
 
 [do_zabawy]
-Berek! Ty gonisz! Albo ja! Wszystko jedno, byle biegiem!
+Bawimy się! Bawimy się! Wszystko jedno w co, byle biegiem!
 Przód w dół, pupa w górę! Po psiemu to znaczy „bawmy się”!
-Kto pierwszy przy pasku zadań?! Start był przed chwilą!
+Zaczynamy?! Ja już zacząłem! Przed chwilą!
 
 [goni]
 Gonię cię! Nie wiem, co zrobię, jak złapię, ale gonię!
@@ -146,7 +146,7 @@ Wygrałem! Jestem mistrzem! Mogę cię teraz polizać po uchu?
 Hura, moje! Rewanż za trzy sekundy, dłużej nie wytrzymam!
 
 [przegrana]
-Leżę brzuszkiem do góry. Przegrana z drapaniem to wygrana!
+Przegrana z drapaniem po brzuszku to wygrana! Kto drapie?!
 Pokonany i szczęśliwy! Jeszcze raz! Jeszcze raz!
 
 [zazdrosc]

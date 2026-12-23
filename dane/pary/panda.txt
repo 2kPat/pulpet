@@ -68,7 +68,7 @@ leniwiec: Mnie nazywają leniuchem, a ciebie nazwali tak oficjalnie. | Nic nie s
 alpaka: Jesteś taka puszysta. Mogę się położyć obok? | Obok tak, na mnie nie. Grzywka układała się dwie godziny.
 alpaka: Podobają ci się moje cienie na powiekach? Same wyrosły. | Mmm… oko mocne, reszta skromna. Zgadzam się na wspólne zdjęcie.
 kangur: Zmęczyłam się od samego patrzenia, jak skaczesz. | Rozgrzewka oczu zaliczona! Jutro mruganie, trzy serie!
-kangur: Szkoda, że nie masz torby. Nosiłbyś mi bambus. | Torby mają tylko mamy! Ale dźwiganie bambusa to świetny trening!
+kangur: Podasz mi bambus? Ty i tak ciągle skaczesz. | Podanie z wyskoku! Łap i nawet nie wstawaj!
 lemur: Tańcz, a ja będę się obok kołysać. | Bierz refren! Ty robisz chrup, chrup, a ja piruet!
 lemur: Grzejesz brzuszek do słońca? Mój też się zmieści? | Zmieści! Tylko zostaw trochę słońca dla Madagaskaru!
 surykatka: Stoisz tak od rana. Wejdź na mnie, będzie wyżej. | Pip! Miękki posterunek! Melduję: nie wracam na kopiec.
@@ -90,7 +90,7 @@ jednorozec: Nadziałeś jabłko na róg. To dla mnie? | To była ozdoba! No dobr
 kucyk: Ścigamy się? Ja zacznę od leżenia. | Meta! Rekord! A ty dalej na starcie? Szanuję taktykę.
 kucyk: Nie martw się wzrostem. Ja na starcie ważyłam sto gramów. | Sto gramów?! To jest nadzieja! Ile się na to czeka?
 owieczka: Też beczę, kiedy jestem wesoła. Bee! | Mee! Ojej, od razu większe stado. Wzruszyłam się.
-owieczka: Liczyłam cię na dobranoc. Doszłam do jednej i zasnęłam. | Przepraszam, że tak krótko. Jutro przejdę dwa razy.
+owieczka: Liczyłam cię na dobranoc. Doszłam do jednej i zasnęłam. | To miło. Zwykle wszyscy śpią, zanim zdążę się ukłonić.
 bobr: Oboje gryziemy patyki. Dobra dziś brzoza? | Bambus to trawa, mówię jako fachowiec. Ale szlif masz równy.
 bobr: Zjadłam kawałek twojej tamy. Myślałam, że to przystawka. | To była ściana nośna! …Dobrze wysezonowana, co?
 kurczak: Cześć, kuleczko. Ja też jestem kuleczką, tylko starszą. | Pi! Czyli wyrosnę na pandę! Wiedziałem, że coś ze mnie będzie!
@@ -110,7 +110,7 @@ Proszę, najsmaczniejszy koniec jest twój. Chrup śmiało.
 
 [dziekuje]
 Ooo, dokładka, której nie było w planie. Dziękuję!
-Moje ulubione! Będę jeść tak powoli, żeby starczyło do jutra.
+Moje ulubione! Jadłam powoli, a i tak skończyło się za szybko.
 Mmm… Masz dobre serce i dobrą kuchnię.
 
 [odmawia]
@@ -120,13 +120,13 @@ Powąchałam, doceniam, zwracam. Jedz na zdrowie.
 
 [co_traci]
 Nie chcesz? No cóż, dłuższe chrupanie dla mnie.
-Szkoda, rocznik był naprawdę wyborny.
-Nie wiesz, co tracisz. Ja wiem, bo właśnie to przeżuwam.
+Szkoda, to naprawdę wyborny rocznik.
+Nie wiesz, co tracisz. Chrupanie będzie słychać w całym lesie.
 
 [do_zabawy]
-Goń mnie! Uprzedzam, będę uciekać turlaniem.
-Berek! Teraz ty gonisz, a ja odpoczywam. Dobre zasady, co?
-Kto ostatni przeturla się na drugi koniec, ten łapie!
+Pobawmy się! Uprzedzam, poruszam się głównie turlaniem.
+Zabawa? Dobrze. Zacznę ja, a potem będę odpoczywać.
+Łapki przeciągnięte, brzuszek też. Możemy szaleć!
 
 [goni]
 Czekaj na mnie! Z górki jestem naprawdę szybka!
@@ -142,15 +142,15 @@ Beee! To był okrzyk bojowy. Bronisz się?
 Pojedynek na brzuszki! Kto się odbije, ten przegrywa.
 
 [wygrana]
-Wygrałam na siedząco. Moja ulubiona technika.
+Wygrałam samym brzuszkiem. Moja ulubiona technika.
 Zwycięstwo! Poproszę medal. Najlepiej z bambusa, do schrupania.
 
 [przegrana]
-Przegrałam i leżę. Właściwie to leżałam już wcześniej.
-Jestem na łopatkach… Ojej, jak tu wygodnie!
+Przegrałam i siedzę. Właściwie planowałam to od rana.
+Klap na pupę… Ojej, jak tu wygodnie!
 
 [zazdrosc]
-Halo, tu też jest brzuszek. Większy.
+Halo, tu też jest brzuszek. Okrągły, więc trafić łatwo.
 Mam dwa okrągłe uszka do drapania. Wolne od zaraz.
 Przeturlam się i położę akurat pod tą ręką. O, tak.
 
@@ -161,7 +161,7 @@ Pokażę ci moje najlepsze miejsce na drzemkę. Nikt go nie zna.
 
 [nie_lubi]
 Hałasujesz jak pusta miska. A ja próbuję trawić.
-Znam bambusy, z którymi lepiej się rozmawia. I ładniej szumią.
+Marudzisz, a mnie od tego twardnieje bambus.
 Odtoczę się o pół obrotu. Dla świętego spokoju.
 
 [spi_razem]

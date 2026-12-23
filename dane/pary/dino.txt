@@ -109,7 +109,7 @@ Podałbym ci to do łapy, ale rączki kończą się wcześniej. Bierz!
 Stary przepis z jury: pół dla mnie, pół dla ciebie.
 
 [dziekuje]
-Dla mnie? To najlepszy dzień od 66 milionów lat!
+Ale pyszne! To najlepszy dzień od 66 milionów lat!
 Chrup! Smak dzieciństwa! A to było naprawdę dawno.
 Rawr, dziękuję! W następnej epoce ja stawiam.
 
@@ -124,9 +124,9 @@ Tracisz smak całej jury! I kawałek kredy na deser!
 Wielka szkoda! U nas kłóciły się o to całe stada!
 
 [do_zabawy]
-Berek! Ostrzegam, że moje „mam cię” ma krótki zasięg!
-Kto pierwszy przy oponie? Raz, dwa, trias!
-Pobiegajmy! Ziemia tyle już wytrzymała, wytrzyma i nas!
+Bawimy się! Ostrzegam, że moje rączki mają krótki zasięg!
+Zabawa na trzy! Raz, dwa, trias!
+Poszalejmy! Ziemia tyle już wytrzymała, wytrzyma i nas!
 
 [goni]
 Tup, tup, tup! Nos już dogania, ogon dopiero rusza!
@@ -146,11 +146,11 @@ Wygrałem! Proszę odlać moją stopę w gipsie na pamiątkę!
 Dinozaury wracają do gry! Jeden do zera, rawr!
 
 [przegrana]
-Leżę jak wykopalisko. Proszę odkurzać pędzelkiem.
+Czuję się jak wykopalisko. Proszę odkurzać pędzelkiem.
 Przegrałem! Daj mi chwilkę. Taką zwykłą, nie geologiczną.
 
 [zazdrosc]
-A ja? Mnie nikt nie głaskał przez całą erę mezozoiczną!
+Halo, mnie nikt nie głaskał przez całą erę mezozoiczną!
 Rączki mam za krótkie, sam się nie pogłaszczę. Podpowiadam tylko!
 Stoję obok i udaję eksponat. Tego eksponatu można dotykać!
 

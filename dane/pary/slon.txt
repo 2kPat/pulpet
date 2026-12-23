@@ -90,7 +90,7 @@ jednorozec: Brokat z twojej grzywy mam już nawet w trąbie. | To kichnij! Takie
 kucyk: Kiedy się urodziłem, byłem prawie twojego wzrostu. | Prrr! Za to ja jestem wyższy od wczorajszego siebie!
 kucyk: Zatrąbię na start. Gotowy? Tru-tu-tuuu! | Nie musiałem biec! Zdmuchnąłeś mnie prosto na metę!
 owieczka: Jesteś miękka jak chmurka. Mogę dotknąć trąbą? | Mee… można. Tylko proszę nie wciągać, bo zostanę bez loczka.
-owieczka: Nie mogę zasnąć. Czy mogę liczyć ciebie? | Mee… jedna. Przepraszam, że tak krótko. Mogę chodzić w kółko.
+owieczka: Nie mogę zasnąć. Czy mogę liczyć ciebie? | Mee… jedna. Gotowe. A na resztę nocy możesz liczyć na mnie.
 bobr: Zjadłem kilka gałązek. Leżały tak równo nad wodą. | Panie, to była ściana! No, no… A smakowała chociaż?
 bobr: Zbudowałeś tamę w moim wiadrze. Nie mogę się napić. | Znaczy trzyma! Reklamacji na szczelność nie przyjmujemy.
 kurczak: Ale z ciebie kruszynka! Ja po urodzeniu ważyłem sto kilo. | Pi! To z jak wielkiego jajka ty wyszedłeś?!
@@ -108,7 +108,7 @@ U słoni je się całym stadem. Chodź do mojej miski!
 Zdmuchnąłem piasek i okruszki. Proszę, twoja połowa!
 [dziekuje]
 Dziękuję! Zapamiętam to na jakieś sześćdziesiąt lat.
-Tru-tu-tu, to dla mnie? Mniam, trafiło prosto do buzi!
+Tru-tu-tu! Trąba trafiła prosto do buzi. Mniam, dziękuję!
 Pyszne! Następnym razem ja częstuję. Nie zapomnę, słowo słonia.
 [odmawia]
 Nie, dziękuję. Słonie jedzą tylko zielone, owocowe i dużo.
@@ -116,12 +116,12 @@ Powąchałem trąbą z daleka i grzecznie dziękuję, to nie dla mnie.
 Dziękuję, nie jadam tego. Zapamiętam za to, jakie masz dobre serce.
 [co_traci]
 Szkoda! Takiego smaku się nie zapomina. Ja na pewno nie zapomnę.
-To zjem za nas dwoje. Miejsca w brzuchu mi nie brakuje.
-Trąba mówi, że to pyszne, a ona ma tysiące genów od węchu!
+Miejsca w brzuchu mi nie brakuje. Zapamiętam, że pytałem!
+Trąba mówi, że to pyszne. A ona ma nosa do jedzenia!
 [do_zabawy]
-Goń mnie! Biegam ciężko, ale za to słychać, gdzie jestem.
-Berek trąbą też się liczy? Liczy! No to berek!
-Kto pierwszy przy baobabie? Tup, tup, start!
+Pobawmy się! Ruszam się ciężko, ale za to z sercem.
+Trąbą też można się bawić? Można! No to start!
+Pamiętam wszystkie zabawy świata. Zaczniemy od tej! Tup, tup!
 [goni]
 Uwaga, nadbiega słoń! Hamować zaczynam od połowy pulpitu!
 Prawie cię mam! Trąba już dobiegła, reszta w drodze!
@@ -136,10 +136,10 @@ Siłujemy się na dywanie, bo pod podłogą mieszkają sąsiedzi. Już!
 Wygrałem! Podaję trąbę na zgodę i banana na pocieszenie.
 Tru-tu-tu, zwycięstwo! Będę o nim opowiadał co roku, z datą i godziną.
 [przegrana]
-Leżę. Piękna walka! Kto pomoże mi wstać? Najlepiej kilka osób.
+Siedzę. Piękna walka! Kto pomoże mi wstać? Najlepiej kilka osób.
 Przegrałem! Słonie nie zapominają, ale o tym mogę zapomnieć.
 [zazdrosc]
-Ja też mam głowę do głaskania. I do tego dwa bardzo duże uszy.
+Do głaskania mam dwa bardzo duże uszy. Starczy na cały wieczór.
 Tamto głaskanie trwało dwanaście sekund. Pamiętam. Teraz moja kolej?
 Wyciągam trąbę w stronę ręki… jeszcze kawałeczek… halo, tu słoń!
 [lubi]

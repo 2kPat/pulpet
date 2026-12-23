@@ -12,7 +12,7 @@ use crate::{
     teksty::Worki,
     ustawienia::{self, OPADY, Przypomnienie, ROZMIARY, Ustawienia},
 };
-use crate::silnik::zabawy;
+use crate::silnik::{para::{self, Para}, zabawy};
 use serde::{Deserialize, Serialize};
 use std::{
     sync::atomic::{AtomicBool, Ordering::Relaxed},
@@ -59,6 +59,11 @@ struct Pamiec {
     domek_zwiniety: bool,
     /// Ostatnio uruchomiona wersja; po aktualizacji zwierzak się nią pochwali.
     wersja: String,
+    /// Miejsce drugiego zwierzaka, jego domek (i czy zwinięty) oraz to, co już mówił.
+    drugi: Option<(P, P, bool)>,
+    worki_drugiego: Worki,
+    /// Jak bardzo lubią się pary, które już się poznały.
+    relacje: std::collections::BTreeMap<String, f32>,
     /// Serduszka dla każdego gatunku; czyta je też okno ustawień.
     przyjazn: std::collections::BTreeMap<String, zabawy::Przyjazn>,
 }
@@ -182,15 +187,9 @@ enum Chwyt {
     Rzecz,
 }
 
-struct App {
+/// Jeden zwierzak na ekranie i jego okienka.
+struct Zwierz {
     z: Silnik,
-    opad: Option<Opad>,
-    pokrywy: Vec<Pokrywa>,
-    /// Okienka kul i bałwanów użytkownika, w kolejności `z.budowle`.
-    budowle: Vec<Okienko>,
-    czas_budowli: f32,
-    podpowiedz_kuli: bool,
-    czas_pokryw: f32,
     zw: Okienko,
     dom: Okienko,
     rz: Okienko,
@@ -201,17 +200,191 @@ struct App {
     /// Numer dymka i ile słów przyśpiewki już wybrzmiało.
     dym_nr: (u32, Option<usize>),
     dym_obraz: Option<Pixmap>,
+    /// Ogonek w ułamku szerokości dymka i o ile wyżej niż nad głową dymek stoi.
+    dym_uklad: P,
     /// Wysokość rysunku i to, dla kogo ją zmierzono: gatunek, odmiana, strój.
     czubek: (Option<(&'static str, usize, crate::szkielet::Stroj)>, f32),
+    dom_kiedy: f32,
+    dpi: f32,
+}
+impl Zwierz {
+    fn nowy(z: Silnik, klasa: PCWSTR, dpi: f32) -> windows::core::Result<Self> {
+        Ok(Zwierz {
+            zw: Okienko::nowe(klasa, w!("Zwierzak"))?,
+            dom: Okienko::nowe(w!("ZwierzakDodatek"), w!("Domek"))?,
+            rz: Okienko::nowe(w!("ZwierzakDodatek"), w!("Rzecz"))?,
+            dym: Okienko::nowe(w!("ZwierzakDodatek"), w!("Dymek"))?,
+            ob: None,
+            ob_widok: None,
+            dym_nr: (0, None),
+            czubek: (None, 0.0),
+            dym_obraz: None,
+            dym_uklad: (0.5, 0.0),
+            dom_kiedy: 0.0,
+            dpi,
+            z,
+        })
+    }
+    fn moje(&self, h: HWND) -> bool {
+        [Some(&self.zw), Some(&self.dom), Some(&self.rz), Some(&self.dym), self.ob.as_ref()].into_iter().flatten().any(|o| o.h == h)
+    }
+    /// `obok` to czubek głowy drugiego zwierzaka.
+    fn pokaz(&mut self, dt: f32, kursor: P, pelny: bool, obok: Option<P>) {
+        if pelny || !self.z.ust.domek {
+            self.dom.ukryj();
+        } else {
+            self.dom_kiedy -= dt;
+            if self.dom_kiedy <= 0.0 || !self.dom.widoczne || self.z.domek_w_ruchu() {
+                self.dom_kiedy = if self.z.w_domku() { 0.05 } else { 0.12 };
+                self.rysuj_domek(kursor);
+            }
+        }
+        self.krok_obrazka();
+        if self.z.ust.ukryty || pelny {
+            for o in [&mut self.zw, &mut self.rz, &mut self.dym] {
+                o.ukryj();
+            }
+            return;
+        }
+        let s = self.z.s;
+        // Rzecz na ekranie (gdy zwierzak w niej siedzi, rysuje ją razem ze sobą).
+        match &self.z.rzecz {
+            Some(r) if !self.z.w_rzeczy() => {
+                let pm = r.klatka(s);
+                let (dx, dy) = if r.r.duza() { (110.0, ZIEMIA) } else { (r.polowa(), r.polowa()) };
+                self.rz.pokaz(&pm, r.x - dx * s, r.y - r.z - dy * s, 1.0);
+                // Laser nie może zabierać kliknięć temu, co jest pod kursorem.
+                let mut styl = unsafe { GetWindowLongPtrW(self.rz.h, GWL_EXSTYLE) };
+                let bylo = styl;
+                styl = if r.zabawa == Some(Zabawa::Kropka) { styl | WS_EX_TRANSPARENT.0 as isize } else { styl & !(WS_EX_TRANSPARENT.0 as isize) };
+                if styl != bylo {
+                    unsafe { SetWindowLongPtrW(self.rz.h, GWL_EXSTYLE, styl) };
+                }
+            }
+            _ => self.rz.ukryj(),
+        }
+        if self.z.w_domku() {
+            self.zw.ukryj();
+        } else {
+            let pm = self.z.klatka();
+            self.zw.pokaz(&pm, self.z.x - (OS + MARG[0]) * s, self.z.y - (ZIEMIA + MARG[1]) * s, 1.0);
+        }
+        self.krok_dymka(obok);
+    }
+
+    fn miejsce_domku(&self) -> P {
+        let s = self.z.s * 1.6;
+        (self.z.domek.0 - (OS + self.z.lewy_domku()) * s, self.z.domek.1 - ZIEMIA * s - PASEK * self.dpi)
+    }
+    /// Środki przycisków „–” i „×” względem okna domku oraz ich promień.
+    fn przyciski(&self) -> ([P; 2], f32) {
+        let (s, d) = (self.z.s * 1.6, self.dpi);
+        let y = PASEK * d * 0.55 + 26.0 * s;
+        let x = (172.0 + self.z.lewy_domku()) * s;
+        ([(x, y), (x + 27.0 * d, y + 3.0 * d)], 11.0 * d)
+    }
+    fn rysuj_domek(&mut self, kursor: P) {
+        let dom = self.z.klatka_domku();
+        let pasek = PASEK * self.dpi;
+        let ([a, b], r) = self.przyciski();
+        let szer = (dom.width() as f32).max(b.0 + r * 1.6);
+        let mut pm = Pixmap::new(szer as u32, dom.height() + pasek as u32).unwrap();
+        pm.draw_pixmap(0, pasek as i32, dom.as_ref(), &Default::default(), Default::default(), None);
+        let m = self.miejsce_domku();
+        let k = (kursor.0 - m.0, kursor.1 - m.1);
+        for (i, q) in [a, b].into_iter().enumerate().filter(|_| !self.z.zwiniety) {
+            let r = r * (1.0 - self.z.zwiniecie());
+            let blisko = (q.0 - k.0).hypot(q.1 - k.1) < r * 1.3;
+            naklejka_przycisk(&mut pm, q, r * if blisko { 1.2 } else { 1.0 }, i == 1);
+        }
+        self.dom.pokaz(&pm, m.0, m.1, 1.0);
+    }
+
+    /// Odrysowuje obrazek tylko wtedy, gdy się rusza albo zmienia się klatka; po schowaniu zwalnia okienko.
+    fn krok_obrazka(&mut self) {
+        let widok = self.z.widok_obrazka();
+        if widok == self.ob_widok && self.ob.as_ref().is_none_or(|o| o.widoczne) {
+            return;
+        }
+        self.ob_widok = widok;
+        let Some((pm, (x, y))) = self.z.klatka_obrazka() else {
+            // Dymek wraca na środek, więc ogonek celuje od nowa.
+            (self.ob, self.dym_obraz) = (None, None);
+            return;
+        };
+        let nowe = self.ob.is_none();
+        if nowe {
+            self.ob = Okienko::nowe(w!("ZwierzakDodatek"), w!("Obrazek")).ok();
+        }
+        if let Some(o) = &mut self.ob {
+            o.pokaz(&pm, x, y, 1.0);
+        }
+        if nowe {
+            self.zw.na_wierzch();
+            self.dym.na_wierzch();
+        }
+    }
+
+    /// Czubek głowy, a gdy śpi w domku: dachu.
+    fn glowa(&mut self) -> P {
+        let s = self.z.s;
+        let kto = Some((self.z.g.id, self.z.ust.odmiana(), self.z.ust.stroj));
+        if self.czubek.0 != kto {
+            self.czubek = (kto, self.z.czubek());
+        }
+        // Kilka punktów zapasu na oddech i krok.
+        if self.z.w_domku() { (self.z.domek.0, self.z.domek.1 - 175.0 * s * 1.6) } else { (self.z.x + 10.0 * s, self.z.y - (self.czubek.1 + 5.0) * s) }
+    }
+    fn krok_dymka(&mut self, obok: Option<P>) {
+        let glowa = self.glowa();
+        let Some(d) = &self.z.dymek else {
+            self.dym_obraz = None;
+            return self.dym.ukryj();
+        };
+        // Ogonek celuje w czubek głowy; dymek mieści się w całości na ekranie zwierzaka.
+        // Najbliższy, bo w chowanego zwierzak siedzi za krawędzią ekranu.
+        let e = self.z.miejsce_dymka();
+        let nr = (d.nr, self.z.wybrzmialo());
+        if self.dym_nr != nr || self.dym_obraz.is_none() {
+            self.dym_nr = nr;
+            let rysuj = if d.slowa() { dymek::rysuj_slowa } else { dymek::rysuj };
+            let proba = rysuj(&d.tekst, self.dpi, 0.5, nr.1);
+            let w = proba.width() as f32;
+            let (x, dol) = dymek::miejsce((w, proba.height() as f32), glowa, obok, &e, self.dpi);
+            let ogonek = (glowa.0 - x) / w;
+            self.dym_uklad = (ogonek, glowa.1 - dol);
+            self.dym_obraz = Some(if (ogonek - 0.5).abs() < 0.02 { proba } else { rysuj(&d.tekst, self.dpi, ogonek, nr.1) });
+        }
+        let pm = self.dym_obraz.as_ref().unwrap();
+        let (w, h) = (pm.width() as f32, pm.height() as f32);
+        let x = (glowa.0 - w * self.dym_uklad.0).clamp(e.x0 + 4.0, (e.x1 - w - 4.0).max(e.x0 + 4.0));
+        let wejscie = (d.wiek / 0.16).min(1.0);
+        let krycie = wejscie.min(d.zostalo / 0.2).clamp(0.0, 1.0);
+        let y = (glowa.1 - self.dym_uklad.1 - h + (1.0 - wejscie) * 8.0).max(e.y0 + 2.0);
+        self.dym.pokaz(pm, x, y, krycie);
+    }
+}
+
+struct App {
+    p: Zwierz,
+    drugi: Option<Zwierz>,
+    para: Para,
+    opad: Option<Opad>,
+    pokrywy: Vec<Pokrywa>,
+    /// Okienka kul i bałwanów użytkownika, w kolejności `p.z.budowle`.
+    budowle: Vec<Okienko>,
+    czas_budowli: f32,
+    podpowiedz_kuli: bool,
+    czas_pokryw: f32,
     pulpit: Pulpit,
     pamiec: Pamiec,
     ostatnio: Instant,
-    dom_kiedy: f32,
     co2s: f32,
-    dpi: f32,
     ekrany: Vec<Prostokat>,
     pelny_ekran: bool,
     chwyt: Option<Chwyt>,
+    /// Chwyt dotyczy drugiego zwierzaka.
+    chwyt_drugiego: bool,
     ostatni_ruch: P,
     aktywny_s: [f32; 3],
     ostrzezenia: [Option<Instant>; 4],
@@ -270,31 +443,23 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
             }
         }
         let mut app = App {
-            zw: Okienko::nowe(klasa(), w!("Zwierzak"))?,
-            dom: Okienko::nowe(w!("ZwierzakDodatek"), w!("Domek"))?,
-            rz: Okienko::nowe(w!("ZwierzakDodatek"), w!("Rzecz"))?,
-            dym: Okienko::nowe(w!("ZwierzakDodatek"), w!("Dymek"))?,
-            ob: None,
-            ob_widok: None,
-            z,
+            p: Zwierz::nowy(z, klasa(), dpi)?,
+            drugi: None,
+            para: Para::nowa(0.0),
             opad: None,
             pokrywy: vec![],
             budowle: vec![],
             czas_budowli: 0.0,
             podpowiedz_kuli: false,
             czas_pokryw: 0.0,
-            dym_nr: (0, None),
-            czubek: (None, 0.0),
-            dym_obraz: None,
             pulpit: Pulpit::nowy(std::mem::take(&mut pamiec.ruszone_ikony)),
             pamiec,
             ostatnio: Instant::now(),
-            dom_kiedy: 0.0,
             co2s: 0.0,
-            dpi,
             ekrany,
             pelny_ekran: false,
             chwyt: None,
+            chwyt_drugiego: false,
             ostatni_ruch: (0.0, 0.0),
             aktywny_s: [0.0; 3],
             ostrzezenia: [None; 4],
@@ -303,9 +468,10 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
             wolny_zegar: false,
             ikona: HICON::default(),
         };
+        app.dopasuj_drugiego(stary.is_none(), None);
         app.ustaw_ikone(NIM_ADD);
         app.krok(0.016);
-        let glowne = app.zw.h;
+        let glowne = app.p.zw.h;
         APP.with(|a| *a.borrow_mut() = Some(app));
         drop(start);
         // Dopiero gdy nowa wersja jest już na ekranie, stara znika; zwierzak nie mrugnie.
@@ -367,6 +533,12 @@ fn uruchom_siebie(argumenty: &[&str]) -> bool {
     std::env::current_exe().and_then(|e| std::process::Command::new(e).args(argumenty).spawn()).is_ok()
 }
 
+/// W prawym rogu, a gdy stoi tam domek drugiego zwierzaka, to w lewym.
+fn nowy_domek(e: Prostokat, sasiad: Option<P>, dpi: f32) -> P {
+    let zajete = sasiad.is_some_and(|d| e.zawiera((d.0, d.1 - 1.0)) && d.0 > (e.x0 + e.x1) / 2.0);
+    (if zajete { e.x0 + 260.0 * dpi } else { e.x1 - 170.0 }, e.y1 - 6.0)
+}
+
 /// Rozmiar i środki dwóch przycisków nad domkiem, w pikselach okna domku.
 const PASEK: f32 = 34.0;
 
@@ -382,27 +554,36 @@ impl App {
         let we = Wejscie { dt, kursor: kursor(), lewy, bezczynny, ekrany: self.ekrany.clone() };
         self.krok_chwytu(&we);
         // Schowany albo w trybie ciszy niczego nie szuka, chyba że ktoś go poprosił.
-        let (u, r) = (&self.z.ust, self.z.seans.reczny());
-        let moze = !u.cisza && !u.ukryty && !self.pelny_ekran;
-        self.z.seans.gra = media::teraz(moze && u.oglada || r == Some(media::Co::Film), moze && u.slucha || r == Some(media::Co::Muzyka));
-        self.z.seans.rytm = media::rytm();
-        // Po aktualizacji najpierw o tym mówi (`pilnuj`), dopiero potem pyta.
-        let slowa = crate::slowa::dla(self.z.szuka_slow().filter(|_| !self.pelny_ekran && self.pamiec.wersja == aktualizacje::WERSJA).map(|(g, rytm)| (g, rytm && media::piosenka())));
-        (self.z.seans.slowa, self.z.seans.sekunda) = slowa;
-        if self.pelny_ekran {
-            self.z.tempo_klatek = 0.25;
-        } else {
-            if MENU.load(Relaxed) {
-                self.z.zostaw_kursor();
-            }
-            self.z.krok(&we, &mut self.pulpit);
+        let (u, pelny) = (self.p.z.ust.clone(), self.pelny_ekran);
+        let moze = !u.cisza && !u.ukryty && !pelny;
+        let chce = |z: &Silnik, co| moze && (if co == media::Co::Film { u.oglada } else { u.slucha }) || z.seans.reczny() == Some(co);
+        let oba = |co| chce(&self.p.z, co) || self.drugi.as_ref().is_some_and(|d| chce(&d.z, co));
+        let (gra, rytm) = (media::teraz(oba(media::Co::Film), oba(media::Co::Muzyka)), media::rytm());
+        for z in [Some(&mut self.p.z), self.drugi.as_mut().map(|d| &mut d.z)].into_iter().flatten() {
+            z.seans.gra = gra.clone().filter(|g| chce(z, g.co));
+            z.seans.rytm = rytm;
         }
-        let u = &self.z.ust;
+        self.napisy();
+        for z in [Some(&mut self.p.z), self.drugi.as_mut().map(|d| &mut d.z)].into_iter().flatten() {
+            if pelny {
+                z.tempo_klatek = 0.25;
+            } else {
+                if MENU.load(Relaxed) {
+                    z.zostaw_kursor();
+                }
+                z.krok(&we, &mut self.pulpit);
+            }
+        }
+        if let Some(d) = self.drugi.as_mut().filter(|_| !pelny) {
+            self.para.krok([&mut self.p.z, &mut d.z], dt);
+        }
         // Gdy od dwóch minut nikogo nie ma przy komputerze, jest cicho; nie budzi w nocy.
         media::pilnuj_ciszy(u.dzwieki && u.ustepuje);
-        let slychac = u.dzwieki && !(u.ustepuje && media::ktos_gra()) && !u.cisza && !u.ukryty && !self.pelny_ekran && bezczynny < 120.0;
-        for d in self.z.sluch.graj.drain(..).filter(|_| slychac) {
-            crate::dzwieki::zagraj(d, self.z.g.id, u.glosnosc);
+        let slychac = u.dzwieki && !(u.ustepuje && media::ktos_gra()) && !u.cisza && !u.ukryty && !pelny && bezczynny < 120.0;
+        for z in [Some(&mut self.p.z), self.drugi.as_mut().map(|d| &mut d.z)].into_iter().flatten() {
+            for d in z.sluch.graj.drain(..).filter(|_| slychac) {
+                crate::dzwieki::zagraj(d, z.g.id, u.glosnosc);
+            }
         }
 
         self.krok_sniegu();
@@ -414,61 +595,28 @@ impl App {
             self.co2s = 0.0;
             self.co_dwie_sekundy(d.min(5.0), bezczynny);
         }
-        if self.pelny_ekran || !self.z.ust.domek {
-            self.dom.ukryj();
-        } else {
-            self.dom_kiedy -= dt;
-            if self.dom_kiedy <= 0.0 || !self.dom.widoczne || self.z.domek_w_ruchu() {
-                self.dom_kiedy = if self.z.w_domku() { 0.05 } else { 0.12 };
-                self.rysuj_domek(we.kursor);
-            }
+        let mut obok = None;
+        if let Some(d) = &mut self.drugi {
+            obok = (!d.z.w_domku()).then(|| d.glowa());
+            let pierwszy = (!self.p.z.w_domku()).then(|| self.p.glowa());
+            d.pokaz(dt, we.kursor, self.pelny_ekran, pierwszy);
         }
-        self.krok_obrazka();
-        if self.z.ust.ukryty || self.pelny_ekran {
-            for o in [&mut self.zw, &mut self.rz, &mut self.dym] {
-                o.ukryj();
-            }
-            return;
-        }
-        let s = self.z.s;
-        // Rzecz na ekranie (gdy zwierzak w niej siedzi, rysuje ją razem ze sobą).
-        match &self.z.rzecz {
-            Some(r) if !self.z.w_rzeczy() => {
-                let pm = r.klatka(s);
-                let (dx, dy) = if r.r.duza() { (110.0, ZIEMIA) } else { (r.polowa(), r.polowa()) };
-                self.rz.pokaz(&pm, r.x - dx * s, r.y - r.z - dy * s, 1.0);
-                // Laser nie może zabierać kliknięć temu, co jest pod kursorem.
-                let mut styl = unsafe { GetWindowLongPtrW(self.rz.h, GWL_EXSTYLE) };
-                let bylo = styl;
-                styl = if r.zabawa == Some(Zabawa::Kropka) { styl | WS_EX_TRANSPARENT.0 as isize } else { styl & !(WS_EX_TRANSPARENT.0 as isize) };
-                if styl != bylo {
-                    unsafe { SetWindowLongPtrW(self.rz.h, GWL_EXSTYLE, styl) };
-                }
-            }
-            _ => self.rz.ukryj(),
-        }
-        if self.z.w_domku() {
-            self.zw.ukryj();
-        } else {
-            let pm = self.z.klatka();
-            self.zw.pokaz(&pm, self.z.x - (OS + MARG[0]) * s, self.z.y - (ZIEMIA + MARG[1]) * s, 1.0);
-        }
-        self.krok_dymka();
+        self.p.pokaz(dt, we.kursor, self.pelny_ekran, obok);
     }
 
     /// Śnieg pada, gdy jest zima, opcja jest włączona i nic nie zajmuje całego ekranu.
     fn krok_sniegu(&mut self) {
-        let pada = self.z.zima && self.z.ust.gestosc_opadu() > 0.0 && !self.pelny_ekran && (!self.z.ust.ukryty || self.z.ust.domek);
+        let pada = self.p.z.zima && self.p.z.ust.gestosc_opadu() > 0.0 && !self.pelny_ekran && (!self.p.z.ust.ukryty || self.p.z.ust.domek);
         if let Some(o) = &mut self.opad {
             o.pokaz(pada);
         }
-        if self.z.ust.gestosc_opadu() <= 0.0 {
+        if self.p.z.ust.gestosc_opadu() <= 0.0 {
             self.opad = None;
         }
     }
 
     fn krok_budowli(&mut self, dt: f32) {
-        let ile = if self.pelny_ekran { 0 } else { self.z.budowle.len() };
+        let ile = if self.pelny_ekran { 0 } else { self.p.z.budowle.len() };
         while self.budowle.len() < ile {
             let Ok(o) = Okienko::nowe(w!("ZwierzakDodatek"), w!("Balwan")) else { return };
             self.budowle.push(o);
@@ -477,26 +625,26 @@ impl App {
         self.czas_budowli += dt;
         // Stojące kule nic nie robią; gotowy bałwan macha patykiem, więc wystarczy kilka klatek na sekundę.
         let czas = self.czas_budowli > 0.12;
-        for (o, b) in self.budowle.iter_mut().zip(&self.z.budowle) {
+        for (o, b) in self.budowle.iter_mut().zip(&self.p.z.budowle) {
             if b.w_ruchu() || !o.widoczne || czas && (b.gotowy() || self.czas_budowli > 1.0) {
-                let (pm, (dx, dy)) = b.klatka(self.z.s);
+                let (pm, (dx, dy)) = b.klatka(self.p.z.s);
                 o.pokaz(&pm, b.x - dx, b.y - dy, 1.0);
             }
         }
-        if self.czas_budowli > 1.0 || czas && self.z.budowle.iter().any(|b| b.gotowy()) {
+        if self.czas_budowli > 1.0 || czas && self.p.z.budowle.iter().any(|b| b.gotowy()) {
             self.czas_budowli = 0.0;
         }
     }
 
     /// Zebrany śnieg: jedzie z oknami, rośnie, a po potrząśnięciu spada.
     fn krok_pokryw(&mut self, dt: f32) {
-        if !self.z.zima || !self.z.ust.zbiera_snieg || self.pelny_ekran {
+        if !self.p.z.zima || !self.p.z.ust.zbiera_snieg || self.pelny_ekran {
             self.pokrywy.clear();
-            self.z.pokrywy.clear();
+            self.p.z.pokrywy.clear();
             return;
         }
         for p in &mut self.pokrywy {
-            let Some(w) = self.z.pokrywy.iter_mut().find(|w| w.id == p.id) else { continue };
+            let Some(w) = self.p.z.pokrywy.iter_mut().find(|w| w.id == p.id) else { continue };
             if w.rodzaj == Rodzaj::Dol || w.spada() {
                 continue;
             }
@@ -518,18 +666,18 @@ impl App {
             self.odswiez_pokrywy(minelo);
         }
         let mut spadly = vec![];
-        for w in &mut self.z.pokrywy {
+        for w in &mut self.p.z.pokrywy {
             if !w.krok_spadania(dt) {
                 spadly.push((w.id, w.x0, w.x1));
             }
         }
         for (id, x0, x1) in spadly {
-            self.z.pokrywy.retain(|w| w.id != id);
-            pokrywa::dosyp_na_dole(&mut self.z.pokrywy, x0, x1);
+            self.p.z.pokrywy.retain(|w| w.id != id);
+            pokrywa::dosyp_na_dole(&mut self.p.z.pokrywy, x0, x1);
         }
-        self.pokrywy.retain(|p| self.z.pokrywy.iter().any(|w| w.id == p.id));
+        self.pokrywy.retain(|p| self.p.z.pokrywy.iter().any(|w| w.id == p.id));
         for p in &mut self.pokrywy {
-            let Some(w) = self.z.pokrywy.iter_mut().find(|w| w.id == p.id) else { continue };
+            let Some(w) = self.p.z.pokrywy.iter_mut().find(|w| w.id == p.id) else { continue };
             p.do_rysowania -= dt;
             if w.zmiana && (p.do_rysowania <= 0.0 || w.spada()) {
                 w.zmiana = false;
@@ -546,21 +694,21 @@ impl App {
         for (i, e) in self.ekrany.iter().enumerate() {
             // Na powiększonym oknie śniegu jest mniej, żeby było widać jego dolny pasek.
             let nisko = okna.iter().any(|o| o.powiekszone && e.zawiera(((o.r.x0 + o.r.x1) / 2.0, (o.r.y0 + o.r.y1) / 2.0)));
-            if let Some(w) = self.z.pokrywy.iter_mut().find(|w| w.id == -1 - i as isize) {
+            if let Some(w) = self.p.z.pokrywy.iter_mut().find(|w| w.id == -1 - i as isize) {
                 w.niech_bedzie_nisko(nisko);
             }
-            maja_byc.push((Warstwa::nowa(-1 - i as isize, Rodzaj::Dol, e.x0, e.x1, e.y1, self.dpi), RECT::default()));
+            maja_byc.push((Warstwa::nowa(-1 - i as isize, Rodzaj::Dol, e.x0, e.x1, e.y1, self.p.dpi), RECT::default()));
         }
         // Pięć okien z wierzchu wystarczy; głębszych i tak nie widać.
         for o in okna.into_iter().filter(|o| o.r.x1 - o.r.x0 > 300.0).take(5) {
             let mut ramka = RECT::default();
             let _ = unsafe { GetWindowRect(HWND(o.id as *mut c_void), &mut ramka) };
-            let przy_gorze = self.ekrany.iter().any(|e| o.r.y0 < e.y0 + 16.0 * self.dpi && o.r.y0 > e.y0 - 40.0 && o.r.x0 < e.x1 && o.r.x1 > e.x0);
-            let (rodzaj, zapas) = if o.powiekszone || przy_gorze { (Rodzaj::Nawis, 0.0) } else { (Rodzaj::Okno, 5.0 * self.dpi) };
-            maja_byc.push((Warstwa::nowa(o.id, rodzaj, o.r.x0 + zapas, o.r.x1 - zapas, o.r.y0 + if rodzaj == Rodzaj::Okno { 1.0 } else { 0.0 }, self.dpi), ramka));
+            let przy_gorze = self.ekrany.iter().any(|e| o.r.y0 < e.y0 + 16.0 * self.p.dpi && o.r.y0 > e.y0 - 40.0 && o.r.x0 < e.x1 && o.r.x1 > e.x0);
+            let (rodzaj, zapas) = if o.powiekszone || przy_gorze { (Rodzaj::Nawis, 0.0) } else { (Rodzaj::Okno, 5.0 * self.p.dpi) };
+            maja_byc.push((Warstwa::nowa(o.id, rodzaj, o.r.x0 + zapas, o.r.x1 - zapas, o.r.y0 + if rodzaj == Rodzaj::Okno { 1.0 } else { 0.0 }, self.p.dpi), ramka));
         }
-        let czysto = self.z.czysto();
-        for w in &mut self.z.pokrywy {
+        let czysto = self.p.z.czysto();
+        for w in &mut self.p.z.pokrywy {
             match maja_byc.iter().find(|(n, _)| n.id == w.id) {
                 // Pasek zadań albo monitor się zmienił: śnieg na dole zaczyna od nowa.
                 Some((n, _)) if w.rodzaj == Rodzaj::Dol && (n.x0, n.x1, n.y) != (w.x0, w.x1, w.y) => w.id = 0,
@@ -569,12 +717,12 @@ impl App {
                 _ => {}
             }
             if !czysto {
-                w.rosnij(minelo * self.z.ust.gestosc_opadu());
+                w.rosnij(minelo * self.p.z.ust.gestosc_opadu());
             }
         }
-        self.z.pokrywy.retain(|w| w.id != 0);
+        self.p.z.pokrywy.retain(|w| w.id != 0);
         for (w, ramka) in maja_byc {
-            if !self.z.pokrywy.iter().any(|q| q.id == w.id) {
+            if !self.p.z.pokrywy.iter().any(|q| q.id == w.id) {
                 let Ok(o) = Okienko::nowe(w!("ZwierzakDodatek"), w!("Snieg")) else { continue };
                 unsafe {
                     if w.rodzaj != Rodzaj::Dol {
@@ -586,7 +734,7 @@ impl App {
                 }
                 self.pokrywy.retain(|p| p.id != w.id);
                 self.pokrywy.push(Pokrywa { id: w.id, o, ramka, do_rysowania: 0.0 });
-                self.z.pokrywy.push(w);
+                self.p.z.pokrywy.push(w);
             }
         }
         // Śnieg leży tuż nad swoim oknem, więc inne okna go normalnie zasłaniają.
@@ -600,101 +748,91 @@ impl App {
         }
     }
 
-    fn miejsce_domku(&self) -> P {
-        let s = self.z.s * 1.6;
-        (self.z.domek.0 - (OS + self.z.lewy_domku()) * s, self.z.domek.1 - ZIEMIA * s - PASEK * self.dpi)
-    }
-    /// Środki przycisków „–” i „×” względem okna domku oraz ich promień.
-    fn przyciski(&self) -> ([P; 2], f32) {
-        let (s, d) = (self.z.s * 1.6, self.dpi);
-        let y = PASEK * d * 0.55 + 26.0 * s;
-        let x = (172.0 + self.z.lewy_domku()) * s;
-        ([(x, y), (x + 27.0 * d, y + 3.0 * d)], 11.0 * d)
-    }
-    fn rysuj_domek(&mut self, kursor: P) {
-        let dom = self.z.klatka_domku();
-        let pasek = PASEK * self.dpi;
-        let ([a, b], r) = self.przyciski();
-        let szer = (dom.width() as f32).max(b.0 + r * 1.6);
-        let mut pm = Pixmap::new(szer as u32, dom.height() + pasek as u32).unwrap();
-        pm.draw_pixmap(0, pasek as i32, dom.as_ref(), &Default::default(), Default::default(), None);
-        let m = self.miejsce_domku();
-        let k = (kursor.0 - m.0, kursor.1 - m.1);
-        for (i, q) in [a, b].into_iter().enumerate().filter(|_| !self.z.zwiniety) {
-            let r = r * (1.0 - self.z.zwiniecie());
-            let blisko = (q.0 - k.0).hypot(q.1 - k.1) < r * 1.3;
-            naklejka_przycisk(&mut pm, q, r * if blisko { 1.2 } else { 1.0 }, i == 1);
-        }
-        self.dom.pokaz(&pm, m.0, m.1, 1.0);
-    }
-
-    /// Odrysowuje obrazek tylko wtedy, gdy się rusza albo zmienia się klatka; po schowaniu zwalnia okienko.
-    fn krok_obrazka(&mut self) {
-        let widok = self.z.widok_obrazka();
-        if widok == self.ob_widok && self.ob.as_ref().is_none_or(|o| o.widoczne) {
-            return;
-        }
-        self.ob_widok = widok;
-        let Some((pm, (x, y))) = self.z.klatka_obrazka() else {
-            // Dymek wraca na środek, więc ogonek celuje od nowa.
-            (self.ob, self.dym_obraz) = (None, None);
-            return;
-        };
-        let nowe = self.ob.is_none();
-        if nowe {
-            self.ob = Okienko::nowe(w!("ZwierzakDodatek"), w!("Obrazek")).ok();
-        }
-        if let Some(o) = &mut self.ob {
-            o.pokaz(&pm, x, y, 1.0);
-        }
-        if nowe {
-            self.zw.na_wierzch();
-            self.dym.na_wierzch();
+    /// Słowa piosenki: gdy słuchają obaj, śpiewają na zmianę, linijka jeden, linijka drugi.
+    fn napisy(&mut self) {
+        let (p, d) = (&mut self.p.z, self.drugi.as_mut().map(|d| &mut d.z));
+        // Po aktualizacji najpierw o tym mówi (`pilnuj`), dopiero potem pyta.
+        let slowa = crate::slowa::dla(p.szuka_slow().or(d.as_ref().and_then(|d| d.szuka_slow())).filter(|_| !self.pelny_ekran && self.pamiec.wersja == aktualizacje::WERSJA).map(|(g, rytm)| (g, rytm && media::piosenka())));
+        let razem = p.moze_spiewac() && d.as_ref().is_some_and(|d| d.moze_spiewac());
+        for (i, z) in [Some(p), d].into_iter().flatten().enumerate() {
+            (z.seans.slowa, z.seans.sekunda) = slowa.clone();
+            z.seans.glos = razem.then_some(i);
         }
     }
 
-    fn krok_dymka(&mut self) {
-        let Some(d) = &self.z.dymek else {
-            self.dym_obraz = None;
-            return self.dym.ukryj();
+    /// Zaprasza, zmienia albo żegna drugiego zwierzaka, tak jak mówią ustawienia.
+    /// `stara` to para sprzed zmiany ustawień.
+    fn dopasuj_drugiego(&mut self, wita: bool, stara: Option<String>) {
+        let Some(u) = self.p.z.ust.dla_drugiego() else {
+            if self.drugi.is_some() {
+                self.zapisz_pamiec();
+                (self.drugi, self.chwyt) = (None, None);
+                self.p.z.zostan_sam();
+            }
+            return;
         };
-        // Ogonek celuje w czubek głowy; dymek mieści się w całości na ekranie zwierzaka.
-        let s = self.z.s;
-        let kto = Some((self.z.g.id, self.z.ust.odmiana(), self.z.ust.stroj));
-        if self.czubek.0 != kto {
-            self.czubek = (kto, self.z.czubek());
+        if let Some(d) = &mut self.drugi {
+            d.z.przeladuj(u, d.dpi);
+        } else {
+            let widac = |p: P| self.ekrany.iter().any(|e| e.zawiera((p.0, p.1 - 1.0)));
+            let e = self.ekrany.iter().copied().find(|e| e.zawiera((self.p.z.x, self.p.z.y - 1.0))).unwrap_or(self.ekrany[0]);
+            let domek = nowy_domek(e, Some(self.p.z.domek), self.p.dpi);
+            let (miejsce, domek, zwiniety) = self.pamiec.drugi.filter(|d| widac(d.0) && widac(d.1)).unwrap_or(((domek.0, e.y1 - 120.0), domek, false));
+            let dpi = dpi_w(miejsce);
+            let mut z = Silnik::nowy(u, std::mem::take(&mut self.pamiec.worki_drugiego), dpi, miejsce, domek);
+            z.zwin_domek(zwiniety);
+            z.zima = self.p.z.zima;
+            z.zabawy.przyjazn.clone_from(&self.p.z.zabawy.przyjazn);
+            if wita {
+                z.powiedz("powitanie");
+            }
+            self.drugi = Zwierz::nowy(z, w!("ZwierzakDodatek"), dpi).ok();
         }
-        // Kilka punktów zapasu na oddech i krok.
-        let glowa = if self.z.w_domku() { (self.z.domek.0, self.z.domek.1 - 175.0 * s * 1.6) } else { (self.z.x + 10.0 * s, self.z.y - (self.czubek.1 + 5.0) * s) };
-        // Najbliższy, bo w chowanego zwierzak siedzi za krawędzią ekranu.
-        let e = self.z.miejsce_dymka();
-        let nr = (d.nr, self.z.wybrzmialo());
-        if self.dym_nr != nr || self.dym_obraz.is_none() {
-            self.dym_nr = nr;
-            let rysuj = if d.slowa() { dymek::rysuj_slowa } else { dymek::rysuj };
-            let proba = rysuj(&d.tekst, self.dpi, 0.5, nr.1);
-            let w = proba.width() as f32;
-            let x = (glowa.0 - w / 2.0).clamp(e.x0 + 4.0, (e.x1 - w - 4.0).max(e.x0 + 4.0));
-            let ogonek = (glowa.0 - x) / w;
-            self.dym_obraz = Some(if (ogonek - 0.5).abs() < 0.02 { proba } else { rysuj(&d.tekst, self.dpi, ogonek, nr.1) });
+        if let Some((k, a, b)) = self.klucz_pary().filter(|n| stara.as_ref() != Some(&n.0)) {
+            self.para = Para::nowa(self.pamiec.relacje.get(&k).copied().unwrap_or_else(|| para::na_poczatek(a, b)));
         }
-        let pm = self.dym_obraz.as_ref().unwrap();
-        let (w, h) = (pm.width() as f32, pm.height() as f32);
-        let x = (glowa.0 - w / 2.0).clamp(e.x0 + 4.0, (e.x1 - w - 4.0).max(e.x0 + 4.0));
-        let wejscie = (d.wiek / 0.16).min(1.0);
-        let krycie = wejscie.min(d.zostalo / 0.2).clamp(0.0, 1.0);
-        let y = (glowa.1 - h + (1.0 - wejscie) * 8.0).max(e.y0 + 2.0);
-        self.dym.pokaz(pm, x, y, krycie);
+    }
+    fn klucz_pary(&self) -> Option<(String, &'static str, &'static str)> {
+        let (a, b) = (self.p.z.g.id, self.drugi.as_ref()?.z.g.id);
+        Some((Para::klucz(a, b), a, b))
+    }
+    /// Zmiana gatunku to nowa para, więc relacja tej starej musi być zapisana wcześniej.
+    fn zapamietaj_pare(&mut self) -> Option<String> {
+        let (k, ..) = self.klucz_pary()?;
+        self.pamiec.relacje.insert(k.clone(), self.para.relacja);
+        Some(k)
+    }
+    /// „Piesek i Kotek: rywale”.
+    fn opis_pary(&self) -> String {
+        let imie = |z: &Silnik| if z.ust.imie.trim().is_empty() { z.g.nazwa.to_string() } else { z.ust.imie.trim().into() };
+        let d = self.drugi.as_ref().map_or(String::new(), |d| imie(&d.z));
+        format!("{} i {d}: {}", imie(&self.p.z), crate::relacje::wiez(self.para.relacja).nazwa())
+    }
+    fn drugiego(&self, h: HWND) -> bool {
+        self.drugi.as_ref().is_some_and(|d| d.moje(h))
+    }
+    fn wez(&mut self, drugi: bool) -> &mut Zwierz {
+        match &mut self.drugi {
+            Some(d) if drugi => d,
+            _ => &mut self.p,
+        }
+    }
+    fn tempo(&self) -> f32 {
+        self.drugi.as_ref().map_or(f32::MAX, |d| d.z.tempo_klatek).min(self.p.z.tempo_klatek)
     }
 
     fn krok_chwytu(&mut self, we: &Wejscie) {
+        let (ekrany, kto) = (&self.ekrany, match &mut self.drugi {
+            Some(d) if self.chwyt_drugiego => d,
+            _ => &mut self.p,
+        });
         match self.chwyt {
             Some(Chwyt::Zwierzak { start, kiedy }) => {
                 let d = (we.kursor.0 - start.0).hypot(we.kursor.1 - start.1);
                 if !we.lewy {
                     self.chwyt = None;
-                } else if !self.z.trzymany() && (d > 6.0 || kiedy.elapsed() > Duration::from_millis(260)) {
-                    self.z.chwyc();
+                } else if !kto.z.trzymany() && (d > 6.0 || kiedy.elapsed() > Duration::from_millis(260)) {
+                    kto.z.chwyc();
                 }
             }
             Some(Chwyt::Domek { start, domek, ruszony }) if we.lewy => {
@@ -702,15 +840,15 @@ impl App {
                 if ruszony || dx.hypot(dy) > 6.0 {
                     self.chwyt = Some(Chwyt::Domek { start, domek, ruszony: true });
                     let cel = (domek.0 + dx, domek.1 + dy);
-                    let e = self.ekrany.iter().copied().find(|e| e.zawiera(we.kursor)).unwrap_or(self.ekrany[0]);
-                    let m = 75.0 * self.z.s * 1.6;
-                    self.z.domek = (cel.0.clamp(e.x0 + m, e.x1 - m), cel.1.clamp(e.y0 + m * 2.0, e.y1 - 2.0));
-                    self.dom_kiedy = 0.0;
+                    let e = ekrany.iter().copied().find(|e| e.zawiera(we.kursor)).unwrap_or(ekrany[0]);
+                    let m = 75.0 * kto.z.s * 1.6;
+                    kto.z.domek = (cel.0.clamp(e.x0 + m, e.x1 - m), cel.1.clamp(e.y0 + m * 2.0, e.y1 - 2.0));
+                    kto.dom_kiedy = 0.0;
                 }
             }
             Some(Chwyt::Budowla { nr, start, skad, ruszony }) if we.lewy => {
                 let (dx, dy) = (we.kursor.0 - start.0, we.kursor.1 - start.1);
-                if (ruszony || dx.hypot(dy) > 6.0) && let Some(b) = self.z.budowle.get_mut(nr) {
+                if (ruszony || dx.hypot(dy) > 6.0) && let Some(b) = self.p.z.budowle.get_mut(nr) {
                     (b.x, b.y) = (skad.0 + dx, skad.1 + dy);
                     self.chwyt = Some(Chwyt::Budowla { nr, start, skad, ruszony: true });
                     self.czas_budowli = 2.0;
@@ -719,7 +857,7 @@ impl App {
             // Okienko, z którego zaczął się rzut, mogło w międzyczasie zniknąć razem ze śniegiem.
             Some(Chwyt::Rzecz) if !we.lewy => {
                 self.chwyt = None;
-                self.z.rzuc();
+                kto.z.rzuc();
             }
             _ => {}
         }
@@ -729,35 +867,45 @@ impl App {
     // ---------- Rzadsze sprawy ----------
     fn co_dwie_sekundy(&mut self, dt: f32, bezczynny: f32) {
         self.ekrany = ekrany();
-        let d = self.z.domek;
-        if !self.ekrany.iter().any(|e| e.zawiera((d.0, d.1 - 1.0))) {
-            let e = self.ekrany.iter().copied().find(|e| e.zawiera((1.0, 1.0))).unwrap_or(self.ekrany[0]);
-            self.z.domek = (e.x1 - 170.0, e.y1 - 6.0);
+        let zima = self.p.z.ust.snieg && matches!(unsafe { GetLocalTime() }.wMonth, 12 | 1 | 2);
+        let mut sasiad = self.drugi.as_ref().map(|d| d.z.domek);
+        for p in [Some(&mut self.p), self.drugi.as_mut()].into_iter().flatten() {
+            let d = p.z.domek;
+            if !self.ekrany.iter().any(|e| e.zawiera((d.0, d.1 - 1.0))) {
+                let e = self.ekrany.iter().copied().find(|e| e.zawiera((1.0, 1.0))).unwrap_or(self.ekrany[0]);
+                p.z.domek = nowy_domek(e, sasiad, p.dpi);
+            }
+            sasiad = Some(p.z.domek);
+            p.z.wroc_na_ekran();
+            let dpi = dpi_w((p.z.x, p.z.y));
+            if dpi != p.dpi {
+                p.dpi = dpi;
+                p.dym_obraz = None;
+            }
+            p.z.ustaw_skale(dpi);
+            p.z.zabawy.dzien = zabawy::dzis();
+            p.z.zima = zima;
         }
-        self.z.wroc_na_ekran();
-        let dpi = dpi_w((self.z.x, self.z.y));
-        if dpi != self.dpi {
-            self.dpi = dpi;
-            self.dym_obraz = None;
-        }
-        self.z.ustaw_skale(dpi);
-        self.z.zabawy.dzien = zabawy::dzis();
         // Od razu na dysk: okno ustawień pokazuje serduszka z tego pliku.
-        if self.z.zabawy.przyjazn != self.pamiec.przyjazn {
+        if self.przyjaznie() != self.pamiec.przyjazn {
             self.zapisz_pamiec();
         }
-        self.z.zima = self.z.ust.snieg && matches!(unsafe { GetLocalTime() }.wMonth, 12 | 1 | 2);
-        self.pelny_ekran = !self.z.ust.na_pelnym_ekranie
+        self.pelny_ekran = !self.p.z.ust.na_pelnym_ekranie
             && unsafe { SHQueryUserNotificationState() }.is_ok_and(|s| s == QUNS_RUNNING_D3D_FULL_SCREEN || s == QUNS_PRESENTATION_MODE || s == QUNS_BUSY);
         if self.pelny_ekran {
-            self.z.przestan();
+            self.p.z.przestan();
+            if let Some(d) = &mut self.drugi {
+                d.z.przestan();
+            }
         }
-        let gestosc = self.z.ust.gestosc_opadu();
-        if self.z.zima && gestosc > 0.0 && self.opad.as_ref().is_none_or(|o| !o.aktualny(&self.ekrany, gestosc)) {
-            self.opad = Opad::nowy(w!("ZwierzakDodatek"), &self.ekrany, self.dpi, gestosc).ok();
+        let gestosc = self.p.z.ust.gestosc_opadu();
+        if self.p.z.zima && gestosc > 0.0 && self.opad.as_ref().is_none_or(|o| !o.aktualny(&self.ekrany, gestosc)) {
+            self.opad = Opad::nowy(w!("ZwierzakDodatek"), &self.ekrany, self.p.dpi, gestosc).ok();
         }
-        for o in [Some(&self.dom), self.ob.as_ref(), Some(&self.rz), Some(&self.zw), Some(&self.dym)].into_iter().flatten() {
-            o.na_wierzch();
+        for p in [self.drugi.as_ref(), Some(&self.p)].into_iter().flatten() {
+            for o in [Some(&p.dom), p.ob.as_ref(), Some(&p.rz), Some(&p.zw), Some(&p.dym)].into_iter().flatten() {
+                o.na_wierzch();
+            }
         }
         self.pilnuj(dt, bezczynny);
         self.sprawdz_nowa_wersje();
@@ -771,17 +919,17 @@ impl App {
         let mut gotowe = vec![];
         self.pamiec.minutniki.retain(|&(k, min)| if k <= czas { gotowe.push(min); false } else { true });
         for min in gotowe {
-            let t = self.z.ogolne("minutnik", "");
+            let t = self.p.z.ogolne("minutnik", "");
             self.glosno(format!("{t} ({min} min)"));
         }
-        let nowe: Vec<Przypomnienie> = self.z.ust.przypomnienia.iter().filter(|p| p.kiedy <= czas && !self.pamiec.odhaczone.contains(&p.kiedy)).cloned().collect();
+        let nowe: Vec<Przypomnienie> = self.p.z.ust.przypomnienia.iter().filter(|p| p.kiedy <= czas && !self.pamiec.odhaczone.contains(&p.kiedy)).cloned().collect();
         for p in nowe {
             self.pamiec.odhaczone.push(p.kiedy);
-            let t = self.z.ogolne("przypomnienie", "");
+            let t = self.p.z.ogolne("przypomnienie", "");
             self.glosno(format!("{t} {}", p.tekst));
         }
-        self.pamiec.odhaczone.retain(|k| self.z.ust.przypomnienia.iter().any(|p| p.kiedy == *k));
-        if self.z.ust.cisza || self.z.ust.ukryty || self.pelny_ekran || bezczynny > 180.0 {
+        self.pamiec.odhaczone.retain(|k| self.p.z.ust.przypomnienia.iter().any(|p| p.kiedy == *k));
+        if self.p.z.ust.cisza || self.p.z.ust.ukryty || self.pelny_ekran || bezczynny > 180.0 {
             return;
         }
         if self.pamiec.wersja != aktualizacje::WERSJA {
@@ -790,23 +938,23 @@ impl App {
             self.pamiec.wersja = aktualizacje::WERSJA.into();
             if nowsza {
                 // Od 1.3.0 tytuły piosenek wychodzą do sieci, więc mówi o tym raz i wprost.
-                let slowa = stara_bez_slow && self.z.ust.slowa && self.z.ust.napisy && self.z.ust.slucha;
-                let t = self.z.ogolne(if slowa { "nowe_slowa" } else { "aktualizacja" }, "");
+                let slowa = stara_bez_slow && self.p.z.ust.slowa && self.p.z.ust.napisy && self.p.z.ust.slucha;
+                let t = self.p.z.ogolne(if slowa { "nowe_slowa" } else { "aktualizacja" }, "");
                 // Ważna wiadomość czeka na powrót człowieka i nic jej nie zasłoni.
-                return if slowa { self.z.przypomnij(t) } else { self.z.mow(t) };
+                return if slowa { self.p.z.przypomnij(t) } else { self.p.z.mow(t) };
             }
         }
-        let u = &self.z.ust;
+        let u = &self.p.z.ust;
         for (i, (co, min)) in [("woda", u.woda_min), ("oczy", u.oczy_min), ("ruch", u.ruch_min)].into_iter().enumerate() {
             self.aktywny_s[i] += dt;
             if min > 0 && self.aktywny_s[i] > min as f32 * 60.0 {
                 self.aktywny_s[i] = 0.0;
-                let t = self.z.ogolne(co, "");
-                self.z.mow(t);
+                let t = self.p.z.ogolne(co, "");
+                self.p.z.mow(t);
                 return;
             }
         }
-        if !self.z.ust.czuwa || !self.z.bez_odzywki() {
+        if !self.p.z.ust.czuwa || !self.p.z.bez_odzywki() {
             return;
         }
         let s = pulpit::stan();
@@ -821,36 +969,49 @@ impl App {
             // Każde ostrzeżenie najwyżej raz na dwie godziny.
             if jest && self.ostrzezenia[i].is_none_or(|t| t.elapsed().as_secs() > 7200) {
                 self.ostrzezenia[i] = Some(Instant::now());
-                let t = self.z.ogolne(co, &ile);
-                return self.z.mow(t);
+                let t = self.p.z.ogolne(co, &ile);
+                return self.p.z.mow(t);
             }
         }
         let sylwester = godz.wMonth == 12 && godz.wDay == 31 && godz.wHour >= 20 || godz.wMonth == 1 && godz.wDay == 1;
         // O północy od razu, a poza nią raz w sylwestrowy wieczór i raz w Nowy Rok.
         if sylwester && self.pamiec.swieta_dnia != godz.wDay && (godz.wHour == 0 || fastrand::u8(..60) == 0) {
             self.pamiec.swieta_dnia = godz.wDay;
-            return self.z.fajerwerki();
+            return self.p.z.fajerwerki();
         }
         if godz.wMonth == 12 && (20..=26).contains(&godz.wDay) && self.pamiec.swieta_dnia != godz.wDay && fastrand::u8(..60) == 0 {
             self.pamiec.swieta_dnia = godz.wDay;
-            let t = self.z.ogolne("swieta", "");
-            self.z.mow(t);
+            let t = self.p.z.ogolne("swieta", "");
+            self.p.z.mow(t);
         }
     }
     /// Ważna wiadomość: pokazuje się nawet, gdy zwierzak był schowany.
     fn glosno(&mut self, t: String) {
         self.pokaz_zwierzaka();
-        self.z.zawolaj();
-        self.z.przypomnij(t);
+        self.p.z.zawolaj();
+        self.p.z.przypomnij(t);
         let _ = unsafe { windows::Win32::System::Diagnostics::Debug::MessageBeep(MB_ICONASTERISK) };
     }
 
+    /// Serduszka obu zwierzaków razem.
+    fn przyjaznie(&mut self) -> std::collections::BTreeMap<String, zabawy::Przyjazn> {
+        let p = &mut self.p.z.zabawy.przyjazn;
+        if let Some(d) = &mut self.drugi {
+            zabawy::zrownaj(p, &mut d.z.zabawy.przyjazn);
+        }
+        p.clone()
+    }
     fn zapisz_pamiec(&mut self) {
-        self.pamiec.miejsce = Some((self.z.x, self.z.y));
-        self.pamiec.domek = Some(self.z.domek);
-        self.pamiec.domek_zwiniety = self.z.zwiniety;
-        self.pamiec.worki.clone_from(&self.z.worki);
-        self.pamiec.przyjazn.clone_from(&self.z.zabawy.przyjazn);
+        if let Some(d) = &self.drugi {
+            self.pamiec.drugi = Some(((d.z.x, d.z.y), d.z.domek, d.z.zwiniety));
+            self.pamiec.worki_drugiego.clone_from(&d.z.worki);
+        }
+        self.zapamietaj_pare();
+        self.pamiec.miejsce = Some((self.p.z.x, self.p.z.y));
+        self.pamiec.domek = Some(self.p.z.domek);
+        self.pamiec.domek_zwiniety = self.p.z.zwiniety;
+        self.pamiec.worki.clone_from(&self.p.z.worki);
+        self.pamiec.przyjazn = self.przyjaznie();
         self.pamiec.ruszone_ikony.clone_from(&self.pulpit.ruszone);
         let _ = ustawienia::zapisz(PLIK_STANU, &self.pamiec);
     }
@@ -871,7 +1032,7 @@ impl App {
     }
 
     fn ustaw_ikone(&mut self, co: NOTIFY_ICON_MESSAGE) {
-        let k = self.z.postac();
+        let k = self.p.z.postac();
         let mut pm = Pixmap::new(32, 32).unwrap();
         let mut p = Plotno::nowe(&mut pm, tiny_skia::Transform::from_scale(0.21, 0.21));
         p.przesun(-55.0, -30.0);
@@ -886,14 +1047,14 @@ impl App {
             let _ = DeleteObject(maska.into());
             let mut n = NOTIFYICONDATAW {
                 cbSize: size_of::<NOTIFYICONDATAW>() as u32,
-                hWnd: self.zw.h,
+                hWnd: self.p.zw.h,
                 uID: 1,
                 uFlags: NIF_ICON | NIF_TIP | NIF_MESSAGE,
                 uCallbackMessage: WM_ZASOBNIK,
                 hIcon: ikona,
                 ..Default::default()
             };
-            let nazwa: Vec<u16> = format!("PulPet: {}", self.z.g.nazwa).encode_utf16().take(60).collect();
+            let nazwa: Vec<u16> = format!("PulPet: {}", self.p.z.g.nazwa).encode_utf16().take(60).collect();
             let mut tip = [0u16; 128];
             tip[..nazwa.len()].copy_from_slice(&nazwa);
             n.szTip = tip;
@@ -902,95 +1063,103 @@ impl App {
         }
     }
 
-    fn wykonaj(&mut self, p: Polecenie, arg: usize) {
+    fn wykonaj(&mut self, drugi: bool, p: Polecenie, arg: usize) {
         use Polecenie::*;
-        self.z.sluch.uslysz();
         if !matches!(p, Przeladuj | Zakoncz | IkonyNaMiejsce) {
             self.pokaz_zwierzaka();
         }
+        // Zebrany śnieg należy do pierwszego.
+        let kto = match &mut self.drugi {
+            Some(d) if drugi && !matches!(p, Kula | Odsniez | Sniezka | Przeladuj) => d,
+            _ => &mut self.p,
+        };
+        kto.z.sluch.uslysz();
         match p {
             Przeladuj => {
-                let stary = (self.z.g.id, self.z.ust.odmiana());
+                let stary = (kto.z.g.id, kto.z.ust.odmiana());
                 // Plik chwilowo zajęty: zostają dotychczasowe.
                 let Some(u) = Ustawienia::sprobuj() else { return };
-                self.z.przeladuj(u, self.dpi);
+                let para = self.zapamietaj_pare();
+                self.p.z.przeladuj(u, self.p.dpi);
                 self.co2s = 9.0;
-                if stary != (self.z.g.id, self.z.ust.odmiana()) {
+                if stary != (self.p.z.g.id, self.p.z.ust.odmiana()) {
                     self.ustaw_ikone(NIM_MODIFY);
                 }
-                self.dom_kiedy = 0.0;
+                self.p.dom_kiedy = 0.0;
+                self.dopasuj_drugiego(true, para);
             }
-            Ciekawostka => self.z.ciekawostka(),
-            Zart => self.z.zart(),
-            Sztuczka if arg == 0 => self.z.popis(),
-            Sztuczka => self.z.inna_sztuczka(),
+            Ciekawostka => kto.z.ciekawostka(),
+            Zart => kto.z.zart(),
+            Sztuczka if arg == 0 => kto.z.popis(),
+            Sztuczka => kto.z.inna_sztuczka(),
             Zabawka => {
-                let (r, z) = self.z.g.zabawki[arg.min(self.z.g.zabawki.len() - 1)];
-                self.z.daj(r, Some(z));
+                let (r, z) = kto.z.g.zabawki[arg.min(kto.z.g.zabawki.len() - 1)];
+                kto.z.daj(r, Some(z));
             }
             Nakarm => {
-                let r = self.z.g.jedzenie[arg.min(self.z.g.jedzenie.len() - 1)];
-                self.z.daj(r, None);
+                let r = kto.z.g.jedzenie[arg.min(kto.z.g.jedzenie.len() - 1)];
+                kto.z.daj(r, None);
             }
-            Napoj => self.z.daj(self.z.g.picie, None),
-            Zawolaj => self.z.zawolaj(),
-            DoDomku => self.z.do_domku(),
-            Spij => self.z.spij(),
+            Napoj => kto.z.daj(kto.z.g.picie, None),
+            Zawolaj => kto.z.zawolaj(),
+            DoDomku => kto.z.do_domku(),
+            Spij => kto.z.spij(),
             PrzesunOkno => {
-                if !self.z.przeciagnij_okno(&mut self.pulpit, false) {
-                    self.z.mow("Nie widzę okna, które dam radę ruszyć. Powiększonych na cały ekran nie uciągnę.");
+                if !kto.z.przeciagnij_okno(&mut self.pulpit, false) {
+                    kto.z.mow("Nie widzę okna, które dam radę ruszyć. Powiększonych na cały ekran nie uciągnę.");
                 }
             }
             ZminimalizujOkno => {
-                if !self.z.zminimalizuj_okno(&mut self.pulpit, false) {
-                    self.z.mow("Tu nie ma już czego zwijać.");
+                if !kto.z.zminimalizuj_okno(&mut self.pulpit, false) {
+                    kto.z.mow("Tu nie ma już czego zwijać.");
                 }
             }
             PrzesunIkone => {
-                if !self.z.przeciagnij_ikone(&mut self.pulpit) {
-                    self.z.mow("Nie widzę żadnej ikony na pulpicie albo Windows sam je układa.");
+                if !kto.z.przeciagnij_ikone(&mut self.pulpit) {
+                    kto.z.mow("Nie widzę żadnej ikony na pulpicie albo Windows sam je układa.");
                 }
             }
             IkonyNaMiejsce => {
                 let n = self.pulpit.ikony_na_miejsce();
-                self.z.mow(if n > 0 { "Gotowe, ikony są tam, gdzie były." } else { "Wszystkie ikony są na swoich miejscach." });
+                kto.z.mow(if n > 0 { "Gotowe, ikony są tam, gdzie były." } else { "Wszystkie ikony są na swoich miejscach." });
             }
             StanKomputera => {
                 let s = pulpit::stan();
                 let b = s.bateria.map_or(String::new(), |(b, prad)| format!(" Bateria: {b}%{}.", if prad { ", ładuje się" } else { "" }));
-                self.z.mow(format!("Na dysku C zostało {} GB ({}%). Pamięć zajęta w {}%.{b} Komputer działa od {} godz. {} min.", s.dysk_gb, s.dysk_procent, s.pamiec, s.godziny, s.minuty));
+                kto.z.mow(format!("Na dysku C zostało {} GB ({}%). Pamięć zajęta w {}%.{b} Komputer działa od {} godz. {} min.", s.dysk_gb, s.dysk_procent, s.pamiec, s.godziny, s.minuty));
             }
             Minutnik => {
                 self.pamiec.minutniki.push((teraz() + arg as u64 * 60, arg as u32));
-                self.z.mow(format!("Odliczam {arg} min. Dam znać!"));
+                kto.z.mow(format!("Odliczam {arg} min. Dam znać!"));
             }
             StopMinutnika => {
                 self.pamiec.minutniki.retain(|m| m.0 != arg as u64);
-                self.z.mow("Dobrze, już nie odliczam.");
+                kto.z.mow("Dobrze, już nie odliczam.");
             }
-            Sniezka => self.z.sniezka(),
+            Sniezka => kto.z.sniezka(),
             Odsniez => {
-                if !self.z.odsniez(true) {
-                    self.z.mow("Tu już jest czyściutko!");
+                if !kto.z.odsniez(true) {
+                    kto.z.mow("Tu już jest czyściutko!");
                 }
             }
-            Balwan => self.z.ulep_balwana(),
-            Odruch => self.z.odruch(),
-            Przepros => self.z.przepros(),
+            Balwan => kto.z.ulep_balwana(),
+            Odruch => kto.z.odruch(),
+            Przepros => kto.z.przepros(),
             Kula => {
-                if !self.z.tocz_kule() {
-                    self.z.mow(if self.z.ust.gestosc_opadu() > 0.0 { "Za mało śniegu na kulę. Daj mu chwilę napadać." } else { "Nie pada, więc nie mam z czego zrobić kuli." });
+                if !kto.z.tocz_kule() {
+                    kto.z.mow(if kto.z.ust.gestosc_opadu() > 0.0 { "Za mało śniegu na kulę. Daj mu chwilę napadać." } else { "Nie pada, więc nie mam z czego zrobić kuli." });
                 }
             }
-            Zabawa => self.z.zabawa(arg),
-            Fajerwerki => self.z.fajerwerki(),
-            Film => self.z.razem(media::Co::Film),
-            Muzyka => self.z.razem(media::Co::Muzyka),
+            Zabawa => kto.z.zabawa(arg),
+            Fajerwerki => kto.z.fajerwerki(),
+            Film => kto.z.razem(media::Co::Film),
+            Muzyka => kto.z.razem(media::Co::Muzyka),
+            Para => self.para.popros(arg),
             Zakoncz => unsafe {
                 if !self.przekazany() {
                     self.zapisz_pamiec();
                 }
-                let n = NOTIFYICONDATAW { cbSize: size_of::<NOTIFYICONDATAW>() as u32, hWnd: self.zw.h, uID: 1, ..Default::default() };
+                let n = NOTIFYICONDATAW { cbSize: size_of::<NOTIFYICONDATAW>() as u32, hWnd: self.p.zw.h, uID: 1, ..Default::default() };
                 let _ = Shell_NotifyIconW(NIM_DELETE, &n);
                 PostQuitMessage(0);
             },
@@ -999,19 +1168,19 @@ impl App {
     /// Zmiana ustawień z menu trafia do pliku, żeby okno i zwierzak widziały to samo.
     /// Zwraca, czy był schowany.
     fn pokaz_zwierzaka(&mut self) -> bool {
-        let byl = self.z.ust.ukryty;
+        let byl = self.p.z.ust.ukryty;
         if byl {
-            self.zmien(|u| u.ukryty = false);
+            self.zmien(false, |u| u.ukryty = false);
         }
         byl
     }
-    fn zmien(&mut self, f: impl FnOnce(&mut Ustawienia)) {
-        let mut u = self.z.ust.clone();
-        f(&mut u);
+    fn zmien(&mut self, drugi: bool, f: impl FnOnce(&mut Ustawienia)) {
+        let mut u = self.p.z.ust.clone();
+        u.zmien(drugi, f);
         if let Err(e) = u.zapisz() {
-            return self.z.mow(format!("Nie mogę zapisać ustawień: {e}"));
+            return self.p.z.mow(format!("Nie mogę zapisać ustawień: {e}"));
         }
-        self.wykonaj(Polecenie::Przeladuj, 0);
+        self.wykonaj(false, Polecenie::Przeladuj, 0);
     }
 }
 
@@ -1020,6 +1189,8 @@ impl App {
 enum Co {
     P(Polecenie, usize),
     Zmien(Box<dyn FnOnce(&mut Ustawienia)>),
+    /// Zaprasza drugiego zwierzaka.
+    Drugi(&'static str),
     Okno,
     /// Okienko z własnym czasem.
     Minutnik,
@@ -1057,15 +1228,16 @@ fn duza_litera(s: &str) -> String {
 }
 
 fn menu(h: HWND) {
+    let d = z_app(|a| a.drugiego(h)).unwrap_or(false);
     let mut l: Vec<Co> = vec![];
     let Some(m) = z_app(|a| {
-        let (g, u) = (a.z.g, a.z.ust.clone());
+        let (g, u) = (a.wez(d).z.g, a.wez(d).z.ust.clone());
         let m = Menu::nowe();
         if u.emocje {
-            m.napis(&format!("{}: {}", if u.imie.trim().is_empty() { g.nazwa } else { u.imie.trim() }, a.z.humor()));
+            m.napis(&format!("{}: {}", if u.imie.trim().is_empty() { g.nazwa } else { u.imie.trim() }, a.wez(d).z.humor()));
             m.kreska();
         }
-        if a.z.zly() {
+        if a.wez(d).z.zly() {
             m.dodaj(&mut l, "Jest zły. Przeproś!", false, Co::P(Polecenie::Przepros, 0));
             m.kreska();
         }
@@ -1078,7 +1250,7 @@ fn menu(h: HWND) {
         for (i, (r, _)) in g.zabawki.iter().enumerate() {
             m.dodaj(&mut l, &format!("Zabawka: {}", r.nazwa()), false, Co::P(Polecenie::Zabawka, i));
         }
-        if a.z.zima {
+        if a.wez(d).z.zima {
             m.dodaj(&mut l, "Rzuć śnieżką", false, Co::P(Polecenie::Sniezka, 0));
             m.dodaj(&mut l, "Ulep bałwana", false, Co::P(Polecenie::Balwan, 0));
             m.dodaj(&mut l, "Potocz kulę śniegu", false, Co::P(Polecenie::Kula, 0));
@@ -1090,8 +1262,17 @@ fn menu(h: HWND) {
             }
             m.pod("Ile śniegu pada", pada);
         }
+        if a.drugi.is_some() {
+            let razem = Menu::nowe();
+            razem.napis(&a.opis_pary());
+            razem.kreska();
+            for (i, nazwa) in para::SCENY.iter().enumerate().filter(|(i, _)| *i != para::SNIEZKI || a.p.z.zima) {
+                razem.dodaj(&mut l, nazwa, false, Co::P(Polecenie::Para, i));
+            }
+            m.pod("We dwójkę", razem);
+        }
         let zab = Menu::nowe();
-        if a.z.zabawa_trwa() {
+        if a.wez(d).z.zabawa_trwa() {
             zab.dodaj(&mut l, "Skończ zabawę", false, Co::P(Polecenie::Zabawa, zabawy::KONIEC));
             zab.kreska();
         }
@@ -1099,14 +1280,15 @@ fn menu(h: HWND) {
         zab.dodaj(&mut l, "Trzy kubki", false, Co::P(Polecenie::Zabawa, zabawy::KUBKI));
         zab.dodaj(&mut l, "Prezent", false, Co::P(Polecenie::Zabawa, zabawy::PREZENT));
         zab.dodaj(&mut l, "Pokaż obrazek", false, Co::P(Polecenie::Zabawa, zabawy::OBRAZEK));
-        if a.z.choinka() {
+        if a.wez(d).z.choinka() {
             zab.dodaj(&mut l, "Ubieranie choinki", false, Co::P(Polecenie::Zabawa, zabawy::CHOINKA));
         }
         m.pod("Zabawy", zab);
-        let co = a.z.seans.co();
+        let co = a.wez(d).z.seans.co();
         m.dodaj(&mut l, if co == Some(media::Co::Film) { "Skończ oglądać" } else { "Obejrzyj ze mną film" }, false, Co::P(Polecenie::Film, 0));
         m.dodaj(&mut l, if co == Some(media::Co::Muzyka) { "Zdejmij słuchawki" } else { "Posłuchaj ze mną muzyki" }, false, Co::P(Polecenie::Muzyka, 0));
-        if let Some(g) = a.z.seans.gra.as_ref().filter(|_| a.z.seans.slowa.is_some()) {
+        let s = &a.wez(d).z.seans;
+        if let Some(g) = s.gra.as_ref().filter(|_| s.slowa.is_some()) {
             let (znak, ile) = (crate::slowa::znak(g), u.poprawki_slow.get(&crate::slowa::znak(g)).copied().unwrap_or(0.0));
             let sl = Menu::nowe();
             for (nazwa, o) in [("Trochę się spóźniają", 0.25), ("Bardzo się spóźniają", 1.0), ("Trochę się spieszą", -0.25), ("Bardzo się spieszą", -1.0)] {
@@ -1117,14 +1299,14 @@ fn menu(h: HWND) {
             }
             m.pod("Słowa piosenki", sl);
         }
-        m.dodaj(&mut l, &format!("Sztuczka: {}", a.z.postac().sztuczka().0.to_lowercase()), false, Co::P(Polecenie::Sztuczka, 0));
-        m.dodaj(&mut l, &format!("Odruch: {}", a.z.postac().odruch().0.to_lowercase()), false, Co::P(Polecenie::Odruch, 0));
+        m.dodaj(&mut l, &format!("Sztuczka: {}", a.wez(d).z.postac().sztuczka().0.to_lowercase()), false, Co::P(Polecenie::Sztuczka, 0));
+        m.dodaj(&mut l, &format!("Odruch: {}", a.wez(d).z.postac().odruch().0.to_lowercase()), false, Co::P(Polecenie::Odruch, 0));
         m.dodaj(&mut l, "Inna sztuczka", false, Co::P(Polecenie::Sztuczka, 1));
         m.kreska();
         m.dodaj(&mut l, "Powiedz ciekawostkę", false, Co::P(Polecenie::Ciekawostka, 0));
         m.dodaj(&mut l, "Opowiedz żart", false, Co::P(Polecenie::Zart, 0));
         m.dodaj(&mut l, "Chodź tu", false, Co::P(Polecenie::Zawolaj, 0));
-        m.dodaj(&mut l, &format!("Do siebie ({})", a.z.postac().domek()), false, Co::P(Polecenie::DoDomku, 0));
+        m.dodaj(&mut l, &format!("Do siebie ({})", a.wez(d).z.postac().domek()), false, Co::P(Polecenie::DoDomku, 0));
         m.kreska();
         let ub = Menu::nowe();
         for (i, (miejsce, rzeczy)) in crate::ubranka::MIEJSCA.iter().enumerate() {
@@ -1147,6 +1329,16 @@ fn menu(h: HWND) {
             gat.dodaj(&mut l, g2.nazwa, g2.id == g.id, Co::Zmien(Box::new(move |u| u.wybierz(g2.id))));
         }
         m.pod("Zwierzak", gat);
+        let dr = Menu::nowe();
+        let jest = u.drugi.as_ref().map(|d| d.gatunek.clone());
+        if jest.is_some() {
+            dr.dodaj(&mut l, "Pożegnaj drugiego", false, Co::Zmien(Box::new(|u| u.drugi = None)));
+            dr.kreska();
+        }
+        for g2 in gatunki::gotowe() {
+            dr.dodaj(&mut l, g2.nazwa, jest.as_deref() == Some(g2.id), Co::Drugi(g2.id));
+        }
+        m.pod("Drugi zwierzak", dr);
         if g.odmiany.len() > 1 {
             let odm = Menu::nowe();
             for (i, (nazwa, _)) in g.odmiany.iter().enumerate() {
@@ -1219,7 +1411,7 @@ fn menu(h: HWND) {
         m.dodaj(&mut l, "Schowaj zwierzaka", u.ukryty, Co::Zmien(Box::new(|u| u.ukryty = !u.ukryty)));
         m.dodaj(&mut l, "Okno zwierzaka…", false, Co::Okno);
         m.dodaj(&mut l, "Zakończ", false, Co::P(Polecenie::Zakoncz, 0));
-        a.z.poczekaj();
+        a.wez(d).z.poczekaj();
         m
     }) else { return };
     let (x, y) = kursor();
@@ -1236,18 +1428,19 @@ fn menu(h: HWND) {
         return;
     }
     match l.swap_remove(nr - 1) {
-        Co::P(p, arg) => { z_app(|a| a.wykonaj(p, arg)); }
-        Co::Zmien(f) => { z_app(|a| a.zmien(f)); }
+        Co::P(p, arg) => { z_app(|a| a.wykonaj(d, p, arg)); }
+        Co::Zmien(f) => { z_app(|a| a.zmien(d, f)); }
+        Co::Drugi(id) => { z_app(|a| a.zmien(false, |u| u.zapros(id))); }
         Co::Okno => { uruchom_siebie(&["--okno"]); }
         Co::Minutnik => { uruchom_siebie(&["--minutnik"]); }
         Co::Otworz(co) => otworz(co),
         Co::Naklejka => {
             z_app(|a| {
-                let t = match crate::pamiatka::zapisz(&a.z.ust) {
+                let t = match crate::pamiatka::zapisz(&a.wez(d).z.ust) {
                     Ok(_) => "Naklejka gotowa! Wyślij ją komuś miłemu.".into(),
                     Err(e) => format!("Nie udało się zapisać naklejki: {e}"),
                 };
-                a.z.mow(t);
+                a.wez(d).z.mow(t);
             });
         }
         // Windows sam pyta o potwierdzenie, a my nie czekamy na odpowiedź.
@@ -1268,8 +1461,8 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
             z_app(|a| {
                 let dt = a.ostatnio.elapsed().as_secs_f32();
                 // Schowany albo pod grą na cały ekran nie ma czego animować.
-                let spokoj = a.pelny_ekran || a.z.ust.ukryty && a.pokrywy.is_empty() && a.budowle.is_empty();
-                let tempo = if spokoj { 0.25 } else { a.z.tempo_klatek };
+                let spokoj = a.pelny_ekran || a.p.z.ust.ukryty && a.pokrywy.is_empty() && a.budowle.is_empty();
+                let tempo = if spokoj { 0.25 } else { a.tempo() };
                 if dt >= tempo - 0.004 {
                     a.ostatnio = Instant::now();
                     a.krok(dt);
@@ -1283,8 +1476,8 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
         }
         polecenia::WM_MYSZ => polecenia::ustaw_mysz(wp.0, lp.0),
         WM_POLECENIE => {
-            if let Some(p) = Polecenie::z_liczby(wp.0) {
-                z_app(|a| a.wykonaj(p, lp.0 as usize));
+            if let Some(p) = Polecenie::z_liczby(wp.0 & !polecenia::DRUGIEMU) {
+                z_app(|a| a.wykonaj(wp.0 & polecenia::DRUGIEMU != 0, p, lp.0 as usize));
             }
         }
         WM_ZASOBNIK => match lp.0 as u32 {
@@ -1300,41 +1493,46 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
             let k = kursor();
             z_app(|a| {
                 unsafe { SetCapture(h) };
-                a.chwyt = if h == a.zw.h && (a.z.nie_odda() || a.z.klik_zabawy(k)) {
+                a.chwyt_drugiego = a.drugiego(h);
+                let kto = a.wez(a.chwyt_drugiego);
+                a.chwyt = if h == kto.zw.h && (kto.z.nie_odda() || kto.z.klik_zabawy(k)) {
                     None
-                } else if h == a.zw.h {
+                } else if h == kto.zw.h {
                     Some(Chwyt::Zwierzak { start: k, kiedy: Instant::now() })
-                } else if h == a.dom.h {
-                    Some(Chwyt::Domek { start: k, domek: a.z.domek, ruszony: false })
-                } else if a.ob.as_ref().is_some_and(|o| o.h == h) {
-                    a.z.klik_obrazka();
+                } else if h == kto.dom.h {
+                    Some(Chwyt::Domek { start: k, domek: kto.z.domek, ruszony: false })
+                } else if kto.ob.as_ref().is_some_and(|o| o.h == h) {
+                    kto.z.klik_obrazka();
                     None
-                } else if h == a.rz.h {
-                    a.z.podnies_rzecz();
+                } else if h == kto.rz.h {
+                    kto.z.podnies_rzecz();
                     Some(Chwyt::Rzecz)
                 } else if a.pokrywy.iter().any(|p| p.o.h == h) {
                     // Garść zebranego śniegu: przytrzymaj, zamachnij się i puść.
-                    if a.z.ust.ukryty {
+                    if a.p.z.ust.ukryty {
                         return;
                     }
-                    let s = a.z.s;
-                    a.z.kop(k, 24.0 * s);
-                    a.z.sniezka();
+                    let s = a.p.z.s;
+                    a.p.z.kop(k, 24.0 * s);
+                    a.p.z.sniezka();
                     if !std::mem::replace(&mut a.podpowiedz_kuli, true) {
-                        a.z.mow("Tocz kulę po śniegu, a urośnie. Puść spokojnie, żeby ją odłożyć, albo zamachnij się i rzuć!");
+                        a.p.z.mow("Tocz kulę po śniegu, a urośnie. Puść spokojnie, żeby ją odłożyć, albo zamachnij się i rzuć!");
                     }
                     Some(Chwyt::Rzecz)
                 } else if let Some(nr) = a.budowle.iter().position(|o| o.h == h) {
-                    let Some(b) = a.z.budowle.get(nr) else { return };
+                    let Some(b) = a.p.z.budowle.get(nr) else { return };
                     if b.gotowy() {
                         Some(Chwyt::Budowla { nr, start: k, skad: (b.x, b.y), ruszony: false })
                     } else {
-                        a.z.chwyc_kule(nr);
+                        a.p.z.chwyc_kule(nr);
                         Some(Chwyt::Rzecz)
                     }
                 } else {
-                    // Kliknięty dymek znika.
-                    a.z.zamknij_dymek();
+                    // Kliknięty dymek znika, a słowa piosenki milkną u obu: co druga linijka nie miałaby sensu.
+                    let d = a.chwyt_drugiego;
+                    if a.wez(d).z.zamknij_dymek() {
+                        a.wez(!d).z.bez_slow();
+                    }
                     None
                 };
             });
@@ -1347,37 +1545,42 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
             let k = kursor();
             z_app(|a| {
                 let _ = unsafe { ReleaseCapture() };
-                match a.chwyt.take() {
-                    Some(Chwyt::Zwierzak { .. }) if a.z.trzymany() => a.z.pusc(),
-                    Some(Chwyt::Zwierzak { .. }) => a.z.poglaszcz(),
+                let (chwyt, d) = (a.chwyt.take(), a.chwyt_drugiego);
+                let kto = a.wez(d);
+                match chwyt {
+                    Some(Chwyt::Zwierzak { .. }) if kto.z.trzymany() => kto.z.pusc(),
+                    Some(Chwyt::Zwierzak { .. }) => {
+                        kto.z.poglaszcz();
+                        a.para.poglaskany(d as usize);
+                    }
                     Some(Chwyt::Domek { ruszony: false, .. }) => {
-                        let (m, (p, r)) = (a.miejsce_domku(), a.przyciski());
+                        let (m, (p, r)) = (kto.miejsce_domku(), kto.przyciski());
                         let trafiony = p.iter().position(|q| (q.0 + m.0 - k.0).hypot(q.1 + m.1 - k.1) < r * 1.4);
                         match trafiony {
-                            _ if a.z.zwiniety => a.z.zwin_domek(false),
-                            Some(0) => a.z.zwin_domek(true),
+                            _ if kto.z.zwiniety => kto.z.zwin_domek(false),
+                            Some(0) => kto.z.zwin_domek(true),
                             Some(_) => {
-                                a.zmien(|u| u.domek = false);
-                                a.z.mow("Domek schowany. Wróci, gdy klikniesz mnie prawym przyciskiem i zaznaczysz „Domek na ekranie”.");
+                                a.zmien(false, |u| u.domek = false);
+                                a.wez(d).z.mow("Domek schowany. Wróci, gdy klikniesz mnie prawym przyciskiem i zaznaczysz „Domek na ekranie”.");
                             }
-                            None if a.z.klik_choinki(k) => {}
+                            None if kto.z.klik_choinki(k) => {}
                             // Kliknięty bałwan się rozsypuje, a kliknięty kopczyk zaprasza do lepienia nowego.
-                            None if a.z.zima && k.0 < m.0 + (a.z.lewy_domku() - 12.0) * a.z.s * 1.6 => {
-                                if !a.z.rozwal_balwana() && a.z.balwan < 0.3 {
-                                    a.wykonaj(Polecenie::Balwan, 0);
+                            None if kto.z.zima && k.0 < m.0 + (kto.z.lewy_domku() - 12.0) * kto.z.s * 1.6 => {
+                                if !kto.z.rozwal_balwana() && kto.z.balwan < 0.3 {
+                                    a.wykonaj(d, Polecenie::Balwan, 0);
                                 }
                             }
                             // Schowany zwierzak wychodzi na kliknięcie swojego domku.
-                            None if a.z.ust.ukryty => {
+                            None if kto.z.ust.ukryty => {
                                 a.pokaz_zwierzaka();
-                                a.z.klik_domku();
+                                a.wez(d).z.klik_domku();
                             }
-                            None => a.z.klik_domku(),
+                            None => kto.z.klik_domku(),
                         }
                     }
                     Some(Chwyt::Domek { .. }) => a.zapisz_pamiec(),
-                    Some(Chwyt::Rzecz) => a.z.rzuc(),
-                    Some(Chwyt::Budowla { nr, ruszony: false, .. }) => a.z.rozwal_budowle(nr),
+                    Some(Chwyt::Rzecz) => kto.z.rzuc(),
+                    Some(Chwyt::Budowla { nr, ruszony: false, .. }) => a.p.z.rozwal_budowle(nr),
                     Some(Chwyt::Budowla { .. }) => {}
                     None => {}
                 }
@@ -1388,8 +1591,10 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
             z_app(|a| {
                 let d = (k.0 - a.ostatni_ruch.0).hypot(k.1 - a.ostatni_ruch.1);
                 a.ostatni_ruch = k;
-                if h == a.zw.h && a.chwyt.is_none() && d < 80.0 {
-                    a.z.glaszcze(d);
+                let wolne = a.chwyt.is_none();
+                let kto = a.wez(a.drugiego(h));
+                if h == kto.zw.h && d < 80.0 && wolne {
+                    kto.z.glaszcze(d);
                 }
             });
         }
@@ -1399,7 +1604,7 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
             z_app(|a| a.zapisz_pamiec());
             return LRESULT(1);
         }
-        m if m == *PASEK_WSTAL => { z_app(|a| if h == a.zw.h { a.ustaw_ikone(NIM_ADD) }); }
+        m if m == *PASEK_WSTAL => { z_app(|a| if h == a.p.zw.h { a.ustaw_ikone(NIM_ADD) }); }
         _ => return unsafe { DefWindowProcW(h, m, wp, lp) },
     }
     LRESULT(0)
@@ -1407,4 +1612,18 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
 
 pub fn dziala() -> bool {
     polecenia::zwierzak_dziala()
+}
+
+#[cfg(test)]
+mod testy {
+    use super::*;
+    #[test]
+    fn domki_nie_staja_jeden_na_drugim() {
+        let e = Prostokat { x0: 0.0, y0: 0.0, x1: 1920.0, y1: 1032.0 };
+        // Odłączony monitor: drugi domek został poza ekranem, a pierwszy właśnie stanął w rogu.
+        let a = nowy_domek(e, Some((2500.0, 1026.0)), 1.0);
+        let b = nowy_domek(e, Some(a), 1.0);
+        assert_eq!((a, b), ((1750.0, 1026.0), (260.0, 1026.0)));
+        assert_eq!(nowy_domek(e, None, 1.0), a);
+    }
 }

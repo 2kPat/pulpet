@@ -11,7 +11,7 @@ dino: Przepraszam, czy pan jest groźny? Wolę zapytać wcześniej. | Rawr! Bard
 dino: Owcę już kiedyś sklonowano. Może dinozaura też się uda? | Drugi ja? Wreszcie ktoś podrapie mnie po plecach!
 fenek: Takie duże uszy, a mojego „przepraszam” pan nie słyszał. | Słyszałem czternaście razy. Od rana. Przez dwie ściany.
 fenek: Mój dzwonek jest cichutki, proszę się nie gniewać. | Cichutki? Moje uszy poprosiły o azyl w skarpetce.
-foka: Czy w wełnie można pływać? Boję się, że się skurczę. | Skurczysz się i będziesz w wersji kieszonkowej! Klask, klask!
+foka: Boję się pływać w wełnie. A jeśli się skurczę? | Skurczysz się i będziesz w wersji kieszonkowej! Klask, klask!
 foka: Odcisnęłam na śniegu aniołka. Nawet ładny mi wyszedł. | Śliczny! Ojej, nie mogę zahamować! Teraz ma zjeżdżalnię!
 hipopotam: Pan jest gładki, a ja kręcona. Nie zimno panu bez wełny? | Nigdy! Noszę błotko i trzy warstwy brzuszka.
 hipopotam: Proszę nie chlapać. Mokra ważę dwa razy tyle. | Czyli prawie tyle co ja! Witaj w klubie, chlust!
@@ -69,7 +69,7 @@ pies: Będziesz mnie zaganiał? Mogę się sama ustawić. | Hau! Stado z jednej 
 pies: Kto pilnuje stada, kiedy ty śpisz, piesku? | Twój dzwonek! Dzyń znaczy „znowu je kwiatki”. Śpię spokojnie.
 pingwin: Ładny frak. Ja mam tylko sweter, i to własny. | Własny! W moich kręgach mówi się na to „szyty na miarę”.
 pingwin: Tańczyliśmy na śniegu i deptałam panu po płetwach. | Doprawdy? Sądziłem, że to śnieg tak miękko pada.
-renifer: Czy to pan dzwoni, czy ja? Słyszę dwa dzwonki. | Wieża potwierdza: stereo! Lecimy w duecie.
+renifer: Słyszę dwa dzwonki. To pan czy ja? | Wieża potwierdza: stereo! Lecimy w duecie.
 renifer: Prababcia leciała balonem. Czy ja mogłabym saniami? | Lotnicza rodzina! Siadasz z przodu, pani nawigator.
 slon: Nie pamiętam, czy mówiłam już „dzień dobry”. | Mówiłaś! O ósmej dwie, cichutko, i spadł wtedy listek!
 slon: Zmokłam. Czy mogę wyschnąć pod pana uchem? | Pewnie! Pod lewym suszę, a prawym robię wiaterek. Tru-tu!
@@ -83,11 +83,11 @@ swinka: Nie bój się mnie. Ja też się boję. | Łi! To kto tu jest straszny? 
 swinka: Schowaj się w mojej wełnie, jak przyjdzie burza. | A jak nie przyjdzie? Bo ja mogę też bez burzy.
 szop: Podobno pan wszystko myje. Loczki też? | Pranie ręczne, trzydzieści stopni. Wirowanie za dopłatą.
 szop: Zniknął mi kłębek, a pan ma nową czapkę. | Zbieg okoliczności. Zresztą tobie odrośnie, a mnie marzną uszy.
-tygrys: Czy pan się skrada? Mogę udawać, że nie widzę. | Udawaj, świetnie mi idzie! Grrr… Widziałaś? To nie patrz!
+tygrys: Pan się skrada? Mogę udawać, że nie widzę. | Udawaj, świetnie mi idzie! Grrr… Widziałaś? To nie patrz!
 tygrys: Kto wyścielił karton moją wełną? | To legowisko groźnego drapieżnika. Dołóż jeszcze pod łapki.
 wiewiorka: Dzień dobry. Czy miałaby pani chwilkę, żeby… | Hej! Cześć! Śliczny sweter! Nie mam! Pa!
 wiewiorka: Znalazłam w wełnie żołądź. To chyba pani? | Mój! Albo twój! Zasadź, będziesz mieć dąb na plecach!
-wydra: Śpi pani na wodzie? Ja bym się bała, że odpłynę. | To złap mnie za łapkę! U nas tak śpi cała drużyna.
+wydra: Pani kamyk wpadł mi w loczki. Szukamy razem? | Super gra! Kto znajdzie pierwszy, dostaje kamyk! Czyli ja!
 wydra: Zjechałam! Raz! Z zamkniętymi oczami! | Dziesięć na dziesięć! I punkt ekstra za głośne „meee”!
 zaba: Czy mam się ukłonić, Wasza Wysokość? | Nie trzeba. Zostań tak. Będziesz poduszką koronacyjną.
 zaba: Zrobiłam Waszej Wysokości płaszcz z wełny. | Grzeje, gryzie i olśniewa. Zupełnie jak władza.
@@ -109,23 +109,23 @@ Podzieliłam na pół. Większa połowa jest twoja.
 Jedno stado, jedna miseczka. Częstuj się, proszę.
 
 [dziekuje]
-Ojej, naprawdę mogę? Dziękuję. Najpierw się wzruszę, potem zjem.
+Ojej, dziękuję. Najpierw zjadłam, a teraz się wzruszam.
 Dziękuję trzy razy. Dzwonek też się ukłonił.
 Nikt mnie dziś tak ładnie nie poczęstował. Mee… pyszne!
 
 [odmawia]
 Bardzo dziękuję, ale nie jadam. Proszę się nie gniewać.
 Ślicznie pachnie, tylko mój brzuszek jest bardzo trawiasty.
-Nie, dziękuję. Mogę za to posiedzieć obok i popatrzeć.
+Nie, dziękuję. Dzwonek też prosi, żeby nie było ci przykro.
 
 [co_traci]
 Ani kęska? To zjem po cichu, żeby nie było ci żal.
-Szkoda. To jest takie dobre, że aż mi się loczki wyprostowały.
+Szkoda. To jest takie dobre, że aż mi się loczki prostują.
 Zostawię ci okruszek. Na wypadek zmiany zdania.
 
 [do_zabawy]
-Czy masz ochotę na berka? Mogę uciekać. Albo gonić. Jak wolisz.
-Pobiegamy? Obiecuję dzwonić, żeby było wiadomo, gdzie jestem.
+Czy masz ochotę się pobawić? Jeśli nie, to też ładnie.
+Pobawimy się? Obiecuję dzwonić, żeby było wiadomo, gdzie jestem.
 Hop przez płotek! Razem będzie odważniej.
 
 [goni]
@@ -147,7 +147,7 @@ Mee-dal dla mnie! Podzielę się nim po połowie.
 
 [przegrana]
 Przegrałam na miękko. Wełna się przydała.
-Gratuluję! Leżę i klaszczę wszystkimi kopytkami.
+Gratuluję! Klaszczę wszystkimi kopytkami naraz.
 
 [zazdrosc]
 Ja też jestem miękka. Mówię to bardzo cicho.
@@ -160,9 +160,9 @@ Zapamiętałam cię na co najmniej dwa lata. My tak umiemy.
 Gdybym była kocykiem, to twoim. Chwila, jestem kocykiem.
 
 [nie_lubi]
-Przepraszam bardzo, ale twój żart miał dziurę w swetrze.
+Przepraszam bardzo, ale dziś twój urok ma dziurę w swetrze.
 Nie gniewam się. Po prostu beczę w twoją stronę.
-Grzecznie proszę o przejście trzy płotki dalej.
+Odwracam się bokiem. Tym mniej puszystym.
 
 [spi_razem]
 Położę się tutaj. Policzysz mnie na dobranoc?

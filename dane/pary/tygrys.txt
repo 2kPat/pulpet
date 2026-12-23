@@ -110,13 +110,13 @@ Częstuj się! Tylko zostaw mi ten kąsek z samego środka.
 
 [dziekuje]
 Pfrrr! To po tygrysiemu „dziękuję”. I trochę „mniam”.
-Dla mnie? Naprawdę? Zaraz urośnie mi od tego nowy pasek!
-Biorę! Najpierw upoluję to na niby, a potem zjem naprawdę.
+Ale dobre! Zaraz urośnie mi od tego nowy pasek!
+Dziękuję! Najpierw upolowałem to na niby, a potem zjadłem naprawdę.
 
 [odmawia]
 Nie, dziękuję. Ja powąchałem to, to powąchało mnie i rozeszliśmy się.
 Tygrysy tego nie jedzą. Nawet te najodważniejsze. Ale dziękuję!
-Wolę nie. Mogę najwyżej posiedzieć obok i popilnować.
+Wolę nie. Obejdę to dookoła i udam, że poluję na coś innego.
 
 [co_traci]
 Nie chcesz? A ja to dla ciebie tropiłem przez całą kuchnię!
@@ -126,7 +126,7 @@ Trudno, zjem podwójną porcję. Bohater musi się poświęcać.
 [do_zabawy]
 Bawimy się w polowanie? Ty uciekasz, a ja udaję krzak!
 Liczę do trzech i skaczę! Raz, dwa, dwa i pół…
-Kto pierwszy przy kartonie, ten siedzi przy klapce!
+Wielki łowca idzie się bawić! Karton musi chwilę poczekać!
 
 [goni]
 Widzę twój ogonek! Zaraz będę tuż, tuż! Grrr!
@@ -146,13 +146,13 @@ Wygrałem! Ktoś to widział? Proszę, niech ktoś powie, że widział!
 Paski górą! Daj łapę, pomogę ci wstać.
 
 [przegrana]
-Leżę na plecach i udaję dywanik. Sprytne, prawda?
+Siedzę tak, bo zastawiam nową zasadzkę. Sprytne, prawda?
 Przegrałem, bo łaskotało! Dogrywka po drzemce pod kocykiem!
 
 [zazdrosc]
 Hej! Tu też są paski do policzenia! Ponad sto, dziś nietknięte!
 Nie jestem zazdrosny. Moja głowa sama się podstawia.
-Groźny tygrys prosi o miejsce w kolejce do głaskania.
+Groźny tygrys bardzo groźnie prosi o jedno głaśnięcie.
 
 [lubi]
 Z tobą obok mógłbym spać bez lampki. No, prawie.
@@ -161,7 +161,7 @@ Kiedy jesteś blisko, ryczę odważniej. Posłuchaj: grrr!
 
 [nie_lubi]
 Do mojego kartonu wchodzi się na hasło. A hasła ci nie podam.
-Mam cię na oku. Na jednym, bo drugie ma ciekawsze zajęcia.
+Idę się obrazić do kartonu. Przed przeprosinami proszę pukać.
 Grrr. To nie było powitanie. To było ostrzeżenie w sprawie kocyka.
 
 [spi_razem]

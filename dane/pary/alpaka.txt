@@ -110,7 +110,7 @@ Spróbuj z mojej miseczki. Rezerwacja nie jest potrzebna.
 
 [dziekuje]
 Mmm, dziękuję! Wyborne. Masz gust prawie jak ja.
-Dla mnie? Przyjmuję z wdziękiem i bez okruszków na wełnie.
+Zjadłam z wdziękiem i bez jednego okruszka na wełnie. Dziękuję.
 Dziękuję, to danie pasuje mi do oczu.
 
 [odmawia]
@@ -119,14 +119,14 @@ Wygląda ciekawie, ale mój żołądek ma trzy komory i żadnej na to.
 Dziękuję, nie skosztuję. I proszę, nie nad moją wełną.
 
 [co_traci]
-Twoja strata. Takiego dania nie podają nawet w Andach.
-Zjem więc za dwoje, a wyglądać będę jak zwykle.
+Szkoda. Takiego dania nie podają nawet w Andach.
+Zjem podwójną porcję, a wyglądać będę jak zwykle.
 Słyszysz to długie „mmm”? Właśnie ono cię omija.
 
 [do_zabawy]
-Chodź, pobiegamy! Wełna musi czasem pofalować.
-Berek! Kto dotknie mojej grzywki, ten ma karę.
-Gonimy się po wybiegu? Zaczynam ja, oczywiście od pozy.
+Chodź się poruszać! Wełna musi czasem pofalować.
+Bawimy się, ale celujemy poniżej grzywki.
+Pobawimy się? Zaczynam ja, oczywiście od pozy.
 
 [goni]
 Zaczekaj! W biegu też wyglądam świetnie, zobacz!
@@ -146,7 +146,7 @@ Zwycięstwo i ani jeden włosek się nie ruszył.
 Wygrałam! Szarfę poproszę w kolorze kremowym.
 
 [przegrana]
-Przegrałam, ale upadłam pięknie. To się liczy podwójnie.
+Przegrałam. Proszę o chwilę ciszy i jedno lusterko.
 Dobrze, punkt dla ciebie. Punkt za styl zostaje u mnie.
 
 [zazdrosc]

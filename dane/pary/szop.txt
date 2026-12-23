@@ -68,7 +68,7 @@ leniwiec: Zegarek z gwarancją na dwa lata! | Akurat zdążę sprawdzić, która
 alpaka: Sprzedaję szaliki z alpaki! Oryginalne! | Mmm, znam każdy swój włos. Tego widzę pierwszy raz. Pfff!
 alpaka: Lusterko! Prawie bez rys! | Nareszcie ktoś ładny w tym sklepie! A, to ja. Biorę.
 kangur: Rękawice bokserskie! Prawa gratis! | Jestem leworęczny! Czyli płacę za tę, którą wygrywam! Hop!
-kangur: Taka torba na brzuchu to w moim fachu skarb. | Mama ma! Ale wozi w niej tylko zawodników! Hop!
+kangur: Sprzedam trampolinę. Mało skakana. | Mnie?! To jak sprzedawać rybie wodę! Ale pokaż! Hop!
 lemur: Sprzedaję bilety na twój koncert. Po dwa banany. | Przecież wstęp jest wolny! Po dwa?! To daj mi cztery!
 lemur: Oba nasze ogony są w paski. Zamiana na dzień? | Ty na scenę, ja do kosza? Zostańmy przy duecie!
 surykatka: Nic nie niosę. To jajko samo się turla. | Stój! Jajko zatrzymane do wyjaśnienia! Wyjaśnię je na miękko.
@@ -109,7 +109,7 @@ Połowa towaru jest twoja. Obmacana i zatwierdzona, smacznego.
 Bierz, zanim policzę, ile na tym tracę.
 
 [dziekuje]
-Przyjmuję bez pokwitowania. Tylko umyję łapki i wcinam!
+Zjedzone bez pokwitowania. Jeszcze tylko umyję łapki!
 Świeże, darmowe i prosto do łapek! Skąd masz takie wtyki?
 Dzięki! Wpisuję cię do zeszytu. Po tej dobrej stronie.
 
@@ -124,9 +124,9 @@ Rezygnujesz? To odkupię to od siebie i zjem.
 Taki towar i brak chętnych! Rynek oszalał. Mniam.
 
 [do_zabawy]
-Mam coś twojego! Oddam na mecie. Meta jest ruchoma.
-Propozycja: ty gonisz, ja znikam za oknem. Podpisane, start!
-Berek z dostawą do łapek! Raz, dwa i zmykaj!
+Mam ofertę: zabawa za darmo. Tylko dziś i tylko dla ciebie.
+Umowa na jedną zabawę. Bez drobnego druku. Podpisane, start!
+Zabawa z dostawą do łapek! Raz, dwa i zmykaj!
 
 [goni]
 Stój! Reszta! Trzeba jeszcze wydać resztę!

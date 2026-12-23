@@ -124,9 +124,9 @@ Oaza smaku, a ty idziesz dalej? To ja się w niej rozgoszczę.
 Nie chcesz? To będę chrupać bardzo głośno. Głośno jak na mnie.
 
 [do_zabawy]
-Kto pierwszy na tamtej wydmie? To ta ikona po prawej.
-Nogi ci tupią, mam to w lewym uchu. Gramy w berka?
-Złap mnie, ale nie za uszy. To delikatny sprzęt.
+Pobawmy się po cichu. No dobrze, średnio cicho.
+Nogi ci tupią, słyszę to w lewym uchu. Chcesz się bawić?
+Zaczynamy, tylko uważaj na moje uszy. To delikatny sprzęt.
 
 [goni]
 Słyszę, w którą stronę zaraz skręcisz! Mam cię!
@@ -146,7 +146,7 @@ Wygrałem! Słyszeliście? Ja słyszałem. Dwa razy.
 Zwycięstwo w wadze piórkowej! Z piaskiem w uszach!
 
 [przegrana]
-Leżę, a z uszu wysypuje mi się piasek i duma.
+Siedzę, a z uszu wysypuje mi się piasek i duma.
 Przegrałem, ale usłyszałem o tym pierwszy.
 
 [zazdrosc]
@@ -157,7 +157,7 @@ Cudze mruczenie też słyszę. Doskonale. Niestety.
 [lubi]
 Poznaję twoje kroki z drugiej wydmy i od razu nastawiam wodę.
 Przy tobie mogę złożyć uszy i niczego nie nasłuchiwać.
-Gdybym miał jedno ziarnko piasku, pół byłoby twoje.
+Twój śmiech słyszę przez trzy wydmy. I zawsze idę w jego stronę.
 
 [nie_lubi]
 Przed chwilą była tu cisza. Ładna. Znałem ją osobiście.

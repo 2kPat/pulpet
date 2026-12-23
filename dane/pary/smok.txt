@@ -44,7 +44,7 @@ lampart: W nocy zniknął mi spinacz! | Wiem. Obserwowałem. Schowałeś go pod 
 lemur: Umiem puszczać kółka z dymu. Zatańczysz? | Efekty specjalne! Zatrudniam cię na wszystkie koncerty!
 lemur: Zmarzłeś? Ogrzeję ci brzuszek. | Prywatne słońce! Rozkładam łapki. Tylko nie zachodź!
 leniwiec: Zionę na trzy! Raz, dwa… | Czekaj, czekaj… Dopiero zaczynam robić przestraszoną minę.
-leniwiec: Goniłem cię godzinę, a ty stałeś w miejscu! | Uciekałem! Zobacz, lewa noga jest już prawie w górze.
+leniwiec: Ryknąłem na ciebie rano, a ty dalej tu siedzisz! | Uciekam! Zobacz, lewa noga jest już prawie w górze.
 lew: Król? To ty wysyłasz do mnie tych rycerzy? | Nigdy! Ja chcę tylko zobaczyć dym! Zrób dym! Proszę!
 lew: Masz, kapsel do korony. Pożyczam na jeden dzień. | Klejnot! I pachnie oranżadą! Królestwo oszaleje!
 lis: Kręcisz się przy skarbcu trzeci raz, rudy. | Podziwiam zamek. Patyk oparty o drzwi? Mistrzostwo.
@@ -109,7 +109,7 @@ Dzielę się. Podgrzać? Hik! Już podgrzane.
 Dla ciebie połowa. Smok jest skąpy tylko w bajkach.
 
 [dziekuje]
-Dziękuję! Zjem, a wspomnienie schowam do skarbca.
+Dziękuję! Zjadłem, a wspomnienie schowam do skarbca.
 O, dar! I to bez rycerza! Tego w kronikach nie było.
 Sprawdzam, czy bez siarki… Bez! Dziękuję, pyszne!
 
@@ -125,8 +125,8 @@ Twoja strata, mój deser. Hik!
 
 [do_zabawy]
 Pobawimy się? Ja jestem smok, ty uciekasz i się śmiejesz!
-Kto złapie mój ogon, dostanie kapsel. Na chwilę!
-Gonimy się dookoła jamy! Bez ognia, słowo smoka!
+Nagroda za dobrą zabawę: mój kapsel. Na chwilę!
+Bawimy się! Bez ognia, słowo smoka!
 
 [goni]
 Buch, buch! Smok depcze ci po piętach!
@@ -151,7 +151,7 @@ Poddaję się! Daję okup: jeden kapsel i uścisk.
 
 [zazdrosc]
 Głaszczą nie ten skarb, co trzeba.
-Ja też mam głowę! Ciepłą! Jak grzejnik!
+Przy mnie ręka od razu by się ogrzała! Jak przy piecu!
 Dymię tu sobie z boku. Może ktoś zauważy?
 
 [lubi]
