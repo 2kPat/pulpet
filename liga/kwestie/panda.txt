@@ -1,0 +1,41 @@
+[klient]
+Grasz? Cudownie. Ja sobie obok poleżę, na szczęście.
+Liga… to ta gra, w której się biega? Popatrzę na siedząco.
+Będziesz długo grać? Pytam, bo nie wiem, ile bambusa przynieść.
+[ladowanie]
+Układam się w rogu. To potrwa, mam dużo boków.
+Ładuje się? Akurat zdążę na obiad. I na ten po obiedzie.
+[kibic]
+Popcorn. Taki bambus, tylko dla leniwych. Świetny wynalazek.
+Ktoś musi biegać, żeby ktoś mógł leżeć. Dobry z nas zespół.
+Popcorn zjadłam. Kubełek też. Był z papieru, a papier to roślina.
+Jak tu teraz spokojnie. Lubię takie momenty, można przeżuć.
+[zabojstwo]
+Mmm, brawo. Aż głośniej chrupnęłam.
+Ładnie! Klasnęłabym, ale mam w łapkach obiad.
+Och, jak smacznie! Znaczy: jak ładnie!
+Wyborne. Nuta odwagi, długi finisz.
+[seria]
+Tylu ich już leży? Nareszcie ktoś mnie rozumie.
+Turlam się z radości! W jedną stronę, bo z powrotem mi się nie chce.
+[smierc]
+O, przerwa. Moja ulubiona konkurencja.
+Poleż chwilę. Leżenie to też taktyka.
+Nie ma pośpiechu. Wstaniemy, jak przeżuję.
+Ja się ciągle przewracam. Z dołu jest ładny widok.
+Mam dla ciebie łodyżkę. Tę środkową, soczystą.
+[wygrana]
+Wygrana! Świętuję na leżąco, ale bardzo intensywnie.
+Zwycięstwo chrupie lepiej niż młody pęd. Poproszę dokładkę.
+Udało się! Idę odpocząć po tym siedzeniu. Było wymagające.
+[przegrana]
+Przegrana czy wygrana, kolacja jest o tej samej porze.
+Przegrana jest gorzka jak stary liść. Popijemy i przejdzie.
+Punktów mało, za to siedzieliśmy wzorowo.
+[karta]
+Jako {postac} biorę „{karta}”. Powąchałam wszystkie, ta najświeższa.
+{postac}? Mój szósty palec pokazuje „{karta}”.
+[przedmiot]
+Jako {postac} biorę „{przedmiot}”. Na deser, po bambusie.
+{postac}… chrup… myślę… chrup… „{przedmiot}”. Tak, stanowczo.
+Gra {postac}, a ja przyturlałam sobie „{przedmiot}”. Będzie jak znalazł.

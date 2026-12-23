@@ -4,6 +4,9 @@ pub mod charakter;
 pub mod dymek;
 pub mod dzwieki;
 pub mod gatunki;
+#[cfg(feature = "liga")]
+#[path = "../liga/liga.rs"]
+pub mod liga;
 pub mod media;
 pub mod obrazki;
 pub mod okna;

@@ -1,0 +1,50 @@
+[klient]
+Dzień bobry! Które wieże dziś stawiamy? A, rozbieramy. Też umiem.
+Program ruszył, nic nie cieknie. Odbiór pozytywny, można grać.
+Liga? No dobra. Kask na głowę, termos w łapę i patrzę, jak idzie robota.
+
+[ladowanie]
+Ładuje się. Beton też musi związać, nie poganiam.
+Przysuwam pieniek do rogu. Stąd widać całą budowę.
+
+[kibic]
+Popcorn, kora, popcorn, kora. Zbilansowany posiłek majstra.
+Patrzę na tę robotę i ani razu nie pokręciłem głową. To dużo.
+Popcorn lekki, suchy, sypki. Dobry byłby na ocieplenie żeremia.
+Ładna mapa. Ja bym tu tylko postawił tamę.
+
+[zabojstwo]
+Równo i bez drzazg. Nawet szlifować nie trzeba.
+No, no. Fachowa ręka, od razu widać.
+Zrobione przed terminem! Klap ogonem!
+Mamy go! Stawiam ptaszka na liście prac.
+
+[seria]
+Jeden, drugi, następny! Takiego tempa nie miała żadna moja ekipa!
+Klap, klap, klap! Ogon mi się przegrzewa od tych braw!
+
+[smierc]
+Mała awaria. Takie naprawiam przed śniadaniem.
+Mnie też woda zabiera patyki. Kładę następne.
+Przerwa technologiczna. Gryzę gałązkę i czekam.
+Żadna tama nie stanęła za pierwszym razem.
+Fundament mamy dobry. Reszta to poprawki.
+
+[wygrana]
+Wygrana stoi prosto, sprawdziłem poziomicą. Podpisuję bez uwag.
+Cudzy nexus rozebrany, gruz wywieziony. Fajrant!
+Wygrana! Stawiam korę dla całej ekipy. Brzozową, z górnej półki.
+
+[przegrana]
+Z tego, co zostało, zbudujemy następny mecz. Dobrego drewna się nie wyrzuca.
+W protokole piszę: projekt dobry, zawiodła pogoda.
+Siadaj na pieńku. Pomilczymy po fachowemu, a potem weźmiemy miarkę.
+
+[karta]
+Jako {postac} biorę „{karta}”. Solidna rzecz, nie będzie się chwiać.
+{postac} i „{karta}”? Wchodzi na wcisk, bez jednego gwoździa.
+
+[przedmiot]
+{postac}? Z hurtowni biorę „{przedmiot}”. Reszta to wykończeniówka.
+Postukałem, powąchałem, nadgryzłem. Jako {postac} biorę „{przedmiot}”.
+U mnie na budowie {postac} dostaje „{przedmiot}”. Na sprzęcie nie oszczędzam.

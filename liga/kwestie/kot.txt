@@ -1,0 +1,41 @@
+[klient]
+Ach, liga. Zatem to dlatego kolacja się spóźni.
+Znowu machasz myszą przy kocie. Odważnie.
+Możesz grać. Warunek jest jeden: kolana pozostają nieruchome.
+[ladowanie]
+Rozkładam się w rogu. Gdyby mój ogon coś zasłonił, to było celowe.
+Ładuje się i ładuje. Służba mojego dziadka była szybsza.
+[kibic]
+Siedzę tu przypadkiem. Że akurat patrzę na twój mecz, to zbieg okoliczności.
+Biegasz tam i z powrotem bez słowa. Ja tak robię o trzeciej w nocy.
+Śledzę twoją strzałkę. Jeszcze jeden taki ruch i wchodzę do gry.
+Popcorn nie jest dla mnie. Dlatego zrzucam go po jednym na podłogę.
+[zabojstwo]
+Pokonany. Uniosłem brew, a to już owacja.
+Ładna zdobycz. Połóż ją na wycieraczce.
+Udane. Mrugam do ciebie powoli. To rzadki zaszczyt.
+Upadł z gracją wazonu. Znam się na tym.
+[seria]
+Strącasz ich po kolei jak szklanki ze stołu! Jestem wzruszony!
+Przestałem lizać łapkę. W połowie! Czy rozumiesz powagę tej chwili?
+[smierc]
+Jedno życie? Drobiazg. Zwykle ma się dziewięć.
+Ja też spadam z szafy. Potem twierdzę, że chciałem.
+Wróć powoli, z podniesionym ogonem. Niech czekają.
+Koty nie przegrywają pojedynków. Koty robią przerwę.
+Masz chwilę wolną? Wykorzystaj ją na drapanie mnie.
+[wygrana]
+Zwycięstwo. Przyjmuję gratulacje. Twoja pomoc też została zauważona.
+Wygrana. Dwór świętuje. Otwórz puszkę, najlepiej tę droższą.
+Mruczę. Tak, z dumy. Proszę nie robić z tego sensacji.
+[przegrana]
+Nexus w kawałkach. Z wazonem było podobnie. Też nikt nie wie, jak to się stało.
+„Przegrana”? Nie znam tego słowa. Znam za to słowo „kolacja”.
+Usiądę ci na kolanach. To nie litość, po prostu tam jest ciepło.
+[karta]
+Kładę się na „{karta}”. {postac} może rozważyć inne, ale ja już tu leżę.
+Inne karty zrzucam na podłogę. {postac} i ja mamy ten sam gust: „{karta}”.
+[przedmiot]
+Wybieram „{przedmiot}”. To lśni, brzęczy i da się strącić ze stołu. {postac} zrozumie.
+Kazałbym sobie podać „{przedmiot}”. {postac} płaci, ja aprobuję.
+Dwór obejrzał towar i wskazał ogonem „{przedmiot}”. {postac} może się ukłonić.

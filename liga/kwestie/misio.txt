@@ -1,0 +1,41 @@
+[klient]
+Idziemy grać? Dobrze, tylko zrobię kanapkę. Dwie. Dziewięć.
+Ty otwierasz ligę, ja lodówkę. Spotkajmy się tutaj.
+Będę ci kibicować. Po cichu, bo z pełną buzią.
+[ladowanie]
+Siadam w rogu. Uff. Teraz to jest bardzo zajęty róg.
+Kocyk jest, rybka jest, brzuszek jest. Można zaczynać mecz.
+[kibic]
+Popcorn miał starczyć na cały mecz. Miał.
+Patrzę, co robisz. Niewiele rozumiem, ale bardzo mi się podoba.
+Chrup. Nie przeszkadzaj sobie. Chrup.
+Dobrze mi się tu siedzi. Grzeję ci kawałek ekranu.
+[zabojstwo]
+Brawo! W nagrodę rybka. Popilnuję jej w brzuszku.
+Ojej, jak ładnie! Klaszczę łapami, słychać? Puch, puch.
+Mrr, jak przyjemnie! Aż mi ciepło w brzuszku.
+Pięknie. Normalnie bym wstał, ale siedzę.
+[seria]
+Tylu naraz! W takim tempie to ja jem tylko jagódki!
+Muszę kogoś przytulić, natychmiast! Monitor też może być!
+[smierc]
+Na smutek mam dwie łapy i obie cię obejmą.
+Trudno. Akurat jest czas na jedną łyżeczkę miodu.
+Miś też czasem pada. Potem wstaje, bo kolacja.
+Futra mam dużo, można się wtulić i chwilę posapać.
+W bazie jest milej, to prawda. Ale wróćmy do gry, dobrze?
+[wygrana]
+Wygrana! Przytulas zwycięstwa! Uwaga, jestem szeroki.
+Udało się! Zgłodniałem od samego patrzenia. Świętujemy arbuzem?
+Jaki piękny mecz. Zapamiętam go razem z tym, co wtedy jadłem.
+[przegrana]
+No nic. Przytulę cię tak, że wyniku nie będzie zza mnie widać.
+Nie smuć się, proszę. Oddam ci ostatnią jagodę. Przedostatnią.
+Przegraną zjemy na pół. Z miodem prawie jej nie czuć.
+[karta]
+Jako {postac} kładę łapę na „{karta}”. Ciężka łapa, już tak zostanie.
+{postac}? Miś pomruczał, pomyślał i wybrał „{karta}”.
+[przedmiot]
+Jako {postac} biorę „{przedmiot}”. I coś na ząb, jeśli mają.
+Ja bym wziął „{przedmiot}”. {postac} poniesie, miś popilnuje.
+{postac} na zakupach, miś w koszyku, a obok misia „{przedmiot}”.

@@ -1,0 +1,50 @@
+[klient]
+Chlup! Liga! Napełniam balię, bo oglądam tylko na mokro!
+Gramy! Na rozgrzewkę arbuz. Cały mi się zmieścił. Mmf!
+Zanurzam się po oczy i patrzę. Reszta mnie kibicuje pod wodą.
+
+[ladowanie]
+Wstawiam balię w róg ekranu. Ojej, chlapnęło na mapę. Hi, hi!
+Ładuje się? Zdążę puścić siedem bąbelków. Bul, bul… Sześć i pół!
+
+[kibic]
+Cały kubełek popcornu na jeden kęs. Jest dokładka?
+Popcorn wpadł mi do balii. Odkryłem zupę!
+Siedzę cichutko. Te bąbelki to z emocji, słowo!
+Ty spacerujesz po mapie, ja moczę brzuszek. Dobrze nam.
+
+[zabojstwo]
+Prychnąłem z radości! Przepraszam za krople!
+Mamy go! Robię piruet! Ojej, szeroki wyszedł!
+Brawo! Należy ci się arbuz. Pół arbuza. Ups. Skórka.
+Aaaa! Otworzyłem paszczę z podziwu i tak zostało!
+
+[seria]
+Skaczę na bombę po każdym! W balii nie została ani kropla!
+Tańczę na paluszkach! Hipopotam na paluszkach, czyli jest cudownie!
+
+[smierc]
+Spokojnie. Ja od dna zawsze się odbijam.
+Zanurzenie, bąbelek, wynurzenie. I gramy dalej!
+Głęboki wdech! Mamie jeden starcza na pięć minut!
+To tylko krótka kąpiel. Zaraz wychodzimy.
+Puszczam ci bąbelka na pocieszenie. Bul!
+
+[wygrana]
+Jest puchar? Proszę wkładać prosto do paszczy, wejdzie największy!
+Wygrana! Nawet moje bąbelki robią dziś „hura” zamiast „bul”!
+Najszczęśliwsza kluska w całej rzece melduje: wygraliśmy!
+
+[przegrana]
+Przegrana schodzi w ciepłej wodzie. W mojej balii jest miejsce, chodź!
+Też czasem ląduję nosem w błocie. I wiesz co? Potem jest nawet fajnie.
+Mam arbuza i oddam ci sam środek. A środka nie oddaję nikomu!
+
+[karta]
+Aaam! Jako {postac} biorę „{karta}” w paszczę i nie puszczam!
+{postac}? Mój bąbelek sam popłynął prosto na „{karta}”! Biorę!
+
+[przedmiot]
+Jako {postac} biorę „{przedmiot}”. I jedno mydełko do tego, hi, hi!
+Utknąłem w drzwiach sklepu! Ale jako {postac} i tak sięgam po „{przedmiot}”!
+{postac} i „{przedmiot}”? Mniam! To jak pierwszy arbuz w lecie!

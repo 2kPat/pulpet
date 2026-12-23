@@ -1,0 +1,41 @@
+[klient]
+Liga otwarta? To ja rozkładam stoisko w rogu.
+Psst! Grasz? Stawiam na ciebie całą jagodę.
+O, liga. Znam tam jednego ze sklepu. Podobno uczciwy.
+[ladowanie]
+Miejsce w rogu załatwiłem po znajomości. Znam ten róg.
+Zanim się załaduje: może lornetkę? Prawie nieużywana.
+[kibic]
+Popcorn po jagodzie za garść. Tobie daję na kreskę.
+Zaglądam ci do ekwipunku. Tylko patrzę, łapki przy sobie.
+Ładna okolica. Duży ruch, a ani jednego straganu.
+Liczę ci złoto szeptem. Uspokaja mnie to.
+[zabojstwo]
+Dobiliśmy targu! Mamy go!
+Elegancka robota. Widać, że łapki myte.
+Pokonany, a złoto samo wpadło do kieszeni!
+Za taką akcję daję jajko. Całe. Nie negocjuję.
+[seria]
+To już nie detal, to hurt!
+Promocja: kilku w cenie jednego! Brawo!
+[smierc]
+To tylko koszty prowadzenia działalności.
+Masz u mnie kredyt zaufania. Bez odsetek.
+Nowe życie z drugiej ręki. Działa jak nówka!
+Chwilowa przerwa w dostawie. Zaraz otwieramy.
+Po każdym dołku jest górka. Stara zasada targu.
+[wygrana]
+Wygrana! Taki towar to rzadkość, nikomu nie odsprzedam.
+Czysty zysk! Dzielimy się po połowie, jak wspólnicy.
+Zwycięstwo! Stawiam kolację. Znalezioną, ale stawiam.
+[przegrana]
+Dziś na minusie. Jutro otwieramy jak zwykle.
+Mam coś na pocieszenie. Prawie całe, leżało w koszu.
+Składam reklamację na ten mecz. Paragon gdzieś był.
+[karta]
+Obmacałem wszystkie karty. Jako {postac} biorę „{karta}”.
+Psst, spod lady: {postac} i „{karta}”. Ja bym nie wypuścił z łapek.
+[przedmiot]
+Za „{przedmiot}” daję dwie błyskotki. Jako {postac} nawet trzy.
+{postac}? Mam oko do towaru: „{przedmiot}”, stan idealny.
+Pod ladą mają „{przedmiot}”. Jako {postac} biorę bez targowania.

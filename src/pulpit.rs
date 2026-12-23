@@ -35,6 +35,8 @@ pub struct Pulpit {
     pub ruszone: Vec<(Vec<u8>, i32, i32)>,
     widok: Option<IFolderView>,
     ikony: Vec<Pidl>,
+    /// Trwa gra, w której samo ruszanie myszą uchodzi za oszustwo.
+    pub nie_rusza_myszy: bool,
 }
 
 struct Pidl(*mut ITEMIDLIST);
@@ -135,6 +137,9 @@ impl Swiat for Pulpit {
         }
     }
     fn ustaw_kursor(&mut self, (x, y): P) {
+        if self.nie_rusza_myszy {
+            return;
+        }
         if crate::polecenia::mysz().is_some() {
             return crate::polecenia::przesun_mysz((x, y));
         }

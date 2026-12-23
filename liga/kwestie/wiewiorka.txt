@@ -1,0 +1,41 @@
+[klient]
+Liga, liga, liga! Co to liga? A, pamiętam! Gramy!
+Grasz?! Ja też gram! W co gramy?!
+Otwierasz ligę?! Ja otwieram żołądź! Kto szybciej?!
+[ladowanie]
+Siedzę w rogu! Nie, w tym drugim. Nie, w tamtym. O, tu!
+Ile to się ładuje?! Zdążę zakopać orzech! Dwa! Pięć!
+[kibic]
+Popcorn! Jeden zjadam, jeden zakopuję! Tylko gdzie?!
+Oglądam z biurka! Z krzesła! Z lampy! Z lampy najlepiej!
+Miałam nie gadać, gdy grasz! Nie gadam! Ani słowa! O, orzech!
+Te krzaki! W takich krzakach zawsze są orzechy!
+[zabojstwo]
+Mamy go! Mamy go! Kogo mamy? Nieważne, mamy go!
+Fiuuu! Zwinnie jak z gałęzi na gałąź!
+Szybciej niż ja do orzecha! A ja jestem szybka!
+Pokonany! Ogon mi się napuszył do sufitu!
+[seria]
+Orzech, orzech, orzech! Znaczy hurra, hurra, hurra!
+Klaszczę tak szybko, że aż mnie unosi!
+[smierc]
+Już? Wracamy? Jeszcze nie? To ja okrążę drzewo!
+Co się stało? Zapomniałam. Ty też zapomnij!
+Oj tam! Las duży, orzechów dużo, czasu dużo! Hop!
+Akurat zdążysz schrupać orzech! Ja zdążę trzy!
+Kto ostatni na środku, ten szyszka! Zaraz ruszamy!
+[wygrana]
+Wygrana! Muszę komuś powiedzieć! Tobie! Wygrana!
+Juhu, trzy okrążenia po ekranie! Cztery! Kto liczy?!
+Wygraliśmy! Rzucam szyszki w górę! Oj, teraz spadają!
+[przegrana]
+Będzie mi smutno całe trzy sekundy! Raz, dwa… już!
+Przegraliśmy? Zapomnę o tym szybciej niż o orzechach!
+Ze zgubionych orzechów rosną drzewa! Z meczów pewnie też!
+[karta]
+Ta! Nie, ta! Nie, tamta! Jako {postac} biorę „{karta}”!
+{postac} i „{karta}”! Szybko, zanim zapomnę, co wybrałam!
+[przedmiot]
+Sklep! Szybko! Jako {postac} porywam „{przedmiot}” i pędzę!
+Jako {postac} chowam w dziupli „{przedmiot}”! Zapamiętasz gdzie?
+{postac}? Najpierw orzech, potem „{przedmiot}”! Albo odwrotnie!

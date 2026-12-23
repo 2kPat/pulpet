@@ -1,0 +1,41 @@
+[klient]
+Liga? Świetnie. Ruszyłem w jej stronę już we wtorek.
+Życzę ci powo… powodze… dokończę w trakcie meczu.
+Ćmy z mojego futra też chcą popatrzeć. Zmieścimy się wszyscy.
+[ladowanie]
+Idę do rogu ekranu. Na drugą połowę meczu powinienem zdążyć.
+Ścigam się z paskiem ładowania. Pasek prowadzi, ale czuję, że słabnie.
+[kibic]
+Oglądam z opóźnieniem. U mnie dopiero kupujesz pierwsze buty.
+Niosę popcorn do pyszczka od początku meczu. Już czuję zapach!
+Jem popcorn głową w dół. Kubełek wytrzymał dwie sekundy.
+Ależ tempo! Ktoś tam zrobił przed chwilą aż trzy kroki!
+[zabojstwo]
+Pokonany! Uśmiech już jedzie, będzie za minutę.
+Już po nim? Ja dopiero nabierałem powietrza na „uwaga”!
+Aż mi glony pozieleniały z dumy!
+Klaszczę! Łapy spotkają się jakoś przed kolacją.
+[seria]
+Z radości puściłem gałąź jedną łapą! Drugą puszczę przy następnej okazji!
+Z wrażenia wyfrunęły mi z futra wszystkie ćmy! Biją brawo, słyszysz?
+[smierc]
+Tak szybko wracamy? Ja bym się zbierał do niedzieli!
+Z mojej strony to wyglądało jak lot w górę!
+Głowa do góry. U mnie to w dół, ale wiesz.
+Na wszystko jest czas. Na wygraną też jeszcze jest.
+Nic straconego. Ja dopiero zacząłem ci kibicować.
+[wygrana]
+Zwycięstwo! Cieszę się już teraz, a widać będzie jutro.
+Wygrana! I to w jeden dzień! Ja burzyłbym ten nexus do wiosny.
+Wygrana! Taniec radości zaczynam zaraz. Pierwszy krok w czwartek.
+[przegrana]
+Przegrana jeszcze do mnie nie dotarła. Korzystajmy, póki idzie.
+Powiś ze mną chwilę. Smutki same wypadną z kieszeni.
+Jeden mecz to jeden listek. A drzewo mamy całe.
+[karta]
+Wyciągam pazur po „{karta}”. {postac} na pewno będzie tam przede mną.
+„{karta}”. Wybierałem od zeszłego meczu, {postac}, więc nie na chybcika.
+[przedmiot]
+Na pazurze powiesiłbym „{przedmiot}”. {postac} ma pewnie plecak.
+Do sklepu idę dwa dni, ale po „{przedmiot}” warto. {postac} ma bliżej.
+Ja zamówiłbym „{przedmiot}” z dostawą na marzec. {postac} nie musi tyle czekać.

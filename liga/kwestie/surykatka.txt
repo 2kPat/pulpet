@@ -1,0 +1,41 @@
+[klient]
+Baczność! Liga na horyzoncie! Cały pulpit w gotowości!
+Liga? To ja czuwam nad resztą świata. Graj spokojnie.
+Liga uruchomiona. Biorę wartę na cały mecz.
+[ladowanie]
+Staję słupka w rogu. Punkt obserwacyjny czynny.
+Ładuje się. Sprawdzam krzaki, zanim tam wejdziemy.
+[kibic]
+Popcorn przeliczony. Po każdym meldunku ubywa ziarenko.
+Stan na teraz: ty grasz, ja patrzę, orła brak.
+Widzę krzak. Wygląda niewinnie. Obserwuję go dalej.
+Od pięciu minut stoję na palcach. Nikt mi nie kazał.
+[zabojstwo]
+Pip! Intruz odesłany do bazy!
+Melduję: jeden mniej na horyzoncie!
+Zauważyłam, potwierdzam, klaszczę!
+Pokonany! Cała kolonia staje słupka z podziwu!
+[seria]
+Meldunek, drugi meldunek, kolejny! Nie nadążam pisać!
+Horyzont się przerzedza! Coraz bardziej! Pip, pip, PIP!
+[smierc]
+Odwrót to też manewr. Ćwiczymy go od małego.
+Chwila w norze jeszcze nikomu nie zaszkodziła.
+Popilnuję wszystkiego, aż wrócisz na powierzchnię.
+Melduję: duch bojowy cały, reszta się odnawia.
+Nie schodzę z posterunku. Gramy dalej!
+[wygrana]
+Zwycięstwo! Wyjątkowo nie patrzę w niebo, tylko na ciebie.
+Teren zdobyty! Zatykam flagę. To znaczy ogon.
+Meldunek dnia: wygrana! Odczytam go trzy razy.
+[przegrana]
+Raport: przegrana. W załączniku jedno przytulenie.
+Wracamy do nory w komplecie. Reszta to szczegóły.
+Jutro też wzejdzie słońce. Sprawdzam to codziennie.
+[karta]
+Melduję wybór: {postac}, karta „{karta}”. Pip, potwierdzam.
+Rozejrzałam się na wszystkie strony. Jako {postac} biorę „{karta}”.
+[przedmiot]
+Jako {postac} pobieram z magazynu „{przedmiot}”. Kwituję łapką.
+{postac} na warcie? Ja zabieram „{przedmiot}”.
+Cel namierzony: „{przedmiot}”. Jako {postac} już tam biegnę.

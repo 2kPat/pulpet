@@ -330,6 +330,8 @@ pub struct Silnik {
     slucha: f32,
     /// Drugi właśnie trzyma kursor, rusza oknem albo pokazuje obrazek.
     drugi_psoci: bool,
+    /// Trwa gra albo film na pełnym ekranie: nie zabiera myszy, nie rusza oknami i nie wyciąga obrazków.
+    pub grzeczny: bool,
     /// Zaraz wspólna scena, więc nie zaczyna niczego długiego.
     czeka_na_pare: bool,
     /// W co leci śnieżka; zwykle w kursor.
@@ -431,6 +433,7 @@ impl Silnik {
             para: false,
             slucha: 0.0,
             drugi_psoci: false,
+            grzeczny: false,
             czeka_na_pare: false,
             cel_rzutu: None,
             obrazki: Default::default(),
@@ -565,6 +568,12 @@ impl Silnik {
     // ---------- Mówienie ----------
     pub fn mow(&mut self, tekst: impl Into<String>) {
         self.mow_tak(tekst.into(), false);
+    }
+    /// Zamiast tego, co właśnie mówi i co ma w kolejce.
+    pub fn mow_teraz(&mut self, tekst: String) {
+        self.kolejka.clear();
+        self.dymek = None;
+        self.mow(tekst);
     }
     pub fn przypomnij(&mut self, tekst: String) {
         self.mow_tak(tekst, true);
@@ -1295,12 +1304,12 @@ impl Silnik {
         if self.ust.cisza || self.ust.ukryty {
             return if k < 0.5 { self.zacznij(Stan::Siedzi, los(8.0, 20.0)) } else { self.zacznij(Stan::Spi, los(60.0, 180.0)) };
         }
-        if self.ust.lapie_kursor && !self.drugi_psoci && self.po_kursorze <= 0.0 && kursor_zywy && k < if self.zly() { 0.7 } else { 0.35 * ch.psota } {
+        if self.ust.lapie_kursor && !self.drugi_psoci && !self.grzeczny && self.po_kursorze <= 0.0 && kursor_zywy && k < if self.zly() { 0.7 } else { 0.35 * ch.psota } {
             self.po_kursorze = if self.zly() { los(40.0, 90.0) } else { los(80.0, 240.0) / ch.psota };
             return self.zacznij(Stan::Idzie { cel: self.kursor, bieg: true, po: Po::Kursor }, 7.0);
         }
         // Okna i ikony rusza tylko wtedy, gdy nikt akurat nie pisze i nie klika.
-        if !self.drugi_psoci && self.po_oknie <= 0.0 && we.bezczynny > 4.0 && k < 0.5 {
+        if !self.drugi_psoci && !self.grzeczny && self.po_oknie <= 0.0 && we.bezczynny > 4.0 && k < 0.5 {
             let zrobil = match fastrand::u8(..10) {
                 0..=4 if self.ust.rusza_okna => self.przeciagnij_okno(sw, true),
                 5 if self.ust.rusza_okna => self.zminimalizuj_okno(sw, true),

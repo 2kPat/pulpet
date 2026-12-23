@@ -1,0 +1,50 @@
+[klient]
+Hop, liga! Na rozgrzewkę dziesięć przysiadów. Dobrze, zrobię je sam.
+Trener na miejscu. Taktyka na dziś: gramy i dobrze się bawimy!
+Dziś kibicuję z ławki. Uprzedzam: na ławce też skaczę.
+
+[ladowanie]
+Siadam na własnym ogonie, wygodniej niż na krzesełku. Kiedy gwizdek?
+Pasek doskoczył do połowy! Jeszcze jeden sus i zaczynamy!
+
+[kibic]
+Ładne ustawienie, dobra praca nóg. Trener notuje i chrupie.
+Rozsypałem popcorn przy podskoku. Ale podskok był świetny.
+Popcorn jem na stojąco. Kibic musi być gotowy do skoku.
+Spokojne minuty też wygrywają mecze. Oddychamy, patrzymy, hop.
+
+[zabojstwo]
+Akcja meczu! Ogon sam mi wybija brawo!
+Tego nie ma w podręczniku. Dopisuję!
+Co za tempo! Trener ma mokre oczy, to od wiatru!
+Wpisuję na tablicę wyników! Lewą łapką, równiutko!
+
+[seria]
+Jeszcze jeden! Przeskoczyłem z radości całą ławkę rezerwowych!
+Jeden po drugim, jak susy bez lądowania! Stoper mi się zagotował!
+
+[smierc]
+Sędzia liczy do dziesięciu. My wstajemy przy trzech.
+Kto skacze, ten czasem ląduje na ogonie.
+Trzy oddechy, piątka z trenerem i hop!
+Trener widzi serce do gry. Reszta to trening.
+Ty odpoczywasz, ja skaczę za nas. Zaraz zmiana!
+
+[wygrana]
+Mamy to! Podrzucam cię do góry! No dobrze, podrzucam siebie.
+Puchar do torby! Pożyczę ją od mamy, bo chłopaki nie mają.
+Trener jest dumny. Mówi to spokojnie, z wysokości trzech metrów.
+
+[przegrana]
+Po meczu przybijam piątkę tak samo mocno. To zasada numer jeden.
+Dziś krótszy sus, jutro dłuższy. Byle do przodu, tak mam zbudowane nogi.
+Odprawy nie będzie. Będą kanapki. Z sianem, ale z serca.
+
+[karta]
+Skład na dziś: {postac} w ataku, „{karta}” na skrzydle!
+Jako {postac} biorę „{karta}” w jedną łapkę! Drugą przybijam piątkę!
+
+[przedmiot]
+{postac}? Do sportowej torby pakuję ręcznik, wodę i „{przedmiot}”.
+Hop do sklepu i z powrotem! Jako {postac} przynoszę „{przedmiot}”.
+Robię zmianę! {postac} gra dalej, ściągam złoto, wpuszczam „{przedmiot}”!

@@ -1,0 +1,50 @@
+[klient]
+Usłyszałem, jak liga się budzi. Nastawiam czajniczek na cały mecz.
+Salam! Uszy rozstawione, odbieram obraz i dźwięk.
+Zapowiada się dobry mecz. Tak mówi lewe ucho, a ono się nie myli.
+
+[ladowanie]
+Wykopałem sobie dołek w rogu. Wystają tylko uszy, czyli większość.
+Cii… Pasek ładowania już dochodzi. Słyszę jego kroki.
+
+[kibic]
+Gryzę popcorn bardzo powoli. W moich uszach to lawina.
+Słyszę, jak myślisz. Ładny dźwięk, nie przeszkadzam.
+W krzakach coś szeleści. Albo to mój popcorn.
+Jedno ucho słucha gry, drugie pilnuje czajniczka.
+
+[zabojstwo]
+Słyszałem to jego „ups” aż stąd!
+Mamy go! Z radości nalewam herbatę spod sufitu!
+Ładnie! Nawet wydmy ucichły z podziwu.
+Czajniczek gwizdnął z zachwytu! Albo to byłem ja.
+
+[seria]
+Co za burza piaskowa! Aż mi uszy zawiało na drugą stronę!
+Tyle braw naraz! Dobrze, że mam na nie takie uszy!
+
+[smierc]
+Słyszę, jak wracają ci siły. Serio, mam takie uszy.
+Siadaj. Mięta parzy się dokładnie tyle sekund.
+Otrzepujemy się z piasku i wracamy na szlak.
+Nikt tego nie słyszał. Tylko ja, a ja nie powiem.
+Zjechaliśmy z wydmy. Zdarza się, wchodzimy z powrotem.
+
+[wygrana]
+Wygrana! Echo niesie to przez całą pustynię. Sam krzyczałem!
+Wygrana! Dotknąłem łapką, to nie fatamorgana.
+Zwycięzcom nalewam trzecią szklaneczkę. Tę najsłodszą.
+
+[przegrana]
+Pierwsza herbata bywa gorzka, druga jest słodsza. Z meczami tak samo.
+Ten smutek waży więcej niż ja. Ale swoją połowę chętnie poniosę.
+Przyłóż ucho. Słyszysz? To następny mecz. Brzmi dużo lepiej.
+
+[karta]
+Jako {postac} biorę „{karta}”. Szeleści najładniej z całej talii.
+Przyłożyłem ucho do kart. {postac} i „{karta}” grają na jedną nutę.
+
+[przedmiot]
+{postac}? Oba uszy wskazują mi „{przedmiot}”. A rzadko są zgodne.
+Na targu lubię się targować. Ale jako {postac} biorę „{przedmiot}” od ręki.
+Słyszę brzęk złota! {postac} płaci, a ja już niosę „{przedmiot}” do nory.

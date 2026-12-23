@@ -138,6 +138,8 @@ pub struct Seans {
     pub sekunda: Option<f32>,
     /// Gdy słuchają dwa zwierzaki: 0 śpiewa linijki parzyste, 1 nieparzyste.
     pub glos: Option<usize>,
+    /// Sam nic nie mówi o tym, co ogląda; robi to za niego ktoś inny.
+    pub bez_uwag: bool,
     /// Co robimy razem, po odsianiu krótkich przerw.
     co: Option<Co>,
     /// Na prośbę właściciela, także gdy niczego nie wykryto.
@@ -267,6 +269,28 @@ impl Silnik {
             self.foch = 0.0;
             self.wyjdz_z_domku();
             self.zacznij(Stan::Stoi, 0.1);
+        }
+    }
+    /// Biegnie w to miejsce i ogląda stąd, z popcornem.
+    pub fn ogladaj_tutaj(&mut self, cel: P) {
+        let s = &mut self.seans;
+        (s.reczny, s.pomin, s.co) = (Some(Co::Film), None, Some(Co::Film));
+        s.od_nowa();
+        s.na_miejscu = true;
+        self.zacznij(Stan::Idzie { cel, bieg: true, po: Po::Film }, 12.0);
+    }
+    /// Usiadł gdzie indziej, niż miał.
+    pub fn siedzi_daleko(&self, cel: P) -> bool {
+        self.stan == Stan::Oglada && odl((self.x, self.y), cel) > 60.0 * self.s
+    }
+    /// Reakcja na to, co ogląda: radość, przestrach albo spojrzenie na nas, gdy coś mówi. Kubka w łapkach nie upuszcza.
+    pub fn kibicuj(&mut self, nastroj: Option<bool>) {
+        if let Some(f) = self.seans.film.as_mut().filter(|f| f.etap == Etap::Oglada && f.gest != Gest::Trzepie) {
+            let gest = nastroj.map_or(Gest::Zerka, |dobrze| if dobrze { Gest::Smiech } else { Gest::Strach });
+            (f.gest, f.ostatni, f.tg, f.gada) = (gest, Gest::Nic, 0.0, nastroj.is_none());
+        }
+        if nastroj == Some(true) {
+            self.serca();
         }
     }
     /// Koniec wspólnego oglądania i słuchania, dopóki nie zacznie się coś nowego.
@@ -727,7 +751,7 @@ impl Silnik {
             self.znak(z, x, y);
         }
         // Gdy czeka ważne przypomnienie, uwagi o filmie byłyby spóźnione.
-        if let Some(sekcja) = mowi.filter(|_| self.kolejka.is_empty() && !self.dymek.as_ref().is_some_and(|d| d.wazny)) {
+        if let Some(sekcja) = mowi.filter(|_| !self.seans.bez_uwag && self.kolejka.is_empty() && !self.dymek.as_ref().is_some_and(|d| d.wazny)) {
             let t = if sekcja == "film_zerka" { self.o_filmie() } else { self.ogolne(sekcja, "") };
             self.mow(t);
         } else if mowi.is_some() && let Some(f) = &mut self.seans.film {

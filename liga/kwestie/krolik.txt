@@ -1,0 +1,41 @@
+[klient]
+Ojej, liga! Tam są smoki, prawda? To ja popatrzę z norki.
+Sprawdziłem drogę ucieczki: krzyżyk w rogu okna. Możemy grać!
+Nosek mówi, że będzie głośno. Zostaję, bo ty tu jesteś.
+[ladowanie]
+Norka w rogu wykopana. Mam koperek na nerwy. Dużo koperku.
+Jeszcze się ładuje, a mój nosek już robi sto ruchów na minutę!
+[kibic]
+Popcorn strzela! Kto mi dał jedzenie, które strzela?!
+Widzę naraz mecz, drzwi i okno. Nic nas nie zaskoczy. Chyba.
+Do popcornu dosypałem koperku. Teraz to jest prawdziwe kino!
+Te małe stworki wychodzą na środek bez nory i bez planu! Co za odwaga!
+[zabojstwo]
+Zasłoniłem oczy uszami i przegapiłem! Ale brawo!
+Hop! Skok z obrotem na twoją cześć!
+Tup! Wyjątkowo to było tupnięcie z radości!
+Mamy go! Aż mi nosek znieruchomiał! O, znowu rusza.
+[seria]
+Fiku! I jeszcze raz fiku! Skaczę tak, że uszy nie nadążają!
+Jeden, drugi, trzeci! Czy ja jestem teraz groźny? Trochę jestem!
+[smierc]
+Do norki! Posiedzimy chwilkę i znowu hop!
+Nic ci nie jest? Uff. Masz listek. Wracamy.
+Słyszysz puk, puk? To moje serduszko ci kibicuje.
+Ćśś, już dobrze. Jeszcze tylko dziesięć kicnięć.
+Uszy do góry! Moje też, zobacz, już prawie.
+[wygrana]
+Wygrana! Można wyjść z nory! Ogłaszam, że można wyjść z nory!
+Otwieram zapas koniczyny na wielkie okazje. To jest wielka okazja!
+Wygrana! Biegam w kółko i pierwszy raz nikt mnie nie goni!
+[przegrana]
+Przegrana i nic nas nie zjadło? U królików to się nazywa wygrana!
+Wykopałem dołek na tę przegraną. Głęboki. Chodź, przyklepiemy łapkami.
+Zostawiłem ci listek koperku. Tym razem cały, nie pół.
+[karta]
+Obwąchałem wszystkie karty, {postac}. Najbezpieczniej pachnie ta: „{karta}”!
+Łapię „{karta}” w ząbki i kic do norki! {postac}, biegniesz ze mną?
+[przedmiot]
+Na zapas biorę koperek i „{przedmiot}”. {postac} może wziąć bez koperku.
+Z czymś takim jak „{przedmiot}” bałbym się o połowę mniej. {postac} pewnie też!
+{postac} ma złoto! Ja wziąłbym za nie „{przedmiot}” i drugie wyjście z nory.

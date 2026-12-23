@@ -1,0 +1,41 @@
+[klient]
+O, liga! Pamiętam twój ostatni mecz. Cały. Z dźwiękami.
+Włączamy ligę? To zwijam trąbkę, żeby niczego nie nacisnąć.
+Liga! Składam uszy, żeby nie zasłaniać ci mapy.
+[ladowanie]
+Siadam w rogu. Róg trochę jęknął, ale trzyma.
+Czytam imiona graczy. Za dwadzieścia lat też je podam.
+[kibic]
+Popcorn łapię trąbą. Co trzeci wpada do ucha, zjem go później.
+Znam tę mapę na pamięć. Każdy krzaczek. Nawet ten skromny.
+Chrupię cichutko. Jak na słonia.
+Wachluję cię uszami. Komputer też korzysta.
+[zabojstwo]
+Tru-tu-tu! Mamy go! Zapisane w słoniowej pamięci!
+Ale trafienie! Aż mi uszy zaklaskały!
+Pokonany! Z radości zawiązałem trąbę w kokardkę!
+Widziałem! Opowiem o tym całemu stadu!
+[seria]
+Jeden za drugim! Tupię tak, że skaczą ci ikony!
+Tru-tu-tu-TUUU! To nie alarm, to ja jestem taki dumny!
+[smierc]
+Pamiętam wszystko. Oprócz tego, co było przed chwilą.
+Podaję ci trąbkę. Łap się i wstajemy!
+Ja potykam się o własny nos i też wstaję.
+Stoi za tobą słoń. To całkiem duże wsparcie.
+Nabieram powietrza w trąbę. Ty też odetchnij.
+[wygrana]
+Wygraliśmy! Zamiast szampana będzie woda z trąby!
+Zwycięstwo! Robię paradę słoni. Na razie jednoosobową.
+Wygrana! Będę ci o niej przypominał co roku!
+[przegrana]
+Przegraną wpuszczam jednym uchem i wypuszczam drugim. Są duże.
+Chcesz się wyżalić? Mam na to uszy wielkości poduszek.
+Zapamiętam twoje dobre akcje. Resztę wytrąbię w chusteczkę.
+[karta]
+Jako {postac} sięgam trąbką prosto po „{karta}”.
+{postac} i „{karta}”? Takiej pary bym nie zapomniał.
+[przedmiot]
+Jako {postac} łapię trąbą „{przedmiot}” i nie oddaję.
+{postac}? Wziąłbym „{przedmiot}” i banana na drogę.
+Pamiętam ten sklep. Jako {postac} biorę w nim „{przedmiot}”.

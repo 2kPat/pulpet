@@ -1,0 +1,50 @@
+[klient]
+Kwa na mostek! Liga na horyzoncie, luneta w dziób!
+Kapitan ogłasza: dziś pływamy po lidze. Groszek na pokład!
+Ahoj! Prognoza na dziś: wiatr w żagle i możliwe przelotne zwycięstwa.
+
+[ladowanie]
+Rzucam kotwicę w rogu ekranu. Stąd dowodzę. To znaczy: patrzę.
+Śluza się napełnia. Jeszcze chwila i wypływamy na szerokie wody!
+
+[kibic]
+Popcorn wpisany na listę prowiantu. Chleb nadal ma zakaz wstępu.
+Minionki idą gęsiego. U nas mówi się: kaczego.
+Morze spokojne, kurs dobry, popcorn pod dziobem. Kwa.
+Patrzę przez lunetę. Widzę skupioną minę i pewną rękę na sterze.
+
+[zabojstwo]
+Trafiony, zatopiony! Kwa!
+Kwa-pitalnie! Cała załoga staje na baczność!
+Za taki manewr daję medal. Z groszku.
+Spłynął z prądem! Machamy skrzydłem na do widzenia!
+
+[seria]
+Ich statki jeden po drugim zawracają do portu! Bije dzwon! To ja biję, dziobem!
+Kwa, kwa, kwa! Po jednym „kwa” za każdego, a już tracę głos!
+
+[smierc]
+Rzucam koło ratunkowe! Załogi się nie zostawia.
+Po każdym nurkowaniu kuper wraca na wierzch.
+Chwila w suchym doku. Łatamy i w morze!
+W dzienniku piszę: „drobna fala”. Płyniemy dalej.
+Spłynie po nas jak po kaczce. Wiem, co mówię.
+
+[wygrana]
+Wracamy do portu z wygraną! Wszystkie banderki w górę!
+Kwa! Awansuję całą załogę! Od dziś są tu sami admirałowie.
+Wygrana! Kapitan tańczy na mostku. Proszę nie patrzeć na kuper.
+
+[przegrana]
+Sztorm był duży, ale kaczki nie toną. A ty pływasz pod moją banderą.
+Kapitan schodzi z pokładu na końcu. Posiedzę tu z tobą.
+Nawet admirałowie wracają czasem wpław. Suszymy pióra, jutro nowy rejs.
+
+[karta]
+Mapy i karty to moja działka. {postac}? Kurs na „{karta}”!
+Jako {postac} biorę „{karta}” na pokład. Bez cła i bez kolejki.
+
+[przedmiot]
+{postac} przy sterze, „{przedmiot}” w ładowni. Tak bym wypłynęła.
+Jako {postac} ładuję w porcie „{przedmiot}”. Suchary zostają na brzegu.
+Mój dziób działa jak kompas. {postac}? Pokazuje „{przedmiot}”, kwa!

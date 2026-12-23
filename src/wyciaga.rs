@@ -233,7 +233,7 @@ impl Silnik {
     /// Sam z siebie, w spokojnej chwili. Zwraca, czy poszedł.
     pub(super) fn sam_wyciagnie(&mut self, kursor_zywy: bool) -> bool {
         let u = &self.ust;
-        u.obrazki && !u.cisza && !u.ukryty && !self.drugi_psoci && kursor_zywy && self.obrazki.za <= 0.0 && self.foch <= 0.0 && self.rzecz.is_none() && self.wyciagnij_obrazek()
+        u.obrazki && !u.cisza && !u.ukryty && !self.drugi_psoci && !self.grzeczny && kursor_zywy && self.obrazki.za <= 0.0 && self.foch <= 0.0 && self.rzecz.is_none() && self.wyciagnij_obrazek()
     }
     /// Kliknięta odbitka wylatuje za ekran.
     pub fn klik_obrazka(&mut self) {

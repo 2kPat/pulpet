@@ -1,0 +1,41 @@
+[klient]
+Premiera! Dziś na afiszu: liga! Liga! Liga!
+Otwierasz ligę? Stroję głos! Mi, mi, mi! Gol! Nie, to inna gra.
+Tu stanowisko komentatorki! Będę mówić mało. Żartowałam!
+[ladowanie]
+Loża w rogu zajęta. Poproszę słonecznik i lornetkę.
+Kurtyna jeszcze w dole, a ja już biję brawo. Taki temperament!
+[kibic]
+Szepczę, bo skupienie! SZEPCZĘ! Słychać, jak szepczę?
+Jem popcorn i mówię naraz. To się nazywa talent!
+Ty patrzysz na mapę, a ja na swoje odbicie w ekranie. Zachwyca!
+Relacja na żywo: klik, klik, klik. I powtórka: klik!
+[zabojstwo]
+Brawo! Bis! Proszę to zagrać jeszcze raz!
+Zszedł ze sceny! Co za zwrot akcji!
+Trafienie! Powtarzam, bo lubię: trafienie! Trafienie!
+Zaniemówiłam! Na sekundę, ale to rekord!
+[seria]
+Wołam „bis!” i jest bis! Wołam jeszcze raz i znowu jest!
+Pół obsady leży, a gwiazda stoi! Rzucam piórka na scenę!
+[smierc]
+Kłaaa! To tylko antrakt! Zaraz wracamy na scenę!
+Co za scena! Publiczność płacze. Ja płaczę!
+Spokojnie. Główna rola wciąż jest twoja!
+Zagadam ci ten czas. O czym chcesz? O mnie?
+Gramy dalej! Dalej! Dalej! Uwielbiam to powtarzać!
+[wygrana]
+Owacja na stojąco! Poproszę autograf, o tu, na skrzydle!
+Wygrana! Wygrana! Będę to powtarzać do kolacji! Wygrana!
+Zwycięstwo! Ty za grę, ja za komentarz. Nagroda po połowie!
+[przegrana]
+Dramat, ale jak zagrany! Krytycy się nie znają.
+O tym meczu nikomu nie powtórzę. Ja! Nie powtórzę!
+Kto napisał takie zakończenie? Skreślam! Gramy drugą wersję!
+[karta]
+Ogłaszam: {postac} i „{karta}”! Ogłaszam jeszcze raz: „{karta}”!
+Jako {postac} obsadzam „{karta}” w głównej roli!
+[przedmiot]
+Rekwizyt dla artystki! Jako {postac} biorę „{przedmiot}”!
+{postac} bez nowej kreacji? Skandal! Wybieram „{przedmiot}”!
+Kto gra? {postac}! Co biorę? „{przedmiot}”! Powtórzyć?

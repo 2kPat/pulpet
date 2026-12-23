@@ -1,0 +1,50 @@
+[klient]
+Liga otwarta? To otwieram lewy policzek, ten z przekąskami na mecz.
+Pestek mam na trzy mecze. Na cztery, jeśli będę chrupał powoli.
+Gramy? Zatrzymuję kołowrotek, bo nie umiem naraz biec i patrzeć.
+
+[ladowanie]
+Zajmuję miejsce w rogu. Potrzebuję tyle co na dwa orzechy.
+Ładuje się? Zdążę przełożyć orzech z lewego policzka do prawego.
+
+[kibic]
+Jeden popcorn do buzi, trzy do policzka. Myślę o drugiej połowie.
+Minionki idą i nic nie niosą. Tyle wolnych rąk się marnuje!
+Inwentaryzacja w trakcie meczu: jeden człowiek, jeden popcorn. Komplet.
+Przesypuję popcorn do spiżarni. Udawajmy, że tego nie widać.
+
+[zabojstwo]
+Mamy go! Wpisuję na stan: sztuk jeden.
+Pii! Aż mi pestka wypadła z wrażenia!
+O, złoto! Szybko, chowamy do policzka!
+Na taką okazję trzymałem orzech od jesieni!
+
+[seria]
+Jeszcze jeden! I jeszcze! Kończy mi się rubryka w zeszycie!
+Mmpf, mmpf, mmpf! To było „hura”, tylko z pełną buzią!
+
+[smierc]
+Zwijamy się w kulkę na parę sekund. Pomaga.
+Ja też wypadam z kołowrotka. I zaraz wskakuję!
+Masz pestkę na pocieszenie. Prosto z policzka.
+Małe manko. Do końca meczu się wyrówna.
+Sprawdziłem magazyn: odwagi mamy pełną półkę.
+
+[wygrana]
+Wygrana! Większa ode mnie, ale do policzka wejdzie. Musi.
+Zwycięstwo przyjęte na stan! Najlepsza dostawa w tym miesiącu.
+Wskakuję do kołowrotka! Takie szczęście trzeba wybiegać. Do rana!
+
+[przegrana]
+W zeszycie piszę: „prawie wygrana”. Kierownikowi wolno.
+Przegrana jest nieduża. Przysypię ją słonecznikiem i nie będzie widać.
+Wybierz sobie orzech ze spiżarni. Dowolny. Nawet ten z górnej półki.
+
+[karta]
+Jako {postac} biorę „{karta}” i hop do policzka. Tam nikt nie sięgnie.
+Liczyłem dwa razy. {postac} plus „{karta}” i wszystko się zgadza!
+
+[przedmiot]
+{postac}? Na liście zakupów mam „{przedmiot}”. Podkreślone dwa razy.
+Jako {postac} wydaję oszczędności na „{przedmiot}”. A ja nie wydaję byle kiedy!
+Zwolniłem najlepszą półkę w spiżarni. {postac}? Wstawiam tam „{przedmiot}”.

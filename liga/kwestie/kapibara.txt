@@ -1,0 +1,41 @@
+[klient]
+O, liga. Nastawię wodę na herbatę.
+Podobno w lidze bywa nerwowo. Przyniosłam spokoju na dwie osoby.
+Gramy? Dobrze. Najpierw jeden długi wydech, potem kolejka.
+[ladowanie]
+Siadam w rogu z yuzu na głowie. Nie spadnie ani razu, obiecuję.
+Pasek płynie jak rzeka. Nie poganiam go. Patrzę sobie z kącika.
+[kibic]
+Nic się teraz nie dzieje. Mój ulubiony moment meczu.
+Twoje klikanie brzmi jak deszcz na rzece. Mogę tak słuchać.
+Wrzuciłam popcorn do ciepłej wody. Zmiękł. Ja też.
+Ptaszek usiadł mi na grzbiecie i też ogląda. Kibicuje tobie.
+[zabojstwo]
+Pokonany. Aż mi yuzu drgnęło na głowie.
+Ładnie. A herbata nawet nie wystygła.
+Spokojnie i prosto do celu. Zupełnie jak rzeka.
+Jestem zachwycona. Tak wygląda moja zachwycona mina.
+[seria]
+Tylu naraz? Zaraz krzyknę z radości. Ach. Już, krzyknęłam.
+Jeden, drugi, kolejny… Yuzu spadło mi z głowy. Niech leży, patrzę dalej.
+[smierc]
+Nic się nie stało. Rzeka też czasem robi zakręt.
+Wdech. Wydech. I już prawie wracamy.
+Krótka chwila bezruchu. To akurat mój talent.
+Kamień wpadł do wody. Kręgi znikną, będzie gładko.
+Nigdzie się nie pali. Spróbujemy jeszcze raz.
+[wygrana]
+Wygrana. Proszę spojrzeć, jak szaleję ze szczęścia. Poruszyłam uchem.
+Zwycięstwo. Jest mi tak dobrze jak zwykle, czyli wspaniale.
+Wygrana. Idę to uczcić w gorącym źródle. Wrócę, jak mi się pomarszczą łapki.
+[przegrana]
+Nexus pękł. Siano całe. Zachowajmy proporcje.
+Woda dalej ciepła, trawa dalej rośnie, a ty dalej w porządku.
+Ten mecz już odpłynął. Pomachajmy mu i zróbmy sobie coś ciepłego.
+[karta]
+Na której karcie najwygodniej się siedzi? „{karta}”. {postac} pewnie potwierdzi.
+Patrzę na karty jak na wodę. Najładniej lśni ta: „{karta}”. Widzisz to, {postac}?
+[przedmiot]
+W moim koszyku leżą arbuz, siano i „{przedmiot}”. Częstuj się, {postac}.
+Gdybym nazywała się {postac}, wzięłabym „{przedmiot}”. A potem kąpiel.
+{postac} ma złoto, ja mam zdanie: „{przedmiot}”. Wypowiadam je szeptem.

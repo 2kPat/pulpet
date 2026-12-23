@@ -1,0 +1,286 @@
+//! Dane do podpowiedzi, pobierane w całości raz na dobę, więc nikt nie widzi, kim się gra.
+//! Karty i przedmioty: AramHex (github.com/czgreat/aramhex-data, CC BY-NC 4.0). Nazwy: Data Dragon i CommunityDragon.
+use crate::{
+    aktualizacje::{Blad, pobierz, skrot},
+    ustawienia,
+};
+use serde::{Deserialize, de::DeserializeOwned};
+use std::{collections::HashMap, fs, path::PathBuf, time::Duration};
+
+const BAZA: &str = "https://raw.githubusercontent.com/czgreat/aramhex-data/main/";
+const NAZWY: &str = "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global";
+const RIOT: &str = "https://ddragon.leagueoflegends.com";
+const LICZBY: [&str; 4] = ["heroes.json", "hero_augments.json", "core_builds.json", "hero_item_recommendations.json"];
+/// Zapisywany na końcu: język nazw i łatka. Jest = reszta plików też jest.
+const GOTOWE: &str = "gotowe.txt";
+/// Tyle średnich gier dokładamy każdemu wynikowi, żeby kilka szczęśliwych meczów nie wygrywało z tysiącami.
+const OSTROZNIE: f32 = 300.0;
+
+fn folder() -> PathBuf {
+    ustawienia::folder().join("liga")
+}
+/// Łatka, z której są dane, do pokazania w oknie.
+pub fn latka() -> Option<String> {
+    Some(fs::read_to_string(folder().join(GOTOWE)).ok()?.split_once(' ')?.1.to_string())
+}
+
+#[derive(Deserialize)]
+struct Spis {
+    path: String,
+    patch: String,
+    files: HashMap<String, Plik>,
+}
+#[derive(Deserialize)]
+struct Plik {
+    sha256: String,
+}
+
+/// Pobiera wszystko, gdy dane są starsze niż doba albo w innym języku. Przy błędzie zostają poprzednie.
+pub fn odswiez(jezyk: &str) -> Result<(), Blad> {
+    let znak = folder().join(GOTOWE);
+    let swieze = fs::metadata(&znak).and_then(|m| m.modified()).is_ok_and(|t| t.elapsed().is_ok_and(|t| t < Duration::from_secs(20 * 3600)));
+    if swieze && fs::read_to_string(&znak).is_ok_and(|z| z.starts_with(&format!("{jezyk} "))) {
+        return Ok(());
+    }
+    let wez = |adres: &str| pobierz(adres, 16 << 20, Duration::from_secs(40));
+    let spis: Spis = czytaj(&wez(&format!("{BAZA}latest.json"))?)?;
+    let mut pliki = vec![];
+    for n in LICZBY {
+        let b = wez(&format!("{BAZA}{}/{n}", spis.path))?;
+        if spis.files.get(n).is_none_or(|p| !p.sha256.eq_ignore_ascii_case(&skrot(&b))) {
+            return Err(Blad::Inny("Baza kart właśnie się zmienia."));
+        }
+        pliki.push((n, b));
+    }
+    let wersje: Vec<String> = czytaj(&wez(&format!("{RIOT}/api/versions.json"))?)?;
+    let w = wersje.iter().find(|w| w.starts_with(&format!("{}.", spis.patch))).or(wersje.first()).ok_or(Blad::Inny("Brak wersji."))?;
+    pliki.push(("champion.json", wez(&format!("{RIOT}/cdn/{w}/data/en_US/champion.json"))?));
+    pliki.push(("item.json", wez(&format!("{RIOT}/cdn/{w}/data/en_US/item.json"))?));
+    pliki.push(("nazwy-przedmiotow.json", wez(&format!("{RIOT}/cdn/{w}/data/{jezyk}/item.json"))?));
+    let maly = if jezyk == "en_US" { "default".into() } else { jezyk.to_lowercase() };
+    pliki.push(("nazwy-kart.json", wez(&format!("{NAZWY}/{maly}/v1/cherry-augments.json"))?));
+    let zapis = || {
+        fs::create_dir_all(folder())?;
+        for (n, b) in &pliki {
+            fs::write(folder().join(n), b)?;
+        }
+        fs::write(&znak, format!("{jezyk} {}", spis.patch))
+    };
+    zapis().map_err(|_| Blad::Inny("Nie da się zapisać danych."))
+}
+fn czytaj<T: DeserializeOwned>(b: &[u8]) -> Result<T, Blad> {
+    serde_json::from_slice(b).map_err(|_| Blad::Inny("Niezrozumiała odpowiedź."))
+}
+
+pub struct Rzecz {
+    pub nazwa: String,
+    pub cena: i32,
+    /// Dopłata za złożenie; dla najprostszych rzeczy cała cena.
+    pub baza: i32,
+    pub z: Vec<u32>,
+    /// Można z niej złożyć coś większego.
+    pub do_czegos: bool,
+    pub tagi: Vec<String>,
+    /// Osłabia leczenie.
+    pub rany: bool,
+    /// Umiejętności, których nie wolno mieć podwójnie.
+    pub jedyne: Vec<String>,
+    mapy: Vec<u32>,
+}
+impl Rzecz {
+    pub fn tag(&self, t: &str) -> bool {
+        self.tagi.iter().any(|x| x == t)
+    }
+    pub fn buty(&self) -> bool {
+        self.tag("Boots") && self.cena > 400
+    }
+    pub fn gotowa(&self) -> bool {
+        !self.do_czegos && self.cena >= 2000
+    }
+}
+pub struct Postac {
+    pub nr: u32,
+    pub klasy: Vec<String>,
+    pub magia: bool,
+}
+pub struct Karta {
+    pub nr: u32,
+    pub nazwa: String,
+}
+#[derive(Default)]
+pub struct Baza {
+    /// O ile częściej wygrywa się tą postacią z tą kartą; zostaje w środku, nikomu tego nie pokazujemy.
+    pub karty: HashMap<u32, HashMap<u32, f32>>,
+    /// To samo średnio dla wszystkich postaci, gdy o tej jednej nic nie wiadomo.
+    pub karty_ogolnie: HashMap<u32, f32>,
+    /// Trójki przedmiotów, od których zaczyna się budowanie, i ich ocena.
+    pub rdzenie: HashMap<u32, Vec<(Vec<u32>, f32)>>,
+    /// Przedmiot, ocena i jaka część graczy go kupuje.
+    pub polecane: HashMap<u32, Vec<(u32, f32, f32)>>,
+    pub rzeczy: HashMap<u32, Rzecz>,
+    pub postacie: HashMap<String, Postac>,
+    pub nazwy_kart: Vec<Karta>,
+    /// Przedmiot, który sam się zmienił w grze, i ten ze sklepu: Muramana to dalej Manamune.
+    pub przemiany: HashMap<u32, u32>,
+}
+
+#[derive(Deserialize)]
+struct Licznik {
+    games: f32,
+    wins: f32,
+}
+impl Licznik {
+    fn ocena(&self, srednia: f32) -> f32 {
+        (self.wins + srednia * OSTROZNIE) / (self.games + OSTROZNIE)
+    }
+}
+#[derive(Deserialize)]
+struct Rdzen {
+    items: Vec<String>,
+    #[serde(flatten)]
+    ile: Licznik,
+}
+#[derive(Deserialize)]
+struct Paczka<T> {
+    data: HashMap<String, T>,
+}
+#[derive(Deserialize)]
+struct Przedmiot {
+    name: String,
+    #[serde(default)]
+    description: String,
+    #[serde(default)]
+    from: Vec<String>,
+    #[serde(default)]
+    into: Vec<String>,
+    gold: Zloto,
+    tags: Vec<String>,
+    maps: HashMap<u32, bool>,
+    #[serde(default, rename = "specialRecipe")]
+    przed: Option<u32>,
+}
+#[derive(Deserialize)]
+struct Zloto {
+    base: i32,
+    total: i32,
+    purchasable: bool,
+}
+#[derive(Deserialize)]
+struct Bohater {
+    key: String,
+    info: Info,
+    tags: Vec<String>,
+}
+#[derive(Deserialize)]
+struct Info {
+    attack: u32,
+    magic: u32,
+}
+#[derive(Deserialize)]
+struct Nazwa {
+    id: u32,
+    #[serde(rename = "nameTRA")]
+    nazwa: String,
+}
+
+/// Gra pozwala mieć tylko jeden przedmiot z każdą z tych umiejętności…
+const JEDYNE: [&str; 6] = ["Manaflow", "Annul", "Spellblade", "Lifeline", "Immolate", "Cleave"];
+/// …tylko jeden złożony z Executioner's Calling…
+const CZESCI: [&str; 1] = ["3123"];
+/// …i tylko jeden z każdej grupy przebijających: Last Whisper i to, co z nim nie idzie w parze, potem Blighting Jewel.
+const GRUPY: [(&str, &[u32]); 2] = [("Fatality", &[3035, 3036, 3033, 6694, 3071, 3302]), ("Blight", &[4630, 3135, 3137, 8010, 3302])];
+/// W danych Riotu mają po równo obu obrażeń albo na odwrót niż w grze.
+const MAGICZNE: [&str; 6] = ["seraphine", "gwen", "shyvana", "leona", "rell", "alistar"];
+const FIZYCZNE: [&str; 2] = ["belveth", "qiyana"];
+/// Te buty nie mają w danych znacznika butów.
+const GUNMETAL: &str = "3172";
+
+pub fn wczytaj() -> Option<Baza> {
+    let wez = |n: &str| fs::read(folder().join(n)).ok();
+    let b = zbuduj(&wez);
+    if b.is_none() {
+        // Uszkodzone albo w nowym układzie: następnym razem pobierze od nowa.
+        let _ = fs::remove_file(folder().join(GOTOWE));
+    }
+    b
+}
+pub fn zbuduj(wez: &dyn Fn(&str) -> Option<Vec<u8>>) -> Option<Baza> {
+    fn plik<T: DeserializeOwned>(b: Option<Vec<u8>>) -> Option<T> {
+        serde_json::from_slice(&b?).ok()
+    }
+    let bohaterowie: HashMap<u32, Licznik> = plik(wez("heroes.json"))?;
+    let srednia = |k: &u32| bohaterowie.get(k).map_or(0.5, |b| b.wins / b.games.max(1.0));
+    let karty: HashMap<u32, HashMap<u32, Licznik>> = plik(wez("hero_augments.json"))?;
+    let rdzenie: HashMap<u32, Vec<Rdzen>> = plik(wez("core_builds.json"))?;
+    let polecane: HashMap<u32, HashMap<u32, Licznik>> = plik(wez("hero_item_recommendations.json"))?;
+    let postacie: Paczka<Bohater> = plik(wez("champion.json"))?;
+    let przedmioty: Paczka<Przedmiot> = plik(wez("item.json"))?;
+    let nazwy: Paczka<serde_json::Value> = plik(wez("nazwy-przedmiotow.json"))?;
+    let nazwy_kart: Vec<Nazwa> = plik(wez("nazwy-kart.json"))?;
+    let w_sklepie = |i: &String| przedmioty.data.get(i).is_some_and(|p| p.gold.purchasable);
+    let zlozone: std::collections::HashSet<String> = przedmioty.data.iter().filter(|(_, p)| p.into.iter().any(w_sklepie)).map(|(i, _)| i.clone()).collect();
+    let przemiany = przedmioty.data.iter().filter(|(_, p)| !p.gold.purchasable).filter_map(|(i, p)| Some((i.parse().ok()?, p.przed?))).collect();
+    let karty: HashMap<u32, HashMap<u32, f32>> = karty.into_iter().map(|(k, v)| (k, v.into_iter().map(|(a, l)| (a, l.ocena(srednia(&k)) - srednia(&k))).collect())).collect();
+    let mut suma: HashMap<u32, (f32, f32)> = HashMap::new();
+    for (nr, o) in karty.values().flatten() {
+        let s = suma.entry(*nr).or_default();
+        *s = (s.0 + o, s.1 + 1.0);
+    }
+    let nr = |v: &[String]| v.iter().filter_map(|x| x.parse().ok()).collect::<Vec<u32>>();
+    Some(Baza {
+        karty,
+        karty_ogolnie: suma.into_iter().map(|(nr, s)| (nr, s.0 / s.1)).collect(),
+        rdzenie: rdzenie.into_iter().map(|(k, v)| (k, v.iter().map(|r| (nr(&r.items), r.ile.ocena(srednia(&k)))).collect())).collect(),
+        polecane: polecane
+            .into_iter()
+            .map(|(k, v)| {
+                let gier = bohaterowie.get(&k).map_or(1.0, |b| b.games.max(1.0));
+                (k, v.into_iter().map(|(i, l)| (i, l.ocena(srednia(&k)), l.games / gier)).collect())
+            })
+            .collect(),
+        postacie: postacie
+            .data
+            .into_iter()
+            .filter_map(|(id, b)| {
+                let id = id.to_lowercase();
+                let remis = b.info.magic == b.info.attack && b.tags.first().is_some_and(|t| t == "Mage");
+                let magia = MAGICZNE.contains(&id.as_str()) || !FIZYCZNE.contains(&id.as_str()) && (b.info.magic > b.info.attack || remis);
+                Some((id, Postac { nr: b.key.parse().ok()?, magia, klasy: b.tags }))
+            })
+            .collect(),
+        rzeczy: przedmioty
+            .data
+            .into_iter()
+            .filter(|(_, p)| p.gold.purchasable)
+            .filter_map(|(id, mut p)| {
+                let numer: u32 = id.parse().ok()?;
+                if id == GUNMETAL {
+                    p.tags.push("Boots".into());
+                }
+                let mut jedyne: Vec<_> = JEDYNE.iter().filter(|j| p.description.contains(&format!("<passive>{j}</passive>"))).map(|j| j.to_string()).collect();
+                jedyne.extend(p.from.iter().filter(|c| CZESCI.contains(&c.as_str())).cloned());
+                jedyne.extend(GRUPY.iter().filter(|g| g.1.contains(&(numer % 10_000))).map(|g| g.0.to_string()));
+                let r = Rzecz {
+                    nazwa: nazwy.data.get(&id).and_then(|n| n["name"].as_str()).unwrap_or(&p.name).to_string(),
+                    cena: p.gold.total,
+                    baza: p.gold.base,
+                    z: nr(&p.from),
+                    do_czegos: zlozone.contains(&id),
+                    rany: p.description.contains("Wounds"),
+                    tagi: p.tags,
+                    jedyne,
+                    mapy: p.maps.into_iter().filter(|m| m.1).map(|m| m.0).collect(),
+                };
+                Some((numer, r))
+            })
+            .collect(),
+        nazwy_kart: nazwy_kart.into_iter().map(|n| Karta { nr: n.id, nazwa: n.nazwa }).collect(),
+        przemiany,
+    })
+}
+impl Baza {
+    /// Ten sam przedmiot w sklepie na tej mapie; Arena ma własne numery.
+    pub fn na_mapie(&self, nr: u32, mapa: u32) -> Option<u32> {
+        [nr, 220_000 + nr].into_iter().find(|n| self.rzeczy.get(n).is_some_and(|r| r.mapy.contains(&mapa)))
+    }
+}

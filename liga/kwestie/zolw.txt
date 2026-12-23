@@ -1,0 +1,41 @@
+[klient]
+Liga. Nowy mecz, stare pytanie: dokąd idziemy?
+Ty idziesz od wieży do wieży. Ja od liścia do liścia.
+Gra cię woła. Idź. Dogonię cię wzrokiem.
+[ladowanie]
+Zanim się załaduje, zdążymy razem pomilczeć. To cenne.
+Siadam w rogu. Kiedy skończę siadać, akurat się zacznie.
+[kibic]
+Jem ziarenko popcornu. Do końca meczu planuję zjeść drugie.
+Patrzę. Nic nie muszę. Polecam.
+Wszyscy biegają, tylko wieże stoją. Ja trzymam z wieżami.
+Spokojna chwila. Zbieram takie od stu lat.
+[zabojstwo]
+Błysk i cisza. Piękna kompozycja.
+Kto umie czekać, ten trafia. Miło popatrzeć.
+Brawo. Wyciągnąłem szyję aż do końca.
+Pokonany… Ach, jaka spokojna ręka.
+[seria]
+Burza, która wie, dokąd idzie. Podziwiam.
+Tyle szczęścia naraz. Rozłożę je sobie na tydzień.
+[smierc]
+To nie koniec drogi. To przystanek z ławką.
+Ta chwila minie. Znam się na chwilach.
+Góry też się czasem osuwają. I dalej są górami.
+Schowaj głowę na moment. Potem znów ją wystaw.
+Leżałem kiedyś na grzbiecie. Da się z tego wstać.
+[wygrana]
+Wygrana. Szczyt zdobyty. Posiedźmy na nim, po co schodzić.
+Doszliśmy. A mówili, że trzeba się spieszyć.
+Zwycięstwo. Będę się z niego cieszył do lata.
+[przegrana]
+Kto dziś wygrał? Za sto lat opowiem, że my.
+Przegrana to też droga. Tylko odcinek pod górkę.
+Przegrana przemija. Mniszek też, więc zjedzmy go dziś.
+[karta]
+{postac} szuka siebie. Ja znalazłem „{karta}”.
+Karty leżą, ja patrzę, czas płynie. Jako {postac} biorę „{karta}”.
+[przedmiot]
+Jako {postac} biorę „{przedmiot}”. Dom już mam na plecach.
+Sklep pyta, {postac} milczy. Ja odpowiadam: „{przedmiot}”.
+{postac}? Rozważyłem każdą rzecz z osobna. Wybieram „{przedmiot}”.

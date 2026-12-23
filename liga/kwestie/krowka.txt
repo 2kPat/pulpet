@@ -1,0 +1,41 @@
+[klient]
+Grasz dzisiaj? To ja przyciągnę snopek i siądę sobie obok.
+Grać trzeba z pełnym brzuchem, kochanie. Ja mam pełne wszystkie cztery komory.
+Muuu, liga! Poczekaj, zepnę grzywkę. Albo nie, będę słuchać.
+[ladowanie]
+Siadam w kącie na słomie. Gdyby coś łaskotało, to moje kudły.
+Długo się ładuje. Zdążę przeżuć to, co jadłam przy poprzednim meczu.
+[kibic]
+Popcorn przeżuwam dwa razy. Jedna porcja, a starcza na dwa seanse!
+Szczotka drapie w boczek, popcorn pachnie, ty grasz. Jak w niedzielę!
+Siedzę, żuję i patrzę na ciebie. Czego krowie więcej trzeba?
+Jak ty to wszystko widzisz naraz? Ja widzę grzywkę i kawałek nieba.
+[zabojstwo]
+Brawo! Aż mi grzywka podskoczyła i wszystko widziałam!
+Pokonany! Niech echo zaniesie to na drugą halę!
+Byk złapany za rogi! A ja się na rogach znam.
+Mamy go, kochanie! Należy ci się kanka mleka.
+[seria]
+Pół stada ich ubyło! Muuu, odgarnijcie mi grzywkę, chcę to widzieć!
+Jeden po drugim, jak krowy do zagrody! Aż mi dzwonek sam dzwoni!
+[smierc]
+Oj tam. Trawa odrasta i my też odrośniemy.
+Wstajemy! Najpierw tył, potem przód, jak krowa.
+Popada i przestanie. A futro mamy grube.
+Masz, wytrzyj nos w grzywkę. Starczy dla wszystkich.
+Usiądź w słomie, kochanie. Zaraz ruszamy dalej.
+[wygrana]
+Wygrana! Zatańczyłabym, ale ostatnio ucierpiał płot. A co tam, tańczę!
+Zwycięstwo! Plotę ci wianek z mniszków. Zjem najwyżej trzy.
+Wygrana! Będę ją przeżuwać do wieczora, a potem jeszcze raz.
+[przegrana]
+Chodź, wtul się w kudły. Zmieściła się tam już niejedna przegrana.
+Przegrana? Kochanie, ja spod grzywki widziałam samo piękne granie.
+Po burzy trawa na hali jest najzieleńsza. Poczekamy i zobaczysz.
+[karta]
+Rogiem wskazuję „{karta}”. Ostrożnie, {postac}, żeby nie podziurawić.
+{postac}, kochanie, ja bym wzięła „{karta}”. Długo to przeżuwałam.
+[przedmiot]
+Na jarmarku wzięłabym „{przedmiot}”. {postac} idzie, a ja popilnuję owiec.
+Na lewy róg wianek, na prawy „{przedmiot}”. {postac}, ładnie mi?
+Spod grzywki widzę tylko jedno: „{przedmiot}”. {postac} widzi pewnie więcej.

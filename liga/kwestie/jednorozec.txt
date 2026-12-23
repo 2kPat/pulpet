@@ -1,0 +1,50 @@
+[klient]
+Liga legend? Nareszcie coś o mnie.
+Dziś ja siedzę na widowni, a ty na scenie. Doceń, to się prawie nie zdarza.
+Ogląda cię najbardziej błyszcząca publiczność na świecie. Bez presji.
+
+[ladowanie]
+Siadam w rogu i przygaszam blask, żeby nie odbijał się w ekranie.
+Grzywa ułożona, tęcza rozwinięta jak czerwony dywan. Proszę wchodzić.
+
+[kibic]
+Siedzę w rogu i nie kradnę uwagi. To moja najtrudniejsza rola.
+Dotknąłem popcornu rogiem. Teraz każdy kęs jest w innym kolorze.
+Spokojna scena, a talent i tak widać. Znam się na scenach.
+Popcorn utknął mi na czubku rogu. Od teraz to perła.
+
+[zabojstwo]
+Brawo! Rzucam brokatem! Klawiatura jakoś to przeżyje.
+To zasługuje na witraż! Ja mogę stać z boku.
+Co za scena! Pożyczam ci mój reflektor.
+W to bym nie uwierzył. A przecież jestem jednorożcem!
+
+[seria]
+Skończył mi się brokat! Ma ktoś numer do tęczy?
+Taki finał, a to dopiero środek przedstawienia! Omdlewam. Pięknie, ale omdlewam.
+
+[smierc]
+Na chwilę znikamy. Jednorożce mają w tym wprawę.
+Zgasł tylko reflektor. Ty świecisz dalej.
+Upadamy powoli i z rozwianą grzywą. Jak w balecie.
+Wierzę w ciebie. A ja wiem, ile to znaczy.
+Po deszczu będzie tęcza. Znam ją osobiście.
+
+[wygrana]
+Wygrana! Ukłon w lewo, ukłon w prawo. Teraz ty.
+Niech kroniki zapiszą: był przy tym jednorożec. Siedział w rogu i lśnił.
+To zwycięstwo jest w moim ulubionym kolorze. We wszystkich naraz!
+
+[przegrana]
+Ogłaszam, że ten mecz był tylko legendą. W legendy mało kto wierzy.
+Masz szczyptę mojego brokatu. Na smutku też się trzyma, sprawdzałem.
+Na smutne zakończenia też się klaszcze. Czasem nawet dłużej.
+
+[karta]
+Jako {postac} biorę „{karta}”. Błyszczy prawie jak ja. Prawie.
+{postac}? Celuję rogiem w „{karta}” i od razu iskrzy.
+
+[przedmiot]
+W roli głównej {postac}, w kopytku „{przedmiot}”. Tak bym to wystawił.
+Jako {postac} biorę „{przedmiot}”. To pasuje do rogu, a innych warunków nie mam.
+Zaświecił mi róg, a nie świeci przy byle czym. {postac}? „{przedmiot}”!

@@ -142,7 +142,7 @@ pub fn nowsza(a: &str, b: &str) -> bool {
     matches!((liczby(a), liczby(b)), (Some(a), Some(b)) if a > b)
 }
 
-fn skrot(bajty: &[u8]) -> String {
+pub(crate) fn skrot(bajty: &[u8]) -> String {
     let mut s = [0u8; 32];
     let ok = unsafe { BCryptHash(BCRYPT_SHA256_ALG_HANDLE, None, bajty, &mut s) }.is_ok();
     if ok { s.iter().map(|b| format!("{b:02x}")).collect() } else { String::new() }
@@ -236,21 +236,38 @@ impl From<Blad> for String {
 /// GET przez WinHTTP: systemowe certyfikaty i proxy, przekierowania tylko w obrębie HTTPS.
 /// `limit` bajtów i `czas` na całość chronią przed serwerem, który sypie bez końca.
 pub fn pobierz(adres: &str, limit: usize, czas: Duration) -> Result<Vec<u8>, Blad> {
-    let (siec, start) = (|_| Blad::Siec, Instant::now());
     let (port, tls, reszta) = match (adres.strip_prefix("https://"), adres.strip_prefix("http://")) {
         (Some(r), _) => (443, WINHTTP_FLAG_SECURE, r),
         (_, Some(r)) if cfg!(test) => (r.split(['/', ':']).nth(1).and_then(|p| p.parse().ok()).unwrap_or(80), WINHTTP_OPEN_REQUEST_FLAGS(0), r),
         _ => return Err(Blad::Inny("Adres bez szyfrowania.")),
     };
     let (serwer, sciezka) = reszta.split_at(reszta.find('/').unwrap_or(reszta.len()));
-    let serwer = HSTRING::from(serwer.split(':').next().unwrap_or_default());
+    zapytaj((serwer.split(':').next().unwrap_or_default(), port, tls), sciezka, None, limit, czas)
+}
+/// Pyta program działający na tym komputerze. Ma własny certyfikat, którego Windows nie zna, więc wyjątek dotyczy tylko 127.0.0.1.
+#[cfg(feature = "liga")]
+pub fn lokalnie(port: u16, sciezka: &str, naglowek: &str) -> Result<Vec<u8>, Blad> {
+    zapytaj(("127.0.0.1", port, WINHTTP_FLAG_SECURE), sciezka, Some(naglowek), 8 << 20, Duration::from_secs(3))
+}
+/// `lokalnie`: dodatkowy nagłówek i zgoda na własny certyfikat.
+fn zapytaj((serwer, port, tls): (&str, u16, WINHTTP_OPEN_REQUEST_FLAGS), sciezka: &str, lokalnie: Option<&str>, limit: usize, czas: Duration) -> Result<Vec<u8>, Blad> {
+    let (siec, start) = (|_| Blad::Siec, Instant::now());
+    let serwer = HSTRING::from(serwer);
+    let proxy = if lokalnie.is_some() { WINHTTP_ACCESS_TYPE_NO_PROXY } else { WINHTTP_ACCESS_TYPE_AUTOMATIC_PROXY };
     unsafe {
         let ms = |s: u64| (czas.as_secs().min(s) * 1000) as i32;
-        let sesja = Uchwyt(WinHttpOpen(&HSTRING::from(format!("PulPet/{WERSJA}")), WINHTTP_ACCESS_TYPE_AUTOMATIC_PROXY, PCWSTR::null(), PCWSTR::null(), 0));
+        let sesja = Uchwyt(WinHttpOpen(&HSTRING::from(format!("PulPet/{WERSJA}")), proxy, PCWSTR::null(), PCWSTR::null(), 0));
         let _ = WinHttpSetTimeouts(sesja.0, ms(15), ms(15), ms(15), ms(30));
         let polaczenie = Uchwyt(WinHttpConnect(sesja.0, &serwer, port, 0));
         let z = Uchwyt(WinHttpOpenRequest(polaczenie.0, w!("GET"), &HSTRING::from(sciezka), PCWSTR::null(), PCWSTR::null(), std::ptr::null(), tls));
-        WinHttpSendRequest(z.0, None, None, 0, 0, 0).map_err(siec)?;
+        let naglowek = lokalnie.filter(|n| !n.is_empty()).map(|n| n.encode_utf16().collect::<Vec<u16>>());
+        if lokalnie.is_some() {
+            let zgoda = SECURITY_FLAG_IGNORE_UNKNOWN_CA | SECURITY_FLAG_IGNORE_CERT_CN_INVALID | SECURITY_FLAG_IGNORE_CERT_DATE_INVALID | SECURITY_FLAG_IGNORE_CERT_WRONG_USAGE;
+            WinHttpSetOption(Some(z.0), WINHTTP_OPTION_SECURITY_FLAGS, Some(&zgoda.to_ne_bytes())).map_err(siec)?;
+            // Przekierowanie wyniosłoby zgodę i nagłówek poza ten program.
+            WinHttpSetOption(Some(z.0), WINHTTP_OPTION_REDIRECT_POLICY, Some(&WINHTTP_OPTION_REDIRECT_POLICY_NEVER.to_ne_bytes())).map_err(siec)?;
+        }
+        WinHttpSendRequest(z.0, naglowek.as_deref(), None, 0, 0, 0).map_err(siec)?;
         WinHttpReceiveResponse(z.0, null_mut()).map_err(siec)?;
         let (mut kod, mut ile) = (0u32, 4u32);
         WinHttpQueryHeaders(z.0, WINHTTP_QUERY_STATUS_CODE | WINHTTP_QUERY_FLAG_NUMBER, PCWSTR::null(), Some(&raw mut kod as _), &mut ile, null_mut()).map_err(siec)?;

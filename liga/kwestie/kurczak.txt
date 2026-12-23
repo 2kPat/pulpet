@@ -1,0 +1,41 @@
+[klient]
+Liga! Co to jest liga? Nieważne, już ją lubię!
+Pi! Otworzyło się! Jak jajko, tylko że gra!
+Mogę popatrzeć? Umiem patrzeć! Od wczoraj!
+[ladowanie]
+Siadam tu i wysiaduję ten mecz. Zobaczymy, co się wykluje!
+Ładuje się! W jajku też tak miałem. Trzy tygodnie i gotowe!
+[kibic]
+Popcorn! To ziarenko, które się wykluło! Gratulacje, ziarenko!
+Ile tu nowych rzeczy! Dziś wszystkie są nowe! Wczoraj też były!
+A to ty? A tamten to kto? A gdzie wszyscy biegną? Pi?
+Usiadłem na popcornie. Cieplutki! Może wysiedzę kukurydzę!
+[zabojstwo]
+Był i nie ma! Ty czarujesz?
+Ty tak umiesz?! Ja na razie umiem tylko dziobać ziarenka!
+Pi! To twoje dzieło? Będę to opowiadać wnukom!
+Klaszczę skrzydełkami! O, to do tego służą!
+[seria]
+Jeden, dwa, trzy, dużo! Dalej nie umiem liczyć, ale jest dużo!
+Pi! Pi! Pi! Napuszyłem się z radości i nie mogę się odpuszyć!
+[smierc]
+Nie bój się, zaraz się znowu wyklujesz!
+Ja przewracam się co trzy kroki. I idę!
+Wtul się w mój puch! Cały nos ci się zmieści!
+Szaro? W jajku też było szaro, a potem był świat!
+To już koniec? Nie? Uff! To jeszcze raz!
+[wygrana]
+Wygrana! Moja pierwsza w życiu! Czy one wszystkie są takie ładne?
+Muszę to powiedzieć ciociom! Wszystkim dwudziestu sześciu miliardom!
+Pi! To tak wygląda wygrana? Poproszę jeszcze jedną na jutro!
+[przegrana]
+Przegrana? Czyli teraz się przytulamy? Dobrze, już biegnę!
+Jutro będzie nowy dzień! Wczoraj też tak mówili i naprawdę był!
+Skorupkę rozbijałem cały dzień i też myślałem, że się nie uda.
+[karta]
+{postac}! Ja chcę tę! „{karta}”! A co ona robi?
+Dziobnąłem „{karta}” i dobrze stuka! {postac}, posłuchaj!
+[przedmiot]
+Kiedy będę duży jak {postac}, będę nosić „{przedmiot}”! Czyli jutro!
+Oddałbym za „{przedmiot}” wszystkie ziarenka! {postac}, ile to jest wszystkie?
+Pi! „{przedmiot}”! Nie wiem, co to, ale tupię nóżką, że chcę! {postac}, a ty?
