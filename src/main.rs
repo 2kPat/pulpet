@@ -1,6 +1,7 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 //! Bez argumentów: wypuszcza zwierzaka i otwiera jego okno.
 //! `--zwierzak` tylko zwierzak, `--okno` tylko okno, `--przejmij` zastępuje działającą starszą wersję,
+//! `--minutnik` małe okienko z własnym czasem,
 //! `--wersja` wypisuje numer (tak aktualizacja sprawdza, czy pobrany program działa).
 use zwierzak::{aktualizacje, okna, panel};
 
@@ -13,6 +14,8 @@ fn main() {
         if let Err(e) = okna::uruchom(jest("--przejmij")) {
             eprintln!("PulPet nie wystartował: {e}");
         }
+    } else if jest("--minutnik") {
+        panel::uruchom_minutnik();
     } else {
         if !jest("--okno") && !okna::dziala() {
             let _ = std::env::current_exe().and_then(|e| std::process::Command::new(e).arg("--zwierzak").spawn());

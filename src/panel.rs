@@ -12,7 +12,7 @@ use crate::{
     rzeczy::{self, Rzecz},
     szkielet::*,
     ubranka::*,
-    ustawienia::{self, Przypomnienie, ROZMIARY, Ustawienia},
+    ustawienia::{self, OPADY, Przypomnienie, ROZMIARY, Ustawienia},
 };
 use eframe::egui::{
     self, Align, Align2, Color32, CursorIcon, FontData, FontDefinitions, FontFamily, FontId, Frame, Galley, Id, Layout, Pos2, Rect,
@@ -98,7 +98,7 @@ pub fn opcje() -> eframe::NativeOptions {
     let viewport = egui::ViewportBuilder::default()
         .with_title("PulPet")
         .with_inner_size(rozmiar)
-        .with_min_inner_size([1160.0, 640.0])
+        .with_min_inner_size([1160f32.min(rozmiar.0), 640f32.min(rozmiar.1)])
         .with_maximize_button(false)
         .with_icon(ikona(postac(&u, wybrany(&u))))
         .with_active(!std::env::args().any(|a| a == "--w-tle"))
@@ -205,6 +205,7 @@ pub struct Okno {
 
     nowe_tekst: String,
     nowe_kiedy: [String; 2],
+    odlicz: String,
     nowe_o_godzinie: bool,
 }
 
@@ -213,6 +214,12 @@ impl Okno {
         styl(&cc.egui_ctx);
         if let Some(w) = cc.winit_window() {
             pomaluj_belke(u64::from(w.id()));
+            // Na małym ekranie całość jest trochę mniejsza, zamiast ucinać napisy.
+            let r = w.inner_size().to_logical::<f32>(w.scale_factor());
+            let skala = (r.width / 1160.0).min(r.height / 640.0);
+            if skala < 0.99 {
+                cc.egui_ctx.set_zoom_factor(skala);
+            }
         }
         let u = Ustawienia::wczytaj();
         let exe = std::env::current_exe().unwrap_or_default();
@@ -253,6 +260,7 @@ impl Okno {
             ostatnie: (0, 0),
             nowe_tekst: String::new(),
             nowe_kiedy: ["15".into(), String::new()],
+            odlicz: String::new(),
             nowe_o_godzinie: false,
         }
     }
@@ -277,10 +285,10 @@ impl eframe::App for Okno {
         }
         // Ten sam plik zapisuje też zwierzak (menu pod prawym przyciskiem, odhaczone przypomnienia).
         let czas = czas_pliku(&plik_ustawien());
-        if czas != self.plik_czas && self.u == self.zapisane {
+        if czas != self.plik_czas && self.u == self.zapisane && let Some(u) = Ustawienia::sprobuj() {
             self.plik_czas = czas;
-            self.u = Ustawienia::wczytaj();
-            self.zapisane = self.u.clone();
+            self.zapisane = u.clone();
+            self.u = u;
         }
         self.odswiez_przyjazn();
         let zajety = ctx.text_edit_focused() || !self.nowe_tekst.is_empty();
@@ -402,10 +410,7 @@ impl Okno {
     }
 
     fn wybierz(&mut self, ctx: &egui::Context, g: &'static Gatunek, nr: usize, skad: Rect) {
-        if self.u.gatunek != g.id {
-            self.u.gatunek = g.id.into();
-            self.u.imie.clear();
-        }
+        self.u.wybierz(g.id);
         if nr != odmiana(&self.u, g) {
             self.u.odmiany.insert(g.id.into(), nr);
         }
@@ -490,7 +495,7 @@ impl Okno {
         let [dal, blisko] = [dal, blisko].map(|k: u32| Color32::from_rgb((k >> 16) as u8, (k >> 8) as u8, k as u8));
         p.add(egui::Shape::ellipse_filled(pos2(r.left() + r.width() * 0.2, r.bottom() + 20.0), vec2(r.width() * 0.62, r.height() * 0.42), dal));
         if snieg && !self.bez_ruchu {
-            for i in 0..26 {
+            for i in 0..(26.0 * self.u.gestosc_opadu()) as usize {
                 let los = |n: u64| (skrot((i, n)) % 1000) as f32 / 1000.0;
                 let y = (los(1) + t as f32 * (0.03 + los(2) * 0.05)).fract();
                 let x = los(3) + (t as f32 * 0.6 + los(4) * 6.0).sin() * 0.012;
@@ -682,7 +687,7 @@ impl Okno {
             let na = plotno_na(pole.center().x, pole.bottom() - 5.0, bok);
             ui.painter().rect_filled(pole, ROG + 2.0, KAFEL);
             let w = miniatura(ui, Id::unique(("odmiana", g.id, nr)), pole, nazwa, 0.0, nr == teraz, Role::RadioButton, |ui, nad, skok| {
-                let tex = self.maly_zwierzak(&ctx, ("odmiana", nr), g.id, *k, (nad, nr == teraz), px);
+                let tex = self.maly_zwierzak(&ctx, ("odmiana", nr), g.id, *k, Stroj::default(), (nad, nr == teraz), px);
                 postaw(ui, &tex, na, skok);
             });
             if w.hovered() || w.has_focus() {
@@ -959,7 +964,7 @@ impl Okno {
                     let na = plotno_na(pole.center().x, pole.bottom() - 2.0, bok);
                     let (nr, k) = (odmiana(&self.u, g), postac(&self.u, g));
                     let r = miniatura(ui, Id::unique(("gatunek", g.id)), pole, g.nazwa, PODPIS, g.id == teraz, Role::RadioButton, |ui, nad, skok| {
-                        let tex = self.maly_zwierzak(&ctx, ("gatunek", g.id), nr, k, (nad, g.id == teraz), px);
+                        let tex = self.maly_zwierzak(&ctx, ("gatunek", g.id), nr, k, self.u.stroj(g.id), (nad, g.id == teraz), px);
                         postaw(ui, &tex, na, skok);
                     });
                     if r.gained_focus() {
@@ -1006,12 +1011,12 @@ impl Okno {
     }
 
     /// Najechany się cieszy, wybrany oddycha i macha ogonem, reszta stoi, żeby nie obciążać procesora.
-    fn maly_zwierzak(&mut self, ctx: &egui::Context, klucz: impl Hash, wariant: impl Hash, k: &dyn Postac, (nad, wybrany): (bool, bool), px: u32) -> TextureHandle {
+    fn maly_zwierzak(&mut self, ctx: &egui::Context, klucz: impl Hash, wariant: impl Hash, k: &dyn Postac, stroj: Stroj, (nad, wybrany): (bool, bool), px: u32) -> TextureHandle {
         let zywy = !self.bez_ruchu && (nad || (wybrany && ctx.input(|i| i.focused || i.pointer.has_pointer())));
         let t = ctx.time();
         let klatka = if zywy { (t * 30.0) as u64 } else { 0 };
-        let z = Poza { czas: if zywy { t as f32 } else { 0.4 }, patrz: (-0.2, 0.1), radosc: (zywy && nad) as u8 as f32, ..Default::default() };
-        self.tekstura(ctx, klucz, (wariant, klatka, nad), px, || obrazek(px, BOK, 1.8 * ctx.pixels_per_point(), |p| rysuj(p, k, &z)))
+        let z = Poza { czas: if zywy { t as f32 } else { 0.4 }, patrz: (-0.2, 0.1), radosc: (zywy && nad) as u8 as f32, stroj, ..Default::default() };
+        self.tekstura(ctx, klucz, (wariant, stroj, klatka, nad), px, || obrazek(px, BOK, 1.8 * ctx.pixels_per_point(), |p| rysuj(p, k, &z)))
     }
 
     fn karta_zachowanie(&mut self, ui: &mut Ui) {
@@ -1026,13 +1031,17 @@ impl Okno {
             wiersz(ui, d, &mut co, &mut u.ciekawostki, "Ciekawostki", "Opowiada prawdziwe rzeczy o swoim gatunku.", &[("Powiedz jedną", Ciekawostka, 0)]);
             wiersz(ui, d, &mut co, &mut u.zarty, "Żarty", "Czasem rzuci sucharem.", &[("Opowiedz", Zart, 0)]);
             suwak(ui, &mut u.dzwieki, &mut u.glosnosc, "Dźwięki", "Odzywa się głównie wtedy, gdy się nim zajmujesz.");
+            ui.add_enabled_ui(u.dzwieki, |ui| wiersz(ui, d, &mut co, &mut u.ustepuje, "Milknie, gdy coś gra", "Nie wydaje dźwięków, gdy słychać film, muzykę albo rozmowę w innym programie.", &[]));
         });
         grupa(ui, "Bawi się", false, |ui| {
             wiersz(ui, d, &mut co, &mut u.sztuczki, "Sztuczki", &popis, &[("Pokaż popis", Sztuczka, 0), ("Pokaż odruch", Odruch, 0), ("Pokaż inną", Sztuczka, 1)]);
             let zimowe: &[_] = if u.snieg && zima() { &[("Rzuć śnieżką", Sniezka, 0), ("Ulep bałwana", Balwan, 0), ("Potocz kulę", Kula, 0), ("Posprzątaj śnieg", Odsniez, 0)] } else { &[] };
             wiersz(ui, d, &mut co, &mut u.snieg, "Śnieg i zimowe zabawy", "Od grudnia do lutego pada śnieg, a obok domku stoi bałwan.", zimowe);
+            if u.snieg {
+                ile_sniegu(ui, &mut u.opad);
+            }
             ui.add_enabled_ui(u.snieg, |ui| wiersz(ui, d, &mut co, &mut u.zbiera_snieg, "Śnieg się zbiera", "Leży na dole ekranu i na oknach. Potrząśnij oknem, a spadnie; kliknij śnieg i przytrzymaj, a rzucisz śnieżką.", &[]));
-            wiersz(ui, d, &mut co, &mut u.emocje, "Humory", "Gdy długo nikt się nim nie zajmuje, smuci się, obraża albo zaczepia.", &[]);
+            wiersz(ui, d, &mut co, &mut u.emocje, "Humory", "Smuci się bez towarzystwa, a złości o śnieżki. Pomaga głask, jedzenie i zabawa.", &[]);
         });
         grupa(ui, "Razem", false, |ui| {
             wiersz(ui, d, &mut co, &mut u.oglada, "Filmy", "Gdy oglądasz YouTube, film albo stream na Discordzie, siada przed ekranem z popcornem. W Discordzie sprawdza tylko, czy obraz się rusza; niczego nie zapisuje.", &[("Obejrzyj ze mną", Film, 0)]);
@@ -1114,13 +1123,22 @@ impl Okno {
         grupa(ui, "Zapamięta", false, |ui| self.wlasne_przypomnienia(ui, t));
         grupa(ui, "Odliczy", false, |ui| {
             ui.add_space(4.0);
-            ui.horizontal(|ui| {
-                ui.spacing_mut().item_spacing.x = 10.0;
-                ui.add_enabled_ui(self.dziala, |ui| {
+            ui.add_enabled_ui(self.dziala, |ui| {
+                ui.horizontal(|ui| {
+                    ui.spacing_mut().item_spacing.x = 10.0;
                     for ile in [5, 10, 25, 50] {
                         if guzik(ui, &format!("{ile} min"), false).clicked() {
                             co = Some((Polecenie::Minutnik, ile));
                         }
+                    }
+                });
+                ui.add_space(10.0);
+                ui.horizontal(|ui| {
+                    ui.spacing_mut().item_spacing.x = 10.0;
+                    if let Some(ile) = wlasny_czas(ui, &mut self.odlicz) {
+                        co = Some((Polecenie::Minutnik, ile));
+                    } else if !self.odlicz.is_empty() && za_ile(false, &self.odlicz, 0).is_none() {
+                        ui.label(egui::RichText::new("Wpisz od 1 do 1440 minut").size(14.0));
                     }
                 });
             });
@@ -1147,7 +1165,7 @@ impl Okno {
         if let Some(r) = co {
             self.kaz(t, r);
             if let ((Polecenie::Minutnik, ile), true) = (r, self.dziala) {
-                self.powiedz(t, format!("Odlicza {ile} minut"));
+                self.powiedz(t, format!("Odlicza {ile} min"));
             }
         }
     }
@@ -1525,6 +1543,25 @@ fn suwak(ui: &mut Ui, wl: &mut bool, v: &mut u32, nazwa: &str, opis: &str) {
     ui.add_space(4.0);
 }
 
+/// Ile płatków leci; od razu widać to na ekranie.
+fn ile_sniegu(ui: &mut Ui, opad: &mut usize) {
+    ui.horizontal(|ui| {
+        ui.add_space(60.0);
+        ui.label(egui::RichText::new("Ile pada").size(15.0));
+    });
+    ui.add_space(4.0);
+    ui.horizontal(|ui| {
+        ui.spacing_mut().item_spacing.x = 6.0;
+        ui.add_space(60.0);
+        let szer = ((ui.available_width() - 18.0) / 4.0).min(110.0);
+        for (i, (nazwa, _)) in OPADY.iter().enumerate() {
+            if segment(ui, nazwa, *opad == i, szer).clicked() {
+                *opad = i;
+            }
+        }
+    });
+    ui.add_space(10.0);
+}
 /// Minus, wartość, plus.
 fn krokowo(ui: &mut Ui, v: &mut u32, kroki: &[u32], nazwa: &str) {
     ui.horizontal_centered(|ui| {
@@ -1691,6 +1728,100 @@ fn teraz() -> u64 {
 fn sekunda_dnia() -> u64 {
     let t = unsafe { windows::Win32::System::SystemInformation::GetLocalTime() };
     t.wHour as u64 * 3600 + t.wMinute as u64 * 60 + t.wSecond as u64
+}
+/// Pole na minuty i przycisk; Enter też zaczyna odliczanie.
+fn wlasny_czas(ui: &mut Ui, tekst: &mut String) -> Option<usize> {
+    let r = pole(ui, "odlicz", tekst, "Ile?", 76.0, 5, "Ile minut odliczyć");
+    ui.label(egui::RichText::new("min").size(15.0));
+    let ile = za_ile(false, tekst, 0).map(|s| s as usize / 60);
+    let enter = r.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter));
+    let klik = ui.add_enabled_ui(ile.is_some(), |ui| guzik(ui, "Odlicz", true).clicked()).inner;
+    if enter && ile.is_none() {
+        r.request_focus();
+    }
+    r.on_hover_text("Od 1 do 1440 minut");
+    let ile = ile.filter(|_| klik || enter)?;
+    tekst.clear();
+    Some(ile)
+}
+
+/// Małe okienko „Własny czas” z menu zwierzaka.
+struct Minutnik {
+    ile: String,
+    ustawione: bool,
+    /// Nie ma kto odliczać: zwierzaka nie ma na ekranie.
+    nie_ma: bool,
+}
+pub fn uruchom_minutnik() {
+    let (_, (x, y)) = na_srodku(obszar_roboczy());
+    let u = Ustawienia::wczytaj();
+    let viewport = egui::ViewportBuilder::default()
+        .with_title("Minutnik")
+        .with_inner_size([316.0, 128.0])
+        .with_resizable(false)
+        .with_maximize_button(false)
+        .with_minimize_button(false)
+        .with_always_on_top()
+        .with_active(!std::env::args().any(|a| a == "--w-tle"))
+        .with_icon(ikona(postac(&u, wybrany(&u))))
+        .with_position((x, y));
+    let opcje = eframe::NativeOptions { viewport, ..Default::default() };
+    let _ = eframe::run_native("PulPet minutnik", opcje, Box::new(move |cc| {
+        styl(&cc.egui_ctx);
+        if let Some(w) = cc.winit_window() {
+            pomaluj_belke(u64::from(w.id()));
+            // Obok kursora, bo tam przed chwilą było menu, ale zawsze w całości na jego ekranie.
+            // Położenie czytamy dopiero tu: wcześniej Windows podaje je w przeskalowanych punktach.
+            let mut kursor = windows::Win32::Foundation::POINT::default();
+            let _ = unsafe { windows::Win32::UI::WindowsAndMessaging::GetCursorPos(&mut kursor) };
+            let mut r = w.outer_size();
+            // Na ekranie z innym powiększeniem okno zmieni rozmiar.
+            let cel = w.available_monitors().find(|m| {
+                let (p, s) = (m.position(), m.size());
+                (p.x..p.x + s.width as i32).contains(&kursor.x) && (p.y..p.y + s.height as i32).contains(&kursor.y)
+            });
+            let skala = cel.map_or(1.0, |m| m.scale_factor() / w.scale_factor());
+            (r.width, r.height) = ((r.width as f64 * skala) as u32, (r.height as f64 * skala) as u32);
+            let e = crate::okna::ekrany().into_iter().find(|e| e.zawiera((kursor.x as f32, kursor.y as f32)));
+            if let (Some(e), Ok(mut p)) = (e, w.outer_position()) {
+                let x = (kursor.x as f32 - r.width as f32 / 2.0).clamp(e.x0, (e.x1 - r.width as f32).max(e.x0));
+                let y = (kursor.y as f32 - r.height as f32 / 2.0).clamp(e.y0, (e.y1 - r.height as f32).max(e.y0));
+                (p.x, p.y) = (x as i32, y as i32);
+                w.set_outer_position(p);
+            }
+        }
+        Ok(Box::new(Minutnik { ile: String::new(), ustawione: false, nie_ma: false }))
+    }));
+}
+impl eframe::App for Minutnik {
+    fn clear_color(&self, _: &egui::Visuals) -> [f32; 4] {
+        TLO.to_normalized_gamma_f32()
+    }
+    fn ui(&mut self, ui: &mut Ui, _: &mut eframe::Frame) {
+        let ctx = ui.ctx().clone();
+        if ui.input(|i| i.key_pressed(egui::Key::Escape)) {
+            ctx.send_viewport_cmd(ViewportCommand::Close);
+        }
+        Frame::NONE.fill(TLO).inner_margin(20.0).show(ui, |ui| {
+            let zly_wpis = !self.ile.is_empty() && za_ile(false, &self.ile, 0).is_none();
+            let napis = if self.nie_ma { "Najpierw wypuść zwierzaka" } else if zly_wpis { "Wpisz od 1 do 1440 minut" } else { "Za ile minut dać znać?" };
+            ui.label(egui::RichText::new(napis).font(czcionka(17.0, true)));
+            ui.add_space(12.0);
+            ui.horizontal(|ui| {
+                ui.spacing_mut().item_spacing.x = 10.0;
+                let ile = wlasny_czas(ui, &mut self.ile);
+                if !std::mem::replace(&mut self.ustawione, true) {
+                    ctx.memory_mut(|m| m.request_focus(Id::unique(("pole", skrot("odlicz")))));
+                }
+                if let Some(ile) = ile {
+                    self.nie_ma = !polecenia::wyslij(Polecenie::Minutnik, ile);
+                    if !self.nie_ma {
+                        ctx.send_viewport_cmd(ViewportCommand::Close);
+                    }
+                }
+            });
+        });
+    }
 }
 /// Ile sekund zostało do wpisanej chwili; None, gdy wpis nie ma sensu.
 // shortcut: w noc zmiany czasu godzina wypadnie o 60 minut obok, poprawić razem z biblioteką dat.

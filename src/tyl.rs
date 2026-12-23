@@ -36,7 +36,15 @@ pub fn dlon(z: &Poza) -> P {
     let (x, y) = lerp_p(lerp_p((134., 172.), (KUBEK_X - 4.0, BRZEG.1), z.siega.0), (146., 118.), z.siega.1);
     // Nad brzeg i do pyszczka idzie łukiem, a nie po linii prostej.
     let luk = |t: f32| (t.clamp(0.0, 1.0) * std::f32::consts::PI).sin();
-    (x + 9.0 * luk(z.siega.1), y - 20.0 * luk(z.siega.0) * (1.0 - z.siega.1) - 10.0 * luk(z.siega.1))
+    lerp_p((x + 9.0 * luk(z.siega.1), y - 20.0 * luk(z.siega.0) * (1.0 - z.siega.1) - 10.0 * luk(z.siega.1)), z.chwyt.1, z.chwyt.0)
+}
+/// Czy łapka jest wyciągnięta, a nie na kolanach.
+pub fn wyciagnieta(z: &Poza) -> bool {
+    z.siega.0.max(z.siega.1).max(z.chwyt.0) > 0.02
+}
+/// Zjedzone ziarno nie wraca na łapce.
+pub fn z_ziarnem(z: &Poza) -> bool {
+    z.niesie || z.siega.1 > 0.03 && z.siega.0 > 0.5
 }
 
 pub fn rysuj(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
@@ -104,6 +112,14 @@ pub fn rysuj(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
         let (x, y) = srodek_glowy(z);
         p.przesun(x + z.glowa.0, y + z.glowa.1 + oddech * 0.7);
         p.obroc(z.glowa.2 + z.patrz.0 * 5.0 + 27.0 * z.schyla, 0.0, 40.0);
+        if z.obejrzy > 0.0 {
+            // Obrót przez ramię: w połowie drogi głowa jest trochę węższa i mruga.
+            let bokiem = (z.obejrzy * std::f32::consts::PI).sin();
+            p.skaluj(1.0 - 0.2 * bokiem, 1.0, 0.0, 0.0);
+            if z.obejrzy > 0.5 {
+                return glowa_do_nas(p, k, z, bokiem);
+            }
+        }
         if z.stroj.w_helmie() {
             // Hełm idzie za głową na długiej szyi, a `glowa` przesuwa się tam sama.
             let u = k.tyl_uklad_glowy(z);
@@ -133,6 +149,27 @@ fn na_szyi(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
     if z.stroj.kurtka {
         kolnierz(p, z.stroj);
     }
+}
+
+/// Zwykła głowa z buzią na plecach widzianych od tyłu.
+fn glowa_do_nas(p: &mut Plotno, k: &dyn Postac, z: &Poza, bokiem: f32) {
+    if !dluga_szyja(k, z) {
+        p.grupa(|p| na_szyi(p, k, z));
+    }
+    let u = k.tyl_uklad_glowy(z);
+    p.przesun(u.dx, -u.lot);
+    p.obroc(u.obrot, 0.0, 0.0);
+    p.skaluj(u.sx, u.sy, 0.0, 0.0);
+    // Szalik jest już na karku.
+    // Buzia wyjeżdża zza policzka na środek, jak przy prawdziwym obrocie.
+    let z = &Poza { tyl: 0.0, mrug: z.mrug.max(bokiem), patrz: (z.patrz.0 + 3.5 * bokiem, z.patrz.1), stroj: Stroj { szyja: false, ..z.stroj }, ..*z };
+    if z.stroj.w_helmie() {
+        ubranka::pod_szyba(p, |p| crate::szkielet::glowa(p, k, z));
+    } else {
+        crate::szkielet::glowa(p, k, z);
+        p.przesun(0.0, -k.wyzej_czapka());
+    }
+    ubranka::na_glowie(p, k, z);
 }
 
 fn glowa(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
@@ -175,24 +212,26 @@ fn lapki(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
     match k.je_popcorn() {
         // W hełmie trąba wychodzi zza szyby, bez niego rysuje ją `glowa` nad uchem.
         Je::Traba if z.stroj.w_helmie() => traba(p, k, z),
-        Je::Jezyk if z.siega.0 > 0.02 => {
+        Je::Jezyk if wyciagnieta(z) => {
             // Wysuwa się zza głowy, przykleja ziarno i wciąga je do pyszczka.
             let (s, u, g) = (z.siega.0 * (1.0 - z.siega.1), k.tyl_uklad_glowy(z), srodek_glowy(z));
             let a = (g.0 + z.glowa.0 + u.dx + 14.0, g.1 + z.glowa.1 - u.lot + 20.0 * u.sy);
-            let b = lerp_p(a, (BRZEG.0 + 8.0, BRZEG.1 - 5.0), s);
+            let (b, s) = (lerp_p(lerp_p(a, (BRZEG.0 + 8.0, BRZEG.1 - 5.0), s), z.chwyt.1, z.chwyt.0), s.max(z.chwyt.0));
             let os = [a, (lerp(a.0, b.0, 0.55) + 12.0 * s, lerp(a.1, b.1, 0.3)), (b.0 + 2.0 * s, lerp(a.1, b.1, 0.75)), b];
             p.linia(&os, 11.0, 0xE0687C);
             p.linia(&os, 8.0, 0xFF8E97);
             p.elipsa(b.0, b.1, 6.8, 7.5, 0xFF8E97);
-            if z.siega.1 > 0.03 {
+            if z.siega.1 > 0.03 || z.niesie {
                 ziarno(p, b.0, b.1 + 2.0, 6.0, 0.4);
             }
         }
         // Ptak bierze skrzydłem, które rysuje `skrzydlo`.
         _ if k.ptak() => {}
-        Je::Lapka | Je::Rozne if z.siega.0 > 0.02 || z.siega.1 > 0.02 => {
+        Je::Lapka | Je::Rozne if wyciagnieta(z) => {
             let d = dlon(z);
-            let lokiec = lerp_p((148., 160.), (163., 137.), z.siega.0);
+            // Trzymając kubek w górze, zgina łokieć w dół, a przy ziemi w górę.
+            let zgiety = ((136.0 + d.0) / 2.0 + 8.0, (142.0 + d.1) / 2.0 + lerp(12.0, -14.0, ((d.1 - 100.0) / 100.0).clamp(0.0, 1.0)));
+            let lokiec = lerp_p(lerp_p((148., 160.), (163., 137.), z.siega.0), zgiety, z.chwyt.0);
             // Zarys i paluszki odcinają jasną łapkę od popcornu i obwódki.
             let (c, r) = (ciemniej(k.lapki(), 0.05), rekaw.unwrap_or(ciemniej(k.lapki(), 0.05)));
             p.linia(&[(136., 142.), lokiec, d], 23.5, ciemniej(r, 0.24));
@@ -202,8 +241,7 @@ fn lapki(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
             for x in [-3.5, 3.5] {
                 p.linia(&[(d.0 + x, d.1 + 3.5), (d.0 + x * 1.2, d.1 + 8.0)], 1.8, alfa(ciemniej(k.lapki(), 0.7), 0.45));
             }
-            // Zjedzone ziarno nie wraca na łapce.
-            if z.siega.1 > 0.03 && z.siega.0 > 0.5 {
+            if z_ziarnem(z) {
                 ziarno(p, d.0 + 7.0, d.1 - 9.0, 6.5, 2.0);
                 ziarno(p, d.0 - 1.0, d.1 - 11.0, 8.0, 0.4);
             }
@@ -224,9 +262,11 @@ fn lapki(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
 fn traba(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
     let s = z.siega.0 * (1.0 - z.siega.1);
     let q = [(130., 116.), lerp_p((136., 112.), (174., 58.), s), lerp_p((138., 118.), (236., 84.), s), lerp_p((130., 113.), (BRZEG.0 + 11.0, BRZEG.1 - 8.0), s)];
+    let (w, c) = z.chwyt;
+    let q = [q[0], lerp_p(q[1], (172.0, 62.0), w), lerp_p(q[2], (c.0 + 32.0, c.1 - 58.0), w), lerp_p(q[3], c, w)];
     let os = |t: f32| lerp_p(lerp_p(lerp_p(q[0], q[1], t), lerp_p(q[1], q[2], t), t), lerp_p(lerp_p(q[1], q[2], t), lerp_p(q[2], q[3], t), t), t);
     let r = |t: f32| lerp(12.5, 7.5, t);
-    if z.siega.1 > 0.03 {
+    if z.siega.1 > 0.03 || z.niesie {
         ziarno(p, q[3].0, q[3].1 + 11.0, 6.0, 0.4);
     }
     for (brzeg, c) in [(2.6, ciemniej(k.futro(), 0.36)), (0.0, jasniej(k.futro(), 0.16))] {
@@ -238,6 +278,11 @@ fn traba(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
     }
     for t in [0.3, 0.42, 0.54, 0.66, 0.78, 0.9] {
         let (a, r, (nx, ny)) = (os(t), r(t) * 0.75, kierunek(os(t - 0.02), os(t + 0.02)));
+        // Na mocnym zagięciu prążki by się krzyżowały.
+        let (q, w) = (kierunek(os(t - 0.12), os(t - 0.06)), kierunek(os(t + 0.06), os((t + 0.12).min(1.0))));
+        if q.0 * w.0 + q.1 * w.1 < 0.3 {
+            continue;
+        }
         p.linia(&[(a.0 - ny * r, a.1 + nx * r), (a.0 + nx * 1.8, a.1 + ny * 1.8), (a.0 + ny * r, a.1 - nx * r)], 2.0, alfa(ciemniej(k.futro(), 0.5), 0.5));
     }
 }
@@ -272,8 +317,11 @@ fn przy_skrzydle(p: &mut Plotno, z: &Poza, s: f32) {
     let (a, b) = if s > 0.0 { z.siega } else { (0.0, 0.0) };
     p.przesun(110.0 + s * 33.0, 140.0);
     p.skaluj(s, 1.0, 0.0, 0.0);
-    p.obroc(lerp(lerp(-4.0, -62.0, a), -188.0, b) - 14.0 * z.radosc - 12.0 * z.schyla, 0.0, 0.0);
-    p.skaluj(1.0, lerp(lerp(1.0, 0.86, a), 0.68, b), 0.0, 0.0);
+    let kat = lerp(lerp(-4.0, -62.0, a), -188.0, b) - 14.0 * z.radosc - 12.0 * z.schyla;
+    // Trzyma kubek końcem skrzydła.
+    let (w, (dx, dy)) = if s > 0.0 { (z.chwyt.0, (z.chwyt.1.0 - 143.0, z.chwyt.1.1 - 140.0)) } else { (0.0, (0.0, 1.0)) };
+    p.obroc(lerp(kat, -dx.atan2(dy).to_degrees(), w), 0.0, 0.0);
+    p.skaluj(1.0, lerp(lerp(lerp(1.0, 0.86, a), 0.68, b), (dx.hypot(dy) / 58.0).clamp(0.6, 1.25), w), 0.0, 0.0);
 }
 
 /// Złożone skrzydło po jednej stronie grzbietu: lotki, pokrywy i bark w tych samych kolorach co z przodu.
@@ -301,7 +349,7 @@ fn skrzydlo(p: &mut Plotno, k: &dyn Postac, z: &Poza, s: f32) {
         if z.stroj.rekawiczki {
             rekawiczka(p, (-2.0, 54.0), false);
         }
-        if s > 0.0 && z.siega.1 > 0.03 && z.siega.0 > 0.0 {
+        if s > 0.0 && (z.niesie || z.siega.1 > 0.03 && z.siega.0 > 0.0) {
             ziarno(p, 0.0, 61.0, 9.0, 0.4);
         }
     });
@@ -375,7 +423,8 @@ pub fn kubelek_wnetrze(p: &mut Plotno, pelny: f32) {
     let x = KUBEK_X;
     p.elipsa(x, Y0, 21.0, 6.0, 0xB23A48);
     if pelny > 0.02 {
-        let gora = Y0 + 5.0 - 9.0 * pelny;
+        // Im mniej zostało, tym głębiej leży.
+        let gora = Y0 + 8.0 - 12.0 * pelny;
         for (i, (dx, dy)) in [(-13., 0.), (13., 0.), (-5., -3.), (6., -3.), (0., -8.), (-10., -6.), (10., -6.), (0., 1.)].into_iter().enumerate() {
             if i as f32 <= pelny * 8.0 {
                 ziarno(p, x + dx, gora + dy * pelny, 6.5, i as f32 * 1.3);

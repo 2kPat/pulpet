@@ -130,6 +130,59 @@ Kicham śniegiem! A psik!
 Jeszcze raz! Jeszcze raz!
 Oddam ci to przy najbliższej okazji.
 
+[oberwanie_dosc]
+Ej! To już przestaje być zabawne.
+Dość tych śnieżek! Mam mokro od głowy aż po łapki.
+Grrr. Jeszcze jedna i będzie wojna.
+Liczę te śnieżki. I pamiętam każdą.
+Nie w nos! Umowa była, że nie w nos!
+Tak? To teraz moja kolej.
+Zimno mi, mokro mi i złość mi rośnie.
+Znowu ja? A bałwan to co?
+
+[oberwanie_foch]
+Koniec zabawy. Od teraz nie znam żadnych śnieżek.
+Obrażam się. Oficjalnie i na mokro.
+Nie rozmawiam z nikim, kto tak celnie rzuca.
+Foch. Z lodem.
+Przeprosiny przyjmuję tylko w głaskach. Długich.
+To był mój ostatni suchy kawałek.
+Siedzę tu i schnę. Proszę nie przeszkadzać.
+Śnieżki się skończyły. Cierpliwość też.
+
+[zgoda]
+No dobrze, zgoda. I po sprawie.
+Już mi lepiej. Długie gniewanie jest męczące.
+Złość poszła. Nawet nie wiem dokąd.
+Wybaczam! Ale pamiętam. Trochę.
+Uff. Od razu świat jest bardziej puchaty.
+Dobra, koniec złości. Co robimy?
+Humor wrócił! Stał za rogiem cały czas.
+Sztama? Sztama.
+
+[jeszcze_zly]
+Hmf. Może być. Jeszcze trochę.
+Cieplej… ale dalej się gniewam.
+Tak łatwo to nie będzie.
+No… niby miłe. Ale nie patrzę.
+Jeszcze kawałek. I może coś do jedzenia.
+Udaję, że mnie to nie rusza.
+
+[kursor_zly]
+Nie oddam! Za karę!
+Moja myszka. Najpierw przeprosiny.
+Ciągnij sobie, ciągnij. Ja mam czas.
+Teraz ja tu rządzę, a kursor idzie ze mną.
+Grrr! Puszczę, jak mi przejdzie.
+Zobaczymy, kto kogo przeciągnie!
+
+[kursor_oddany]
+No dobra, proszę. Ale dalej się gniewam.
+Uff… silna ręka. Niech będzie.
+Remis. Tak to nazwijmy.
+Puszczam ze zmęczenia, nie z litości.
+Następnym razem trzymam mocniej!
+
 [balwan_zburzony1]
 Oj. A przed chwilą jeszcze stał…
 Zenon?! Zenon, powiedz coś!
@@ -299,7 +352,7 @@ Dobra, przyznaję. Za tym oknem trochę mnie widać.
 Minęła cała wieczność! No, prawie minuta. Wygrywam!
 Nikt mnie nie znalazł! Mistrzostwo świata w chowanym!
 Dobra, wychodzę. W tej kryjówce nie ma przekąsek.
-Tu byłem! Cały czas! Nic a nic nie było widać!
+To ja! Cały czas tutaj! Nic a nic nie było widać!
 Ta-dam! Oto najlepsza kryjówka w historii pulpitu.
 Jestem, jestem! Już można przestać się martwić.
 Wychodzę z podniesioną głową. I z kurzem na nosie.
@@ -388,7 +441,7 @@ Postanowienie noworoczne: więcej głaskania. Trzeba nad tym popracować razem.
 Miejsce zajęte, popcorn jest. Możemy zaczynać!
 O, seans! Popcorn stoi po mojej stronie, przypadkiem.
 Ciii, zaczyna się. Chrupię najciszej, jak umiem.
-Najlepsze miejsce w całym kinie: tuż przy Tobie.
+Najlepsze miejsce w całym kinie: tuż przy tobie.
 Kto przyniósł popcorn? Popcorn przyniósł się sam!
 Siadam z przodu, bo z tyłu nic nie widać zza mojej głowy.
 Oglądamy razem? To ja biorę popcorn.
@@ -396,16 +449,63 @@ Oglądamy razem? To ja biorę popcorn.
 
 [film_zerka]
 Widzisz to samo co ja?
-Podzieliłbym się popcornem, ale szyba przeszkadza.
+Chętnie dam trochę popcornu, ale szyba przeszkadza.
 Jeszcze tu jesteś? To dobrze, razem raźniej.
 Komu kibicujesz? Ja temu z największym popcornem.
 Jak zasnę, to mnie szturchnij przy najlepszej scenie.
-Wiedziałem, że tak będzie. No dobrze, nie wiedziałem.
+Tak właśnie miało być. No dobrze, zgaduję.
 Tylko nie przewijaj, ja oglądam nawet napisy.
 To ziarenko patrzyło na mnie pierwsze.
+Nie mrugaj, zaraz będzie najlepsze. Tak mi mówi przeczucie.
+Ten po lewej coś knuje. Zawsze ten po lewej coś knuje.
+Gdybym to ja tam grał, wszyscy mieliby przekąski.
+Za głośno chrupię? Mogę chrupać szeptem.
+Ładne obrazki. Szkoda, że nie da się ich powąchać.
+Sprawdzam tylko, czy nie zasypiasz. Ja nie zasypiam. Prawie.
+Fajnie tak siedzieć razem. To wszystko, wracam do oglądania.
+
+[film_pytanie]
+I jak, podoba ci się ten film?
+Fajne, co? Pogłaszcz, jeśli też tak myślisz.
+Dobry wybór na dziś, prawda?
+Oglądamy do samego końca? Napisy też?
+Ciekawie się zrobiło, nie?
+Powiedz szczerze: lepsze to niż praca?
+Wygodnie ci tam? Bo mnie bardzo.
+Obejrzymy potem coś jeszcze?
+Też czekasz, co będzie dalej?
+Ta muzyka w tle też ci się podoba?
+To jest ta dobra scena, prawda?
+Dasz temu piątkę? Ja daję.
+Też masz ochotę na coś chrupiącego?
+Robimy z tego tradycję? Film, popcorn i ja?
+Czy tylko mnie się tak miło ogląda?
+Zgadzasz się, że popcorn to połowa filmu?
+
+[film_tak]
+Czyli myślimy tak samo!
+Super, to oglądamy dalej.
+To głaskanie biorę za „tak”.
+Super! Głaskanie też super.
+Też tak myślę. Cicho, bo leci dalej.
+No i świetnie. Najlepsze towarzystwo w całym kinie!
+Zapisuję: tak. Wracam na stanowisko.
+O, tak samo uważam. I poproszę jeszcze jeden głask.
+
+[film_pusto]
+Pusto. Kto to wszystko zjadł? Bo raczej nie ja.
+Ani ziarenka. To jest ten smutny film?
+Kubełek ma dziurę. Na górze. Tamtędy wszystko znika.
+Skończył się popcorn, a akcja dopiero się rozkręca.
+Trzepanie, prośby i nic. Pusto.
+Halo, obsługa? Tu trzeba dosypać.
+Zostało samo powietrze. Bez soli.
+Dno. I to dosłownie.
+Może jak popatrzę smutno, to coś spadnie z nieba?
+Chwila ciszy za ostatnie ziarenko.
 
 [film_koniec]
-I koniec? Akurat zostało trochę popcornu.
+I koniec? A tak się dobrze siedziało.
 Pięć gwiazdek. Za popcorn sześć.
 Dobre było! Oglądamy coś jeszcze?
 Łapki mi zdrętwiały, ale było warto.

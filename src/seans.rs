@@ -32,6 +32,8 @@ enum Gest {
     Smiech,
     Strach,
     Przechyl,
+    /// Pusty kubek: trzepie nim do góry dnem, czasem wypada ostatnie ziarno.
+    Trzepie,
 }
 /// Ziarno w locie: skąd, z jaką prędkością i jak długo leci.
 struct Lot {
@@ -49,6 +51,8 @@ enum Cel {
     /// Podskakuje w kubełku, potrącone.
     Podskok,
     Pyszczek,
+    /// Ostatnie ziarno, wytrzepane z kubka.
+    Ziemia,
 }
 const CIAZENIE: f32 = 820.0;
 /// Ile sekund ziarno wisi, zanim zacznie spadać.
@@ -72,6 +76,21 @@ impl Lot {
         (self.p.0 + self.v.0 * t, self.p.1 + self.v.1 * t + CIAZENIE * t * t / 2.0)
     }
 }
+/// O ile dalej odstawia wytrzepany kubek.
+const ODSTAWIA: f32 = 34.0;
+/// Kiedy wypada ostatnie ziarno i kiedy zwierzak je podnosi.
+const WYPADA: f32 = 3.05;
+const PODNOSI: f32 = 4.75;
+/// Tu ląduje.
+const OKRUCH: P = (186.0, 202.0);
+/// Kubek w czasie trzepania: przesunięcie i obrót w stopniach.
+fn trzepanie(t: f32) -> (f32, f32, f32) {
+    let odstawia = faza(3.55, 4.1, t);
+    let gora = faza(0.75, 1.3, t) * (1.0 - odstawia);
+    let seria = |a: f32, b: f32, sila: f32| if t > a && t < b { sila * ((t - a) / (b - a) * PI).sin() * ((t - a) * TAU * 5.0).sin() } else { 0.0 };
+    let w = seria(1.4, 2.2, 9.0) + seria(2.55, 3.4, 14.0);
+    (ODSTAWIA * odstawia - 2.0 * gora, -86.0 * gora - w, 168.0 * gora + w)
+}
 struct Film {
     etap: Etap,
     t: f32,
@@ -81,6 +100,18 @@ struct Film {
     pelny: f32,
     /// Drgnięcie od wpadającego ziarna, 1..0.
     drga: f32,
+    /// Już próbował wytrzepać resztki; teraz czeka na nową porcję.
+    wytrzepany: bool,
+    wypadnie: bool,
+    /// O ile dalej stoi odstawiony kubek.
+    dalej: f32,
+    /// Ile sekund leży na ziemi ostatnie ziarno.
+    okruch: Option<f32>,
+    /// Patrzy na nas przez ramię.
+    do_nas: bool,
+    gada: bool,
+    /// Tyle sekund czeka na odpowiedź na swoje pytanie.
+    pyta: f32,
     /// Z której strony stoi kubełek: -1 = z lewej.
     strona: f32,
     loty: Vec<Lot>,
@@ -116,8 +147,11 @@ pub struct Seans {
     na_miejscu: bool,
     film: Option<Film>,
     od_zerkniecia: f32,
+    /// Co było słychać ostatnio, także w czasie pauzy.
+    ostatnia: Option<Gra>,
     /// 0 = przodem do nas, 1 = tyłem.
     odwrot: f32,
+    obejrzy: f32,
     /// Ile uderzeń minęło; całkowita wartość = uderzenie.
     takt: f32,
     tempo: f32,
@@ -197,7 +231,7 @@ impl Silnik {
     /// Koniec wspólnego oglądania i słuchania, dopóki nie zacznie się coś nowego.
     pub(super) fn daj_spokoj(&mut self) {
         let s = &mut self.seans;
-        (s.reczny, s.co, s.pomin) = (None, None, s.gra.clone());
+        (s.reczny, s.co, s.pomin) = (None, None, s.gra.clone().or_else(|| s.ostatnia.clone()));
     }
     /// Ktoś przestawił go ręką, więc ogląda z tego miejsca.
     pub(super) fn postawiony(&mut self) {
@@ -213,10 +247,13 @@ impl Silnik {
 
     pub(super) fn krok_seansu(&mut self, dt: f32, sw: &mut dyn Swiat) {
         let s = &mut self.seans;
+        if s.gra.is_some() && s.gra != s.ostatnia {
+            s.ostatnia = s.gra.clone();
+        }
         if s.gra.is_none() && s.co.is_none() && s.film.is_none() && s.sila < 0.01 && s.sluchawki <= 0.0 {
             s.brak += dt;
             if s.brak > 300.0 {
-                s.pomin = None;
+                (s.pomin, s.ostatnia) = (None, None);
             }
             return;
         }
@@ -273,10 +310,11 @@ impl Silnik {
             }
         }
 
+        let zly = self.ust.emocje && self.gniew > 0.0;
         let wolny = matches!(self.stan, Stan::Stoi | Stan::Siedzi | Stan::Smutny | Stan::Spi | Stan::WDomku | Stan::Idzie { po: Po::Nic, .. } | Stan::Tanczy(_)) && self.rzecz.is_none() && self.foch <= 0.0;
         match s.co {
             Some(Co::Film) if wolny => self.idz_na_film(sw),
-            Some(Co::Muzyka) if wolny && !self.byl_nieobecny && s.sluchawki >= 1.0 && s.odpoczywa <= 0.0 && s.bez_rytmu <= PODCAST && !matches!(self.stan, Stan::Tanczy(_)) => {
+            Some(Co::Muzyka) if wolny && !zly && !self.byl_nieobecny && s.sluchawki >= 1.0 && s.odpoczywa <= 0.0 && s.bez_rytmu <= PODCAST && !matches!(self.stan, Stan::Tanczy(_)) => {
                 self.wyjdz_z_domku();
                 self.zatancz();
             }
@@ -309,7 +347,7 @@ impl Silnik {
     }
     pub(super) fn siadaj_do_filmu(&mut self) {
         // Popcorn stoi z lewej, chyba że tam kończy się ekran.
-        let strona = if self.x - self.ekran_przy((self.x, self.y)).x0 < 112.0 * self.s { 1.0 } else { -1.0 };
+        let strona = if self.x - self.ekran_przy((self.x, self.y)).x0 < (tyl::KUBEK_X + ODSTAWIA + 24.0 - OS) * self.s { 1.0 } else { -1.0 };
         self.v = (0.0, 0.0);
         self.zacznij(Stan::Oglada, f32::MAX);
         self.seans.film = Some(Film {
@@ -319,6 +357,13 @@ impl Silnik {
             kubek: 0.0,
             pelny: 0.0,
             drga: 0.0,
+            wytrzepany: false,
+            wypadnie: false,
+            dalej: 0.0,
+            okruch: None,
+            do_nas: false,
+            gada: false,
+            pyta: 0.0,
             strona,
             loty: vec![],
             do_ziarna: 0.0,
@@ -332,13 +377,21 @@ impl Silnik {
     /// Głaskanie w trakcie filmu: ogląda się na nas i wraca do oglądania.
     pub(super) fn poglaskany_na_filmie(&mut self) -> bool {
         let Some(f) = self.seans.film.as_mut().filter(|_| self.stan == Stan::Oglada) else { return false };
-        if f.etap == Etap::Oglada && f.gest != Gest::Zerka {
-            (f.gest, f.tg) = (Gest::Zerka, 0.0);
+        if f.etap == Etap::Oglada && !matches!(f.gest, Gest::Zerka | Gest::Trzepie) {
+            (f.gest, f.tg, f.gada) = (Gest::Zerka, 0.0, false);
         }
-        for _ in 0..3 {
-            self.znak(Znak::Serce, los(80.0, 150.0), 50.0);
+        // Głaskanie zaraz po pytaniu znaczy „tak”.
+        // Ta sama ręka, która wywołała pytanie, jeszcze na nie nie odpowiada.
+        let tak = f.pyta > 0.0 && f.pyta < 7.5;
+        if tak {
+            f.pyta = 0.0;
         }
+        self.serca();
         self.zaprzyjaznij(1);
+        if tak {
+            let t = self.ogolne("film_tak", "");
+            self.mow(t);
+        }
         true
     }
 
@@ -353,15 +406,35 @@ impl Silnik {
         self.kier = f.strona;
         f.t += dt;
         f.od_poczatku += dt;
+        f.pyta -= dt;
+        f.do_nas = false;
+        (self.poza.niesie, self.poza.chwyt.0) = (false, 0.0);
+        if let Some(o) = &mut f.okruch {
+            *o += dt;
+        }
         let koniec = co != Some(Co::Film);
         let stop = koniec || !reczny && brak > 1.5;
         let (mut znaki, mut mowi) = (vec![], None);
+        // Koniec w trakcie trzepania: odstawia kubek od razu i nie szuka już resztek.
+        if stop && f.gest == Gest::Trzepie {
+            f.wypadnie = false;
+            if f.tg > 1.3 && f.tg < 3.55 {
+                f.tg = 3.55;
+            }
+            if f.tg < 0.7 || f.tg > 4.5 {
+                (f.gest, f.okruch, f.do_gestu) = (Gest::Nic, None, 1.0);
+                f.dalej = if f.tg > 4.5 { ODSTAWIA } else { 0.0 };
+            }
+        }
 
         // Ziarna w locie.
         let mut wpadly = 0;
         f.loty.retain_mut(|l| {
             l.t += dt;
             wpadly += (l.t >= l.czas && l.cel == Cel::Kubelek) as u32;
+            if l.t >= l.czas && l.cel == Cel::Ziemia {
+                f.okruch = Some(0.0);
+            }
             l.t < l.czas
         });
         f.pelny = (f.pelny + wpadly as f32 / 26.0).min(1.0);
@@ -390,6 +463,8 @@ impl Silnik {
             }
             Etap::Sypie => {
                 f.do_ziarna -= dt;
+                // Odstawiony kubek podskakuje na swoje miejsce.
+                f.dalej = (f.dalej - ODSTAWIA / 0.35 * dt).max(0.0);
                 let leci = f.loty.iter().filter(|l| l.cel == Cel::Kubelek).count();
                 if f.do_ziarna <= 0.0 && f.pelny + leci as f32 / 26.0 < 0.99 {
                     // Jak w garnku: najpierw pyka po jednym, potem sypie się coraz gęściej.
@@ -403,7 +478,7 @@ impl Silnik {
                     if f.od_poczatku < 9.0 {
                         mowi = Some("film_start");
                     }
-                    (f.etap, f.t, f.do_gestu) = (Etap::Oglada, 0.0, 0.5);
+                    (f.etap, f.t, f.do_gestu, f.wytrzepany) = (Etap::Oglada, 0.0, 0.5, false);
                 }
             }
             Etap::Czeka => {
@@ -424,13 +499,14 @@ impl Silnik {
                 f.tg += dt;
                 if f.gest == Gest::Nic {
                     f.do_gestu -= dt;
-                    if f.pelny < 0.35 {
-                        // Dosypuje się, zanim zobaczy dno.
-                        (f.etap, f.t, f.do_ziarna) = (Etap::Sypie, 0.0, 0.0);
+                    let pusty = f.pelny < 0.04;
+                    if f.do_gestu <= 0.0 && pusty && f.wytrzepany {
+                        (f.etap, f.t, f.do_ziarna) = (Etap::Sypie, 0.0, 0.3);
                     } else if f.do_gestu <= 0.0 {
                         let pierwszy = f.ostatni == Gest::Nic;
                         // Najczęściej chrupie, a między dwoma kęsami jest najwyżej jeden inny gest.
                         let g = match fastrand::u8(..100) {
+                            _ if pusty => Gest::Trzepie,
                             _ if !matches!(f.ostatni, Gest::Kes | Gest::Rzut) => Gest::Kes,
                             0..48 => Gest::Kes,
                             48..62 if f.ostatni != Gest::Rzut => Gest::Rzut,
@@ -440,7 +516,8 @@ impl Silnik {
                             88.. => Gest::Przechyl,
                             _ => Gest::Kes,
                         };
-                        (f.gest, f.ostatni, f.tg) = (g, g, 0.0);
+                        (f.gest, f.ostatni, f.tg, f.gada) = (g, g, 0.0, false);
+                        f.wypadnie = fastrand::u8(..10) < 6;
                         f.pyskiem = je == Je::Pysk || je == Je::Rozne && !pierwszy && fastrand::u8(..5) == 0;
                     }
                 }
@@ -484,17 +561,22 @@ impl Silnik {
                         c.radosc = (t > 1.4) as u8 as f32;
                     }
                     Gest::Zerka => {
-                        dl = 2.4;
+                        dl = if f.gada { 4.4 } else { 2.2 };
+                        f.do_nas = t < dl - 0.3;
                         // Pogłaskany w połowie innego gestu ląduje i odkłada łapkę.
                         self.uklad = Uklad::default();
                         dojdz(&mut self.poza.siega.0, 0.0, 14.0, dt);
                         dojdz(&mut self.poza.siega.1, 0.0, 14.0, dt);
                         dojdz(&mut self.poza.schyla, 0.0, 14.0, dt);
-                        c.radosc = (t > 0.9) as u8 as f32;
+                        c.radosc = (t > dl - 1.3) as u8 as f32;
                         c.patrz = (0.0, 0.1);
-                        if t >= 0.4 && t - dt < 0.4 && self.seans.od_zerkniecia > 150.0 {
+                        c.pysk = if f.gada && t > 0.5 && t < 2.8 { 0.3 + 0.3 * (t * 19.0).sin() } else { 0.0 };
+                        if t >= 0.4 && t - dt < 0.4 && self.seans.od_zerkniecia > 180.0 {
                             self.seans.od_zerkniecia = 0.0;
-                            mowi = Some("film_zerka");
+                            f.gada = true;
+                            let pyta = fastrand::u8(..3) < 2;
+                            f.pyta = if pyta { 10.0 } else { 0.0 };
+                            mowi = Some(if pyta { "film_pytanie" } else { "film_zerka" });
                         }
                     }
                     Gest::Smiech => {
@@ -513,17 +595,76 @@ impl Silnik {
                         self.uklad = Uklad { lot: 22.0 * (skok * PI).sin(), dx: 1.3 * (t * 55.0).sin() * kuli, sy: 1.0 - 0.07 * kuli, ..Default::default() };
                         self.seans.glowa.1 = 9.0 * kuli;
                     }
+                    // Niżej, bo sięga po więcej niż jedną rzecz.
+                    Gest::Trzepie => {}
                     Gest::Przechyl => {
                         dl = 2.2;
                         self.seans.glowa.2 = 13.0 * faza(0.0, 0.35, t) * (1.0 - faza(1.7, 2.1, t));
                     }
                 }
+                if f.gest == Gest::Trzepie {
+                    dl = if f.wypadnie { 7.2 } else { 8.8 };
+                    let (dx, dy, _) = trzepanie(t);
+                    let (gora, trzesie) = (-dy / 86.0, dy + 86.0 * faza(0.75, 1.3, t) * (1.0 - faza(3.55, 4.1, t)));
+                    // Najpierw zagląda do środka, a po trzepaniu sprawdza jeszcze raz.
+                    let zaglada = faza(0.0, 0.3, t) * (1.0 - faza(0.6, 0.9, t)) + if f.wypadnie { 0.0 } else { faza(4.3, 4.7, t) * (1.0 - faza(5.3, 5.6, t)) };
+                    self.seans.glowa = (7.0 * zaglada, 6.0 * zaglada + 0.35 * trzesie, 10.0 * zaglada - 5.0 * gora.clamp(0.0, 1.0));
+                    c.patrz.0 = 1.0;
+                    // Trąba i język łapią stojący kubek za brzeg, łapka z boku.
+                    let brzeg = if matches!(je, Je::Traba | Je::Jezyk) { 15.0 * (1.0 - gora.clamp(0.0, 1.0)) } else { 0.0 };
+                    let kubek = (tyl::KUBEK_X - 16.0 + 0.6 * brzeg + dx, 183.0 - brzeg + dy);
+                    let pyszczek = (146.0, 118.0);
+                    let (podnosi, je_je) = (faza(4.15, 4.55, t), faza(PODNOSI, PODNOSI + 0.5, t));
+                    if je == Je::Pysk {
+                        // Trzyma kubek w zębach, a po ziarno schyla się do ziemi.
+                        let mut s = faza(0.35, 0.7, t) * (1.0 - 0.8 * faza(0.75, 1.3, t));
+                        s = lerp(s, 1.0, faza(3.55, 4.1, t)) * (1.0 - faza(4.1, 4.4, t));
+                        if f.wypadnie {
+                            s = s.max(1.2 * podnosi * (1.0 - je_je));
+                            self.seans.glowa.1 += 14.0 * podnosi * (1.0 - je_je);
+                        }
+                        self.poza.schyla = s;
+                    } else if f.wypadnie {
+                        let cel = lerp_p(lerp_p(kubek, (OKRUCH.0 + 1.0, OKRUCH.1 - 5.0), podnosi), pyszczek, je_je);
+                        self.poza.chwyt = (faza(0.3, 0.7, t) * (1.0 - faza(5.4, 5.8, t)), cel);
+                        self.poza.niesie = t > PODNOSI && t < 5.4;
+                    } else {
+                        self.poza.chwyt = (faza(0.3, 0.7, t) * (1.0 - faza(4.1, 4.5, t)), kubek);
+                    }
+                    let chwila = |a: f32| t >= a && t - dt < a;
+                    if chwila(4.1) {
+                        f.drga = 1.5;
+                    }
+                    if f.wypadnie {
+                        if chwila(WYPADA) {
+                            let p = (tyl::KUBEK_X + 3.0, 122.0);
+                            f.loty.push(Lot::nowy(p, OKRUCH, (2.0 * (OKRUCH.1 - p.1) / CIAZENIE).sqrt(), Cel::Ziemia));
+                        }
+                        if chwila(PODNOSI) {
+                            f.okruch = None;
+                        }
+                        c.pysk = if t > 5.25 && t < 6.8 { 0.5 + 0.5 * (t * 15.0).sin() } else { 0.0 };
+                        c.radosc = (t > 5.25) as u8 as f32;
+                    } else {
+                        // Nic nie wypadło: ogląda się na nas ze smutną miną.
+                        f.do_nas = t > 5.6 && t < dl - 0.3;
+                        c.smutek = f.do_nas as u8 as f32;
+                        c.pysk = if t > 6.1 && t < 7.6 { 0.25 + 0.25 * (t * 17.0).sin() } else { 0.0 };
+                        if chwila(6.0) && self.seans.od_zerkniecia > 60.0 {
+                            self.seans.od_zerkniecia = 0.0;
+                            mowi = Some("film_pusto");
+                        }
+                    }
+                }
                 if f.gest != Gest::Nic && t > dl {
                     if matches!(f.gest, Gest::Kes | Gest::Rzut) {
-                        f.pelny -= if f.gest == Gest::Kes { 0.1 } else { 0.03 };
+                        f.pelny = (f.pelny - if f.gest == Gest::Kes { 0.04 } else { 0.015 }).max(0.0);
+                    }
+                    f.do_gestu = los(0.8, 3.0);
+                    if f.gest == Gest::Trzepie {
+                        (f.wytrzepany, f.dalej, f.do_gestu) = (true, ODSTAWIA, los(2.5, 5.5));
                     }
                     f.gest = Gest::Nic;
-                    f.do_gestu = los(0.8, 3.0);
                 }
                 if stop && f.gest == Gest::Nic {
                     (f.etap, f.t) = (Etap::Czeka, 0.0);
@@ -531,15 +672,18 @@ impl Silnik {
             }
         }
         // Kubełek i popcorn doczekają końca, nawet gdy film stanął w połowie.
-        if koniec && f.etap != Etap::Oglada && f.etap != Etap::Czeka {
+        if koniec && f.etap != Etap::Oglada && f.etap != Etap::Czeka && (f.etap != Etap::Kubelek || f.t > KUBELEK) {
             (f.etap, f.t) = (Etap::Czeka, 0.0);
         }
         for (z, x, y) in znaki {
             self.znak(z, x, y);
         }
-        if let Some(sekcja) = mowi {
+        // Gdy czeka ważne przypomnienie, uwagi o filmie byłyby spóźnione.
+        if let Some(sekcja) = mowi.filter(|_| self.kolejka.is_empty() && !self.dymek.as_ref().is_some_and(|d| d.wazny)) {
             let t = self.ogolne(sekcja, "");
             self.mow(t);
+        } else if mowi.is_some() && let Some(f) = &mut self.seans.film {
+            f.pyta = 0.0;
         }
     }
 
@@ -561,6 +705,9 @@ impl Silnik {
     }
     /// Przy muzyce zwykle dalej tańczy; false = teraz robi coś innego.
     pub(super) fn dalej_tanczy(&mut self) -> bool {
+        if self.zly() {
+            return false;
+        }
         let s = &mut self.seans;
         if s.co != Some(Co::Muzyka) || s.sluchawki < 1.0 || s.odpoczywa > 0.0 || s.bez_rytmu > PODCAST {
             return false;
@@ -709,15 +856,19 @@ impl Silnik {
     /// Obrót do ekranu, słuchawki i ruch głowy; woła `krok_pozy`.
     pub(super) fn poza_seansu(&mut self, dt: f32) {
         let s = &mut self.seans;
-        let tylem = self.stan == Stan::Oglada && s.film.as_ref().is_some_and(|f| f.etap != Etap::Czeka && !(f.gest == Gest::Zerka && f.tg < 2.0));
+        let tylem = self.stan == Stan::Oglada && s.film.as_ref().is_some_and(|f| f.etap != Etap::Czeka);
+        let do_nas = tylem && s.film.as_ref().is_some_and(|f| f.etap == Etap::Oglada && f.do_nas);
+        s.obejrzy += (do_nas as u8 as f32 - s.obejrzy).clamp(-4.0 * dt, 4.0 * dt);
         s.odwrot += (tylem as u8 as f32 - s.odwrot).clamp(-4.5 * dt, 4.5 * dt);
         let z = &mut self.poza;
         z.tyl = (s.odwrot > 0.5) as u8 as f32;
+        z.obejrzy = faza(0.0, 1.0, s.obejrzy);
         z.sluchawki = faza(0.0, 1.0, s.sluchawki);
         if self.stan != Stan::Oglada {
             dojdz(&mut z.siega.0, 0.0, 14.0, dt);
             dojdz(&mut z.siega.1, 0.0, 14.0, dt);
             dojdz(&mut z.schyla, 0.0, 14.0, dt);
+            (z.niesie, z.chwyt.0) = (false, 0.0);
         }
         // Poza tańcem też kiwa się do muzyki.
         if s.sila > 0.01 && !matches!(self.stan, Stan::Tanczy(_)) {
@@ -741,15 +892,24 @@ impl Silnik {
     }
 
     pub(super) fn os_kubelka(&self) -> f32 {
-        OS + self.seans.film.as_ref().map_or(1.0, |f| f.strona) * (tyl::KUBEK_X + 2.0 - OS)
+        OS + self.seans.film.as_ref().map_or(1.0, |f| f.strona) * (tyl::KUBEK_X + 2.0 + self.kubek_gdzie().0 - OS)
+    }
+    fn kubek_gdzie(&self) -> (f32, f32, f32) {
+        self.seans.film.as_ref().map_or((0.0, 0.0, 0.0), |f| if f.gest == Gest::Trzepie { trzepanie(f.tg) } else { (f.dalej, -12.0 * (f.dalej / ODSTAWIA * PI).sin(), 0.0) })
     }
     pub(super) fn rysuj_seans(&self, p: &mut Plotno, przed: bool) {
         let Some(f) = &self.seans.film else { return };
         p.grupa(|p| {
             p.skaluj(f.strona, 1.0, OS, 0.0);
             // Wnętrze jest za zwierzakiem, ścianka przed nim: łapka, pyszczek i ziarna trafiają do środka.
-            if !przed {
+            // Trzymany w górze trąbą jest cały przed uchem, a gdy głowa sięga za niego na ziemię, cały z tyłu.
+            let (je, t) = (self.postac().je_popcorn(), if f.gest == Gest::Trzepie { f.tg } else { 0.0 });
+            let (wnetrze, scianka) = (je == Je::Traba && t > 0.9 && t < 3.9, !(je == Je::Pysk && t > 4.1 && f.wypadnie));
+            if przed == wnetrze {
                 self.kubelek(p, f, |p| tyl::kubelek_wnetrze(p, f.pelny));
+            }
+            if !przed && !scianka {
+                self.kubelek(p, f, tyl::kubelek_przod);
             }
             for l in &f.loty {
                 // Spadające do pyszczka znika za głową, reszta leci z przodu.
@@ -761,7 +921,11 @@ impl Silnik {
                     tyl::ziarno(p, x, y, 6.8 * k * (1.0 + 0.5 * (k * PI).sin()), l.obrot + l.t.max(0.0) * 6.0);
                 }
             }
-            if przed {
+            if let Some(o) = f.okruch.filter(|_| przed) {
+                let hop = 10.0 * (o / 0.26 * PI).sin().max(0.0) * (o < 0.26) as u8 as f32;
+                tyl::ziarno(p, OKRUCH.0, OKRUCH.1 - hop, 7.5, 0.5 + 3.0 * o.min(0.26));
+            }
+            if przed && scianka {
                 self.kubelek(p, f, tyl::kubelek_przod);
             }
         });
@@ -775,6 +939,9 @@ impl Silnik {
             let po = t - KUBELEK;
             let odbicie = if po > 0.0 { 7.0 * (po / 0.2 * PI).sin().max(0.0) * (po < 0.2) as u8 as f32 } else { 0.0 };
             p.przesun(0.0, -WYSOKO * (1.0 - k * k) - odbicie);
+            let (dx, dy, obrot) = self.kubek_gdzie();
+            p.przesun(dx, dy);
+            p.obroc(obrot, X, 185.0);
             let ugina = 0.035 * f.drga + if po > 0.0 { 0.17 * (-9.0 * po).exp() * (po * 24.0).cos() } else { 0.0 };
             p.skaluj(1.0 + ugina, 1.0 - ugina, X, 209.0);
             p.obroc((t * 7.0).sin() * 8.0 * (1.0 - k), X, 185.0);
@@ -784,7 +951,11 @@ impl Silnik {
         });
     }
     pub(super) fn cien_kubelka(&self) -> f32 {
-        self.seans.film.as_ref().map_or(0.0, |f| if f.etap == Etap::Kubelek { faza(0.6, KUBELEK, f.t) } else { f.kubek.max(0.0) })
+        self.seans.film.as_ref().map_or(0.0, |f| if f.etap == Etap::Kubelek { faza(0.6, KUBELEK, f.t) } else { f.kubek.max(0.0) * (1.0 + self.kubek_gdzie().1.min(0.0) / 150.0) })
+    }
+    /// Co robi przy filmie, do podglądu w `examples/przeglad.rs`.
+    pub fn gest_seansu(&self) -> String {
+        self.seans.film.as_ref().map_or(String::new(), |f| format!("{:?}{}", f.gest, if f.gest == Gest::Trzepie { f.wypadnie } else { f.gada }))
     }
     /// Między gestami wystarczy mniej klatek.
     pub(super) fn tempo_seansu(&self) -> f32 {
@@ -831,7 +1002,8 @@ mod testy {
             }
             let siega = z.poza.siega.1 > 0.5;
             kesy += (siega && !w_gorze) as u32;
-            przerwa = if siega { 0.0 } else { przerwa + 1.0 / 60.0 };
+            // Przy pustym kubku trzepie i czeka na nową porcję, a nie sięga.
+            przerwa = if siega || f.pelny < 0.04 || f.etap != Etap::Oglada { 0.0 } else { przerwa + 1.0 / 60.0 };
             if i > 15 * 60 {
                 najdluzsza = najdluzsza.max(przerwa);
             }
@@ -842,6 +1014,108 @@ mod testy {
         z.x = -1920.0 + 60.0 * z.s;
         z.siadaj_do_filmu();
         assert_eq!(z.seans.film.as_ref().unwrap().strona, 1.0);
+    }
+    /// Kubek się opróżnia, zwierzak nim trzepie, zjada ziarno albo ogląda się na nas, a potem dostaje nową porcję.
+    #[test]
+    fn pusty_kubek_trzepie_i_dostaje_nowy() {
+        for id in ["pies", "papuga", "slon", "zaba", "kucyk"] {
+            let (mut z, mut sw) = (silnik(), Atrapa::default());
+            z.g = gatunki::znajdz(id).unwrap();
+            z.seans.gra = gra(Co::Film, "Film");
+            let (mut wypadlo, mut nic, mut porcje, mut bylo, mut obejrzal) = (0, 0, 0, Gest::Nic, false);
+            let mut pusty = true;
+            for _ in 0..70 * 60 * 30 {
+                przez(&mut z, &mut sw, 1.0 / 30.0, (0.0, 0.0));
+                let Some(f) = &z.seans.film else { continue };
+                assert!((0.0..=1.0).contains(&f.pelny));
+                if f.gest == Gest::Trzepie && bylo != Gest::Trzepie {
+                    assert!(f.pelny < 0.04, "{id} trzepie pełnym kubkiem");
+                    if f.wypadnie { wypadlo += 1 } else { nic += 1 }
+                }
+                obejrzal |= f.gest == Gest::Trzepie && !f.wypadnie && z.poza.obejrzy > 0.9 && z.poza.tyl > 0.5;
+                porcje += (pusty && f.pelny > 0.9) as u32;
+                pusty = if f.pelny > 0.9 { false } else { pusty || f.pelny < 0.04 };
+                bylo = f.gest;
+                // Zjedzone ziarno nie zostaje na ziemi.
+                assert!(f.gest == Gest::Trzepie || f.okruch.is_none(), "{id}");
+            }
+            assert!(wypadlo > 1 && nic > 1 && obejrzal && porcje > 4, "{id}: {wypadlo} {nic} {obejrzal} {porcje}");
+        }
+    }
+    /// Uniesiony i odstawiony kubek nie wychodzi poza płótno u żadnego gatunku, z obu stron.
+    #[test]
+    fn film_i_trzepanie_mieszcza_sie_na_plotnie() {
+        let gatunki: Vec<_> = gatunki::gotowe().collect();
+        let zle = std::sync::Mutex::new(vec![]);
+        std::thread::scope(|w| {
+            for czesc in gatunki.chunks(gatunki.len().div_ceil(4)) {
+                let zle = &zle;
+                w.spawn(move || {
+                    for g in czesc {
+                        for (x, wypadnie, stroj) in [(600.0, true, Stroj::default()), (600.0, false, Stroj::NAJWIEKSZY), (60.0, true, Stroj::PELNY)] {
+                            let (mut z, mut sw) = (silnik(), Atrapa::default());
+                            (z.g, z.x, z.ust.stroj) = (g, x, stroj);
+                            z.seans.gra = gra(Co::Film, "Film");
+                            przez(&mut z, &mut sw, 7.0, (900.0, 0.0));
+                            let f = z.seans.film.as_mut().unwrap();
+                            (f.etap, f.gest, f.tg, f.wypadnie, f.pelny) = (Etap::Oglada, Gest::Trzepie, 0.0, wypadnie, 0.0);
+                            for i in 0..60 {
+                                przez(&mut z, &mut sw, 0.17, (900.0, 0.0));
+                                let pm = z.klatka();
+                                let (w, h) = (pm.width() as usize, pm.height() as usize);
+                                let pelny = |x: usize, y: usize| pm.pixels()[y * w + x].alpha() > 90;
+                                if (0..h).any(|y| pelny(0, y) || pelny(w - 1, y)) || (0..w).any(|x| pelny(x, 0) || pelny(x, h - 1)) {
+                                    zle.lock().unwrap().push(format!("{} x={x} klatka {i}", g.id));
+                                    break;
+                                }
+                            }
+                        }
+                    }
+                });
+            }
+        });
+        let zle = zle.into_inner().unwrap();
+        assert!(zle.is_empty(), "ucięte: {}", zle.join(", "));
+    }
+    #[test]
+    fn glaskanie_po_pytaniu_znaczy_tak() {
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        z.seans.gra = gra(Co::Film, "Film");
+        for _ in 0..30 * 60 * 30 {
+            przez(&mut z, &mut sw, 1.0 / 30.0, (0.0, 0.0));
+            if z.seans.film.as_ref().is_some_and(|f| f.pyta > 0.0 && f.tg > 3.2) {
+                break;
+            }
+        }
+        assert!(z.seans.film.as_ref().unwrap().pyta > 0.0, "ani razu nie zapytał");
+        z.poglaskany_na_filmie();
+        assert!(z.seans.film.as_ref().unwrap().pyta <= 0.0);
+        let tak = teksty::sekcja(OGOLNE, "film_tak");
+        assert!(z.dymek.as_ref().is_some_and(|d| tak.contains(&d.tekst.as_str())) || z.kolejka.iter().any(|k| tak.contains(&k.0.as_str())));
+    }
+    /// Polecenie w połowie trzepania kończy je szybko, a wydane w czasie pauzy obowiązuje po niej.
+    #[test]
+    fn koniec_filmu_dziala_od_razu_i_w_pauzie() {
+        for od in [0.3, 1.0, 2.0, 5.0] {
+            let (mut z, mut sw) = (silnik(), Atrapa::default());
+            z.seans.gra = gra(Co::Film, "Film");
+            przez(&mut z, &mut sw, 9.0, (0.0, 0.0));
+            let f = z.seans.film.as_mut().unwrap();
+            (f.etap, f.gest, f.tg, f.wypadnie, f.pelny) = (Etap::Oglada, Gest::Trzepie, od, true, 0.0);
+            z.daj_spokoj();
+            przez(&mut z, &mut sw, 3.0, (0.0, 0.0));
+            assert!(z.seans.film.as_ref().is_none_or(|f| f.gest != Gest::Trzepie), "dalej trzepie od {od}");
+        }
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        z.seans.gra = gra(Co::Film, "Film");
+        przez(&mut z, &mut sw, 9.0, (0.0, 0.0));
+        z.seans.gra = None;
+        przez(&mut z, &mut sw, 1.0, (0.0, 0.0));
+        z.daj_spokoj();
+        przez(&mut z, &mut sw, 6.0, (0.0, 0.0));
+        z.seans.gra = gra(Co::Film, "Film");
+        przez(&mut z, &mut sw, 6.0, (0.0, 0.0));
+        assert!(z.seans.co().is_none() && z.stan != Stan::Oglada, "wrócił do filmu mimo „Skończ oglądać”");
     }
     #[test]
     fn tanczy_w_rytm_i_nuci() {

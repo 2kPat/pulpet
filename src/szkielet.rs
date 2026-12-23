@@ -44,6 +44,12 @@ pub struct Poza {
     pub siega: P,
     /// Popcorn: jak nisko schyla się do kubełka pyszczkiem, 0..1.
     pub schyla: f32,
+    /// Popcorn: łapka (skrzydło, trąba, język) trzyma się punktu płótna: jak mocno, 0..1, i którego.
+    pub chwyt: (f32, P),
+    /// W łapce jest ziarno.
+    pub niesie: bool,
+    /// Siedząc tyłem, ogląda się na nas przez ramię: 0 = patrzy w ekran, 1 = widać buzię.
+    pub obejrzy: f32,
     /// Słuchawki: 0 = brak, 1 = na uszach; pomiędzy zjeżdżają z góry.
     pub sluchawki: f32,
     /// Ruch głowy w rytm muzyki: w bok, w dół i przechył w stopniach.
@@ -532,7 +538,7 @@ pub(crate) fn glowa_na_miejscu(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
     });
 }
 
-fn glowa(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
+pub(crate) fn glowa(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
     // Pod łapkami oczy są zamknięte.
     let z = &Poza { mrug: z.mrug.max(z.zakrywa), ..*z };
     let f = k.futro();

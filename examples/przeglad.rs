@@ -117,6 +117,24 @@ fn taniec(plik: &str, id: &str) {
     ark.save_png(plik).unwrap();
 }
 
+/// Wszystkie gatunki siedzące tyłem i oglądające się na nas: goły, w stroju i w okularach z szalikiem.
+fn do_nas(plik: &str) {
+    let bok = 150u32;
+    let g: Vec<_> = gatunki::gotowe().collect();
+    let mut ark = Pixmap::new(bok * 15, bok * g.len().div_ceil(5) as u32).unwrap();
+    ark.fill(kolor(0xD6E7F3, 1.0));
+    let mut szalik = Stroj::default();
+    szalik.zaloz(SZYJA, 0, 0);
+    szalik.zaloz(GLOWA, 3, 0);
+    for (n, g) in g.iter().enumerate() {
+        let b = Poza { czas: 0.4, siad: 1.0, tyl: 1.0, obejrzy: 1.0, ..Default::default() };
+        for (i, z) in [b, Poza { stroj: Stroj::PELNY, radosc: 1.0, ..b }, Poza { stroj: szalik, smutek: 1.0, ..b }].iter().enumerate() {
+            let pm = obraz(bok as f32 / 240.0, |p| rysuj(p, g.postac, z));
+            ark.draw_pixmap((n as u32 % 5 * 3 + i as u32) as i32 * bok as i32, (n as u32 / 5 * bok) as i32, pm.as_ref(), &PixmapPaint::default(), Transform::identity(), None);
+        }
+    }
+    ark.save_png(plik).unwrap();
+}
 /// Zwierzak między wnętrzem kubełka a jego przednią ścianką, jak w silniku.
 fn z_kubelkiem(p: &mut Plotno, k: &dyn Postac, z: &Poza, jest: bool) {
     let z = &if k.je_popcorn() == zwierzak::tyl::Je::Pysk { Poza { schyla: z.schyla.max(z.siega.0 * (1.0 - z.siega.1)), siega: (0.0, 0.0), ..*z } } else { *z };
@@ -154,7 +172,7 @@ fn ruch(plik: &str, id: &str, akcja: &str, ms: Option<f32>, od: f32, ubrany: boo
     let (szer, wys, ziemia) = (280u32, 290u32, 250.0);
     let e = Prostokat { x0: 0.0, y0: 0.0, x1: 2400.0, y1: 900.0 };
     let stroj = if ubrany { Stroj::PELNY } else { Stroj::default() };
-    let ust = Ustawienia { gatunek: id.into(), stroj, snieg: true, ciekawostki: false, zarty: false, lapie_kursor: akcja == "kursor", ..Default::default() };
+    let ust = Ustawienia { gatunek: id.into(), stroj, snieg: true, ciekawostki: false, zarty: false, lapie_kursor: akcja.starts_with("kursor"), ..Default::default() };
     let mut z = Silnik::nowy(ust, Default::default(), 1.5, (700.0, 700.0), (2200.0, 880.0));
     z.zima = true;
     let g = gatunki::znajdz(id).unwrap();
@@ -166,11 +184,15 @@ fn ruch(plik: &str, id: &str, akcja: &str, ms: Option<f32>, od: f32, ubrany: boo
     });
     let mut sw = Atrapa { kursor: (2300.0, 60.0) };
     let mut takt = 0.0f32;
+    let zlapal = std::cell::Cell::new(false);
     let mut krok = |z: &mut Silnik, sw: &mut Atrapa, sek: f32| {
         for _ in 0..(sek * 60.0).round() as u32 {
             // Udawana piosenka: 120 uderzeń na minutę.
             takt += 1.0 / 30.0;
             z.seans.rytm = (akcja == "muzyka").then_some(zwierzak::media::Rytm { tempo: 2.0, faza: takt % 1.0 });
+            if zlapal.get() && akcja == "kursor_zly" {
+                sw.kursor.0 += if takt % 0.66 < 0.33 { 24.0 } else { -24.0 };
+            }
             let we = Wejscie { dt: 1.0 / 60.0, kursor: sw.kursor, lewy: z.trzymany(), bezczynny: 1.0, ekrany: vec![e] };
             z.krok(&we, sw);
         }
@@ -184,7 +206,8 @@ fn ruch(plik: &str, id: &str, akcja: &str, ms: Option<f32>, od: f32, ubrany: boo
             krok(&mut z, &mut sw, 0.02);
             z.zawolaj();
         }
-        "siada" | "smutny" | "zly" => (),
+        "siada" | "smutny" => (),
+        "zly" => z.zdenerwuj(),
         "spi" => z.spij(),
         "sztuczka" => z.popis(),
         "inna" => z.inna_sztuczka(),
@@ -200,16 +223,40 @@ fn ruch(plik: &str, id: &str, akcja: &str, ms: Option<f32>, od: f32, ubrany: boo
             }
             z.pusc();
         }
-        "je" => z.daj(g.jedzenie[0], None),
-        "pije" => z.daj(g.picie, None),
+        "je" | "pije" => {
+            z.daj(if akcja == "je" { g.jedzenie[0] } else { g.picie }, None);
+            sw.kursor = (z.x + 170.0, z.y - 40.0);
+            krok(&mut z, &mut sw, 0.1);
+            z.rzuc();
+        }
         "zabawka0" | "zabawka1" => {
             let (r, zab) = g.zabawki[(akcja == "zabawka1") as usize % g.zabawki.len()];
             z.daj(r, Some(zab));
+            sw.kursor = (z.x + 170.0, z.y - 40.0);
+            krok(&mut z, &mut sw, 0.1);
+            z.rzuc();
         }
-        "kursor" => sw.kursor = (900.0, 660.0),
+        // Czeka, aż złapie; `kursor_zly` dodatkowo szarpie się z ręką właściciela.
+        "kursor" | "kursor_zly" => {
+            for n in 0..200 {
+                if akcja == "kursor_zly" && n % 20 == 0 {
+                    z.zdenerwuj();
+                }
+                let p = (z.x + if n % 2 == 0 { 150.0 } else { 154.0 }, z.y - 60.0);
+                sw.kursor = p;
+                for _ in 0..5 {
+                    krok(&mut z, &mut sw, 0.5);
+                }
+                if sw.kursor != p {
+                    zlapal.set(true);
+                    break;
+                }
+            }
+        }
         "balwan" => z.ulep_balwana(),
         "kula" => { z.tocz_kule(); }
-        "film" => z.razem(zwierzak::media::Co::Film),
+        // `Trzepietrue`, `Trzepiefalse`, `Zerkatrue`: zaczyna podgląd od tego gestu.
+        "film" | "Trzepietrue" | "Trzepiefalse" | "Zerkatrue" => z.razem(zwierzak::media::Co::Film),
         "muzyka" => z.razem(zwierzak::media::Co::Muzyka),
         "odsniez" => { z.odsniez(false); }
         _ => panic!("nieznana akcja {akcja}"),
@@ -220,6 +267,11 @@ fn ruch(plik: &str, id: &str, akcja: &str, ms: Option<f32>, od: f32, ubrany: boo
         }
         krok(z, sw, sek);
     };
+    if akcja.ends_with("true") || akcja.ends_with("false") {
+        while z.gest_seansu() != akcja {
+            krok(&mut z, &mut sw, 0.05);
+        }
+    }
     for _ in 0..(od / 0.05) as u32 {
         pr(&mut z, &mut sw, 0.05, &mut krok);
     }
@@ -268,6 +320,7 @@ fn main() {
             ark.save_png(&a[1]).unwrap();
         }
         "wszystkie" => wszystkie(&a[1]),
+        "do_nas" => do_nas(&a[1]),
         "odmiany" => odmiany(&a[1], &a[2]),
         "taniec" => taniec(&a[1], &a[2]),
         "ruch" => ruch(&a[1], &a[2], &a[3], a.get(4).filter(|x| *x != "-").map(|x| x.parse().unwrap()), l(5, 0.0), l(6, 0.0) > 0.0),

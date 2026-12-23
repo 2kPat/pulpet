@@ -1,7 +1,7 @@
 //! Ustawienia zapisywane przez okno i czytane przez zwierzaka. Pliki leżą obok programu, w `PulPet-dane`.
 use crate::szkielet::Stroj;
 use serde::{Deserialize, Serialize};
-use std::{fs, path::PathBuf};
+use std::{fs, path::{Path, PathBuf}, sync::Mutex};
 
 #[derive(Clone, PartialEq, Debug, Serialize, Deserialize)]
 #[serde(default)]
@@ -11,7 +11,10 @@ pub struct Ustawienia {
     pub imie: String,
     /// Wybrana odmiana (rasa, kolor) dla każdego gatunku z osobna.
     pub odmiany: std::collections::BTreeMap<String, usize>,
+    /// Strój zwierzaka, który jest teraz na ekranie.
     pub stroj: Stroj,
+    /// Stroje pozostałych, każdy gatunek pamięta swój; zamienia je `wybierz`.
+    pub stroje: std::collections::BTreeMap<String, Stroj>,
     /// Wysokość płótna na ekranie w punktach (przed skalowaniem Windows).
     pub rozmiar: u32,
     /// Co ile minut sam zagaduje; 0 = cisza.
@@ -27,9 +30,13 @@ pub struct Ustawienia {
     pub domek: bool,
     /// Zimą: płatki na ekranie, bałwan przy domku i zabawy na śniegu.
     pub snieg: bool,
+    /// Ile śniegu pada: numer z `OPADY`.
+    pub opad: usize,
     /// Zwierzak wydaje dźwięki; głośność 0..100.
     pub dzwieki: bool,
     pub glosnosc: u32,
+    /// Milknie, gdy inny program gra albo ktoś w nim mówi.
+    pub ustepuje: bool,
     /// Sam sprawdza i pobiera nowe wersje.
     pub aktualizacje: bool,
     /// Siedzi cicho i nie rozrabia.
@@ -63,8 +70,15 @@ pub struct Przypomnienie {
     pub tekst: String,
 }
 
+/// Gęstość płatków i tempo, w jakim śnieg się zbiera.
+pub const OPADY: [(&str, f32); 4] = [("Nie pada", 0.0), ("Mało", 0.4), ("Średnio", 1.0), ("Dużo", 2.5)];
 pub const ROZMIARY: [(&str, u32); 3] = [("Mały", 110), ("Średni", 150), ("Duży", 220)];
 
+impl Ustawienia {
+    pub fn gestosc_opadu(&self) -> f32 {
+        OPADY.get(self.opad).map_or(1.0, |o| o.1)
+    }
+}
 impl Default for Ustawienia {
     fn default() -> Self {
         Ustawienia {
@@ -72,6 +86,7 @@ impl Default for Ustawienia {
             imie: String::new(),
             odmiany: Default::default(),
             stroj: Stroj::default(),
+            stroje: Default::default(),
             rozmiar: 150,
             gadanie_min: 4,
             ciekawostki: true,
@@ -84,8 +99,10 @@ impl Default for Ustawienia {
             domek: true,
             dzwieki: true,
             glosnosc: 40,
+            ustepuje: true,
             aktualizacje: true,
             snieg: true,
+            opad: 2,
             cisza: false,
             ukryty: false,
             zbiera_snieg: true,
@@ -109,13 +126,32 @@ pub fn folder() -> PathBuf {
 }
 /// Czyta plik JSON z folderu danych; brak albo uszkodzony plik daje wartości domyślne.
 pub fn wczytaj<T: Default + for<'a> Deserialize<'a>>(nazwa: &str) -> T {
-    let plik = folder().join(nazwa);
-    let Ok(b) = fs::read(&plik) else { return T::default() };
-    serde_json::from_slice(&b).unwrap_or_else(|_| {
-        // Zaraz zostanie nadpisany; kopia pozwala go odzyskać.
-        let _ = fs::copy(&plik, plik.with_extension("uszkodzony"));
+    sprobuj(&folder().join(nazwa)).unwrap_or_else(|| {
+        niepewny(nazwa);
         T::default()
     })
+}
+/// Pliku nie dało się odczytać, choć jest; przed pierwszym zapisem trzeba zrobić kopię.
+static NIEPEWNE: Mutex<Vec<String>> = Mutex::new(vec![]);
+fn niepewny(nazwa: &str) {
+    NIEPEWNE.lock().unwrap().push(nazwa.into());
+}
+/// None = plik jest, ale przez sekundę trzymał go inny program (antywirus, kopia zapasowa).
+fn sprobuj<T: Default + for<'a> Deserialize<'a>>(plik: &Path) -> Option<T> {
+    for _ in 0..20 {
+        match fs::read(plik) {
+            Ok(b) => {
+                return Some(serde_json::from_slice(&b).unwrap_or_else(|_| {
+                    // Zaraz zostanie nadpisany; kopia pozwala go odzyskać.
+                    let _ = fs::copy(plik, plik.with_extension("uszkodzony"));
+                    T::default()
+                }));
+            }
+            Err(e) if e.kind() == std::io::ErrorKind::NotFound => return Some(T::default()),
+            Err(_) => std::thread::sleep(std::time::Duration::from_millis(50)),
+        }
+    }
+    None
 }
 /// Zapis przez plik tymczasowy, żeby druga strona nigdy nie zobaczyła połowy pliku.
 pub fn zapisz<T: Serialize>(nazwa: &str, co: &T) -> std::io::Result<()> {
@@ -125,7 +161,16 @@ pub fn zapisz<T: Serialize>(nazwa: &str, co: &T) -> std::io::Result<()> {
     std::io::Write::write_all(&mut f, &serde_json::to_vec_pretty(co)?)?;
     f.sync_all()?;
     drop(f);
-    fs::rename(tmp, folder().join(nazwa))
+    let plik = folder().join(nazwa);
+    let mut niepewne = NIEPEWNE.lock().unwrap();
+    if niepewne.iter().any(|n| n == nazwa) {
+        if plik.exists() {
+            fs::copy(&plik, plik.with_extension("uszkodzony"))?;
+        }
+        // Tylko raz: następny zapis nadpisałby dobrą kopię.
+        niepewne.retain(|n| n != nazwa);
+    }
+    fs::rename(tmp, plik)
 }
 pub const PLIK: &str = "ustawienia.json";
 impl Ustawienia {
@@ -133,13 +178,59 @@ impl Ustawienia {
     pub fn odmiana(&self) -> usize {
         self.odmiany.get(&self.gatunek).copied().unwrap_or(0)
     }
+    /// Zmienia gatunek; stary odkłada swój strój, nowy zakłada ten, w którym był ostatnio.
+    pub fn wybierz(&mut self, id: &str) {
+        if self.gatunek == id {
+            return;
+        }
+        let nowy = self.stroje.remove(id).unwrap_or_default();
+        let stary = std::mem::replace(&mut self.gatunek, id.into());
+        self.stroje.insert(stary, std::mem::replace(&mut self.stroj, nowy));
+        self.imie.clear();
+    }
+    pub fn stroj(&self, id: &str) -> Stroj {
+        if id == self.gatunek { self.stroj } else { self.stroje.get(id).copied().unwrap_or_default() }
+    }
     pub fn wczytaj() -> Self {
-        let mut u: Self = wczytaj(PLIK);
+        Self::sprobuj().unwrap_or_else(|| {
+            niepewny(PLIK);
+            Self::default()
+        })
+    }
+    pub fn sprobuj() -> Option<Self> {
+        let mut u: Self = sprobuj(&folder().join(PLIK))?;
         // Plik da się poprawić ręcznie, a rozmiar spoza zakresu wywracałby program.
         u.rozmiar = u.rozmiar.clamp(60, 400);
-        u
+        Some(u)
     }
     pub fn zapisz(&self) -> std::io::Result<()> {
         zapisz(PLIK, self)
+    }
+}
+
+#[cfg(test)]
+mod testy {
+    use super::*;
+
+    #[test]
+    fn kopia_nieprzeczytanego_pliku_zostaje() {
+        let nazwa = "proba-kopii.json";
+        zapisz(nazwa, &"dobre").unwrap();
+        niepewny(nazwa);
+        zapisz(nazwa, &"domyślne").unwrap();
+        zapisz(nazwa, &"domyślne 2").unwrap();
+        assert_eq!(fs::read_to_string(folder().join("proba-kopii.uszkodzony")).unwrap(), "\"dobre\"");
+    }
+    #[test]
+    fn kazdy_gatunek_pamieta_swoj_stroj() {
+        let mut u = Ustawienia { stroj: Stroj { czapka: true, ..Default::default() }, ..Default::default() };
+        let psa = u.stroj;
+        u.wybierz("kot");
+        assert!(u.stroj == Stroj::default() && u.stroj("pies") == psa);
+        u.stroj = Stroj { okulary: true, ..Default::default() };
+        u.wybierz("kot");
+        assert!(u.stroj.okulary, "ponowny wybór tego samego nie rozbiera");
+        u.wybierz("pies");
+        assert!(u.stroj == psa && u.stroj("kot").okulary);
     }
 }
