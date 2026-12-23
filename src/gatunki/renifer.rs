@@ -281,6 +281,9 @@ impl Postac for Zwierzak {
         }
     }
 
+    fn je_popcorn(&self) -> crate::tyl::Je {
+        crate::tyl::Je::Pysk
+    }
     fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
         // Ciemne siodło na grzbiecie i jasne lusterko wokół ogonka.
         p.plama(&[(110., 108.), (136., 122.), (143., 152.), (130., 176.), (110., 184.), (90., 176.), (77., 152.), (84., 122.)], alfa(self.ciemne, 0.6));

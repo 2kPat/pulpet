@@ -129,7 +129,7 @@ impl Postac for Zwierzak {
             for s in [-1.0, 1.0] {
                 p.grupa(|p| {
                     p.przesun(s * 43.0, -36.0);
-                    p.obroc(s * 28.0 - 65.0 * z.siega.0, 0.0, 0.0);
+                    p.obroc(s * 28.0 - 65.0 * z.schyla, 0.0, 0.0);
                     // Długie uszy z przodu leżą na kolcach, więc stąd widać z nich niewiele więcej.
                     let d = lerp(1.0, self.dlugie_uszy, 0.3);
                     p.skaluj(1.0, d, 0.0, 9.0);
@@ -201,12 +201,12 @@ impl Postac for Zwierzak {
     }
     /// Z kolcami głowa jest szersza niż kubełek, więc schylona chowa się w ramiona.
     fn tyl_uklad_glowy(&self, z: &Poza) -> Uklad {
-        let s = z.siega.0;
+        let s = z.schyla;
         Uklad { dx: -14.0 * s, lot: 7.0 * s, sx: 1.0 - 0.16 * s, sy: 1.0 - 0.14 * s, ..Default::default() }
     }
     fn tyl_za_cialem(&self, p: &mut Plotno, z: &Poza) {
         // Nad kubełkiem pochyla się razem z grzbietem, tak jak w `tyl::rysuj`.
-        p.obroc(8.0 * z.siega.0, 110.0, 205.0);
+        p.obroc(8.0 * z.schyla, 110.0, 205.0);
         let d = dlugosc(z);
         kolce(p, (110., 164.), (46., 46.), (145., 395.), 13, d, self.czubki);
         kolce(p, (110., 166.), (43., 43.), (150., 390.), 12, d * 0.8, self.srodek);

@@ -52,7 +52,7 @@ impl Postac for Kaczka {
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
         if z.tyl > 0.5 {
             // Gdy nurkuje do kubełka, kuperek idzie do góry.
-            return kuperek(p, z, 21.0 + 7.0 * z.siega.0, self.kuper, self.loczek);
+            return kuperek(p, z, 21.0 + 7.0 * z.schyla, self.kuper, self.loczek);
         }
         if self.zagle {
             zagiel(p, z);

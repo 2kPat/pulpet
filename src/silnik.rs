@@ -1920,7 +1920,7 @@ impl Silnik {
         self.cienie_zabawy(&mut wynik);
         let k = self.cien_kubelka();
         if k > 0.0 {
-            Plotno::nowe(&mut wynik, Transform::from_row(self.s, 0.0, 0.0, self.s, MARG[0] * self.s, MARG[1] * self.s)).elipsa(182.0, 210.0, 24.0 * k, 5.0 * k, alfa(0x14261D, 0.16 * k));
+            Plotno::nowe(&mut wynik, Transform::from_row(self.s, 0.0, 0.0, self.s, MARG[0] * self.s, MARG[1] * self.s)).elipsa(self.os_kubelka(), 210.0, 24.0 * k, 5.0 * k, alfa(0x14261D, 0.16 * k));
         }
         wynik.draw_pixmap(0, 0, pm.as_ref(), &PixmapPaint::default(), Transform::identity(), None);
         self.zaslon(&mut wynik);

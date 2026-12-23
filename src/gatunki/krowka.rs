@@ -273,6 +273,9 @@ impl Postac for Zwierzak {
         }
     }
 
+    fn je_popcorn(&self) -> crate::tyl::Je {
+        crate::tyl::Je::Pysk
+    }
     fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
         for w in 0..6 {
             for i in 0..8 {

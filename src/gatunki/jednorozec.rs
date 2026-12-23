@@ -145,6 +145,9 @@ impl Postac for Zwierzak {
         }
         konski_pysk(p, z, self.pysk);
     }
+    fn je_popcorn(&self) -> crate::tyl::Je {
+        crate::tyl::Je::Pysk
+    }
     fn tyl_kopytko(&self) -> Option<u32> {
         Some(self.kopyto)
     }
