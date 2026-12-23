@@ -4,8 +4,10 @@ use crate::{plotno::*, szkielet::*, ubranka};
 
 /// Środek głowy, gdy siedzi prosto.
 const GLOWA: P = (110.0, 94.0);
-/// Brzeg kubełka z popcornem: tu sięga łapka albo pyszczek.
-pub const BRZEG: P = (168.0, 158.0);
+/// Brzeg kubełka z popcornem: tu sięga łapka albo pyszczek. Kubełek stoi kawałek dalej, żeby było widać całą rękę.
+pub const BRZEG: P = (180.0, 158.0);
+/// Oś kubełka.
+pub const KUBEK_X: f32 = BRZEG.0 + 12.0;
 /// Plecy siedzącego: punkty od karku zgodnie z ruchem wskazówek zegara.
 pub const PLECY: [P; 10] = [(110., 118.), (132., 125.), (145., 148.), (154., 178.), (148., 204.), (110., 210.), (72., 204.), (66., 178.), (75., 148.), (88., 125.)];
 /// Ptak jest smuklejszy i siedzi wyżej.
@@ -14,7 +16,9 @@ const PLECY_PTAKA: [P; 10] = [(110., 122.), (130., 130.), (145., 150.), (153., 1
 /// Czym zwierzak bierze popcorn.
 #[derive(Clone, Copy, PartialEq, Debug)]
 pub enum Je {
-    /// Schyla się i chrupie prosto z kubełka.
+    /// Najczęściej łapką, a czasem prosto pyszczkiem.
+    Rozne,
+    /// Kopytka: tylko schyla się i chrupie prosto z kubełka.
     Pysk,
     /// Bierze łapką i niesie do pyszczka.
     Lapka,
@@ -22,17 +26,17 @@ pub enum Je {
     Traba,
     /// Długim językiem.
     Jezyk,
-    /// Nogą, jak papuga.
-    Noga,
 }
 
-pub fn srodek_glowy(k: &dyn Postac, z: &Poza) -> P {
-    let schyla = if k.je_popcorn() == Je::Pysk { z.siega.0 } else { 0.0 };
-    lerp_p(GLOWA, (140.0, 115.0), schyla)
+pub fn srodek_glowy(z: &Poza) -> P {
+    lerp_p(GLOWA, (149.0, 116.0), z.schyla)
 }
 /// Gdzie jest łapka z popcornem: spoczywa na kolanach, sięga do kubełka albo jest przy pyszczku.
 pub fn dlon(z: &Poza) -> P {
-    lerp_p(lerp_p((132., 172.), (BRZEG.0 - 3.0, BRZEG.1 - 3.0), z.siega.0), (137., 116.), z.siega.1)
+    let (x, y) = lerp_p(lerp_p((134., 172.), (KUBEK_X - 4.0, BRZEG.1), z.siega.0), (146., 118.), z.siega.1);
+    // Nad brzeg i do pyszczka idzie łukiem, a nie po linii prostej.
+    let luk = |t: f32| (t.clamp(0.0, 1.0) * std::f32::consts::PI).sin();
+    (x + 9.0 * luk(z.siega.1), y - 20.0 * luk(z.siega.0) * (1.0 - z.siega.1) - 10.0 * luk(z.siega.1))
 }
 
 pub fn rysuj(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
@@ -51,8 +55,7 @@ pub fn rysuj(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
     p.grupa(|p| {
         p.skaluj(1.0, 1.0 + oddech * 0.012, 110.0, 208.0);
         // Schylając się do kubełka, pochyla cały grzbiet.
-        let schyla = if k.je_popcorn() == Je::Pysk { z.siega.0 } else { 0.0 };
-        p.obroc(8.0 * schyla, 110.0, 205.0);
+        p.obroc(8.0 * z.schyla, 110.0, 205.0);
         let ksztalt = plama(if k.ptak() { &PLECY_PTAKA } else { &PLECY });
         p.wypelnij(&ksztalt, pion(124.0, jasniej(f, 0.05), 210.0, ciemniej(f, 0.16)));
         p.przytnij(&ksztalt, |p| {
@@ -60,7 +63,7 @@ pub fn rysuj(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
             if k.ptak() {
                 for s in [-1.0, 1.0] {
                     p.grupa(|p| {
-                        przy_skrzydle(p, k, z, s);
+                        przy_skrzydle(p, z, s);
                         p.obrysuj(&plama(&SKRZYDLO), 6.0, alfa(ciemniej(f, 0.8), 0.2));
                     });
                 }
@@ -98,9 +101,9 @@ pub fn rysuj(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
         ogon(p);
     }
     p.grupa(|p| {
-        let (x, y) = srodek_glowy(k, z);
+        let (x, y) = srodek_glowy(z);
         p.przesun(x + z.glowa.0, y + z.glowa.1 + oddech * 0.7);
-        p.obroc(z.glowa.2 + z.patrz.0 * 5.0 + if k.je_popcorn() == Je::Pysk { 27.0 * z.siega.0 } else { 0.0 }, 0.0, 40.0);
+        p.obroc(z.glowa.2 + z.patrz.0 * 5.0 + 27.0 * z.schyla, 0.0, 40.0);
         if z.stroj.w_helmie() {
             // Hełm idzie za głową na długiej szyi, a `glowa` przesuwa się tam sama.
             let u = k.tyl_uklad_glowy(z);
@@ -122,7 +125,7 @@ pub fn rysuj(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
 
 /// Żyrafa i diplodok: szalik i kołnierz zostają na barkach, u nasady szyi, zamiast jechać za głową.
 fn dluga_szyja(k: &dyn Postac, z: &Poza) -> bool {
-    k.tyl_uklad_glowy(&Poza { siega: (0.0, 0.0), ..*z }).lot > 18.0
+    k.tyl_uklad_glowy(&Poza { siega: (0.0, 0.0), schyla: 0.0, ..*z }).lot > 18.0
 }
 fn na_szyi(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
     p.skaluj(k.szer_kolnierza(z), 1.0, 0.0, 0.0);
@@ -174,7 +177,7 @@ fn lapki(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
         Je::Traba if z.stroj.w_helmie() => traba(p, k, z),
         Je::Jezyk if z.siega.0 > 0.02 => {
             // Wysuwa się zza głowy, przykleja ziarno i wciąga je do pyszczka.
-            let (s, u, g) = (z.siega.0 * (1.0 - z.siega.1), k.tyl_uklad_glowy(z), srodek_glowy(k, z));
+            let (s, u, g) = (z.siega.0 * (1.0 - z.siega.1), k.tyl_uklad_glowy(z), srodek_glowy(z));
             let a = (g.0 + z.glowa.0 + u.dx + 14.0, g.1 + z.glowa.1 - u.lot + 20.0 * u.sy);
             let b = lerp_p(a, (BRZEG.0 + 8.0, BRZEG.1 - 5.0), s);
             let os = [a, (lerp(a.0, b.0, 0.55) + 12.0 * s, lerp(a.1, b.1, 0.3)), (b.0 + 2.0 * s, lerp(a.1, b.1, 0.75)), b];
@@ -185,36 +188,11 @@ fn lapki(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
                 ziarno(p, b.0, b.1 + 2.0, 6.0, 0.4);
             }
         }
-        Je::Noga if z.siega.0 > 0.02 || z.siega.1 > 0.02 => {
-            // Unosi prawą nogę obok skrzydła: krótkie opierzone udo, zgięte kolano i gruba łydka; druga stoi.
-            let d = lerp_p(lerp_p((150., 202.), (BRZEG.0 + 1.0, BRZEG.1 - 1.0), z.siega.0), (155., 134.), z.siega.1);
-            let d = (d.0 + 10.0 * (z.siega.1 * std::f32::consts::PI).sin(), d.1);
-            let kolano = lerp_p(lerp_p((150., 196.), (164., 180.), z.siega.0), (167., 163.), z.siega.1);
-            p.linia(&[kolano, d], 13.0, k.lapki());
-            p.linia(&[(138., 188.), kolano], 19.0, ciemniej(k.futro(), 0.1));
-            if z.stroj.buty {
-                p.grupa(|p| {
-                    // Cholewka idzie po łydce, więc but jest podeszwą do góry, a ziarno leży na nim.
-                    let (x, y) = kierunek(d, kolano);
-                    p.przesun(d.0, d.1);
-                    p.obroc(x.atan2(-y).to_degrees(), 0.0, 0.0);
-                    p.skaluj(-0.85, 0.8, 0.0, 0.0);
-                    kalosz(p, (0.0, 0.0), false);
-                });
-            } else {
-                for (x, y) in [(-7., -7.), (2., -10.), (10., -5.)] {
-                    p.linia(&[d, (d.0 + x, d.1 + y)], 8.5, k.lapki());
-                }
-            }
-            if z.siega.1 > 0.03 && z.siega.0 > 0.5 {
-                ziarno(p, d.0 + 2.0, d.1 - 10.0, 7.5, 0.4);
-            }
-        }
         // Ptak bierze skrzydłem, które rysuje `skrzydlo`.
-        Je::Lapka if k.ptak() => {}
-        Je::Lapka if z.siega.0 > 0.02 || z.siega.1 > 0.02 => {
+        _ if k.ptak() => {}
+        Je::Lapka | Je::Rozne if z.siega.0 > 0.02 || z.siega.1 > 0.02 => {
             let d = dlon(z);
-            let lokiec = lerp_p((146., 160.), (158., 142.), z.siega.0);
+            let lokiec = lerp_p((148., 160.), (163., 137.), z.siega.0);
             // Zarys i paluszki odcinają jasną łapkę od popcornu i obwódki.
             let (c, r) = (ciemniej(k.lapki(), 0.05), rekaw.unwrap_or(ciemniej(k.lapki(), 0.05)));
             p.linia(&[(136., 142.), lokiec, d], 23.5, ciemniej(r, 0.24));
@@ -226,7 +204,8 @@ fn lapki(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
             }
             // Zjedzone ziarno nie wraca na łapce.
             if z.siega.1 > 0.03 && z.siega.0 > 0.5 {
-                ziarno(p, d.0 + 2.0, d.1 - 9.0, 6.0, 0.4);
+                ziarno(p, d.0 + 7.0, d.1 - 9.0, 6.5, 2.0);
+                ziarno(p, d.0 - 1.0, d.1 - 11.0, 8.0, 0.4);
             }
             if but.is_some() {
                 // Mankiet od strony łokcia.
@@ -244,7 +223,7 @@ fn lapki(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
 /// Trąba łukiem sięga zza policzka do kubełka i z ziarnem na końcu zwija się z powrotem za głowę; układ płótna.
 fn traba(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
     let s = z.siega.0 * (1.0 - z.siega.1);
-    let q = [(130., 116.), lerp_p((136., 112.), (170., 58.), s), lerp_p((138., 118.), (226., 84.), s), lerp_p((130., 113.), (BRZEG.0 + 11.0, BRZEG.1 - 8.0), s)];
+    let q = [(130., 116.), lerp_p((136., 112.), (174., 58.), s), lerp_p((138., 118.), (236., 84.), s), lerp_p((130., 113.), (BRZEG.0 + 11.0, BRZEG.1 - 8.0), s)];
     let os = |t: f32| lerp_p(lerp_p(lerp_p(q[0], q[1], t), lerp_p(q[1], q[2], t), t), lerp_p(lerp_p(q[1], q[2], t), lerp_p(q[2], q[3], t), t), t);
     let r = |t: f32| lerp(12.5, 7.5, t);
     if z.siega.1 > 0.03 {
@@ -265,9 +244,6 @@ fn traba(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
 
 fn stopy(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
     for (x, s) in [(70.0, -1.0), (150.0, 1.0)] {
-        if s > 0.0 && k.je_popcorn() == Je::Noga && z.siega.0.max(z.siega.1) > 0.02 {
-            continue;
-        }
         p.grupa(|p| {
             p.przesun(x, 205.0);
             p.skaluj(s, 1.0, 0.0, 0.0);
@@ -291,20 +267,19 @@ fn stopy(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
 const SKRZYDLO: [P; 7] = [(-6., -7.), (8., -5.), (15., 15.), (14., 38.), (4., 60.), (-10., 56.), (-13., 16.)];
 
 /// Układ skrzydła po stronie `s`; tu dzieje się cały jego ruch.
-fn przy_skrzydle(p: &mut Plotno, k: &dyn Postac, z: &Poza, s: f32) {
+fn przy_skrzydle(p: &mut Plotno, z: &Poza, s: f32) {
     // Prawym bierze popcorn i niesie go do dzioba, za głowę; pochylony nad kubełkiem rozkłada oba dla równowagi.
-    let (a, b) = if s > 0.0 && k.je_popcorn() == Je::Lapka { z.siega } else { (0.0, 0.0) };
-    let schyla = if k.je_popcorn() == Je::Pysk { z.siega.0 } else { 0.0 };
+    let (a, b) = if s > 0.0 { z.siega } else { (0.0, 0.0) };
     p.przesun(110.0 + s * 33.0, 140.0);
     p.skaluj(s, 1.0, 0.0, 0.0);
-    p.obroc(lerp(lerp(-4.0, -62.0, a), -188.0, b) - 14.0 * z.radosc - 12.0 * schyla, 0.0, 0.0);
-    p.skaluj(1.0, lerp(1.0, 0.68, a.max(b)), 0.0, 0.0);
+    p.obroc(lerp(lerp(-4.0, -62.0, a), -188.0, b) - 14.0 * z.radosc - 12.0 * z.schyla, 0.0, 0.0);
+    p.skaluj(1.0, lerp(lerp(1.0, 0.86, a), 0.68, b), 0.0, 0.0);
 }
 
 /// Złożone skrzydło po jednej stronie grzbietu: lotki, pokrywy i bark w tych samych kolorach co z przodu.
 fn skrzydlo(p: &mut Plotno, k: &dyn Postac, z: &Poza, s: f32) {
     p.grupa(|p| {
-        przy_skrzydle(p, k, z, s);
+        przy_skrzydle(p, z, s);
         let (c, wierzch) = (k.skrzydla(), ciemniej(k.futro(), 0.07));
         if c == k.futro() {
             p.plama(&SKRZYDLO, pion(-6.0, jasniej(c, 0.14), 58.0, jasniej(c, 0.02)));
@@ -326,8 +301,8 @@ fn skrzydlo(p: &mut Plotno, k: &dyn Postac, z: &Poza, s: f32) {
         if z.stroj.rekawiczki {
             rekawiczka(p, (-2.0, 54.0), false);
         }
-        if s > 0.0 && k.je_popcorn() == Je::Lapka && z.siega.1 > 0.03 && z.siega.0 > 0.0 {
-            ziarno(p, 0.0, 61.0, 7.5, 0.4);
+        if s > 0.0 && z.siega.1 > 0.03 && z.siega.0 > 0.0 {
+            ziarno(p, 0.0, 61.0, 9.0, 0.4);
         }
     });
 }
@@ -392,11 +367,12 @@ fn ubranko(p: &mut Plotno, z: &Poza) {
     }
 }
 
-/// Kubełek w paski z popcornem; `pelny` 0..1. Układ płótna, stoi na prawo od zwierzaka.
-pub fn kubelek(p: &mut Plotno, pelny: f32) {
-    const Y0: f32 = 160.0;
-    const Y1: f32 = 209.0;
-    let x = BRZEG.0 + 12.0;
+const Y0: f32 = 160.0;
+const Y1: f32 = 209.0;
+/// Wnętrze kubełka z popcornem; `pelny` 0..1. Układ płótna, stoi na prawo od zwierzaka.
+/// Ściankę rysuje `kubelek_przod`, a pomiędzy wpada ziarno i zanurza się łapka.
+pub fn kubelek_wnetrze(p: &mut Plotno, pelny: f32) {
+    let x = KUBEK_X;
     p.elipsa(x, Y0, 21.0, 6.0, 0xB23A48);
     if pelny > 0.02 {
         let gora = Y0 + 5.0 - 9.0 * pelny;
@@ -406,6 +382,10 @@ pub fn kubelek(p: &mut Plotno, pelny: f32) {
             }
         }
     }
+}
+/// Przednia ścianka w paski.
+pub fn kubelek_przod(p: &mut Plotno) {
+    let x = KUBEK_X;
     let kubek = wielokat(&[(x - 22.0, Y0), (x - 11.0, Y0 + 4.0), (x, Y0 + 5.5), (x + 11.0, Y0 + 4.0), (x + 22.0, Y0), (x + 16.0, Y1 - 2.0), (x, Y1), (x - 16.0, Y1 - 2.0)]);
     p.wypelnij(&kubek, 0xFFF6E8);
     p.przytnij(&kubek, |p| {

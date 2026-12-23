@@ -70,7 +70,7 @@ impl Postac for Zwierzak {
             let nastroj = 58.0 * z.smutek.max(z.zlosc * 0.55).max(plasko * 1.25).max(z.sen * 0.55);
             // Prawe ucho we śnie zostaje w górze, inaczej wyszłoby poza płótno.
             // Od tyłu, gdy nurkuje w kubełku, prawe ucho stawia prosto w górę z tego samego powodu.
-            let granica = if s > 0.0 && z.tyl > 0.5 { lerp(44.0, -16.0, z.siega.0) } else if s > 0.0 { lerp(100.0, 12.0, if plasko > 0.0 { 0.22 * plasko } else { gladko(0.0, 0.2, z.sen) }) } else { 100.0 };
+            let granica = if s > 0.0 && z.tyl > 0.5 { lerp(44.0, -16.0, z.schyla) } else if s > 0.0 { lerp(100.0, 12.0, if plasko > 0.0 { 0.22 * plasko } else { gladko(0.0, 0.2, z.sen) }) } else { 100.0 };
             // W rytm muzyki uszy na zmianę się kładą, a przy lądowaniu rozchylają.
             let taniec = z.sluchawki * (0.8 * s * z.merda + 1.6 * z.glowa.1);
             let kat = (23.0 + kiw + nastroj + 24.0 * czapka + taniec).min(granica) + if s > 0.0 { strzyg } else { 0.0 };

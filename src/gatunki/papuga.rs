@@ -1,4 +1,4 @@
-use crate::{plotno::*, ptak::{self, gorka, od}, szkielet::*, tyl::{piorka, Je}};
+use crate::{plotno::*, ptak::{self, gorka, od}, szkielet::*, tyl::piorka};
 use std::f32::consts::{PI, TAU};
 
 const CZERWIEN: u32 = 0xF2545B;
@@ -111,9 +111,6 @@ impl Postac for Papuga {
         }
     }
 
-    fn je_popcorn(&self) -> Je {
-        Je::Noga
-    }
     fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
         piorka(p, (110.0, 146.0), 6, alfa(self.luski, 0.6));
     }

@@ -348,7 +348,7 @@ impl Zwierzak {
         if z.tyl > 0.5 {
             if self.baran {
                 // Futro w załamaniu ucha: bez niego między uchem a głową prześwituje tło.
-                let r = 12.0 * (1.0 - z.siega.0);
+                let r = 12.0 * (1.0 - z.schyla);
                 for x in [-43.0, 43.0] {
                     p.elipsa(x, -21.0, r, r, promien((-14.0, -26.0), 92.0, jasniej(self.futro, 0.2), ciemniej(self.futro, 0.12)));
                 }
@@ -383,7 +383,7 @@ impl Zwierzak {
             // Nad kubełkiem głowa się pochyla, a uszy zostają w tyle (od tyłu są odbite, stąd plus).
             // Prawe ucho barana zwisa wtedy przy samej głowie.
             let zostaje = if self.baran && i == 0 { (-20.0, 15.0) } else { (26.0, 40.0) };
-            let w = z.siega.0 * z.tyl;
+            let w = z.schyla * z.tyl;
             self.ucho(p, (x, y), k0 + kiw * 0.4 + strzyg * 1.5 + zostaje.0 * w, k1 + kiw * 2.0 + strzyg * 5.0 + zostaje.1 * w, z.tyl);
         }
     }

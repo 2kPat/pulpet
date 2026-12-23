@@ -236,6 +236,9 @@ impl Postac for Zwierzak {
         p.plama(&[(0., 14.0 + y), (8., 12.8 + y), (16., 14.0 + y), (13., 19.0 + y), (8., 21.8 + y), (3., 19.0 + y)], self.nos);
         p.elipsa(5.2, 15.2 + y, 2.6, 1.3, alfa(0xFFFFFF, 0.6));
     }
+    fn je_popcorn(&self) -> crate::tyl::Je {
+        crate::tyl::Je::Pysk
+    }
     fn tyl_kopytko(&self) -> Option<u32> {
         Some(self.kopyto)
     }

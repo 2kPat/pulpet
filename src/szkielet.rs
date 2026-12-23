@@ -40,8 +40,10 @@ pub struct Poza {
     pub zakrywa: f32,
     /// 1 = widać go od tyłu, bo patrzy razem z nami w ekran. Uszy i ogon rysują wtedy swoją drugą stronę.
     pub tyl: f32,
-    /// Popcorn: jak blisko kubełka jest łapka albo pyszczek i jak blisko pyszczka jest łapka, 0..1.
+    /// Popcorn: jak blisko kubełka jest łapka (trąba, język) i jak blisko pyszczka, 0..1.
     pub siega: P,
+    /// Popcorn: jak nisko schyla się do kubełka pyszczkiem, 0..1.
+    pub schyla: f32,
     /// Słuchawki: 0 = brak, 1 = na uszach; pomiędzy zjeżdżają z góry.
     pub sluchawki: f32,
     /// Ruch głowy w rytm muzyki: w bok, w dół i przechył w stopniach.
@@ -304,7 +306,7 @@ pub trait Postac: Sync {
     // --- Od tyłu, przy oglądaniu filmów (`tyl.rs`). Uszy i ogon to te same metody co z przodu, tylko z `z.tyl` = 1. ---
     /// Czym bierze popcorn z kubełka.
     fn je_popcorn(&self) -> crate::tyl::Je {
-        crate::tyl::Je::Pysk
+        crate::tyl::Je::Rozne
     }
     /// Wzór przycięty do pleców; układ płótna, plecy 66..154 × 118..210, środek x = 110.
     fn tyl_tulowia(&self, _p: &mut Plotno, _z: &Poza) {}

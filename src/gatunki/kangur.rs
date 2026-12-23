@@ -231,7 +231,7 @@ impl Postac for Zwierzak {
             let d = crate::tyl::dlon(z);
             p.elipsa(d.0 + 1.0, d.1, 11.5, 9.5, alfa(self.ciemne, gladko(d.0, 140.0, 150.0)));
             if z.siega.1 > 0.03 && z.siega.0 > 0.5 {
-                crate::tyl::ziarno(p, d.0 + 2.0, d.1 - 7.0, 6.0, 0.4);
+                crate::tyl::ziarno(p, d.0 + 1.0, d.1 - 10.0, 8.0, 0.4);
             }
         }
     }

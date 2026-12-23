@@ -84,7 +84,7 @@ pub fn konski_ogon(p: &mut Plotno, z: &Poza, kolory: &[u32], wiatr: f32) {
 }
 /// Od tyłu grzywa spływa środkiem karku na plecy; schylonemu do kubełka zostaje na grzbiecie, żeby było widać popcorn.
 pub fn grzywa_z_tylu(p: &mut Plotno, z: &Poza, pasma: &[Pasmo], kolory: &[u32]) {
-    wlosy(p, z, pasma, kolory, 9.0 * z.siega.0);
+    wlosy(p, z, pasma, kolory, 9.0 * z.schyla);
 }
 pub fn konskie_uszy(p: &mut Plotno, z: &Poza, futro: u32) {
     let maj = (z.czas * 1.9).sin() * 2.0 + (z.krok * TAU * 2.0).cos() * 5.0 * z.ruch + (z.czas * 12.0).sin() * 3.5 * z.radosc;
@@ -209,6 +209,9 @@ impl Postac for Zwierzak {
             wlosy(p, z, &na_ziemi(z, &GRZYWA), &self.grzywa, wiatr(z));
         }
         konskie_uszy(p, z, self.futro);
+    }
+    fn je_popcorn(&self) -> crate::tyl::Je {
+        crate::tyl::Je::Pysk
     }
     fn tyl_kopytko(&self) -> Option<u32> {
         Some(KOPYTO)

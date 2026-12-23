@@ -154,6 +154,9 @@ impl Postac for Zwierzak {
         p.plama(&[(-10., -46.), (2., -62.), (18., -58.), (22., -44.), (17. + w, -31.), (11., -41.), (6. + w, -27.), (1., -40.), (-6. + w, -33.)], miks(ciemniej(self.futro, 0.12), self.pas, self.sila(z)));
     }
 
+    fn je_popcorn(&self) -> crate::tyl::Je {
+        crate::tyl::Je::Pysk
+    }
     fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
         // Na przemian pas przez całe plecy i dwa kliny z boków; na zadzie coraz bardziej opadają.
         for i in 0..self.ile {

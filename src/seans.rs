@@ -10,8 +10,8 @@ use crate::{
 fn cierpliwosc(co: Co) -> f32 {
     if co == Co::Film { 14.0 } else { 5.0 }
 }
-/// Kubełek nad głową względem miejsca, w którym potem stoi.
-const NAD_GLOWA: P = (-62.0, -168.0);
+/// Kubełek i popcorn pojawiają się obok zwierzaka, trochę wyżej niż jego głowa; tyle spada kubełek.
+const WYSOKO: f32 = 150.0;
 /// Kiedy kubełek jest już na ziemi.
 const KUBELEK: f32 = 1.35;
 
@@ -40,15 +40,36 @@ struct Lot {
     t: f32,
     czas: f32,
     obrot: f32,
-    do_pyszczka: bool,
+    cel: Cel,
 }
-const CIAZENIE: f32 = 900.0;
+#[derive(Clone, Copy, PartialEq)]
+enum Cel {
+    /// Pyka w powietrzu, wisi mgnienie i wpada do kubełka.
+    Kubelek,
+    /// Podskakuje w kubełku, potrącone.
+    Podskok,
+    Pyszczek,
+}
+const CIAZENIE: f32 = 820.0;
+/// Ile sekund ziarno wisi, zanim zacznie spadać.
+const WISI: f32 = 0.16;
 impl Lot {
-    fn nowy(p: P, cel: P, czas: f32, do_pyszczka: bool) -> Self {
-        Lot { p, v: ((cel.0 - p.0) / czas, (cel.1 - p.1) / czas - CIAZENIE * czas / 2.0), t: 0.0, czas, obrot: los(0.0, TAU), do_pyszczka }
+    fn nowy(p: P, cel: P, czas: f32, dokad: Cel) -> Self {
+        Lot { p, v: ((cel.0 - p.0) / czas, (cel.1 - p.1) / czas - CIAZENIE * czas / 2.0), t: 0.0, czas, obrot: los(0.0, TAU), cel: dokad }
+    }
+    /// Z powietrza prosto do kubełka.
+    fn z_gory() -> Self {
+        let (p, cel) = ((tyl::KUBEK_X + los(-17.0, 17.0), los(-12.0, 16.0)), (tyl::KUBEK_X + los(-11.0, 11.0), tyl::BRZEG.1 + 7.0));
+        let czas = (2.0 * (cel.1 - p.1) / CIAZENIE).sqrt();
+        Lot { t: -WISI, ..Lot::nowy(p, cel, czas, Cel::Kubelek) }
+    }
+    fn podskok() -> Self {
+        let y = tyl::BRZEG.1 + 5.0;
+        Lot::nowy((tyl::KUBEK_X + los(-9.0, 9.0), y), (tyl::KUBEK_X + los(-12.0, 12.0), y), los(0.34, 0.46), Cel::Podskok)
     }
     fn gdzie(&self) -> P {
-        (self.p.0 + self.v.0 * self.t, self.p.1 + self.v.1 * self.t + CIAZENIE * self.t * self.t / 2.0)
+        let t = self.t.max(0.0);
+        (self.p.0 + self.v.0 * t, self.p.1 + self.v.1 * t + CIAZENIE * t * t / 2.0)
     }
 }
 struct Film {
@@ -58,10 +79,16 @@ struct Film {
     /// Wielkość kubełka: rośnie przy pojawieniu, maleje, gdy zwierzak kończy.
     kubek: f32,
     pelny: f32,
+    /// Drgnięcie od wpadającego ziarna, 1..0.
+    drga: f32,
+    /// Z której strony stoi kubełek: -1 = z lewej.
+    strona: f32,
     loty: Vec<Lot>,
     do_ziarna: f32,
     gest: Gest,
     ostatni: Gest,
+    /// Ten kęs bierze prosto pyszczkiem, nie łapką.
+    pyskiem: bool,
     tg: f32,
     do_gestu: f32,
 }
@@ -281,7 +308,8 @@ impl Silnik {
         self.siadaj_do_filmu();
     }
     pub(super) fn siadaj_do_filmu(&mut self) {
-        self.kier = 1.0;
+        // Popcorn stoi z lewej, chyba że tam kończy się ekran.
+        let strona = if self.x - self.ekran_przy((self.x, self.y)).x0 < 112.0 * self.s { 1.0 } else { -1.0 };
         self.v = (0.0, 0.0);
         self.zacznij(Stan::Oglada, f32::MAX);
         self.seans.film = Some(Film {
@@ -290,10 +318,13 @@ impl Silnik {
             od_poczatku: 0.0,
             kubek: 0.0,
             pelny: 0.0,
+            drga: 0.0,
+            strona,
             loty: vec![],
             do_ziarna: 0.0,
             gest: Gest::Nic,
             ostatni: Gest::Nic,
+            pyskiem: false,
             tg: 0.0,
             do_gestu: 1.5,
         });
@@ -312,13 +343,14 @@ impl Silnik {
     }
 
     pub(super) fn krok_ogladania(&mut self, dt: f32, c: &mut Cele) {
-        self.kier = 1.0;
         c.siad = 1.0;
         let czas = self.poza.czas;
         c.patrz = ((czas * 0.45).sin() * 0.55, 0.0);
         let (co, brak, reczny) = (self.seans.co, self.seans.brak, self.seans.reczny.is_some());
         let je = self.postac().je_popcorn();
+        let os = |x: f32, strona: f32| OS + strona * (x - OS);
         let Some(f) = &mut self.seans.film else { return self.zacznij(Stan::Stoi, 1.0) };
+        self.kier = f.strona;
         f.t += dt;
         f.od_poczatku += dt;
         let koniec = co != Some(Co::Film);
@@ -329,36 +361,49 @@ impl Silnik {
         let mut wpadly = 0;
         f.loty.retain_mut(|l| {
             l.t += dt;
-            if l.t < l.czas {
-                return true;
-            }
-            wpadly += !l.do_pyszczka as u32;
-            false
+            wpadly += (l.t >= l.czas && l.cel == Cel::Kubelek) as u32;
+            l.t < l.czas
         });
-        f.pelny = (f.pelny + wpadly as f32 / 24.0).min(1.0);
+        f.pelny = (f.pelny + wpadly as f32 / 26.0).min(1.0);
+        f.drga *= (-11.0 * dt).exp();
+        if wpadly > 0 {
+            f.drga = 1.0;
+            // W pełniejszym kubełku ziarna odbijają się od siebie.
+            if fastrand::f32() < 0.75 * f.pelny {
+                f.loty.push(Lot::podskok());
+            }
+        }
 
         match f.etap {
             Etap::Kubelek => {
                 if f.kubek == 0.0 {
-                    znaki.extend([(Znak::Gwiazdka, 85.0, 5.0), (Znak::Gwiazdka, 150.0, 5.0)]);
+                    znaki.extend([(Znak::Gwiazdka, os(tyl::KUBEK_X - 34.0, f.strona), 24.0), (Znak::Gwiazdka, os(tyl::KUBEK_X + 34.0, f.strona), 16.0)]);
                 }
                 f.kubek = 1.0;
                 // Zadziera głowę i śledzi go wzrokiem aż na ziemię.
-                c.patrz.0 = lerp(0.0, 1.0, faza(0.5, KUBELEK, f.t));
-                if f.t > KUBELEK + 0.25 {
-                    (f.etap, f.t) = (Etap::Sypie, 0.0);
-                    mowi = Some("film_start");
+                c.patrz.0 = 1.0;
+                let k = faza(0.4, KUBELEK, f.t);
+                self.seans.glowa = (2.0 * k, lerp(-5.0, 2.0, k), lerp(-3.0, 5.0, k));
+                if f.t > KUBELEK + 0.3 {
+                    (f.etap, f.t, f.do_ziarna) = (Etap::Sypie, 0.0, 0.0);
                 }
             }
             Etap::Sypie => {
                 f.do_ziarna -= dt;
-                if f.do_ziarna <= 0.0 && f.pelny + (f.loty.len() as f32) / 24.0 < 1.0 {
-                    f.do_ziarna = los(0.03, 0.09);
-                    f.loty.push(Lot::nowy((los(92.0, 156.0), los(-22.0, 8.0)), (tyl::BRZEG.0 + 12.0 + los(-13.0, 13.0), tyl::BRZEG.1 + 4.0), los(0.62, 0.85), false));
+                let leci = f.loty.iter().filter(|l| l.cel == Cel::Kubelek).count();
+                if f.do_ziarna <= 0.0 && f.pelny + leci as f32 / 26.0 < 0.99 {
+                    // Jak w garnku: najpierw pyka po jednym, potem sypie się coraz gęściej.
+                    f.do_ziarna = lerp(0.34, 0.06, faza(0.0, 1.3, f.t)) * los(0.7, 1.3);
+                    f.loty.push(Lot::z_gory());
                 }
-                c.patrz.0 = 0.8;
-                if f.pelny >= 1.0 || f.t > 5.0 {
-                    (f.etap, f.t, f.do_gestu) = (Etap::Oglada, 0.0, 0.4);
+                c.patrz.0 = 1.0;
+                self.seans.glowa = (2.0, 2.0 + 2.5 * f.drga, 5.0);
+                if f.pelny >= 0.99 || f.t > 6.0 {
+                    // Dymek zasłoniłby spadający popcorn, więc odzywa się dopiero teraz.
+                    if f.od_poczatku < 9.0 {
+                        mowi = Some("film_start");
+                    }
+                    (f.etap, f.t, f.do_gestu) = (Etap::Oglada, 0.0, 0.5);
                 }
             }
             Etap::Czeka => {
@@ -379,47 +424,59 @@ impl Silnik {
                 f.tg += dt;
                 if f.gest == Gest::Nic {
                     f.do_gestu -= dt;
-                    if f.pelny < 0.12 {
-                        (f.etap, f.t) = (Etap::Sypie, 0.0);
+                    if f.pelny < 0.35 {
+                        // Dosypuje się, zanim zobaczy dno.
+                        (f.etap, f.t, f.do_ziarna) = (Etap::Sypie, 0.0, 0.0);
                     } else if f.do_gestu <= 0.0 {
-                        // Najczęściej chrupie, a reszta nigdy nie powtarza się dwa razy z rzędu.
-                        let g = loop {
-                            let g = match fastrand::u8(..100) {
-                                0..52 => Gest::Kes,
-                                52..64 => Gest::Rzut,
-                                64..72 => Gest::Zerka,
-                                72..82 => Gest::Smiech,
-                                82..88 => Gest::Strach,
-                                _ => Gest::Przechyl,
-                            };
-                            if g == Gest::Kes || g != f.ostatni {
-                                break g;
-                            }
+                        let pierwszy = f.ostatni == Gest::Nic;
+                        // Najczęściej chrupie, a między dwoma kęsami jest najwyżej jeden inny gest.
+                        let g = match fastrand::u8(..100) {
+                            _ if !matches!(f.ostatni, Gest::Kes | Gest::Rzut) => Gest::Kes,
+                            0..48 => Gest::Kes,
+                            48..62 if f.ostatni != Gest::Rzut => Gest::Rzut,
+                            62..71 => Gest::Zerka,
+                            71..82 => Gest::Smiech,
+                            82..88 => Gest::Strach,
+                            88.. => Gest::Przechyl,
+                            _ => Gest::Kes,
                         };
                         (f.gest, f.ostatni, f.tg) = (g, g, 0.0);
+                        f.pyskiem = je == Je::Pysk || je == Je::Rozne && !pierwszy && fastrand::u8(..5) == 0;
                     }
                 }
                 let t = f.tg;
                 let mut dl = 1.0;
                 match f.gest {
                     Gest::Nic => {}
-                    Gest::Kes if je == Je::Pysk => {
+                    Gest::Kes if f.pyskiem => {
                         // Nurkuje, skubie dwa razy, prostuje się i chrupie.
                         dl = 3.1;
                         let skub = 0.14 * ((t - 0.45) * 13.0).sin().max(0.0) * (t > 0.45 && t < 1.1) as u8 as f32;
-                        self.poza.siega.0 = faza(0.0, 0.42, t) * (1.0 - faza(1.1, 1.5, t)) - skub;
+                        self.poza.schyla = faza(0.0, 0.42, t) * (1.0 - faza(1.1, 1.5, t)) - skub;
                         c.pysk = if t > 1.3 && t < 2.9 { 0.5 + 0.5 * (t * 15.0).sin() } else { 0.0 };
                     }
                     Gest::Kes => {
-                        dl = 2.9;
-                        self.poza.siega = (faza(0.0, 0.4, t) * (1.0 - faza(1.0, 1.3, t)), faza(0.55, 0.95, t) * (1.0 - faza(1.35, 1.75, t)));
-                        c.pysk = if t > 0.95 && t < 2.7 { 0.5 + 0.5 * (t * 15.0).sin() } else { 0.0 };
+                        dl = 3.6;
+                        // Sięga, grzebie w popcornie, niesie do pyszczka i chrupie.
+                        let grzebie = 0.09 * ((t - 0.5) * 17.0).sin() * (t > 0.5 && t < 0.9) as u8 as f32;
+                        self.poza.siega = (faza(0.0, 0.5, t) * (1.0 - faza(1.75, 2.0, t)) - grzebie, faza(0.9, 1.4, t) * (1.0 - faza(1.75, 2.2, t)));
+                        for chwila in [0.55, 0.72, 0.88] {
+                            if t >= chwila && t - dt < chwila {
+                                f.drga = 1.0;
+                                f.loty.push(Lot::podskok());
+                            }
+                        }
+                        // Patrzy na kubełek, a potem głowa wychodzi łapce naprzeciw.
+                        let (k, m) = (faza(0.0, 0.4, t) * (1.0 - faza(0.9, 1.2, t)), faza(1.1, 1.4, t) * (1.0 - faza(1.8, 2.2, t)));
+                        self.seans.glowa = (3.0 * m, 2.0 * k + 5.0 * m, 5.0 * k + 6.0 * m);
+                        c.pysk = if t > 1.4 && t < 3.3 { 0.5 + 0.5 * (t * 15.0).sin() } else { 0.0 };
                     }
                     Gest::Rzut => {
                         dl = 2.6;
-                        self.poza.siega.0 = 0.75 * faza(0.0, 0.3, t) * (1.0 - faza(0.38, 0.6, t));
+                        let k = 0.75 * faza(0.0, 0.3, t) * (1.0 - faza(0.38, 0.6, t));
+                        if f.pyskiem { self.poza.schyla = k } else { self.poza.siega.0 = k }
                         if t >= 0.4 && t - dt < 0.4 {
-                            f.loty.push(Lot::nowy((tyl::BRZEG.0 + 8.0, tyl::BRZEG.1 - 6.0), (112.0, 84.0), 0.95, true));
+                            f.loty.push(Lot::nowy((tyl::BRZEG.0 + 8.0, tyl::BRZEG.1 - 6.0), (112.0, 84.0), 0.95, Cel::Pyszczek));
                         }
                         // Zadziera głowę, łapie i chrupie.
                         self.seans.glowa.1 = -5.0 * faza(0.6, 0.9, t) * (1.0 - faza(1.35, 1.5, t));
@@ -432,6 +489,7 @@ impl Silnik {
                         self.uklad = Uklad::default();
                         dojdz(&mut self.poza.siega.0, 0.0, 14.0, dt);
                         dojdz(&mut self.poza.siega.1, 0.0, 14.0, dt);
+                        dojdz(&mut self.poza.schyla, 0.0, 14.0, dt);
                         c.radosc = (t > 0.9) as u8 as f32;
                         c.patrz = (0.0, 0.1);
                         if t >= 0.4 && t - dt < 0.4 && self.seans.od_zerkniecia > 150.0 {
@@ -462,10 +520,10 @@ impl Silnik {
                 }
                 if f.gest != Gest::Nic && t > dl {
                     if matches!(f.gest, Gest::Kes | Gest::Rzut) {
-                        f.pelny -= if f.gest == Gest::Kes { 0.075 } else { 0.02 };
+                        f.pelny -= if f.gest == Gest::Kes { 0.1 } else { 0.03 };
                     }
                     f.gest = Gest::Nic;
-                    f.do_gestu = los(0.4, 2.8);
+                    f.do_gestu = los(0.8, 3.0);
                 }
                 if stop && f.gest == Gest::Nic {
                     (f.etap, f.t) = (Etap::Czeka, 0.0);
@@ -659,6 +717,7 @@ impl Silnik {
         if self.stan != Stan::Oglada {
             dojdz(&mut z.siega.0, 0.0, 14.0, dt);
             dojdz(&mut z.siega.1, 0.0, 14.0, dt);
+            dojdz(&mut z.schyla, 0.0, 14.0, dt);
         }
         // Poza tańcem też kiwa się do muzyki.
         if s.sila > 0.01 && !matches!(self.stan, Stan::Tanczy(_)) {
@@ -681,33 +740,48 @@ impl Silnik {
         (self.seans.odwrot * PI).cos().abs().max(0.35)
     }
 
+    pub(super) fn os_kubelka(&self) -> f32 {
+        OS + self.seans.film.as_ref().map_or(1.0, |f| f.strona) * (tyl::KUBEK_X + 2.0 - OS)
+    }
     pub(super) fn rysuj_seans(&self, p: &mut Plotno, przed: bool) {
         let Some(f) = &self.seans.film else { return };
-        // W powietrzu jest przed zwierzakiem, a na ziemi stoi obok, za łapką.
-        if przed == (f.etap == Etap::Kubelek) {
-            p.grupa(|p| {
-                // Pojawia się nad głową, kołysze i spływa łukiem na ziemię.
-                let t = if f.etap == Etap::Kubelek { f.t } else { 9.0 };
-                let k = ((t - 0.35) / (KUBELEK - 0.35)).clamp(0.0, 1.0);
-                let spada = k * k * (1.6 - 0.6 * k);
-                p.przesun(NAD_GLOWA.0 * (1.0 - faza(0.0, 1.0, k)), NAD_GLOWA.1 * (1.0 - spada));
-                let po = t - KUBELEK;
-                let ugina = if po > 0.0 { 0.16 * (-9.0 * po).exp() * (po * 24.0).cos() } else { 0.0 };
-                p.skaluj(1.0 + ugina, 1.0 - ugina, 180.0, 209.0);
-                p.obroc((t * 6.0).sin() * 9.0 * (1.0 - k), 180.0, 185.0);
-                let w = f.kubek * if t < 0.3 { faza(0.0, 0.2, t) * (1.0 + 0.2 * (t / 0.3 * PI).sin()) } else { 1.0 };
-                p.skaluj(w, w, 180.0, if t < 1.0 { 185.0 } else { 209.0 });
-                tyl::kubelek(p, f.pelny);
-            });
-        }
-        for l in &f.loty {
-            // Spadające do pyszczka znika za głową, reszta leci z przodu.
-            let za = l.do_pyszczka && l.t > l.czas * 0.5;
-            if za != przed {
-                let (x, y) = l.gdzie();
-                tyl::ziarno(p, x, y, 6.2 * faza(0.0, 0.12, l.t), l.obrot + l.t * 5.0);
+        p.grupa(|p| {
+            p.skaluj(f.strona, 1.0, OS, 0.0);
+            // Wnętrze jest za zwierzakiem, ścianka przed nim: łapka, pyszczek i ziarna trafiają do środka.
+            if !przed {
+                self.kubelek(p, f, |p| tyl::kubelek_wnetrze(p, f.pelny));
             }
-        }
+            for l in &f.loty {
+                // Spadające do pyszczka znika za głową, reszta leci z przodu.
+                let za = l.cel == Cel::Pyszczek && l.t > l.czas * 0.5;
+                if za != przed {
+                    let (x, y) = l.gdzie();
+                    // Pyknięcie: rośnie trochę ponad miarę i wraca.
+                    let k = if l.cel == Cel::Kubelek { ((l.t + WISI) / WISI).clamp(0.0, 1.0) } else { 1.0 };
+                    tyl::ziarno(p, x, y, 6.8 * k * (1.0 + 0.5 * (k * PI).sin()), l.obrot + l.t.max(0.0) * 6.0);
+                }
+            }
+            if przed {
+                self.kubelek(p, f, tyl::kubelek_przod);
+            }
+        });
+    }
+    /// Układ kubełka: pojawia się w powietrzu, kołysze, spada prosto na ziemię i się ugina.
+    fn kubelek(&self, p: &mut Plotno, f: &Film, rysuj: impl Fn(&mut Plotno)) {
+        const X: f32 = tyl::KUBEK_X;
+        p.grupa(|p| {
+            let t = if f.etap == Etap::Kubelek { f.t } else { 9.0 };
+            let k = ((t - 0.45) / (KUBELEK - 0.45)).clamp(0.0, 1.0);
+            let po = t - KUBELEK;
+            let odbicie = if po > 0.0 { 7.0 * (po / 0.2 * PI).sin().max(0.0) * (po < 0.2) as u8 as f32 } else { 0.0 };
+            p.przesun(0.0, -WYSOKO * (1.0 - k * k) - odbicie);
+            let ugina = 0.035 * f.drga + if po > 0.0 { 0.17 * (-9.0 * po).exp() * (po * 24.0).cos() } else { 0.0 };
+            p.skaluj(1.0 + ugina, 1.0 - ugina, X, 209.0);
+            p.obroc((t * 7.0).sin() * 8.0 * (1.0 - k), X, 185.0);
+            let w = f.kubek * if t < 0.3 { faza(0.0, 0.2, t) * (1.0 + 0.2 * (t / 0.3 * PI).sin()) } else { 1.0 };
+            p.skaluj(w, w, X, if t < 1.0 { 185.0 } else { 209.0 });
+            rysuj(p);
+        });
     }
     pub(super) fn cien_kubelka(&self) -> f32 {
         self.seans.film.as_ref().map_or(0.0, |f| if f.etap == Etap::Kubelek { faza(0.6, KUBELEK, f.t) } else { f.kubek.max(0.0) })
@@ -740,6 +814,34 @@ mod testy {
         assert!(z.stan == Stan::Oglada && z.poza.tyl < 0.5);
         przez(&mut z, &mut sw, 9.0, (0.0, 0.0));
         assert!(z.stan != Stan::Oglada && z.seans.film.is_none());
+    }
+    /// Popcorn spada obok głowy, a łapka sięga po niego co kilka, najwyżej kilkanaście sekund.
+    #[test]
+    fn popcorn_spada_obok_a_lapka_po_niego_siega() {
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        z.seans.gra = gra(Co::Film, "Film");
+        let (mut kesy, mut przerwa, mut najdluzsza, mut w_gorze, mut spadlo) = (0, 0.0f32, 0.0f32, false, 0);
+        for i in 0..150 * 60 {
+            przez(&mut z, &mut sw, 1.0 / 60.0, (0.0, 0.0));
+            let Some(f) = &z.seans.film else { continue };
+            assert_eq!(f.strona, -1.0);
+            for l in f.loty.iter().filter(|l| l.cel == Cel::Kubelek) {
+                assert!((l.gdzie().0 - tyl::KUBEK_X).abs() < 20.0);
+                spadlo += 1;
+            }
+            let siega = z.poza.siega.1 > 0.5;
+            kesy += (siega && !w_gorze) as u32;
+            przerwa = if siega { 0.0 } else { przerwa + 1.0 / 60.0 };
+            if i > 15 * 60 {
+                najdluzsza = najdluzsza.max(przerwa);
+            }
+            w_gorze = siega;
+        }
+        assert!(spadlo > 100 && (9..=26).contains(&kesy) && najdluzsza < 20.0, "{spadlo} {kesy} {najdluzsza}");
+        // Przy lewym brzegu ekranu kubełek by się nie zmieścił, więc staje z prawej.
+        z.x = -1920.0 + 60.0 * z.s;
+        z.siadaj_do_filmu();
+        assert_eq!(z.seans.film.as_ref().unwrap().strona, 1.0);
     }
     #[test]
     fn tanczy_w_rytm_i_nuci() {

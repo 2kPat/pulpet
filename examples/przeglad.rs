@@ -7,7 +7,7 @@
 //!     kratka na ziemi co 40 px stoi w miejscu, więc widać, czy łapki się ślizgają. Na wyjściu położenie w każdej klatce.
 //!     akcje: idzie biegnie siada spi sztuczka inna odruch glaskany upuszczony je pije zabawka0 zabawka1 kursor balwan kula odsniez smutny zly film muzyka (120/min)
 use tiny_skia::{Paint, Pixmap, PixmapPaint, Rect, Transform};
-use zwierzak::{gatunki, plotno::*, silnik::*, szkielet::*, tyl::kubelek, ubranka::*, ustawienia::Ustawienia};
+use zwierzak::{gatunki, plotno::*, silnik::*, szkielet::*, tyl::{kubelek_przod, kubelek_wnetrze}, ubranka::*, ustawienia::Ustawienia};
 
 struct Atrapa {
     kursor: P,
@@ -73,10 +73,7 @@ fn tyl(plik: &str, id: &str) {
     ark.fill(kolor(0xD6E7F3, 1.0));
     for (n, z) in pozy.iter().enumerate() {
         let pm = obraz(bok as f32 / 240.0, |p| {
-            if z.tyl > 0.5 && n < 6 {
-                kubelek(p, 1.0);
-            }
-            rysuj(p, g.postac, z);
+            z_kubelkiem(p, g.postac, z, z.tyl > 0.5 && n < 6);
         });
         ark.draw_pixmap((n as u32 % 6 * bok) as i32, (n as u32 / 6 * bok) as i32, pm.as_ref(), &PixmapPaint::default(), Transform::identity(), None);
     }
@@ -94,10 +91,7 @@ fn odmiany(plik: &str, id: &str) {
         let b = Poza { czas: 0.4, siad: 1.0, ..Default::default() };
         for (i, z) in [b, Poza { tyl: 1.0, ..b }, Poza { tyl: 1.0, siega: (0.9, 0.0), pysk: 0.5, ..b }].iter().enumerate() {
             let pm = obraz(bok as f32 / 240.0, |p| {
-                if z.tyl > 0.5 {
-                    kubelek(p, 1.0);
-                }
-                rysuj(p, *k, z);
+                z_kubelkiem(p, *k, z, z.tyl > 0.5);
             });
             ark.draw_pixmap((n as u32 * bok) as i32, (i as u32 * bok) as i32, pm.as_ref(), &PixmapPaint::default(), Transform::identity(), None);
         }
@@ -123,7 +117,19 @@ fn taniec(plik: &str, id: &str) {
     ark.save_png(plik).unwrap();
 }
 
-/// Wszystkie gatunki na jednym arkuszu: od tyłu z popcornem, sięga, a obok w słuchawkach.
+/// Zwierzak między wnętrzem kubełka a jego przednią ścianką, jak w silniku.
+fn z_kubelkiem(p: &mut Plotno, k: &dyn Postac, z: &Poza, jest: bool) {
+    let z = &if k.je_popcorn() == zwierzak::tyl::Je::Pysk { Poza { schyla: z.schyla.max(z.siega.0 * (1.0 - z.siega.1)), siega: (0.0, 0.0), ..*z } } else { *z };
+    if jest {
+        kubelek_wnetrze(p, 1.0);
+    }
+    rysuj(p, k, z);
+    if jest {
+        kubelek_przod(p);
+    }
+}
+
+/// Wszystkie gatunki na jednym arkuszu: sięga łapką, niesie ziarno, schyla się pyszczkiem.
 fn wszystkie(plik: &str) {
     let bok = 150u32;
     let g: Vec<_> = gatunki::gotowe().collect();
@@ -131,12 +137,10 @@ fn wszystkie(plik: &str) {
     ark.fill(kolor(0xD6E7F3, 1.0));
     for (n, g) in g.iter().enumerate() {
         let b = Poza { czas: 0.4, siad: 1.0, ..Default::default() };
-        for (i, z) in [Poza { tyl: 1.0, ..b }, Poza { tyl: 1.0, siega: (0.9, 0.0), pysk: 0.5, ..b }, Poza { sluchawki: 1.0, siad: 0.0, ..b }].iter().enumerate() {
+        let b = Poza { tyl: 1.0, ..b };
+        for (i, z) in [Poza { siega: (1.0, 0.0), ..b }, Poza { siega: (1.0, 0.5), ..b }, Poza { schyla: 0.95, ..b }].iter().enumerate() {
             let pm = obraz(bok as f32 / 240.0, |p| {
-                if z.tyl > 0.5 {
-                    kubelek(p, 1.0);
-                }
-                rysuj(p, g.postac, z);
+                z_kubelkiem(p, g.postac, z, true);
             });
             ark.draw_pixmap((n as u32 % 4 * 3 + i as u32) as i32 * bok as i32, (n as u32 / 4 * bok) as i32, pm.as_ref(), &PixmapPaint::default(), Transform::identity(), None);
         }

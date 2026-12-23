@@ -193,7 +193,7 @@ impl Postac for Zwierzak {
     fn tyl_uklad_glowy(&self, z: &Poza) -> Uklad {
         let u = self.uklad_glowy(z);
         // Do kubełka schyla całą szyję.
-        Uklad { dx: u.dx * 0.3, lot: u.lot * (1.0 - 0.6 * z.siega.0), ..u }
+        Uklad { dx: u.dx * 0.3, lot: u.lot * (1.0 - 0.6 * z.schyla), ..u }
     }
     fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
         if self.rodzaj == Rex {
@@ -465,7 +465,7 @@ impl Zwierzak {
             (x * c - y * s, x * s + y * c)
         };
         // Podstawa głowy w układzie pleców: te same obroty co w `tyl::rysuj`.
-        let (g, u, s) = (crate::tyl::srodek_glowy(self, z), self.tyl_uklad_glowy(z), z.siega.0);
+        let (g, u, s) = (crate::tyl::srodek_glowy(z), self.tyl_uklad_glowy(z), z.schyla);
         let v = obr((u.dx, -26.0 - u.lot), 27.0 * s + z.glowa.2);
         let v = obr((g.0 + z.glowa.0 + v.0 - 110.0, g.1 + z.glowa.1 + 40.0 + v.1 - 205.0), -8.0 * s);
         let (c, h) = ((110.0, 131.0), (110.0 + v.0, 205.0 + v.1));

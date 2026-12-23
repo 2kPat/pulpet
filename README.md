@@ -6,7 +6,7 @@ Mały zwierzak, który mieszka na ekranie komputera z Windows. Chodzi po pulpici
 
 - **49 gatunków i 215 odmian:** od pieska (także pudla) i kota po aksolotla, pandę czerwoną i jednorożca. Każdy ma własny domek, ulubione jedzenie, picie, zabawki, sztuczkę, odruch i charakter.
 - **Zabawy:** chowany, trzy kubki, prezenty, piłka, laser, śnieżki, lepienie bałwana i walka o kursor.
-- **Film i muzyka razem:** gdy leci YouTube, film albo stream na Discordzie, siada przodem do ekranu i je popcorn, który spada z nieba. Gdy gra piosenka, zakłada słuchawki i tańczy w jej rytmie, każdy gatunek po swojemu, a w dymku pokazuje tytuł i własne przyśpiewki.
+- **Film i muzyka razem:** gdy leci YouTube, film albo stream na Discordzie, siada przodem do ekranu, obok spada kubełek, wpada do niego popcorn, a on co chwilę sięga po niego łapką (słoń trąbą, żaba językiem). Gdy gra piosenka, zakłada słuchawki i tańczy w jej rytmie, każdy gatunek po swojemu, a w dymku pokazuje tytuł i własne przyśpiewki.
 - **Ubranka:** 27 rzeczy w kilku kolorach, a gotowy strój zapiszesz jako naklejkę PNG.
 - **Pomoc:** minutnik, przypomnienia o wodzie, oczach i ruchu, stan komputera.
 - **Spokój:** jedna opcja wycisza wszystko, a na czas filmu albo gry na pełnym ekranie zwierzak sam znika (da się to przełączyć).

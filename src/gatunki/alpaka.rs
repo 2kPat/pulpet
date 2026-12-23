@@ -218,7 +218,10 @@ impl Postac for Zwierzak {
     fn tyl_uklad_glowy(&self, z: &Poza) -> Uklad {
         let u = self.uklad_glowy(z);
         // Do kubełka schyla całą szyję.
-        Uklad { dx: 0.0, lot: u.lot * (1.0 - 0.7 * z.siega.0), ..u }
+        Uklad { dx: 0.0, lot: u.lot * (1.0 - 0.7 * z.schyla), ..u }
+    }
+    fn je_popcorn(&self) -> crate::tyl::Je {
+        crate::tyl::Je::Pysk
     }
     fn tyl_grzbiet(&self, p: &mut Plotno, z: &Poza) {
         p.przesun(110.0, 0.0);

@@ -254,9 +254,9 @@ impl Postac for Zwierzak {
             }
         }
         // Mocny cień głowy na karku idzie za nią do kubełka i odcina ją od tułowia.
-        let (x, y) = crate::tyl::srodek_glowy(self, z);
-        p.obroc(-8.0 * z.siega.0, 110.0, 205.0);
-        p.elipsa(x - 3.0 * z.siega.0, y + 14.0, 57.0, 45.0, alfa(ciemniej(self.futro, 0.6), 0.4));
+        let (x, y) = crate::tyl::srodek_glowy(z);
+        p.obroc(-8.0 * z.schyla, 110.0, 205.0);
+        p.elipsa(x - 3.0 * z.schyla, y + 14.0, 57.0, 45.0, alfa(ciemniej(self.futro, 0.6), 0.4));
     }
     fn tyl_grzbiet(&self, p: &mut Plotno, z: &Poza) {
         if self.skora == Skora::Wlosy && !z.stroj.kurtka && !z.stroj.spodenki {
