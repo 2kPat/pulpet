@@ -687,7 +687,7 @@ impl App {
             self.zapisz_pamiec();
         }
         self.z.zima = self.z.ust.snieg && matches!(unsafe { GetLocalTime() }.wMonth, 12 | 1 | 2);
-        self.pelny_ekran = self.z.ust.chowaj_pelny_ekran
+        self.pelny_ekran = !self.z.ust.na_pelnym_ekranie
             && unsafe { SHQueryUserNotificationState() }.is_ok_and(|s| s == QUNS_RUNNING_D3D_FULL_SCREEN || s == QUNS_PRESENTATION_MODE || s == QUNS_BUSY);
         if self.pelny_ekran {
             self.z.przestan();
@@ -828,7 +828,7 @@ impl App {
                 hIcon: ikona,
                 ..Default::default()
             };
-            let nazwa: Vec<u16> = self.z.g.nazwa.encode_utf16().take(60).collect();
+            let nazwa: Vec<u16> = format!("PulPet: {}", self.z.g.nazwa).encode_utf16().take(60).collect();
             let mut tip = [0u16; 128];
             tip[..nazwa.len()].copy_from_slice(&nazwa);
             n.szTip = tip;
@@ -1082,7 +1082,7 @@ fn menu(h: HWND) {
             ("Mówi ciekawostki", |u| &mut u.ciekawostki),
             ("Opowiada żarty", |u| &mut u.zarty),
             ("Chodzi po całym ekranie", |u| &mut u.caly_ekran),
-            ("Chowa się przy pełnym ekranie", |u| &mut u.chowaj_pelny_ekran),
+            ("Pokazuje się na pełnym ekranie", |u| &mut u.na_pelnym_ekranie),
             ("Pilnuje dysku, baterii i pamięci", |u| &mut u.czuwa),
         ];
         for (nazwa, pole) in opcje {

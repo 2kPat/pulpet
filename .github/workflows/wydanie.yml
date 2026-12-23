@@ -34,21 +34,21 @@ jobs:
       - run: cargo build --locked --profile wydanie --bin zwierzak
       - name: Plik i jego skrót
         run: |
-          Copy-Item target/wydanie/zwierzak.exe Zwierzak.exe
-          $wersja = (./Zwierzak.exe --wersja | Out-String).Trim()
+          Copy-Item target/wydanie/zwierzak.exe PulPet.exe
+          $wersja = (./PulPet.exe --wersja | Out-String).Trim()
           if (-not $wersja) { throw "Program się nie uruchamia" }
-          if (Select-String -Path Zwierzak.exe -Pattern 'VCRUNTIME140' -Quiet) { throw "Program wymaga Visual C++" }
-          $skrot = (Get-FileHash Zwierzak.exe -Algorithm SHA256).Hash.ToLower()
-          "$skrot  Zwierzak.exe" | Set-Content Zwierzak.exe.sha256 -Encoding ascii
-          "Wersja $wersja, $((Get-Item Zwierzak.exe).Length) bajtów, SHA-256 $skrot" | Tee-Object -Append $env:GITHUB_STEP_SUMMARY
+          if (Select-String -Path PulPet.exe -Pattern 'VCRUNTIME140' -Quiet) { throw "Program wymaga Visual C++" }
+          $skrot = (Get-FileHash PulPet.exe -Algorithm SHA256).Hash.ToLower()
+          "$skrot  PulPet.exe" | Set-Content PulPet.exe.sha256 -Encoding ascii
+          "Wersja $wersja, $((Get-Item PulPet.exe).Length) bajtów, SHA-256 $skrot" | Tee-Object -Append $env:GITHUB_STEP_SUMMARY
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          name: Zwierzak
+          name: PulPet
           path: |
-            Zwierzak.exe
-            Zwierzak.exe.sha256
+            PulPet.exe
+            PulPet.exe.sha256
       - name: Wydanie
         if: github.ref_type == 'tag'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create $env:GITHUB_REF_NAME Zwierzak.exe Zwierzak.exe.sha256 --repo $env:GITHUB_REPOSITORY --verify-tag --title "Zwierzak $env:GITHUB_REF_NAME" --generate-notes
+        run: gh release create $env:GITHUB_REF_NAME PulPet.exe PulPet.exe.sha256 --repo $env:GITHUB_REPOSITORY --verify-tag --title "PulPet $env:GITHUB_REF_NAME" --generate-notes

@@ -9,7 +9,7 @@ use windows::{
 };
 
 const KLUCZ: PCWSTR = w!(r"Software\Microsoft\Windows\CurrentVersion\Run");
-const NAZWA: PCWSTR = w!("Zwierzak");
+const NAZWA: PCWSTR = w!("PulPet");
 
 /// Program uruchomiony z wnętrza innej aplikacji ze Sklepu widzi tylko jej prywatną kopię rejestru.
 pub fn mozliwy() -> bool {

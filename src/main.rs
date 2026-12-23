@@ -11,7 +11,7 @@ fn main() {
         println!("{}", aktualizacje::WERSJA);
     } else if jest("--zwierzak") {
         if let Err(e) = okna::uruchom(jest("--przejmij")) {
-            eprintln!("Zwierzak nie wystartował: {e}");
+            eprintln!("PulPet nie wystartował: {e}");
         }
     } else {
         if !jest("--okno") && !okna::dziala() {
