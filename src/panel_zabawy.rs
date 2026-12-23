@@ -1,4 +1,4 @@
-//! Zakładka „Zabawy” i serduszka przyjaźni w nagłówku. Moduł jest częścią `panel.rs` (widzi jego prywatne pola).
+//! Zakładka „Zabawy” i serduszka przyjaźni. Moduł jest częścią `panel.rs` (widzi jego prywatne pola).
 use super::*;
 use crate::silnik::zabawy::{self, CHOINKA, CHOWANY, KUBKI, PREZENT, Przyjazn};
 use std::collections::BTreeMap;
@@ -27,7 +27,9 @@ impl Okno {
         let (p, ctx, ppp) = (self.przyjazn(), ui.ctx().clone(), ui.pixels_per_point());
         let px = (bok * ppp).round() as u32;
         let mut tex = |kolor: u32| self.tekstura(&ctx, ("serce", kolor, px), 0, px, || obrazek(px, 22.0, 0.0, |p| serce(p, 11.0, 11.0, 9.5, kolor)));
-        let (pelne, puste) = (tex(0xF25353), tex(0x2A5A4E));
+        // Puste mają kolor przycisków, więc widać je i na białym, i na niebieskim.
+        let [r, g, b, _] = ui.visuals().extreme_bg_color.to_array();
+        let (pelne, puste) = (tex(0xF25353), tex(u32::from_be_bytes([0, r, g, b])));
         let krok = bok * 1.12;
         for i in 0..10 {
             let r = Rect::from_min_size(lg + vec2(i as f32 * krok, 0.0), Vec2::splat(bok));
@@ -46,8 +48,8 @@ impl Okno {
     }
 
     pub(super) fn karta_zabawy(&mut self, ui: &mut Ui, wys: f32) {
-        const ODSTEP: f32 = 26.0;
-        const PODPIS: f32 = 76.0;
+        const ODSTEP: f32 = 20.0;
+        const PODPIS: f32 = 92.0;
         let ctx = ui.ctx().clone();
         let (t, ppp, lg, szer) = (ctx.time(), ctx.pixels_per_point(), ui.cursor().min, ui.available_width());
         let g = wybrany(&self.u);
@@ -62,14 +64,14 @@ impl Okno {
         let kol = if lista.len() == 4 { 2 } else { 3 };
         let rzedy = lista.len().div_ceil(kol) as f32;
         let kom = vec2((szer - ODSTEP * (kol - 1) as f32) / kol as f32, ((wys - 104.0) / rzedy - PODPIS).clamp(120.0, 220.0).floor());
-        let bok = (kom.y * 0.94 / 4.0).round() * 4.0;
+        let bok = ((kom.y * 0.94).min(kom.x * 0.9) / 4.0).round() * 4.0;
         let px = (bok * ppp).round() as u32;
-        let dziala = self.dziala;
         let mut wybrana = None;
-        ui.add_enabled_ui(dziala, |ui| {
+        {
             for (i, (nr, nazwa, opis)) in lista.iter().enumerate() {
                 let pole = Rect::from_min_size(lg + vec2((i % kol) as f32 * (kom.x + ODSTEP), (i / kol) as f32 * (kom.y + PODPIS)), kom);
-                let r = miniatura(ui, Id::unique(("zabawa", *nr)), pole, nazwa, false, Role::Button, |ui, nad, skok| {
+                ui.painter().rect_filled(pole.with_max_y(pole.bottom() + 32.0), ROG + 2.0, BIALY);
+                let r = miniatura(ui, Id::unique(("zabawa", *nr)), pole, nazwa, 32.0, false, Role::Button, |ui, nad, skok| {
                     if *nr == CHOWANY {
                         return self.zza_okna(ui, pole, nad);
                     }
@@ -81,15 +83,17 @@ impl Okno {
                     });
                     postaw(ui, &tex, Rect::from_center_size(pole.center(), Vec2::splat(bok)), skok);
                 });
-                let opis = napis(ui, opis, 14.0, false, CICHY, pole.width());
-                ui.painter().galley(pole.left_bottom() + vec2(0.0, 30.0), opis, CICHY);
+                let opis = napis(ui, opis, 14.0, false, CICHY, pole.width() - 8.0);
+                ui.painter().galley(pole.left_bottom() + vec2(4.0, 40.0), opis, CICHY);
                 if r.clicked() {
                     wybrana = Some(*nr);
                 }
             }
-        });
-        if let Some(nr) = wybrana {
-            self.kaz(t, (Polecenie::Zabawa, nr));
+        }
+        match wybrana {
+            Some(nr) if self.dziala => self.kaz(t, (Polecenie::Zabawa, nr)),
+            Some(_) => self.powiedz(t, "Najpierw wypuść zwierzaka na ekran.".into()),
+            None => {}
         }
         ui.allocate_space(vec2(szer, rzedy * (kom.y + PODPIS)));
         ui.add_space(6.0);
@@ -101,7 +105,7 @@ impl Okno {
                 0 => "Najwyższy poziom. Lepszych przyjaciół nie ma.".into(),
                 n => format!("Poziom {}, do następnego brakuje punktów: {n}.", p.poziom()),
             };
-            ui.label(egui::RichText::new(poziom).size(15.5).color(KREM));
+            ui.label(egui::RichText::new(poziom).size(15.5).color(TUSZ));
             ui.add_space(3.0);
             ui.label(egui::RichText::new("Punkty daje głaskanie, karmienie i zabawa. Nigdy nie przepadają, a każdy gatunek ma swoje.").size(14.0).color(CICHY));
         });
@@ -120,10 +124,10 @@ impl Okno {
         let widac = pole.with_max_y(krawedz).intersect(ui.clip_rect());
         ui.painter().with_clip_rect(widac).image(tex.id(), plotno_na(pole.center().x, stopy, bok), Rect::from_min_max(Pos2::ZERO, pos2(1.0, 1.0)), Color32::WHITE);
         let okno = Rect::from_min_max(pos2(pole.left() + pole.width() * 0.14, krawedz), pos2(pole.right() - pole.width() * 0.14, pole.bottom()));
-        ui.painter().rect_filled(okno, 0.0, Color32::from_rgb(0xE9, 0xE2, 0xD2));
-        ui.painter().rect_filled(okno.with_max_y(krawedz + 16.0), 0.0, Color32::from_rgb(0xC3, 0xC4, 0xB4));
+        ui.painter().rect_filled(okno, 0.0, TLO);
+        ui.painter().rect_filled(okno.with_max_y(krawedz + 16.0), 0.0, NIEBO);
         for i in 0..3 {
-            ui.painter().circle_filled(pos2(okno.right() - 10.0 - 11.0 * i as f32, krawedz + 8.0), 2.6, POLE);
+            ui.painter().circle_filled(pos2(okno.right() - 10.0 - 11.0 * i as f32, krawedz + 8.0), 2.6, BIALY);
         }
     }
 }

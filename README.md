@@ -1,4 +1,4 @@
-# Zwierzak na pulpicie
+# PulPet, zwierzak na pulpicie
 
 Mały zwierzak, który mieszka na ekranie komputera z Windows. Chodzi po pulpicie i oknach, bawi się, śpi w domku, mówi ciekawostki i żarty po polsku, a zimą lepi bałwana. Można go głaskać, karmić, ubierać i rzucać mu śnieżki.
 
@@ -8,7 +8,7 @@ Mały zwierzak, który mieszka na ekranie komputera z Windows. Chodzi po pulpici
 - **Zabawy:** chowany, trzy kubki, prezenty, piłka, laser, śnieżki, lepienie bałwana i walka o kursor.
 - **Ubranka:** 27 rzeczy w kilku kolorach, a gotowy strój zapiszesz jako naklejkę PNG.
 - **Pomoc:** minutnik, przypomnienia o wodzie, oczach i ruchu, stan komputera.
-- **Spokój:** jedna opcja wycisza wszystko, a przy grze na pełnym ekranie zwierzak sam się chowa.
+- **Spokój:** jedna opcja wycisza wszystko, a na czas filmu albo gry na pełnym ekranie zwierzak sam znika (da się to przełączyć).
 
 ![Ubranka](zrzuty/ubranka.png)
 
@@ -16,8 +16,8 @@ Mały zwierzak, który mieszka na ekranie komputera z Windows. Chodzi po pulpici
 
 ## Jak uruchomić
 
-1. Pobierz **Zwierzak.exe** z [najnowszego wydania](../../releases/latest).
-2. Przenieś plik do własnego folderu, np. `Dokumenty\Zwierzak`. Obok programu powstanie folder `Zwierzak-dane` z ustawieniami.
+1. Pobierz **PulPet.exe** z [najnowszego wydania](../../releases/latest).
+2. Przenieś plik do własnego folderu, np. `Dokumenty\PulPet`. Obok programu powstanie folder `PulPet-dane` z ustawieniami.
 3. Otwórz plik dwuklikiem. Zwierzak wyjdzie na ekran, a obok otworzy się okno z wyborem gatunku, ubranek i zachowania.
 
 Prawy przycisk myszy na zwierzaku pokazuje, co umie. Nie trzeba niczego instalować ani mieć uprawnień administratora. Program powstaje i jest sprawdzany na Windows 11 (64-bit).
@@ -31,17 +31,17 @@ Jeśli plik pochodzi z tej strony i masz zaufanie do osoby, która go poleciła:
 Można też sprawdzić, czy plik jest dokładnie tym z wydania. W PowerShellu:
 
 ```powershell
-Get-FileHash .\Zwierzak.exe
+Get-FileHash .\PulPet.exe
 ```
 
-Wynik powinien być taki sam jak w pliku `Zwierzak.exe.sha256` przy wydaniu (wielkość liter nie ma znaczenia).
+Wynik powinien być taki sam jak w pliku `PulPet.exe.sha256` przy wydaniu (wielkość liter nie ma znaczenia).
 
 Gdy w Windows działa Inteligentna kontrola aplikacji (Smart App Control), może zablokować program bez możliwości obejścia. Nie warto jej wyłączać dla zwierzaka.
 
 ## Co program robi na komputerze
 
 - Dla zabawy łapie kursor, przesuwa albo zwija okna i przestawia ikony na pulpicie. Każdą psotę można wyłączyć: okno zwierzaka → **Zachowanie** → **Psoci**. Ikony wracają na miejsce przyciskiem **Odłóż na miejsce**.
-- Ustawienia i pamięć zwierzaka zostają w folderze `Zwierzak-dane` obok programu.
+- Ustawienia i pamięć zwierzaka zostają w folderze `PulPet-dane` obok programu.
 - Z internetem łączy się tylko po to, żeby sprawdzić i pobrać nową wersję z GitHuba. Nie wysyła żadnych danych o tobie ani o komputerze; GitHub widzi adres IP, jak przy zwykłym wejściu na stronę.
 
 ## Aktualizacje
@@ -52,14 +52,14 @@ Wyłączenie: okno zwierzaka → **Zachowanie** → **Program** → **Aktualizuj
 
 ## Start razem z Windowsem
 
-Włącza i wyłącza go przełącznik **Uruchamiaj z Windowsem** w pierwszej karcie okna. To samo można zrobić w Windows: Ustawienia → Aplikacje → Autostart.
+Włącza i wyłącza go przełącznik **Uruchamiaj z Windowsem** w oknie zwierzaka → **Zachowanie** → **Program**. To samo można zrobić w Windows: Ustawienia → Aplikacje → Autostart.
 
 ## Jak usunąć
 
 1. Jeśli zwierzak przestawiał ikony: prawy przycisk na nim → **Okna i ikony** → **Odłóż ikony na miejsce**.
 2. Wyłącz **Uruchamiaj z Windowsem**.
 3. Prawy przycisk na zwierzaku → **Zakończ** i zamknij okno ustawień.
-4. Usuń `Zwierzak.exe` i folder `Zwierzak-dane`.
+4. Usuń `PulPet.exe` i folder `PulPet-dane`.
 
 Program nie zostawia niczego więcej.
 
@@ -75,8 +75,8 @@ Program powstaje w `target\release\zwierzak.exe`. Dźwięki powstały w ElevenLa
 
 ## In English
 
-A small desktop pet for Windows 11 (64-bit). It walks around your screen and windows, plays, sleeps and talks (in Polish only).
+PulPet is a small desktop pet for Windows 11 (64-bit). It walks around your screen and windows, plays, sleeps and talks (in Polish only).
 
-Download **Zwierzak.exe** from the [latest release](../../releases/latest), put it in its own folder and run it. No installer, no admin rights. The program is not code-signed, so SmartScreen may warn you: choose *More info → Run anyway* only if you got the file from this page and trust it. You can compare its SHA-256 with `Zwierzak.exe.sha256`.
+Download **PulPet.exe** from the [latest release](../../releases/latest), put it in its own folder and run it. No installer, no admin rights. The program is not code-signed, so SmartScreen may warn you: choose *More info → Run anyway* only if you got the file from this page and trust it. You can compare its SHA-256 with `PulPet.exe.sha256`.
 
-It checks GitHub once a day for a new version and updates itself. To turn that off, open the pet's window → **Zachowanie** → **Program** → **Aktualizuj automatycznie**. To turn off autostart, use **Uruchamiaj z Windowsem** on the first tab. To remove it, turn off autostart, right-click the pet → **Zakończ**, then delete `Zwierzak.exe` and the `Zwierzak-dane` folder. No telemetry.
+It checks GitHub once a day for a new version and updates itself. To turn that off, open the pet's window → **Zachowanie** → **Program** → **Aktualizuj automatycznie**. To turn off autostart, use **Uruchamiaj z Windowsem** in the same place. To remove it, turn off autostart, right-click the pet → **Zakończ**, then delete `PulPet.exe` and the `PulPet-dane` folder. No telemetry.

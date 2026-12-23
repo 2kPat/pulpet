@@ -19,13 +19,13 @@ use windows::{
 
 /// Repozytorium z wydaniami; puste = aktualizacje wyłączone.
 const WLASCICIEL: &str = "2kPat";
-const REPOZYTORIUM: &str = "zwierzak-na-pulpicie";
+const REPOZYTORIUM: &str = "pulpet";
 /// Nazwa programu w każdym wydaniu.
-const PLIK: &str = "Zwierzak.exe";
+const PLIK: &str = "PulPet.exe";
 pub const WERSJA: &str = env!("CARGO_PKG_VERSION");
 
-const NOWY: &str = "Zwierzak-nowy.exe";
-const STARY: &str = "Zwierzak-stary.exe";
+const NOWY: &str = "PulPet-nowy.exe";
+const STARY: &str = "PulPet-stary.exe";
 /// Więcej niż to nie jest naszym programem.
 const LIMIT: usize = 200 << 20;
 
@@ -221,7 +221,7 @@ fn pobierz(adres: &str, limit: usize) -> Result<Vec<u8>, String> {
     let (serwer, sciezka) = reszta.split_at(reszta.find('/').unwrap_or(reszta.len()));
     let serwer = HSTRING::from(serwer.split(':').next().unwrap_or_default());
     unsafe {
-        let sesja = Uchwyt(WinHttpOpen(w!("zwierzak-na-pulpicie"), WINHTTP_ACCESS_TYPE_AUTOMATIC_PROXY, PCWSTR::null(), PCWSTR::null(), 0));
+        let sesja = Uchwyt(WinHttpOpen(w!("PulPet"), WINHTTP_ACCESS_TYPE_AUTOMATIC_PROXY, PCWSTR::null(), PCWSTR::null(), 0));
         let _ = WinHttpSetTimeouts(sesja.0, 15_000, 15_000, 15_000, 30_000);
         let polaczenie = Uchwyt(WinHttpConnect(sesja.0, &serwer, port, 0));
         let z = Uchwyt(WinHttpOpenRequest(polaczenie.0, w!("GET"), &HSTRING::from(sciezka), PCWSTR::null(), PCWSTR::null(), std::ptr::null(), tls));
@@ -284,8 +284,8 @@ mod testy {
         let adres = format!("http://{}", s.local_addr().unwrap());
         let json = format!(
             r#"{{"tag_name":"{tag}","draft":false,"body":"Nowości","assets":[
-                {{"name":"Zwierzak.exe.sha256","size":1,"browser_download_url":"{adres}/x","digest":null}},
-                {{"name":"Zwierzak.exe","size":{},"browser_download_url":"{adres}/plik","digest":"sha256:{skrot}"}}]}}"#,
+                {{"name":"PulPet.exe.sha256","size":1,"browser_download_url":"{adres}/x","digest":null}},
+                {{"name":"PulPet.exe","size":{},"browser_download_url":"{adres}/plik","digest":"sha256:{skrot}"}}]}}"#,
             plik.len()
         );
         std::thread::spawn(move || {
@@ -306,7 +306,7 @@ mod testy {
         fs::create_dir_all(&f).unwrap();
         let nowy = program("nowy");
         let adres = serwer(tag, skrot_z_sieci.unwrap_or(&skrot(&nowy)), nowy, uciety);
-        let m = Miejsce { api: format!("{adres}/api"), pliki: format!("{adres}/plik"), exe: f.join("Zwierzak.exe"), dane: f.join("Zwierzak-dane") };
+        let m = Miejsce { api: format!("{adres}/api"), pliki: format!("{adres}/plik"), exe: f.join("PulPet.exe"), dane: f.join("PulPet-dane") };
         fs::write(&m.exe, program("stary")).unwrap();
         let wynik = zaktualizuj(&m, "1.0.0", if rusza { |_, w| w == "1.2.0" } else { |_, _| false }, |_| ());
         let zostalo = String::from_utf8_lossy(&fs::read(&m.exe).unwrap()[0x80..]).into_owned();

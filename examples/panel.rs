@@ -1,9 +1,9 @@
 //! Okno ustawień do prób.
 //!   panel                                  – zwykłe okno
 //!   panel zrzut plik.png [klucz=wartość …] – jedna klatka do PNG; okno otwiera się poza ekranem i nie zabiera klawiatury
-//! Klucze: karta=0..4, okno=860x600, imie=…, gatunek=…, stroj=1 (albo JSON), mysz=x,y, klik=x,y, czekaj=sekundy po kliknięciu,
+//! Klucze: karta=0..3, okno=860x600, imie=…, gatunek=…, stroj=1 (albo JSON), mysz=x,y, klik=x,y, czekaj=sekundy po kliknięciu,
 //! ekran=1 (udaje, że zwierzak jest na ekranie, i wypisuje polecenia), przyp=1 (przykładowe przypomnienia), punkty=… (przyjaźń),
-//! bezstartu=1 (autostart niedostępny).
+//! bezstartu=1 (autostart niedostępny), snieg=0 (jak latem).
 use eframe::egui::{self, Event, Modifiers, PointerButton, pos2};
 use std::sync::mpsc;
 use zwierzak::{
@@ -106,6 +106,7 @@ fn main() {
         okno.u.stroj = k("stroj").map_or(Stroj::default(), |s| serde_json::from_str(&s).unwrap_or(Stroj::PELNY));
         okno.u.przypomnienia = vec![];
         okno.stan.przyjazn.entry(okno.u.gatunek.clone()).or_default().punkty = k("punkty").map_or(0, |v| v.parse().unwrap());
+        okno.u.snieg = k("snieg").is_none();
         if k("bezstartu").is_some() {
             okno.autostart = None;
         }

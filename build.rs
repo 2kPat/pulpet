@@ -45,7 +45,7 @@ fn wersja() -> Vec<u8> {
     let nr = [l[0] << 16 | l[1], l[2] << 16];
     let stale = [0xFEEF04BD, 0x10000, nr[0], nr[1], nr[0], nr[1], 0x3F, 0, 0x40004, 1, 0, 0, 0];
     let stale: Vec<u8> = stale.iter().flat_map(|x: &u32| x.to_le_bytes()).collect();
-    let napisy = [("FileDescription", "Zwierzak na pulpicie"), ("FileVersion", &v), ("InternalName", "Zwierzak"), ("OriginalFilename", "Zwierzak.exe"), ("ProductName", "Zwierzak"), ("ProductVersion", &v)]
+    let napisy = [("FileDescription", "PulPet, zwierzak na pulpicie"), ("FileVersion", &v), ("InternalName", "PulPet"), ("OriginalFilename", "PulPet.exe"), ("ProductName", "PulPet"), ("ProductVersion", &v)]
         .map(|(k, t)| blok(k, 1, &utf16(t), &[]));
     let tablica = blok("041504B0", 1, &[], &napisy);
     let jezyk = blok("Translation", 0, &[0x15, 0x04, 0xB0, 0x04], &[]);

@@ -1,4 +1,4 @@
-//! Ustawienia zapisywane przez okno i czytane przez zwierzaka. Pliki leżą obok programu, w `Zwierzak-dane`.
+//! Ustawienia zapisywane przez okno i czytane przez zwierzaka. Pliki leżą obok programu, w `PulPet-dane`.
 use crate::szkielet::Stroj;
 use serde::{Deserialize, Serialize};
 use std::{fs, path::PathBuf};
@@ -23,7 +23,7 @@ pub struct Ustawienia {
     pub rusza_ikony: bool,
     /// false = trzyma się dolnej krawędzi ekranu.
     pub caly_ekran: bool,
-    pub chowaj_pelny_ekran: bool,
+    pub na_pelnym_ekranie: bool,
     pub domek: bool,
     /// Zimą: płatki na ekranie, bałwan przy domku i zabawy na śniegu.
     pub snieg: bool,
@@ -75,7 +75,7 @@ impl Default for Ustawienia {
             rusza_okna: true,
             rusza_ikony: true,
             caly_ekran: true,
-            chowaj_pelny_ekran: true,
+            na_pelnym_ekranie: false,
             domek: true,
             dzwieki: true,
             glosnosc: 40,
@@ -97,7 +97,7 @@ impl Default for Ustawienia {
 
 pub fn folder() -> PathBuf {
     let exe = std::env::current_exe().unwrap_or_default();
-    exe.parent().map(PathBuf::from).unwrap_or_default().join("Zwierzak-dane")
+    exe.parent().map(PathBuf::from).unwrap_or_default().join("PulPet-dane")
 }
 /// Czyta plik JSON z folderu danych; brak albo uszkodzony plik daje wartości domyślne.
 pub fn wczytaj<T: Default + for<'a> Deserialize<'a>>(nazwa: &str) -> T {
