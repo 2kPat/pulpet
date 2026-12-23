@@ -90,12 +90,16 @@ pub struct Przypomnienie {
 }
 
 /// Gęstość płatków i tempo, w jakim śnieg się zbiera.
-pub const OPADY: [(&str, f32); 4] = [("Nie pada", 0.0), ("Mało", 0.4), ("Średnio", 1.0), ("Dużo", 2.5)];
+pub const OPADY: [(&str, f32); 4] = [("Wcale", 0.0), ("Mało", 0.4), ("Średnio", 1.0), ("Dużo", 2.5)];
 pub const ROZMIARY: [(&str, u32); 3] = [("Mały", 110), ("Średni", 150), ("Duży", 220)];
 
 impl Ustawienia {
     pub fn gestosc_opadu(&self) -> f32 {
         OPADY.get(self.opad).map_or(1.0, |o| o.1)
+    }
+    /// „Wcale” wyłącza cały śnieg: także leżący, bałwana i śnieżki, nie tylko płatki.
+    pub fn sniezy(&self) -> bool {
+        self.snieg && self.gestosc_opadu() > 0.0
     }
 }
 impl Default for Ustawienia {
@@ -279,6 +283,15 @@ impl Ustawienia {
 mod testy {
     use super::*;
 
+    #[test]
+    fn wcale_wylacza_caly_snieg() {
+        let mut u = Ustawienia::default();
+        assert!(u.sniezy());
+        u.opad = 0;
+        assert!(!u.sniezy());
+        (u.opad, u.snieg) = (2, false);
+        assert!(!u.sniezy());
+    }
     #[test]
     fn kopia_nieprzeczytanego_pliku_zostaje() {
         let nazwa = "proba-kopii.json";

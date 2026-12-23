@@ -568,7 +568,7 @@ impl Okno {
     fn scena(&mut self, ui: &Ui, r: Rect, t: f64) {
         let (ctx, ppp) = (ui.ctx().clone(), ui.pixels_per_point());
         let p = ui.painter().with_clip_rect(r);
-        let snieg = self.u.snieg && zima();
+        let snieg = self.u.sniezy() && zima();
         p.rect_filled(r, 0.0, NIEBO);
         let (dal, blisko) = if snieg { (0xDDEEF9, 0xFFFFFF) } else { (0x9CCB7C, 0xB9DC94) };
         let [dal, blisko] = [dal, blisko].map(|k: u32| Color32::from_rgb((k >> 16) as u8, (k >> 8) as u8, k as u8));
@@ -645,12 +645,13 @@ impl Okno {
         let opis = napis(ui, &opis, 14.5, false, kolor, miejsce.width());
         let (r, _) = ui.allocate_exact_size(vec2(miejsce.width(), opis.size().y.max(20.0)), Sense::hover());
         ui.painter().galley(r.min, opis, kolor);
-        let (r, _) = ui.allocate_exact_size(vec2(miejsce.width(), if self.dziala { 32.0 } else { 27.0 }), Sense::hover());
-        self.serduszka(ui, r.left_center() - vec2(0.0, 7.5), 15.0);
-        if self.u.drugi.is_some() || self.ktory {
-            // Pod „to rywale” serduszka wyglądałyby na ich wspólne.
+        let para = self.u.drugi.is_some() || self.ktory;
+        let (r, _) = ui.allocate_exact_size(vec2(miejsce.width(), if self.dziala || para { 32.0 } else { 27.0 }), Sense::hover());
+        self.serduszka(ui, if para { r.left_top() } else { r.left_center() - vec2(0.0, 7.5) }, 15.0);
+        if para {
+            // Pod „to rywale” serduszka wyglądałyby na ich wspólne. Obok nie ma miejsca przez przycisk.
             let n = napis(ui, "przyjaźń z tobą", 13.0, false, CICHY, f32::INFINITY);
-            ui.painter().galley(r.left_center() + vec2(176.0, -n.size().y / 2.0), n, CICHY);
+            ui.painter().galley(r.left_top() + vec2(0.0, 17.0), n, CICHY);
         }
         if self.ktory {
             let tu = r.with_min_x(r.right() - 142.0);
@@ -1127,12 +1128,12 @@ impl Okno {
         grupa(ui, "Bawi się", false, |ui| {
             wiersz(ui, d, &mut co, &mut u.sztuczki, "Sztuczki", &popis, &[("Pokaż popis", Sztuczka, 0), ("Pokaż odruch", Odruch, 0), ("Pokaż inną", Sztuczka, 1)]);
             wiersz(ui, d, &mut co, &mut u.obrazki, "Śmieszne obrazki", "Czasem wyciąga coś zza krawędzi ekranu i mówi, co o tym myśli.", &[("Pokaż jeden", Zabawa, crate::silnik::zabawy::OBRAZEK)]);
-            let zimowe: &[_] = if u.snieg && zima() { &[("Rzuć śnieżką", Sniezka, 0), ("Ulep bałwana", Balwan, 0), ("Potocz kulę", Kula, 0), ("Posprzątaj śnieg", Odsniez, 0)] } else { &[] };
+            let zimowe: &[_] = if u.sniezy() && zima() { &[("Rzuć śnieżką", Sniezka, 0), ("Ulep bałwana", Balwan, 0), ("Potocz kulę", Kula, 0), ("Posprzątaj śnieg", Odsniez, 0)] } else { &[] };
             wiersz(ui, d, &mut co, &mut u.snieg, "Śnieg i zimowe zabawy", "Od grudnia do lutego pada śnieg, a obok domku stoi bałwan.", zimowe);
             if u.snieg {
                 ile_sniegu(ui, &mut u.opad);
             }
-            ui.add_enabled_ui(u.snieg, |ui| wiersz(ui, d, &mut co, &mut u.zbiera_snieg, "Śnieg się zbiera", "Leży na dole ekranu i na oknach. Potrząśnij oknem, a spadnie; kliknij śnieg i przytrzymaj, a rzucisz śnieżką.", &[]));
+            ui.add_enabled_ui(u.sniezy(), |ui| wiersz(ui, d, &mut co, &mut u.zbiera_snieg, "Śnieg się zbiera", "Leży na dole ekranu i na oknach. Potrząśnij oknem, a spadnie; kliknij śnieg i przytrzymaj, a rzucisz śnieżką.", &[]));
             wiersz(ui, d, &mut co, &mut u.emocje, "Humory", "Cieszy się, wstydzi, dziwi, tęskni i złości. Zły humor poprawia głask, jedzenie i zabawa.", &[]);
         });
         grupa(ui, "Razem", false, |ui| {
@@ -1939,7 +1940,7 @@ fn opis_czasu(kiedy: u64, teraz: u64, dzis: u64) -> String {
     }
 }
 
-fn zima() -> bool {
+pub(crate) fn zima() -> bool {
     matches!(unsafe { windows::Win32::System::SystemInformation::GetLocalTime() }.wMonth, 12 | 1 | 2)
 }
 fn ruch_wylaczony() -> bool {

@@ -96,6 +96,24 @@ impl Silnik {
         self.krok_kuli_w_rece(dt);
     }
 
+    /// Wyłączony śnieg znika od razu, razem z tym, co zwierzak właśnie z nim robi.
+    pub fn ustaw_zime(&mut self, zima: bool) {
+        if !std::mem::replace(&mut self.zima, zima) || zima {
+            return;
+        }
+        let po_kule = self.rzecz.take_if(|r| r.r == Rzecz::Sniezka).is_some();
+        self.czastki.retain(|c| !matches!(c.znak, Znak::Snieg | Znak::Platek));
+        (self.do_lepienia, self.odwet, self.cel_rzutu) = (false, false, None);
+        let zimowe = match self.stan {
+            Stan::Lepi | Stan::Rzuca { .. } | Stan::LapiePlatki | Stan::Tarza | Stan::Toczy { .. } | Stan::Odsnieza { .. } | Stan::Czuje(uczucia::Uczucie::Poslizg) => true,
+            Stan::Idzie { po, .. } => matches!(po, Po::Kula(_) | Po::Balwan | Po::Podziw(_) | Po::Odsniez(_)) || po_kule && po == Po::Rzecz,
+            _ => false,
+        };
+        if zimowe {
+            self.zacznij(Stan::Siedzi, 3.0);
+        }
+    }
+
     // ---------- Kula w ręce i bałwan użytkownika ----------
     /// Trzymana kula przesuwana po śniegu nabiera go i rośnie; im większa, tym wolniej.
     fn krok_kuli_w_rece(&mut self, dt: f32) {
@@ -399,6 +417,51 @@ mod testy_zimy {
     use super::*;
     use crate::silnik::testy::{Atrapa, EKRANY, przez, silnik};
 
+    #[test]
+    fn wylaczony_snieg_znika_w_srodku_zabawy() {
+        let czysto = |z: &Silnik| z.rzecz.as_ref().is_none_or(|r| r.r != Rzecz::Sniezka) && z.budowle.is_empty() && z.pryzma == 0.0 && !z.czastki.iter().any(|c| matches!(c.znak, Znak::Snieg | Znak::Platek));
+        let cel = (EKRANY[0].x0 + 600.0, EKRANY[0].y1);
+        let idz = |z: &mut Silnik, po| z.zacznij(Stan::Idzie { cel, bieg: false, po }, 14.0);
+        for co in 0..13 {
+            let mut z = zimowy();
+            let mut sw = Atrapa::default();
+            przez(&mut z, &mut sw, 0.2, (900.0, 500.0));
+            match co {
+                0 => idz(&mut z, Po::Kula(1.0)),
+                1 => idz(&mut z, Po::Balwan),
+                2 => idz(&mut z, Po::Podziw(cel.0)),
+                3 => idz(&mut z, Po::Odsniez(1.0)),
+                4 => {
+                    z.y = cel.1 - 1.0;
+                    z.doszedl(Po::Kula(1.0), &mut sw);
+                }
+                5 => z.zacznij(Stan::Lepi, 9.0),
+                6 => z.zacznij(Stan::Rzuca { rzucona: false }, 1.6),
+                7 => z.zacznij(Stan::LapiePlatki, 5.5),
+                8 => z.zacznij(Stan::Tarza, 3.4),
+                9 => {
+                    z.y = cel.1 - 1.0;
+                    z.zacznij(Stan::Odsnieza { kier: 1.0, styl: Styl::Pcha }, 8.0);
+                }
+                10 => z.sniezka(),
+                11 => {
+                    z.daj(Rzecz::Sniezka, Some(Zabawa::Turla));
+                    z.rzecz.as_mut().unwrap().w_rece = false;
+                    idz(&mut z, Po::Rzecz);
+                }
+                _ => z.zacznij(Stan::Czuje(uczucia::Uczucie::Poslizg), 2.0),
+            }
+            przez(&mut z, &mut sw, if co == 12 { 0.3 } else { 0.9 }, (900.0, 500.0));
+            assert!(co != 4 || matches!(z.stan, Stan::Toczy { .. }) && z.rzecz.is_some());
+            assert!(co != 9 || matches!(z.stan, Stan::Odsnieza { .. }) && z.pryzma > 0.02);
+            z.ustaw_zime(false);
+            // Od następnej klatki śniegu nie ma i sam już nie wraca.
+            for _ in 0..60 * 20 {
+                przez(&mut z, &mut sw, 1.0 / 60.0, (900.0, 500.0));
+                assert!(czysto(&z), "{co}: {:?}", z.stan);
+            }
+        }
+    }
     fn zimowy() -> Silnik {
         let mut z = silnik();
         z.zima = true;

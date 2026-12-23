@@ -112,6 +112,7 @@ fn main() {
         okno.u.przypomnienia = vec![];
         okno.stan.przyjazn.entry(okno.u.gatunek.clone()).or_default().punkty = k("punkty").map_or(0, |v| v.parse().unwrap());
         okno.u.snieg = k("snieg").is_none();
+        okno.u.opad = k("opad").map_or(okno.u.opad, |v| v.parse().unwrap());
         if k("bezstartu").is_some() {
             okno.autostart = None;
         }

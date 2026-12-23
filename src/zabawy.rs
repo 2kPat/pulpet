@@ -1033,9 +1033,9 @@ const X_CHOINKI: f32 = -140.0;
 const MIEJSCE_CHOINKI: f32 = 98.0;
 
 impl Silnik {
-    /// Stoi w święta, o ile zima jest włączona.
+    /// Stoi w święta, także gdy śnieg nie pada wcale.
     pub fn choinka(&self) -> bool {
-        self.zima && swieta(self.zabawy.dzien)
+        self.ust.snieg && swieta(self.zabawy.dzien)
     }
     /// Lewy margines okna domku: bałwan, a w święta także choinka.
     pub fn lewy_domku(&self) -> f32 {
@@ -1121,12 +1121,12 @@ impl Silnik {
         p.grupa(|p| {
             p.przesun(X_CHOINKI, 213.0);
             p.obroc(5.0 * (-od * 5.0).exp() * (od * 21.0).sin(), 0.0, 0.0);
-            choinka(p, self.poza.czas, uklad, od, bombka);
+            choinka(p, self.poza.czas, uklad, od, bombka, self.zima);
         });
     }
 }
 /// Choinka; (0,0) = środek podstawy. `od` = sekundy od zmiany lampek, bombka = (strona, wychylenie).
-fn choinka(p: &mut Plotno, czas: f32, uklad: usize, od: f32, (strona, wychylenie): (f32, f32)) {
+fn choinka(p: &mut Plotno, czas: f32, uklad: usize, od: f32, (strona, wychylenie): (f32, f32), snieg: bool) {
     const ZIELEN: u32 = 0x2E8B6F;
     p.plama(&[(-5., -26.), (5., -26.), (6., -8.), (-6., -8.)], 0x7A4B2E);
     let donica = plama(&[(-16., -17.), (0., -16.), (16., -17.), (17., -13.), (13., 1.), (0., 2.5), (-13., 1.), (-17., -13.)]);
@@ -1143,7 +1143,7 @@ fn choinka(p: &mut Plotno, czas: f32, uklad: usize, od: f32, (strona, wychylenie
         p.przytnij(&pietro, |p| {
             p.plama(&[(w * 0.25, g), (w + 8.0, g), (w + 8.0, d + 8.0), (w * 0.5, d + 8.0)], alfa(0x0E3B2E, 0.16));
             // Śnieg na końcach gałęzi.
-            for x in [-1.0, 1.0] {
+            for x in [-1.0, 1.0].into_iter().filter(|_| snieg) {
                 p.plama(&[(x * w * 0.62, d - 12.0), (x * w * 0.84, d - 8.0), (x * (w + 3.0), d - 2.0), (x * w * 0.9, d - 1.0), (x * w * 0.74, d - 5.5)], 0xF4FAFF);
             }
         });
@@ -1212,7 +1212,7 @@ pub fn obrazek(p: &mut Plotno, ktora: usize, smakolyk: Rzecz) {
         }
         CHOINKA => {
             p.skaluj(0.92, 0.92, 0.0, 0.0);
-            choinka(p, 0.4, 1, 9.0, (1.0, 0.0));
+            choinka(p, 0.4, 1, 9.0, (1.0, 0.0), true);
         }
         OBRAZEK => odbitka(p),
         _ => {
@@ -1433,13 +1433,18 @@ mod testy {
     fn choinka_stoi_w_swieta_i_ma_lampki() {
         let (mut z, mut sw) = (silnik(), Atrapa::default());
         let daleko = (100.0, 100.0);
-        z.zima = true;
         for (dzien, stoi) in [(20261130, false), (20261201, true), (20270106, true), (20270107, false)] {
             z.zabawy.dzien = dzien;
             assert_eq!(z.choinka(), stoi, "{dzien}");
         }
         z.zabawy.dzien = 20261224;
         przez(&mut z, &mut sw, 0.1, daleko);
+        // Bez śniegu znika bałwan i czapa na dachu, a choinka zostaje.
+        let bialych = |z: &Silnik| z.klatka_domku().pixels().iter().filter(|p| p.alpha() == 255 && p.red() > 225 && p.green() > 235).count();
+        z.zima = true;
+        let ze_sniegiem = bialych(&z);
+        z.zima = false;
+        assert!(z.choinka() && bialych(&z) * 3 < ze_sniegiem, "{} {ze_sniegiem}", bialych(&z));
         let x = z.strona_choinki().0;
         assert!(z.klik_choinki((x, z.domek.1 - 50.0)) && z.zabawy.lampki.0 == 1);
         assert!(!z.klik_choinki(z.domek));
@@ -1452,7 +1457,7 @@ mod testy {
         z.chwyc();
         assert!(!z.zabawa_trwa() && z.trzymany());
         z.pusc();
-        z.zima = false;
+        z.ust.snieg = false;
         z.zabawa(CHOINKA);
         assert!(!z.zabawa_trwa());
     }

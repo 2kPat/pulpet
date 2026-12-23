@@ -108,7 +108,7 @@ impl Okno {
         ui.allocate_space(vec2(szer, rzedy * (kom.y + PODPIS)));
         ui.add_space(6.0);
         if self.u.drugi.is_some() {
-            let sniezki = self.u.snieg && zima();
+            let sniezki = self.u.sniezy() && zima();
             grupa(ui, "We dwójkę", false, |ui| {
                 let sceny: Vec<_> = SCENY.iter().enumerate().filter(|(i, _)| *i != SNIEZKI || sniezki).collect();
                 let szer = (ui.available_width() - 16.0) / 3.0;
