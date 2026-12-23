@@ -33,7 +33,7 @@ koala: To moje drzewo… twoje jest tam. | Wiem… ale tam jest daleko. Udawaj, 
 koala: Kuzynie… śpisz? | Tak… dzięki, że pytasz. Ty też śpij.
 szop: Po co myjesz ten liść? Wczoraj padało… | Deszcz robi to bez gwarancji. U mnie jest pieczątka.
 szop: Zasnąłem na twoim straganie… po ile dziś jestem? | Psst! Idziesz jako poduszka. Jest kolejka, więc nie chrap!
-wydra: Śpisz na wodzie? A jak odpłyniesz? | Trzymam kogoś za łapkę! Ty masz gałąź. Też dobra drużyna!
+wydra: Ty ciągle trenujesz… a kiedy odpoczywasz? | Między meczem a dogrywką! A ty między drzemką a drzemką!
 wydra: Fajna zjeżdżalnia… a gdzie jest winda na górę? | Winda to ja! Wskakuj na plecy, drużyna nie zostawia śpiochów!
 aksolotl: Ty nigdy nie zamykasz oczu… to musi być okropne. | Nie mam powiek! A ty masz oczy? Jeszcze ich nie widziałem!
 aksolotl: Zadaj mi pytanie na jutro. Dziś już nie zdążę… | A dlaczego? A jutro zdążysz? A pojutrze? O, już masz trzy!
@@ -109,8 +109,8 @@ Podzielę się. Tylko podejdź, bo ja stąd nie sięgam.
 Częstuj się… ten z lewej wygląda najlepiej. Sprawdzałem jednym okiem.
 
 [dziekuje]
-Dla mnie? I nie muszę nigdzie schodzić? Wzruszyłem się…
-Dziękuję… to akurat lubię. Zjem do wieczora.
+Zjadłem… i nie musiałem nigdzie schodzić. Wzruszyłem się.
+Dziękuję… to akurat lubię. Trawić będę do wieczora.
 Mmm… dostawa pod samą gałąź. Rozpieszczasz mnie.
 
 [odmawia]
@@ -124,8 +124,8 @@ Nie wiesz, co tracisz… pachnie jak las po deszczu.
 Będę żuł bardzo powoli. Jest czas, żeby zmienić zdanie…
 
 [do_zabawy]
-Pobawmy się w berka… ty biegasz, a ja jestem metą.
-Goń mnie… właśnie ruszyłem. Widać?
+Pobawmy się… póki pamiętam, że nie śpię.
+Bawię się z tobą… właśnie zacząłem. Widać?
 Mam przypływ energii! Potrwa pół minuty, korzystaj…
 
 [goni]
@@ -143,19 +143,19 @@ Kto pierwszy zaśnie, przegrywa… oj, to będzie trudne.
 
 [wygrana]
 Wygrałem… obudźcie mnie na wręczenie medalu.
-Nadal siedzę tam, gdzie siedziałem. To chyba zwycięstwo.
+Nadal stoję tam, gdzie stałem. To chyba zwycięstwo.
 
 [przegrana]
-Przegrałem… ale na leżąco, więc bez różnicy.
+Przegrałem… ale za to wreszcie mogę usiąść.
 Dobra walka. Rewanż… powiedzmy, na wiosnę.
 
 [zazdrosc]
 Ja też bym przyjął głaskanie… nawet nie trzeba mnie budzić.
 Hm… tam głaszczą. A u mnie tylko wieje.
-Nie jestem zazdrosny… po prostu patrzę. Jednym okiem. Długo.
+Patrzę na to głaskanie… jednym okiem. Ale bardzo długo.
 
 [lubi]
-Dobrze mi się przy tobie milczy.
+Przy tobie… nawet nie spać jest przyjemnie.
 Przytula się ciebie prawie jak drzewo. To duży komplement…
 Dla ciebie otwieram też drugie oko. Rzadko to robię.
 

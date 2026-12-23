@@ -101,7 +101,7 @@ mysz: Ktoś włamał się do mojej bazy. | Hasło brzmiało „cętka”. Agenci
 [glodny]
 Meldunek: żołądek pusty. Proszę o wsparcie w terenie.
 Spiżarnia na gałęzi pusta. Ktoś był tu przede mną. Chyba ja.
-Słyszysz ten pomruk? To nie silnik. To ja przed kolacją.
+Słyszysz ten pomruk? To nie groźba. To ja przed kolacją.
 
 [czestuje]
 Zrzucam ci prowiant z gałęzi. Łap. Nikt nic nie widział.
@@ -124,9 +124,9 @@ Nie to nie. Dowód pyszności zniknie za trzy, dwa, jeden…
 Błąd taktyczny. Lepszego kąska nie ma w całej okolicy.
 
 [do_zabawy]
-Misja specjalna: berek. Start za trzy sekundy. Dwie.
-Ty uciekasz, ja znikam. Potem zamiana. Wchodzisz w to?
-Mam wolny kwadrans i szybkie łapy. Gonitwa?
+Misja specjalna: zabawa. Start za trzy sekundy. Dwie.
+Działamy według planu B. Planu A nie było. Wchodzisz w to?
+Mam wolny kwadrans i szybkie łapy. Pobawimy się?
 
 [goni]
 Cel ucieka na wschód. Cel się śmieje. Kontynuuję pościg.
@@ -142,16 +142,16 @@ Podejdę z lewej. Uprzedzam, bo jestem dżentelmenem.
 Masz trzy sekundy na wymyślenie chwytu. Ja mam już sześć.
 
 [wygrana]
-Cel położony na łopatki. Można wstać i przybić łapę.
+Cel usadzony na pupie. Można wstać i przybić łapę.
 Zwycięstwo ciche, ale stylowe. Ocena: dziewięć i pół.
 
 [przegrana]
-Leżę. Oficjalnie to kamuflaż na podłodze.
+Siedzę. Oficjalnie prowadzę obserwację z parteru.
 Punkt dla ciebie. Ten raport zaginie w tajnych aktach.
 
 [zazdrosc]
 Odnotowano głaskanie. Nie moje. Zapisuję godzinę.
-Też mam głowę. Leży dokładnie w zasięgu twojej ręki.
+Moje ucho leży dokładnie w zasięgu twojej ręki. Tak się złożyło.
 Schodzę z drzewa bez powodu. I bez powodu siadam pod ręką.
 
 [lubi]

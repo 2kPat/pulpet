@@ -36,7 +36,7 @@ szop: Znalazłem błyskotkę! Zanim ją podniosłem… | …już leżała w moim
 wydra: Umiem wstrzymać oddech na czterdzieści minut! | Wow! Ja na kilka! Trenerze, czemu ukrywałeś się na drzewie?!
 wydra: Zjeżdżam z twojej zjeżdżalni! Widać, że zjeżdżam? | Widać! Zjechałam już dwanaście razy i ciągle cię mijam!
 aksolotl: Ty nie dorastasz, a ja się nie spieszę! | A kto pierwszy będzie poważny? Nikt? Hura!
-aksolotl: W moim futrze mieszkają ćmy! A u ciebie ktoś mieszka? | Nie! A płacą czynsz? A mają imiona? A mogę poznać Basię?
+aksolotl: W moim futrze mieszkają ćmy! A u ciebie ktoś mieszka? | Nie! A płacą czynsz? A mają imiona? A mogę je poznać?
 krowka: Jeden obiad trawię cały miesiąc! | Muuu, a ja mam żołądek z czterech części i też mi się nie spieszy!
 krowka: Masz takie długie futro! Rosną ci w nim glony? | Tylko raz znalazłam mniszek, kochany. Zjadłam i po ogródku.
 kapibara: Śpią na tobie dwa ptaki i żółw! Zmieszczę się? | Tak. Zanim dojdziesz, zdążą się wyspać.
@@ -110,7 +110,7 @@ Bierz śmiało! Dla mnie to i tak zapas na miesiąc!
 
 [dziekuje]
 Dziękuję! Moje „mniam” usłyszysz pod wieczór!
-Ojej, dla mnie? Zjem jeszcze w tym tygodniu!
+Zjedzone jeszcze w tym tygodniu! Mój rekord! Dzięki!
 Pyszne! Tak mi się wydaje. Smak dotrze za chwilę!
 
 [odmawia]
@@ -124,8 +124,8 @@ Nie chcesz? Daję ci czas do piątku, może zmienisz zdanie!
 Szkoda! Szedłem po to dwa dni i było warto!
 
 [do_zabawy]
-Berek! Już wyciągam łapę… nie ruszaj się… jeszcze…
-Ścigajmy się! Startujemy na trzy! Raz… dwa będzie po drzemce!
+Zabawa! Już wyciągam łapę… nie ruszaj się… jeszcze…
+Zaczynamy na trzy! Raz… dwa będzie po drzemce!
 Pobawmy się w zwolnione tempo! Znam wszystkie sztuczki!
 
 [goni]
@@ -147,7 +147,7 @@ Zwycięstwo! Nie wiem jak, dopiero się kłaniałem na początek!
 
 [przegrana]
 Przegrałem? Już? Ja się jeszcze rozgrzewałem!
-Leżę na łopatkach i wiesz co? Stąd wszystko wisi prosto!
+Siedzę i wiesz co? Wreszcie nigdzie nie muszę się spieszyć!
 
 [zazdrosc]
 Zzieleniałem z zazdrości! A nie, to glony.
@@ -157,7 +157,7 @@ Może ktoś zajrzy i do mnie? Wiszę tu od ucha do pazura!
 [lubi]
 Lubię cię! Od zeszłego miesiąca, ale dopiero teraz mówię!
 Dla ciebie się spieszę! Tego nie widać, ale tak jest!
-Masz stałe miejsce na mojej gałęzi! Bierz to z widokiem!
+Dla ciebie wyhoduję najładniejsze glony! Te najbardziej zielone!
 
 [nie_lubi]
 Możesz sobie iść! Zanim zauważę, i tak wrócisz!

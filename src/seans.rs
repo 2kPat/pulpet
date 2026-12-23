@@ -136,6 +136,8 @@ pub struct Seans {
     /// Prawdziwe słowa tej piosenki i jej sekunda; też ustawia `okna.rs`.
     pub slowa: Option<Slowa>,
     pub sekunda: Option<f32>,
+    /// Gdy słuchają dwa zwierzaki: 0 śpiewa linijki parzyste, 1 nieparzyste.
+    pub glos: Option<usize>,
     /// Co robimy razem, po odsianiu krótkich przerw.
     co: Option<Co>,
     /// Na prośbę właściciela, także gdy niczego nie wykryto.
@@ -377,7 +379,13 @@ impl Silnik {
         self.seans.proby += 1;
         if let Some(r) = r {
             let x = |u: f32| lerp(r.x0, r.x1, u);
-            let cel = self.w_ekranie((if (x(0.2) - self.x).abs() < (x(0.8) - self.x).abs() { x(0.2) } else { x(0.8) }, r.y1 - 8.0 * self.s));
+            // We dwóch siadają w dwóch rogach: kto idzie drugi, bierze wolny, a gdy ruszają razem, każdy ten po swojej stronie.
+            let lewy = match (self.rog_drugiego, self.partner) {
+                (Some(zajety), _) => zajety > x(0.5),
+                (_, Some(p)) => self.x < p.0,
+                _ => (x(0.2) - self.x).abs() < (x(0.8) - self.x).abs(),
+            };
+            let cel = self.w_ekranie((if lewy { x(0.2) } else { x(0.8) }, r.y1 - 8.0 * self.s));
             if odl(cel, (self.x, self.y)) > 60.0 * self.s {
                 return self.zacznij(Stan::Idzie { cel, bieg: true, po: Po::Film }, 12.0);
             }
@@ -514,7 +522,8 @@ impl Silnik {
                 self.seans.glowa = (2.0, 2.0 + 2.5 * f.drga, 5.0);
                 if f.pelny >= 0.99 || f.t > 6.0 {
                     // Dymek zasłoniłby spadający popcorn, więc odzywa się dopiero teraz.
-                    if f.od_poczatku < 9.0 {
+                    // We dwóch odzywa się tylko ten z lewej.
+                    if f.od_poczatku < 9.0 && self.rog_drugiego.is_none_or(|x| self.x <= x) {
                         mowi = Some("film_start");
                     }
                     (f.etap, f.t, f.do_gestu, f.wytrzepany) = (Etap::Oglada, 0.0, 0.5, false);
@@ -890,11 +899,13 @@ impl Silnik {
         if tytul != s.tytul {
             // Przeskakiwanie po piosenkach: odzywa się dopiero przy tej, która została.
             if s.od_tytulu > 2.5 {
-                (s.tytul, s.do_napisu, s.napisow) = (tytul.clone(), s.do_napisu.max(9.0), 0);
+                // We dwóch zapowiada tylko pierwszy, a drugi ze swoją uwagą czeka na swoją kolej.
+                let drugi = s.glos == Some(1);
+                (s.tytul, s.do_napisu, s.napisow) = (tytul.clone(), s.do_napisu.max(if drugi { 18.0 } else { 9.0 }), 0);
                 if s.bez_slow != tytul {
                     s.bez_slow.clear();
                 }
-                if !tytul.is_empty() {
+                if !tytul.is_empty() && !drugi {
                     let t = self.ogolne("muzyka_start", "").replace("{tytul}", &tytul);
                     self.mow(t);
                 }
@@ -945,8 +956,9 @@ impl Silnik {
         if !s.bez_slow.is_empty() && s.bez_slow == s.tytul || self.foch > 0.0 || matches!(self.stan, Stan::Spi | Stan::Zabawa) {
             return;
         }
+        s.linijka.1 = false;
         let gdzie = s.gdzie - ZA_WCZESNIE + s.gra.as_ref().and_then(|g| self.ust.poprawki_slow.get(&slowa::znak(g))).unwrap_or(&0.0);
-        let Some((i, ile, spiewa)) = slowa::chwila(l, gdzie) else {
+        let Some((i, ile, spiewa)) = slowa::chwila(l, gdzie).filter(|c| s.glos.is_none_or(|g| c.0 % 2 == g)) else {
             // We wstępie albo w długiej przerwie raz mówi, co o tej piosence myśli.
             let cisza = l.iter().find(|x| x.od > s.gdzie).map_or(f32::MAX, |x| x.od - s.gdzie);
             if s.napisow == 0 && s.do_napisu <= 0.0 && cisza > 8.0 {
@@ -971,18 +983,29 @@ impl Silnik {
     pub fn bez_odzywki(&self) -> bool {
         self.dymek.as_ref().is_none_or(|d| d.slowa())
     }
-    /// Kliknięty dymek znika, a ze słowami nie wraca do końca piosenki.
-    pub fn zamknij_dymek(&mut self) {
-        if self.dymek.as_ref().is_some_and(|d| d.slowa()) {
-            self.seans.bez_slow.clone_from(&self.seans.tytul);
+    /// Kliknięty dymek znika; `true` = były w nim słowa piosenki.
+    pub fn zamknij_dymek(&mut self) -> bool {
+        let slowa = self.dymek.take().is_some_and(|d| d.slowa());
+        if slowa {
+            self.bez_slow();
         }
-        self.dymek = None;
+        slowa
+    }
+    /// Do końca tej piosenki nie pokazuje jej słów.
+    pub fn bez_slow(&mut self) {
+        self.seans.bez_slow.clone_from(&self.seans.tytul);
+        self.dymek.take_if(|d| d.slowa());
     }
     /// Czyich słów szukać; `true` = wolno zapytać bazę. Tylko piosenki, i dopiero gdy słychać ich rytm: podcast go nie ma.
     pub fn szuka_slow(&self) -> Option<(&Gra, bool)> {
         let (s, u) = (&self.seans, &self.ust);
         let g = s.gra.as_ref().filter(|g| g.co == Co::Muzyka && !g.tytul.is_empty())?;
         (u.napisy && u.slowa && !u.cisza && !u.ukryty && s.co == Some(Co::Muzyka) && !self.byl_nieobecny).then_some((g, s.rytm.is_some()))
+    }
+    /// Gdy jeden nie może śpiewać, drugi bierze wszystkie linijki.
+    pub fn moze_spiewac(&self) -> bool {
+        let s = &self.seans;
+        s.co == Some(Co::Muzyka) && s.sluchawki >= 1.0 && self.foch <= 0.0 && !matches!(self.stan, Stan::Spi | Stan::Zabawa | Stan::WDomku)
     }
     /// Czy przy `n` wybrzmiałych słowach rusza pyszczkiem.
     pub(super) fn spiewa(&self, n: usize, d: &Dymek) -> bool {
@@ -1130,6 +1153,21 @@ mod testy {
         assert!(z.stan == Stan::Oglada && z.poza.tyl < 0.5);
         przez(&mut z, &mut sw, 9.0, (0.0, 0.0));
         assert!(z.stan != Stan::Oglada && z.seans.film.is_none());
+    }
+    #[test]
+    fn we_dwoch_tytul_zapowiada_tylko_pierwszy() {
+        for (glos, mowi) in [(None, true), (Some(0), true), (Some(1), false)] {
+            let (mut z, mut sw) = (silnik(), Atrapa::default());
+            (z.seans.gra, z.seans.glos) = (gra(Co::Muzyka, "Hej sokoły"), glos);
+            let mut byl = false;
+            for _ in 0..80 {
+                przez(&mut z, &mut sw, 0.1, (0.0, 0.0));
+                byl |= z.dymek.as_ref().is_some_and(|d| d.tekst.contains("Hej sokoły"));
+            }
+            assert!(byl == mowi && z.moze_spiewac(), "{glos:?}");
+            z.foch = 5.0;
+            assert!(!z.moze_spiewac());
+        }
     }
     /// Popcorn spada obok głowy, a łapka sięga po niego co kilka, najwyżej kilkanaście sekund.
     #[test]
@@ -1456,7 +1494,7 @@ mod testy {
         spiewaj(&mut z, &mut sw, 45.0, 50.0, |_, _| ());
         assert!(widac(&z).starts_with("i nuci"));
         // Kliknięcie zamyka słowa do końca piosenki; wracają przy następnej.
-        z.zamknij_dymek();
+        assert!(z.zamknij_dymek());
         spiewaj(&mut z, &mut sw, 20.0, 27.0, |z, _| assert!(z.dymek.is_none()));
         z.seans.od_nowa();
         spiewaj(&mut z, &mut sw, 10.0, 27.0, |z, _| assert!(!z.dymek.as_ref().is_some_and(|d| d.slowa()), "po pauzie wróciły"));

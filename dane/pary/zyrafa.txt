@@ -108,7 +108,7 @@ Schylam się z poczęstunkiem… jeszcze jedno piętro… proszę!
 Weź sobie. Przy mojej szyi i tak zdążysz, zanim przełknę swoje.
 [dziekuje]
 Och, dziękuję! Buzia już się cieszy, reszta dowie się za chwilę.
-Dla mnie? Schylam się po to z największą przyjemnością.
+Po coś tak dobrego warto się było schylać. Dziękuję!
 Pyszne! Będę się tym cieszyć przez całą długość szyi.
 [odmawia]
 Nie, dziękuję. Jadam tylko to, co szumi na wietrze.
@@ -116,12 +116,12 @@ Mam cztery komory w żołądku i żadna się nie zgłosiła. Ale dziękuję!
 Patrzę na to z góry i z góry dziękuję. To nie dla mnie.
 [co_traci]
 Szkoda! Przecież to smak z najwyższej półki.
-Nie wiesz, co cię omija. Ja wiem, właśnie zjeżdża mi przez szyję.
+Nie wiesz, co cię omija. Z góry widzę to bardzo wyraźnie.
 Trudno, zjem sama. Będzie mi miło przez całe dwa metry.
 [do_zabawy]
-Pobiegamy? Nogi mówią „tak”, głowa odpowie za chwilę.
-Goń mnie do tamtej chmurki! Kto pierwszy, ten wyższy!
-Dotykam cię noskiem i uciekam. Berek z góry!
+Pobawimy się? Nogi mówią „tak”, głowa odpowie za chwilę.
+Chmurki się bawią, to i my możemy! Zaczynam z góry!
+Widzę z góry, że się nudzisz. Zaraz temu zaradzimy!
 [goni]
 Biegnę! Wygląda to jak zwolniony film, ale to złudzenie!
 Głowa już cię dogoniła! Nogi, szybciej!
@@ -136,8 +136,8 @@ Rozstawiam nogi. To postawa bojowa, a nie szpagat. Zaczynamy!
 Wygrałam! I to o całą szyję!
 Zwycięstwo! Teraz ukłon. Potrwa dłużej niż cała walka.
 [przegrana]
-Upadam… upadam… jeszcze chwilę upadam… Leżę. Brawo dla ciebie!
-Przegrałam z gracją. Nogi się zaplątały, ale ładnie, prawda?
+Upadam… upadam… jeszcze chwilę upadam… Klap. Brawo dla ciebie!
+Przegrałam. Nogi się zaplątały, a głowa dowiedziała się ostatnia.
 [zazdrosc]
 Halo, tu na górze też ktoś lubi głaskanie!
 Schylam głowę prosto pod rękę. Przypadkiem. Od pięciu minut.

@@ -109,7 +109,7 @@ Równy podział: kęs dla ciebie, kęs dla mnie, okruszek dla kity.
 Weź kawałek. Tylko nikomu nie mów, że jestem taka miła.
 
 [dziekuje]
-Dla mnie? Trzymam oburącz i już nie oddam!
+Zjadłam oburącz, żeby nikt mi nie zabrał. Dziękuję!
 Hi hi, pyszności! Od dziś straszę wszystkich oprócz ciebie.
 Dziękuję! Kita mi się zakręciła z radości.
 
@@ -121,12 +121,12 @@ Groźna panda uprzejmie odmawia. Smacznego!
 [co_traci]
 Nie chcesz? A ja za taki kąsek oddałabym dwie szyszki!
 Nie wiesz, co tracisz. Kita wie, dlatego tak się trzęsie.
-Więcej dla mnie! Ale trochę mi ciebie szkoda.
+Nie to nie! Ale trochę mi ciebie szkoda.
 
 [do_zabawy]
-Zabrałam ci coś spod nosa! Goń mnie, jeśli się nie boisz!
-Berek! Masz trzy sekundy, groźna panda już liczy!
-Bawimy się w ninja? Ja znikam, a ty szukasz rudej kity.
+Groźna panda zaprasza do zabawy! Odmowy nie przyjmuję!
+Masz trzy sekundy, żeby się przestraszyć! Potem się bawimy!
+Gramy w ninja? Ja jestem ninja, a ty jesteś pod wrażeniem.
 
 [goni]
 Nadbiegam! Na czterech łapkach, bo na dwóch jest wolniej!
@@ -151,7 +151,7 @@ Przegrałam, ale groźnie! Zapisz, że groźnie!
 
 [zazdrosc]
 Ej, a kto pogłaszcze dziką bestię?
-Policzyłam: tam siedem głasków, tutaj zero. Grrr!
+Groźnie patrzę na tę rękę. Może ze strachu pogłaszcze i mnie?
 Mam całą kitę do czesania i nikogo w kolejce!
 
 [lubi]

@@ -115,18 +115,18 @@ Mniam, pobrano! Jest może część druga?
 
 [odmawia]
 Mój brzuszek nie otwiera takich plików. Ale dziękuję!
-Nie, dziękuję. Wąsiki zagłosowały i wyszło jednogłośnie.
+Nie, dziękuję. Wąsiki sprawdziły i zgłaszają brak zgodności.
 Zapisuję w „Może kiedyś”. Dziękuję za pamięć!
 
 [co_traci]
 Odrzucone? To błąd użytkownika. Takich pyszności się nie odrzuca.
-No to więcej dla mnie. Kasuję zębami!
+No to przenoszę całość do folderu „brzuszek”.
 Notuję w dzienniku: ktoś tu nie wie, co traci.
 
 [do_zabawy]
-Gonimy się po oknach? Start w prawym dolnym rogu!
-Pip! Berek wysłany! Teraz jest u ciebie!
-Złap mnie! Zmieszczę się nawet pod paskiem zadań!
+Uruchamiam zabawę! Wczytywanie… gotowe!
+Pip! Wysłałam ci zaproszenie do zabawy! Kliknij „tak”!
+Gramy! Tylko bez pauzy, bo pauza mi się zacina!
 
 [goni]
 Namierzam cię! Sygnał coraz mocniejszy! Pip, pip, pip!
@@ -147,7 +147,7 @@ Rozmiar XS, zwycięstwo XXL. Pip!
 
 [przegrana]
 Przegrałam. Cofnij! Ctrl i Z! Nie działa.
-Leżę płasko jak podkładka. Dobra walka, pip.
+Zawiesiłam się na chwilę. Dobra walka, pip.
 
 [zazdrosc]
 Ktoś tu zajmuje całe łącze do głaskania!

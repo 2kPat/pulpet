@@ -33,7 +33,7 @@ koala: Podobno prawie nie pijesz wody? A ja w niej mieszkam! | Mnie wystarczy…
 koala: Na drzewo nie wejdę. Zejdziesz do mnie na dół? | Zszedłbym… ale gałąź się przyzwyczaiła. Byłoby jej smutno.
 szop: Znowu pierzesz jedzenie w mojej balii! | Bieżąca woda i nikt nie bierze opłat. Szkoda nie korzystać.
 szop: Gdzie jest korek od balii?! | Ten? Mogę sprzedać. Okazja, bo zaraz będzie potrzebny.
-wydra: Podobno wydry śpią na wodzie i trzymają się za łapki? | Żeby nikt nie odpłynął! Daj swoją! O, z tobą to jak z kotwicą!
+wydra: Zjedź mi po grzbiecie prosto do wody! | Już jadę! Ziuuu! Najlepsza śliska górka w całej lidze!
 wydra: Coś mi grzechocze w paszczy. To twój kamyk? | Gol! Strzeliłam, jak ziewałeś! Jeden zero dla wydry!
 aksolotl: Też mieszkam w wodzie! Jesteśmy sąsiadami! | A dlaczego twoja woda jest brązowa? To kakao?
 aksolotl: Zrobiłem ci w akwarium falę. Gniewasz się? | To była fala? A ja myślałem, że poniedziałek! Jeszcze raz!
@@ -108,7 +108,7 @@ Otwieraj buzię szeroko, jak ja! Aaa! To dla ciebie!
 Zostawiłem ci połowę! Sam się dziwię, że mi się udało!
 [dziekuje]
 Aaam! Dzięki! Już nie ma! Było super!
-Dla mnie?! Paszcza mówi „tak”, brzuszek też mówi „tak”!
+Paszcza mówi „pycha”, brzuszek też mówi „pycha”! A ja mówię: dzięki!
 Hi, hi, jakie dobre! Puszczam bąbelka na twoją cześć!
 [odmawia]
 Nie, dziękuję! Moja wielka paszcza jest tylko na zieleninę.
@@ -119,14 +119,14 @@ Nie chcesz?! To jak nie chcieć kałuży w upał!
 Ojej, omija cię takie chrupnięcie! Posłuchaj chociaż: CHRUP!
 No to hop, do mojej paszczy! Nic się nie zmarnuje, obiecuję!
 [do_zabawy]
-Kto ostatni w kałuży, ten suchar! Start!
-Gonimy się? Wyglądam jak kluska, a biegam jak burza!
-Berek! A teraz złap śliskiego hipcia, jeśli potrafisz!
+Kto się nie bawi, ten suchar! Start!
+Pobawimy się? Wyglądam jak kluska, a ruszam się jak burza!
+Uwaga, hipcio w formie! Bawimy się, aż zabulgocze!
 [goni]
 Plask, plask, plask! To nie deszcz, to ja w pościgu!
 Uwaga, rozpędzona kluska! Hamulce mam mokre!
 [ucieka]
-Nie złapiesz, bo jestem śliski! Hi, hi, hi!
+Uciekam tak szybko, że kałuża nie nadąża chlapać! Hi, hi!
 Uciekam brzuszkiem do przodu! On jest najszybszy!
 [walka]
 Zapasy! Kto kogo wepchnie do kałuży, ten wygrywa!
@@ -136,14 +136,14 @@ Brzuszek kontra ty! Trzy, dwa, bęc!
 Wygrałem! Nagrodą jest wspólna kąpiel!
 Zwyciężył hipcio! Dziękuję brzuszkowi, bez niego by się nie udało!
 [przegrana]
-Przegrałem! Leżę w błocie. Czyli właściwie wygrałem!
+Przegrałem! Za karę będzie kąpiel w błocie? To ja wygrałem!
 Bul, bul… poddaję się! Kto wygrał, ten chlapie pierwszy!
 [zazdrosc]
 Ja też mam brzuszek do głaskania! Większy! Dużo większy!
 Tam głaszczą na sucho, a ja tu moknę z tęsknoty. Bul.
 Podstawiam nosek pod rękę. Ups, trochę mokry. Ale szczery!
 [lubi]
-Dla ciebie zostawiłbym ostatni kawałek arbuza. Wiesz, ile to znaczy?
+Dla ciebie zostawiłbym ostatni kawałek arbuza. Nawet ten ze środka!
 Z tobą nawet sucha podłoga jest jak kałuża!
 Bul, bul! W tłumaczeniu: fajnie, że jesteś!
 [nie_lubi]

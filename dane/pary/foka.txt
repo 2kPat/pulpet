@@ -95,7 +95,7 @@ bobr: Budujesz tamę na plaży? Morza nie zatrzymasz! | No, no… Duży zlew. Da
 bobr: Te drewniane pale w morzu to twoja robota? | Nie moja. Ja bym je najpierw zaostrzył. Zębem.
 kurczak: Umiesz się turlać, mały? Klask! | Pi! Turlałem się już w jajku! Tylko bez widoków!
 kurczak: Znalazłeś muszelkę! Śliczna! | Skorupka! Ktoś się wykluł z morza! Gdzie on jest?
-mysz: Nacisnęłam klawisz brzuszkiem! Wszystkie naraz! | Pip! Proszę powoli odsunąć brzuszek od klawiatury.
+mysz: Leżę brzuszkiem na klawiaturze! Wszystkie klawisze naraz! | Pip! Proszę powoli odsunąć brzuszek od klawiatury.
 mysz: Ja surfuję na brzuchu! A ty? | Ja po internecie. Fale duże, piasku brak.
 
 [glodny]
@@ -110,7 +110,7 @@ Masz! Dzielę się, zanim się rozmyślę. Szybciutko!
 
 [dziekuje]
 Hop do pyszczka! Dziękuję! Oklaski na leżąco!
-Dla mnie? Ouu! Klaszczę płetwami i brzuszkiem!
+Ouu, ale pycha! Klaszczę płetwami i brzuszkiem!
 Dziękuję! Jak złapię dwie rybki, jedna jest twoja. Ta mniejsza.
 
 [odmawia]
@@ -120,13 +120,13 @@ Dziękuję, mogę ci tego popilnować na kocu. Zjeść nie umiem.
 
 [co_traci]
 Nie chcesz?! Takie świeże, że jeszcze pachnie falą!
-Twoja strata! Mewy już stoją w kolejce.
+No trudno! Mewy już stoją w kolejce.
 Nie wiesz, co tracisz! To smakuje jak całe lato naraz.
 
 [do_zabawy]
-Berek plażowy! Uwaga, hamuję brzuszkiem!
-Goń mnie! Turlam się, więc sama nie wiem, w którą stronę!
-Kto ostatni przy wodzie, ten składa parawan!
+Zabawa plażowa! Uwaga, hamuję brzuszkiem!
+Chodź się bawić! Turlam się i sama nie wiem, w którą stronę!
+Gramy! Kto przegra, ten składa parawan!
 
 [goni]
 Szuuu! Ślizgam się za tobą! Z drogi, piasku!
@@ -137,7 +137,7 @@ Ouu! Śliska jestem! Nie złapiesz, nie ma za co!
 Turlu, turlu, uciekam! Klask za ładny pościg!
 
 [walka]
-Zapasy na brzuszki! Kto się pierwszy ześlizgnie?
+Zapasy! Kto się pierwszy ześlizgnie, ten śledź!
 Uwaga, nadciąga fala! Fala to ja! Plask!
 Siłujemy się! Płetwy na piasek, uwaga… klask!
 
@@ -146,7 +146,7 @@ Kto wygrał? Ja! Kto klaszcze? Też ja!
 Morze górą! Brawo my, ale trochę bardziej ja!
 
 [przegrana]
-Plask. Leżę. I tak miałam się położyć.
+Plask i po meczu. I tak miałam już odpoczywać.
 Klask dla ciebie! Zmyło mnie jak babkę z piasku.
 
 [zazdrosc]
@@ -160,10 +160,10 @@ Klask, klask! To tak bez powodu. Powód to ty.
 Jesteś jak ciepły kamień na brzegu. U fok to wyznanie!
 
 [nie_lubi]
-Rozstaw się za tamtym parawanem. Nie, jeszcze dalej.
+Taki duży parawan, a twoją minę i tak widać.
 Wieje od ciebie chłodem. A ja się znam na chłodzie!
 Klaszczę ci jedną płetwą. Słyszysz? No właśnie.
 
 [spi_razem]
-Kładę się obok na banana. Zmieści się i drugi banan!
+Układam się w banana, jak to foka. Zmieści się i drugi banan!
 Ziew… przytul się do warstwy ochronnej, jest ciepła.

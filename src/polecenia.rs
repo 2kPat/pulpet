@@ -13,6 +13,8 @@ pub fn klasa() -> PCWSTR {
     PCWSTR(K.get_or_init(|| std::env::var("ZWIERZAK_PROBA").map_or("ZwierzakNaEkranie".into(), |n| format!("ZwierzakProbny{n}").into())).as_ptr())
 }
 pub const WM_POLECENIE: u32 = WM_APP + 1;
+/// Dodane do numeru polecenia kieruje je do drugiego zwierzaka.
+pub const DRUGIEMU: usize = 0x100;
 /// Udawana mysz próbnej kopii: `wParam` 0/1/2 = brak/puszczona/wciśnięta, `lParam` = położenie. Testy nie ruszają wtedy prawdziwego kursora.
 pub const WM_MYSZ: u32 = WM_APP + 3;
 static MYSZ: AtomicIsize = AtomicIsize::new(0);
@@ -77,11 +79,13 @@ pub enum Polecenie {
     /// Wspólne oglądanie i słuchanie; drugie wywołanie kończy.
     Film,
     Muzyka,
+    /// Wspólna zabawa dwóch zwierzaków; argument = numer z `para::SCENY`.
+    Para,
 }
 impl Polecenie {
     pub fn z_liczby(n: usize) -> Option<Self> {
         use Polecenie::*;
-        [Przeladuj, Ciekawostka, Zart, Sztuczka, Zabawka, Zawolaj, Spij, PrzesunOkno, ZminimalizujOkno, PrzesunIkone, IkonyNaMiejsce, StanKomputera, Zakoncz, Nakarm, Napoj, DoDomku, Minutnik, Sniezka, Balwan, Kula, Odruch, Odsniez, Zabawa, Fajerwerki, Film, Muzyka, Przepros, StopMinutnika]
+        [Przeladuj, Ciekawostka, Zart, Sztuczka, Zabawka, Zawolaj, Spij, PrzesunOkno, ZminimalizujOkno, PrzesunIkone, IkonyNaMiejsce, StanKomputera, Zakoncz, Nakarm, Napoj, DoDomku, Minutnik, Sniezka, Balwan, Kula, Odruch, Odsniez, Zabawa, Fajerwerki, Film, Muzyka, Para, Przepros, StopMinutnika]
             .into_iter()
             .find(|p| *p as usize == n)
     }
@@ -92,9 +96,13 @@ pub fn zwierzak_dziala() -> bool {
 }
 /// Zwraca false, gdy zwierzaka nie ma na ekranie.
 pub fn wyslij(p: Polecenie, arg: usize) -> bool {
+    wyslij_do(false, p, arg)
+}
+pub fn wyslij_do(drugiemu: bool, p: Polecenie, arg: usize) -> bool {
+    let kod = p as usize | if drugiemu { DRUGIEMU } else { 0 };
     unsafe {
         FindWindowW(klasa(), None)
-            .and_then(|h| PostMessageW(Some(h), WM_POLECENIE, WPARAM(p as usize), LPARAM(arg as isize)))
+            .and_then(|h| PostMessageW(Some(h), WM_POLECENIE, WPARAM(kod), LPARAM(arg as isize)))
             .is_ok()
     }
 }

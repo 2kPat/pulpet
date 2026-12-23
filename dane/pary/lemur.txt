@@ -121,12 +121,12 @@ Odmawiam w rytmie samby: nie, nie, dzię-ku-ję!
 [co_traci]
 Nie wiesz, co tracisz! To jest przebój sezonu na talerzu!
 Bez bisu? No to finał zjadam solo!
-Szkoda! W mojej buzi właśnie trwa impreza!
+Szkoda! W mojej buzi zaraz zacznie się impreza!
 
 [do_zabawy]
-Goń mnie! Ogon w górze, łatwo mnie znaleźć!
-Berek do rytmu! Kto wypadnie z taktu, ten goni!
-Hej, hej! Taka duża scena, pobiegajmy po niej!
+Ogon w górę i bawimy się! Muzyka sama się znajdzie!
+Zabawa do rytmu! Raz i dwa, i hop!
+Hej, hej! Taka duża scena, a nikt się na niej nie bawi!
 
 [goni]
 Dogonię cię na refrenie! Uwaga, refren jest teraz!
@@ -139,25 +139,25 @@ Uciekam! Paski zlewają mi się w jedną smugę!
 [walka]
 Pojedynek! Bez śmierdzących ogonów, daję słowo!
 Panie i panowie, w słonecznym narożniku: ja!
-Zapasy w trzech aktach! Akt pierwszy: łaskotki!
+Zapasy w trzech aktach! Akt pierwszy: groźna mina!
 
 [wygrana]
 Zwycięzca kłania się nisko! Trzynaście pasków triumfu!
 Wygrałem! Poproszę o konfetti i jagódkę!
 
 [przegrana]
-Przegrałem, ale z jakim stylem! Brawa za upadek!
-Kurtyna w dół… Leżę dramatycznie. Można klaskać.
+Przegrałem, ale rytm był po mojej stronie!
+Kurtyna w dół… Wzdycham dramatycznie. Można klaskać.
 
 [zazdrosc]
-Hej! Reflektor świeci w złą stronę! Gwiazda jest tutaj!
+Hej! Tu jest drugi koniec sceny! Też do głaskania!
 Głaskanie solo? To powinien być duet!
 Rozkładam łapki i czekam. Słońce, ręka, cokolwiek!
 
 [lubi]
 Z tobą nawet cisza ma dobry rytm!
 Zostań w moim zespole! Na zawsze i bez przesłuchań!
-Masz stałe miejsce w pierwszym rzędzie. Bilet gratis!
+Kiedy cię widzę, ogon sam wystukuje mi wesoły rytm!
 
 [nie_lubi]
 Fałszujesz nawet, jak milczysz. To też jest talent!
@@ -165,5 +165,5 @@ Moja scena, mój parkiet! Dla ciebie jest szatnia.
 Ogon mi się jeży od twojego rytmu. Raz, dwa, auć!
 
 [spi_razem]
-Posuń się! U nas śpi się w jednej wielkiej kuli.
+U nas śpi się w jednej wielkiej kuli. Dołączaj!
 Światła gasną, duet idzie spać. Dobranoc!

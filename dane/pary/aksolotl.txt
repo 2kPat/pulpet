@@ -110,11 +110,11 @@ Weź! Jak się je razem, to jedzenie kończy się weselej.
 
 [dziekuje]
 Wsssp! Dziękuję! Zniknęło tak szybko, że sam się zdziwiłem!
-Dla mnie? A dlaczego? Nie mów! Dziękuję!
+A dlaczego częstujesz? A czemu to takie dobre? Nie mów! Dziękuję!
 Dziękuję! Macham ci wszystkimi paluszkami, a mam osiemnaście!
 
 [odmawia]
-Nie, dziękuję! To się nie da wciągnąć, a gryźć nie umiem.
+Nie, dziękuję! Tego się nie da wciągnąć, a gryźć nie umiem.
 Dziękuję, ale nie. A czy ono się nie obrazi?
 Bul, nie, dziękuję. Popływam obok, kiedy będziesz jeść!
 
@@ -124,9 +124,9 @@ Nie wiesz, co tracisz! Ja wiem: pycha i jedno „wsssp”!
 Ojej, szkoda. A ono tak się starało być smaczne.
 
 [do_zabawy]
-Pobawimy się w berka? A berek to ten z przodu czy z tyłu?
-Goń mnie! Albo ja ciebie! Albo gońmy się w kółko!
-Kto szybciej przy zameczku? Trzy, dwa, bul!
+Pobawimy się? A kto zaczyna? A mogę ja?
+Masz wolne łapki? Ja mam cztery! Chodź się bawić!
+Trzy, dwa, bul! To znaczy: start!
 
 [goni]
 Płynę, płynę! A dlaczego tam jest tak daleko?
@@ -147,7 +147,7 @@ Hura! Galaretka górą! Bul, bul, bul!
 
 [przegrana]
 Przegrałem! Nic nie szkodzi, humor też mi odrasta.
-Ojej, leżę na dnie. A, to przecież mój dom!
+Ojej, jestem na dnie! A, to przecież mój dom!
 
 [zazdrosc]
 A ja? A kiedy ja? A teraz już ja?

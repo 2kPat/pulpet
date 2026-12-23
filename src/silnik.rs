@@ -14,6 +14,8 @@ use crate::{
 mod zima;
 #[path = "zabawy.rs"]
 pub mod zabawy;
+#[path = "para.rs"]
+pub mod para;
 #[path = "seans.rs"]
 pub mod seans;
 #[path = "wyciaga.rs"]
@@ -111,6 +113,8 @@ enum Po {
     /// Zrzucać śnieg, idąc w tę stronę.
     Odsniez(f32),
     Film,
+    /// Do drugiego zwierzaka.
+    Para,
 }
 #[derive(Clone, Copy, PartialEq, Debug)]
 enum Stan {
@@ -148,6 +152,8 @@ enum Stan {
     Oglada,
     /// Numer kroku tanecznego.
     Tanczy(u8),
+    /// Scena z drugim zwierzakiem; prowadzi ją `para`.
+    Para(para::Gest),
 }
 
 #[derive(Clone, Copy, PartialEq)]
@@ -315,6 +321,19 @@ pub struct Silnik {
     pub zabawy: zabawy::Zabawy,
     pub seans: seans::Seans,
     uczucia: uczucia::Uczucia,
+    /// Gdzie jest drugi zwierzak i czy trwa z nim scena.
+    partner: Option<P>,
+    /// Gdzie drugi już siedzi na filmie albo dokąd na niego idzie.
+    rog_drugiego: Option<f32>,
+    para: bool,
+    /// Drugi właśnie do niego mówi: 0..1.
+    slucha: f32,
+    /// Drugi właśnie trzyma kursor, rusza oknem albo pokazuje obrazek.
+    drugi_psoci: bool,
+    /// Zaraz wspólna scena, więc nie zaczyna niczego długiego.
+    czeka_na_pare: bool,
+    /// W co leci śnieżka; zwykle w kursor.
+    cel_rzutu: Option<P>,
     pub obrazki: wyciaga::Obrazki,
 }
 
@@ -407,6 +426,13 @@ impl Silnik {
             zabawy: Default::default(),
             seans: Default::default(),
             uczucia: Default::default(),
+            partner: None,
+            rog_drugiego: None,
+            para: false,
+            slucha: 0.0,
+            drugi_psoci: false,
+            czeka_na_pare: false,
+            cel_rzutu: None,
             obrazki: Default::default(),
         };
         z.ustaw_skale(s_dpi);
@@ -492,6 +518,10 @@ impl Silnik {
     /// Dopóki menu jest otwarte, mysz należy do właściciela.
     pub fn zostaw_kursor(&mut self) {
         self.po_kursorze = self.po_kursorze.max(4.0);
+        // Menu otwarto na jednym, a kursor może trzymać drugi.
+        if matches!(self.stan, Stan::TrzymaKursor { .. } | Stan::Idzie { po: Po::Kursor, .. }) {
+            self.zacznij(Stan::Siedzi, 2.0);
+        }
     }
     /// Zły trzyma mysz: kliknięcie go nie podnosi ani nie głaszcze, tylko pomaga ją wyszarpać.
     pub fn nie_odda(&self) -> bool {
@@ -715,10 +745,9 @@ impl Silnik {
     fn leci_sniezka(&self) -> Option<P> {
         self.rzecz.as_ref().filter(|r| r.r == Rzecz::Sniezka && !r.w_rece && r.zabawa.is_none() && r.pocisk.is_none() && r.rozprysk <= 0.0).map(|r| (r.x, r.y - r.z))
     }
-    fn oberwij(&mut self) {
-        let Some(r) = &mut self.rzecz else { return };
-        r.rozprysk = 0.01;
-        self.kier = if r.x > self.x { 1.0 } else { -1.0 };
+    /// Dostał śnieżką lecącą od strony `skad`.
+    fn oberwij(&mut self, skad: f32) {
+        self.kier = if skad > self.x { 1.0 } else { -1.0 };
         for _ in 0..14 {
             self.znak(Znak::Snieg, los(90.0, 170.0), los(80.0, 140.0));
         }
@@ -1076,7 +1105,8 @@ impl Silnik {
                 self.dymek = None;
             }
         }
-        if self.dymek.is_none() && !self.kolejka.is_empty() {
+        // Najpierw niech skończy ten obok.
+        if self.dymek.is_none() && self.slucha == 0.0 && !self.kolejka.is_empty() {
             let (t, wazny) = self.kolejka.remove(0);
             self.mow_tak(t, wazny);
         }
@@ -1091,8 +1121,11 @@ impl Silnik {
         {
             r.rozprysk = 0.01;
         }
-        if self.leci_sniezka().is_some_and(|p| odl(p, (self.x, self.y - 75.0 * s)) < (88.0 * s).max(48.0)) && !matches!(self.stan, Stan::Trzymany | Stan::WDomku) {
-            self.oberwij();
+        if let Some(p) = self.leci_sniezka().filter(|p| odl(*p, (self.x, self.y - 75.0 * s)) < (88.0 * s).max(48.0) && !matches!(self.stan, Stan::Trzymany | Stan::WDomku)) {
+            if let Some(r) = &mut self.rzecz {
+                r.rozprysk = 0.01;
+            }
+            self.oberwij(p.0);
         }
         let Some((r, e)) = self.rzecz.as_mut().zip(ekran) else { return };
         r.wiek += dt;
@@ -1243,7 +1276,7 @@ impl Silnik {
         if self.dalej_tanczy() {
             return;
         }
-        if !self.bez_odzywki() {
+        if !self.bez_odzywki() || self.czeka_na_pare {
             return self.zacznij(Stan::Siedzi, 1.0);
         }
         let ch = self.charakter();
@@ -1256,12 +1289,12 @@ impl Silnik {
         if self.ust.cisza || self.ust.ukryty {
             return if k < 0.5 { self.zacznij(Stan::Siedzi, los(8.0, 20.0)) } else { self.zacznij(Stan::Spi, los(60.0, 180.0)) };
         }
-        if self.ust.lapie_kursor && self.po_kursorze <= 0.0 && kursor_zywy && k < if self.zly() { 0.7 } else { 0.35 * ch.psota } {
+        if self.ust.lapie_kursor && !self.drugi_psoci && self.po_kursorze <= 0.0 && kursor_zywy && k < if self.zly() { 0.7 } else { 0.35 * ch.psota } {
             self.po_kursorze = if self.zly() { los(40.0, 90.0) } else { los(80.0, 240.0) / ch.psota };
             return self.zacznij(Stan::Idzie { cel: self.kursor, bieg: true, po: Po::Kursor }, 7.0);
         }
         // Okna i ikony rusza tylko wtedy, gdy nikt akurat nie pisze i nie klika.
-        if self.po_oknie <= 0.0 && we.bezczynny > 4.0 && k < 0.5 {
+        if !self.drugi_psoci && self.po_oknie <= 0.0 && we.bezczynny > 4.0 && k < 0.5 {
             let zrobil = match fastrand::u8(..10) {
                 0..=4 if self.ust.rusza_okna => self.przeciagnij_okno(sw, true),
                 5 if self.ust.rusza_okna => self.zminimalizuj_okno(sw, true),
@@ -1314,10 +1347,11 @@ impl Silnik {
                     }
                 }
             }
+            Stan::Para(g) => self.krok_pary(g, dt, &mut c),
             Stan::Spi => {
                 c.sen = 1.0;
                 if self.t > 1.0 && fastrand::f32() < dt * 0.7 {
-                    self.znak(Znak::Zet, 178.0, 118.0);
+                    self.znak(Znak::Zet, OS + 68.0 * self.kier, 118.0);
                 }
                 if koniec {
                     self.zacznij(Stan::Trik(Trik::Przeciaganie), 1.8);
@@ -1409,7 +1443,11 @@ impl Silnik {
                         self.znak(Znak::Okruch([0xF2B36B, 0xD6F03A, 0xF4756B][fastrand::usize(..3)]), OS + (m.0 + 20.0 - OS) * self.kier, m.1 + 20.0);
                     }
                 }
-                if koniec {
+                if koniec && self.para {
+                    self.rzecz = None;
+                    self.zacznij(Stan::Para(para::Gest::Cieszy), 0.6);
+                    self.serca();
+                } else if koniec {
                     self.rzecz = None;
                     self.foch = 0.0;
                     self.zacznij(Stan::Siedzi, 3.5);
@@ -1641,7 +1679,8 @@ impl Silnik {
                 }
             }
             Stan::Rzuca { rzucona } => {
-                self.kier = if self.kursor.0 > self.x { 1.0 } else { -1.0 };
+                let cel = self.cel_rzutu.unwrap_or(self.kursor);
+                self.kier = if cel.0 > self.x { 1.0 } else { -1.0 };
                 // Zamach do tyłu, potem szybki wyrzut całym ciałem.
                 let k = (self.t / 0.6).min(1.0);
                 let wyrzut = (-(self.t - 0.6).max(0.0) * 5.0).exp();
@@ -1651,9 +1690,11 @@ impl Silnik {
                 if self.t > 0.6 && !rzucona {
                     self.stan = Stan::Rzuca { rzucona: true };
                     let start = (self.x + self.kier * 45.0 * self.s, self.y - 95.0 * self.s);
-                    self.rzecz = Some(NaEkranie { r: Rzecz::Sniezka, zabawa: None, x: start.0, y: start.1, z: 0.0, v: (0.0, 0.0, 0.0), obrot: 0.0, w_rece: false, skala: 1.0, wiek: 0.0, kopniecia: 0, pocisk: Some((start, self.kursor, 0.0)), rozprysk: 0.0 });
+                    self.rzecz = Some(NaEkranie { r: Rzecz::Sniezka, zabawa: None, x: start.0, y: start.1, z: 0.0, v: (0.0, 0.0, 0.0), obrot: 0.0, w_rece: false, skala: 1.0, wiek: 0.0, kopniecia: 0, pocisk: Some((start, cel, 0.0)), rozprysk: 0.0 });
                 }
-                if koniec {
+                if koniec && self.para {
+                    self.zacznij(Stan::Para(para::Gest::Stoi), 0.6);
+                } else if koniec {
                     self.zacznij(Stan::Siedzi, 3.0);
                     self.poza.radosc = 1.0;
                     let t = self.ogolne("sniezka", "");
@@ -1787,7 +1828,8 @@ impl Silnik {
                 let galop = if self.postac().chod() == Chod::Wlasny { 0.0 } else if self.g.tempo < 0.8 { 0.4 } else { 1.0 };
                 c.chod = 1.0 + galop * ((v - 1.8) / 1.4).clamp(0.0, 1.0);
                 // Do miski poprawia się przodem do niej, więc czasem tyłem.
-                let je = matches!(self.stan, Stan::Je(_));
+                // W parze do jedzenia pod łapkami też się cofa, zamiast stawać tyłem do drugiego.
+                let je = matches!(self.stan, Stan::Je(_)) || self.para && matches!(self.stan, Stan::Idzie { po: Po::Rzecz, .. });
                 self.przebieraj(if je { self.v.0 * self.kier } else { predkosc } * dt);
                 if self.v.0.abs() > 14.0 && !je {
                     self.kier = self.v.0.signum();
@@ -1827,6 +1869,7 @@ impl Silnik {
     fn doszedl(&mut self, po: Po, sw: &mut dyn Swiat) {
         match po {
             Po::Nic => self.zacznij(Stan::Stoi, los(0.8, 2.5)),
+            Po::Para => self.zacznij(Stan::Para(para::Gest::Stoi), 0.6),
             Po::Zaczepka => {
                 self.zacznij(Stan::Trik(Trik::Podskoki), 1.2);
                 self.kier = if self.kursor.0 > self.x { 1.0 } else { -1.0 };

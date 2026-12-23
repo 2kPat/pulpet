@@ -109,7 +109,7 @@ Rozkaz: częstuj się! To najmilszy rozkaz tego dnia.
 [dziekuje]
 Dostawa odebrana! Dziękuję w imieniu całej kolonii!
 Chrup! Wpisuję ci pochwałę do akt. Z pieczątką!
-Dla strażniczki? Dziękuję! Będę teraz pilnować także twojej miski.
+Strażniczka najedzona! Będę teraz pilnować także twojej miski.
 [odmawia]
 Nie, dziękuję. Regulamin surykatki nie przewiduje takiego menu.
 Obiekt obejrzany, obwąchany, zwrócony. Dziękuję, nie jadam.
@@ -117,10 +117,10 @@ Dziękuję, to nie dla mnie. Ale za taki gest salutuję!
 [co_traci]
 Odnotowuję: poczęstunek odrzucony. Powód nieznany, strata ogromna.
 Szkoda! Takie chrupnięcie słychać aż na Kalahari.
-Dobrze, zabezpieczę tę porcję osobiście. Chrup. Zabezpieczona.
+Dobrze, zabezpieczę tę porcję osobiście. W brzuszku.
 [do_zabawy]
-Ćwiczenia z uciekania! Ty gonisz, ja mam piętnaście wyjść!
-Berek na rozkaz! Trzy, dwa, pip!
+Ćwiczenia terenowe w formie zabawy! Cała kolonia trzyma kciuki!
+Zabawa na rozkaz! Trzy, dwa, pip!
 Bawię się dopiero po służbie. Służba skończyła się sekundę temu!
 [goni]
 Obiekt ucieka na wschód! Podejmuję pościg!
@@ -129,7 +129,7 @@ Stój, w imieniu norki! Albo nie stój, tak jest fajniej!
 Odwrót taktyczny! Hihi, bardzo taktyczny!
 Skręt, hop do tunelu, drugi skręt! Meldunek złożę z mety!
 [walka]
-Zapasy szkoleniowe! Regulamin dopuszcza łaskotki.
+Zapasy szkoleniowe! Regulamin dopuszcza chichotanie.
 Futro na sztorc, ogon w górę! Udaję dużą i zaczynamy!
 Ogłaszam manewry! Kto pierwszy na łopatkach, ten sprząta tunel.
 [wygrana]
@@ -145,7 +145,7 @@ Zgłaszam lukę w głaskaniu. Dokładnie tu, za uszkiem.
 [lubi]
 Na warcie patrzę w niebo. Po warcie najchętniej na ciebie.
 Znasz hasło do wszystkich moich wejść. Nawet do siódmego.
-Przy tobie mogę zamknąć oczy. U surykatki to wielkie słowa.
+W raporcie z dnia zapisałam cię pod hasłem „dobre wieści”.
 [nie_lubi]
 Mam cię na oku. Na obu. I na liście.
 Wyznaczyłam ci osobne wejście do nory. Od zewnątrz.

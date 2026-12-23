@@ -109,7 +109,7 @@ Połóż się i kładź to na brzuchu. Tak jedzą mistrzowie!
 Dzielimy sprawiedliwie: kęs ty, kęs ja, kęs na szczęście!
 
 [dziekuje]
-Asysta sezonu! Zjadam i wracam do gry!
+Asysta sezonu! Zjadłam i wracam do gry!
 Mniam! Dostajesz ode mnie piąteczkę, trochę tłustą!
 Pycha! Od teraz masz miejsce w pierwszym składzie!
 
@@ -124,9 +124,9 @@ Szkoda! To był smak na złoty medal!
 Odpuszczasz? To wchodzę z ławki i zjadam!
 
 [do_zabawy]
-Kto ostatni po drugiej stronie ekranu, ten wodorost!
-Raz, dwa, ślizg! Goń mnie, póki jestem śliska!
-Rozgrzewka skończona! Berek do pierwszego fikołka!
+Kto marudzi, ten wodorost! Zaczynam!
+Raz, dwa, ślizg! Otwieramy mistrzostwa pulpitu!
+Rozgrzewka skończona! Gramy do pierwszego fikołka!
 
 [goni]
 Nadrabiam na zakrętach! Brzuch w dół i wziuuu!
@@ -138,7 +138,7 @@ Uciekam prawym skrzydłem i chichoczę lewym!
 
 [walka]
 Zapasy w parterze! Ja i tak całe życie leżę na brzuchu!
-Runda pierwsza! Ukłon, plask i turlamy się!
+Runda pierwsza! Rozbieg, plask i turlamy się!
 Uwaga, chwyt „mokry ręcznik”! Nikt go jeszcze nie odparł!
 
 [wygrana]
@@ -147,10 +147,10 @@ Wygrałam! Ale piąteczka po meczu obowiązkowa!
 
 [przegrana]
 Srebro! Przy dwóch zawodnikach to nadal podium!
-Leżę na łopatkach, czyli w swojej ulubionej pozycji!
+Siedzę na ławce kar! Ładny stąd widok na rewanż!
 
 [zazdrosc]
-Sędzio! Ja też stoję w kolejce do głaskania!
+Sędzio! Mnie w tej rundzie w ogóle nie pogłaskano!
 Ręka gra ciągle do jednej bramki! A podanie do mnie?
 Kładę się brzuszkiem do góry. Tak tylko, gdyby ktoś miał wolną rękę.
 

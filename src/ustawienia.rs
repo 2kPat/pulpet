@@ -67,6 +67,19 @@ pub struct Ustawienia {
     /// O ile sekund wcześniej pokazywać słowa danej piosenki; klucz to `slowa::znak`, więc tytułów tu nie ma.
     pub poprawki_slow: std::collections::BTreeMap<u64, f32>,
     pub przypomnienia: Vec<Przypomnienie>,
+    /// Drugi zwierzak na ekranie; `None` = jest jeden.
+    pub drugi: Option<Drugi>,
+}
+
+/// Wygląd drugiego zwierzaka. Resztę ustawień dzieli z pierwszym.
+#[derive(Clone, PartialEq, Debug, Default, Serialize, Deserialize)]
+#[serde(default)]
+pub struct Drugi {
+    pub gatunek: String,
+    pub imie: String,
+    pub odmiany: std::collections::BTreeMap<String, usize>,
+    pub stroj: Stroj,
+    pub stroje: std::collections::BTreeMap<String, Stroj>,
 }
 
 #[derive(Clone, PartialEq, Debug, Serialize, Deserialize)]
@@ -125,6 +138,7 @@ impl Default for Ustawienia {
             slowa: true,
             poprawki_slow: Default::default(),
             przypomnienia: vec![],
+            drugi: None,
         }
     }
 }
@@ -197,6 +211,50 @@ impl Ustawienia {
         self.stroje.insert(stary, std::mem::replace(&mut self.stroj, nowy));
         self.imie.clear();
     }
+    /// Ustawienia oczami drugiego zwierzaka: jego wygląd, a reszta wspólna.
+    pub fn dla_drugiego(&self) -> Option<Self> {
+        let d = self.drugi.clone()?;
+        Some(Ustawienia { gatunek: d.gatunek, imie: d.imie, odmiany: d.odmiany, stroj: d.stroj, stroje: d.stroje, ..self.clone() })
+    }
+    /// Zmiana zrobiona pierwszemu albo drugiemu: wygląd zostaje przy nim, reszta dotyczy obu.
+    pub fn zmien(&mut self, drugiemu: bool, f: impl FnOnce(&mut Self)) {
+        let Some(mut u) = self.dla_drugiego().filter(|_| drugiemu) else {
+            let byl = self.gatunek.clone();
+            f(self);
+            if self.gatunek != byl && let Some(d) = self.dla_drugiego() {
+                self.inny_kolor_niz(&d);
+            }
+            return;
+        };
+        let byl = u.gatunek.clone();
+        f(&mut u);
+        if u.gatunek != byl {
+            u.inny_kolor_niz(self);
+        }
+        let mam = std::mem::take(self);
+        let d = Drugi { gatunek: u.gatunek, imie: u.imie, odmiany: u.odmiany, stroj: u.stroj, stroje: u.stroje };
+        *self = Ustawienia { drugi: u.drugi.map(|_| d), gatunek: mam.gatunek, imie: mam.imie, odmiany: mam.odmiany, stroj: mam.stroj, stroje: mam.stroje, przypomnienia: u.przypomnienia, ..u };
+    }
+    /// Dwa takie same zwierzaki różnią się chociaż kolorem.
+    fn inny_kolor_niz(&mut self, o: &Self) {
+        if self.gatunek == o.gatunek && self.odmiana() == o.odmiana() {
+            let ile = crate::gatunki::znajdz(&self.gatunek).map_or(1, |g| g.odmiany.len());
+            self.odmiany.insert(self.gatunek.clone(), (o.odmiana() + 1) % ile);
+        }
+    }
+    /// Zaprasza drugiego zwierzaka albo zmienia go na innego.
+    pub fn zapros(&mut self, id: &str) {
+        if self.drugi.is_some() {
+            return self.zmien(true, |u| u.wybierz(id));
+        }
+        let mut odmiany = self.odmiany.clone();
+        if id == self.gatunek {
+            // Dwa takie same zwierzaki różnią się chociaż kolorem.
+            let ile = crate::gatunki::znajdz(id).map_or(1, |g| g.odmiany.len());
+            odmiany.insert(id.into(), (self.odmiana() + 1) % ile);
+        }
+        self.drugi = Some(Drugi { gatunek: id.into(), odmiany, stroj: if id == self.gatunek { Stroj::default() } else { self.stroj(id) }, stroje: self.stroje.clone(), ..Default::default() });
+    }
     pub fn stroj(&self, id: &str) -> Stroj {
         if id == self.gatunek { self.stroj } else { self.stroje.get(id).copied().unwrap_or_default() }
     }
@@ -229,6 +287,34 @@ mod testy {
         zapisz(nazwa, &"domyślne").unwrap();
         zapisz(nazwa, &"domyślne 2").unwrap();
         assert_eq!(fs::read_to_string(folder().join("proba-kopii.uszkodzony")).unwrap(), "\"dobre\"");
+    }
+    #[test]
+    fn drugi_ma_swoj_wyglad_a_reszta_jest_wspolna() {
+        let mut u = Ustawienia { imie: "Reks".into(), ..Default::default() };
+        u.zapros("kot");
+        u.zmien(true, |u| {
+            (u.imie, u.stroj.czapka, u.snieg) = ("Mruczek".into(), true, false);
+            u.odmiany.insert("kot".into(), 2);
+        });
+        let d = u.dla_drugiego().unwrap();
+        assert_eq!((u.gatunek.as_str(), u.imie.as_str(), u.stroj.czapka, u.snieg), ("pies", "Reks", false, false));
+        assert_eq!((d.gatunek.as_str(), d.imie.as_str(), d.stroj.czapka, d.snieg, d.odmiana()), ("kot", "Mruczek", true, false, 2));
+        u.zapros("lis");
+        u.zapros("kot");
+        assert!(u.dla_drugiego().unwrap().stroj.czapka, "pamięta strój po zmianie gatunku");
+        u.zmien(true, |u| u.drugi = None);
+        assert!(u.drugi.is_none() && u.gatunek == "pies" && u.imie == "Reks");
+        // Dwa takie same mają różne kolory: przy zaproszeniu i przy zmianie gatunku któregokolwiek.
+        let rozne = |u: &Ustawienia| assert_ne!((&u.gatunek, u.odmiana()), (&u.dla_drugiego().unwrap().gatunek, u.dla_drugiego().unwrap().odmiana()));
+        u.zapros("pies");
+        rozne(&u);
+        let mut u = Ustawienia::default();
+        u.zapros("kot");
+        u.zapros("pies");
+        rozne(&u);
+        u.zapros("kot");
+        u.zmien(false, |u| u.wybierz("kot"));
+        rozne(&u);
     }
     #[test]
     fn kazdy_gatunek_pamieta_swoj_stroj() {

@@ -82,7 +82,7 @@ surykatka: Fałszywy alarm, to tylko płatek śniegu. | Notuję: jeden płatek. 
 swinka: Znalazłem kryjówkę na dwa nosy. Idziesz? | Łi! A czy strach też się tam zmieści? Bo on ze mną chodzi.
 swinka: Położę się między tobą a drzwiami. Na wszelki wypadek. | A ja popilnuję twoich uszu. Są duże, ktoś musi.
 szop: Miałem trzy wyjścia z norki. Teraz są dwa! | Trzecie kupił stały klient. Wyniósł w całości.
-szop: Dlaczego myjesz moją sałatę w kałuży? | Gratis, po sąsiedzku. Kałuża świeża, dzisiejsza.
+szop: Dlaczego myjesz moją sałatę w kałuży? | Bo w twojej norce nie ma kranu. Sprawdziłem wszystkie szafki.
 tygrys: Skradasz się? Słyszę cię od trzech minut. | To czemu nie uciekasz?! Tyle pracy na nic!
 tygrys: Zająłem twoje pudełko. Ciasno, ale bezpiecznie. | To pudełko na tygrysa! No dobrze. Na tygrysa i uszy.
 wiewiorka: Potrafię ruszyć noskiem sto razy na minutę! | Mój ogon dwieście! Trzysta! Zgubiłam się w liczeniu!
@@ -111,7 +111,7 @@ Weź ode mnie. Radość na pół skacze dwa razy wyżej.
 [dziekuje]
 Dziękuję! Z radości zrobię skok z obrotem! Fiku!
 Chrup-chrup… Nosek mówi, że dobrze trafiłem na towarzystwo.
-Ojej, dla mnie? Uszy stanęły mi z wrażenia.
+Ojej, jakie dobre! Uszy stanęły mi z wrażenia.
 
 [odmawia]
 Uszy dziękują za dobre słowo, ale nosek mówi „nie”.
@@ -120,13 +120,13 @@ Kic w tył, z wdzięcznością. Tego króliki nie jedzą.
 
 [co_traci]
 Naprawdę nie? To chyba najlepszy kawałek łąki na świecie!
-Nie wiesz, co tracisz. Słyszysz to chrupnięcie? Właśnie to.
+Nie wiesz, co tracisz. Nosek aż się kręci z zachwytu!
 Szkoda. Zjem za nas dwoje i za nas dwoje podskoczę.
 
 [do_zabawy]
-Kic! Goń mnie! Obiecuję ciekawe zakręty!
-Trącam cię noskiem. Berek! Hop, hop, hop!
-Pobiegamy? Znam skrót pod trzecim oknem!
+Kic! Masz chwilę na zabawę? Obiecuję ciekawe zakręty!
+Trącam cię noskiem. To zaproszenie! Hop, hop, hop!
+Nóżki mi tupią, czyli pora na zabawę! Tup, tup!
 
 [goni]
 Uszy do tyłu, nosek do przodu, zaraz cię mam!
@@ -146,7 +146,7 @@ Wygrałem! Skok z obrotem dla publiczności!
 Zwyciężył królik! Proszę to dopisać do wszystkich bajek!
 
 [przegrana]
-Przegrałem. Ale jak pięknie padłem na boczek! Flop!
+Przegrałem. Ale nóżki tupały do samego końca!
 Dobrze, wygrana twoja. Uszy machają białą flagą.
 
 [zazdrosc]

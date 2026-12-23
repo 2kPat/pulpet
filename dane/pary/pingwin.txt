@@ -6,7 +6,7 @@ kot: Śpię na stojąco, żeby nie gnieść fraka. A pan? | Na cudzym fraku. Zos
 krolik: Jakież wytworne uszy! Słychać w nich Antarktydę? | Słychać! Strasznie tam wieje i ktoś chrząka.
 krolik: Frak już mam. Do sztuczki brakuje królika w kapeluszu. | Znam ten numer! Wchodzę, jeśli w środku jest siano.
 panda: U mnie na obiad śledź, śledź i śledź. A u pani? | Bambus. Ale za to bez przerw między daniami.
-panda: Czy mogę prosić panią do walca? | Mogę się przeturlać w twoją stronę. Liczy się?
+panda: Do walca wystarczy wstać, szanowna pani. Podam płetwę. | Mogę się przeturlać w twoją stronę. Liczy się?
 zolw: Obaj chodzimy powoli. Ja przez frak, a pan? | Przez widoki. Szkoda je mijać.
 zolw: Zaproszenie na bal zimowy wysłałem panu w lipcu. | Właśnie wychodzę. Będę na pierwszy walc… wiosenny.
 pingwin: Pan pierwszy przez drzwi. Nalegam! | Ależ skąd, pan pierwszy. Stoimy tak od wtorku.
@@ -18,7 +18,7 @@ lis: Rudy na białym śniegu. To mało dyskretne, prawda? | Wszyscy patrzą na c
 jez: Czy mogę prosić do tańca? Obiecuję zachować dystans. | Dystans mam wbudowany. Fuk. Jeden taniec.
 jez: Pański płaszcz jest dość… energiczny w dotyku. | A twój śliski. Fuk. Stójmy obok siebie, ale osobno.
 wiewiorka: Łaskawa pani, czy widziała pani moją muszkę? | Muszkę? Zakopałam! Myślałam, że to orzech w kropki!
-wiewiorka: Czy mogę prosić do jednego tańca? | Już zatańczyłam! Dwa! Byłeś świetny!
+wiewiorka: Droga pani, jeden walc. Spokojny, na trzy. | Na trzy? Zatańczyłam na trzydzieści! Dwa razy! Byłeś świetny!
 sowa: Pani również połyka w całości? Cóż za maniery! | Naturalnie. Przeżuwa się wiedzę, nie obiad.
 sowa: Zapraszam panią profesor na bal o północy. | Nareszcie bal o przyzwoitej porze! Zwykle są za wcześnie.
 papuga: Łaskawa pani, cóż za barwna suknia! | Suknia! Suknia! Powtórz to głośniej i w stronę widowni!
@@ -27,7 +27,7 @@ zaba: Wasza Wysokość, kłaniam się do samej ziemi. | Kum. Nareszcie ktoś wyc
 zaba: W bajkach żabę się całuje. Czy wystarczy łapka? | Wystarczy. Królowa już jest, książę niepotrzebny.
 kaczka: Pani kapitan, chodzimy identycznie! Lewa, prawa, lewa. | To krok marynarski, kwa! Tak się nie wypada za burtę.
 kaczka: Mróz, śnieg i lód. Cóż za cudowna pogoda! | Ty masz bal, a mnie zamarzł ocean. Ten przed domem, kwa.
-swinka: Proszę się nie bać. To tylko frak, nie idzie rachunek. | Łiii! Skąd wiedziałeś, że boję się rachunków?!
+swinka: Proszę się nie bać. To tylko frak, nie kelner z rachunkiem. | Łiii! Skąd wiedziałeś, że boję się rachunków?!
 swinka: Zapraszam do mojego igloo. Jest tam bardzo cicho. | Cicho?! To najstraszniejszy hałas! A jest papryka?
 koala: Drogi panie, zasnął pan w środku mojego toastu. | Przepraszam… był taki ciepły. Jak na lodówkę.
 koala: Czy da się pan zaprosić na ślizgawkę? | Mogę być słupkiem. Słupek… to moja życiowa rola.
@@ -110,7 +110,7 @@ Pozwól, że zaserwuję. Serwetki, niestety, zamarzły.
 
 [dziekuje]
 Jestem zobowiązany. Kłaniam się aż po muszkę.
-Cóż za wykwintny gest! Dziękuję, połknę z należytą powagą.
+Cóż za wykwintny gest! Dziękuję, połknąłem z należytą powagą.
 Dziękuję serdecznie. Następna kolacja będzie u mnie, na krze.
 
 [odmawia]
@@ -124,9 +124,9 @@ Nie wiesz, co tracisz. A podano na lodzie, z pełnym ceremoniałem!
 Cóż, więcej dla mnie. Powiedziałem to na głos? Najmocniej przepraszam.
 
 [do_zabawy]
-Czy mogę prosić do berka? Karnet mam jeszcze pusty.
-Proponuję gonitwę. Ślizg na brzuchu dozwolony, ukłony po meczu.
-Odkładam powagę na szafkę. Kto pierwszy przy igloo?
+Czy mogę prosić do zabawy? Karnet mam jeszcze pusty.
+Proponuję zabawę. Ślizg na brzuchu dozwolony, ukłony po meczu.
+Odkładam powagę na szafkę. Zaczynamy, jeśli można?
 
 [goni]
 Przepraszam najmocniej, zaraz cię dogonię!
@@ -146,11 +146,11 @@ Zwyciężyłem. Proszę nie bić braw. No dobrze, troszkę proszę.
 Triumf! A frak nawet się nie pogniótł.
 
 [przegrana]
-Leżę, ale leżę elegancko. Gratuluję!
+Usiadłem, ale usiadłem elegancko. Gratuluję!
 Honor ocalony, muszka zgubiona. Świetna walka!
 
 [zazdrosc]
-Ekhm. Kolejka do głaskania zaczyna się tutaj. Przy fraku.
+Ekhm. Uprzejmie zawiadamiam, że frak też można pogłaskać.
 Nie jestem zazdrosny. Po prostu stoję bardzo wyraźnie.
 Czyżby moje zaproszenie na głaskanie zaginęło w drodze?
 

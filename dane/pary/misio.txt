@@ -60,7 +60,7 @@ nosorozec: Podskoczyłem z radości i coś huknęło. | Ja też podskoczyłem! Z
 malpka: Zostawiłaś mi skórkę. A gdzie banan? | Był w środku! Słowo! Był, był, a potem hap!
 malpka: Iskasz mnie od godziny. Dużo zostało? | Skończyłam lewe ucho! Przy tobie mam pracę do wiosny!
 krokodyl: Popilnuj rybki, zaraz ją podzielę. | Kłap! Ojej. Pilnowanie chyba mi nie wyszło.
-krokodyl: Twoja kaczuszka pływa w moim kuflu. | Jest na wakacjach! Proszę nie mieszać, bo dostanie choroby morskiej!
+krokodyl: Twoja kaczuszka pływa w moim kuflu. | To jej prywatny basen! Proszę nie mieszać, bo ją zakołysze!
 pandka: Też jesteś pandą? Taką kieszonkową? | Kieszonkową, ale groźną minę mam w pełnym rozmiarze!
 pandka: Pożyczysz kitę na szalik? Zimno mi w nosek. | Tylko w zestawie ze mną. Przesuń się, siadam ci na karku.
 leniwiec: Jeden obiad na cały miesiąc? A co robisz przez resztę? | Cieszę się nim! Teraz jestem przy ogórku z zeszłego tygodnia.
@@ -109,7 +109,7 @@ Częstuj się. W moich łapach jedzenie długo nie postoi.
 Weź, z tobą smakuje lepiej. Sprawdzałem sam i było gorzej.
 
 [dziekuje]
-Dla mnie? Zaraz się wzruszę. Tylko przełknę.
+Zaraz się wzruszę. Tylko przełknę do końca.
 Dziękuję! Należy ci się przytulas w rozmiarze XXL.
 Mniam! Skąd wiesz, że mam ochotę? A, burczę.
 
@@ -120,13 +120,13 @@ Miło, że pytasz. Poczekam na coś z arbuzem.
 
 [co_traci]
 Naprawdę nie? No to brzuszek poświęci się za nas dwoje.
-Nie wiesz, co tracisz. Ja wiem i jest mi pysznie.
+Nie wiesz, co tracisz. Żal mi cię, ale apetyt zostaje.
 Szkoda. Takie smaki śnią się misiom całą zimę.
 
 [do_zabawy]
-Berek! Łapy mam szerokie, więc uciekaj daleko!
-Pobiegamy? Do miseczki i z powrotem, kto da radę.
-Goń mnie! Miś potrafi być szybki, jak ma powód.
+Uwaga, miś chce się bawić! Łapy mam szerokie, uciekaj!
+Pobawimy się? Krótko, bo potem jest podwieczorek.
+Rozruszajmy się! Miś potrafi być szybki, jak ma powód.
 
 [goni]
 Stój, to tylko przytulas! Bardzo rozpędzony przytulas!
@@ -143,14 +143,14 @@ To jest niedźwiedzi chwyt. Tak, wygląda jak przytulanie.
 
 [wygrana]
 Wygrałem! Należy mi się podwieczorek mistrzów.
-Miś na górze! Zaraz zejdę, tylko tu odpocznę.
+Miś wygrał! Zaraz zatańczę, tylko złapię oddech.
 
 [przegrana]
 Przegrałem. To przez obiad. Albo przez jego brak.
-Leżę i nie wstaję. Proszę przykryć mnie kocykiem.
+Usiadłem i nie wstaję. Proszę przykryć mnie kocykiem.
 
 [zazdrosc]
-A miś? Miś też ma głowę. I brzuch. I mnóstwo czasu.
+A miś? Miś ma brzuch do drapania i mnóstwo czasu.
 Zgłaszam się do głaskania. Łapa w górze, widać?
 Tam głaski, a tu taki kawał futra się marnuje…
 

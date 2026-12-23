@@ -100,7 +100,7 @@ zyrafa: Podasz mi jabłko? Skakałem po nie czternaście razy. | Proszę. I grat
 
 [glodny]
 Bak pusty, forma spada. Poproszę o doping w miseczce.
-Brzuch gra mi hymn. Chyba pora na posiłek mistrza.
+Brzuch parska głośniej niż ja. Chyba pora na posiłek mistrza.
 Sportowiec bez jedzenia biega na wspomnieniach. Masz coś?
 
 [czestuje]
@@ -124,8 +124,8 @@ Nie? To biorę twoją porcję i twoje podium.
 Walkower przy misce. Pierwszy raz wygrałem bez biegu.
 
 [do_zabawy]
-Berek! Dostajesz ode mnie pół kopytka przewagi!
-Do krawędzi i z powrotem! Kto przegra, mówi „iha”!
+Zawody w zabawie! Dostajesz ode mnie pół kopytka przewagi!
+Gramy do pierwszego śmiechu! Kto przegra, mówi „iha”!
 Nogi same mnie niosą! Zrobisz ze mną rundkę?
 
 [goni]
@@ -152,7 +152,7 @@ Przegrałem o włos z grzywy. Kiedy rewanż?
 [zazdrosc]
 Sędzia! Głaskanie poza kolejnością!
 Ja też tu stoję! Niżej, jeszcze niżej. O, tu!
-Liczę te głaski. Przegrywam siedem do zera.
+Wyścig po głaski trwa, a ja wciąż stoję w boksie startowym.
 
 [lubi]
 Z tobą nawet czwarte miejsce smakuje jak podium.

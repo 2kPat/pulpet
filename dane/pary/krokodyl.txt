@@ -111,7 +111,7 @@ Aż mi łezka poleciała, takie dobre. Spróbuj!
 [dziekuje]
 Kłap! Dziękuję! Ta łezka to ze wzruszenia. I trochę z apetytu.
 Moje ulubione! Wszystkie zęby biją ci brawo: kłap, kłap!
-Dla strasznego krokodyla? Od razu robię się mniej straszny.
+Najedzony krokodyl jest o połowę mniej straszny. Dziękuję!
 
 [odmawia]
 Dziękuję, nie. Moje zęby zrobiły głosowanie i wyszło: nie.
@@ -124,9 +124,9 @@ Takie dobre, a ty nie! No trudno, kłap. I po kłopocie.
 Nie wiesz, co tracisz! Przy tym mlaska się wszystkimi zębami!
 
 [do_zabawy]
-Rzucamy kaczuszkę, a potem gonimy się do wody! Idziesz?
-Berek! Szybko nie biegam, za to pięknie się zakradam!
-Zabawa w kłodę! Podchodzisz cichutko, a ja robię „kłap”!
+Kaczuszka zarządziła zabawę! Ja tylko przekazuję. Idziesz?
+Bawmy się! Szybko nie biegam, za to pięknie się zakradam!
+Koniec udawania kłody! Teraz się bawimy, kłap, kłap!
 
 [goni]
 Płynę po podłodze najszybciej, jak umiem! Kłap, kłap!
@@ -137,7 +137,7 @@ Nie łap mnie za ogon, mam tam łaskotki! Kłap, hi, hi!
 Nie ma mnie, jestem kłodą! Bardzo szybką kłodą!
 
 [walka]
-Zapasy! Buzia na kłódkę, walczymy samymi brzuszkami!
+Zapasy! Buzia na kłódkę, zęby mają dziś wolne!
 Uwaga, będę straszny! Kłap! I jak, chociaż troszkę?
 Kaczuszka sędziuje. Jeden pisk to start. Piii!
 
@@ -146,7 +146,7 @@ Wygrałem! Uśmiecham się, ale u mnie to akurat bez zmian.
 Kłap i po walce! Kaczuszka podnosi moją łapę do góry!
 
 [przegrana]
-Leżę jak kłoda. Tym razem nie udaję.
+Padłem jak kłoda. Tym razem nie udawałem.
 Przegrałem. Spokojnie, to łzy sportowe. Dogrywka w wodzie?
 
 [zazdrosc]
@@ -155,9 +155,9 @@ Głaskanie tuż obok, a mnie nic. O, leci łezka. Prawdziwa.
 Uśmiecham się, ale w środku czekam na swoją kolej.
 
 [lubi]
-Tobie pożyczyłbym kaczuszkę. Wiesz, ile to znaczy?
+Tobie pożyczyłbym kaczuszkę. Na całe popołudnie!
 Przy tobie uśmiecham się naprawdę, nie tylko z kształtu pyska.
-W mojej zatoczce jest jedno wolne miejsce. Trzymam je dla ciebie.
+Kaczuszka pyta codziennie, kiedy znowu przyjdziesz. Ja też.
 
 [nie_lubi]
 Uśmiecham się, ale to nic nie znaczy. Taki mam pysk.

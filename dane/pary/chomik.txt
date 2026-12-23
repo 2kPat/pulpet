@@ -124,9 +124,9 @@ Takie pyszne, a ja nie muszę się dzielić. Straszna strata. Mniam.
 Szkoda! Odkładam na bok, może do wiosny ktoś zmądrzeje.
 
 [do_zabawy]
-Magazyn zamknięty, przerwa w pracy. Gonimy się?
-Łap mnie! Nóżki krótkie, ale kondycja z nocnej zmiany!
-Berek! Kwit na odbiór wystawię w biegu!
+Magazyn zamknięty, przerwa w pracy. Bawimy się?
+Zagrajmy! Nóżki mam krótkie, ale kondycję z nocnej zmiany!
+Uwaga, wydaję z magazynu jedną dużą zabawę! Odbiór natychmiast!
 
 [goni]
 Tup-tup-tup! Stój, brakuje na tobie mojej pieczątki!
@@ -146,12 +146,12 @@ Zwycięstwo przyjęte na stan! Półka z pucharami, sztuk jeden.
 Mały, ale dobrze zapakowany! Wygrałem!
 
 [przegrana]
-Leżę jak worek pestek. Proszę odstawić na półkę.
+Klapnąłem jak worek pestek. Proszę odstawić na półkę.
 Przegraną odkładam na później. Na dużo później.
 
 [zazdrosc]
 Tam głaski jadą całymi paletami, a tu pusta półka.
-Halo, reklamacja! Ręka trafiła pod zły adres!
+Halo, reklamacja! Moja porcja głasków utknęła w transporcie!
 Liczę cudze głaski. Siedem, osiem… Moich: zero.
 
 [lubi]
@@ -165,5 +165,5 @@ Twoje żarty mają datę ważności. Minęła w zeszłym roku.
 Trzy kroki od spiżarni, proszę. Ja nie podejrzewam, ja liczę.
 
 [spi_razem]
-Posuń się troszkę. Dostawa ciepła od lewej strony.
+Uwaga, dostawa ciepła od lewej strony. Podpisu nie trzeba.
 Dwie kulki w jednych trocinach. Stan na noc: komplet.

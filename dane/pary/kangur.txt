@@ -119,9 +119,9 @@ Taka okazja pod samą bramką i pudło! No nic, zjem sam.
 Szkoda! Ten smak stoi na podium, i to na środku.
 Nie wiesz, co tracisz! Walkower dla mojego brzucha!
 [do_zabawy]
-Kto pierwszy przy piłce, ten kapitan! Hop!
-Runda honorowa we dwoje! Goń mnie, ile sił w nogach!
-Berek! Daję ci trzy skoki przewagi!
+Trening w formie zabawy! Kto się śmieje, ten kapitan! Hop!
+Runda honorowa we dwoje! Dajemy z siebie sto procent!
+Pierwszy gwizdek! Daję ci trzy skoki przewagi!
 [goni]
 Jestem tuż za tobą! Jeszcze jeden sus!
 Doping! Potrzebuję dopingu! Już prawie cię mam!
@@ -136,7 +136,7 @@ Rękawice mam miękkie jak poduszki. Zaczynamy sparing!
 Nokaut na niby! Podaję łapkę, lewą. Piękna walka!
 Mistrz pulpitu! Medal dzielimy na pół, bo walczyliśmy razem.
 [przegrana]
-Leżę na deskach! Sędzia liczy, a ja się śmieję. Gratulacje!
+Nokaut! Sędzia liczy, a ja się śmieję. Gratulacje!
 Przegrałem! Trener będzie zły. Ojej, trenerem jestem ja.
 [zazdrosc]
 Ławka rezerwowych zgłasza gotowość do głaskania!

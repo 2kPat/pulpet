@@ -1,5 +1,5 @@
 //! Kto z kim się lubi: od -1 (rywale) do 1 (najlepsi przyjaciele). To punkt wyjścia; wspólne zabawy, poczęstunki i kłótnie go potem przesuwają.
-use crate::charakter::charakter;
+use crate::{charakter::charakter, gatunki};
 
 /// Pary z historią: bajki, natura i podobne upodobania. Reszta wynika z charakterów i z tego, kto na kogo poluje.
 #[rustfmt::skip]
@@ -46,12 +46,28 @@ pub fn poczatkowa(a: &str, b: &str) -> f32 {
     r.clamp(-0.6, 0.6)
 }
 
+/// Kogo zaprosić, gdy człowiek sam nie wybiera: kogoś, z kim od razu się polubi.
+pub fn towarzysz(id: &str) -> &'static str {
+    let lubi: Vec<_> = gatunki::gotowe().filter(|g| g.id != id && poczatkowa(id, g.id) >= 0.4).collect();
+    fastrand::choice(lubi).map_or("kapibara", |g| g.id)
+}
+
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 pub enum Wiez {
     Rywale,
     Znajomi,
     Koledzy,
     Przyjaciele,
+}
+impl Wiez {
+    pub fn nazwa(self) -> &'static str {
+        match self {
+            Wiez::Rywale => "rywale",
+            Wiez::Znajomi => "znajomi",
+            Wiez::Koledzy => "dobrzy koledzy",
+            Wiez::Przyjaciele => "przyjaciele",
+        }
+    }
 }
 pub fn wiez(r: f32) -> Wiez {
     match r {
@@ -65,7 +81,6 @@ pub fn wiez(r: f32) -> Wiez {
 #[cfg(test)]
 mod testy {
     use super::*;
-    use crate::gatunki;
     #[test]
     fn pary_sa_z_prawdziwych_gatunkow_i_bez_powtorek() {
         for (i, (a, b, r)) in PARY.iter().enumerate() {

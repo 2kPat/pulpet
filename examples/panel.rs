@@ -73,12 +73,12 @@ impl eframe::App for Zrzut {
 }
 
 /// Zrzuty nigdy nie rozmawiają z prawdziwym zwierzakiem, który może właśnie chodzić po pulpicie.
-fn wypisz(p: Polecenie, ile: usize) -> bool {
-    println!("polecenie {p:?} {ile}");
+fn wypisz(drugiemu: bool, p: Polecenie, ile: usize) -> bool {
+    println!("polecenie {p:?} {ile}{}", if drugiemu { " (drugi)" } else { "" });
     true
 }
 const UDAWANE: Lacze = Lacze { dziala: || true, wyslij: wypisz };
-const NIEMA: Lacze = Lacze { dziala: || false, wyslij: |_, _| false };
+const NIEMA: Lacze = Lacze { dziala: || false, wyslij: |_, _, _| false };
 
 fn main() {
     let a: Vec<String> = std::env::args().skip(1).collect();
@@ -121,6 +121,13 @@ fn main() {
                 .map(|(za, t)| Przypomnienie { kiedy: teraz + za, tekst: t.into() })
                 .into();
             (okno.u.woda_min, okno.u.oczy_min) = (60, 20);
+        }
+        // drugi=kot zaprasza drugiego, ktory=1 pokazuje jego ustawienia
+        if let Some(d) = k("drugi") {
+            okno.przelacz(0.0, k("ktory").is_some(), |u| {
+                u.drugi = None;
+                u.zapros(&d);
+            });
         }
         let czekaj = k("czekaj").map_or(0.5, |v| v.parse().unwrap());
         Ok(Box::new(Zrzut { okno, plik, mysz, klik, czekaj, etap: 0, od: 0.0, odbior: None }) as Box<dyn eframe::App>)

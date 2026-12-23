@@ -109,7 +109,7 @@ Dworski poczęstunek! Najlepszy kąsek w całym stawie, proszę.
 Skosztuj z mojego liścia. To zaszczyt i całkiem niezły smak.
 
 [dziekuje]
-Mlask! Dwór przyjmuje dar i prosi nie przerywać.
+Mlask! Dwór przyjął dar i prosi o więcej takich.
 Wyborne! Przyznaję ci Order Lilii pierwszej klasy.
 Ciap! Zniknęło szybciej niż moje „dziękuję”. No to: dziękuję!
 
@@ -124,21 +124,21 @@ Takie danie, a ty kręcisz nosem! Cóż, dokładka dla korony.
 Nie wiesz, co tracisz. Pół stawu kumkałoby za tym do rana!
 
 [do_zabawy]
-Dworskie zawody w skokach! Za mną: hop, hop, plusk!
-Rozkazuję się bawić! Ty gonisz, ja skaczę, trzciny klaszczą!
-Berek na liściach! Kto wpadnie do wody, ten wygrywa!
+Dworskie igrzyska czas zacząć! Hop, hop, plusk!
+Rozkazuję się bawić! Ja zaczynam, trzciny klaszczą!
+Królowa zdejmuje koronę i zakłada dobry humor. Bawmy się!
 
 [goni]
 Królowa w pościgu! Proszę zrobić miejsce! Hop, hop!
 Stój! Nie godzi się tak uciekać przed koroną!
 
 [ucieka]
-Rechu-rechu! Nie złapiesz mnie, jestem śliska!
+Rechu-rechu! Hop nad oknem, hop pod oknem i tyle mnie widać!
 Królowa nie ucieka! Królowa skacze w innym kierunku!
 
 [walka]
 Pojedynek na nadymanie! Zaczynam ja: uffff!
-Kum! Stawaj do walki! Dozwolone: łaskotki i chlapanie!
+Kum! Stawaj do walki! Dozwolone: kumkanie i chlapanie!
 Królowa zakasuje rękawy. Nie mam rękawów? Tym gorzej!
 
 [wygrana]
@@ -150,7 +150,7 @@ Przegrałam? Kum. Zmieniam zasady i zaczynamy od nowa.
 Królowa nie upada. Królowa sprawdza, czy podłoga jest miękka.
 
 [zazdrosc]
-Przepraszam bardzo, kolejka do głaskania zaczyna się od korony!
+Przepraszam bardzo, a korona? Koronę też się głaszcze!
 Kum? Kum! Tu siedzi zaniedbana monarchini!
 Głaskanie w mojej obecności, a nie mnie? Skandal na cały staw!
 
@@ -161,7 +161,7 @@ Szukałam klejnotu do korony, a on siedzi tuż obok.
 
 [nie_lubi]
 Kum. Audiencja skończyła się, zanim się zaczęła.
-Proszę stać trochę dalej, bo rosa mi wysycha z irytacji.
+Od tej rozmowy wysycha mi rosa. Z irytacji.
 Królowa ma maniery. Dlatego powie tylko: kum.
 
 [spi_razem]

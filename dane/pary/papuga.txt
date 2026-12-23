@@ -51,7 +51,7 @@ lew: Kto tu jest głośniejszy, król czy ja? Kłaaa! Ja! | Rrr… miau. Król o
 lew: Z ostatniej chwili! Król zaplątał się w kłębek! W kłębek! | Mianuję cię milczkiem wielkim koronnym. Od zaraz!
 lampart: Na drzewie siedzi agent! Tam! Tam siedzi! | Właśnie spaliłaś mi trzecią kryjówkę. W tym tygodniu.
 lampart: Skradasz się po cichu? To ja podłożę dźwięk: tup, tup! | Misja odwołana. Świadek ma pióra i dzwonek.
-zebra: Masz na sobie kod kreskowy! Dzyń! Skasowane! | Proszę nie skanować. Jestem bezcenna.
+zebra: Zapowiadam cię! W czerni i w bieli! W bieli i w czerni! | Kolejność dowolna, kochana. Efekt ten sam.
 zebra: Zagram na twoich paskach jak na klawiszach! La la! | Graj. I powiedz mi wreszcie, których jest więcej.
 zyrafa: Halo, tam na górze! Słychać mnie w ostatnim rzędzie? | Słychać! Pierwszy akt dotarł przed chwilą.
 zyrafa: Połknęłaś marchewkę i widzę, jak jedzie! Jedzie! Jedzie! | Cicho, ona ma jeszcze dwa przystanki.
@@ -67,7 +67,7 @@ leniwiec: Opowiedziałam ci dowcip! Czemu się nie śmiejesz? | Śmieję się. B
 leniwiec: Wisisz głową w dół! To przez mój repertuar? | Nie. Po prostu stąd twoje wysokie tony są niskie.
 alpaka: Dwie gwiazdy, a reflektor jeden! Jeden! | Mmm, podzielimy się. Dla mnie światło, dla ciebie dźwięk.
 alpaka: Słyszałam, że alpaki plują! Tylko pytam! Tylko pytam! | Wyłącznie na złe recenzje. Twoja była urocza, mmm.
-kangur: Masz kieszeń? Schowasz moje nagrody? Schowasz? | Kieszenie mają tylko kangurzyce! Ja mam gwizdek i zapał!
+kangur: Skacze! Skacze! Skacze! Zgubiłam rachubę! | Sto dwanaście! Ty komentuj, ja skaczę, będzie transmisja!
 kangur: Ty skaczesz, ja krzyczę „hop”! Hop! Hop! Hop! | Wolniej, trybuno! Nogi nie nadążają za twoim dziobem!
 lemur: Raz, dwa, próba! Kto dziś śpiewa pierwszy? Ja! Ja! | Śpiewaj! I tak wszystkie brawa zgarnie mój ogon!
 lemur: Mikrofon mi padł! Padł! Pożyczysz banana? | Bierz, ale oddaj przed refrenem. To też moja kolacja.
@@ -109,7 +109,7 @@ Obrałam ci najlepszy kawałek. Obsługa prosto z dzioba!
 Częstuj się! W moim zespole nikt nie gra na pusty brzuch.
 
 [dziekuje]
-Dla mnie? Dla mnie! Dziękuję, dziękuję! Kłaniam się do samej łuski.
+Pycha! Pycha! Dziękuję, dziękuję! Kłaniam się do samej żerdzi.
 Mniam! To lepsze niż kwiaty po premierze.
 Dziękuję! Napiszę o tobie piosenkę. Refren już mam: chrup, chrup.
 
@@ -120,13 +120,13 @@ Miło z twojej strony, lecz mój dziób gra tylko w ziarnach i owocach.
 
 [co_traci]
 Nie chcesz? Nie chcesz?! A to danie miało pięć gwiazdek!
-Twoja strata, twoja strata! Zjem też twoją rolę w tym obiedzie.
-Nie wiesz, co tracisz! To przebój sezonu, prosto z łupinki.
+Szkoda, szkoda! Zagram więc w tym obiedzie obie role.
+Nie wiesz, co tracisz! Nie wiesz! Zaraz zaśpiewam o tym arię!
 
 [do_zabawy]
-Scena pierwsza: ja uciekam, ty gonisz. Kamera… akcja!
-Berek! Berek! Powtarzam, żeby nie było wątpliwości: berek!
-Obsadzam gonitwę! Główna rola jest jeszcze wolna!
+Scena pierwsza: wielka zabawa! Kamera… akcja!
+Bawimy się! Bawimy! Powtarzam, żeby nie było wątpliwości!
+Obsadzam nową komedię! Druga główna rola jest twoja!
 
 [goni]
 Łapię! Łapię! Publiczność, kto widział zakręt?

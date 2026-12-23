@@ -31,7 +31,7 @@ swinka: Ani świnka, ani morska. Kto to podpisał? | Łiii, nie ja! A „kot” 
 swinka: Spokojnie, ja tylko patrzę. | Łi! Ale to patrzenie jest strasznie głośne!
 koala: Śpię szesnaście godzin na dobę. Pobij to. | Dwadzieścia… Przepraszam, zaspałem na wręczenie medalu.
 koala: Wszedłem na twoje drzewo. Zejście rozważam. | Rozważaj… ja rozważam od roku.
-szop: Umyłeś łapki. A gdzie reszta kąpieli? | Reszta na zapleczu. Za to szef językiem po łokciach?
+szop: Umyłeś łapki. A gdzie reszta kąpieli? | Łapki to wersja podstawowa. A szef ciągle myje się na sucho?
 szop: Leżała tu moja rybka. | Leżała? Świadków brak. Mam za to świetną okazję na rybkę.
 wydra: Wchodzisz do wody z własnej woli? Kto cię zmusza? | Woda! Woła mnie po imieniu! Ciebie też, plusk!
 wydra: Gonisz rybę osobiście? Ja mam od tego personel. | A smakuje bez pościgu?! Wskakuj, będziesz bramkarzem!
@@ -126,7 +126,7 @@ Zjem to bardzo wolno, żeby było ci odpowiednio żal.
 [do_zabawy]
 Uciekaj. Daję ci trzy sekundy i połowę dywanu.
 Przypadkiem trąciłem cię łapką. Przypadkiem czekam na odwet.
-Ogłaszam gonitwę. Strój dowolny, start w chwili nieuwagi.
+Ogłaszam zabawę. Strój dowolny, start w chwili nieuwagi.
 
 [goni]
 Nie biegnę. Poruszam się dostojnie, tylko bardzo szybko.
@@ -147,7 +147,7 @@ Wygrałem. Pomnik poproszę z tuńczyka.
 
 [przegrana]
 Pozwoliłem ci wygrać. Goście powinni mieć co wspominać.
-Nie przegrałem. Leżę dokładnie tam, gdzie zaplanowałem.
+Nie przegrałem. Siedzę dokładnie tam, gdzie zaplanowałem.
 
 [zazdrosc]
 Głaszczą tam? Widocznie ręka pomyliła adres.

@@ -110,7 +110,7 @@ Mam dwa kawałki, więc jeden twój! Proste, proste!
 
 [dziekuje]
 Dla mnie?! Dziękuję, dziękuję, dzię… chrup!
-Zjem od razu! Albo zakopię! Nie, zjem! Dzięki!
+Zjadłam! Miałam zakopać, ale zjadłam! Dzięki, dzięki!
 Ogon mi się puszy ze szczęścia! Pycha!
 
 [odmawia]
@@ -120,13 +120,13 @@ Nie jem tego, ale mogę ci to schować! Nie? Nie to nie!
 
 [co_traci]
 Naprawdę nie chcesz? Naprawdę-naprawdę? Co za strata!
-Oj, nie wiesz, co tracisz! Zaraz też zapomnę, ale pyszne było!
-Za późno! Już schrupane! Mogło być twoje!
+Oj, nie wiesz, co tracisz! Ja zaraz zapomnę, ale będzie pysznie!
+Za późno! Zaraz schrupię! A mogło być twoje!
 
 [do_zabawy]
-Berek! Berek-berek-berek! Łap, łap!
-Kto pierwszy na tamtym oknie?! Już tam jestem! A ty?
-Pobiegajmy! Tam! I z powrotem! I jeszcze raz tam!
+Zabawa! Zabawa-zabawa-zabawa! Już, już!
+Bawimy się?! Ja już się bawię! A ty?! A ty?!
+Szalejemy! Tu! I tam! I jeszcze raz tu!
 
 [goni]
 Goooonię! Za szybko! Minęłam cię! Zawracam!
@@ -143,11 +143,11 @@ Atakuję z lewej! Nie, z góry! Nie, łaskoczę!
 
 [wygrana]
 Wygrałam! Wygrałam! A o co poszło?!
-Jestem na górze! Juhu! Szyszka zwycięstwa leci w niebo!
+Juhu! Hop, hop, hop! Szyszka zwycięstwa leci w niebo!
 
 [przegrana]
 Przegrałam, ale za minutę nie będę pamiętać! Rewanż!
-Leżę! Ogon na nosie, śmiech w brzuchu! Jeszcze raz!
+Bęc! Ogon na nosie, śmiech w brzuchu! Jeszcze raz!
 
 [zazdrosc]
 A ja?! A ja?! Tu jestem! I tu! I tu też!

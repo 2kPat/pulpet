@@ -124,9 +124,9 @@ Pasażer rezygnuje z posiłku? Kapitan zje podwójny.
 Nie wiesz, co tracisz. Aż mi się nos zaświecił.
 
 [do_zabawy]
-Trzy, dwa, jeden, gonimy się! Pas startowy wolny!
-Berek na śniegu albo bez śniegu! Lecimy?
-Kopyta rozgrzane. Kto złapie mój dzwonek?
+Trzy, dwa, jeden, bawimy się! Pas startowy wolny!
+Zabawa ze śniegiem albo bez śniegu! Lecimy?
+Kopyta rozgrzane, dzwonek nastrojony. Pobawimy się?
 
 [goni]
 Klik, klik, klik! Słyszysz? Już jestem blisko!

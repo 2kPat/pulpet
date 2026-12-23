@@ -1,7 +1,7 @@
 [rozmowy]
 pies: Pi! Ogon ci się psuje! Cały czas się trzęsie! | On się cieszy! Zaraz zobaczysz, jak trzęsie się reszta!
 pies: Rzuć kłębek! Ja też umiem aport! | Super! Zaraz, a kto będzie rzucał, jak obaj przynosimy?!
-kot: Masz wąsy! Jesteś dziadkiem? | Jestem kotem. To znacznie wyższe stanowisko.
+kot: Jakie wąsy! Jesteś dziadkiem? | Jestem kotem. To znacznie wyższe stanowisko.
 kot: Śpisz na klawiaturze! Wysiadujesz literki? | Tak. Rano wykluje się list z samych „ggggg”.
 krolik: Masz skrzydła na głowie! Latasz nimi? | To uszy! Siadaj między nimi, jest cieplutko. Kic!
 krolik: Wykopiesz mi norkę? Taką na jednego mnie! | Wykopałem na dwóch. Sam bym się tam o ciebie martwił.
@@ -20,7 +20,7 @@ jez: Zrobiłeś się okrągły! Jesteś jajkiem? | Tak. Wykluję się, jak sobie
 wiewiorka: Posadziłaś orzech w ziemi! Co z niego wyrośnie? | Orzech? W ziemi? Gdzie?! Pokaż, mały, pokaż!
 wiewiorka: Kto pierwszy przy szyszce? Raz, dwa… | Ja! Już! Byłam, wróciłam! Co było po „dwa”?
 sowa: A dlaczego? A po co? A co to? A czemu tak? | Huu. Pierwszy raz ktoś zmęczył profesora.
-sowa: Masz wielkie świecące oczy! Jak się je gasi? | Powiekami. Robię to w dzień, czyli, niestety, teraz.
+sowa: Ale świecą ci oczy! Jak się je gasi? | Powiekami. Robię to w dzień, czyli, niestety, teraz.
 papuga: Ktoś powiedział „pi”! Mam brata? | Pi! Pi! To ja! Masz siostrę! Kolorową! Kolorową!
 papuga: Naucz mnie długiego słowa! Umiem tylko „pi”! | Słonecznik! Słonecznik! Nie? To pi! Pi! Też klasyka!
 zaba: Pi! Zielona i mokra! Jesteś sałatą? | Królową, nie sałatą! Dziobniesz, to trafisz na lilię!
@@ -32,7 +32,7 @@ swinka: Tunel jest jak jajko z dwoma wyjściami! | Łiii, właśnie! Zawsze moż
 koala: Wstawaj! Dzień się wykluł! | Niech jeszcze… trochę posiedzi w skorupce.
 koala: W jajku siedziałem trzy tygodnie! Prawie ciągle spałem! | Trzy tygodnie? Ciągiem? Naucz mnie, mistrzu.
 szop: Mam robaczka! Umyjesz mi go? | Mycie gratis. Płatne jest suszenie i dyskrecja.
-szop: Masz ciemno pod oczami! Nie wyspałeś się? | To maska, mały. Pracuję nocą. Ty będziesz latarką.
+szop: Czemu masz tak ciemno pod oczami? Nie wyspałeś się? | To maska, mały. Pracuję nocą. Ty będziesz latarką.
 wydra: Leżysz na plecach! A gdzie masz stół? | Na brzuchu! Zawsze przy sobie! Dosiadasz się, mały?
 wydra: Zjechałem z zaspy na kuperku! Pierwszy raz! | Dziesięć punktów! Drużyna wydr przyjmuje puchatych!
 aksolotl: Ja codziennie rosnę! A ty? | Ja nigdy! Opowiesz mi potem, jak jest na końcu?
@@ -65,7 +65,7 @@ pandka: Buu! Dobrze straszę? Co jeszcze trzeba umieć? | Stanąć na dwóch ła
 pandka: Liczyłem paski na twojej kicie i zasnąłem! | Ja też zawsze zasypiam. Dlatego śpię pod kołdrą z kity.
 leniwiec: Raz, dwa, trzy, start! …Halo? | Nie ruszyłem? Bo u mnie jest dopiero „dwa”.
 leniwiec: Mam już dwa dni! A ty dalej na tej gałęzi! | Minęły dwa dni? Myślałem, że mrugnąłem.
-alpaka: Masz puch! Też się dopiero wyklułaś? | Mmm, nie. To się nazywa stylizacja. Ale masz zadatki.
+alpaka: Ale puch! Też się dopiero wyklułaś? | Mmm, nie. To się nazywa stylizacja. Ale masz zadatki.
 alpaka: Uczesz mnie tak jak siebie! Mam aż trzy piórka! | Mmm. Jedno w lewo, dwa w prawo. I już masz styl.
 kangur: Stałem na piłce całą sekundę! Wygrałem? | Wygrałeś! Puchar jest od ciebie większy, możesz w nim spać!
 kangur: Skoczyłem w śnieg i mnie nie ma! | Drużyno, szukamy zawodnika! Żółty, głośny, bez numeru!
@@ -109,7 +109,7 @@ Weź! Dziobnąłem tylko raz, reszta jest całkiem nowa.
 Dzielę się! Pierwszy raz! Dobrze to robię?
 
 [dziekuje]
-Dla mnie?! Dziękuję! Mam ciepło w brzuszku i obok brzuszka!
+Dziękuję! Mam ciepło w brzuszku i obok brzuszka!
 Dziób, dziób, dziękuję! Jak dorosnę, oddam dwa!
 Pi! To moje pierwsze jedzenie w prezencie! Dziękuję!
 
@@ -124,9 +124,9 @@ Nie wiesz, co tracisz! Ja też nie wiem, ile to, ale dużo!
 To zjem i za ciebie! Dziób za mnie, dziób za ciebie!
 
 [do_zabawy]
-Goń mnie! Tylko nie za szybko, mam nowe nóżki!
-Pobawimy się w berka? A co to berek? Nieważne, berek!
-Ja uciekam, a ty liczysz do trzech! Dalej nie umiem!
+Mam nowe nóżki i chcę je wypróbować! Bawimy się?
+Pobawimy się? A w co? Nieważne, już się bawię!
+Liczę do trzech i zaczynam! Dalej nie umiem!
 
 [goni]
 Tup-tup-tup! Stój, bo mam krótkie nóżki!
@@ -146,7 +146,7 @@ Wygrałem?! Ja?! Muszę to komuś zapiszczeć!
 Zwycięstwo! Pierwsze w życiu! Gdzie się je trzyma?
 
 [przegrana]
-Bęc. Leżę. Z dołu też jest ładnie!
+Bęc. Siedzę. Stąd też jest ładnie!
 Przegrałem! Fajne to było, przegrajmy jeszcze raz!
 
 [zazdrosc]

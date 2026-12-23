@@ -109,7 +109,7 @@ Weź. Mnie nie ubędzie, a nas będzie więcej przy misce.
 Dzielę na pół. Połowa spokoju też jest twoja.
 
 [dziekuje]
-Dziękuję. Zjem powoli, żeby wdzięczność nadążyła.
+Dziękuję. Zjadłam powoli, żeby wdzięczność nadążyła.
 Kęs od kogoś smakuje łagodniej. Miło.
 O. Dobry gest i dobry kęs. Oba jednego dnia.
 
@@ -120,12 +120,12 @@ Nie, dziękuję. Najem się samym towarzystwem.
 
 [co_traci]
 Nie szkodzi. Dobry smak umie poczekać. Ten nie będzie musiał.
-Szkoda. Ten kęs był jak zachód słońca. I już jest po zachodzie.
-Nie wiesz, co tracisz. Ja wiem, więc żuję za dwoje.
+Szkoda. Ten kęs jest jak zachód słońca. Zaraz zajdzie.
+Nie wiesz, co tracisz. Ale jest ci z tym dobrze i to też ładne.
 
 [do_zabawy]
-Możemy się pogonić. Zobaczymy, kto pierwszy usiądzie.
-Berek. Nie spiesz się, nigdzie nie uciekam.
+Możemy się pobawić. Zobaczymy, kto pierwszy usiądzie.
+Pobawmy się. Powoli też się liczy.
 Wstałam. To znak, że bardzo chcę się bawić.
 
 [goni]
@@ -143,10 +143,10 @@ Staję do walki. Na siedząco, ale z szacunkiem.
 
 [wygrana]
 Wygrałam. Nic się nie zmieniło, a jednak miło.
-Siedzę na górze. Stąd też widać spokój.
+Ja stoję, ty siedzisz. Obie pozycje mają swoje zalety.
 
 [przegrana]
-Leżę. Dokładnie tego potrzebowałam.
+Usiadłam. Dokładnie tego potrzebowałam.
 Przegrana popłynęła dalej, a ja zostałam na trawie. Wygodnie.
 
 [zazdrosc]
