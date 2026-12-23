@@ -21,6 +21,7 @@ pub struct Opad {
     // Cel musi żyć tak długo jak okno, inaczej obraz znika.
     _cel: IDCompositionTarget,
     ekrany: Vec<Prostokat>,
+    gestosc: f32,
     widoczny: bool,
 }
 impl Drop for Opad {
@@ -29,7 +30,7 @@ impl Drop for Opad {
     }
 }
 impl Opad {
-    pub fn nowy(klasa: PCWSTR, ekrany: &[Prostokat], dpi: f32) -> Result<Self> {
+    pub fn nowy(klasa: PCWSTR, ekrany: &[Prostokat], dpi: f32, gestosc: f32) -> Result<Self> {
         let brzeg = |f: fn(f32, f32) -> f32, k: fn(&Prostokat) -> f32| ekrany.iter().map(k).reduce(f).unwrap_or(0.0);
         let (x0, y0) = (brzeg(f32::min, |e| e.x0), brzeg(f32::min, |e| e.y0));
         let (x1, y1) = (brzeg(f32::max, |e| e.x1), brzeg(f32::max, |e| e.y1));
@@ -45,9 +46,10 @@ impl Opad {
             // Kliknięcia przechodzą przez śnieg na wylot.
             let styl = WS_EX_NOREDIRECTIONBITMAP | WS_EX_LAYERED | WS_EX_TRANSPARENT | WS_EX_TOPMOST | WS_EX_TOOLWINDOW | WS_EX_NOACTIVATE;
             let h = CreateWindowExW(styl, klasa, w!("Platki"), WS_POPUP, x0 as i32, y0 as i32, (x1 - x0) as i32, (y1 - y0) as i32, None, None, None, None)?;
-            SetLayeredWindowAttributes(h, COLORREF(0), 255, LWA_ALPHA)?;
-            let cel = u.CreateTargetForHwnd(h, true)?;
-            let wynik = Opad { h, u, _cel: cel, ekrany: ekrany.to_vec(), widoczny: false };
+            let cel = SetLayeredWindowAttributes(h, COLORREF(0), 255, LWA_ALPHA).and_then(|_| u.CreateTargetForHwnd(h, true)).inspect_err(|_| {
+                let _ = DestroyWindow(h);
+            })?;
+            let wynik = Opad { h, u, _cel: cel, ekrany: ekrany.to_vec(), gestosc, widoczny: false };
             let u = &wynik.u;
 
             let mut obrazki = vec![];
@@ -65,7 +67,7 @@ impl Opad {
             }
             let korzen = u.CreateVisual()?;
             for e in ekrany {
-                let ile = ((e.x1 - e.x0) / (56.0 * dpi)) as usize;
+                let ile = ((e.x1 - e.x0) / (56.0 * dpi) * gestosc) as usize;
                 for i in 0..ile {
                     let (bok, obraz) = &obrazki[fastrand::usize(..4)];
                     let v = u.CreateVisual()?;
@@ -106,8 +108,8 @@ impl Opad {
             let _ = unsafe { ShowWindow(self.h, if tak { SW_SHOWNOACTIVATE } else { SW_HIDE }) };
         }
     }
-    /// Po zmianie monitorów albo resecie karty graficznej trzeba zbudować opad od nowa.
-    pub fn aktualny(&self, ekrany: &[Prostokat]) -> bool {
-        self.ekrany == ekrany && unsafe { self.u.CheckDeviceState() }.is_ok_and(|b| b.as_bool())
+    /// Po zmianie monitorów, ilości śniegu albo resecie karty graficznej trzeba zbudować opad od nowa.
+    pub fn aktualny(&self, ekrany: &[Prostokat], gestosc: f32) -> bool {
+        self.ekrany == ekrany && self.gestosc == gestosc && unsafe { self.u.CheckDeviceState() }.is_ok_and(|b| b.as_bool())
     }
 }

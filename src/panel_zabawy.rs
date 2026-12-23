@@ -123,7 +123,7 @@ impl Okno {
         let (ctx, ppp) = (ui.ctx().clone(), ui.pixels_per_point());
         let (g, k) = (wybrany(&self.u), postac(&self.u, wybrany(&self.u)));
         let bok = (pole.height() * 1.25 / 4.0).round() * 4.0;
-        let tex = self.maly_zwierzak(&ctx, "chowany", (g.id, odmiana(&self.u, g)), k, (nad, false), (bok * ppp).round() as u32);
+        let tex = self.maly_zwierzak(&ctx, "chowany", (g.id, odmiana(&self.u, g)), k, self.u.stroj, (nad, false), (bok * ppp).round() as u32);
         let krawedz = pole.top() + (pole.height() * 0.62).round();
         let wychylony = ctx.animate_bool(Id::unique("wychylony"), nad);
         // Na płótnie 240: oczy ok. 105, podłoga 210.

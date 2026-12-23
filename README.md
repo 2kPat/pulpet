@@ -6,10 +6,11 @@ Mały zwierzak, który mieszka na ekranie komputera z Windows. Chodzi po pulpici
 
 - **49 gatunków i 215 odmian:** od pieska (także pudla) i kota po aksolotla, pandę czerwoną i jednorożca. Każdy ma własny domek, ulubione jedzenie, picie, zabawki, sztuczkę, odruch i charakter.
 - **Zabawy:** chowany, trzy kubki, prezenty, piłka, laser, śnieżki, lepienie bałwana i walka o kursor.
-- **Film i muzyka razem:** gdy leci YouTube, film albo stream na Discordzie, siada przodem do ekranu, obok spada kubełek, wpada do niego popcorn, a on co chwilę sięga po niego łapką (słoń trąbą, żaba językiem). Gdy gra piosenka, zakłada słuchawki i tańczy w jej rytmie, każdy gatunek po swojemu, a w dymku pokazuje tytuł i własne przyśpiewki.
-- **Ubranka:** 27 rzeczy w kilku kolorach, a gotowy strój zapiszesz jako naklejkę PNG.
-- **Pomoc:** minutnik, przypomnienia o wodzie, oczach i ruchu, stan komputera.
-- **Spokój:** jedna opcja wycisza wszystko, a na czas filmu albo gry na pełnym ekranie zwierzak sam znika (da się to przełączyć).
+- **Film i muzyka razem:** gdy leci YouTube, film albo stream na Discordzie, siada przodem do ekranu, obok spada kubełek, wpada do niego popcorn, a on co chwilę sięga po niego łapką (słoń trąbą, żaba językiem). Gdy kubełek jest pusty, trzepie nim do góry dnem w nadziei na ostatnie ziarenko. Czasem ogląda się przez ramię i pyta, czy film się podoba; głaskanie znaczy „tak”. Gdy gra piosenka, zakłada słuchawki i tańczy w jej rytmie, każdy gatunek po swojemu, a w dymku pokazuje tytuł i własne przyśpiewki.
+- **Humory:** za dużo śnieżek, zburzony bałwan albo brak uwagi go złości. Zły tupie, nie tańczy, a kursor oddaje dopiero po porządnym szarpaniu. Humor wraca po głaskaniu, czymś dobrym do jedzenia, zabawie albo przeprosinach.
+- **Ubranka:** 27 rzeczy w kilku kolorach. Każdy zwierzak pamięta swój strój, a gotowy strój zapiszesz jako naklejkę PNG.
+- **Pomoc:** minutnik z dowolnym czasem, przypomnienia o wodzie, oczach i ruchu, stan komputera.
+- **Spokój:** jedna opcja wycisza wszystko, zwierzak sam milknie, gdy gra albo mówi inny program, śnieg pada mało, średnio, dużo albo wcale, a na czas filmu albo gry na pełnym ekranie zwierzak sam znika (da się to przełączyć).
 
 ![Zwierzaki oglądają film z popcornem i tańczą w słuchawkach](zrzuty/film-i-muzyka.gif)
 

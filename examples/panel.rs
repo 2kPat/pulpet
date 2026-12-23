@@ -104,6 +104,11 @@ fn main() {
         okno.u.imie = k("imie").unwrap_or_default();
         okno.u.gatunek = k("gatunek").unwrap_or("pies".into());
         okno.u.stroj = k("stroj").map_or(Stroj::default(), |s| serde_json::from_str(&s).unwrap_or(Stroj::PELNY));
+        if k("stroje").is_some() {
+            for g in zwierzak::gatunki::WSZYSTKIE.iter().step_by(2) {
+                okno.u.stroje.insert(g.id.into(), Stroj::losowy());
+            }
+        }
         okno.u.przypomnienia = vec![];
         okno.stan.przyjazn.entry(okno.u.gatunek.clone()).or_default().punkty = k("punkty").map_or(0, |v| v.parse().unwrap());
         okno.u.snieg = k("snieg").is_none();

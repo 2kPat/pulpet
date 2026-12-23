@@ -21,6 +21,8 @@ use tiny_skia::{Pixmap, PixmapPaint, Transform};
 
 #[path = "sluch.rs"]
 mod sluch;
+#[path = "humor.rs"]
+mod humor;
 
 #[derive(Clone, Copy, PartialEq, Debug)]
 pub struct Prostokat {
@@ -252,6 +254,10 @@ pub struct Silnik {
     pub pokrywy: Vec<Warstwa>,
     /// Dostał śnieżką i chce się odegrać.
     odwet: bool,
+    /// Ile razy ostatnio oberwał; z czasem zapomina.
+    trafienia: f32,
+    /// 1 = bardzo zły, 0 = w dobrym humorze.
+    gniew: f32,
     po_strachu: f32,
     w_locie: bool,
     po_sniegu: f32,
@@ -346,6 +352,8 @@ impl Silnik {
             pryzma: 0.0,
             pokrywy: vec![],
             odwet: false,
+            trafienia: 0.0,
+            gniew: 0.0,
             po_strachu: 5.0,
             w_locie: false,
             po_sniegu: 25.0,
@@ -399,7 +407,7 @@ impl Silnik {
             self.wyjdz_z_domku();
             self.rzecz = None;
             self.w_pysku = None;
-            self.foch = 0.0;
+            (self.foch, self.gniew, self.trafienia, self.odwet) = (0.0, 0.0, 0.0, false);
             self.od_uwagi = 0.0;
             self.zacznij(Stan::Trik(Trik::Podskoki), 1.2);
             self.powiedz("powitanie");
@@ -455,9 +463,17 @@ impl Silnik {
     }
     /// Stoi grzecznie, gdy otwarte jest menu.
     pub fn poczekaj(&mut self) {
-        if matches!(self.stan, Stan::Stoi | Stan::Siedzi | Stan::Idzie { po: Po::Nic | Po::Kursor, .. }) {
+        if matches!(self.stan, Stan::Stoi | Stan::Siedzi | Stan::Idzie { po: Po::Nic | Po::Kursor, .. } | Stan::TrzymaKursor { .. }) {
             self.zacznij(Stan::Siedzi, 6.0);
         }
+    }
+    /// Dopóki menu jest otwarte, mysz należy do właściciela.
+    pub fn zostaw_kursor(&mut self) {
+        self.po_kursorze = self.po_kursorze.max(4.0);
+    }
+    /// Zły trzyma mysz: kliknięcie go nie podnosi ani nie głaszcze, tylko pomaga ją wyszarpać.
+    pub fn nie_odda(&self) -> bool {
+        self.zly() && matches!(self.stan, Stan::TrzymaKursor { .. })
     }
     pub fn trzymany(&self) -> bool {
         self.stan == Stan::Trzymany
@@ -554,17 +570,25 @@ impl Silnik {
         true
     }
     pub fn poglaszcz(&mut self) {
-        if !self.uwaga(1.0) || self.poglaskany_na_filmie() {
+        if !self.uwaga(1.0) {
+            return;
+        }
+        let zly = self.zly();
+        self.udobruchaj(0.3);
+        if self.poglaskany_na_filmie() {
             return;
         }
         if !matches!(self.stan, Stan::Siedzi) || self.poza.radosc < 0.5 {
             self.wyjdz_z_domku();
             self.zacznij(Stan::Siedzi, 3.2);
-            self.poza.radosc = 1.0;
-            self.powiedz("glaskanie");
+            if !zly {
+                self.poza.radosc = 1.0;
+                self.powiedz("glaskanie");
+            }
         }
-        for _ in 0..3 {
-            self.znak(Znak::Serce, los(95.0, 175.0), 60.0);
+        // Zły daje się głaskać, ale serduszka wracają dopiero z humorem.
+        if !zly {
+            self.serca();
         }
         self.dl = self.t + 2.6;
         self.zaprzyjaznij(1);
@@ -672,9 +696,30 @@ impl Silnik {
         for _ in 0..14 {
             self.znak(Znak::Snieg, los(90.0, 170.0), los(80.0, 140.0));
         }
-        self.odruch();
-        self.odwet = true;
-        let t = self.ogolne("oberwanie", "");
+        self.trafienia = (self.trafienia + 1.0).min(6.0);
+        // Uparty ma dość po drugiej śnieżce, łagodny dopiero po czwartej.
+        let upor = self.charakter().upor;
+        let ponad = if self.ust.emocje { self.trafienia.ceil() as i32 - if upor > 1.2 { 2 } else if upor < 0.8 { 4 } else { 3 } } else { -1 };
+        self.odwet = ponad < 2;
+        let sekcja = if ponad < 0 && self.foch <= 0.0 {
+            self.odruch();
+            "oberwanie"
+        } else {
+            for x in [95.0, 165.0] {
+                self.znak(Znak::Para, x, 62.0);
+            }
+            self.zdenerwuj();
+            if self.odwet && self.foch <= 0.0 {
+                self.zacznij(Stan::Zly, 2.6);
+                "oberwanie_dosc"
+            } else {
+                self.odwet = false;
+                self.foch = (self.foch + upor).clamp(1.5, 3.5);
+                self.zacznij(Stan::Ignoruje, 14.0);
+                "oberwanie_foch"
+            }
+        };
+        let t = self.ogolne(sekcja, "");
         self.mow(t);
     }
     /// Idzie do zebranego śniegu i toczy kulę. Zwraca false, gdy śniegu jest za mało.
@@ -708,7 +753,8 @@ impl Silnik {
             0..=1 if self.ma_domek() => self.ulep_balwana(),
             2..=5 if kursor_zywy && self.rzecz.is_none() && (170.0 * self.s..1100.0).contains(&d) => self.zacznij(Stan::Rzuca { rzucona: false }, 1.6),
             6..=7 => self.zacznij(Stan::Tarza, 3.4),
-            _ => self.zacznij(Stan::LapiePlatki, 5.5),
+            _ if self.ust.gestosc_opadu() > 0.0 => self.zacznij(Stan::LapiePlatki, 5.5),
+            _ => self.zacznij(Stan::Tarza, 3.4),
         }
     }
     pub fn spij(&mut self) {
@@ -740,7 +786,8 @@ impl Silnik {
     pub fn przeciagnij_okno(&mut self, sw: &mut dyn Swiat, samo: bool) -> bool {
         self.po_oknie = los(150.0, 420.0);
         self.psota = samo;
-        let okna: Vec<_> = sw.okna().into_iter().filter(|o| !o.powiekszone).collect();
+        // Sam z siebie nie rusza okna, w którym ktoś pracuje.
+        let okna: Vec<_> = sw.okna().into_iter().filter(|o| !o.powiekszone && !(samo && o.aktywne)).collect();
         let mozliwe = okna.iter().take(if samo { 4 } else { 1 }).filter_map(|o| {
             let e = self.ekran_przy(((o.r.x0 + o.r.x1) / 2.0, o.r.y0 + 20.0));
             // Ciągnie w stronę, gdzie jest więcej miejsca.
@@ -816,7 +863,8 @@ impl Silnik {
     }
     /// Ruch kursora nad zwierzakiem bez wciśniętego przycisku.
     pub fn glaszcze(&mut self, droga: f32) {
-        if self.zabawa_trwa() {
+        // Porwany kursor leży na pyszczku, więc każde szarpnięcie liczyłoby się jako głask.
+        if self.zabawa_trwa() || matches!(self.stan, Stan::TrzymaKursor { .. }) {
             return;
         }
         self.glaskanie += droga / self.s;
@@ -848,7 +896,9 @@ impl Silnik {
             r.zabawa = None;
             return self.zacznij(Stan::Siedzi, 2.0);
         }
-        if self.uwaga(3.0) {
+        // Smakołyk przełamuje każdy foch, zabawka nie zawsze.
+        let sila = if r.zabawa.is_none() { 4.0 } else { 3.0 };
+        if self.uwaga(sila) {
             let cel = (r_xy(&self.rzecz)).unwrap();
             self.zacznij(Stan::Idzie { cel, bieg: true, po: Po::Rzecz }, 15.0);
         }
@@ -865,6 +915,13 @@ impl Silnik {
         let (b, g) = (55.0 * self.s, 150.0 * self.s);
         (p.0.clamp(e.x0 + b, (e.x1 - b).max(e.x0 + b)), p.1.clamp(e.y0 + g, (e.y1 - 2.0).max(e.y0 + g)))
     }
+    /// Odłączony monitor: wraca na najbliższy widoczny ekran.
+    pub fn wroc_na_ekran(&mut self) {
+        let p = self.w_ekranie((self.x, self.y));
+        if self.stan != Stan::Trzymany && odl(p, (self.x, self.y)) > 260.0 * self.s {
+            (self.x, self.y) = p;
+        }
+    }
     fn losowy_cel(&self) -> P {
         let e = if self.ekrany.len() > 1 && fastrand::f32() < 0.12 { *fastrand::choice(&self.ekrany).unwrap() } else { self.ekran_przy((self.x, self.y)) };
         let y = if self.ust.caly_ekran { los(e.y0, e.y1) } else { e.y1 };
@@ -872,6 +929,15 @@ impl Silnik {
         let x = if fastrand::f32() < 0.7 { self.x + los(-420.0, 420.0) } else { los(e.x0, e.x1) };
         let y = if self.ust.caly_ekran { lerp(self.y, y, 0.55) } else { y };
         self.w_ekranie((x.clamp(e.x0, e.x1), y))
+    }
+    /// Trzy serduszka jedno po drugim nad głową.
+    fn serca(&mut self) {
+        for (i, x) in [102.0, 166.0, 134.0].into_iter().enumerate() {
+            self.znak(Znak::Serce, x, 40.0);
+            if let Some(c) = self.czastki.last_mut() {
+                c.zycie += 0.16 * i as f32;
+            }
+        }
     }
     fn znak(&mut self, znak: Znak, x: f32, y: f32) {
         if self.czastki.len() < 40 {
@@ -902,6 +968,7 @@ impl Silnik {
         self.krok_rzeczy(dt);
         self.krok_zimy(dt);
         self.krok_nastroju(dt, we);
+        self.krok_humoru(dt);
         self.krok_seansu(dt, sw);
         // Kursor nagle śmignął tuż obok: odruch jak u prawdziwego zwierzaka.
         if self.po_strachu <= 0.0
@@ -1101,6 +1168,7 @@ impl Silnik {
                     }
                     6 => {
                         self.zacznij(Stan::Zly, 6.0);
+                        self.zdenerwuj();
                         self.powiedz("zlosc");
                     }
                     _ => {
@@ -1149,14 +1217,15 @@ impl Silnik {
         let ch = self.charakter();
         let k = fastrand::f32();
         let kursor_zywy = (1.5..25.0).contains(&self.kursor_stoi) && !we.lewy;
-        if self.sam_sie_bawi(kursor_zywy) {
+        // Zły nie tańczy i nie robi sztuczek; chodzi nadąsany i poluje na kursor.
+        if !self.zly() && self.sam_sie_bawi(kursor_zywy) {
             return;
         }
         if self.ust.cisza || self.ust.ukryty {
             return if k < 0.5 { self.zacznij(Stan::Siedzi, los(8.0, 20.0)) } else { self.zacznij(Stan::Spi, los(60.0, 180.0)) };
         }
-        if self.ust.lapie_kursor && self.po_kursorze <= 0.0 && kursor_zywy && k < 0.35 * ch.psota {
-            self.po_kursorze = los(80.0, 240.0) / ch.psota;
+        if self.ust.lapie_kursor && self.po_kursorze <= 0.0 && kursor_zywy && k < if self.zly() { 0.7 } else { 0.35 * ch.psota } {
+            self.po_kursorze = if self.zly() { los(40.0, 90.0) } else { los(80.0, 240.0) / ch.psota };
             return self.zacznij(Stan::Idzie { cel: self.kursor, bieg: true, po: Po::Kursor }, 7.0);
         }
         // Okna i ikony rusza tylko wtedy, gdy nikt akurat nie pisze i nie klika.
@@ -1172,11 +1241,11 @@ impl Silnik {
                 return self.powiedz("okno");
             }
         }
-        if self.zima && self.ust.sztuczki && self.po_sniegu <= 0.0 && k > 0.4 {
+        if self.zima && self.ust.sztuczki && !self.zly() && self.po_sniegu <= 0.0 && k > 0.4 {
             return self.zimowa_zabawa(kursor_zywy);
         }
         // Udziały zajęć zależą od charakteru: energiczny więcej biega i psoci, śpioch częściej drzemie.
-        let udzialy = [0.46 * ch.energia, 0.20 / ch.energia, 0.14, if self.ust.sztuczki { 0.11 * ch.energia } else { 0.0 }, 0.09 * ch.spioch];
+        let udzialy = [0.46 * ch.energia, 0.20 / ch.energia, 0.14, if self.ust.sztuczki && !self.zly() { 0.11 * ch.energia } else { 0.0 }, 0.09 * ch.spioch];
         let mut k = fastrand::f32() * udzialy.iter().sum::<f32>();
         let co = udzialy.iter().position(|u| {
             k -= u;
@@ -1204,6 +1273,7 @@ impl Silnik {
             Stan::Stoi | Stan::Siedzi => {
                 c.siad = (self.stan == Stan::Siedzi) as u8 as f32;
                 c.radosc = if self.stan == Stan::Siedzi && self.poza.radosc > 0.4 && self.t < 2.4 { 1.0 } else { 0.0 };
+                c.zlosc = if self.zly() && c.radosc == 0.0 { 0.8 } else { 0.0 };
                 if koniec {
                     if self.rzecz.as_ref().is_some_and(|r| r.w_rece) {
                         self.rzuc();
@@ -1239,7 +1309,7 @@ impl Silnik {
                 cel_v = ((cel.0 - self.x) * k, (cel.1 - self.y) * k);
                 c.patrz = (0.5, 0.0);
                 c.radosc = if matches!(po, Po::Rzecz | Po::Oddaj | Po::Schowaj(_)) { 0.45 } else { 0.0 };
-                c.zlosc = if self.foch > 0.0 { 1.0 } else { 0.0 };
+                c.zlosc = if self.foch > 0.0 || self.zly() { 1.0 } else { 0.0 };
                 // Ląduje tuż przed celem.
                 c.leci = (self.w_locie && d > 48.0 * self.s) as u8 as f32;
                 // Jedzenie doturlało się bliżej: zaczyna jeść i cofa się pyszczkiem do niego, zamiast zawracać.
@@ -1309,13 +1379,15 @@ impl Silnik {
                 if koniec {
                     self.rzecz = None;
                     self.foch = 0.0;
-                    self.zaprzyjaznij(3);
                     self.zacznij(Stan::Siedzi, 3.5);
                     self.poza.radosc = 1.0;
-                    self.powiedz(if picie { "picie" } else { "jedzenie" });
-                    for _ in 0..3 {
-                        self.znak(Znak::Serce, los(95.0, 175.0), 60.0);
+                    if self.zly() {
+                        self.udobruchaj(1.0);
+                    } else {
+                        self.powiedz(if picie { "picie" } else { "jedzenie" });
+                        self.serca();
                     }
+                    self.zaprzyjaznij(3);
                 }
             }
             Stan::Miejsce(r) => {
@@ -1410,7 +1482,9 @@ impl Silnik {
                 let szarpniecie = dx.hypot(dy);
                 // Trzeba powalczyć: liczy się mocne szarpanie, a zwierzak z czasem odzyskuje siły.
                 let opor = (opor + szarpniecie - 160.0 * dt).max(0.0);
-                let moc = MOC_CHWYTU * self.charakter().upor;
+                let (moc, zly) = (self.moc_chwytu(), self.zly());
+                // Zły nie puści od pierwszego szarpnięcia ani od kliknięcia.
+                let opor = if zly { (opor + if we.lewy { moc * 0.5 * dt } else { 0.0 }).min(moc * 1.01 * self.t / 2.5) } else { opor };
                 let zmeczenie = (opor / moc).min(1.0);
                 // Ciągnięty jedzie kawałek za ręką, zapiera się i kręci łebkiem.
                 self.x += dx * 0.22;
@@ -1424,8 +1498,8 @@ impl Silnik {
                 c.ruch = tempo * 1.6;
                 self.przebieraj(v.0.hypot(v.1) * tempo * dt);
                 self.uklad.obrot = (self.t * 26.0).sin() * (2.0 + 9.0 * zmeczenie) * (szarpniecie / 6.0).min(1.0);
-                c.radosc = if zmeczenie < 0.5 { 0.45 } else { 0.0 };
-                c.zlosc = if zmeczenie > 0.6 { 0.7 } else { 0.0 };
+                c.radosc = if zmeczenie < 0.5 && !zly { 0.45 } else { 0.0 };
+                c.zlosc = if zly { 1.0 } else if zmeczenie > 0.6 { 0.7 } else { 0.0 };
                 c.patrz = (0.6, 0.0);
                 if opor > moc {
                     // Wyszarpany: leci do tyłu i siada zdziwiony.
@@ -1434,9 +1508,20 @@ impl Silnik {
                     for x in [70.0, 120.0, 170.0] {
                         self.znak(Znak::Gwiazdka, x, 50.0);
                     }
-                } else if koniec || we.lewy {
+                    if zly {
+                        // Siłowanie trochę rozładowuje złość.
+                        self.gniew = (self.gniew - 0.25).max(0.1);
+                        let t = self.ogolne("kursor_oddany", "");
+                        self.mow(t);
+                    }
+                } else if koniec || we.lewy && !zly {
                     self.zacznij(Stan::Siedzi, 3.0);
-                    self.poza.radosc = 1.0;
+                    if zly {
+                        let t = self.ogolne("kursor_oddany", "");
+                        self.mow(t);
+                    } else {
+                        self.poza.radosc = 1.0;
+                    }
                 } else {
                     let m = self.pysk_na_ekranie((self.x, self.y));
                     let m = (m.0.round(), m.1.round());
@@ -1749,12 +1834,26 @@ impl Silnik {
             }
             Po::Kursor => {
                 let kat = los(-0.5, 0.5) + if self.kier > 0.0 { 0.0 } else { PI };
-                let v = 170.0 * self.g.tempo.max(0.6);
+                let zly = self.zly();
+                let v = if zly { 230.0 } else { 170.0 } * self.g.tempo.max(0.6);
                 let m = self.kursor;
-                self.zacznij(Stan::TrzymaKursor { v: (kat.cos() * v, kat.sin() * v), ostatni: m, opor: 0.0 }, los(7.0, 10.0));
-                self.powiedz("kursor");
+                self.zacznij(Stan::TrzymaKursor { v: (kat.cos() * v, kat.sin() * v), ostatni: m, opor: 0.0 }, if zly { los(11.0, 15.0) } else { los(2.5, 5.0) });
+                if zly {
+                    let t = self.ogolne("kursor_zly", "");
+                    self.mow(t);
+                } else {
+                    self.powiedz("kursor");
+                }
             }
             Po::Ciagnij(co, droga, pcha) => {
+                // Ktoś mógł je przestawić, zanim tu doszedł.
+                let stoi = match co {
+                    Ciagane::Okno(id, p) => sw.okna().iter().any(|o| o.id == id && !o.powiekszone && odl((o.r.x0, o.r.y0), p) < 3.0),
+                    Ciagane::Ikona(id, p) => sw.ikony().iter().any(|i| i.id == id && odl(i.srodek, p) < 3.0),
+                };
+                if !stoi {
+                    return self.zacznij(Stan::Siedzi, 2.0);
+                }
                 self.kier = if pcha { droga.signum() } else { -droga.signum() };
                 self.v = (0.0, 0.0);
                 self.zacznij(Stan::Ciagnie { co, kier: droga.signum(), droga: 0.0, razem: droga.abs(), pcha }, 25.0);
@@ -1872,7 +1971,10 @@ impl Silnik {
         u.lot += z.leci * (44.0 + 5.0 * (z.czas * 25.0).sin());
         // Obrót jest w układzie ekranu, a odbicie liczy się wcześniej, stąd znak.
         u.obrot *= self.przod.signum();
-        u.sx *= self.przod.signum() * (self.przod.abs() * PI / 2.0).sin().max(0.35) * self.zwrot();
+        // W połowie obrotu lekko przysiada i nigdy nie robi się płaski jak kartka.
+        let bok = ((self.przod.abs() * PI / 2.0).sin() * self.zwrot()).max(0.42);
+        u.sx *= self.przod.signum() * bok;
+        u.sy *= 1.0 - 0.1 * (1.0 - bok);
         u
     }
     /// Klatka zwierzaka; punkt (OS, ZIEMIA) płótna leży na (x, y) ekranu.
@@ -1915,7 +2017,7 @@ impl Silnik {
         if self.stan != Stan::Trzymany {
             let c = 1.0 / (1.0 + u.lot.max(0.0) / 60.0);
             let x = OS + k.cien_x(z) * u.sx.signum();
-            Plotno::nowe(&mut wynik, Transform::from_row(self.s, 0.0, 0.0, self.s, MARG[0] * self.s, MARG[1] * self.s)).elipsa(x, 211.0, 60.0 * c, 7.0 * c, alfa(0x14261D, 0.16 * c));
+            Plotno::nowe(&mut wynik, Transform::from_row(self.s, 0.0, 0.0, self.s, MARG[0] * self.s, MARG[1] * self.s)).elipsa(x, 211.0, 60.0 * c * u.sx.abs().min(1.0).max(0.6), 7.0 * c, alfa(0x14261D, 0.16 * c));
         }
         self.cienie_zabawy(&mut wynik);
         let k = self.cien_kubelka();
@@ -2037,7 +2139,7 @@ fn uklad_triku(t: Trik, k: f32) -> Uklad {
 }
 
 fn rysuj_znak(p: &mut Plotno, c: &Czastka) {
-    let r = (c.zycie * 4.0).min(1.0) * ((1.0 - c.zycie) * 9.0).min(1.0);
+    let r = (c.zycie * 4.0).min(1.0) * ((1.0 - c.zycie) * 9.0).clamp(0.0, 1.0);
     p.grupa(|p| {
         p.przesun(c.x, c.y);
         p.skaluj(r, r, 0.0, 0.0);
@@ -2080,13 +2182,16 @@ mod testy {
     use super::*;
     #[derive(Default)]
     pub(super) struct Atrapa {
-        kursor: Option<P>,
+        pub(super) kursor: Option<P>,
         zminimalizowane: Vec<isize>,
         okno_x: f32,
+        /// O tyle człowiek przestawił okno.
+        przestawione: f32,
     }
     impl Swiat for Atrapa {
         fn okna(&mut self) -> Vec<Okno> {
-            vec![Okno { id: 7, r: Prostokat { x0: 900.0, y0: 300.0, x1: 1500.0, y1: 700.0 }, powiekszone: false, aktywne: false }]
+            let d = self.przestawione;
+            vec![Okno { id: 7, r: Prostokat { x0: 900.0 + d, y0: 300.0, x1: 1500.0 + d, y1: 700.0 }, powiekszone: false, aktywne: false }]
         }
         fn ustaw_okno(&mut self, _: isize, x: f32, _: f32) {
             self.okno_x = x;
@@ -2253,14 +2358,24 @@ mod testy {
         przez(&mut z, &mut sw, 12.0, (100.0, 100.0));
         assert_eq!(sw.zminimalizowane, [7]);
     }
+    /// Okno przestawione przez człowieka, zanim zwierzak doszedł, zostaje tam, gdzie je postawił.
+    #[test]
+    fn nie_cofa_okna_ruszonego_w_drodze() {
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        assert!(z.przeciagnij_okno(&mut sw, false));
+        sw.przestawione = 40.0;
+        przez(&mut z, &mut sw, 28.0, (100.0, 100.0));
+        assert_eq!(sw.okno_x, 0.0, "ruszył cudze okno");
+    }
     /// Lekki ruch ręki nie wystarcza, mocne szarpanie po chwili tak.
     #[test]
     fn o_kursor_trzeba_powalczyc() {
-        let ile = |sila: f32| {
+        let ile = |sila: f32, gniew: f32| {
             let (mut z, mut sw) = (silnik(), Atrapa::default());
-            z.zacznij(Stan::TrzymaKursor { v: (100.0, 0.0), ostatni: (600.0, 560.0), opor: 0.0 }, 8.0);
+            z.gniew = gniew;
+            z.zacznij(Stan::TrzymaKursor { v: (100.0, 0.0), ostatni: (600.0, 560.0), opor: 0.0 }, if gniew > 0.0 { 15.0 } else { 8.0 });
             let mut k = (600.0, 560.0);
-            for i in 0..600 {
+            for i in 0..1000 {
                 k.0 += sila * if i % 20 < 10 { 1.0 } else { -1.0 };
                 z.krok(&Wejscie { dt: 1.0 / 60.0, kursor: k, lewy: false, bezczynny: 0.0, ekrany: EKRANY.to_vec() }, &mut sw);
                 if !matches!(z.stan, Stan::TrzymaKursor { .. }) {
@@ -2270,7 +2385,8 @@ mod testy {
             }
             f32::MAX
         };
-        let (lekko, mocno) = (ile(3.0), ile(30.0));
+        let (lekko, mocno, zly) = (ile(3.0, 0.0), ile(30.0, 0.0), ile(30.0, 1.0));
+        assert!((2.5..9.0).contains(&zly) && zly > mocno * 1.8, "zły: {zly}, zwykły: {mocno}");
         assert!((7.0..9.0).contains(&lekko), "lekko: {lekko}");
         assert!((0.8..3.0).contains(&mocno), "mocno: {mocno}");
     }

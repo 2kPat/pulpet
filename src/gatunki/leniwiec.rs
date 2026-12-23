@@ -312,7 +312,7 @@ impl Postac for Zwierzak {
             }
         }
         // Pazury łapki, która sięga po popcorn; samą łapkę rysuje `tyl.rs`.
-        if z.siega.0.max(z.siega.1) > 0.02 && !z.stroj.rekawiczki {
+        if tyl::wyciagnieta(z) && !z.stroj.rekawiczki {
             let (x, y) = tyl::dlon(z);
             p.grupa(|p| {
                 p.przesun(x, y);

@@ -115,7 +115,7 @@ const CHARAKTERY: &[(&str, &str, Charakter)] = &[
     ("aksolotl", "", c([0.5, 0.5, 1.0, 0.6, 1.0, 0.9, 0.8], "Wiecznie uśmiechnięty, dziwi się wszystkiemu")),
     ("krowka", "", c([0.7, 0.5, 1.4, 0.9, 1.1, 0.9, 0.6], "Dobroduszna góralka z grzywką na oczach")),
     ("kapibara", "", c([0.4, 0.3, 1.2, 0.4, 1.3, 0.6, 0.4], "Oaza spokoju, dogada się z każdym")),
-    ("slon", "", c([0.8, 0.7, 1.5, 0.9, 0.9, 0.9, 0.8], "Czuły i pamiętliwy, potyka się o własną trąbę")),
+    ("slon", "", c([0.8, 0.7, 1.5, 0.9, 0.9, 0.9, 0.8], "Czuły, wszystko pamięta, potyka się o własną trąbę")),
     ("slon", "Leśny", c([0.7, 0.6, 1.0, 0.9, 1.0, 0.5, 1.5], "Cichy ogrodnik z gęstego lasu")),
     ("hipopotam", "", c([1.0, 1.1, 0.9, 1.6, 1.2, 1.1, 0.5], "Wesoły chlapacz, ale łatwo się złości")),
     ("hipopotam", "Karłowaty", c([0.8, 0.6, 0.6, 0.8, 1.2, 0.4, 1.8], "Nieśmiały samotnik, woli las od tłoku")),

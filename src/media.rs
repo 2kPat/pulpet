@@ -4,7 +4,7 @@ use std::{
     collections::VecDeque,
     sync::{
         Mutex,
-        atomic::{AtomicU8, Ordering::Relaxed},
+        atomic::{AtomicBool, AtomicU8, Ordering::Relaxed},
     },
     time::{Duration, Instant},
 };
@@ -81,6 +81,16 @@ static TERAZ: Mutex<(Option<Gra>, Option<Puls>)> = Mutex::new((None, None));
 static OBIEG: Mutex<Option<Instant>> = Mutex::new(None);
 /// Co nas obchodzi: bit 0 filmy, bit 1 muzyka. Przy zerze wątek tylko śpi.
 static CHCE: AtomicU8 = AtomicU8::new(0);
+/// Kiedy ostatnio było słychać inny program; liczy się tylko, gdy ktoś o to pyta.
+static INNI: Mutex<Option<Instant>> = Mutex::new(None);
+static CISZA: AtomicBool = AtomicBool::new(false);
+pub fn pilnuj_ciszy(tak: bool) {
+    CISZA.store(tak, Relaxed);
+}
+/// Czy inny program gra albo ktoś w nim mówi. Krótka przerwa między zdaniami to jeszcze nie koniec rozmowy.
+pub fn ktos_gra() -> bool {
+    INNI.lock().ok().and_then(|t| *t).is_some_and(|t| t.elapsed().as_secs() < 6)
+}
 
 /// Co teraz gra. Przy okazji mówi wątkowi, czego szukać.
 pub fn teraz(filmy: bool, muzyka: bool) -> Option<Gra> {
@@ -318,26 +328,40 @@ fn nazwa_programu(pid: u32) -> Option<String> {
         ok.then(|| String::from_utf16_lossy(&b[..n as usize]).rsplit('\\').next().unwrap_or_default().to_lowercase())
     }
 }
-/// Programy, które właśnie wydają dźwięk.
-fn slychac() -> windows::core::Result<Vec<String>> {
+/// Każdy program z otwartym dźwiękiem: numer procesu i sesja.
+fn sesje(mut co: impl FnMut(u32, &IAudioSessionControl2)) -> windows::core::Result<()> {
     unsafe {
-        let mut wynik = vec![];
         for d in wyjscia()? {
             // Jedno wadliwe wyjście nie zasłania pozostałych.
-            let mut zbierz = || {
+            let mut kazda = || {
                 let l = d.Activate::<IAudioSessionManager2>(CLSCTX_ALL, None)?.GetSessionEnumerator()?;
                 for i in 0..l.GetCount()? {
                     let s = l.GetSession(i)?;
                     if s.GetState()? == AudioSessionStateActive {
-                        wynik.extend(nazwa_programu(s.cast::<IAudioSessionControl2>()?.GetProcessId()?));
+                        let s: IAudioSessionControl2 = s.cast()?;
+                        co(s.GetProcessId()?, &s);
                     }
                 }
                 windows::core::Result::Ok(())
             };
-            let _ = zbierz();
+            let _ = kazda();
         }
-        Ok(wynik)
+        Ok(())
     }
+}
+/// Programy, które właśnie wydają dźwięk.
+fn slychac() -> windows::core::Result<Vec<String>> {
+    let mut wynik = vec![];
+    sesje(|pid, _| wynik.extend(nazwa_programu(pid)))?;
+    Ok(wynik)
+}
+/// Czy słychać cokolwiek poza nami i dźwiękami Windows (te mają numer 0).
+fn slychac_innych() -> bool {
+    let mut tak = false;
+    let _ = sesje(|pid, s| {
+        tak |= pid != 0 && pid != std::process::id() && s.cast::<IAudioMeterInformation>().and_then(|m| unsafe { m.GetPeakValue() }).is_ok_and(|g| g > 0.004);
+    });
+    tak
 }
 const PRZEGLADARKI: [&str; 7] = ["brave.exe", "chrome.exe", "msedge.exe", "firefox.exe", "opera.exe", "vivaldi.exe", "zen.exe"];
 const ODTWARZACZE: [&str; 7] = ["vlc.exe", "mpv.exe", "mpc-hc64.exe", "mpc-hc.exe", "mpc-be64.exe", "potplayermini64.exe", "kodi.exe"];
@@ -510,12 +534,18 @@ pub fn pilnuj() {
         let mut m: Option<Menedzer> = None;
         let mut glosniki: Option<Glosniki> = None;
         let mut discord = Discord::default();
-        let (mut kontrola, mut liczenie) = (Instant::now(), Instant::now());
+        let (mut kontrola, mut liczenie, mut innych) = (Instant::now(), Instant::now(), Instant::now());
         // Który tytuł rozstrzygamy ze słuchu i od kiedy.
         let mut nieznany: Option<(String, Instant, Option<Co>)> = None;
         let mut wynik: Option<Gra> = None;
         loop {
             std::thread::sleep(Duration::from_millis(if glosniki.is_some() { 40 } else { 1000 }));
+            if CISZA.load(Relaxed) && innych.elapsed().as_millis() > 950 {
+                innych = Instant::now();
+                if slychac_innych() && let Ok(mut t) = INNI.lock() {
+                    *t = Some(innych);
+                }
+            }
             let chce = CHCE.load(Relaxed);
             if chce == 0 {
                 (glosniki, m, wynik) = (None, None, None);

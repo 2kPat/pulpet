@@ -55,6 +55,7 @@ pub enum Polecenie {
     Napoj,
     DoDomku,
     /// Argument = minuty.
+    /// Liczba minut.
     Minutnik,
     /// Śnieżka do rzucania i lepienie bałwana (tylko zimą, gdy włączony śnieg).
     Sniezka,
@@ -65,6 +66,10 @@ pub enum Polecenie {
     Odruch,
     /// Posprzątać śnieg z całego ekranu.
     Odsniez,
+    /// Poprawia humor złemu zwierzakowi.
+    Przepros,
+    /// Wyłącza minutnik kończący się w podanej sekundzie.
+    StopMinutnika,
     /// Argument = numer zabawy z `silnik::zabawy`.
     Zabawa,
     /// Życzenia noworoczne i fajerwerki.
@@ -76,7 +81,7 @@ pub enum Polecenie {
 impl Polecenie {
     pub fn z_liczby(n: usize) -> Option<Self> {
         use Polecenie::*;
-        [Przeladuj, Ciekawostka, Zart, Sztuczka, Zabawka, Zawolaj, Spij, PrzesunOkno, ZminimalizujOkno, PrzesunIkone, IkonyNaMiejsce, StanKomputera, Zakoncz, Nakarm, Napoj, DoDomku, Minutnik, Sniezka, Balwan, Kula, Odruch, Odsniez, Zabawa, Fajerwerki, Film, Muzyka]
+        [Przeladuj, Ciekawostka, Zart, Sztuczka, Zabawka, Zawolaj, Spij, PrzesunOkno, ZminimalizujOkno, PrzesunIkone, IkonyNaMiejsce, StanKomputera, Zakoncz, Nakarm, Napoj, DoDomku, Minutnik, Sniezka, Balwan, Kula, Odruch, Odsniez, Zabawa, Fajerwerki, Film, Muzyka, Przepros, StopMinutnika]
             .into_iter()
             .find(|p| *p as usize == n)
     }

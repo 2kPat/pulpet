@@ -234,10 +234,12 @@ impl Silnik {
             }
             2 => {
                 self.zacznij(Stan::Zly, 3.0);
+                self.zdenerwuj();
                 "balwan_zburzony2"
             }
             3 => {
                 self.zacznij(Stan::Zly, 4.0);
+                self.zdenerwuj();
                 self.odwet = true;
                 "balwan_zburzony3"
             }

@@ -182,6 +182,10 @@ impl Silnik {
     }
     /// Głaskanie, karmienie i zabawa zbliżają; głaskanie liczy się raz na pół minuty.
     pub(super) fn zaprzyjaznij(&mut self, ile: u32) {
+        // Wspólna zabawa poprawia humor bardziej niż głask.
+        if ile > 1 {
+            self.udobruchaj(0.5);
+        }
         if ile == 1 {
             if self.poza.czas < self.zabawy.po_glaskaniu {
                 return;

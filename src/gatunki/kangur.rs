@@ -227,10 +227,10 @@ impl Postac for Zwierzak {
     }
     fn tyl_grzbiet(&self, p: &mut Plotno, z: &Poza) {
         // Ciemna dłoń na końcu łapki, którą sięga do kubełka; na tle pleców jeszcze jej nie widać.
-        if z.siega.0.max(z.siega.1) > 0.02 && !z.stroj.rekawiczki {
+        if crate::tyl::wyciagnieta(z) && !z.stroj.rekawiczki {
             let d = crate::tyl::dlon(z);
             p.elipsa(d.0 + 1.0, d.1, 11.5, 9.5, alfa(self.ciemne, gladko(d.0, 140.0, 150.0)));
-            if z.siega.1 > 0.03 && z.siega.0 > 0.5 {
+            if crate::tyl::z_ziarnem(z) {
                 crate::tyl::ziarno(p, d.0 + 1.0, d.1 - 10.0, 8.0, 0.4);
             }
         }

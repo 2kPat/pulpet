@@ -10,7 +10,7 @@ use crate::{
     silnik::{MARG, Prostokat, Silnik, Swiat, Wejscie},
     szkielet::{OS, Poza, naklejka_przycisk, rysuj},
     teksty::Worki,
-    ustawienia::{self, Przypomnienie, ROZMIARY, Ustawienia},
+    ustawienia::{self, OPADY, Przypomnienie, ROZMIARY, Ustawienia},
 };
 use crate::silnik::zabawy;
 use serde::{Deserialize, Serialize};
@@ -318,7 +318,7 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
     Ok(())
 }
 
-fn ekrany() -> Vec<Prostokat> {
+pub fn ekrany() -> Vec<Prostokat> {
     unsafe extern "system" fn dodaj(m: HMONITOR, _: HDC, _: *mut RECT, l: LPARAM) -> windows::core::BOOL {
         unsafe {
             let mut i = MONITORINFO { cbSize: size_of::<MONITORINFO>() as u32, ..Default::default() };
@@ -380,11 +380,15 @@ impl App {
         if self.pelny_ekran {
             self.z.tempo_klatek = 0.25;
         } else {
+            if MENU.load(Relaxed) {
+                self.z.zostaw_kursor();
+            }
             self.z.krok(&we, &mut self.pulpit);
         }
         let u = &self.z.ust;
         // Gdy od dwóch minut nikogo nie ma przy komputerze, jest cicho; nie budzi w nocy.
-        let slychac = u.dzwieki && !u.cisza && !u.ukryty && !self.pelny_ekran && bezczynny < 120.0;
+        media::pilnuj_ciszy(u.dzwieki && u.ustepuje);
+        let slychac = u.dzwieki && !(u.ustepuje && media::ktos_gra()) && !u.cisza && !u.ukryty && !self.pelny_ekran && bezczynny < 120.0;
         for d in self.z.sluch.graj.drain(..).filter(|_| slychac) {
             crate::dzwieki::zagraj(d, self.z.g.id, u.glosnosc);
         }
@@ -441,9 +445,12 @@ impl App {
 
     /// Śnieg pada, gdy jest zima, opcja jest włączona i nic nie zajmuje całego ekranu.
     fn krok_sniegu(&mut self) {
-        let pada = self.z.zima && !self.pelny_ekran && (!self.z.ust.ukryty || self.z.ust.domek);
+        let pada = self.z.zima && self.z.ust.gestosc_opadu() > 0.0 && !self.pelny_ekran && (!self.z.ust.ukryty || self.z.ust.domek);
         if let Some(o) = &mut self.opad {
             o.pokaz(pada);
+        }
+        if self.z.ust.gestosc_opadu() <= 0.0 {
+            self.opad = None;
         }
     }
 
@@ -549,7 +556,7 @@ impl App {
                 _ => {}
             }
             if !czysto {
-                w.rosnij(minelo);
+                w.rosnij(minelo * self.z.ust.gestosc_opadu());
             }
         }
         self.z.pokrywy.retain(|w| w.id != 0);
@@ -683,6 +690,7 @@ impl App {
             let e = self.ekrany.iter().copied().find(|e| e.zawiera((1.0, 1.0))).unwrap_or(self.ekrany[0]);
             self.z.domek = (e.x1 - 170.0, e.y1 - 6.0);
         }
+        self.z.wroc_na_ekran();
         let dpi = dpi_w((self.z.x, self.z.y));
         if dpi != self.dpi {
             self.dpi = dpi;
@@ -700,8 +708,9 @@ impl App {
         if self.pelny_ekran {
             self.z.przestan();
         }
-        if self.opad.as_ref().is_none_or(|o| !o.aktualny(&self.ekrany)) && self.z.zima {
-            self.opad = Opad::nowy(w!("ZwierzakDodatek"), &self.ekrany, self.dpi).ok();
+        let gestosc = self.z.ust.gestosc_opadu();
+        if self.z.zima && gestosc > 0.0 && self.opad.as_ref().is_none_or(|o| !o.aktualny(&self.ekrany, gestosc)) {
+            self.opad = Opad::nowy(w!("ZwierzakDodatek"), &self.ekrany, self.dpi, gestosc).ok();
         }
         for o in [&self.dom, &self.rz, &self.zw, &self.dym] {
             o.na_wierzch();
@@ -854,7 +863,9 @@ impl App {
         match p {
             Przeladuj => {
                 let stary = (self.z.g.id, self.z.ust.odmiana());
-                self.z.przeladuj(Ustawienia::wczytaj(), self.dpi);
+                // Plik chwilowo zajęty: zostają dotychczasowe.
+                let Some(u) = Ustawienia::sprobuj() else { return };
+                self.z.przeladuj(u, self.dpi);
                 self.co2s = 9.0;
                 if stary != (self.z.g.id, self.z.ust.odmiana()) {
                     self.ustaw_ikone(NIM_MODIFY);
@@ -905,6 +916,10 @@ impl App {
                 self.pamiec.minutniki.push((teraz() + arg as u64 * 60, arg as u32));
                 self.z.mow(format!("Odliczam {arg} min. Dam znać!"));
             }
+            StopMinutnika => {
+                self.pamiec.minutniki.retain(|m| m.0 != arg as u64);
+                self.z.mow("Dobrze, już nie odliczam.");
+            }
             Sniezka => self.z.sniezka(),
             Odsniez => {
                 if !self.z.odsniez(true) {
@@ -913,9 +928,10 @@ impl App {
             }
             Balwan => self.z.ulep_balwana(),
             Odruch => self.z.odruch(),
+            Przepros => self.z.przepros(),
             Kula => {
                 if !self.z.tocz_kule() {
-                    self.z.mow("Za mało śniegu na kulę. Daj mu chwilę napadać.");
+                    self.z.mow(if self.z.ust.gestosc_opadu() > 0.0 { "Za mało śniegu na kulę. Daj mu chwilę napadać." } else { "Nie pada, więc nie mam z czego zrobić kuli." });
                 }
             }
             Zabawa => self.z.zabawa(arg),
@@ -957,6 +973,8 @@ enum Co {
     P(Polecenie, usize),
     Zmien(Box<dyn FnOnce(&mut Ustawienia)>),
     Okno,
+    /// Okienko z własnym czasem.
+    Minutnik,
     Otworz(&'static str),
     Naklejka,
     Kosz,
@@ -991,6 +1009,10 @@ fn menu(h: HWND) {
     let Some(m) = z_app(|a| {
         let (g, u) = (a.z.g, a.z.ust.clone());
         let m = Menu::nowe();
+        if a.z.zly() {
+            m.dodaj(&mut l, "Jest zły. Przeproś!", false, Co::P(Polecenie::Przepros, 0));
+            m.kreska();
+        }
         let jedz = Menu::nowe();
         for (i, r) in g.jedzenie.iter().enumerate() {
             jedz.dodaj(&mut l, &duza_litera(r.nazwa()), false, Co::P(Polecenie::Nakarm, i));
@@ -1006,6 +1028,11 @@ fn menu(h: HWND) {
             m.dodaj(&mut l, "Potocz kulę śniegu", false, Co::P(Polecenie::Kula, 0));
             m.dodaj(&mut l, "Posprzątaj śnieg z ekranu", false, Co::P(Polecenie::Odsniez, 0));
             m.dodaj(&mut l, "Puść fajerwerki", false, Co::P(Polecenie::Fajerwerki, 0));
+            let pada = Menu::nowe();
+            for (i, (nazwa, _)) in OPADY.iter().enumerate() {
+                pada.dodaj(&mut l, nazwa, u.opad == i, Co::Zmien(Box::new(move |u| u.opad = i)));
+            }
+            m.pod("Ile śniegu pada", pada);
         }
         let zab = Menu::nowe();
         if a.z.zabawa_trwa() {
@@ -1049,7 +1076,7 @@ fn menu(h: HWND) {
         m.pod("Ubranka", ub);
         let gat = Menu::nowe();
         for g2 in gatunki::gotowe() {
-            gat.dodaj(&mut l, g2.nazwa, g2.id == g.id, Co::Zmien(Box::new(move |u| { u.gatunek = g2.id.into(); u.imie.clear(); })));
+            gat.dodaj(&mut l, g2.nazwa, g2.id == g.id, Co::Zmien(Box::new(move |u| u.wybierz(g2.id))));
         }
         m.pod("Zwierzak", gat);
         if g.odmiany.len() > 1 {
@@ -1070,11 +1097,20 @@ fn menu(h: HWND) {
         psoty.dodaj(&mut l, "Przesuń ikonę na pulpicie", false, Co::P(Polecenie::PrzesunIkone, 0));
         psoty.dodaj(&mut l, "Odłóż ikony na miejsce", false, Co::P(Polecenie::IkonyNaMiejsce, 0));
         m.pod("Okna i ikony", psoty);
-        let pom = Menu::nowe();
-        for min in [5usize, 10, 25, 50] {
-            pom.dodaj(&mut l, &format!("Minutnik {min} min"), false, Co::P(Polecenie::Minutnik, min));
+        let min = Menu::nowe();
+        for ile in [5usize, 10, 25, 50] {
+            min.dodaj(&mut l, &format!("{ile} min"), false, Co::P(Polecenie::Minutnik, ile));
         }
-        pom.kreska();
+        min.dodaj(&mut l, "Własny czas…", false, Co::Minutnik);
+        if !a.pamiec.minutniki.is_empty() {
+            min.kreska();
+        }
+        for &(koniec, ile) in &a.pamiec.minutniki {
+            let zostalo = koniec.saturating_sub(teraz()).div_ceil(60);
+            min.dodaj(&mut l, &format!("Wyłącz {ile} min (zostało {zostalo})"), false, Co::P(Polecenie::StopMinutnika, koniec as usize));
+        }
+        m.pod("Minutnik", min);
+        let pom = Menu::nowe();
         pom.dodaj(&mut l, "Wytnij fragment ekranu", false, Co::Otworz("ms-screenclip:"));
         pom.dodaj(&mut l, "Kalkulator", false, Co::Otworz("calc.exe"));
         pom.dodaj(&mut l, "Folder Pobrane", false, Co::Otworz("shell:Downloads"));
@@ -1084,7 +1120,7 @@ fn menu(h: HWND) {
         m.pod("Pomoc przy komputerze", pom);
         let z = Menu::nowe();
         type Opcja = fn(&mut Ustawienia) -> &mut bool;
-        let opcje: [(&str, Opcja); 15] = [
+        let opcje: [(&str, Opcja); 16] = [
             ("Łapie kursor", |u| &mut u.lapie_kursor),
             ("Rusza oknami", |u| &mut u.rusza_okna),
             ("Rusza ikonami", |u| &mut u.rusza_ikony),
@@ -1097,6 +1133,7 @@ fn menu(h: HWND) {
             ("Ogląda ze mną filmy", |u| &mut u.oglada),
             ("Słucha ze mną muzyki", |u| &mut u.slucha),
             ("Napisy przy piosenkach", |u| &mut u.napisy),
+            ("Milknie, gdy inny program gra", |u| &mut u.ustepuje),
             ("Chodzi po całym ekranie", |u| &mut u.caly_ekran),
             ("Pokazuje się na pełnym ekranie", |u| &mut u.na_pelnym_ekranie),
             ("Pilnuje dysku, baterii i pamięci", |u| &mut u.czuwa),
@@ -1132,6 +1169,7 @@ fn menu(h: HWND) {
         Co::P(p, arg) => { z_app(|a| a.wykonaj(p, arg)); }
         Co::Zmien(f) => { z_app(|a| a.zmien(f)); }
         Co::Okno => { uruchom_siebie(&["--okno"]); }
+        Co::Minutnik => { uruchom_siebie(&["--minutnik"]); }
         Co::Otworz(co) => otworz(co),
         Co::Naklejka => {
             z_app(|a| {
@@ -1192,7 +1230,7 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
             let k = kursor();
             z_app(|a| {
                 unsafe { SetCapture(h) };
-                a.chwyt = if h == a.zw.h && a.z.klik_zabawy(k) {
+                a.chwyt = if h == a.zw.h && (a.z.nie_odda() || a.z.klik_zabawy(k)) {
                     None
                 } else if h == a.zw.h {
                     Some(Chwyt::Zwierzak { start: k, kiedy: Instant::now() })
