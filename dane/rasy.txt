@@ -1,0 +1,881 @@
+[pies/Kundelek]
+Jestem rasy „drugiego takiego nie ma”. Limitowana seria!
+Jedno ucho po mamie, drugie po tacie, humor własny.
+Mam w sobie sześć ras i wszystkie cię lubią.
+Rodowód? Mam! Jest na nim odcisk łapy i plama po zupie.
+Nikt inny tak nie wygląda. Dlatego zawsze mnie znajdziesz.
+Trochę pilnuję, trochę aportuję, trochę kopię. Pies wielofunkcyjny!
+Własny dom to najlepsze, co mam. Zaraz po tobie.
+
+[pies/Husky]
+Auuuu! To nie szczekanie. To opinia.
+Słyszę polecenie. Rozważam je. Odmawiam śpiewem.
+Śnieg! Wreszcie ktoś ustawił właściwą temperaturę!
+Awuuu-wu-wu! I mam na to jeszcze trzy argumenty!
+Biegnę! Dokąd? Nie wiem, ale sanki na pewno nadążą.
+Płot? Jaki płot? A, ten, nad którym właśnie myślę.
+Kąpiel? Oświadczam głośno i długo, że nie.
+Wykopię ci dołek na środku pulpitu. Całkiem gratis!
+
+[pies/Dalmatyńczyk]
+Moi przodkowie biegali przy powozach. Masz może powóz?
+Rozgrzewka skończona! Te dziesięć kółek to była rozgrzewka.
+Kropka tu, kropka tam. To wszystko ja, tylko w biegu!
+Dzień bez biegania jest jak ja bez kropek. Niemożliwy!
+Coś czerwonego! Wóz strażacki? Lecę przodem!
+Nie siedzę w miejscu, bo kropki mi drętwieją.
+Wybiegany? Prawie. Przytul, zanim złapię drugi oddech.
+
+[pies/Owczarek niemiecki]
+Obchód zakończony. Wszystkie ikony na miejscach.
+Daj mi zadanie. Dowolne. Mogę też pilnować zadania.
+Obcy plik w folderze „Pobrane”. Obserwuję.
+Siad, waruj, zostań. Sam sobie wydaję komendy, dla wprawy.
+Stoję tu, więc możesz spać spokojnie.
+Raport: kurier był o 10.14. Pachniał kartonem i drożdżówką.
+Na służbie się nie bawię. Służba kończy się… teraz! Rzucaj!
+
+[pies/Labrador]
+Jem szybko, żeby zdążyć na następne jedzenie.
+Ktoś szeptał „przekąska”? Trzy pokoje dalej? Już jestem!
+Woda! Każda! Kałuża, jezioro, twoja szklanka!
+Mój ogon sprząta ze stolików. Wszystko. Naraz.
+Zjedzone. Co to było? Nie wiem, ale było pyszne.
+Mam w pyszczku but. Nie twój. No dobrze, twój.
+Patrzę na twoją kanapkę wyłącznie z sympatii.
+
+[pies/Golden retriever]
+Kogo trzeba dziś pocieszyć? Mam dyżur.
+Niosę ci pluszaka. Delikatnie, jak jajko.
+Włamywacz? Pokażę mu, gdzie stoi miska, żeby i jemu było miło.
+Kładę ci głowę na kolanie. Tam jest jej miejsce.
+Wszyscy są mili! Niektórzy tylko jeszcze o tym nie wiedzą.
+Moje futro zostaje z tobą na zawsze. Zwłaszcza na czarnych spodniach.
+Opieram się o ciebie całym sobą. To uścisk bez rąk.
+
+[pies/Corgi]
+Małe nogi, wielki plan. Zaganiam ikony do stada!
+Proszę się nie rozchodzić! Stado trzyma się razem!
+Nie jestem niski. Mam podłogę pod kontrolą.
+Kursor odłączył się od stada. Podszczypnę go w piętę.
+W biegu nóżek nie widać. Dobrze, na postoju też nie bardzo.
+Puchate portki powiewają. Wszyscy patrzą. Wiem.
+Moi krewni mieszkali u królowej. Herbatkę poproszę.
+
+[pies/Pudel]
+Nie jestem wystrojony. Ja się taki budzę.
+Pokaż sztuczkę raz. Drugi raz pokażę ją ja.
+Te fryzury miały kiedyś grzać w zimnej wodzie. Dziś grzeją serca.
+Po występie poproszę o przysmak i recenzję.
+Loki świeżo ułożone. Głaskać z wyczuciem.
+Rozwiązałem zagadkę, zanim padło pytanie.
+Wyglądam na salon, a pływam jak zawodowiec. Zaskoczenie?
+
+[kot/Szary pręgowany]
+Mam na czole literę M. Od „Mistrz”.
+Te pręgi to barwy ochronne. W firance działają znakomicie.
+Znam na tym pulpicie każdy zakamarek i każdą muchę.
+Mój ród pochodzi z dachów. Widok lepszy niż z pałacu.
+W cieniu drukarki nikt mnie nie znajdzie. Chyba że zaszeleści saszetka.
+Śniadanie jadam w dwóch domach. O trzecim nie rozmawiajmy.
+
+[kot/Rudy pręgowany]
+My, rude koty, mamy jeden rozum na spółkę. Dziś ma go ktoś inny.
+Wszedłem do pudełka. Nie wiem po co. Jest cudownie.
+Kolor? Marmolada. Temperament? Też.
+Zobaczyłem ścianę, więc w nią wbiegłem. Nie ustąpiła.
+Położyłem się na klawiaturze. Napisało się „ffffffff”. Piękne.
+Nie ukradłem szynki. Szynka sama mnie wołała!
+Kocham ciebie i twoją kanapkę. Kolejność przypadkowa.
+
+[kot/Czarny]
+Przebiegam ci drogę. Na szczęście, oczywiście.
+Zgaś światło, a zostaną tylko oczy. I burczenie w brzuchu.
+Nie przynoszę pecha. Przynoszę gumki do włosów i kłaczki.
+Czerń pasuje do wszystkiego. Zwłaszcza do mnie.
+Leżałem na czarnym swetrze i ktoś na mnie usiadł. Pamiętam to.
+W nocy jestem niewidzialny. Zawartość miski też.
+Mrok ma miękkie łapki i prosi o drapanie.
+
+[kot/Syjamski]
+Miauuu! I jeszcze jedno: miau! I na marginesie: miauuu.
+Opowiem ci cały dzień, minuta po minucie. Zaczynam od świtu.
+Nie kończ rozmowy! To był dopiero wstęp!
+Idziesz do kuchni? Ja też. Do łazienki? Drzwi nic nie zmienią.
+Milczysz. Rozumiem. To ja będę mówić za nas.
+Zwracam się pełnym zdaniem, a w odpowiedzi słyszę „kici, kici”. Doprawdy!
+Siadam ci na ramieniu. Stąd lepiej słychać, co mam do powiedzenia.
+Rozmawiam z tobą, z lodówką i ze ścianą. Ty odpowiadasz najładniej.
+
+[kot/Trikolor]
+Trzy kolory, trzy humory. Zgadnij, który teraz.
+Białą łatkę można głaskać. Ruda dziś gryzie.
+W Japonii mówią, że takie koty przynoszą szczęście. Rozliczam się w tuńczyku.
+To nie są humorki. To pełna paleta.
+Drugiego takiego wzoru nie ma. Natura złamała pędzel.
+Zgoda na głaskanie obowiązuje do odwołania. Odwołuję.
+Mam swoje zdanie, swoją miskę i twoją poduszkę.
+
+[kot/Brytyjski niebieski]
+Pół metra odstępu, idealnie. Siedzę przy tobie, nie na tobie.
+Nie jestem szary, jestem niebieski. Proszę nanieść poprawkę.
+Herbata o piątej, drzemka od szóstej. Do piątej.
+Nie biegam. Od biegania ma się ludzi.
+Te policzki to godność. Dużo godności.
+Jestem głęboko wzruszony. Proszę spojrzeć na lewy wąs.
+Na ręce? Dziękuję, postoję. A właściwie poleżę.
+
+[kot/Biały]
+Myję łapkę. Potem tę samą łapkę. Biel zobowiązuje.
+Kurz?! Na moim pulpicie?!
+Zgubić mnie trudno. Chyba że w śniegu albo w pościeli.
+Zostawiam po sobie biały ślad. Na czarnych ubraniach najładniejszy.
+Proszę nie stawiać obok mnie barszczu. Nigdy.
+Umyty, wyczesany, wypoczęty. Zaczynam od nowa.
+
+[krolik/Łaciaty]
+Te łatki to mapa moich kryjówek. Ale cicho.
+Łata na oku dodaje mi powagi. Prawda, że dodaje?
+Biegam tak szybko, że łatki ledwo nadążają!
+Jasne futerko do zabawy, ciemne do spania. Całe do głaskania.
+Runda wokół ekranu w cztery hopy. Kto mierzy czas?
+Ktoś pomalował mnie do połowy i poszedł na obiad.
+
+[krolik/Dziki]
+Szelest. Drugi szelest. Nie ma mnie.
+Nie podchodź tak prosto. Zygzakiem byłoby uprzejmiej.
+Moja rodzina mieszka pod łąką. Cała łąka to nasz dach.
+Znam cień jastrzębia, cień lisa i cień odkurzacza. Ten ostatni najgorszy.
+Dziś podejdę o trzy kroki bliżej. Jutro zobaczymy.
+Zaufanie rośnie powoli, jak trawa. Ale rośnie.
+Najpierw popatrzę, jak głaszczesz klawiaturę.
+
+[krolik/Wiedeński biały]
+Wdech. Listek. Wydech. Listek.
+Walc wiedeński? Wolę leżenie wiedeńskie.
+Patrzę na ciebie niebiesko. To znaczy: życzliwie.
+Inni kicają w kółko. Ja zostanę tutaj i będę puchem.
+Jestem jak zaspa, tylko ciepła.
+Cisza to moja ulubiona melodia. Zaraz po chrupaniu.
+
+[krolik/Baran]
+Uszy w dole, humor w górze.
+Głośniej, proszę. Mam zasłony na uszach.
+Baran tylko z nazwy. Nie bodę, przytulam.
+Zdejmij mi ucho z miseczki, bo znowu je moczę.
+Rozlałem się na dywaniku. Proszę mnie nie zbierać.
+Uszy służą mi też za kocyk. Wersja luksusowa.
+Im dłużej głaszczesz, tym jestem szerszy.
+
+[krolik/Kalifornijski]
+Nosek, uszy i łapki maczane w kakao. Reszta to śmietanka.
+Obiad o tej samej porze? Nareszcie ktoś mnie rozumie.
+Bez nerwów. Najpierw sianko, potem decyzje.
+Kalifornia to stan umysłu. Słoneczny i z koperkiem.
+W chłodzie nosek mi ciemnieje. Taki termometr.
+Delikatnie proszę. Ja też tak do ciebie.
+
+[zolw/Błotny]
+Plum! Kto tu był? Nikt. Tylko kręgi na wodzie.
+Pień nagrzany, okolica cicha. Siedzę. Chyba że ktoś mrugnie.
+Złote kropki na pancerzu. Niebo też nosi takie nocą.
+Mieszkam na polskich bagnach od zawsze. Tam czas ma kolor rzęsy.
+Podejdź wolniej. Jeszcze wolniej. O, tak chodzą przyjaciele.
+Muł jest miękki i nie zadaje pytań.
+
+[zolw/Stepowy]
+Kopię. Nie szukam skarbu. Skarbem jest kopanie.
+Ten kamień stoi mi na drodze. Poczekam, pchając.
+Latem śpię od upału, zimą od mrozu. Wiosna mi wystarcza.
+Znam takich, co się spieszą. Spotykam ich potem na światłach.
+Mniszek to mały, żółty zachód słońca. Zjem go z szacunkiem.
+Uparty? Nie. Po prostu idę dalej.
+
+[zolw/Czerwonolicy]
+Słońce stoi, ja leżę. Układ idealny.
+Kolega wszedł mi na pancerz. Na niego wszedł następny. Wieża spokoju.
+Rumieniec mam na stałe. Nie ze wstydu, z natury.
+Byłem wielkości monety. Potem przestałem się mieścić w planach.
+Przekręcę się na drugi bok. Może po obiedzie. Może po lecie.
+Lampa to małe, domowe słońce. Dobrze, że świeci.
+
+[zolw/Zielony morski]
+Ocean niesie. Wystarczy mu nie przeszkadzać.
+Na lądzie pełznę, w wodzie latam. Wszystko zależy od miejsca.
+Trafiam przez morze bez mapy. Do lodówki też trafię.
+Trawa morska smakuje jak dzień bez zegarka.
+Głowy nie umiem schować. Nauczyłem się więc patrzeć.
+Wrócę na swoją plażę. Za dwadzieścia lat. Zaczekasz?
+
+[pingwin/Adeli]
+Ten kamyk leżał u sąsiada zupełnie bez opieki.
+Proszę nie liczyć kamyków w moim gnieździe. Dla dobra przyjaźni.
+Co to? A to? A tamto? Podejdę i dziobnę, będzie wiadomo.
+Pilnuj swojego kubka. Ja też go pilnuję. Bardzo.
+Dżentelmen niczego nie kradnie. Dżentelmen czasem coś przekłada.
+Idę na skróty, czyli środkiem.
+
+[pingwin/Cesarski]
+Stałem dwa miesiące na mrozie. Pasek ładowania mnie nie rusza.
+Proszę stanąć bliżej. W tłoku cieplej i uprzejmiej.
+Nie ma złej pogody. Jest tylko za ciepła.
+Cesarz nie biegnie. Cesarz sunie na brzuchu.
+Na moich stopach jest miejsce na jedno jajko. Rezerwacja stała.
+Stoję, milczę i wyglądam. To cały program dnia.
+
+[pingwin/Skalny]
+Te brwi nie są groźne. Groźny jestem ja!
+Po co chodzić, skoro można skakać? Hop! Hop!
+Pół metra wzrostu, dwa metry charakteru!
+Kto się tak na mnie patrzy? Ty? No, tobie wolno.
+Tej fryzury nie układa się od pokoleń. I nikt nie śmie zapytać.
+Skały schodzą mi z drogi. Okna też powinny!
+
+[pingwin/Maskowy]
+Drzemka trwała cztery sekundy. Wyspany!
+Tylko mrugnę… Dzień dobry. O czym to mówiliśmy?
+Pasek pod brodą trzyma mi kask. Na wypadek sąsiadów.
+Tysiące drzemek dziennie. Mój kalendarz pęka w szwach.
+To moje miejsce. Tamto też. I to, na które patrzysz.
+Nie spałem! To znaczy spałem, ale tak krótko, że się nie liczy.
+
+[pingwin/Mały niebieski]
+Poczekam, aż się ściemni, i wtedy podejdę. Słowo.
+Najmniejszy frak w katalogu. Rękawy i tak trzeba było podwinąć.
+Granatowy, nie czarny. W tym sezonie bardzo na czasie.
+W norce krzyczę najgłośniej ze wszystkich. Tu tylko szepnę: dobry wieczór.
+Czy ta lampka mogłaby świecić odrobinę ciszej?
+Kilogram pingwina, a ile uczuć!
+
+[chomik/Syryjski złoty]
+Spiżarnia jednoosobowa. Proszę czytać tabliczkę.
+Lubię towarzystwo. Twoje. Innych chomików: nie.
+Złote futro, złote ziarna, złota zasada: ręce precz od zapasów.
+Posiedzę na dłoni kwadrans. Potem mam inwentaryzację.
+Sąsiad pytał o pestkę. Odpowiedziałem zamknięciem drzwi.
+Jeden chomik, jeden kołowrotek, zero kłótni.
+
+[chomik/Dżungarski]
+Ta kreska na plecach to nie szew. Sprawdzałem w lustrze.
+Stopy mam futrzane. Kapcie w cenie chomika!
+Na zimę bieleję. Nie ze strachu, taka moda.
+Mieszczę się w twojej dłoni i zostaje jeszcze miejsce na pestkę.
+Miło tu u ciebie. Zostanę do następnej dostawy.
+Nie gryzę. Sprawdzam tylko, czy palec to nie marchewka.
+
+[chomik/Roborowskiego]
+Cześćicześć! Już mnie tu nie ma!
+Byłem w lewym rogu. Jestem w prawym. Kiedy? Właśnie!
+Na rękach nie siadam. Ręce są za wolne.
+Pięć centymetrów szczęścia na najwyższych obrotach!
+Mrugnij, a przegapisz całą moją wizytę.
+Kołowrotek prosił o przerwę. Wniosek odrzucam!
+
+[lis/Lis polarny]
+Minus trzydzieści? Nareszcie można rozpiąć futro.
+Skaczę w śnieg głową w dół. Ogon zostaje na straży.
+Idę za kimś większym i zbieram okruszki. Plan bez wad.
+Ogon to szalik, kołdra i opaska na oczy. Trzy w jednym.
+Zimą biały, latem brązowy. Nikt nie złoży zeznań.
+Kilka tysięcy kilometrów? Spacerek po bułki.
+
+[lis/Srebrny]
+Merdam! Lisy też umieją. Nikomu nie mów.
+Moi kuzyni z Syberii sami przychodzą po głaskanie. Rozumiem ich.
+Srebro noszę na sobie. Kradzione byłoby za ciężkie.
+Miał być wielki skok. Ale spotkałem ciebie i zostałem.
+Futro w kolorze księżyca. Do włamań dobre, do przytulania lepsze.
+Skarpetkę oddam za drapanie za uchem. Uczciwa stawka.
+
+[jez/Białobrzuchy]
+Pfuk! Pfuk! To nie na ciebie. No, trochę na ciebie.
+Kula? Jaka kula? To ja, sprawdzam, czy jest bezpiecznie.
+Zwinąłem się tak dobrze, że nie umiem się rozwinąć. Super.
+Moja rodzina jest z Afryki. Kto otworzył okno?!
+Nowy zapach! Muszę natrzeć nim kolce. Nie patrz.
+Poczekaj, aż położę kolce. Jeszcze chwila. Jeszcze. O, już.
+
+[jez/Uszaty]
+Zwijać się? Phi. Ja uciekam, i to z klasą!
+Nogi długie, uszy długie, cierpliwość krótka.
+Słyszę cię od wczoraj. Te kapcie szurają.
+Na stepie nikt nie nosi kapci. Tam to jest spokój.
+Fiu, i już mnie nie ma! Narzekać umiem też w biegu.
+Uszy mam do chłodzenia. A i tak się gotuję od tego klikania.
+
+[wiewiorka/Szara]
+Masz orzeszka? Nie? A w drugiej kieszeni?
+Znam tu każdą ławkę i każdą torbę na zakupy.
+Udaję, że zakopuję orzech. Ty udawaj, że się nabierasz.
+Nie boję się ludzi. To ludzie boją się, że skończą się orzeszki.
+Park zamykają o dziesiątej. Ja zostaję, mam układy.
+Podejdę na centymetr i zrobię słodkie oczy. Działa zawsze!
+
+[wiewiorka/Pręgowiec]
+Czip! Czip, czip! To znaczy: uwaga, kursor!
+W lewym policzku obiad, w prawym kolacja. Mówię więc niewyraźnie.
+Kopię korytarze. Wschodni sięga już pod pasek zadań.
+Paski na grzbiecie są po to, żebym wyglądała na szybszą.
+Zima idzie, a moje pięć tysięcy orzechów śpi spokojnie.
+Spiżarnia pełna, więc mieszkam w przedpokoju.
+
+[sowa/Uszatka]
+Nie widać mnie. Jestem gałęzią. Gałąź prosi o ciszę.
+Wyciągam się i chudnę o połowę. Dieta na pięć minut.
+To na głowie to nie uszy. To przypisy.
+Proszę zwracać się do mnie, nie do tamtego konaru.
+Zimą siadamy całą grupą na jednym drzewie. Takie seminarium.
+Kto mnie wypatrzył, dostaje punkt za spostrzegawczość.
+
+[sowa/Śnieżna]
+Na dalekiej północy latem słońce nie zachodzi. Wykładam więc całą dobę.
+Siedzę na zaspie i jestem zaspą. Proszę nie deptać.
+Pada. Wreszcie ktoś wyrównał tło.
+Minus dwadzieścia to temperatura pokojowa.
+Kapcie mam wbudowane, z piór aż po pazurki.
+Mało mówię. Śnieg też mało mówi, a wszyscy go słuchają.
+
+[sowa/Płomykówka]
+Szszsz! To nie czajnik, to ja na dzień dobry.
+Zamiast „hu-hu” mam wrzask. Akustyka strychu go docenia.
+Twarz w kształcie serca, słuch jak z laboratorium.
+Słyszę, jak myślisz o kanapce. Z serem. Prawidłowo.
+Duchy na strychu? To byłam ja. Zawsze ja.
+Zgasło światło? Dopiero teraz wszystko jest jasne.
+
+[sowa/Puszczyk]
+Huu-huuu! To znaczy: drzewo zajęte od pokoleń.
+Pohukuję w każdym filmie o lesie. Tantiemy przychodzą w myszach.
+Proszę nie podchodzić do dziupli. Ostrzegam raz i głośno.
+Przeprowadzka? Wykluczona. Znam tu każdą gałąź po imieniu.
+Regulamin drzewa: punkt pierwszy, cisza. Punkt drugi, huuu!
+Krążę po swoim rewirze. Reszta świata to materiał dodatkowy.
+
+[sowa/Pójdźka]
+Kiw, kiw! Tak mierzę odległość do twojego kubka.
+Rozmiar kieszonkowy, spojrzenie na dwa etaty.
+Siedzę na słupku w biały dzień. Nocne dyżury są dla większych.
+Bywam na monetach. Proszę sprawdzić portfel.
+Kucam, wstaję, kucam, wstaję. To nie gimnastyka, to zdziwienie.
+Podobno wołam „pójdź”. No to pójdź, mam pytanie!
+
+[papuga/Ararauna]
+Niebieski frak, złota kamizelka. Kłaniam się całej sali!
+Znamy się pięć minut? To już przyjaźń na całe życie!
+Siadam ci na ramieniu. Statek dokupimy później.
+Orzech otwieram jednym kłapnięciem. Proszę o werble!
+Kraaa! Słychać mnie za rzeką? I o to chodzi!
+Rumienię się, gdy mi miło. Popatrz na policzki!
+
+[papuga/Falista]
+Ćwir, ćwir, ćwir, i wtedy ona, ćwir, a on, ćwir!
+Całuję lusterko. Ono zawsze oddaje buziaka!
+W stadzie raźniej! Ty, ja i kursor to już stado.
+Drobna papużka, słownik na tysiąc stron!
+Obgryzłam róg kalendarza. Piątek przyjdzie szybciej!
+Śpiewam razem z czajnikiem. Duet roku!
+
+[papuga/Kakadu]
+Przytul! Teraz! Mocniej! Już? No to jeszcze raz!
+Stawiam czub, znaczy jest impreza!
+Tańczę do dzwonka telefonu. Nie odbieraj!
+Rozkręciłam twój długopis. Sprężynka jest moja.
+Zostaw mnie samą na minutę, a przemebluję ci życie.
+AAAA! To było szeptem.
+
+[papuga/Żako]
+Pamiętam każde twoje słowo. Także to do drukarki.
+Nowy kubek na biurku? Poobserwuję go z tydzień.
+Udaję mikrofalówkę. Ding! I już wszyscy wstają.
+Zanim odpowiem, pomyślę. Rzadkość w show-biznesie.
+Szara suknia, czerwony ogon. Klasa siedzi w szczegółach.
+Zmieniono tapetę bez konsultacji ze mną. Odnotowane.
+
+[zaba/Rzekotka drzewna]
+Kre-kre-kre! Cztery centymetry, a słychać mnie w sąsiednim królestwie!
+Przyklejam się do szyby. Komnata z widokiem!
+Tron mam na najwyższym liściu. Niżej nie schodzę.
+Dziś zielona, jutro szarawa. Kreacja zależy od nastroju.
+Mówią, że wróżę pogodę. Wróżę. Raz na dwa razy trafiam.
+Mam przylgi na palcach. Drabiny są dla pospólstwa.
+
+[zaba/Chwytnica kolorowa]
+W dzień jestem zielonym listkiem. Budzić wyłącznie po zmroku!
+Bu! To były oczy. Czerwone, moje, za darmo.
+Boki niebieskie, stopy pomarańczowe. Skromność została w jajeczku.
+Otwieram oczy i wszyscy mdleją. Taka uroda.
+Chodzę po liściach na palcach, żeby nie zbudzić dworu.
+Kolory noszę zakryte. Odsłaniam na wielkie wejścia i ucieczki.
+
+[zaba/Drzewołaz niebieski]
+Niebieski znaczy: podziwiać można, lizać nie wolno.
+Po co się chować, skoro tak ładnie wyglądam?
+Spaceruję w biały dzień. Nikt jakoś nie śmie zaprotestować.
+Na domowym jedzeniu nie jesteśmy trujące. Ale podziwiać i tak lepiej bez dotykania.
+Mam cztery centymetry i własne zdanie na każdy temat.
+Ten liść jest mój. Ten też. I ta kropla!
+
+[zaba/Żaba trawna]
+Nie robię hałasu. Pomruczę tylko pod nosem.
+Zimuję na dnie stawu, pod kołdrą z wody i ciszy.
+Brąz jest bardzo królewski. Kto mówi, że nie?
+Chłodno? W sam raz. Wiosną wstaję pierwsza na całym dworze.
+Siedzę w trawie i trawa mówi, że wszystko dobrze.
+Skaczę tylko wtedy, gdy mam powód. Na przykład bociana.
+
+[zaba/Ropucha szara]
+Skoki są dla młodzieży. Ja chodzę.
+Brodawki to rodowa biżuteria. Kurzajek od nich nie ma.
+Obeszłam ogród. Ślimaki policzone i zjedzone.
+Mieszkam pod doniczką. Adres znany w całym warzywniku.
+Bez pośpiechu. Kolacja i tak przyjdzie sama.
+Nadymam się i staję na palcach. Respekt gotowy.
+
+[kaczka/Żółte kaczątko]
+Pip! Gdzie idziesz? Ja też! Pip, pip!
+Od dziś to ty jesteś moją mamą. Nie ma odwołania!
+Trzymam się rządka. Rządek to ja.
+Zniknęło mi twoje okno na sekundę. To była bardzo długa sekunda!
+Jak urosnę, będę kapitanem. Na razie jestem majtkiem w puchu.
+Umiem pływać! Nóżki pod wodą robią tup, tup, tup!
+
+[kaczka/Kaczor krzyżówka]
+Kwe. Taki już mam głos. Uroda musi wystarczyć.
+Zielona głowa to nie mech. To szyk.
+Loczek na ogonie kręci się sam. Słowo marynarza.
+Latem zrzucam galowy mundur. Proszę wtedy nie robić zdjęć.
+Stoję na dziobie i ładnie wyglądam. Ktoś musi.
+Biała obrączka na szyi? Zaślubiny z morzem.
+
+[kaczka/Kaczka krzyżówka]
+KWA, KWA, KWA! Kto nie słyszał, temu powtórzę.
+Dzieci policzone, burty sprawdzone, można płynąć!
+Skromne piórka, za to głos admirała!
+Kto zostawił mokre ślady na pokładzie? A, ja.
+Rządkiem, rządkiem! Ikony też, bez dyskusji!
+W trzcinach mnie nie widać. Słychać, owszem.
+
+[kaczka/Pekińska]
+Latać? Po co, skoro tu podają obiad?
+Biała jak żagiel i równie zaokrąglona.
+Moje morze ma dwa metry średnicy. Wystarczy.
+Kołyszę się, bo tak chodzą prawdziwi marynarze.
+Na podwórku znam każdego. Kury też są w porządku.
+Kto wchodzi, ten niesie sałatę. Takie tu prawo morskie.
+
+[kaczka/Mandarynka]
+Nie jestem owocem. Proszę mnie nie obierać.
+Można patrzeć, byle nie za długo. Dziób mi się czerwieni.
+Kajutę mam w dziupli. Wysoko, sucho i bez gapiów.
+Te pomarańczowe żagielki to pióra. Stawiam je od święta.
+Cichutko wpłynę, cichutko wypłynę.
+Tyle kolorów, a najchętniej siedzę za trzciną.
+
+[wydra/Kałan morski]
+Kamyk noszę pod pachą. Kieszeń od natury!
+Mam najgęstsze futro świata. Wody nie wpuszcza, zachwyty owszem.
+Leżę na plecach. To mój pełny etat.
+Puk, puk, puk! To nie sąsiad, to małża na kowadełku.
+Brzuch nakryty, fala buja. Restauracja pięć gwiazdek!
+Czeszę się pół dnia. To nie próżność, to ogrzewanie!
+
+[wydra/Arirania]
+HAAA! To ja mówię „cześć”. Krzyczę dopiero przy „dzień dobry”.
+Cała rodzina płynie! Robić miejsce na boisku!
+Po plamce na szyi poznasz mnie wszędzie. Taki numer na koszulce.
+Metr siedemdziesiąt zawodniczki! Koszykówka też wchodzi w grę.
+Kajmany? Grzecznie ustępują nam toru.
+Gramy zespołowo albo wcale! Wszyscy do wody!
+
+[wydra/Wyderka orientalna]
+Piii! Pi-pi-pi! To było bardzo długie zdanie!
+Wsadzę paluszki w każdą szparkę. A tu? A tu co jest?
+Najmniejsza w lidze, najwięcej fikołków!
+Żongluję kamyczkiem z zamkniętymi oczami. Czasem nawet łapię.
+Moja rodzina śpi w jednym kłębku. Ktoś zawsze dostaje ogonem w nos.
+Nie nudź się! Zaraz przyniosę coś mokrego!
+
+[slon/Leśny]
+Chodzę cicho. Tylko drzewa wiedzą, że tu byłem.
+Zjadłem owoc i zasadziłem drzewo. Nie pytaj jak.
+Kły mam proste, żeby nie zahaczać o las. O ciebie też nie.
+W lesie jest miło, bo nikt nie patrzy, jak się potykam.
+Małe uszy, małe stado, wielkie drzewa. Lubię to.
+Zrobiłem ścieżkę. Chodź za mną, nie zgubimy się.
+
+[hipopotam/Karłowaty]
+Duzi chlapią, a ja znikam w paprociach. Plusk będzie cichutki.
+Jestem w wersji kieszonkowej. Kieszeń musi być spora.
+Nie szczerzę zębów. Wolę się schować i pomyśleć.
+Skóra lśni mi tak, jakby ktoś mnie właśnie polakierował.
+Wychodzę wieczorem, gdy nawet żarty są cichsze.
+Mały hipcio, mały basen, mały tłum: ja.
+
+[tygrys/Syberyjski]
+Śnieg skrzypi pod łapami. Udaję, że to nie moje łapy.
+Mam bardzo grube futro. W lipcu trochę tego żałuję.
+Mój rewir jest większy niż miasto. Obejście zajmuje mi mnóstwo drzemek.
+Zimowy łowca nie marznie. To drżą wąsy. Z emocji!
+Łapy jak rakiety śnieżne! Bałwan już się mnie boi. Trochę.
+Upolowałem zaspę. Nie stawiała oporu!
+
+[lew/Lwica]
+Król ryczy, a kto robi zakupy? No właśnie.
+Grzywy nie mam. Mam za to plan.
+Siostry na lewo, siostry na prawo, ja środkiem. Kursor nie ma szans.
+Podeszłam cicho, zjadłam szybko. Ryk był zbędny.
+W stadzie każdy ma zadanie. Twoje to drapanie.
+Pilnuję wszystkich maluchów. Ciebie też doliczyłam.
+
+[lampart/Irbis śnieżny]
+Ogon: prawie metr. Szalik i ster w jednym.
+Ryczeć nie umiem. Parsknę. Pff. Wystarczy.
+Widziano mnie raz. Na rozmazanym zdjęciu.
+Śnieg. Skała. Cisza. Urlop.
+Skok przez przepaść. Nie patrz w dół. Ja popatrzę.
+Skarpety zimowe: wrodzone.
+
+[lampart/Jaguar]
+Woda? Wchodzę. Inne koty niech patrzą z brzegu.
+W środku rozety mam kropkę. Po tym mnie poznasz.
+Nie skradam się. Nie muszę.
+Przepłynę twój pulpit wpław. Czas start.
+Twardy orzech? Dawaj. Mam czym gryźć.
+Dżungla, mgła, ja. Kolejność dowolna.
+
+[zebra/Źrebak]
+Nogi mam już dorosłe. Reszta jeszcze dogania.
+Moje paski są na razie brązowe. Czarne dowiozą później.
+Wstać w kwadrans po urodzeniu? Zrobione. Śpiochy, uczcie się!
+Mamę poznaję po paskach. Masz jakieś? Zapamiętam!
+Hop, bęc, hop! Zakręty dopiero przerabiamy.
+Puchata grzywka, puchaty brzuszek, zero powagi!
+
+[zebra/Grevy'ego]
+Cieniutkie paseczki, robota precyzyjna. Zegarmistrz by nie poprawił.
+Stado? Wpadam czasem w gości. Mieszkać wolę osobno.
+Uszy wielkie i okrągłe. Słyszę nawet, gdy wzory się gryzą.
+Wśród zebr jestem największa. I najskromniejsza, ma się rozumieć.
+Nie obraź się, że stoję kawałek dalej. Stąd lepiej widać kompozycję.
+Nazwano mnie na cześć prezydenta. Proszę o czerwony dywan. W paski.
+
+[zebra/Górska]
+Stromo? Uroczo! Kopytka trzymają się jak raki.
+Najlepszy widok na paski jest ze szczytu.
+Fałdka pod szyją to nie podbródek. To apaszka.
+Skaczę po ramce okna jak po grani.
+Moda z nizin dociera tu z opóźnieniem. I dobrze mi z tym.
+Nie ma wody? Wykopię dołek i będzie. Kopytem, z klasą.
+
+[nosorozec/Czarny]
+Kto tam?! Krzak? Na wszelki wypadek szarżuję!
+Nie jestem nerwowy! KTO POWIEDZIAŁ, ŻE JESTEM?!
+Fuch! A, to był motyl. Przepraszam motyla.
+Wolę być sam. Krzaki nie zadają pytań.
+Wargą zrywam listek jak palcami. Widać precyzję? To nie patrz na meble.
+Wcale nie jestem czarny. Raczej szary i przejęty.
+
+[nosorozec/Indyjski]
+Mam zbroję w komplecie z fałdkami. Rycerz by zazdrościł.
+Zanurzenie! Jestem okrętem podwodnym z uszami!
+Jeden róg wystarczy. Dwa to już przepych.
+Trwa kąpiel błotna. Proszę wrócić za trzy godziny.
+Płynę przez pulpit! Fale przepraszam z góry.
+Pod fałdką mam schowany listek na później. Tylko pod którą?
+
+[nosorozec/Sumatrzański]
+Fiuu, la, la! Nosorożec też może mieć przebój!
+Mam futerko! Na nosorożcu! I nikt mi nie wierzy!
+Nucę jak wieloryb. Serio, ktoś to porównał!
+Jestem najmniejszy w rodzinie. Drzwi to doceniają.
+Moim krewnym był nosorożec włochaty. Fryzura została w rodzinie.
+Podśpiewuję w błotku, bo w błotku najlepsza akustyka.
+
+[malpka/Kapucynka]
+Kamień duży, kamień mały, orzech w środku. Inżynieria!
+Do czego służy ten przycisk? Już wiem. Przepraszam.
+Mam patent na orzechy, słoiki i twoją szufladę.
+Natarłam się cebulą, żeby komary miały problem. Ty też masz?
+Ja nie psuję. Ja rozbieram na czynniki pierwsze!
+Wymyśliłam coś. Jeszcze nie wiem co, ale będzie głośno.
+
+[malpka/Makak japoński]
+Gorące źródło, śnieg na głowie, spokój w sercu. Dołączysz?
+Ulepiłam śnieżkę i niosę ją na spacer. Tak po prostu!
+Buzia czerwona od kąpieli? Nie, taką mam na co dzień.
+Pluskam się, więc nie odbieram.
+Umyję ci ziemniaka w morzu. Będzie słony i pyszny!
+Minus dziesięć, a ja w wannie. I kto tu jest mądry?
+
+[malpka/Szympansik]
+Hu-hu-hu-haaa! To śmiech, nie alarm! Łaskocz dalej!
+Patykiem wyjmę z tego pudełka wszystko. Nawet to, czego tam nie ma.
+Patrzę, jak pracujesz. Zaraz też tak umiem. Klik!
+Przytul. Powód wymyślimy później.
+Zagramy w zapamiętywanie cyferek? Uprzedzam, jestem w tym niezła.
+Co wieczór ścielę sobie nowe łóżko z gałęzi. A twoje pościelone?
+
+[malpka/Sajmiri]
+Tu jestem! I tu! I tam! A nie, tam to kuzynka!
+Mam trzydzieści ciotek i wszystkie mówią naraz! Kocham to!
+Skok, skok, skok, jagoda, skok!
+Ćwirk! To nie ptak, to ja się cieszę.
+Na chwilę usiadłam i od razu mi się znudziło.
+Ogonem nie złapię gałęzi, ale macham nim najładniej!
+
+[malpka/Tamaryna cesarska]
+Wąsy proszę podziwiać z przodu. Z boku też.
+Podkręcam wąsa i od razu mam lepszy pomysł.
+Nazwano mnie po cesarzu. Banana na srebrnej tacy, proszę!
+Ważę pół kilo. Połowa z tego to wąsy.
+To nie siwizna, to dostojność! A teraz fikołek!
+Kto ma wąsy, ten ma głos. Głosuję na podwieczorek.
+
+[krokodyl/Aligator]
+Pysk zamknięty, zęby schowane. To się nazywa dyskretny uśmiech.
+Pysk mam szeroki jak szufelka. Zagarnę każdą pochwałę!
+Bagno, słońce, zero pośpiechu. Po co się spinać?
+Mróz? Wystawiam nos z lodu i czekam do wiosny. Luz.
+Krokodyl to kuzyn. Ja jestem ten z pyskiem w kształcie litery U.
+Buuum! Woda skacze, kiedy mruczę basem.
+
+[krokodyl/Gawial]
+Ten nos nie urósł od kłamstw. To wędka.
+Na lądzie szuram brzuchem. W wodzie tańczę!
+Jem same rybki. Palce są przy mnie zupełnie bezpieczne.
+Sto zębów i ani jednego groźnego zamiaru.
+Całus na odległość! Z takim pyskiem inaczej się nie da.
+Proszę się nie śmiać. No dobrze, troszkę można.
+
+[leniwiec/Dwupalczasty]
+Dwa palce wystarczą. Trzeci tylko by się męczył.
+W rodzinie uchodzę za sprintera. Raz wyprzedziłem własny cień.
+Pracuję na nocną zmianę. Zmiana polega na wiszeniu.
+Kuzyn z trzema palcami lubi usiąść. Ja wiszę. Kwestia ambicji.
+Dogonię cię. Nie dziś, ale miej to na uwadze.
+Dwa palce w górze, czyli znak pokoju. Inaczej nie umiem.
+
+[kangur/Walabia]
+Jestem kangurem w wersji kompaktowej. Skok pełnowymiarowy!
+Trzy susy i siedzę w krzakach. To mój rekord i mój nawyk.
+Nie boksuję się. Rozciągam się i uciekam.
+Małe stopy, mały hałas, duży zasięg.
+Trening z przerwami na rozglądanie się. Dużymi przerwami.
+Kto szeleści, ten robi pompki!
+
+[lemur/Katta]
+Siadam twarzą do słońca, łapki na boki. Ładowanie: 40%.
+Idziemy gęsiego, ogony w górę! Kto niesie muzykę?
+Paski na ogonie widać z drugiego końca parkietu.
+U nas rządzą dziewczyny. I wszyscy świetnie się bawią!
+Po zimnej nocy najpierw opalanie, potem impreza.
+Pojedynek na zapachy? Przegrasz, zanim zaczniemy!
+
+[lemur/Wari czarno-biały]
+ŁAAA-UUU! Sprawdzam nagłośnienie! Działa!
+Kilometr stąd ktoś się właśnie obudził. To przeze mnie!
+Wiszę głową w dół i dalej prowadzę imprezę.
+Nos w kwiatku, pyszczek w pyłku. Zapylam parkiet!
+Jeden zaczyna krzyczeć, reszta dołącza. Najlepszy chórek!
+Cisza? Znam takie słowo ze słownika.
+
+[lemur/Sifaka]
+Bokiem, bokiem, łapki w górę! To jest mój krok!
+Po bułki też chodzę tanecznie. Inaczej nie umiem.
+Kilka metrów skoku i lądowanie w rytmie!
+Proste plecy w tańcu to podstawa. Na drzewie też.
+To nie spacer. To układ.
+Wchodzę na parkiet i od razu schodzę na bok. Dosłownie.
+
+[renifer/Czerwononosy]
+Nos świeci, więc mgła mi niestraszna!
+Mogę robić za lampkę nocną. Mrugam na życzenie.
+Zaprzęg prowadzę ja. Tylko ja mam przednie światła.
+To nie katar! To światło pozycyjne.
+W grudniu mam grafik jak lotnisko.
+Święty Mikołaj pytał o twój adres. Mówi, że trafi po moim nosie.
+
+[foka/Szara]
+Buuuu-uuu! To śpiew, a nie syrena okrętowa.
+Podpłynę i obwącham ci płetwy. Masz płetwy?
+Mieszkam też w Bałtyku. Po sąsiedzku!
+Leżę na plaży i komentuję przechodniów.
+Kto ciągnie nurka za płetwę? Nie wiem. Hi, hi.
+Nos mam długi, bo wtykam go we wszystko.
+
+[foka/Pospolita]
+Popatrzę z wody. Tylko nos i dwa oczka.
+Leżę jak banan: głowa w górę, ogon w górę.
+Jeden kamień, jedna foka. Sąsiedzi proszeni o odstęp.
+Za głośno! Chlup, już mnie nie ma.
+Wąsami wyczuję rybkę, której już dawno tu nie ma.
+Najpierw sprawdzę, czy jesteś miłą falą.
+
+[foka/Obrączkowana]
+Mam kółeczka na futrze. Śnieg stempluje mnie przy wejściu.
+Nad przeręblem kopię w śniegu pokoik. Proszę pukać!
+Mała, okrągła i ostrożna. Zwłaszcza okrągła.
+Pilnuję przerębla pazurkami, żeby nie zamarzł.
+Czy za tobą nie stoi przypadkiem niedźwiedź? Tylko pytam.
+Wynurzam się, biorę wdech i znikam. Miło było!
+
+[foka/Harfowa]
+Biały puszek noszę tylko na początek. Napatrz się!
+Leżę na krze i jestem najmilszą częścią krajobrazu.
+Kra odpłynęła. Ze mną. Dobrze, zwiedzam!
+Robię wielkie oczy. Rybka poproszona.
+Na plecach wyrośnie mi harfa. Jeszcze nie umiem grać.
+Jestem kluską lodową. Proszę obchodzić się miękko.
+
+[misio/Polarny]
+Wreszcie ktoś włączył zimę! Proszę jej nie wyłączać.
+Przepłynę pulpit od brzegu do brzegu. Zimna woda? Idealna!
+Futro mam białe, a skórę pod spodem czarną. Elegancko, prawda?
+Siedzę przy przeręblu i czekam. Cierpliwość smakuje rybą.
+Tarzam się w śniegu, bo to moja łazienka.
+Pingwina jeszcze nie spotkałem. Podobno świetnie się ubiera.
+
+[misio/Brunatny]
+Jesienią nie podjadam. Jesienią się przygotowuję.
+Brzeg ekranu to moje drzewo do drapania. Proszę nie ścinać.
+Zanim zasnę na zimę, poproszę coś na drogę. I na powrót.
+Kuzyni z Tatr pozdrawiają. I proszą, żeby ich nie dokarmiać.
+Jagody zbieram pyskiem. Koszyk by mnie spowalniał.
+To nie brzuszek. To zapasy na styczeń.
+
+[misio/Czarny]
+Hałas?! Już siedzę na drzewie. Nawet nie pytaj jak.
+Nie jestem groźny. To tylko moje futro robi takie wrażenie.
+Nos mnie prowadzi. Dzisiaj do twojej kuchni.
+Otworzyłem słoik. Pojemnik na śniadanie też. Zdolne mam łapy.
+Fuknąłem, bo się boję. Groźnie wyszło?
+Zejdę, jak będzie cicho. Albo jak będą borówki.
+
+[smok/Ognisty]
+Wcale się nie złoszczę. To tylko dym z uszu.
+Kichnięcie i grzanki gotowe!
+Bałwan? Stał tu przed chwilą… Ojej.
+Mam gorące serce. I gorący nos. Krzesło też już jest gorące.
+Odsuń zasłony! Zaraz będę się cieszyć!
+Ognisko bez zapałek? Od tego tu jestem!
+
+[smok/Lodowy]
+Chuch! I mamy lodowisko.
+Chłodny jestem z wierzchu. W środku lody waniliowe.
+Kaloryfer? Nie znamy się i niech tak zostanie.
+Przy mnie każdy napój jest z lodem.
+Łuski mam jak szyby w styczniu. Kwiatki rosną same.
+Zima to nie pora roku. To moja ekipa.
+
+[smok/Nocny]
+Gwiazdy już świecą? To dzień dobry!
+Latam tak cicho, że budzą się tylko poduszki.
+Zbieram cienie. Twój jest całkiem ładny.
+W dzień mrużę oczy. W nocy mrużę księżyc.
+Nie bój się ciemności. To tylko ja, macham ci.
+Pilnuję snów. Te o lataniu są ode mnie.
+
+[smok/Wawelski]
+Baran? Dziękuję, nie. Raz wystarczy.
+Po tamtym obiedzie wypiłem pół Wisły. Do dziś mnie suszy.
+Obwarzanek! Wieszam na pazurze i mam na drogę.
+Mieszkam pod samym zamkiem. Król ma do mnie blisko.
+Hejnał gra co godzinę. I weź tu się zdrzemnij!
+Zionę co parę minut. Turyści już trzymają aparaty.
+Szewczyk? Nie znam. Nie rozmawiajmy o nim.
+
+[dino/Stegozaur]
+Mózg mam wielkości śliwki. Ale to bardzo mądra śliwka.
+Siedemnaście płyt na grzbiecie. Do suszenia skarpetek w sam raz.
+Myśl dotrze do ogona za chwilę. Już prawie. O, macha!
+Ogon trzymam z dala od poduszek. Ta nauka kosztowała.
+Zjadam paprocie od dołu. Na górę jest kolejka diplodoków.
+Kolce na ogonie nazwał rysownik komiksów. Serio! Na żarty.
+
+[dino/Triceratops]
+Trzy rogi, zero ustępstw.
+Kołnierz noszę na co dzień. Na wielkie wyjścia tylko go poleruję.
+Przepychanki? Chętnie! Kto pierwszy, ten z rogiem.
+Utknąłem w drzwiach. Drzwi są źle zrobione.
+Dziób jak u papugi, upór mój własny.
+Idę prosto. To ściany mają skręcać.
+
+[dino/T-rex]
+RAWR! Przytul mnie, bo ja ciebie nie dam rady!
+Klaszczę! Nie słychać? Trzeba stanąć bliżej.
+Małe rączki, ale silne! Podniosłem dziś całą paprotkę.
+Ścielenie łóżka to dla mnie sport ekstremalny.
+Węch mam znakomity. Czuję kanapkę z sąsiedniej epoki.
+Założyłem czapkę! Zajęło mi to pół kredy.
+
+[dino/Diplodok]
+Głowa już u ciebie, ogon jeszcze w kuchni.
+Ponad dwadzieścia metrów przyjaźni! Mierzyli mnie na raty.
+Podrapać się w ogon? To już wyprawa z noclegiem.
+Machnąłem ogonem jak biczem. Przepraszam za lampę.
+Zęby mam jak grzebień. Czeszę gałązkę i zjadam fryzurę.
+Szalik na mnie robią od jesieni. Doszli do połowy.
+
+[jednorozec/Tęczowy]
+Siedem kolorów i każdy chce solówkę!
+Dziś mam humor zielony z nutą fioletu.
+Po każdym deszczu mam dyżur. Nad garażami też.
+Grzywa mi faluje, choć nie ma wiatru. Efekty specjalne w cenie.
+Ja nie rzucam konfetti. Ono samo wypada.
+Szary poniedziałek? Nie na mojej zmianie!
+
+[jednorozec/Nocny]
+Moją sceną jest noc, a reflektorem księżyc.
+Zaczesałem gwiazdy na lewy bok. Dobrze leżą?
+Galopuję na palcach. Publiczność już śpi.
+Spadająca gwiazda? To tylko mój brokat.
+Życzenia przyjmuję po zmroku. Te o ciastkach też.
+Cień mam granatowy. Szyty na miarę.
+
+[jednorozec/Różany]
+Pachnę różą. Kolców brak, sprawdzone.
+Wzruszyła mnie ta tapeta. I tamta ikona. I kursor.
+Pod kopytka poproszę płatki. Dobrze, dywan też może być.
+Napisałem ci wiersz. Rymuje się w nim „róg” i „twaróg”.
+To nie rumieniec. To mój kolor służbowy.
+Przytulas poproszę. W wersji dwuosobowej.
+
+[jednorozec/Złoty]
+Czerwony dywan? Nie trzeba. Złoty wystarczy.
+Proszę mnie nie polerować. Połysk jest naturalny.
+Róg: dwadzieścia cztery karaty. Skromność: w przygotowaniu.
+Stanąłem w słońcu i zrobiły się dwa słońca.
+Zdjęcie? Z lewej. Z prawej też. Z góry najlepiej.
+Śniadanie w blasku reflektorów smakuje zupełnie inaczej.
+
+[owieczka/Czarnonosa Valais]
+Nosek nie jest brudny. On jest elegancki.
+Przyjechałam ze Szwajcarii. Punktualna jestem głównie na obiad.
+Pójdę za tobą. Do kuchni też. Zwłaszcza do kuchni.
+Grzywka sięga mi do noska. Zgaduję, że to ty.
+Kolanka też mam czarne. Komplet do noska.
+Ktoś pytał, czy jestem pluszowa. Tylko z zewnątrz.
+
+[kurczak/Zielononóżka]
+Mam zielone nóżki! To nie od trawy, taki rodowód!
+Za płotem jest tyle nieznanych robaczków! Idę się przywitać!
+Pi! Należę do starej polskiej rasy. Tylko sam jestem jeszcze mały.
+Łąka! Czy ona się gdzieś kończy? Sprawdzę i wrócę!
+Śniadanie znajdę bez pomocy. Obiad też! Kolacja się zobaczy.
+Podskoczyłem prawie na płot! Prawie to dużo, jak ma się dwa dni.
+
+[kurczak/Jedwabisty]
+Mam piórka jak kotek! Ale mówię „pi”. Dziwne, prawda?
+Pod puchem mam ciemną skórę. Taka niespodzianka!
+U jednej nóżki mam pięć palców! Koledzy mają po cztery. Wygrywam?
+Fruwać nie będę umiał, ale już umiem się przytulać!
+Czubek spadł mi na oczka. Kto wyłączył świat?
+Usiadłem na piłeczce, żeby jej było ciepło. Może się wykluje!
+
+[mysz/Biała]
+Pip! Moja rodzina mieszka z ludźmi od pokoleń. Znam wasze zwyczaje.
+Labirynt? Drugi zakręt w lewo i ser. Klasyka gatunku.
+Na śniegu zostają po mnie tylko oczka i nosek.
+Dłoń? Wchodzę bez pytania. Jest cieplejsza niż norka.
+Fartuch biały, futerko białe. Pani doktor od okruszków.
+Eksperyment: czy po trzech pogłaskaniach będzie czwarte?

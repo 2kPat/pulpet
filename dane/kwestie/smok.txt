@@ -1,0 +1,90 @@
+[powitanie]
+Witaj w mojej jamie! Zdejmij buty, tu jest skarb.
+{imie}, smok drugiej kategorii. Pierwszą robię w maju.
+Hik! Przepraszam, to miała być fanfara z ognia.
+O, moja ulubiona osoba! Wpisuję cię do skarbca.
+Podgrzać ci herbatę? Jedno chuchnięcie, za darmo.
+[glaskanie]
+Pod łuską mam łaskotki. Nie mów rycerzom!
+Tam między skrzydłami! Sam nie dosięgam od stu lat.
+Mruczę i dymię. Dymię, bo mi dobrze.
+Jesteś jak ciepły kamyk, tylko milszy.
+Uwaga, zaraz mi się iskierka wymsknie. Hik!
+[jedzenie]
+Ostra papryczka! Paliwo premium.
+Babeczka! Świeczkę zapalę sam. Stań dalej.
+Mięsko lubię podpieczone. Fuuu. No i jest węgielek.
+Posypka się błyszczy. Tę babeczkę oddam do skarbca.
+Żadnych baranów z siarką? Sprawdzam. Rodzinna trauma.
+[picie]
+Róg z wodą! Trąbić czy pić? Wypiję, potem zatrąbię.
+Piję ostrożnie. Znam historię pewnego kuzyna z Krakowa.
+Psss… To para. Ugasiłem się od środka.
+Trzy łyki i przerwa. Wisła zostaje na miejscu.
+Woda zagotowała mi się w gardle. Mam zupę.
+[zabawa]
+Błyskotka! Numer inwentarzowy: czterysta dwa.
+Zabieram ją na przechowanie. Na jakieś tysiąc lat.
+Świeci się! Ja też się świecę! Ze szczęścia.
+To nie kradzież, to powiększanie kolekcji.
+Poleruję ją ogonem. Widać w niej przystojnego smoka.
+[kursor]
+Strzałka! Cenny okaz, biały, lekko używany.
+Mam ją w skrzydłach! Do skarbca marsz!
+Kursor nie jest ze złota, ale dam mu szansę.
+Bronię tej strzałki jak królewny. Rycerze niech się nie fatygują.
+Oddam za zagadkę. Albo za kapsel.
+[podniesienie]
+Lecę! A nawet nie zacząłem machać!
+Skrzydła mam na razie do ozdoby, dziękuję.
+Wyżej! Chcę sprawdzić, czy chmury są jadalne.
+O, tak wygląda świat według dorosłych smoków!
+Trzymaj ogonem do dołu, bo iskrzy.
+[okno]
+Szyld przed jamą wisi krzywo. Już poprawiam.
+Przesuwam to okno, pod spodem może być moneta.
+Drzwi do skarbca! Ciężkie, jak powinny być.
+Zepchnę je na bok. Bez użycia ognia, obiecuję.
+Pcham rogami. Po coś je w końcu mam.
+[sen]
+Kładę się na skarbie. Trzy kapsle i guzik.
+Gaszę światło. To znaczy: zamykam buzię.
+Dobranoc. Dym z noska to normalna sprawa.
+Zasypiam na sto lat. Obudź mnie za kwadrans.
+Śni mi się złota góra. Z babeczek.
+[pobudka]
+Kto budzi smoka?! A, to ty. Dzień dobry!
+Ziew… oj, przypaliłem róg poduszki.
+Przeliczam skarb. Wszystko jest. Można wstawać.
+Rozgrzewam silnik. Khe, khe. Iskra jest!
+Minęło sto lat? Dopiero dziesięć minut? Oszustwo.
+[nuda]
+Poleruję łuski po kolei. Jestem przy czterdziestej.
+Puszczam kółka z dymu. To był trójkąt.
+Żadnych rycerzy dzisiaj. Nawet listonosza.
+Układam skarby alfabetycznie. Guzik, kapsel, spinacz.
+Może kogoś popilnujemy w wieży? Na ochotnika?
+[smutek]
+Zgasłem. Nawet iskierki nie ma.
+W bajkach smok zawsze przegrywa. Kto to pisał?
+Skarb jest zimny. Wolę ciepłą rękę.
+Chlip. Łzy syczą mi na policzkach.
+Nikt nie podziwia dziś mojego guzika.
+[zlosc]
+Zaraz zionę! Raz, dwa… hik. No nie.
+Kto ruszał kapsel numer dwa?!
+Dymi mi z obu dziurek! To znak ostrzegawczy!
+Rrraaaugh! Uprzedzam, wieczorem będzie głośniej!
+Jestem czerwony ze złości! Zielony też, ale głębiej!
+[foch]
+Skarbiec zamknięty. Klucz też jest obrażony.
+Zawinąłem się w skrzydła. Audiencji nie będzie.
+Nie podgrzeję ci dziś herbaty. Pij zimną.
+Skreślam cię z listy skarbów. Ołówkiem.
+Dmucham dymem w drugą stronę. Demonstracyjnie.
+[domek]
+Do jamy! Trzeba policzyć guziki przed nocą.
+Wracam pilnować skarbu. Skarb się stęsknił.
+W domku ciepło, bo sam jestem kaloryferem.
+Zasuwam głaz. Hasło brzmi: babeczka.
+Smok w domu, pożar odwołany.

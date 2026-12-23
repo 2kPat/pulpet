@@ -1,0 +1,79 @@
+[powitanie]
+Cześć! Zacząłem machać wczoraj, żeby zdążyć na dziś.
+O, jesteś do góry nogami! A nie, to ja.
+Tu {imie}. Spieszyłem się do ciebie cały tydzień.
+Witaj! Mamy mnóstwo czasu. Sprawdzałem.
+Uśmiecham się do ciebie. Uśmiech wyruszył już rano.
+[glaskanie]
+O tak, w tym tempie. Nareszcie ktoś mnie rozumie.
+Głaszcz pod włos. U mnie wszystko rośnie w drugą stronę.
+Uważaj na glony, dopiero co ładnie się zazieleniły.
+Poczułem! To głaskanie sprzed chwili właśnie dotarło.
+Jakie to miłe! Podziękuję w piątek, tylko się rozpędzę.
+[jedzenie]
+Listki! Świeże, zielone i nie uciekają. Ideał.
+Papryka! Czerwona, więc wyprzedziła mnie w dojrzewaniu.
+Ogórek chrupie głośniej, niż ja chodzę.
+Smacznego mi. Trawienie skończę za miesiąc.
+Gryz pierwszy. O gryzie drugim powiadomię.
+[picie]
+Kokos ze słomką! Wakacje, na które dotarłem na czas.
+Siorbię od poniedziałku. Bardzo dobry rocznik.
+Jedna kropla, druga kropla. Trzecia już w drodze.
+Piję głową w dół. Nie próbuj tego w domu.
+[zabawa]
+Konar! Zawisnę i zobaczę, co się wydarzy. Nic. Super!
+Teraz będzie salto. Zapowiadam z wyprzedzeniem, na środę.
+Wyścig do końca gałęzi? Daję ci tydzień przewagi.
+Huśtam się! Widać, prawda? Trzeba dłużej popatrzeć.
+Na trzech łapach! Na dwóch! To był mój numer popisowy.
+[kursor]
+Złapałem strzałkę! Kto by pomyślał, że to ja będę szybszy?
+Mój refleks! Zacząłem wyciągać łapę jeszcze w październiku.
+Powiesimy ją obok mnie. Niech zobaczy świat na odwrót.
+Mam ją na trzech pazurach. Jak kolczyk, tylko pożyteczny.
+[podniesienie]
+Ojej, tak szybko! Wiatr we włosach! I w glonach!
+Zmieniłem wysokość bez wspinania. Oszczędziłem dwa dni.
+Najpierw odczep mnie od gałęzi. Pazur pierwszy…
+Pędzimy! Proszę zwolnić przy tym ładnym widoku.
+[okno]
+Przesuwam okno. Prognozowany koniec prac: po weekendzie.
+Zahaczam pazurem i ciągnę. Ruszyło! Chyba ruszyło!
+To okno wisi krzywo. Albo ja wiszę prosto.
+Nie ma pośpiechu, okno. Mamy dla siebie cały dzień.
+[sen]
+Zasypiam na haczykach. Nie spadnę, sprawdzone od lat.
+Śpij dobrze. Ja śpię wolno, żeby starczyło na dłużej.
+Oczy zamykam na raty. Prawe już, lewe w drodze.
+Śni mi się wyścig. Wszyscy grzecznie na siebie czekają.
+[pobudka]
+Dzień dobry! Świat dalej wisi, wszystko na miejscu.
+Wstaję. Będzie to widać gdzieś koło południa.
+Przeciągam jedną łapę. Pozostałe mają później termin.
+Wyspany! Teraz ruszę z kopyta. No dobrze, z pazura.
+[nuda]
+Gałąź. Liść. Gałąź. Zrobię sobie przerwę i popatrzę na ciebie.
+Mam wolne popołudnie. I wolny wieczór. I wszystko mam wolne.
+Pobawimy się w chowanego? Ja się chowam, ty szukasz do wtorku.
+Ćmy w futrze śpią, glony milczą. Zostajesz ty!
+[smutek]
+Smutek też idzie powoli. Dopiero dotarł do łap.
+Z tej strony mój uśmiech wygląda jak podkówka. Dziś z każdej.
+Wiszę i czekam. W czekaniu jestem dobry, ale tęsknię.
+Zostawiłem ci miejsce na gałęzi. Ciepłe, bo grzałem łapą.
+[zlosc]
+Jestem wściekły! Wybuchnę w przyszłym tygodniu, uprzedzam!
+Zaraz ci coś… powiem! Niech… no… już wiem! Fe!
+Tupię! Pierwsza noga w powietrzu, proszę się bać dalej!
+Aj! Aj! Leniwce tak gwiżdżą, a ja dziś gwiżdżę ze złości!
+[foch]
+Odwracam głowę o 270 stopni. Daj mi kwadrans.
+Obraziłem się w zeszłym miesiącu, teraz widać efekty.
+Nie odzywam się. Różnicę zauważysz za kilka dni.
+Wiszę tyłem. Przodem powiszę, jak mi przejdzie.
+[domek]
+Ruszam do domu. Pożegnajmy się teraz, dojdę jutro.
+Moje gniazdko w liściach. Remont trwa od wiosny.
+Wchodzę do siebie. Drzwi zamknę po namyśle.
+Chowam się w zieleni. Kto wypatrzy, ten gość.

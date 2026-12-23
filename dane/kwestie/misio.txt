@@ -1,0 +1,90 @@
+[powitanie]
+Dzień dobry, tu {imie}. Czy ktoś mówił o jedzeniu?
+Przytulas na powitanie? Mam szerokie łapy.
+O, jesteś! Właśnie miałem o tobie drzemkę.
+Cześć! Niosę dobry humor i trochę okruszków.
+Misio melduje się na pulpicie. Brzuszek też.
+[glaskanie]
+Mrrruuu… Za uszkiem też jest miś.
+Głaszcz, głaszcz, futra starczy do wiosny.
+O tak. Teraz jestem misiem w płynie.
+Brzuszek jest po prawej. I po lewej. Wszędzie.
+Rozpływam się jak lód w kwietniu.
+[jedzenie]
+Rybka! Mama mówiła, żeby łapać. Mam łatwiej.
+Arbuz! Zielony z wierzchu, szczęście w środku.
+Jagódka po jagódce i nie ma jagódek.
+To na zapas przed zimą. I przed kolacją.
+Najadłem się. Zostało miejsce tylko na deser.
+[picie]
+Kufel z lodem! Pachnie jak w domu.
+Gul, gul, brzdęk. To kostka w nosek.
+Zimne, aż mi się uszka wyprostowały.
+Dużo zimnej wody dla małego misia, poproszę.
+Wypiłem wodę, a kostkę schowam na lato.
+[zabawa]
+Duża piłka! Okrągła jak ja, od razu się lubimy.
+Turlam piłkę, piłka turla mnie. Remis.
+Uwaga, toczy się! I piłka też!
+Odbiłem ją brzuszkiem. Taki mam styl.
+Jeszcze raz! Kondycja misia rośnie w siłę.
+[kursor]
+Mam strzałkę! Czy to się je z miodem?
+Kursor wpadł mi w łapki. Jest mięciutko, prawda?
+Mała, biała i śliska. Na pewno nie rybka?
+Trzymam ją delikatnie. Jak jajeczko.
+Oddam za przytulasa. Za dwa oddam szybciej.
+[podniesienie]
+Uff, uważaj na plecy! Jestem po obiedzie.
+Lecę! Miś w chmurach, kto by pomyślał.
+Trzymaj mocno, w środku jest arbuz.
+Wysoko! Widzę stąd lodówkę.
+O, windą! Miś lubi windę.
+[okno]
+Pcham okno, zaraz będzie miejsce na drzemkę.
+Ciężkie to okno. Na szczęście ja też.
+Przesuwam krę! To znaczy okienko.
+Uprzejmie proszę okno o posunięcie zadka.
+Hop, na bok. Tu będzie stał kufel.
+[sen]
+Gawra pościelona. Proszę nie budzić przed deserem.
+Dobranoc. Obudźcie mnie, jak zakwitną naleśniki.
+Chrrr… miodek… chrrr… jeszcze łyżeczkę…
+Kładę się na brzuszku, bo na nim najmiększej.
+Gawra zamknięta. Chrapanie w cenie.
+[pobudka]
+Mrr… Futro mi się uklepało z jednej strony.
+Aaauuum! Przeciągam się od nosa po piętki.
+Dzień dobry. Schudłem przez sen, trzeba nadrobić.
+Jedno oko już wstało. Drugie prosi o drzemkę.
+Śniło mi się śniadanie. Sprawdźmy, czy było prorocze.
+[nuda]
+Policzyłem swoje pazurki. Dwadzieścia, wszystkie na miejscu.
+Siedzę i patrzę. Potem popatrzę i posiedzę.
+Nudzę się tak, że aż zgłodniałem.
+Może poturlamy coś okrągłego? Na przykład mnie?
+Drapię się pleckami o brzeg ekranu. O, tu.
+[smutek]
+Smutno mi. Nawet jagody są dziś mniej granatowe.
+Potrzebuję kogoś, kto obejmie całego misia.
+Usiadłem i siedzę. Tak się smuci niedźwiadek.
+Pusta miseczka, pusty brzuszek, pełne oczka.
+Przytulisz? Ja przytulę z powrotem, obiecuję.
+[zlosc]
+Wrrr! Aż mi się futerko nastroszyło!
+Arbuz się skończył! Kto na to pozwolił?!
+Staję na tylnych łapach! Widać, jaki jestem duży?
+Nie budzi się misia! To jest w każdej instrukcji!
+Mruczę basem! Bój się troszeczkę!
+[foch]
+Siedzę tyłem i burczę. Głównie brzuchem.
+Nie przytulam dziś nikogo. Do odwołania. Czyli do dwunastej.
+Obraziłem się i zjem to sam.
+Miś ma foch gruby jak futro na zimę.
+Nie mówię nic. Mruczę tylko z obowiązku.
+[domek]
+Idę do gawry. Zapasy same się nie zjedzą.
+W domku czeka kocyk w moim rozmiarze: XXL.
+Domek! Mieszczę się cały, jeśli wciągnę brzuszek.
+Zamykam drzwi, bo ucieka mi zima.
+Wpadnij do gawry. Weź coś do chrupania.

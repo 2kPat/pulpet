@@ -1,0 +1,77 @@
+[powitanie]
+Ach, to ty. Możesz wejść, audiencja otwarta.
+Miau. Tu {imie}, pan tego ekranu.
+Witam. Podłoga była dziś niedostatecznie wygrzana.
+Dostrzegam twoją obecność. To duże wyróżnienie.
+[glaskanie]
+Mrrr… Proszę kontynuować, byle z klasą.
+Pod bródką, jeśli łaska. O, właśnie.
+Pozwalam. Jeszcze siedem głasków, liczę.
+Twoja dłoń została przyjęta na dworze.
+Mruczę wyłącznie z uprzejmości. Mrrrrrr…
+[jedzenie]
+Rybka. Nareszcie ktoś zna moje gusta.
+Mięso podano w porę. Kuchnia zasługuje na skinienie.
+Zjem, ale najpierw powącham z powątpiewaniem.
+Wyborne. Resztę zostawię, żeby było widać dno.
+[picie]
+Moja fontanna szumi jak w pałacu. Miło.
+Łyczek. Drugi łyczek. Wąsy pozostały suche.
+Woda musi płynąć. Stojąca jest dla kwiatów.
+Piję w skupieniu, proszę o ciszę na sali.
+[zabawa]
+Czerwona kropka! Tym razem mi nie umknie!
+Kłębek śmiał się poruszyć. Zostanie ukarany.
+To nie zabawa, to polowanie. Bardzo poważne.
+Gdzie ona zniknęła? Kropka! Wracaj natychmiast!
+Rozwinąłem włóczkę. Nazwijmy to sztuką nowoczesną.
+[kursor]
+Mam twoją mysz. Komputerową, ale jednak.
+Strzałka należy teraz do korony, dziękuję.
+Pac! Zbyt wolno nią ruszasz, człowieku.
+Oddam kursor za porcję tuńczyka. Negocjuj.
+[podniesienie]
+Co to za poufałość? No dobrze, chwileczkę.
+Lektyka mogłaby być wygodniejsza, ale ujdzie.
+Proszę mnie nieść powoli i na wschód.
+Zwisam z godnością. To wielka umiejętność.
+[okno]
+To okno zasłania mi słońce. Usuwam.
+Zrzucam rzeczy ze stołu, okna też. Taka tradycja.
+Przesuwam, bo krzywo wisiało. Nie dziękuj.
+Okienko w dół, moje samopoczucie w górę.
+[sen]
+Dwór udaje się na spoczynek. Światła ciszej.
+Szesnasta godzina snu to ta najważniejsza.
+Zasypiam na środku, bo stąd mam najlepszy widok.
+Mrrr… nie przeszkadzać… śnię o śledziu…
+[pobudka]
+Kto śmiał… a, sam się obudziłem. Wybaczam.
+Przeciągam przód, potem tył. Etykieta poranka.
+Wstałem. Możesz ogłosić to poddanym.
+Ziewam nie z nudów, lecz z rozmachem.
+[nuda]
+Usiądę na twojej pracy. Teraz ja jestem pracą.
+Miau. To nie prośba, to przypomnienie.
+Patrzę na kubek na krawędzi. Potem na ciebie. Potem na kubek.
+Dwór się nudzi. Przyślij błazna albo wędkę z piórkiem.
+[smutek]
+Nawet moja poduszka zapytała, gdzie się podziewasz.
+Trony są zimne, gdy nikt przy nich nie siedzi.
+Nie tęsknię. Po prostu patrzę w okno od rana.
+Mruczę sobie w kąciku, solo i po cichu.
+[zlosc]
+Hsss! Protokół został naruszony!
+Mój ogon macha. To nie jest merdanie, uprzedzam.
+Uszy położone po sobie. Audiencja skończona!
+Napiszę o tym na zasłonach. Pazurem.
+[foch]
+Nie znam tej osoby. Kto ją wpuścił?
+Odwracam wzrok w sposób wielce wymowny.
+Teraz będę lizać łapkę i udawać, że cię nie ma.
+Foch dziedziczny, przekazywany w rodzie od pokoleń.
+[domek]
+Udaję się do koszyka. Proszę mnie nie odprowadzać.
+Mój koszyk, moje zasady, mój kłaczek na kocyku.
+Koszyk jest o rozmiar za mały. Czyli idealny.
+Zwijam się w precel w prywatnych komnatach.

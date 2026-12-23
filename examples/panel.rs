@@ -1,0 +1,123 @@
+//! Okno ustawień do prób.
+//!   panel                                  – zwykłe okno
+//!   panel zrzut plik.png [klucz=wartość …] – jedna klatka do PNG; okno otwiera się poza ekranem i nie zabiera klawiatury
+//! Klucze: karta=0..4, okno=860x600, imie=…, gatunek=…, stroj=1 (albo JSON), mysz=x,y, klik=x,y, czekaj=sekundy po kliknięciu,
+//! ekran=1 (udaje, że zwierzak jest na ekranie, i wypisuje polecenia), przyp=1 (przykładowe przypomnienia), punkty=… (przyjaźń),
+//! bezstartu=1 (autostart niedostępny).
+use eframe::egui::{self, Event, Modifiers, PointerButton, pos2};
+use std::sync::mpsc;
+use zwierzak::{
+    panel::{self, Lacze},
+    polecenia::Polecenie,
+    szkielet::Stroj,
+    ustawienia::Przypomnienie,
+};
+
+struct Zrzut {
+    okno: panel::Okno,
+    plik: String,
+    mysz: Option<egui::Pos2>,
+    klik: Option<egui::Pos2>,
+    czekaj: f64,
+    /// 0 rozgrzewka, 1 wciśnięte, 2 puszczone, 3 zrzut zamówiony.
+    etap: u8,
+    od: f64,
+    odbior: Option<mpsc::Receiver<std::sync::Arc<egui::ColorImage>>>,
+}
+impl eframe::App for Zrzut {
+    fn raw_input_hook(&mut self, _: &egui::Context, i: &mut egui::RawInput) {
+        i.focused = true;
+        i.events.retain(|e| !matches!(e, Event::PointerMoved(_) | Event::PointerGone | Event::WindowFocused(_)));
+        i.events.push(Event::WindowFocused(true));
+        if let Some(p) = self.klik.or(self.mysz) {
+            i.events.push(Event::PointerMoved(p));
+        }
+        let t = i.time.unwrap_or(0.0);
+        if self.etap == 0 && t > 0.8 {
+            self.etap = 1;
+            if let Some(pos) = self.klik {
+                i.events.push(Event::PointerButton { pos, button: PointerButton::Primary, pressed: true, modifiers: Modifiers::NONE });
+            }
+        } else if self.etap == 1 {
+            self.etap = 2;
+            self.od = t;
+            if let Some(pos) = self.klik {
+                i.events.push(Event::PointerButton { pos, button: PointerButton::Primary, pressed: false, modifiers: Modifiers::NONE });
+            }
+        }
+    }
+    fn logic(&mut self, ctx: &egui::Context, f: &mut eframe::Frame) {
+        self.okno.logic(ctx, f);
+    }
+    fn ui(&mut self, ui: &mut egui::Ui, f: &mut eframe::Frame) {
+        let start = std::time::Instant::now();
+        self.okno.ui(ui, f);
+        let ctx = ui.ctx().clone();
+        ctx.request_repaint();
+        if self.etap == 2 && ctx.time() - self.od >= self.czekaj {
+            self.etap = 3;
+            println!("klatka: {:.1} ms, skala {}", start.elapsed().as_secs_f64() * 1000.0, ctx.pixels_per_point());
+            let (n, o) = mpsc::channel();
+            self.odbior = Some(o);
+            ctx.request_screenshot(move |obraz| drop(n.send(obraz)));
+        }
+        if let Some(Ok(o)) = self.odbior.as_ref().map(|o| o.try_recv()) {
+            let mut pm = tiny_skia::Pixmap::new(o.width() as u32, o.height() as u32).unwrap();
+            for (na, z) in pm.pixels_mut().iter_mut().zip(o.pixels()) {
+                *na = tiny_skia::PremultipliedColorU8::from_rgba(z.r(), z.g(), z.b(), 255).unwrap();
+            }
+            pm.save_png(&self.plik).unwrap();
+            ctx.send_viewport_cmd(egui::ViewportCommand::Close);
+        }
+    }
+}
+
+/// Zrzuty nigdy nie rozmawiają z prawdziwym zwierzakiem, który może właśnie chodzić po pulpicie.
+fn wypisz(p: Polecenie, ile: usize) -> bool {
+    println!("polecenie {p:?} {ile}");
+    true
+}
+const UDAWANE: Lacze = Lacze { dziala: || true, wyslij: wypisz };
+const NIEMA: Lacze = Lacze { dziala: || false, wyslij: |_, _| false };
+
+fn main() {
+    let a: Vec<String> = std::env::args().skip(1).collect();
+    match a.first().map(String::as_str) {
+        Some("--zwierzak") => return println!("tu ruszyłby zwierzak"),
+        Some("zrzut") => {}
+        _ => return panel::uruchom(),
+    }
+    let plik = a[1].clone();
+    let k = |nazwa: &str| a[2..].iter().find_map(|x| x.strip_prefix(nazwa)?.strip_prefix('=')).map(str::to_owned);
+    let para = |nazwa: &str, znak| k(nazwa).and_then(|v| v.split_once(znak).map(|(x, y)| (x.parse::<f32>().unwrap(), y.parse::<f32>().unwrap())));
+    let ekran = k("ekran").is_some();
+    let mut opcje = panel::opcje();
+    opcje.centered = false;
+    opcje.viewport = opcje.viewport.with_position([-4000.0, -4000.0]).with_active(false).with_taskbar(false);
+    if let Some((w, h)) = para("okno", 'x') {
+        opcje.viewport = opcje.viewport.with_inner_size([w, h]);
+    }
+    let (mysz, klik) = (para("mysz", ',').map(|(x, y)| pos2(x, y)), para("klik", ',').map(|(x, y)| pos2(x, y)));
+    let tworz = move |cc: &eframe::CreationContext| {
+        let mut okno = panel::Okno::nowe(cc, if ekran { UDAWANE } else { NIEMA });
+        okno.karta = k("karta").map_or(0, |v| v.parse().unwrap());
+        okno.u.imie = k("imie").unwrap_or_default();
+        okno.u.gatunek = k("gatunek").unwrap_or("pies".into());
+        okno.u.stroj = k("stroj").map_or(Stroj::default(), |s| serde_json::from_str(&s).unwrap_or(Stroj::PELNY));
+        okno.u.przypomnienia = vec![];
+        okno.stan.przyjazn.entry(okno.u.gatunek.clone()).or_default().punkty = k("punkty").map_or(0, |v| v.parse().unwrap());
+        if k("bezstartu").is_some() {
+            okno.autostart = None;
+        }
+        if k("przyp").is_some() {
+            let teraz = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).unwrap().as_secs();
+            okno.u.przypomnienia = [(1500, "wyjąć pranie"), (40000, "zadzwonić do warsztatu w sprawie opon i zapytać, czy mają jeszcze zimowe w tym rozmiarze")]
+                .map(|(za, t)| Przypomnienie { kiedy: teraz + za, tekst: t.into() })
+                .into();
+            (okno.u.woda_min, okno.u.oczy_min) = (60, 20);
+        }
+        let czekaj = k("czekaj").map_or(0.5, |v| v.parse().unwrap());
+        Ok(Box::new(Zrzut { okno, plik, mysz, klik, czekaj, etap: 0, od: 0.0, odbior: None }) as Box<dyn eframe::App>)
+    };
+    eframe::run_native("Zwierzak", opcje, Box::new(tworz)).unwrap();
+}

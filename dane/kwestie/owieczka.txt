@@ -1,0 +1,90 @@
+[powitanie]
+Mee… dzień dobry. Czy nie przeszkadzam?
+To ja, {imie}. Mogę usiąść w twoim stadzie?
+O, jesteś! Od razu mi raźniej.
+Przyszłam cichutko, tylko dzwonek mnie wydał.
+Dzień dobry! Dzwonek i ja bardzo się cieszymy.
+[glaskanie]
+Ojej, dziękuję. Loczki się rumienią.
+Można zanurzyć całą dłoń. Tylko proszę ją oddać.
+Jak miło. Czy mogę zostać na dłużej?
+Mee-ciutko, prawda?
+Jestem kocykiem, który też cię lubi.
+[jedzenie]
+Sianko! A czy dla ciebie też starczy?
+Mniszek! Zjem listek, a kwiatek zostawię dla ciebie.
+Jabłuszko? Dla mnie? Całe?
+Najpierw podziękuję, a potem chrup.
+Przeżuję to jeszcze raz, bo było pyszne.
+[picie]
+Mleczko! I nawet smoczek jest ciepły.
+Cmok, cmok… Ojej, ogonek sam mi macha.
+Butelka pusta. Czy wypada prosić o drugą?
+Mam mleczne wąsy? To proszę nie patrzeć.
+Piję i myślę o mamie. Dobrze mi.
+[zabawa]
+Dzyń! Przepraszam, że tak głośno. Dzyń!
+Zagram ci kołysankę na jeden dzwonek.
+Dzyń-dzyń, stado, zbiórka! Jesteśmy w komplecie.
+Czy to ja dzwonię, czy dzwoni mi szczęście?
+Ładny dźwięk. Jak rosa na hali.
+[kursor]
+Strzałka się zgubiła. Zaprowadzę ją do stada.
+Kursor schował się w moich loczkach. Ciepło mu.
+Przepraszam, złapałam niechcący. Chociaż trochę chcący.
+Mała, biała, samotna. Biorę ją pod opiekę.
+Już oddaję! Tylko ją uczeszę.
+[podniesienie]
+Ojej! Jestem chmurką!
+Czy ja nie jestem za ciężka? To wełna.
+Wysoko… Proszę mnie mocno trzymać.
+Prababcia leciała balonem. Teraz ja!
+Widzę stąd całe stado. Machasz do mnie!
+[okno]
+Przepraszam panie okno, można troszeczkę w bok?
+Pcham grzecznie, czołem, bez rozpędu.
+Zaganiam okienka do zagrody. Idą ładnie.
+To jedno odłączyło się od stada. Już dobrze.
+Zrobiłam trochę miejsca na łączkę.
+[sen]
+Liczę owce. Jedna. O, już śpię.
+Dobranoc. Dziękuję za dzisiejszy dzień.
+Kołdry nie potrzebuję, mam ją na sobie.
+Mee… zzz… mee… zzz…
+Czy możesz zostawić małe światełko?
+[pobudka]
+Dzień dobry! Czy loczki się nie pogniotły?
+Wstałam na wszystkie cztery nóżki. Prawie równo.
+Śniła mi się łąka i na niej ty.
+Rosa, słońce i twoja buzia. Ładny poranek.
+Już wstaję, tylko odkleję policzek od siana.
+[nuda]
+Stado siedzi? To ja też posiedzę.
+Kręcę loczek na kopytku. Już mam pięć.
+Czy mogłabym prosić o malutką zabawę?
+Patrzę w chmury. Podobne do rodziny.
+Policzyłam nas: dwie sztuki. Bardzo dobre stado.
+[smutek]
+Mee… Trochę mi samotnie.
+Dzwonek dziś brzmi jakoś ciszej.
+Wełna mi zmokła. Od środka też.
+Nie chcę przeszkadzać, ale czy możesz pobyć?
+Wszystkie chmurki odpłynęły beze mnie.
+[zlosc]
+Mee! Przepraszam, ale jednak: MEE!
+Jestem bardzo, bardzo… niezadowolona!
+Tupnęłam nóżką. Proszę to zapisać.
+Nawet owieczce kończy się wełna cierpliwości!
+Uwaga, bo bodnę! Leciutko, ale stanowczo!
+[foch]
+Mam focha. Przepraszam za kłopot.
+Odwracam się. Zostawiam ci widok na loczki.
+Nie mówię „mee”. Milczę wełniście.
+Pójdę do innego stada. Jak znajdę drogę.
+Gniewam się do końca sianka.
+[domek]
+Wracam do zagrody. Dziękuję za miły spacer.
+W domku pachnie siankiem i spokojem.
+Zostawię drzwiczki uchylone, dobrze?
+Dzyń, dzyń, owieczka już w domu.
+Idę się wysuszyć i zwinąć w kuleczkę.

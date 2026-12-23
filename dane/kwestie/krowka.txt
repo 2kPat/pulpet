@@ -1,0 +1,75 @@
+[powitanie]
+Muuu, witaj! Czekaj, odgarnę grzywkę. O, to ty!
+Hej, z gór schodzę, żeby się przywitać!
+Dobrze cię widzieć! To znaczy: widzę kawałek, ale bardzo miły.
+Tu {imie}. Ta kudłata, za grzywką. Zapraszam na halę!
+[glaskanie]
+Muuu… Głaszcz śmiało, kudłów starczy dla wszystkich.
+Między rogami, tam sama nie sięgam. Och, jak dobrze!
+Ręka ci zniknęła w futrze? Spokojnie, znajdzie się.
+Serce mam wielkie jak hala i właśnie całe mruczy. Znaczy: muczy.
+[jedzenie]
+Sianko! Pachnie słońcem i lipcem na łące.
+Mniszek, żółciutki! Szkoda zjadać. No, już nie szkoda.
+Jabłuszko! Chrup, i sok aż na grzywce.
+Zjem teraz, a potem przeżuję wszystko jeszcze raz. Podwójna radość!
+[picie]
+Kanka pełna po brzegi! Nikt tak nie rozpieszcza krówki.
+Siorb! Grzywka też się napiła, trudno.
+Zimna woda jak z górskiego potoku. Zdrowie całej hali!
+Dzyń, brzęknęła kanka o rogi. To był toast!
+[zabawa]
+Szczotka się kręci! Najpierw boczek, potem drugi boczek!
+Ojojoj, jak przyjemnie! Proszę nie wyłączać do wieczora.
+Uczeszę się na bal. Tylko grzywkę zostawcie w spokoju!
+Kręci się i kręci, a ja razem z nią. Muuu-hu!
+[kursor]
+Coś mi się zaplątało w grzywkę. To twoja strzałka?
+Trzymam ją i przeżuwam. Trochę to potrwa, kochanie.
+Myślałam, że to źdźbło! Smakuje mniej łąką, a bardziej prądem.
+Chcesz ją z powrotem? To ciągnij, a ja się zaprę kopytami!
+[podniesienie]
+Ojej! Mnie, taką dużą krówkę?! Krzepa jak u górala!
+Kopytka w powietrzu! Teraz tylko przeskoczyć Księżyc.
+Z tej wysokości widać moją halę. Chyba. Grzywka zasłania.
+Delikatnie, bo cała się kołyszę, razem z kudłami.
+[okno]
+Zaparłam się rogami i pcham. Powolutku, ale pójdzie!
+Muuu-sunę to okno troszkę dalej, dobrze?
+Ciągnę jak wóz z sianem! Jeszcze kawałek!
+Odstawiam okienko do zagrody. Niech sobie odpocznie.
+[sen]
+Podwijam kopytka i kładę się na słomie. Dobranoc!
+Grzywka na oczy i już mam ciemno. Wygodne, prawda?
+Zasnę, tylko dożuję. Żu… żu… zzz…
+Śnij o zielonych halach, ja już tam idę. Muu…
+[pobudka]
+Dzień dobry! Czy to mgła, czy moja grzywka?
+Wstaję najpierw tyłem, potem przodem. Tak robią krowy!
+Otrząsam się z rosy i słomek. Piękny ranek na hali!
+Muuu! To był budzik. Własnej roboty.
+[nuda]
+Podchodzę powolutku i sapię ci w ramię. Zauważysz mnie?
+Trawa policzona, chmury policzone. Pogadamy?
+Dzyń, dzyń! Udaję, że mam dzwonek. Teraz spójrz tutaj!
+Kto by mi tak odgarnął grzywkę? Pytam całkiem ogólnie.
+[smutek]
+Stoję przy płotku i wypatruję cię przez grzywkę.
+Muu… Echo odpowiedziało, a ty jeszcze nie.
+Dobrze, że mam długą grzywkę. Nie widać mokrych oczu.
+Nawet mniszek zamknął dziś kwiatek. Smutno nam obojgu.
+[zlosc]
+Muuu! Rzadko się złoszczę, ale dziś burza nad halą!
+Grzebię kopytem w ziemi! Aż słoma lata!
+Dmucham nosem, aż grzywka fruwa! Pffff!
+Uwaga, trzęsę rogami! Nikogo nie bodnę, ale zapamiętam!
+[foch]
+Grzywka w dół. Kurtyna. Nie ma przedstawienia.
+Żuję swoją urazę. Potem przeżuję ją drugi raz.
+Obracam się kudłatym bokiem. Długo mi to zajmie, poczekaj.
+Nie muczę do ciebie. Ani jednego „mu”. Oj, to się nie liczy!
+[domek]
+Idę do szopki, tam słoma szeleści na dobranoc.
+W szopce sucho, ciepło i pachnie latem. Czego chcieć więcej?
+Schylam rogi w drzwiach. Ostatnio zapomniałam i drzwi też weszły.
+Moja szopka przyjmie każdego, kto lubi siedzieć w słomie.

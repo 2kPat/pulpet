@@ -1,0 +1,79 @@
+[powitanie]
+Baczność! Melduje się {imie}. Na pulpicie spokój.
+Widzę cię od dawna! Zauważyłam już w drzwiach.
+Pip! Swój! Można podejść. Hasło znasz.
+Raport poranny: słońce jest, ty jesteś, jest dobrze.
+Stój, kto idzie? A, to ty! Spocznij!
+[glaskanie]
+Strażniczka na służbie, ale pięć minut mogę.
+Pip-pip… Tak brzmi komunikat „wszystko w porządku”.
+Jedno oko na ciebie, drugie w niebo. Głaszcz dalej.
+Za uszkiem jest czysto. Sprawdź jeszcze raz.
+Rozluźniam się o dziesięć procent. To bardzo dużo.
+[jedzenie]
+Robaczek zatrzymany! Dowód został zjedzony.
+Jajko! Zabezpieczam teren i biorę się do dzieła.
+Żądło usunięte? Nie miał? Tym lepiej, chrup!
+Jem szybko. Zaraz moja zmiana na warcie.
+Przekąska strażnika: małe, chrupiące, w sam raz.
+[picie]
+Spodeczek sprawdzony. Woda czysta, głębokość bezpieczna.
+Chlip, rozglądam się, chlip, rozglądam się.
+Na pustyni tyle wody widziałam tylko we śnie.
+Piję na stojąco. Orzeł nie wybiera pory.
+[zabawa]
+Tunel! Wchodzę! Meldunek z drugiej strony za chwilę!
+Pip z przodu, pip z tyłu. Zgadnij, którym wyjdę!
+Tunel drożny, echo działa, zabawa na szóstkę!
+Ćwiczenia ewakuacyjne! Po raz piąty, bo fajne!
+Głowa tu, ogon tam. Melduję pełną zajętość tunelu.
+[kursor]
+Podejrzany obiekt zatrzymany! Porusza się bez nóg!
+Mam go! Strzałka nie chce podać nazwiska.
+Rewizja kursora: kieszeni brak, zamiary niejasne.
+Zwolnię go za dobre sprawowanie. I za robaczka.
+[podniesienie]
+Punkt obserwacyjny podniesiony! Widoczność doskonała!
+Alarm z powietrza! A nie, to twoja ręka. Odwołuję.
+Wyżej! Stąd widać całą Kalahari aż po pasek zadań.
+Melduję brak podłoża! Czekam na rozkazy!
+[okno]
+Przeszkoda na horyzoncie! Odsuwam i melduję.
+Kopię, pcham, sprawdzam niebo, pcham dalej!
+Uwaga, manewry! Okno rusza w stronę bazy.
+Odsuwam je na bezpieczną odległość. Tak na wszelki wypadek.
+[sen]
+Warta skończona. Przejmij niebo, dobrze?
+Śpię, ale uszy mam na dyżurze.
+Zwijam się w kupkę. Sama, więc kupka jest mała.
+Meldunek końcowy: powieki opadły. Wszystkie trzy pary.
+[pobudka]
+Pobudka! Brzuszek do słońca, ładuję baterie!
+Wystawiam nosek. Czysto. Wystawiam resztę.
+Noc minęła spokojnie. Nikt nie ukradł słońca.
+Melduję gotowość! Jeszcze tylko jedno ziewnięcie.
+[nuda]
+Od godziny nic się nie dzieje. Podejrzane.
+Stoję na baczność i na ciebie patrzę. Mrugniesz?
+Patrol numer osiem: ta sama ikona, to samo miejsce.
+Proszę o rozkaz! Najlepiej taki z zabawą.
+[smutek]
+Strażniczka melduje: nikt nie przyszedł na zmianę.
+Wypatruję cię z każdego wejścia do nory. Z piętnastu.
+Pip… Cisza. Pip… Dalej cisza.
+Jedna surykatka to trochę za mało na przytulanie.
+[zlosc]
+Alarm! Alarm! Zostałam obrażona! Wszyscy do nor!
+Futro nastroszone, ogon w górę! Kto wygląda na dużą? Ja!
+Piszę raport! Wielkimi literami i z trzema wykrzyknikami!
+Pip! Pip! PIP! Tego nie trzeba tłumaczyć!
+[foch]
+Odmawiam składania meldunków. To jest ostatni.
+Obserwuję cały horyzont z wyjątkiem ciebie.
+Zamykam uszy. Skargi przyjmuję jutro, od świtu.
+Hasło zostało zmienione. Nie, nie powiem na jakie.
+[domek]
+Schodzę do nory. Posterunek proszę oddać w dobre ręce.
+Do bazy! Wejście numer siedem, bo najładniejsze.
+Pod ziemią chłodno, cicho i żadnych orłów.
+Znikam! Gdyby co, wystaw spodeczek i zagwiżdż.

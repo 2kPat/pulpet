@@ -1,0 +1,139 @@
+//! Zakładka „Zabawy” i serduszka przyjaźni w nagłówku. Moduł jest częścią `panel.rs` (widzi jego prywatne pola).
+use super::*;
+use crate::silnik::zabawy::{self, CHOINKA, CHOWANY, KUBKI, PREZENT, Przyjazn};
+use std::collections::BTreeMap;
+
+/// Z pliku stanu zwierzaka okno czyta tylko przyjaźń i nigdy go nie zapisuje.
+#[derive(Default, serde::Deserialize)]
+#[serde(default)]
+pub struct Stan {
+    pub przyjazn: BTreeMap<String, Przyjazn>,
+}
+
+impl Okno {
+    pub(super) fn odswiez_przyjazn(&mut self) {
+        let czas = czas_pliku(&ustawienia::folder().join("stan.json"));
+        if czas != self.stan_czas {
+            self.stan_czas = czas;
+            self.stan = ustawienia::wczytaj("stan.json");
+        }
+    }
+    fn przyjazn(&self) -> Przyjazn {
+        self.stan.przyjazn.get(&self.u.gatunek).cloned().unwrap_or_default()
+    }
+
+    /// Dziesięć serduszek; następne napełnia się od lewej w miarę zbierania.
+    pub(super) fn serduszka(&mut self, ui: &mut Ui, lg: Pos2, bok: f32) {
+        let (p, ctx, ppp) = (self.przyjazn(), ui.ctx().clone(), ui.pixels_per_point());
+        let px = (bok * ppp).round() as u32;
+        let mut tex = |kolor: u32| self.tekstura(&ctx, ("serce", kolor, px), 0, px, || obrazek(px, 22.0, 0.0, |p| serce(p, 11.0, 11.0, 9.5, kolor)));
+        let (pelne, puste) = (tex(0xF25353), tex(0x2A5A4E));
+        let krok = bok * 1.12;
+        for i in 0..10 {
+            let r = Rect::from_min_size(lg + vec2(i as f32 * krok, 0.0), Vec2::splat(bok));
+            let ile = (p.poziom() as f32 + p.postep() - i as f32).clamp(0.0, 1.0);
+            postaw(ui, &puste, r, (0.0, 1.0, 1.0));
+            if ile > 0.0 {
+                let widac = r.with_max_x(r.left() + r.width() * ile);
+                ui.painter().with_clip_rect(widac.intersect(ui.clip_rect())).image(pelne.id(), r, Rect::from_min_max(Pos2::ZERO, pos2(1.0, 1.0)), Color32::WHITE);
+            }
+        }
+        let pole = Rect::from_min_size(lg, vec2(9.0 * krok + bok, bok));
+        let opis = format!("Przyjaźń: poziom {} z 10", p.poziom());
+        let r = ui.interact(pole.expand(5.0), Id::unique(("serduszka", bok as u32)), Sense::hover());
+        r.widget_info(|| WidgetInfo::labeled(Role::Label, true, &opis));
+        r.on_hover_text(opis);
+    }
+
+    pub(super) fn karta_zabawy(&mut self, ui: &mut Ui, wys: f32) {
+        const ODSTEP: f32 = 26.0;
+        const PODPIS: f32 = 76.0;
+        let ctx = ui.ctx().clone();
+        let (t, ppp, lg, szer) = (ctx.time(), ctx.pixels_per_point(), ui.cursor().min, ui.available_width());
+        let g = wybrany(&self.u);
+        let mut lista = vec![
+            (CHOWANY, "Zabawa w chowanego", "Kliknij to, co wystaje zza okna albo krawędzi ekranu."),
+            (KUBKI, "Trzy kubki", "Zgadnij, gdzie jest smakołyk. Z każdą rundą szybciej."),
+            (PREZENT, "Prezent", "Przyniesie paczkę. Kliknij ją i zobacz, co jest w środku."),
+        ];
+        if self.u.snieg && self.u.domek && zabawy::swieta(zabawy::dzis()) {
+            lista.push((CHOINKA, "Ubieranie choinki", "Poprawi bombkę i przełączy lampki. Klikaj też samą choinkę."));
+        }
+        let kol = if lista.len() == 4 { 2 } else { 3 };
+        let rzedy = lista.len().div_ceil(kol) as f32;
+        let kom = vec2((szer - ODSTEP * (kol - 1) as f32) / kol as f32, ((wys - 104.0) / rzedy - PODPIS).clamp(120.0, 220.0).floor());
+        let bok = (kom.y * 0.94 / 4.0).round() * 4.0;
+        let px = (bok * ppp).round() as u32;
+        let dziala = self.dziala;
+        let mut wybrana = None;
+        ui.add_enabled_ui(dziala, |ui| {
+            for (i, (nr, nazwa, opis)) in lista.iter().enumerate() {
+                let pole = Rect::from_min_size(lg + vec2((i % kol) as f32 * (kom.x + ODSTEP), (i / kol) as f32 * (kom.y + PODPIS)), kom);
+                let r = miniatura(ui, Id::unique(("zabawa", *nr)), pole, nazwa, false, Role::Button, |ui, nad, skok| {
+                    if *nr == CHOWANY {
+                        return self.zza_okna(ui, pole, nad);
+                    }
+                    let tex = self.tekstura(&ctx, ("zabawa", *nr), g.id, px, || {
+                        obrazek(px, 170.0, 1.8 * ppp, |p| {
+                            p.przesun(85.0, 158.0);
+                            zabawy::obrazek(p, *nr, g.jedzenie[0]);
+                        })
+                    });
+                    postaw(ui, &tex, Rect::from_center_size(pole.center(), Vec2::splat(bok)), skok);
+                });
+                let opis = napis(ui, opis, 14.0, false, CICHY, pole.width());
+                ui.painter().galley(pole.left_bottom() + vec2(0.0, 30.0), opis, CICHY);
+                if r.clicked() {
+                    wybrana = Some(*nr);
+                }
+            }
+        });
+        if let Some(nr) = wybrana {
+            self.kaz(t, (Polecenie::Zabawa, nr));
+        }
+        ui.allocate_space(vec2(szer, rzedy * (kom.y + PODPIS)));
+        ui.add_space(6.0);
+        grupa(ui, "Przyjaźń", false, |ui| {
+            let (p, lg) = (self.przyjazn(), ui.cursor().min);
+            self.serduszka(ui, lg + vec2(0.0, 6.0), 22.0);
+            ui.allocate_space(vec2(10.0, 36.0));
+            let poziom = match p.do_nastepnego() {
+                0 => "Najwyższy poziom. Lepszych przyjaciół nie ma.".into(),
+                n => format!("Poziom {}, do następnego brakuje punktów: {n}.", p.poziom()),
+            };
+            ui.label(egui::RichText::new(poziom).size(15.5).color(KREM));
+            ui.add_space(3.0);
+            ui.label(egui::RichText::new("Punkty daje głaskanie, karmienie i zabawa. Nigdy nie przepadają, a każdy gatunek ma swoje.").size(14.0).color(CICHY));
+        });
+    }
+
+    /// Wybrany zwierzak wygląda zza okna, a pod kursorem wychyla się bardziej.
+    fn zza_okna(&mut self, ui: &Ui, pole: Rect, nad: bool) {
+        let (ctx, ppp) = (ui.ctx().clone(), ui.pixels_per_point());
+        let (g, k) = (wybrany(&self.u), postac(&self.u, wybrany(&self.u)));
+        let bok = (pole.height() * 1.25 / 4.0).round() * 4.0;
+        let tex = self.maly_zwierzak(&ctx, "chowany", (g.id, odmiana(&self.u, g)), k, (nad, false), (bok * ppp).round() as u32);
+        let krawedz = pole.top() + (pole.height() * 0.62).round();
+        let wychylony = ctx.animate_bool(Id::unique("wychylony"), nad);
+        // Na płótnie 240: oczy ok. 105, podłoga 210.
+        let stopy = krawedz + bok * (lerp(0.40, 0.29, wychylony));
+        let widac = pole.with_max_y(krawedz).intersect(ui.clip_rect());
+        ui.painter().with_clip_rect(widac).image(tex.id(), plotno_na(pole.center().x, stopy, bok), Rect::from_min_max(Pos2::ZERO, pos2(1.0, 1.0)), Color32::WHITE);
+        let okno = Rect::from_min_max(pos2(pole.left() + pole.width() * 0.14, krawedz), pos2(pole.right() - pole.width() * 0.14, pole.bottom()));
+        ui.painter().rect_filled(okno, 0.0, Color32::from_rgb(0xE9, 0xE2, 0xD2));
+        ui.painter().rect_filled(okno.with_max_y(krawedz + 16.0), 0.0, Color32::from_rgb(0xC3, 0xC4, 0xB4));
+        for i in 0..3 {
+            ui.painter().circle_filled(pos2(okno.right() - 10.0 - 11.0 * i as f32, krawedz + 8.0), 2.6, POLE);
+        }
+    }
+}
+
+#[cfg(test)]
+mod testy {
+    #[test]
+    fn czyta_serduszka_z_pliku_zwierzaka() {
+        let s: super::Stan = serde_json::from_str(r#"{"domek_zwiniety":true,"przyjazn":{"pies":{"punkty":70,"dzis":3,"dzien":20261223}}}"#).unwrap();
+        let p = &s.przyjazn["pies"];
+        assert_eq!((p.poziom(), p.do_nastepnego()), (3, 50));
+    }
+}

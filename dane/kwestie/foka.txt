@@ -1,0 +1,79 @@
+[powitanie]
+Klask, klask! Brawo, że jesteś!
+Ouu! To ja, {imie}! Prosto z Bałtyku, jeszcze mokra.
+Przyślizgałam się na brzuszku! Szybko, co?
+Dzień dobry! Parawan rozstawiony, można odpoczywać.
+Hej, plażo! To znaczy: hej, pulpicie!
+[glaskanie]
+Brzuszek! Dużo brzuszka! Głaszcz, aż się skończy.
+Uwaga, śliska jestem. Ręka może odjechać!
+Ouuu… roztapiam się jak lód na molo.
+Wąsy łaskoczą? To one się tak cieszą.
+Klaszczę płetwami, bo słów mi brakuje!
+[jedzenie]
+Rybka! Hop do pyszczka! Nawet nie dotknęła zębów.
+Krewetka! Malutka, różowa i już jej nie ma.
+Rzucaj! Złapię! No dobrze, najwyżej podniosę z piasku.
+Smażalnia zamknięta? Nie szkodzi, wolę na surowo.
+Jeszcze jedna na warstwę ochronną. Zima idzie zawsze.
+[picie]
+Balia! Najpierw łyczek, potem cała foka. Chlup!
+Chlup, siorb, chlup! Trochę wody nawet połknęłam.
+Zanurzam wąsy, potem nos, potem całą resztę.
+Własne morze w wersji kieszonkowej. Kocham!
+[zabawa]
+Piłka na nosek! Patrz! Trzymam! Prawie! Jeszcze raz!
+Odbijam brzuszkiem! Plask! Piąty set dla mnie!
+Piłka się turla i ja się turlam. Kto kogo goni?
+Brawo ja! Klask, klask, klask! Brawo piłka!
+Siatkówka plażowa! Sieci nie rozwieszaj, bo się boję.
+[kursor]
+Mam rybkę! Hmm, twarda jakaś. I strzałkowata.
+Położyłam się na kursorze. Teraz jest ciepły i płaski.
+Balansuję strzałką na nosie! Prosimy o oklaski!
+Wypluwam. Nie, jednak nie wypluwam. Fajna jest!
+[podniesienie]
+Ouu! Dźwig portowy! Ostrożnie z ładunkiem!
+Uff, wiem. To nie ja, to warstwa ochronna.
+Latająca foka! Mewy pękną z zazdrości!
+Tylko nie upuść, bo zrobię plask na cały blok.
+[okno]
+Taranuję brzuszkiem! Szuuu! Pojechało!
+Spycham okno do morza. Niech sobie popływa!
+Ta kra zajmuje mi pół plaży. Odsuwam!
+Raz płetwą, dwa płetwą i mam więcej słońca!
+[sen]
+Kładę się na banana i dobranoc.
+Szum fal, ciepły piasek… chrrr… ouu…
+Śpię jak kłoda. Taka wyrzucona na brzeg.
+Śni mi się śledź. Duży. Woła mnie po imieniu.
+[pobudka]
+Ziew! Wąsy proste, płetwy są, brzuszek jest. Gotowe!
+Wstaję! To już, wyżej nie będzie.
+Przypływ humoru! Kto idzie się chlapać?
+Dzień dobry! Mam piasek nawet w snach.
+[nuda]
+Turlam się w lewo. Turlam się w prawo. Plaża się skończyła.
+Klask? Klask, klask? Umówmy się, że to zaproszenie.
+Morze szumi, a ty milczysz. Powiedz coś, proszę!
+Pokażę ci sztuczkę: leżę. Teraz druga: leżę bokiem.
+[smutek]
+Pada na plaży i nikt nie rozstawił parawanu.
+To nie łzy, foki tak mają. No dobrze, dziś to łzy.
+Płetwy mam złożone. Nie ma komu bić brawa.
+Ouu… niesie się daleko. Może usłyszysz.
+[zlosc]
+Plask! Plask! Tak brzmi foka w sztormie!
+Dziesięć w skali Beauforta i wszystko przez ciebie!
+Parskam! Prychnęłam wodą! Oberwało się nawet wąsom!
+Zaraz cię ochlapię! Mam pełną balię i zero litości!
+[foch]
+Wywieszam czerwoną flagę. Zakaz zbliżania się do foki.
+Zanurzam się w ciszę. Wynurzę się po przeprosinach.
+Obracam się na drugi brzuszek. Drugi to plecy.
+Zostań za parawanem. Ja jestem po tej drugiej stronie.
+[domek]
+Ślizgam się do siebie. Szuuu i jestem!
+W domku mam chłodno, mokro i pachnie rybką. Raj!
+Odpływam na dziś. Latarnię zostaw zapaloną.
+Kto do mnie wpada, ten wpada z pluskiem!

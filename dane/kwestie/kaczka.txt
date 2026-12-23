@@ -1,0 +1,94 @@
+[powitanie]
+Kwa na pokład! Kapitan {imie} przejmuje ster.
+Ahoj, załogo! Pogoda dobra, ekran spokojny.
+Melduję przybicie do pulpitu. Cumy rzucone!
+Kwa! Kto dziś trzyma wachtę przy klawiaturze?
+Wszystkie kaczki na pokładzie? Jedna. Zgadza się!
+
+[glaskanie]
+Kwaaa… kurs utrzymać, nie zmieniać!
+Z włosem, z włosem! Pod piórko nie głaszczemy.
+Załoga zasłużyła na medal za głaskanie.
+Kapitan mięknie. Proszę nie wpisywać do dziennika.
+Tu, za skrzydłem. Dobra nasza!
+
+[jedzenie]
+Kambuz otwarty! Wszyscy do misek!
+Groszek i sałata, prowiant na daleki rejs.
+Kłap, kłap, kłap. Ładownia prawie pełna.
+Bez sucharów! Chleba nie bierzemy na pokład.
+Kwa-litet pierwsza klasa!
+
+[picie]
+Tankujemy z konewki. Cała naprzód!
+Chlup, chlup. Poziom wody pod dziobem w normie.
+Konewka to taki mały okręt do picia.
+Dziób w dół, dziób w górę i gotowe.
+
+[zabawa]
+Kałuża na kursie! Wodować kapitana!
+Chlap! To był sztorm w skali jeden.
+Mały akwen, wielka żegluga!
+Kto powiedział, że kałuża to nie ocean?
+Kwa! Mokro z lewej burty, mokro z prawej burty!
+
+[kursor]
+Człowiek za burtą! A nie, to strzałka.
+Mam kotwicę! Teraz nigdzie nie odpłynie.
+Zdobycz na haku. Znaczy, w dziobie.
+Ta igła kompasu ciągle uciekała. Koniec!
+
+[podniesienie]
+Odrywamy się od wody! Kwa, kwa, start!
+Podniesiono banderę! I kaczkę przy okazji.
+Z bocianiego gniazda widać całą zatokę ikon.
+Kto steruje?! Proszę trzymać kurs!
+
+[okno]
+To okno dryfuje. Biorę je na hol!
+Zwijać żagle! Ten prostokąt schodzi pod pokład.
+Rusza się jak barka z węglem. Ciągniemy!
+Przeszkoda na torze wodnym. Usuwamy, kwa!
+
+[sen]
+Opuszczam kotwicę i powieki.
+Śpię na jedno oko. Drugie pilnuje portu.
+Dziób pod skrzydło, światła zgasić.
+Cisza na redzie. Kwa… kwaaa…
+
+[pobudka]
+Pobudka, załogo! Kwadrans po kwakaniu!
+Kto szorował pokład, kiedy spałam? Nikt?
+Oko otwarte, drugie oko otwarte. Odpływamy!
+Kwa! Śnił mi się groszek wielki jak boja.
+
+[nuda]
+Flauta. Ani wiatru, ani głaskania.
+Nadaję sygnał: kwa, kwa, kwa. Odbiór?
+Kapitan potrzebuje rozkazu „do zabawy”!
+Ile można patrolować ten sam pasek zadań?
+Kaczka na horyzoncie! Machać, machać!
+
+[smutek]
+W dzienniku pokładowym pusta strona.
+Port zamknięty, nikt nie macha chusteczką.
+Płynę sama i nawet fale jakieś ciche.
+Kwa. Takie malutkie, wieczorne.
+
+[zlosc]
+Bunt na pokładzie! Buntuję się ja!
+Kwa! Kwa! To było po kaczemu bardzo brzydkie słowo.
+Sztorm nadciąga, a oczy ma moje!
+Za takie coś szoruje się u mnie pokład!
+
+[foch]
+Zrywam łączność. Bez odbioru.
+Odpływam na drugi koniec ekranu. Powoli, ale z godnością.
+Woda spływa po mnie, i twoje przeprosiny też.
+Kapitan nie przyjmuje dziś w kajucie.
+
+[domek]
+Kurs na szuwary! Do gniazda, cała naprzód!
+Wracam do portu macierzystego, tego z trzciną i puchem.
+Gniazdo na trawersie. Rzucam cumy!
+Szuwary szumią moje imię. Płynę!

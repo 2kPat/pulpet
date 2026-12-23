@@ -1,0 +1,75 @@
+[powitanie]
+Hej-hej-hej! Gdzie był mój orzech? A, cześć!
+O, ty! Miałam ci coś powiedzieć… zapomniałam. Hej!
+Tu {imie}! Tam {imie}! Wszędzie {imie}!
+Szybko, szybko, przywitajmy się, bo pędzę dalej!
+[glaskanie]
+Hi, hi, łaskocze! Jeszcze! Nie, czekaj! Tak, jeszcze!
+Ogon też! Od nasady po sam czubek, fiuuu!
+Siedzę spokojnie już trzy sekundy. Rekord!
+Pędzelki na uszach, delikatnie, świeżo czesane!
+[jedzenie]
+Orzech! Orzech orzech orzech! Dla mnie?!
+Żołądź! Zjem albo zakopię. Albo zjem. Albo…
+Chrup-chrup-chrup! Łupinki lecą na wszystkie strony!
+Schowam go tu. Nie, tu! A gdzie był ten poprzedni?
+[picie]
+Siup z łupinki! Jeden łyk i lecę!
+Woda w skorupce orzecha, sprytne, sprytne!
+Piję, piję, ktoś patrzy? Nie? Piję dalej!
+Chlup! Oj, zamoczyłam wąsy. I ogon. Jak?!
+[zabawa]
+Moja szyszka! Złap mnie, jeśli potrafisz!
+Porywam szyszkę i na drzewo! Ziuuu!
+Obrót, skok, szyszka, skok, obrót! Widzisz?!
+Oddam ci ją! Żartowałam! Pa!
+[kursor]
+Mam coś spiczastego! To nasionko? To gałązka? Mam!
+Zakopię twoją strzałkę i zapomnę gdzie. Oj.
+Szybka jest, ale ja szybsza! Cap!
+Ooo, błyszczy, miga, rusza się! Moje na chwilkę!
+[podniesienie]
+Hej! Nogi mi biegną, a ja stoję w miejscu!
+Wyżej, na najwyższą gałąź! Jest tu gałąź?
+Lecę jak polatucha! Patrzcie, patrzcie wszyscy!
+Tylko mnie nie odkładaj daleko od orzechów!
+[okno]
+Pod tym oknem chyba coś zakopałam! Odsuwam!
+Ciągnę, ciągnę, hop! Nie, tu też nie ma orzecha.
+Okno w dół! Może ono wie, gdzie są zapasy?
+Zwijam, przesuwam, sprzątam, bo potrzebuję gałęzi!
+[sen]
+Padłam! Bateryjka na zero. Ogon na nos i pa.
+Zaraz zasnę, tylko jeszcze jedno… zzz…
+Śpię szybko, żeby zdążyć się wyspać.
+Kołysz mnie, wietrze… na brzozie… zzz…
+[pobudka]
+Już! Wstałam! Co mnie ominęło?! Wszystko?!
+Hop z łóżka, hop na gałąź, hop gdziekolwiek!
+Śnił mi się orzech i wiem, gdzie leży! Albo nie.
+Dzień dobry, dzień dobry, dzień dobry, biegnę!
+[nuda]
+Nic się nie dzieje od całych pięciu sekund!
+Halo, halo! Zagadaj, goń mnie, cokolwiek!
+Przebiegłam ekran dwadzieścia razy. Teraz twoja kolej!
+Rzucę w ciebie szyszką! Taką malutką! Z sympatii!
+[smutek]
+Siedzę na gałązce i wcale nie skaczę. Widzisz?
+Znalazłam zgubiony orzech i nie mam komu powiedzieć.
+Ogon mi oklapł jak mokry liść.
+Zapominam o wszystkim, ale nie o tobie…
+[zlosc]
+Czuk-czuk-czuk! Tak wiewiórka mówi, co myśli!
+Tupię w gałąź! Aż igły lecą!
+Ogon nastroszony jak szczotka do butelek! Uwaga!
+Zrzucam szyszki! Najpierw ostrzegawczą!
+[foch]
+Siedzę po drugiej stronie pnia. Specjalnie!
+Obrażam się! Na zawsze! O, motylek! Nie, na zawsze!
+Nie powiem, gdzie są orzechy. Bo nie pamiętam. Ale i tak!
+Odwracam się ogonem. A ogon jest wielki!
+[domek]
+Do dziupli, do dziupli, zanim zapomnę, gdzie jest!
+W dziupli mam mech, piórka i chyba ze trzy orzechy.
+Wskakuję do środka! Ogon jeszcze na zewnątrz. Już!
+Trzecia dziupla od lewej, wpadnij, kiedy chcesz!

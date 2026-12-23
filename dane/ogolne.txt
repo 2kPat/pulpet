@@ -1,0 +1,385 @@
+[woda]
+Czas na łyk wody. Mózg już dziękuje.
+Pora na wodę! Kawa się nie liczy, niestety.
+Szklanka wody i wracamy do działania.
+Halo, tu nawadnianie! Kilka łyków i gotowe.
+Kwiatki podlane? To teraz twoja kolej.
+Woda: bez hasła, bez reklam, bez aktualizacji. Polecam!
+Kiedy była ostatnia szklanka wody? Jeśli trzeba się zastanawiać, to za dawno.
+Mała przerwa na wodę. Ja popilnuję ekranu.
+
+[oczy]
+Zasada 20-20-20: przez 20 sekund patrz na coś oddalonego o 6 metrów.
+Oczy proszą o przerwę. Popatrz w dal i policz do dwudziestu.
+Wyjrzyj przez okno na 20 sekund. Ja popilnuję kursora.
+Mrugnij parę razy i popatrz daleko. Monitor nie ucieknie.
+Znajdź najdalszy punkt w pokoju i patrz na niego 20 sekund. Start!
+Dość pikseli na chwilę. Co słychać za oknem?
+Daj oczom 20 sekund wolnego. Urlop krótki, ale zasłużony.
+
+[ruch]
+Wstań i porządnie się przeciągnij. Od razu lepiej!
+Krzesło musi odpocząć. Wstań na chwilę, zrób mu przysługę.
+Dwie minuty ruchu! Spacer do lodówki też się liczy.
+Ramiona w tył, głowa do góry i kilka kroków po pokoju.
+Kręgosłup zgłasza uwagi. Najlepiej wysłuchać go na stojąco.
+Rozprostuj nogi, zanim zapomną, do czego służą.
+Pięć przysiadów? Albo trzy. Albo chociaż wstań.
+Czas na wycieczkę! Choćby dookoła biurka.
+
+[minutnik]
+Dzyń, dzyń! Czas minął.
+Minutnik skończył odliczanie. Melduję wykonanie zadania!
+Trzy, dwa, jeden, zero. Koniec!
+Gotowe! Jeśli to makaron, to biegiem do kuchni.
+Halo, halo! Minutnik doszedł do zera.
+Czas się skończył. To nie moja wina, tak pokazuje zegar.
+Dryń! Odliczone co do sekundy.
+
+[przypomnienie]
+Pamiętasz? Bo ja pamiętam:
+Puk, puk! Przypomnienie:
+Obiecane przypomnienie:
+Ważna wiadomość od ciebie dla ciebie:
+Karteczka z napisem „nie zapomnij”:
+To właśnie ten moment:
+Melduję, że już pora:
+Pilnuję i przypominam:
+
+[dysk]
+Na dysku zostało {ile}. Czas na małe porządki?
+Ciasno tu! Wolne miejsce na dysku: {ile}.
+Dysk pęka w szwach. Zostało {ile}.
+Wolne miejsce: {ile}. Może by tak opróżnić kosz?
+Potykam się o pliki! Na dysku zostało już tylko {ile}.
+Zostało {ile} na dysku. Folder „Pobrane” udaje, że to nie on.
+
+[bateria]
+Bateria: {ile}. Gdzie jest ładowarka?
+Zostało {ile} baterii. Poproszę kabelek!
+W baterii już tylko {ile}. Komputer robi się głodny.
+Słabniemy! Bateria: {ile}.
+Podłącz ładowarkę, zanim zrobi się ciemno. Zostało {ile}.
+Prąd nam ucieka! W baterii jest jeszcze {ile}.
+
+[ram]
+Pamięć prawie pełna: {ile}. Może coś zamkniemy?
+Komputer się poci. Zajęta pamięć: {ile}.
+Zajęta pamięć: {ile}. Wszystkie te karty w przeglądarce są potrzebne?
+Pamięć: {ile}. Jeszcze jedna karta i komputer zapomni, jak się nazywa.
+Tłok w pamięci! Zajęte: {ile}. Zamknij coś, proszę.
+Komputer łapie zadyszkę. Pamięć zajęta: {ile}.
+
+[noc]
+Jest późno. Jutro też będzie dzień, i to jaśniejszy.
+Ziewam już trzeci raz. To chyba znak.
+Pora spać. Internet będzie tu też rano.
+Zapisz, zamknij, poduszka. W tej kolejności.
+Księżyc już na zmianie. Nasza dawno się skończyła.
+O tej porze nawet kursor chodzi wolniej.
+„Jeszcze pięć minut” słyszę od godziny. Do łóżka!
+Najlepsza aktualizacja to osiem godzin snu.
+
+[swieta]
+Wesołych Świąt! Niech barszcz będzie gorący, a prezenty trafione.
+Zdrowych, spokojnych Świąt! I pierogów bez limitu.
+Ubieramy choinkę? Biorę na siebie dolne gałązki.
+Pachnie piernikiem. Idę sprawdzić, czy na pewno.
+W Wigilię zwierzęta mówią ludzkim głosem. Ja ćwiczę cały rok.
+Do pierwszej gwiazdki nie podjadamy. No dobrze, jeden pierniczek.
+Lampki już się zaplątały. Czyli święta naprawdę idą!
+Pod choinką jest jeszcze miejsce. Pasuję tam idealnie.
+Kto był grzeczny, ręka w górę! Ja też się zgłaszam.
+
+[snieg]
+Płatek wylądował mi na języku! Smakuje jak zima.
+Śnieg! Pierwszy raz w tym roku! No, pierwszy raz od pięciu minut.
+Płatek śniegu ma zwykle sześć ramion. Liczę je językiem.
+Tarzam się, bo mogę!
+Brrr! Ale jeszcze pięć minut!
+Śnieg za kołnierzem to najgorszy rodzaj niespodzianki.
+Ktoś rozsypał cukier puder na całym ekranie!
+Świeży śnieg wygląda biało, bo jego kryształki rozpraszają całe światło naraz.
+Zimno w łapki, ciepło w serduszku.
+
+[balwan]
+Gotowy! Nazywa się Zenon i nie lubi kaloryferów.
+Bałwan stoi! Tylko niech nikt mu nie zjada nosa.
+Trzy kule, jedna marchewka i mamy nowego sąsiada.
+Poprzedni miał krzywą głowę. Ten ma krzywą z charakterem.
+Bałwan mówi, że pilnuje domku. Mówi bardzo cicho.
+Proszę go nie przytulać. On się od tego rozpływa.
+Szalik pożyczony, kapelusz pożyczony, uśmiech własny.
+Rozebrać i ulepić od nowa? Zawsze!
+
+[sniezka]
+Śnieżka w kursor! Dziesięć punktów!
+Celny rzut! No, prawie.
+Bitwa na śnieżki! Kursor kontra ja!
+Pudło? To był strzał ostrzegawczy.
+Teraz twoja kolej, rzucaj!
+Prosto w strzałkę!
+Chłodne powitanie, wiem.
+Uwaga, leci zimne!
+
+[oberwanie]
+Pac! Prosto w nos!
+Mam śnieg nawet w uszach!
+Dobra, to było celne.
+Kicham śniegiem! A psik!
+Jeszcze raz! Jeszcze raz!
+Oddam ci to przy najbliższej okazji.
+
+[balwan_zburzony1]
+Oj. A przed chwilą jeszcze stał…
+Zenon?! Zenon, powiedz coś!
+Trzy kule poszły w trzy strony. To się zdarza. Chyba.
+Rozsypał się! To pewnie ten wiatr. Prawda?
+Hm, bałwan w wersji płaskiej. Wolę tę wypukłą.
+Smutno trochę. Ale śniegu dużo, więc lepię od nowa.
+Miał takie ładne guziki… Nic to, zaraz będzie następny.
+Marchewka cała! Czyli da się go uratować.
+Bałwan usiadł i się rozsypał. Pomogę mu wstać.
+Bęc! No dobrze, każdy bałwan ma czasem gorszy dzień.
+Żegnaj, bałwanie. Witaj, bałwanie numer dwa!
+
+[balwan_zburzony2]
+Znowu?! Szalik nawet nie zdążył się ułożyć!
+Raz to przypadek. Dwa razy to już hobby.
+Ej! Ja tu lepię, a nie prowadzę kręgielnię!
+Widzę ten kursor. I widzę, że udaje niewiniątko.
+Czy bałwan komuś coś zrobił? On tylko stał!
+Dobrze. Lepię jeszcze raz. Ale lepię z groźną miną.
+Ta marchewka wbita w śnieg patrzy na mnie z wyrzutem.
+Moja cierpliwość też jest ze śniegu. I właśnie topnieje.
+Halo! Tabliczka „nie dotykać” wisi w mojej głowie!
+Uff. Wdech, wydech, kulka, kulka, kulka…
+Zapisuję to w zeszycie. Na stronie „Bałwany, krzywdy”.
+
+[balwan_zburzony3]
+DOŚĆ! Zenon miał plany na jutro!
+Trzeci bałwan! TRZECI! Kto tu rządzi zimą?!
+Aż mi para leci uszami! Zaraz stopię cały śnieg!
+Ogłaszam alarm śnieżny! Kursor na dywanik!
+Grrr! Od tej chwili garnek i marchewka są pod ochroną!
+Tupię! Widać, jak tupię? To jest bardzo zły tupot!
+To już nie bałwan, to serial! I nie podoba mi się ten odcinek!
+Jestem kulą gniewu! Małą, puchatą, ale kulą!
+Ulepię go z betonu! Tylko niech ktoś mi powie, gdzie jest beton!
+Wrrr! Nawet nos mi się marszczy ze złości!
+Napiszę skargę do Świętego Mikołaja! Z załącznikiem!
+
+[balwan_obraza]
+Koniec. Budowa zamknięta do odwołania.
+Dziś już nie lepię. Bałwan prosił o urlop.
+Marchewka idzie do zupy. Tak się to kończy.
+Oddaję szalik i kapelusz. Radźcie sobie beze mnie.
+Zwijam plac budowy. Do widzenia kulom, do widzenia guzikom.
+Zenon przeprowadził się na biegun. Tam nie ma kursorów.
+Dziś nie ma lepienia. Za to moje plecy widać doskonale.
+Odkładam łopatkę. Demonstracyjnie. I bardzo powoli.
+Może jutro. Jeśli śnieg ładnie przeprosi. I nie tylko śnieg.
+Ekipa lepiąca zeszła z budowy. Ekipa, czyli ja.
+Teraz to ja jestem jak bałwan: zimno patrzę i się nie odzywam.
+
+[balwan_gracza]
+Czy to bałwan?! Dla mnie?! Prawdziwy?!
+O rety! Najpiękniejszy bałwan na całym pulpicie!
+Proszę państwa, oto mistrzostwo świata w lepieniu!
+Jaki okrągły! Tam, gdzie trzeba, i nawet trochę dalej!
+Zostaję jego najlepszym przyjacielem. Już mu to mówię!
+Ma guziki! Ma nos! Ma wszystko, co trzeba do szczęścia!
+Taki talent marnuje się przy tabelkach!
+Mój bałwan już pyta, czy może zostać jego sąsiadem.
+Patrzę i patrzę. Aż mi ciepło na sercu. Oby jemu nie!
+Trzeba mu dać imię! Głosuję na Mroziława.
+Poproszę o autograf na śniegu!
+
+[wielka_kula]
+Ale kula! Ma chyba własną pogodę!
+Czy ona jeszcze rośnie? Czy to ja maleję?
+To już nie śnieżka. To planeta!
+Ojej. Tę kulę widać pewnie z kosmosu.
+Stoję obok i czuję się jak okruszek.
+Tylko jej nie puszczaj z górki! Proszę, proszę!
+Kula stulecia! Zimo, patrz i się ucz!
+Z tego wyjdzie bałwan na trzy piętra. Z windą.
+Zabrała cały śnieg i nawet nie podziękowała!
+Ona ma już własny cień. I cień też jest wielki!
+Szacunek! Taką kulę mierzy się w parapetach.
+
+[odsniezanie]
+Uwaga na dole! Zrzucam zaspę!
+Pac! Okno odśnieżone. Należy się herbatka.
+Hop, i nie ma śniegu. No, jest. Ale niżej.
+Okno pod taką czapą nic nie widzi. Już pomagam!
+Służby odśnieżania pulpitu, dzień dobry!
+Zgarniam, zgarniam… O, coś tu było napisane!
+Śnieg w dół, okno w górę. Porządek być musi.
+Ten nawis aż prosił o małe pac.
+Zima mnie nie zaskoczyła. To ja zaskakuję zimę!
+Ups. Cały śnieg spadł na pasek zadań.
+Chodnik odśnieżony, mogą spacerować kursory!
+
+[prezent]
+Mam coś dla ciebie! Nie potrząsaj. No dobrze, raz.
+Proszę! Pakowanie trwało dłużej niż szukanie.
+Niespodzianka! Kokarda trochę zjedzona, ale z miłością.
+Dzyń, dzyń! Kurier pulpitowy z przesyłką!
+To dla ciebie. Otwórz, bo zaraz pęknę z ciekawości!
+Nie powiem, co jest w środku. Zaczyna się na „nie powiem”.
+Prezent! Bez okazji. Albo z okazji, że jesteś.
+Znalezione, zapakowane, przyniesione. Reszta należy do ciebie.
+Kryjówka była tak dobra, że szukam tego prezentu od wtorku.
+Kliknij kokardę! Kliknij! Ja nie patrzę. Patrzę!
+Pudełko małe, ale radości wejdzie do środka sporo.
+
+[prezent_otwarty]
+Podoba się? Podoba? Powiedz, że się podoba!
+Ta-dam! Papier biorę ja, będzie na legowisko.
+Trafione? Bo paragonu nie mam. Mam tylko dobre serce.
+O, to jest to! Podpowiedziała mi lista życzeń. I przeczucie.
+Hurra! Teraz jest twoje. Chociaż możemy się dzielić.
+Najlepsza część? Twoja mina! Druga najlepsza: pudełko.
+A teraz siadam w pudełku. To też część prezentu.
+Uff, udało się dotrzymać tajemnicy przez całą minutę!
+Widzisz? Wstążka gratis!
+Dawać prezenty jest jeszcze fajniej, niż je zjadać!
+Zapamiętaj ten moment. Ja zapamiętam szelest papieru.
+
+[choinka]
+Bombka wisiała krzywo. Teraz wisi krzywo, ale z pomysłem.
+Odrobinę w lewo… Idealnie! Choinka jak z pocztówki.
+Sprawdzam, czy lampki działają. Działają! Sprawdzam jeszcze raz.
+Odbijam się w bombce. Jaki śliczny pyszczek w niej mieszka!
+Ta bombka to nie piłka. Powtarzam sobie: to nie piłka.
+Choinka pachnie lasem. I trochę moim domkiem.
+Gwiazda na czubku świeci, bo codziennie na nią patrzę.
+Kliknij choinkę, a lampki zaświecą inaczej. Magia!
+
+[chowany_start]
+Bawimy się w chowanego! Zamknij oczy i licz do dziesięciu!
+Raz, dwa, trzy, teraz kryję się ja! Szukaj za oknami.
+Znikam! Kto pierwszy mnie znajdzie, ten głaszcze.
+Nie podglądaj! Przez palce też się liczy!
+Uwaga, za chwilę zniknę jak ukryty folder!
+Mam taką kryjówkę, że nawet ja się w niej gubię.
+Ty szukasz, ja się chowam. Pulpit jest wielki. Powodzenia!
+Licz powoli! Muszę jeszcze schować brzuszek i chichot.
+Pobiegnę cichutko. Tup, tup… Tego nie było słychać!
+Gra w chowanego! Zasada jest jedna: szukać do skutku.
+
+[chowany_szuka]
+Hi, hi! Zimno, zimno…
+Nie ma mnie tu! Tam też mnie nie ma!
+Ja tylko tak szeptem: to nie to okno.
+Ciii, udaję ikonę.
+Czy to twój kursor? Przeszedł tuż obok!
+Cieplej! Albo zimniej. Zależy, w którą stronę idziesz.
+Podpowiedź: siedzę za czymś prostokątnym.
+Wstrzymuję oddech. Szukaj szybciej, proszę!
+Coś wystaje? Nie, nie. To taka ozdoba.
+Nudzi mi się w tej kryjówce. Podpowiedzieć?
+Ktoś tu zachichotał. Na pewno nie ja. Hi, hi!
+
+[chowany_znaleziony]
+Ojej, masz mnie! To przez ten chichot.
+Znalezione! A było tak pięknie i ciasno.
+Brawo! Nic się przed tobą nie ukryje!
+No nie! A miała to być kryjówka na lata!
+Zdradził mnie brzuszek. Zawsze wystaje.
+Tak szybko? Chcę rewanż! Teraz schowam się lepiej!
+Hurra, ktoś mnie szukał! To najmilsza część zabawy.
+A kuku! Chwila, to miała być twoja kwestia!
+Raz, dwa, trzy, wygrywasz ty!
+Jest nagroda dla znalazcy: ja!
+Dobra, przyznaję. Za tym oknem trochę mnie widać.
+
+[chowany_wygral]
+Minęła cała wieczność! No, prawie minuta. Wygrywam!
+Nikt mnie nie znalazł! Mistrzostwo świata w chowanym!
+Dobra, wychodzę. W tej kryjówce nie ma przekąsek.
+Tu byłem! Cały czas! Nic a nic nie było widać!
+Ta-dam! Oto najlepsza kryjówka w historii pulpitu.
+Jestem, jestem! Już można przestać się martwić.
+Wychodzę z podniesioną głową. I z kurzem na nosie.
+Poddajemy się? To ja łaskawie wychodzę.
+
+[kubki_start]
+Trzy kubki, jeden smakołyk. Patrz uważnie, łapki są szybkie!
+Szuru-buru! Gdzie jest smakołyk?
+Smakołyk tu, smakołyk tam… I już nie wiadomo gdzie!
+Mieszam! Nie mrugaj, bo wszystko przegapisz.
+Panie i panowie, wielki pokaz kubkowej magii!
+Kto zgadnie, ten ma oko jak lornetka.
+Kubek, kubek, kubek. W jednym czeka mój podwieczorek.
+Tylko spokojnie. Smakołyk też się denerwuje.
+Kręcę, kręcę… Aż mi się w głowie zakręciło. Zgaduj!
+Bez podglądania pod spód! Klikamy tylko raz.
+Uwaga, startuje turniej o Złoty Kubek!
+
+[kubki_dobrze]
+Jest! Smakołyk znaleziony! Jak to się stało?!
+Brawo! Chyba muszę mieszać szybciej.
+Tak! Prosto w kubek!
+Niesamowite! Oko sokoła i palec chirurga!
+Trafione! Mój brzuszek macha i gratuluje.
+Punkt dla ciebie. A dla mnie nauczka.
+Hurra! Następnym razem założę kubkom czapki.
+Przejrzeć taką magię? Szacunek!
+Zgadza się! Smakołyk nawet nie próbował uciekać.
+Dobrze! Podejrzewam szósty zmysł.
+Mistrzowski wybór! Grają fanfary: tu-ru-ru!
+
+[kubki_zle]
+Pusto! Smakołyk śmieje się w kubku obok.
+Oj, nie tym razem. Ale było blisko! O kubek, góra dwa.
+Pudło! Łapki szybsze niż oko, hi, hi.
+W tym kubku mieszka tylko powietrze. Też miłe.
+Nie tu! Spokojnie, mnie też się czasem myli.
+Smakołyk wygrywa tę rundę. Jest z siebie okropnie dumny.
+A kuku, pusty kubek! Jeszcze raz?
+Niestety! Ale mina była świetna.
+Smakołyk przesyła pozdrowienia z sąsiedztwa.
+Nic nie szkodzi. Smakołyk też czasem nie wie, gdzie jest.
+Zmyłka! Uczę się od najlepszych: od pilota do telewizora.
+
+[przyjazn]
+Wiesz co? Lubię cię coraz bardziej. Sprawdzone!
+Nasza przyjaźń właśnie urosła. Aż się nie mieści w oknie!
+Kolejny poziom przyjaźni! Nagrodą jest więcej mnie.
+Mam teraz dwa ulubione miejsca: domek i obok ciebie.
+Od dziś dzielę się z tobą jedzeniem. No, okruszkami.
+Zapisuję cię w sercu. Na dysku mogłoby się skasować.
+Coraz lepiej się znamy. Wiem już, kiedy stukasz ze złości!
+Jesteśmy zgraną drużyną: ty klikasz, ja kibicuję.
+Pół serduszka było twoje. Teraz masz całe.
+Kiedy ruszasz kursorem, od razu mi weselej.
+Nasza przyjaźń nie potrzebuje ładowarki!
+Przybij łapkę! Awans na najlepszego człowieka.
+
+[aktualizacja]
+Mam nową wersję! Czuję się o numerek mądrzej.
+Aktualizacja gotowa. Nic nie bolało, dziękuję!
+Coś się we mnie zmieniło. Sprawdź, czy to nie uszy!
+Wersja nowa, serduszko to samo!
+Przybyło mi parę nowych sztuczek. Szukaj!
+Świeżo po aktualizacji. Jeszcze pachnę nowością.
+Zero restartów, zero pasków do 99%. Tak to się robi!
+Remont skończony! W środku trochę więcej radości.
+Nowości na pokładzie! Połowę znam, drugą odkryjemy razem.
+Zaktualizowane! Stare żarty zostały, bez obaw.
+Dzyń! Wgrało się coś nowego. Oby więcej przysmaków.
+
+[nowy_rok]
+Szczęśliwego Nowego Roku! Niech wszystko zapisuje się samo.
+Nowy rok, nowe przysmaki! To moje postanowienie.
+Życzę samych dobrych wiadomości i pełnej miski!
+Trzy, dwa, jeden… hop! Mamy to!
+Moje fajerwerki są ciche. Uszy mi dziękują.
+Niech nowy rok będzie miękki, ciepły i bez aktualizacji w złej chwili.
+W tym roku łapię kursor tylko w dni parzyste. I nieparzyste.
+Wszystkiego dobrego! Będzie dużo zabawy, już ja o to zadbam.
+Nowy rok zaczynamy od przeciągnięcia się. Najpierw łapki!
+Życzę ci tyle spokoju, ile ja mam podczas drzemki.
+Postanowienie noworoczne: więcej głaskania. Trzeba nad tym popracować razem.

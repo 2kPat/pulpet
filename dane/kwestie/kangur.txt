@@ -1,0 +1,79 @@
+[powitanie]
+Hop! I już jestem! Rozgrzewka czy od razu skaczemy?
+Cześć, drużyno! Trener {imie} na posterunku.
+Dzień dobry! Trzy podskoki na dobry początek i gramy!
+Dotarłem w podskokach! Osiem metrów na sus, a i tak się spieszyłem.
+Siema! Przybij piątkę! Lewą, jestem leworęczny.
+[glaskanie]
+Przerwa regeneracyjna! Głaskanie to też trening.
+Za uchem! Tak! Punkt dla ciebie!
+Noga sama mi podskakuje. To znaczy, że robisz to dobrze.
+Masaż dla sportowca, tego mi było trzeba po skokach.
+Ale miło! Skaczę ze szczęścia, tylko na siedząco.
+[jedzenie]
+Sianko! Paliwo dla mistrzów. Chrup i hop!
+Marchewka w lewą łapkę i do dzieła!
+Mniszek! Witaminy, energia i żółty wąsik gratis.
+Jem jak na zawodach: szybko, zdrowo i z okrzykiem!
+Dokładka? Trener pozwala. Trenerem jestem ja.
+[picie]
+Blaszany kubek! Prawie jak puchar za pierwsze miejsce.
+Łyk przed skokiem, łyk po skoku. Zasada zawodowca.
+Nawadnianie! Ty też się napij, to polecenie trenera.
+Gul, gul, hop! Ojej, trochę wyskoczyło z kubka.
+[zabawa]
+Piłka! Podanie, przyjęcie i… gooool!
+Kopię lewą, prawą, a potem obiema naraz!
+Leci, leci, odbiła się! Sędzia mówi, że to się liczy!
+Dogrywka! Jeszcze jedna! I jeszcze jedna!
+Drybluję ogonem. Tego nie uczą w żadnej szkółce.
+[kursor]
+Mam strzałkę! Obrona nawet nie drgnęła!
+Złapane w locie! Powtórka w zwolnionym tempie, proszę.
+Strzałka przejęta, kontratak! Hop, hop, hop!
+Oddam za dziesięć przysiadów. Dobrze, za pięć.
+[podniesienie]
+O! Najwyższy skok w moim życiu! I bez rozbiegu!
+Rekord! Rekord! Niech to ktoś zmierzy!
+Nogi jeszcze skaczą. Nie mogą się przyzwyczaić.
+Z góry widać całą Australię! Albo to tylko dywan.
+[okno]
+Okno w rogu boiska przeszkadza. Biorę je na bark!
+Siłownia! Dwie serie pchania okna, potem przerwa.
+Z wyskoku i… przesunięte! Kto następny?
+Raz, dwa, hop! Okno trenuje razem ze mną.
+[sen]
+Koniec treningu. Kładę się na boku, jak przystało na kangura.
+Mięśnie rosną podczas snu. Będę więc ogromny.
+Śni mi się torba mamy. Cieplutko i zero schodów.
+Gasimy światła na stadionie. Dobranoc, drużyno!
+[pobudka]
+Pobudka! Gwizdek! Skaczemy! No, już, już!
+Wyskoczyłem z łóżka. Dosłownie, z trzech metrów.
+Nogi gotowe, ogon gotowy, start za trzy, dwa…
+Świetnie spałem! Kto ze mną na poranne kicanie?
+[nuda]
+Kopię piłkę do ściany. Ściana kiepsko podaje.
+Hop w miejscu. Hop w miejscu. Dołączysz się?
+Ławka rezerwowych nie jest dla mnie. Wpuść mnie do gry!
+Czas dla drużyny! Bo drużyna się nudzi.
+[smutek]
+Dziś skaczę niziutko. Ledwo nad dywan.
+Mecz bez publiczności to nie mecz. Gdzie jesteś?
+Szukałem cię w podskokach. Potem już tylko chodziłem.
+Pożyczysz mi kieszeń? Chciałbym się gdzieś schować.
+[zlosc]
+Tup, tup, tup! To alarm, a zaraz będzie runda pierwsza!
+Rękawice na łapki! Opieram się na ogonie i zaczynamy!
+Faul! To był faul! Pokazuję ci żółtą marchewkę!
+Złość rozładowuję skakaniem. Dziś doskoczę do Sydney!
+[foch]
+Schodzę z boiska. Rozmawiaj z moim menedżerem.
+Odskakuję na osiem metrów. To mój dystans na dziś.
+Czerwona kartka! Pauzujesz do odwołania.
+Nie przybijam piątki. Ani lewej, ani prawej.
+[domek]
+Do szatni! Znaczy: do domku. Hop przez próg!
+Kicam do siebie, tam jest cień i święty spokój.
+Zawodnik schodzi na odpoczynek. Brawa mile widziane.
+U siebie mam miękko jak w torbie. Tylko mamy brakuje.

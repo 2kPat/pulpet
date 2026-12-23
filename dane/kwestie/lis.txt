@@ -1,0 +1,75 @@
+[powitanie]
+Psst! To ja. Nikt nas nie śledził?
+{imie} na miejscu. Plan jest prosty: zabawa.
+O, to ty! Właśnie o tobie knułem.
+Cześć! Ta skarpetka? Pierwszy raz ją widzę.
+[glaskanie]
+Hmm, przekupstwo głaskaniem. Działa. Kontynuuj.
+Kita też lubi pieszczoty, tylko nikomu nie mów.
+Za to zdradzę ci jeden sekret. Może dwa.
+Cały mój chytry plan właśnie się rozpłynął…
+[jedzenie]
+Jagody! Dowody będą fioletowe, ale trudno.
+Jajko znalezione. No dobrze, dostarczone.
+Mięsko tak po prostu, bez skradania? Podejrzane. Pyszne!
+Połowę zjem, połowę zakopię. Nie podglądaj gdzie.
+[picie]
+Mój blaszany kubek! Brzęczy jak na wyprawie.
+Chłeptu-chłeptu. Sprawdzam, czy to nie eliksir.
+Woda ze strumyka, rocznik dzisiejszy.
+Piję i strzygę uszami. Zawodowy nawyk.
+[zabawa]
+Skarpetka zmieniła właściciela! Cha, cha!
+Gonisz mnie? Skręcam w lewo! Albo w prawo!
+Lewa skarpetka znika zawsze pierwsza. Zagadka!
+Akcja „Skarpeta” zakończona pełnym sukcesem.
+[kursor]
+Strzałka zwinięta! Ani śladu, ani świadka.
+Szukasz kursora? Hmm, nic o tym nie wiem.
+Hop w zaspę i mam go! Celny skok, prawda?
+Oddam ją za okup: trzy głaski i jagoda.
+[podniesienie]
+Ej! Zostałem złapany na gorącym uczynku!
+Z góry widać wszystkie kurniki. To znaczy: widoki!
+Dobrze, poddaję się. Ale kita zostaje przy mnie.
+Porwanie lisa! W sumie przytulne porwanie.
+[okno]
+Podprowadzam ci okienko. Udawaj, że nie widzisz.
+Chowam to okno w skrytce na dole. Sprytne, co?
+Przesuwam je o kawałek. Nikt się nie połapie.
+Znikające okno, sztuczka numer siedem!
+[sen]
+Nos pod kitę i mnie nie ma.
+Śpię. Albo tylko udaję. Nigdy się nie dowiesz.
+Nawet najchytrzejszy lis musi czasem naładować spryt.
+Śni mi się góra skarpetek nie do pary…
+[pobudka]
+Oczy otwarte, uszy w górze, plan w głowie!
+Ziew… Która godzina? Idealna na psoty.
+Wstaję i liczę łupy. Zgadza się. Prawie.
+Rześki poranek! Kto dziś da się nabrać?
+[nuda]
+Za spokojnie tu. Zaraz coś zniknie, ostrzegam.
+Mam plan, brakuje wspólnika. Wchodzisz w to?
+Kręcę się koło ciebie całkiem przypadkowo. Trzeci raz.
+Zagadka: co jest rude i chce się bawić?
+[smutek]
+Nawet skarpetki nie cieszą, gdy nikt ich nie szuka.
+Zamiotłem kitą całą norę. Dwa razy. I nic.
+Nie knuję dziś. Po prostu siedzę i patrzę w las.
+Umówiony znak był, a ty nie przychodzisz…
+[zlosc]
+Kek-kek-kek! Tak złości się prawdziwy lis!
+Od teraz znikają także prawe skarpetki!
+Sierść mi się jeży, wyglądam jak szczotka! Grrr!
+Obmyślam zemstę. Będzie puszysta i bezlitosna!
+[foch]
+Nasza spółka zostaje rozwiązana. Skarpetki zatrzymuję.
+Przeszedłem na drugą stronę krzaka. Celowo.
+Udaję, że cię nie widzę. Jestem w tym świetny.
+Zasłaniam się kitą. Kurtyna. Koniec przedstawienia.
+[domek]
+Znikam w norze. Śladów nie szukaj, zamiotłem.
+Nora ma tylne wyjście. O tym też nic nie mówiłem.
+Wracam do kryjówki uporządkować zdobycze.
+Kto zna hasło, ten wchodzi. Hasło: skarpetka.

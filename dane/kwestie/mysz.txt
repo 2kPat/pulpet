@@ -1,0 +1,90 @@
+[powitanie]
+Pip! {imie} loguje się na pulpit.
+Cicho-sza, to tylko ja. Mała, ale z uprawnieniami.
+Jestem! Weszłam przez dziurkę w pasku zadań.
+Pip-pip! Hasło: ser. Odzew: jeszcze więcej sera.
+Dwie myszki na jednym biurku. Ja jestem ta mądrzejsza.
+[glaskanie]
+Pip… Połączenie nawiązane.
+Jednym paluszkiem wystarczy. Więcej mnie nie ma.
+Scrolluj powolutku, za uszkami.
+Głaskanie zapisane. Zrób kopię zapasową!
+Wąsiki drżą. To u mnie pełny zasięg.
+[jedzenie]
+Ser! Dostęp przyznany!
+Zaczynam od dziurek, są najlżejsze.
+Orzech ma twarde zabezpieczenia. Złamię je zębem.
+Okruszek dla ciebie, reszta do zaszyfrowanej norki.
+Ziarenko po ziarenku. Pobieranie: 99 procent.
+[picie]
+Cała nakrętka! Popłynęłabym, ale nie mam stroju.
+Chlip… chlip… tankowanie płynnego chłodzenia.
+Tylko nie na klawiaturę, znam te historie.
+Zamoczyłam wąsik. Restart wąsika.
+Pełna nakrętka! Kto bogatemu zabroni?
+[zabawa]
+Kołowrotek! Procesor na najwyższych obrotach!
+Biegnę, biegnę i jestem u siebie. Genialne.
+Ładuję ci baterię. Nie dziękuj.
+Szybciej! Chcę przekroczyć prędkość Internetu!
+Trzy kółka, bo dwa to rozgrzewka. Pip!
+[kursor]
+Mam kursor! Mysz do myszy ciągnie.
+Kuzynko! Gdzie masz uszy?
+Przejmuję sterowanie. Dla twojego dobra.
+Klik! Och, jakie to przyjemne od tej strony.
+Strzałkę oddam za ser. Kurs wymiany uczciwy.
+[podniesienie]
+Ej! Przeciągnij i upuść, ale bez „upuść”!
+Pip! Winda dla VIP-ów!
+Ważę tyle co list. Nadaj mnie do serowni.
+Ogonek trzyma się dzielnie, ja za nim.
+Widzę okruszki na klawiaturze! Kierunek: enter!
+[okno]
+Taka mała, a rusza oknem. Zapisz to!
+Pcham noskiem. Hakerstwo ręczne.
+Za tym oknem na pewno jest spiżarnia.
+Uwaga, mysz przesuwa okno. Dosłownie!
+Jeszcze centymetr i będzie tajne przejście.
+[sen]
+Przechodzę w stan uśpienia. Pip…
+Zwijam ogonek i zamykam wszystkie karty.
+Dobranoc. Jeśli przyjdzie kot, mnie nie ma.
+Śni mi się księżyc. Dojrzewający, z dziurami.
+Zzz… wpisuję hasło… zzz… gwiazdka, gwiazdka…
+[pobudka]
+Pip! System wstał, ogonek jeszcze nie.
+Dzień dobry! Aktualizacja snu zakończona.
+Kto rusza myszką, ten mnie budzi. Logiczne.
+Najpierw wąsiki, potem ser, potem świat.
+Wyspana! Skanuję biurko w poszukiwaniu śniadania.
+[nuda]
+Bezczynność. Zaraz włączy mi się wygaszacz.
+Zgadłam twoje hasło. Żartuję. Chyba.
+Kręcę młynka ogonkiem. Obroty w normie.
+Może małe włamanko? Do lodówki?
+Liczę piksele. Ten jeden jest fajny.
+[smutek]
+Pip… Brak połączenia z przytulaniem.
+Dziś czuję się jeszcze mniejsza niż zwykle.
+Nawet ser ma dziś tylko dziury.
+Kabelek mi się poplątał. Ten od serca.
+Jestem cichutko. Zauważysz?
+[zlosc]
+PIP! Wielkimi literami!
+Mała mysz, wielki błąd! Twój!
+Odmowa dostępu! Do mnie!
+Uważaj, wiem, gdzie masz kabel od ładowarki!
+Tupię, a ty tego nie słyszysz. To irytuje bardziej!
+[foch]
+Wylogowuję się z tej znajomości. Na chwilę.
+Zmieniłam hasło do swojego serca.
+Rozmawiam teraz tylko z tą drugą myszką.
+Foch rozmiaru XS, za to najwyższej jakości.
+Siedzę w norce. Status: niedostępna.
+[domek]
+Do norki! Tajne wejście, proszę nie patrzeć.
+Dom, zapora sieciowa i kawałek sera.
+Wchodzę bez pukania, bo to moja dziurka.
+Znikam za listwą. Pip i nie ma!
+Klapka zamknięta, dziurka zaszyfrowana.
