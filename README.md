@@ -1,0 +1,82 @@
+# Zwierzak na pulpicie
+
+Mały zwierzak, który mieszka na ekranie komputera z Windows. Chodzi po pulpicie i oknach, bawi się, śpi w domku, mówi ciekawostki i żarty po polsku, a zimą lepi bałwana. Można go głaskać, karmić, ubierać i rzucać mu śnieżki.
+
+![49 zwierzaków w jednym stylu](zrzuty/zwierzaki.png)
+
+- **49 gatunków i 215 odmian:** od pieska (także pudla) i kota po aksolotla, pandę czerwoną i jednorożca. Każdy ma własny domek, ulubione jedzenie, picie, zabawki, sztuczkę, odruch i charakter.
+- **Zabawy:** chowany, trzy kubki, prezenty, piłka, laser, śnieżki, lepienie bałwana i walka o kursor.
+- **Ubranka:** 27 rzeczy w kilku kolorach, a gotowy strój zapiszesz jako naklejkę PNG.
+- **Pomoc:** minutnik, przypomnienia o wodzie, oczach i ruchu, stan komputera.
+- **Spokój:** jedna opcja wycisza wszystko, a przy grze na pełnym ekranie zwierzak sam się chowa.
+
+![Ubranka](zrzuty/ubranka.png)
+
+![Okno wyboru zwierzaka](zrzuty/okno.png)
+
+## Jak uruchomić
+
+1. Pobierz **Zwierzak.exe** z [najnowszego wydania](../../releases/latest).
+2. Przenieś plik do własnego folderu, np. `Dokumenty\Zwierzak`. Obok programu powstanie folder `Zwierzak-dane` z ustawieniami.
+3. Otwórz plik dwuklikiem. Zwierzak wyjdzie na ekran, a obok otworzy się okno z wyborem gatunku, ubranek i zachowania.
+
+Prawy przycisk myszy na zwierzaku pokazuje, co umie. Nie trzeba niczego instalować ani mieć uprawnień administratora. Program powstaje i jest sprawdzany na Windows 11 (64-bit).
+
+### „System Windows ochronił ten komputer”
+
+Program nie ma płatnego podpisu cyfrowego, więc Windows (SmartScreen) może przy pierwszym uruchomieniu pokazać niebieskie okno z ostrzeżeniem. To ostrzeżenie znaczy tyle, że Windows nie zna autora pliku. Samo nie rozstrzyga, czy plik jest bezpieczny.
+
+Jeśli plik pochodzi z tej strony i masz zaufanie do osoby, która go poleciła: **Więcej informacji → Uruchom mimo to**. Jeśli przyszedł inną drogą, lepiej pobrać go stąd.
+
+Można też sprawdzić, czy plik jest dokładnie tym z wydania. W PowerShellu:
+
+```powershell
+Get-FileHash .\Zwierzak.exe
+```
+
+Wynik powinien być taki sam jak w pliku `Zwierzak.exe.sha256` przy wydaniu (wielkość liter nie ma znaczenia).
+
+Gdy w Windows działa Inteligentna kontrola aplikacji (Smart App Control), może zablokować program bez możliwości obejścia. Nie warto jej wyłączać dla zwierzaka.
+
+## Co program robi na komputerze
+
+- Dla zabawy łapie kursor, przesuwa albo zwija okna i przestawia ikony na pulpicie. Każdą psotę można wyłączyć: okno zwierzaka → **Zachowanie** → **Psoci**. Ikony wracają na miejsce przyciskiem **Odłóż na miejsce**.
+- Ustawienia i pamięć zwierzaka zostają w folderze `Zwierzak-dane` obok programu.
+- Z internetem łączy się tylko po to, żeby sprawdzić i pobrać nową wersję z GitHuba. Nie wysyła żadnych danych o tobie ani o komputerze; GitHub widzi adres IP, jak przy zwykłym wejściu na stronę.
+
+## Aktualizacje
+
+Zwierzak raz dziennie pyta GitHuba o nowe wydanie. Pobrany plik sprawdza (rozmiar, SHA-256, próbne uruchomienie), podmienia program i sam się przesiada, bez restartu. Gdy coś się nie uda, zostaje dotychczasowa wersja.
+
+Wyłączenie: okno zwierzaka → **Zachowanie** → **Program** → **Aktualizuj automatycznie**. Tam też jest **Sprawdź teraz**.
+
+## Start razem z Windowsem
+
+Włącza i wyłącza go przełącznik **Uruchamiaj z Windowsem** w pierwszej karcie okna. To samo można zrobić w Windows: Ustawienia → Aplikacje → Autostart.
+
+## Jak usunąć
+
+1. Jeśli zwierzak przestawiał ikony: prawy przycisk na nim → **Okna i ikony** → **Odłóż ikony na miejsce**.
+2. Wyłącz **Uruchamiaj z Windowsem**.
+3. Prawy przycisk na zwierzaku → **Zakończ** i zamknij okno ustawień.
+4. Usuń `Zwierzak.exe` i folder `Zwierzak-dane`.
+
+Program nie zostawia niczego więcej.
+
+## Budowanie ze źródeł
+
+Rust (wersja stabilna) i narzędzia C++ z Visual Studio:
+
+```powershell
+cargo build --release
+```
+
+Program powstaje w `target\release\zwierzak.exe`. Dźwięki powstały w ElevenLabs (opis w [ZRODLA.md](dane/dzwieki/ZRODLA.md)), a licencje użytych bibliotek są w [LICENCJE-BIBLIOTEK.txt](LICENCJE-BIBLIOTEK.txt). Czcionka Rubik jest na licencji [SIL Open Font License 1.1](dane/czcionki/OFL.txt).
+
+## In English
+
+A small desktop pet for Windows 11 (64-bit). It walks around your screen and windows, plays, sleeps and talks (in Polish only).
+
+Download **Zwierzak.exe** from the [latest release](../../releases/latest), put it in its own folder and run it. No installer, no admin rights. The program is not code-signed, so SmartScreen may warn you: choose *More info → Run anyway* only if you got the file from this page and trust it. You can compare its SHA-256 with `Zwierzak.exe.sha256`.
+
+It checks GitHub once a day for a new version and updates itself. To turn that off, open the pet's window → **Zachowanie** → **Program** → **Aktualizuj automatycznie**. To turn off autostart, use **Uruchamiaj z Windowsem** on the first tab. To remove it, turn off autostart, right-click the pet → **Zakończ**, then delete `Zwierzak.exe` and the `Zwierzak-dane` folder. No telemetry.

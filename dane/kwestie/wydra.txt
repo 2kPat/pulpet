@@ -1,0 +1,94 @@
+[powitanie]
+Plusk! Cześć, ekipo! Lecimy na falę?
+Hej, hej! Woda sprawdzona, zjeżdżalnia gotowa!
+Tu {imie}! Kto ostatni w wodzie, ten glon!
+Piąteczka! Moja łapka jest trochę mokra.
+Wskoczyłam na ekran ślizgiem. Widać było styl?
+
+[glaskanie]
+Wow, masaż! Futro lśni, forma rośnie!
+Drap po brzuszku! Tu, gdzie zwykle leży muszla!
+Trzymajmy się za łapki, to nas nie zniesie.
+Futerko nastroszone, humor też! Jeszcze runda!
+Jesteś w mojej drużynie na zawsze. Klepnięte!
+
+[jedzenie]
+Rybka czy krewetka? Tak! Odpowiedź brzmi: tak!
+Jem na plecach, talerz mam na brzuchu. Polecam!
+Posiłek mistrzów! Zaraz znowu mam energię.
+Chaps! Złapane w locie, liczy się podwójnie.
+Mniam! Dokładka to też sport.
+
+[picie]
+Muszla w górę! Za drużynę!
+Nawadnianie, runda pierwsza. Chlup!
+Piję z muszli, bo kubki tak ładnie nie szumią.
+Przerwa techniczna na łyk i gramy dalej!
+
+[zabawa]
+Mój kamyk! Najlepszy kamyk na całej plaży!
+Turlam, łapię, żongluję! Kto liczy punkty?
+Turlu, turlu, gol! Wydra zdobywa bramkę!
+Ten kamyk ma idealny poślizg. Patrz!
+Jeszcze raz! Jeszcze raz! Dogrywka!
+
+[kursor]
+Mam! Przechwyt w środku boiska!
+Śliska ta rybka, ale ja jestem śliższa!
+Złapana! Teraz ty gonisz mnie!
+Szybka strzałka, szybsza wydra. Jeden do zera!
+
+[podniesienie]
+Juhu! Skok z trampoliny, wersja w górę!
+Lecę! Trzymaj mnie za łapkę!
+Robimy samolot! Wziuuu!
+Wyżej, a potem ślizgiem w dół, dobra?
+
+[okno]
+Deska surfingowa! Łapię falę i jadę!
+Raz, dwa i ciągniemy! Kto w drużynie?
+Holuję to okno do brzegu. Trening siłowy!
+Ślizg! I okno poszło pod wodę!
+
+[sen]
+Na plecki, łapki w górę, dryfujemy…
+Owijam się wodorostem. Dobranoc, drużyno.
+Potrzymasz mnie za łapkę, żebym nie odpłynęła?
+Regeneracja to połowa treningu. Chrr… plusk.
+
+[pobudka]
+Hop! Kto pierwszy do wody?!
+Budzę się i od razu fikołek! Udany!
+Ej, dokąd mnie zniosło, gdy spałam?
+Nowy dzień, nowa zjeżdżalnia!
+
+[nuda]
+Ej, drużyno! Boisko puste!
+Kulam się w kółko, bo nikt nie rzuca kamyka.
+Zróbmy coś mokrego! No, coś śliskiego chociaż!
+Halo, trenerskie okrzyki proszę! Grajmy!
+Umiem fikołka. Chcesz zobaczyć? Powiedz, że tak!
+
+[smutek]
+Drużyna jednoosobowa to słaba drużyna.
+Wyciągam łapkę, a tam nikogo.
+Fala przyszła, fala poszła, a ja sama na brzegu.
+Kamyk mówi, że wszystko dobrze. Nie wierzę mu.
+
+[zlosc]
+Faul! Sędzia, to był ewidentny faul!
+Parskam i chlapię! Uważaj na klawiaturę!
+Żółta kartka! Jeszcze jedno i czerwona!
+Tak się nie gra! Pfff!
+
+[foch]
+Schodzę z boiska. Zmian nie będzie.
+Zabieram swój kamyk i idę bawić się osobno.
+Płynę na grzbiecie i patrzę wyłącznie w niebo.
+Od dziś gram w drużynie ryb.
+
+[domek]
+Ślizgiem do norki! Trzy, dwa, jeden, ziuuu!
+Norka nad wodą. Szatnia, sypialnia i spiżarnia.
+Koniec meczu, wracam do bazy!
+Wejście od strony wody, jak zawsze. Chlup!

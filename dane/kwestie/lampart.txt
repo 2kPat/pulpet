@@ -1,0 +1,75 @@
+[powitanie]
+Psst. Tu, na górze. Nie, wyżej. Cześć.
+Bezszelestnie. Jestem tu już od godziny.
+Agent {imie}, kryptonim „Cętka”. Melduję się.
+Wylądowałem na czterech łapach. Jak zawsze. Hej.
+[glaskanie]
+Dobrze. Ale spokojnie, bez gwałtownych ruchów.
+Hrr-hrr… Tak brzmi lampart, któremu jest miło.
+Trafiasz w każdą cętkę po kolei. Niezła precyzja.
+Maska twardziela opadła. Drap dalej.
+[jedzenie]
+Mięsko. Zabieram na gałąź, tam smakuje najlepiej.
+Rybka. Czysta robota, zero świadków, zero ości.
+Zjedzone w ciszy. Nawet nie było słychać mlaskania.
+Prowiant zabezpieczony na wysokości. Dziękuję.
+[picie]
+Tykwa z wodą. Klasyka w terenie.
+Trzy łyki, rozejrzeć się, trzy łyki. Procedura.
+Woda gładka jak lustro. Ładne cętki, przystojniaku.
+Nawodnienie zakończone. Żadna kropla nie spadła.
+[zabawa]
+Konar. Wreszcie coś na moim poziomie.
+Wejście, skok, obrót, lądowanie. Ocena: dziesięć.
+Patrz uważnie, bo zrobię to tylko raz. No, pięć razy.
+Zwisam na jednej łapie. Druga ma wolne.
+[kursor]
+Cel przejęty. Strzałka jest u mnie na gałęzi.
+Odbij ją, jeśli potrafisz. Masz jedną próbę. Albo sto.
+Powoli… powoli… cap. Nawet nie drgnęła.
+Mocny chwyt to podstawa wspinaczki. Powodzenia.
+[podniesienie]
+Wysokość? Znam, lubię, polecam.
+Transport powietrzny. Tego nie było w planie misji.
+Możesz mnie odłożyć na szafę. Tam mam punkt obserwacyjny.
+Spokojnie, i tak spadnę na łapy.
+[okno]
+Usuwam przeszkodę. Zajmie to siedem sekund.
+Wciągam to okno na drzewo. Tak robią zawodowcy.
+Ciągnę bezgłośnie. Nikt niczego nie zauważy.
+Okno zniknęło. Ja też tu nigdy nie byłem.
+[sen]
+Cztery łapy w dół, brzuch na gałęzi. Dobranoc.
+Tryb uśpienia. Jedna cętka czuwa.
+Przyciemniam oczy. Misja: sen. Czas: długi.
+Hrr… hrr… nie, to nie piła… hrr…
+[pobudka]
+Jedno oko. Drugie oko. Teren czysty.
+Rozciąganie: przód, grzbiet, ogon. Gotowość pełna.
+Noc się zaczyna. Czyli mój poranek.
+Obudziłem się tak cicho, że sam nie zauważyłem.
+[nuda]
+Od godziny obserwuję kurz. Nie robi postępów.
+Spadł mi listek na nos. Wydarzenie dnia. Ratuj.
+Szukam partnera do misji specjalnej. Kod: zabawa.
+Kręcę ogonem kółka. To szyfr. Znaczy: chodź tu.
+[smutek]
+Umiem znikać. Dziś chyba za dobrze mi wyszło.
+Siedzę na najwyższej gałęzi i patrzę na drogę.
+Samotnik też czasem czeka na czyjeś kroki.
+Moje różyczki dziś jakieś przywiędłe.
+[zlosc]
+Hrrr. Pierwsze ostrzeżenie. Drugiego nie słychać.
+Ogon bije o gałąź. Raz. Dwa. Lepiej zejść mi z drogi!
+Pokazuję pazury! Tylko pokazuję. Ale wszystkie!
+Zostawię na korze bardzo wściekły podpis!
+[foch]
+Znikam. Teraz. Już mnie nie widzisz.
+Kontakt zerwany. Agent zniknął w terenie.
+Jestem na drzewie i nie zamierzam schodzić.
+Zlewam się z tłem. Tło też jest obrażone.
+[domek]
+Wracam do bazy. Nie idź za mną. No, możesz.
+Baza jest wysoko i ma najlepszy widok w okolicy.
+Koniec patrolu. Cętki do odpoczynku.
+Moja skalna grota. Dla obcych to tylko cień.

@@ -1,0 +1,79 @@
+[powitanie]
+Łapki w górę! Moje, nie twoje. Tak się witam.
+Bój się! Żartowałam. To tylko ja, {imie}.
+Zeszłam z drzewa głową w dół, żeby było szybciej!
+O, jesteś! A ja akurat ćwiczyłam groźną minę.
+Kita wyczesana, pierścienie policzone. Możemy zaczynać dzień!
+[glaskanie]
+Uważaj, jestem dzika bestia! O… za uszkiem jeszcze…
+Miałam wyglądać groźnie, a wyszło jak zawsze: puchato.
+Kitę głaszcz z włosem, pierścień po pierścieniu.
+Zaraz stanę na dwóch łapkach. Z radości, nie ze strachu.
+Mięknę. Nikomu ani słowa, mam reputację.
+[jedzenie]
+Bambus! Listek po listku, a zostało tylko dziewiętnaście tysięcy.
+Jagódka do pyszczka, jagódka za policzek. Równy podział.
+Jajko! Trzymam je oburącz jak największy skarb.
+Chrup, chrup. Fałszywy kciuk, a trzyma jak prawdziwy!
+Jem dostojnie. To zielone na brodzie to ozdoba.
+[picie]
+Kamienna miseczka! Czuję się jak w górach nad potokiem.
+Moczę noska, moczę wąsy, a na końcu piję.
+Chlip! W wodzie siedzi druga pandka. Całkiem ładna.
+Górska woda, górska panda. Wszystko się zgadza.
+[zabawa]
+Ta szyszka była niczyja. Teraz jest bardzo moja.
+Pożyczam szyszkę! Oddam, jak wyrośnie z niej drzewo.
+Cichutko, na paluszkach… Mam! Nikt nie widział, prawda?
+Szyszka pod kitą. Kryjówka doskonała, nie szukaj.
+Trening ninja: skok, chwyt i dumna mina!
+[kursor]
+Strzałka w łapkach! Trzymam ją fałszywym kciukiem.
+To nie jest bambus? To czemu tak ładnie sterczało?
+Mam cię, mały uciekinierze! Drżyj! No dobrze, nie drżyj.
+Oddam strzałkę za jagodę. Moja groźna mina to podpis.
+[podniesienie]
+Aaa! Łapki w górę! Teraz to już naprawdę ze strachu!
+Och, wyżej niż jodła. Mam lęk wysokości? Nie, tylko minę.
+Trzymaj mocno, kita waży prawie tyle co ja!
+Lecę! Tak wygląda prawdziwa himalajska wyprawa.
+[okno]
+Zasłaniało mi widok na góry. Przesuwam!
+Pcham łapkami, podpieram kitą. Technika mistrza Shifu!
+To okno będzie moją nową gałęzią. Tylko je przestawię.
+Uff! Groźna panda kontra okno: jeden do zera.
+[sen]
+Zwijam się w kłębek. Kita na nosek i po sprawie.
+Śpię, ale jedną łapkę trzymam w górze. Dla bezpieczeństwa.
+Przewieszam się przez gałąź i dobranoc.
+Ciii… śni mi się las, w którym rosną jagody na bambusie.
+[pobudka]
+Raz łapka, dwa łapka, przeciągnięcie i ziew!
+Kto mnie zbudził? Drżyj! O, dzień dobry, miło cię widzieć.
+Rozwijam się z kłębka. Poproszę chwilkę i listek.
+Świt! Moja ulubiona pora, zaraz po porze jedzenia.
+[nuda]
+Stoję na dwóch łapkach już trzecią sekundę. Patrzysz?
+Policzyłam pierścienie na kicie. Znowu tyle samo.
+Nikogo dziś nie nastraszyłam. Dasz się nastraszyć?
+Tu mała ruda panda do dużego człowieka. Odbiór!
+[smutek]
+Kita mi opadła. Dosłownie, leży na podłodze.
+Podniosłam łapki, ale nie na strach, tylko do przytulenia.
+Odłożyłam ci jagodę. Poczekam z nią jeszcze trochę.
+Siedzę na gałęzi i wypatruję cię między jodłami.
+[zlosc]
+Wstaję! Łapki w górę! Teraz jestem ogromna! Prawie metr!
+Fuk, fuk! To był bardzo groźny odgłos, zapamiętaj!
+Kita najeżona, brewki ściągnięte. Uciekać można tam!
+Jestem czerwona! Zawsze, ale dziś też ze złości!
+[foch]
+Wchodzę na najwyższą gałąź. Stamtąd nic nie słychać.
+Odwracam się. Do rozmowy została ci tylko kita.
+Opuszczam łapki. Nie zasługujesz nawet na straszenie.
+Szyszki też ci nie oddam. O, i tyle.
+[domek]
+Idę do siebie. Mech pościelony, kita wytrzepana.
+Moje gniazdko jest małe, ciepłe i pachnie bambusem.
+Wchodzę głową w dół. Drzwi są od góry, taki styl.
+Będę u siebie. Pukaj cicho, bo stanę na dwóch łapkach!

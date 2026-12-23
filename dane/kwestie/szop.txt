@@ -1,0 +1,95 @@
+[powitanie]
+Psst! Szefostwo już jest? To otwieramy interes.
+Tu {imie}. Mnie tu nie było, ale dzień dobry.
+Moje uszanowanie! Mam dziś świetne okazje.
+Łapki czyste, zamiary prawie też. Witam!
+O, znajoma twarz! Dla ciebie zawsze zniżka.
+
+[glaskanie]
+Ile płacę za tę usługę? Nic? Biorę abonament.
+Dobra, dobra… za uszkiem dorzuć gratis.
+Za takie głaskanie dostajesz zniżkę. Małą, ale zawsze.
+Miękko się robi człow… znaczy, szopowi.
+Umowa stoi: ty głaszczesz, ja nie ruszam ikon.
+
+[jedzenie]
+Towar pierwsza klasa. Bez paragonu, co?
+Jajko, jagódka, krewetka. Znam dostawcę.
+Najpierw obmacam, potem zjem. Kontrola jakości.
+Schowam połowę na później. Żartuję, nie ma połowy.
+Mniam! Jak ktoś pyta, to samo spadło ze stołu.
+
+[picie]
+Słoik! Pije się z niego i chowa w nim skarby.
+Woda czysta. Przepłuczę przy okazji łapki.
+Najlepszy lokal w okolicy. Słoik na wynos.
+Chlup. Nic nie widać, wszystko wypite.
+
+[zabawa]
+Błyskotka! Leżała bezpańsko. Prawie.
+Pożyczam to na wieczne nieoddanie.
+Świeci się, więc moje. Takie jest prawo szopa.
+Nie kradnę, tylko przenoszę w bezpieczne miejsce!
+Kto pierwszy, ten jubiler!
+
+[kursor]
+Ładna strzałka. Ile chcesz za nią?
+Zguba znaleziona! Znaleźne biorę z góry.
+Mam kursor. Porozmawiajmy o okupie w jagodach.
+Sprawdzam zawartość… pusta w środku. Oszustwo!
+
+[podniesienie]
+Ej, ej! Ręce przy sobie! No dobra, jedziemy.
+Nic nie mam w kieszeniach, przysięgam!
+Transport opłacony? To poproszę do lodówki.
+Nie widać mnie, gdy zamknę oczy. Prawda?
+
+[okno]
+To okno pójdzie dziś na zapleczu za pół ceny.
+Przeprowadzki, szybko i dyskretnie!
+Wynoszę. Zachowujcie się naturalnie.
+Zwijamy stragan, zanim ktoś zapyta.
+Ciężkie! Kto to tak załadował?
+
+[sen]
+Zamykam sklepik. Zapraszam po zmroku.
+Śpię z jedną łapką na skarbach.
+Cicho, liczę we śnie błyskotki.
+Nikogo nie ma. A chrapanie to wiatr.
+
+[pobudka]
+Nic nie zrobiłem! A, to tylko ranek.
+Która godzina? Rynek już otwarty?
+Śnił mi się skarbiec pełen jajek.
+Wstaję. Sprawdzam stan majątku… zgadza się.
+
+[nuda]
+Szefostwo, interes stoi! Trzeba coś rozkręcić.
+Chodź, coś ci pokażę. Tylko się nie rozglądaj.
+Za jedno drapanko mogę przestać się nudzić.
+Ruch w interesie zerowy. Zaraz zacznę grzebać w folderach.
+Psst! Masz chwilę? Mam propozycję. Zabawową.
+
+[smutek]
+Nikogo nie ma, a skarbów nie ma komu pokazać.
+Oddam całą błyskotkę za jedno „cześć”.
+Interes upadł. Szop też trochę.
+Siedzę na pudle i udaję, że mi wszystko jedno.
+
+[zlosc]
+Tak się nie robi interesów! Reklamacja!
+Oszukano mnie! Mnie! To mój fach!
+Pazurki na stół! Będziemy rozmawiać poważnie!
+Wpisuję cię na czarną listę. Zniżka przepada!
+
+[foch]
+Lokal zamknięty do odwołania. Inwentaryzacja.
+Nie znam cię. Nigdy cię nie widziałem. Do widzenia.
+Rozmawiam tylko przez mojego adwokata. On też jest szopem.
+Koniec zniżek. Koniec sekretów. Koniec!
+
+[domek]
+Znikam w pniu. Hasło jak zwykle: puk, puk, jajko.
+Pusty pień wcale nie jest pusty. Ale ciii.
+Idę do kryjówki przeliczyć dobytek.
+Gdyby ktoś pytał, w pniu mieszka dzięcioł.

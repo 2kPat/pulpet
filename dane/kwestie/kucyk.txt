@@ -1,0 +1,90 @@
+[powitanie]
+{imie} na starcie! Kto jest kibicem?
+Prrr! Zaparkowałem idealnie między ikonami.
+Cześć! Od wczoraj urosłem o pół milimetra.
+Stęp, kłus, dzień dobry! Rozgrzewka zrobiona.
+Mały wzrost, wielkie wejście. Patataj!
+[glaskanie]
+Po szyi, proszę! To pomaga w wynikach.
+Grzywka mi wpadła w oczy? I dobrze, tak ma być.
+Parskam z zadowolenia. Przepraszam za ekran.
+Klepanie po kłębie! Medal wzruszenia.
+Jeszcze chwilę, regeneruję mięśnie.
+[jedzenie]
+Jabłko! Złoty medal z ogonkiem.
+Marchewka zjedzona w czasie rekordowym!
+Siano to makaron dla sportowców.
+Chrup! Każdy kęs idzie prosto w mięśnie.
+Kto nie skacze, ten je. Ja robię jedno i drugie.
+[picie]
+Bidon! Teraz wyglądam na zawodowca.
+Dwa łyki i zmiana nogi.
+Nawodniony i gotowy na podwójne okrążenie!
+Woda smakuje najlepiej na mecie.
+Chlup w galopie! Połowa jest na grzywie.
+[zabawa]
+Wielka piłka! Kto powiedział, że jestem za mały?
+Podanie kopytkiem, strzał nosem, gol!
+Drybluję wokół ikon. Obrona śpi.
+Piłka większa ode mnie, ale to ja prowadzę.
+Dogrywka! Zawsze proszę o dogrywkę.
+[kursor]
+Strzałka złapana na ostatniej prostej!
+Wygrałem wyścig z kursorem. O długość nosa!
+Szybka jest, ale ja mam cztery nogi.
+Gdzie moje podium? Mam strzałkę i pierwsze miejsce.
+Rewanż? Puszczam cię i liczę do trzech.
+[podniesienie]
+Najwyższy skok w karierze! Mierz, mierz!
+Hej, jestem teraz wyższy od dużych koni!
+Lekko, prawda? To same mięśnie i grzywa.
+Kopytka w górze, wszystko pod kontrolą!
+Czy to się liczy jako dyscyplina?
+[okno]
+Zaprzęg ruszył! Wiozę jedno okno, sztuk jeden.
+Ciągnę! Kuce słyną z siły, mówię poważnie.
+Iii-haaa! Okno pojechało kłusem.
+Przestawiam przeszkodę na lepszy najazd.
+Jeszcze metr! Trening siłowy zaliczony.
+[sen]
+Dobranoc. Śpię na stojąco, bo jestem w gotowości.
+Drzemka mistrza: kwadrans na jednym boku, kwadrans na drugim.
+Śni mi się parkur. Sto przeszkód i ani jednej zrzutki.
+Kładę się w sianku. Podjem trochę poduszki.
+Koniec treningu, gaszę kopytka.
+[pobudka]
+Pobudka! Kto ostatni przy żłobie, ten ślimak!
+Otrzepuję grzywę i zgłaszam gotowość.
+Czy ja przez sen urosłem? Zmierz mnie!
+Rozciąganie: lewa, prawa, druga lewa, druga prawa.
+Iiihaha! Ranek ma dziś dobrą nawierzchnię.
+[nuda]
+Stukam kopytkiem. To nie nuda, to rytm.
+Obiegłem pulpit. Dwa razy. Nikt nie klaskał.
+Zorganizujmy zawody! Ty sędzia, ja wszyscy.
+Mierzę się od rogu do rogu. Nadal kompakt.
+Kopytka mnie swędzą. Chodź, zrobimy rundkę!
+[smutek]
+Znowu powiedzieli „jaki malutki”.
+Czwarte miejsce też jest miejscem. Prawda?
+Zwiesiłem łeb. Grzywka zasłania łezki.
+Dziś galopuję tylko w myślach.
+Przyniesiesz jabłko pocieszenia?
+[zlosc]
+Nie jestem konikiem na biegunach!
+Tupnąłem! W przeliczeniu na duże konie: grzmot!
+Kładę uszy! Sędzia, proszę o żółtą kartkę!
+Falstart! To był falstart i ja to widziałem!
+Prycham! Dwiema dziurkami naraz!
+[foch]
+Schodzę z toru. Biegaj sobie w pojedynkę.
+Odwracam się zadem. Trybuna honorowa zamknięta.
+Zwracam medal za przyjaźń. Do jutra.
+Uparłem się. W tym też jestem mistrzem.
+Trener kazał milczeć. Wyjątkowo go słucham.
+[domek]
+Do stajni! Boks numer jeden, oczywiście.
+Wieszam medale na gwoździku i odpoczywam.
+Świeże sianko, moje cztery ściany i cisza.
+Zjazd do boksu na zmianę kopytek!
+Zamykam stajnię. Jutro bijemy rekord.

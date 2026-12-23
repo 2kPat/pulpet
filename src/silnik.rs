@@ -1,0 +1,2275 @@
+//! Zachowanie zwierzaka: co robi, dokąd idzie, jak się czuje. Nie zna Windows, świat widzi przez `Swiat`.
+use crate::{
+    gatunki::{self, Gatunek},
+    plotno::*,
+    rzeczy::{self, Rzecz, Zabawa},
+    pokrywa::{self, Rodzaj, Warstwa},
+    snieg,
+    szkielet::*,
+    teksty::{self, OGOLNE, Worki, ZARTY},
+    charakter::{Charakter, charakter},
+    ustawienia::Ustawienia,
+};
+#[path = "zima.rs"]
+mod zima;
+#[path = "zabawy.rs"]
+pub mod zabawy;
+use std::f32::consts::{PI, TAU};
+use tiny_skia::{Pixmap, PixmapPaint, Transform};
+
+#[path = "sluch.rs"]
+mod sluch;
+
+#[derive(Clone, Copy, PartialEq, Debug)]
+pub struct Prostokat {
+    pub x0: f32,
+    pub y0: f32,
+    pub x1: f32,
+    pub y1: f32,
+}
+impl Prostokat {
+    pub fn zawiera(&self, (x, y): P) -> bool {
+        x >= self.x0 && x < self.x1 && y >= self.y0 && y < self.y1
+    }
+}
+#[derive(Clone, Debug)]
+pub struct Okno {
+    pub id: isize,
+    pub r: Prostokat,
+    pub powiekszone: bool,
+    pub aktywne: bool,
+}
+#[derive(Clone, Debug)]
+pub struct Ikona {
+    pub id: usize,
+    pub srodek: P,
+}
+/// Wszystko, co zwierzak może zrobić z komputerem.
+pub trait Swiat {
+    fn okna(&mut self) -> Vec<Okno>;
+    fn ustaw_okno(&mut self, id: isize, x: f32, y: f32);
+    fn minimalizuj(&mut self, id: isize);
+    fn ikony(&mut self) -> Vec<Ikona>;
+    fn ustaw_ikone(&mut self, id: usize, srodek: P);
+    fn ustaw_kursor(&mut self, p: P);
+}
+/// Co widać w tej chwili.
+pub struct Wejscie {
+    pub dt: f32,
+    pub kursor: P,
+    pub lewy: bool,
+    /// Sekundy bez myszy i klawiatury.
+    pub bezczynny: f32,
+    pub ekrany: Vec<Prostokat>,
+}
+
+#[derive(Clone, Copy, PartialEq, Debug)]
+enum Trik {
+    Popisowa,
+    Salto,
+    Kreciolek,
+    Podskoki,
+    Taniec,
+    Przeciaganie,
+    Fikolek,
+    /// Naturalny odruch gatunku.
+    Odruch,
+}
+#[derive(Clone, Copy, PartialEq, Debug)]
+enum Ciagane {
+    Okno(isize, P),
+    Ikona(usize, P),
+}
+/// Po co idzie.
+#[derive(Clone, Copy, PartialEq, Debug)]
+enum Po {
+    Nic,
+    Zaczepka,
+    Rzecz,
+    Oddaj,
+    Schowaj(u8),
+    Kursor,
+    /// Co, o ile w bok i czy pcha łebkiem (inaczej ciągnie pyszczkiem).
+    Ciagnij(Ciagane, f32, bool),
+    Minimalizuj(isize),
+    Domek,
+    Balwan,
+    /// Toczyć kulę w tę stronę.
+    Kula(f32),
+    /// Podziwiać bałwana stojącego w tym miejscu.
+    Podziw(f32),
+    /// Zrzucać śnieg, idąc w tę stronę.
+    Odsniez(f32),
+}
+#[derive(Clone, Copy, PartialEq, Debug)]
+enum Stan {
+    Stoi,
+    Siedzi,
+    Spi,
+    Idzie { cel: P, bieg: bool, po: Po },
+    Trik(Trik),
+    Je(Rzecz),
+    Miejsce(Rzecz),
+    Laser,
+    Trzymany,
+    Laduje,
+    TrzymaKursor { v: P, ostatni: P, opor: f32 },
+    Ciagnie { co: Ciagane, kier: f32, droga: f32, razem: f32, pcha: bool },
+    Wciska { id: isize, zrobione: bool },
+    WDomku,
+    /// Lepi bałwana obok domku.
+    Lepi,
+    /// Zamach i rzut śnieżką w stronę kursora.
+    Rzuca { rzucona: bool },
+    LapiePlatki,
+    Tarza,
+    /// Toczy kulę śnieżną, która rośnie.
+    Toczy { kier: f32 },
+    Odsnieza { kier: f32, styl: zima::Styl },
+    Smutny,
+    Zly,
+    Ignoruje,
+    /// Szczegóły trzyma `zabawy.gra`.
+    Zabawa,
+}
+
+#[derive(Clone, Copy, PartialEq)]
+enum Znak {
+    Serce,
+    Zet,
+    Nuta,
+    Okruch(u32),
+    Para,
+    Gwiazdka,
+    Iskra(u32),
+    Snieg,
+    Platek,
+}
+struct Czastka {
+    znak: Znak,
+    x: f32,
+    y: f32,
+    vx: f32,
+    vy: f32,
+    zycie: f32,
+}
+
+/// Jedzenie albo zabawka leżąca na ekranie.
+pub struct NaEkranie {
+    pub r: Rzecz,
+    pub zabawa: Option<Zabawa>,
+    pub x: f32,
+    pub y: f32,
+    pub z: f32,
+    v: (f32, f32, f32),
+    pub obrot: f32,
+    /// Trzymana kursorem: jeszcze nierzucona.
+    pub w_rece: bool,
+    pub skala: f32,
+    pub wiek: f32,
+    kopniecia: u8,
+    /// Lot śnieżki rzuconej przez zwierzaka: skąd, dokąd, ile sekund już leci.
+    pocisk: Option<(P, P, f32)>,
+    /// Rozbita śnieżka: 0..1, potem znika.
+    rozprysk: f32,
+}
+impl NaEkranie {
+    /// Połowa boku płótna w jednostkach rysunku.
+    pub fn polowa(&self) -> f32 {
+        if self.r == Rzecz::Sniezka { 32.0 * self.skala.max(0.6) } else { 32.0 }
+    }
+    pub fn klatka(&self, s: f32) -> Pixmap {
+        if self.r == Rzecz::Sniezka {
+            return naklejka(&pokrywa::kula(s, self.skala.max(0.6), self.obrot, self.rozprysk), (1.6 * s).max(1.0));
+        }
+        let bok = if self.r.duza() { BOK } else { 64.0 };
+        let bok = ((bok * s).round() as u32).max(8);
+        let mut pm = Pixmap::new(bok, bok).unwrap();
+        let mut p = Plotno::nowe(&mut pm, Transform::from_scale(s, s));
+        if self.r.duza() {
+            p.skaluj(self.skala, self.skala, OS, ZIEMIA);
+            rzeczy::duza_tyl(&mut p, self.r, self.wiek);
+            rzeczy::duza_przod(&mut p, self.r, self.wiek);
+        } else {
+            p.przesun(32.0, 32.0);
+            p.skaluj(self.skala, self.skala, 0.0, 22.0);
+            p.obroc(self.obrot, 0.0, 0.0);
+            rzeczy::mala(&mut p, self.r, self.wiek);
+        }
+        naklejka(&pm, (2.2 * s).max(1.2))
+    }
+}
+
+pub struct Dymek {
+    pub tekst: String,
+    pub zostalo: f32,
+    pub wiek: f32,
+    pub nr: u32,
+    /// Przypomnienie: czeka, aż ktoś wróci do komputera, i nic go nie zagaduje.
+    wazny: bool,
+}
+
+pub struct Silnik {
+    pub g: &'static Gatunek,
+    pub ust: Ustawienia,
+    pub worki: Worki,
+    /// Piksele na jednostkę rysunku.
+    pub s: f32,
+    pub x: f32,
+    pub y: f32,
+    pub poza: Poza,
+    pub rzecz: Option<NaEkranie>,
+    pub dymek: Option<Dymek>,
+    pub domek: P,
+    /// Domek zwinięty do małej ikonki; zwierzak nie może wtedy do niego wejść.
+    pub zwiniety: bool,
+    zwiniecie: f32,
+    /// Jest zima i śnieg jest włączony.
+    pub zima: bool,
+    /// Postęp lepienia bałwana 0..1.
+    pub balwan: f32,
+    /// Kule i bałwany postawione przez użytkownika.
+    pub budowle: Vec<zima::Budowla>,
+    /// Rozpad bałwana przy domku 0..1; 0 = nie trwa.
+    rozpad: f32,
+    /// Ile razy z rzędu ktoś go rozwalił i ile sekund temu ostatnio.
+    zburzenia: u8,
+    od_zburzenia: f32,
+    reakcja: f32,
+    do_lepienia: bool,
+    /// Ile sekund jeszcze sprząta śnieg z ekranu i jak długo potem nie przybywa.
+    odsniezanie: f32,
+    bez_sniegu: f32,
+    pryzma: f32,
+    /// Śnieg zebrany na dole ekranu i na oknach.
+    pub pokrywy: Vec<Warstwa>,
+    /// Dostał śnieżką i chce się odegrać.
+    odwet: bool,
+    po_strachu: f32,
+    w_locie: bool,
+    po_sniegu: f32,
+    /// Po ilu sekundach narysować następną klatkę.
+    pub tempo_klatek: f32,
+    v: P,
+    kier: f32,
+    przod: f32,
+    uklad: Uklad,
+    w_pysku: Option<Rzecz>,
+    stan: Stan,
+    t: f32,
+    dl: f32,
+    czastki: Vec<Czastka>,
+    /// Ile sekund jeszcze strzelają fajerwerki.
+    fajerwerki: f32,
+    kolejka: Vec<(String, bool)>,
+    /// Ostatnia wyprawa do okna to własny pomysł, a nie polecenie.
+    psota: bool,
+    nr_dymka: u32,
+    ekrany: Vec<Prostokat>,
+    kursor: P,
+    v_kursora: P,
+    kursor_stoi: f32,
+    glaskanie: f32,
+    chwyt: P,
+    do_mrugniecia: f32,
+    do_gadania: f32,
+    od_uwagi: f32,
+    foch: f32,
+    po_kursorze: f32,
+    po_oknie: f32,
+    byl_nieobecny: bool,
+    /// Dźwięki, które słychać przy tym, co robi.
+    pub sluch: sluch::Sluch,
+    pub zabawy: zabawy::Zabawy,
+}
+
+/// Zapas wokół płótna [lewy, górny, prawy, dolny]: odbicie, skok i obrót nie mogą niczego uciąć.
+pub const MARG: [f32; 4] = [76.0, 72.0, 72.0, 34.0];
+/// Miejsce obok domku, po lewej.
+pub const MARG_DOMKU: [f32; 4] = [100.0, 0.0, 0.0, 0.0];
+
+/// Ile pikseli szarpania trzeba, żeby odebrać kursor.
+const MOC_CHWYTU: f32 = 2600.0;
+
+fn los(a: f32, b: f32) -> f32 {
+    a + (b - a) * fastrand::f32()
+}
+fn odl(a: P, b: P) -> f32 {
+    (a.0 - b.0).hypot(a.1 - b.1)
+}
+fn dojdz(a: &mut f32, cel: f32, tempo: f32, dt: f32) {
+    *a += (cel - *a) * (1.0 - (-tempo * dt).exp());
+}
+
+impl Silnik {
+    pub fn nowy(ust: Ustawienia, worki: Worki, s_dpi: f32, miejsce: P, domek: P) -> Self {
+        let g = gatunki::znajdz(&ust.gatunek).unwrap_or(&gatunki::WSZYSTKIE[0]);
+        let mut z = Silnik {
+            g,
+            ust,
+            worki,
+            s: 1.0,
+            x: miejsce.0,
+            y: miejsce.1,
+            poza: Poza::default(),
+            rzecz: None,
+            dymek: None,
+            domek,
+            zwiniety: false,
+            zwiniecie: 0.0,
+            zima: false,
+            balwan: 1.0,
+            budowle: vec![],
+            rozpad: 0.0,
+            zburzenia: 0,
+            od_zburzenia: 1e6,
+            reakcja: 0.0,
+            do_lepienia: false,
+            odsniezanie: 0.0,
+            bez_sniegu: 0.0,
+            pryzma: 0.0,
+            pokrywy: vec![],
+            odwet: false,
+            po_strachu: 5.0,
+            w_locie: false,
+            po_sniegu: 25.0,
+            tempo_klatek: 0.016,
+            v: (0.0, 0.0),
+            kier: 1.0,
+            przod: 1.0,
+            uklad: Uklad::default(),
+            w_pysku: None,
+            stan: Stan::Stoi,
+            t: 0.0,
+            dl: 1.5,
+            czastki: vec![],
+            fajerwerki: 0.0,
+            kolejka: vec![],
+            psota: false,
+            nr_dymka: 0,
+            ekrany: vec![],
+            kursor: miejsce,
+            v_kursora: (0.0, 0.0),
+            kursor_stoi: 0.0,
+            glaskanie: 0.0,
+            chwyt: (0.0, 0.0),
+            do_mrugniecia: 2.0,
+            do_gadania: 45.0,
+            od_uwagi: 0.0,
+            foch: 0.0,
+            po_kursorze: 40.0,
+            po_oknie: 120.0,
+            byl_nieobecny: false,
+            sluch: Default::default(),
+            zabawy: Default::default(),
+        };
+        z.ustaw_skale(s_dpi);
+        z
+    }
+    pub fn ustaw_skale(&mut self, dpi: f32) {
+        self.s = self.ust.rozmiar as f32 / BOK * dpi * self.g.wielkosc;
+    }
+    /// Nowe ustawienia z okna; zmiana gatunku to przywitanie nowego zwierzaka.
+    pub fn przeladuj(&mut self, ust: Ustawienia, dpi: f32) {
+        let inny = ust.gatunek != self.ust.gatunek;
+        let przebrany = ust.stroj != self.ust.stroj || ust.odmiana() != self.ust.odmiana();
+        self.ust = ust;
+        self.g = gatunki::znajdz(&self.ust.gatunek).unwrap_or(self.g);
+        self.ustaw_skale(dpi);
+        if inny {
+            self.wyjdz_z_domku();
+            self.rzecz = None;
+            self.w_pysku = None;
+            self.foch = 0.0;
+            self.od_uwagi = 0.0;
+            self.zacznij(Stan::Trik(Trik::Podskoki), 1.2);
+            self.powiedz("powitanie");
+        } else if przebrany && !self.w_domku() {
+            self.zacznij(Stan::Trik(Trik::Kreciolek), 0.9);
+        }
+        if !self.ma_domek() && self.w_domku() {
+            self.wyjdz_z_domku();
+        }
+        if self.ust.ukryty {
+            self.przestan();
+        }
+    }
+    pub fn postac(&self) -> &'static dyn Postac {
+        let o = self.g.odmiany;
+        o[self.ust.odmiana().min(o.len() - 1)].1
+    }
+    pub fn charakter(&self) -> Charakter {
+        let o = self.g.odmiany;
+        charakter(self.g.id, o[self.ust.odmiana().min(o.len() - 1)].0)
+    }
+    /// Kwestia pasująca tylko do tej rasy; false, gdy żadnej nie ma.
+    fn powiedz_po_swojemu(&mut self) -> bool {
+        let o = self.g.odmiany;
+        let sekcja = format!("{}/{}", self.g.id, o[self.ust.odmiana().min(o.len() - 1)].0);
+        let t = teksty::losuj(&mut self.worki, &format!("rasy/{sekcja}"), &teksty::sekcja(teksty::RASY, &sekcja));
+        t.map(|t| self.mow(t)).is_some()
+    }
+    fn ma_domek(&self) -> bool {
+        self.ust.domek && !self.zwiniety
+    }
+    /// Zwija albo rozwija sam domek; lokator wychodzi na zewnątrz.
+    pub fn zwin_domek(&mut self, zwin: bool) {
+        self.zwiniety = zwin;
+        if zwin {
+            self.wyjdz_z_domku();
+        }
+    }
+    /// Domek jest w trakcie zwijania albo rozwijania.
+    pub fn domek_w_ruchu(&self) -> bool {
+        (self.zwiniecie - self.zwiniety as u8 as f32).abs() > 0.01 || self.rozpad > 0.0 || self.choinka_w_ruchu()
+    }
+    /// 0 = pełny domek, 1 = ikonka.
+    pub fn zwiniecie(&self) -> f32 {
+        self.zwiniecie
+    }
+    pub fn w_domku(&self) -> bool {
+        self.stan == Stan::WDomku
+    }
+    /// Siedzi w dużej zabawce, więc rysuje ją razem ze sobą.
+    pub fn w_rzeczy(&self) -> bool {
+        matches!(self.stan, Stan::Miejsce(_))
+    }
+    /// Stoi grzecznie, gdy otwarte jest menu.
+    pub fn poczekaj(&mut self) {
+        if matches!(self.stan, Stan::Stoi | Stan::Siedzi | Stan::Idzie { po: Po::Nic | Po::Kursor, .. }) {
+            self.zacznij(Stan::Siedzi, 6.0);
+        }
+    }
+    pub fn trzymany(&self) -> bool {
+        self.stan == Stan::Trzymany
+    }
+    fn zacznij(&mut self, s: Stan, dl: f32) {
+        if s != Stan::Zabawa {
+            self.przerwij_zabawe();
+        }
+        // Przerwane lepienie nie zostawia połowy bałwana.
+        if self.stan == Stan::Lepi && s != Stan::Lepi {
+            self.balwan = 1.0;
+        }
+        self.stan = s;
+        self.t = 0.0;
+        self.dl = dl;
+        self.uklad = Uklad::default();
+        self.poza.trik = 0.0;
+        self.poza.odruch = 0.0;
+        self.w_locie = self.postac().lata() && matches!(s, Stan::Idzie { cel, bieg, .. } if bieg || odl((self.x, self.y), cel) > 230.0 * self.s);
+    }
+    /// Zostawia w spokoju okna, ikony i kursor.
+    pub fn przestan(&mut self) {
+        if matches!(self.stan, Stan::Idzie { .. } | Stan::TrzymaKursor { .. } | Stan::Ciagnie { .. } | Stan::Wciska { .. }) {
+            self.zacznij(Stan::Siedzi, 3.0);
+        }
+    }
+    fn wyjdz_z_domku(&mut self) {
+        if self.w_domku() {
+            (self.x, self.y) = (self.domek.0, self.domek.1 + 4.0);
+            self.zacznij(Stan::Stoi, 1.0);
+        }
+    }
+
+    // ---------- Mówienie ----------
+    pub fn mow(&mut self, tekst: impl Into<String>) {
+        self.mow_tak(tekst.into(), false);
+    }
+    pub fn przypomnij(&mut self, tekst: String) {
+        self.mow_tak(tekst, true);
+    }
+    fn mow_tak(&mut self, tekst: String, wazny: bool) {
+        let nazwa = if self.ust.imie.trim().is_empty() { self.g.nazwa } else { self.ust.imie.trim() };
+        let tekst = tekst.replace("{imie}", nazwa);
+        if self.dymek.as_ref().is_some_and(|d| d.wiek < 1.2 || d.wazny) {
+            // Przypomnienia idą przodem i żadne nie przepada; zwykłe gadanie najwyżej trzy naprzód.
+            let wazne = self.kolejka.iter().filter(|k| k.1).count();
+            if wazny {
+                self.kolejka.insert(wazne, (tekst, true));
+            } else {
+                self.kolejka.truncate(wazne + 2);
+                self.kolejka.push((tekst, false));
+            }
+            return;
+        }
+        self.nr_dymka += 1;
+        self.dymek = Some(Dymek { zostalo: 2.6 + tekst.chars().count() as f32 * 0.062, wiek: 0.0, nr: self.nr_dymka, tekst, wazny });
+    }
+    /// Kwestia gatunku z podanej sekcji.
+    pub fn powiedz(&mut self, sekcja: &str) {
+        let lista = teksty::sekcja(self.g.kwestie, sekcja);
+        if let Some(t) = teksty::losuj(&mut self.worki, &format!("{}/{sekcja}", self.g.id), &lista) {
+            self.mow(t);
+        }
+    }
+    pub fn ogolne(&mut self, sekcja: &str, ile: &str) -> String {
+        let lista = teksty::sekcja(OGOLNE, sekcja);
+        teksty::losuj(&mut self.worki, &format!("ogolne/{sekcja}"), &lista).unwrap_or_default().replace("{ile}", ile)
+    }
+    pub fn ciekawostka(&mut self) {
+        let lista = teksty::sekcja(self.g.ciekawostki, "");
+        if let Some(t) = teksty::losuj(&mut self.worki, &format!("{}/ciekawostki", self.g.id), &lista) {
+            self.mow(t);
+        }
+    }
+    pub fn zart(&mut self) {
+        if let Some(t) = teksty::losuj(&mut self.worki, "zarty", &teksty::sekcja(ZARTY, "")) {
+            self.mow(t);
+        }
+    }
+
+    // ---------- Polecenia użytkownika ----------
+    /// Ktoś się nim zajął. Zwraca false, gdy jest obrażony i jeszcze nie wybaczył.
+    fn uwaga(&mut self, sila: f32) -> bool {
+        self.od_uwagi = 0.0;
+        if self.foch > 0.0 {
+            self.foch -= sila;
+            if self.foch > 0.0 {
+                self.wyjdz_z_domku();
+                self.zacznij(Stan::Ignoruje, 5.0);
+                self.powiedz("foch");
+                return false;
+            }
+        }
+        true
+    }
+    pub fn poglaszcz(&mut self) {
+        if !self.uwaga(1.0) {
+            return;
+        }
+        if !matches!(self.stan, Stan::Siedzi) || self.poza.radosc < 0.5 {
+            self.wyjdz_z_domku();
+            self.zacznij(Stan::Siedzi, 3.2);
+            self.poza.radosc = 1.0;
+            self.powiedz("glaskanie");
+        }
+        for _ in 0..3 {
+            self.znak(Znak::Serce, los(95.0, 175.0), 60.0);
+        }
+        self.dl = self.t + 2.6;
+        self.zaprzyjaznij(1);
+    }
+    pub fn daj(&mut self, r: Rzecz, zabawa: Option<Zabawa>) {
+        self.wyjdz_z_domku();
+        self.w_pysku = None;
+        self.rzecz = Some(NaEkranie {
+            r,
+            zabawa,
+            x: self.kursor.0,
+            y: self.kursor.1,
+            z: 0.0,
+            v: (0.0, 0.0, 0.0),
+            obrot: 0.0,
+            w_rece: true,
+            skala: 1.0,
+            wiek: 0.0,
+            kopniecia: 0,
+            pocisk: None,
+            rozprysk: 0.0,
+        });
+        self.od_uwagi = 0.0;
+        self.zacznij(if zabawa == Some(Zabawa::Kropka) { Stan::Laser } else { Stan::Siedzi }, if zabawa == Some(Zabawa::Kropka) { 14.0 } else { 9.0 });
+    }
+    pub fn popis(&mut self) {
+        if self.uwaga(1.0) {
+            self.wyjdz_z_domku();
+            self.zacznij(Stan::Trik(Trik::Popisowa), self.postac().sztuczka().1);
+        }
+    }
+    /// Fajerwerki nad głową i życzenia noworoczne.
+    pub fn fajerwerki(&mut self) {
+        self.wyjdz_z_domku();
+        self.fajerwerki = 4.0;
+        self.zacznij(Stan::Trik(Trik::Podskoki), 1.3);
+        let t = self.ogolne("nowy_rok", "");
+        self.mow(t);
+    }
+    pub fn inna_sztuczka(&mut self) {
+        if self.uwaga(1.0) {
+            self.wyjdz_z_domku();
+            self.losowa_sztuczka();
+        }
+    }
+    /// Naturalny odruch: na polecenie, ze strachu albo z radości.
+    pub fn odruch(&mut self) {
+        self.po_strachu = los(20.0, 45.0);
+        self.wyjdz_z_domku();
+        self.zacznij(Stan::Trik(Trik::Odruch), self.postac().odruch().1);
+    }
+    fn losowa_sztuczka(&mut self) {
+        let (t, dl) = [
+            (Trik::Popisowa, self.postac().sztuczka().1),
+            (Trik::Salto, 1.35),
+            (Trik::Kreciolek, 1.1),
+            (Trik::Podskoki, 1.5),
+            (Trik::Taniec, 3.0),
+            (Trik::Przeciaganie, 1.8),
+            (Trik::Fikolek, 1.4),
+            (Trik::Odruch, self.postac().odruch().1),
+            (Trik::Odruch, self.postac().odruch().1),
+        ][fastrand::usize(..9)];
+        self.zacznij(Stan::Trik(t), dl);
+    }
+    pub fn zawolaj(&mut self) {
+        if self.uwaga(1.0) {
+            self.wyjdz_z_domku();
+            let cel = (self.kursor.0 + 50.0 * self.s, self.kursor.1 + 60.0 * self.s);
+            self.zacznij(Stan::Idzie { cel, bieg: true, po: Po::Zaczepka }, 12.0);
+        }
+    }
+    /// Rzut śnieżką ręką użytkownika: najpierw trzyma ją kursor.
+    pub fn sniezka(&mut self) {
+        self.daj(Rzecz::Sniezka, Some(Zabawa::Turla));
+    }
+    pub fn ulep_balwana(&mut self) {
+        if self.uwaga(1.0) {
+            self.zwiniety = false;
+            self.wyjdz_z_domku();
+            if self.ma_domek() {
+                let cel = (self.domek.0 - 243.0 * self.s * 1.6, self.domek.1 + 4.0);
+                self.zacznij(Stan::Idzie { cel, bieg: true, po: Po::Balwan }, 25.0);
+            } else {
+                self.zacznij(Stan::Tarza, 3.4);
+            }
+        }
+    }
+    /// Zgarnia zebrany śnieg wokół punktu, jeśli punkt leży na śniegu.
+    pub fn kop(&mut self, p: P, promien: f32) -> f32 {
+        let zapas = 14.0 * self.s;
+        self.pokrywy
+            .iter_mut()
+            .find(|w| !w.spada() && w.rodzaj != Rodzaj::Nawis && p.0 > w.x0 && p.0 < w.x1 && p.1 < w.y + 6.0 + promien && p.1 > w.y - w.grubosc(p.0) - zapas - promien)
+            .map_or(0.0, |w| w.kop(p.0, promien))
+    }
+    /// Rzucona śnieżka w powietrzu.
+    fn leci_sniezka(&self) -> Option<P> {
+        self.rzecz.as_ref().filter(|r| r.r == Rzecz::Sniezka && !r.w_rece && r.zabawa.is_none() && r.pocisk.is_none() && r.rozprysk <= 0.0).map(|r| (r.x, r.y - r.z))
+    }
+    fn oberwij(&mut self) {
+        let Some(r) = &mut self.rzecz else { return };
+        r.rozprysk = 0.01;
+        self.kier = if r.x > self.x { 1.0 } else { -1.0 };
+        for _ in 0..14 {
+            self.znak(Znak::Snieg, los(90.0, 170.0), los(80.0, 140.0));
+        }
+        self.odruch();
+        self.odwet = true;
+        let t = self.ogolne("oberwanie", "");
+        self.mow(t);
+    }
+    /// Idzie do zebranego śniegu i toczy kulę. Zwraca false, gdy śniegu jest za mało.
+    pub fn tocz_kule(&mut self) -> bool {
+        let s = self.s;
+        let miejsca: Vec<(f32, f32, f32)> = self.pokrywy.iter().filter(|w| w.do_toczenia() && w.x1 - w.x0 > 620.0 * s).map(|w| (w.x0 + 80.0 * s, w.x1 - 80.0 * s, w.y)).collect();
+        let Some(&(x0, x1, y)) = miejsca.iter().min_by(|a, b| {
+            let d = |m: &(f32, f32, f32)| odl((self.x, self.y), (self.x.clamp(m.0, m.1), m.2)) * if fastrand::bool() { 1.0 } else { 0.4 };
+            d(a).total_cmp(&d(b))
+        }) else { return false };
+        let start = self.x.clamp(x0, x1);
+        let kier = if start < (x0 + x1) / 2.0 { 1.0 } else { -1.0 };
+        self.wyjdz_z_domku();
+        self.zacznij(Stan::Idzie { cel: (start, y - 1.0), bieg: true, po: Po::Kula(kier) }, 14.0);
+        true
+    }
+    fn zimowa_zabawa(&mut self, kursor_zywy: bool) {
+        self.po_sniegu = los(35.0, 90.0);
+        let d = odl((self.x, self.y), self.kursor);
+        let los1 = fastrand::f32();
+        if los1 < 0.08 && self.pokrywy.iter().any(|w| w.rodzaj == Rodzaj::Dol && w.srednia() > 0.45) && self.odsniez(true) {
+            return;
+        }
+        if los1 < 0.34 && self.odsniez(false) {
+            return;
+        }
+        if los1 < 0.6 && self.tocz_kule() {
+            return;
+        }
+        match fastrand::u8(..10) {
+            0..=1 if self.ma_domek() => self.ulep_balwana(),
+            2..=5 if kursor_zywy && self.rzecz.is_none() && (170.0 * self.s..1100.0).contains(&d) => self.zacznij(Stan::Rzuca { rzucona: false }, 1.6),
+            6..=7 => self.zacznij(Stan::Tarza, 3.4),
+            _ => self.zacznij(Stan::LapiePlatki, 5.5),
+        }
+    }
+    pub fn spij(&mut self) {
+        self.zacznij(Stan::Spi, 120.0);
+    }
+    pub fn do_domku(&mut self) {
+        self.zwiniety = false;
+        if self.ma_domek() && !self.w_domku() {
+            self.powiedz("domek");
+            self.idz_do_domku();
+        }
+    }
+    fn idz_do_domku(&mut self) {
+        self.zacznij(Stan::Idzie { cel: (self.domek.0, self.domek.1 + 4.0), bieg: false, po: Po::Domek }, 60.0);
+    }
+    /// Kliknięcie domku: zawoła albo wypuści zwierzaka.
+    pub fn klik_domku(&mut self) {
+        if self.w_domku() {
+            if self.uwaga(1.0) {
+                self.wyjdz_z_domku();
+                self.powiedz("pobudka");
+            }
+        } else {
+            self.do_domku();
+        }
+    }
+    pub fn przeciagnij_okno(&mut self, sw: &mut dyn Swiat, samo: bool) -> bool {
+        self.po_oknie = los(150.0, 420.0);
+        self.psota = samo;
+        let okna: Vec<_> = sw.okna().into_iter().filter(|o| !o.powiekszone).collect();
+        let mozliwe = okna.iter().take(if samo { 4 } else { 1 }).filter_map(|o| {
+            let e = self.ekran_przy(((o.r.x0 + o.r.x1) / 2.0, o.r.y0 + 20.0));
+            // Ciągnie w stronę, gdzie jest więcej miejsca.
+            let (lewo, prawo) = (o.r.x0 - e.x0, e.x1 - o.r.x1);
+            let kier = if lewo > prawo { -1.0 } else { 1.0 };
+            // `kier` = dokąd pojedzie okno.
+            let (za, przed) = if kier > 0.0 { (lewo, prawo) } else { (prawo, lewo) };
+            let pcha = self.woli_pchac() && za > 120.0 * self.s;
+            let miejsce = przed - if pcha { 10.0 } else { 150.0 * self.s };
+            (miejsce > 60.0).then(|| (o, kier, miejsce.min(los(200.0, 480.0)), pcha))
+        });
+        let mozliwe: Vec<_> = mozliwe.collect();
+        let Some(&(o, kier, droga, pcha)) = fastrand::choice(&mozliwe) else { return false };
+        // Ciągnąc, staje przed oknem i łapie zębami jego pasek tytułu; pchając, opiera łebek z tyłu.
+        let krawedz = if (kier > 0.0) != pcha { o.r.x1 } else { o.r.x0 };
+        let cel = self.gdzie_stanac(krawedz, o.r.y0 + 18.0, if pcha { kier } else { -kier }, pcha);
+        let co = Ciagane::Okno(o.id, (o.r.x0, o.r.y0));
+        self.zacznij(Stan::Idzie { cel, bieg: false, po: Po::Ciagnij(co, kier * droga, pcha) }, 25.0);
+        true
+    }
+    /// Powolne siłacze częściej pchają, reszta raz tak, raz tak.
+    fn woli_pchac(&self) -> bool {
+        fastrand::f32() < if self.g.tempo < 0.75 { 0.75 } else { 0.45 }
+    }
+    /// Gdzie postawić łapki, żeby pyszczek (albo czoło) dotykał krawędzi na danej wysokości.
+    fn gdzie_stanac(&self, krawedz: f32, wysokosc: f32, przodem: f32, pcha: bool) -> P {
+        let m = miejsce_pyska(self.postac(), &Poza::default());
+        let zasieg = if pcha { 60.0 } else { m.0 - OS + 3.0 };
+        (krawedz - przodem * zasieg * self.s, wysokosc + (ZIEMIA - m.1) * self.s)
+    }
+    pub fn zminimalizuj_okno(&mut self, sw: &mut dyn Swiat, samo: bool) -> bool {
+        self.po_oknie = los(200.0, 500.0);
+        self.psota = samo;
+        let okna = sw.okna();
+        // Sam z siebie nie rusza okna, w którym ktoś pracuje.
+        let Some(o) = okna.iter().find(|o| !samo || !o.aktywne) else { return false };
+        let cel = (o.r.x1 - 150.0 * self.s, o.r.y0 + 95.0 * self.s);
+        self.zacznij(Stan::Idzie { cel, bieg: true, po: Po::Minimalizuj(o.id) }, 20.0);
+        true
+    }
+    pub fn przeciagnij_ikone(&mut self, sw: &mut dyn Swiat) -> bool {
+        self.po_oknie = los(150.0, 420.0);
+        let ikony = sw.ikony();
+        let Some(i) = fastrand::choice(&ikony) else { return false };
+        let e = self.ekran_przy(i.srodek);
+        let (lewo, prawo) = (i.srodek.0 - e.x0, e.x1 - i.srodek.0);
+        let kier = if lewo > prawo { -1.0 } else { 1.0 };
+        let pcha = self.woli_pchac() && lewo.min(prawo) > 150.0 * self.s;
+        let krawedz = i.srodek.0 + if pcha { -kier } else { kier } * 30.0;
+        let cel = self.gdzie_stanac(krawedz, i.srodek.1, if pcha { kier } else { -kier }, pcha);
+        self.zacznij(Stan::Idzie { cel, bieg: false, po: Po::Ciagnij(Ciagane::Ikona(i.id, i.srodek), kier * los(90.0, 260.0), pcha) }, 25.0);
+        true
+    }
+
+    // ---------- Mysz na zwierzaku ----------
+    pub fn chwyc(&mut self) {
+        self.wyjdz_z_domku();
+        self.od_uwagi = 0.0;
+        self.chwyt = (0.0, 0.0);
+        self.zacznij(Stan::Trzymany, f32::MAX);
+        self.powiedz("podniesienie");
+    }
+    pub fn pusc(&mut self) {
+        if self.trzymany() {
+            let max = 1400.0;
+            self.v = (self.v_kursora.0.clamp(-max, max) * 0.7, self.v_kursora.1.clamp(-max, max) * 0.7);
+            self.zacznij(Stan::Laduje, 0.7);
+        }
+    }
+    /// Ruch kursora nad zwierzakiem bez wciśniętego przycisku.
+    pub fn glaszcze(&mut self, droga: f32) {
+        if self.zabawa_trwa() {
+            return;
+        }
+        self.glaskanie += droga / self.s;
+        if self.glaskanie > 260.0 {
+            self.glaskanie = 0.0;
+            self.poglaszcz();
+        }
+    }
+    pub fn podnies_rzecz(&mut self) {
+        if let Some(r) = &mut self.rzecz {
+            r.w_rece = true;
+            self.zacznij(Stan::Siedzi, 9.0);
+        }
+    }
+    /// Puszczenie albo rzut: rzecz leci z prędkością kursora.
+    pub fn rzuc(&mut self) {
+        if self.postaw_kule() {
+            return;
+        }
+        let v = self.v_kursora;
+        let Some(r) = &mut self.rzecz else { return };
+        r.w_rece = false;
+        r.v = if r.r.duza() { (0.0, 0.0, 0.0) } else { (v.0.clamp(-1800.0, 1800.0), v.1.clamp(-1800.0, 1800.0), 220.0) };
+        r.kopniecia = 0;
+        // Mocno rzucona śnieżka leci jak pocisk; upuszczona zostaje do toczenia.
+        if r.r == Rzecz::Sniezka && v.0.hypot(v.1) > 420.0 {
+            self.od_uwagi = 0.0;
+            r.v.2 = 60.0;
+            r.zabawa = None;
+            return self.zacznij(Stan::Siedzi, 2.0);
+        }
+        if self.uwaga(3.0) {
+            let cel = (r_xy(&self.rzecz)).unwrap();
+            self.zacznij(Stan::Idzie { cel, bieg: true, po: Po::Rzecz }, 15.0);
+        }
+    }
+
+    // ---------- Ekran ----------
+    pub fn ekran_przy(&self, p: P) -> Prostokat {
+        let do_ekranu = |e: &Prostokat| odl(p, (p.0.clamp(e.x0, e.x1), p.1.clamp(e.y0, e.y1)));
+        self.ekrany.iter().copied().min_by(|a, b| do_ekranu(a).total_cmp(&do_ekranu(b))).unwrap_or(Prostokat { x0: 0.0, y0: 0.0, x1: 1280.0, y1: 720.0 })
+    }
+    /// Najbliższy punkt, w którym zwierzak cały mieści się na ekranie.
+    fn w_ekranie(&self, p: P) -> P {
+        let e = self.ekran_przy(p);
+        let (b, g) = (55.0 * self.s, 150.0 * self.s);
+        (p.0.clamp(e.x0 + b, (e.x1 - b).max(e.x0 + b)), p.1.clamp(e.y0 + g, (e.y1 - 2.0).max(e.y0 + g)))
+    }
+    fn losowy_cel(&self) -> P {
+        let e = if self.ekrany.len() > 1 && fastrand::f32() < 0.12 { *fastrand::choice(&self.ekrany).unwrap() } else { self.ekran_przy((self.x, self.y)) };
+        let y = if self.ust.caly_ekran { los(e.y0, e.y1) } else { e.y1 };
+        // Raczej krótkie spacery niż ciągłe bieganie od ściany do ściany.
+        let x = if fastrand::f32() < 0.7 { self.x + los(-420.0, 420.0) } else { los(e.x0, e.x1) };
+        let y = if self.ust.caly_ekran { lerp(self.y, y, 0.55) } else { y };
+        self.w_ekranie((x.clamp(e.x0, e.x1), y))
+    }
+    fn znak(&mut self, znak: Znak, x: f32, y: f32) {
+        if self.czastki.len() < 40 {
+            self.czastki.push(Czastka { znak, x: x + los(-6.0, 6.0), y: y + los(-6.0, 6.0), vx: los(-10.0, 10.0), vy: los(-46.0, -30.0), zycie: 1.0 });
+        }
+    }
+
+    // ---------- Jeden krok czasu ----------
+    pub fn krok(&mut self, we: &Wejscie, sw: &mut dyn Swiat) {
+        let dt = we.dt.min(0.1);
+        self.ekrany.clone_from(&we.ekrany);
+        let ruch_kursora = odl(we.kursor, self.kursor);
+        self.kursor_stoi = if ruch_kursora > 1.0 { 0.0 } else { self.kursor_stoi + dt };
+        for (v, d) in [(&mut self.v_kursora.0, we.kursor.0 - self.kursor.0), (&mut self.v_kursora.1, we.kursor.1 - self.kursor.1)] {
+            dojdz(v, d / dt.max(0.001), 14.0, dt);
+        }
+        self.kursor = we.kursor;
+        self.t += dt;
+        self.poza.czas += dt;
+        self.glaskanie = (self.glaskanie - 90.0 * dt).max(0.0);
+        self.po_kursorze -= dt;
+        self.po_sniegu -= dt;
+        self.po_strachu -= dt;
+        self.po_oknie -= dt;
+
+        dojdz(&mut self.zwiniecie, self.zwiniety as u8 as f32, 13.0, dt);
+        self.krok_dymka(dt, we.bezczynny);
+        self.krok_rzeczy(dt);
+        self.krok_zimy(dt);
+        self.krok_nastroju(dt, we);
+        // Kursor nagle śmignął tuż obok: odruch jak u prawdziwego zwierzaka.
+        if self.po_strachu <= 0.0
+            && !self.ust.cisza
+            && self.ust.emocje
+            && self.v_kursora.0.hypot(self.v_kursora.1) * self.charakter().plochliwy > 2600.0
+            && odl(self.kursor, (self.x, self.y - 75.0 * self.s)) < 130.0 * self.s
+            && matches!(self.stan, Stan::Stoi | Stan::Siedzi | Stan::Idzie { po: Po::Nic, .. })
+        {
+            self.odruch();
+        }
+        let c = self.krok_stanu(dt, we, sw);
+        self.krok_pozy(dt, c);
+        self.posluchaj(dt);
+        if self.fajerwerki > 0.0 {
+            let przed = self.fajerwerki;
+            self.fajerwerki -= dt;
+            // Wybuch co 0,3 s, każdy w innym kolorze.
+            if (przed / 0.3).ceil() != (self.fajerwerki / 0.3).ceil() {
+                // Po bokach, bo nad głową jest dymek.
+                let (x, y, k) = (if fastrand::bool() { los(-18.0, 14.0) } else { los(226.0, 254.0) }, los(0.0, 90.0), fastrand::choice([0xF25353, 0xFFC93C, 0x43B88C, 0x4B93D8, 0xE67BC0]).unwrap());
+                for i in 0..12 {
+                    let (kat, v) = (i as f32 * TAU / 12.0, if i % 2 == 0 { 44.0 } else { 25.0 });
+                    self.czastki.push(Czastka { znak: Znak::Iskra(k), x, y, vx: kat.cos() * v, vy: kat.sin() * v, zycie: 1.0 });
+                }
+            }
+        }
+        for k in &mut self.czastki {
+            k.x += k.vx * dt;
+            k.y += k.vy * dt;
+            k.zycie -= dt / 1.3;
+            if matches!(k.znak, Znak::Okruch(_) | Znak::Snieg) {
+                k.vy += 260.0 * dt;
+            }
+        }
+        self.czastki.retain(|k| k.zycie > 0.0);
+        self.tempo_klatek = match self.stan {
+            Stan::Spi | Stan::WDomku if self.byl_nieobecny => 0.25,
+            Stan::Spi | Stan::WDomku if self.czastki.is_empty() => 0.09,
+            Stan::Stoi | Stan::Siedzi | Stan::Smutny | Stan::Ignoruje => 0.033,
+            _ => 0.016,
+        };
+    }
+
+    fn krok_dymka(&mut self, dt: f32, bezczynny: f32) {
+        if let Some(d) = &mut self.dymek {
+            if d.wazny && bezczynny > 60.0 && d.wiek > 0.3 {
+                return;
+            }
+            d.zostalo -= dt;
+            d.wiek += dt;
+            if d.zostalo <= 0.0 {
+                self.dymek = None;
+            }
+        }
+        if self.dymek.is_none() && !self.kolejka.is_empty() {
+            let (t, wazny) = self.kolejka.remove(0);
+            self.mow_tak(t, wazny);
+        }
+    }
+
+    fn krok_rzeczy(&mut self, dt: f32) {
+        let (kursor, s) = (self.kursor, self.s);
+        let ekran = r_xy(&self.rzecz).map(|p| self.ekran_przy(p));
+        if let Some(p) = self.leci_sniezka().filter(|_| self.zima)
+            && self.sniezka_w_balwana(p)
+            && let Some(r) = &mut self.rzecz
+        {
+            r.rozprysk = 0.01;
+        }
+        if self.leci_sniezka().is_some_and(|p| odl(p, (self.x, self.y - 75.0 * s)) < (88.0 * s).max(48.0)) && !matches!(self.stan, Stan::Trzymany | Stan::WDomku) {
+            self.oberwij();
+        }
+        let Some((r, e)) = self.rzecz.as_mut().zip(ekran) else { return };
+        r.wiek += dt;
+        if r.rozprysk > 0.0 {
+            r.rozprysk += dt / 0.45;
+            if r.rozprysk >= 1.0 {
+                self.rzecz = None;
+            }
+            return;
+        }
+        if let Some((a, b, t)) = &mut r.pocisk {
+            *t += dt;
+            let k = (*t / 0.55).min(1.0);
+            let luk = odl(*a, *b) * 0.22 * 4.0 * k * (1.0 - k);
+            (r.x, r.y, r.obrot) = (lerp(a.0, b.0, k), lerp(a.1, b.1, k) - luk, k * 400.0);
+            if k >= 1.0 {
+                r.rozprysk = 0.01;
+            }
+            return;
+        }
+        if r.w_rece || r.zabawa == Some(Zabawa::Kropka) {
+            (r.x, r.y) = if r.r.duza() { (kursor.0, kursor.1 + 60.0 * s) } else { kursor };
+        } else {
+            r.x += r.v.0 * dt;
+            r.y += r.v.1 * dt;
+            r.z = (r.z + r.v.2 * dt).max(0.0);
+            r.v.2 -= 900.0 * dt;
+            if r.z <= 0.0 && r.v.2 < 0.0 {
+                r.v.2 = if r.v.2 < -90.0 { -r.v.2 * 0.5 } else { 0.0 };
+            }
+            let sniezka = r.r == Rzecz::Sniezka;
+            let tarcie = (if sniezka { -0.8 * dt } else { -1.7 * dt }).exp();
+            r.v.0 *= tarcie;
+            r.v.1 *= tarcie;
+            let m = 26.0 * s;
+            // Na styku monitorów nie ma ściany.
+            let wolne = [(-m, 0.0), (m, 0.0), (0.0, -m), (0.0, m)].iter().all(|d| self.ekrany.iter().any(|q| q.zawiera((r.x + d.0, r.y + d.1))));
+            for (boczna, p, v, a, b) in [(true, &mut r.x, &mut r.v.0, e.x0 + m, e.x1 - m), (false, &mut r.y, &mut r.v.1, e.y0 + m, e.y1 - m)] {
+                if !wolne && (*p < a || *p > b) {
+                    *p = p.clamp(a, b.max(a));
+                    if !sniezka || r.zabawa.is_some() {
+                        *v = -*v * 0.7;
+                    } else if boczna {
+                        r.rozprysk = 0.01;
+                    } else {
+                        // Rzucona nisko ślizga się po dolnej krawędzi zamiast od razu pęknąć.
+                        *v = 0.0;
+                    }
+                }
+            }
+            // Rzucona śnieżka rozbija się, gdy wytraci prędkość.
+            if sniezka && r.zabawa.is_none() && r.v.0.hypot(r.v.1) < 260.0 {
+                r.rozprysk = 0.01;
+            }
+            if r.zabawa.is_some() {
+                r.obrot += r.v.0 * dt / (22.0 * s) * 57.3;
+            }
+        }
+        // Zapomniana rzecz znika.
+        if r.wiek > if r.r == Rzecz::Sniezka { 25.0 } else { 90.0 } {
+            self.rzecz = None;
+        }
+    }
+
+    fn krok_nastroju(&mut self, dt: f32, we: &Wejscie) {
+        let zajety = !matches!(self.stan, Stan::Stoi | Stan::Siedzi | Stan::Idzie { po: Po::Nic, .. });
+        // Nikogo nie ma: drzemka. Po powrocie przywitanie.
+        if we.bezczynny > 240.0 {
+            if !self.byl_nieobecny && !zajety {
+                self.byl_nieobecny = true;
+                if self.ma_domek() { self.idz_do_domku() } else { self.zacznij(Stan::Spi, 1e6) }
+            }
+            return;
+        }
+        if self.byl_nieobecny && we.bezczynny < 1.0 {
+            self.byl_nieobecny = false;
+            self.od_uwagi = 0.0;
+            self.wyjdz_z_domku();
+            self.zacznij(Stan::Trik(Trik::Przeciaganie), 1.8);
+            self.powiedz("powitanie");
+        }
+        let ch = self.charakter();
+        self.od_uwagi += dt * ch.pieszczoch;
+        self.foch = (self.foch - dt / 60.0).max(0.0);
+        if self.ust.cisza || self.ust.ukryty || zajety {
+            return;
+        }
+        if self.ust.emocje && self.foch <= 0.0 {
+            // Im dłużej bez uwagi, tym mocniej: najpierw zaczepia, potem smutek albo złość, na końcu foch.
+            let co_ile = dt / 40.0;
+            if self.od_uwagi > 420.0 && fastrand::f32() < co_ile {
+                match fastrand::u8(..if self.od_uwagi > 1100.0 { 10 } else { 7 }) {
+                    0..=2 => {
+                        let cel = self.w_ekranie((self.kursor.0 + 70.0 * self.s, self.kursor.1 + 60.0 * self.s));
+                        self.zacznij(Stan::Idzie { cel, bieg: true, po: Po::Zaczepka }, 15.0);
+                        self.powiedz("nuda");
+                    }
+                    3..=5 => {
+                        self.zacznij(Stan::Smutny, 14.0);
+                        self.powiedz("smutek");
+                    }
+                    6 => {
+                        self.zacznij(Stan::Zly, 6.0);
+                        self.powiedz("zlosc");
+                    }
+                    _ => {
+                        self.foch = 3.0 * ch.upor;
+                        self.powiedz("foch");
+                        if self.ma_domek() { self.idz_do_domku() } else { self.zacznij(Stan::Ignoruje, 20.0) }
+                    }
+                }
+                return;
+            }
+        }
+        self.do_gadania -= dt;
+        if self.do_gadania <= 0.0 {
+            self.do_gadania = self.ust.gadanie_min.max(1) as f32 * 60.0 * los(0.7, 1.3) / ch.gadula;
+            if self.ust.gadanie_min > 0 && self.foch <= 0.0 && self.dymek.is_none() {
+                match (self.ust.ciekawostki, self.ust.zarty) {
+                    _ if fastrand::f32() < 0.25 && self.powiedz_po_swojemu() => {}
+                    (true, true) if fastrand::f32() < 0.4 => self.zart(),
+                    (true, _) => self.ciekawostka(),
+                    (false, true) => self.zart(),
+                    _ => return,
+                }
+                self.zacznij(Stan::Siedzi, 6.0);
+            }
+        }
+    }
+
+    /// Co dalej, gdy skończył poprzednie zajęcie.
+    fn nastepne(&mut self, we: &Wejscie, sw: &mut dyn Swiat) {
+        // Po trafieniu śnieżką albo rozwaleniu bałwana oddaje, jeśli jest do kogo rzucić.
+        if std::mem::take(&mut self.odwet) && self.zima && self.rzecz.is_none() && odl((self.x, self.y), self.kursor) > 170.0 * self.s {
+            return self.zacznij(Stan::Rzuca { rzucona: false }, 1.6);
+        }
+        if std::mem::take(&mut self.do_lepienia) && self.zima && self.ma_domek() {
+            return self.ulep_balwana();
+        }
+        if self.odsniezanie > 0.0 && self.odsniez(true) {
+            return;
+        }
+        if self.dymek.is_some() {
+            return self.zacznij(Stan::Siedzi, 1.0);
+        }
+        let ch = self.charakter();
+        let k = fastrand::f32();
+        let kursor_zywy = (1.5..25.0).contains(&self.kursor_stoi) && !we.lewy;
+        if self.sam_sie_bawi(kursor_zywy) {
+            return;
+        }
+        if self.ust.cisza || self.ust.ukryty {
+            return if k < 0.5 { self.zacznij(Stan::Siedzi, los(8.0, 20.0)) } else { self.zacznij(Stan::Spi, los(60.0, 180.0)) };
+        }
+        if self.ust.lapie_kursor && self.po_kursorze <= 0.0 && kursor_zywy && k < 0.35 * ch.psota {
+            self.po_kursorze = los(80.0, 240.0) / ch.psota;
+            return self.zacznij(Stan::Idzie { cel: self.kursor, bieg: true, po: Po::Kursor }, 7.0);
+        }
+        // Okna i ikony rusza tylko wtedy, gdy nikt akurat nie pisze i nie klika.
+        if self.po_oknie <= 0.0 && we.bezczynny > 4.0 && k < 0.5 {
+            let zrobil = match fastrand::u8(..10) {
+                0..=4 if self.ust.rusza_okna => self.przeciagnij_okno(sw, true),
+                5 if self.ust.rusza_okna => self.zminimalizuj_okno(sw, true),
+                6..=9 if self.ust.rusza_ikony => self.przeciagnij_ikone(sw),
+                _ => false,
+            };
+            self.po_oknie /= ch.psota;
+            if zrobil {
+                return self.powiedz("okno");
+            }
+        }
+        if self.zima && self.ust.sztuczki && self.po_sniegu <= 0.0 && k > 0.4 {
+            return self.zimowa_zabawa(kursor_zywy);
+        }
+        // Udziały zajęć zależą od charakteru: energiczny więcej biega i psoci, śpioch częściej drzemie.
+        let udzialy = [0.46 * ch.energia, 0.20 / ch.energia, 0.14, if self.ust.sztuczki { 0.11 * ch.energia } else { 0.0 }, 0.09 * ch.spioch];
+        let mut k = fastrand::f32() * udzialy.iter().sum::<f32>();
+        let co = udzialy.iter().position(|u| {
+            k -= u;
+            k < 0.0
+        });
+        match co {
+            Some(0) => {
+                let cel = self.losowy_cel();
+                self.zacznij(Stan::Idzie { cel, bieg: fastrand::f32() < 0.18 * ch.energia, po: Po::Nic }, 14.0);
+            }
+            Some(1) => self.zacznij(Stan::Siedzi, los(4.0, 11.0) / ch.energia),
+            Some(2) => self.zacznij(Stan::Stoi, los(1.5, 4.0)),
+            Some(3) => self.losowa_sztuczka(),
+            // Na drzemkę zwykle wraca do siebie, czasem pada tam, gdzie stoi.
+            _ if self.ma_domek() && fastrand::f32() < 0.8 => self.idz_do_domku(),
+            _ => self.zacznij(Stan::Spi, los(25.0, 70.0) * ch.spioch),
+        }
+    }
+
+    fn krok_stanu(&mut self, dt: f32, we: &Wejscie, sw: &mut dyn Swiat) -> Cele {
+        let mut c = Cele { patrz: self.patrz_na(self.kursor), ..Default::default() };
+        let mut cel_v = (0.0, 0.0);
+        let koniec = self.t >= self.dl;
+        match self.stan {
+            Stan::Stoi | Stan::Siedzi => {
+                c.siad = (self.stan == Stan::Siedzi) as u8 as f32;
+                c.radosc = if self.stan == Stan::Siedzi && self.poza.radosc > 0.4 && self.t < 2.4 { 1.0 } else { 0.0 };
+                if koniec {
+                    if self.rzecz.as_ref().is_some_and(|r| r.w_rece) {
+                        self.rzuc();
+                    } else {
+                        self.nastepne(we, sw);
+                    }
+                }
+            }
+            Stan::Spi => {
+                c.sen = 1.0;
+                if self.t > 1.0 && fastrand::f32() < dt * 0.7 {
+                    self.znak(Znak::Zet, 178.0, 118.0);
+                }
+                if koniec {
+                    self.zacznij(Stan::Trik(Trik::Przeciaganie), 1.8);
+                }
+            }
+            Stan::Idzie { mut cel, bieg, po } => {
+                match po {
+                    Po::Rzecz => match r_xy(&self.rzecz) {
+                        Some(p) => cel = self.miejsce_przy_rzeczy(p),
+                        None => self.t = f32::MAX,
+                    },
+                    Po::Kursor => cel = (self.kursor.0 - self.kier * 34.0 * self.s, self.kursor.1 + 76.0 * self.s),
+                    Po::Domek => cel = (self.domek.0, self.domek.1 + 4.0),
+                    _ => {}
+                }
+                let cel = if po == Po::Domek { cel } else { self.w_ekranie(cel) };
+                let d = odl((self.x, self.y), cel);
+                let predkosc = if self.w_locie { 260.0 } else if bieg { 300.0 } else { 88.0 } * self.g.tempo * (self.s / 0.625).clamp(0.7, 1.6);
+                let k = (d / (28.0 * self.s)).min(1.0) * predkosc / d.max(0.01);
+                cel_v = ((cel.0 - self.x) * k, (cel.1 - self.y) * k);
+                c.patrz = (0.5, 0.0);
+                c.radosc = if matches!(po, Po::Rzecz | Po::Oddaj | Po::Schowaj(_)) { 0.45 } else { 0.0 };
+                c.zlosc = if self.foch > 0.0 { 1.0 } else { 0.0 };
+                // Ląduje tuż przed celem.
+                c.leci = (self.w_locie && d > 48.0 * self.s) as u8 as f32;
+                if we.lewy && po == Po::Kursor {
+                    self.zacznij(Stan::Siedzi, 3.0);
+                } else if d < 9.0 * self.s + 3.0 {
+                    self.doszedl(po, sw);
+                } else if self.t > self.dl {
+                    self.zacznij(Stan::Siedzi, 2.0);
+                }
+            }
+            Stan::Trik(t) => {
+                let k = (self.t / self.dl).min(1.0);
+                c.radosc = (t != Trik::Przeciaganie && t != Trik::Popisowa) as u8 as f32 * 0.9;
+                self.poza.trik = if t == Trik::Popisowa { k } else { 0.0 };
+                self.uklad = uklad_triku(t, k);
+                self.poza.odruch = 0.0;
+                if t == Trik::Odruch {
+                    let mut z = Poza { czas: self.poza.czas, patrz: c.patrz, ..Default::default() };
+                    self.uklad = self.postac().ruch_odruchu(k, &mut z);
+                    self.uklad.dx *= self.przod.signum();
+                    self.poza.mrug = self.poza.mrug.max(z.mrug);
+                    self.poza.odruch = k.max(0.001);
+                    self.poza.krok = if z.krok > 0.0 { z.krok } else { self.poza.krok };
+                    c = Cele { siad: z.siad, sen: z.sen, ruch: z.ruch, radosc: z.radosc, smutek: z.smutek, zlosc: z.zlosc, pysk: z.pysk, patrz: z.patrz, slupek: z.slupek, lapki: z.lapki, mrug: z.mrug, ..Default::default() };
+                }
+                if t == Trik::Przeciaganie {
+                    self.poza.mrug = (k * PI).sin().max(0.0).sqrt();
+                    c.pysk = (k * PI).sin();
+                }
+                if t == Trik::Taniec && fastrand::f32() < dt * 3.0 {
+                    self.znak(Znak::Nuta, los(60.0, 180.0), 60.0);
+                }
+                if koniec {
+                    if !matches!(t, Trik::Przeciaganie | Trik::Odruch) {
+                        for x in [70.0, 120.0, 170.0] {
+                            self.znak(Znak::Gwiazdka, x, 60.0);
+                        }
+                    }
+                    self.zacznij(Stan::Siedzi, 2.0);
+                }
+            }
+            Stan::Je(r) => {
+                c.pysk = (self.t * 11.0).sin() * 0.5 + 0.4;
+                c.patrz = (0.6, 1.0);
+                let picie = r == self.g.picie;
+                // Dziobie jedzenie w rytm gryzienia, a pije spokojniej, z pyszczkiem nisko.
+                let kes = if picie { 10.0 + 1.5 * (self.t * 7.0).sin() } else { 8.5 + 3.0 * (self.t * 11.0).sin() };
+                self.uklad.obrot = kes * (self.t * 4.0).min(1.0) * self.kier;
+                // Dosuwa się do miski na ostatnich krokach.
+                if let Some(p) = r_xy(&self.rzecz) {
+                    let m = self.w_ekranie(self.miejsce_przy_rzeczy(p));
+                    cel_v = ((m.0 - self.x) * 6.0, (m.1 - self.y) * 6.0);
+                }
+                if !picie {
+                    if let Some(rz) = &mut self.rzecz {
+                        rz.skala = (1.0 - self.t / self.dl).max(0.05);
+                    }
+                    if fastrand::f32() < dt * 9.0 {
+                        let m = miejsce_pyska(self.postac(), &self.poza);
+                        self.znak(Znak::Okruch([0xF2B36B, 0xD6F03A, 0xF4756B][fastrand::usize(..3)]), OS + (m.0 + 20.0 - OS) * self.kier, m.1 + 20.0);
+                    }
+                }
+                if koniec {
+                    self.rzecz = None;
+                    self.foch = 0.0;
+                    self.zaprzyjaznij(3);
+                    self.zacznij(Stan::Siedzi, 3.5);
+                    self.poza.radosc = 1.0;
+                    self.powiedz(if picie { "picie" } else { "jedzenie" });
+                    for _ in 0..3 {
+                        self.znak(Znak::Serce, los(95.0, 175.0), 60.0);
+                    }
+                }
+            }
+            Stan::Miejsce(r) => {
+                self.kier = 1.0;
+                match r {
+                    Rzecz::Kolowrotek => {
+                        c.ruch = 1.7;
+                        self.poza.krok = (self.poza.krok + dt * 2.6).fract();
+                        c.radosc = 0.4;
+                    }
+                    Rzecz::Dzwonek => {
+                        self.uklad = uklad_triku(Trik::Taniec, (self.t / 3.0).fract());
+                        c.radosc = 1.0;
+                        if fastrand::f32() < dt * 3.0 {
+                            self.znak(Znak::Nuta, los(60.0, 180.0), 60.0);
+                        }
+                    }
+                    Rzecz::Szczotka => {
+                        // Ociera się bokiem: napiera na włosie, kołysze się i mruży oczy z zadowolenia.
+                        let (f, g) = (self.t * 3.0).sin_cos();
+                        let k = (self.t * 2.0).min(1.0);
+                        self.uklad = Uklad { dx: (-5.0 + 7.0 * f) * k, obrot: 4.5 * g * k, sy: 1.0 + 0.025 * f * g * k, ..Default::default() };
+                        c.radosc = (self.t % 5.0 < 3.8) as u8 as f32;
+                    }
+                    Rzecz::Kaluza | Rzecz::Babelki => {
+                        self.uklad = uklad_triku(Trik::Podskoki, (self.t / 2.4).fract());
+                        c.radosc = 1.0;
+                    }
+                    _ => {
+                        c.siad = 1.0;
+                        c.radosc = (self.t < 4.0 || self.t % 6.0 > 4.0) as u8 as f32;
+                    }
+                }
+                if koniec {
+                    self.rzecz = None;
+                    self.zacznij(Stan::Siedzi, 3.0);
+                    self.powiedz("zabawa");
+                }
+            }
+            Stan::Laser => {
+                let cel = self.w_ekranie((self.kursor.0 - self.kier * 30.0 * self.s, self.kursor.1 + 40.0 * self.s));
+                let d = odl((self.x, self.y), cel);
+                let k = (d / (40.0 * self.s)).min(1.0) * 380.0 * self.g.tempo / d.max(0.01);
+                cel_v = ((cel.0 - self.x) * k, (cel.1 - self.y) * k);
+                c.patrz = (0.6, 0.6);
+                if d < 20.0 * self.s {
+                    // Pacanie kropki: krótkie przypadnięcia do ziemi.
+                    let f = (self.t * 9.0).sin().max(0.0);
+                    self.uklad = Uklad { sy: 1.0 - 0.10 * f, sx: 1.0 + 0.07 * f, ..Default::default() };
+                    c.radosc = 0.45;
+                }
+                if koniec {
+                    self.rzecz = None;
+                    self.zacznij(Stan::Siedzi, 3.0);
+                    self.powiedz("zabawa");
+                }
+            }
+            Stan::Trzymany => {
+                c.wisi = 1.0;
+                c.pysk = 0.55;
+                let s = self.s;
+                // Wisi za kark: kark (130, 62) jest dokładnie pod kursorem.
+                self.x = self.kursor.0 - self.kier * 20.0 * s;
+                self.y = self.kursor.1 + 148.0 * s;
+                let w = (self.v_kursora.0 * 0.045).clamp(-34.0, 34.0);
+                dojdz(&mut self.uklad.obrot, w + (self.t * 6.0).sin() * 3.0, 9.0, dt);
+                self.v = (0.0, 0.0);
+                if !we.lewy {
+                    self.pusc();
+                }
+            }
+            Stan::Laduje => {
+                cel_v = self.v;
+                let tarcie = (-3.4 * dt).exp();
+                self.v = (self.v.0 * tarcie, self.v.1 * tarcie);
+                let k = 0.2 * (-self.t * 7.0).exp() * (self.t * 24.0).cos();
+                self.uklad = Uklad { sx: 1.0 + k, sy: 1.0 - k, ..Default::default() };
+                let p = self.w_ekranie((self.x, self.y));
+                (self.x, self.y) = (lerp(self.x, p.0, 0.3), lerp(self.y, p.1, 0.3));
+                if koniec {
+                    self.v = (0.0, 0.0);
+                    self.zacznij(Stan::Stoi, 1.0);
+                }
+            }
+            Stan::TrzymaKursor { v, ostatni, opor } => {
+                // Kursor powinien być tam, gdzie go zostawił; różnica to ręka właściciela.
+                let (dx, dy) = (self.kursor.0 - ostatni.0, self.kursor.1 - ostatni.1);
+                let szarpniecie = dx.hypot(dy);
+                // Trzeba powalczyć: liczy się mocne szarpanie, a zwierzak z czasem odzyskuje siły.
+                let opor = (opor + szarpniecie - 160.0 * dt).max(0.0);
+                let moc = MOC_CHWYTU * self.charakter().upor;
+                let zmeczenie = (opor / moc).min(1.0);
+                // Ciągnięty jedzie kawałek za ręką, zapiera się i kręci łebkiem.
+                self.x += dx * 0.22;
+                self.y += dy * 0.22;
+                let tempo = 1.0 - 0.8 * (szarpniecie / 12.0).min(1.0);
+                let p = self.w_ekranie((self.x + v.0 * tempo * dt, self.y + v.1 * tempo * dt));
+                let v = (if (p.0 - self.x).abs() < 0.01 { -v.0 } else { v.0 }, if (p.1 - self.y).abs() < 0.01 { -v.1 } else { v.1 });
+                (self.x, self.y) = p;
+                self.v = (0.0, 0.0);
+                self.kier = v.0.signum();
+                c.ruch = tempo * 1.2;
+                self.poza.krok = (self.poza.krok + dt * 2.2 * tempo).fract();
+                self.uklad.obrot = (self.t * 26.0).sin() * (2.0 + 9.0 * zmeczenie) * (szarpniecie / 6.0).min(1.0);
+                c.radosc = if zmeczenie < 0.5 { 0.45 } else { 0.0 };
+                c.zlosc = if zmeczenie > 0.6 { 0.7 } else { 0.0 };
+                c.patrz = (0.6, 0.0);
+                if opor > moc {
+                    // Wyszarpany: leci do tyłu i siada zdziwiony.
+                    self.v = (-self.kier * 380.0, 60.0);
+                    self.zacznij(Stan::Laduje, 0.8);
+                    for x in [70.0, 120.0, 170.0] {
+                        self.znak(Znak::Gwiazdka, x, 50.0);
+                    }
+                } else if koniec || we.lewy {
+                    self.zacznij(Stan::Siedzi, 3.0);
+                    self.poza.radosc = 1.0;
+                } else {
+                    let m = self.pysk_na_ekranie((self.x, self.y));
+                    let m = (m.0.round(), m.1.round());
+                    sw.ustaw_kursor(m);
+                    self.kursor = m;
+                    self.stan = Stan::TrzymaKursor { v, ostatni: m, opor };
+                }
+            }
+            Stan::Ciagnie { co, kier, mut droga, razem, pcha } => {
+                // `kier` = dokąd jedzie okno. Ciągnąc idzie tyłem, pchając przodem.
+                let przodem = if pcha { kier } else { -kier };
+                self.kier = przodem;
+                // Rusza szarpnięciami: zaparcie, mocny ruch, chwila oddechu.
+                let takt = ((self.t - 0.6) * 5.5).sin();
+                let sila = if self.t > 0.6 { takt.max(0.0) } else { 0.0 };
+                let zaparcie = (self.t * 2.5).min(1.0);
+                self.uklad.obrot = if pcha { 13.0 } else { -12.0 } * przodem * zaparcie * (0.65 + 0.35 * sila);
+                self.uklad.sx = 1.0 + if pcha { -0.05 } else { 0.06 } * sila;
+                self.uklad.sy = 1.0 / self.uklad.sx;
+                c.pysk = if pcha { 0.0 } else { 0.45 };
+                c.patrz = (0.7, 0.0);
+                self.poza.mrug = 0.55 * sila;
+                let krok = 190.0 * sila * dt * (self.s / 0.625).clamp(0.7, 1.5);
+                droga += krok;
+                self.x += kier * krok;
+                c.ruch = 0.5 + 0.9 * sila;
+                self.poza.krok = (self.poza.krok + przodem * kier * krok / (50.0 * self.s)).rem_euclid(1.0);
+                if krok > 0.0 {
+                    if fastrand::f32() < dt * 7.0 {
+                        self.znak(Znak::Para, if pcha { 65.0 } else { 90.0 }, 200.0);
+                    }
+                    let dx = kier * droga;
+                    match co {
+                        Ciagane::Okno(id, (x, y)) => sw.ustaw_okno(id, x + dx, y),
+                        Ciagane::Ikona(id, (x, y)) => sw.ustaw_ikone(id, (x + dx, y)),
+                    }
+                }
+                self.stan = Stan::Ciagnie { co, kier, droga, razem, pcha };
+                if droga >= razem || we.lewy || koniec {
+                    self.zacznij(Stan::Siedzi, 3.0);
+                    self.poza.radosc = 1.0;
+                }
+            }
+            Stan::Wciska { id, zrobione } => {
+                let k = (self.t / self.dl).min(1.0);
+                self.uklad = Uklad { lot: 26.0 * (k * PI).sin(), sy: 1.0 - 0.14 * (k * TAU).sin().min(0.0).abs(), ..Default::default() };
+                c.radosc = 1.0;
+                if k > 0.6 && !zrobione {
+                    // Zanim doszedł, ktoś mógł zacząć w tym oknie pracować.
+                    if !self.psota || !sw.okna().iter().any(|o| o.id == id && o.aktywne) {
+                        sw.minimalizuj(id);
+                    }
+                    self.stan = Stan::Wciska { id, zrobione: true };
+                }
+                if koniec {
+                    self.zacznij(Stan::Siedzi, 3.0);
+                }
+            }
+            Stan::WDomku => {
+                (self.x, self.y) = self.domek;
+                c.sen = (self.foch <= 0.0) as u8 as f32;
+                c.siad = 1.0 - c.sen;
+                c.zlosc = c.siad;
+                if koniec && !self.byl_nieobecny && self.foch <= 0.0 {
+                    self.wyjdz_z_domku();
+                    self.zacznij(Stan::Trik(Trik::Przeciaganie), 1.8);
+                }
+            }
+            Stan::Lepi => {
+                // Pierwszy skok rozbija starego bałwana, potem rosną trzy kule.
+                self.kier = 1.0;
+                self.balwan = if self.t < 0.5 { self.balwan } else { ((self.t - 1.0) / (self.dl - 2.0)).clamp(0.0, 1.0) };
+                c.radosc = 0.45;
+                let f = (self.t * 6.5).sin().max(0.0);
+                self.uklad = Uklad { obrot: 9.0 * f, lot: 9.0 * f, dx: 7.0 * f, ..Default::default() };
+                let ile = if (0.45..0.8).contains(&self.t) { 60.0 } else { 9.0 };
+                if self.t < self.dl - 1.2 && fastrand::f32() < dt * ile {
+                    self.znak(Znak::Snieg, los(150.0, 215.0), los(120.0, 190.0));
+                }
+                if koniec {
+                    self.zacznij(Stan::Trik(Trik::Podskoki), 1.3);
+                    let t = self.ogolne("balwan", "");
+                    self.mow(t);
+                }
+            }
+            Stan::Rzuca { rzucona } => {
+                self.kier = if self.kursor.0 > self.x { 1.0 } else { -1.0 };
+                // Zamach do tyłu, potem szybki wyrzut całym ciałem.
+                let k = (self.t / 0.6).min(1.0);
+                let wyrzut = (-(self.t - 0.6).max(0.0) * 5.0).exp();
+                self.uklad.obrot = if self.t < 0.6 { -20.0 * k * k * (3.0 - 2.0 * k) } else { 18.0 * wyrzut } * self.kier;
+                c.radosc = if self.t > 0.6 { 1.0 } else { 0.0 };
+                if self.t > 0.6 && !rzucona {
+                    self.stan = Stan::Rzuca { rzucona: true };
+                    let start = (self.x + self.kier * 45.0 * self.s, self.y - 95.0 * self.s);
+                    self.rzecz = Some(NaEkranie { r: Rzecz::Sniezka, zabawa: None, x: start.0, y: start.1, z: 0.0, v: (0.0, 0.0, 0.0), obrot: 0.0, w_rece: false, skala: 1.0, wiek: 0.0, kopniecia: 0, pocisk: Some((start, self.kursor, 0.0)), rozprysk: 0.0 });
+                }
+                if koniec {
+                    self.zacznij(Stan::Siedzi, 3.0);
+                    self.poza.radosc = 1.0;
+                    let t = self.ogolne("sniezka", "");
+                    self.mow(t);
+                }
+            }
+            Stan::LapiePlatki => {
+                (c.siad, c.patrz, c.pysk) = (1.0, (0.3, -1.0), 0.95);
+                self.uklad.obrot = -7.0 * (self.t * 3.0).min(1.0) * self.kier;
+                if fastrand::f32() < dt * 2.4 && self.t < self.dl - 1.0 {
+                    self.czastki.push(Czastka { znak: Znak::Platek, x: los(95.0, 185.0), y: -8.0, vx: los(-6.0, 6.0), vy: los(62.0, 84.0), zycie: 1.0 });
+                }
+                if koniec {
+                    self.zacznij(Stan::Siedzi, 3.0);
+                    self.poza.radosc = 1.0;
+                    let t = self.ogolne("snieg", "");
+                    self.mow(t);
+                }
+            }
+            Stan::Odsnieza { kier, styl } => self.krok_odsniezania(dt, kier, styl, &mut c),
+            Stan::Toczy { kier } => {
+                self.kier = kier;
+                let v = 95.0 * self.g.tempo.clamp(0.6, 1.2) * (self.s / 0.625);
+                let e = self.ekran_przy((self.x, self.y));
+                let nowy = self.x + kier * v * dt;
+                let brzeg = nowy < e.x0 + 70.0 * self.s || nowy > e.x1 - 70.0 * self.s;
+                let s = self.s;
+                // Doszedł mniej więcej na miejsce; łapki dosuwają się do linii śniegu.
+                let linia = self.pokrywy.iter().filter(|w| w.rodzaj != Rodzaj::Nawis && nowy > w.x0 && nowy < w.x1).map(|w| w.y - 1.0).find(|y| (y - self.y).abs() < 45.0 * s);
+                if let Some(l) = linia {
+                    dojdz(&mut self.y, l, 9.0, dt);
+                }
+                let y = self.y;
+                let przed = (nowy + kier * 70.0 * s, y - 2.0);
+                let snieg = self.pokrywy.iter().find(|w| (w.y - y).abs() < 14.0 && przed.0 > w.x0 && przed.0 < w.x1).map_or(0.0, |w| w.pelnosc(przed.0 + kier * (13.0 * s + 14.0)));
+                self.kop(przed, (13.0 * s).max(9.0));
+                let k = match &mut self.rzecz {
+                    Some(r) if r.r == Rzecz::Sniezka && r.rozprysk <= 0.0 && !r.w_rece => {
+                        r.wiek = 0.0;
+                        r.skala = (r.skala + (0.04 + 0.32 * snieg) * dt).min(2.4);
+                        r.x = nowy + kier * (48.0 + 15.0 * r.skala) * s;
+                        r.y = y - 19.0 * r.skala * s;
+                        r.obrot += kier * v * dt / (15.0 * r.skala * s) * 57.3;
+                        r.skala
+                    }
+                    _ => {
+                        self.zacznij(Stan::Siedzi, 2.0);
+                        return c;
+                    }
+                };
+                self.x = nowy;
+                self.uklad.obrot = kier * (7.0 + 2.0 * k + 2.0 * (self.t * 9.0).sin());
+                c.ruch = 0.9;
+                self.poza.krok = (self.poza.krok + v * dt / (50.0 * s)).fract();
+                c.patrz = (0.7, 0.3);
+                if fastrand::f32() < dt * 8.0 {
+                    self.znak(Znak::Snieg, 165.0, 205.0);
+                }
+                if koniec || brzeg {
+                    self.zacznij(Stan::Trik(Trik::Podskoki), 1.2);
+                    let t = self.ogolne("snieg", "");
+                    self.mow(t);
+                }
+            }
+            Stan::Tarza => {
+                let k = (self.t / self.dl).min(1.0);
+                self.uklad = uklad_triku(Trik::Fikolek, (k * 2.0).fract());
+                self.uklad.obrot *= if k < 0.5 { 1.0 } else { -1.0 };
+                self.uklad.lot *= 0.4;
+                c.radosc = 1.0;
+                if fastrand::f32() < dt * 26.0 {
+                    self.znak(Znak::Snieg, los(60.0, 170.0), los(165.0, 205.0));
+                }
+                if koniec {
+                    self.zacznij(Stan::Siedzi, 3.0);
+                    self.poza.radosc = 1.0;
+                    let t = self.ogolne("snieg", "");
+                    self.mow(t);
+                }
+            }
+            Stan::Zabawa => cel_v = self.krok_zabawy(dt, sw, &mut c),
+            Stan::Smutny => {
+                (c.siad, c.smutek, c.patrz) = (1.0, 1.0, (0.0, 0.8));
+                if koniec {
+                    self.zacznij(Stan::Stoi, 1.0);
+                }
+            }
+            Stan::Zly => {
+                c.zlosc = 1.0;
+                let tup = (self.t * 9.0).sin().max(0.0);
+                self.uklad = Uklad { lot: 5.0 * tup, ..Default::default() };
+                if fastrand::f32() < dt * 2.5 {
+                    self.znak(Znak::Para, if fastrand::bool() { 80.0 } else { 185.0 }, 70.0);
+                }
+                if koniec {
+                    self.zacznij(Stan::Stoi, 1.0);
+                }
+            }
+            Stan::Ignoruje => {
+                // Odwraca się od kursora i zadziera nosek.
+                self.kier = if self.kursor.0 > self.x { -1.0 } else { 1.0 };
+                (c.siad, c.zlosc, c.patrz) = (1.0, 1.0, (1.0, -1.0));
+                self.poza.mrug = 1.0;
+                if koniec {
+                    self.zacznij(Stan::Stoi, 1.0);
+                }
+            }
+        }
+
+        if !matches!(self.stan, Stan::Trzymany | Stan::WDomku | Stan::Ciagnie { .. } | Stan::TrzymaKursor { .. }) {
+            if self.stan != Stan::Laduje {
+                dojdz(&mut self.v.0, cel_v.0, 9.0, dt);
+                dojdz(&mut self.v.1, cel_v.1, 9.0, dt);
+            }
+            self.x += self.v.0 * dt;
+            self.y += self.v.1 * dt;
+            let predkosc = self.v.0.hypot(self.v.1);
+            if self.stan != Stan::Laduje && predkosc > 6.0 {
+                c.ruch = c.ruch.max((predkosc / (95.0 * self.g.tempo.max(0.5))).clamp(0.35, 1.6));
+                self.poza.krok = (self.poza.krok + predkosc * dt / (78.0 * self.s)).fract();
+                if self.v.0.abs() > 14.0 {
+                    self.kier = self.v.0.signum();
+                }
+            }
+        }
+        if let Some(d) = &self.dymek {
+            if d.wiek < d.tekst.chars().count() as f32 * 0.045 {
+                c.pysk = c.pysk.max((self.poza.czas * 15.0).sin() * 0.5 + 0.35);
+            }
+        }
+        c
+    }
+
+    fn miejsce_przy_rzeczy(&self, p: P) -> P {
+        let r = self.rzecz.as_ref().unwrap();
+        if r.r.duza() {
+            return p;
+        }
+        // Staje z boku, żeby pyszczek był nad rzeczą.
+        let z_boku = if r.zabawa.is_none() { 78.0 } else { 34.0 };
+        let kier = if (p.0 - self.x).abs() < 20.0 * self.s { self.kier } else { (p.0 - self.x).signum() };
+        let x = p.0 - kier * z_boku * self.s;
+        // Przy krawędzi ekranu nie ma tam miejsca, więc podchodzi z drugiej strony.
+        let miesci = (self.w_ekranie((x, p.1)).0 - x).abs() < 1.0;
+        (if miesci { x } else { p.0 + kier * z_boku * self.s }, p.1 + 14.0 * self.s)
+    }
+
+    fn doszedl(&mut self, po: Po, sw: &mut dyn Swiat) {
+        match po {
+            Po::Nic => self.zacznij(Stan::Stoi, los(0.8, 2.5)),
+            Po::Zaczepka => {
+                self.zacznij(Stan::Trik(Trik::Podskoki), 1.2);
+                self.kier = if self.kursor.0 > self.x { 1.0 } else { -1.0 };
+            }
+            Po::Domek if !self.ma_domek() => self.zacznij(Stan::Stoi, 1.0),
+            Po::Domek => self.zacznij(Stan::WDomku, los(60.0, 150.0)),
+            Po::Podziw(x) => {
+                self.kier = if x > self.x { 1.0 } else { -1.0 };
+                self.zacznij(Stan::Trik(Trik::Podskoki), 1.5);
+                let t = self.ogolne("balwan_gracza", "");
+                self.mow(t);
+            }
+            Po::Odsniez(kier) => self.zacznij_odsniezac(kier),
+            Po::Balwan => {
+                self.kier = 1.0;
+                self.zacznij(Stan::Lepi, 9.0);
+            }
+            Po::Kula(kier) => {
+                self.kier = kier;
+                self.rzecz = Some(NaEkranie { r: Rzecz::Sniezka, zabawa: Some(Zabawa::Turla), x: self.x + kier * 60.0 * self.s, y: self.y, z: 0.0, v: (0.0, 0.0, 0.0), obrot: 0.0, w_rece: false, skala: 0.6, wiek: 0.0, kopniecia: 0, pocisk: None, rozprysk: 0.0 });
+                self.zacznij(Stan::Toczy { kier }, los(6.0, 9.0));
+            }
+            Po::Oddaj => {
+                self.upusc();
+                self.zacznij(Stan::Siedzi, 4.0);
+                self.poza.radosc = 1.0;
+                self.powiedz("zabawa");
+                self.zaprzyjaznij(3);
+            }
+            Po::Schowaj(0) => {
+                self.upusc();
+                self.zacznij(Stan::Trik(Trik::Podskoki), 1.2);
+                self.powiedz("zabawa");
+            }
+            Po::Schowaj(n) => {
+                let cel = self.losowy_cel();
+                self.zacznij(Stan::Idzie { cel, bieg: true, po: Po::Schowaj(n - 1) }, 8.0);
+            }
+            Po::Kursor => {
+                let kat = los(-0.5, 0.5) + if self.kier > 0.0 { 0.0 } else { PI };
+                let v = 170.0 * self.g.tempo.max(0.6);
+                let m = self.kursor;
+                self.zacznij(Stan::TrzymaKursor { v: (kat.cos() * v, kat.sin() * v), ostatni: m, opor: 0.0 }, los(7.0, 10.0));
+                self.powiedz("kursor");
+            }
+            Po::Ciagnij(co, droga, pcha) => {
+                self.kier = if pcha { droga.signum() } else { -droga.signum() };
+                self.v = (0.0, 0.0);
+                self.zacznij(Stan::Ciagnie { co, kier: droga.signum(), droga: 0.0, razem: droga.abs(), pcha }, 25.0);
+            }
+            Po::Minimalizuj(id) => {
+                self.kier = 1.0;
+                self.zacznij(Stan::Wciska { id, zrobione: false }, 0.75);
+            }
+            Po::Rzecz => {
+                let _ = sw;
+                let Some(r) = &mut self.rzecz else { return };
+                if r.r == Rzecz::Sniezka {
+                    if r.rozprysk <= 0.0 && r.zabawa.is_some() {
+                        self.kier = if r.x > self.x { 1.0 } else { -1.0 };
+                        self.zacznij(Stan::Toczy { kier: self.kier }, los(5.0, 7.0));
+                    }
+                    return;
+                }
+                match r.zabawa {
+                    None => {
+                        r.v = (0.0, 0.0, 0.0);
+                        self.v = (0.0, 0.0);
+                        let (rz, x) = (r.r, r.x);
+                        self.kier = (x - self.x).signum();
+                        self.zacznij(Stan::Je(rz), 2.8);
+                    }
+                    Some(Zabawa::Miejsce) => {
+                        let (rz, p) = (r.r, (r.x, r.y));
+                        // Zwierzak trafia dokładnie w środek i stoi, bo zabawka rysuje się razem z nim.
+                        (self.x, self.y) = self.w_ekranie(p);
+                        self.v = (0.0, 0.0);
+                        self.zacznij(Stan::Miejsce(rz), 14.0);
+                    }
+                    // W locie jeszcze nie złapie.
+                    _ if r.z > 30.0 * self.s => {}
+                    Some(Zabawa::Turla) if r.kopniecia < 4 => {
+                        r.kopniecia += 1;
+                        let kat = los(-0.7, 0.7);
+                        r.v = (self.kier * 520.0 * kat.cos(), 520.0 * kat.sin(), 200.0);
+                        self.t = 0.0;
+                    }
+                    Some(Zabawa::Turla) => {
+                        self.odruch();
+                        self.powiedz("zabawa");
+                    }
+                    Some(z) => {
+                        self.w_pysku = Some(r.r);
+                        self.rzecz = None;
+                        let (cel, po) = if z == Zabawa::Kradnie { (self.losowy_cel(), Po::Schowaj(2)) } else { ((self.kursor.0 + 60.0 * self.s, self.kursor.1 + 60.0 * self.s), Po::Oddaj) };
+                        self.zacznij(Stan::Idzie { cel, bieg: true, po }, 12.0);
+                    }
+                }
+            }
+        }
+    }
+    fn upusc(&mut self) {
+        if let Some(r) = self.w_pysku.take() {
+            let zabawa = self.g.zabawki.iter().find(|(q, _)| *q == r).map(|(_, z)| *z);
+            let v = (self.kier * 60.0, 0.0, 120.0);
+            self.rzecz = Some(NaEkranie { r, zabawa, x: self.x + self.kier * 50.0 * self.s, y: self.y - 12.0 * self.s, z: 20.0, v, obrot: 0.0, w_rece: false, skala: 1.0, wiek: 0.0, kopniecia: 0, pocisk: None, rozprysk: 0.0 });
+        }
+    }
+    fn patrz_na(&self, p: P) -> P {
+        let (dx, dy) = ((p.0 - self.x) / (320.0 * self.s), (p.1 - self.y + 100.0 * self.s) / (320.0 * self.s));
+        let d = dx.hypot(dy);
+        if d > 2.2 { (0.25, 0.0) } else { (dx.clamp(-1.0, 1.0) * self.kier, dy.clamp(-1.0, 1.0)) }
+    }
+    fn pysk_na_ekranie(&self, (x, y): P) -> P {
+        let m = miejsce_pyska(self.postac(), &self.poza);
+        (x + (m.0 - OS) * self.kier * self.s, y - (ZIEMIA - m.1) * self.s)
+    }
+
+    fn krok_pozy(&mut self, dt: f32, c: Cele) {
+        let z = &mut self.poza;
+        z.stroj = self.ust.stroj;
+        dojdz(&mut z.leci, c.leci, 6.0, dt);
+        dojdz(&mut z.ruch, c.ruch * (1.0 - z.leci), 10.0, dt);
+        dojdz(&mut z.siad, c.siad, 9.0, dt);
+        dojdz(&mut z.sen, c.sen, 5.0, dt);
+        dojdz(&mut z.radosc, c.radosc, 12.0, dt);
+        dojdz(&mut z.slupek, c.slupek, 13.0, dt);
+        dojdz(&mut z.zakrywa, c.zakrywa, 14.0, dt);
+        dojdz(&mut z.lapki.0, c.lapki.0, 16.0, dt);
+        dojdz(&mut z.lapki.1, c.lapki.1, 16.0, dt);
+        dojdz(&mut z.smutek, c.smutek, 6.0, dt);
+        dojdz(&mut z.zlosc, c.zlosc, 9.0, dt);
+        dojdz(&mut z.pysk, c.pysk.max(0.0), 22.0, dt);
+        dojdz(&mut z.wisi, c.wisi, 14.0, dt);
+        dojdz(&mut z.patrz.0, c.patrz.0, 8.0, dt);
+        dojdz(&mut z.patrz.1, c.patrz.1, 8.0, dt);
+        self.do_mrugniecia -= dt;
+        if !matches!(self.stan, Stan::Ignoruje | Stan::Ciagnie { .. } | Stan::Trik(Trik::Przeciaganie)) {
+            z.mrug = (1.0 - (self.do_mrugniecia / 0.09).abs()).max(c.mrug);
+        }
+        if self.do_mrugniecia < -0.1 {
+            self.do_mrugniecia = los(1.8, 5.0);
+        }
+        dojdz(&mut self.przod, self.kier, 22.0, dt);
+    }
+
+    // ---------- Obrazki ----------
+    /// Klatka zwierzaka; punkt (OS, ZIEMIA) płótna leży na (x, y) ekranu.
+    pub fn klatka(&self) -> Pixmap {
+        let (k, z) = (self.postac(), &self.poza);
+        let mut u = self.uklad;
+        u.lot += z.leci * (44.0 + 5.0 * (z.czas * 25.0).sin());
+        // Obrót jest w układzie ekranu, a odbicie liczy się wcześniej, stąd znak.
+        u.obrot *= self.przod.signum();
+        u.sx *= if self.przod.abs() < 0.15 { 0.15 * self.przod.signum() } else { self.przod };
+        let pm = obraz_z(self.s, MARG, |p| {
+            let miejsce = if let Stan::Miejsce(r) = self.stan { Some(r) } else { None };
+            if let Some(r) = miejsce {
+                rzeczy::duza_tyl(p, r, self.t);
+            }
+            self.rysuj_zabawe(p, false);
+            p.grupa(|p| {
+                u.zastosuj(p);
+                rysuj(p, k, z);
+                if self.pryzma > 0.02 {
+                    p.grupa(|p| {
+                        p.przesun(0.0, 212.0);
+                        snieg::kopczyk(p, 178.0 + 12.0 * self.pryzma, 34.0 * self.pryzma.sqrt());
+                    });
+                }
+                if let Some(r) = self.w_pysku {
+                    let m = miejsce_pyska(k, z);
+                    p.przesun(m.0 + 4.0, m.1 + 10.0);
+                    p.skaluj(0.85, 0.85, 0.0, 0.0);
+                    rzeczy::mala(p, r, z.czas);
+                }
+            });
+            if let Some(r) = miejsce {
+                rzeczy::duza_przod(p, r, self.t);
+            }
+            self.rysuj_zabawe(p, true);
+            for c in &self.czastki {
+                rysuj_znak(p, c);
+            }
+        });
+        let mut wynik = Pixmap::new(pm.width(), pm.height()).unwrap();
+        if self.stan != Stan::Trzymany {
+            let c = 1.0 / (1.0 + u.lot / 60.0);
+            Plotno::nowe(&mut wynik, Transform::from_row(self.s, 0.0, 0.0, self.s, MARG[0] * self.s, MARG[1] * self.s)).elipsa(OS, 211.0, 60.0 * c, 7.0 * c, alfa(0x14261D, 0.16 * c));
+        }
+        self.cienie_zabawy(&mut wynik);
+        wynik.draw_pixmap(0, 0, pm.as_ref(), &PixmapPaint::default(), Transform::identity(), None);
+        self.zaslon(&mut wynik);
+        wynik
+    }
+    /// Skala domku: 1,6 raza większe płótno niż zwierzak, więc lokator ma swój zwykły rozmiar.
+    pub fn klatka_domku(&self) -> Pixmap {
+        let s = self.s * 1.6;
+        let rysunek = |lokator: bool| {
+            let l = self.lewy_domku();
+            let mut pm = Pixmap::new(((BOK + l) * s).round() as u32, (BOK * s).round() as u32).unwrap();
+            let mut p = Plotno::nowe(&mut pm, Transform::from_row(s, 0.0, 0.0, s, l * s, 0.0));
+            let k = lerp(1.0, 0.36, self.zwiniecie);
+            p.skaluj(k, k, OS, ZIEMIA);
+            rysuj_domek(&mut p, self.postac(), self.poza.czas, (lokator && self.w_domku()).then_some(&self.poza));
+            pm
+        };
+        let mut pm = rysunek(true);
+        if self.zima {
+            let puste = if self.w_domku() { snieg::szczyty(&rysunek(false)) } else { snieg::szczyty(&pm) };
+            snieg::czapa(&mut pm, s * lerp(1.0, 0.5, self.zwiniecie), &puste);
+        }
+        let mut p = Plotno::nowe(&mut pm, Transform::from_row(s, 0.0, 0.0, s, self.lewy_domku() * s, 0.0));
+        if self.zima {
+            let k = lerp(1.0, 0.36, self.zwiniecie);
+            p.grupa(|p| {
+                p.skaluj(k, k, OS, ZIEMIA);
+                self.rysuj_choinke(p);
+                p.grupa(|p| {
+                    p.przesun(-50.0, 212.0);
+                    p.skaluj(0.95, 0.95, 0.0, 0.0);
+                    if self.rozpad > 0.0 { snieg::rozpad(p, &[32.0, 24.0, 20.0], self.rozpad, true, 44.0) } else { snieg::balwan(p, self.poza.czas, self.balwan) }
+                });
+                snieg::zaspa(p, 12.0 - self.lewy_domku(), 230.0);
+            });
+        }
+        if self.w_domku() {
+            p.skaluj(0.625, 0.625, OS, ZIEMIA);
+            for c in &self.czastki {
+                rysuj_znak(&mut p, c);
+            }
+        }
+        naklejka(&pm, (2.6 * s).max(1.2))
+    }
+}
+
+fn r_xy(r: &Option<NaEkranie>) -> Option<P> {
+    r.as_ref().map(|r| (r.x, r.y))
+}
+
+/// Do czego dąży poza w tej chwili.
+#[derive(Default)]
+struct Cele {
+    zakrywa: f32,
+    slupek: f32,
+    lapki: P,
+    mrug: f32,
+    ruch: f32,
+    siad: f32,
+    sen: f32,
+    radosc: f32,
+    smutek: f32,
+    zlosc: f32,
+    pysk: f32,
+    wisi: f32,
+    leci: f32,
+    patrz: P,
+}
+
+fn uklad_triku(t: Trik, k: f32) -> Uklad {
+    let gladko = |a: f32, b: f32| {
+        let x = ((k - a) / (b - a)).clamp(0.0, 1.0);
+        x * x * (3.0 - 2.0 * x)
+    };
+    let mut u = Uklad::default();
+    match t {
+        Trik::Popisowa | Trik::Odruch => {}
+        Trik::Salto => {
+            let lot = (k - 0.25) / 0.5;
+            let g = if lot < 0.0 { 0.15 * gladko(0.0, 0.2) } else if lot < 1.0 { -0.07 * (lot * PI).sin() } else { 0.17 * (-(k - 0.75) * 12.0).exp() * ((k - 0.75) * 26.0).cos() };
+            (u.sx, u.sy) = (1.0 + g, 1.0 - g);
+            if (0.0..1.0).contains(&lot) {
+                u.lot = 34.0 * 4.0 * lot * (1.0 - lot) * 0.9;
+                u.obrot = -360.0 * lot * lot * (3.0 - 2.0 * lot);
+            }
+        }
+        Trik::Kreciolek => {
+            let f = (gladko(0.0, 1.0) * TAU * 3.0).cos();
+            u.sx = if f.abs() < 0.15 { 0.15 * f.signum() } else { f };
+        }
+        Trik::Podskoki => {
+            let f = (k * PI * 3.0).sin().abs();
+            u.lot = 26.0 * f;
+            let g = 0.10 * (1.0 - f).powi(4) * (k * PI).sin();
+            (u.sx, u.sy) = (1.0 + g, 1.0 - g);
+        }
+        Trik::Taniec => {
+            let f = k * TAU * 4.0;
+            u.obrot = f.sin() * 11.0;
+            u.lot = f.sin().abs() * 7.0;
+            u.dx = (f * 0.5).sin() * 8.0;
+        }
+        Trik::Przeciaganie => {
+            let f = (k * PI).sin();
+            (u.sx, u.sy) = (1.0 + 0.15 * f, 1.0 - 0.13 * f);
+        }
+        Trik::Fikolek => {
+            u.obrot = 360.0 * gladko(0.1, 0.85);
+            u.lot = 34.0 * (k * PI).sin();
+        }
+    }
+    u
+}
+
+fn rysuj_znak(p: &mut Plotno, c: &Czastka) {
+    let r = (c.zycie * 4.0).min(1.0) * ((1.0 - c.zycie) * 9.0).min(1.0);
+    p.grupa(|p| {
+        p.przesun(c.x, c.y);
+        p.skaluj(r, r, 0.0, 0.0);
+        match c.znak {
+            Znak::Serce => serce(p, 0.0, 0.0, 9.5, 0xF25353),
+            Znak::Zet => p.obrysuj(&otwarta(&[(-6., -7.), (6., -7.), (-6., 7.), (6., 7.)]), 3.6, 0x4B93D8),
+            Znak::Nuta => {
+                p.elipsa(-4.0, 7.0, 5.0, 4.0, 0x6B3FA0);
+                p.obrysuj(&otwarta(&[(0., 7.), (0., -9.), (8., -5.)]), 3.0, 0x6B3FA0);
+            }
+            Znak::Okruch(k) => p.elipsa(0.0, 0.0, 3.4, 3.0, k),
+            Znak::Iskra(k) => p.elipsa(0.0, 0.0, 6.0, 6.0, k),
+            Znak::Para => {
+                p.elipsa(-4.0, 0.0, 7.0, 6.0, 0xC9D3DA);
+                p.elipsa(4.0, -3.0, 8.0, 7.0, 0xE3EAEE);
+            }
+            Znak::Snieg => p.elipsa(0.0, 0.0, 5.0, 4.6, 0xFFFFFF),
+            Znak::Platek => {
+                for i in 0..3 {
+                    let k = i as f32 * PI / 3.0 + c.zycie * 3.0;
+                    p.linia(&[(k.cos() * 6.0, k.sin() * 6.0), (-k.cos() * 6.0, -k.sin() * 6.0)], 2.2, 0xB9D9F0);
+                }
+            }
+            Znak::Gwiazdka => p.wypelnij(&wielokat(&std::array::from_fn::<P, 10, _>(|i| {
+                let (k, r) = (i as f32 * TAU / 10.0 - PI / 2.0, if i % 2 == 0 { 9.0 } else { 4.2 });
+                (k.cos() * r, k.sin() * r)
+            })), 0xFFC93C),
+        }
+    });
+}
+fn otwarta(q: &[P]) -> tiny_skia::Path {
+    let mut b = tiny_skia::PathBuilder::new();
+    b.move_to(q[0].0, q[0].1);
+    q[1..].iter().for_each(|q| b.line_to(q.0, q.1));
+    b.finish().unwrap()
+}
+
+#[cfg(test)]
+mod testy {
+    use super::*;
+    #[derive(Default)]
+    pub(super) struct Atrapa {
+        kursor: Option<P>,
+        zminimalizowane: Vec<isize>,
+        okno_x: f32,
+    }
+    impl Swiat for Atrapa {
+        fn okna(&mut self) -> Vec<Okno> {
+            vec![Okno { id: 7, r: Prostokat { x0: 900.0, y0: 300.0, x1: 1500.0, y1: 700.0 }, powiekszone: false, aktywne: false }]
+        }
+        fn ustaw_okno(&mut self, _: isize, x: f32, _: f32) {
+            self.okno_x = x;
+        }
+        fn minimalizuj(&mut self, id: isize) {
+            self.zminimalizowane.push(id);
+        }
+        fn ikony(&mut self) -> Vec<Ikona> {
+            vec![]
+        }
+        fn ustaw_ikone(&mut self, _: usize, _: P) {}
+        fn ustaw_kursor(&mut self, p: P) {
+            self.kursor = Some(p);
+        }
+    }
+    pub(super) const EKRANY: [Prostokat; 2] = [Prostokat { x0: 0.0, y0: 0.0, x1: 1920.0, y1: 1032.0 }, Prostokat { x0: -1920.0, y0: 41.0, x1: 0.0, y1: 1073.0 }];
+    #[test]
+    fn fajerwerki_strzelaja_i_gasna() {
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        z.fajerwerki();
+        let we = Wejscie { dt: 0.02, kursor: (0.0, 0.0), lewy: false, bezczynny: 0.0, ekrany: EKRANY.to_vec() };
+        let iskry = |z: &Silnik| z.czastki.iter().filter(|c| matches!(c.znak, Znak::Iskra(_))).count();
+        let mut najwiecej = 0;
+        for _ in 0..350 {
+            z.krok(&we, &mut sw);
+            najwiecej = najwiecej.max(iskry(&z));
+        }
+        assert!(najwiecej >= 24, "{najwiecej}");
+        assert_eq!(iskry(&z), 0);
+    }
+    #[test]
+    fn przypomnienia_nie_przepadaja() {
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        z.ust.cisza = true;
+        let mut we = Wejscie { dt: 0.05, kursor: (0.0, 0.0), lewy: false, bezczynny: 0.0, ekrany: EKRANY.to_vec() };
+        z.przypomnij("P0".into());
+        for i in 0..5 {
+            z.mow(format!("gadanie {i}"));
+            z.przypomnij(format!("P{}", i + 1));
+        }
+        z.krok(&we, &mut sw);
+        z.krok(&we, &mut sw);
+        // Nikogo nie ma: pierwsze czeka na dymku.
+        we.bezczynny = 100.0;
+        for _ in 0..4000 {
+            z.krok(&we, &mut sw);
+        }
+        assert!(z.dymek.as_ref().is_some_and(|d| d.tekst == "P0"));
+        we.bezczynny = 0.0;
+        let mut byly = vec!["P0".to_string()];
+        for _ in 0..2000 {
+            z.krok(&we, &mut sw);
+            if let Some(d) = &z.dymek && byly.last() != Some(&d.tekst) {
+                byly.push(d.tekst.clone());
+            }
+        }
+        assert_eq!(byly[..6], ["P0", "P1", "P2", "P3", "P4", "P5"], "{byly:?}");
+    }
+    #[test]
+    fn schowany_nie_psoci() {
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        z.ust.ukryty = true;
+        z.przestan();
+        for i in 0..72000 {
+            // Mysz cały czas się rusza, więc jest kogo zaczepiać.
+            let we = Wejscie { dt: 0.1, kursor: (600.0 + (i % 90) as f32 * 5.0, 500.0), lewy: false, bezczynny: 0.0, ekrany: EKRANY.to_vec() };
+            z.krok(&we, &mut sw);
+        }
+        assert!(sw.kursor.is_none() && sw.zminimalizowane.is_empty() && sw.okno_x == 0.0);
+    }
+    pub(super) fn silnik() -> Silnik {
+        fastrand::seed(3);
+        Silnik::nowy(Ustawienia::default(), Worki::new(), 1.0, (600.0, 600.0), (1700.0, 1020.0))
+    }
+    pub(super) fn przez(z: &mut Silnik, sw: &mut Atrapa, sek: f32, kursor: P) {
+        for _ in 0..(sek * 60.0) as u32 {
+            let kursor = sw.kursor.take().unwrap_or(kursor);
+            z.krok(&Wejscie { dt: 1.0 / 60.0, kursor, lewy: false, bezczynny: 5.0, ekrany: EKRANY.to_vec() }, sw);
+            assert!(z.x.is_finite() && z.y.is_finite());
+        }
+    }
+    #[test]
+    fn dwie_godziny_na_ekranie() {
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        for i in 0..7200 {
+            przez(&mut z, &mut sw, 1.0, (400.0 + (i / 3 % 900) as f32, 500.0));
+            // W chowanego siedzi tuż za krawędzią ekranu.
+            assert!(z.zabawa_trwa() || EKRANY.iter().any(|e| e.zawiera((z.x, z.y - 1.0))), "uciekł na {:?} w stanie {:?}", (z.x, z.y), z.stan);
+        }
+    }
+    #[test]
+    fn zjada_podane_jedzenie() {
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        przez(&mut z, &mut sw, 0.1, (900.0, 500.0));
+        z.daj(Rzecz::Kosc, None);
+        z.rzuc();
+        przez(&mut z, &mut sw, 9.0, (900.0, 500.0));
+        assert!(z.rzecz.is_none());
+    }
+    #[test]
+    fn staje_przed_miska_a_nie_na_niej() {
+        // Z lewej, z prawej i przy samej krawędzi ekranu.
+        for (start, miska) in [(600.0, 900.0), (1300.0, 900.0), (1860.0, 1830.0), (1500.0, 1900.0)] {
+            let (mut z, mut sw) = (silnik(), Atrapa::default());
+            (z.x, z.y) = (start, 600.0);
+            przez(&mut z, &mut sw, 0.1, (miska, 500.0));
+            z.daj(Rzecz::Kosc, None);
+            z.rzuc();
+            for _ in 0..600 {
+                przez(&mut z, &mut sw, 0.02, (miska, 500.0));
+                if matches!(z.stan, Stan::Je(_)) && z.t > 0.8 {
+                    break;
+                }
+            }
+            let przed = (z.rzecz.as_ref().unwrap().x - z.x) * z.kier / z.s;
+            assert!((70.0..86.0).contains(&przed), "start {start}, miska {miska}: {przed}");
+        }
+    }
+    #[test]
+    fn przynosi_pilke() {
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        przez(&mut z, &mut sw, 0.1, (900.0, 500.0));
+        z.daj(Rzecz::Pilka, Some(Zabawa::Aport));
+        z.rzuc();
+        let mut niosl = false;
+        for _ in 0..200 {
+            przez(&mut z, &mut sw, 0.1, (900.0, 500.0));
+            niosl |= z.w_pysku == Some(Rzecz::Pilka);
+        }
+        assert!(niosl && z.w_pysku.is_none());
+    }
+    #[test]
+    fn przesuwa_i_minimalizuje_okno() {
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        przez(&mut z, &mut sw, 0.1, (100.0, 100.0));
+        for _ in 0..6 {
+            sw.okno_x = 0.0;
+            assert!(z.przeciagnij_okno(&mut sw, false));
+            przez(&mut z, &mut sw, 28.0, (100.0, 100.0));
+            assert!(sw.okno_x > 0.0 && sw.okno_x < 850.0, "okno na {}", sw.okno_x);
+        }
+        assert!(z.zminimalizuj_okno(&mut sw, false));
+        przez(&mut z, &mut sw, 12.0, (100.0, 100.0));
+        assert_eq!(sw.zminimalizowane, [7]);
+    }
+    /// Lekki ruch ręki nie wystarcza, mocne szarpanie po chwili tak.
+    #[test]
+    fn o_kursor_trzeba_powalczyc() {
+        let ile = |sila: f32| {
+            let (mut z, mut sw) = (silnik(), Atrapa::default());
+            z.zacznij(Stan::TrzymaKursor { v: (100.0, 0.0), ostatni: (600.0, 560.0), opor: 0.0 }, 8.0);
+            let mut k = (600.0, 560.0);
+            for i in 0..600 {
+                k.0 += sila * if i % 20 < 10 { 1.0 } else { -1.0 };
+                z.krok(&Wejscie { dt: 1.0 / 60.0, kursor: k, lewy: false, bezczynny: 0.0, ekrany: EKRANY.to_vec() }, &mut sw);
+                if !matches!(z.stan, Stan::TrzymaKursor { .. }) {
+                    return i as f32 / 60.0;
+                }
+                k = sw.kursor.unwrap();
+            }
+            f32::MAX
+        };
+        let (lekko, mocno) = (ile(3.0), ile(30.0));
+        assert!((7.0..9.0).contains(&lekko), "lekko: {lekko}");
+        assert!((0.8..3.0).contains(&mocno), "mocno: {mocno}");
+    }
+    #[test]
+    fn foch_mija_po_glaskaniu() {
+        let mut z = silnik();
+        z.foch = 2.5;
+        z.poglaszcz();
+        assert_eq!(z.stan, Stan::Ignoruje);
+        z.poglaszcz();
+        z.poglaszcz();
+        assert_eq!(z.stan, Stan::Siedzi);
+    }
+    #[test]
+    fn zwiniecie_domku_nie_chowa_zwierzaka() {
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        z.zacznij(Stan::WDomku, 100.0);
+        z.zwin_domek(true);
+        for _ in 0..600 {
+            assert!(!z.w_domku());
+            przez(&mut z, &mut sw, 1.0, (400.0, 500.0));
+        }
+    }
+    #[test]
+    fn zimowe_zabawy_sie_koncza() {
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        z.zima = true;
+        przez(&mut z, &mut sw, 0.1, (900.0, 500.0));
+        z.ulep_balwana();
+        let mut najmniej = 1.0f32;
+        for _ in 0..240 {
+            przez(&mut z, &mut sw, 0.1, (900.0, 500.0));
+            najmniej = najmniej.min(z.balwan);
+        }
+        assert!(najmniej < 0.2 && z.balwan == 1.0, "bałwan {najmniej}..{}", z.balwan);
+        z.zacznij(Stan::Rzuca { rzucona: false }, 1.6);
+        przez(&mut z, &mut sw, 0.7, (900.0, 500.0));
+        assert!(z.rzecz.is_some());
+        przez(&mut z, &mut sw, 2.0, (900.0, 500.0));
+        assert!(z.rzecz.is_none());
+        // Upuszczona śnieżka zaprasza do toczenia.
+        z.sniezka();
+        z.rzuc();
+        let toczyl = (0..90).any(|_| {
+            przez(&mut z, &mut sw, 0.1, (900.0, 500.0));
+            matches!(z.stan, Stan::Toczy { .. })
+        });
+        assert!(toczyl, "stan {:?}", z.stan);
+    }
+    /// Odwrócony śpiący zwierzak miał ucięte ucho: nic nie może dotykać brzegu obrazka.
+    #[test]
+    fn toczy_kule_i_obrywa_sniezka() {
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        z.zima = true;
+        let mut w = Warstwa::nowa(-1, Rodzaj::Dol, EKRANY[0].x0, EKRANY[0].x1, EKRANY[0].y1, 1.0);
+        w.rosnij(300.0);
+        z.pokrywy.push(w);
+        z.krok(&Wejscie { dt: 0.016, kursor: (100.0, 100.0), lewy: false, bezczynny: 0.0, ekrany: EKRANY.to_vec() }, &mut sw);
+        assert!(z.tocz_kule());
+        let mut najwieksza = 0.0f32;
+        for _ in 0..200 {
+            przez(&mut z, &mut sw, 0.1, (100.0, 100.0));
+            najwieksza = najwieksza.max(z.rzecz.as_ref().map_or(0.0, |r| r.skala));
+        }
+        assert!(najwieksza > 1.2, "kula urosła do {najwieksza}, stan {:?}", z.stan);
+        // Rzut prosto w zwierzaka.
+        z.zacznij(Stan::Siedzi, 60.0);
+        przez(&mut z, &mut sw, 1.0, (100.0, 100.0));
+        let cel = (z.x, z.y - 60.0);
+        // Bałwan przy domku przejąłby śnieżkę, a skok kursora z rogu ekranu dodałby do rzutu prędkość w dół.
+        z.balwan = 0.0;
+        przez(&mut z, &mut sw, 1.0, (cel.0 - 500.0, cel.1));
+        z.sniezka();
+        for i in 0..12 {
+            przez(&mut z, &mut sw, 0.017, (cel.0 - 500.0 + i as f32 * 25.0, cel.1));
+        }
+        z.rzuc();
+        przez(&mut z, &mut sw, 0.5, (cel.0 - 200.0, cel.1));
+        assert!(z.odwet, "nie oberwał, stan {:?}", z.stan);
+    }
+    #[test]
+    fn nic_nie_jest_uciete() {
+        // Każda odmiana to osobne zadanie dla kilku wątków; ZWIERZAK_GATUNEK=pies zawęża test.
+        let tylko = std::env::var("ZWIERZAK_GATUNEK").ok();
+        let zadania: Vec<_> = gatunki::gotowe().filter(|g| tylko.as_deref().is_none_or(|t| t == g.id)).flat_map(|g| (0..g.odmiany.len()).map(move |i| (g, i))).collect();
+        let (nastepne, zle) = (std::sync::atomic::AtomicUsize::new(0), std::sync::Mutex::new(vec![]));
+        std::thread::scope(|w| {
+            for _ in 0..std::thread::available_parallelism().map_or(4, |n| n.get() / 2).max(1) {
+                w.spawn(|| {
+                    while let Some(&(g, nr)) = zadania.get(nastepne.fetch_add(1, std::sync::atomic::Ordering::Relaxed)) {
+                        let b = uciecia(g, nr);
+                        zle.lock().unwrap().extend(b);
+                    }
+                });
+            }
+        });
+        let zle = zle.into_inner().unwrap();
+        assert!(zle.is_empty(), "{} uciętych klatek:\n{}", zle.len(), zle.join("\n"));
+    }
+    fn uciecia(g: &'static Gatunek, nr: usize) -> Vec<String> {
+        let mut zle = vec![];
+        let mut z = silnik();
+        z.ust.gatunek = g.id.into();
+        z.ust.odmiany.insert(g.id.into(), nr);
+        z.g = g;
+        for (przod, sen, stroj) in [1.0, -1.0].into_iter().flat_map(|p| [0.0, 1.0].map(|s| (p, s))).flat_map(|(p, s)| [Stroj::PELNY, Stroj::NAJWIEKSZY, Stroj::default()].map(|u| (p, s, u))) {
+            (z.przod, z.ust.stroj) = (przod, stroj.clone());
+            for t in [Trik::Popisowa, Trik::Salto, Trik::Podskoki, Trik::Taniec, Trik::Fikolek, Trik::Odruch] {
+                for k in (1..12).step_by(if nr == 0 { 1 } else { 4 }) {
+                    let k = k as f32 / 12.0;
+                    z.uklad = uklad_triku(t, k);
+                    let mut q = Poza { sen, stroj: stroj.clone(), ..Default::default() };
+                    if t == Trik::Odruch {
+                        z.uklad = z.postac().ruch_odruchu(k, &mut q);
+                        q.odruch = k;
+                    }
+                    q.trik = if t == Trik::Popisowa { k } else { 0.0 };
+                    z.poza = q;
+                    let pm = z.klatka();
+                    let (w, h) = (pm.width() as usize, pm.height() as usize);
+                    let pelny = |x: usize, y: usize| pm.pixels()[y * w + x].alpha() > 90;
+                    let bok = (0..h).any(|y| pelny(0, y) || pelny(w - 1, y));
+                    let gora = (0..w).any(|x| pelny(x, 0) || pelny(x, h - 1));
+                    if bok || gora {
+                        zle.push(format!("{} odmiana {nr}: {t:?} k={k:.2} przod={przod} sen={sen} strój={} boki={bok} góra/dół={gora}", g.id, stroj.czapka));
+                    }
+                }
+            }
+        }
+        zle
+    }
+}

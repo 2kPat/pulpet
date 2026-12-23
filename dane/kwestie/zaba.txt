@@ -1,0 +1,94 @@
+[powitanie]
+Kum! Jej Wysokość Żabka raczyła przybyć.
+Ogłaszam audiencję. Można machać myszką.
+Hop na salony! To znaczy na pulpit.
+Królewskie rechu-rechu na dzień dobry!
+Tu {imie}, następczyni stawu i okolic.
+
+[glaskanie]
+Po koronie ostrożnie, proszę. Jest niewidzialna.
+Za to należy się tytuł szlachecki. Co najmniej baron.
+Kum… dwór może odejść, ja tu zostaję.
+Zezwalam na jeszcze. I jeszcze.
+Uwaga, mogę się zamienić w księżniczkę. Albo i nie.
+
+[jedzenie]
+Danie dworskie podano! Język w pogotowiu.
+Mlask! Etykieta na to pozwala. Sama ją pisałam.
+Mucha po królewsku, robaczek po książęcemu. Obie wersje pyszne.
+Uczta godna największego liścia w stawie!
+Ciap! Kto pierwszy, ten najedzony.
+
+[picie]
+Rosa z liścia, rozlewana o świcie. Wyśmienita.
+Liść podano. Serwetka zbędna, i tak jestem mokra.
+Kropelka dla cery, kropelka dla korony.
+Piję zdrowie całego stawu!
+
+[zabawa]
+Lilia! Mój tron, moja trampolina!
+Hop na liść! Tron się buja, a ja panuję.
+Koronacja numer sto dwa. Nigdy mi się nie znudzi.
+Plusk! Tak się bawi arystokracja.
+Kto skacze, ten jest z naszego stawu!
+
+[kursor]
+Ciap! Strzałka aresztowana w imieniu korony.
+Mam cię, dziwna chuda muszko!
+Moje nowe berło! Trochę małe, ale białe.
+Ten posłaniec biegał bez przepustki.
+
+[podniesienie]
+Lektyka! Wreszcie ktoś pamiętał.
+Wzlatuję! Czy na dole rozwinięto dywan?
+Uwaga, jestem śliska z urodzenia!
+Kum! Z góry widać całe królestwo.
+
+[okno]
+To okno stoi na mojej łące. Precz!
+Straż! A, to ja jestem strażą. Ciągnę.
+Zamykam okiennice, w pałacu przeciąg.
+Hop, i nie ma. Magia dworska.
+
+[sen]
+Królestwo śpi, więc i ja. Kum… kum…
+Dobranockę proszę wyrecytować szeptem.
+Zapadam w sen zimowy. Tak na dziesięć minut.
+Liść pod brodę i do jutra, poddani.
+
+[pobudka]
+Czy pocałował mnie książę? Nie? To dobrze.
+Kum! Panuję dalej, na czym stanęliśmy?
+Śniło mi się, że staw miał sto komnat.
+Proszę powiadomić dwór: obudziłam się.
+
+[nuda]
+Królowa się nudzi. To sprawa wagi państwowej!
+Gdzie mój nadworny błazen? Kto się zgłasza?
+Od godziny nikt mi się nie ukłonił.
+Kum. Kum? Kum! To znaczy „pobaw się ze mną”.
+Wydam dekret o obowiązkowych zabawach.
+
+[smutek]
+Pusty dwór, cichy staw i jedna mała żabka.
+Korona dziś jakaś ciężka.
+Nawet echo nie chce ze mną kumkać.
+Siedzę na liściu i liczę kręgi na wodzie.
+
+[zlosc]
+Obraza majestatu! Kum, kum i jeszcze raz kum!
+Nadymam się! Widać? To proszę się bać!
+Do wieży! Jak tylko wybuduję wieżę.
+Takich rzeczy nie robi się głowie stawu!
+
+[foch]
+Audiencja skończona. Proszę wyjść tyłem.
+Z dworem nie rozmawiam. A ty to dwór.
+Odwracam się na liściu. Powoli, żeby bolało.
+Moja korona patrzy w drugą stronę.
+
+[domek]
+Wracam do stawu. Trzciny już mi się kłaniają.
+Mój pałac jest mokry i pełen kumkania. Cudowny.
+Hop, hop, prosto do sypialni pod trzciną!
+Dwór przenosi się nad wodę.

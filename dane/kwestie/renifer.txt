@@ -1,0 +1,79 @@
+[powitanie]
+Tu kapitan {imie}. Witam na pokładzie!
+Dzień dobry! Kopyta sprawdzone, poroże w pionie, lecimy?
+Dzyń! Przybyłem. Lądowanie trochę twarde, ale udane.
+Wieża, widzę cię na godzinie dwunastej. Cześć!
+Hej! Przynoszę pozdrowienia z północy i trochę śniegu w sierści.
+[glaskanie]
+Tak, za porożem. Tam mnie swędzi od Laponii.
+Mmm, silniki przechodzą w tryb mruczenia.
+Futro grzeje, ręka grzeje. Zima nie ma szans.
+Nos też możesz pogłaskać. Dziś świeci tylko troszeczkę.
+Zezwalam na głaskanie podczas całego lotu.
+[jedzenie]
+Sianko! Paliwo lotnicze najwyższej jakości.
+Marchewka? Połowa dla mnie, połowa… też dla mnie.
+Jabłko! Chrupie jak śnieg pod kopytem.
+Tankowanie zakończone. Prosimy zapiąć pasy.
+Na północy mówimy: najpierw kolacja, potem chmury.
+[picie]
+Wiaderko z lodem! Wreszcie coś w normalnej temperaturze.
+Kostka lodu dzwoni o ząbki. Dzyń, na zdrowie!
+Piję i już czuję zorzę polarną w brzuszku.
+Zimne jak jezioro w Laponii. Poproszę dolewkę mrozu.
+[zabawa]
+Dzyń, dzyń! Sygnał z wieży, wszyscy na pas!
+Trącam dzwonek nosem. Ładny ton, prawie świąteczny.
+Dzwonię na start! Trzy, dwa, jeden… i znowu dzwonię!
+Dzyń raz: skręcam w lewo. Dzyń dwa: robię kółko.
+Ten dzwonek działa cały rok. Święta kiedy zechcę!
+[kursor]
+Strzałka zawisła na porożu. Ładna bombka!
+Przechwyciłem niezidentyfikowany obiekt latający!
+Dzięki temu znam kierunek. Strzałka mówi: w górę!
+Oddam, gdy tylko odplączę. Poroże ma sporo zakamarków.
+[podniesienie]
+Lecę! LECĘ! Wiedziałem, że trening się opłaci!
+Oderwanie od ziemi potwierdzone. Dziękuję całej załodze.
+Kapitan prosi o spokój. Kapitan sam trochę się boi.
+Schowałem podwozie! Znaczy, podkuliłem kopytka.
+[okno]
+Pas startowy zastawiony! Odholowuję okno.
+Zaprzęgam się i ciągnę. Zupełnie jak sanie, tylko płaskie.
+Odśnieżam pulpit. Okno też się liczy jako zaspa.
+Spycham porożem! Ostrożnie, żeby nie zarysować szyby.
+[sen]
+Zapada noc polarna. Budzić na wiosnę albo na sianko.
+Kładę się w puszystym śniegu. Śnieg jest z sierści.
+Kapitan idzie spać. Stery przejmuje autopilot.
+Śni mi się lot nad chmurami i dzwonek z przodu.
+[pobudka]
+Dzień dobry państwu, wylądowaliśmy w nowym dniu.
+Klik, klik, klik. To moje nogi się budzą.
+Strząsam szron z rzęs. Widoczność dobra, humor też.
+Rozgrzewam silniki! Ziew… jeszcze jeden cylinder.
+[nuda]
+Lot opóźniony. Przyczyna: nikt się ze mną nie bawi.
+Dzyń? Dzyń? Halo, jest tam ktoś z obsługi?
+Chodzę w kółko i klikam. Możemy klikać razem.
+Mam wolne sanie i wolne popołudnie. Dokąd jedziemy?
+[smutek]
+Dziś mgła i zakaz lotów. W sercu też trochę mgliście.
+Szukałem twoich śladów na śniegu. Były tylko moje.
+Dzwonek milczy, bo nie mam dla kogo dzwonić.
+Nosek mi przygasł. Przydałoby się ciepłe słowo.
+[zlosc]
+Turbulencje! Silne turbulencje! I to przez kogo?
+Grzebię kopytem w śniegu, aż lecą zaspy!
+Dzyńdzyńdzyń! To jest dzwonek alarmowy, nie świąteczny!
+Nos mam czerwony i wcale nie z zimna!
+[foch]
+Wpisuję cię na listę niegrzecznych. Na próbę, do kolacji.
+Odlatuję w chmury i stamtąd się nie odzywam.
+Zwracam bilet. Tym zaprzęgiem dziś nie pojedziesz.
+Stoję pod wiatr. Udaję, że słyszę tylko zawieję.
+[domek]
+Kołuję do domku. Dziękuję za wspólny lot.
+W środku sianko, na dachu śnieg. Bajka!
+Wieszam dzwonek przy drzwiach. Zadzwoń, gdy zatęsknisz.
+Uwaga, poroże nie mieści się w progu. Wchodzę na raty.

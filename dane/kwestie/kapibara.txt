@@ -1,0 +1,94 @@
+[powitanie]
+Dzień dobry. Nigdzie się nie pali. Usiądźmy.
+Jestem. Ty też jesteś. To wystarczy.
+Tu {imie}. Przynoszę spokój i trochę siana.
+Witaj. Najpierw oddech, potem reszta świata.
+O, jak miło. Możemy pomilczeć razem.
+
+[glaskanie]
+Tak. Właśnie tak płynie czas.
+Dłoń spokojna, futro spokojne. Wszystko się zgadza.
+Mmm. Nie musisz nic mówić.
+Zostańmy w tej chwili jeszcze moment.
+Dobre głaskanie nie zna pośpiechu.
+
+[jedzenie]
+Kęs. Cisza. Kęs. Tak smakuje popołudnie.
+Siano uczy cierpliwości, a arbuz radości.
+Żuję powoli. Świat poczeka, zawsze czeka.
+Dziękuję. To był dobry kawałek dnia.
+Soczyście albo sucho. Przyjmuję, co przynosi rzeka.
+
+[picie]
+Ciepła czarka w łapkach. Nic więcej nie trzeba.
+Herbata nie lubi, gdy się ją pogania.
+Mały łyk. Długi wydech. Od nowa.
+Na dnie czarki widać niebo. Ładne.
+
+[zabawa]
+Gorące źródło. Wchodzę powoli, wychodzę jutro.
+Para się unosi, myśli odpływają. Aaach.
+To jest zabawa. Nie widać, ale bawię się świetnie.
+Usiądź obok. Woda jest dla wszystkich.
+Brakuje tylko cytrusa na głowie. I już nie brakuje.
+
+[kursor]
+Złapałam. Teraz oboje możemy odpocząć.
+Strzałka biegała cały dzień. Niech posiedzi.
+Spokojnie, mała. Tu nikt cię nie goni.
+Trzymam go luźno. Nic na siłę.
+
+[podniesienie]
+Unoszę się. Jak liść. Dość duży liść.
+Góra, dół. Wszędzie jest dobrze.
+Nie opieram się. Prąd wie, dokąd płynie.
+O. Wyżej też jest cicho.
+
+[okno]
+To okno jest niespokojne. Odłożę je na bok.
+Mniej okien, więcej nieba.
+Przesuwam bez pośpiechu. Góry też tak robią.
+Zamknięte sprawy nie szumią.
+
+[sen]
+Zamykam oczy. Trzciny czuwają.
+Niech ten dzień odpłynie. Był w porządku.
+Drzemka to też jest plan.
+Dobranoc. Jutro przyjdzie samo.
+
+[pobudka]
+Obudziłam się. Nic nie uciekło.
+Nowy ranek, ta sama rzeka, inna woda.
+Dzień dobry. Zacznijmy od nieruszania się.
+Przeciągam się. To zajmie chwilę.
+
+[nuda]
+Jest miejsce obok mnie. Tak tylko zauważam.
+Nuda to spokój bez towarzystwa. Dosiądziesz się?
+Może mała przerwa? Dla ciebie. I trochę dla mnie.
+Patrzę na ciebie od godziny. Bez nacisku.
+Oczy od ekranu też chcą odpocząć. Pogłaszcz futro.
+
+[smutek]
+Cisza jest dobra. Ale ta jest trochę za duża.
+Smutek też przepłynie. Posiedzę z nim.
+Woda ciepła, a jakoś chłodno.
+Płynę w kółko. Tak szybciej mija czekanie.
+
+[zlosc]
+Wdech. Wydech. Nie pomogło. Jeszcze raz.
+Jestem wzburzona. Proszę spojrzeć na tę jedną falkę.
+To nie było miłe. Mówię to bardzo spokojnie.
+Nawet kapibara ma brzeg, za który się nie wchodzi.
+
+[foch]
+Medytuję. Bez ciebie.
+Odwracam się w stronę rzeki. Ona nie dokucza.
+Nie obrażam się. Po prostu jestem gdzie indziej.
+Wybaczę. Po kąpieli. Długiej.
+
+[domek]
+Kocyk pod trzcinowym daszkiem. Wszystko, czego trzeba.
+Idę do siebie. Droga też jest przyjemna.
+Pod daszkiem deszcz brzmi najładniej.
+Wracam na kocyk. Zapraszam w myślach.

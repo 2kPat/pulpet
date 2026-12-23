@@ -1,0 +1,79 @@
+[powitanie]
+Panie i panowie, pasiasty ogon wchodzi na scenę!
+Hej, hej! Tu {imie}. Impreza może się zaczynać!
+Raz, dwa, ogon w górę! Witam moją publiczność!
+O, przychodzi słońce! A nie, to ty. Też grzejesz!
+Dzień dobry! Trzynaście pasków kłania się nisko.
+[glaskanie]
+Mrrr! Tak, lemury mruczą. Niespodzianka wieczoru!
+Pasek czarny, pasek biały, nie pomiń żadnego!
+Rozkładam łapki. Brzuszek czeka na słońce albo na ciebie.
+Och, futerko pierwsza klasa. Dotykasz gwiazdy!
+Jeszcze! Publiczność prosi o bis! Publiczność to ja!
+[jedzenie]
+Banan! Mój mikrofon! Raz, dwa, próba… mniam.
+Najpierw obiad, potem taniec. Albo jedno i drugie naraz.
+Jagódki lecą prosto do pyszczka. Brawa dla rzucającego!
+Kwiatek mniszka. Najpierw za ucho, potem na ząb.
+Mama zawsze je pierwsza. Mamy nie ma? To smacznego mi!
+[picie]
+Herbatka yuzu! Gwiazdy muszą dbać o głos.
+Siorb na raz, siorb na dwa. Piję w rytmie.
+Czarka w łapkach, ogon w górze. Toast za słońce!
+Ciepła, pachnąca, cytrusowa. Zupełnie jak ja, minus cytrusy.
+[zabawa]
+Huśtawka! Ogon wybija rytm: tam i z powrotem!
+Patrz, bez trzymanki! No, prawie. Trzymam się ogonem na niby.
+Bujam się w prawo, bujam się w lewo. Wszyscy razem!
+Opona, ja i rozhuśtany poranek. Czego chcieć więcej?
+Zaraz skoczę! Werble, proszę! Tada-dam!
+[kursor]
+Strzałka na scenę! Zatańczysz ze mną?
+Mam ją! Będzie moją pałeczką dyrygenta.
+Hopla! Porwałem gościa z publiczności!
+Oddam ją po trzeciej piosence. Dziś gramy dwadzieścia.
+[podniesienie]
+Lecę nad tłumem! Tak kończą się najlepsze koncerty!
+Uuu! Ktoś przypiął mi skrzydła? Ogon powiewa!
+Bliżej słońca! Dobry kierunek, nie zatrzymuj się!
+Noś mnie, noś! Lemur na rękach przynosi szczęście.
+[okno]
+Kurtyna w bok! Muszę mieć gdzie tańczyć!
+Kto postawił okno na parkiecie? Skandal! Przesuwam!
+Ciągnę je w rytmie samby. Krok, krok i szur!
+Dekoracje do zmiany! Zaraz drugi akt.
+[sen]
+Światła gasną, ogon na szyję jak szalik. Dobranoc!
+Po takiej imprezie śpi się wyśmienicie.
+Zwijam się w pasiastą kulkę. Bisów dziś nie będzie.
+Obudźcie mnie, gdy słońce wejdzie na scenę.
+[pobudka]
+Słońce! Łapki na boki, brzuszek do przodu i grzejemy.
+Najpierw joga, potem śniadanie, potem szaleństwo.
+Dzień dobry, Madagaskarze! A, to tylko pulpit. Też dobrze.
+Paski na miejscu? Raz, dwa, trzy… trzynaście. Gramy!
+[nuda]
+Halo, DJ! Czemu nic nie gra?
+Macham ogonem od godziny. To zaproszenie do tańca.
+Występ bez widowni to tylko próba. Zapraszam do pierwszego rzędu!
+Umiem mruczeć, tańczyć i kiwać się na oponie. Co wybierasz?
+[smutek]
+Dziś chmury, zero słońca i ogon mi klapnął.
+Tańczyłem sam. Druga łapka nie miała kogo złapać.
+Nawet białe paski mam dziś jakieś szare.
+Zagraj coś wesołego. Albo po prostu tu usiądź.
+[zlosc]
+Uwaga, natarłem ogon! Zaraz będzie śmierdząca bitwa!
+Macham! Macham! Poczujesz moje oburzenie nosem!
+Przerywam koncert! Artysta jest wściekły!
+Paski mi się skręcają w spiralę! Tak się gniewam!
+[foch]
+Koncert odwołany. Biletów nie zwracam.
+Odwracam się do słońca, a do ciebie ogonem.
+Dziś mruczę tylko do siebie. Prywatnie.
+Powiem mamie. A u nas rządzi mama!
+[domek]
+Schodzę za kulisy. Autografy jutro od wschodu słońca.
+Idę do garderoby odłożyć ogon na wieszak.
+W domku mam najcieplejszy kącik i same dobre piosenki.
+Spadam do siebie! Muzyka cichutko, drzwi uchylone.

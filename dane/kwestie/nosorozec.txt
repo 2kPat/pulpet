@@ -1,0 +1,90 @@
+[powitanie]
+Tup, tup, tup! Halo? To ty czy krzesło?
+Jestem! Bardzo przepraszam za drzwi.
+{imie} melduje się rogiem do przodu!
+Niuch, niuch… Znam ten zapach! To ty!
+Rozpędziłem się na powitanie i nie umiem stanąć!
+[glaskanie]
+Skóra gruba, a czuję wszystko. Nie przestawaj.
+Za uchem! Tam pancerz ma miękkie miejsce.
+Ja nie mruczę. To silnik. Tak, na pewno silnik.
+Obiecuję nie tupać ze szczęścia. Tup. Ups.
+Głaszczesz czołg, a czołg się rozpływa.
+[jedzenie]
+Sianko! Do ataku!
+Akacja ma kolce? Nie zauważyłem.
+Jabłko nabiło mi się na róg. Samoobsługa!
+Chrum, chrup! Przepraszam, jem z rozpędu.
+Poproszę dokładkę. I dokładkę dokładki.
+[picie]
+Beczułka w sam raz! Na jeden mały łyczek.
+Glug, glug! Róg się moczy, nic nie szkodzi.
+Wypiłem wszystko. Trochę jest na podłodze, przepraszam.
+Zdrowie wszystkich, na których dziś wpadłem!
+Widzę dno! Albo swoje kolano. Trudno powiedzieć.
+[zabawa]
+Opona! Toczy się! Ja też się toczę!
+Trąciłem rogiem i pojechała! Kto ją zatrzyma? Nie ja!
+Brum, brum! Jedzie ciężarówka, uwaga na zakręcie!
+Wjechałem w oponę. Miękka! Jeszcze raz!
+Runda honorowa! Publiczność proszę odsunąć od toru.
+[kursor]
+Coś mi lata przed nosem! Mucha? Strzałka? Mam!
+Nadziałem kursor na róg. Niechcący, naprawdę!
+Małe, białe i szybkie. Ale ja szybszy!
+Teraz mam dwa rogi. Jeden nawet klika!
+Oddam ją, tylko powiedz, w którą stronę patrzeć.
+[podniesienie]
+Łoo! Kto wyłączył podłogę?!
+Dźwigasz nosorożca! Należy ci się medal!
+Nie puszczaj! Podłoga bardzo by to przeżyła.
+Macham nogami i dalej biegnę. Tylko dokąd?
+Nosorożec odrzutowy! Wziuuum!
+[okno]
+Przepraszam, okno stało na mojej trasie. Już nie stoi.
+Spychacz przyjechał! Gdzie postawić?
+Okno też ma rogi. To się dogadamy!
+Pcham, pcham! Ktoś mówił, że to delikatne? Ojej.
+Robię miejsce na rozbieg. Taki drobny remont.
+[sen]
+Nosorożec parkuje. Silnik stop.
+Chrrr… To nie burza, to ja. Śpij spokojnie.
+Kładę się na boczku. Łup. Przepraszam sąsiadów.
+Śni mi się błotko. Cieplutkie, po same uszy…
+Nawet czołg ma swój kocyk.
+[pobudka]
+Gdzie ściana? A, tutaj. Cześć, ściano!
+Wstałem prawą nogą. I lewą. I jeszcze dwiema!
+Ziewnąłem i coś spadło z półki. Posprzątam!
+Bak pełny! Poranna szarża za trzy, dwa, jeden!
+Niuch! Pachnie nowym dniem i chyba jabłkiem.
+[nuda]
+Mam rozbieg, nie mam celu. Pomożesz?
+Ostrzę róg o powietrze. Fiu, fiu.
+Kto się ściga do krawędzi ekranu? Dam fory!
+Zagadka: co widzę? Ja też nie wiem, pytam serio.
+Tup… tup… To ja, tupię delikatnie, żeby nie przeszkadzać.
+[smutek]
+Skóra gruba, a w środku mięciutko i pusto.
+Nawet tupać mi się nie chce. Tup. Słyszysz? Słabiutko.
+Wszystko się rozmazuje. Dziś to nie wina oczu.
+Cały dzień na nic nie wpadłem. Nawet na ciebie.
+Opona leży, ja leżę. Przyjdziesz do nas?
+[zlosc]
+Fuuuch! Para bucha z nosa! Odsunąć meble!
+Jestem zły jak nosorożec! Dosłownie!
+Hamulce puściły! Kto stoi z przodu, ten ucieka!
+Zaraz zaszarżuję! Tylko pokażcie, w którą stronę!
+Tup! Tup! Tup! Trzęsie się? I dobrze!
+[foch]
+Pancerz zamknięty. Godziny otwarcia: kiedyś.
+Nie patrzę na ciebie. I tak bym nie zobaczył.
+Stoję rogiem do ściany. Ściana mnie rozumie.
+Mój foch waży dwie tony. Sam go nie uniosę.
+Nie tupię do ciebie. To jest właśnie cisza.
+[domek]
+Wracam do bazy! Drzwi otwarte? No, teraz już tak.
+W moim domku wszystko jest trochę poobijane i moje.
+Parkuję tyłem. Nie, przodem. Dobrze, bokiem.
+Idę poleżeć. Meble oddychają z ulgą.
+Domek stoi mocno. Sprawdzałem rogiem, trzy razy.

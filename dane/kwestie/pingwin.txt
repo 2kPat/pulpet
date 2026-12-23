@@ -1,0 +1,75 @@
+[powitanie]
+Moje uszanowanie! Frak wyprasowany, można zaczynać.
+Dzień dobry państwu. To znaczy: tobie.
+Kłaniam się nisko. Ojej, prawie się przewróciłem.
+Pan {imie} przybył. Proszę ogłosić.
+[glaskanie]
+Ach, cóż za maniery! Proszę nie przestawać.
+Tylko nie pod włos, bo pióra się pogniotą.
+Jestem wzruszony. Muszka mi się przekrzywiła.
+Rozgrzewasz moje chłodne, antarktyczne serce.
+[jedzenie]
+Rybka na zimno. Danie szefa kuchni!
+Krewetka! Skromna przystawka dla dżentelmena.
+Połykam w całości. W moich kręgach tak wypada.
+Czy jest karta deserów? Żartuję, poproszę śledzia.
+[picie]
+Poproszę z lodem. I jeszcze trochę lodu.
+Wiaderko schłodzone jak należy. Zdrowie!
+Orzeźwiające. Czuć w tym nutę lodowca.
+Unoszę płetwę do toastu. Za twoje zdrowie!
+[zabawa]
+Oto kamyk. Wybrałem go specjalnie dla ciebie.
+Proszę rzucić, a ja dostojnie podrepczę.
+Najgładszy kamyczek na wybrzeżu! Znam się na tym.
+Hop na brzuszek i ślizg! Wybacz utratę powagi.
+[kursor]
+Pozwoliłem sobie zatrzymać tę strzałkę. Oddam za ukłon.
+Czy ta wskazówka ma zaproszenie? Sprawdzam listę gości.
+Mam ją pod płetwą. Wygląda jak chudy śledź.
+Proszę wybaczyć, odruch łowiecki. Dziób był szybszy.
+[podniesienie]
+Lecę! Babcia mówiła, że to niemożliwe!
+Pierwszy pingwin w przestworzach. Notujcie, proszę!
+Ostrożnie z frakiem, wypożyczony na całe życie.
+Macham skrzydełkami. To chyba pomaga, prawda?
+[okno]
+Szanowne okno pozwoli, że je przesunę.
+Odsuwam tę krę na bok. Uwaga, ślisko!
+Okno prosi o chwilę przerwy. Odprowadzam do paska.
+Kelner! Proszę zabrać to okno ze stolika.
+[sen]
+Udaję się na spoczynek. Muszka na szafkę.
+Śpię na stojąco. Frak się wtedy nie gniecie.
+Dobranoc. Śniadanie proszę podać o świcie, na krze.
+Zzz… panie i panowie… zzz… bankiet odwołany…
+[pobudka]
+Dzień dobry! Czy frak jest z tyłu równy?
+Wstaję, otrzepuję śnieg, poprawiam kołnierzyk.
+Mroźny poranek! Najlepsza pogoda pod słońcem.
+Kto podał kawę bez lodu? A, to był tylko sen.
+[nuda]
+Drepczę w tę i we w tę. To taniec z zaproszeniem.
+Czy mogę prosić do tańca? Albo chociaż do rozmowy?
+Bal bez gości to tylko pingwin w pustym pokoju.
+Chrząkam dyskretnie. Ekhm. Ekhm! EKHM!
+[smutek]
+Orkiestra gra, a ja stoję sam pod ścianą.
+Nawet lód dzisiaj jakby chłodniejszy.
+W kolonii zawsze ktoś grzał mi plecy…
+Trzymam dla ciebie kamyk. Już się ogrzał w dłoni. W płetwie.
+[zlosc]
+To skandal! Żądam rozmowy z kierownikiem góry lodowej!
+Tupię obiema stopami. Dostojnie, ale stanowczo!
+Mój frak właśnie zjeżył się z oburzenia!
+Trąbię! Tak brzmi wzburzony dżentelmen!
+[foch]
+Pan pingwin dziś nie przyjmuje.
+Obracam się na pięcie. Powoli, bo jest ślisko.
+Zostanie to odnotowane w moim pamiętniku. Piórem.
+Dziób w górę, wzrok w dal. Rozmowa zakończona.
+[domek]
+Wracam do igloo. Ogrzewania proszę nie włączać.
+W igloo mam salon, sypialnię i bardzo zimną spiżarnię.
+Do siebie zjeżdżam na brzuchu. Bez świadków, proszę.
+Igloo jest otwarte. Stopy wycieramy o śnieg.

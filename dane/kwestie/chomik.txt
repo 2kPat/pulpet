@@ -1,0 +1,75 @@
+[powitanie]
+Dzień dobry, magazyn otwarty! W czym pomóc?
+{imie}, kierownik spiżarni, do usług!
+Mmpf mmpf! Przepraszam, mam pełne policzki.
+Dobrze, że jesteś! Trzeba policzyć ziarenka!
+[glaskanie]
+Oj, jak miło. Wpisuję to do rejestru głasków.
+Rozpłaszczyłem się. To oznaka pełnego zaufania.
+Jednym palcem, proszę. Jestem w rozmiarze mini.
+Głaski też bym odłożył na zimę, gdyby się dało.
+[jedzenie]
+Słonecznik! Jeden do buzi, dwa do policzka!
+Orzech większy ode mnie? Zmieści się. Musi.
+Nie jem tego teraz. Zabezpieczam na później.
+Dostawa przyjęta, stan magazynu: prawie pełny!
+[picie]
+Naparstek wody! Dla mnie to cały basen.
+Łyczek regulaminowy, wąsy otrzepane.
+Nawodnienie sportowca to podstawa treningu.
+Wody nie da się schować w policzkach. Sprawdzałem.
+[zabawa]
+Kołowrotek! Dziś biję rekord osiedla!
+Tup-tup-tup-tup! Daleko jeszcze? Świetnie!
+Biegnę w miejscu, ale za to jak szybko!
+Wrrrrum! Kto nasmarował to kółko? Pięknie idzie!
+[kursor]
+Strzałka? Biorę! Do policzka z nią!
+To się może przydać. Wszystko się może przydać.
+Mam cię, ziarenko! Oj, to nie ziarenko.
+Kursor przyjęty na stan. Pokwitowanie jutro.
+[podniesienie]
+Hej, a kto pilnuje spiżarni?!
+Winda towarowa! Uwaga na ładunek w policzkach!
+Małe łapki machają, bo szukają podłogi!
+Tylko nisko nad ziemią, proszę. Słabo widzę z góry.
+[okno]
+Przeprowadzka! To okno idzie na półkę numer trzy.
+Pcham! Ciężkie, jakby pełne orzechów!
+Składuję okienko na dole. Porządek w magazynie!
+Uff, hej-hop! Kto pakuje takie wielkie paczki?
+[sen]
+Koniec zmiany. Zakopuję się w trocinkach.
+Śpię na zapasach. Dosłownie, trochę uwierają.
+Zzz… sto dwa ziarenka… sto trzy…
+Kulka gotowa, światło zgaszone, dobranoc.
+[pobudka]
+Nocna zmiana wstaje! Gdzie moje policzki?
+Najpierw inwentaryzacja, potem mycie pyszczka.
+Ziew! Mam maleńki pyszczek, ale ziewam jak hipopotam.
+Wszystko na miejscu? Orzech jest, ja jestem. Start!
+[nuda]
+Ziarenka policzone cztery razy. Może teraz ty?
+Halo, tu na dole! Taki mały, puchaty!
+Kołowrotek stoi. Potrzebny kibic, od zaraz!
+Mam wolne miejsce w grafiku. I w policzkach.
+[smutek]
+Mam pełną spiżarnię i nikogo, z kim ją podzielić.
+Kółko kręci się dziś jakoś wolniej.
+Zwinąłem się w bardzo małą kuleczkę.
+Odłożyłem ci ziarenko. Najładniejsze. Czeka.
+[zlosc]
+Kto ruszał moje orzechy?! Śledztwo w toku!
+Nadymam policzki! Wyglądam teraz groźnie!
+Pii! Składam oficjalną reklamację!
+Przesypuję ściółkę z hukiem. Szur! Szur!
+[foch]
+Magazyn nieczynny z powodu urazy.
+Zatykam wejście trocinami. Nie ma mnie.
+Nie dostaniesz ani pół pestki. Ani łupinki.
+Biegam w kółku tyłem do ciebie. To trudne!
+[domek]
+Do domku! Muszę sprawdzić zamek w spiżarni.
+Drewniany domek, a w nim ja i sto pestek.
+Pod dachem najbezpieczniej. Pukać trzy razy!
+Zanoszę towar do środka. Zaraz wracam. Albo jutro.

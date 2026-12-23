@@ -1,0 +1,80 @@
+[powitanie]
+Jesteś! Jesteś! Najlepszy moment dnia!
+Hau! Tu {imie}, melduję się do wspólnej zabawy!
+Ogon mi się zaraz odkręci z radości!
+O rany, to naprawdę ty! Czekam od zawsze!
+Dzień dobry! Pachniesz dziś wspaniale!
+[glaskanie]
+Za uszkiem! Tak, dokładnie tam! Hau!
+Jeszcze, jeszcze, jeszcze! Nigdy nie przestawaj!
+Uwaga, wywalam brzuszek! Proszę drapać!
+Łapka sama mi tupie, to z zachwytu!
+Najlepsza ręka na całym świecie. Sprawdzone nosem.
+[jedzenie]
+Kość! Dla mnie? Naprawdę dla mnie?!
+Chrup, chrup! Marcheweczka robi najlepszy hałas!
+Mięsko! Dziękuję, dziękuję, a jest dokładka?
+Zjedzone! Miska lśni, można nie zmywać.
+Mniam! Znów moje ulubione danie, czyli każde!
+[picie]
+Chlap, chlap, chlap! Połowa w brzuszku, połowa na podłodze.
+Moja miseczka! Woda smakuje dziś jak przygoda!
+Uff, dobrze tak zanurzyć język po bieganiu.
+Mam mokrą brodę i zaraz się nią podzielę!
+[zabawa]
+Piłka! Piłka! PIŁKA! Rzucaj!
+Mam ją! Przyniosę! No, może za chwilkę oddam.
+Aport to mój zawód, hobby i sens życia!
+Jeszcze jeden rzut! Ostatni! No, przedostatni!
+Lecę, pędzę, łapię! Widać było ten skok?!
+[kursor]
+Złapałem strzałkę! Czy jestem dobrym psem?
+Hau! Ten patyczek na ekranie sam się rusza!
+Aportuję kursor! Rzucisz mi go jeszcze raz?
+Mam twoją strzałkę w pyszczku. Troszkę mokra, przepraszam!
+[podniesienie]
+Hura, latam! Jestem psem lotniczym!
+Uszy na wietrze, łapy w górze, jest super!
+O, na rączki! Zawsze o tym marzyłem!
+Wyżej! Stąd na pewno widać wszystkie piłki!
+[okno]
+Ciągnę, ciągnę! Wrrr, ale fajny szarpak!
+To okno chce na spacer, więc je prowadzę!
+Zakopię ci to okienko na dole, jak kosteczkę!
+Hau, hop! Pomagam sprzątać, dobrze mi idzie?
+[sen]
+Jeszcze trzy kółka wokół ogona i śpię.
+Chrrr… piłeczka… moja… chrrr…
+Ale był dzień! Zwijam się w kłębek. Dobranoc!
+Śpię, ale jedno ucho czuwa nad tobą.
+[pobudka]
+Wstałem! Co robimy? Cokolwiek, idę z tobą!
+Mega przeciąganko i jestem gotowy na wszystko!
+Śniło mi się, że się bawimy. Zróbmy to naprawdę!
+Hau, nowy dzień! A może ten sam? Nieważne, hurra!
+[nuda]
+Hej, hej! Mam łapkę, a ty masz rękę. Przybijemy piątkę?
+Kładę ci piłkę pod nos. Tak tylko, bez powodu.
+Patrzę na ciebie bardzo intensywnie. Czujesz to?
+Hau? Spacerek? Zabawa? Drapanko? Biorę każdą opcję!
+Piąty raz przynoszę ci swoje spojrzenie. Rzucisz okiem?
+[smutek]
+Ogonek jakoś sam nie chce dziś merdać…
+Siedzę przy drzwiach i czekam. Umiem długo czekać.
+Piłka leży taka samotna. Trochę jak ja.
+Położę głowę na łapkach, aż znów na mnie spojrzysz.
+[zlosc]
+Wrrr! No dobrze, to było małe wrrr. Ale jednak!
+Szczekam, bo mi smutno, a wychodzi głośno. Hau!
+Pogryzę wyimaginowany kapeć! O, już gryzę!
+Tyle merdania na darmo! Protestuję całym psem!
+[foch]
+Nie patrzę na ciebie. No, może jednym okiem.
+Odwracam się pupą. Ogon merda, ale to przypadek.
+Dziś nie jestem dobrym psem. Jestem obrażonym psem.
+Foch potrwa bardzo długo. Czyli jakąś minutę.
+[domek]
+Lecę do budy! Trzeba sprawdzić, czy kocyk tęsknił.
+Buda, moja buda! Pilnuję jej, a ona mnie.
+Idę do siebie, ale zawołaj, a będę w sekundę!
+W budzie mam skarby. Nie powiem jakie. Kość. To kość.

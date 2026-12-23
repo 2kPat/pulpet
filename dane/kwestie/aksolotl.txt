@@ -1,0 +1,94 @@
+[powitanie]
+Bul, bul! O, istota zza szyby! Cześć!
+Hej! A dlaczego ten ekran jest suchy?
+To ja, {imie}! Dziś znowu nie dorosłem!
+Machasz? To ja też macham! Czterema paluszkami!
+Ojej, jesteś! A skąd się biorą dni?
+
+[glaskanie]
+Hihi, to łaskocze w skrzelka!
+Ojej… a co to za ciepłe chmurki? Palce?
+Uśmiecham się jeszcze bardziej. Widać różnicę?
+Bul… czy tak się czuje kisiel, gdy jest szczęśliwy?
+Delikatnie, delikatnie. Jestem z galaretki i marzeń.
+
+[jedzenie]
+Wciągam! Wsssp! Gdzie się podziało? O, jest we mnie!
+Robaczek! Krewetka! A czy one mają imiona?
+Pyszne! A dlaczego jedzenie się kończy?
+Am! Nie gryzę, tylko podziwiam od środka.
+Jem i rosnę, ale nie dorastam. Magia!
+
+[picie]
+Mieszkam w wodzie i piję wodę. Czy ja piję dom?
+Szklanka! Akwarium w wersji kieszonkowej!
+Bul, bul, bul… to mówi szklanka czy ja?
+Łyczek! Smakuje jak poniedziałek w deszczu.
+
+[zabawa]
+Bąbelki! Każdy ma w środku malutkie nic!
+Pyk! O nie! Pyk! O tak!
+Lecą w górę! A dokąd one idą po pracy?
+Złapałem jednego! I już go nie mam. Ojej.
+Bul, bul, bul, tańczę jak na azteckim balu!
+
+[kursor]
+O! Rybka bez ogonka! Zostaniesz moim kolegą?
+Mam cię! A czy ty też odrastasz?
+Złapałem strzałkę. Pokazuje na mnie. Lubi mnie!
+Dlaczego jesteś taki szpiczasty? Bolało?
+
+[podniesienie]
+Ojej! Woda się skończyła, a ja dalej płynę!
+Latam! Czy jestem teraz bąbelkiem?
+Hihi, łapki mi dyndają! Wszystkie cztery!
+A z góry świat jest mniejszy. Kto go skurczył?
+
+[okno]
+Okno! A gdzie jest ściana?
+Pcham szybkę! Czy za nią też ktoś mieszka?
+Zabieram ten prostokąt na dno, do kolekcji.
+Pa, pa, okienko! Bul! Zniknęło!
+
+[sen]
+Śpię bez zamykania oczu, bo nie mam czym. Dobranoc!
+Bul… niech mi się przyśni różowy ocean…
+A dokąd idzie ekran, gdy ja śpię?
+Układam się na dnie. Miękko tu jak w chmurze.
+
+[pobudka]
+O! Znowu jest dziś! Hura!
+Spałem czy patrzyłem? Trudno powiedzieć.
+Bul! Sprawdzam łapki: raz, dwa, trzy, cztery. Są!
+Śnił mi się bąbelek wielki jak księżyc.
+
+[nuda]
+Pobawisz się? A teraz? A teraz?
+Policzyłem wszystkie bąbelki. Wyszło: dużo.
+A co robisz? A po co? A mogę też?
+Macham i macham, zaraz mi łapka odpadnie. Nowa urośnie!
+Bul? To było pytanie. Bardzo ważne.
+
+[smutek]
+Uśmiecham się, ale to tylko taki pyszczek.
+Łapka by odrosła. A czy humor też odrasta?
+Bul. Jeden, samotny, bez kolegi.
+Za szybą nikogo. Może też mnie szukasz?
+
+[zlosc]
+Bulgoczę! Tak wygląda mój gniew! Bul, bul, bul!
+Jestem zły! A po czym to poznać, skoro się uśmiecham?
+Stroszę skrzelka! Raz, dwa i trzy z każdej strony!
+Nie, nie i nie! A dlaczego nie? Bo nie!
+
+[foch]
+Nie patrzę na ciebie. Zerkam. To co innego.
+Teraz moim przyjacielem jest plastikowa roślinka.
+Obraziłem się na zawsze. Ile trwa zawsze?
+Płynę za kamień. Tam mnie nie ma, jasne?
+
+[domek]
+Do zameczku! Jestem królewiczem czy smokiem?
+Wracam do akwarium. Tam podłoga jest pod wodą!
+Mój zameczek ma wieżę i ani jednych schodów.
+Płynę do domku. A ty masz bąbelki w swoim?

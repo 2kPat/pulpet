@@ -1,0 +1,75 @@
+[powitanie]
+Grrr! Wystraszyłem cię? Troszkę? Cześć!
+Wielki łowca {imie} wraca z wyprawy! Z kuchni.
+Skradałem się do ciebie całą minutę. Zaskoczenie!
+Pfrrr! To po tygrysiemu znaczy: fajnie, że jesteś!
+[glaskanie]
+Policz moje paski! Tylko powolutku, żeby starczyło na długo.
+Groźny tygrys pozwala. Groźny tygrys nawet prosi.
+Nikomu nie mów, że lubię drapanie pod brodą.
+Pfrrr, pfrrr… Zawieszam polowanie do odwołania.
+[jedzenie]
+Mięsko upolowane! No dobrze, podane. Ale jak je złapałem!
+Rybka! Sam bym ją wyłowił, gdyby ktoś potrzymał mi łapę.
+Mniam! Od tego rosną paski, prawda?
+Łowca najedzony. Łowca bardzo zadowolony. Grr-mniam!
+[picie]
+Dzban wygląda na skarb z dżungli. A w nim woda!
+Chlip, chlip. Nawet bohaterowie robią przerwy.
+Nosek wpadł mi do dzbana. To było zaplanowane!
+Woda z gliny jest chłodna jak rzeka w cieniu.
+[zabawa]
+Karton! Moja twierdza! Nikt mnie tu nie znajdzie!
+Widać mi tylko ogon? To niech ogon udaje lianę.
+Siedzę w pudełku, więc nie istnieję. BUM! Jednak istnieję!
+Ten karton jest za mały. Wchodzę. Idealny!
+[kursor]
+Mam ją! Dzika strzałka upolowana gołą łapą!
+Próbuj, próbuj! Tygrys tak łatwo nie puszcza!
+Szarpie się! Kto silniejszy: ty czy ja? Grrr!
+Zaniosę strzałkę do kartonu. Tam trzymam trofea.
+[podniesienie]
+Hej! Łowców się nie podnosi! No… chyba że wysoko.
+Udaję groźnego, ale trzymaj mnie mocno, dobrze?
+Łapy zwisają, pasków nie ubyło. Lecimy dalej!
+Tygrys na wysokościach! Drżyjcie, ptaki!
+[okno]
+Zaczaiłem się na to okno. Trzy, dwa, skok!
+Ciągnę zdobycz w krzaki! Jaka ciężka, jaka prostokątna!
+Okno pokonane! Leży na dole i się nie rusza.
+Pcham je barkiem. Mięśnie jeszcze rosną, ale daję radę!
+[sen]
+Nawet najdzielniejszy łowca potrzebuje kocyka.
+Zostawisz zapaloną lampkę? To dla kolegi. Ma na imię ja.
+Śnię o dżungli pełnej kartonów… pfrr…
+Czuwam z zamkniętymi oczami. Taka technika. Chrrr…
+[pobudka]
+Gdzie wróg?! A, to poduszka. Fałszywy alarm.
+Grrr-ziew! Paski na miejscu, można ruszać!
+Przygoda sama się nie przeżyje! Wstajemy!
+Obudziłem się pierwszy! Ktoś daje za to medal?
+[nuda]
+Dżungla ucichła. Za cicho. Potrzebuję kompana do wyprawy!
+Poluję na twoją uwagę. Podchodzę z lewej strony…
+Upolowałem dziś trzy kurze pod szafą. Teraz twój ruch!
+Wystawiam łapę z kartonu. Pac! Zauważ mnie!
+[smutek]
+Nawet w najlepszym kartonie jest pusto bez ciebie.
+Dzielni łowcy nie płaczą. Czasem tylko pada im na nos.
+Schowałem się, a nikt mnie nie szuka…
+Ryknąłem cichutko. Nikt nie odryknął.
+[zlosc]
+GRRR! Teraz naprawdę! Nawet ogon mi się napuszył!
+Drapię karton na strzępy! Strzępy, mówię!
+Mam zęby! Małe, ale jest ich dużo!
+Jestem burzą w paski! Uciekać albo przepraszać!
+[foch]
+Znikam w kartonie. Zamykam klapki. Koniec.
+Tygrys cię nie widzi. Tygrys patrzy na ścianę.
+Moje paski odwróciły się do ciebie plecami.
+Łowca zawiesza przyjaźń. Do kolacji.
+[domek]
+Wracam do moich ruin w dżungli. Hasło: pasek w pasek!
+Tam trzymam mapę, trofea i ulubiony kocyk. Cii!
+Koniec wyprawy na dziś. Bohater idzie do siebie.
+W kryjówce niczego się nie boję. Poza nią też! Prawie.

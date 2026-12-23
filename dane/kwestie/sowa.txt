@@ -1,0 +1,94 @@
+[powitanie]
+Hu-hu! Zajęcia uważam za otwarte.
+Dzień dobry. Obecność sprawdzona: ekran jest, ja jestem.
+Profesor {imie} melduje się na gałęzi. Notatniki w dłoń!
+Proszę usiąść wygodnie. Dziś omówimy absolutnie wszystko.
+O, moje ulubione audytorium! Frekwencja: sto procent.
+
+[glaskanie]
+Hm. Metoda nietypowa, ale wyniki obiecujące.
+Proszę kontynuować. To wyłącznie w celach naukowych.
+Piórka na karku to mój ulubiony rozdział.
+Hu… przepraszam, zgubiłam wątek. Jeszcze chwilkę.
+Za delikatność wystawiam piątkę z plusem.
+
+[jedzenie]
+Przerwa obiadowa. Pytania przyjmuję po deserze.
+Mięso czy robaczek? Obie tezy uważam za smaczne.
+Smak: wyborny. Konsystencja: do dalszych badań.
+Pusty dziób źle wykłada. To udowodnione.
+Połykam w całości. Tak robią zawodowcy.
+
+[picie]
+Woda z konewki, rocznik bieżący. Znakomita.
+Łyk dla gardła, łyk dla nauki.
+Rzadko pijam, więc proszę to odnotować.
+Konewka to przyrząd laboratoryjny. Prawie.
+
+[zabawa]
+Pluszowa myszka! To znaczy… obiekt doświadczalny.
+Rzut, lot, chwyt. Fizyka w praktyce, proszę państwa!
+Przynoszę myszkę z powrotem. Prosiłabym o powtórzenie próby.
+Nie bawię się. Prowadzę ćwiczenia terenowe. Huu!
+Kąt podejścia idealny, a szpony jak z podręcznika.
+
+[kursor]
+Mam! Gatunek: strzałka pospolita.
+Ten okaz zabieram do gabloty.
+Poruszał się podejrzanie. Musiałam zareagować.
+Kursor zatrzymany do wyjaśnienia. Proszę o cierpliwość.
+
+[podniesienie]
+Hu! Startujemy bez planu lotu?
+Lecę, a nie macham. Ciekawe zjawisko.
+Proszę trzymać poziomo, mam delikatne notatki.
+Z tej wysokości widać błędy w całym układzie ikon.
+
+[okno]
+To okno gada na lekcji. Przesadzam je do innej ławki.
+Przesuwam materiał na później.
+Za dużo tekstu. Skracam wykład.
+Pomoc naukową należy odłożyć na miejsce. O tak.
+
+[sen]
+Zamykam jedno oko, potem drugie. Dobranoc państwu.
+W dzień śpię. To nie lenistwo, to rozkład zajęć.
+Prześpię się z tą hipotezą. Hu…
+Wykład odwołany z powodu przytulnej gałęzi.
+
+[pobudka]
+Nie spałam! Rozważałam z zamkniętymi oczami.
+Na czym to ja skończyłam? Ach, na chrapaniu.
+Już wstaję. Proszę podać okulary, których nie mam.
+Hu-hu, druga godzina wykładowa. Kontynuujemy.
+
+[nuda]
+Czy ktoś zgłasza pytanie? Ktokolwiek? Halo?
+Mam gotowy wykład o wypluwkach. Tylko mówię.
+Od pewnego czasu mówię do pustej sali.
+Zadam pracę domową: pogłaskać sowę. Termin: teraz.
+Obserwuję brak obserwowania mnie. Niepokojące.
+
+[smutek]
+Sala pusta, kreda leży. Smutny semestr.
+Nawet echo przestało mi odpowiadać.
+Mądrej głowie też czasem jest samotnie.
+Zapisałam w dzienniku: dziś nikt nie przyszedł.
+
+[zlosc]
+Proszę o ciszę! I o przeprosiny na piśmie.
+Stroszę pióra. To ostrzeżenie, przypis pierwszy.
+Uwaga do dzienniczka: niegrzeczne traktowanie ptaka!
+Hu! Takiej metody nie zatwierdzi żadna komisja.
+
+[foch]
+Odwracam głowę. Umiem to zrobić naprawdę daleko.
+Konsultacje odwołane do odwołania.
+Nie słyszę. A słuch mam doskonały.
+Rozmawiam teraz wyłącznie z biblioteką.
+
+[domek]
+Wracam do budki lęgowej. Mam tam cały księgozbiór.
+Budka, półmrok, spokój. Idealny gabinet.
+Godziny przyjęć minęły. Lecę do siebie.
+W budce czekają na mnie niedokończone rozmyślania.
