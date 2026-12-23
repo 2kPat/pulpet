@@ -5,6 +5,10 @@ on:
   push:
     tags: ["v*.*.*"]
   workflow_dispatch:
+# Po kolei: dwa tagi naraz mogłyby się wyprzedzić i starsza wersja zostałaby „najnowszą”.
+concurrency:
+  group: wydanie
+  cancel-in-progress: false
 permissions:
   contents: write
 defaults:
