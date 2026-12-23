@@ -342,8 +342,8 @@ impl Silnik {
         // Na oknie pryzma obsypuje się na bieżąco, na ziemi rośnie aż do ściany.
         self.pryzma = (self.pryzma + zebrane * 0.0016) * if okno { (-2.2 * dt).exp() } else { 1.0 };
         self.pryzma = self.pryzma.min(1.0);
-        c.ruch = v / 170.0;
-        self.poza.krok = (self.poza.krok + v * dt / (55.0 * s)).fract();
+        c.ruch = 1.5;
+        self.przebieraj(v * dt);
         c.patrz = (0.7, 0.9);
         if styl == Styl::Pac {
             // Pac, pac: raz jedna łapka, raz druga.

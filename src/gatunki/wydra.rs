@@ -35,9 +35,11 @@ impl Postac for Zwierzak {
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
         // Gruby ogon zwężający się ku końcowi, ciągnie się nisko nad ziemią.
-        let m = (z.czas * lerp(2.6, 12.0, z.radosc)).sin() * lerp(4.0, 11.0, z.radosc) * (1.0 - z.sen * 0.85) + (z.krok * TAU).sin() * 5.0 * z.ruch;
-        p.przesun(0.0, 6.0 * (1.0 - z.siad) * (1.0 - z.sen));
-        let kat = m + lerp(lerp(-26.0, 4.0, z.siad), 6.0, z.sen) + 14.0 * z.radosc - 8.0 * z.smutek * (1.0 - z.siad);
+        let m = rytm(z.czas, 2.6, 12.0, z.radosc, 0.0) * lerp(4.0, 11.0, z.radosc) * (1.0 - z.sen * 0.85) + (z.krok * TAU).sin() * 5.0 * z.ruch;
+        // W słupku kładzie się na ziemi tak jak na siedząco, a na plecach leży pod grzbietem.
+        let siad = z.siad.max(0.7 * z.slupek);
+        p.przesun(9.0 * na_plecach(z.odruch), 6.0 * (1.0 - siad) * (1.0 - z.sen));
+        let kat = m + lerp(lerp(-26.0, 4.0, siad), 6.0, z.sen) + 14.0 * z.radosc - 8.0 * z.smutek * (1.0 - siad);
         // Gdy wydra leży na plecach, ogon leży płasko na ziemi, choć ona się buja.
         p.obroc(lerp(kat, -96.0 - bujanie(z.odruch), na_plecach(z.odruch)), 0.0, 0.0);
         let s = lerp(1.0, 0.78, z.sen);

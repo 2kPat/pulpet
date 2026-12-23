@@ -30,7 +30,7 @@ impl Postac for Zwierzak {
         self.futro
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
-        let m = (z.czas * lerp(2.4, 9.0, z.radosc)).sin() * lerp(5.0, 12.0, z.radosc) * (1.0 - 0.8 * z.sen) + ((z.krok - 0.2) * TAU).sin() * 7.0 * z.ruch;
+        let m = rytm(z.czas, 2.4, 9.0, z.radosc, 0.0) * lerp(5.0, 12.0, z.radosc) * (1.0 - 0.8 * z.sen) + ((z.krok - 0.2) * TAU).sin() * 7.0 * z.ruch;
         // Zwisa, a gdy zebra siada albo leży, kładzie się na ziemi.
         p.obroc(m + 14.0 * z.radosc.max(z.ruch.min(1.0)) + 46.0 * z.siad.max(z.sen).max(z.slupek) + 14.0 * z.sen, 0.0, 0.0);
         let s = 1.0 - 0.2 * z.sen;
@@ -61,6 +61,7 @@ impl Postac for Zwierzak {
     fn efekty(&self, p: &mut Plotno, z: &Poza) {
         let [_, przod_d, tyl, przod] = nogi(z);
         self.noga(p, z, tyl, false, false);
+        rekawiczka_na_wierzch(p, z);
         if na_oczach(z) {
             self.noga(p, z, przod_d, false, true);
         }
@@ -156,12 +157,10 @@ impl Postac for Zwierzak {
         let u = Uklad {
             obrot: (t * 110.0).sin() * 6.0 * trzesie,
             lot: 88.0 * skok * (1.0 - skok),
-            sx: 0.92 + 0.05 * przysiad,
-            sy: 0.92 * (1.0 - 0.12 * przysiad - 0.1 * ladowanie),
+            sx: 1.0 + 0.05 * przysiad,
+            sy: 1.0 - 0.12 * przysiad - 0.1 * ladowanie,
             ..Default::default()
         };
-        // Zejście do mniejszej skali robi miejsce na skok i stosik pasków.
-        let u = Uklad { sx: lerp(1.0, u.sx, gladko(t, 0.0, 0.06) - gladko(t, 0.94, 1.0)), sy: lerp(1.0, u.sy, gladko(t, 0.0, 0.06) - gladko(t, 0.94, 1.0)), ..u };
         let z0 = Poza {
             trik: -t,
             ruch: 0.0,
@@ -263,16 +262,15 @@ impl Zwierzak {
     /// Paski i kopytko na jednej nóżce.
     fn noga(&self, p: &mut Plotno, z: &Poza, n: (P, P), dalsza: bool, przod: bool) {
         let (nogawka, but) = if przod { (z.stroj.kurtka, z.stroj.rekawiczki) } else { (z.stroj.spodenki, z.stroj.buty) };
-        if but {
-            return;
-        }
         let k = if dalsza { ciemniej(self.pas, 0.12) } else { self.pas };
         for v in [0.14, 0.38, 0.62, 0.84] {
-            if v > if nogawka { 0.8 } else if dalsza { 0.5 } else { 0.0 } {
+            if v > (if nogawka { 0.8 } else if dalsza { 0.5 } else { 0.0 }) && v < goly(n.0, n.1, but) {
                 w_poprzek(p, n, v, self.szer.min(5.0) * 0.8 * self.sila(z), k);
             }
         }
-        kopyto(p, n, if dalsza { ciemniej(KOPYTO, 0.2) } else { KOPYTO });
+        if !but {
+            kopyto(p, n, if dalsza { ciemniej(KOPYTO, 0.2) } else { KOPYTO });
+        }
     }
 }
 
@@ -304,22 +302,30 @@ pub fn kopyto(p: &mut Plotno, (a, (x, y)): (P, P), k: u32) {
     });
 }
 
-pub fn podskok(z: &Poza) -> f32 {
-    (z.krok * TAU).sin().abs() * 3.0 * z.ruch
+/// Dokąd na nóżce od biodra (0) do stopy (1) widać sierść: kalosz i rękawiczka zakrywają ostatnie 19 punktów.
+pub fn goly((ax, ay): P, (bx, by): P, but: bool) -> f32 {
+    if but { 1.0 - 19.0 / (ax - bx).hypot(ay - by).max(19.0) } else { 1.0 }
 }
+/// Kopytko tylnej nóżki rysuje się na końcu, a w biegu mija przednią łapkę, więc rękawiczka wraca na wierzch.
+pub fn rekawiczka_na_wierzch(p: &mut Plotno, z: &Poza) {
+    if z.stroj.rekawiczki && z.ruch > 0.0 && z.sen < 0.3 && z.slupek < 0.1 {
+        rekawiczka(p, nogi(z)[3].1, false);
+    }
+}
+
+pub use crate::szkielet::podskok;
 /// Biodro i stopa: tył dalszy, przód dalszy, tył bliższy, przód bliższy. Te same liczby co w szkielecie, który nie udostępnia nóżek.
 pub fn nogi(z: &Poza) -> [(P, P); 4] {
     let poza4 = |[a, b, c, d]: [P; 4]| lerp_p(lerp_p(lerp_p(a, b, z.siad), c, z.sen), d, z.slupek);
     let mut nogi = [
-        ([(99., 184.), (106., 192.), (84., 196.), (128., 192.)], [(102., 203.), (116., 204.), (90., 205.), (131., 204.)], 0.5),
-        ([(144., 178.), (139., 172.), (136., 194.), (136., 150.)], [(148., 203.), (149., 204.), (166., 205.), lerp_p((146., 168.), (190., 100.), z.lapki.1)], 0.0),
-        ([(78., 184.), (86., 190.), (66., 196.), (97., 192.)], [(77., 204.), (97., 205.), (72., 206.), (96., 206.)], 0.0),
-        ([(124., 180.), (122., 172.), (122., 196.), (100., 150.)], [(123., 204.), (127., 205.), (144., 206.), lerp_p((116., 170.), (47., 100.), z.lapki.0)], 0.5),
+        ([(99., 184.), (106., 192.), (84., 196.), (128., 192.)], [(102., 203.), (116., 204.), (90., 205.), (131., 204.)], TYL_D),
+        ([(144., 178.), (139., 172.), (136., 194.), (136., 150.)], [(148., 203.), (149., 204.), (166., 205.), lerp_p((146., 168.), (190., 100.), z.lapki.1)], PRZOD_D),
+        ([(78., 184.), (86., 190.), (66., 196.), (97., 192.)], [(77., 204.), (97., 205.), (72., 206.), (96., 206.)], TYL_B),
+        ([(124., 180.), (122., 172.), (122., 196.), (100., 150.)], [(123., 204.), (127., 205.), (144., 206.), lerp_p((116., 170.), (47., 100.), z.lapki.0)], PRZOD_B),
     ]
-    .map(|(b, s, faza): ([P; 4], [P; 4], f32)| {
-        let (b, s, a) = (poza4(b), poza4(s), (z.krok + faza) * TAU);
-        let zwis = (z.czas * 7.0 + faza * TAU).sin() * 4.0 * z.wisi;
-        ((b.0, b.1 - podskok(z)), (s.0 + a.sin() * 12.0 * z.ruch + zwis, s.1 - a.cos().max(0.0) * 7.0 * z.ruch + 5.0 * z.wisi))
+    .map(|(b, s, nr): ([P; 4], [P; 4], usize)| {
+        let (b, s, (dx, dy)) = (poza4(b), poza4(s), wymach(z, nr));
+        ((b.0, b.1 - podskok(z)), (s.0 + dx, s.1 + dy))
     });
     // Zabawa w „a kuku”: przednie łapki lądują na oczach.
     let g = srodek_glowy(&STEPOWA, z);

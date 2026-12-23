@@ -205,8 +205,8 @@ impl Postac for Zwierzak {
         if t > 0.46 {
             let e = (t - 0.46) / 0.3;
             for i in 0..9 {
-                let a = (i as f32 - 4.0) * 0.2 - 0.12;
-                let d = 46.0 + 34.0 * e.min(1.0).sqrt() * (0.6 + 0.4 * ((i * 5 % 9) as f32 / 8.0));
+                let a = (i as f32 - 4.0) * 0.12 + 0.05;
+                let d = 16.0 + 92.0 * e.min(1.0).sqrt() * (0.45 + 0.55 * ((i * 5 % 9) as f32 / 8.0));
                 let r = 5.5 * (1.0 - e).max(0.0) * (0.6 + 0.4 * ((i * 7 % 5) as f32 / 4.0));
                 if r > 0.4 {
                     p.elipsa(x + a.cos() * d, y + a.sin() * d + 10.0 * e * e, r, r, self.iskry[i % 3]);
@@ -215,7 +215,8 @@ impl Postac for Zwierzak {
             // Dymek układa się w serduszko i odlatuje.
             let s = gladko(0.46, 0.64, t) * (1.0 - gladko(0.88, 0.98, t));
             let g = (t - 0.46) / 0.54;
-            serce(p, x + 64.0 + (g * 8.0).sin() * 4.0, y + 2.0 - 62.0 * g, 16.0 * s, promien((x + 60.0, y - 6.0 - 62.0 * g), 26.0, self.iskry[2], self.iskry[0]));
+            let (sx, sy) = (x + 18.0 + 62.0 * gladko(0.45, 0.62, t) + (g * 8.0).sin() * 4.0, y + 4.0 - 62.0 * g * g);
+            serce(p, sx, sy, 16.0 * s, promien((sx - 4.0, sy - 8.0), 26.0, self.iskry[2], self.iskry[0]));
         }
         let o = (z.odruch - 0.5) / 0.42;
         if (0.0..1.0).contains(&o) {

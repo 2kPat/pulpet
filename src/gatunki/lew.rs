@@ -192,10 +192,9 @@ impl Postac for Zwierzak {
         let ryk = gladko(t, 0.55, 0.59) - gladko(t, 0.8, 0.85);
         let duma = gladko(t, 0.83, 0.87) * (1.0 - gladko(t, 0.95, 1.0));
         let mrug = 1.0 - ((t - 0.34).abs() / 0.02).min(1.0);
-        let s = 1.0 - 0.18 * mniej;
         p.grupa(|p| {
-            p.przesun(-19.0 * mniej - 2.0 * wdech + 4.0 * ryk + (t * 260.0).sin() * 1.3 * ryk, 0.0);
-            p.skaluj(s * (1.0 + 0.03 * ryk), s * (1.0 + 0.06 * wdech - 0.04 * ryk), OS, ZIEMIA);
+            p.przesun(-2.0 * wdech + 4.0 * ryk + (t * 260.0).sin() * 1.3 * ryk, 0.0);
+            p.skaluj(1.0 + 0.03 * ryk, 1.0 + 0.06 * wdech - 0.04 * ryk, OS, ZIEMIA);
             p.obroc(-5.0 * wdech + 5.0 * ryk, OS, ZIEMIA);
             // Ujemny `trik` to siła ryku: nadyma grzywę i powiększa buzię, a sztuczka nie zaczyna się od nowa.
             rysuj(p, self, &Poza {
@@ -214,18 +213,18 @@ impl Postac for Zwierzak {
         let fala = |p: &mut Plotno, r: f32, kat: f32, w: f32| {
             let l = [-1.0, -0.5, 0.0, 0.5, 1.0].map(|i: f32| {
                 let (s, c) = (i * kat - 0.12).sin_cos();
-                (112.0 + c * r, 140.0 + s * r)
+                (136.0 + c * r, 126.0 + s * r)
             });
             p.linia(&l, w, 0xFFB638);
         };
         if pisk > 0.1 {
-            fala(p, 74.0, 0.14, 4.5 * pisk);
+            fala(p, 90.0, 0.14, 5.0 * pisk);
         }
         for i in 0..3 {
             let f = (t * 13.0 + i as f32 / 3.0).fract();
             let sila = ryk * (f * 5.0).min(1.0) * ((1.0 - f) * 3.0).min(1.0);
             if sila > 0.1 {
-                fala(p, 76.0 + 42.0 * f, 0.34 + 0.16 * f, 6.5 * sila);
+                fala(p, 92.0 + 46.0 * f, 0.34 + 0.16 * f, 7.5 * sila);
             }
         }
         true

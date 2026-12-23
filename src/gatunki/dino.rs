@@ -244,8 +244,9 @@ impl Postac for Zwierzak {
         let szarpie = |a: f32| gladko(a, a + 0.02, t) * (1.0 - gladko(a + 0.03, a + 0.09, t));
         let kat = (t * 130.0).sin() * (4.0 * szarpie(0.31) + 6.0 * szarpie(0.41) + 9.0 * szarpie(0.51));
         let dol = gladko(0.0, 0.1, t) * (1.0 - gladko(0.86, 0.97, t));
-        let czubek = gladko(0.13, 0.22, t) * (1.0 - gladko(0.63, 0.74, t));
-        let lot = 24.0 * (1.0 - gladko(0.18, 0.26, t)) + 22.0 * trzask;
+        let odlot = gladko(0.6, 0.76, t);
+        let czubek = gladko(0.13, 0.22, t) * (1.0 - gladko(0.65, 0.77, t));
+        let lot = 24.0 * (1.0 - gladko(0.18, 0.26, t)) + 22.0 * trzask + 14.0 * odlot;
         p.obroc(kat, 110.0, ZIEMIA);
         if dol > 0.02 {
             p.grupa(|p| {
@@ -259,10 +260,17 @@ impl Postac for Zwierzak {
             if zamkniete {
                 return;
             }
-            p.przesun(7.0 * dol * w, -9.0 * dol * w);
-            p.skaluj(s, s, 110.0, 208.0);
-            let radosc = gladko(0.64, 0.68, t) * (1.0 - gladko(0.92, 1.0, t));
-            rysuj(p, self, &Poza { trik: 0.0, siad: lerp(z.siad, 1.0, w), ruch: z.ruch * (1.0 - w), pysk: z.pysk.max(radosc), radosc: z.radosc.max(radosc), ..*z });
+            // Okienko w kształcie skorupki zwęża się, gdy ona rośnie, więc ogon i stopy spod niej nie wystają.
+            let m = gladko(0.5, 1.0, dol);
+            let q = |(x, y): P| (110.0 + x * lerp(2.6, 0.97, m), ZIEMIA + (y - ZIEMIA) * dol + 30.0 * (1.0 - m));
+            let mut okno = vec![(-200., -200.), (420., -200.)];
+            okno.extend([(200., 140.), (74., 140.), (66., 180.), (38., 204.), (0., 209.), (-38., 204.), (-66., 180.), (-74., 140.), (-200., 140.)].map(q));
+            p.przytnij(&wielokat(&okno), |p| {
+                p.przesun(7.0 * dol * w, -9.0 * dol * w);
+                p.skaluj(s, s, 110.0, 208.0);
+                let radosc = gladko(0.64, 0.68, t) * (1.0 - gladko(0.92, 1.0, t));
+                rysuj(p, self, &Poza { trik: 0.0, siad: lerp(z.siad, 1.0, w), ruch: z.ruch * (1.0 - w), pysk: z.pysk.max(radosc), radosc: z.radosc.max(radosc), ..*z });
+            });
         });
         if dol > 0.02 {
             p.grupa(|p| {
@@ -272,8 +280,8 @@ impl Postac for Zwierzak {
         }
         if czubek > 0.02 {
             p.grupa(|p| {
-                p.przesun(0.0, -lot);
-                p.obroc(-34.0 * trzask, 110.0, 90.0);
+                p.przesun(-62.0 * odlot, -lot);
+                p.obroc(-34.0 * trzask - 60.0 * odlot, 110.0, 90.0);
                 p.skaluj(czubek, czubek, 110.0, 100.0);
                 self.skorupka(p, true, t);
             });

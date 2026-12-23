@@ -114,7 +114,7 @@ impl Postac for Zwierzak {
         match self.ogon {
             Ogon::Brak => return,
             Ogon::Krotki => {
-                let m = (z.czas * lerp(2.5, 12.0, z.radosc)).sin() * 2.0 * (1.0 - z.sen);
+                let m = rytm(z.czas, 2.5, 12.0, z.radosc, 0.0) * 2.0 * (1.0 - z.sen);
                 p.plama(&[(6., 12.), (-10., 10.), (-19., 0. + m), (-17., -12. + m), (-6., -11.), (8., -6.)], pion(-12.0, jasniej(self.kolor_ogona, 0.15), 12.0, self.kolor_ogona));
                 return;
             }
@@ -282,10 +282,14 @@ impl Postac for Zwierzak {
         let drapie = drapie(z.odruch);
         if drapie > 0.03 {
             // Szkielet chowa łapkę za głową, więc przedramię od łokcia w górę jest dorysowane na wierzchu.
-            let lokiec = lerp_p((116.0, 170.0), (54.0, 112.0), z.lapki.0);
+            let lokiec = lerp_p((116.0, 170.0), (47.0, 100.0), z.lapki.0);
             let skrob = (z.odruch * TAU * 13.0).sin();
             let dlon = lerp_p(lokiec, (71.0 + 4.0 * skrob, 60.0 - 5.0 * skrob), drapie);
             p.linia(&[lokiec, dlon].map(|(x, y)| (x + 3.0, y)), 21.0, alfa(ciemniej(self.futro, 0.75), 0.35 * drapie));
+            if z.stroj.rekawiczki {
+                // Rękawiczka ze szkieletu została na łokciu: znika pod rękawem.
+                p.linia(&[lerp_p(lokiec, (100.0, 150.0), 0.35), lokiec], 34.0, z.stroj.rekaw().unwrap_or(self.lapki()));
+            }
             lapka(p, self, (lokiec, dlon), false, z.stroj.rekaw(), z.stroj.rekawiczki.then_some(But::Rekawiczka));
         }
     }

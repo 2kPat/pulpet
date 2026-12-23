@@ -1,7 +1,7 @@
 use super::{
     kucyk::{Pasmo, grzywka, iskra, konski_ogon, konski_pysk, konskie_uszy, kopytka, na_ziemi, wlosy},
     panda::{gladko, jasne_powieki, obwodka_oczu},
-    zebra::{na_ciele, podskok},
+    zebra::{na_ciele, podskok, rekawiczka_na_wierzch},
 };
 use crate::{plotno::*, szkielet::*};
 use std::f32::consts::{PI, TAU};
@@ -38,7 +38,7 @@ fn wiatr(z: &Poza) -> f32 {
 /// To samo ustawienie głowy co w szkielecie: róg ma być na wierzchu także na czapce.
 fn na_glowie(p: &mut Plotno, k: &Zwierzak, z: &Poza, f: impl FnOnce(&mut Plotno)) {
     let (gx, gy) = srodek_glowy(k, z);
-    let oddech = (z.czas * lerp(2.4, 1.3, z.sen)).sin();
+    let oddech = rytm(z.czas, 2.4, 1.3, z.sen, 0.0);
     let kiw = ((z.krok - 0.12) * TAU * 2.0).sin() * 1.6 * z.ruch;
     p.grupa(|p| {
         p.przesun(gx, gy + kiw - podskok(z) + oddech * 0.7);
@@ -85,6 +85,7 @@ impl Postac for Zwierzak {
     }
     fn efekty(&self, p: &mut Plotno, z: &Poza) {
         kopytka(p, z, false, self.kopyto, jasniej(self.lapki, 0.45));
+        rekawiczka_na_wierzch(p, z);
         let b = blask(z);
         na_glowie(p, self, z, |p| {
             p.obroc(7.0, 8.0, -26.0);

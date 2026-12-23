@@ -1,7 +1,7 @@
 use super::{
     lis::listek,
     panda::gladko,
-    zebra::{na_ciele, na_oczach, nogi, podskok},
+    zebra::{na_ciele, na_oczach, nogi, podskok, rekawiczka_na_wierzch},
 };
 use crate::{plotno::*, szkielet::*};
 use std::f32::consts::{PI, TAU};
@@ -35,7 +35,7 @@ pub fn wlosy(p: &mut Plotno, z: &Poza, pasma: &[Pasmo], kolory: &[u32], wiatr: f
     for (i, (os, w)) in pasma.iter().enumerate() {
         let os: [P; 5] = std::array::from_fn(|j| {
             let t = j as f32 / 4.0;
-            let fala = (z.czas * lerp(1.8, 4.5, (wiatr / 60.0).clamp(0.0, 1.0)) + i as f32 * 0.8 - t * 1.8).sin() * 5.0 * (1.0 - 0.7 * z.sen);
+            let fala = rytm(z.czas, 1.8, 4.5, (wiatr / 60.0).clamp(0.0, 1.0), i as f32 * 0.8 - t * 1.8) * 5.0 * (1.0 - 0.7 * z.sen);
             let (s, c) = ((wiatr + fala) * t).to_radians().sin_cos();
             let (dx, dy) = (os[j].0 - os[0].0, os[j].1 - os[0].1);
             (os[0].0 + dx * c - dy * s, os[0].1 + dx * s + dy * c)
@@ -79,7 +79,7 @@ pub fn konski_ogon(p: &mut Plotno, z: &Poza, kolory: &[u32], wiatr: f32) {
     ];
     let lezy = z.siad.max(z.sen).max(z.slupek);
     let pasma: [Pasmo; 4] = std::array::from_fn(|i| (miedzy(&STOI[i].0, &LEZY[i].0, lezy), lerp(STOI[i].1, LEZY[i].1, lezy)));
-    let macha = (z.czas * lerp(2.2, 8.0, z.radosc)).sin() * lerp(4.0, 9.0, z.radosc) * (1.0 - 0.8 * z.sen);
+    let macha = rytm(z.czas, 2.2, 8.0, z.radosc, 0.0) * lerp(4.0, 9.0, z.radosc) * (1.0 - 0.8 * z.sen);
     wlosy(p, z, &pasma, kolory, macha * (1.0 - 0.6 * lezy) + (30.0 * z.ruch.min(1.5) + 12.0 * z.radosc - 6.0 * z.smutek) * (1.0 - lezy) + wiatr);
 }
 pub fn konskie_uszy(p: &mut Plotno, z: &Poza, futro: u32) {
@@ -180,6 +180,7 @@ impl Postac for Zwierzak {
     }
     fn efekty(&self, p: &mut Plotno, z: &Poza) {
         kopytka(p, z, false, KOPYTO, self.szczotki);
+        rekawiczka_na_wierzch(p, z);
     }
     fn uklad_glowy(&self, z: &Poza) -> Uklad {
         // Zamach w dół, potem rzut głową do tyłu.
@@ -240,7 +241,6 @@ impl Postac for Zwierzak {
         let z0 = Poza { trik: -t, ..*z };
         let w = dmucha(&z0);
         let usmiech = gladko(t, 0.78, 0.83) - gladko(t, 0.94, 1.0);
-        p.przesun(20.0 * w, 0.0);
         rysuj(p, self, &Poza { mrug: z.mrug.max(w), pysk: z.pysk.max(0.8 * usmiech), patrz: lerp_p(z.patrz, (0.2, -0.2), w.max(usmiech)), ..z0 });
         for (i, (x, y)) in [(30., 62.), (56., 36.), (8., 100.), (88., 22.), (34., 132.), (196., 48.)].into_iter().enumerate() {
             let f = (t * 7.0 + i as f32 * 0.29).fract();

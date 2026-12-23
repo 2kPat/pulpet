@@ -35,10 +35,10 @@ fn koniec(z: &Poza, stoi: P, siedzi: P, spi: P, slupek: P, faza: f32) -> P {
 
 impl Zwierzak {
     fn dlon_b(&self, z: &Poza) -> P {
-        self.na_oku(z, 0, koniec(z, (123., 204.), (127., 205.), (144., 206.), lerp_p((116., 170.), (54., 112.), z.lapki.0), 0.5))
+        self.na_oku(z, 0, koniec(z, (123., 204.), (127., 205.), (144., 206.), lerp_p((116., 170.), (47., 100.), z.lapki.0), 0.5))
     }
     fn dlon_d(&self, z: &Poza) -> P {
-        self.na_oku(z, 1, koniec(z, (148., 203.), (149., 204.), (166., 205.), lerp_p((146., 168.), (184., 112.), z.lapki.1), 0.0))
+        self.na_oku(z, 1, koniec(z, (148., 203.), (149., 204.), (166., 205.), lerp_p((146., 168.), (190., 100.), z.lapki.1), 0.0))
     }
     /// Dłoń w drodze na oko, tak jak prowadzi ją szkielet.
     fn na_oku(&self, z: &Poza, i: usize, q: P) -> P {
@@ -73,7 +73,7 @@ impl Postac for Zwierzak {
         self.lapki
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
-        let macha = (z.czas * lerp(1.8, 9.0, z.radosc)).sin() * lerp(2.0, 6.0, z.radosc) * (1.0 - z.sen * 0.8);
+        let macha = rytm(z.czas, 1.8, 9.0, z.radosc, 0.0) * lerp(2.0, 6.0, z.radosc) * (1.0 - z.sen * 0.8);
         p.obroc(macha + 9.0 * z.zlosc + 14.0 * self.skok.max(0.0) - 8.0 * self.skok.min(0.0), 0.0, 0.0);
         // Gruby u nasady, zwęża się i na końcu lekko podnosi.
         let os = miedzy(&[(12., -4.), (-10., 4.), (-32., 10.), (-52., 7.), (-65., -8.)], &[(16., 2.), (-6., 10.), (-22., 12.), (-35., 4.), (-36., -14.)], z.sen);
@@ -136,6 +136,8 @@ impl Postac for Zwierzak {
         // Do boksu zakłada rękawice.
         let s = gladko(z.odruch, 0.02, 0.1) - gladko(z.odruch, 0.88, 0.97);
         if s > 0.03 {
+            // Na wełnianą rękawiczkę trzeba większej.
+            let s = if z.stroj.rekawiczki { s * 1.3 } else { s };
             for (q, bok) in [(self.dlon_d(z), 1.0), (self.dlon_b(z), -1.0)] {
                 p.grupa(|p| {
                     p.przesun(q.0 + 3.0, q.1 - 3.0);
@@ -190,6 +192,13 @@ impl Postac for Zwierzak {
         }
     }
 
+    fn chod(&self) -> Chod {
+        Chod::Wlasny
+    }
+    /// Długie susy.
+    fn zasieg_kroku(&self) -> f32 {
+        18.0
+    }
     fn sztuczka(&self) -> (&'static str, f32) {
         ("Bumerang z kieszonki", 4.2)
     }

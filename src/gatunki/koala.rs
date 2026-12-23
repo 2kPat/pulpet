@@ -119,12 +119,15 @@ impl Postac for Zwierzak {
     }
     fn ruch_odruchu(&self, k: f32, z: &mut Poza) -> Uklad {
         z.slupek = gladko(k, 0.05, 0.1) - gladko(k, 0.93, 1.0);
-        // Bliższą łapkę rysuje `calosc`, ta ze szkieletu chowa się pod nią.
         let t = tulenie(k);
-        z.lapki = (0.25 * t, 0.12 * t);
+        z.lapki = (0.0, 0.12 * t);
         z.patrz = (0.6 * (1.0 - t), 0.0);
         let hop = (k / 0.12).min(1.0);
         Uklad { lot: 26.0 * hop * (1.0 - hop), dx: 3.0 * t, ..Default::default() }
+    }
+    fn wlasne_lapki(&self, z: &Poza) -> (bool, bool) {
+        // Bliższą, tulącą drzewko, rysuje `calosc`.
+        (false, z.odruch < 0.0 && z.slupek > 0.9)
     }
     fn calosc(&self, p: &mut Plotno, z: &Poza) -> bool {
         if z.odruch > 0.0 {
@@ -136,7 +139,7 @@ impl Postac for Zwierzak {
             rysuj(p, self, &Poza { odruch: -k, mrug: z.mrug.max(mrug), ..*z });
             if z.slupek > 0.9 {
                 let (rekaw, but) = (z.stroj.rekaw(), z.stroj.rekawiczki.then_some(But::Rekawiczka));
-                lapka(p, self, ((101.0, 151.0), lerp_p((112.0, 166.0), (156.0, 170.0 + (z.czas * 5.0).sin()), t)), false, rekaw, but);
+                lapka(p, self, ((100.0, 150.0), lerp_p((116.0, 170.0), (156.0, 170.0 + (z.czas * 5.0).sin()), t)), false, rekaw, but);
             }
             for i in 0..2 {
                 let f = (k - 0.38 - i as f32 * 0.22) / 0.26;

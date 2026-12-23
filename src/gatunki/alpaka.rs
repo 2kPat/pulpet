@@ -1,5 +1,5 @@
-use super::panda::{gladko, jasne_powieki, obwodka_oczu};
-use crate::{plotno::*, szkielet::*};
+use super::{panda::{gladko, jasne_powieki, obwodka_oczu}, smok::w_pozie};
+use crate::{plotno::*, szkielet::*, ubranka};
 use std::f32::consts::{PI, TAU};
 
 /// Chmurka z loczków; Suri zamiast nich ma długie proste kędziory.
@@ -25,10 +25,6 @@ const SURI: Zwierzak = Zwierzak { welna: 0xF0D5A4, twarz: 0xFDEBD2, lapki: 0xE8C
 fn poza3(z: &Poza, stoi: P, siedzi: P, spi: P) -> P {
     lerp_p(lerp_p(stoi, siedzi, z.siad), spi, z.sen)
 }
-fn podskok(z: &Poza) -> f32 {
-    (z.krok * TAU).sin().abs() * 3.0 * z.ruch
-}
-
 impl Zwierzak {
     /// Kłąb wełny ze ślimaczkiem: ciemniejszy brzeg od dołu.
     fn loczek(&self, p: &mut Plotno, x: f32, y: f32, r: f32) {
@@ -73,7 +69,7 @@ impl Postac for Zwierzak {
         self.lapki
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
-        let m = (z.czas * lerp(2.4, 12.0, z.radosc)).sin() * lerp(4.0, 13.0, z.radosc) * (1.0 - z.sen * 0.85) + ((z.krok - 0.2) * TAU).sin() * 7.0 * z.ruch;
+        let m = rytm(z.czas, 2.4, 12.0, z.radosc, 0.0) * lerp(4.0, 13.0, z.radosc) * (1.0 - z.sen * 0.85) + ((z.krok - 0.2) * TAU).sin() * 7.0 * z.ruch;
         p.obroc(m + 26.0 * z.radosc - 10.0 * z.smutek + 14.0 * z.sen, 0.0, 0.0);
         if self.suri {
             for (i, b) in [(-6., 34.), (-20., 28.), (-13., 35.)].into_iter().enumerate() {
@@ -88,7 +84,9 @@ impl Postac for Zwierzak {
     fn na_tulowiu(&self, p: &mut Plotno, z: &Poza) {
         // Wełna po obrysie i w środku tułowia, od dołu do góry; ubranko ją przykrywa.
         let (s, r) = (poza3(z, (106., 166.), (108., 177.), (94., 187.)), poza3(z, (39., 23.), (33., 28.), (45., 18.)));
-        let pas = poza3(z, (101., 0.), (100., 0.), (86., 0.)).0;
+        // Sweter, płaszcz i pszczółka zaczynają się dalej z tyłu niż kurtka.
+        let dluzej = match z.stroj.ma(ubranka::TULOW) { Some((1, _)) => 24.0, Some((2, _)) => 33.0, Some((3, _)) => 90.0, _ => 0.0 };
+        let pas = poza3(z, (101., 0.), (100., 0.), (86., 0.)).0 - dluzej;
         let widac = |x: f32| if x < pas { !z.stroj.spodenki } else { !z.stroj.kurtka };
         if self.suri {
             let fala = |i: usize| (z.czas * 1.6 + i as f32 * 0.7).sin() * 1.3 - ((z.krok - 0.15) * TAU * 2.0 + i as f32 * 0.4).sin() * 3.0 * z.ruch;
@@ -116,6 +114,15 @@ impl Postac for Zwierzak {
         }
     }
     fn efekty(&self, p: &mut Plotno, z: &Poza) {
+        // Loki na szyi zasłaniają zapięcie peleryny, więc wiąże się ją jeszcze raz na wierzchu.
+        if let (true, Some((2, barwa))) = (z.sen < 0.3, z.stroj.ma(ubranka::PLECY)) {
+            let k = *ubranka::MIEJSCA[ubranka::PLECY].1[2].kolory.get(barwa).unwrap_or(&0xE23D4E);
+            let c = w_pozie(z, [(136., 142.), (130., 140.), (146., 196.), (122., 126.)]);
+            let sznur = [(-30., -2.), (-14., 11.), (4., 14.), (20., 9.), (30., -3.)].map(|(x, y)| (x + c.0, y + c.1 - podskok(z)));
+            p.linia(&sznur, 7.0, jasniej(k, 0.12));
+            p.elipsa(sznur[2].0, sznur[2].1, 6.5, 6.5, 0xE9A92C);
+            p.elipsa(sznur[2].0 - 0.5, sznur[2].1 - 1.0, 5.0, 5.0, 0xFFD66B);
+        }
         // Wełniane portki na bliższych łapkach; w leżeniu chowają się pod tułowiem i głową.
         let zostaje = (1.0 - z.sen * 2.5).max(0.0);
         for (q, ubrana) in [(poza3(z, (78., 183.), (87., 189.), (66., 196.)), z.stroj.spodenki), (poza3(z, (124., 180.), (122., 173.), (122., 196.)), z.stroj.kurtka)] {

@@ -49,7 +49,9 @@ impl Okno {
 
     pub(super) fn karta_zabawy(&mut self, ui: &mut Ui, wys: f32) {
         const ODSTEP: f32 = 20.0;
-        const PODPIS: f32 = 92.0;
+        // Tytuł, opis i odstęp do następnego rzędu.
+        const TEKST: f32 = 92.0;
+        const PODPIS: f32 = TEKST + ODSTEP;
         let ctx = ui.ctx().clone();
         let (t, ppp, lg, szer) = (ctx.time(), ctx.pixels_per_point(), ui.cursor().min, ui.available_width());
         let g = wybrany(&self.u);
@@ -70,8 +72,9 @@ impl Okno {
         {
             for (i, (nr, nazwa, opis)) in lista.iter().enumerate() {
                 let pole = Rect::from_min_size(lg + vec2((i % kol) as f32 * (kom.x + ODSTEP), (i / kol) as f32 * (kom.y + PODPIS)), kom);
-                ui.painter().rect_filled(pole.with_max_y(pole.bottom() + 32.0), ROG + 2.0, BIALY);
-                let r = miniatura(ui, Id::unique(("zabawa", *nr)), pole, nazwa, 32.0, false, Role::Button, |ui, nad, skok| {
+                let karta = pole.with_max_y(pole.bottom() + TEKST);
+                ui.painter().rect_filled(karta, ROG + 2.0, BIALY);
+                let r = miniatura(ui, Id::unique(("zabawa", *nr)), karta, nazwa, 0.0, false, Role::Button, |ui, nad, skok| {
                     if *nr == CHOWANY {
                         return self.zza_okna(ui, pole, nad);
                     }
@@ -83,8 +86,9 @@ impl Okno {
                     });
                     postaw(ui, &tex, Rect::from_center_size(pole.center(), Vec2::splat(bok)), skok);
                 });
-                let opis = napis(ui, opis, 14.0, false, CICHY, pole.width() - 8.0);
-                ui.painter().galley(pole.left_bottom() + vec2(4.0, 40.0), opis, CICHY);
+                ui.painter().galley(pole.left_bottom() + vec2(16.0, 4.0), uciety(ui, nazwa, 16.5, true, pole.width() - 24.0), TUSZ);
+                let opis = napis(ui, opis, 14.0, false, CICHY, pole.width() - 28.0);
+                ui.painter().galley(pole.left_bottom() + vec2(16.0, 28.0), opis, CICHY);
                 if r.clicked() {
                     wybrana = Some(*nr);
                 }
@@ -92,7 +96,10 @@ impl Okno {
         }
         match wybrana {
             Some(nr) if self.dziala => self.kaz(t, (Polecenie::Zabawa, nr)),
-            Some(_) => self.powiedz(t, "Najpierw wypuść zwierzaka na ekran.".into()),
+            Some(_) => {
+                self.powiedz(t, "Najpierw wypuść mnie na ekran.".into());
+                self.zacheta_od = if self.bez_ruchu { -9.0 } else { t };
+            }
             None => {}
         }
         ui.allocate_space(vec2(szer, rzedy * (kom.y + PODPIS)));
@@ -103,7 +110,7 @@ impl Okno {
             ui.allocate_space(vec2(10.0, 36.0));
             let poziom = match p.do_nastepnego() {
                 0 => "Najwyższy poziom. Lepszych przyjaciół nie ma.".into(),
-                n => format!("Poziom {}, do następnego brakuje punktów: {n}.", p.poziom()),
+                n => format!("Poziom {} z 10. Do następnego serduszka: {n} pkt.", p.poziom()),
             };
             ui.label(egui::RichText::new(poziom).size(15.5).color(TUSZ));
             ui.add_space(3.0);

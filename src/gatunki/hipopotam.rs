@@ -39,7 +39,7 @@ impl Postac for Zwierzak {
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
         // Krótki ogonek-wiosełko; hipopotamy naprawdę nim kręcą.
-        let maj = (z.czas * lerp(2.0, 0.8, z.sen)).sin() * 9.0 + (z.czas * 16.0).sin() * 16.0 * z.radosc + (z.krok * TAU).sin() * 9.0 * z.ruch;
+        let maj = rytm(z.czas, 2.0, 0.8, z.sen, 0.0) * 9.0 + (z.czas * 16.0).sin() * 16.0 * z.radosc + (z.krok * TAU).sin() * 9.0 * z.ruch;
         p.obroc(maj + 18.0 * z.zlosc - 22.0 * z.smutek, 2.0, 0.0);
         p.linia(&[(6., 0.), (-7., 2.), (-14., 12.)], 9.5, self.futro);
         p.plama(&[(-9., 9.), (-10., 20.), (-17., 25.), (-21., 18.), (-18., 9.)], ciemniej(self.futro, 0.35));

@@ -1,5 +1,5 @@
 use super::panda::{gladko, jasne_powieki, obwodka_oczu};
-use crate::{plotno::*, szkielet::*};
+use crate::{plotno::*, szkielet::*, ubranka};
 use std::f32::consts::{PI, TAU};
 use tiny_skia::PathBuilder;
 
@@ -38,16 +38,15 @@ const CZERWONONOSY: Zwierzak = Zwierzak { futro: 0xC9955F, ciemne: 0xA06D44, jas
 /// `oczy` na płótnie są po to, że łapki potrafią je zakryć.
 pub(super) fn stopy(z: &Poza, oczy: [P; 2]) -> [(P, f32); 4] {
     let mut q = [
-        ((102., 203.), (116., 204.), (90., 205.), (131., 204.), 0.5),
-        ((148., 203.), (149., 204.), (166., 205.), lerp_p((146., 168.), (190., 100.), z.lapki.1), 0.0),
-        ((77., 204.), (97., 205.), (72., 206.), (96., 206.), 0.0),
-        ((123., 204.), (127., 205.), (144., 206.), lerp_p((116., 170.), (47., 100.), z.lapki.0), 0.5),
+        ((102., 203.), (116., 204.), (90., 205.), (131., 204.), TYL_D),
+        ((148., 203.), (149., 204.), (166., 205.), lerp_p((146., 168.), (190., 100.), z.lapki.1), PRZOD_D),
+        ((77., 204.), (97., 205.), (72., 206.), (96., 206.), TYL_B),
+        ((123., 204.), (127., 205.), (144., 206.), lerp_p((116., 170.), (47., 100.), z.lapki.0), PRZOD_B),
     ]
-    .map(|(stoi, siedzi, spi, slupek, faza)| {
+    .map(|(stoi, siedzi, spi, slupek, nr)| {
         let q = lerp_p(lerp_p(lerp_p(stoi, siedzi, z.siad), spi, z.sen), slupek, z.slupek);
-        let a = (z.krok + faza) * TAU;
-        let zwis = (z.czas * 7.0 + faza * TAU).sin() * 4.0 * z.wisi;
-        ((q.0 + a.sin() * 12.0 * z.ruch + zwis, q.1 - a.cos().max(0.0) * 7.0 * z.ruch + 5.0 * z.wisi), 0.0)
+        let (dx, dy) = wymach(z, nr);
+        ((q.0 + dx, q.1 + dy), 0.0)
     });
     let biodra = [((144., 178.), (139., 172.), (136., 194.), (136., 150.)), ((124., 180.), (122., 172.), (122., 196.), (100., 150.))];
     for (i, (stoi, siedzi, spi, slupek)) in biodra.into_iter().enumerate() {
@@ -58,6 +57,17 @@ pub(super) fn stopy(z: &Poza, oczy: [P; 2]) -> [(P, f32); 4] {
         *kat = -(b.0 - a.0).atan2(dy).to_degrees() * (-dy / 30.0).clamp(0.0, 1.0);
     }
     q
+}
+/// Odkręca ruch odruchu: zaspa, kałuża albo słońce stoją w miejscu, choć zwierzak się pochyla i skacze.
+pub(super) fn bez_ruchu(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
+    let u = k.ruch_odruchu(z.odruch, &mut Poza::default());
+    p.obroc(-u.obrot, OS, 145.0);
+    p.skaluj(1.0 / u.sx, 1.0 / u.sy, OS, ZIEMIA);
+    p.przesun(-u.dx, u.lot);
+}
+/// Opaska z porożem: renifer ma wtedy tylko te rogi, nie dwie pary.
+fn w_opasce(z: &Poza) -> bool {
+    z.stroj.czapka && z.stroj.jakie[ubranka::GLOWA].0 == 6
 }
 /// Środki oczu na płótnie.
 pub(super) fn oczy_na_plotnie(k: &dyn Postac, z: &Poza) -> [P; 2] {
@@ -101,7 +111,7 @@ impl Postac for Zwierzak {
         self.lapki
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
-        let m = (z.czas * lerp(2.4, 15.0, z.radosc)).sin() * lerp(5.0, 13.0, z.radosc) * (1.0 - 0.85 * z.sen) + (z.krok * TAU * 2.0).sin() * 7.0 * z.ruch;
+        let m = rytm(z.czas, 2.4, 15.0, z.radosc, 0.0) * lerp(5.0, 13.0, z.radosc) * (1.0 - 0.85 * z.sen) + (z.krok * TAU * 2.0).sin() * 7.0 * z.ruch;
         p.obroc(m + 18.0 * z.radosc - 42.0 * z.smutek - 26.0 * z.sen * (1.0 - z.smutek), 0.0, 0.0);
         // Krótki ogonek, biały od spodu.
         p.plama(&[(8., 8.), (-4., 10.), (-15., 1.), (-21., -13.), (-17., -19.), (-6., -15.), (6., -8.)], self.jasne);
@@ -120,7 +130,7 @@ impl Postac for Zwierzak {
     fn na_tulowiu(&self, p: &mut Plotno, z: &Poza) {
         // Tu, bo bliższe łapki mają zasłonić dalsze kopytka.
         let [tyl, przod, ..] = stopy(z, oczy_na_plotnie(self, z));
-        p.przesun(0.0, (z.krok * TAU).sin().abs() * 3.0 * z.ruch);
+        p.przesun(0.0, podskok(z));
         if !z.stroj.buty {
             self.kopytko(p, tyl, true);
         }
@@ -139,13 +149,19 @@ impl Postac for Zwierzak {
         // W leżeniu przednie stopy są pod głową.
         if !z.stroj.rekawiczki && z.sen < 0.3 {
             self.kopytko(p, przod, false);
+        } else if z.sen.max(z.slupek).max(z.zakrywa) < 0.3 {
+            // Tylne kopytko nie wchodzi w kroku na rękawiczkę.
+            rekawiczka(p, przod.0, false);
         }
         let k = z.odruch;
         let zaspa = gladko(k, 0.02, 0.12) * (1.0 - gladko(k, 0.86, 0.98));
         if zaspa > 0.0 {
             // Zaspa przed noskiem, kule śniegu lecą spod kopytek do tyłu, a na koniec z poroża na boki.
             let (sx, sy) = (31.0 * zaspa, 25.0 * zaspa * (1.0 - 0.3 * gladko(k, 0.2, 0.5)));
-            p.plama(&[(182.0 - sx * 1.25, 213.0), (182.0 - sx * 0.8, 212.0 - sy * 0.55), (182.0 - sx * 0.1, 212.0 - sy), (182.0 + sx * 0.6, 212.0 - sy * 0.7), (182.0 + sx * 1.2, 213.0), (182.0, 215.0)], pion(212.0 - sy, 0xFFFFFF, 215.0, 0xCFE3F1));
+            p.grupa(|p| {
+                bez_ruchu(p, self, z);
+                p.plama(&[(182.0 - sx * 1.25, 213.0), (182.0 - sx * 0.8, 212.0 - sy * 0.55), (182.0 - sx * 0.1, 212.0 - sy), (182.0 + sx * 0.6, 212.0 - sy * 0.7), (182.0 + sx * 1.2, 213.0), (182.0, 215.0)], pion(212.0 - sy, 0xFFFFFF, 215.0, 0xCFE3F1));
+            });
             for i in 0..9 {
                 let f = (k * 7.0 + i as f32 * 0.37).fract();
                 let r = (4.0 + (i % 3) as f32 * 2.0) * grzebie(k) * (1.0 - 0.5 * f);
@@ -200,7 +216,9 @@ impl Postac for Zwierzak {
         for s in [-1.0, 1.0] {
             p.grupa(|p| {
                 p.skaluj(s, 1.0, 0.0, 0.0);
-                self.poroze(p);
+                if !w_opasce(z) {
+                    self.poroze(p);
+                }
                 p.obroc(maj + 34.0 * z.smutek + 14.0 * z.sen - 14.0 * z.zlosc, 44.0, -8.0);
                 p.skaluj(1.0, 1.0 - 0.25 * z.zlosc, 44.0, -8.0);
                 p.plama(&[(38., -18.), (54., -25.), (71., -22.), (84., -11.), (72., -1.), (55., 3.), (38., 0.)], self.ciemne);
@@ -255,7 +273,7 @@ impl Postac for Zwierzak {
         let t = -z.trik;
         for (i, (x, y)) in [(-72., -48.), (72., -48.), (-54., -69.), (54., -69.)].into_iter().enumerate() {
             let s = znika(t) * wskok(t, 0.24 + 0.04 * i as f32);
-            if s > 0.02 {
+            if s > 0.02 && !w_opasce(z) {
                 dzwonek(p, (x, y), [11.5, 9.5][i / 2] * s, 30.0 * taniec(t) * (t * 14.0 * TAU - 0.7 * i as f32).sin());
             }
         }

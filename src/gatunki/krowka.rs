@@ -36,18 +36,17 @@ impl Zwierzak {
         let (g, oczy) = (srodek_glowy(self, z), self.oczy());
         let przednia = |piers: P, gora: P, w: f32, o: P| lerp_p(lerp_p(piers, gora, w), (g.0 + o.0, g.1 + o.1 + 1.0), z.zakrywa);
         [
-            ((102., 203.), (116., 204.), (90., 205.), (131., 204.), (128., 192.), 0.5),
-            ((148., 203.), (149., 204.), (166., 205.), przednia((146., 168.), (190., 100.), z.lapki.1, oczy[1]), (136., 150.), 0.0),
-            ((77., 204.), (97., 205.), (72., 206.), (96., 206.), (97., 192.), 0.0),
-            ((123., 204.), (127., 205.), (144., 206.), przednia((116., 170.), (47., 100.), z.lapki.0, oczy[0]), (100., 150.), 0.5),
+            ((102., 203.), (116., 204.), (90., 205.), (131., 204.), (128., 192.), TYL_D),
+            ((148., 203.), (149., 204.), (166., 205.), przednia((146., 168.), (190., 100.), z.lapki.1, oczy[1]), (136., 150.), PRZOD_D),
+            ((77., 204.), (97., 205.), (72., 206.), (96., 206.), (97., 192.), TYL_B),
+            ((123., 204.), (127., 205.), (144., 206.), przednia((116., 170.), (47., 100.), z.lapki.0, oczy[0]), (100., 150.), PRZOD_B),
         ]
-        .map(|(stoi, siedzi, spi, slupek, bark, faza)| {
+        .map(|(stoi, siedzi, spi, slupek, bark, nr)| {
             let q = lerp_p(lerp_p(lerp_p(stoi, siedzi, z.siad), spi, z.sen), slupek, z.slupek);
-            let a = (z.krok + faza) * TAU;
-            let zwis = (z.czas * 7.0 + faza * TAU).sin() * 4.0 * z.wisi;
+            let (dx, dy) = wymach(z, nr);
             // Uniesiona racica celuje w górę razem z ramieniem.
             let kat = -(slupek.0 - bark.0).atan2(slupek.1 - bark.1).to_degrees() * ((bark.1 - slupek.1) / 30.0).clamp(0.0, 1.0) * z.slupek;
-            ((q.0 + a.sin() * 12.0 * z.ruch + zwis, q.1 - a.cos().max(0.0) * 7.0 * z.ruch + 5.0 * z.wisi), kat)
+            ((q.0 + dx, q.1 + dy), kat)
         })
     }
     /// Racica i kudły nad nią.
@@ -66,7 +65,7 @@ impl Zwierzak {
     }
     /// Kudłata kula wokół tułowia (sztuczka).
     fn kula(&self, p: &mut Plotno, czas: f32) {
-        let s = (108.0, 146.0);
+        let s = (108.0, 142.0);
         let r = 57.0 * self.puch;
         p.wypelnij(&nastroszone(s, r, 13.0 * self.puch, 24, czas), ciemniej(self.ciemne, 0.05));
         p.wypelnij(&nastroszone((s.0, s.1 - 1.0), r * 0.95, 11.0 * self.puch, 21, czas + 1.0), promien((s.0 - 16.0, s.1 - 26.0), r * 1.5, self.jasne, self.futro));
@@ -84,7 +83,7 @@ impl Postac for Zwierzak {
         self.futro
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
-        let m = (z.czas * lerp(2.2, 9.0, z.radosc)).sin() * lerp(6.0, 12.0, z.radosc) * (1.0 - z.sen.max(z.siad * (1.0 - z.radosc) * 0.7) * 0.9) + ((z.krok - 0.2) * TAU).sin() * 9.0 * z.ruch;
+        let m = rytm(z.czas, 2.2, 9.0, z.radosc, 0.0) * lerp(6.0, 12.0, z.radosc) * (1.0 - z.sen.max(z.siad * (1.0 - z.radosc) * 0.7) * 0.9) + ((z.krok - 0.2) * TAU).sin() * 9.0 * z.ruch;
         p.obroc(m, 0.0, 0.0);
         let stoi = [(6., 2.), (-12., -8.), (-23., 4.), (-24., 20.), (-22., 42.)];
         let radosny = [(6., 2.), (-12., -10.), (-24., -24.), (-26., -40.), (-14., -60.)];
@@ -140,8 +139,7 @@ impl Postac for Zwierzak {
         }
         // Tu, bo bliższe łapki mają zasłonić dalsze racice.
         let [tyl, przod, ..] = self.stopy(z);
-        let podskok = (z.krok * TAU).sin().abs() * 3.0 * z.ruch;
-        p.przesun(0.0, podskok);
+        p.przesun(0.0, podskok(z));
         if !z.stroj.buty {
             self.racica(p, tyl, true);
         }
@@ -154,6 +152,7 @@ impl Postac for Zwierzak {
         if !z.stroj.buty {
             self.racica(p, tyl, false);
         }
+        super::zebra::rekawiczka_na_wierzch(p, z);
         // W leżeniu przednie stopy są pod głową.
         if !z.stroj.rekawiczki && z.sen < 0.3 {
             if z.zakrywa >= 0.3 {
@@ -241,11 +240,11 @@ impl Postac for Zwierzak {
             ((15., -48.), (22., -18.), (17., 7.), 14.0, self.futro),
             ((8., -49.), (7., -20.), (9., 5.), 13.0, self.jasne),
         ];
-        let d = self.dmuch.abs();
         // Pod czapką grzywka tylko się unosi, żeby nie wystawała zza niej.
         let (rozrzut, szczyt) = if z.stroj.czapka { (0.8, -52.0) } else { (1.25, -88.0) };
         for (i, (a, s, b, w, k)) in pasma.into_iter().enumerate() {
             let f = i as f32;
+            let d = (1.5 * self.dmuch.abs() - (b.0 - 8.0).abs() / 100.0).clamp(0.0, 1.0);
             let fala = (z.czas * 1.7 + f * 0.8).sin() * 1.3 - ((z.krok - 0.1) * TAU * 2.0 + f * 0.3).sin() * 3.5 * z.ruch;
             // Zdmuchnięta leci do góry i trzepocze, nastroszona opada na oczy.
             let (s2, b2) = if self.dmuch > 0.0 {
@@ -256,7 +255,7 @@ impl Postac for Zwierzak {
             // Nad okularami kończy się wyżej, żeby nie poszatkować oprawek.
             let dol = if z.stroj.okulary && (b.0 - 8.0).abs() < 42.0 { b.1.min(-7.0) } else { b.1 };
             let w = if self.dmuch < 0.0 { w * (1.0 + 0.4 * d) } else { w };
-            kosmyk(p, a, lerp_p(s, s2, d), lerp_p((b.0 + fala, dol), b2, d), w, k);
+            kosmyk(p, a, lerp_p(s, s2, (1.5 * d).min(1.0)), lerp_p((b.0 + fala, dol), b2, (1.5 * d - 0.5).max(0.0)), w, k);
         }
         // Brwi szkieletu są pod grzywką, więc minę widać dopiero, gdy leżą na niej.
         let sila = z.smutek.max(z.zlosc);

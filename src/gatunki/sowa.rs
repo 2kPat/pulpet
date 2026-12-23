@@ -51,7 +51,7 @@ impl Postac for Zwierzak {
         self.ciemny
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
-        let m = (z.czas * lerp(2.0, 12.0, z.radosc)).sin() * lerp(3.0, 11.0, z.radosc) * (1.0 - z.sen * 0.8);
+        let m = rytm(z.czas, 2.0, 12.0, z.radosc, 0.0) * lerp(3.0, 11.0, z.radosc) * (1.0 - z.sen * 0.8);
         for (kat, d, c) in [(-22.0, 19.0, 0.18), (8.0, 18.0, 0.10), (-7.0, 23.0, 0.0)] {
             p.grupa(|p| {
                 p.obroc(kat + m, 0.0, 0.0);

@@ -59,7 +59,7 @@ impl Postac for Zwierzak {
         self.lapki
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
-        let m = (z.czas * lerp(2.0, 11.0, z.radosc)).sin() * lerp(6.0, 15.0, z.radosc) * (1.0 - z.sen * 0.9) + ((z.krok - 0.2) * TAU).sin() * 9.0 * z.ruch;
+        let m = rytm(z.czas, 2.0, 11.0, z.radosc, 0.0) * lerp(6.0, 15.0, z.radosc) * (1.0 - z.sen * 0.9) + ((z.krok - 0.2) * TAU).sin() * 9.0 * z.ruch;
         p.obroc(m, 0.0, 0.0);
         let stoi = [(6., 3.), (-7., -1.), (-13., 9.), (-14., 21.)];
         let wesoly = [(6., 3.), (-8., -5.), (-15., -14.), (-15., -26.)];
@@ -127,7 +127,7 @@ impl Postac for Zwierzak {
                 kudel(p, (q.0 + 5.0, q.1 - 3.0), (q.0 - 9.0 + wiatr, q.1 + 9.0 - i as f32 * 2.0), 12.0, if i % 2 == 0 { self.futro } else { miks(self.futro, self.faldy, 0.45) });
             }
         }
-        p.przesun(0.0, (z.krok * TAU).sin().abs() * 3.0 * z.ruch);
+        p.przesun(0.0, podskok(z));
         paznokcie(p, z, true, ciemniej(self.brzuch, 0.12));
     }
     fn efekty(&self, p: &mut Plotno, z: &Poza) {

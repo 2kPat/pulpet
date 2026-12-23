@@ -32,7 +32,7 @@ impl Postac for Zwierzak {
         self.lapki
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
-        let m = (z.czas * lerp(2.4, 11.0, z.radosc)).sin() * lerp(5.0, 13.0, z.radosc) * (1.0 - z.sen * 0.8) + (z.krok * TAU).sin() * 6.0 * z.ruch;
+        let m = rytm(z.czas, 2.4, 11.0, z.radosc, 0.0) * lerp(5.0, 13.0, z.radosc) * (1.0 - z.sen * 0.8) + (z.krok * TAU).sin() * 6.0 * z.ruch;
         p.przesun(0.0, 4.0 - 4.0 * z.siad);
         p.obroc(m + 10.0 * (1.0 - z.sen) + 10.0 * z.siad - 20.0 * z.smutek, 0.0, 0.0);
         let s = lerp(1.0, 0.78, z.sen);
@@ -71,7 +71,7 @@ impl Postac for Zwierzak {
                 p.grupa(|p| {
                     p.przesun(x, y);
                     p.skaluj(s, 1.0, 0.0, 0.0);
-                    let fala = (z.czas * lerp(2.2, 9.0, z.radosc) + i as f32 * 1.1 + s).sin() * lerp(4.0, 7.0, z.radosc) + (z.krok * TAU * 2.0 - 0.8).cos() * 7.0 * z.ruch;
+                    let fala = rytm(z.czas, 2.2, 9.0, z.radosc, i as f32 * 1.1 + s) * lerp(4.0, 7.0, z.radosc) + (z.krok * TAU * 2.0 - 0.8).cos() * 7.0 * z.ruch;
                     p.obroc(kat + fala * (1.0 - z.sen * 0.6) + 22.0 * z.smutek - 12.0 * z.zlosc - [-10.0, 14.0, 2.0][i] * stroszy, 0.0, 0.0);
                     let w = lerp(1.0, 0.8, z.sen) + 0.32 * stroszy;
                     p.skaluj(w, w, 0.0, 0.0);
@@ -110,7 +110,7 @@ impl Postac for Zwierzak {
     fn ruch_odruchu(&self, k: f32, z: &mut Poza) -> Uklad {
         z.slupek = 1.0;
         let (w, macha) = machanie(k);
-        z.lapki.0 = 0.25 * w; // chowa się pod łapką z `efekty`
+        z.lapki.0 = w.min(0.25); // chowa się pod łapką z `efekty`
         z.radosc = plynnie(0.4, 0.46, k) - plynnie(0.92, 1.0, k);
         z.pysk = 0.8 * (plynnie(0.03, 0.08, k) - plynnie(0.22, 0.32, k));
         // Najpierw podskakuje ze zdziwienia, potem buja się w rytm machania.

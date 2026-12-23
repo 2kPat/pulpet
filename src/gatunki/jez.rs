@@ -69,7 +69,7 @@ fn fuk(k: f32) -> [f32; 3] {
 fn dlugosc(z: &Poza) -> f32 {
     // Złość stroszy kolce, smutek je kładzie.
     let s = strosz(z.odruch);
-    s * (11.0 + (z.czas * 42.0).sin() * 1.3) + 11.0 + 5.0 * z.zlosc - 4.0 * z.smutek + (z.czas * lerp(2.0, 14.0, z.radosc)).sin() * lerp(0.7, 1.8, z.radosc)
+    s * (11.0 + (z.czas * 42.0).sin() * 1.3) + 11.0 + 5.0 * z.zlosc - 4.0 * z.smutek + rytm(z.czas, 2.0, 14.0, z.radosc, 0.0) * lerp(0.7, 1.8, z.radosc)
 }
 
 /// Środek zwiniętej kulki w trakcie sztuczki: turla się w prawo, w lewo i wraca.
@@ -177,6 +177,9 @@ impl Postac for Zwierzak {
 
     fn sztuczka(&self) -> (&'static str, f32) {
         ("Turla się w kulce", 2.8)
+    }
+    fn cien_x(&self, z: &Poza) -> f32 {
+        kulka_x(z.trik) - 112.0
     }
     fn calosc(&self, p: &mut Plotno, z: &Poza) -> bool {
         let h = plynnie(0.02, 0.16, z.trik) - plynnie(0.86, 0.98, z.trik);

@@ -40,6 +40,10 @@ const LINIA: Color32 = Color32::from_rgb(0xA6, 0xC1, 0xD6);
 const ZOLTY: Color32 = Color32::from_rgb(0xFF, 0xCB, 0x3D);
 const JASNY_ZOLTY: Color32 = Color32::from_rgb(0xFF, 0xF0, 0xC2);
 const ZOLTY_CIEN: Color32 = Color32::from_rgb(0xD9, 0x97, 0x1A);
+/// Kafelki ras i ubranek na białej stronie.
+const KAFEL: Color32 = Color32::from_rgb(0xED, 0xF4, 0xFA);
+/// Wyłączony przełącznik i obwódka pól: widać je na każdym tle.
+const STAL: Color32 = Color32::from_rgb(0x5F, 0x84, 0xA1);
 const NIEBO: Color32 = Color32::from_rgb(0x7F, 0xBC, 0xE6);
 /// Zaokrąglenie przycisków i pól.
 const ROG: f32 = 10.0;
@@ -60,10 +64,15 @@ const GRUPY: [(&str, &[&str]); 7] = [
 const MARGINES: f32 = 32.0;
 /// Szerokość prawej strony, z wybranym zwierzakiem.
 const PRAWA: f32 = 392.0;
+/// W oknie niższym niż `NISKO` prawa strona jest szersza, żeby ubranka mieściły się bez przewijania.
+const PRAWA_NISKA: f32 = 492.0;
+const NISKO: f32 = 890.0;
 /// Wysokość paska z zakładkami.
 const GORA: f32 = 76.0;
 /// Czas przelotu zwierzaka z kolekcji na prawą stronę.
 const PRZELOT: f64 = 0.28;
+/// Ile sekund widać wiadomość w dymku.
+const KOMUNIKAT: f64 = 6.0;
 /// Podłoga na płótnie zwierzaka (z obwódką) jako część boku.
 const STOPA: f32 = 212.0 / BOK;
 
@@ -82,20 +91,36 @@ fn arg(nazwa: &str, ktora: usize) -> Option<f32> {
 }
 
 pub fn opcje() -> eframe::NativeOptions {
-    let rozmiar = arg("--rozmiar", 1).zip(arg("--rozmiar", 2)).unwrap_or((1200.0, 920.0));
-    let poz = arg("--poz", 1).zip(arg("--poz", 2));
+    let (rozmiar, srodek) = na_srodku(obszar_roboczy());
+    let rozmiar = arg("--rozmiar", 1).zip(arg("--rozmiar", 2)).unwrap_or(rozmiar);
+    let poz = arg("--poz", 1).zip(arg("--poz", 2)).unwrap_or(srodek);
     let u = Ustawienia::wczytaj();
-    let mut viewport = egui::ViewportBuilder::default()
+    let viewport = egui::ViewportBuilder::default()
         .with_title("PulPet")
         .with_inner_size(rozmiar)
-        .with_min_inner_size([1060.0, 640.0])
+        .with_min_inner_size([1160.0, 640.0])
         .with_maximize_button(false)
         .with_icon(ikona(postac(&u, wybrany(&u))))
-        .with_active(!std::env::args().any(|a| a == "--w-tle"));
-    if let Some(p) = poz {
-        viewport = viewport.with_position(p);
-    }
-    eframe::NativeOptions { viewport, centered: poz.is_none(), ..Default::default() }
+        .with_active(!std::env::args().any(|a| a == "--w-tle"))
+        .with_position(poz);
+    eframe::NativeOptions { viewport, ..Default::default() }
+}
+
+/// Obszar głównego ekranu nad paskiem zadań, w punktach.
+fn obszar_roboczy() -> [f32; 4] {
+    use windows::Win32::{Foundation::RECT, UI::{HiDpi::GetDpiForSystem, WindowsAndMessaging::*}};
+    let mut r = RECT { right: 1920, bottom: 1032, ..Default::default() };
+    let k = unsafe {
+        let _ = SystemParametersInfoW(SPI_GETWORKAREA, 0, Some(&raw mut r as _), Default::default());
+        96.0 / GetDpiForSystem() as f32
+    };
+    [r.left, r.top, r.right, r.bottom].map(|v| v as f32 * k)
+}
+/// Rozmiar i miejsce okna na środku obszaru; na małym ekranie okno maleje, żeby zmieścić się w całości.
+fn na_srodku([x, y, x1, y1]: [f32; 4]) -> ((f32, f32), (f32, f32)) {
+    const BELKA: f32 = 34.0;
+    let (szer, wys) = (1200f32.min(x1 - x - 16.0), 920f32.min(y1 - y - BELKA - 8.0));
+    ((szer, wys), (x + (x1 - x - szer) / 2.0, y + (y1 - y - BELKA - wys) / 2.0))
 }
 
 fn wybrany(u: &Ustawienia) -> &'static Gatunek {
@@ -161,6 +186,8 @@ pub struct Okno {
     duzy_kiedy: f64,
     poza: Poza,
     skok_od: f64,
+    /// Podskok przycisku „Wypuść na ekran”, gdy bez zwierzaka nic się nie stanie.
+    zacheta_od: f64,
     radosc_do: f64,
     zuje_do: f64,
     mrugnie: f64,
@@ -214,6 +241,7 @@ impl Okno {
             duzy_kiedy: 0.0,
             poza: Poza::default(),
             skok_od: -9.0,
+            zacheta_od: -9.0,
             radosc_do: 0.0,
             zuje_do: 0.0,
             mrugnie: 2.0,
@@ -267,7 +295,7 @@ impl eframe::App for Okno {
         let okno = ui.max_rect();
         let aktywne = ctx.input(|i| i.focused || i.pointer.has_pointer());
         ui.painter().rect_filled(okno, 0.0, TLO);
-        let lewa = okno.with_max_x(okno.right() - PRAWA);
+        let lewa = okno.with_max_x(okno.right() - if okno.height() < NISKO { PRAWA_NISKA } else { PRAWA });
         self.zakladki(ui, Rect::from_min_max(lewa.min + vec2(MARGINES, 18.0), pos2(lewa.right() - MARGINES, lewa.top() + GORA - 14.0)));
         // Pasek przewijania mieści się w prawym marginesie.
         let tresc = Rect::from_min_max(lewa.min + vec2(MARGINES - 8.0, GORA), lewa.max - vec2(6.0, 0.0));
@@ -276,10 +304,20 @@ impl eframe::App for Okno {
         } else {
             ui.scope_builder(UiBuilder::new().max_rect(tresc), |ui| {
                 egui::ScrollArea::vertical().id_salt(self.karta).auto_shrink(false).show(ui, |ui| {
-                    Frame::NONE.inner_margin(egui::Margin { left: 8, right: MARGINES as i8 - 6, top: 12, bottom: 24 }).show(ui, |ui| match self.karta {
-                        1 => self.karta_zabawy(ui, tresc.height() - 36.0),
-                        2 => self.karta_zachowanie(ui),
-                        _ => self.karta_pomocnik(ui),
+                    Frame::NONE.inner_margin(egui::Margin { left: 8, right: MARGINES as i8 - 6, top: 12, bottom: 24 }).show(ui, |ui| {
+                        let gora = ui.cursor().top();
+                        if !self.dziala {
+                            let (r, _) = ui.allocate_exact_size(vec2(ui.available_width(), 40.0), Sense::hover());
+                            ui.painter().rect_filled(r, ROG, JASNY_ZOLTY);
+                            let tekst = "Zabawy i przyciski zadziałają, gdy wypuścisz zwierzaka na ekran.";
+                            ui.painter().text(r.left_center() + vec2(14.0, 0.0), Align2::LEFT_CENTER, tekst, czcionka(14.5, false), TUSZ);
+                            ui.add_space(12.0);
+                        }
+                        match self.karta {
+                            1 => self.karta_zabawy(ui, tresc.height() - 36.0 - (ui.cursor().top() - gora)),
+                            2 => self.karta_zachowanie(ui),
+                            _ => self.karta_pomocnik(ui),
+                        }
                     });
                 });
             });
@@ -290,7 +328,7 @@ impl eframe::App for Okno {
         if self.u != self.zapisane && !ctx.input(|i| i.pointer.any_down()) && !ctx.text_edit_focused() {
             self.zapisz(t);
         }
-        if self.przelot.is_some() || self.kasek.is_some() || t - self.skok_od < SKOK {
+        if self.przelot.is_some() || self.kasek.is_some() || t - self.skok_od.max(self.zacheta_od) < SKOK {
             ctx.request_repaint();
         } else if aktywne || self.poza.sen < 1.0 {
             ctx.request_repaint_after(Duration::from_millis(33));
@@ -324,7 +362,7 @@ impl Okno {
     }
 
     fn powiedz(&mut self, t: f64, co: String) {
-        self.komunikat = Some((co, t + 6.0));
+        self.komunikat = Some((co, t + KOMUNIKAT));
     }
 
     fn ucieszy_sie(&mut self, t: f64) {
@@ -401,13 +439,13 @@ impl Okno {
         let ctx = ui.ctx().clone();
         let t = ctx.time();
         ui.painter().rect_filled(r, 0.0, BIALY);
-        let scena = r.with_max_y(r.top() + (r.height() - self.wys_dolu).clamp(180.0, 340.0).round());
+        let scena = r.with_max_y(r.top() + (r.height() - self.wys_dolu).clamp(140.0, 340.0).round());
         ui.scope_builder(UiBuilder::new().max_rect(r.with_min_y(scena.bottom())), |ui| {
             // Na białym tle przyciski są niebieskie, po lewej odwrotnie.
             ui.visuals_mut().extreme_bg_color = TLO;
             let o = egui::ScrollArea::vertical().id_salt("prawa").auto_shrink(false).show(ui, |ui| {
                 Frame::NONE.inner_margin(egui::Margin { left: 24, right: 24, top: 6, bottom: 16 }).show(ui, |ui| {
-                    self.imie(ui, t);
+                    self.imie(ui);
                     self.przyciski_akcji(ui, t);
                     self.rasy(ui);
                     self.szafa(ui, t);
@@ -421,10 +459,25 @@ impl Okno {
         });
         self.scena(ui, scena, t);
         self.duzy_zwierzak(ui, scena, aktywne);
-        if self.dziala && odnosnik(ui, scena.right_top() + vec2(-20.0, 26.0), "Wyłącz").on_hover_text("Zwierzak zniknie z ekranu").clicked() {
-            (self.lacze.wyslij)(Polecenie::Zakoncz, 0);
-            self.dziala = false;
+        self.dymek(ui, scena, t);
+    }
+
+    /// Wiadomości mówi zwierzak; scena się nie przewija, więc zawsze je widać.
+    fn dymek(&mut self, ui: &Ui, scena: Rect, t: f64) {
+        self.komunikat.take_if(|k| k.1 < t);
+        let Some((tekst, kiedy)) = &self.komunikat else { return };
+        let e = if self.bez_ruchu { 1.0 } else { easing::cubic_out(((t - kiedy + KOMUNIKAT) / 0.15).clamp(0.0, 1.0) as f32) };
+        if e < 1.0 {
+            ui.ctx().request_repaint();
         }
+        let p = ui.painter().with_clip_rect(scena);
+        let g = napis(ui, tekst, 14.5, false, TUSZ, scena.width() * 0.46 - 28.0);
+        let r = Rect::from_min_size(scena.min + vec2(16.0, 16.0 + 8.0 * (1.0 - e)), g.size() + vec2(28.0, 20.0));
+        let (biel, y) = (BIALY.gamma_multiply(e), r.bottom() - 18.0);
+        p.rect_filled(r.translate(vec2(0.0, 2.0)), 12.0, Color32::from_black_alpha((34.0 * e) as u8));
+        p.rect_filled(r, 12.0, biel);
+        p.add(egui::Shape::convex_polygon(vec![pos2(r.right() - 1.0, y - 7.0), pos2(r.right() + 13.0, y + 6.0), pos2(r.right() - 1.0, y + 7.0)], biel, Stroke::NONE));
+        p.galley(r.min + vec2(14.0, 10.0), g, TUSZ);
     }
 
     /// Niebo, pagórek i domek; przód zlewa się z białą stroną, więc zimą zwierzak stoi na śniegu.
@@ -468,7 +521,7 @@ impl Okno {
         }
     }
 
-    fn imie(&mut self, ui: &mut Ui, t: f64) {
+    fn imie(&mut self, ui: &mut Ui) {
         let g = wybrany(&self.u);
         // Długie imię maleje, aż zmieści się w całości.
         let (miejsce, _) = ui.allocate_exact_size(vec2(ui.available_width(), 46.0), Sense::hover());
@@ -493,24 +546,29 @@ impl Okno {
             ui.painter().hline(miejsce.left()..=miejsce.left() + (szer_30 * rozm / 30.0).max(40.0), miejsce.bottom() - 2.0, Stroke::new(2.0, kolor));
         }
 
-        if self.komunikat.as_ref().is_some_and(|k| k.1 < t) {
-            self.komunikat = None;
-        }
         let zycie = charakter(g.id, g.odmiany[odmiana(&self.u, g)].0).opis;
-        let (opis, kolor) = match &self.komunikat {
-            Some((k, _)) => (k.clone(), TUSZ),
-            None if p.has_focus() => ("Enter zapisuje imię".into(), CICHY),
-            None if p.hovered() => ("Kliknij, żeby nadać imię".into(), TUSZ),
-            None if self.u.imie.is_empty() => (zycie.to_owned(), CICHY),
-            None => (format!("{}, {}", g.nazwa, zycie.to_lowercase()), CICHY),
+        let (opis, kolor) = if p.has_focus() {
+            ("Enter zapisuje imię".into(), CICHY)
+        } else if p.hovered() {
+            ("Kliknij, żeby nadać imię".into(), TUSZ)
+        } else if self.u.imie.is_empty() {
+            (zycie.to_owned(), CICHY)
+        } else {
+            (format!("{}, {}", g.nazwa, zycie.to_lowercase()), CICHY)
         };
         let opis = napis(ui, &opis, 14.5, false, kolor, miejsce.width());
         let (r, _) = ui.allocate_exact_size(vec2(miejsce.width(), opis.size().y.max(20.0)), Sense::hover());
         ui.painter().galley(r.min, opis, kolor);
-        ui.add_space(5.0);
-        let (r, _) = ui.allocate_exact_size(vec2(180.0, 15.0), Sense::hover());
-        self.serduszka(ui, r.min, 15.0);
-        ui.add_space(12.0);
+        let (r, _) = ui.allocate_exact_size(vec2(miejsce.width(), if self.dziala { 32.0 } else { 27.0 }), Sense::hover());
+        self.serduszka(ui, r.left_center() - vec2(0.0, 7.5), 15.0);
+        if self.dziala {
+            let tu = r.with_min_x(r.right() - 142.0);
+            if ui.scope_builder(UiBuilder::new().max_rect(tu), |ui| guzik_szer(ui, "Zabierz z ekranu", false, tu.width(), tu.height())).inner.clicked() {
+                (self.lacze.wyslij)(Polecenie::Zakoncz, 0);
+                self.dziala = false;
+            }
+        }
+        ui.add_space(8.0);
     }
 
     fn przyciski_akcji(&mut self, ui: &mut Ui, t: f64) {
@@ -519,7 +577,9 @@ impl Okno {
         if !self.dziala {
             let czeka = self.wypuszczono.is_some();
             let napis = if czeka { "Już biegnie…" } else { "Wypuść na ekran" };
-            if ui.add_enabled_ui(!czeka, |ui| guzik_szer(ui, napis, true, szer, 50.0)).inner.clicked() {
+            let w_gore = egui::emath::TSTransform::from_translation(vec2(0.0, -10.0 * skok((t - self.zacheta_od) as f32).0));
+            let r = ui.with_visual_transform(w_gore, |ui| ui.add_enabled_ui(!czeka, |ui| guzik_szer(ui, napis, true, szer, 50.0)).inner);
+            if r.inner.clicked() {
                 self.wypusc(t);
             }
             return;
@@ -564,7 +624,8 @@ impl Okno {
         let rzeczy: Vec<Rzecz> = rzeczy.collect();
         let px = (44.0 * ppp).round() as u32;
         let obraz = |okno: &mut Self, rzecz: Rzecz| okno.tekstura(&ctx, ("rzecz", rzecz as u8), 0, px, || obrazek_rzeczy(rzecz, px, ppp));
-        let tex = obraz(self, rzeczy[0]);
+        // Kropka lasera jest za mała na ikonę.
+        let tex = obraz(self, *rzeczy.iter().find(|r| **r != Rzecz::Laser).unwrap_or(&rzeczy[0]));
         let r = kafel(ui, &tex, nazwa, kaf);
         let mut wybrana = None;
         if kilka {
@@ -611,13 +672,15 @@ impl Okno {
         let teraz = odmiana(&self.u, g);
         let naglowek = tytul(ui, "Rasa i kolor");
         let mut pokazana = teraz;
-        let kom = vec2((ui.available_width() - 4.0 * ODSTEP) / 5.0, 58.0);
-        let bok = 72.0;
+        let kol = if ui.available_width() > PRAWA { 8 } else { 5 };
+        let kom = vec2((ui.available_width() - (kol - 1) as f32 * ODSTEP) / kol as f32, if kol == 8 { 48.0 } else { 58.0 });
+        let bok = kom.y + 12.0;
         let px = (bok * ppp).round() as u32;
         let lg = ui.cursor().min;
         for (nr, (nazwa, k)) in g.odmiany.iter().enumerate() {
-            let pole = Rect::from_min_size(lg + vec2((nr % 5) as f32, (nr / 5) as f32) * (kom + Vec2::splat(ODSTEP)), kom);
+            let pole = Rect::from_min_size(lg + vec2((nr % kol) as f32, (nr / kol) as f32) * (kom + Vec2::splat(ODSTEP)), kom);
             let na = plotno_na(pole.center().x, pole.bottom() - 5.0, bok);
+            ui.painter().rect_filled(pole, ROG + 2.0, KAFEL);
             let w = miniatura(ui, Id::unique(("odmiana", g.id, nr)), pole, nazwa, 0.0, nr == teraz, Role::RadioButton, |ui, nad, skok| {
                 let tex = self.maly_zwierzak(&ctx, ("odmiana", nr), g.id, *k, (nad, nr == teraz), px);
                 postaw(ui, &tex, na, skok);
@@ -631,24 +694,25 @@ impl Okno {
         }
         let nazwa = uciety(ui, g.odmiany[pokazana].0, 14.5, false, naglowek.width());
         ui.painter().galley(naglowek.right_center() - vec2(nazwa.size().x, nazwa.size().y / 2.0), nazwa, TUSZ);
-        ui.allocate_space(vec2(1.0, g.odmiany.len().div_ceil(5) as f32 * (kom.y + ODSTEP) - ODSTEP));
+        ui.allocate_space(vec2(1.0, g.odmiany.len().div_ceil(kol) as f32 * (kom.y + ODSTEP) - ODSTEP));
     }
 
     /// Wszystkie ubranka naraz: najechanie przymierza, kliknięcie zakłada albo zdejmuje.
     fn szafa(&mut self, ui: &mut Ui, t: f64) {
         const ODSTEP: f32 = 6.0;
-        const KOLUMNY: usize = 7;
         let (ctx, ppp) = (ui.ctx().clone(), ui.pixels_per_point());
         let naglowek = tytul(ui, "Ubranka");
-        let kom = Vec2::splat(((ui.available_width() - ODSTEP * (KOLUMNY - 1) as f32) / KOLUMNY as f32).floor());
+        let kolumny = if ui.available_width() > PRAWA { 9 } else { 7 };
+        let kom = Vec2::splat(((ui.available_width() - ODSTEP * (kolumny - 1) as f32) / kolumny as f32).floor());
         let px = ((kom.x - 6.0) * ppp).round() as u32;
         let lg = ui.cursor().min;
-        let mut ile = 0;
+        let mut ile = 0usize;
+        let mut nad = None;
         for (m, (_, rzeczy)) in MIEJSCA.iter().enumerate() {
             for (i, rzecz) in rzeczy.iter().enumerate() {
-                let pole = Rect::from_min_size(lg + vec2((ile % KOLUMNY) as f32, (ile / KOLUMNY) as f32) * (kom + Vec2::splat(ODSTEP)), kom);
+                let pole = Rect::from_min_size(lg + vec2((ile % kolumny) as f32, (ile / kolumny) as f32) * (kom + Vec2::splat(ODSTEP)), kom);
                 ile += 1;
-                ui.painter().rect_filled(pole, ROG + 2.0, TLO.gamma_multiply(0.45));
+                ui.painter().rect_filled(pole, ROG + 2.0, KAFEL);
                 let kolor = self.u.stroj.ma(m).filter(|(r, _)| *r == i).map(|(_, k)| k);
                 let na = Rect::from_center_size(pole.center(), Vec2::splat(kom.x - 6.0));
                 let r = miniatura(ui, Id::unique(("ubranko", m, i)), pole, rzecz.nazwa, 0.0, kolor.is_some(), Role::CheckBox, |ui, _, skok| {
@@ -667,11 +731,13 @@ impl Okno {
                     s.zaloz(m, i, 0);
                     self.przymiarka = Some(s);
                 }
-                r.on_hover_text(rzecz.nazwa);
+                if r.hovered() || r.has_focus() {
+                    nad = Some((m, i));
+                }
             }
         }
-        self.kolory(ui, naglowek);
-        ui.allocate_space(vec2(1.0, ile.div_ceil(KOLUMNY) as f32 * (kom.y + ODSTEP) - ODSTEP));
+        self.kolory(ui, naglowek, nad);
+        ui.allocate_space(vec2(1.0, ile.div_ceil(kolumny) as f32 * (kom.y + ODSTEP) - ODSTEP));
         ui.add_space(10.0);
         ui.horizontal(|ui| {
             ui.spacing_mut().item_spacing.x = 8.0;
@@ -695,11 +761,17 @@ impl Okno {
         });
     }
 
-    /// Kolory ostatnio klikniętego ubranka, a gdy już go nie ma na sobie, pierwszego, które da się przemalować.
-    fn kolory(&mut self, ui: &mut Ui, r: Rect) {
+    /// Nazwa ubranka pod kursorem i jego kolory, jeśli jest na zwierzaku. Bez kursora: kolory ostatnio klikniętego,
+    /// a gdy już go nie ma na sobie, pierwszego, które da się przemalować.
+    fn kolory(&mut self, ui: &mut Ui, r: Rect, nad: Option<(usize, usize)>) {
         let stroj = self.u.stroj;
         let na_sobie = |m: usize| stroj.ma(m).filter(|(i, _)| MIEJSCA[m].1[*i].kolory.len() > 1).map(|(i, k)| (m, i, k));
-        let (om, oi) = self.ostatnie;
+        let (om, oi) = nad.unwrap_or(self.ostatnie);
+        if nad.is_some() && na_sobie(om).is_none_or(|x| x.1 != oi) {
+            let nazwa = uciety(ui, MIEJSCA[om].1[oi].nazwa, 14.5, false, r.width());
+            ui.painter().galley(r.right_center() - vec2(nazwa.size().x, nazwa.size().y / 2.0), nazwa, TUSZ);
+            return;
+        }
         let Some((m, i, teraz)) = na_sobie(om).filter(|x| x.1 == oi).or_else(|| (0..MIEJSCA.len()).find_map(na_sobie)) else { return };
         let rzecz = &MIEJSCA[m].1[i];
         let x = r.right() - rzecz.kolory.len() as f32 * 26.0;
@@ -918,8 +990,8 @@ impl Okno {
                 (x, y) = (r.left(), y + 32.0);
             }
             let pole = Rect::from_min_size(pos2(x, y), vec2(szer, 28.0));
-            x += szer + 19.0;
-            let w = ui.interact(pole.expand2(vec2(9.0, 4.0)), Id::unique(("grupa", i)), Sense::click()).on_hover_cursor(CursorIcon::PointingHand);
+            x += szer + 12.0;
+            let w = ui.interact(pole.expand2(vec2(6.0, 4.0)), Id::unique(("grupa", i)), Sense::click()).on_hover_cursor(CursorIcon::PointingHand);
             w.widget_info(|| WidgetInfo::selected(Role::RadioButton, true, teraz, nazwa));
             ui.painter().text(pole.left_center(), Align2::LEFT_CENTER, nazwa, czcionka(15.0, teraz), if teraz || w.hovered() { TUSZ } else { CICHY });
             if teraz {
@@ -1046,9 +1118,6 @@ impl Okno {
                         }
                     }
                 });
-                if !self.dziala {
-                    ui.label(egui::RichText::new("Ruszy, gdy zwierzak wyjdzie na ekran.").size(14.0).color(CICHY));
-                }
             });
             ui.add_space(8.0);
         });
@@ -1099,7 +1168,7 @@ impl Okno {
             ui.add_space(10.0);
             ui.add_enabled_ui(za.is_some() && !self.nowe_tekst.trim().is_empty(), |ui| {
                 let enter = (tekst.lost_focus() || kiedy.lost_focus()) && ui.input(|i| i.key_pressed(egui::Key::Enter));
-                dodaj = guzik(ui, "Zapamiętaj", false).clicked() || (enter && ui.is_enabled());
+                dodaj = guzik(ui, "Zapamiętaj", true).clicked() || (enter && ui.is_enabled());
             });
             if za.is_none() && !self.nowe_kiedy[ktore].is_empty() {
                 ui.add_space(14.0);
@@ -1120,10 +1189,16 @@ impl Okno {
         let (s, d) = (teraz(), sekunda_dnia());
         let mut usun = None;
         for p in &self.u.przypomnienia {
-            let (rect, _) = ui.allocate_exact_size(vec2(szer, 34.0), Sense::hover());
             let kiedy = napis(ui, &opis_czasu(p.kiedy, s, d), 15.0, true, TUSZ, f32::INFINITY);
-            let x = rect.left() + kiedy.size().x.max(52.0) + 14.0;
-            let co = uciety(ui, &p.tekst, 15.0, false, rect.right() - 80.0 - x);
+            let wciecie = kiedy.size().x.max(52.0) + 14.0;
+            let mut j = egui::text::LayoutJob::simple(p.tekst.clone(), czcionka(15.0, false), TUSZ, szer - 80.0 - wciecie);
+            j.wrap.max_rows = 2;
+            let co = ui.painter().layout_job(j);
+            let (rect, r) = ui.allocate_exact_size(vec2(szer, (co.size().y + 14.0).max(34.0)), Sense::hover());
+            if co.elided {
+                r.on_hover_text(&p.tekst);
+            }
+            let x = rect.left() + wciecie;
             ui.painter().galley(pos2(rect.left(), rect.center().y - kiedy.size().y / 2.0), kiedy, TUSZ);
             ui.painter().galley(pos2(x, rect.center().y - co.size().y / 2.0), co, TUSZ);
             if odnosnik(&mut ui.new_child(UiBuilder::new().id_salt(p.kiedy).max_rect(rect)), rect.right_center(), "Usuń").clicked() {
@@ -1274,8 +1349,20 @@ fn kafel(ui: &mut Ui, tex: &TextureHandle, nazwa: &str, rozm: Vec2) -> Response 
     r
 }
 fn segment(ui: &mut Ui, tekst: &str, wybrany: bool, szer: f32) -> Response {
-    let r = guzik_szer(ui, tekst, wybrany, szer, 40.0);
+    let g = napis(ui, tekst, 15.0, wybrany, TUSZ, f32::INFINITY);
+    let (rect, r) = ui.allocate_exact_size(vec2(szer, 40.0), Sense::click());
     r.widget_info(|| WidgetInfo::selected(Role::RadioButton, ui.is_enabled(), wybrany, tekst));
+    let r = r.on_hover_cursor(CursorIcon::PointingHand);
+    let srodek = if wybrany {
+        // Wciśnięty na stałe; pełny żółty zostaje dla głównego przycisku.
+        let wcisniety = rect.with_min_y(rect.top() + KLAWISZ);
+        ui.painter().rect(wcisniety, ROG, JASNY_ZOLTY, Stroke::new(2.0, TUSZ), StrokeKind::Inside);
+        obwodka(ui, &r, rect);
+        wcisniety.center()
+    } else {
+        klawisz(ui, &r, rect, false)
+    };
+    ui.painter().galley(srodek - g.size() / 2.0, g, TUSZ);
     r
 }
 /// Klawisz z grubą krawędzią, który zapada się pod palcem. Zwraca środek wierzchu.
@@ -1341,7 +1428,7 @@ fn przelacznik(ui: &mut Ui, wl: &mut bool, nazwa: &str, opis: &str, szer: f32) -
     let tor = Rect::from_min_size(rect.min + vec2(0.0, if o.is_some() { 6.0 } else { rect.height() / 2.0 - 13.0 }), vec2(46.0, 26.0));
     let e = ui.ctx().animate_bool_with_time_and_easing(r.id, *wl, if ruch_w_stylu(ui) { 0.2 } else { 0.0 }, easing::back_out);
     let k = e.clamp(0.0, 1.0);
-    ui.painter().rect(tor, 13.0, LINIA.lerp_to_gamma(ZOLTY, k), Stroke::new(if r.hovered() { 2.0 } else { 0.0 }, TUSZ), StrokeKind::Outside);
+    ui.painter().rect(tor, 13.0, STAL.lerp_to_gamma(ZOLTY, k), Stroke::new(if r.hovered() { 2.0 } else { 0.0 }, TUSZ), StrokeKind::Outside);
     ui.painter().circle_filled(tor.left_center() + vec2(13.0 + 20.0 * e, 0.0), 9.0, BIALY.lerp_to_gamma(TUSZ, k));
     let y = if o.is_some() { rect.top() + 5.0 } else { rect.center().y - n.size().y / 2.0 };
     let ny = n.size().y;
@@ -1376,10 +1463,13 @@ fn wiersz(ui: &mut Ui, dziala: bool, co: &mut Option<Rozkaz>, wl: &mut bool, naz
         }
     });
     if pod {
-        ui.horizontal(|ui| {
-            ui.spacing_mut().item_spacing.x = 10.0;
-            ui.add_space(62.0);
-            ui.add_enabled_ui(dziala, |ui| rzad(ui));
+        Frame::NONE.inner_margin(egui::Margin { left: 60, ..Default::default() }).show(ui, |ui| {
+            ui.add_enabled_ui(dziala, |ui| {
+                ui.horizontal_wrapped(|ui| {
+                    ui.spacing_mut().item_spacing = vec2(10.0, 8.0);
+                    rzad(ui)
+                })
+            });
         });
         ui.add_space(6.0);
     }
@@ -1395,7 +1485,9 @@ fn minuty(ui: &mut Ui, v: &mut u32, domyslnie: u32, kroki: &[u32], nazwa: &str, 
             *v = if wl { domyslnie } else { 0 };
         }
         if wl {
-            krokowo(ui, v, kroki, nazwa);
+            let r = ui.min_rect();
+            let tu = Rect::from_min_size(pos2(r.right(), r.center().y - 20.0), vec2(176.0, 40.0));
+            ui.scope_builder(UiBuilder::new().max_rect(tu), |ui| krokowo(ui, v, kroki, nazwa));
         }
     });
     ui.add_space(4.0);
@@ -1430,7 +1522,7 @@ fn suwak(ui: &mut Ui, wl: &mut bool, v: &mut u32, nazwa: &str, opis: &str) {
 
 /// Minus, wartość, plus.
 fn krokowo(ui: &mut Ui, v: &mut u32, kroki: &[u32], nazwa: &str) {
-    ui.horizontal(|ui| {
+    ui.horizontal_centered(|ui| {
         ui.spacing_mut().item_spacing.x = 0.0;
         let mniej = kroki.iter().rev().find(|k| **k < *v).copied();
         let wiecej = kroki.iter().find(|k| **k > *v).copied();
@@ -1472,7 +1564,7 @@ fn pole(ui: &mut Ui, id: impl Hash, tekst: &mut String, wzor: &str, szer: f32, l
                 .desired_width(szer),
         )
         .accessible_name(nazwa);
-    let ramka = if r.has_focus() { Stroke::new(2.0, TUSZ) } else { Stroke::new(1.0, LINIA) };
+    let ramka = if r.has_focus() { Stroke::new(2.0, TUSZ) } else { Stroke::new(1.0, STAL) };
     ui.painter().rect_stroke(r.rect, ROG, ramka, StrokeKind::Inside);
     r
 }
@@ -1681,6 +1773,15 @@ fn styl(ctx: &egui::Context) {
 mod testy {
     use super::*;
 
+    #[test]
+    fn okno_miesci_sie_nad_paskiem_zadan() {
+        // Full HD przy 100%, 125% i 150%, na końcu pasek zadań na górze.
+        for o in [[0.0, 0.0, 1920.0, 1032.0], [0.0, 0.0, 1536.0, 816.0], [0.0, 0.0, 1280.0, 672.0], [0.0, 48.0, 1920.0, 1080.0]] {
+            let ((szer, wys), (x, y)) = na_srodku(o);
+            assert!(x >= o[0] && y >= o[1] && x + szer <= o[2] && y + 34.0 + wys <= o[3], "{o:?}");
+        }
+        assert_eq!(na_srodku([0.0, 0.0, 1920.0, 1032.0]).0, (1200.0, 920.0));
+    }
     #[test]
     fn czas_przypomnienia() {
         let poludnie = 12 * 3600;

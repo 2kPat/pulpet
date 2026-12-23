@@ -18,6 +18,11 @@ fn unoszenie(z: &Poza) -> f32 {
     (machniecie(z) - 0.7).cos() * 4.0 * z.leci
 }
 
+/// Tułów unosi się nad nogą, na której ptak akurat stoi.
+pub fn podskok(z: &Poza) -> f32 {
+    (z.krok * TAU).cos().abs() * 3.0 * z.ruch
+}
+
 pub fn glowa_w(z: &Poza) -> P {
     let g = lerp_p(lerp_p((122., 102.), (122., 112.), z.siad), (124., 148.), z.sen);
     (g.0 + 10.0 * z.leci, g.1 - 2.0 * z.leci + unoszenie(z))
@@ -56,11 +61,11 @@ pub fn cialo_ze_skrzydlami(p: &mut Plotno, k: &dyn Postac, z: &Poza, katy: [f32;
 pub fn cialo_rozpostarte(p: &mut Plotno, k: &dyn Postac, z: &Poza, [blizsze, dalsze]: [f32; 2], l: f32) {
     // W powietrzu nie ma kroków ani siadu.
     let z = &Poza { ruch: z.ruch * (1.0 - z.leci), siad: z.siad * (1.0 - z.leci), ..*z };
-    let oddech = (z.czas * lerp(2.4, 1.3, z.sen)).sin();
-    let podskok = (z.krok * TAU).sin().abs() * 3.0 * z.ruch;
+    let oddech = rytm(z.czas, 2.4, 1.3, z.sen, 0.0);
+    let podskok = podskok(z);
     let tulow = miedzy(&miedzy(&STOI, &SIEDZI, z.siad), &SPI, z.sen);
-    // Kołysanie na boki przy chodzeniu, jak u pingwina.
-    p.obroc((z.krok * TAU).sin() * 4.0 * z.ruch, 108.0, 206.0);
+    // Kołysanie na boki przy chodzeniu, jak u pingwina: zawsze nad nogę, która stoi.
+    p.obroc((z.krok * TAU).cos() * 4.5 * z.ruch, 108.0, 206.0);
 
     // Lot: tułów wychyla się do tyłu za głową, a ogon przedłuża jego linię.
     let pochyl = |p: &mut Plotno, znak: f32| {
@@ -76,8 +81,14 @@ pub fn cialo_rozpostarte(p: &mut Plotno, k: &dyn Postac, z: &Poza, [blizsze, dal
     p.grupa(|p| {
         pochyl(p, 1.0);
         p.przesun(-12.0 - 4.0 * z.siad.max(z.sen), 9.0 + 7.0 * z.siad.max(z.sen) - podskok);
-        if z.stroj.jakie[ubranka::PLECY].0 == ubranka::PELERYNA {
-            p.skaluj(1.4, 1.05, 126.0, 130.0);
+        match z.stroj.jakie[ubranka::PLECY].0 {
+            ubranka::PELERYNA => p.skaluj(1.4, 1.05, 126.0, 130.0),
+            // Plecak wisi pionowo, a nie leży na boku, i wystaje zza skrzydła.
+            0 => {
+                p.przesun(-15.0, 13.0);
+                p.obroc(58.0, 82.0, 154.0);
+            }
+            _ => (),
         }
         ubranka::na_plecach(p, k, &Poza { slupek: 1.0, ..*z });
     });
@@ -87,11 +98,10 @@ pub fn cialo_rozpostarte(p: &mut Plotno, k: &dyn Postac, z: &Poza, [blizsze, dal
         p.obroc(-34.0 * z.leci, 0.0, 0.0);
         k.ogon(p, z);
     });
-    let nogi = [(122.0, 0.5, true), (90.0, 0.0, false)].map(|(x, faza, dalsza)| {
-        let a = (z.krok + faza) * TAU;
+    let nogi = [(122.0, TYL_D, true), (90.0, TYL_B, false)].map(|(x, nr, dalsza)| {
+        let (dx, dy) = wymach(z, nr);
         let rozkrok = if dalsza { 9.0 } else { -7.0 } * z.siad;
-        let zwis = (z.czas * 7.0 + faza * TAU).sin() * 3.0 * z.wisi;
-        let b = (x + a.sin() * 10.0 * z.ruch + rozkrok + zwis, 204.0 - a.cos().max(0.0) * 7.0 * z.ruch + 6.0 * z.wisi);
+        let b = (x + dx + rozkrok, 204.0 + dy);
         ((x, 196.0 - podskok), lerp_p(b, (x + if dalsza { -10.0 } else { -2.0 }, 204.0), z.leci), dalsza)
     });
     p.grupa(|p| {
@@ -133,6 +143,8 @@ pub fn cialo_rozpostarte(p: &mut Plotno, k: &dyn Postac, z: &Poza, [blizsze, dal
     if !na_oczach {
         skrzydlo(p, k, z, blizsze, false, l);
     }
+    let g = glowa_w(z);
+    ubranka::zapiecie(p, z, (g.0 + 2.0, g.1 + 37.0 - podskok), 1.0);
     glowa_na_miejscu(p, k, z);
     if na_oczach {
         na_oku(p, k, z, true);
@@ -225,7 +237,7 @@ fn stopa(p: &mut Plotno, k: &dyn Postac, b: P, dalsza: bool, z: &Poza) {
 }
 
 fn przy_skrzydle(p: &mut Plotno, z: &Poza, kat: f32, dalsze: bool, l: f32) {
-    let podskok = (z.krok * TAU).sin().abs() * 3.0 * z.ruch;
+    let podskok = podskok(z);
     let (x, y) = if dalsze { lerp_p((139., 158.), (137., 149.), l) } else { lerp_p((81., 160.), (87., 155.), l) };
     p.przesun(x, y + 7.0 * z.siad.max(z.sen) - podskok + unoszenie(z));
     p.skaluj(if dalsze { -1.0 } else { 1.0 }, 1.0, 0.0, 0.0);
