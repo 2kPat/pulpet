@@ -867,7 +867,7 @@ impl App {
     // ---------- Rzadsze sprawy ----------
     fn co_dwie_sekundy(&mut self, dt: f32, bezczynny: f32) {
         self.ekrany = ekrany();
-        let zima = self.p.z.ust.snieg && matches!(unsafe { GetLocalTime() }.wMonth, 12 | 1 | 2);
+        let zima = self.p.z.ust.sniezy() && crate::panel::zima();
         let mut sasiad = self.drugi.as_ref().map(|d| d.z.domek);
         for p in [Some(&mut self.p), self.drugi.as_mut()].into_iter().flatten() {
             let d = p.z.domek;
@@ -884,7 +884,7 @@ impl App {
             }
             p.z.ustaw_skale(dpi);
             p.z.zabawy.dzien = zabawy::dzis();
-            p.z.zima = zima;
+            p.z.ustaw_zime(zima);
         }
         // Od razu na dysk: okno ustawień pokazuje serduszka z tego pliku.
         if self.przyjaznie() != self.pamiec.przyjazn {
@@ -1147,7 +1147,7 @@ impl App {
             Przepros => kto.z.przepros(),
             Kula => {
                 if !kto.z.tocz_kule() {
-                    kto.z.mow(if kto.z.ust.gestosc_opadu() > 0.0 { "Za mało śniegu na kulę. Daj mu chwilę napadać." } else { "Nie pada, więc nie mam z czego zrobić kuli." });
+                    kto.z.mow("Za mało śniegu na kulę. Daj mu chwilę napadać.");
                 }
             }
             Zabawa => kto.z.zabawa(arg),
@@ -1255,6 +1255,9 @@ fn menu(h: HWND) {
             m.dodaj(&mut l, "Ulep bałwana", false, Co::P(Polecenie::Balwan, 0));
             m.dodaj(&mut l, "Potocz kulę śniegu", false, Co::P(Polecenie::Kula, 0));
             m.dodaj(&mut l, "Posprzątaj śnieg z ekranu", false, Co::P(Polecenie::Odsniez, 0));
+        }
+        // Zostaje też bez śniegu, żeby dało się go tu włączyć z powrotem.
+        if u.snieg && crate::panel::zima() {
             m.dodaj(&mut l, "Puść fajerwerki", false, Co::P(Polecenie::Fajerwerki, 0));
             let pada = Menu::nowe();
             for (i, (nazwa, _)) in OPADY.iter().enumerate() {

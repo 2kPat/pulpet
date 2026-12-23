@@ -476,6 +476,7 @@ impl Para {
                 }
                 koniec
             }
+            Krok::Sniezka(_) if !z.iter().all(|z| z.zima) => true,
             Krok::Sniezka(k) => {
                 let o = 1 - k;
                 if start {
@@ -700,7 +701,7 @@ impl Para {
         let (w, r) = (wiez(self.relacja), self.relacja);
         let (p, q) = (z[k].charakter(), z[o].charakter());
         let energia = (p.energia + q.energia) / 2.0;
-        let zima = z.iter().all(|z| z.zima && z.ust.gestosc_opadu() > 0.0);
+        let zima = z.iter().all(|z| z.zima);
         let sztuczki = z[k].ust.sztuczki;
         let wagi = [
             4.0,

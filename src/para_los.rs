@@ -210,7 +210,7 @@ impl Zycie {
             50..=57 => return format!("{k}: ustawienie {}", self.ustawienie(k == 1)),
             _ => {
                 let zima = czy(0.7);
-                self.z.iter_mut().for_each(|z| z.zima = zima);
+                self.z.iter_mut().for_each(|z| z.ustaw_zime(zima));
             }
         }
         format!("{k}: zdarzenie {co}")

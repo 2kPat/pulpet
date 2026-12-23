@@ -531,6 +531,8 @@ impl Silnik {
         self.stan == Stan::Trzymany
     }
     fn zacznij(&mut self, s: Stan, dl: f32) {
+        // Zgarniana kupka śniegu nie zostaje przy zwierzaku, gdy coś mu przerwie.
+        self.pryzma = 0.0;
         if s != Stan::Zabawa {
             self.przerwij_zabawe();
         }
@@ -808,8 +810,7 @@ impl Silnik {
             0..=1 if self.ma_domek() => self.ulep_balwana(),
             2..=5 if kursor_zywy && self.rzecz.is_none() && (170.0 * self.s..1100.0).contains(&d) => self.zacznij(Stan::Rzuca { rzucona: false }, 1.6),
             6..=7 => self.zacznij(Stan::Tarza, 3.4),
-            _ if self.ust.gestosc_opadu() > 0.0 => self.zacznij(Stan::LapiePlatki, 5.5),
-            _ => self.zacznij(Stan::Tarza, 3.4),
+            _ => self.zacznij(Stan::LapiePlatki, 5.5),
         }
     }
     pub fn spij(&mut self) {
@@ -2136,19 +2137,19 @@ impl Silnik {
             snieg::czapa(&mut pm, s * lerp(1.0, 0.5, self.zwiniecie), &puste);
         }
         let mut p = Plotno::nowe(&mut pm, Transform::from_row(s, 0.0, 0.0, s, self.lewy_domku() * s, 0.0));
-        if self.zima {
-            let k = lerp(1.0, 0.36, self.zwiniecie);
-            p.grupa(|p| {
-                p.skaluj(k, k, OS, ZIEMIA);
-                self.rysuj_choinke(p);
+        let k = lerp(1.0, 0.36, self.zwiniecie);
+        p.grupa(|p| {
+            p.skaluj(k, k, OS, ZIEMIA);
+            self.rysuj_choinke(p);
+            if self.zima {
                 p.grupa(|p| {
                     p.przesun(-50.0, 212.0);
                     p.skaluj(0.95, 0.95, 0.0, 0.0);
                     if self.rozpad > 0.0 { snieg::rozpad(p, &[32.0, 24.0, 20.0], self.rozpad, true, 44.0) } else { snieg::balwan(p, self.poza.czas, self.balwan) }
                 });
                 snieg::zaspa(p, 12.0 - self.lewy_domku(), 230.0);
-            });
-        }
+            }
+        });
         if self.w_domku() {
             p.skaluj(0.625, 0.625, OS, ZIEMIA);
             for c in &self.czastki {
