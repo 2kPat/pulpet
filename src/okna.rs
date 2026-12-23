@@ -228,6 +228,9 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
     unsafe {
         let _ = SetProcessDpiAwarenessContext(DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2);
         let _ = CoInitializeEx(None, COINIT_APARTMENTTHREADED);
+        // Dwa szybkie kliknięcia w program to nadal jeden zwierzak: drugi start czeka, aż pierwszy będzie na ekranie.
+        let _ = std::fs::create_dir_all(ustawienia::folder());
+        let start = std::fs::File::create(ustawienia::folder().join("start.blokada")).ok().filter(|f| f.lock().is_ok());
         let stary = FindWindowW(klasa(), None).ok();
         if stary.is_some() && !przejmij {
             return Ok(());
@@ -295,6 +298,7 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
         app.krok(0.016);
         let glowne = app.zw.h;
         APP.with(|a| *a.borrow_mut() = Some(app));
+        drop(start);
         // Dopiero gdy nowa wersja jest już na ekranie, stara znika; zwierzak nie mrugnie.
         if let Some(s) = stary {
             let _ = PostMessageW(Some(s), WM_POLECENIE, WPARAM(Polecenie::Zakoncz as usize), LPARAM(0));
