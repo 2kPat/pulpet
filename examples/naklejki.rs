@@ -4,7 +4,7 @@ use zwierzak::{gatunki::{WSZYSTKIE, znajdz}, pamiatka::obrazek, plotno::kolor, s
 
 fn arkusz(plik: String, kol: usize, bok: f32, kto: Vec<(&'static dyn Postac, Stroj)>) {
     let mut ark = Pixmap::new((bok * kol as f32) as u32, (bok * kto.len().div_ceil(kol) as f32) as u32).unwrap();
-    ark.fill(kolor(0x11352D, 1.0));
+    ark.fill(kolor(0xD6E7F3, 1.0));
     let ostatni = kto.len() / kol * kol;
     for (i, (k, stroj)) in kto.iter().enumerate() {
         let n = obrazek(*k, *stroj);
