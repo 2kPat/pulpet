@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: Takie oczy robi każdy, kto próbuje policzyć moje paski.
+f_pies_przebranie: U nas każdego poznaje się po paskach. Pasków brak, więc nie wiem, kto to!
+f_pies_mruzy: Zmrużył oczy, bo migoczą mu moje paski. Mnie się to zdarza przed lustrem.
+f_buldog_lezak: Czerwony leżak do rudych łat. Drzemka drzemką, ale zestaw przemyślany.
+f_mops_koc: Beż od stóp po uszy! Spokojnie, miękko, jesiennie. Daję dziewięć na dziesięć.
+f_pies_glowa: Cały na czarno, klasa! Ja bym tylko co drugi loczek rozjaśniła.
+f_pies_usmiech: Rudy puch, uśmiech ze skosu. Asymetria jest teraz bardzo na czasie.
+f_kot_lata: Szary puch na błękicie! Nikt jeszcze tak nie przeszedł po wybiegu. Górą.
+f_kot_kaptur: Bluza na głowie, jedno oko przymknięte. Styl: niedziela, godzina jedenasta.
+f_kot_dumny: Trzy kolory naraz? Rozumiem, czemu zadziera nos. Ja muszę obejść się dwoma.
+f_kot_jezyk: Czerń, odrobina rudego i różowy akcent w środku. Tak się ziewa z klasą.
+f_kot_miau: Skarży się, że wszystko ma szare. Kochany, dorzuć białe i będzie wzór.
+f_wiewiorka: Ogon jak boa z piór, orzeszek jak kopertówka. Znam takie damy.
+f_surykatki: Przyjrzyj się ich plecom, mają tam delikatne prążki. Skromnie, ale z gustem.
+f_kaczatko: Ciemny pasek przez samo oko! Maluch, a już rozumie, o co chodzi.
+f_kaczki_mama: Jak one poznają mamę bez pasków? Ja swojej uczyłam się na pamięć.
+f_leniwiec: Futro rośnie mu w drugą stronę, bo całe życie wisi. Fryzura z pomysłem.
+f_pingwin_spacer: Czarno-biały krok po plaży! Kolego, mamy tego samego krawca.
+f_pingwin_dmuchany: Szalik w paski, laska w paski. Przyjmuję cię do rodziny, pingwinie.
+f_alpaka_fryzura: Moja grzywa też stoi bez lakieru, ale ona poszła na całość.
+f_alpaka_nos: Podeszła obejrzeć moje paski, bo z daleka zlewają się na szaro. Zna się!
+f_sowa: Kropki i żółte oczy. Ja wybrałabym prążki, ale nie powiem, bo patrzy.
+r_wydra_maluch: Mama i maluch w jednym odcieniu! Nasze źrebaki zaczynają od brązowych pasków.
+f_szop_lisc: Widzę maskę. Teraz wyjdź zza liści i pokaż ogon, bo ten masz w paski!
+f_szop_beczka: Zerka przez ramię jak na okładce. Beczka w roli scenografii, brawo.
+r_panda_zza_drzewa: Czarno-biała chowa się w zieleni? Kochana, próbowałam. Nas widać zawsze.
+f_pies_nos: Nos na pierwszym planie, reszta w tle. Odważna kompozycja, kupuję.
+f_wombat_rycina: Brąz z bardzo dawnej kolekcji. Nie do zdarcia i nadal twarzowy.
+f_zaba_krolewna: Srebro do zieleni, trafione! A co na głowę do pasków? Pytam poważnie.
+f_dom_sowa: Na ścianach ma ciemne pasy! Architekt musiał znać jakąś zebrę.
+f_auto_jajko: Zatrzymało się tuż przede mną. Grzeczne autko, zna przejście dla pieszych.
+r_balwan_potwor: Zielone oko, usta z gałązki. Odważny makijaż, ale brakuje szalika w paski.
+f_glowa_gliniana: Cały w jednym kolorze i taki zadowolony. Muszę to przemyśleć.
+r_koza_drzewo: Na gałęzi, w kopytkach?! Ja się boję nawet mokrych płytek.
+f_kosmos_plecak: Biel na czerni! Nawet kosmos wie, co się nosi.
+f_kosmos_selfie: Biały skafander, lustrzana szybka. Brakuje pasków, ale klasa jest.
+f_pies_dziura: Biała ściana i nagle ruda głowa. Taki obraz powiesiłabym nad kanapą.
+g_bizon_galop: Góra kudłata, dół gładki. Ten żakiet krawiec skończył w połowie i dobrze.
+g_husky_wyje: Biało-szary, prawie moja paleta! Z taką urodą też mówiłabym głośno.
+g_jez_drepcze: Kolce sterczą równiutko jak moja grzywa. I nawet listki dobrał pod kolor!
+g_kakadu_lot: Czarno-biały film i kratka w tle. Wreszcie ktoś kręci w moich barwach!
+r_koliber_kwiat: Macha tak szybko, że skrzydła się rozmazują. Moje paski w galopie też.
+g_kot_biegnie: Pręgi, galop, czerń i biel! Kotku, czy my mieliśmy wspólną prababcię?
+g_kot_myje_malucha: Białe osobno, delikatny program, suszenie w misce. Fachowa robota!
+g_kot_slupka: Stoi prosto, macha i patrzy w górę. Pierwsza lekcja pozowania zaliczona!
+r_kot_supel: Gdyby ten biały supeł miał paski, łatwiej byłoby znaleźć koniec.
+g_kot_ziewa: Położył się na szarym chodniku, żeby rudy lepiej wyglądał. Umie pozować!
+g_panda_bambus: Zielony dodatek do czerni i bieli. Pando, czytasz mi w myślach!
+r_pandy_zapasy: Czyja to łapa? My w stadzie pytamy tak o paski.
+g_papuga_mikrofon: Szara papuga ma czerwony ogonek i nic o nim nie mówi. Ja bym zaczęła od niego.
+r_pies_lody: Czarny frak, siwy pyszczek i biała kropka deseru na nosie. Elegant.
+r_pingwin_mysli: Jedna czarna kreska pod brodą i od razu charakter. Zawsze mówię: kreski!
+g_pingwiny_czulosci: My też tak robimy: ja poprawiam grzywę tobie, ty mnie i można wychodzić.
+g_slon_czlapie: Panie słoniu, spodnie luźne w kolanach. Proszę wpaść, coś zwężymy.
+g_wielblad_klus: Głowa wysoko, dwa garby, sylwetka jedyna w swoim rodzaju. Tylko płaszcz trudno dobrać.
+r_wiewiorka_chowanego: Szare futro na szarej korze. Przyznaję, tego przy paskach nie umiem.
+r_wydra_pralka: Pranie ręczne, z chlupotem, bez wirowania. A nie, jednak z wirowaniem.
+r_wydra_turla: Ostrożnie z tą trawą! Z białych pasków zieleń schodzi tygodniami.
+r_kapibara_zrodlo: Pomarańczowe dodatki do brązu, świetne! Zdjęłabym jeden. No i same spadły.
+r_kot_kubki: Kubki nie pasowały mu do blatu. Ja też tak urządzam mieszkanie.
+r_leniwiec_wyscig: Meta w czarno-białą kratkę? Do takiej to ja pogalopuję!
+r_zolw_deskorolka: Okulary, szalik, fioletowa deska. Zając przegrał już w garderobie.
+r_smok_tort: Tort miał być w kremie, wyszedł w czerni. Też klasyka.
+r_owce_plot: Biała, biała, biała i nagle czarna! Nareszcie mamy jakiś rytm.
+r_slon_drzewo: Drzewko robi mu jeden pasek. Do kamuflażu trzeba ich ze czterdzieści.
+r_hustawka_krowka: Grzywka spadła jej na oczy. Dlatego moja stoi: widzę, na kogo skaczę.
+r_jez_balonik: Kolce to trudny materiał. Do przytulania polecam coś z krótkim włosem.
+r_surykatki: Trzy brązowe futerka i jedno spóźnienie. Spóźnienia bywają bardzo modne!
+r_pingwiny_domino: Czarny, biały, czarny, biały… Leżą zupełnie jak wzór na mnie.
+r_chomik_policzki: Piłkę w kolorowe pasy zostawił na koniec. Najładniejsze zawsze na deser.
+r_sowa_glowa: Pełny obrót, a piórko ani drgnie. Taki lakier chcę do grzywy!
+r_pies_ogon: Ogon w zębach? Zawiąż kokardę i udawaj, że tak miało być.
+r_zyrafa_szalik: Paski, paski i paski aż do chmur! Myszko, od dziś jesteś moją krawcową.
+r_panda_sniezka: Biel zakryła jej całą czerń. Tak kończą się zakupy w jednym kolorze.
+r_zolw_autobus: Autobus zwolnił, bo stanęłam w poprzek jezdni. Maluch zdąży, nie ma za co.
+r_aksolotl_babel: Róż w błękicie i rybka pod szkłem. Wygląda jak wystawa u jubilera.
+r_mysz_ciezary: Żółty ser, żółte konfetti. Siłaczka, a pomyślała o dodatkach.
+r_dino_kicha: Turkus i biały puch. Kichnięcie z kolekcji wiosennej.
+r_balwan_plaza: Kapelusz, okulary i nos na zmianę. Tak się pakuje na wakacje!
+r_hipopotam_wanna: Żółta kaczuszka na głowie to kapelusz tego lata. Nie dyskutuję.
+r_karton_szpieg: Staje i wtapia się w tło. Znam to! Mnie działa, gdy obok są inne zebry.
+r_szop_wata: Różowego nie pierze się w stawie. Zawsze to powtarzam i proszę.
+r_lis_nurek: Ruda kita na białym tle, kontrast pierwsza klasa! Reszta lisa zbędna.
+r_renifer_lampki: Czerwony nos spina całość. Bez niego te lampki byłyby przesadą.
+r_krolik_magik: Czarny cylinder z czerwoną wstążką? Też bym w nim zamieszkała, słoniu.
+r_kot_choinka: Złota gwiazda na rudym wygląda lepiej niż na zielonym. Kot miał rację.
+r_wydry_lapki: U zebr też jedna śpi, a druga pilnuje. Łapek nie mamy, stukamy się nosami.
+r_pingwin_lodowka: Arbuz! Zebra wśród owoców, od razu ją poznałam. A, i pingwin, dzień dobry.
+r_jajko_nogi: Skorupka jako kask, nóżki pomarańczowe. Młodzież umie się ubrać.
+r_zaba_mucha: Muchy gubią się na paskach. Żabko, pożyczę ci jeden na nos.
+r_owca_suszarka: Puch miał wyjść z mody, a tu taki wielki powrót! Jestem pod wrażeniem.
+r_koala_budzik: Śpi w samym futrze, jak ja. I nie, to nie jest piżama!
+r_lew_ryk: Lew bez grzywy wygląda młodziej. Proszę mu jej nie oddawać do wiosny!
+r_tygrys_ogorek: Paski w górę i na palmę! Kolego, w panice też trzeba trzymać fason.
+r_zebra_kasa: Mówiłam tej pani dwa razy: mój kod czyta się od kopytek! Ile płacimy za styl?
+r_nosorozec_wieza: Kubki dobrane pięknie, każdy inny. Motyl to był o jeden dodatek za dużo.
+r_bobr_wykalaczka: Zaczął od wielkiego pnia, skończył na jednej kresce. Kreski rozumiem.
+r_kucyk_rog: Ozdoba na czoło, trwałość: trzy kęsy. Do grzywki pasowała idealnie.
+r_foka_curling: Tarcza to też paski, tylko zwinięte w kółko. Foczka wie, gdzie się położyć.
+r_alpaka_aparat: Góry do tła, twarz na okładkę! Język zostawmy na inną sesję.
+
+[film]
+Kostiumy przejrzane. Za mało pasków, reszta do przyjęcia.
+Siadłam bokiem, bo z profilu mam najlepsze światło od ekranu.
+Zatrzymaj na sekundę, sprawdzę w odbiciu grzywę. Dobrze, gramy dalej.
+W czarno-białych filmach mogłabym grać bez charakteryzacji.
+Kto im dobierał zasłony? Nic, nic, oglądam.
+[film_zwierzeta]
+Jeśli będzie stado, szukaj tej w paski. To na pewno któraś ciotka.
+Kto powie „koń w piżamie”, temu wyłączam dźwięk.
+[film_jedzenie]
+Talerz ładny, tylko kontrastu brak. Dołożyłabym marchewkę. I zjadła.
+[film_gry]
+Pasek życia, pasek energii… Mam ich dużo więcej i żaden mi nie spada!
+[film_sport]
+Sędzia w paski? Wierzę mu w ciemno. I w jasno.
+[film_auta]
+Nieważne, jak szybko jadą. Ważne, czy stają przed zebrą.
+[film_bajka]
+Tyle kolorów, że aż mi się paski rumienią. Oglądamy do końca!
+[film_straszny]
+Zbladłam ze strachu. Co drugi pasek, jak widać.
+[film_smieszny]
+Od śmiechu pofalowały mi się paski. Kto to teraz wyprasuje?
+[film_nauka]
+Nauka od lat bada, po co mi paski. Mogli zapytać. Bo twarzowe!
+[film_podroze]
+Spakowałam się w minutę: paski na siebie i jedziemy.
+
+[piosenka]
+„{tytul}” noszę dziś do pasków. Leży idealnie.
+Klawisze mam na sobie, białe i czarne. Podaj tylko tonację.
+Do tej melodii potrzebny jest obrót. Raz, i grzywa wraca na miejsce!
+[piosenka_szybka]
+Kopytka w galop! Proszę, żeby nikt teraz po mnie nie przechodził!
+Tańczę tak szybko, że z czarnego i białego robi się szary!
+Stuk, stuk, obrót i poza! Wybieg jest mój!
+[piosenka_wolna]
+Zebry odpoczywają z głową na grzbiecie sąsiadki. Użyczysz ramienia?
+Wolniutko… Nawet moje paski przestały się ścigać.
+Do takiej piosenki zakłada się coś miękkiego. Mam sierść, wystarczy.
+[piosenka_swieta]
+Na święta dokładam jeden czerwony pasek. Ze wstążki.
+Dzwoneczek do grzywy i stylizacja zimowa gotowa!

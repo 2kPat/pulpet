@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: Tylko się do niego uśmiechnąłem. Chyba pokazałem za dużo zębów naraz.
+f_pies_przebranie: Sztuczny nos zakrył mu uśmiech. Mojego nie zakryje nawet trąba słonia.
+f_pies_mruzy: Oba oczka naraz zamknięte? U nas jedno zawsze zostaje na dyżurze.
+f_buldog_lezak: Leżak w słońcu! Suszę się identycznie, tylko brzuszkiem na piasku.
+f_mops_koc: Zawinięty jak naleśnik! Zimnokrwisty krokodyl też by taki kocyk przyjął.
+f_pies_glowa: Jak on pięknie słucha! Opowiem mu o każdym moim zębie po kolei.
+f_pies_usmiech: Dolne zęby na wierzchu przy zamkniętej buzi! Witaj w rodzinie krokodyli!
+f_kot_lata: Skacz do rzeki, kotku! Przy takim chlupie kaczuszka dostanie własną falę.
+f_kot_kaptur: Wygrzewa się na kolanach! Mnie proponują tylko kamień. Ciekawe dlaczego.
+f_kot_dumny: Nosek w górze, oczy zmrużone. Tak wyglądam w bardzo głębokiej rzece.
+f_kot_jezyk: Ależ język! Swojego nie pokażę, bo przyrósł mi do dna paszczy.
+f_kot_miau: Cztery kły i tyle krzyku? Mam ponad sześćdziesiąt zębów i mówię „dzień dobry”.
+f_wiewiorka: Chrupie po okruszku, z uczuciem. Ja zrobiłbym kłap i nie wiedział, co jadłem.
+f_surykatki: Cała rodzina patrzy, czy coś płynie rzeką. Nic nie płynie. Tylko kłoda. Cześć!
+f_kaczatko: Prawdziwa kaczuszka, i to sama płynie! Moją gumową trzeba popychać nosem.
+f_kaczki_mama: Tyle kaczuszek! Moja pyta, czy może się z nimi pobawić. Popilnuję z daleka.
+f_leniwiec: On wisi jak gałąź, ja leżę jak kłoda. Razem bylibyśmy całym drzewem!
+f_pingwin_spacer: Ciepły piasek jest do leżenia, kolego, a nie do spacerów!
+f_pingwin_dmuchany: Cukrowa laska! Mam tyle zębów, że po niej szorowałbym je do środy.
+f_alpaka_fryzura: Na łuskach taka czupryna się nie trzyma. Sprawdzałem z wodorostem.
+f_alpaka_nos: Ten nosek prosi się o buziaka! Przymknę zęby, na ile się da.
+f_sowa: Ciociu sowo, nie patrz tak! Umyłem wszystkie zęby, nawet te z tyłu.
+r_wydra_maluch: Moja mama nosiła mnie w paszczy, bardzo ostrożnie. Brzuszek też wygląda miło!
+f_szop_lisc: Schowany w liściach, wystają tylko oczy. A mówią, że to ja się czaję!
+f_szop_beczka: Ktoś mieszka w kłodzie! Szopie, sprawdź, czy ona się nie uśmiecha.
+r_panda_zza_drzewa: Chrupie łodygi całymi dniami, a szczoteczki nie widzę. Martwię się o te zęby.
+f_pies_nos: Dzień dobry, nosie! Mój też zawsze wypływa na spotkanie pierwszy.
+f_wombat_rycina: Jemu zrobili śliczny portret. Mnie narysowali raz, jako kłodę.
+f_zaba_krolewna: Sąsiadka z bagna została królewną! A pamiętam ją jeszcze z ogonkiem.
+f_dom_sowa: Okna ma, brwi ma, a zębów ani jednego! Drzwi chociaż się otwierają?
+f_auto_jajko: Otwiera się od przodu, zupełnie jak ja! Kaczuszko, wsiadamy.
+r_balwan_potwor: Zęby z gałązek, w dodatku krzywo wstawione. Pożyczę mu swojego dentystę.
+f_glowa_gliniana: Nareszcie ktoś jeszcze udaje, że śpi! Ja robię to samo, tylko w rzece.
+r_koza_drzewo: Małe krokodyle też włażą na gałęzie, serio! Kozo, posuń się troszkę.
+f_kosmos_plecak: Unosi się i nic nie robi. Mój ulubiony styl pływacki!
+f_kosmos_selfie: Selfie bez uśmiechu? Podnieś szybkę, pokażę ci, jak się robi zęby.
+r_kapibara_zrodlo: Kuzyn kajman mówi, że jej nic nie rusza. Ani on, ani mandarynki.
+r_kot_kubki: Trzy kubki i takie niewinne oczka! Moje krokodyle łzy to przy tym amatorszczyzna.
+r_leniwiec_wyscig: Leżałbym obok niego i kibicował. Biegam tylko w jedną stronę: do wody.
+r_zolw_deskorolka: Gad na deskorolce! Też spróbowałem, ale nóżki nie sięgnęły do ziemi.
+r_smok_tort: Płuczę paszczę po każdym torcie. On powinien przed!
+r_owce_plot: Skaczą i nawet mnie nie widzą! Leżę przy płotku i udaję kłodę.
+r_slon_drzewo: Trzeba było się położyć i udawać kłodę. Działa od milionów lat!
+r_hustawka_krowka: Mały ptasi kuzyn poleciał i wrócił na dmuchawcu. Rodzina pęka z dumy!
+r_jez_balonik: Ty masz kolce i balonik, ja zęby i kaczuszkę. Delikatnie, jeżyku!
+r_surykatki: Wynurzyła się, gdy wszyscy już poszli. Dlatego ja najpierw wystawiam same oczy.
+r_pingwiny_domino: Równy rządek i łup! Mam nadzieję, że moje zęby tak nie umieją.
+r_chomik_policzki: Piłka plażowa? Nawet z moją paszczą najpierw bym zmierzył.
+r_sowa_glowa: Gdyby świetlik usiadł mi na zębie, miałbym latarkę. Sowa woli tylko patrzeć.
+r_pies_ogon: Trzyma w zębach i nie ściska. Brawo! Ja tak trenowałem na kaczuszce.
+r_zyrafa_szalik: Znam ją znad rzeki! Kłania się nisko, gdy pije, a ja odkłaniam się uśmiechem.
+r_panda_sniezka: W śniegu bym zesztywniał, ale zjeżdżać na brzuszku umiem. Po błocie!
+r_zolw_autobus: Kaczuszki jadą na gadzie! Moja też jeździ mi na głowie, i to bez biletu.
+r_aksolotl_babel: Bul! Moje bąbelki są malutkie i nikt nimi nie odlatuje. Zazdroszczę.
+r_mysz_ciezary: Zaciska ząbki i podnosi! Moje zaciskają się tak tylko na szczoteczce.
+r_dino_kicha: Pradziadek opowiadał, że dinozaury głośno kichały. Stał obok!
+r_balwan_plaza: Piasek, słońce i zero planów. Ten bałwan żyje jak krokodyl!
+r_hipopotam_wanna: Hipopotam ma kaczuszkę?! Gdzie jest moja? Uff, pod łapką.
+r_karton_szpieg: On udaje karton, ja udaję kłodę. Otwieramy teatr!
+r_szop_wata: Prawdziwa łza, nie krokodyla. Wiem, bo mnie też poleciała.
+r_lis_nurek: Ja z brzegu zsuwam się brzuszkiem. Mniej odwagi niż na główkę, ale więcej chlupu!
+r_renifer_lampki: Lampki zawiesiłbym sobie na zębach. Po jednej na każdy, dwa sznury starczą.
+r_krolik_magik: Skoro był tam słoń, to może jest i rzeka? Zanurzę tylko nos.
+r_kot_choinka: Same oczy w zieleni i cisza. Kot zna metodę bagienną!
+r_wydry_lapki: Tak trzymam na noc kaczuszkę, żeby jej prąd nie zabrał.
+r_pingwin_lodowka: Brr! Wpadłbym po tę rybkę i biegiem z powrotem na słońce.
+r_jajko_nogi: Z jajka prosto na trasę! Po wykluciu najpierw zawołałem mamę.
+r_zaba_mucha: Mucha na nosie i ani jednego kłapnięcia? Żabko, podziwiam twoje nerwy.
+r_owca_suszarka: Kąpiel, piasek, słońce i jestem suchy. Puch to jednak praca na cały etat!
+r_koala_budzik: Mnie budzi słońce. Jego nie da się pacnąć, próbowałem.
+g_bizon_galop: Tyle biegania! A wystarczy położyć się w błotku. Bizony też to lubią.
+g_husky_wyje: Gada, gada i jeszcze śpiewa! Ja na każdą trasę mam jedno kłap.
+g_jez_drepcze: Kolce na grzbiecie, brzuszek mięciutki! Zupełnie jak ja, tylko kieszonkowy.
+g_kakadu_lot: Zdjęcie do rodzinnego albumu! Krokodyle i ptaki to bliska rodzina, serio.
+r_koliber_kwiat: Maleńki kuzynek z długim dziobkiem! Ciszej, zęby, bo go wystraszycie.
+g_kot_biegnie: Niektóre krokodyle też umieją galopować! Krótko i gdy nikt nie patrzy.
+g_kot_myje_malucha: Kaczuszkę myję tak samo, w misce i za skrzydełkiem. Też udaje obrażoną!
+g_kot_slupka: Też umiem stanąć na baczność! Wyskakuję z wody, a ogon trzyma pion.
+r_kot_supel: Ja mam prosto: z przodu zęby, z tyłu ogon i nic się nie plącze.
+g_kot_ziewa: Nie zamykaj, kotku! Krokodyle właśnie tak chłodzą się w upał.
+g_panda_bambus: Gryzie, przeżuwa, znowu gryzie. Krokodyl nie żuje wcale, od razu gulp!
+r_pandy_zapasy: Turlają się na sucho? Beczki najlepiej kręci się w rzece!
+g_papuga_mikrofon: Zaproście mnie też do wywiadu! Mikrofon oddam w całości. Raczej.
+r_pies_lody: Cała miska samym językiem, bez jednego kłapnięcia! Dla mnie to czary.
+r_pingwin_mysli: Taki pasek pod brodą by mi się przydał! Może paszcza by się domknęła.
+g_pingwiny_czulosci: Zakochane krokodyle też trą się pyszczkami! Tylko trochę bardziej stuka.
+g_slon_czlapie: Kiedy on idzie do wodopoju, nawet kłody robią miejsce. Szczególnie ja.
+g_wielblad_klus: Woda? Prosto i w prawo! Tylko na tej kłodzie proszę nie stawać.
+r_wiewiorka_chowanego: Drzewko w sam raz dla wiewiórki. Mnie zasłoniłoby może ze trzy zęby.
+r_wydra_pralka: Szoruje plecy o pień! Zapraszam do mnie, łuski drapią dużo lepiej.
+r_wydra_turla: Brzuszek do góry, łapki do góry! Też bym tak chciał, ale ogon mnie obraca.
+f_pies_dziura: A kuku! Z wody wyskakuję identycznie, ale wtedy nikt się nie śmieje.
+r_lew_ryk: Dlatego nie noszę włosów. Łuski wytrzymają każdą świnkę morską!
+r_tygrys_ogorek: Zielone, podłużne i leży nieruchomo? Tygrys pomylił ogórek ze mną!
+r_zebra_kasa: Położę się na taśmie jak kłoda. Ciekawe, czy ktoś zauważy krokodyla.
+r_nosorozec_wieza: Motyle siadają mi na nosie i nic się nie wali. Trzeba leżeć, nie budować!
+r_bobr_wykalaczka: Jedno drzewo i jedna wykałaczka? Na moje zęby potrzebny jest las!
+r_kucyk_rog: Zjadł mu róg i nie ugryzł w nos? Precyzja! Mnie by tak nie wyszło.
+r_foka_curling: Na brzuszku i prosto po rybkę! Foczko, to mój styl, tylko zimniejszy.
+r_alpaka_aparat: Buziak w sam obiektyw! Gdy ja podpływam tak blisko, wszyscy uciekają.
+
+[film]
+Oglądam jednym okiem. Drugie pilnuje kaczuszki.
+Kłap! To z emocji. Nic nie ugryzłem, słowo!
+Popcorn zostaje mi w zębach do jutra. Będzie na drugi seans.
+Kaczuszka siedzi w pierwszym rzędzie, bo mała. Ja z tyłu, bo ogon.
+Leżę jak kłoda. Jak zrobi się ciekawie, kłoda zawoła.
+[film_zwierzeta]
+Jeśli pokażą rzekę, przyjrzyj się kłodom. Któraś to mój wujek.
+Komu tam rosną najładniejsze zęby? Pytam z czystej ciekawości.
+[film_jedzenie]
+Na to wystarczy jedno kłap. Po co im tyle sztućców?
+[film_gry]
+Łapki mam krótkie, guziki małe. Zrobię kłap, kiedy trzeba skoczyć!
+[film_sport]
+Zapisałbym się na pływanie. Ogon mam jak cztery wiosła!
+[film_auta]
+Ładna kratka z przodu. Prawie jak mój uśmiech!
+[film_bajka]
+Oby był w niej miły krokodyl. W bajkach rzadko pytają nas o zdanie.
+[film_straszny]
+Zasłaniam oczy kaczuszce. Kaczuszka zasłania mnie.
+Szczękam zębami. Przy tylu zębach to już koncert.
+[film_smieszny]
+Śmieję się całą paszczą, a to jest naprawdę dużo śmiechu!
+[film_nauka]
+Moja rodzina pamięta dinozaury, a ja dalej się uczę. Cicho, słucham!
+[film_podroze]
+Jest tam rzeka? Jezioro? Kałuża? Byle było gdzie zanurzyć nos.
+[piosenka]
+„{tytul}” nucę z zamkniętą paszczą. No, prawie zamkniętą.
+Kaczuszka piszczy w refrenie. Trochę obok, ale z sercem!
+Brzuch mi buczy na niskich tonach. Krokodyle naprawdę tak śpiewają!
+[piosenka_szybka]
+Kłap, kłap, kłap! Najlepsze kastaniety w całej rzece!
+Nóżki krótkie, rytm szybki. Nadrabiam ogonem!
+Robię fale, kaczuszka podskakuje. Mamy układ taneczny!
+[piosenka_wolna]
+Płynę z tą melodią, a ona sama niesie. Ogon ma wolne.
+Grzeje jak kamień w południe. Zostaję tu na brzuszku.
+Widać tylko nos i zachwycone oczy. Reszta słucha pod wodą.
+[piosenka_swieta]
+Dzwoneczek na każdy ząb i mam całą orkiestrę!
+Uśmiech mam świąteczny przez cały rok. Teraz wreszcie pasuje.

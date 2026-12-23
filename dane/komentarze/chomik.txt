@@ -1,0 +1,147 @@
+[obrazki]
+f_pies_oczy: Taką minę robię, gdy przy liczeniu pestek brakuje jednej.
+f_pies_przebranie: Do magazynu bez przepustki nie wejdzie. Nawet z takim nosem.
+f_pies_mruzy: Liczy w myślach zapasy. Znam to skupienie, nie przeszkadzajmy.
+f_buldog_lezak: Takie policzki i śpi na pusto? Tam by weszło pół worka słonecznika!
+f_mops_koc: Zakopał się po uszy. Robię tak samo, tylko w trocinach.
+f_pies_glowa: Ktoś za ścianą otworzył paczkę słonecznika. Też to słyszałem!
+f_pies_usmiech: Ząbki na wierzchu, a między nimi ani jednej łupinki. Chyba nowy w branży.
+f_kot_lata: Kot z powietrza?! Natychmiast zakładam dach na spiżarnię!
+f_kot_kaptur: Łypie spod kaptura na mój domek. Dosypię dziś trocin pod same drzwi.
+f_kot_dumny: Węszy, gdzie trzymam orzechy. Zimno, zimno, jeszcze zimniej!
+f_kot_jezyk: Ziewa prawie tak szeroko jak ja. Prawie, bo ja mam jeszcze torby.
+f_kot_miau: Woła o kolację z pustą buzią? Ja swoją noszę w policzkach, na zapas.
+f_wiewiorka: Kuzynka je od razu, zamiast odłożyć. Kto ją uczył gospodarki?!
+f_surykatki: Cała rodzina na jednym kamieniu? Ja bym się pokłócił o miejsce po minucie.
+f_kaczatko: Mokre po brzuch i zadowolone? Moja kąpiel jest wyłącznie w piasku.
+f_kaczki_mama: Stan na dziś: jedna mama, maluchy w komplecie. Podpisuję protokół.
+f_leniwiec: Gdybym tak wisiał z pełnymi policzkami, wysypałby się cały tydzień pracy.
+f_pingwin_spacer: Obchód magazynu piasku. Spokojnie, kolego, towaru nie brakuje.
+f_pingwin_dmuchany: Cukrowa laska na samym wierzchu! Ktoś tu nie słyszał o chowaniu zapasów.
+f_alpaka_fryzura: W takiej czuprynie ukryłbym całą zimową dostawę orzechów.
+f_alpaka_nos: Nie, nic nie mam w policzkach. A czemu pani pyta?
+f_sowa: Patrzy, jakby znała rozkład mojej nocnej zmiany. Idę okrężną drogą.
+r_wydra_maluch: Brzuch jako półka! Sprytne. Moje półki są po bokach buzi.
+f_szop_lisc: Stać, panie w masce! Proszę pokazać łapki i zwrócić słonecznik.
+f_szop_beczka: Cała beczka, a w środku tylko jeden szop. Tyle miejsca na pestki!
+r_panda_zza_drzewa: Je po kryjomu, żeby nikt nie poprosił o gryza. W pełni popieram.
+f_pies_nos: Nos większy od mojego kołowrotka! Proszę nie kichać w stronę domku.
+f_wombat_rycina: Wygląda jak chomik, który wreszcie zjadł wszystkie swoje zapasy.
+f_zaba_krolewna: Korona srebrna, sztuk jeden. Zapisane, żaba może wracać na staw.
+f_dom_sowa: Szukam lokalu na drugi magazyn, ale ten za bardzo się na mnie gapi.
+f_auto_jajko: Drzwi z przodu, idealne do rozładunku. Biorę na dowóz pestek!
+r_balwan_potwor: Zęby z gałązek? Porządne siekacze są pomarańczowe i rosną same.
+f_glowa_gliniana: Uśmiecha się jak ktoś, kto właśnie zamknął pełną spiżarnię na klucz.
+r_koza_drzewo: Mnie kręci się w głowie na grubej książce, a ona je obiad na czubku drzewa!
+f_kosmos_plecak: Plecak ma duży, szkoda, że nie w buzi. Miałby wolne ręce.
+f_kosmos_selfie: Okrągła głowa, wypchane policzki. Toż to chomik na orbicie!
+r_kapibara_zrodlo: Mandarynki układa na głowie?! Od tego są policzki, kuzynko!
+r_kot_kubki: Trzy kubki na straty. Spisuję protokół, a winny patrzy mi w oczy.
+r_leniwiec_wyscig: On chociaż widzi metę. W kołowrotku jeszcze żadnej nie spotkałem.
+r_zolw_deskorolka: Kółka to podstawa! Mam tylko jedno, za to kręci się całą noc.
+r_smok_tort: Tort skreślam z listy zapasów. Świeczka zostaje na stanie.
+r_owce_plot: Kto liczy owce? Pestki się liczy! Owcy nie schowasz na zimę.
+r_slon_drzewo: Słoniu, najlepiej zakopać się w trocinach. Zamówię cztery ciężarówki.
+r_hustawka_krowka: I dlatego krów nie zapraszam do kołowrotka.
+r_jez_balonik: Kruchy towar proszę dawać mnie do przewozu. Moje policzki nie kłują.
+r_surykatki: Najmniejsza ma dobre godziny. Też wstaję, gdy wszyscy już się pochowali.
+r_pingwiny_domino: Źle ustawiony towar na półce! Tylko ten mały umie się składować.
+r_chomik_policzki: Wujku, nie! Piłkę pakuje się na samym początku. Przecież to twoja lekcja!
+r_sowa_glowa: Ona kręci w kółko głową, a ja całym sobą. Prawie ten sam zawód.
+r_pies_ogon: Własny ogon w pyszczku? Do policzka, kolego, na pewno się przyda!
+r_zyrafa_szalik: Na jeden szalik poszła cała wełna z magazynu! Kto to podpisał?!
+r_panda_sniezka: W kółko, w kółko i od nowa. Czyli kołowrotek, tylko że z górki.
+r_zolw_autobus: Czwarte niech wsiada do mnie. Mam dwa wolne miejsca, lewe i prawe.
+r_aksolotl_babel: Rybka zapakowana w folię bąbelkową. Fachowa robota, różowy kolego!
+r_mysz_ciezary: Brawo, sąsiadko! A teraz odłóż ser na półkę, bo muszę go spisać.
+r_dino_kicha: Dobrze, że to tylko puch. Kichnąć z pełnymi policzkami to jest wypadek!
+r_balwan_plaza: Zapasowa marchewka pod kapeluszem! Nareszcie ktoś myśli jak ja.
+r_hipopotam_wanna: Za duży, a i tak wszedł. Orzechy też upycham z rozbiegu!
+r_karton_szpieg: Karton kradnie kość?! Lecę sprawdzić, czy moje pudełka stoją na miejscu.
+r_szop_wata: Strata: jedna wata. Przyczyna: mycie. Zalecenie: przechowywać w suchym miejscu.
+r_lis_nurek: Kopie głową?! Tunel zaczyna się łapkami, panie lisie. Mogę dać korepetycje.
+r_renifer_lampki: Ile to bierze prądu? Podłączcie go do mojego kołowrotka, będzie taniej!
+r_krolik_magik: Słoń w kapeluszu! A mnie nie wierzą, że orzech wejdzie do buzi.
+r_kot_choinka: Orzechów na choince nie wieszam. Właśnie dlatego: tam mieszka kot!
+r_wydry_lapki: Ładnie śpią. U mnie w łóżku jest miejsce tylko dla mnie i dla orzecha.
+r_pingwin_lodowka: Zamieszkał w spiżarni i jeszcze macha. Moje marzenie, byle cieplejsze!
+r_jajko_nogi: Jajko uciekło z półki! Łapać! A nie, to już kurczak. Inna rubryka.
+r_zaba_mucha: Dostawa prosto na nos, a żaba nie kwituje odbioru! Co za bałagan.
+r_owca_suszarka: Tyle puchu na wyściółkę! Zbieram, póki leci, gniazdko będzie na medal.
+r_koala_budzik: Ten budzik był dla mnie! Ciemno, więc czas na kołowrotek.
+g_bizon_galop: Biegnie całą noc i ciągle jest w tym samym miejscu. Bratnia dusza z kołowrotka!
+g_husky_wyje: Wyje, bo droga długa, a prowiant wiezie w bagażniku zamiast w buzi.
+g_jez_drepcze: Kolega z nocnej zmiany! Tyle liści dookoła, a on nic nie zbiera. Dziwne.
+g_kakadu_lot: Kratka za plecami, każde machnięcie policzone. Nareszcie porządna dokumentacja!
+r_koliber_kwiat: Je w locie i nic nie odkłada na potem?! Nerwowa praca.
+g_kot_biegnie: Sto lat temu też już biegały?! Zakładam drugi zamek na spiżarnię.
+g_kot_myje_malucha: Kocięta w misce! A gdzie teraz mam wsypać swoje ziarenka?
+g_kot_slupka: Sięga na najwyższą półkę! Dobrze, że mój magazyn jest w piwnicy.
+r_kot_supel: Zwijam się tak samo, tylko łapki mi nie wystają. Są za krótkie.
+g_kot_ziewa: Brama otwarta na oścież, a towaru ani śladu. U mnie stałby tam orzech.
+g_panda_bambus: Siedzi w magazynie i zjada towar! Kto zatrudnił tę pandę?!
+r_pandy_zapasy: I dlatego mieszkam sam. Przy dwóch lokatorach fruwa cała ściółka.
+g_papuga_mikrofon: Też bym udzielił wywiadu, ale mam pełną buzię. Mmpf, bez komentarza!
+r_pies_lody: Lodów nie da się odłożyć na zimę, więc ratuje, ile może. Szlachetne.
+r_pingwin_mysli: Wyszedł z pustym dziobem? Ja bez pełnej buzi nie robię ani kroku.
+g_pingwiny_czulosci: Szukają sobie pestek w piórach. U mnie za uchem też by się jakaś znalazła.
+g_slon_czlapie: Przyjmę go do noszenia worków. Płacę słonecznikiem, jedna pestka za krok.
+g_wielblad_klus: Dwa garby zapasów na plecach, i to w biegu! Mój nowy idol.
+r_wiewiorka_chowanego: Kuzynko, widzę cię! Oddaj chociaż łupinki po moim orzechu.
+r_wydra_pralka: Tyle wody na jedno mycie? Mnie wystarczą dwie łapki i język.
+r_wydra_turla: Wreszcie ktoś kąpie się na sucho! Tylko piasku jej tam brakuje.
+f_pies_dziura: Przebił się na wylot! Przyda mi się taki fachowiec do nowych korytarzy.
+r_lew_ryk: Świnka mała, a płuca na całą halę. Grzywę wpisuję do rzeczy znalezionych.
+r_tygrys_ogorek: Tygrys wieje przed ogórkiem, a lemur przejmuje towar. Czysta robota!
+r_zebra_kasa: Towar w paski, kod nie wchodzi, paragon na trzy metry. Dzień jak co dzień.
+r_nosorozec_wieza: Kubki układamy na płasko, panie nosorożcu! Regulamin, punkt pierwszy.
+r_bobr_wykalaczka: Wykałaczka jego, a ta góra trocin moja! Ściółka do samej wiosny!
+r_kucyk_rog: Lodów nie nosi się na wierzchu. W policzku nikt by mu ich nie nadgryzł!
+r_foka_curling: Zobaczyła rybę i ruszyła z miejsca. Mnie tak samo uruchamia się orzechem.
+r_alpaka_aparat: Szybka wylizana, ani okruszka. Przyjmę panią do sprzątania spiżarni.
+
+[film]
+Jednym okiem oglądam, drugim pilnuję spiżarni.
+Popcorn? Poproszę trzy ziarenka do policzka, na drugą połowę filmu.
+Z daleka widzę głównie kolorowe plamy. Bardzo dobrze zagrane plamy!
+Cicho, nie szeleszczę! Przekładam tylko pestkę z lewego policzka do prawego.
+Daj znać, kiedy będzie przerwa. Muszę zrobić obchód magazynu.
+[film_zwierzeta]
+Sprawdzam, czy w obsadzie jest chomik. Jeśli nie, piszę zażalenie.
+Ładne zwierzęta. Ciekawe, które z nich ma zapasy na zimę.
+[film_jedzenie]
+Przy takim filmie policzki napełniają mi się same. Wyobraźnią.
+Zapisuję przepis. Punkt pierwszy: kupić podwójnie i połowę schować.
+[film_gry]
+Plecak w grze ma limit? Mój w policzkach też, ale go nie uznaję.
+Zbieranie rzeczy przez całą noc to nie gra, to mój etat!
+[film_sport]
+Trenuję razem z nimi, tylko moje boisko jest okrągłe i się kręci.
+[film_auta]
+Silnik silnikiem, a ile orzechów wchodzi do bagażnika?
+[film_bajka]
+Za siedmioma górami, za siedmioma lasami… i nikt nie zabrał prowiantu?
+[film_straszny]
+Straszne to są puste półki w styczniu. Reszta mnie nie rusza. Prawie.
+[film_smieszny]
+Nie rozśmieszaj mnie z pełną buzią, bo pestki polecą na ekran!
+[film_nauka]
+Słucham uważnie. Wiedzę też odkładam, w lewym policzku mam jeszcze miejsce.
+[film_podroze]
+Ładnie tam, tylko kto by przez dwa tygodnie pilnował moich orzechów?
+
+[piosenka]
+„{tytul}” brzmi jak porządny szyld na drzwi spiżarni.
+Bujam się, aż mi orzechy stukają w policzkach.
+Dobra piosenka. Biorę dwie, jedną zostawię na zimę.
+[piosenka_szybka]
+Przy tym kołowrotek rozpędza się sam!
+Tup-tup-tup! Tempo w sam raz na nocny rekord!
+Pestek się do tego nie da liczyć. Pomyliłem się już przy siódmej!
+[piosenka_wolna]
+Idealna do układania ziarenek w równe rządki.
+Zwalniam kółko… jeszcze trochę… i stoi. Ładnie.
+Miękka jak świeże trociny. Tylko się zagrzebać i słuchać.
+[piosenka_swieta]
+Święta, czyli wielka dostawa orzechów! Otwieram drugi magazyn.
+Pod choinką zostawiam gościom całą pestkę. Taki już jestem hojny.

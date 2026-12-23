@@ -1,0 +1,167 @@
+[obrazki]
+f_pies_oczy: Zobaczył, jak zszedłem z drzewa w jeden dzień. Sam jestem w szoku.
+f_pies_przebranie: Też noszę przebranie: glony. Wszyscy myślą, że jestem krzakiem.
+f_pies_mruzy: On tylko mrugnął. U mnie też tyle to trwa.
+f_buldog_lezak: Leżak to taki hamak dla tych, co boją się wisieć.
+f_mops_koc: Mnie koc niepotrzebny. Mam futro, glony i ćmy, czyli trzy warstwy.
+f_pies_glowa: Jeszcze trochę, jeszcze… Obróć do końca, to zobaczysz świat jak ja.
+f_pies_usmiech: Z mojej gałęzi ten uśmiech wygląda na smutek. Obróć monitor, sprawdzimy.
+f_kot_lata: Za szybko, za wysoko i bez gałęzi. Patrzę przez pazury.
+f_kot_kaptur: Od rana zdążył otworzyć jedno oko i pół drugiego. Znakomite tempo.
+f_kot_dumny: Zadziera nos, czyli patrzy prosto na moją gałąź. Dzień dobry!
+f_kot_jezyk: Ziewnął tak nagle, bez uprzedzenia? Ja swoje ziewnięcia ogłaszam dzień wcześniej.
+f_kot_miau: Reklamację przyjąłem. Odpowiem w ciągu dwóch pór deszczowych.
+f_wiewiorka: Chrup, chrup i już po orzechu? A gdzie miesiąc trawienia?
+f_surykatki: Potrzeba ich aż tylu, żeby widzieć dookoła? Mnie wystarcza giętka szyja.
+f_kaczatko: Ścigamy się, mały? W wodzie naprawdę jestem szybki. Tym razem bez żartów.
+f_kaczki_mama: Stoją na trawie, a mogłyby wisieć mamie na brzuchu. Ja tak miałem, polecam.
+f_leniwiec: Wujek! Pomachałem mu rok temu. O, patrz, właśnie odmachuje!
+f_pingwin_spacer: Dokąd on tak pędzi? Tym tempem w tydzień byłbym na sąsiednim drzewie.
+f_pingwin_dmuchany: Stoi, uśmiecha się i nikt go nie pogania. Jak się dostaje taką pracę?
+f_alpaka_fryzura: Mnie też nikt nie wierzy u fryzjera, gdy mówię, że przedziałek mam na brzuchu.
+f_alpaka_nos: Podeszła za blisko, ale zanim się odsunę, sama sobie pójdzie.
+f_sowa: Stoi bokiem, a patrzy prosto. Witam w klubie obrotowych głów!
+r_wydra_maluch: Na plecach, z maluchem na brzuchu. U nas tak samo, tylko nad nami jest gałąź.
+f_szop_lisc: Widać go od razu? To znaczy, że jeszcze nie zarósł glonami. Początkujący.
+f_szop_beczka: Zerka, czy można już wyjść. Ja zacząłbym się odwracać w niedzielę.
+r_panda_zza_drzewa: Zapytałbym, jak smakuje, ale zanim zejdę, nie będzie już czego próbować.
+f_pies_nos: Oczy daleko, nos blisko. Ja też widzę słabo i wolę wąchać. Cześć, nosie!
+f_wombat_rycina: Wdzięczny model, nie uciekał malarzowi. Przy nas zdąży nawet wyschnąć farba.
+f_zaba_krolewna: Zielona na wysoki połysk! Mnie zielenią glony i wychodzi raczej mat.
+f_dom_sowa: Mrugnął! Nie? To poczekam jeszcze z godzinkę.
+f_auto_jajko: Ono ma koła, ja dwanaście pazurów. Też dojadę. Kiedyś.
+r_balwan_potwor: Gałązki w zębach? Gałązki są od wiszenia. Kto mu to tak pomylił?
+f_glowa_gliniana: Nie rusza się i mówią, że to sztuka. Ja się nie ruszam i mówią, że leniwiec.
+r_koza_drzewo: Stoi na gałęzi! Od góry! Kto ją tak krzywo zamontował?
+f_kosmos_plecak: Wisi prawidłowo, tylko ktoś zapomniał o gałęzi.
+f_kosmos_selfie: W kosmosie nie ma góry ani dołu. Tam nikt by mnie nie poprawiał.
+r_kapibara_zrodlo: Siedzi i dostaje owoce. Ja wiszę od lat i spadł mi najwyżej liść.
+r_kot_kubki: Złapałbym ten pierwszy kubek. Najpóźniej przed majówką.
+r_leniwiec_wyscig: Brawo, kuzynie! Nie patrz na ślimaka, on jest zawodowcem!
+r_zolw_deskorolka: Żółw? Na kółkach? Myślałem, że jesteśmy w jednej drużynie.
+r_smok_tort: Skutki pośpiechu. Taki wdech zaczyna się dzień przed urodzinami.
+r_owce_plot: Po co skakać? Ja bym na płotku zawisł i przeszedł dołem. Do rana.
+r_slon_drzewo: W chowanego gram od sierpnia. Nikt mnie nie znalazł, może już nie szukają?
+r_hustawka_krowka: W górę leciał za szybko, za to na dmuchawcu wraca jak trzeba. Moja prędkość!
+r_jez_balonik: Nie dmuchaj jeszcze! Nie skończyłem się smucić po tamtym.
+r_surykatki: Zanim ja bym wyskoczył, byłaby już następna runda. Poczekaj na mnie, mała!
+r_pingwiny_domino: Gdybym stał w środku, ostatni pingwin przewróciłby się w lutym.
+r_chomik_policzki: Arbuz w policzku! Trawiłbym go do następnych wakacji.
+r_sowa_glowa: Pełne koło! Mnie brakuje do tego jeszcze ćwierć obrotu. Trenuję.
+r_pies_ogon: Gonił coś, co cały czas było na miejscu. Dlatego ja nie zaczynam.
+r_zyrafa_szalik: Na taką szyję wspinałbym się do wakacji. A w wakacje bym odpoczywał.
+r_panda_sniezka: Raz, dwa i na dole. Ja turlałbym się z tej górki całe ferie.
+r_zolw_autobus: Mój autobus! Zacząłem na niego machać w poniedziałek, może zauważy.
+r_aksolotl_babel: Umiem wstrzymać oddech na czterdzieści minut. Mój bąbel zabrałby całe jezioro.
+r_mysz_ciezary: Ja całego siebie trzymam na jednej łapie. I gdzie moje konfetti?
+r_dino_kicha: Powąchałem dmuchawiec zeszłej wiosny. Jak kichnę, dam znać.
+r_balwan_plaza: Palma, kokos, zero planów. Ktoś podejrzał mój kalendarz.
+r_hipopotam_wanna: Wskoczył od razu cały! Ja wchodzę do wanny od rana i mam w niej jeden pazur.
+r_karton_szpieg: Ruszył się! Stoi. Ruszył! Znowu stoi. Dla mnie to kino akcji.
+r_szop_wata: Dlatego ja się nie myję. Zmyłbym sobie glony i co by ze mnie zostało?
+r_lis_nurek: Do góry nogami, czyli prawidłowo. Teraz niech tak pobędzie ze trzy dni.
+r_renifer_lampki: Miga szybciej ode mnie. Jestem do tyłu o jakieś czterysta mrugnięć.
+r_krolik_magik: Hokus… po… kus… U mnie słoń zdążyłby wyjść drzwiami.
+r_kot_choinka: Siedział w gałęziach idealnie, a potem wyskoczył. I całe czekanie na nic.
+r_wydry_lapki: Trzymają się za łapki, żeby nie odpłynąć. Ja mam od tego haczyki.
+r_pingwin_lodowka: Zamknął drzwi, zanim zdążyłem odmachać. Otwórz jutro jeszcze raz.
+r_jajko_nogi: Zanim powiedziałem „cześć, jajko”, był już kurczakiem za zakrętem.
+r_zaba_mucha: Zostaw ją, żabko. Moje ćmy siedzą na mnie od lat i jest bardzo miło.
+r_owca_suszarka: Ona po myciu robi się puchata, ja po deszczu zielony. Co kto lubi.
+r_koala_budzik: Mój budzik dzwoni od maja. Łapa jest już w połowie drogi.
+g_bizon_galop: Za szybko! Widziałem same kudły. Puść mi to jeszcze raz, po jednej nodze.
+g_husky_wyje: Narzeka na drogę, a jedzie! Ja na sąsiednią gałąź podróżuję od środy.
+g_jez_drepcze: Takie krótkie nóżki, a jak gna! Zwolnij, jeżu, mijasz ładne listki.
+g_kakadu_lot: Nareszcie lot, który da się obejrzeć. Pióro po piórze, bez nerwów.
+r_koliber_kwiat: Dopiero w zwolnionym tempie go zauważyłem. Myślałem, że to kwiat tak bzyczy.
+g_kot_biegnie: Najpierw spokojnie, potem galop. Ja jestem jeszcze przy „spokojnie”.
+g_kot_myje_malucha: U nas odwrotnie, to ja lizałem mamę po pyszczku. Tak się poznaje przepisy.
+g_kot_slupka: Na dwóch nogach, na podłodze i bez trzymanki! Nie mogę na to patrzeć.
+r_kot_supel: Zaplątuje się czy rozplątuje? Zajrzę jutro, będzie wiadomo.
+g_kot_ziewa: Otworzył i już zamknął. A gdzie środek ziewnięcia, ten najlepszy?
+g_panda_bambus: Je na siedząco zamiast na wisząco. Za to tempo ma naprawdę piękne.
+r_pandy_zapasy: Słabo widzę, więc zapytam: to dwie pandy czy jedna bardzo zajęta?
+g_papuga_mikrofon: Zanim ja odpowiem na pytanie, mikrofon trzyma już ktoś inny.
+r_pies_lody: Ja lody jem jako zupę. Nie z wyboru.
+r_pingwin_mysli: Powoli w lewo, powoli w prawo… Nareszcie ktoś, za kim nadążam.
+g_pingwiny_czulosci: Mnie też by ktoś tak poskubał po karku. Glony by się trochę przystrzygło.
+g_slon_czlapie: Tyle kroków i ani metra dalej. U mnie to pełny dzień pracy.
+g_wielblad_klus: Każda noga biegnie mu w inną stronę. Moje zgodnie nie biegną nigdzie.
+r_wiewiorka_chowanego: Wygląda zza pnia co chwilę! W tej zabawie wygrywa ten, kto zapomni, że gra.
+r_wydra_pralka: Jest tam jeszcze miejsce? W wodzie wreszcie ktoś zobaczy mnie w ruchu!
+r_wydra_turla: Tyle obrotów, żeby wyschnąć? Ja wiszę, a krople same znajdują drogę na dół.
+f_pies_dziura: Chciałem zawołać, że drzwi są obok. Zawołam, zanim naprawią ścianę.
+r_lew_ryk: Lew ryczał wczoraj? Właśnie do mnie dotarło. Świnkę usłyszę jutro.
+r_tygrys_ogorek: Ogórek! Mój ulubiony! Niech nikt go nie rusza, już schodzę… O, zjedzony.
+r_zebra_kasa: Do góry nogami i od razu zielone! Mówię wam to od lat.
+r_nosorozec_wieza: Ja jeszcze wybieram pierwszy kubek. I proszę, nic mi się nie zawaliło.
+r_bobr_wykalaczka: A ktoś sprawdził, czy na tym drzewie nikt nie wisi? Pytam na spokojnie.
+r_kucyk_rog: Prawdziwy róg rośnie powoli, kucyku. Dlatego się nie topi.
+r_foka_curling: Popchnęli ją raz i jedzie, jedzie, jedzie… Ani jednego kroku! Cudowne.
+r_alpaka_aparat: Liże szybę od dołu do góry i ani razu nie przyspiesza. Rodzina?
+
+[film]
+Możesz puścić wolniej? Jestem jeszcze przy czołówce.
+U mnie wszyscy chodzą po suficie. Bardzo ciekawy film!
+Obrócę się przodem do ekranu, akurat na napisy końcowe.
+Sięgnąłem po paprykę na początku filmu. Będzie na finał.
+Mam pytanie do pierwszej sceny. Zadam je wieczorem.
+
+[film_zwierzeta]
+Gdy zobaczysz zielony krzak z uśmiechem, wołaj. To rodzina.
+Jeśli ktoś tam wisi, to pomacham. Zacznę już teraz.
+
+[film_jedzenie]
+Od samego patrzenia będę trawił do czwartku.
+Ładnie podane, ale czy da się to jeść głową w dół?
+
+[film_gry]
+Też gram! Właśnie wciskam start.
+Jest gra w wiszenie? Pobiłbym rekord i nawet nie zauważył.
+
+[film_sport]
+Kto wygrał? Nie mów! Jeszcze kibicuję w pierwszej połowie.
+Pokażcie im gałąź, niech chwilę odpoczną. Od razu lepiej się gra.
+
+[film_auta]
+Przejechało coś? Zanim obróciłem głowę, zrobiło się cicho.
+Korek to jedyny moment, gdy auta jadą z rozsądną prędkością.
+
+[film_bajka]
+„Dawno, dawno temu”, czyli wtedy, gdy zacząłem schodzić z drzewa.
+I żyli długo i powoli. Takie zakończenia lubię najbardziej.
+
+[film_straszny]
+Podskoczyłem ze strachu! Zaraz zobaczysz.
+Zasłaniam oczy łapą. Powinna zdążyć przed końcem.
+
+[film_smieszny]
+Śmieję się z żartu sprzed kwadransa. Bardzo dobry!
+Od tego śmiechu pobudziły mi się ćmy w futrze.
+
+[film_nauka]
+Notuję wszystko. Na razie mam pierwszą literę.
+Ciekawe rzeczy mówią. Rano będę wiedział, jakie.
+
+[film_podroze]
+Gdybym wyruszył dzisiaj, doszedłbym tam jako senior.
+Byle była rzeka. Po wodzie podróżuję trzy razy szybciej!
+
+[piosenka]
+„{tytul}”… Zanucę to w całości. Zarezerwuj weekend.
+Tańczę! Patrz na lewą łapę. Nie, jeszcze nie teraz.
+Gałąź buja się do melodii, a ja na niej za darmo.
+
+[piosenka_szybka]
+Moja łapa wystukuje jeszcze rytm poprzedniej piosenki.
+Klasnę raz i będzie pasowało do co dziesiątego taktu.
+Zgubiłem się przy „raz, dwa”. Idźcie dalej beze mnie!
+
+[piosenka_wolna]
+Idealna! Trochę za szybka, ale idealna.
+Nareszcie zdążyłem wejść w refrenie.
+Słyszysz? Przy takiej melodii glony rosną równiej.
+
+[piosenka_swieta]
+Zacząłem ćwiczyć świąteczne piosenki w lipcu. Prawie zdążyłem.
+Prezent dla ciebie pakuję od wakacji. Została wstążka.

@@ -1,0 +1,155 @@
+[rozmowy]
+pies: Ty pijesz z mojej balii! I jak, dobra? | Hau! Pyszna! Ma nutę arbuza i odrobinę hipopotama!
+pies: Otrzepałeś się prosto na mnie! | Hau, przecież byłeś już mokry! Teraz jesteś mokry po mojemu!
+kot: Chodź do wody! Zrobimy falę! | Miau. Zrobię falę oburzenia. Z parapetu.
+kot: Myjesz się językiem od godziny. W balii byłoby szybciej! | Kąpiel w wodzie? Barbarzyństwo. Proszę nie chlapać.
+krolik: Mam małe uszka, ale umiem je zamykać. A ty? | Nigdy ich nie zamykam! Kto by pilnował, czy nie chlapiesz?
+krolik: Skaczę na bombę! Odsuń się! | Hop! Już! Hop! Jeszcze dalej! …I tak mam mokry ogonek!
+panda: Jesteśmy okrągli, więc na pewno się dogadamy. | Mmm. Ty się moczysz, ja się turlam. Uczciwy podział pracy.
+panda: Do mojej balii wpadł bambus. Twój? | Mój. Moczę, żeby był chrupki. Podasz? Bo leżę.
+zolw: Biegam szybciej od ciebie! Nawet pod wodą! | Wiem. I zawsze wracasz w to samo miejsce. Ja tu byłem.
+zolw: Zajmujesz moją kałużę od południa! | Nie zajmuję. Wychodzę. Proszę o cierpliwość do środy.
+pingwin: Pod wodą biegam po dnie. A pan jak? | Fruwam, drogi panie. Nad wodą niestety już nie.
+pingwin: Moja woda jest cieplutka! Wskakuj! | Ciepła?! Proszę pana, ja mam frak, a nie szlafrok.
+chomik: Wstawmy twój kołowrotek do balii! Będzie młyn wodny! | Młyn?! To szykuję ziarno! Otwieramy fabrykę mąki!
+chomik: Pestki z arbuza wypluwam. Chcesz? | Wszystkie! Stań tu, pluj tam, a ja nadstawiam policzki!
+lis: Umiesz pływać, lisku? Chodź, sprawdzimy! | Umiem. Ale kita schnie trzy dni i każdy pyta, gdzie byłem.
+lis: Znika mi mydło z balii. Codziennie jedno! | Śliska sprawa. Nic nie wiem i pachnę lawendą.
+jez: Ziewnijmy razem! Aaaaa! Teraz ty! | Fuk. Moje ziewanie ma dwa centymetry i jest prywatne.
+jez: Chodź popływać! Mam dmuchany ponton! | Ponton. I ja. Fuk. Pomyśl nad tym jeszcze raz.
+wiewiorka: Zamoczyłaś ogon w mojej kałuży! Pomóc? | Wyżmij! Szybko! Mokry waży ze sto orzechów!
+wiewiorka: Skacz mi na brzuszek! Odbija jak trampolina! | Hop! Jeszcze raz! Hop! O, sufit! Cześć, suficie!
+sowa: Chlup! Wszedłem do balii i woda wyszła. Dlaczego? | Prawo Archimedesa. Huu! Piątka za pokaz, dwója za podłogę.
+sowa: Puszczam bańki nosem. Czy to już nauka? | Oczywiście. Powtórz próbę czterdzieści razy. I bez chichotania.
+papuga: Moje „uaaa” słychać naraz pod wodą i nad wodą! | Stereo! Stereo! Biorę cię do chórku!
+papuga: Zaśpiewajmy razem! Ja basem: bul, bul! | Bul, bul! Bul, bul! Teraz nikt nie wie, kto z nas siedzi w balii!
+zaba: Znam wierszyk o hipopotamie, który zakochał się w żabie! | Kum! Dama odmówiła. Ale kwiaty przyjmuję nadal.
+zaba: Skoczyłem na bombę i twój liść odpłynął. Z tobą. | To nie wypadek, to królewski rejs! Pomachać poddanym!
+kaczka: Przyjmiesz mnie do załogi? Umiem robić fale! | Kwa! Umiesz robić powódź! Przyjęty na stanowisko pogody!
+kaczka: Ścigamy się do brzegu! Ja biegnę po dnie. | Kwa! Łódź podwodna pod kilem! Załoga, salutować bąbelkom!
+swinka: Ty piszczysz na widok sałaty, a ja otwieram paszczę! Aaa! | Łiii! Zamknij, zamknij! Połowa jest moja!
+swinka: Boisz się fal? Siądź za mną, brzuch wszystko zatrzyma. | Łiii… tu nie ma fal, wiatru ani reszty świata. Zostaję.
+koala: Podobno prawie nie pijesz wody? A ja w niej mieszkam! | Mnie wystarczy… sok z listka. Resztę świata wypij ty.
+koala: Na drzewo nie wejdę. Zejdziesz do mnie na dół? | Zszedłbym… ale gałąź się przyzwyczaiła. Byłoby jej smutno.
+szop: Znowu pierzesz jedzenie w mojej balii! | Bieżąca woda i nikt nie bierze opłat. Szkoda nie korzystać.
+szop: Gdzie jest korek od balii?! | Ten? Mogę sprzedać. Okazja, bo zaraz będzie potrzebny.
+wydra: Podobno wydry śpią na wodzie i trzymają się za łapki? | Żeby nikt nie odpłynął! Daj swoją! O, z tobą to jak z kotwicą!
+wydra: Coś mi grzechocze w paszczy. To twój kamyk? | Gol! Strzeliłam, jak ziewałeś! Jeden zero dla wydry!
+aksolotl: Też mieszkam w wodzie! Jesteśmy sąsiadami! | A dlaczego twoja woda jest brązowa? To kakao?
+aksolotl: Zrobiłem ci w akwarium falę. Gniewasz się? | To była fala? A ja myślałem, że poniedziałek! Jeszcze raz!
+krowka: Dorosły hipopotam zjada w nocy czterdzieści kilo trawy! | A rano przeżuwa ją drugi raz? Nie? To tracisz najlepsze!
+krowka: Ojej, zmoczyłem ci grzywkę. | Muuu, nareszcie leży gładko! O, to ty tak wyglądasz? Ładnie!
+kapibara: W twoim źródle jest gorąco! Robię się różowy! | Dobrze. Jesteś już prawie pierożkiem. Zostań jeszcze chwilę.
+kapibara: Obiecałem nie chlapać. Wytrzymałem całą minutę! | Widzę. Teraz chlapnij. Cisza po chlapnięciu też jest ładna.
+slon: Nurkujmy! Ty masz fajkę wbudowaną w nos! | A ty uszy na zatrzaski! Razem to prawie łódź podwodna!
+slon: Kto wypił całą moją balię?! | Wciągnąłem niechcący! Już oddaję! Pssss… prawie pełna!
+hipopotam: Kuzyn! Kto pierwszy się roześmieje pod wodą, ten przegrywa! | Bul-bul-bul! To się nie liczy! Zrobiłeś minę! Bul-bul!
+hipopotam: Przesuń się trochę, bo moja balia jest pełna. | Jestem na samym brzegu! To twój brzuszek trzyma mnie za łapkę!
+tygrys: Słyszałem, że tygrysy lubią się kąpać. To prawda? | Prawda! Ale mów ciszej, bo przyjdzie ktoś z mydłem!
+tygrys: W kartonie masz tak sucho. Dolejemy wody? | Grrr! Karton i woda?! To będzie kluska, a nie twierdza!
+lew: Na lądzie rządzisz ty, ale w balii ja! Bul! | Rrr… Dobrze. Balia twoja, ale podatek w arbuzach mój!
+lew: Król też musi się kąpać. Chlap! | Król kąpie się w poniedziałki! A dekret mówi, że dziś jest wtorek!
+lampart: Jak myjesz tyle cętek? Po jednej? | Psst. Cętek się nie myje. Zaczęłyby się błyszczeć.
+lampart: Zejdź z gałęzi, pochlapiemy się! | Psst. Stąd widać, ile wody jest już poza balią. Zostaję.
+zebra: Ty masz paski, a ja bąbelki. Pasujemy do siebie? | Groszki do pasków? Kochany, tylko pod osłoną nocy!
+zebra: Wytarłem brodę o twój biały pasek. Przepraszam! | Mam teraz jeden beżowy. Hm… Zostaw. To będzie trend.
+zyrafa: Zanurkuj ze mną! Tu jest głęboko, cały metr! | Och, to będę zanurzona do kolan. Pomacham ci z góry.
+zyrafa: Chlapnąłem tak wysoko, że trafiłem w chmurę! | To nie chmura, to moje ucho. Ale dziękuję, było gorąco.
+nosorozec: Pokażę ci moje błoto! Pięć gwiazdek! | Gdzie? O, już w nim stoję! Przepraszam, nie zapukałem!
+nosorozec: Kto zrobi większe chlap? Na trzy! | Trzy! Łubudu! O, a gdzie się podziała kałuża?
+malpka: Rejs na hipopotamie! Bilet: jedna sałata! | U-u-a-a! Mam skórkę od banana! Ulgowy poproszę!
+malpka: Piana w mojej kałuży sięga sufitu! Kto wlał płyn? | Nie ja! Ale stój tak, masz brodę do samej ziemi, dziadku!
+krokodyl: Masz oczy i nos na czubku głowy. Zupełnie jak ja! | Żeby podglądać! To znaczy: żeby oddychać! Dzień dobry, sąsiedzie!
+krokodyl: Nurkujemy! Kto dłużej wytrzyma pod wodą? | Ja! Nawet godzinę! Tylko kaczuszka ciągle mi wypływa!
+pandka: Fuknęłaś na mnie! Fajnie! Zrób jeszcze raz! | To miało być straszne! Stoję na dwóch łapkach! No proszę cię!
+pandka: Do mojej kałuży wpadła szyszka. Pływa! | To łódka! Od teraz moja łódka! Kita będzie żaglem!
+leniwiec: W mojej balii jest miejsce! Wskakuj! | Już skaczę… lądowania proszę się spodziewać w piątek.
+leniwiec: Ziewnąłem, zanurkowałem i zjadłem arbuza. A ty? | A ja… mrugnąłem. Jednym okiem. Drugie planuję na jutro.
+alpaka: Wskakuj, woda jest boska! | Mmm, a kto potem wysuszy dwadzieścia centymetrów fryzury?
+alpaka: Ups. Chlapnąłem ci na grzywkę. | Pfff. Pamiętaj, że ja też umiem chlapać. I to bez balii.
+kangur: Latam! W biegu odrywam od ziemi wszystkie nogi! | Na mgnienie oka! Ja przez ten czas jestem już w Sydney!
+kangur: Osiem metrów skoku i prosto do mojej balii! | Taki był plan! Mokry cel zaliczony! Punkt i ręcznik poproszę!
+lemur: Tańczę balet! Patrz, piruet na paluszkach! | Kluska na paluszkach! Publiczność płacze! Albo to ta woda!
+lemur: Zrobimy dyskotekę w kałuży? | Gwiazda wystąpi na brzegu. Mokry ogon gubi rytm!
+surykatka: Co meldujesz z brzegu, strażniczko? | Poziom wody spada. Hipopotam rośnie. Podejrzewam związek.
+surykatka: Zalałem ci norkę? Ale tylko jedno wejście! | Wejście numer dziewięć jest teraz basenem. Wyznaczam ratownika!
+renifer: Słyszałem, że u ciebie woda jest twarda. | Dzyń! Nazywamy ją lodem i na niej lądujemy. Nurkować odradzam!
+renifer: Ulepiłem bałwana z błota! | Dzyń! Wersja letnia! Marchewkę niechcący zjadła obsługa lotu.
+foka: Ślizgasz się na brzuchu! Mogę też? | Klask, klask! Możesz! Ojej, plaża przesunęła się za tobą!
+foka: Podbiłaś piłkę i zniknęła. Mmpf? Mmpf, mmpf! | Jest w twojej paszczy! Brawo, bramkarz miesiąca! Klask!
+misio: Burczy mi w brzuszku. A tobie? | Mój odpowiada! Słyszysz? Umawiają się na kolację. Bez nas!
+misio: Chodź do balii! Woda ciepła jak rosół! | Rosół? Już idę! A gdzie jest makaron? A, to ty.
+fenek: Mówię do ciebie spod wody! Bul, bulbul, bul! | Słyszałem. Najpierw „cześć”, a potem przepis na arbuza.
+fenek: Na twojej pustyni naprawdę nie ma kałuż? | Jest jedna. W szklaneczce, z miętą. Proszę do niej nie skakać.
+smok: Ty robisz dymek, ja robię bańki. Połączymy to? | Hik! Bańka z dymem! Działa! …Pękła. Teraz kichamy obaj.
+smok: Zanurkowałem i znalazłem błyszczący guzik! | To mój! Tylko jeszcze się nie znaliśmy.
+dino: Potaplasz się ze mną? Błoto świetnie konserwuje! | Wiem! Odcisk stopy mojego wujka trzyma się do dziś!
+dino: Czy za dinozaurów były kałuże? | Były! W każdym śladzie kolegi! Większe niż twoja balia!
+jednorozec: Zamieszaj rogiem w balii, będą tęczowe bąbelki! | Róg to nie łyżka! …Choć do twarzy ci w fiolecie. Mieszam.
+jednorozec: Zrobiłem piruet i wylała się cała woda. Było ładnie? | Za piruet dziesięć punktów. Za zalaną scenę jedenaście.
+kucyk: Ty masz krótkie nogi i ja mam krótkie nogi! Przybij! | Prrr! Moje są skrócone sportowo! Dla lepszego przyspieszenia!
+kucyk: Chlapnąłem ci na tor. Zrobiło się ślisko! | Wygram nawet bokiem! O! Ooo! Widzisz? Wygrywam bokiem! Prrr!
+owieczka: Tyle masz loczków! Ja mam kilka włosków na ogonku. | Mee… mogę je panu zakręcić. Zajmie nam to minutkę.
+owieczka: Ta piana wygląda zupełnie jak ty! | Mee! Dzień dobry, siostrzyczko. …Ojej, pękła.
+bobr: Kto zatkał rzekę? Nie mam się gdzie taplać! | Zalew robię. Za tydzień będzie pan miał jezioro. I plażę.
+bobr: Usiadłem na twojej tamie. Troszkę się ugięła. | Troszkę?! To była tama, a teraz jest wodospad!
+kurczak: Mam po cztery palce na każdej nodze. A ty? | Pi! Też cztery! Jesteśmy bliźniakami! Ty wyszedłeś pierwszy!
+kurczak: Zrobiłem ci malutką kałużę. Na twój wymiar! | Pi! Stoję po kolana w morzu! Jestem marynarzem!
+mysz: Popłyniesz ze mną? Nakrętka będzie łódką. | Pip! Tylko bez fal! Ten model nie jest wodoodporny.
+mysz: Czemu uciekasz, kiedy skaczę do kałuży? | Twoja kałuża to moja powódź. Robię kopię zapasową na szafie!
+
+[glodny]
+Moja paszcza się otwiera i nic do niej nie wpada. Dziwne, prawda?
+Burczy mi w brzuchu i robią się od tego bąbelki w balii!
+Zjadłbym arbuza. Albo dwa. I sałatę na deser do arbuza.
+[czestuje]
+Masz! Największy kawałek! No, drugi największy. Dobrze, największy!
+Otwieraj buzię szeroko, jak ja! Aaa! To dla ciebie!
+Zostawiłem ci połowę! Sam się dziwię, że mi się udało!
+[dziekuje]
+Aaam! Dzięki! Już nie ma! Było super!
+Dla mnie?! Paszcza mówi „tak”, brzuszek też mówi „tak”!
+Hi, hi, jakie dobre! Puszczam bąbelka na twoją cześć!
+[odmawia]
+Nie, dziękuję! Moja wielka paszcza jest tylko na zieleninę.
+Bul… to chyba nie dla mnie. Ale miło, że częstujesz! Dziękuję!
+Dziękuję, nie jem tego. A arbuza nie masz? Tak tylko pytam.
+[co_traci]
+Nie chcesz?! To jak nie chcieć kałuży w upał!
+Ojej, omija cię takie chrupnięcie! Posłuchaj chociaż: CHRUP!
+No to hop, do mojej paszczy! Nic się nie zmarnuje, obiecuję!
+[do_zabawy]
+Kto ostatni w kałuży, ten suchar! Start!
+Gonimy się? Wyglądam jak kluska, a biegam jak burza!
+Berek! A teraz złap śliskiego hipcia, jeśli potrafisz!
+[goni]
+Plask, plask, plask! To nie deszcz, to ja w pościgu!
+Uwaga, rozpędzona kluska! Hamulce mam mokre!
+[ucieka]
+Nie złapiesz, bo jestem śliski! Hi, hi, hi!
+Uciekam brzuszkiem do przodu! On jest najszybszy!
+[walka]
+Zapasy! Kto kogo wepchnie do kałuży, ten wygrywa!
+Paszcza na sto procent! Aaa! Zaczynamy walkę na niby!
+Brzuszek kontra ty! Trzy, dwa, bęc!
+[wygrana]
+Wygrałem! Nagrodą jest wspólna kąpiel!
+Zwyciężył hipcio! Dziękuję brzuszkowi, bez niego by się nie udało!
+[przegrana]
+Przegrałem! Leżę w błocie. Czyli właściwie wygrałem!
+Bul, bul… poddaję się! Kto wygrał, ten chlapie pierwszy!
+[zazdrosc]
+Ja też mam brzuszek do głaskania! Większy! Dużo większy!
+Tam głaszczą na sucho, a ja tu moknę z tęsknoty. Bul.
+Podstawiam nosek pod rękę. Ups, trochę mokry. Ale szczery!
+[lubi]
+Dla ciebie zostawiłbym ostatni kawałek arbuza. Wiesz, ile to znaczy?
+Z tobą nawet sucha podłoga jest jak kałuża!
+Bul, bul! W tłumaczeniu: fajnie, że jesteś!
+[nie_lubi]
+Moja balia jest zajęta. Tak, widzę, że pusta. Dla ciebie zajęta.
+Nie ja na ciebie chlapię. To kałuża ma takie zdanie.
+Zanurzam się po uszy, żeby tego nie słuchać. Bul!
+[spi_razem]
+Kładę się obok. Jestem miękki jak poducha i tylko trochę wilgotny.
+Dobranoc! Jeśli zabulgocze, to ja. Śni mi się arbuz.

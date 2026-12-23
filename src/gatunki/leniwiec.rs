@@ -168,7 +168,7 @@ impl Postac for Zwierzak {
         }
         p.elipsa(8.0, 23.0, 20.0, 13.5, self.pysk);
         let (x, y) = (8.0, 21.0);
-        if z.smutek.max(z.zlosc) > 0.5 && z.pysk < 0.2 {
+        if z.okragle || z.smutek.max(z.zlosc) > 0.5 && z.pysk < 0.2 {
             usmiech(p, x, y, z);
         } else {
             // Szeroki, błogi uśmiech.

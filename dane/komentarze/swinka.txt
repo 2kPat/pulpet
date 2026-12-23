@@ -1,0 +1,147 @@
+[obrazki]
+f_pies_oczy: Łi! On też usłyszał ten szelest! Co to było?!
+f_pies_przebranie: Dziwny nos, dziwne okulary! Gwizdnę z tunelu, może się przedstawi.
+f_pies_mruzy: Zamknął oba oczy i nic się nie stało. Może kiedyś też spróbuję?
+f_buldog_lezak: Śpi na otwartej przestrzeni?! Bez daszka?! Co za odwaga!
+f_mops_koc: Kocyk po uszy i czujna mina. Jest tam miejsce na jedną świnkę?
+f_pies_glowa: Gwizdnęłam „łiii”, a on tak przechylił głowę. Chyba mówi po mojemu!
+f_pies_usmiech: Ząbki na wierzchu… Uśmiecha się czy szczęka? U mnie to drugie.
+f_kot_lata: Mówiłam, że niebo jest podejrzane! Teraz latają nim koty!
+f_kot_kaptur: Leżę dokładnie tak samo, tylko pod siankiem i ze strachu.
+f_kot_dumny: Nos zadarty, to dobrze. Kto patrzy w górę, nie widzi mnie na dole.
+f_kot_jezyk: Duży język, duże zęby… On tylko ziewa, prawda? Prawda?!
+f_kot_miau: Takie „miau” to nic. Moje „łiii” słychać aż w lodówce.
+f_wiewiorka: Kuzynka chrupie i ani razu nie obejrzała się za siebie! Moja bohaterka.
+f_surykatki: Stoją na widoku i się nie boją? To ja też nie. Chyba że coś zaszeleści.
+f_kaczatko: Takie małe i już wchodzi do wody! Mnie przeraża kropla z poidełka.
+f_kaczki_mama: Ścisk, puch i mama na straży. Dokładnie tak wygląda bezpieczeństwo.
+f_leniwiec: Głową w dół i wcale nie kwiczy?! Ja krzyczę już na wysokości kanapy.
+f_pingwin_spacer: Uciekaj, kolego! Goni cię coś niebieskiego! A, to twój cień. Mój też tak robi.
+f_pingwin_dmuchany: Taki wielki, a nosi nauszniki. Czyli olbrzymy też boją się hałasu!
+f_alpaka_fryzura: Sąsiadka z Andów! U nas w górach zawsze tak wiało.
+f_alpaka_nos: Krajanka z Andów! Nie zaplątało ci się w loczki trochę sianka?
+f_sowa: Jestem kamykiem. Zwykłym, nudnym kamykiem. Poszła już?
+r_wydra_maluch: U nas maluchy biegają już pierwszego dnia, a tu proszę, wożą się na mamie!
+f_szop_lisc: Te liście mają oczy! Zawsze to powtarzam, a nikt mi nie wierzy!
+f_szop_beczka: Ciemno, ciasno i nikt nie zagląda? Łi, jaki piękny domek! Masz tam siano?
+r_panda_zza_drzewa: Schowała się i chrupie zielone. To moja metoda, tylko w rozmiarze XXL!
+f_pies_nos: Ten nos wciąga powietrze! Trzymaj mnie, bo polecę razem z sianem!
+f_wombat_rycina: Leży w otwartej trawie bez żadnego daszka! Domalujcie mu szybko domek!
+f_zaba_krolewna: Korona na głowie i nic jej nie drży! Ja bym w takiej cała dzwoniła.
+f_dom_sowa: Nie wejdę tam! Ten dom marszczy brwi i wygląda na głodnego!
+f_auto_jajko: Domek na kółkach! Można uciekać i być schowanym jednocześnie!
+r_balwan_potwor: Zielone oczy i zęby z patyków! I kto mówił, że przesadzam ze strachem?
+f_glowa_gliniana: Wokół tyle szelestów, a on się uśmiecha. Zazdroszczę nerwów z gliny.
+r_koza_drzewo: Coś szeleści nad głową! Aha, to koza. Uff. Zaraz… koza na drzewie?!
+f_kosmos_plecak: Bez podłogi, bez kryjówki i bez stadka! Kwiczę za niego: łiii!
+f_kosmos_selfie: Halo, jest tam kto w środku? Łiii? Czemu nikt nie odpowiada?!
+r_kapibara_zrodlo: Moja największa kuzynka! Wszystko się wali, a ona nic. Ucz mnie, proszę!
+r_kot_kubki: Trzy huki! Już po pierwszym byłam pod kanapą.
+r_leniwiec_wyscig: Wystarczy zaszeleścić torebką za metą. Ja bym wygrała w sekundę!
+r_zolw_deskorolka: Zając sapie, żółw śmiga. Ja na deskorolce piszczałabym całą drogę.
+r_smok_tort: Ogień! Dym! A świeczka stoi i się nie boi. Chcę być jak ta świeczka!
+r_owce_plot: Ta czarna obeszła płotek! Nareszcie ktoś dba o bezpieczeństwo.
+r_slon_drzewo: Taki wielki, a chowa się przed myszką! Nareszcie ktoś mnie rozumie.
+r_hustawka_krowka: Zawsze sprawdzam dwa razy, kto idzie na drugi koniec huśtawki. Zawsze!
+r_jez_balonik: Bum! I kto mnie teraz wyciągnie spod siana? Znowu bum?!
+r_surykatki: Ta najmniejsza to ja. Najpierw patrzę, czy na pewno jest bezpiecznie.
+r_pingwiny_domino: Najmniejszy na samym szczycie! Wszystkie maluchy świata wołają: łiii!
+r_chomik_policzki: Mnie się w buzi mieści jedno źdźbło. I trzymam je mocno, żeby nie uciekło.
+r_sowa_glowa: Ona widzi dookoła! Wszędzie! Kolację jem dziś pod daszkiem.
+r_pies_ogon: Sam siebie złapał! A kto go teraz wypuści? Ja boję się podejść.
+r_zyrafa_szalik: Jechałam w górę z zamkniętym okiem. A na końcu był uśmiech! Uff.
+r_panda_sniezka: Wpadła na drzewo i chce jeszcze raz?! Muszę usiąść. Już siedzę.
+r_zolw_autobus: Stop! Jeden maluch został! Łiii, panie autobusie, łiii!
+r_aksolotl_babel: Rybka ma okrągły domek i nikt jej w nim nie złapie. Poproszę taki sam!
+r_mysz_ciezary: Dajesz, mała! Tylko nie upuść sera, bo jak huknie, zamieszkam w tunelu!
+r_dino_kicha: Taki ogromny, a odskoczył od własnego kichnięcia. Znam to aż za dobrze.
+r_balwan_plaza: Warzywo pod kapeluszem, bardzo sprytne! Gdzie kupię taki na ogórka?
+r_hipopotam_wanna: Wskoczył i nawet nie sprawdził, czy woda gryzie! Kaczuszko, trzymaj się!
+r_karton_szpieg: Karton ma ogon! Wiedziałam, że pudełka coś knują!
+r_szop_wata: Nie ma! Zniknęła! Szybko, szopie, trzymaj patyk, bo też ucieknie!
+r_lis_nurek: Lis ma głowę w śniegu i nic nie widzi? Świetnie, biegnę szybko do domku!
+r_renifer_lampki: Miga, błyska, a on stoi spokojnie?! Ja boję się nawet lampki od lodówki.
+r_krolik_magik: Miał być królik, a wyszedł słoń?! Idę sprawdzić, kto siedzi w moim domku!
+r_kot_choinka: Mówiłam, że choinki nie trzęsą się same! I kto miał rację? Łi!
+r_wydry_lapki: Wzięłam do pyszczka sianko, żeby nie pisnąć. Takie to jest ładne!
+r_pingwin_lodowka: Lodówka się otworzyła, więc zagwizdałam. A tam pingwin zamiast papryki!
+r_jajko_nogi: Ledwo się urodził i już biegnie! Zupełnie jak ja, tylko bez skorupki.
+r_zaba_mucha: Usiadła jej na nosie i patrzy w oczy! Ja bym zemdlała, ale grzecznie.
+r_owca_suszarka: Suszarka buczy, owca rośnie, a ja mam sianko w obu uszkach.
+r_koala_budzik: Pac i cisza! Też bym tak chciała, ale budzik mógłby mi oddać.
+g_bizon_galop: Słyszysz ten tupot?! To bizon czy moje serduszko? Oba naraz!
+g_husky_wyje: Wreszcie ktoś kwiczy głośniej ode mnie! On też nie chce jechać do weterynarza?
+g_jez_drepcze: Coś idzie po liściach! Małe! Z kolcami! A, to pan jeż. Dzień dobry.
+g_kakadu_lot: Wielkie skrzydła nade mną! Wiem, że to papuga, ale kuperek już mam w tunelu.
+r_koliber_kwiat: Ptak tak malutki, że nawet się nie schowałam. No, tylko do połowy.
+g_kot_biegnie: Najpierw idzie, potem przyspiesza… Te zdjęcia są stare? Na pewno?
+g_kot_myje_malucha: Kociaki w misce?! W misce powinien być ogórek! Łi!
+g_kot_slupka: Staję tak na tylnych łapkach, gdy ktoś niesie paprykę. On chyba też ją widzi!
+r_kot_supel: Kłębek z łapami! Sam się zawiązał czy ktoś go dogonił?! Łi!
+g_kot_ziewa: Łi! Ziewnęłam ze strachu! Teraz oboje mamy otwarte pyszczki. I co dalej?
+g_panda_bambus: Chrupie i chrupie, i nikt jej nie pogania! To samo poproszę, tylko z sianem.
+r_pandy_zapasy: Kłócą się?! A, bawią się. Uff. Już miałam gwizdać po pomoc.
+g_papuga_mikrofon: Ojej, jaki wielki dziób! A ręka z mikrofonem nie ucieka. Bardzo odważna!
+r_pies_lody: Nos w misce i zero czujności! Ja przy ogórku mam zawsze jedno oko na drzwiach.
+r_pingwin_mysli: Patrzy, czy nic nie leci z góry. Nic! Sprawdzałam już cztery razy.
+g_pingwiny_czulosci: Dobrze mieć kogoś do skubania. Stadko zaczyna się już od dwóch.
+g_slon_czlapie: Krok, a ja podskakuję. Krok, a ja podskakuję. Można na paluszkach?
+g_wielblad_klus: Biegnie z nosem w chmurach! A kto patrzy na dół, gdzie siedzą świnki?!
+r_wiewiorka_chowanego: Ćśś, nie zdradzaj jej! W rodzinie gryzoni chowanie to poważna sprawa.
+r_wydra_pralka: Chlapie się i nikt jej nie zmuszał?! Muszę to przemyśleć na suchym sianku.
+r_wydra_turla: Turla się i nawet nie zerka w niebo! Dobrze, ja popilnuję. Łi!
+f_pies_dziura: A mówili, że ściany mają tylko uszy! Ta ma oczy i nos! Łiii!
+r_lew_ryk: Moja siostra zdmuchnęła lwu fryzurę! Zawsze mówiłam, że „łiii” ma moc!
+r_tygrys_ogorek: Bać się ogórka?! Nareszcie znalazłam coś, czego się nie boję!
+r_zebra_kasa: Czerwone światło i pik! Podskoczyłam dwa razy, a to tylko zakupy.
+r_nosorozec_wieza: Usiadł motylek i wszystko runęło! I jak tu się nie bać motylków?
+r_bobr_wykalaczka: Chrup, chrup i nie ma drzewa?! Proszę odsunąć od niego moje siano!
+r_kucyk_rog: Zjadł mu róg prosto z czoła! Paprykę będę nosić w tunelu, nie na głowie.
+r_foka_curling: Jedzie bez hamulców i nawet nie piśnie! Mnie słychać byłoby do samej tarczy.
+r_alpaka_aparat: Siedziałam tuż przy ekranie i teraz czuję się polizana. Łi!
+
+[film]
+Oglądam spod sianka. Widzę pół ekranu, za to to bezpieczniejsze.
+Kto zaszeleścił? Ty czy ktoś w filmie?
+Szepnij mi, zanim zrobi się głośno. Zdążę wejść do tunelu.
+Masz coś chrupiącego? Przy papryce mniej się denerwuję.
+Gdy zamilknę, to znaczy, że oglądam. Albo że zamarłam.
+[film_zwierzeta]
+Powiedz od razu, czy któreś z nich poluje na świnki. Wtedy usiądę dalej.
+Kibicuję każdemu, kto siedzi cichutko w trawie.
+[film_jedzenie]
+Łiii! Czy ten ekran da się nadgryźć?
+Pokażą paprykę? Na paprykę mogę czekać cały wieczór.
+[film_gry]
+Zapasowe życia? Przydałoby mi się jedno, na dzień odkurzania.
+W grze można się schować i poczekać? Byłabym mistrzynią!
+[film_sport]
+Podskakuję jak popcorn za obie drużyny, żeby nikomu nie było przykro.
+[film_auta]
+Silnik mruczy nisko, czyli jest zadowolony. U świnek działa to tak samo.
+[film_bajka]
+Bajki lubię najbardziej, bo wolno przy nich siedzieć pod kocem.
+[film_straszny]
+Wyłącz! Nie, zostaw! Nie, wyłącz! Dobrze, popatrzę przez źdźbło.
+[film_smieszny]
+Podskoczyłam ze śmiechu, a potem ze strachu, że podskoczyłam.
+[film_nauka]
+Dowiem się czegoś mądrego i będę się bała dużo dokładniej.
+[film_podroze]
+A w Andy też pojadą? Pomachałabym rodzinie. Z kocyka, oczywiście.
+
+[piosenka]
+„{tytul}” brzmi jak szelest torebki, czyli najpiękniej na świecie.
+Posłuchałam czujnie. Nic groźnego w niej nie siedzi, można nucić.
+Kwiczę drugi głos! Trochę drży, ale to ozdobnik.
+[piosenka_szybka]
+Hop, popcorn! Nóżki podskakują same, ja tylko pilnuję, dokąd!
+Serduszko bije mi do rytmu. Ono zawsze tak szybko, więc pasuje!
+Łiii, jakie tempo! To ucieczka czy taniec? Dobrze, niech będzie taniec!
+[piosenka_wolna]
+Słyszysz ten niski pomruk? To nie bas, to ja.
+Cichutka jak tuptanie po sianku. Nikt się nie skrada, można odetchnąć.
+Przy takiej mogłabym zamknąć oba oczy. No, półtora.
+[piosenka_swieta]
+Dzwoneczki! Najpierw uciekłam, a teraz czekam na ogórka pod choinką.
+Czy Mikołaj puka, zanim wejdzie? Wolałabym, żeby pukał.

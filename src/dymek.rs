@@ -2,7 +2,7 @@
 use crate::plotno::*;
 use fontdue::{
     Font, FontSettings,
-    layout::{CoordinateSystem, Layout, LayoutSettings, TextStyle},
+    layout::{CoordinateSystem, HorizontalAlign, Layout, LayoutSettings, TextStyle},
 };
 use std::sync::LazyLock;
 use tiny_skia::{Pixmap, PremultipliedColorU8, Transform};
@@ -16,16 +16,30 @@ const OGONEK: f32 = 13.0;
 /// Ten sam kolor co nutki nad głową.
 const FIOLET: u32 = 0x6B3FA0;
 
+/// Czy ten znak umiemy napisać. Pismo od prawej do lewej wymaga składania, którego tu nie ma.
+pub fn zna(c: char) -> bool {
+    !('\u{590}'..='\u{8FF}').contains(&c) && CZCIONKA.lookup_glyph_index(c) != 0
+}
+/// Najszerszy wiersz w punktach.
+const SZEROKO: f32 = 285.0;
+
+/// Słowa piosenki: dymek ma stałą szerokość, żeby nie szarpał przy każdej linijce.
+pub fn rysuj_slowa(tekst: &str, dpi: f32, ogonek_x: f32, spiew: Option<usize>) -> Pixmap {
+    maluj(tekst, dpi, ogonek_x, spiew, true)
+}
 /// `ogonek_x` = położenie czubka w ułamku szerokości. `spiew` = przyśpiewka: tyle pierwszych słów już wybrzmiało.
 pub fn rysuj(tekst: &str, dpi: f32, ogonek_x: f32, spiew: Option<usize>) -> Pixmap {
+    maluj(tekst, dpi, ogonek_x, spiew, false)
+}
+fn maluj(tekst: &str, dpi: f32, ogonek_x: f32, spiew: Option<usize>, staly: bool) -> Pixmap {
     let (rozmiar, margines) = (15.5 * dpi, 15.0 * dpi);
     let nuta = if spiew.is_some() { 20.0 * dpi } else { 0.0 };
     // Koniec wybrzmiałej części w bajtach.
     let koniec = spiew.map_or(0, |n| tekst.split_whitespace().take(n).last().map_or(0, |s| s.as_ptr() as usize - tekst.as_ptr() as usize + s.len()));
     let mut uklad = Layout::new(CoordinateSystem::PositiveYDown);
-    uklad.reset(&LayoutSettings { max_width: Some(285.0 * dpi), line_height: 1.12, ..Default::default() });
+    uklad.reset(&LayoutSettings { max_width: Some(SZEROKO * dpi), horizontal_align: if staly { HorizontalAlign::Center } else { HorizontalAlign::Left }, line_height: 1.12, ..Default::default() });
     uklad.append(&[&*CZCIONKA], &TextStyle::new(tekst, rozmiar, 0));
-    let szer = uklad.glyphs().iter().map(|g| g.x + g.width as f32).fold(0.0, f32::max).ceil();
+    let szer = uklad.glyphs().iter().map(|g| g.x + g.width as f32).fold(if staly { SZEROKO * dpi + 2.0 } else { 0.0 }, f32::max).ceil();
     let (w, h) = (szer + nuta + margines * 2.0 + 8.0, uklad.height() + margines * 1.5 + OGONEK * dpi + 8.0);
     let mut pm = Pixmap::new(w as u32, h as u32).unwrap();
     let (x0, y0, x1, y1) = (4.0, 3.0, w - 4.0, h - OGONEK * dpi - 5.0);

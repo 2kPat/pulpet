@@ -1,0 +1,155 @@
+[rozmowy]
+pies: Szukasz kości? Mam róg, mogę przekopać cały ogród! | Hau! Zaczynamy! Gdzie? Wszędzie! Najpierw wszędzie, potem tam!
+pies: Pchnąłem ci oponę. Przyniesiesz? | Hau! Niosę! Toczę! Leżę pod nią! Jeszcze raz!
+kot: Przepraszam, czy ta pufa jest wolna? | Miau. Pufa to ja. I nie, nie jest.
+kot: Wpadłem na półkę i spadły wszystkie kubki. | Naraz? Amatorstwo. Trzeba po jednym, patrząc w oczy.
+krolik: Przepraszam! Wpadłem do twojej norki. Cały. | Cały?! To już nie norka, to tunel dla ciężarówek! Kic, ładny!
+krolik: Ścigamy się! Ja biegnę prosto! | A ja zygzakiem! Hop! Skręciłem! Ty dalej prosto? Halo?
+panda: Uwaga, jadę! Zejdziesz z drogi? | Nie. Ale możesz mnie potoczyć. I tak miałam iść w tamtą stronę.
+panda: Połamałem ci bambus. Niechcący! | Cudownie, od razu w kawałkach. Połam jeszcze tamten.
+zolw: Z drogi, bo nie hamuję! Czemu nie uciekasz? | Uciekam. Od rana. Doceń, proszę, tempo.
+zolw: Ja mam pancerz i róg, a ty tylko pancerz. | Ty swojego używasz do wypadków. Ja do myślenia.
+pingwin: Czarno-biały słupek? Kto go tu postawił? | Frak, szanowny panie, frak! Słupek by się nie ukłonił.
+pingwin: Na lodzie nie działają mi hamulce! | Na brzuch, drogi panie! Powagę pozbieramy przy mecie!
+chomik: Coś zapiszczało. Nadepnąłem czy ktoś mówi? | Mówię! I żądam osobnego pasa dla ciężarówek!
+chomik: Zakręciłem ci rogiem kołowrotek. Dobrze? | Za dobrze! Od godziny nie mogę wysiąść! To już rekord!
+lis: Niuch, niuch… Ktoś tu zjadł jagody i się nie przyznaje. | Lepszy nos niż oczy? Fatalnie. Cały plan był na oczy.
+lis: Wisi mi na rogu jakaś skarpetka. | Nie ruszaj, masz tam mój punkt odbioru. Dojdą następne.
+jez: Wąchałem trawkę i trawka na mnie fuknęła! | Fuk. Trawka to ja. Trawka prosi o krok w tył.
+jez: Kto usypał tę górkę liści na moim torze? | Fuk. To nie górka i nie tor. To mój dom. Był.
+wiewiorka: Coś skacze mi po rogu. Mucha? | Wiewiórka! Masz dziadka do orzechów na nosie! Stuknij!
+wiewiorka: Tupnąłem i spadły ci z drzewa wszystkie orzechy. | Moje?! To one tam były?! Tupnij jeszcze pod tamtym!
+sowa: Pani profesor, dziś wszedłem na lekcję drzwiami! | Widzę. Huu! Następnym razem proszę je najpierw otworzyć.
+sowa: Pani widzi w nocy, ja nie widzę w dzień. Pomoże pani? | Lewo. Prawo. Stój. Huu, powiedziałam: stój! …To była moja katedra.
+papuga: Podobno ptaki lubią siadać nosorożcom na grzbiecie. | Scena na kółkach! Scena na kółkach! W trasę, panie kierowco!
+papuga: Mówię „przepraszam” ze sto razy dziennie. | Przepraszam! Przepraszam! Powiem za ciebie! Możesz tłuc dalej!
+zaba: Słyszę „kum”. Czy ja na kimś stoję? | Jeszcze nie. Ale tron na wszelki wypadek przenosimy na parapet.
+zaba: W śladzie mojej stopy zebrała się woda. | Kum! Przyłączam go do królestwa. Proszę wydeptać jeszcze jezioro!
+kaczka: Pędzę prosto na kałużę! Jest tam ktoś? | Kwa! Góra lodowa na kursie! Wszyscy na prawą burtę!
+kaczka: Siadaj mi na grzbiecie! Dokąd płyniemy? | Kwa! Pancernik! Każdy kapitan marzy o pancerniku!
+swinka: Nie bój się, ja hamuję. Zwykle. | Łiii! „Zwykle”?! Stoję w tunelu i bardzo cię stąd lubię!
+swinka: Gdzie jesteś? Nic nie widzę. | Łi… za twoją nogą. Nikt nie zaczepia kogoś za taką nogą.
+koala: Potrząsnąć drzewem, żeby spadły ci listki? | Dziękuję… ostatnio spadłem ja.
+koala: Biegam po pulpicie od rana! A ty co robisz? | Patrzę na ciebie. Strasznie mnie to zmęczyło.
+szop: Zniknęła moja opona. Była czarna i okrągła. | Mam taką na sprzedaż. Dla stałych klientów zniżka.
+szop: Stuknąłem w twój pień i wysypały się błyskotki! | Jakie błyskotki? To żwir. Bardzo błyszczący, prywatny żwir.
+wydra: Nie umiem wchodzić do wody. Umiem tylko wpadać. | Wpadanie to podstawa! Rozbieg, plusk i jesteś w drużynie!
+wydra: Kopnąłem twój kamyk. Poleciał za horyzont. | Rekord świata! Ekipo, mamy armatę! Tylko skąd wziąć kamyk?
+aksolotl: Przykleiłem się nosem do szyby. Kto tam mieszka? | Ja! A dlaczego na twoim nosie rośnie drugi nos?
+aksolotl: Tupnąłem i woda ci zafalowała. | To ty robisz morze?! Dziękuję! A góry też umiesz?
+krowka: Zjadłem siano razem ze sznurkiem. Co teraz? | Muuu, nic takiego. A dzwonka na nim nie było? Szukam swojego.
+krowka: Twoje rogi są takie szerokie! Do czego służą? | Do suszenia prania! Zaczep sznurek o swój, tylko nie biegaj!
+kapibara: Przepraszam! Nie wyhamowałem i wpadłem ci do źródła! | Dobrze trafiłeś. Każdy tu kiedyś wpada. Posiedź.
+kapibara: Przy tobie nawet nie chce mi się szarżować. | Możesz zaszarżować powoli. Tutaj. Po siano.
+slon: Dwa szare kolosy! Czy pulpit nas uniesie? | Uniesie. Tylko nie tupmy naraz. Raz tupnęliśmy. Pamiętam.
+slon: Nie pamiętam, gdzie zostawiłem oponę. | Za lampą. Pamiętam też lampę. Była wtedy cała.
+hipopotam: Ja mam róg, ty wielką paszczę. Kto jest straszniejszy? | Hi, hi, nikt! Jesteśmy dwie kluski, tylko ty z antenką!
+hipopotam: Błoto na mnie zaschło. Wyglądam jak pomnik. | Nie ruszaj się, zaraz przylecą gołębie! Albo… CHLUST!
+tygrys: Zapolujmy razem na pluszaka! Ja biegnę, ty się skradasz. | Grrr! Tupiesz tak, że nie słyszę własnego skradania!
+tygrys: Skradałeś się za mną? Nic nie zauważyłem. | Skradałem się przed tobą! Godzinę! Nawet machałem!
+lew: Dzień dobry! Kto siedzi na tym małym krześle? | To tron! A na nim król! Podejdź bliżej! Nie aż tak blisko!
+lew: Mogę być twoim rycerzem? Zbroję mam własną. | Pasuję cię na rycerza! A kopię… o, już masz! Na nosie!
+lampart: Mówią, że siedzisz na drzewie. Nie widzę cię! | Psst. Drzewa też nie widzisz, więc nie czuję się wyróżniony.
+lampart: Znalazłem cię nosem! Pachniesz liśćmi i pewnością siebie. | Psst. Jedno z dwojga muszę zmienić. Zmienię liście.
+zebra: Pasy! Tu się chyba zwalnia? | Nareszcie ktoś zna przepisy! Zwalniaj, kochany. Jeszcze. JESZCZE!
+zebra: Patrzę na ciebie i mi miga. To oczy? | Szyk, kochany. Dla krótkowidzów mam pasy w większym rozmiarze.
+zyrafa: Cześć, latarnio! Kiedy się zapalasz? | Och, to ja, żyrafa. Zapalam się rzadko, głównie od komplementów.
+zyrafa: Widzisz z góry, czy ktoś stoi na torze? | Nikt. Tylko ściana. Mówiłam już o ścianie?
+malpka: Ktoś siedzi mi na grzbiecie i krzyczy „wio”! | U-u-a-a! Taksówka! Do bananów proszę, i szybko!
+malpka: Poślizgnąłem się na skórce. To twoja? | Nie! A mogę zobaczyć jeszcze raz? To było wspaniałe!
+krokodyl: Niuch! Pachniesz rzeką i gumową kaczuszką. | Kłap! Skąd wiesz o kaczuszce?! Miałem być straszny!
+krokodyl: Obaj mamy twardą skórę. I co nam z tego? | To, że możemy się przytulić i żaden nie powie „auć”.
+pandka: Ktoś tu fuka. To ja czy ty? | Ja! Groźnie! Ty tylko sapiesz, a ja fukam zawodowo!
+pandka: Najechałem na szyszkę. Zrobiła się płaska. | Moja szyszka! …O, teraz mieści się pod kitą. Zrób mi trzy!
+leniwiec: Szarżowałem na ciebie godzinę temu. Widać było? | O, to byłeś ty? Właśnie miałem krzyknąć „uwaga”.
+leniwiec: Pędzę i pędzę, a nigdzie nie docieram. | Ja nie pędzę i też nie docieram. Wychodzi na to samo.
+alpaka: Wjechałem w coś mięciutkiego. Poduszka? | Mmm, to ja. Proszę wyjmować róg powoli, z włosem.
+alpaka: Poprawiłem ci lustro rogiem. Trochę pękło. | Widzę się teraz siedem razy. Wybaczam siedmiokrotnie.
+kangur: Zapasy? Ty masz rękawice, ja mam róg! | Zawodnik staje w rogu… Chwila, ty jesteś rogiem! Sędzia!
+kangur: Główkowałem i piłka zrobiła „pssss”. | Nadziała się! Oto pierwszy prawdziwy rzut rożny!
+lemur: Umiem kręcić każdym uchem w inną stronę! | Lewe łapie bas, prawe refren! Zostajesz dźwiękowcem!
+lemur: Widzę mgłę w paski. To ty czy przejście dla pieszych? | To gwiazda! Zebra ma występ dopiero po przerwie!
+surykatka: Masz świetny wzrok. Staniesz mi na grzbiecie? | Czołg ze strażniczką na wieży! Kalahari tego nie widziała!
+surykatka: Przejechałem po twojej norce. Klapnęła? | Wejście siódme zamknięte. Jest za to nowe, w kształcie nosorożca!
+renifer: Masz całe drzewo na głowie, a ja jeden kołek. | Dzyń! Twój nie zahacza o chmury. Zazdroszczę przy lądowaniu!
+renifer: Rozpędziłem sanki i nie wiem, gdzie jest hamulec! | Dzyń! Tu kapitan, lądujemy w zaspie za trzy, dwa… puf!
+foka: Też umiem na brzuchu! Tylko się nie zatrzymuję! | Klask, klask! Gracja! Szyk! Uwaga na parawan! Klask…
+foka: Piłka utkwiła mi na rogu. | Ouu! Trzymasz bez drżenia! Ja ćwiczyłam to całe lato!
+misio: Szukam kogoś do przytulania. Wszystko mi się tłucze. | Dobrze trafiłeś. Mnie się nie da stłuc, najwyżej ugnieść.
+misio: Rozbiłem arbuza rogiem. Niechcący! | Najpiękniejsze „niechcący”, jakie w życiu słyszałem.
+fenek: Przepraszam, czy ja za głośno tupię? | Słyszałem, jak wstawałeś. Słyszałem, jak planowałeś wstać.
+fenek: Dziś chodzę na palcach, specjalnie dla ciebie. | Doceniam. Szklaneczka zatrzymała się na krawędzi stołu.
+smok: Ty masz skarbiec, a ja mam oponę. | Czarna, okrągła… A po deszczu się błyszczy? To wpisuję!
+smok: Nadepnąłem na coś błyszczącego. Chrupnęło. | Hik! Był kapsel, jest medal. Zapisuję zmianę w księgach.
+dino: Byłeś tu przed wszystkimi! Jak było? | Cicho. Wielkie paprocie. I nikt nie przepraszał szafy.
+dino: Tupnęliśmy razem i odjechał dywan. | To nie dywan, to kontynent! Ostatnio też się tak zaczęło.
+jednorozec: Masz róg i ja mam róg. Jesteśmy rodziną? | Naturalnie. Ja jestem wersją na bal, a ty na budowę.
+jednorozec: Widzę cię! Jesteś jedyny, kogo widzę z daleka! | Od tego jest brokat, kochany. Świecę dla ciebie mocniej.
+kucyk: Ścigamy się? Ja wolno ruszam, ale potem! | Prrr! Potem to ja już śpię w stajni z medalem!
+kucyk: Wygrałem? Nie widziałem mety. | Ja wygrałem z tobą, a ty z metą. Leży tam, koło kosza.
+owieczka: Dzyń? Ktoś dzwoni do drzwi! | Mee, to tylko mój dzwoneczek. Proszę nie otwierać z rozbiegu.
+owieczka: Zaczepiłem rogiem o twój loczek. | Mee… proszę iść dalej. Potem po nitce do siebie trafimy.
+bobr: Pomogę ci przy tamie! Umiem pchać! | Pchać każdy umie. A umie pan przestać? No właśnie.
+bobr: Zbudowałeś tu ścianę. Właśnie ją poznałem. | Była nośna. Ekipa, kask dla pana i od nowa!
+kurczak: Coś puchatego siedzi mi na nosie. Kto to? | Pi! Zdobyłem górę! Najwyższą! A góra do mnie mówi!
+kurczak: Boję się, że cię nie zauważę. | Pi! To pójdę przodem i będę twoim klaksonem! Pi! Pi! Z drogi!
+mysz: Kto mówi „pip, pip”? Czy ja cofam? | Pip! Ja! Ale dobrze, cofaj, cofaj! Stoisz na moim serze!
+mysz: Nie widzę cię, ale czuję ser. | Pip! Twój nos złamał moje hasło w trzy sekundy.
+nosorozec: Łup! Przepraszam pana, panie szafo! | To ja, kuzyn! Szafę przepraszałem przed chwilą. Za ciebie!
+nosorozec: Kto komu powinien ustąpić z drogi? | Ty mnie? Czy ja tobie? Łup. Dobrze, ustalone.
+
+[glodny]
+Bak pusty! Zaraz przez pomyłkę zacznę żuć zasłonę.
+Szukam jedzenia nosem, bo oczami znalazłem tylko kapeć.
+Burczy, ale to nie silnik. Tym razem naprawdę brzuch.
+[czestuje]
+Proszę, dla ciebie! Trochę zgniecione, bo niosłem z uczuciem.
+Dostawa! Ciężarówka przywiozła ci pół miski!
+Jedz śmiało. Ja popilnuję, żeby nikt w nas nie wjechał. Zwykle to ja.
+[dziekuje]
+Dla mnie? Niuch… tak, dla mnie! Dziękuję z całej tony serca!
+Chrup! Jakie dobre! Odwdzięczę się i niczego przy tym nie stłukę!
+Pyszne! Wzruszyłem się pod całą tą grubą skórą.
+[odmawia]
+Nie, dziękuję. Nosorożce tankują tylko zielone.
+Niuch… to nie sianko. Dziękuję i przepraszam, że tak prosto z mostu.
+Obwąchałem z każdej strony i dziękuję, nie skorzystam.
+[co_traci]
+Szkoda! Nawet ja widzę, że to pyszne.
+Omija cię coś wielkiego. Znam się na tym, bo sam rzadko coś omijam.
+No to wjeżdża do mnie! Brum, chrup, nie ma!
+[do_zabawy]
+Gonimy się! Ty uciekasz, a ja przepraszam meble!
+Mam rozbieg i wreszcie mam cel! Uciekaj!
+Wyścig do krawędzi ekranu! Kto nie wyhamuje, ten ja.
+[goni]
+Tup, tup, tup! Już cię prawie widzę!
+Gonię cię! To ty, prawda? Proszę, powiedz, że to ty!
+[ucieka]
+Uciekam! Nie wiem dokąd, ale bardzo szybko!
+Ha! Z drogi, ikonki! Ucieka nosorożec!
+[walka]
+Zapasy na niby! Róg odwracam w drugą stronę, dla porządku.
+Kto kogo przepchnie? Uprzedzam: jestem spychaczem z zawodu.
+Do boju! Tylko stań tam, gdzie cię widzę. Bliżej. O, tu!
+[wygrana]
+Wygrałem! Chyba że siłowałem się z fotelem.
+Zwycięstwo! I ani jednej stłuczonej filiżanki! Podwójny sukces!
+[przegrana]
+Łup. Leżę. Podłoga wygrała, a ty razem z nią.
+Poddaję się! Nie zauważyłem, kiedy przegrałem. Dosłownie.
+[zazdrosc]
+Halo, ja też mam miękkie miejsce! Za uchem! Trzeba tylko poszukać.
+Słyszę głaskanie, a nic nie czuję. Czyli to nie mnie.
+Podjadę bliżej. Ojej, stoję pośrodku. Zupełny przypadek.
+[lubi]
+Rozpoznaję cię z daleka. U mnie to najwyższa forma przyjaźni.
+Dla ciebie nauczyłbym się hamować.
+Pod tym pancerzem jest mięciutko i trochę tam mieszkasz.
+[nie_lubi]
+Nie ignoruję cię. Ja cię po prostu nie widzę. Tym razem celowo.
+Zaraz będę tędy przejeżdżał. Mówię tak ogólnie, w przestrzeń.
+Moja opona ma więcej taktu, a jest tylko gumą.
+[spi_razem]
+Parkuję obok. Równolegle. Łup. Prawie równolegle.
+Chrapię jak ciężarówka, ale grzeję jak piec. Dobranoc!

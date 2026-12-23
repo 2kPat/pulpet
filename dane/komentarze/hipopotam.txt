@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: Zajrzał mi do paszczy, gdy ziewałem. Teraz już wie, jak tam głęboko.
+f_pies_przebranie: Taki duży nos i nie puszcza bąbelków? To po co go nosić?
+f_pies_mruzy: Zamknął oczka i nabrał powietrza. Uwaga, zaraz będzie plum!
+f_buldog_lezak: Policzki na zewnątrz, brzuszek luzem. Rozlewa się jak ja w balii, tylko na sucho!
+f_mops_koc: Otulony po same uszy, jak ja błotkiem. Moje cieplejsze, bo z kałuży.
+f_pies_glowa: Wylewa wodę z ucha, znam to! Ja swoje przed skokiem zamykam.
+f_pies_usmiech: Cztery ząbki i już cały uśmiech? Mój uśmiech wymaga odsunięcia krzeseł.
+f_kot_lata: Skok na bombę prosto z nieba! Tylko gdzie on ma wodę?
+f_kot_kaptur: Kotek zanurzył się w bluzie po same oczy. Pełny profesjonalizm!
+f_kot_dumny: Nos w górę i głęboki wdech! Ktoś tu się właśnie wynurzył.
+f_kot_jezyk: Ładne ziewanko, takie na próbę. Moje ma sto pięćdziesiąt stopni!
+f_kot_miau: Skarży się, że siedzi na suchym dywanie. Popieram całym brzuszkiem!
+f_wiewiorka: Orzeszek zgubiłby mi się w paszczy. Szukalibyśmy go do jutra.
+f_surykatki: My też tak leżymy, jedno na drugim. Tylko w rzece, więc bardziej chlupie.
+f_kaczatko: On płynie górą, a ja idę po dnie. Pomachaj, mały, jak będę pod tobą!
+f_kaczki_mama: Woda dwa kroki dalej, a oni siedzą na trawie?! Ktoś musi skoczyć pierwszy!
+f_leniwiec: Utknął w połowie skoku do wody! Śmiało, leniwcu, został już tylko chlup.
+f_pingwin_spacer: Idzie w stronę morza i nawet nie biegnie! Ja już trzy razy zrobiłbym chlup.
+f_pingwin_dmuchany: Okrąglutki brzuszek, jak mój! Zapraszam do balii, nauszniki można zostawić.
+f_alpaka_fryzura: Jak ona to suszy po kąpieli? Ja mam trzy włoski i nigdy nie zdążam przed następną.
+f_alpaka_nos: Taki nosek aż prosi, żeby puścić bąbelka. No dalej, alpako, bul!
+f_sowa: Groźnie patrzeć umiem i ja, tylko z wody. Wchodź, sówko, poćwiczymy razem!
+r_wydra_maluch: Mama w roli tratwy! Moja woziła mnie po rzece na plecach.
+f_szop_lisc: Siedzi w samym środku sałatki i nie je. Co za marnotrawstwo!
+f_szop_beczka: Beczka bez wody? Kolego, używasz jej na odwrót.
+r_panda_zza_drzewa: Zielone smakuje najlepiej po zmroku! Wtedy wychodzę z rzeki na trawkę.
+f_pies_nos: Dziurki szeroko otwarte! Przed nurkowaniem trzeba je zamknąć, pokazać ci?
+f_wombat_rycina: Trawka ładna, ale gdzie woda? Malarzu, proszę domalować choć jedną kałużę!
+f_zaba_krolewna: Królowo kałuży! Czy mogę zająć lewą połowę błotka, Wasza Mokrość?
+f_dom_sowa: Oczy ma na samej górze, jak ja. Reszta domu pewnie moczy się w rzece.
+f_auto_jajko: Okrąglutkie, bez kantów, z buzią otwieraną na przodzie. Mój typ pojazdu!
+r_balwan_potwor: Nie boję się, to przecież zamrożona kałuża. Poczekam do wiosny i wskoczę.
+f_glowa_gliniana: Cały z błota i taki szczęśliwy. A nie mówiłem, że działa?
+r_koza_drzewo: Świetna trampolina, kózko! Podstawić ci pod spód balię?
+f_kosmos_plecak: Unosi się i nic nie waży, jak ja w wodzie! Tylko bąbelków nie widać.
+f_kosmos_selfie: W takim hełmie nie musiałbym się wynurzać co pięć minut!
+f_pies_dziura: Wynurzył się ze ściany! Teraz głośne „pfff” i nowy oddech.
+g_bizon_galop: Okrągły jak ja, za to w swetrze! W rzece ten sweter ważyłby drugie tyle.
+g_husky_wyje: Paszcza szeroko, głos na pół rzeki. Nadaje się na hipopotama!
+g_jez_drepcze: Tyle kałuż, a on idzie i żadnej nie próbuje. Jeżyku, zawróć!
+g_kakadu_lot: Też tak macham, gdy skaczę do rzeki. Lecę krócej, za to ląduję głośniej.
+r_koliber_kwiat: On pije, wisząc w powietrzu. Ja piłem mleko mamy pod wodą. Remis?
+g_kot_biegnie: Biegnie i nic mu się nie trzęsie! Moje policzki dobiegają chwilę po mnie.
+g_kot_myje_malucha: Kąpiel językiem i na sucho? Miskę już macie, dolejcie wody!
+g_kot_slupka: Na dwóch łapkach? Mnie przeważyłby brzuszek i byłoby plask.
+r_kot_supel: Chciałem się tak zwinąć. Brzuszek powiedział, że nie.
+g_kot_ziewa: Śpiewa czy ziewa? Ja robię jedno i drugie naraz, aż trzciny się kładą.
+g_panda_bambus: Brzuszek na wierzchu, chrupanko pod ręką. Brakuje tylko wody po pas.
+r_pandy_zapasy: Dwie kluski w trawie! W błocie turla się trzy razy lepiej, zapraszam.
+g_papuga_mikrofon: Tyle mówi na sucho i nie chrypnie? Podam jej wodę. Całą balię!
+r_pies_lody: Zanurkował w lodach po same oczy! Ten pies rozumie życie.
+r_pingwin_mysli: Zastanawia się, z której strony skoczyć. Obojętne, byle z pluskiem!
+g_pingwiny_czulosci: Szyję skubią mi w rzece rybki. Też z miłości, tylko że łaskocze!
+g_slon_czlapie: Poznaję ten krok, idzie do rzeki! Wejdzie, a woda sama do mnie przyjdzie.
+g_wielblad_klus: Nie pije od wielu dni i jeszcze biegnie! Mnie zaschło od samego patrzenia.
+r_wiewiorka_chowanego: Drzewo ją trzyma? Ja oparłbym się brzuszkiem i byłoby po drzewie.
+r_wydra_pralka: Kręci się jak pralka! Zrób miejsce, wydro, wrzucam jeszcze hipopotama.
+r_wydra_turla: Tarza się w trawie, a błoto ma dwa kroki dalej. Nikt jej nie powiedział?
+r_kapibara_zrodlo: Ciepła woda, a przekąski same lecą na głowę! Kapibaro, posuń się troszkę.
+r_kot_kubki: Puste kubki, więc tylko brzdęk. Z pełnymi byłby chociaż chlup!
+r_leniwiec_wyscig: Postawcie za metą kałużę. Do kałuży każdy dobiegnie.
+r_zolw_deskorolka: Nikt nie wierzył, że jest szybki? Mnie też nie wierzą, a robię trzydzieści na godzinę!
+r_smok_tort: Trzeba było dmuchać pod wodą. Wtedy lecą same bąbelki.
+r_owce_plot: Tyle skakania i ani jednej kałuży za płotkiem? To ja zostaję w balii.
+r_slon_drzewo: W chowanego zawsze wygrywam, dopóki nie puszczę bąbelka.
+r_hustawka_krowka: Nikt nie chce się ze mną huśtać. Teraz widzę dlaczego.
+r_jez_balonik: Ja przygniótłbym balonik brzuszkiem. Też byłoby bum, tylko głośniejsze!
+r_surykatki: Też tak się wynurzam: hop, uszka, plum! Tylko że przy mnie robi się fala.
+r_pingwiny_domino: Leżą na brzuszkach i się ślizgają! U nas w błotku robi się to samo.
+r_chomik_policzki: Miał w buzi arbuza i go wypuścił?! Usiądę, bo nie wierzę.
+r_sowa_glowa: Ja umiem tak szybko kręcić tylko ogonkiem. Lepiej nie stać wtedy z tyłu.
+r_pies_ogon: Kręcił się jak woda, gdy z wanny wyjmie się korek! Teraz pora na chlup.
+r_zyrafa_szalik: Na mnie szalik się nie trzyma. Od razu po brodzie zaczyna się brzuch.
+r_panda_sniezka: Im dłużej się turla, tym jest okrąglejsza. Marzenie!
+r_zolw_autobus: Wożę na plecach czaple, bilet kosztuje jednego bąbelka. Kaczuszki za darmo!
+r_aksolotl_babel: Co za bąbel! Moje bywają większe, tylko nie zawsze puszczam je nosem.
+r_mysz_ciezary: Też ćwiczę! Rano podnoszę brzuszek z dna, wieczorem go odkładam.
+r_dino_kicha: Kichnąłem tak raz w pełnej wannie. Sufit schnął do piątku.
+r_balwan_plaza: Opala się bez kremu?! Mnie różowy krem leci prosto ze skóry.
+r_hipopotam_wanna: To kuzyn! Dobrze, to ja. I kaczuszka też jest moja!
+r_karton_szpieg: Próbowałem kryjówki w kartonie. Byłem mokry, więc karton się rozpłynął.
+r_szop_wata: Szopie, nie smuć się! Teraz cały staw jest słodki. Wskakujemy?
+r_lis_nurek: Głowa pod spodem, zadek na wierzchu. Tak samo szukam mydła w balii!
+r_renifer_lampki: Mnie proszę nie podłączać do prądu. Ciągle jestem mokry!
+r_krolik_magik: Skoro wszedł słoń, to i ja się zmieszczę. Jest tam woda?
+r_kot_choinka: Kot między bombkami! Czyli to też skok na bombę, tylko taki suchy.
+r_wydry_lapki: Śpię w wodzie tak samo, tylko że co chwilę opadam na dno i wracam. Bez budzenia!
+r_pingwin_lodowka: Przepraszam pana, ja tylko po arbuza! Proszę jeszcze nie zamykać!
+r_jajko_nogi: Taki okrągły, a biega! Kolego, my się turlamy, to szybsze.
+r_zaba_mucha: Zanurz się z nią na nosie i po kłopocie! Gdzie ma siedzieć, na bąbelku?
+r_owca_suszarka: Po co się suszyć, skoro zaraz następna kąpiel?
+r_koala_budzik: Mój budzik wpadł do balii i odtąd robi bul, bul. Śpi się przy nim świetnie.
+r_lew_ryk: Mała, okrągła, a ryczy jak ja na całą rzekę! Kluski górą!
+r_tygrys_ogorek: Ogórek to taki chudy arbuz. Kto normalny ucieka przed arbuzem?!
+r_zebra_kasa: Położyłem raz brzuszek na takiej kasie. Wyszło: arbuz, duży, na wagę.
+r_nosorozec_wieza: We wszystkich kubkach była woda! To nie katastrofa, to fontanna.
+r_bobr_wykalaczka: Z takiego drzewa byłaby tama i basen dla wszystkich! A on wolał wykałaczkę.
+r_kucyk_rog: Róg się topi i kapie na trawę. Będzie z tego kałuża? To zaklepuję!
+r_foka_curling: Tak jeżdżę na brzuszku po mokrych kafelkach! Tylko tarczą jest lodówka.
+r_alpaka_aparat: Szyba mokra, nic nie widać, cudownie! Takie zdjęcia robię spod wody.
+
+[film]
+Oglądam prosto z balii. Na ekran chlapnęło tylko trochę.
+Nie szeleszczę papierkiem, to mi chlupie w uchu.
+Oparłem brodę o brzeg ekranu. Mam ciężką, więc zostanie tu do końca.
+Zrobimy przerwę na kąpiel? Króciutką, w połowie i na końcu.
+Popcorn jest za suchy. Pokroisz mi arbuza? Albo daj w całości.
+[film_zwierzeta]
+Jeśli pokażą rzekę, szukaj dwóch kamieni z uszami. To moja rodzina!
+Hipopotamy grają zwykle samymi oczami. Reszta aktora jest pod wodą.
+[film_jedzenie]
+Otworzyłem paszczę na wszelki wypadek. Może coś wypadnie z ekranu.
+[film_gry]
+Na poziomie podwodnym oddaj mi sterowanie. Na lądzie tylko się turlam.
+[film_sport]
+Skoki do wody też będą? Za chlapnięcie dawałbym dodatkowe punkty!
+[film_auta]
+Czekam na scenę w myjni. Bez myjni to nie jest porządna jazda.
+[film_bajka]
+Siedzę cichutko jak kluska w rosole. I co dalej, i co dalej?
+[film_straszny]
+Zanurzam się! Zastukaj w balię, gdy będzie po wszystkim.
+[film_smieszny]
+Śmieję się pod wodą, stąd tyle bąbelków. Tak, tylko stąd.
+[film_nauka]
+Ciekawe, czy powiedzą, że jestem kuzynem wieloryba. Czekam cierpliwie.
+[film_podroze]
+Pięknie, tylko gdzie tam jest rzeka? Bez rzeki nie wysiadam.
+
+[piosenka]
+„{tytul}” pod wodą brzmi jak bul, bul, bul. Też ładnie!
+Brzuszek robi dziś za bęben. Śmiało, wystukaj refren.
+Pod wodą słucham brodą, serio! Ale przy tobie używam uszu.
+[piosenka_szybka]
+Chlap, chlap, chlap! Kto tańczy w kałuży, ma najlepszą perkusję!
+Trzęsę się jak galaretka, ale dokładnie w rytmie!
+Odbijam się od dna i wio! Tak tańczą prawdziwe hipcie!
+[piosenka_wolna]
+Dryfuję sobie. Nie budź mnie, nawet jeśli odpłynę pod biurko.
+Ta muzyka jest jak ciepła woda po same uszka.
+Jeden bąbelek na zwrotkę. Powolutku, żeby się nie stłukł.
+[piosenka_swieta]
+Pod choinkę proszę większą balię. Kokardę zawiążę na brzuszku.
+Dzyń, dzyń, bul, bul! Dzwonki i ja, gramy na dwa głosy.

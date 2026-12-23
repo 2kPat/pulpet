@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: Zobaczył, jak wciągam wodę nosem, i ta mina już mu została.
+f_pies_przebranie: Ładny ten sztuczny nos. Odezwij się, kolego, gdy urośnie do ziemi.
+f_pies_mruzy: Próbuje sobie przypomnieć, gdzie zakopał kość. Ja pamiętam, ale nie powiem.
+f_buldog_lezak: Kładłem się raz na takim leżaku. Teraz to jest mata.
+f_mops_koc: Jemu jeden koc starcza na całość. Mnie na lewe ucho.
+f_pies_glowa: Przekrzywia głowę, żeby lepiej słyszeć. Ja w tym celu po prostu rozkładam uszy.
+f_pies_usmiech: Śliczne ząbki, jak ziarenka! Mój trzonowiec będzie kiedyś wielki jak cegła.
+f_kot_lata: Leci do nas ktoś duży i okrągły. Podstawić trąbę czy poduszkę?
+f_kot_kaptur: Zamiast kaptura zakładam sobie na oczy ucho. Działa, tylko trochę wieje.
+f_kot_dumny: Kotek zadziera nos dla ozdoby. Gdy ja zadzieram swój, sięgam po banany.
+f_kot_jezyk: Ziewnięcie bez trąbienia się nie liczy. Pokazać, jak to się robi?
+f_kot_miau: Za cicho składa tę reklamację. Z trąbą przyjęliby od ręki.
+f_wiewiorka: Też umiem podnieść orzeszek! Dwoma palcami na samym końcu nosa.
+f_surykatki: Jedna na drugiej? Moja rodzina spróbowała raz. Tylko raz.
+f_kaczatko: Pływa bez fajki do nurkowania? Odważny maluch! Ja zawsze wystawiam trąbę.
+f_kaczki_mama: U nas na spacerze maluch trzyma mamę za ogon. Trąbką, żeby się nie zgubić.
+f_leniwiec: Podrapię go trąbą po brzuchu. Ucieszy się, tylko że dopiero jutro.
+f_pingwin_spacer: Zostawia ślady jak guziki. Po moich na plaży zostają całe baseniki!
+f_pingwin_dmuchany: Czerwone nauszniki! Poproszę takie same, rozmiar: dwa parasole.
+f_alpaka_fryzura: Mam na głowie siedem sterczących włosków i wszystkie jej zazdroszczą.
+f_alpaka_nos: Wącha obiektyw z tak bliska? Ja bym go powąchał z drugiego pokoju.
+f_sowa: Taka malutka, a każe mi stać prosto. Dobrze, nawet trąbę wyprostowałem.
+r_wydra_maluch: Kołyska z brzucha mamy! Ja na start ważyłem sto kilo i nie było chętnych.
+f_szop_lisc: Zasłonił się paroma listkami i wystarczy! Mnie nie zasłania cały baobab.
+f_szop_beczka: Moja dziupla w baobabie jest podobna, tylko że jemu zmieściły się też uszy.
+r_panda_zza_drzewa: Schowała podwieczorek za drzewem, ale moja trąba umie skręcać.
+f_pies_nos: Nosek bardzo obiecujący! Jeszcze dwa metry i witamy w rodzinie.
+f_wombat_rycina: Na takiej kartce zmieściło się tylko moje ucho. Drugie jest na odwrocie.
+f_zaba_krolewna: Korona zjechałaby mi po trąbie na ziemię. Na głowie wolę mieć sianko.
+f_dom_sowa: Oczy są, daszek jest, a o trąbie zapomnieli. Czym ten dom pije?
+f_auto_jajko: Drzwi z przodu! Czyli trąba wsiada pierwsza, a reszta słonia biegnie obok.
+r_balwan_potwor: Nie bój się, bałwanku! Słonie też wyglądają groźnie, a boją się pszczół.
+f_glowa_gliniana: Nos długi, ale zupełnie sztywny. Jak on się nim drapie po plecach?
+r_koza_drzewo: Koza wlazła na drzewo po listki. Ja bym poprosił drzewo, żeby się schyliło.
+f_kosmos_plecak: Tam nic się nie waży? Nawet słoń? Pakuję banany i też lecę!
+f_kosmos_selfie: Wyciągnął rękę do zdjęcia. Ja mam kijek do selfie wbudowany w twarz.
+f_pies_dziura: Też kiedyś zajrzałem przez ścianę. Najpierw wszedł nos, potem przyszedł rachunek.
+g_bizon_galop: Taki ciężki, a galopuje! Słonie tego nie umieją, my tylko bardzo szybko idziemy.
+g_husky_wyje: Kłóci się o trasę? Następnym razem weźcie słonia. Drogę mamy w głowie.
+g_jez_drepcze: Uwaga pod nogami, idzie jeżyk! Stoję na trzech i czekam, aż przejdzie.
+g_kakadu_lot: Macha i leci! Ja macham uszami od roku i tylko mi chłodniej.
+r_koliber_kwiat: Długi dziób prosto w kwiatek. Znam ten sposób, tylko że ja biorę cały bukiet.
+g_kot_biegnie: Biegnie tak od ponad stu lat. Ktoś musi to pamiętać, więc padło na mnie.
+g_kot_myje_malucha: Mnie mama myje prysznicem, który ma na twarzy. Nikt nie marudzi, że za sucho.
+g_kot_slupka: Kotku, nie musisz stawać na palcach. Pokaż którą, podam ci nosem.
+r_kot_supel: Zawiązał się cały! Ja robię supełek tylko na trąbce, gdy mam coś zapamiętać.
+g_kot_ziewa: Zajrzałem mu do pyszczka. Język jest, trąbki nie ma, można zamykać.
+g_panda_bambus: Grzecznie, gałązka po gałązce. A mnie do buzi wjeżdża od razu cały krzak.
+r_pandy_zapasy: Siłuję się tak z kuzynem, trąba na trąbę. Potem ustalamy, która jest czyja.
+g_papuga_mikrofon: Szara jak ja i też głośna. Tylko po co jej ten mikrofon?
+r_pies_lody: Nos w lodach i nic nim nie wciąga?! Kto ma go tego nauczyć, jak nie ja?
+r_pingwin_mysli: Coś sobie przypomina. Dajmy mu chwilę, nie każdy jest słoniem.
+g_pingwiny_czulosci: Babcia tak samo poprawia mi uszy przed wyjściem. Tylko robi to trąbą.
+g_slon_czlapie: Rodzina na ekranie! Te za duże spodnie noszę po nich do dziś.
+g_wielblad_klus: W garbach nosi zapas na drogę. Ja noszę w głowie, gdzie rosną banany.
+r_wiewiorka_chowanego: Dobre drzewo, ale zasłoń sobie oczy! Dopiero wtedy cię nie widać.
+r_wydra_pralka: Szoruje plecki o pień! Słonie też to lubią. Pnie trochę mniej.
+r_wydra_turla: Gdybym ja się tak poturlał, w tym miejscu byłby staw.
+r_kapibara_zrodlo: Przy takiej wieży na głowie nie wolno strzyc uszami. Nie dałbym rady.
+r_kot_kubki: Mnie się tak zdarza ogonem, przy obracaniu. A on robi to specjalnie?!
+r_leniwiec_wyscig: Biegnij spokojnie, ja zapamiętam wynik. Nawet jeśli będzie za rok.
+r_zolw_deskorolka: Jedna deskorolka na każdą nogę i też tak pojadę! Kto ma cztery?
+r_smok_tort: Trzeba było zawołać mnie. Pełna trąba wody i po kłopocie.
+r_owce_plot: Policzyłem wszystkie i każdą zapamiętałem. Dlatego ciągle nie śpię.
+r_slon_drzewo: Ciii, nie mów myszce! Mam tę samą kryjówkę i nikt mnie jeszcze nie znalazł.
+r_hustawka_krowka: W razie czego złapię go trąbą! Stoję i czekam. O, sam wraca na dmuchawcu.
+r_jez_balonik: Potrzymam mu ten balonik trąbą, z daleka od kolców. Po to są długie nosy.
+r_surykatki: Trzy norki, więc trzeba patrzeć pod nogi. Idę na palcach, maleńka!
+r_pingwiny_domino: Gdyby tak stanęła moja rodzina, to domino poczułoby całe miasto.
+r_chomik_policzki: On pakuje w policzki, ja w pamięć. U mnie jeszcze nic nie wystrzeliło.
+r_sowa_glowa: Zapomniała, w którą stronę zaczęła? Ja zapamiętałem: w lewo.
+r_pies_ogon: Złapałem kiedyś trąbką własny ogon. Też nie wiedziałem, który koniec puścić.
+r_zyrafa_szalik: Myszko, gdy skończysz z szyją, zrobisz mi jeden na trąbę? W groszki!
+r_panda_sniezka: Zwykle sypię sobie na głowę piasek. Od dziś tylko śnieg, jak panda!
+r_zolw_autobus: Autobus bez klaksonu? Zatrudnijcie mnie, ja klakson mam w nosie.
+r_aksolotl_babel: Dmuchnąłem raz trąbą w rzekę. Ryby do dziś opowiadają o tej burzy.
+r_mysz_ciezary: Brawo, myszko! A że słonie się ciebie boją, to zwykła plotka. Chyba.
+r_dino_kicha: Dmuchawiec w nosie? U mnie to są dwa metry łaskotania.
+r_balwan_plaza: Zapasowy nos pod kapeluszem! Mamo, a gdzie my trzymamy zapasową trąbę?
+r_hipopotam_wanna: Wychlapał wszystko do kropli. Spokojnie, doleję, mam przy sobie pełną trąbę.
+r_karton_szpieg: Dobrze udaje karton! Ja umiem szarą skałę, ale skały nie kradną kości.
+r_szop_wata: Trawę też czasem płuczę przed jedzeniem. Waty nie, już zapamiętałem.
+r_lis_nurek: Skok na główkę? U mnie trąba wyszłaby z drugiej strony zaspy.
+r_renifer_lampki: Odplączę go trąbą, lampka po lampce. Tylko nie włączać, bo łaskocze!
+r_krolik_magik: Pamiętam ten cylinder! Strasznie ciasny, zwłaszcza w uszach.
+r_kot_choinka: Drzewo się trzęsie, a ja go nawet nie dotknąłem. Słowo słonia!
+r_wydry_lapki: My zamiast łapek splatamy trąby. Też po to, żeby nikt się nie zgubił.
+r_pingwin_lodowka: Wszyscy pytają, jak włożyć słonia do lodówki. A tam od dawna zajęte!
+r_jajko_nogi: Pierwszego dnia też już chodziłem. Tylko zamiast o kamień potykałem się o nos.
+r_zaba_mucha: Na muchy mam uszy, ogon i trąbę. Żabka miała jeden strzał i trochę pecha.
+r_owca_suszarka: Mnie po kąpieli mama obsypuje piaskiem. Też schnę, ale puchu z tego nie ma.
+r_koala_budzik: Koala ma trąbę zamiast ręki! Tylko czemu nosi ją z boku?
+r_lew_ryk: Taka malutka, a głos jak z trąby! Kto z mojej rodziny dawał jej lekcje?
+r_tygrys_ogorek: Trzymaj się, tygrysie! Ja przytrzymam palmę trąbą, bo mocno się buja.
+r_zebra_kasa: Zebro, mam cię w pamięci! Cztery nogi, paski, miła. Nie trzeba skanować.
+r_nosorozec_wieza: Wstrzymałem oddech w całej trąbie, żeby nie dmuchnąć. A tu motyl!
+r_bobr_wykalaczka: Całe drzewo i jedna wykałaczka? Kora była jeszcze dobra, zjadłbym!
+r_kucyk_rog: Sam tego loda językiem nie sięgnie. Ja bym zawinął trąbkę i po rogu.
+r_foka_curling: Po co miotła? Dmuchnę raz trąbą i foczka jest w tarczy. Rybka też.
+r_alpaka_aparat: Zasłoniła wszystkie góry naraz! Mnie do tego wystarcza jedno ucho.
+
+[film]
+Zapamiętuję całość. Za dziesięć lat opowiem ci to scena po scenie.
+Czy moje ucho zasłania ci ekran? A to drugie?
+Popcorn wciągnąłem nosem. Niechcący. Cały kubełek.
+Niskie dźwięki słyszę stopami. Ten film ma bardzo ciekawą podłogę!
+Sprawdzam, kto z nich umie trąbić. Na razie nikt się nie przyznał.
+[film_zwierzeta]
+Szukaj kogoś dużego, szarego i z nosem do ziemi. To będzie ktoś od nas!
+Jeśli pokażą słonie, zatrąbię na powitanie. Uprzedź sąsiadów.
+[film_jedzenie]
+Wyciągnąłem trąbę do ekranu i nic. Tylko odcisk nosa został.
+[film_gry]
+Pada trzymam trąbką. Wciskam wszystko naraz i liczę na cud.
+[film_sport]
+Na stadionach trąbią, żeby dodać sił. Nauczyli się tego od nas!
+[film_auta]
+Ktoś zatrąbił! Odpowiedziałem grzecznie, bo tak wypada.
+[film_bajka]
+Gdyby zrobiło się smutno, masz tu moje ucho. Zastępuje cztery chusteczki.
+[film_straszny]
+Schowałem się za krzesłem. Zupełnie mnie nie widać, prawda?
+[film_smieszny]
+Śmieję się trąbą, więc trochę wieje, a trochę pryska.
+[film_nauka]
+Nie rób notatek. Siedzi obok ciebie słoń.
+[film_podroze]
+Moja babcia zna drogę do każdego wodopoju. O ten też ją zapytam.
+
+[piosenka]
+„{tytul}” zostaje w mojej głowie na zawsze. U słonia to nie jest przenośnia.
+Wachluję uszami do taktu. Muzyka i wietrzyk w jednej cenie!
+Zagram ci ten kawałek na trąbie. Mam ją akurat przy sobie.
+[piosenka_szybka]
+Tańczę na dwóch nogach z czterech, żeby podłoga miała jakieś szanse!
+Szybciej, szybciej! Trąbka kręci mi się jak skakanka!
+Uszy klaszczą same! Klap, klap, i jeszcze raz, klap!
+[piosenka_wolna]
+Bujam trąbką jak wahadłem. W lewo… w prawo… i oczka się kleją.
+Przy takich piosenkach słonie obejmują się trąbami. Masz jakąś wolną?
+Nucę tak nisko, że słyszy mnie tylko podłoga. I ciocia za rzeką.
+[piosenka_swieta]
+Dzwonki prowadzą, a ja robię za trąbkę! Całą orkiestrę mamy z głowy.
+Pamiętam prezent sprzed roku: banan z kokardą. Powtórzymy?

@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: Zobaczył orła?! Gdzie? Nie żartuj tak, już stoję na baczność!
+f_pies_przebranie: Nos sztuczny, okulary podejrzane, hasła do nory nie zna. Nie wchodzi.
+f_pies_mruzy: Zasnął na posterunku! To kto teraz patrzy w niebo? No kto?
+f_buldog_lezak: Śpi na otwartym terenie i bez warty! Dobrze, postoję obok leżaka.
+f_mops_koc: Zakutany po uszy, mina poważna. Tak wraca się z nocnej zmiany.
+f_pies_glowa: Nasłuchuje! Przechył książkowy, ucho otwarte. Biorę go do patrolu.
+f_pies_usmiech: Puszy się jak ja na widok węża. Tylko że ja się wtedy nie uśmiecham.
+f_kot_lata: Uwaga, nad nami kot! Na orła mam osobny pisk, na kota nie mam żadnego!
+f_kot_kaptur: Obserwuje spod bluzy jednym okiem. Tajniak pierwszej klasy.
+f_kot_dumny: Oczy zmrużone, broda do słońca. Zna się na porannym ładowaniu baterii!
+f_kot_jezyk: Tak szeroko ziewa? Na Kalahari zgrzytałby potem piaskiem do kolacji.
+f_kot_miau: Alarm głośny, wzrok w górę. Sprawdziłam: to nie orzeł, to pusta miska.
+f_wiewiorka: Stoi słupka i je łapkami, prawie jak my. Tylko po co jej aż tyle ogona?
+f_surykatki: Rodzinka! Ciocia na szczycie, wujek się pcha, a ja akurat robiłam zdjęcie.
+f_kaczatko: Samo na otwartej wodzie, a do nory daleko. Nie spuszczam go z oka.
+f_kaczki_mama: Mama wypatruje, maluchy w kupce. Regulamin przestrzegany co do piórka!
+f_leniwiec: Wisząc tak, pilnuje ziemi zamiast nieba. Dobrze, niebo biorę ja.
+f_pingwin_spacer: Chodzi wyprostowany i zawsze gotowy. Kto go szkolił, bo na pewno nie kot?
+f_pingwin_dmuchany: Od godziny ani mrugnął. Taki wartownik to skarb! Albo ozdoba.
+f_alpaka_fryzura: Co za czupryna! Wykopałabym w niej trzy wejścia i jedno zapasowe.
+f_alpaka_nos: Obiekt podszedł na zero centymetrów! Proszę podać hasło. Albo buziaka.
+f_sowa: Ta sowa mieszka w norze, tak jak ja! Sąsiadko, ile masz wejść?
+r_wydra_maluch: Maluch śpi na mamie! U nas śpią wszyscy na wszystkich, w jednej kupce.
+f_szop_lisc: Moje ciemne plamy wokół oczu są od słońca. A jego? Niech się wytłumaczy!
+f_szop_beczka: Nora z jednym wejściem, i to drewniana? Nie podpiszę odbioru.
+r_panda_zza_drzewa: Plecy przy pniu, łapy zajęte, a kto patrzy w niebo? Dobrze, ja popatrzę.
+f_pies_nos: Nos już w norze, reszta czeka na zewnątrz. Kontrola czy wizyta?
+f_wombat_rycina: Po pazurach poznaję, że kopie nory! Z takim to ja mogę porozmawiać.
+f_zaba_krolewna: Korona? Baczność! Czemu nikt mnie nie uprzedził o wizycie?
+f_dom_sowa: Posterunek, który sam patrzy! Składam zamówienie na taki sam, nad norę.
+f_auto_jajko: Jajko na kołach! Uwielbiam jajka. Którędy się je otwiera?
+r_balwan_potwor: Zielone ślepia, zęby z gałęzi, na „pip” nie odpowiada. Wszyscy do nor!
+f_glowa_gliniana: Oczy zamknięte, czyli nie patrzy. To ja popatrzę za niego. Od tego jestem.
+r_koza_drzewo: Doskonały punkt obserwacyjny! Kozo, co widać na zachodzie? Odbiór!
+f_kosmos_plecak: Wreszcie ktoś pilnuje nieba od drugiej strony. Mogę iść na obiad.
+f_kosmos_selfie: Dostał najwyższy posterunek na świecie i robi sobie zdjęcia!
+f_pies_dziura: Tego wejścia nie ma na planie nory! Kto kopał i czemu w papierze?
+g_bizon_galop: Ziemia drży, sufit w norze się sypie. Kto wpuścił tu bizona?!
+g_husky_wyje: U nas tak głośno krzyczy się tylko na widok orła. Kto lata nad tym autem?!
+g_jez_drepcze: Sam w terenie, nos przy ziemi, a kto patrzy w górę? Idę dziesięć kroków za nim.
+g_kakadu_lot: Skrzydła! Duże! A, białe i sprzed stu lat. Można wychodzić spod stołu.
+r_koliber_kwiat: Skrzydła są, ale całość waży trzy gramy. Na to nawet nie piszczymy.
+g_kot_biegnie: Kotek jest w biegu od dziewiętnastego wieku. Kiedy ktoś go zmieni?
+g_kot_myje_malucha: Niania myje, maluchy siedzą w jednej norce. U nas w żłobku jest tak samo!
+g_kot_slupka: Słupek całkiem równy, ale czemu macha? Na warcie łapki trzyma się przy brzuszku!
+r_kot_supel: Przeszukałam ten supeł. Głowa jedna, łapy cztery, ogon obecny. Stan się zgadza.
+g_kot_ziewa: Tak ziewać na środku chodnika? Ja robię to w norze, z kuzynką na czatach.
+g_panda_bambus: Je pół godziny i ani razu się nie obejrzała! Ja przy robaczku zerkam dziesięć razy.
+r_pandy_zapasy: Też tak trenowałam z braćmi przed norą. Wygrywał ten, kto nie zjechał do środka.
+g_papuga_mikrofon: Świadek powtórzył wszystko słowo w słowo. Dwa razy. Wzór dla kolonii!
+r_pies_lody: Podejrzany ma lody na nosie i niczego nie żałuje.
+r_pingwin_mysli: W lewo czysto, w prawo czysto, u góry czysto. Kolego, robimy to samo!
+g_pingwiny_czulosci: Przegląd karku przed wartą! My też zaczynamy dzień od iskania.
+g_slon_czlapie: Duży obiekt, prędkość spacerowa, zamiary przyjazne. Przepuszczam bokiem od nory.
+g_wielblad_klus: Kolega z pustyni! Z innej niż moja. U nas nie ma ani jednego garbu.
+r_wiewiorka_chowanego: Zza pnia wystaje łebek, czyli czuwa. To nie zabawa, to posterunek!
+r_wydra_pralka: Tyle wody i nikt jej nie pilnuje?! Na Kalahari stałaby przy tym cała kompania.
+r_wydra_turla: Podejrzane ruchy w trawie! Sprawdziłam: wydra, szczęśliwa. Odwołuję.
+r_kapibara_zrodlo: Zrzut owoców z nieba! Kapibaro, kask! A, widzę, że masz już mandarynkę.
+r_kot_kubki: Trzy skorupy i jeden kot z niewinną miną. Śledztwo zajęło mi sekundę.
+r_leniwiec_wyscig: Zmieniłam wartę sześć razy, a on zrobił krok. Obserwuję dalej.
+r_zolw_deskorolka: Obiekt w skorupie i okularach minął nas z dużą prędkością! Gonić? Nie dam rady.
+r_smok_tort: Pożar na torcie! Odsuńcie się, zasypuję piaskiem. Kopię szybko!
+r_owce_plot: Liczę je służbowo. Czarna ominęła kontrolę, wszystko widziałam.
+r_slon_drzewo: Widzę go ze wszystkich stron! Myszko, na wartę cię nie wystawimy.
+r_hustawka_krowka: Żółty obiekt w powietrzu! Nie orzeł. Wraca na dmuchawcu, można wychodzić.
+r_jez_balonik: Huk sprawdzony: nie orzeł, nie wąż, tylko balonik. Odwołuję alarm!
+r_surykatki: Poznaję nasze poranne ćwiczenia! A ta najmniejsza to… nie powiem kto.
+r_pingwiny_domino: Ktoś pisnął „padnij” i cały szereg wykonał rozkaz. Co za dyscyplina!
+r_chomik_policzki: Kontrola policzków! Jajko, ser, arbuz… i piłka plażowa?! Proszę ze mną.
+r_sowa_glowa: Obserwacja nieba bez przerwy i bez mrugania. Sowo, bierzesz nocną wartę?
+r_pies_ogon: Podejrzany zatrzymał sam siebie. Najkrótszy raport w mojej karierze.
+r_zyrafa_szalik: Żywa wieża obserwacyjna! Myszko, takiej to nawet dwa szaliki.
+r_panda_sniezka: Kula wjechała w choinkę, a ze środka wyszła panda. Tego w raporcie nikt nie kupi.
+r_zolw_autobus: Stać! Wsiadło troje, a w kolonii było czworo. Jeden biegnie za nami!
+r_aksolotl_babel: Rybka odlatuje w bańce! Na to też nie mam osobnego pisku.
+r_mysz_ciezary: Dźwiga więcej, niż waży! Ja tak mam z piaskiem przy kopaniu.
+r_dino_kicha: Stałam na warcie tuż za nim. Teraz stoję dużo dalej. Na zdrowie!
+r_balwan_plaza: Papuga z marchewką, kierunek: palma! Poszkodowany ma zapasową. Sprawa zamknięta.
+r_hipopotam_wanna: Wychlapał całą wodę?! Na pustyni miałby poważną rozmowę z babcią.
+r_karton_szpieg: Ruszył, stanął, znowu ruszył. Skrada się wzorowo! Tylko czemu do kości?
+r_szop_wata: Jedzenie wyciera się o piasek, nie moczy. Suche, chrupiące i nigdzie nie znika.
+r_lis_nurek: Norę kopie się łapkami, lisku. Głową można najwyżej sprawdzić, czy zajęte.
+r_renifer_lampki: Miga na czerwono, zielono i niebiesko. Nie znam tego szyfru!
+r_krolik_magik: W tak małej norce mieszkał słoń? Pokażcie mi drugie wyjście!
+r_kot_choinka: Wartownik na drzewie, oczy szeroko otwarte. Tylko kto mu dał taki hełm?
+r_wydry_lapki: Jedna śpi, druga sprawdza stan osobowy. Aż mi się wąsik zatrząsł ze wzruszenia.
+r_pingwin_lodowka: Nora chłodnicza: pingwin sztuk jeden, arbuz, ryba. Zgadza się, zamykać.
+r_jajko_nogi: Śniadanie mi ucieka! A nie, to dziecko. Przepraszam, biegnij, mały!
+r_zaba_mucha: Owady łapie się łapką i zębami. Uczę tego młodych, mogę wziąć i żabkę.
+r_owca_suszarka: Stroszy się, żeby wyglądać na wielką! Skąd zna nasz sposób na szakala?
+r_koala_budzik: Uciszyć budzik przez sen? U nas za coś takiego są trzy warty z rzędu!
+r_lew_ryk: Malutka, a nie cofnęła się przed lwem. Śpi dziś w środku naszego kłębka!
+r_tygrys_ogorek: Zaszli go od tyłu z ogórkiem! Dlatego zawsze stoję plecami do kuzynki.
+r_zebra_kasa: Dopiero do góry nogami dokumenty się zgadzały. Porządna kontrola, uczcie się.
+r_nosorozec_wieza: Motyl podchodził do lądowania i nikt nie pisnął! Ja bym pisnęła.
+r_bobr_wykalaczka: Drzewo padło, a nikt nie zapiszczał na alarm! Bobrze, kto tu ma wartę?
+r_kucyk_rog: Zaginął róg! Sprawca ma na brodzie wafelek i wcale się nie kryje.
+r_foka_curling: Foczka odmówiła dalszej jazdy. Wezwano rybę, sytuacja opanowana.
+r_alpaka_aparat: Kamera numer jeden pokazuje sam język. Wyślijcie kogoś ze ściereczką.
+
+[film]
+Ty oglądaj, a ja popilnuję drzwi. Zerknę tylko raz. Albo sześć.
+Kto siedzi tyłem do okna? Zamieńmy się, muszę mieć widok na niebo.
+Notuję, kto wszedł i kto wyszedł. Na razie nie ufam nikomu.
+Stoję słupka, bo z siedzenia gorzej widać. Spokojnie, i tak nie zasłaniam.
+Popcorn zabezpieczony. Połowę zabezpieczyłam w brzuszku.
+[film_zwierzeta]
+Szukaj w tle małych słupków. Jeśli któryś kręci głową, to ktoś z moich!
+Gdyby mignął cień skrzydeł, mów od razu. Nawet jeśli to tylko film.
+[film_jedzenie]
+Ładnie to wygląda, ale nie widzę ani jednego robaczka. Kto układał ten jadłospis?
+[film_gry]
+Za rogiem ktoś jest. Zawsze ktoś jest. Zaufaj strażniczce.
+[film_sport]
+U nas też są biegi, zawsze do najbliższej nory. Rekord bije ten, kto usłyszał „pip”.
+[film_auta]
+Spisałam numery rejestracyjne. Tak na wszelki wypadek, jedźcie dalej.
+[film_bajka]
+W norze bajki opowiada ten, kto zszedł z warty. Siadaj bliżej, będzie cieplej.
+[film_straszny]
+Nie boję się! Po prostu stoję blisko wejścia do nory. No dobrze, w wejściu.
+[film_smieszny]
+Śmieję się jednym okiem. Drugie ma dyżur.
+[film_nauka]
+Pierwszy temat w naszej szkole to skorpion. Ten tutaj chociaż nie szczypie.
+[film_podroze]
+Ładna okolica! Już wiem, gdzie wykopałabym pierwsze wejście.
+
+[piosenka]
+„{tytul}” wpisuję do raportu jako zjawisko bardzo przyjemne.
+Łapka stuka, ogon podpiera, oczy pilnują. Da się tańczyć na warcie!
+Pip, pip… To nie alarm, to mój chórek.
+[piosenka_szybka]
+Wszyscy z nor! To nie ćwiczenia, to tańce!
+Góra, dół, góra, dół! Wyskakuję z norki co drugi takt!
+Tak szybko łapki chodziły mi ostatnio przy kopaniu wejścia numer dziewięć!
+[piosenka_wolna]
+Spokojnie tu. Aż usiadłam, a na służbie nigdy nie siadam.
+Przy takiej melodii cała kolonia zwija się w jeden ciepły kłębek.
+Przejmiesz wartę na jedną piosenkę? Chciałabym zamknąć oczy.
+[piosenka_swieta]
+Dzwonki z nieba? Spokojnie, sanie mają przepustkę. Sama wystawiałam.
+Stoję przy choince na warcie. Prezentów nikt nie ruszy. Oprócz mnie.

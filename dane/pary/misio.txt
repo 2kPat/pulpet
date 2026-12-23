@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Merdasz całym sobą. Ja też mam ogonek, tylko go nie widać. | Hau! Obróć się! O, jest! Cześć, mały ogonku!
+pies: Ugryzłem twoją piłkę. Myślałem, że to arbuz. | Moja piłka! …I jak smakuje? Zawsze chciałem wiedzieć!
+kot: Zmieścisz się pod moją pachą. Cieplutko tam. | Rozważę. Proszę wcześniej wyszczotkować i nagrzać miejsce.
+kot: Usiadłem w twoim koszyku i utknąłem. | Nareszcie ktoś rozumie, do czego służy za mały koszyk.
+krolik: Nie uciekaj! Jestem duży, ale mięciutki. | To nie ucieczka! To powitanie z rozbiegiem, tylko w drugą stronę.
+krolik: Zapraszam do gawry. Jest kocyk i jagody. | A ile jest wyjść awaryjnych? Jedno?! Nie śpij tam!
+panda: Kuzynko, co dziś jemy? | Bambus. A na deser bambus. Ale z tobą będzie smaczniejszy.
+panda: Najpierw jemy czy najpierw turlamy się z zaspy? | Jemy. Potem będzie nas łatwiej turlać.
+zolw: Wpadnij na obiad. Zdążysz na siódmą? | Na siódmą wiosnę, owszem. Proszę nie podgrzewać.
+zolw: Zimą najchętniej bym się położył i przeczekał. | Zima mija i bez naszej pomocy. To bardzo miłe z jej strony.
+pingwin: Ja z północy, ty z południa. Gdzie myśmy się spotkali? | Na pulpicie, proszę pana. Jedyny biegun z paskiem zadań.
+pingwin: Lód trzeszczy. To pod tobą czy pode mną? | Śmiem twierdzić, że pod panem. Proszę przejść na palcach.
+chomik: Zapasy na zimę noszę w brzuszku. A ty? | W brzuszku?! A jak pan tam robi inwentaryzację?!
+chomik: Zgubiłem jagodę. Taką małą, granatową. | Znaleziona, opisana, półka szósta. Wydaję za okazaniem łapy.
+lis: Jestem duży, więc stanę na czatach. Czego pilnujemy? | Spiżarni. Od zewnątrz! Czemu ty już jesteś w środku?
+lis: Szukasz moich skarpetek? Miś nie nosi. | Szkoda! Z jednej miałbym śpiwór. Przemyśl to.
+jez: Przytulas? Zrobię to bardzo, bardzo powoli. | Fuk. Dobrze. Ale to ty będziesz mówił „au”.
+jez: Podrapiesz mnie po plecach? Masz do tego sprzęt. | Hmpf. Stój spokojnie. …Tu? Tylko nie rozpowiadaj.
+wiewiorka: Wejdź mi na głowę, będziesz miała wieżę. | Hop! Widzę orzech! Nie, to twoje ucho! Drugie też widzę!
+wiewiorka: Chyba zjadłem twój orzech. Nie pamiętam. | Ja też nie pamiętam! Czyli nic się nie stało! Hej!
+sowa: Pani profesor, czy przed snem wolno jeść? | Wolno. Trzecią kolację też. Czwarta to już śniadanie.
+sowa: Nie mogę zasnąć. Opowiedz mi coś mądrego. | Sen to proces, w którym… O, chrapie. Znakomity student.
+papuga: Mruczę basem. Przyjmiesz mnie do chóru? | Bas! Bas! Przyjęty! A na próbach będziesz też sceną.
+papuga: Powiedz „miodek”. | Miodek! Miodek! O nie, teraz ja też jestem głodna!
+zaba: Wasza Wysokość, przyniosłem arbuza. | Kum! Postaw przed tronem. Większy od tronu? To postaw za.
+zaba: Zrobiłem ci kałużę. Usiadłem na śniegu i się stopił. | Ciepła kałuża w środku zimy! Order Mokrego Futra dla misia!
+kaczka: Płynę z tobą! Umiem wiosłować łapami. | Witaj w załodze! Siadaj na środku. Na środku! Nabieramy wody!
+kaczka: Kapitanie, są jakieś ryby w tej konewce? | Kwa! Dwa litry wody, zero ryb i jeden głodny majtek!
+swinka: Boisz się mnie? To się zmniejszę. O, usiadłem. | Łi! Dalej duży! Ale już taki do przytulania.
+swinka: To tylko mój brzuch burczy, nie bój się. | Łiii! Myślałam, że burza! Schowałam się pod tobą przed tobą!
+koala: Trzymasz się mnie jak drzewa. Długo jeszcze? | Drzewa tak nie burczą… ale cieplejszego nie miałem.
+koala: Zawody, kto dłużej pośpi. Start! | Zzz… zacząłem wczoraj. Masz trochę do nadrobienia.
+szop: Co masz dziś dobrego na sprzedaż? | Dla ciebie? Twoje jagody. Umyte. Prawie nowe.
+szop: Dam ci rybkę za błyskotkę. O, nie ma już rybki. | To się nazywa zaliczka. Bulgocze ci teraz w brzuchu.
+wydra: Też jem z brzucha! Tylko mam większy talerz. | Wow, to nie talerz! To stołówka dla całej drużyny!
+wydra: Zjechałem na brzuszku z zaspy! | Dziesięć punktów! Uwaga, lawina! A nie, to dalej ty!
+aksolotl: Cały czas się uśmiechasz. Masz coś dobrego w buzi? | Nie, to taki pyszczek! A kto mieszka w twoim brzuchu i burczy?
+aksolotl: Idę spać. Obudź mnie na śniadanie. | A na które? A jak poznam? A skąd wiesz, że to nie teraz?
+krowka: Zimno. Mogę się wtulić w twoje kudły? | Muuu, pewnie! To ty tam jesteś? Myślałam, że drugi stóg.
+krowka: Z mniszka byłby miodek, a ty go zjadłaś! | Oj, przepraszam, kochany. Został pyłek na nosie, chcesz?
+kapibara: W twoim źródle jest cieplej niż w gawrze. | Wejdź po szyję. Zmartwienia zostaw na ręczniku.
+kapibara: Nie przeszkadza ci, że mi burczy w brzuchu? | Nie. Brzmi jak daleka rzeka, która marzy o arbuzie.
+slon: Obejmę cię całego! O, nie dostaję. | To ja obejmę ciebie trąbką! Starczyło jeszcze na kokardkę!
+slon: Który z nas ma lepszy nos do jedzenia? | Mój jest dłuższy, ale twój zawsze jest pierwszy przy misce!
+hipopotam: Zmieścimy się we dwóch na jednej kanapie? | Chlup! Siadamy! …Od dziś to są dwie kanapy.
+hipopotam: Kąpiesz się codziennie? Ja moczę głównie nosek. | Codziennie, co godzinę! Wskakuj, balia się rozciągnie! Chyba!
+tygrys: Upolowałem rybkę. Leżała w miseczce. | Grrr! W mojej miseczce! …Ale skradałeś się ładnie, szacunek.
+tygrys: Śpisz przy zapalonej lampce? | To dla kolegi! Właśnie nim zostałeś. Nie gaś, dobrze?
+lew: Królu, czy na dworze podają jagody? | Od dziś podają! Mianuję cię Wielkim Podjadaczem Koronnym!
+lew: Twój ryk mnie obudził. Myślałem, że to budzik. | Mój ryk kogoś obudził?! Rrr! To najlepszy dzień w królestwie!
+lampart: Zejdź z gałęzi na przytulasa. | Cel: przytulas. Ryzyko: zgniecenie. Misja przyjęta.
+lampart: Nie zauważyłem cię. Czy ja na tobie siedzę? | Kamuflaż zadziałał aż za dobrze. Proszę wstać. Powoli.
+zebra: Paski wyszczuplają? Pytam dla kolegi. To brzuszek. | Kochany, paski potrafią wiele, ale arbuza nie ukryją.
+zebra: Przysiadłem na twoich pasach i zasnąłem. | Zauważyłam. Sześć ikon stoi przez ciebie w korku.
+zyrafa: Co widzisz tam z góry? Może lodówkę? | Widzę. I ciebie widzę, jak już przy niej stoisz!
+zyrafa: Spadło mi na głowę jabłko. Pada owocami? | To ja ci zrzuciłam. Stój tam jeszcze, zaraz będzie gruszka!
+nosorozec: Au! To byłeś ty czy drzwi? | Ja! Przepraszam! Wyglądasz jak kanapa. To był komplement!
+nosorozec: Podskoczyłem z radości i coś huknęło. | Ja też podskoczyłem! Zrobiliśmy trzęsienie pulpitu! Jeszcze raz?
+malpka: Zostawiłaś mi skórkę. A gdzie banan? | Był w środku! Słowo! Był, był, a potem hap!
+malpka: Iskasz mnie od godziny. Dużo zostało? | Skończyłam lewe ucho! Przy tobie mam pracę do wiosny!
+krokodyl: Popilnuj rybki, zaraz ją podzielę. | Kłap! Ojej. Pilnowanie chyba mi nie wyszło.
+krokodyl: Twoja kaczuszka pływa w moim kuflu. | Jest na wakacjach! Proszę nie mieszać, bo dostanie choroby morskiej!
+pandka: Też jesteś pandą? Taką kieszonkową? | Kieszonkową, ale groźną minę mam w pełnym rozmiarze!
+pandka: Pożyczysz kitę na szalik? Zimno mi w nosek. | Tylko w zestawie ze mną. Przesuń się, siadam ci na karku.
+leniwiec: Jeden obiad na cały miesiąc? A co robisz przez resztę? | Cieszę się nim! Teraz jestem przy ogórku z zeszłego tygodnia.
+leniwiec: Przytulę cię. Powiedz, kiedy przestać. | Powiem… zaraz… zaraz… No, jeszcze nie teraz!
+alpaka: Jesteś jak wielka poduszka z rzęsami. | Mmm… Komplement na granicy drzemki. Przyjmuję.
+alpaka: Uczesałem się. To znaczy poleżałem na jednym boku. | Mmm, fryzura „na poduszkę”. Odważna, ale niesiesz ją z klasą.
+kangur: Trenerze, ile pompek trzeba zrobić za jagodę? | Jedną! Ale całą! Ty zrobiłeś pół i leżysz!
+kangur: Podskoczyłem jak ty i spadły wszystkie okna. | Rekord! Nie wysokości, ale rekord! Pokaż to jeszcze raz!
+lemur: Kołyszę się, bo mi ciężko. Czy to taniec? | To przebój! Nazwiemy go „Miś i grawitacja”!
+lemur: Ty masz ogon na trzynaście pasków, a ja kuleczkę. | Za to masz najlepszy bęben na brzuchu! Bum, bum! Gramy!
+surykatka: Skoro pilnujesz, to ja spokojnie coś zjem. | Pip! Melduję: podejrzany skrada się do miski. To ty.
+surykatka: Mogę stanąć na warcie? Zasnę, ale na stojąco. | Rekrucie, robisz za drugi horyzont. Zasłaniasz pierwszy!
+renifer: Są jeszcze wolne miejsca w saniach? | Były cztery. Usiadłeś. Lot pełny, dziękujemy!
+renifer: Sąsiedzie z północy, dużo u was śniegu? | Po poroże! Mierzymy porożem, bo linijka została pod spodem.
+foka: Mam większy brzuszek niż ty! | Ouu! Większy może tak, ale mój szybciej jeździ! Szuuu!
+foka: Ta rybka jest moja! Pierwszy ją zobaczyłem! | A ja pierwsza jej zaklaskałam! Klask! Tobie zostawię zapach.
+misio: Też miś? Przytul się, zmieścimy się obaj. | Zmieścimy. Na wdechu i przed deserem.
+misio: Ktoś spał w moim łóżeczku i wyjadł mi arbuza! | To nie Złotowłosa, kuzynie. To ja. Pyszny był.
+fenek: Taki malutki jesteś! Zmieścisz się w moim kapciu. | Dziękuję, ale kapeć będzie słyszał twoje chrapanie. A ja z nim.
+fenek: Szeptałem tylko do lodówki. Skąd wiesz? | Słyszałem, co odpowiedziała. Mówi, że już nic nie ma.
+smok: Podgrzejesz mi gawrę? Nosek mi marznie. | Hik! Proszę, ciepło jest. A drzwi były drewniane, tak?
+smok: Bałwan stracił marchewkę. To nie ja. | A teraz stracił resztę. To ja. Chciałem się tylko przywitać.
+dino: Przespałem zimę. Coś mnie ominęło? | Drobiazg! Ja raz się zdrzemnąłem i ominęły mnie mamuty.
+dino: Tyle lat bez futra? Nie marzłeś? | Rawr! Koledzy mieli pióra. Ja miałem szalik z paproci.
+jednorozec: Jesteś z bajki? Ja też! Z tej o trzech misiach. | Ja z tych o cudach. Ale u was dawali owsiankę, zazdroszczę!
+jednorozec: Brokat sypie mi się do jagód. | To podanie galowe! Proszę jeść powoli i mówić „ach”.
+kucyk: Podwieziesz mnie kawałek? Tylko do miseczki. | Iii-haaa! Uff… kuce są bardzo silne… a może ty mnie?
+kucyk: Turlałem się z piłką i piłka wygrała. | Ze mną też raz wygrała! Obaj mamy srebro. Podium!
+owieczka: Jesteś taka mięciutka. Przytulas? | Ojej, poproszę. A czy może być taki do wieczora?
+owieczka: Mam w gawrze wełniany kocyk, ale z tobą cieplej. | Wełniany? To chyba moja zeszłoroczna fryzura!
+bobr: Zjadłeś pół drzewa, a ja pół lodówki. Kto wygrał? | Dzień bobry! Ja. Lodówka nie odrasta.
+bobr: Oparłem się o twoją tamę. Tak troszeczkę. | Troszeczkę?! Rzeka ma teraz nowy adres!
+kurczak: Schowaj się w moim futrze, malutki. | Pi! Ciepło, ciemno i ciasno. Wróciłem do jajka!
+kurczak: Rosnę ze śniadania na śniadanie. A ty? | Pi! Ja też! Zjadłem ziarenko i zaraz będę tobą!
+mysz: Uważaj, gdzie siadam. Ja nie zawsze uważam. | Pip! Jesteś jak aktualizacja: wielki i zawsze w złym momencie.
+mysz: Połóż się na mojej łapie, jest ciepła. | Pip… Miękko, ciepło, bez kabla. Loguję się na całą noc.
+
+[glodny]
+Zgłodniałem. Tak troszkę, jak niedźwiedź na wiosnę.
+Słyszysz grzmoty? To nie burza, to mój brzuszek.
+W miseczce zostało tylko dno. A dna nie lubię.
+
+[czestuje]
+Połowa dla ciebie, połowa dla mnie. Ale miskę wylizuję ja.
+Częstuj się. W moich łapach jedzenie długo nie postoi.
+Weź, z tobą smakuje lepiej. Sprawdzałem sam i było gorzej.
+
+[dziekuje]
+Dla mnie? Zaraz się wzruszę. Tylko przełknę.
+Dziękuję! Należy ci się przytulas w rozmiarze XXL.
+Mniam! Skąd wiesz, że mam ochotę? A, burczę.
+
+[odmawia]
+Nie, dziękuję. Też jestem w szoku, ale tego miś nie jada.
+Powąchałem trzy razy. Rybki w tym nie ma, więc odpuszczę.
+Miło, że pytasz. Poczekam na coś z arbuzem.
+
+[co_traci]
+Naprawdę nie? No to brzuszek poświęci się za nas dwoje.
+Nie wiesz, co tracisz. Ja wiem i jest mi pysznie.
+Szkoda. Takie smaki śnią się misiom całą zimę.
+
+[do_zabawy]
+Berek! Łapy mam szerokie, więc uciekaj daleko!
+Pobiegamy? Do miseczki i z powrotem, kto da radę.
+Goń mnie! Miś potrafi być szybki, jak ma powód.
+
+[goni]
+Stój, to tylko przytulas! Bardzo rozpędzony przytulas!
+Biegnę! Uff… biegnę… No, szybko idę!
+
+[ucieka]
+Hu hu! Nie złapiesz misia, nawet na zakręcie!
+Uciekam! Ziemia się trzęsie, bo się śmieję!
+
+[walka]
+Zapasy! Kto pierwszy wybuchnie śmiechem, przegrywa.
+Siłujemy się na brzuszki! Mój jest rozgrzany po obiedzie.
+To jest niedźwiedzi chwyt. Tak, wygląda jak przytulanie.
+
+[wygrana]
+Wygrałem! Należy mi się podwieczorek mistrzów.
+Miś na górze! Zaraz zejdę, tylko tu odpocznę.
+
+[przegrana]
+Przegrałem. To przez obiad. Albo przez jego brak.
+Leżę i nie wstaję. Proszę przykryć mnie kocykiem.
+
+[zazdrosc]
+A miś? Miś też ma głowę. I brzuch. I mnóstwo czasu.
+Zgłaszam się do głaskania. Łapa w górze, widać?
+Tam głaski, a tu taki kawał futra się marnuje…
+
+[lubi]
+Dla ciebie odłożyłbym nawet ostatnią rybkę. No, ogonek.
+Masz w mojej gawrze własne miejsce. I pół kocyka.
+Dobrze, że jesteś. Od razu mi cieplej w futrze.
+
+[nie_lubi]
+Przytulasy dla ciebie wyszły z magazynu. Dostawa nieznana.
+Zapcham sobie buzię jagodami, żeby nic nie powiedzieć.
+Uwierasz mnie jak okruszek w łóżku. I nawet nie jesteś z ciastka.
+
+[spi_razem]
+Posuń się kawałek. No dobrze, kawał.
+Kładę się obok. Grzeję za darmo, chrapię gratis.

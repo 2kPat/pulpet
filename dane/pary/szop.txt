@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Umiesz milczeć, gdy ktoś grzebie w koszu? | Umiem! Hau! Hau! Umiem milczeć! Hau! Ojej.
+pies: Piłka! Prawie nowa! Tanio! | To moja piłka! Znalazłeś ją! Jesteś najlepszy! Biorę!
+kot: Karton po butach, stan idealny. Dla szefa taniej. | Nie jestem zainteresowany. Proszę zamknąć za sobą klapkę.
+kot: Dziewięć żyć i żadnego na zbyciu? | Wszystkie w użyciu. Jedno właśnie przesypiam.
+krolik: Mam cynk o ogródku z koperkiem. Idziemy? | Nosek mówi, że tam jest pies! Idź ty, ja będę tupać!
+krolik: Ktoś przegryzł kabel. Znasz sprawcę? | To nie ja! To była marchewka! Długa, czarna i z wtyczką!
+panda: Podkrążone oczy? Koleżanka też z branży nocnej? | Nie, z gastronomii. Chrup.
+panda: Bambus luzem, bambus na wagę, bambus spod lady! | Nie kończ. Wezmę wszystkie trzy i poduszkę.
+zolw: Ile za tę skorupę? Kupię razem z lokatorem. | Rozważę ofertę. Wróć po odpowiedź za sto lat.
+zolw: Widzimy się o ósmej. Punktualnie! | Dobrze. A którego roku?
+pingwin: Wypożyczysz frak na jeden wieczór? | Zdejmuję go raz w roku, drogi panie. Przy pierzeniu.
+pingwin: Lód! Świeży lód z dostawą! | Pan sprzedaje lód… mnie? Podziwiam pańską odwagę.
+chomik: Potrzebny magazyn na jedną noc. Dyskretny. | Lewy policzek wolny! Płatne z góry, w słoneczniku!
+chomik: Podobno szukasz wspólnika od orzechów. | Szukam orzechów! Od wczoraj! Łapki na stół, panie szopie!
+lis: Wspólniku, kto dziś stoi na czatach? | Ty wchodzisz, ja patrzę, a winę bierze kot.
+lis: Czemu zawsze bierzesz tylko jedną skarpetkę? | Dwie to kradzież. Jedna to pralka.
+jez: Ile za parę kolców? Mam klienta, szyje buty. | Fuk. Są przyrośnięte. Do mnie i do mojego zdania o tobie.
+jez: Zgoda? No to łapka. Auć! | Fuk. Zgoda bywa kłująca. Następnym razem podaj jabłko.
+wiewiorka: Zrobię ci mapę orzechów. Biorę dziesięć procent. | Dziesięć procent ilu? Nie wiem ilu! Umowa! Pa!
+wiewiorka: Szyszka za orzech. Uczciwa wymiana. | Dobra! Zaraz… to moja szyszka! I mój orzech! Hej!
+sowa: Gotowe wypracowanie, pisane łapką. Tanio. | Trzy błędy w słowie „szop”. Proszę siadać.
+sowa: Trzy kubki, jedna kulka. Gdzie jest, pani profesor? | W twojej lewej łapce. Proszę na poprawkę.
+papuga: Ile bierzesz za milczenie? | Milczenie?! Nie prowadzimy takiego towaru! Nie prowadzimy!
+papuga: Ten dzwonek się świeci. Kupię bez pytań. | To mój partner ze sceny! Dzyń! Mamy wspólny kontrakt!
+zaba: Korona! Prawdziwa, z kapsla po lemoniadzie! | Kum! Wezmę dwie. Drugą na dni powszednie.
+zaba: Umyłem łapki w twoim stawie. Nic nie zginęło. | A ukłon? Zginął ukłon! Kum! Proszę natychmiast oddać!
+kaczka: Mam towar do przewiezienia przez kałużę. | Co w skrzyni? Groszek? Kwa! Podniosę kotwicę za połowę!
+kaczka: Gumowa kaczka, jak żywa. Dla kapitana taniej. | Kwa? Nie słucha rozkazów. Zupełnie jak moja załoga!
+swinka: Ogórek spod lady. Nikt nie widział. | Łiii! Ja widziałam! Łiii! Teraz wszyscy wiedzą! Daj!
+swinka: Alarm do domku! Ostatni na składzie! | Łi? A po co? Łiii! Słyszysz? Ja już jestem włączona!
+koala: Materac, używany raz. Chce pan wypróbować? | Wypróbuję… do przyszłej… chrrr… biorę.
+koala: Obaj zostawiamy odciski jak ludzie. Trzeba uważać. | Moje są tylko na gałęzi. Mam alibi… na całe życie.
+szop: Sprzedam ci guzik. | Kupuję! I odsprzedam ci go za dwa. Świetny interes!
+szop: Ja pilnuję ciebie, ty pilnujesz mnie. | Pełne zaufanie! Zaraz… a kto pilnuje towaru?!
+wydra: Pod wodą szukam samymi palcami. A ty? | Też! O, mam coś! Śliskie! A nie, to twoja łapka! Piąteczka!
+wydra: Za ten kamyk dam dwa inne. Błyszczące. | Nie ma dwóch takich! On ze mną śpi, pływa i wygrywa!
+aksolotl: Ile płacisz czynszu za ten zameczek? | Dwa bąbelki! A czynsz to jakaś ryba?
+aksolotl: Przepłuczę łapki w twoim akwarium, dobrze? | Masz pięć palców? A ja z przodu cztery! Dostałeś gratis?
+krowka: Grzebyk do grzywki, szefowo! Tanio! | Muuu, przecież ja bym wtedy wszystko widziała! Strach!
+krowka: Handluję mlekiem. Pani też w tej branży? | Ja, kochany, jestem całym zarządem. Kankę proszę odstawić.
+kapibara: Sprzedam święty spokój. Nowy, w pudełku. | Mam. Weź trochę mojego, tobie bardziej się przyda.
+kapibara: Przy tobie zapominam, co miałem podwędzić. | Włóż łapki do ciepłej wody. Zapomną resztę.
+slon: Wisisz mi jabłko. Albo ja tobie. Kto to pamięta? | Ja! Ty mi trzy! Od zeszłej środy! I guzik!
+slon: Taki nos to prawie walizka. Ile mieści? | Osiem litrów! Albo jeden fistaszek! Psik! Zero fistaszków.
+hipopotam: Umyłem łapki w twojej balii. Nie szkodzi? | Szkodzi! Zmyłeś mi najlepsze błoto! Zbierałem je tydzień!
+hipopotam: Wpadł ci do paszczy mój słoik. Mogę sięgnąć? | Aaaa! Proszę! Tylko nie łaskocz, bo się zaśmieję!
+tygrys: Mapa skarbów, wielki łowco. Dla odważnych. | Grrr! A czy tam jest ciemno? Pytam dla… kartonu!
+tygrys: Skup kartonów! Płacę od ręki! | To nie karton, to twierdza! Ale za taśmę możemy pogadać!
+lew: Korona w promocji, królu. Lekko zgięta. | Biorę! A grzywa też jest w promocji? Mam dopiero zaczątek!
+lew: Podatki płacę, królu. Tylko bardzo po cichu. | Aż za cicho! Skarbiec jest pusty i ma ślady łapek!
+lampart: Szukam kogoś, kogo wcale nie widać. | To dobrze szukasz. Stoję za tobą.
+lampart: Umiem zejść z drzewa głową w dół. | Widziałem. Prosto do kosza na śmieci. Ładny styl.
+zebra: Też noszę paski, tylko na ogonie. Taniej wyszło. | Dyskretny dodatek! Jest w tobie gust, nie tylko spryt.
+zebra: Twoje paski, moja maska. Wyglądamy na szajkę. | Na duet, kochany. Szajki nie mają stylistki.
+zyrafa: Stoi na górnej półce jakiś słoik? Tak pytam. | Stoją trzy. I odciski czyichś łapek. Bardzo znajome.
+zyrafa: Szaliki na metry! Ile metrów szyi? | Dwa! Resztę zimy przeczekam z głową w chmurce.
+nosorozec: Umiesz otworzyć tę skrzynkę? Tylko delikatnie. | Delikatnie? Tup! Otwarta. Przepraszam za resztę pokoju.
+nosorozec: Okulary! Zobaczysz, na kogo wpadasz. | O! Szop! Cały czas myślałem, że jesteś kapciem!
+malpka: Banan w złotku! Złotko gratis! | Złotko lepsze! Banana zjem, a z papierka będzie korona!
+malpka: Ktoś ukradł to, co ja wczoraj znalazłem! | A ja dziś znalazłam to, co ktoś wczoraj ukradł! Remis!
+krokodyl: Nitka do zębów, sto metrów! W sam raz. | Kłap! Na górę starczy. A masz drugą szpulkę na dół?
+krokodyl: Z takim uśmiechem sprzedałbyś wszystko! | A klienci stoją daleko od lady. Kłap! Ciekawe czemu.
+pandka: Pasiasty ogon, łaty na pyszczku… My z jednej fabryki? | Tak, ale ja jestem limitowaną wersją! Rudą i groźną!
+pandka: Podzielmy szyszki. Ja trzymam, ty licz. | Raz, dwa… Łapki w górę! Obie! Tam jest trzecia!
+leniwiec: Mam dla ciebie szybki interes. | Drugie słowo znam. Wytłumaczysz mi… to pierwsze?
+leniwiec: Zegarek z gwarancją na dwa lata! | Akurat zdążę sprawdzić, która godzina.
+alpaka: Sprzedaję szaliki z alpaki! Oryginalne! | Mmm, znam każdy swój włos. Tego widzę pierwszy raz. Pfff!
+alpaka: Lusterko! Prawie bez rys! | Nareszcie ktoś ładny w tym sklepie! A, to ja. Biorę.
+kangur: Rękawice bokserskie! Prawa gratis! | Jestem leworęczny! Czyli płacę za tę, którą wygrywam! Hop!
+kangur: Taka torba na brzuchu to w moim fachu skarb. | Mama ma! Ale wozi w niej tylko zawodników! Hop!
+lemur: Sprzedaję bilety na twój koncert. Po dwa banany. | Przecież wstęp jest wolny! Po dwa?! To daj mi cztery!
+lemur: Oba nasze ogony są w paski. Zamiana na dzień? | Ty na scenę, ja do kosza? Zostańmy przy duecie!
+surykatka: Nic nie niosę. To jajko samo się turla. | Stój! Jajko zatrzymane do wyjaśnienia! Wyjaśnię je na miękko.
+surykatka: Popilnujesz mi pnia? Płacę w robaczkach. | Zajrzałam do środka. Pip! Raport zajmie mi trzy zeszyty!
+renifer: Zrzucisz mi parę paczek trochę wcześniej? | Odmowa! Pasażerów w maskach na liście grzecznych brak!
+renifer: Bombki! Łańcuch! Gwiazda! Wszystko z choinki! | Dzyń! Choinka zgłosiła zaginięcie! Zawracamy!
+foka: Krewetki z drugiej ręki. Prawie nieruszane. | Klask! Nie mam rąk, więc biorę z pierwszej płetwy!
+foka: Parawan! Ostatni wolny nad Bałtykiem! | Ouu! Biorę! O szóstej rano już nie ma gdzie wbić!
+misio: Ten kosz piknikowy jest chyba niczyj. | Był niczyj do śniadania. Teraz jest nasz. Kanapkę?
+misio: Skrytka na zimę! Słoik miodu w cenie! | Miód biorę, zimę prześpię. Gdzie odcisnąć łapę?
+fenek: Nauszniki! W twoim rozmiarze cena podwójna. | Słyszałem, jak szepczesz „potrójna”. Herbaty?
+fenek: Piasek! Prawdziwy, prosto z Sahary! | Znam to ziarnko. Wczoraj leżało pod moimi drzwiami.
+smok: Masz podwójny kapsel? Dam dwie nakrętki. | Podwójny?! Każdy jest jedyny! No dobrze, pokaż nakrętki.
+smok: Obaj zbieramy błyskotki. Spółka? | Zgoda! Ty je znosisz, a ja na nich leżę. Po równo!
+dino: Starocie są w cenie. Ile masz lat? | Nie wiem! Zacząłem, zanim wymyślono liczenie!
+dino: Kamienny kubek! Bardzo, bardzo stary! | To mój! Zgubiłem go w kredzie! O, jeszcze jest woda!
+jednorozec: Zamiatam po tobie brokat i mam pełny słoik. | To moje najlepsze wejścia! Podpisz je datami, proszę.
+jednorozec: Nikt nie uwierzy, że handluję z jednorożcem. | Dlatego poproszę paragon. Z dedykacją dla mnie.
+kucyk: Załatwię ci medal. Bez biegania. | Bez biegania?! To jest guzik! Ścigajmy się, wtedy będzie medal!
+kucyk: Podkowa na szczęście, prawie nowa! | To moja! Dlatego od rana galopuję w kółko! Patataj!
+owieczka: Wełna! Prosto od owieczki! Czyli od pani. | Mee… a czy ja o tym wiem?
+owieczka: Ładnie błyszczy ten dzwonek. Mogę potrzymać? | Proszę bardzo. Jakby co, to zadzwoni, dokąd poszedłeś.
+bobr: Deski bez faktury, majstrze. Suchutkie. | To moje deski. Mam na nich podpis. Zębami.
+bobr: Zbuduj mi sejf. Na trzynaście zamków. | Z patyków będzie jeden zamek. Ale ja na nim siądę.
+kurczak: Młody, co było w jajku, z którego wyszedłeś? | Ja! A co było w twoim? Też ty? Pi!
+kurczak: Lekcja handlu: ty dajesz ziarenko, ja mówię dziękuję. | Pi! Handel jest super! Masz jeszcze jedno!
+mysz: Ser! Dziury w cenie! | Pip. Za dziury nie płacę. Proszę zważyć jeszcze raz, bez dziur.
+mysz: Wciśniesz się w każdą szparę. Szukasz pracy? | Mam pracę. Pilnuję, żebyś ty się nie wcisnął. Pip!
+
+[glodny]
+Interes idzie, a brzuch stoi pusty. Pożyczysz kęs na procent?
+W mojej spiżarni trwa remanent. Wyszło zero. Masz coś?
+Macam miskę, macam… Dno. Zimne, gładkie i bardzo smutne.
+
+[czestuje]
+Dla ciebie próbka gratis. Nie rozpowiadaj, bo zrobi się kolejka.
+Połowa towaru jest twoja. Obmacana i zatwierdzona, smacznego.
+Bierz, zanim policzę, ile na tym tracę.
+
+[dziekuje]
+Przyjmuję bez pokwitowania. Tylko umyję łapki i wcinam!
+Świeże, darmowe i prosto do łapek! Skąd masz takie wtyki?
+Dzięki! Wpisuję cię do zeszytu. Po tej dobrej stronie.
+
+[odmawia]
+Dzięki, nie biorę. Ale rozpytam, może ktoś będzie chętny.
+Obmacałem z każdej strony i nie. Reklamacji nie składam.
+Nie mój asortyment, dziękuję. Życzę szybkiej sprzedaży!
+
+[co_traci]
+Druga taka okazja się nie trafi. No, może w czwartek.
+Rezygnujesz? To odkupię to od siebie i zjem.
+Taki towar i brak chętnych! Rynek oszalał. Mniam.
+
+[do_zabawy]
+Mam coś twojego! Oddam na mecie. Meta jest ruchoma.
+Propozycja: ty gonisz, ja znikam za oknem. Podpisane, start!
+Berek z dostawą do łapek! Raz, dwa i zmykaj!
+
+[goni]
+Stój! Reszta! Trzeba jeszcze wydać resztę!
+Biegnę, a w kieszeniach wszystko mi dzwoni!
+
+[ucieka]
+Zwijam stragan i w nogi! Cha, cha, do jutra!
+Na drzewo, za okno, pod ikonę! Nikt mnie nie widział!
+
+[walka]
+Zapasy! Maskę już mam, brakuje tylko publiczności.
+Negocjacje nic nie dały. Przechodzimy do łaskotania!
+Łapki mam czyste, więc walka będzie uczciwa. Prawie.
+
+[wygrana]
+Wygrałem! Nagrodę wręczę sobie sam, po cichu.
+Interes życia: jedna walka i sto procent zysku!
+
+[przegrana]
+Przegrałem, ale guzik z podłogi jest mój.
+Porażka z odroczoną płatnością. Rewanż w przyszłym tygodniu.
+
+[zazdrosc]
+Głaskanie poszło do konkurencji. Ciężkie czasy dla handlu.
+Przepraszam, ja tu stałem pierwszy. Mam numerek.
+Ile kosztuje tamto drapanko? Przebijam ofertę!
+
+[lubi]
+Tobie sprzedałbym po kosztach. W moim fachu to wyznanie.
+Przy tobie nie liczę guzików. Ani przed spotkaniem, ani po.
+Klientów mam wielu. Do siedzenia na śmietniku tylko ciebie.
+
+[nie_lubi]
+Dla ciebie mam specjalną cenę. Wyższą.
+Coś mi tu śmierdzi i tym razem to nie kosz.
+Zniżki się skończyły w chwili, gdy cię widzę. Zbieg okoliczności.
+
+[spi_razem]
+Odstępuję ci pół legowiska. Czynsz: ciepłe plecy.
+Śpimy na zmiany: teraz razem, a potem też razem.

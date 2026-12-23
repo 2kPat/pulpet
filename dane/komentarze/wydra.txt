@@ -1,0 +1,158 @@
+[obrazki]
+f_pies_oczy: Mina bramkarza, któremu piłka przeszła między łapami!
+f_pies_przebranie: Okulary do nurkowania z nosem w zestawie? Biorę dla całej drużyny!
+f_pies_mruzy: Zamknął oczy przed skokiem do wody. Dasz radę, kolego! Trzy, dwa…
+f_buldog_lezak: Rezerwowy zasnął na ławce. Zmiany dziś nie będzie.
+f_mops_koc: Po basenie od razu w koc, wzorowo! Tylko mina jak po przegranym meczu.
+f_pies_glowa: Woda w uchu! Przechyl mocniej i poskacz na jednej łapie, pomaga.
+f_pies_usmiech: Zęby na wierzchu, grzywka na wietrze. Prosto ze zjeżdżalni, poznaję!
+f_kot_lata: Piękny skok! Za brak wody pod spodem odejmuję punkt.
+f_kot_kaptur: Zawodnik nie wychodzi z szatni, bo usłyszał, że gramy w basenie.
+f_kot_dumny: Broda wysoko, świetnie! Tak pływają początkujące. Teraz dodajmy wodę.
+f_kot_jezyk: Rozgrzewka szczęki zaliczona! Teraz łapki i trzy fikołki na dywanie!
+f_kot_miau: Woła, żeby nalać wody. Dopilnuję, kotku: do pełna i ze zjeżdżalnią!
+f_wiewiorka: Też je łapkami! Tylko czemu nie na plecach, skoro ma taki materac z ogona?
+f_surykatki: Zdjęcie drużynowe! Kapitanka na górę, reszta proszę się nie zsuwać.
+f_kaczatko: Unosi się jak korek! My, wydry, też zaczynamy od takiego puchu.
+f_kaczki_mama: Trenerka ma pełny skład. Pytanie, kto z nich pierwszy skoczy do wody!
+f_leniwiec: Podobno świetnie pływa! Biorę go do sztafety, na ostatnią zmianę.
+f_pingwin_spacer: Na piasku drepcze, a pod wodą torpeda. Nie dajcie się nabrać!
+f_pingwin_dmuchany: Najwierniejszy kibic! Szalik ma, nauszniki ma, stoi w każdą pogodę.
+f_alpaka_fryzura: Szkoda takiej fryzury na nurkowanie. Czepek dla koleżanki, szybko!
+f_alpaka_nos: Pyta, czy zjazd na brzuchu niszczy wełnę. Nie wiem, sprawdźmy razem!
+f_sowa: Sędzia główna. Nie mruga, nie klaszcze i widziała mój faul.
+r_wydra_maluch: Mama i maluszek w najwygodniejszej łódce świata! Machajcie, to rodzina!
+f_szop_lisc: Szopie, wyłaź z krzaków! Pływasz dobrze, a brakuje nam jednego.
+f_szop_beczka: Czy ta beczka się toczy? Posuń się, jadę z tobą!
+r_panda_zza_drzewa: Podjada w przerwie meczu i myśli, że trenerka nie widzi. Widzi!
+f_pies_nos: Mokry nos to połowa pływania! Druga połowa to reszta psa. Wskakuj!
+f_wombat_rycina: Okrągły i zwarty. Na bramkę! Nic obok niego nie przejdzie.
+f_zaba_krolewna: Mistrzyni pływania żabką! Koronę wręczałam jej osobiście.
+f_dom_sowa: Dwa okna na górze, drzwi na dole. A gdzie zjeżdżalnia do rzeki?
+f_auto_jajko: Wsiada cała drużyna, kamyki na kolana. Kierunek: rzeka!
+r_balwan_potwor: Śliski, twardy, groźna mina. Mamy słupek do bramki!
+f_glowa_gliniana: Takiego nosa pod wodą nie zatkasz palcami. Mój zamyka się sam!
+r_koza_drzewo: Najwyższa wieża do skoków! Kozo, a sprawdzałaś, czy jest basen?
+f_kosmos_plecak: Dryfuje i nikt nie trzyma go za łapkę! Przecież go zniesie!
+f_kosmos_selfie: Super akwarium na głowie! Dolałabym wody i wpuściła krewetkę.
+f_pies_dziura: Wbiegł na metę razem ze ścianą! Za zapał daję szóstkę.
+g_bizon_galop: Napastnik sunie środkiem! Kto stoi na bramce? Oby nie ja!
+g_husky_wyje: Takie gardło marnuje się w aucie! Siadaj ze mną na trybunie!
+g_jez_drepcze: Mokro, ślisko, a on idzie na nóżkach? Jeżyku, na brzuszku szybciej!
+g_kakadu_lot: Powtórka w zwolnionym tempie! Poproszę taką samą z mojego skoku do rzeki.
+r_koliber_kwiat: Je w biegu, bez siadania! Trenerka mówi, że to niezdrowo. Trenerka to ja.
+g_kot_biegnie: Trucht, trucht i finisz! Ten rekord stoi od ponad stu lat!
+g_kot_myje_malucha: Najpierw mycie, potem basen! Regulamin wisi przy wejściu do miski.
+g_kot_slupka: Blok nad siatką! Kotku, od dziś grasz w siatkówkę!
+r_kot_supel: Fikołek zatrzymany w połowie! Szacunek, to najtrudniejszy moment.
+g_kot_ziewa: Krzyczy „gol!” na całe podwórko. Nie wiem, kto strzelił, ale cieszę się z nim!
+g_panda_bambus: Przekąska na brzuchu, plecy oparte. Dolać wody i jest jak u mnie!
+r_pandy_zapasy: Czarno-białe kontra czarno-białe! Jak tu liczyć punkty?
+g_papuga_mikrofon: Wywiad po meczu! Zaraz powie, że wygrała cała drużyna.
+r_pies_lody: Zanurkował po deser! Nurkowanie pod lodem na najwyższym poziomie.
+r_pingwin_mysli: Myśli i myśli… Wskakuj, potem się zastanowisz! Ja tak robię od lat.
+g_pingwiny_czulosci: Oni skubią się po szyjach, my trzymamy się za łapki. Każda drużyna ma swój znak!
+g_slon_czlapie: Wpuśćmy go do basenu! Będzie fala na cały dzień.
+g_wielblad_klus: Tyle piasku, a gdzie basen?! Takich zawodów nie podpisuję!
+r_wiewiorka_chowanego: Wychyla się zza słupka i podgląda taktykę. Szpieg innej drużyny!
+r_wydra_pralka: Siostra ćwiczy nasz popisowy obrót! Jeszcze pół piruetu i chlup!
+r_wydra_turla: Tak suszy się futro, patrz i ucz się! Turlu, turlu i znowu do wody.
+r_kapibara_zrodlo: Tyle mandarynek na głowie! Ja po pierwszej zaczęłabym żonglować.
+r_kot_kubki: Trzy strzały, trzy trafienia! Szkoda, że do własnej bramki.
+r_leniwiec_wyscig: Zjeżdżalnia do samej mety i po kłopocie! Kto mi pomoże nosić wodę?
+r_zolw_deskorolka: Na desce każdy umie! Ja tak śmigam na brzuchu, po błocie.
+r_smok_tort: Za duży rozbieg przy dmuchaniu! Powtórka z nowym tortem, może być rybny.
+r_owce_plot: Bieg przez płotki, a na mecie łóżko! Najlepszy sport na wieczór.
+r_slon_drzewo: Trzeba się było schować pod wodą! Słoń ma przecież własną rurkę.
+r_hustawka_krowka: Najlepsza trampolina na świecie! Zabrakło tylko jeziora do lądowania.
+r_jez_balonik: Weź sobie kamyk, jeżyku! Nie pęka, a kocha się go tak samo.
+r_surykatki: Nie trafiła w falę, ale cieszyła się najgłośniej. Dla mnie wygrała!
+r_pingwiny_domino: Wszystkie jednym rzutem! Kręgle na śniegu, zapisuję wynik.
+r_chomik_policzki: Mam kieszonkę pod łapą, ale plażowej piłki tam nie wcisnę. Szacun!
+r_sowa_glowa: Kręci się jak kamyk w moich łapkach! Tylko że kamyk nie ma dzioba.
+r_pies_ogon: Znam to kółeczko! W wodzie wychodzi szybciej, tylko trudniej usiąść.
+r_zyrafa_szalik: Szalik kibica na całą trybunę! Zmieścimy się pod nim wszyscy.
+r_panda_sniezka: Śnieżna zjeżdżalnia! Rada od wydry: na brzuchu i bez choinki.
+r_zolw_autobus: Czy ten autobus pływa? Jeśli tak, siadam z przodu i proszę o wodospad!
+r_aksolotl_babel: Bąble puszczam codziennie, ale z pasażerem? Nowa dyscyplina!
+r_mysz_ciezary: Ona wyciska ser, ja rozbijam muszle. Otwieramy siłownię!
+r_dino_kicha: Odjechał jak ja na mokrym brzegu! Jeszcze raz, jeszcze raz!
+r_balwan_plaza: Tyle morza za plecami, a on nie wchodzi! Boi się, że zostanie falą?
+r_hipopotam_wanna: Skok na bombę! W wannie zero wody, na tablicy same dziesiątki!
+r_karton_szpieg: Przechwyt kości i ucieczka skrzydłem! Kto trenował ten karton?
+r_szop_wata: Moja muszla wytrzyma każde mycie. Szopie, przerzuć się na małże!
+r_lis_nurek: Skok na główkę bez jednej kropli! Tylko woda mu trochę zgęstniała.
+r_renifer_lampki: Zaplątał się jak ja w wodorosty! Moje niestety nie migają.
+r_krolik_magik: Zmiana w składzie! Schodzi królik, wchodzi słoń!
+r_kot_choinka: Wynurzył się jak foka z przerębla! Tylko skąd miał gwiazdę?
+r_wydry_lapki: Moja ulubiona chwila dnia. Daj łapkę, sprawdzę tylko, czy jesteś.
+r_pingwin_lodowka: Rybka na półce, ślisko pod łapami. Ten pingwin umie się urządzić!
+r_jajko_nogi: Biegnie w kasku! Brawo, na boisku najważniejsze jest bezpieczeństwo.
+r_zaba_mucha: Pudło! Mucha prowadzi jeden do zera i siada na bramce.
+r_owca_suszarka: Mam najgęstsze futro na świecie, a i tak nie umiem tak wybuchnąć!
+r_koala_budzik: Ale serwis! Budzik nie miał szans tego odebrać.
+r_lew_ryk: Wygrana przez zdmuchnięcie fryzury! Świnko, łapka w górę!
+r_tygrys_ogorek: Rekord w skoku z miejsca na palmę! Ogórek zostaje trenerem.
+r_zebra_kasa: Dopiero na plecach dostała zielone! Mówię wam, na plecach wszystko płynie.
+r_nosorozec_wieza: Blisko było! Ćwicz na kamykach, są cięższe i motyl im niestraszny.
+r_bobr_wykalaczka: Sąsiad z rzeki w życiowej formie! Drzewo położone przed przerwą.
+r_kucyk_rog: Drużyna przeciwna zjadła mu róg! Takiego faulu jeszcze nie widziałam.
+r_foka_curling: Ślizg na brzuszku prosto w tarczę! Finisz na rybkę, znam to z domu.
+r_alpaka_aparat: Mokra szyba i nic nie widać. Zupełnie jak w rzece po ulewie!
+
+[film]
+Kładę się na plecach, przekąski na brzuch. Można zaczynać!
+Kto wygrywa? Wszystko jedno, kibicuję tym mokrym!
+Łapka przy łapce, drużyno, żeby nikogo w trakcie nie zniosło.
+Postukam kamykiem, gdy zrobi się nudno. Na razie nie stukam!
+Pierwsza połowa niezła. Po przerwie liczę na więcej pluskania!
+
+[film_zwierzeta]
+Wypatruję wydry! Jak będzie, krzyczę „nasza!”.
+Każdego sprawdzam tak samo: pływa czy nie pływa?
+
+[film_jedzenie]
+Kroją na stole? Na brzuchu szybciej i zmywać nie trzeba!
+
+[film_gry]
+Poziom wodny! Oddaj mi klawisze, to moje boisko!
+
+[film_sport]
+Nareszcie! Szalik na szyję, kamyk w łapkę, krzyczymy!
+
+[film_auta]
+Bokiem przez zakręt! Ja tak zjeżdżam z brzegu, tylko bez kół.
+
+[film_bajka]
+W dobrej bajce ktoś musi wpaść do wody. Czekam!
+
+[film_straszny]
+Daj łapkę. Nie, żebym się bała. Drużyna trzyma się razem!
+
+[film_smieszny]
+Śmieję się tak, że kamyk spadł mi z brzucha!
+
+[film_nauka]
+Ucz się, ucz! Ja już umiem otwierać małże kamieniem.
+
+[film_podroze]
+Jest tam rzeka? Jest? To pakuję kamyk!
+
+[piosenka]
+„{tytul}” brzmi jak hymn naszej drużyny. Zatwierdzam!
+Wystukam to kamykiem o muszlę. Raz, dwa i…
+Ciekawe, jak to brzmi pod wodą. Sprawdzę i zaraz wracam!
+
+[piosenka_szybka]
+Fikołek, ślizg, fikołek! Kto liczy obroty?
+Takie tempo mam tylko na zjeżdżalni! Ziuuu!
+Tańczymy! Kto stoi w miejscu, ten pilnuje kamyków!
+
+[piosenka_wolna]
+Kładę się na plecach i niech mnie ta nuta niesie.
+Kołysze jak spokojna zatoka. Złap mnie za łapkę, bo zaraz zasnę.
+Przy takiej melodii nawet rzeka by zwolniła.
+
+[piosenka_swieta]
+Dzwonki grają, śnieg leży, brzeg zamienił się w zjeżdżalnię!
+Pod choinkę poproszę kamyk. Taki jak mój, tylko drugi!

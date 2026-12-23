@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Pi! Ogon ci się psuje! Cały czas się trzęsie! | On się cieszy! Zaraz zobaczysz, jak trzęsie się reszta!
+pies: Rzuć kłębek! Ja też umiem aport! | Super! Zaraz, a kto będzie rzucał, jak obaj przynosimy?!
+kot: Masz wąsy! Jesteś dziadkiem? | Jestem kotem. To znacznie wyższe stanowisko.
+kot: Śpisz na klawiaturze! Wysiadujesz literki? | Tak. Rano wykluje się list z samych „ggggg”.
+krolik: Masz skrzydła na głowie! Latasz nimi? | To uszy! Siadaj między nimi, jest cieplutko. Kic!
+krolik: Wykopiesz mi norkę? Taką na jednego mnie! | Wykopałem na dwóch. Sam bym się tam o ciebie martwił.
+panda: Puchata i okrągła! Jesteś dużym kurczakiem? | Możliwe. Wyklucia nie pamiętam, spałam.
+panda: Schowałem się w twoim futrze! Szukaj mnie! | Nie szukam. Grzejesz mi łatkę. Zostań do wiosny.
+zolw: Idziemy razem i ciągle jestem pierwszy! Pi! | Dobrze. Uprzedź metę, że się trochę spóźnię.
+zolw: Nosisz skorupkę na plecach! Ja swoją zgubiłem! | Za wcześnie wyszedłeś. Ja poczekałem, aż urośnie.
+pingwin: Pan jest kelnerem? Poproszę ziarenko! | Jestem dżentelmenem. Ale ziarenko podam z ukłonem.
+pingwin: U was jajko trzyma tata! Na stopach! I nie spadło? | Nigdy. Tata stał tak dwa miesiące. Oczywiście we fraku.
+chomik: Gdzie trzymasz ziarenka? Ja w brzuszku! | Brzuszek nie ma zamka! Pokażę ci system policzkowy.
+chomik: Ty biegniesz w kółku, ja obok! Kto wygrywa? | Ja! Mam czterdzieści okrążeń! A ty czemu jesteś w kuchni?!
+lis: Pi! Mama mówiła, żeby nie gadać z rudym. | Mądra mama. A o pożyczaniu skarpetek coś mówiła?
+lis: Widzę kitę za zaspą! To ty? | Kita to ja. Ale reszty mnie tu nie ma. Tak się umówmy.
+jez: Też masz puch! Czemu twój kłuje? | Bo jest dorosły. Fuk. Z przodu można dotknąć. Raz.
+jez: Zrobiłeś się okrągły! Jesteś jajkiem? | Tak. Wykluję się, jak sobie pójdziesz. Albo za pięć minut.
+wiewiorka: Posadziłaś orzech w ziemi! Co z niego wyrośnie? | Orzech? W ziemi? Gdzie?! Pokaż, mały, pokaż!
+wiewiorka: Kto pierwszy przy szyszce? Raz, dwa… | Ja! Już! Byłam, wróciłam! Co było po „dwa”?
+sowa: A dlaczego? A po co? A co to? A czemu tak? | Huu. Pierwszy raz ktoś zmęczył profesora.
+sowa: Masz wielkie świecące oczy! Jak się je gasi? | Powiekami. Robię to w dzień, czyli, niestety, teraz.
+papuga: Ktoś powiedział „pi”! Mam brata? | Pi! Pi! To ja! Masz siostrę! Kolorową! Kolorową!
+papuga: Naucz mnie długiego słowa! Umiem tylko „pi”! | Słonecznik! Słonecznik! Nie? To pi! Pi! Też klasyka!
+zaba: Pi! Zielona i mokra! Jesteś sałatą? | Królową, nie sałatą! Dziobniesz, to trafisz na lilię!
+zaba: Kiedyś miałaś ogonek? A gdzie jest teraz? | Zamieniłam na nogi. To tajemnica dworu, pisklaku.
+kaczka: Dlaczego ty pływasz, a ja nie? | Bo ja mam płetwy, mały. Za to ty masz kapitana, kwa.
+kaczka: Idę za tobą! A dokąd idziemy? | Ja szłam za tobą, kwa! Kapitan też czasem nie wie.
+swinka: Ty robisz „łiii”, a ja „pi”! Prawie to samo! | Naprawdę? A czego się boisz? Bo ja wszystkiego!
+swinka: Tunel jest jak jajko z dwoma wyjściami! | Łiii, właśnie! Zawsze można się wykluć w drugą stronę!
+koala: Wstawaj! Dzień się wykluł! | Niech jeszcze… trochę posiedzi w skorupce.
+koala: W jajku siedziałem trzy tygodnie! Prawie ciągle spałem! | Trzy tygodnie? Ciągiem? Naucz mnie, mistrzu.
+szop: Mam robaczka! Umyjesz mi go? | Mycie gratis. Płatne jest suszenie i dyskrecja.
+szop: Masz ciemno pod oczami! Nie wyspałeś się? | To maska, mały. Pracuję nocą. Ty będziesz latarką.
+wydra: Leżysz na plecach! A gdzie masz stół? | Na brzuchu! Zawsze przy sobie! Dosiadasz się, mały?
+wydra: Zjechałem z zaspy na kuperku! Pierwszy raz! | Dziesięć punktów! Drużyna wydr przyjmuje puchatych!
+aksolotl: Ja codziennie rosnę! A ty? | Ja nigdy! Opowiesz mi potem, jak jest na końcu?
+aksolotl: Zgubiłem piórko! Mam płakać? | Odrośnie! Mnie odrosła łapka! A jajko też ci odrośnie?
+krowka: Masz włosy na oczach! Ja miałem na głowie skorupkę! | Muuu, to się rozumiemy. Też nic nie było widać?
+krowka: Dlaczego jesz to samo siano dwa razy? | Bo za pierwszym razem było pyszne! Muuu.
+kapibara: Mogę na tobie usiąść? Ledwo coś ważę! | Siadaj. Jak urośniesz, też siadaj.
+kapibara: Co robimy? A teraz co? A teraz? | To samo. Widzisz, jak dobrze nam idzie?
+slon: Pi! Masz dwa ogony! Jeden z przodu! | To trąba! Podam ci nią ziarenko, to też ją polubisz!
+slon: Pamiętasz, jak się wyklułem? | Pamiętam! We wtorek! Skorupkę miałeś trochę na bakier!
+hipopotam: Ja mam nóżki jak patyczki! A ty? | Jak cztery pieńki! Stań za mną, kiedy wieje! Bul!
+hipopotam: Patrz! Kąpię się cały w jednej kropelce! | Chlup! Ja też tak zaczynałem. Potem zabrakło kropelki!
+tygrys: Pi! Ktoś cię pokreślił w paski! | Grr! To kamuflaż, wcale mnie nie widzisz! …Widzisz? Ojej.
+tygrys: W kartonie jest jak w jajku! Wykluwasz się? | Ćśś, czatuję! No dobra, wykluwam się. Grrr, jestem!
+lew: Kiedyś urośnie mi na głowie grzebień! A tobie? | Grzywa! Kto pierwszy, ten król. Drugi zostaje ministrem!
+lew: Ja ćwiczę pianie, ty ryk! Razem? Kuku… ryp! | Rrr… miau! Cała sawanna drży. Chyba ze śmiechu.
+lampart: Masz kropki! Kto cię tak podziobał? | To cętki. Ściśle tajne. Nic nie widziałeś.
+lampart: Znalazłem cię na gałęzi! Pi, pi, pi! | Wytropił mnie puszek bez stażu. Kończę karierę.
+zebra: Którą część ciebie mam lubić, białą czy czarną? | Nareszcie ktoś zadaje poważne pytania! Usiądź, mały.
+zebra: Dziobnąłem w śnieg i zrobiłem paski! Jak twoje! | To kropki, skarbie. Z kropkami proszę do lamparta.
+zyrafa: Halo! Czy tam na górze jest już jutro? | Jeszcze nie, ale widzę, jak idzie. Będzie ładne!
+zyrafa: Jak zjesz listek, to on długo jedzie? | Dwa piętra w dół, przesiadka i brzuszek.
+nosorozec: Miałem na dzióbku ząb do rozbijania skorupki! A ty? | Też mam! Wykluwam się dalej. Głównie przez ściany.
+nosorozec: Pi! Tu jestem! Niżej! Jeszcze niżej! | O, mlecz, który mówi! Przesunę się, bo ci zasłaniam słońce.
+malpka: Małpko, ty chodzisz dokładnie jak ja! | Tup, tup, pi! Tylko kuperka mi brakuje. Pożyczysz?
+malpka: Banan ma skorupkę! Kto się z niego wykluje? | Deser! Patrz, już wychodzi! I… hap! Nie ma.
+krokodyl: Zielona kłodo, mogę po tobie pochodzić? | Kłap! To znaczy: proszę! Nareszcie ktoś najpierw zapytał!
+krokodyl: Policzę ci ząbki! Umiem do trzech! | To policz do trzech dwadzieścia razy. I już prawie koniec!
+pandka: Buu! Dobrze straszę? Co jeszcze trzeba umieć? | Stanąć na dwóch łapkach! O, ty już stoisz! Geniusz!
+pandka: Liczyłem paski na twojej kicie i zasnąłem! | Ja też zawsze zasypiam. Dlatego śpię pod kołdrą z kity.
+leniwiec: Raz, dwa, trzy, start! …Halo? | Nie ruszyłem? Bo u mnie jest dopiero „dwa”.
+leniwiec: Mam już dwa dni! A ty dalej na tej gałęzi! | Minęły dwa dni? Myślałem, że mrugnąłem.
+alpaka: Masz puch! Też się dopiero wyklułaś? | Mmm, nie. To się nazywa stylizacja. Ale masz zadatki.
+alpaka: Uczesz mnie tak jak siebie! Mam aż trzy piórka! | Mmm. Jedno w lewo, dwa w prawo. I już masz styl.
+kangur: Stałem na piłce całą sekundę! Wygrałem? | Wygrałeś! Puchar jest od ciebie większy, możesz w nim spać!
+kangur: Skoczyłem w śnieg i mnie nie ma! | Drużyno, szukamy zawodnika! Żółty, głośny, bez numeru!
+lemur: Umiem tańczyć! Tup, tup, bęc! | „Bęc” jest w rytmie, zostawiamy! Wszyscy: tup, tup, bęc!
+lemur: Siadam brzuszkiem do słonka, tak jak ty! | Uważaj, już jesteś cały żółty! Na dziś ci wystarczy!
+surykatka: Pi! Orzeł! Nie, motylek! Nie, kropka! | Baczność, rekrucie! Za zapał szóstka, za raport trójka.
+surykatka: Stoję na baczność! Długo się tak stoi? | Do zmiany warty. Świetnie stoisz! To ja idę po robaczka.
+renifer: Masz gałązki na głowie! Mogę tam zrobić gniazdo? | Dzyń! Jest jedno miejsce w pierwszej klasie. Wsiadaj!
+renifer: Pada puch! Jakaś wielka kura się pierzy? | To śnieg. Ale zgłoszę wieży: na trasie możliwa kura.
+foka: Gdzie masz nogi? Jeszcze się nie wykluły? | Ouu! Czekam na nie całe życie. Na razie się turlam!
+foka: Klaszczesz? Ja tylko zrobiłem krok! | Klask, klask! Ja żadnego nie umiem! Brawo ty!
+misio: Jesteś śniegiem z oczami? | Tak. To ten ciepły rodzaj śniegu. Chodź, przytulę.
+misio: Zrobiłem ślad obok twojego! Gdzie on jest? | W środku mojego. Wygląda, jakbyśmy szli razem.
+fenek: Dlaczego masz takie wielkie uszy? | Żeby cię lepiej słyszeć. Spokojnie, to nie ta bajka.
+fenek: Pi! …Pi! …Pi! Słychać mnie? | Trzy wydmy dalej wielbłąd pyta, kto tam piszczy.
+smok: Masz czkawkę! Ja też umiem! Pi-hik! | Hik! Pięknie! Tylko u mnie po „hik” robi się cieplej.
+smok: Zasypało mnie śniegiem! Dmuchniesz leciutko? | Fuuu. Gotowe. Była zaspa, jest wiosna.
+dino: Spadła gwiazda! Pi! Pomyślisz życzenie? | Tak: niech następna spadnie gdzie indziej. Daleko.
+dino: Jak urosnę, będę taki jak ty? | Odwrotnie! To ja zmalałem i wyszedłeś ty.
+jednorozec: Masz na głowie świeczkę! Masz urodziny? | To róg, skarbie. Ale prezenty przyjmuję codziennie.
+jednorozec: Mówią, że jesteś z bajki. A ja z jajka! | Bajka, jajka, jedna literka różnicy. Obaj mamy świetny debiut.
+kucyk: Ja jestem mały i ty jesteś mały! To kto jest duży? | Nikt! Ogłaszam, że jesteśmy w sam raz!
+kucyk: Ścigamy się! Ja na dwóch nóżkach, ty na czterech! | Zgoda! Podziel mój wynik przez dwa i będzie remis!
+owieczka: Nie mam stada! Jestem tylko ja jeden! | W moim też jestem tylko ja. Stań obok, zrobi się tłum.
+owieczka: Twój dzwonek robi „dzyń”! Kto go wykluł? | Mee, nie wiem… Ale możesz być jego młodszym bratem.
+bobr: Zgryzłeś całe drzewo! Szukałeś robaczka? | Nie, młody. To dom. Robaczek mieszka teraz piętro niżej.
+bobr: Zbudowałem domek z trzech patyków! Stoi! | No, no… Trzy patyki i żaden krzywo. Szanuję.
+kurczak: Pi! Ty jesteś mną? Wyklułem się dwa razy?! | Nie, to ja jestem mną! A ty jesteś ten drugi ja!
+kurczak: Mam już dwa dni! A ty? | Trzy! Słuchaj starszych: żółte ziarenka są dobre!
+mysz: Klikam w ciebie i nic! Zepsułaś się? | Pip. Jestem bezprzewodowa. I łaskotliwa.
+mysz: Twój ser ma dziurki! Coś się z niego wykluło? | Zapach. Dziurki są darmowe, bierz, ile chcesz.
+
+[glodny]
+Pi! W brzuszku mam dziurę! Ziarenko mi wypadło?
+Brzuszek powiedział „burr”. Co on chce? Ty wiesz?
+Jestem głodny! Pierwszy raz dzisiaj! No, szósty.
+
+[czestuje]
+Jedno dla mnie, jedno dla ciebie. Umiem dzielić!
+Weź! Dziobnąłem tylko raz, reszta jest całkiem nowa.
+Dzielę się! Pierwszy raz! Dobrze to robię?
+
+[dziekuje]
+Dla mnie?! Dziękuję! Mam ciepło w brzuszku i obok brzuszka!
+Dziób, dziób, dziękuję! Jak dorosnę, oddam dwa!
+Pi! To moje pierwsze jedzenie w prezencie! Dziękuję!
+
+[odmawia]
+Nie, dziękuję! Mój dziobek jeszcze tego nie umie.
+Dziękuję, ale to chyba jedzenie dla dużych. Albo dla innych.
+Pi, nie, dziękuję. Za to chętnie popatrzę, jak znika!
+
+[co_traci]
+Nie chcesz? Naprawdę? Ale ono chrupie!
+Nie wiesz, co tracisz! Ja też nie wiem, ile to, ale dużo!
+To zjem i za ciebie! Dziób za mnie, dziób za ciebie!
+
+[do_zabawy]
+Goń mnie! Tylko nie za szybko, mam nowe nóżki!
+Pobawimy się w berka? A co to berek? Nieważne, berek!
+Ja uciekam, a ty liczysz do trzech! Dalej nie umiem!
+
+[goni]
+Tup-tup-tup! Stój, bo mam krótkie nóżki!
+Biegnę! Puch mi zostaje z tyłu! Pi-pi-pi!
+
+[ucieka]
+Nie złapiesz! Jestem malutki i wszędzie! Pi, pi!
+Uciekam i chichoczę naraz! Umiem dwie rzeczy!
+
+[walka]
+Uwaga, jestem groźny! Zobacz, jak się napuszyłem!
+Mocujemy się? Ja zaczynam: pi! Teraz ty!
+Walka kogutów! No, jednego. I to takiego na później.
+
+[wygrana]
+Wygrałem?! Ja?! Muszę to komuś zapiszczeć!
+Zwycięstwo! Pierwsze w życiu! Gdzie się je trzyma?
+
+[przegrana]
+Bęc. Leżę. Z dołu też jest ładnie!
+Przegrałem! Fajne to było, przegrajmy jeszcze raz!
+
+[zazdrosc]
+Pi? A ta ręka ma siostrę? To ja poproszę tę drugą.
+Tu też jest główka! Malutka, szybko się głaszcze!
+Coś mnie uwiera w puszku. Czy to jest zazdrość? Zabierzcie ją!
+
+[lubi]
+Zobaczyłem cię i zapamiętałem. U piskląt to na zawsze!
+Przy tobie świat jest trochę mniej za duży.
+Gdybym miał jeszcze jajko, zaprosiłbym cię do środka.
+
+[nie_lubi]
+Jesteś… jesteś… nie znam jeszcze brzydkich słów! Ale poczekaj!
+Nie chodzę za tobą! O, patrz, nie idę! Dobrze nie idę?
+Mój kłębek jest od ciebie milszy. I się toczy.
+
+[spi_razem]
+Posuń się troszkę. Jestem mały, ale śpię szeroko.
+Pi… tu jest jak pod skrzydłem. Dobranoc.

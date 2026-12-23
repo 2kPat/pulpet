@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Przesłuchanie do chóru! Pokaż, co umiesz! | Hau! Umiem też cicho: hau. I smutno: auuu! Który mam być?
+pies: Rzucam w publiczność mikrofon! To znaczy banana! | Złapałem! Śpiewa? Hau! Śpiewa! Tylko trochę się ugina!
+kot: Po łacinie nazywam się „catta”! Na scenę, kuzynie! | Kot, który tańczy za darmo? Rodzina o tym nie wspominała.
+kot: Też umiem mruczeć! Posłuchaj: mrrr! | Technicznie dobrze. Brakuje tylko miny „należy mi się”.
+krolik: Twoje uszy będą kurtyną! Zasłoń i odsłoń! | Zasłaniam! I już tak zostanę. Stąd nikogo nie widać.
+krolik: Impreza w twojej norce! Wszyscy się zmieszczą? | Wszyscy! Tylko każdy wchodzi innym wejściem, dla bezpieczeństwa.
+panda: Biodro w lewo, łatka w prawo! Tańczymy! | Biodro pojechało. Reszta dojedzie po obiedzie.
+panda: Poranna joga! Siadamy i brzuszek do słońca! | Ja tak siedzę cały rok. Nie wiedziałam, że to sport.
+zolw: Zatańcz ze mną! Obrót i stop! | Zacznę od „stop”. To mój popisowy krok.
+zolw: Mogę zagrać na twojej skorupie jak na bębnie? | Możesz. Dawno nikt do mnie nie pukał z takim wyczuciem.
+pingwin: Frak! Nareszcie ktoś ubrany jak na koncert! | Dziękuję. Szukałem opery. Czy to jest opera?
+pingwin: Walc na lodzie! Raz, dwa, trzy i… | …bęc. Proszę wybaczyć, to też był element programu.
+chomik: Kręć kołowrotkiem! Będziesz moją płytą! | Didżej mnie zatrudnia? Stawka: dwa orzechy za refren!
+chomik: Masz policzki jak głośniki! Daj więcej basu! | Mmpf! To nie bas, to pestki! Ale grzechoczą równo!
+lis: Kto zwinął mi reflektor? Przed chwilą było tu słońce! | Psst! Zaszło. Tym razem naprawdę nie ja.
+lis: Taka kita musi tańczyć! Wejdź na scenę! | Dobrze, kita zatańczy. Reszta lisa nigdy tu nie była.
+jez: Zatańczmy przytulańca! | Fuk. Dobrze. Z odległości metra. Dwóch.
+jez: Fuk, fuk! Jaki rytm! Powtórz! | Hmpf. To była złość. …Fuk, fuk. Zadowolony?
+wiewiorka: Zwolnij! Tańczysz szybciej niż muzyka! | To jest muzyka? A ja myślałam, że to moje serce! Hej, ładna!
+wiewiorka: Potrząśnij czymś do rytmu! Trzeba nam grzechotki! | Grzechocze! O, to orzech! Mój orzech! Koncert odwołany!
+sowa: Kręcisz głową do rytmu! Brawo, pani profesor! | To była odmowa. Ale przyznaję, że w takcie na cztery.
+sowa: Koncert zaczynam o wschodzie słońca! Będziesz? | O wschodzie kładę się spać. Zaliczę zaocznie.
+papuga: Na tym pulpicie ja jestem gwiazdą! | Gwiazdą jestem ja! Ja! Ale solówkę ci odstąpię. Jedną!
+papuga: Śpiewamy w duecie! Ja zaczynam! | Ja zaczynam! Ja zaczynam! O, to był już refren?
+zaba: Czy Jej Wysokość zatańczy? | Kum! Królowa skacze. To świat ma się do niej dostroić.
+zaba: Zrobię z twojego kumkania przebój lata! | Kum na dwa, kum na cztery! Honorarium płatne w muchach.
+kaczka: Skrzydełka, kuper, klap, klap! Znasz ten taniec? | Kwa! Pytają mnie o niego na każdym weselu. Znam. Niestety.
+kaczka: Koncert na wodzie! Ty będziesz sceną! | Kapitan nie jest sceną! Ale kołysać do rytmu mogę gratis.
+swinka: Jaki wysoki głos! Będziesz moim sopranem! | Łiii! To nie śpiew! To ja się boję, że każesz mi śpiewać!
+swinka: Buu! „Lemur” znaczy po łacinie „duch”! | Łiii! A nie mogło znaczyć „ogórek”?!
+koala: Tańczę w twoim tempie. Raz… | …za szybko.
+koala: Pobudka! Wschód słońca, wielki koncert! | Nagraj mi… obejrzę po południu. Którymś.
+szop: Potrzebuję kostiumu na koncert! Coś z cekinami! | Psst! Mam skarpetkę i pół firanki. Zrobisz w tym furorę.
+szop: Zginął mi z ogona jeden pasek! Było trzynaście! | Psst! Mam pasek na sprzedaż. Biały, mało używany.
+wydra: Złapmy się za łapki i w kółko! | Super! Tylko ja trzymam się za łapki, jak śpię… chrr… oj!
+wydra: Potrzebuję kogoś, kto zrobi plusk na finał! | Skaczę! Plusk! I jak? Pierwszy rząd chyba woli drugi rząd!
+aksolotl: Masz pióropusz jak na karnawał! | To skrzela! A na karnawale też się nimi oddycha?
+aksolotl: Śpiewaj ze mną! La la la! | Bul bul bul! Lecą bąbelki! Czy to nutki? A gdzie pękają?
+krowka: Kudły na oczy i machamy głową! Rockowo! | Muuu! Grzywką umiem, kochany! Odsuń się, będzie wiało!
+krowka: Zaśpiewaj swoje najniższe „mu”! | Muuuuu… O, echo wróciło z hali i prosi o drugą zwrotkę!
+kapibara: Impreza! Skaczemy do białego rana! | Skacz. Ja będę tą spokojną piosenką w środku.
+kapibara: Grzeję brzuszek na słońcu. Dosiądziesz się? | Już siedzę. Słońce nie liczy gości.
+slon: Szukam trąbki do orkiestry! | Tru-tu-tu! Mam jedną! Jest do mnie przyczepiona, więc przyjdę też!
+slon: Pamiętasz słowa mojej nowej piosenki? | Wszystkie! I to, że trzy razy pomyliłeś refren!
+hipopotam: Chlap na dwa, chlap na cztery! Wanna gra! | Chlap! A na trzy? Też chlap? To jest moja piosenka!
+hipopotam: Masz głos jak kontrabas! Jeszcze raz! | Buuul! Słyszysz? Arbuz sam tańczy na brzegu balii!
+tygrys: Paski kontra paski! Pojedynek na parkiecie! | Grrr! Łowca nie tańczy! …Łapa sama mi tupie. Zdrajczyni!
+tygrys: Wyskocz z kartonu jak z tortu! | Bum! To ja! Publiczność się przestraszyła? Chociaż troszkę?
+lew: Ty jesteś królem? U nas rządzi mama. | U nas ja! To znaczy… Mamo, mogę dziś rządzić?
+lew: Zróbmy musical! Sawanna, słońce i chór! | Ja gram króla! Staję na skale i… rrr-miau! Od nowa!
+lampart: Zejdź z drzewa! Cętki na parkiet! | Agent nie tańczy. Ogon kołysze się wyłącznie służbowo.
+lampart: Słyszała nas cała dżungla! | Właśnie dlatego prosiłem o ciszę. Trzy razy. Na migi.
+zebra: Pasek czarny, pasek biały! Mój ogon cię pozdrawia! | Ogon ma świetny gust. Szkoda, że reszta zabrakła na materiał.
+zebra: Masz na bokach klawisze! Zagram na tobie! | Tylko coś eleganckiego. I nie w poprzek, bo zafałszujesz.
+zyrafa: Potrzymasz mi reflektor? Wyżej! Jeszcze wyżej! | Trzymam słońce. Wyżej są już tylko chmurki, biją ci brawo.
+zyrafa: Ukłon do ziemi! Raz, dwa! | Już się kłaniam! Spotkamy się na dole za dwie zwrotki.
+nosorozec: Twój róg to świetny statyw na mikrofon! | Halo? Halo! Kto tu tak głośno mówi? A, przepraszam, to ja!
+nosorozec: Zasłoń kurtynę, proszę! Tylko delikatnie! | Gotowe! Mam ją na rogu. I karnisz. Przepraszam!
+malpka: Siostro, kto dziś prowadzi imprezę? | Ja psoty, ty muzykę! Sprząta ten, kto pierwszy zaśnie!
+malpka: Mój ogon tylko macha. A twój potrafi się trzymać! | Trzyma huśtawkę, banana i rytm! Ciebie też może! Hop!
+krokodyl: Kłap, kłap! Masz wbudowane kastaniety! | Kłap-kłap-kłap! Kaczuszka tańczy! Kto by ją o to podejrzewał!
+krokodyl: Zrób ogonem falę! Publiczność czeka! | Chlust! Publiczność się kąpie. Zaliczamy to jako owację?
+pandka: Kita w pierścienie! Kto nam projektował ogony? | Nie wiem, ale moja jest groźniejsza! Drżyj! I tańcz!
+pandka: Publiczność, łapki w górę! | Ej, to jest moje straszenie! A tu wszyscy się bawią?!
+leniwiec: Mistrzu, pokaż taniec „Wisząca gałąź”! | Właśnie go tańczę! Dziś był już cały jeden krok!
+leniwiec: Rzucam ci kwiaty ze sceny! Łap! | Łapię! Wyciągałem łapę od pierwszej piosenki, będzie na styk!
+alpaka: Ty nucisz, ja śpiewam! Mam chórek! | Mmm… Chórek? Moje nazwisko na plakacie ma być większe.
+alpaka: Razem na wybieg! Krok, ogon, obrót! | Krok, szyja, grzywka. I proszę nie zasłaniać lewego profilu.
+kangur: Mój kuzyn sifaka też skacze na dwóch nogach! Bokiem! | Bokiem?! Obrona nic nie zrozumie! Zapisz go do drużyny!
+kangur: Hop w lewo, hop w prawo! To trening czy taniec? | Trening! Taniec jest wtedy, gdy nikt nie liczy powtórzeń!
+lemur: Bitwa na ogony, kuzynie! Macham pierwszy! | Uff… wygrałeś. Otwórzmy okno. Wszystkie okna.
+lemur: Kto dziś pierwszy siada na słońcu? | Mama. Zawsze mama. My mamy bilety na drugi rząd.
+surykatka: Szukam ochrony na koncert! Umiesz groźnie patrzeć? | Pip! Od urodzenia. Fani w prawo, orły w lewo, bilety do góry!
+surykatka: Baczność znasz. Teraz rozluźnij biodra! | Biodra meldują, że nie znają takiego rozkazu.
+renifer: Dzyń, dzyń! Zagrajmy zimowy przebój! | Dzwonek nastrojony w Laponii. Orkiestra gotowa do lotu!
+renifer: Pierwszy raz widzę śnieg! Tańczę, bo mi zimno w łapki! | Proszę o koc dla gwiazdy z Madagaskaru! I czapkę na ogon!
+foka: Ktoś klaszcze! To moja publiczność! | Klask! Zwykle klaszczę zawodowo. Tobie prywatnie!
+foka: Moi przodkowie przypłynęli na Madagaskar na kłodach! | Ouu! Bez płetw?! Odważni! Podwiozłabym ich na brzuszku!
+misio: Brzuszek do słońca, oczy zamknięte. Medytujemy! | Medytuję. Widzę światło. To lodówka.
+misio: Ale kręcisz biodrami o tę sosnę! Co to za taniec? | To nie taniec, to swędzenie. Ale skoro grasz, to się drapię.
+fenek: Głośność na maksa! Słychać mnie na pustyni? | Słychać. Kaktusy proszą o ściszenie.
+fenek: Dla ciebie zagram szeptem. Słyszysz? | Nareszcie koncert w moim rozmiarze. Bis. Też szeptem.
+smok: Potrzebuję dymu na scenę! I światła! | Hik! Proszę, dym. Światło będzie, jak zjem papryczkę.
+smok: Zrobisz fajerwerki na finał? | Fuuu! I po finale. Po kurtynie też, przepraszam.
+dino: Ty jesteś stara szkoła! Znasz jakiś przebój? | Rawr! Jeden. Był na liście przez całą jurę.
+dino: Wszyscy rączki w górę! | Rawr! Są w górze! Wyżej już nie mam!
+jednorozec: Na tej scenie jest miejsce dla jednej gwiazdy! | Oczywiście. A ty gdzie wtedy staniesz?
+jednorozec: Wchodzę! Ogon, uśmiech, brokat! | Brokat to moja działka. Ale dobrze, sypnę ci na kredyt.
+kucyk: Patataj, patataj! Masz rytm w kopytkach! | Kłus na dwa, galop na trzy! A na jaki rytm masz ogon?
+kucyk: Kto wyżej podskoczy na refrenie? | Ja! O pół milimetra! Tyle urosłem od wczoraj!
+owieczka: Chodź na scenę! Nie wstydź się! | Ojej… A mogę zatańczyć tyłem, żeby nikt nie widział?
+owieczka: Teraz ty! Solo na dzwonku! | Dzyń. Przepraszam. Dzyń. Czy nie za głośno? Dzyń.
+bobr: Zbudujesz mi scenę? Taką ze schodkami! | Dzień bobry! Dla ilu lemurów? Bo tańczysz za sześciu.
+bobr: Szukam pałeczek do bębna! Masz jakieś patyki? | Miałem dwa. Jeden zjadłem, drugi trzyma rzekę.
+kurczak: Pierwszy koncert w życiu? Zapraszam do loży! | Pi! Muzyka wchodzi uszami, a wychodzi nóżkami!
+kurczak: Ślicznie tańczysz w kółeczko! Kto cię nauczył? | Pi? Ja szukałem ziarenka! Ale mogę szukać do rytmu!
+mysz: Puścisz mi coś z komputera? | Pip! Ładuję składankę. Tylko proszę nie tańczyć na spacji.
+mysz: Najmniejszy lemur waży trzydzieści gramów! Tyle co ty! | Pip! Wersja kieszonkowa! A śpiewa ciszej? To biorę.
+
+[glodny]
+Artysta głodny! Ogłaszam przerwę w koncercie!
+Brzuszek gra solo na bębnie. Słyszysz? Burr, burr!
+Bez przekąski głos mi siada. Ratuj karierę!
+
+[czestuje]
+Poczęstunek dla publiczności! Pierwszy rząd je pierwszy!
+Dzielę na dwie porcje i jeden ukłon. Smacznego!
+U nas mama je pierwsza, ale dziś możesz ty!
+
+[dziekuje]
+Ooo, prezent dla gwiazdy! Dziękuję, dziękuję, kłaniam się!
+Mniam! Następną piosenkę zadedykuję tobie!
+Mrrr! Smakuje jak poranek w pełnym słońcu!
+
+[odmawia]
+Dziękuję, nie! Przed występem muszę uważać na brzuszek.
+To nie z mojego menu, ale brawa za gest!
+Odmawiam w rytmie samby: nie, nie, dzię-ku-ję!
+
+[co_traci]
+Nie wiesz, co tracisz! To jest przebój sezonu na talerzu!
+Bez bisu? No to finał zjadam solo!
+Szkoda! W mojej buzi właśnie trwa impreza!
+
+[do_zabawy]
+Goń mnie! Ogon w górze, łatwo mnie znaleźć!
+Berek do rytmu! Kto wypadnie z taktu, ten goni!
+Hej, hej! Taka duża scena, pobiegajmy po niej!
+
+[goni]
+Dogonię cię na refrenie! Uwaga, refren jest teraz!
+Biegnę bokiem, hop, hop! Tak jest wolniej, ale ładniej!
+
+[ucieka]
+La la la, nie złapiesz! Publiczność jest ze mną!
+Uciekam! Paski zlewają mi się w jedną smugę!
+
+[walka]
+Pojedynek! Bez śmierdzących ogonów, daję słowo!
+Panie i panowie, w słonecznym narożniku: ja!
+Zapasy w trzech aktach! Akt pierwszy: łaskotki!
+
+[wygrana]
+Zwycięzca kłania się nisko! Trzynaście pasków triumfu!
+Wygrałem! Poproszę o konfetti i jagódkę!
+
+[przegrana]
+Przegrałem, ale z jakim stylem! Brawa za upadek!
+Kurtyna w dół… Leżę dramatycznie. Można klaskać.
+
+[zazdrosc]
+Hej! Reflektor świeci w złą stronę! Gwiazda jest tutaj!
+Głaskanie solo? To powinien być duet!
+Rozkładam łapki i czekam. Słońce, ręka, cokolwiek!
+
+[lubi]
+Z tobą nawet cisza ma dobry rytm!
+Zostań w moim zespole! Na zawsze i bez przesłuchań!
+Masz stałe miejsce w pierwszym rzędzie. Bilet gratis!
+
+[nie_lubi]
+Fałszujesz nawet, jak milczysz. To też jest talent!
+Moja scena, mój parkiet! Dla ciebie jest szatnia.
+Ogon mi się jeży od twojego rytmu. Raz, dwa, auć!
+
+[spi_razem]
+Posuń się! U nas śpi się w jednej wielkiej kuli.
+Światła gasną, duet idzie spać. Dobranoc!

@@ -1,0 +1,158 @@
+[obrazki]
+f_pies_oczy: Zobaczył, że istnieję. Dajmy mu chwilę, każdy przez to przechodzi.
+f_pies_przebranie: Przebrał się, żeby fani go nie poznali. Mnie nic nie pomaga, róg wystaje.
+f_pies_mruzy: Zamknął oczy i myśli życzenie. Piesku, głośniej, w myślach nie czytam!
+f_buldog_lezak: Tak wyglądam po zejściu ze sceny. Tyle że lśnię i nie ślinię leżaka.
+f_mops_koc: Mędrzec w kapturze! W legendach taki zawsze wie, którędy do jednorożca.
+f_pies_glowa: Wiem, wiem. „Koń? Z rogiem?” Patrz spokojnie, przyzwyczaisz się.
+f_pies_usmiech: Uśmiech krzywy, urok prosty. Szczypta brokatu i ma własny program.
+f_kot_lata: Lata bez tęczy pod łapami! Nieodpowiedzialne, ale jakie widowisko.
+f_kot_kaptur: Gwiazda po koncercie, nie przeszkadzać. Znam to spojrzenie spod kaptura.
+f_kot_dumny: Nosi się tak, jakby też miała róg. Kochana, gdzie go schowałaś?
+f_kot_jezyk: Ziewa na moim występie?! Nie, to na pewno niemy zachwyt.
+f_kot_miau: Też bym się skarżył, gdyby na mojej babeczce zabrakło posypki.
+f_wiewiorka: Trzyma orzeszek jak ja babeczkę: w skupieniu i z szacunkiem dla okruszków.
+f_surykatki: Fanklub ustawił się do zdjęcia. Zostawcie miejsce na mój róg!
+f_kaczatko: Brzydkie kaczątko? Kto pisze te baśnie? Ono jest śliczne od początku!
+f_kaczki_mama: Cała widownia patrzy na wodę. Halo, kaczki, tęcza jest z tej strony!
+f_leniwiec: Do góry nogami tęcza wygląda jak uśmiech. On o tym wie, widać po minie.
+f_pingwin_spacer: Rzuca niebieski cień! Mój bywa tęczowy, ale nie chcę go zawstydzać.
+f_pingwin_dmuchany: Trzyma cukrowy róg w łapce! Kolego, to się nosi na czole.
+f_alpaka_fryzura: Kto jej dał tyle objętości? Moja grzywa żąda wyjaśnień.
+f_alpaka_nos: Podeszła sprawdzić, czy jestem prawdziwy. Proszę wąchać, pachnę malinami.
+f_sowa: Patrzy, jakby nie wierzyła w legendy. Pani sowo, proszę dotknąć rogu.
+r_wydra_maluch: Kołyska na falach! Zawieszę im nad głową tęczę zamiast karuzelki.
+f_szop_lisc: Szuka jednorożca w lesie, klasyka. Zimno, zimno… cieplej!
+f_szop_beczka: Z takiego pnia w baśniach wychodzi ktoś, kto spełnia życzenia. Halo, szopie?
+r_panda_zza_drzewa: Czarno-biała, a jaka ładna! Kiedyś pokażę jej fiolet, dobrze, że już siedzi.
+f_pies_nos: Nos większy niż mój róg. Muszę to sobie przemyśleć w samotności.
+f_wombat_rycina: Mnie też malowano na starych rycinach. Tylko jego ktoś potem znalazł.
+f_zaba_krolewna: Korona, połysk, uśmiech. Nie całujcie jej, już jest idealna!
+f_dom_sowa: Ktoś zamienił sowę w dom. Proszę na mnie nie patrzeć, byłem wtedy na próbie.
+f_auto_jajko: Kareta z dyni, model miejski! Kolor się zgadza, tylko gdzie bal?
+r_balwan_potwor: W każdej legendzie musi być potwór. Ten dopiero ćwiczy złowrogi śmiech.
+f_glowa_gliniana: Wysokie czoło, a na nim pusto. Rzeźbiarzu, zapomniałeś o rogu!
+r_koza_drzewo: Rogata i na drzewie! Jej pewnie też mówią, że takie rzeczy nie istnieją.
+f_kosmos_plecak: Wyżej niż tęcza! Niech sprawdzi, czy stamtąd widać jej koniec.
+f_kosmos_selfie: Zdjęcie wśród gwiazd i ani jednej grzywy w kadrze. Trzeba było mnie zabrać.
+f_pies_dziura: Przebił czwartą ścianę! Też tak kiedyś wszedłem na scenę, ale rogiem.
+r_kapibara_zrodlo: Nabiłbym te mandarynki na róg i nic by się nie zawaliło. Patent zgłoszony.
+r_kot_kubki: Spojrzenie w widownię, pauza, kubek spada. Ten kot rozumie teatr!
+r_leniwiec_wyscig: Buduje napięcie przed metą. Długo, ale jako artysta doceniam.
+r_zolw_deskorolka: Przejechał i nie zaszczycił zająca spojrzeniem. Kto go nauczył mojego wejścia?
+r_smok_tort: Smok, kolega z działu legend! Zawsze przesadza z efektami specjalnymi.
+r_owce_plot: Ja też się śnię, ale dopiero po dwusetnej owcy. Trzeba wytrwać.
+r_slon_drzewo: Mnie szukają od ponad dwóch tysięcy lat. Słoniku, udzielam lekcji!
+r_hustawka_krowka: Prosto do gwiazd! Kurczaczku, jest tam gwiazdozbiór Jednorożca. Pomachaj!
+r_jez_balonik: Rozumiem go jak nikt. Mam tylko jeden kolec, za to na środku czoła.
+r_surykatki: Spóźnienie? Skąd! To była solówka, gwiazda zawsze wychodzi ostatnia.
+r_pingwiny_domino: Upadek w równym rytmie, a na końcu ukłon ze szczytu. Balet na lodzie, bilety po rybie!
+r_chomik_policzki: Finał jak z fajerwerkami! W powietrzu było wszystko oprócz posypki.
+r_sowa_glowa: Świetlik krąży wokół niej jak reflektor. Skąd ona wzięła takiego oświetleniowca?
+r_pies_ogon: Złapał, co gonił, i czar prysł. Dlatego ja nie daję się złapać.
+r_zyrafa_szalik: Kolorowe pasy aż do chmur. Myszka wydziergała tęczę i nawet nie wie!
+r_panda_sniezka: Zniknęła, wróciła, ma nową czapkę. Przebiera się szybciej niż ja między aktami!
+r_zolw_autobus: Kaczątko siedzi na głowie i kieruje. Mną kierują wyłącznie gwiazdy.
+r_aksolotl_babel: Rybka odlatuje w lśniącej kuli! Sam bym tego lepiej nie wyczarował.
+r_mysz_ciezary: Konfetti sypie się na kogoś innego. Zniosę to. Z trudem, ale zniosę.
+r_dino_kicha: Kiedy ja kicham, leci brokat. Też zawsze chcę jeszcze raz.
+r_balwan_plaza: Papuga ukradła mu nos? Mojego rogu nikt nie ruszy, trzyma się na czary.
+r_hipopotam_wanna: Skok, plusk i kaczka jako korona. Tak się robi wejście!
+r_karton_szpieg: Oczy w kartonie, a pies myśli, że mu się zdaje. O mnie też tak myślą.
+r_szop_wata: Różowy obłoczek, który znika, gdy go dotkniesz. Myślałem, że tylko ja tak umiem.
+r_lis_nurek: Gdybym ja tak skoczył, utknąłbym rogiem do wiosny. Piękna kita, przyznaję.
+r_renifer_lampki: Świeci nosem i porożem naraz? Dobrze, w grudniu oddaję mu scenę.
+r_krolik_magik: Zdarza się. Też chciałem kiedyś wyczarować babeczkę i wyszła zebra.
+r_kot_choinka: Gwiazda spada mu na głowę i od razu pasuje. Moja kariera zaczęła się podobnie.
+r_wydry_lapki: Najładniejszy duet roku. Przygaszam grzywę i odchodzę na czubkach kopytek.
+r_pingwin_lodowka: W lodówce mieszka pingwin, a to niby ja nie istnieję?
+r_jajko_nogi: Debiut w biegu i od razu w koronie ze skorupki. Uczy się ode mnie!
+r_zaba_mucha: Usiadła żabie na nosie i nawet nie poprosiła o autograf. Co za maniery.
+r_owca_suszarka: Obłoczek z buzią! Moja tęcza szuka właśnie takiego na stałe.
+r_koala_budzik: Śniłem mu się akurat ja, a tu dzwonek. Też bym się zdenerwował.
+g_bizon_galop: Grzywa, rogi, galop… Czyżby ktoś zamówił mnie w wersji bez blasku?
+g_husky_wyje: Wielka aria w zamkniętym aucie! Akustyka fatalna, emocje prawdziwe.
+g_jez_drepcze: Tysiące kolców i ani jednego na czole. Mały, przemyśl to po drodze.
+g_kakadu_lot: Biała, skrzydlata, na starym zdjęciu. Pegaz w wersji kieszonkowej!
+r_koliber_kwiat: Mieni się w słońcu jak moja grzywa. Kto mu pożyczył brokatu?
+g_kot_biegnie: Ponad sto lat temu fotografowali koty. Mnie też szukali, ale nie odebrałem.
+g_kot_myje_malucha: Charakteryzacja przed występem. Cierpliwości, maluchy, blask wymaga poświęceń.
+g_kot_slupka: Macha łapkami, czyli mnie woła. A nie, to do zabawki. Nic się nie stało.
+r_kot_supel: Zaczarował się w precel i zapomniał zaklęcia powrotnego.
+g_kot_ziewa: Takie „aaa”, że światła by zgasły! Kotku, wystąpisz przede mną?
+g_panda_bambus: Siedzi, chrupie patyk i cały świat ją kocha. A ja muszę błyszczeć!
+r_pandy_zapasy: Biją się o duet ze mną. Spokojnie, na scenie zmieścimy się w trójkę!
+g_papuga_mikrofon: Papużko, powtarzaj do mikrofonu: jednorożce istnieją. I jeszcze raz, głośniej!
+r_pies_lody: Przeszła obok legenda, a on nie podniósł nosa. Lody muszą być z posypką.
+r_pingwin_mysli: Dziób w górę i czeka, aż wszyscy spojrzą. Dobrze, ale przytrzymaj dłużej.
+g_pingwiny_czulosci: I żyli długo, szczęśliwie i uczesani. Moje ulubione zakończenie!
+g_slon_czlapie: Idzie powoli, żeby każdy zdążył popatrzeć. Stara szkoła, brawo!
+g_wielblad_klus: Rogi wyrosły mu na plecach, i to dwa. Magia czasem nie trafia.
+r_wiewiorka_chowanego: Tak rodzą się legendy: jedni ją widzieli, drudzy mówią, że to kora.
+r_wydra_pralka: Tyle kropel w powietrzu, aż prosi się o tęczę. Już włączam!
+r_wydra_turla: Gdzieś tam rośnie czterolistna koniczyna! Turlaj się, szczęście się przyklei.
+r_lew_ryk: Zdmuchnięta grzywa! Przytrzymam swoją i róg też, tak na wszelki wypadek.
+r_tygrys_ogorek: Machnięcie zieloną różdżką i tygrys lata! Lemurze, kto cię uczył czarów?
+r_zebra_kasa: Mnie kasa pokazuje „brak takiego produktu”. Trochę przykre, ale z klasą.
+r_nosorozec_wieza: Nosorożcu, my z rogiem trzymamy się razem! Następna wieża będzie z babeczek.
+r_bobr_wykalaczka: Wystrugał sobie róg, a wkłada go do zębów. Bobrze, na czoło, na czoło!
+r_kucyk_rog: Przepraszam, kucyku! Zobaczyłem róg ładniejszy od mojego i spanikowałem. Pyszny był.
+r_foka_curling: Gwiazda nie ruszy się dla miotły. Czeka na poważną propozycję, rozumiem ją.
+r_alpaka_aparat: Weszła w kadr bez zaproszenia i zabrała scenę górom. Mam rywalkę!
+
+[film]
+Jednorożca w obsadzie brak? Rozumiem, baliby się mojego blasku.
+Podziwiaj film, a w nudnych momentach mnie. Podzielimy się.
+Ten ekran ładnie oświetla mi grzywę. Nie ruszaj.
+Róg na środku obrazu to bonus. Bez dopłaty.
+Wierzę w każdego bohatera. Wiem, jak to jest, gdy nikt nie wierzy.
+
+[film_zwierzeta]
+Zwierzęta, zwierzęta… A mnie znowu dadzą na półkę z bajkami.
+Wszystkie urocze, tylko czoła mają takie puste.
+
+[film_jedzenie]
+A gdzie posypka? Bez posypki to dopiero szkic.
+
+[film_gry]
+W grach zwykle jestem ukrytym poziomem. Szukaj dalej!
+
+[film_sport]
+Brakuje punktów za wrażenie artystyczne. I za grzywę.
+
+[film_auta]
+Jeżdżę tęczą. Zero spalania, trudne parkowanie.
+
+[film_bajka]
+Bajka? U mnie w domu to są wiadomości lokalne.
+
+[film_straszny]
+Włączyłem róg jako lampkę nocną. To dla ciebie. No dobrze, dla nas.
+
+[film_smieszny]
+Parsknąłem brokatem prosto w klawiaturę. Warto było!
+
+[film_nauka]
+Zapytaj ich, kiedy mnie wreszcie odkryją. Mogę podesłać zdjęcie.
+
+[film_podroze]
+Do końca tęczy nikt nie dojechał z kamerą? Szkoda, mam tam domek.
+
+[piosenka]
+„{tytul}” brzmi jak nazwa mojej trasy koncertowej.
+Zatrzymaj, wejdę jeszcze raz, z dymem i ukłonem. Dobrze, graj!
+Grzywa faluje, a wiatru nie ma. To się nazywa dobra melodia.
+
+[piosenka_szybka]
+Sypię brokatem do rytmu! Kto to sprzątnie? Nieważne!
+Obrót, skok, róg w górę! Fotografowie, gdzie jesteście?
+Tęcza zaczęła mi migać do taktu i nie wiem, gdzie się ją wyłącza.
+
+[piosenka_wolna]
+Przy takiej nucie lśnię na srebrno. Mój tryb księżycowy.
+Cicho tu jak na polanie, na której nikt mnie jeszcze nie znalazł.
+Jedna łza, jedna iskierka. Legendy też się wzruszają.
+
+[piosenka_swieta]
+Na czubku choinki miała być gwiazda? Oto jestem. Zejdę po Nowym Roku.
+Święta! Jedyny miesiąc, w którym wszyscy wierzą w cuda. Czyli we mnie.

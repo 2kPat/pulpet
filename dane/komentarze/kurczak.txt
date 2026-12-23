@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: On też dziś pierwszy raz zobaczył świat? Miałem dokładnie taką minę!
+f_pies_przebranie: Dzień dobry panu z dużym nosem! Nie znam pana, a pachnie pan pieskiem.
+f_pies_mruzy: Śni mu się, że siedzi w jajku. Tam tak jest: ciemno i miło.
+f_buldog_lezak: Rozlał się jak żółtko! Czy da się go potem pozbierać?
+f_mops_koc: Znalazł sobie miękką skorupkę! Nawet dziurkę na buzię zostawił.
+f_pies_glowa: Przechyla głowę, gdy czegoś nie wie. Ja musiałbym tak chodzić cały dzień!
+f_pies_usmiech: Ile on ma ząbków! Ja miałem jeden, na dziobku, i już mi odpadł.
+f_kot_lata: Duży, puchaty i leci! Czyli puch wystarczy? Zaraz sprawdzę!
+f_kot_kaptur: Siedzi pod bluzą jak ja pod skrzydłem mamy. Jest tam jeszcze miejsce?
+f_kot_dumny: Tak trzyma się głowę przy piciu! Kotku, kropelka już spłynęła.
+f_kot_jezyk: Ten różowy języczek sam wyszedł? Schowaj, kotku, bo wygląda jak robaczek!
+f_kot_miau: Piszczy do góry tak jak ja, gdy szukam skrzydła. Weźcie go na ręce!
+f_wiewiorka: Jakie wielkie ziarenko! Na ile to dziobnięć, pani z ogonem?
+f_surykatki: Ile rodzeństwa! I wszyscy grzeją się w kupce, jak my pod lampą.
+f_kaczatko: Żółty! Puchaty! To mój brat, tylko ktoś wypuścił go na mokre!
+f_kaczki_mama: Jedna mama i cały rządek puchu! Stanę na końcu, może nie policzy.
+f_leniwiec: On jest do góry nogami czy ja? Pi, kto to sprawdzi?
+f_pingwin_spacer: Ptak! Wielki! I też chodzi piechotą! Proszę pana, ja mam krótsze nóżki!
+f_pingwin_dmuchany: Taki duży i jeszcze nie ma prawdziwych piórek? To ja mam czas.
+f_alpaka_fryzura: Puch wyrósł jej tylko na głowie. Mnie wyrósł od razu wszędzie!
+f_alpaka_nos: Halo, tu na dole! Czy pani cała jest z loczków?
+f_sowa: Ciociu, czemu tak patrzysz? Nic nie zrobiłem! Żyję dopiero od wczoraj!
+r_wydra_maluch: Śpi mamie na brzuszku. Ja śpię pod mamą. Gdzie jest cieplej, kto wie?
+f_szop_lisc: Widzę cię, panie w okularach! Pierwszy raz wygrałem w chowanego!
+f_szop_beczka: Też wybrał okrągły pokoik. Stamtąd się wychodzi tak: stuk, stuk i już!
+r_panda_zza_drzewa: Pandzie też zielone szeleści! Myślałem, że tylko moja sałata to umie.
+f_pies_nos: Dwie jaskinie! Pi? Pi? Nikt nie odpowiada, tylko wieje ciepły wiatr.
+f_wombat_rycina: Ktoś narysował puchate jajko z uszkami! I ono na mnie patrzy!
+f_zaba_krolewna: Zielona pani ma srebrny grzebień! Mój jeszcze nie urósł.
+f_dom_sowa: Ten dom na mnie patrzy! Panie domu, ja tylko przechodzę, pi!
+f_auto_jajko: Jajko na kółkach! A ja swoje rozbiłem. Nikt nie mówił, że można jeździć!
+r_balwan_potwor: Jest zimny i szczerzy patyczki. Ktoś powinien wziąć go pod skrzydło.
+f_glowa_gliniana: Ma zamknięte oczka, bo jeszcze nie skończył się wykluwać. Poczekamy!
+r_koza_drzewo: Koza na grzędzie! Mówili mi, że to miejsce jest dla kur.
+f_kosmos_plecak: Ktoś wyszedł z całej Ziemi jak z jajka! I od razu lata!
+f_kosmos_selfie: Okrągła szybka, a w niej malutki statek. Stuk, stuk, kto tam mieszka?
+r_kapibara_zrodlo: Pomarańczowe jajka spadły jej na głowę i żadne się nie stłukło!
+r_kot_kubki: Dziobkiem też tak umiem! Stuk, stuk i leci. Potem też robię taką minę.
+r_leniwiec_wyscig: Zrobił krok! Brawo! Na swój pierwszy też się długo zbierałem.
+r_zolw_deskorolka: Myślałem, że skorupki się zrzuca. A on swoją zabrał na przejażdżkę!
+r_smok_tort: Jedna świeczka to cały rok! Smoku, jak to jest być takim dorosłym?
+r_owce_plot: Biała chmurka hop, druga chmurka hop! A ciemna bokiem. Będzie padać?
+r_slon_drzewo: Robię tak samo! Zamykam oczka i mnie nie ma. Słoń się zna!
+r_hustawka_krowka: To ja! Prawie ja! Byłem w kosmosie i wróciłem przed drzemką!
+r_jez_balonik: Pękło jak moja skorupka, ale nikt nie wyszedł. Może z następnego?
+r_surykatki: Wyskoczyła sama i zrobiła „hura”! Ja też robię „pi” nie w porę. Lubię ją.
+r_pingwiny_domino: Duże leżą, a mały jest najwyżej! To ja też kiedyś będę najwyżej?
+r_chomik_policzki: Ja mam wole na ziarenka! Ale piłka? Piłka chyba nie jest ziarenkiem?
+r_sowa_glowa: Dokręciła główkę do samego końca! Kto ją teraz odkręci?
+r_pies_ogon: Złapał! A ja swojego ogonka nawet nie widziałem. Zerkniesz, czy jest?
+r_zyrafa_szalik: Szyja szła i szła, a na końcu był ktoś miły! Warto było czekać.
+r_panda_sniezka: Zwinęła się w wielkie białe jajko i sama z niego wyszła! Umie to co ja!
+r_zolw_autobus: Czekajcie na ostatniego! On ma takie krótkie nóżki jak moje!
+r_aksolotl_babel: Rybka wróciła do jajka! To tak można?
+r_mysz_ciezary: Mała, a podniosła! Jutro spróbuję z ziarenkiem. Takim większym.
+r_dino_kicha: Uwaga, puch leci! Mój się trzyma, ale lepiej nie kichaj w moją stronę.
+r_balwan_plaza: Pan ma pod kapeluszem dziobek na wymianę! A gdzie ja mam zapasowy?
+r_hipopotam_wanna: Żółta siostra siedzi najwyżej! Też tak chcę, tylko bez wody.
+r_karton_szpieg: W pudełku są oczka! Coś się wykluwa! O, i ma już ogonek!
+r_szop_wata: Była różowa chmurka i jest patyk. Pi… Dam mu jedno ziarenko.
+r_lis_nurek: Dziobie śnieg tak mocno, że wpadł! Lisku, znalazłeś tam ziarenko?
+r_renifer_lampki: Ile małych słońc na rogach! Można się pod nim ogrzać?
+r_krolik_magik: Taki duży słoń z takiego kapelusza! Ja w jajku ledwo się mieściłem.
+r_kot_choinka: Na tym drzewku rosną kotki! Rudy już dojrzał.
+r_wydry_lapki: Trzymają się, żeby żadna nie znikła. Potrzymasz mnie za skrzydełko?
+r_pingwin_lodowka: Tam w zimnie siedzi ptak! Proszę pana, pod moją lampą jest cieplej!
+r_jajko_nogi: Znam to! Najpierw ciemno, potem trzask, potem świat! Cześć, braciszku!
+r_zaba_mucha: Nie trafiła? Nic nie szkodzi! Ja w swoje pierwsze ziarenko też nie.
+r_owca_suszarka: Też byłem mokry, a potem puchaty! Tylko ona zapomniała przestać.
+r_koala_budzik: Kogutka nie da się tak spłaszczyć! Poćwiczę pianie i przyjdę. Kuku… pi!
+r_lew_ryk: Mała i puchata, a jak ryknęła! Teraz ja! Pi! Spadło mu coś jeszcze?
+r_tygrys_ogorek: Duży pan w paski boi się zielonego! A ja wczoraj dziobnąłem i nic.
+r_zebra_kasa: Pani w paski robi „pip”! A ja robię „pi”! Prawie jej wyszło!
+r_nosorozec_wieza: Motylku, nie płacz! Ja też raz usiadłem i coś się przewróciło. Ja.
+r_bobr_wykalaczka: Tyle stukania, a w środku był patyczek! W moim stukaniu byłem ja.
+r_kucyk_rog: Też czekam, aż mi coś urośnie na głowie. Tylko nie zjadajcie, dobrze?
+r_foka_curling: Biały puch jedzie na brzuszku! Ja po śliskim jeżdżę na kuperku. Niechcący.
+r_alpaka_aparat: Duża pani dała mi buzi przez szybkę! Teraz mam mokry cały świat.
+g_bizon_galop: Jak biegnie, to ziemia robi bum. Jak ja biegnę, robi pi. Nie, to ja.
+g_husky_wyje: Pan pies opowiada coś bardzo długiego! Zrozumiałem jedno słowo: auuu.
+g_jez_drepcze: Krótkie nóżki i dużo spraw, zupełnie jak ja! Poczekaj, idę z tobą!
+g_kakadu_lot: Aha! Skrzydła w górę, skrzydła w dół! Zaraz spróbuję moimi małymi.
+r_koliber_kwiat: Dziobie i wisi! Ja dziobię i stoję, a czasem się przewracam.
+g_kot_biegnie: Najpierw się idzie, potem biegnie. A kiedy się leci? Czekam na ten kawałek!
+g_kot_myje_malucha: Maluchy w misce, jak ziarenka! A, to kąpiel. Uff.
+g_kot_slupka: Kotek stanął na dwóch nóżkach! Brawo, u nas tak chodzą wszyscy!
+r_kot_supel: To kłębek! Puchaty i biały! Pi! Kłębek się myje!
+g_kot_ziewa: Jaka duża buzia! Zmieściłbym się tam cały. Postoję jednak tutaj.
+g_panda_bambus: Siedzi na kuperku i chrupie! Jak to się robi? Ja się zawsze turlam.
+r_pandy_zapasy: Liczę łapki: raz, dwa, osiem! Czyli to jedna bardzo duża panda?
+g_papuga_mikrofon: Ciocia papuga mówi do kulki na patyku. Czy kulka coś odpowiada?
+r_pies_lody: Włożył do miski cały nosek! Ja kiedyś wszedłem do miski cały.
+r_pingwin_mysli: Szuka słońca! Proszę pana, jest tam, okrągłe i żółte. Jak ja!
+g_pingwiny_czulosci: Dziobią się i nikt nie piszczy? To znaczy, że się lubią!
+g_slon_czlapie: Czy słoń też był kiedyś w jajku? Ogromne musiało być!
+g_wielblad_klus: Dlaczego ma dwie górki? Czy ktoś się pod nimi grzeje?
+r_wiewiorka_chowanego: Jest łebek! Nie ma. Jest! Nie ma! Najlepsza zabawa na świecie!
+r_wydra_pralka: Kąpie się na mokro? Kury kąpią się w piasku, bo piasek nie kapie!
+r_wydra_turla: Turla się jak jajko z góreczki! A skąd wie, gdzie ma wstać?
+f_pies_dziura: Piesek się wykluwa! Jeszcze łapki! Dasz radę, pamiętam, jak to było!
+
+[film]
+To okienko umie opowiadać? A skąd wie, że patrzymy?
+Oglądam film! Pierwszy w życiu! Kiedy się klaszcze?
+Schowałem się za twoją rękę. Na chwilkę, bo ten dźwięk był duży.
+Koniec? Nie? A teraz? Pi, jakie to długie i dobre!
+Czy oni w środku też nas widzą? Pomachałem na wszelki wypadek.
+[film_zwierzeta]
+Ilu ich jest! I każdy ma inny puch! Nie wiedziałem, że tak można.
+Która to moja ciocia? Ta z piórkami? Dzień dobry, ciociu!
+[film_jedzenie]
+Dziobnąłem ekran, a tam płasko. Kto schował smak?
+[film_gry]
+Można mieć trzy życia? Ja dopiero zacząłem pierwsze!
+[film_sport]
+Komu kibicujemy? Temu szybkiemu? A mogę wszystkim naraz?
+[film_auta]
+Kółka kręcą się same! A ja muszę przebierać nóżkami po kolei.
+[film_bajka]
+Dawno, dawno temu? Czyli przedwczoraj, zanim się wyklułem?
+[film_straszny]
+Wchodzę ci pod rękaw. Tam jest jak w jajku i nic nie straszy.
+[film_smieszny]
+Pi-pi-pi! Coś mi skacze w brzuszku! Czy tak wygląda śmiech?
+[film_nauka]
+Zapamiętałem wszystko! Proszę powtórzyć od początku.
+[film_podroze]
+Świat jest większy niż podwórko? Czekaj, spakuję ziarenko!
+
+[piosenka]
+„{tytul}” brzmi jak imię. Mogę je mieć na drugie?
+Skąd w głośniku tyle ptaków? I wszystkie znają słowa!
+Moja ulubiona piosenka w życiu! Słyszałem już dwie.
+[piosenka_szybka]
+Nóżki tańczą same, ja tylko na nich stoję!
+Czy to bęben, czy moje serduszko? Oba! Pi, pi, pi!
+Hop, hop! Zgubiłem rytm! Hop! Jest, siedział pod łapką!
+[piosenka_wolna]
+Brzmi jak mama, kiedy mówiła do mnie przez skorupkę.
+Cichutko ćwierkam, bo mi dobrze. Słyszysz? To do pary z muzyką.
+Oczka mi się zamykają, a piosenka trzyma mnie pod skrzydłem.
+[piosenka_swieta]
+Święta! A gdzie jajka? Nie te? To są jeszcze jakieś inne?
+Śnieg to taki puch, który zgubił swojego kurczaczka?

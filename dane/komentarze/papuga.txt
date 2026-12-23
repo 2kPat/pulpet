@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: Taką minę ma pierwszy rząd, kiedy wchodzę na najwyższe „kłaaa”!
+f_pies_przebranie: Amator! Z takim nosem gra się drugi plan. Główne role są dla dziobów.
+f_pies_mruzy: Oczy zamknięte, uszy otwarte. Tak się słucha papugi trzecią godzinę.
+f_buldog_lezak: Zasnął w czerwonej loży! W samym środku mojej solówki na dzwonku!
+f_mops_koc: Chrypka przed premierą? Siedź w kocyku, ja pogadam za nas dwoje.
+f_pies_glowa: Powiedziałam ludzkim głosem „spacer”. Patrz, głowa sama mu się przekręciła!
+f_pies_usmiech: Fotograf krzyknął „ser!” i wyszły dolne ząbki. Ja bym powtórzyła: ser, ser, ser!
+f_kot_lata: Kto wpuścił kota do mojej przestrzeni powietrznej? Bez piór i bez prób!
+f_kot_kaptur: Siedzi incognito, bo boi się, że powtórzę, co mruczał przez sen.
+f_kot_dumny: Nos w chmurach, a zna jedno słowo: miau. Ja mam ich pełen dziób.
+f_kot_jezyk: Taki długi język i tylko ziewa? Mój jest krótki, a od rana nie odpoczął!
+f_kot_miau: Kwestia „miau” poprawna, ale bez uczucia. Posłuchaj, jak ja to robię: miau!
+f_wiewiorka: Dwie łapki i wszystkie zęby na jeden orzech? Mnie starcza noga i dziób.
+f_surykatki: Cały balkon zajęty! Mówiłam, że na mój recital trzeba dostawić krzesła.
+f_kaczatko: Żółte, puchate i milczy przed kamerą. Trema! Powtarzaj za mną: kwa!
+f_kaczki_mama: Chórek się rozłazi, a mama ogląda jezioro. Pożyczę jej dzwonek!
+f_leniwiec: Też tak wiszę na żerdzi! Tylko że ja przy tym gadam, gwiżdżę i dzwonię.
+f_pingwin_spacer: Idzie czarno-biały jak stare kino. Kolego, od dawna nadają w kolorze!
+f_pingwin_dmuchany: Czerwone nauszniki? Przy mnie każdy w końcu o takie pyta.
+f_alpaka_fryzura: Takiego czuba nie ma nawet kuzynka kakadu! Zazdrości! Zazdrości! Zazdrości!
+f_alpaka_nos: Wepchnęła nos w mój wywiad! Proszę to wyciąć. Wyciąć! Wyciąć!
+f_sowa: Ciotka sowa przyszła na próbę i już jej się nie podoba. Za głośno? Za głośno!
+r_wydra_maluch: Kołysanka na wodzie? Zaśpiewam! Wydro, nie zakrywaj małemu uszu!
+f_szop_lisc: Widzę zamaskowanego! Powtórzę każdemu, kto zapyta: szop! Szop! Szop!
+f_szop_beczka: Dziupla jak dla papugi, a lokator w paski. Kto podpisywał tę umowę?
+r_panda_zza_drzewa: Je za drzewem, żeby nikt nie słyszał. Słyszałam! Chrup, chrup, chrup!
+f_pies_nos: Powąchał kamerę i tyle. Ja bym ją od razu rozkręciła dziobem.
+f_wombat_rycina: Wombat z Australii, sąsiad kakadu! Tylko malarzowi zabrakło czerwonej farby.
+f_zaba_krolewna: Zieleń papuzia, szeroki uśmiech, korona. Kto dał żabie moją rolę?
+f_dom_sowa: Teatr w kształcie sowy? Proszę o drugi, papuzi, z dachem w trzech kolorach!
+f_auto_jajko: Jajko z kierownicą! Bip-bip! Zaraz mi odpowie, zobaczysz. Bip-bip!
+r_balwan_potwor: Grrr! Wrrr! Uuu! Podkładam mu głos, bo sam jest jakiś nieśmiały.
+f_glowa_gliniana: Cała z gliny! W Peru papugi jedzą glinę, więc lepiej pilnuj jej nosa.
+r_koza_drzewo: Wspinam się na trzy: noga, noga, dziób. Jak ona to robi bez dzioba?
+f_kosmos_plecak: Sam w kosmosie i nikt po nim niczego nie powtarza. Straszne! Straszne!
+f_kosmos_selfie: W hełmie widać całą stację. Ja w lusterku wolę oglądać siebie. Ładna! Ładna!
+r_kapibara_zrodlo: Tyle owoców na jednej głowie i ani jednego dzioba w pobliżu? Już lecę!
+r_kot_kubki: Brzdęk, brzdęk, brzdęk! Zapamiętałam. Od jutra gram kubki bez kubków.
+r_leniwiec_wyscig: I oto… uwaga… chwileczkę… jeszcze chwileczkę… krok! Co za bieg!
+r_zolw_deskorolka: Wrrr, kółka na asfalcie! Umiem ten dźwięk. Wrrr! Zając już się ogląda.
+r_smok_tort: Świeczka stoi, tort zgasł. Czekaj, smoku, ja odśpiewam „sto lat” od nowa!
+r_owce_plot: Jedna, dwie, trzy, me! Trzy, dwie, me! Pomyliłam się. Zaczynamy od nowa!
+r_slon_drzewo: Krzyknęłabym „za drzewem, za drzewem!”, ale obiecałam nie wydać słonia.
+r_hustawka_krowka: Kurczaczek zszedł z nieba na dmuchawcu! Takich wejść zazdroszczę.
+r_jez_balonik: Pyk! Dobry dźwięk! Jeżyku, od dziś pykam ja, a ty oszczędzaj baloniki.
+r_surykatki: Hej! Hej! Hej! To ostatnie było samo, ale za to z całego serca.
+r_pingwiny_domino: Klap, klap, klap, klap! Trzeci upadł nie w rytmie. Proszę od początku!
+r_chomik_policzki: Arbuz w policzku! A mnie mówią, żeby nie gadać z pełnym dziobem.
+r_sowa_glowa: Świetlik robi za reflektor i świeci na sowę, nie na mnie. Skandalik!
+r_pies_ogon: Złapał ogon i zaniemówił. Mój jest dłuższy, a nigdy nie zatkał mi dzioba.
+r_zyrafa_szalik: Jeszcze szalik? Jeszcze szalik! Jeszcze szalik? O, głowa! Dzień dobry!
+r_panda_sniezka: Uiii… łup! Uiii… łup! To już cała piosenka, ma zwrotkę i refren.
+r_zolw_autobus: Następny przystanek: staw! Umiem zapowiadać. Zatrudnijcie mnie! Staw! Staw!
+r_aksolotl_babel: Rybka dostała szklaną garderobę! Prywatna bańka dla gwiazdy, też chcę.
+r_mysz_ciezary: Raz! Dwa! Raz! Dwa! Ja liczę, ona podnosi. Świetnie nam idzie! Raz! Dwa!
+r_dino_kicha: A psik! A psik! Tego kichnięcia nauczę się do wieczora i ogłoszę premierę.
+r_balwan_plaza: Moja kuzynka! Czerwona, piękna, z marchewką w dziobie! Dosłownie kradnie scenę.
+r_hipopotam_wanna: Pierwsze rzędy mokre! Po kąpieli też tak strzepuję wodę na widownię.
+r_karton_szpieg: Miau! Mówię tak, żeby karton wiedział, że wszystko widzę. Miau! Miau!
+r_szop_wata: Wyprał deser! Szepnę o tym wszystkim. Wyprał deser! Wyprał deser!
+r_lis_nurek: Lis zanurkował, kita bije brawo. A pingwin? Najtrudniejszy widz świata.
+r_renifer_lampki: Cyk, świeci! Cyk, nie świeci! Myszko, ty naciskasz, a ja robię „cyk”.
+r_krolik_magik: Zapowiedzieli królika, wyszedł słoń. W teatrze to się nazywa zastępstwo.
+r_kot_choinka: Na choince mają wisieć kolorowe ozdoby, czyli ja, a nie rudy kot!
+r_wydry_lapki: Papuzie pary też śpią tak blisko. Tylko gadają przy tym do rana.
+r_pingwin_lodowka: Garderoba z chłodzeniem, rybą i światłem! Pingwin wynegocjował lepszy kontrakt.
+r_jajko_nogi: Debiut w biegu i od razu w puchu! Ja wyszłam z jajka łysa i bez tekstu.
+r_zaba_mucha: Mucha usiadła jej na nosie i ukradła cały numer. Znam takie koleżanki.
+r_owca_suszarka: Szuuu! Szuuu! Robię za drugą suszarkę. Z prawej już sucho! Szuuu!
+r_koala_budzik: Dzyń, dzyń! Pacnął nie ten budzik. To ja dzwonię, sąsiedzie z eukaliptusa!
+r_lew_ryk: Małe ciało, wielki głos! Nareszcie ktoś z mojej branży.
+r_tygrys_ogorek: Tygrysie, to moja palma! Moja! I ogórek też mógł być mój!
+r_zebra_kasa: Pip! Pip! Umiem już udawać kasę. Od jutra wszystko w domu ma cenę. Pip!
+r_nosorozec_wieza: Motyl usiadł i miał finał z wielkim hukiem. Ja na taki ćwiczę tydzień!
+r_bobr_wykalaczka: Wióry na całą scenę! Kiedy ja tak obgryzam żerdź, nikt nie bije brawa.
+r_kucyk_rog: Rekwizyt zjedzony w trakcie występu! Dlatego dziób noszę na stałe.
+r_foka_curling: Foczka ruszyła dopiero za rybę. Artystka! Bez honorarium się nie gra.
+r_alpaka_aparat: Góry miały grać tło, a ona zlizała cały kadr! Dubel! Dubel!
+g_bizon_galop: Film niemy, a tupot aż się prosi. Dogram mu: tu-dum, tu-dum, tu-dum!
+g_husky_wyje: Nareszcie ktoś, kto nie milknie nawet w aucie! Jedziemy w trasę razem!
+g_jez_drepcze: Szur, szur, szur po liściach. Ładny odgłos, od dziś mój!
+g_kakadu_lot: Kuzynka kakadu w filmie sprzed stu lat! A mówią, że sława trwa chwilę.
+r_koliber_kwiat: Macha jak szalony i ani słowa! Lorysa wypiłaby nektar i jeszcze zaśpiewała.
+g_kot_biegnie: Kot z niemego kina. Ja w niemym kinie? Nie wytrzymałabym minuty!
+g_kot_myje_malucha: Papugi też tak czeszą maluchom główki. Uszko, czubek i na scenę!
+g_kot_slupka: Stoi na dwóch nogach i macha o autograf! Już, kochany, już!
+r_kot_supel: Czyszczę tak piórka pod skrzydłem, a widownia myśli, że to akrobacja.
+g_kot_ziewa: Aaaa! Zaraziłam się! Przecież ja nie ziewam, tylko gadam! Aaaa!
+g_panda_bambus: Trzyma gałązkę w łapie i obgryza jak ja. Dziobem poszłoby szybciej!
+r_pandy_zapasy: Tyle ruchu i ani słowa dialogu! Dopowiem: au, moja łapa! Au, moja!
+g_papuga_mikrofon: Żako przy mikrofonie! Kuzynie, powiedz im o mnie! O mnie! O mnie!
+r_pies_lody: Mlask, mlask, mlask. Dopisuję do repertuaru, zaraz po czajniku.
+r_pingwin_mysli: Zapomniał tekstu i szuka go w suficie. Psst! Zaczyna się od „dzień dobry”!
+g_pingwiny_czulosci: Skubanie po karku! Partner robi mi to samo, bo sama tam nie sięgam.
+g_slon_czlapie: Nareszcie trąba w orkiestrze! Ja śpiewam, on gra: tu-tuu! Tu-tuu!
+g_wielblad_klus: Dwa garby i ani jednego pióra, a jak głowę nosi! Primadonna!
+r_wiewiorka_chowanego: Schowała się, a ja z góry wołam: widzę cię! Widzę cię! Widzę cię!
+r_wydra_pralka: Chlup, szur, bul! Trzy nowe dźwięki naraz. Wolniej, wydro, uczę się!
+r_wydra_turla: Kręci się bez muzyki? Dzyń, dzyń! Proszę, już ma akompaniament.
+f_pies_dziura: Trrrach! Znam ten dźwięk! Trrrach! Teraz sprawdzasz, czy ściany są całe.
+
+[film]
+Zapamiętuję najlepsze kwestie. Jutro usłyszysz je przy śniadaniu.
+Cicho! Cicho! Mówią coś ważnego! Cicho! Ups, to ja gadam.
+Czemu nikt z aktorów nie ma piórek? Słaby budżet na kostiumy.
+Ładna scena. Ładna scena. Powtarzam, bo nie wszyscy słuchali.
+Siedzę na żerdzi, rząd pierwszy, miejsce jedyne. Nie zasłaniam?
+[film_zwierzeta]
+Sprawdzam, czy w obsadzie jest papuga. Jak nie ma, dzwonię do produkcji!
+Umiem podłożyć głos każdemu z nich. Szczekać? Miauczeć? Proszę bardzo!
+[film_jedzenie]
+Słonecznika nie podali? Czyli to dopiero zwiastun kolacji.
+[film_gry]
+Już umiem ten dźwięk punktów! Będę go robić przy każdym ziarnku.
+[film_sport]
+Zatrudnijcie mnie jako komentatorkę! Biegnie, biegnie, biegnie! Widzisz? Talent.
+[film_auta]
+Biip! Biip! Klakson mam opanowany, teraz ćwiczę alarm.
+[film_bajka]
+W bajkach papuga siedzi zwykle na ramieniu. Poproszę ramię, wczuję się.
+[film_straszny]
+Nie boję się! Nie boję się! Powtarzam, aż sama w to uwierzę.
+[film_smieszny]
+Kea zarażają śmiechem całe stado. Ten film chyba też tak umie!
+[film_nauka]
+Żako Alex liczył do sześciu. Słucham pilnie, chcę dobić do siedmiu.
+[film_podroze]
+Tropiki poproszę! Kokosy, gałęzie i publiczność na hamakach.
+
+[piosenka]
+„{tytul}” brzmi jak nazwa mojej trasy koncertowej. Ile miejsc na sali?
+Drugi głos biorę ja. Pierwszy też. Dzwonek niech gra w tle.
+Kiwam głową, a źrenice mi tańczą. Papugi tak mają, gdy coś je porwie!
+[piosenka_szybka]
+Noga, noga, skrzydło! Kakadu tańczą do takiej muzyki i ja też!
+Szybsza niż moje łuskanie słonecznika! Publiczność na żerdzie!
+Piórka już fruwają, a skrzydłami jeszcze nie ruszyłam!
+[piosenka_wolna]
+Cichutko zgrzytam dziobkiem. U papug to najwyższa forma zachwytu.
+Bujam się na jednej nodze. Druga już śpi w piórkach.
+Ostatnią nutę powtórzę szeptem… nutę… utę… tę…
+[piosenka_swieta]
+W tej piosence dzwonią dzwonki! Nareszcie ktoś pisze pode mnie.
+Zielona choinka, czerwone bombki… przecież to opis moich piór!

@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Agencie, co mówi twój nos? | Że rano była tu kiełbasa! I ty! I jeszcze jedna kiełbasa!
+pies: Misja: cisza. Minuta bez szczekania. Start. | …Hau! Ile było? Cztery sekundy? Rekord!
+kot: Spadam na cztery łapy. Z najwyższych drzew. | Ja spadam na cudzy laptop. Liczy się precyzja.
+kot: Zająłeś mój punkt obserwacyjny na szafie. | Zająłem? Ta szafa jest moja. Możesz obserwować podłogę.
+krolik: Obserwuję cię od godziny. Nic nie zauważyłeś. | Zauważyłem. Machałem ci uchem. Lewym. Dwa razy.
+krolik: Tropy na śniegu zdradzają twoją kryjówkę. | Tropy? To zmyłka. Kicałem tyłem.
+panda: Czarno-biała w zielonym lesie. Kiepski kamuflaż. | Ja się nie chowam. Ja jem. To wymaga skupienia.
+panda: Bambus pod tobą trzeszczy. Ewakuacja. | Spokojnie. Zaraz go zjem i przestanie.
+zolw: Zniknę ci z oczu w jedną sekundę. Patrz. | Patrzę… Och, przepraszam. Zdążyłeś już wrócić?
+zolw: Ruszasz się tak wolno, że to prawie kamuflaż. | Ty musisz się chować. Mnie wszyscy biorą za kamień.
+pingwin: Dobry frak. Też z wywiadu? | Pingwin. Pan Pingwin. Wstrząśnięty, bo jest ślisko.
+pingwin: Mój kuzyn irbis nosi ogon zamiast szalika. | Dżentelmen ma tłuszczyk. Proszę tego nie rozgłaszać.
+chomik: Wypchane policzki. Co przemycasz? | Mmpf! Nic. Mmpf. To słonecznik w tranzycie.
+chomik: Twój kołowrotek skrzypi. Zdradzasz pozycję. | Pozycja jest zawsze ta sama! Na tym polega kołowrotek!
+lis: Dwóch cichych na jednym pulpicie. Robi się tłoczno. | Psst! Nas tu nie ma. Pytanie, którego bardziej.
+lis: Skarpetka zniknęła o 14:07. Gdzie wtedy byłeś? | W skarpetce. Znaczy: w norze. A o której skarpetce mowa?
+jez: Kolce, dobra broń. Głośne kroki, gorzej. | Tupię, żeby każdy zdążył sobie pójść. Fuk.
+jez: Twój kryptonim: Kaktus. Zgoda? | Hm. A twój: Kanapa. W cętki i ciągle leży.
+wiewiorka: To moje drzewo. Tu panuje cisza. | Mam tu orzech! I tu! I pod tobą! Podnieś łapę!
+wiewiorka: Tobie nie powierzę żadnej tajemnicy. | I dobrze! Zapomnę, zanim dobiegnę! Jakiej tajemnicy?
+sowa: Latasz bezszelestnie. Gdzie takich szkolą? | Grzebyk na lotkach, wrodzony. Ty szeleścisz, trója z plusem.
+sowa: Nocny patrol należy do mnie. | Cztery razy przeszedłeś pod moją gałęzią. Mam notatki.
+papuga: Czerwień, zieleń, błękit. Zero kamuflażu. | Kamuflaż jest dla tych, którzy nie mają repertuaru!
+papuga: Zapomnij hasło, które właśnie padło. | Jakie hasło? „Cętka siedem”? Już go nie pamiętam!
+zaba: Strzał językiem w muchę. Czysta robota. | Dwór nie komentuje. Dwór prosi o drugą muchę.
+zaba: Plusk o północy. Zdradził cię jeden skok. | To była fanfara. Królowa nie wchodzi po cichu.
+kaczka: Śpisz z jednym okiem otwartym? Mam konkurencję. | Kapitan zawsze na wachcie. Policzyłam ci już cętki.
+kaczka: Płyń ciszej. Jesteśmy w ukryciu. | Flota się nie skrada! Flota trąbi! Kwa, kwa!
+swinka: Nie bój się. Mnie tu nawet nie ma. | Łiii! To jeszcze gorzej! Proszę być, ale widocznie!
+swinka: Wejście do tunelu z lewej. Wyjdziesz z prawej. | Łi! A właśnie, że nie wyjdę! Mam tu paprykę!
+koala: Gałąź zajęta. Kto tu mieszka? | Ja… Możesz zostać. Tylko nie szeleść cętkami.
+koala: Trzeci dzień leżysz bez ruchu. Co obserwujesz? | Powieki. Od środka.
+szop: Maska na oczach. Pracujesz nocą? | Ja? Skąd. Zwiedzam śmietniki. Turystycznie.
+szop: Potrzebuję: lornetka, lina, cisza. | Lornetka jest, lina jest. Cisza kosztuje ekstra.
+wydra: Mokre ślady łap. Prowadzą prosto do ciebie. | Jasne! Zostawiam je, żeby ktoś przyszedł się bawić!
+wydra: Nurkujesz bez jednego plusku. Szacunek. | Bez plusku?! Przepraszam, już poprawiam! Plusk!
+aksolotl: Nie mrugasz. Zawodowiec. | Nie mam powiek! A ty jak mrugasz? Pokaż! Jeszcze raz!
+aksolotl: Różowy i macha do każdego. Słaby z ciebie szpieg. | A gdzie jest ten szpieg? Jemu też pomacham!
+krowka: Grzywka na oczach. Nikt nie wie, gdzie patrzysz. | Muuu, ja też nie wiem.
+krowka: Kudłata i z rogami. Widać cię z trzech kilometrów. | To dobrze. Nikt nie zabłądzi w drodze na kolację.
+kapibara: Nie reagujesz na zagrożenie. Co to za metoda? | Zagrożenie też lubi, gdy zrobi mu się miejsce.
+kapibara: Siedzisz w parze wodnej. Nic przez nią nie widzę. | I nie musisz. Ciepło ci?
+slon: Stąpaj ciszej. Drzewo mi się trzęsie. | Idę na paluszkach! A… a… apsik! Ojej. Wszystko w porządku?
+slon: Zapomnij, że mnie tu widziałeś. | Nie umiem zapominać! Ale mogę zasłonić oczy uszami.
+hipopotam: Widzę cię. Nad wodą wystają uszy. | Bul! A z drzewa zwisa ogon. A kuku!
+hipopotam: Ochlapałeś mi ogon. Celowo. | Niecelowo! Celowo wygląda tak: chlap!
+tygrys: Paski i cętki w cieniu. Znikamy. | Zniknąłem! Ojej… To gdzie ja jestem? Znajdź mnie!
+tygrys: Karton jest spalony. Wszyscy znają tę kryjówkę. | To przesunę go o dwa kroki. Cii! Sprytne, co?
+lew: Melduję: ktoś ryczał o szóstej rano. | To byłem ja! To znaczy… brawo za czujność, agencie!
+lew: Grzywa szeleści. Z taką się nie skradniesz. | Król się nie skrada! Króla się zapowiada!
+lampart: Nikogo tu nie ma. | Potwierdzam. Mnie też nie.
+lampart: Masz nową cętkę. Trzecia od ucha. | To okruszek popcornu. Ale dobre oko, agencie.
+zebra: Paski w wysokiej trawie. Sprytne. Ale cię widzę. | A ja widzę cętki na drzewie. Owoce raczej nie ziewają.
+zebra: Kod kreskowy odczytany. Wyszła promocja. | Promocja?! Proszę zeskanować jeszcze raz. Z szacunkiem.
+zyrafa: Nikt nie zagląda na moją gałąź. Nikt. | Dzień dobry! Przepraszam, myślałam, że to parter.
+zyrafa: Potrzebny zwiad. Co jest za tamtym oknem? | Drugie okno. A za nim kanapka. Widzę nawet rzodkiewkę.
+nosorozec: Stop. Przed tobą drzewo. | Jakie drzewo? O. To drzewo. Spadłeś? Bardzo przepraszam!
+nosorozec: Umiesz wejść gdzieś po cichu? | Ja umiem! Trach! To drzwi nie umieją.
+malpka: Moja gałąź. Siódme naruszenie w tym tygodniu. | Ósme! Raz spałeś, to policzyłam ci cętki bananem!
+malpka: Oddaj strzałkę. Cel jest mój. | „Cel jest mój”. Hrr, hrr! Dobrze naśladuję?
+krokodyl: Kłoda, która się uśmiecha. Nie nabiorę się. | Kłap! A gdybym się nie uśmiechał? Ech, nie umiem.
+krokodyl: Ty udajesz kłodę, ja konar. Kto wytrzyma dłużej? | Ja. O nie, już się odezwałem.
+pandka: Ruda kita na drzewie. Widać cię z daleka. | U nas mech też jest rudy! Patrz, jestem mchem! Nie ma mnie!
+pandka: Dzielimy drzewo. Proponuję uczciwy układ. | Góra moja, dół twój, szyszka wspólna. Czyli moja!
+leniwiec: Od wczoraj nawet nie drgnąłeś. Szacunek. | Drgnąłem! Dwa razy. Trzeba było uważać.
+leniwiec: Dwa cienie na jednej gałęzi. Jaka misja? | Wisimy. Raport złożę za miesiąc.
+alpaka: Cętki. Zawsze na czasie. | Panterka? Znowu wróciła? No, tobie wybaczę.
+alpaka: Twoja wełna szeleści. Słychać cię w całym terenie. | To nie szelest. To szept zachwytu.
+kangur: Skaczę trzy metry w górę. Prosto na gałąź. | Super! A teraz to samo sto razy z rzędu! Ja liczę!
+kangur: Twoje skoki trzęsą moim drzewem. | Poranna gimnastyka! Gałąź też musi się rozciągnąć!
+lemur: Ten ogon widać z kosmosu. | O to chodzi! Po nim całe stado trafia na imprezę!
+lemur: Ciszej z muzyką. Jestem w ukryciu. | To czemu twój ogon buja się do rytmu?
+surykatka: Przez godzinę mnie nie zauważyłaś. | Lewa gałąź, dwa ziewnięcia, jedno drapanie. Pip! Mam wszystko.
+surykatka: Hasło? | Baczność! O hasło pytam ja! Ty masz znać odzew!
+renifer: Dzwonki na uprzęży. Cicha dostawa odpada. | Co roku roznoszę prezenty i nikt mnie jeszcze nie widział!
+renifer: Na śniegu widać każdy trop. Chodzę gałęziami. | A ja latam. Tropów brak, serdecznie polecam!
+foka: Klaszczesz. To jakiś szyfr? | Klask znaczy „brawo”. Klask, klask znaczy „gdzie rybka?”.
+foka: Plamki na futrze. Swój człowiek. | Swoja foka! Ty masz plamki na drzewo, ja na plażę!
+misio: Wspinasz się na drzewa? Przy tych gabarytach? | Wspinam. Drzewo trochę stęka, ale przywyka.
+misio: Z gałęzi zniknął prowiant. Zostały okruszki. | Skąd wiesz, że to ja? A dobre było. Znaczy: podobno.
+fenek: Mówię szeptem. Słyszysz mnie z daleka? | Słyszę nawet, jak rośnie ci wąs. Lewy.
+fenek: Ty słuchasz, ja patrzę. Dobry duet. | Cicho, ktoś mówi… A, to ty. Proszę, kontynuuj.
+smok: Dym nad krzakami. Zdradzasz kryjówkę. | Hik! To sygnał dymny. Znaczy: „nikogo tu nie ma”.
+smok: W skarbcu brakuje guzika. Numer 88. | Skąd wiesz?! Hik! Zatrudniam cię. Płacę w guzikach.
+dino: Twój grzbiet wystaje znad paproci. | Bo płyty są od pokazywania! W jurze nikt się nie chował.
+dino: Zatrzyj za sobą ślady. Wszystkie. | Za późno. Te z jury są już w muzeum.
+jednorozec: Nikt nie wierzy, że istniejesz. Kamuflaż doskonały. | A potem wchodzę w brokacie i po kamuflażu. Ta-dam!
+jednorozec: Brokat na śniegu. Łatwy trop. | To nie trop, to autograf.
+kucyk: Stukot kopyt. Słychać cię dwa ekrany stąd. | I bardzo dobrze! Kibice muszą wiedzieć, że jadę!
+kucyk: Schowałeś się za bałwanem. Wystaje ci grzywa. | Grzywa startuje osobno, poza konkurencją!
+owieczka: Jestem tylko cieniem. Nie zwracaj uwagi. | Mee… dzień dobry, panie cieniu. Nie zimno panu?
+owieczka: Na śniegu w ogóle cię nie widać. Gratuluję. | Przepraszam! Zadzwonię dzwonkiem, żeby nikt się nie potknął.
+bobr: Nie gryź tego drzewa. Siedzę na nim. | Widzę. Zejście na parter będzie za jakieś pięć minut.
+bobr: Zbudujesz mi bazę? Dyskretnie, bez świadków. | Bez świadków się da. Bez faktury nie.
+kurczak: Jestem niewidzialny. | Pi! Mój pierwszy niewidzialny! Masz ładne kropki!
+kurczak: Śledzi mnie coś małego i żółtego. | Pi! To ja! Otworzyłem oczy i byłeś ty. Cześć, mamo!
+mysz: Mała, szybka, cicha. Marnujesz się poza wywiadem. | A kto mówi, że poza? Pip. Zapomnij, że to było.
+mysz: Ktoś włamał się do mojej bazy. | Hasło brzmiało „cętka”. Agencie, litości.
+
+[glodny]
+Meldunek: żołądek pusty. Proszę o wsparcie w terenie.
+Spiżarnia na gałęzi pusta. Ktoś był tu przede mną. Chyba ja.
+Słyszysz ten pomruk? To nie silnik. To ja przed kolacją.
+
+[czestuje]
+Zrzucam ci prowiant z gałęzi. Łap. Nikt nic nie widział.
+Połowa dla ciebie. Nie pytaj, skąd. Z miski.
+Podsuwam ci kąsek. Dyskretnie. Smacznego.
+
+[dziekuje]
+Przesyłka odebrana. Smak potwierdzony. Dziękuję.
+Dobry gust. Masz u mnie przysługę. Jedną, ale solidną.
+Zniknęło bez śladu. Teraz jest w bezpiecznym miejscu. Dzięki.
+
+[odmawia]
+Dziękuję, nie. To menu jest poza moim terenem.
+Rozpoznanie węchem zakończone. Nie jadam. Gest doceniam.
+Bez urazy, ale na gałąź bym tego nie wciągał.
+
+[co_traci]
+W aktach zapiszę: przegapiono kolację życia.
+Nie to nie. Dowód pyszności zniknie za trzy, dwa, jeden…
+Błąd taktyczny. Lepszego kąska nie ma w całej okolicy.
+
+[do_zabawy]
+Misja specjalna: berek. Start za trzy sekundy. Dwie.
+Ty uciekasz, ja znikam. Potem zamiana. Wchodzisz w to?
+Mam wolny kwadrans i szybkie łapy. Gonitwa?
+
+[goni]
+Cel ucieka na wschód. Cel się śmieje. Kontynuuję pościg.
+Jestem za tobą. Teraz z boku. Teraz znowu za tobą.
+
+[ucieka]
+Urywam kontakt! Hrr, hrr! To śmiech, nie piła!
+Cienia nie złapiesz! Nawet gdy cień się potknął! Hrr, hrr!
+
+[walka]
+Trening walki wręcz. Zasady: miękkie łapy, twarde miny.
+Podejdę z lewej. Uprzedzam, bo jestem dżentelmenem.
+Masz trzy sekundy na wymyślenie chwytu. Ja mam już sześć.
+
+[wygrana]
+Cel położony na łopatki. Można wstać i przybić łapę.
+Zwycięstwo ciche, ale stylowe. Ocena: dziewięć i pół.
+
+[przegrana]
+Leżę. Oficjalnie to kamuflaż na podłodze.
+Punkt dla ciebie. Ten raport zaginie w tajnych aktach.
+
+[zazdrosc]
+Odnotowano głaskanie. Nie moje. Zapisuję godzinę.
+Też mam głowę. Leży dokładnie w zasięgu twojej ręki.
+Schodzę z drzewa bez powodu. I bez powodu siadam pod ręką.
+
+[lubi]
+Dla ciebie schodzę z gałęzi. A nie dla każdego schodzę.
+Pracuję w pojedynkę. Dla ciebie zrobię wyjątek. Stały.
+Znam wiele dobrych kryjówek. Najlepsza jest obok ciebie.
+
+[nie_lubi]
+Mam na ciebie teczkę. Cienką, ale z wykrzyknikiem.
+Znikam, bo robi się tu za głośno. Nie szukaj. Naprawdę.
+Utrzymujemy dystans: ty dół, ja gałąź. Tak jest zdrowiej.
+
+[spi_razem]
+Kładę się obok. Oficjalnie pilnuję. Nieoficjalnie mi ciepło.
+Cisza nocna. Jedna cętka czuwa także nad tobą.

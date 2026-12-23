@@ -10,7 +10,7 @@ use std::{
     process::{Command, Stdio},
     ptr::null_mut,
     thread::sleep,
-    time::Duration,
+    time::{Duration, Instant},
 };
 use windows::{
     Win32::{Networking::WinHttp::*, Security::Cryptography::*},
@@ -28,6 +28,8 @@ const NOWY: &str = "PulPet-nowy.exe";
 const STARY: &str = "PulPet-stary.exe";
 /// Więcej niż to nie jest naszym programem.
 const LIMIT: usize = 200 << 20;
+/// Na bardzo wolnym łączu program pobiera się długo, ale nie bez końca.
+const CZAS: Duration = Duration::from_secs(3600);
 
 pub fn dostepne() -> bool {
     !WLASCICIEL.is_empty() && !REPOZYTORIUM.is_empty()
@@ -76,7 +78,7 @@ fn zaktualizuj(m: &Miejsce, moja: &str, proba: fn(&Path, &str) -> bool, mow: imp
         return Err("Aktualizacja już trwa.".into());
     }
     mow("Sprawdzam, czy jest nowa wersja…".into());
-    let Some((wersja, plik)) = najnowsze(&pobierz(&m.api, 4 << 20)?, moja)? else { return Ok(None) };
+    let Some((wersja, plik)) = najnowsze(&pobierz(&m.api, 4 << 20, CZAS)?, moja)? else { return Ok(None) };
     // Program mógł już zostać podmieniony, a działa jeszcze poprzedni.
     if fs::read(&m.exe).is_ok_and(|b| skrot(&b) == plik.skrot()) {
         return Ok(None);
@@ -85,7 +87,7 @@ fn zaktualizuj(m: &Miejsce, moja: &str, proba: fn(&Path, &str) -> bool, mow: imp
         return Err("Nowe wydanie prowadzi pod obcy adres, zostaje obecna wersja.".into());
     }
     mow(format!("Pobieram wersję {wersja}…"));
-    let bajty = pobierz(&plik.browser_download_url, LIMIT)?;
+    let bajty = pobierz(&plik.browser_download_url, LIMIT, CZAS)?;
     if bajty.len() as u64 != plik.size || skrot(&bajty) != plik.skrot() || !to_program(&bajty) {
         return Err("Pobrany plik jest uszkodzony, zostaje obecna wersja.".into());
     }
@@ -210,41 +212,66 @@ impl Drop for Uchwyt {
     }
 }
 
+/// Dlaczego nic nie przyszło.
+#[derive(Clone, Copy, PartialEq, Debug)]
+pub enum Blad {
+    Siec,
+    /// Serwer odpowiedział czymś innym niż 200.
+    Kod(u32),
+    Inny(&'static str),
+}
+/// Przy aktualizacji: zdanie dla człowieka.
+impl From<Blad> for String {
+    fn from(b: Blad) -> String {
+        match b {
+            Blad::Siec => "Brak internetu albo GitHub nie odpowiada.".into(),
+            Blad::Kod(403 | 429) => "GitHub prosi o przerwę. Spróbuj za godzinę.".into(),
+            Blad::Kod(404) => "Nie ma jeszcze żadnego wydania.".into(),
+            Blad::Kod(kod) => format!("GitHub odpowiedział błędem {kod}. Spróbuj później."),
+            Blad::Inny(co) => co.into(),
+        }
+    }
+}
+
 /// GET przez WinHTTP: systemowe certyfikaty i proxy, przekierowania tylko w obrębie HTTPS.
-fn pobierz(adres: &str, limit: usize) -> Result<Vec<u8>, String> {
-    let siec = |_| "Brak internetu albo GitHub nie odpowiada.".to_owned();
+/// `limit` bajtów i `czas` na całość chronią przed serwerem, który sypie bez końca.
+pub fn pobierz(adres: &str, limit: usize, czas: Duration) -> Result<Vec<u8>, Blad> {
+    let (siec, start) = (|_| Blad::Siec, Instant::now());
     let (port, tls, reszta) = match (adres.strip_prefix("https://"), adres.strip_prefix("http://")) {
         (Some(r), _) => (443, WINHTTP_FLAG_SECURE, r),
         (_, Some(r)) if cfg!(test) => (r.split(['/', ':']).nth(1).and_then(|p| p.parse().ok()).unwrap_or(80), WINHTTP_OPEN_REQUEST_FLAGS(0), r),
-        _ => return Err("Adres bez szyfrowania.".into()),
+        _ => return Err(Blad::Inny("Adres bez szyfrowania.")),
     };
     let (serwer, sciezka) = reszta.split_at(reszta.find('/').unwrap_or(reszta.len()));
     let serwer = HSTRING::from(serwer.split(':').next().unwrap_or_default());
     unsafe {
-        let sesja = Uchwyt(WinHttpOpen(w!("PulPet"), WINHTTP_ACCESS_TYPE_AUTOMATIC_PROXY, PCWSTR::null(), PCWSTR::null(), 0));
-        let _ = WinHttpSetTimeouts(sesja.0, 15_000, 15_000, 15_000, 30_000);
+        let ms = |s: u64| (czas.as_secs().min(s) * 1000) as i32;
+        let sesja = Uchwyt(WinHttpOpen(&HSTRING::from(format!("PulPet/{WERSJA}")), WINHTTP_ACCESS_TYPE_AUTOMATIC_PROXY, PCWSTR::null(), PCWSTR::null(), 0));
+        let _ = WinHttpSetTimeouts(sesja.0, ms(15), ms(15), ms(15), ms(30));
         let polaczenie = Uchwyt(WinHttpConnect(sesja.0, &serwer, port, 0));
         let z = Uchwyt(WinHttpOpenRequest(polaczenie.0, w!("GET"), &HSTRING::from(sciezka), PCWSTR::null(), PCWSTR::null(), std::ptr::null(), tls));
         WinHttpSendRequest(z.0, None, None, 0, 0, 0).map_err(siec)?;
         WinHttpReceiveResponse(z.0, null_mut()).map_err(siec)?;
         let (mut kod, mut ile) = (0u32, 4u32);
         WinHttpQueryHeaders(z.0, WINHTTP_QUERY_STATUS_CODE | WINHTTP_QUERY_FLAG_NUMBER, PCWSTR::null(), Some(&raw mut kod as _), &mut ile, null_mut()).map_err(siec)?;
-        match kod {
-            200 => {}
-            403 | 429 => return Err("GitHub prosi o przerwę. Spróbuj za godzinę.".into()),
-            404 => return Err("Nie ma jeszcze żadnego wydania.".into()),
-            _ => return Err(format!("GitHub odpowiedział błędem {kod}. Spróbuj później.")),
+        if kod != 200 {
+            return Err(Blad::Kod(kod));
         }
         let mut wynik = vec![];
         let mut kawalek = vec![0u8; 64 << 10];
         loop {
-            WinHttpReadData(z.0, kawalek.as_mut_ptr() as _, kawalek.len() as u32, &mut ile).map_err(siec)?;
+            WinHttpQueryDataAvailable(z.0, &mut ile).map_err(siec)?;
             if ile == 0 {
                 return Ok(wynik);
             }
+            // Bierze tylko to, co już przyszło; o cały kawałek czekałby bez końca.
+            WinHttpReadData(z.0, kawalek.as_mut_ptr() as _, ile.min(kawalek.len() as u32), &mut ile).map_err(siec)?;
             wynik.extend_from_slice(&kawalek[..ile as usize]);
             if wynik.len() > limit {
-                return Err("Odpowiedź jest podejrzanie duża.".into());
+                return Err(Blad::Inny("Odpowiedź jest podejrzanie duża."));
+            }
+            if start.elapsed() > czas {
+                return Err(Blad::Siec);
             }
         }
     }
@@ -346,6 +373,23 @@ mod testy {
     fn starsza_w_sieci_i_brak_sieci() {
         assert!(najnowsze(br#"{"tag_name":"v0.9.0","assets":[]}"#, "1.0.0").unwrap().is_none());
         assert!(najnowsze(b"<html>", "1.0.0").is_err());
-        assert!(pobierz("http://127.0.0.1:9/", 10).is_err());
+        assert_eq!(pobierz("http://127.0.0.1:9/", 10, CZAS), Err(Blad::Siec));
+    }
+    /// Serwer, który wysyła po jednym bajcie, nie zatrzyma wątku na zawsze.
+    #[test]
+    fn pobieranie_ma_koniec() {
+        let s = TcpListener::bind("127.0.0.1:0").unwrap();
+        let adres = format!("http://{}/", s.local_addr().unwrap());
+        std::thread::spawn(move || {
+            let mut p = s.accept().unwrap().0;
+            let _ = p.read(&mut [0u8; 2048]);
+            let _ = write!(p, "HTTP/1.1 200 OK\r\nContent-Length: 1000\r\n\r\n");
+            while p.write_all(b"x").is_ok() {
+                sleep(Duration::from_millis(100));
+            }
+        });
+        let start = Instant::now();
+        assert_eq!(pobierz(&adres, 5000, Duration::from_secs(1)), Err(Blad::Siec));
+        assert!(start.elapsed().as_secs() < 5);
     }
 }

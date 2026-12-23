@@ -49,6 +49,8 @@ pub struct Ustawienia {
     pub emocje: bool,
     /// Sam robi sztuczki.
     pub sztuczki: bool,
+    /// Wyciąga zza krawędzi ekranu śmieszne obrazki.
+    pub obrazki: bool,
     /// Przypomnienia co tyle minut; 0 = wyłączone.
     pub woda_min: u32,
     pub oczy_min: u32,
@@ -60,6 +62,10 @@ pub struct Ustawienia {
     pub slucha: bool,
     /// Przyśpiewki i tytuły piosenek w dymku.
     pub napisy: bool,
+    /// Zamiast przyśpiewek prawdziwe słowa z bazy LRCLIB; wysyła do niej tytuł i wykonawcę.
+    pub slowa: bool,
+    /// O ile sekund wcześniej pokazywać słowa danej piosenki; klucz to `slowa::znak`, więc tytułów tu nie ma.
+    pub poprawki_slow: std::collections::BTreeMap<u64, f32>,
     pub przypomnienia: Vec<Przypomnienie>,
 }
 
@@ -108,6 +114,7 @@ impl Default for Ustawienia {
             zbiera_snieg: true,
             emocje: true,
             sztuczki: true,
+            obrazki: true,
             woda_min: 0,
             oczy_min: 0,
             ruch_min: 0,
@@ -115,6 +122,8 @@ impl Default for Ustawienia {
             oglada: true,
             slucha: true,
             napisy: true,
+            slowa: true,
+            poprawki_slow: Default::default(),
             przypomnienia: vec![],
         }
     }

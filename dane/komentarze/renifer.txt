@@ -1,0 +1,158 @@
+[obrazki]
+f_pies_oczy: Taką minę robią gołębie, gdy mijam je na wysokości trzeciego piętra.
+f_pies_przebranie: Kontrola paszportowa! Proszę zdjąć nos. Nie, ten sztuczny.
+f_pies_mruzy: Pasażer zasnął jeszcze przed startem. Lubię takich, nie pytają, czy daleko.
+f_buldog_lezak: Fotel rozłożony, pas niezapięty, policzek w przejściu. Klasa biznes!
+f_mops_koc: Tak wygląda każdy pasażer sań po pierwszej godzinie. Kocyk wydaję przy wejściu.
+f_pies_glowa: Przechył w lewo, trzydzieści stopni. Dokładnie tak wchodzę w zakręt nad lasem.
+f_pies_usmiech: Futro na minus trzydzieści, humor na lipiec. Przyjmuję do załogi!
+f_kot_lata: Puchaty obiekt na moim kursie! Kotku, podaj numer lotu i wysuń łapy do lądowania.
+f_kot_kaptur: Zawieja, kaptur, oczy w szparkach. Z takim kotem poszedłbym za koło polarne.
+f_kot_dumny: Nos w górze, oczy przymknięte. Kotko, sań na niebie wypatruje się nocą!
+f_kot_jezyk: Załoga ziewa, czyli mamy noc polarną. Albo poniedziałek.
+f_kot_miau: Pasażerka zgłasza, że miało być miejsce przy oknie. Zapisałem, przekażę wyżej.
+f_wiewiorka: Zapasy chowa się na zimę, a nie zjada od razu! Chociaż kogo ja pouczam…
+f_surykatki: Załoga do zdjęcia, a kapitan na samej górze. Wszystko się zgadza.
+f_kaczatko: Wodnosamolot w wersji mini! Fale sprawdzone, zgoda na start.
+f_kaczki_mama: Odprawa przed lotem na południe. Mama liczy skrzydła, bagażu brak.
+f_leniwiec: Ten pasażer nie spóźni się na sanie. Zaczął wsiadać w lipcu.
+f_pingwin_spacer: Sąsiad z drugiego końca globu! Co ty robisz na piasku? Śnieg się skończył?
+f_pingwin_dmuchany: Szalik, nauszniki, laska z cukru. On już gotowy na święta, a ja nieuczesany!
+f_alpaka_fryzura: Poroże z włosów, sprytne! Moje co roku odpada, a jej tylko się czochra.
+f_alpaka_nos: Futerko aż po sam nos! Nareszcie ktoś, kto ubiera się na zimę jak należy.
+f_sowa: Kontrolerka lotów z poważną miną. Melduję się grzecznie i nie żartuję.
+r_wydra_maluch: Mama jako ponton! Mnie futro też unosi na wodzie, ale pasażerów wożę górą.
+f_szop_lisc: Miałem tu lądować, między liśćmi. Zajęte? Przepraszam, szopie, lecę dalej.
+f_szop_beczka: Kokpit okrągły, drewniany, jednoosobowy. Pilot właśnie odmówił lotu.
+r_panda_zza_drzewa: Świeże i zielone pod samym nosem! A ja pół zimy odkopuję obiad kopytem.
+f_pies_nos: Wielki nos, ale nie świeci. We mgle daleko by nie zaleciał.
+f_wombat_rycina: Brzuch w trawie, łapki w przód. Klasyczne lądowanie bez podwozia.
+f_zaba_krolewna: Korona ładna, ale na porożu da się jeszcze powiesić dzwonek i czapkę.
+f_dom_sowa: Nareszcie wieża kontroli, która naprawdę patrzy, gdzie lecę!
+f_auto_jajko: Drzwi na samym dziobie, jak w samolocie towarowym! Sanie wejdą na dwa razy.
+r_balwan_potwor: Znam go, to Zenek z sąsiedniej zaspy. Przed śniadaniem zawsze tak wygląda.
+f_glowa_gliniana: Długi nos, gładkie czoło, wiatr sam go ominie. Ten pasażer nie zwolni sań!
+r_koza_drzewo: Wylądowała na drzewie. Nie oceniam, we mgle każdemu się zdarzyło.
+f_kosmos_plecak: Wyższy pułap niż mój i ani jednego komina do omijania. Zazdroszczę trasy.
+f_kosmos_selfie: Kapitan do kapitana: piękna maszyna! A dzwonek na pokładzie jest?
+f_pies_dziura: Kadłub przebity! Piesku, u nas to się nazywa okno i robi się je wcześniej.
+r_kapibara_zrodlo: Gorące źródło? U mnie na północy woda ma dwa ustawienia: lód i duży lód.
+r_kot_kubki: Zrzut pierwszy, drugi, trzeci. Prezenty celuje się w komin, kotku, nie w podłogę!
+r_leniwiec_wyscig: Komunikat: leniwiec przybędzie na metę jutro. Albo w sezonie zimowym.
+r_zolw_deskorolka: Szalik powiewa, kurs prosty. Na śniegu zamień kółka na płozy, kolego!
+r_smok_tort: Próba silnika w pomieszczeniu! Tego zabrania każdy regulamin lotniczy.
+r_owce_plot: Start, lot, lądowanie, następna! Czarna wybrała transport naziemny, też można.
+r_slon_drzewo: Ja za choinką też myślę, że mnie nie widać. A potem ktoś wiesza mi bombkę na porożu.
+r_hustawka_krowka: Najlepsza katapulta w całym lotnictwie! A czy ten dmuchawiec ma przegląd?
+r_jez_balonik: Mnie na porożu pękło w grudniu siedem bombek. Trzymaj się, jeżyku.
+r_surykatki: Przybiegła na start, a samolot już odleciał. Mała, zabiorę cię następnym kursem!
+r_pingwiny_domino: Uwaga, oblodzony pas! Ostatni pingwin wylądował wzorowo, reszta na brzuchu.
+r_chomik_policzki: Nadbagaż! Z piłką plażową w policzku nie wpuszczę na pokład.
+r_sowa_glowa: Radar w pełnym obrocie, cel świeci, kadłub nieruchomy. Wzorowo!
+r_pies_ogon: Krążył, krążył i wylądował na własnym ogonie. Widać lotnisko było zajęte.
+r_zyrafa_szalik: Mijam ją czasem w chmurach. Nareszcie będzie ją widać z daleka!
+r_panda_sniezka: Bałwan, który sam zjeżdża i sam wraca na górę! Nasze tylko stoją i narzekają.
+r_zolw_autobus: Pilot na głowie, pasażerowie na dachu. Tanie linie, ale punktualne aż za bardzo.
+r_aksolotl_babel: Start pionowy, bez skrzydeł i bez kopyt! Rybko, zgłoś się, gdy miniesz chmury.
+r_mysz_ciezary: Worek z prezentami jest lżejszy od tych serów! Myszko, przyjdź w grudniu pomóc.
+r_dino_kicha: Ciąg wsteczny działa bez zarzutu! Na zdrowie, kolego.
+r_balwan_plaza: To przecież Heniek z mojej zaspy! Mówił, że jedzie tylko do cioci.
+r_hipopotam_wanna: Wodowanie udane, tylko woda uciekła. Kaczka przejmuje mostek kapitański.
+r_karton_szpieg: Paczka, która sama odchodzi z przesyłką. W grudniu widziałem już wszystko.
+r_szop_wata: Tak samo wniosłem kiedyś śnieżkę do ciepłego domu. Został mokry dywan.
+r_lis_nurek: On szuka pod śniegiem myszy, ja porostów. Klub zimnych nosów pozdrawia!
+r_renifer_lampki: Ej, to ja w grudniu! Myszko, mówiłem: najpierw odplątać, potem włączać!
+r_krolik_magik: Z worka Mikołaja też wychodzą różne rzeczy, ale słoń jeszcze nigdy.
+r_kot_choinka: Choinka zgłasza turbulencje. Przyczyna ruda, z wąsami.
+r_wydry_lapki: My w zamieci klikamy nogami, żeby się nie zgubić. Łapki też niezły system.
+r_pingwin_lodowka: Pokój w normalnej temperaturze! Posuń się, kolego, ja mam szerokie poroże.
+r_jajko_nogi: Twarde lądowanie, kadłub pęknięty, a pilot biegnie dalej w kasku. Zuch!
+r_zaba_mucha: Mucha posadziła maszynę na samym środku pasa. Żabko, jesteś lotniskiem.
+r_owca_suszarka: Wielka chmura na wprost! A, to owca. Zwykle omijam je górą.
+r_koala_budzik: Noc polarna trwa tygodniami i nikt tam nie trzyma budzika. Zapraszam!
+g_bizon_galop: Kudłacz, który odśnieża głową! Ja robię to kopytem. Razem oczyścimy każdy pas.
+g_husky_wyje: Kolega z branży zaprzęgowej! Narzeka, że go wiozą, zamiast żeby on wiózł.
+g_jez_drepcze: A ty jeszcze nie śpisz? Kolego, zima za pasem, szukaj sterty liści!
+g_kakadu_lot: Instrukcja machania, klatka po klatce. Wszystko jasne, brak mi tylko skrzydeł.
+r_koliber_kwiat: Zawis w miejscu i tankowanie w powietrzu! A ja na każde sianko muszę lądować.
+g_kot_biegnie: Rozbieg wzorowy, czekam na oderwanie od ziemi… Czekam… A, on tylko biegnie.
+g_kot_myje_malucha: Mycie załogi przed lotem. Z miski nie wstajemy aż do zgaszenia sygnału!
+g_kot_slupka: Macha jak obsługa na płycie lotniska. Zrozumiałem, kotku, kołuję w prawo!
+r_kot_supel: Biała kulka, przodu nie widać. Tak śpię w zamieci, tylko poroże mi wystaje.
+g_kot_ziewa: Otworzył luk bagażowy na całą szerokość. Kotku, zamykaj, niczego nie ładujemy!
+g_panda_bambus: Fotel wygodny, przekąska w łapach, zero opóźnień. Z tą linią mógłbym latać.
+r_pandy_zapasy: Na śniegu widać by było tylko czarne części. Zapasy samych łapek!
+g_papuga_mikrofon: „Mówi papuga kapitan, proszę zapiąć pasy”. Dobry głos, zatrudniam!
+r_pies_lody: Nareszcie ktoś je obiad w prawidłowej temperaturze.
+r_pingwin_mysli: Sprawdza wiatr jak prawdziwy pilot. Chociaż lata tylko pod wodą.
+g_pingwiny_czulosci: Sprawdzają sobie pióra przed drogą. My sprawdzamy dzwonki, ale mniej czule.
+g_slon_czlapie: Do sań za duży, ale do ubijania śniegu na pasie? Biorę od zaraz!
+g_wielblad_klus: Renifer od piasku! Szerokie stopy, grube futro, tylko poroże wyrosło mu na plecach.
+r_wiewiorka_chowanego: Wiewiórka na godzinie trzeciej. Nadaje, że jest korą.
+r_wydra_pralka: Obrót, plusk, szorowanie. Tak myjemy sanie po sezonie, tylko wąsów nie mają.
+r_wydra_turla: Beczka w lewo, beczka w prawo! Akrobacje na niskiej wysokości, brawo.
+r_lew_ryk: Mnie co roku spada poroże i jakoś żyję. Odrośnie, lwie, głowa do góry!
+r_tygrys_ogorek: Start pionowy bez zgody wieży! A wystarczył jeden ogórek.
+r_zebra_kasa: Odprawa bagażowa! Przy mnie bramka piszczy przez dzwonek, przy niej przez paski.
+r_nosorozec_wieza: Wieża runęła, bo motyl nie zgłosił lądowania. Zawsze to powtarzam: przez radio!
+r_bobr_wykalaczka: Miała z tego być choinka na dziesięć metrów. Bombka zmieści się jedna.
+r_kucyk_rog: Moje poroże też odpada, ale przynajmniej nikt go nie zlizuje.
+r_foka_curling: Poślizg idealny, lądowanie w punkt, spalanie: jedna ryba. Biorę ją na pas!
+r_alpaka_aparat: Widoczność spadła do zera. Przyczyna: język. Proszę włączyć wycieraczki!
+
+[film]
+Mówi kapitan: film potrwa do końca, proszę nie wstawać z foteli.
+Poroże ci zasłania? Mogę się położyć, wtedy zasłonię tylko dół.
+Coś kliknęło? To moje nogi, nie pilot.
+Przygaś światło. Moje oczy są stworzone na noc polarną.
+Lot spokojny, widoczność dobra. Poproszę sianko z wózka.
+
+[film_zwierzeta]
+Wypatruję kogoś z porożem. Jeśli będzie, to pewnie znajomy z tundry.
+Ładne kopyta poznam nawet w trzecim rzędzie.
+
+[film_jedzenie]
+Wszystko podają gorące! Kto to zje bez szczypty śniegu?
+
+[film_gry]
+Poproszę symulator zaprzęgu. Zagram całą ósemkę naraz.
+
+[film_sport]
+Dopinguję dzwonkiem, dopóki mi go sędzia nie zabierze. Dzyń!
+
+[film_auta]
+Koła, koła… W śniegu po brzuch pogadamy, kto dojedzie.
+
+[film_bajka]
+Latające renifery w bajce? U mnie to się nazywa film dokumentalny.
+
+[film_straszny]
+Nos poczerwieniał mi ze strachu. Przynajmniej mamy lampkę.
+
+[film_smieszny]
+Uwaga, turbulencje! Nie, to ja się tak trzęsę ze śmiechu.
+
+[film_nauka]
+Oczy zmieniam na zimę ze złotych na niebieskie. Niech o tym zrobią odcinek!
+
+[film_podroze]
+Byłem tam. Nocą, z góry i w wielkim pośpiechu.
+
+[piosenka]
+„{tytul}” brzmi jak dobra zapowiedź przed startem.
+Nogi klikają mi do rytmu. Naprawdę, posłuchaj!
+Z taką melodią sanie same jadą równiej.
+
+[piosenka_szybka]
+Zapiąć pasy, refren wchodzi w zakręt!
+Gnam przez zaspy! Śnieg spod kopyt leci aż na klawiaturę.
+Poroże już tańczy, reszta dołącza w drugiej zwrotce.
+
+[piosenka_wolna]
+Gdyby zorza umiała grać, brzmiałaby tak samo.
+Pada śnieg, duży i powolny. Przynajmniej w mojej głowie.
+Silniki wyłączone, szybujemy. Cicho i miło.
+
+[piosenka_swieta]
+Moja branża! Proszę o ciszę, leci piosenka służbowa.
+W grudniu słyszę to sto razy dziennie. Włącz sto pierwszy!

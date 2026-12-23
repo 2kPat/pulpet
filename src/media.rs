@@ -1,12 +1,13 @@
 //! Co gra w komputerze: film, stream albo piosenka, jaki ma tytuł i gdzie są uderzenia rytmu.
-//! Wszystko dzieje się w pamięci tego komputera: dźwięk nie jest nagrywany, tytuły i obraz nigdzie nie wychodzą.
+//! Wszystko dzieje się w pamięci tego komputera: dźwięk nie jest nagrywany, obraz i tytuły filmów nigdzie nie wychodzą.
+//! Tytuł i wykonawcę piosenki wysyła do bazy LRCLIB tylko `slowa.rs`, gdy włączone są „Prawdziwe słowa piosenek”.
 use std::{
     collections::VecDeque,
     sync::{
         Mutex,
         atomic::{AtomicBool, AtomicU8, Ordering::Relaxed},
     },
-    time::{Duration, Instant},
+    time::{Duration, Instant, SystemTime},
 };
 use windows::{
     Media::{
@@ -76,6 +77,30 @@ impl Puls {
         Puls { uderzenie, okres }
     }
 }
+/// Gdzie jest piosenka. Windows podaje miejsce tylko przy starcie, pauzie i przewinięciu, a między nimi liczy je zegar.
+#[derive(Clone, Copy, Debug)]
+pub struct Zegar {
+    sekunda: f32,
+    kiedy: Instant,
+    tempo: f32,
+    /// Długość nagrania w sekundach.
+    pub dlugosc: f32,
+}
+impl Zegar {
+    pub fn teraz(&self) -> f32 {
+        self.sekunda + self.kiedy.elapsed().as_secs_f32() * self.tempo
+    }
+}
+/// Miejsce podane `temu` sekund temu, przeliczone na teraz. `None`, gdy program podaje coś, czemu nie można wierzyć.
+fn miejsce(sekunda: f32, temu: f32, tempo: f32, dlugosc: f32) -> Option<f32> {
+    let t = sekunda + temu.max(0.0) * tempo;
+    (temu > -2.0 && (0.0..=4.0).contains(&tempo) && (0.0..=dlugosc + 2.0).contains(&t)).then_some(t)
+}
+static ZEGAR: Mutex<Option<Zegar>> = Mutex::new(None);
+/// Zegar tego, co podaje `teraz`; w czasie pauzy `None`.
+pub fn zegar() -> Option<Zegar> {
+    *ZEGAR.lock().ok()?
+}
 static TERAZ: Mutex<(Option<Gra>, Option<Puls>)> = Mutex::new((None, None));
 /// Kiedy wątek ostatnio sprawdził, co gra. Zawieszona przeglądarka potrafi zatrzymać go na długo.
 static OBIEG: Mutex<Option<Instant>> = Mutex::new(None);
@@ -84,6 +109,11 @@ static CHCE: AtomicU8 = AtomicU8::new(0);
 /// Kiedy ostatnio było słychać inny program; liczy się tylko, gdy ktoś o to pyta.
 static INNI: Mutex<Option<Instant>> = Mutex::new(None);
 static CISZA: AtomicBool = AtomicBool::new(false);
+/// Czy to na pewno piosenka: tylko wtedy jej tytuł może pójść do bazy słów.
+static TO_PIOSENKA: AtomicBool = AtomicBool::new(false);
+pub fn piosenka() -> bool {
+    TO_PIOSENKA.load(Relaxed)
+}
 pub fn pilnuj_ciszy(tak: bool) {
     CISZA.store(tak, Relaxed);
 }
@@ -124,9 +154,19 @@ const NIE_PIOSENKA: [&str; 26] = [
     "wywiad", "interview", "explained", "speedrun", "highlights", "short film", "full movie", "cały film",
 ];
 /// Same małe litery i cyfry, wyrazy oddzielone jedną spacją, spacja na obu końcach.
-fn slowa(s: &str) -> String {
+pub fn slowa(s: &str) -> String {
     let t: String = s.to_lowercase().chars().map(|c| if c.is_alphanumeric() { c } else { ' ' }).collect();
     format!(" {} ", t.split_whitespace().collect::<Vec<_>>().join(" "))
+}
+/// Serwis z muzyką albo kanał wytwórni. Reszta (własne nagranie, podcast w przeglądarce) musi dopiero pokazać wyraźny rytm, zanim zapytamy o jej słowa.
+fn wydana(program: &str, wykonawca: &str) -> bool {
+    let (p, w) = (program.to_lowercase(), slowa(wykonawca));
+    ["spotify", "tidal", "deezer", "applemusic", "youtube-music", "youtubemusic", "ytmdesktop", "soundcloud"].iter().any(|x| p.contains(x)) || w.ends_with(" topic ") || w.trim_end().ends_with("vevo")
+}
+/// Oficjalne nagranie: tu wystarczy zwykły rytm, byle własny, a nie poprzedniej piosenki.
+fn oficjalna(tytul: &str) -> bool {
+    let t = slowa(tytul);
+    [" official video ", " official music video ", " official hd video ", " official audio ", " official lyric video ", " oficjalny teledysk "].iter().any(|x| t.contains(x))
 }
 fn rozpoznaj(program: &str, tytul: &str, wykonawca: &str, album: &str, sekundy: f32) -> Werdykt {
     let p = program.to_lowercase();
@@ -495,11 +535,25 @@ fn opis(s: &Sesja) -> windows::core::Result<(String, String, String, String, f32
     let (m, t) = (s.TryGetMediaPropertiesAsync()?.join()?, s.GetTimelineProperties()?);
     Ok((s.SourceAppUserModelId()?.to_string_lossy(), m.Title()?.to_string_lossy(), m.Artist()?.to_string_lossy(), m.AlbumTitle()?.to_string_lossy(), (t.EndTime()?.duration - t.StartTime()?.duration) as f32 / 1e7))
 }
+fn zegar_sesji(s: &Sesja) -> Option<Zegar> {
+    let t = s.GetTimelineProperties().ok()?;
+    let (poczatek, sek) = (t.StartTime().ok()?.duration, |x: i64| x as f32 / 1e7);
+    let temu = match SystemTime::now().duration_since(SystemTime::try_from(t.LastUpdatedTime().ok()?).ok()?) {
+        Ok(d) => d.as_secs_f32(),
+        Err(e) => -e.duration().as_secs_f32(),
+    };
+    let tempo = s.GetPlaybackInfo().and_then(|i| i.PlaybackRate()?.Value()).unwrap_or(1.0) as f32;
+    let dlugosc = sek(t.EndTime().ok()?.duration - poczatek);
+    let sekunda = miejsce(sek(t.Position().ok()?.duration - poczatek), temu, tempo, dlugosc)?;
+    Some(Zegar { sekunda, kiedy: Instant::now(), tempo, dlugosc })
+}
 /// Pierwsza grająca sesja, której nie pomijamy; ta wskazana przez Windows ma pierwszeństwo.
 /// Spotify zgłasza „gra” także wtedy, gdy gra na telefonie, więc liczy się tylko, kiedy słychać je tutaj.
-fn gra(m: &Menedzer) -> Option<(Werdykt, Gra)> {
+/// Co gra, z której sesji i czy to na pewno wydana piosenka.
+fn gra(m: &Menedzer) -> Option<(Werdykt, Gra, (Sesja, bool))> {
+    let mut zegar = None;
     let sesje = m.GetCurrentSession().into_iter().chain(m.GetSessions().into_iter().flatten());
-    sesje.filter(|s| s.GetPlaybackInfo().and_then(|i| i.PlaybackStatus()).is_ok_and(|x| x == Status::Playing)).find_map(|s| {
+    let gra = sesje.filter(|s| s.GetPlaybackInfo().and_then(|i| i.PlaybackStatus()).is_ok_and(|x| x == Status::Playing)).find_map(|s| {
         let (program, tytul, wykonawca, album, sek) = opis(&s).ok()?;
         // Odtwarzacz z Windows 11 puszcza jedno i drugie, ale sam mówi, co to jest.
         let wideo = program.to_lowercase().contains("zunemusic") && s.GetPlaybackInfo().and_then(|i| i.PlaybackType()?.Value()).is_ok_and(|t| t == MediaPlaybackType::Video);
@@ -507,9 +561,15 @@ fn gra(m: &Menedzer) -> Option<(Werdykt, Gra)> {
         if program.to_lowercase().contains("spotify") && !slychac().is_ok_and(|l| l.iter().any(|p| p.starts_with("spotify"))) {
             return None;
         }
+        zegar = zegar_sesji(&s);
+        let pewna = wydana(&program, &wykonawca);
         let wykonawca = wykonawca.trim_end_matches(" - Topic").to_string();
-        (w != Werdykt::Pomin).then_some((w, Gra { co: if w == Werdykt::Film { Co::Film } else { Co::Muzyka }, tytul, wykonawca, okno: 0 }))
-    })
+        (w != Werdykt::Pomin).then_some((w, Gra { co: if w == Werdykt::Film { Co::Film } else { Co::Muzyka }, tytul, wykonawca, okno: 0 }, (s, pewna)))
+    });
+    if let Ok(mut z) = ZEGAR.lock() {
+        *z = zegar.filter(|_| gra.is_some());
+    }
+    gra
 }
 
 /// Do prób: co zgłasza Windows i które programy słychać (bez wypisywania tytułów).
@@ -534,10 +594,14 @@ pub fn pilnuj() {
         let mut m: Option<Menedzer> = None;
         let mut glosniki: Option<Glosniki> = None;
         let mut discord = Discord::default();
-        let (mut kontrola, mut liczenie, mut innych) = (Instant::now(), Instant::now(), Instant::now());
+        let (mut kontrola, mut liczenie, mut innych, mut zegarek) = (Instant::now(), Instant::now(), Instant::now(), Instant::now());
+        // Kto puszcza piosenkę, do której idą słowa.
+        let mut sesja: Option<Sesja> = None;
         // Który tytuł rozstrzygamy ze słuchu i od kiedy.
         let mut nieznany: Option<(String, Instant, Option<Co>)> = None;
         let mut wynik: Option<Gra> = None;
+        // Tytuł i wykonawca, od których początku słucha rytmu.
+        let mut slyszany = (String::new(), String::new());
         loop {
             std::thread::sleep(Duration::from_millis(if glosniki.is_some() { 40 } else { 1000 }));
             if CISZA.load(Relaxed) && innych.elapsed().as_millis() > 950 {
@@ -548,7 +612,7 @@ pub fn pilnuj() {
             }
             let chce = CHCE.load(Relaxed);
             if chce == 0 {
-                (glosniki, m, wynik) = (None, None, None);
+                (glosniki, m, sesja, wynik) = (None, None, None, None);
                 if let Ok(mut t) = TERAZ.lock() {
                     *t = (None, None);
                 }
@@ -561,6 +625,10 @@ pub fn pilnuj() {
                 } else if liczenie.elapsed().as_millis() > 450 {
                     liczenie = Instant::now();
                     let puls = g.r.znajdz();
+                    // Sama mowa dochodzi do 0,16.
+                    if g.r.pewnosc > 0.22 {
+                        TO_PIOSENKA.store(true, Relaxed);
+                    }
                     if let Ok(mut t) = TERAZ.lock() {
                         // Szum ma pewność do 0,07. Raz złapany rytm zostaje też w spokojniejszym fragmencie.
                         let puls = puls.filter(|_| g.r.pewnosc > if t.1.is_some() { 0.07 } else { 0.1 });
@@ -568,7 +636,21 @@ pub fn pilnuj() {
                     }
                 }
             }
-            if kontrola.elapsed().as_millis() < 950 {
+            // Pauzę i przewinięcie widać w słowach po ćwierć sekundy; inna długość to już inna piosenka.
+            let zmiana = zegarek.elapsed().as_millis() > 240 && sesja.as_ref().is_some_and(|s| {
+                zegarek = Instant::now();
+                let nowy = zegar_sesji(s).filter(|_| s.GetPlaybackInfo().and_then(|i| i.PlaybackStatus()).is_ok_and(|x| x == Status::Playing));
+                let Ok(mut z) = ZEGAR.lock() else { return false };
+                let ta = match (nowy, *z) {
+                    (Some(n), Some(z)) => (n.dlugosc - z.dlugosc).abs() < 1.5,
+                    (n, z) => n.is_none() && z.is_none(),
+                };
+                if ta {
+                    *z = nowy;
+                }
+                !ta
+            });
+            if !zmiana && kontrola.elapsed().as_millis() < 950 {
                 continue;
             }
             kontrola = Instant::now();
@@ -579,7 +661,16 @@ pub fn pilnuj() {
             if m.as_ref().is_none_or(|m| m.GetSessions().is_err()) {
                 m = Menedzer::RequestAsync().and_then(|o| o.join()).ok();
             }
-            let mut nowy = m.as_ref().and_then(gra);
+            let (mut nowy, nowa) = m.as_ref().and_then(gra).map_or((None, None), |(w, g, s)| (Some((w, g)), Some(s)));
+            // Rytm poprzedniej piosenki nic nie mówi o nagraniu, które gra po niej.
+            let od_nowa = nowy.as_ref().is_some_and(|n| n.1.tytul != slyszany.0 || n.1.wykonawca != slyszany.1) && {
+                let g = &nowy.as_ref().unwrap().1;
+                slyszany = (g.tytul.clone(), g.wykonawca.clone());
+                let pewna = nowa.as_ref().is_some_and(|n| n.1);
+                TO_PIOSENKA.store(pewna || oficjalna(&slyszany.0), Relaxed);
+                !pewna
+            };
+            sesja = nowa.map(|n| n.0).filter(|_| nowy.as_ref().is_some_and(|n| n.1.co == Co::Muzyka));
             if let Some((Werdykt::Rytm, g)) = &mut nowy {
                 if nieznany.as_ref().is_none_or(|n| n.0 != g.tytul) {
                     nieznany = Some((g.tytul.clone(), Instant::now(), None));
@@ -615,10 +706,13 @@ pub fn pilnuj() {
             } else if !nasluch {
                 glosniki = None;
             }
-            if g != wynik || glosniki.is_none() {
+            if od_nowa && let Some(x) = &mut glosniki {
+                x.r = Rytmista::nowy(x.r.hz);
+            }
+            if g != wynik || glosniki.is_none() || od_nowa {
                 if let Ok(mut t) = TERAZ.lock() {
                     t.0.clone_from(&g);
-                    if glosniki.is_none() {
+                    if glosniki.is_none() || od_nowa {
                         t.1 = None;
                     }
                 }
@@ -632,6 +726,13 @@ pub fn pilnuj() {
 mod testy {
     use super::*;
 
+    /// Reszta czeka z pytaniem o słowa na własny rytm.
+    #[test]
+    fn tylko_wydana_muzyka_nie_musi_czekac_na_rytm() {
+        for (p, w, t, jest) in [("Spotify.exe", "Zespół", "", true), ("chrome", "Zespół - Topic", "", true), ("chrome", "ZespółVEVO", "", true), ("chrome", "Zespół", "Zespół - Utwór (Official Video)", true), ("zunemusic", "Zespół", "Audio z zebrania", false), ("zunemusic", "", "", false), ("chrome", "Jakiś kanał", "Mój tekst na urodziny", false)] {
+            assert_eq!(wydana(p, w) || oficjalna(t), jest, "{p} {w}");
+        }
+    }
     #[test]
     fn odroznia_piosenke_od_filmu() {
         use Werdykt::*;
@@ -661,6 +762,43 @@ mod testy {
         ] {
             assert_eq!(rozpoznaj(program, tytul, kto, album, sek), ma_byc, "{program} {tytul} {kto}");
         }
+    }
+
+    #[test]
+    fn miejsce_w_piosence() {
+        // Od startu Windows milczy, a piosenka gra dalej.
+        assert_eq!(miejsce(10.0, 25.0, 1.0, 200.0), Some(35.0));
+        // Szybsze odtwarzanie i buforowanie (stoi, choć „gra”).
+        assert_eq!((miejsce(10.0, 20.0, 1.5, 200.0), miejsce(10.0, 20.0, 0.0, 200.0)), (Some(40.0), Some(10.0)));
+        // Program nigdy nie podał miejsca (rok 1601), zegar systemu się cofnął, piosenka dawno się skończyła.
+        for (sekunda, temu, tempo) in [(0.0, 1.3e10, 1.0), (10.0, -60.0, 1.0), (190.0, 60.0, 1.0), (10.0, 1.0, f32::NAN), (-5.0, 0.0, 1.0)] {
+            assert_eq!(miejsce(sekunda, temu, tempo, 200.0), None, "{sekunda} {temu} {tempo}");
+        }
+        let z = |sekunda, tempo| Zegar { sekunda, kiedy: Instant::now() - Duration::from_secs(7), tempo, dlugosc: 200.0 }.teraz();
+        assert!((z(30.0, 1.0) - 37.0).abs() < 0.2 && (z(30.0, 0.0) - 30.0).abs() < 0.001);
+    }
+    /// Cała droga z wątkiem i prawdziwą bazą; ręcznie: `cargo test --lib -- --ignored slowa_w_tle --nocapture`. Wypisuje tylko liczby.
+    #[test]
+    #[ignore]
+    fn slowa_w_tle() {
+        let g = Gra { co: Co::Muzyka, tytul: "Never Gonna Give You Up".into(), wykonawca: "Rick Astley".into(), okno: 0 };
+        *ZEGAR.lock().unwrap() = Some(Zegar { sekunda: 20.0, kiedy: Instant::now(), tempo: 1.0, dlugosc: 213.6 });
+        let start = Instant::now();
+        let czekaj = |co: Option<(&Gra, bool)>, sek| {
+            let t = Instant::now();
+            while t.elapsed().as_secs() < sek {
+                if let (Some(l), Some(t)) = crate::slowa::dla(co) {
+                    return Some((l.len(), t));
+                }
+                std::thread::sleep(Duration::from_millis(15));
+            }
+            None
+        };
+        // Wyłączone albo jeszcze bez rytmu: nic nie przychodzi, choć piosenka gra.
+        assert!(czekaj(None, 5).is_none() && czekaj(Some((&g, false)), 5).is_none());
+        let (ile, t) = czekaj(Some((&g, true)), 15).expect("brak słów");
+        println!("linijek {ile}, sekunda {t:.1}, po {:.1} s", start.elapsed().as_secs_f32());
+        assert!((t - 20.0 - start.elapsed().as_secs_f32()).abs() < 0.5);
     }
 
     /// Stopa na każde uderzenie, talerz w połowie i szum w tle.

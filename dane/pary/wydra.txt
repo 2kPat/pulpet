@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Mokry pies pachnie jak mistrz po meczu! | Dziękuję! Zbierałem ten zapach w trzech kałużach!
+pies: Zawody w otrząsaniu! Trzy, dwa, jeden! | Trzęsę, trzęsę! Kto wygrał?! Chyba tapeta, cała mokra!
+kot: Wyścig wpław, stawka to rybka! Wchodzisz? | Rybkę biorę. Wyścig oddaję walkowerem.
+kot: Skoczyłam na bombę! Widać było styl? | Owszem. Suszy się teraz na moim ogonie.
+krolik: Skaczesz, kopiesz, brakuje tylko pływania! | Nosek mówi, że brakuje i bardzo dobrze. Kic na brzeg!
+krolik: Hop w zaspę na główkę! Kto za mną? | Ja! Szukaj mnie po uszach! Zostały na wierzchu!
+panda: Zjazd z górki na brzuchach! Twój jest idealny! | Zjechać mogę. A kto mnie potem wniesie?
+panda: Zawody w fikołkach! Ile zrobisz? | Jeden. Wystarczy mi do soboty.
+zolw: Na lądzie człapiesz, a w wodzie podobno śmigasz? | Woda niesie tych, którzy się z nią nie kłócą.
+zolw: Zjeżdżalnia gotowa! Siadaj na skorupie i jazda! | Sto lat powagi… i nagle wiuuu. Jeszcze raz.
+pingwin: Kto dalej pojedzie po lodzie na brzuchu? | Ja tak prasuję frak, szanowna pani. Proszę przodem!
+pingwin: Mój kamyk jest gładszy od twojego! | Ekhm! Żądam pojedynku! Na polerowanie, o świcie!
+chomik: Ty masz kieszenie w policzkach, ja pod pachą! Piątka! | Piątka! Ostrożnie, bo mi wypadnie orzech! Mmpf!
+chomik: Kołowrotek na rzece! Wyobraź sobie te rekordy! | Młyn z napędem na chomika?! Proszę o plany!
+lis: Zginął mój kamyk! Ktoś go widział? | Zginął? Skąd! Był na przeglądzie technicznym. Proszę.
+lis: Zjeżdżasz na kicie? Oryginalna technika! | To nie technika, to zacieranie śladów z dużą prędkością.
+jez: Fajny irokez! Pływa się w nim szybciej? | Fuk. Schnie się w nim dłużej. Dlatego nie pływam.
+jez: W morzu mieszka jeżowiec! To twoja rodzina? | Fuk. Nie pisze, nie dzwoni. Czyli pewnie rodzina.
+wiewiorka: Mecz! Ty szyszką, ja kamykiem! | Gol! Gdzie szyszka?! Oj! Zakopałam piłkę, przepraszam!
+wiewiorka: Twój ogon byłby świetnym sterem! | Płynęłam raz na korze! Chyba! Albo to był sen! Hej!
+sowa: Pod wodą zamykam uszy. Mam wbudowane zatyczki! | Zauważyłam na wykładzie. Proszę je dziś otworzyć.
+sowa: Jaki poślizg ma ta górka, pani profesor? | Znakomity. Podobnie prześlizgnęłaś się przez egzamin.
+papuga: Potrzebny sprawozdawca! Skomentujesz mój zjazd? | Wydra rusza! Wydra jedzie! Wydra w krzakach! Brawo!
+papuga: Zaśpiewajmy pod wodą! Kto dłużej? | Blub! Blub! Fatalna akustyka! Żądam suchej sceny!
+zaba: Skok z liścia do stawu! Daję dziewięć i pół! | Kum! Królowej daje się dziesięć. Albo się kłania.
+zaba: Umiem pływać żabką! | Nazwano to na moją cześć. Tantiemy pobieram w muchach.
+kaczka: Płynę pod tobą i puszczam bąbelki! | Kwa! Okręt podwodny z lewej burty! A, to ty. Spocznij!
+kaczka: Regaty! Ty górą, ja dołem! | Z dołu nie widać mety! Kwa! Czyli wygrywam bez wiosłowania!
+swinka: Świnka morska! No to chodź popływać! | Łiii, nie! „Morska” to tylko nazwisko! Ja jestem sucha!
+swinka: Fajny tunel! Mój ma na wejściu wodę! | Łi? Wodę w drzwiach?! I ty tam wracasz? Ale dzielna!
+koala: Rozgrzewka! Dziesięć pajacyków! | Będę ci liczyć… jeden… dwa… chrrr.
+koala: Drzemię na plecach, na falach! A ty? | Na gałęzi. Też buja… tylko poduszka jest sucha.
+szop: Szukamy pod kamieniami! Kto więcej wymaca? | Krewetka moja, kamyk twój, kapsel do negocjacji.
+szop: Myjesz łapki przed meczem czy po? | W trakcie, szefowo. Wtedy nikt nie patrzy na resztę.
+wydra: Łapka? | Łapka! Teraz nas nie zniesie. A jak zniesie, to razem!
+wydra: Twój kamyk czy mój kamyk? | Nasz! Rzucaj, zanim zaczniemy się kłócić i chlapać!
+aksolotl: Wytrzymuję pod wodą całą minutę! A ty? | Od urodzenia! A minuta to dużo?
+aksolotl: Zbudujmy w akwarium zjeżdżalnię! | Mokrą? W wodzie? A skąd będziemy wiedzieć, że już zjechałem?
+krowka: Grube futro w dwóch warstwach! Pływasz? | Muuu, tylko w trawie. Po kolana i z przystankami.
+krowka: Zjeżdżam z twojej hali na brzuchu! Wziuuu! | Ładnie, kochana! Po drodze przywitaj się ze wszystkimi!
+kapibara: Ścigamy się do drugiego brzegu? | Płyń. Potem opowiesz mi, czy było warto.
+kapibara: Mogę zjeżdżać z twoich pleców? | Proszę. Zawsze chciałam być górką.
+slon: Trąba to prysznic czy zjeżdżalnia? | Zjeżdżalnia! Siadaj! Zaraz… łaskocze… psik! Ojej, daleko!
+slon: Bitwa wodna! Celuj we mnie! | Celuję… chlust! Mam mokre ucho. Swoje.
+hipopotam: Skok na bombę! Kto zrobi większą falę? | Ja! Chlup! Halo? Czemu siedzisz na drzewie?
+hipopotam: Ty pływasz czy chodzisz po dnie? | Chodzę! Pływanie to za dużo machania! Bul!
+tygrys: Kot, który pływa? Biorę cię do drużyny! | Grrr! Postrach rzek! Tylko nie mów, że zatykam nos!
+tygrys: Zrobiłam z twojego kartonu łódkę! | Moja twierdza ma flotę?! Kapitan Pasek na pokład! Grrr!
+lew: Mistrzostwa królestwa w ślizganiu! Startujesz? | Król rusza pierwszy! Król hamuje… A jak się hamuje?!
+lew: Po kąpieli masz grzywę jak wodorost! | To fryzura koronacyjna! Kapie z niej majestat!
+lampart: Wypatrzyłam cię na drzewie! Dasz sygnał do startu? | Dałem. Dwie minuty temu. Bezgłośny.
+lampart: Skocz z gałęzi do wody! Oceniam plusk! | Plusku nie będzie. Patrz. Chlup. Tego nie widziałaś.
+zebra: Masz strój sędziego! Gwiżdżesz? | Tylko na widok skarpet do sandałów. Czerwona kartka!
+zebra: Ups, chlapnęłam! Paski nie puściły? | Ani kropli czerni na bieli. Jakość, kochana!
+zyrafa: Ale szyja! Przecież to zjeżdżalnia! | Trzymaj się uszu i zjeżdżaj. Łaty trochę łaskoczą.
+zyrafa: Wskakuj! Woda jest po szyję! | Po czyją? Mnie sięga do kostek.
+nosorozec: Ślizgawka! Rozbieg i na brzuch! | Jadę! Pięknie! A gdzie się wysiada?! Przepraszam, płotku!
+nosorozec: Stań na bramce! Nikt ci nie strzeli! | Stoję! A która to bramka? Bo jedna się złamała.
+malpka: Żongluję trzema kamykami naraz! | A ja czterema bananami! Hap! Trzema! Hap! Dwoma!
+malpka: Huśtawka nad wodą! Skacz, liczę do trzech! | Raz… dwa… plusk! Umiem liczyć tylko do banana!
+krokodyl: Machasz ogonem i robi się fala! Mogę na niej jechać? | Kłap! Wsiadaj za kaczuszką, ona ma bilet na dziś.
+krokodyl: Kto dłużej nie mrugnie pod wodą? | Ja! Mam trzecią powiekę! Mrugam i nikt nie widzi! Kłap!
+pandka: Skacz z drzewa w zaspę! Złapię cię! | Już skaczę! Zaraz! Mój fałszywy kciuk nie chce puścić!
+pandka: Konkurs na groźną minę! Zaczynaj! | Fuk! Łapki w górę! Czemu się śmiejesz? To był finał!
+leniwiec: Do biegu, gotowi… | Poczekaj ze „start”. Dopiero dochodzę do „gotowi”.
+leniwiec: Nauczę cię kraula! Łapa, łapa, oddech! | Łapa… jest. Oddech… jest. Druga łapa po obiedzie.
+alpaka: Chodź do wody! Fryzura wyschnie! | Fryzura ma grafik, skarbie. Kąpieli w nim nie widzę.
+alpaka: Wełna nasiąka wodą? Sprawdźmy! | Sprawdzano. Schłam do środy, i to bez publiczności.
+kangur: Trenerze, dziś zjazd, nurkowanie i dokładka! | Plan mistrzowski! Zaczynamy od dokładki! Hop!
+kangur: To zjeżdżalnia! Czemu po niej skaczesz?! | Hop! Siedzenie to dla mnie sport ekstremalny! Hop!
+lemur: Pływanie synchroniczne! Ty i ja! | Tylko na suchym! Ja robię figury, ty robisz plusk! I raz!
+lemur: Opalasz się? To też konkurencja! | I ja w niej prowadzę! Łapki szeroko, słońce sędziuje!
+surykatka: Szukam ratownika nad wodę! Umiesz patrzeć? | Tylko patrzeć! Pip! Melduję: zrobiłaś plusk!
+surykatka: Chowany! Ja pod wodą, ty szukasz! | Bąbelki na godzinie trzeciej. Pip! Mam cię!
+renifer: Zjadę na brzuchu przed twoimi saniami! | Dzyń! Zgoda! Ale hamulcem jest wtedy twój brzuszek!
+renifer: Mam najgęstsze futro na świecie! | A ja powietrze w środku włosów! Dlatego latam! Dzyń!
+foka: Ty piłka na nosek, ja kamyk na brzuch! Gramy! | Klask! Biję brawo za każdy punkt! To czym mam teraz łapać?
+foka: Trzymaj mnie za płetwę, robimy fikołka! | Trzymam! Zakręciło mi się w wąsach! Jeszcze raz!
+misio: Łowimy razem! Ty łapą, ja zębami! | A ja brzuszkiem. Ryba się odbija i leci do ciebie.
+misio: Zjechałeś z zaspy na pupie! Punkty za styl! | To nie styl, to lód. Ale punkty wezmę. Są jadalne?
+fenek: Z takimi uszami byłbyś najszybszym jachtem! | Słyszę w nich morze, i to bez muszli. Wystarczy mi.
+fenek: Mieszkasz na plaży! Ale gdzie woda?! | Plaża jest największa na świecie. Morze się spóźnia.
+smok: Ogień kontra woda! Gramy! | Fuuu! Plusk! Psss… Wyszła sauna. Wygraliśmy oboje!
+smok: Podgrzejesz rzekę? Drużyna marznie! | Hik! Zrobiłem ciepłą kropkę. Wchodzimy po kolei.
+dino: Umiesz pływać? W jurze było przecież morze! | Pływał plezjozaur! Ja trzymałem ręcznik! Krótkimi rączkami!
+dino: Twój ogon to gotowa zjeżdżalnia! | Rawr! Otwieram pierwszy park rozrywki w dziejach!
+jednorozec: Chlapnęłam pod słońce i masz drugą tęczę! | Podwójna! Nareszcie ktoś zadbał o moje tło.
+jednorozec: Ja żongluję kamykiem. A ty czym? | Spojrzeniami zachwytu. W powietrzu mam już trzy.
+kucyk: Wyścig! Ty brzegiem, ja rzeką! | Start! Meta! Kto wygrał?! Nieważne, rewanż!
+kucyk: Sport bez plusku to tylko pół sportu! | Chlup z bidonu! Proszę, teraz jest cały sport!
+owieczka: Daj kopytko, żeby nas fala nie rozdzieliła! | Mee, stoimy na łące. Ale potrzymam, tak na wszelki wypadek.
+owieczka: Mokra wełna waży tonę! Świetny trening! | Mee… to jeden deszcz i jestem siłaczką.
+bobr: Twoja tama to najlepsza zjeżdżalnia na rzece! | To obiekt hydrotechniczny! No dobra, jeszcze jeden zjazd.
+bobr: Mogę zamieszkać w twojej starej norze? | Wprowadzaj się. Tylko ściana to nie bramka.
+kurczak: Nie pływasz? To będziesz kibicem! | Pi! A co krzyczy kibic? „Pi”? To umiem najlepiej!
+kurczak: Turlam do ciebie kamyk! Łap! | Jajko! Wysiedzę je! Pi! Będę miał twarde rodzeństwo!
+mysz: Twoja nakrętka to basen olimpijski! | Pip! Dwa tory i trampolina z zapałki. Rezerwujesz?
+mysz: Wskakuj mi na brzuch! Płyniemy! | Statek z ogrzewaniem podłogowym! Pip, pięć gwiazdek!
+
+[glodny]
+Zawodniczka bez paliwa! Potrzebna przerwa na jedzenie!
+Śniadanie było godzinę temu, czyli dla wydry w zeszłym sezonie.
+Talerz pusty i brzuszek pusty. A u mnie to jedno i to samo!
+
+[czestuje]
+Podaję, łap! Połowa dla ciebie, bo gramy razem!
+Połóż się i kładź to na brzuchu. Tak jedzą mistrzowie!
+Dzielimy sprawiedliwie: kęs ty, kęs ja, kęs na szczęście!
+
+[dziekuje]
+Asysta sezonu! Zjadam i wracam do gry!
+Mniam! Dostajesz ode mnie piąteczkę, trochę tłustą!
+Pycha! Od teraz masz miejsce w pierwszym składzie!
+
+[odmawia]
+Dzięki, w tej rundzie pasuję! To nie z mojej rzeki.
+Nie, dziękuję, ale podanie było piękne!
+Wydry tego nie jadają. Mogę za to tym pożonglować!
+
+[co_traci]
+Ojej, pudło! I to przed pustą bramką!
+Szkoda! To był smak na złoty medal!
+Odpuszczasz? To wchodzę z ławki i zjadam!
+
+[do_zabawy]
+Kto ostatni po drugiej stronie ekranu, ten wodorost!
+Raz, dwa, ślizg! Goń mnie, póki jestem śliska!
+Rozgrzewka skończona! Berek do pierwszego fikołka!
+
+[goni]
+Nadrabiam na zakrętach! Brzuch w dół i wziuuu!
+Dopływam! To znaczy dobiegam! Nieważne, zaraz cię mam!
+
+[ucieka]
+Nie złapiesz! Jestem jak mydełko z wąsami!
+Uciekam prawym skrzydłem i chichoczę lewym!
+
+[walka]
+Zapasy w parterze! Ja i tak całe życie leżę na brzuchu!
+Runda pierwsza! Ukłon, plask i turlamy się!
+Uwaga, chwyt „mokry ręcznik”! Nikt go jeszcze nie odparł!
+
+[wygrana]
+Złoto! Dekoracja na brzegu, hymn zanucę sobie sama!
+Wygrałam! Ale piąteczka po meczu obowiązkowa!
+
+[przegrana]
+Srebro! Przy dwóch zawodnikach to nadal podium!
+Leżę na łopatkach, czyli w swojej ulubionej pozycji!
+
+[zazdrosc]
+Sędzio! Ja też stoję w kolejce do głaskania!
+Ręka gra ciągle do jednej bramki! A podanie do mnie?
+Kładę się brzuszkiem do góry. Tak tylko, gdyby ktoś miał wolną rękę.
+
+[lubi]
+Jak ma nas znieść na środek jeziora, to tylko razem!
+Dam ci potrzymać mój kamyk. Nikt inny tego nie usłyszał!
+Do drużyny wybieram ciebie. Zawsze i bez losowania!
+
+[nie_lubi]
+Chlapnęłam w twoją stronę przypadkiem. Trzeci raz przypadkiem.
+W mojej drużynie masz ważną pozycję: ławka.
+Punktów za urok dziś nie przyznano. Jury to ja.
+
+[spi_razem]
+Trzymaj się mnie w nocy, bo sen lubi znosić na środek jeziora.
+Owińmy się jednym wodorostem. Twoja połowa jest cieplejsza.

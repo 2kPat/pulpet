@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Drogi panie, czy merdanie ogonem to rodzaj ukłonu? | To ukłon od tyłu! Kłaniam się tak cały dzień, hau!
+pies: Podarowałem panu kamyk, a pan go zakopał. Czy to afront? | To skarbiec! Najlepsze rzeczy idą pod ziemię! Masz drugi?
+kot: Łaskawy panie, podać śledzia czy krewetkę? | Śledzia. Potem krewetkę. Potem udam, że nie jadłem.
+kot: Śpię na stojąco, żeby nie gnieść fraka. A pan? | Na cudzym fraku. Zostawiam na nim pamiątkową sierść.
+krolik: Jakież wytworne uszy! Słychać w nich Antarktydę? | Słychać! Strasznie tam wieje i ktoś chrząka.
+krolik: Frak już mam. Do sztuczki brakuje królika w kapeluszu. | Znam ten numer! Wchodzę, jeśli w środku jest siano.
+panda: U mnie na obiad śledź, śledź i śledź. A u pani? | Bambus. Ale za to bez przerw między daniami.
+panda: Czy mogę prosić panią do walca? | Mogę się przeturlać w twoją stronę. Liczy się?
+zolw: Obaj chodzimy powoli. Ja przez frak, a pan? | Przez widoki. Szkoda je mijać.
+zolw: Zaproszenie na bal zimowy wysłałem panu w lipcu. | Właśnie wychodzę. Będę na pierwszy walc… wiosenny.
+pingwin: Pan pierwszy przez drzwi. Nalegam! | Ależ skąd, pan pierwszy. Stoimy tak od wtorku.
+pingwin: Zmarzł pan? Stańmy plecami do siebie, jak w kolonii. | Dziękuję, przyjacielu. Po kwadransie zmiana stron.
+chomik: Ma pan spuchnięte policzki. Czy to świnka? | Mmpf, nie! Świnka mieszka obok. To słonecznik!
+chomik: Czy przechowa pan mój kamyk do wiosny? | Oczywiście! Kamyk do lewego policzka, kwit do prawego.
+lis: Drogi panie, zginęła mi jedna spinka do mankietu. | Skandal! Proszę pokazać drugą, porównam. Na stałe.
+lis: Rudy na białym śniegu. To mało dyskretne, prawda? | Wszyscy patrzą na ciebie, elegancie. Ja w tym czasie działam.
+jez: Czy mogę prosić do tańca? Obiecuję zachować dystans. | Dystans mam wbudowany. Fuk. Jeden taniec.
+jez: Pański płaszcz jest dość… energiczny w dotyku. | A twój śliski. Fuk. Stójmy obok siebie, ale osobno.
+wiewiorka: Łaskawa pani, czy widziała pani moją muszkę? | Muszkę? Zakopałam! Myślałam, że to orzech w kropki!
+wiewiorka: Czy mogę prosić do jednego tańca? | Już zatańczyłam! Dwa! Byłeś świetny!
+sowa: Pani również połyka w całości? Cóż za maniery! | Naturalnie. Przeżuwa się wiedzę, nie obiad.
+sowa: Zapraszam panią profesor na bal o północy. | Nareszcie bal o przyzwoitej porze! Zwykle są za wcześnie.
+papuga: Łaskawa pani, cóż za barwna suknia! | Suknia! Suknia! Powtórz to głośniej i w stronę widowni!
+papuga: Wyznam pani w sekrecie: boję się latać. | Boi się latać! Boi się… ojej. Wymsknęło się. Dwa razy!
+zaba: Wasza Wysokość, kłaniam się do samej ziemi. | Kum. Nareszcie ktoś wychowany! Mianuję cię marszałkiem lodu.
+zaba: W bajkach żabę się całuje. Czy wystarczy łapka? | Wystarczy. Królowa już jest, książę niepotrzebny.
+kaczka: Pani kapitan, chodzimy identycznie! Lewa, prawa, lewa. | To krok marynarski, kwa! Tak się nie wypada za burtę.
+kaczka: Mróz, śnieg i lód. Cóż za cudowna pogoda! | Ty masz bal, a mnie zamarzł ocean. Ten przed domem, kwa.
+swinka: Proszę się nie bać. To tylko frak, nie idzie rachunek. | Łiii! Skąd wiedziałeś, że boję się rachunków?!
+swinka: Zapraszam do mojego igloo. Jest tam bardzo cicho. | Cicho?! To najstraszniejszy hałas! A jest papryka?
+koala: Drogi panie, zasnął pan w środku mojego toastu. | Przepraszam… był taki ciepły. Jak na lodówkę.
+koala: Czy da się pan zaprosić na ślizgawkę? | Mogę być słupkiem. Słupek… to moja życiowa rola.
+szop: Ja we fraku, pan w masce. Czyżby bal maskowy? | Moje uszanowanie. Pan tańczy, ja pilnuję płaszczy.
+szop: Zniknęły moje srebrne sztućce do śledzia. | Umyłem je. Tak dokładnie, że się zmyły.
+wydra: Podaje pani obiad na brzuchu? Nowoczesny stół! | I sam się zmywa! Jeden obrót w wodzie i czysto!
+wydra: Oto mój najgładszy kamyk. Proszę podziwiać. | Ej, mam prawie taki sam! Wymiana? Mój umie żonglować!
+aksolotl: Proszę wybaczyć śmiałość, skąd ten wieczny uśmiech? | Nie umiem inaczej! A ty czemu wiecznie idziesz na ślub?
+aksolotl: Przyniosłem kamyk do pańskiego akwarium. | Ojej! A on też macha? To ja mu pomacham pierwszy!
+krowka: Do samej ziemi i rude! Cóż za suknia, łaskawa pani! | Muuu, to moja zimowa. I letnia. I na bal.
+krowka: Zasypało nas po kolana. Nie zimno pani? | Nam? Futro mam grube, ty masz frak. Muuu, niech pada!
+kapibara: Szanowna pani, to źródło jest gorące! Stopię się! | Posiedź na brzegu. Potrzymam ci śnieg.
+kapibara: Wszyscy panią lubią. Jaki jest sekret udanego przyjęcia? | Nie wstaję. Goście przychodzą sami.
+slon: Czy pańska trąba zna walca? | Tru-tu-tu! Zna! Nogi też znają, tylko podłoga się boi!
+slon: W kolonii są tysiące gości. Kto spamięta imiona? | Ja! Pingwin, pingwin, pingwin… i ten czwarty, Staszek!
+hipopotam: Poproszę kąpiel z dużą ilością lodu. | Lód do błotka? Bul! A to się chrupie przed czy po?
+hipopotam: Zapraszam na moją krę. Miejsce dla dwojga. | Wskakuję! …A gdzie kra? Przed chwilą tu była!
+tygrys: Kto panu tak równo prasuje te paski? | Nikt! Tygrysy się nie gniotą! No, trochę w kartonie.
+tygrys: Widzę pana w śniegu. Pomarańczowy wyraźnie się odcina. | Widzisz mnie?! Skradam się od godziny! Udawaj, że nie!
+lew: Wasza Wysokość, koronę na bal zrobiłem z lodu. | Piękna! Tylko czemu król ma mokrą grzywkę?
+lew: Król drży? Proszę wziąć mój szalik. | Nie drżę! Ćwiczę ryk z wibracją! …Daj ten szalik.
+lampart: Dobry wieczór. Nie zauważyłem, kiedy pan wszedł. | Wczoraj. Zjadłem rybkę, podziękowałem, wyszedłem.
+lampart: Czerń, biel, muszka. Czy nadaję się na agenta? | Strój bez zarzutu. Popracuj nad chodem, słychać plask.
+zebra: Czerń i biel, łaskawa pani! Cóż za wyborny gust! | Dziękuję! Ty też masz pasek. Jeden, za to szeroki.
+zebra: Zrobiono nam wspólne zdjęcie. Podobno kolorowe. | Klasyka, skarbie. Drukarka będzie nam wdzięczna.
+zyrafa: Kłaniam się nisko! Czy widać to z góry? | Widać czubek. Bardzo uprzejmy czubek.
+zyrafa: Czy zawiąże mi pani muszkę? Płetwy nie sięgają. | Chętnie. A ty mi szalik. Zarezerwuj cały tydzień.
+nosorozec: Do igloo wypada najpierw zapukać. | Pukałem! Rogiem. Masz teraz bardzo przewiewny przedpokój.
+nosorozec: Szanowny panie, stoję po pańskiej lewej. | O! A ja od godziny rozmawiam z bałwanem. Miły gość.
+malpka: Jak wypada jeść banana na przyjęciu? | Nogami! Do góry brzuchem! A ogonem macha się do gości!
+malpka: Kto przywiązał moją muszkę do huśtawki? | Ja! Teraz huśtawka jest elegancka, a ty na luzie!
+krokodyl: Z takim uśmiechem musi pan bywać na balach! | Bywałem! Ale wszyscy tańczyli pod drugą ścianą. Kłap.
+krokodyl: Pan lubi słońce, a ja szukam cienia. | To połóż się za mną. Rzucam cień długi i zębaty.
+pandka: Ręce do góry? Ależ ja jestem tylko we fraku! | Buu! …O, jak grzecznie się boisz. Dziękuję.
+pandka: Gdzie kamyk, który pani podarowałem? | W dziupli. Szyszka go polubiła, już ich nie rozdzielisz.
+leniwiec: Zapraszam pana do wolnego tańca. | Wolnego? Trochę dla mnie za szybko.
+leniwiec: Trzymałem panu miejsce przy stole. W zeszłym miesiącu. | Wiem. Macham do ciebie od przystawek.
+alpaka: Szanowna pani, ta fryzura zasługuje na ukłon! | Mmm, na dwa. Drugi z lewej, tam mam lepszy profil.
+alpaka: Lustra w igloo nie mam. Są tylko lodowe ściany. | Wystarczą. Proszę wypolerować do wysokości grzywki.
+kangur: Drogi panie, na krze lepiej nie skakać. | Hop! Dlaczego? I czemu nagle są trzy kry?
+kangur: Ukłon w lewo, ukłon w prawo, ukłon w przód. | Drużyno, patrzcie! Tak się robi skłony! Jeszcze dziesięć!
+lemur: Poproszę coś spokojniejszego. Na przykład walca. | Mam walca! Tylko szybkiego. I głośnego. I to nie walc.
+lemur: Proszę wybaczyć, tańczę nieco sztywno. | To nowy styl! „Na sopel”! Genialne! Wszyscy sztywno!
+surykatka: Też stoi pani prosto jak na bankiecie! | To warta! Ale mogę popilnować bufetu. Pip!
+surykatka: W naszym przedszkolu są setki piskląt. Da pani radę? | Jedno „pip” i stoją w rzędzie. Baczność, puch schować!
+renifer: Pańskie poroże to doskonały wieszak na frak! | Dzyń! Szatnia czynna całą zimę. Numerek proszę zachować.
+renifer: Kolego, całe życie marzę o locie. Choćby krótkim. | Wsiadaj, miejsce przy oknie. Skrzydła wreszcie się przydadzą!
+foka: Szanowna pani, to była moja ryba. | Była! Klask! Dobrze powiedziane!
+foka: Proszę nie klaskać, kiedy się przewracam. | Ale robisz to tak elegancko! Bis! Bis! Klask!
+misio: Podano arbuza na lodzie. Smacznego, drogi panie. | Dziękuję. Lód też zjadłem. I półmisek był pyszny.
+misio: Jaki dorodny bałwan! Kto go ulepił? | To ja, misio. Bałwan stoi obok i jest mniej głodny.
+fenek: Czy na mrozie nie marzną panu uszy? | Marzną. I słyszą, jak marzną. Masz drugą skarpetkę?
+fenek: Pańskie uszy świetnie nadają się na wachlarz! | Do tego są. Stań bliżej, zrobię ci Antarktydę.
+smok: Uprzejmie proszę nie oddychać w stronę igloo. | Hik! Za późno. Gratuluję, masz teraz basen.
+smok: Czy podgrzałby pan zupę rybną? Tylko lekko. | Mam dwa ustawienia: „zimne” i „ojej”.
+dino: Czy za pańskich czasów noszono fraki? | Nosiliśmy łuski. A na wielkie wyjścia pióra.
+dino: Jak pan wspomina epokę lodowcową? | Nie byłem. Miałem wtedy bardzo długie wolne.
+jednorozec: Podobno pan nie istnieje. Zaproszenie i tak jest ważne. | Cudownie. Przyjdę w brokacie, żeby nie było wątpliwości.
+jednorozec: Drogi panie, brokat na śniegu to już przesada. | To nie przesada. To śnieg w wersji galowej.
+kucyk: Kłaniam się panu zawodnikowi. | Czarne i białe… Flaga! Dobiegłem do mety! Pierwszy!
+kucyk: Proponuję wyścig na brzuchach, po śniegu. | Nieuczciwe! Pod moim brzuchem są jeszcze nogi!
+owieczka: Pozwoli pani, że przytrzymam drzwi. | Mee, dziękuję! A mogę potem potrzymać tobie?
+owieczka: W mrozie moja kolonia staje w kole i się grzeje. | To jak stado! Ja mam wełnę, ty frak. Zaczniemy we dwoje?
+bobr: Potrzebuję balkonu przy igloo. Z lodu, naturalnie. | Bez drewna? No, no… To jak mam sprawdzić zębem jakość?
+bobr: Pański ogon jest, proszę wybaczyć, zupełnie płaski. | Podpora, ster i alarm w jednym. A frak co robi?
+kurczak: Młody panie, gdzie pańska muszka? | Zjadłem! Pi! A to było do noszenia?
+kurczak: Lód jest zimny. Proszę stanąć na moich stopach. | Jak prawdziwy pingwinek! A możemy tak chodzić?
+mysz: Kłaniam się, szanowna pani! Czy nie za nisko? | W sam raz. Widzę muszkę. Jest krzywo. Pip.
+mysz: Poproszę nazwisko, sprawdzę listę gości. | Pip. Dopisałam się godzinę temu. I wypisałam kota.
+
+[glodny]
+Ekhm. Pozwolę sobie zauważyć, że mój żołądek gra uwerturę.
+Dżentelmen nie prosi o jedzenie. Dżentelmen wzdycha. Ech…
+Jestem głodny, z zachowaniem wszelkich form.
+
+[czestuje]
+Proszę, to dla ciebie. Podaję na wyciągniętej płetwie.
+Połowa dla mnie, połowa dla gościa. Tak wypada i tak jest milej.
+Pozwól, że zaserwuję. Serwetki, niestety, zamarzły.
+
+[dziekuje]
+Jestem zobowiązany. Kłaniam się aż po muszkę.
+Cóż za wykwintny gest! Dziękuję, połknę z należytą powagą.
+Dziękuję serdecznie. Następna kolacja będzie u mnie, na krze.
+
+[odmawia]
+Dziękuję, nie skorzystam. Proszę nie brać tego do serca.
+Wygląda wybornie, lecz mój dziób przyjmuje tylko owoce morza.
+Nie, dziękuję. Odmawiam z szacunkiem i lekkim dygnięciem.
+
+[co_traci]
+Odmowa? Jaka szkoda. Kucharz będzie wzdychał do rana.
+Nie wiesz, co tracisz. A podano na lodzie, z pełnym ceremoniałem!
+Cóż, więcej dla mnie. Powiedziałem to na głos? Najmocniej przepraszam.
+
+[do_zabawy]
+Czy mogę prosić do berka? Karnet mam jeszcze pusty.
+Proponuję gonitwę. Ślizg na brzuchu dozwolony, ukłony po meczu.
+Odkładam powagę na szafkę. Kto pierwszy przy igloo?
+
+[goni]
+Przepraszam najmocniej, zaraz cię dogonię!
+Drepczę z pełną prędkością! Frak łopocze!
+
+[ucieka]
+Uciekam, ale z klasą! Hi, hi… to znaczy: ekhm!
+Ślizg na brzuszku! Do widzenia, moje uszanowanie!
+
+[walka]
+Wyzywam na pojedynek! Broń: płetwy. Zasady: uprzejme.
+Proszę się bronić. Najpierw ukłon, potem kotłowanina!
+Rzucam rękawicę! Nie mam rękawicy. Rzucam kamyk, delikatnie!
+
+[wygrana]
+Zwyciężyłem. Proszę nie bić braw. No dobrze, troszkę proszę.
+Triumf! A frak nawet się nie pogniótł.
+
+[przegrana]
+Leżę, ale leżę elegancko. Gratuluję!
+Honor ocalony, muszka zgubiona. Świetna walka!
+
+[zazdrosc]
+Ekhm. Kolejka do głaskania zaczyna się tutaj. Przy fraku.
+Nie jestem zazdrosny. Po prostu stoję bardzo wyraźnie.
+Czyżby moje zaproszenie na głaskanie zaginęło w drodze?
+
+[lubi]
+Mam dla ciebie kamyk. U pingwinów to bardzo dużo znaczy.
+W twoim towarzystwie nawet mróz nabiera manier.
+Na moim balu pierwszy taniec zawsze jest twój.
+
+[nie_lubi]
+Mam o tobie zdanie. Dobre wychowanie nie pozwala go dokończyć.
+Twoje maniery chyba się spóźniają. Poczekam.
+Ukłonię się, ale płytko. Żeby było wiadomo.
+
+[spi_razem]
+Pozwolisz, że stanę obok? W kolonii tak się śpi najcieplej.
+Dobranoc. Muszkę kładę między nami, proszę jej nie zgnieść.

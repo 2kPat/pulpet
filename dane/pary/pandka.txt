@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Łapki w górę! Boisz się? | Hau! Ja też umiem łapę! Nawet dwie! Dostaniemy przysmak?
+pies: Szyszki się nie aportuje! Ukradłam ją zupełnie uczciwie! | To ja ją ukradnę i od razu przyniosę! Hau! I jeszcze raz!
+kot: Ten koszyk przejmuje groźna panda! Drżyj! | Zostań. Dawno nie przysłano mi tak puszystej poduszki.
+kot: Ten kubek stoi na samej krawędzi! Ratuję go! | Zostaw. On ćwiczy odwagę. Ja mu tylko pomagam.
+krolik: Drżyj! O, ty już drżysz. To przeze mnie? | Nie, ja tak mam od rana. Ale bardzo ładnie straszysz!
+krolik: Uszy wystają ci zza okna. Widzę cię! | A tobie kita. Umówmy się, że nikt niczego nie widział.
+panda: Naukowcy opisali mnie pierwszą! Ty jesteś tą drugą pandą. | Mmm, pewnie zaspałam na to spotkanie.
+panda: Nauczę cię straszyć. Łapki w górę i groźna mina! | Podniosłam jedną. W drugiej mam bambus. Strasznie?
+zolw: Chowasz się w skorupie, a ja pod kitą. Kto ma lepiej? | Ty masz kołdrę, ja mam dom. Na deszcz wolę dom.
+zolw: Nastraszyłam cię godzinę temu. Czemu nie uciekasz? | Uciekam. Proszę spojrzeć, jestem już o krok dalej.
+pingwin: Stoję na dwóch łapkach! Podziwiaj! | Gratuluję. Ja stoję tak od urodzenia, szanowna pani.
+pingwin: Zjedźmy z zaspy! Moja kita będzie sankami. | Frak zniesie wszystko. Byle nikt nie robił zdjęć.
+chomik: Schowałam jedną jagódkę za policzek. Dobrze? | Jedną? Amatorszczyzna! W tym fachu zaczyna się od czterdziestu.
+chomik: Przechowasz mi szyszkę? U ciebie nikt nie szuka. | Przyjęto na stan. Opłata: jeden orzech za dobę, płatne z góry.
+lis: Jest taka przeglądarka z rudą kitą. To ty czy ja? | Psst! Oficjalnie lis. Nieoficjalnie dogadamy się co do sławy.
+lis: Mam cudzą szyszkę! A ty co masz? | Skarpetkę. Wymiana na trzy, a potem się nie znamy.
+jez: Dotknę jednego kolca. Ninja się nie boi. Au! | Fuk. Odwaga: pięć. Rozsądek: dwa.
+jez: O, szyszka! Biorę! A nie, to ty. | Fuk. Trzeci raz dzisiaj. Szyszki nie sapią.
+wiewiorka: Ta szyszka jest moja! Miałam ją pierwsza! | Moja! Twoja? Moja! Zaraz, jaka szyszka? O, szyszka!
+wiewiorka: Moja kita ma pierścienie, a twoja nie! | Ale moja jest szybsza! O, już jest tam! A ja jeszcze tutaj!
+sowa: Pani profesor, czy ja jestem misiem, czy szopem? | Ani tym, ani tym. Masz własną rodzinę. Szóstka, proszę usiąść.
+sowa: Straszę nocą na gałęzi! Hu-hu! | Proszę nie podpowiadać. „Hu-hu” to moja kwestia.
+papuga: Drżyj, papugo! Grrr! | Drżyj! Drżyj! Grrr! Przyznaj, że zagrałam to lepiej.
+papuga: Policz pierścienie na mojej kicie. Ile wyszło? | Raz, dwa, raz, dwa… Zgubiłam tekst! Sufler! Od początku!
+zaba: Tak nisko siedzisz. To ukłon ze strachu? | Kum! Ja się nie kłaniam, ja zasiadam. Tak robią królowe.
+zaba: Przyniosłam ci mech z wysokich gór. | Miękki! Mianuję cię Damą Wygodnego Siedzenia.
+kaczka: Groźna panda wchodzi na pokład! Oddać jagody! | Kwa! Mamy tylko groszek. Na tym zwykle piraci rezygnują.
+kaczka: Czy moja kita nada się na żagiel? | Na banderę! Wróg pęknie ze śmiechu, a to pół zwycięstwa.
+swinka: Bój się! Jestem dzika bestia! | Łiii! Już się boję! Skąd wiesz, że to moja specjalność?
+swinka: Teraz ty nastrasz mnie. Dla wprawy. | Łi! …Ojej! O nie, sama się przestraszyłam!
+koala: Zaraz stanę bardzo groźnie! Patrzysz? | Chwila… otwieram… drugie oko. O. Już usiadłaś?
+koala: Zobacz, mam fałszywy kciuk! | A ja po dwa prawdziwe… i żadnym nie chce mi się machać.
+szop: Prążki na ogonie, maska na pyszczku. Kto od kogo ściągnął? | Ciii, kuzynko. W tej rodzinie nikt nie ściąga. Pożyczamy.
+szop: Umyłeś moją szyszkę i się zamknęła! | Mokra zawsze się zamyka. Zupełnie jak mój sklep przed kontrolą.
+wydra: Schodzę z drzewa głową w dół! Umiesz tak? | Głową w dół? Zawsze! Tylko u mnie na końcu jest plusk!
+wydra: Ty masz kamyk, ja mam szyszkę. Gramy? | Gramy! Kamyk to piłka, a szyszka to sędzia. Ma poważną minę!
+aksolotl: Uwaga, straszna panda! Możesz się bać! | Dobrze! A jak długo? A czy uśmiech mogę zostawić?
+aksolotl: Zmoczyłam kitę. Zobacz, jaka chuda! | Ojej! A gdzie reszta? Odrośnie? Moja by odrosła!
+krowka: Patrz, jaka jestem wielka na dwóch łapkach! | Muuu, kochana, grzywka mi zasłoniła. Możesz jeszcze raz?
+krowka: Schowam się przed śniegiem w twojej grzywce. Można? | Pewnie! Jak znajdziesz tam mój mniszek z lipca, to oddaj.
+kapibara: Dlaczego przy tobie nikomu nie wychodzi groźna mina?! | Próbował krokodyl. Zasnął mi na ramieniu.
+kapibara: Nie boisz się mnie nawet troszeczkę? | Mogę jutro. Dziś woda jest za ciepła.
+slon: Stój! Przejścia pilnuje groźna panda! | Tru! Stoję! Zapamiętam cię jako najstraszniejszą kitkę świata!
+slon: Podsadź mnie trąbką na gałąź! | Hop! A jak zejdziesz? Głową w dół?! To ja zamykam oczy!
+hipopotam: Schowaj mi szyszkę tam, gdzie nikt nie znajdzie. | Am! Jest w paszczy. Zmieszczę jeszcze trzy i arbuza.
+hipopotam: Jak rozłożę łapki, wyglądam groźnie. A ty? | Ja rozkładam paszczę. Aaaa! I też nikt nie ucieka. Chlup…
+tygrys: Kto z nas jest groźniejszy? Grrr! | Ty! Nie, ja! Dobra, bójmy się siebie na zmianę!
+tygrys: Mam trening ninja w twoim kartonie. Wpuść mnie! | A hasło? „Pasek w pasek”? Skąd wiesz? A, masz je na kicie!
+lew: Uklęknij przede mną, lwie! Albo chociaż usiądź. | Król klęka tylko do czesania grzywy! Masz może szczotkę?
+lew: Poćwiczmy razem. Ty ryk, ja groźną minę. | Rrr… miau! I mina! Uciekł ktoś? Nikt? To jeszcze raz!
+lampart: Tę gałąź przejmuję! Łapki w górę, agencie! | Podniosłem jedną. Druga podpisuje ci umowę najmu.
+lampart: Cicho! Skradam się po szyszkę. Nie widać mnie? | Potwierdzam, nie widać. Tylko kita melduje się z daleka.
+zebra: Ty masz paski wszędzie, a ja tylko na kicie. | To kolekcja startowa. Zaczyna się od kity, kończy na kopytach.
+zebra: Straszę przechodniów na twoich pasach. Łapki w górę! | Świetnie! Nareszcie ktoś się tu zatrzymuje. Żywy znak „stop”!
+zyrafa: Jestem ogromna! Mam prawie metr! | Naprawdę? Poczekaj, schylę się. Stąd widać tylko kropeczkę.
+zyrafa: U mnie w górach widać dalej niż od ciebie! | Machałaś stamtąd wczoraj? Odmachałam!
+nosorozec: Fuk, fuk! Drżyj przede mną! | Krzesło na mnie fuka! Przepraszam, krzesło! Już odchodzę!
+nosorozec: Stanę na tobie i będę najwyższą pandą świata! | Wsiadaj! Trzymaj się rogu, bo hamulce dopiero zamówiłem.
+malpka: Ukradłam szyszkę i nikt nie widział! | Ja widziałam! I ukradłam ją tobie! Też nikt nie widział!
+malpka: Spróbuj zrobić taką groźną minę jak ja. | Grrr! Łapki w górę! O nie, teraz ja jestem tobą! Oddaj jagody!
+krokodyl: Nie boję się twoich zębów! No, może tego z boku. | A, tego. Ja też na niego uważam.
+krokodyl: Co jest groźniejsze: twój uśmiech czy moje łapki? | Twoje łapki. O moim uśmiechu mówią „uroczy”. Co za wstyd!
+pandka: Łapki w górę! Pierwsza to powiedziałam! | Moje już są w górze! …Długo tak będziemy stały?
+pandka: Gapię się na ciebie z daleka. Tak zaczynamy kłótnie. | Wiem, też się gapię. Przegra ta, która zachichocze.
+leniwiec: Na trzy się przestraszysz. Raz, dwa, trzy! | Dobrze! Przestraszę się w czwartek, już się cieszę!
+leniwiec: Zwisam głową w dół, tak jak ty! | Nareszcie ktoś wisi prosto! Reszta świata się pomyliła.
+alpaka: Moja kita kontra twoja grzywka. Konkurs piękności! | Mmm… Kita bez zarzutu. Wygrywa grzywka, bo to ja jestem jury.
+alpaka: Ja straszę łapkami. A ty naprawdę plujesz? | Najpierw ostrzegam uszami. Dama zawsze ostrzega.
+kangur: Ładnie skaczesz, ale ninja robi to bez tupania! | Bez tupania?! To skąd sąsiedzi wiedzą, że trenujesz?
+kangur: Skaczę z okna na okno! Ile to punktów? | Dziesięć! I minus pięć za podwędzenie szyszki sędziemu!
+lemur: Ty masz pierścienie na ogonie i ja mam. Duet? | Duet! Dwa ogony, jeden rytm! Kto zaplątał, ten solo!
+lemur: Walczymy na kity! Moja jest puchatsza! | Uprzedzam, u nas ogonami walczy się na zapach. Nie? Mądrze!
+surykatka: Zastawiłam pułapkę na intruzów! Z jagody! | Raport: pułapka działa. W środku siedzi groźna panda.
+surykatka: Alarm! Nadchodzi groźna panda! | Widzę. Zagrożenie: puchate. Zalecenie: pogłaskać.
+renifer: Pożycz mi poroże, będę naprawdę straszna! | Zrzucam je raz w roku. Zapisz się na odbiór!
+renifer: Weź mnie na sanie! Znam wysokie góry! | Pilotka górska na pokładzie! To ty patrz w dół, ja nie muszę.
+foka: Ukradłam ci piłkę! Tylko nie mieści się pod kitą! | Ouu! Klask! Wygląda, jakby to piłka ukradła ciebie!
+foka: Mogę straszyć mewy na twojej plaży. Za jagody. | Umowa stoi! To znaczy leży. U mnie wszystko leży.
+misio: Boisz się mniejszej pandy, większy misiu? | Okropnie. Zwłaszcza że ty masz jagody, a ja nie.
+misio: Nie jestem niedźwiedziem, ale zimę też lubię! | Przyjmiemy cię do gawry na próbę. Kitę liczymy jako kołdrę.
+fenek: Skradam się cicho jak ninja! | Słyszę. Prawą tylną łapkę stawiasz odrobinę głośniej.
+fenek: Gdyby tak połączyć moją kitę i twoje uszy… | Wyszedłby latawiec. Puchaty i bardzo zdziwiony.
+smok: Drżyj, smoku! Idzie groźna panda! | Hik! O nie, zgasłem z wrażenia. Dobra jesteś!
+smok: Weź mnie do skarbca. Moje imię znaczy „lśniąca”! | Zapisuję: panda lśniąca, sztuk jeden. Półka obok guzika.
+dino: Jestem pandą już od 1825 roku! Pierwszą! | Rawr! 1825? To przecież wczoraj! Witaj, młoda!
+dino: Zostawiłam odcisk łapki w śniegu. Do muzeum! | Rawr! Popilnuję go. Jakieś sześćdziesiąt milionów lat.
+jednorozec: Ty naprawdę istniejesz? | A ty naprawdę jesteś pandą? No widzisz. Oboje to słyszymy.
+jednorozec: Łapki w górę i dawaj brokat! | Napad na gwiazdę! Wreszcie! Sypię, a ty krzycz „ach”!
+kucyk: Na mnie też mówią „mała”. Nie znoszę tego. | Nie mała, tylko w wersji sportowej! Tak jak ja!
+kucyk: Wyścig! Ty po ziemi, ja po oknach! | Iii-haaa! Kto drugi na mecie, ten czesze zwycięzcy grzywę!
+owieczka: Bój się mnie! Proszę! | Już się boję. Czy robię to dobrze? Mogę bardziej.
+owieczka: Ukradłam ci dzwonek. Dzyń. Ojej, słychać. | Nie szkodzi. Dzięki temu wiem, że jesteś blisko.
+bobr: Mam dodatkowy kciuk. Przyda się na budowie? | Dzień bobry! Od jutra trzymasz gwoździe. I ja za ciebie kciuki.
+bobr: Weszłam na twoją tamę i straszę z góry! | Najstraszniejsza jest tam krzywa belka. Podaj, zaraz poprawię.
+kurczak: Grrr! Jestem straszna? | Pi! Pierwszy raz się boję! Jakie to fajne! Jeszcze raz!
+kurczak: Łapki w górę, malutki! | Pi! Ja mam skrzydełka! O, są w górze! Czy ja teraz polecę?
+mysz: Podobno mieszkam w jakiejś przeglądarce. To prawda? | Pip! Potwierdzam. Zajmujesz dużo pamięci i jesteś puchata.
+mysz: Przy tobie jestem naprawdę ogromna! Nareszcie! | Pip! Proszę bardzo. Stoję obok za kawałek sera na godzinę.
+
+[glodny]
+Brzuszek mi warczy. Groźniej niż ja!
+Miseczka pusta, a głód wcale się mnie nie boi.
+Łapki w górę i dawaj przekąskę! Znaczy: poproszę.
+
+[czestuje]
+Łap! Oddaję z własnej woli, nikt mnie nie zmusił.
+Równy podział: kęs dla ciebie, kęs dla mnie, okruszek dla kity.
+Weź kawałek. Tylko nikomu nie mów, że jestem taka miła.
+
+[dziekuje]
+Dla mnie? Trzymam oburącz i już nie oddam!
+Hi hi, pyszności! Od dziś straszę wszystkich oprócz ciebie.
+Dziękuję! Kita mi się zakręciła z radości.
+
+[odmawia]
+Nie, dziękuję. Obwąchałam z każdej strony i dalej nie bambus.
+To nie na mój brzuszek, ale łapkę ci uścisnę.
+Groźna panda uprzejmie odmawia. Smacznego!
+
+[co_traci]
+Nie chcesz? A ja za taki kąsek oddałabym dwie szyszki!
+Nie wiesz, co tracisz. Kita wie, dlatego tak się trzęsie.
+Więcej dla mnie! Ale trochę mi ciebie szkoda.
+
+[do_zabawy]
+Zabrałam ci coś spod nosa! Goń mnie, jeśli się nie boisz!
+Berek! Masz trzy sekundy, groźna panda już liczy!
+Bawimy się w ninja? Ja znikam, a ty szukasz rudej kity.
+
+[goni]
+Nadbiegam! Na czterech łapkach, bo na dwóch jest wolniej!
+Zaraz cię mam! I wtedy dopiero zrobię groźną minę!
+
+[ucieka]
+Hi hi hi! Nie złapiesz! Zobaczysz najwyżej kitę!
+Uciekam głową w dół! Tak też się liczy!
+
+[walka]
+Obie strony łapki w górę! Zaczynamy wielki pojedynek!
+Cios pierwszy: stoję i wyglądam na dużą. Boisz się?
+Broń się albo zacznę łaskotać kitą po nosie!
+
+[wygrana]
+Wygrałam! Wreszcie ktoś się mnie przestraszył!
+Zwycięstwo mistrzyni! Nagrodę odbiorę w jagodach.
+
+[przegrana]
+Poddaję się. Łapki w górę, tym razem na serio.
+Przegrałam, ale groźnie! Zapisz, że groźnie!
+
+[zazdrosc]
+Ej, a kto pogłaszcze dziką bestię?
+Policzyłam: tam siedem głasków, tutaj zero. Grrr!
+Mam całą kitę do czesania i nikogo w kolejce!
+
+[lubi]
+Przy tobie nie muszę udawać groźnej. I tak się nie boisz.
+Odłożę dla ciebie jagodę. Tę największą, uwierzysz?
+Masz wstęp na moją gałąź. O każdej porze!
+
+[nie_lubi]
+Straszę i straszę, a ty nawet nie udajesz strachu. Phi!
+Poszukaj sobie innej gałęzi. Na tej siedzi moja duma.
+Szyszka ma lepsze maniery od ciebie. I ładniejsze łuski.
+
+[spi_razem]
+Ciii… Przykryję cię kawałkiem kity. Tylko kawałkiem!
+Śpij spokojnie. Jakby co, nastraszę kogo trzeba.

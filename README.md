@@ -6,13 +6,16 @@ Mały zwierzak, który mieszka na ekranie komputera z Windows. Chodzi po pulpici
 
 - **49 gatunków i 215 odmian:** od pieska (także pudla) i kota po aksolotla, pandę czerwoną i jednorożca. Każdy ma własny domek, ulubione jedzenie, picie, zabawki, sztuczkę, odruch i charakter.
 - **Zabawy:** chowany, trzy kubki, prezenty, piłka, laser, śnieżki, lepienie bałwana i walka o kursor.
-- **Film i muzyka razem:** gdy leci YouTube, film albo stream na Discordzie, siada przodem do ekranu, obok spada kubełek, wpada do niego popcorn, a on co chwilę sięga po niego łapką (słoń trąbą, żaba językiem). Gdy kubełek jest pusty, trzepie nim do góry dnem w nadziei na ostatnie ziarenko. Czasem ogląda się przez ramię i pyta, czy film się podoba; głaskanie znaczy „tak”. Gdy gra piosenka, zakłada słuchawki i tańczy w jej rytmie, każdy gatunek po swojemu, a w dymku pokazuje tytuł i własne przyśpiewki.
-- **Humory:** za dużo śnieżek, zburzony bałwan albo brak uwagi go złości. Zły tupie, nie tańczy, a kursor oddaje dopiero po porządnym szarpaniu. Humor wraca po głaskaniu, czymś dobrym do jedzenia, zabawie albo przeprosinach.
+- **Film i muzyka razem:** gdy leci YouTube, film albo stream na Discordzie, siada przodem do ekranu, obok spada kubełek, wpada do niego popcorn, a on co chwilę sięga po niego łapką (słoń trąbą, żaba językiem). Gdy kubełek jest pusty, trzepie nim do góry dnem w nadziei na ostatnie ziarenko. Czasem ogląda się przez ramię i pyta, czy film się podoba; głaskanie znaczy „tak”. Gdy gra piosenka, zakłada słuchawki i tańczy w jej rytmie, każdy gatunek po swojemu, a w dymku pokazuje tytuł i prawdziwe słowa piosenki, równo z muzyką. Gdy ich nie znajdzie, śpiewa własne przyśpiewki.
+- **Obrazki zza ekranu:** co jakiś czas wyciąga zza brzegu monitora śmieszne zdjęcie albo gif (jest ich 100) i mówi, co o nim myśli. Przy dwóch monitorach zawsze z zewnętrznej strony. Każdy gatunek ma własne zdanie o każdym obrazku, o filmach i o piosenkach.
+- **Humory:** za dużo śnieżek, zburzony bałwan albo brak uwagi go złości. Zły tupie, nie tańczy, a kursor oddaje dopiero po porządnym szarpaniu. Humor wraca po głaskaniu, czymś dobrym do jedzenia, zabawie albo przeprosinach. Bywa też dumny, zawstydzony, zdziwiony, ciekawski, stęskniony albo zaspany, zależnie od tego, co się dzieje.
 - **Ubranka:** 27 rzeczy w kilku kolorach. Każdy zwierzak pamięta swój strój, a gotowy strój zapiszesz jako naklejkę PNG.
 - **Pomoc:** minutnik z dowolnym czasem, przypomnienia o wodzie, oczach i ruchu, stan komputera.
 - **Spokój:** jedna opcja wycisza wszystko, zwierzak sam milknie, gdy gra albo mówi inny program, śnieg pada mało, średnio, dużo albo wcale, a na czas filmu albo gry na pełnym ekranie zwierzak sam znika (da się to przełączyć).
 
 ![Zwierzaki oglądają film z popcornem i tańczą w słuchawkach](zrzuty/film-i-muzyka.gif)
+
+![Zwierzaki wyciągają obrazki zza brzegu ekranu](zrzuty/obrazki.gif)
 
 ![Ubranka](zrzuty/ubranka.png)
 
@@ -45,9 +48,9 @@ Gdy w Windows działa Inteligentna kontrola aplikacji (Smart App Control), może
 ## Co program robi na komputerze
 
 - Dla zabawy łapie kursor, przesuwa albo zwija okna i przestawia ikony na pulpicie. Każdą psotę można wyłączyć: okno zwierzaka → **Zachowanie** → **Psoci**. Ikony wracają na miejsce przyciskiem **Odłóż na miejsce**.
-- Żeby poznać film i piosenkę, pyta Windows o tytuł tego, co właśnie gra, i sprawdza, który program wydaje dźwięk. Tempo piosenki liczy z głośności dźwięku na głośnikach, a stream na Discordzie poznaje po tym, że w jego oknie coś się rusza (obraz zmniejszony do 32×18 punktów). Mikrofonu nie używa, niczego nie nagrywa, nie zapisuje i nie wysyła. Wyłączenie: okno zwierzaka → **Zachowanie** → **Razem**.
+- Żeby poznać film i piosenkę, pyta Windows o tytuł tego, co właśnie gra, i sprawdza, który program wydaje dźwięk. Tempo piosenki liczy z głośności dźwięku na głośnikach, a stream na Discordzie poznaje po tym, że w jego oknie coś się rusza (obraz zmniejszony do 32×18 punktów). Mikrofonu nie używa, dźwięku ani obrazu nie nagrywa, nie zapisuje i nie wysyła. Wyłączenie: okno zwierzaka → **Zachowanie** → **Razem**.
 - Ustawienia i pamięć zwierzaka zostają w folderze `PulPet-dane` obok programu.
-- Z internetem łączy się tylko po to, żeby sprawdzić i pobrać nową wersję z GitHuba. Nie wysyła żadnych danych o tobie ani o komputerze; GitHub widzi adres IP, jak przy zwykłym wejściu na stronę.
+- Z internetem łączy się w dwóch sprawach: sprawdza i pobiera nową wersję z GitHuba oraz szuka słów piosenek w otwartej bazie LRCLIB (lrclib.net). Do LRCLIB wysyła tylko tytuł i wykonawcę piosenki, która właśnie gra (krótki podcast może czasem wziąć za piosenkę); słowa trzyma w pamięci i nie zapisuje ich na dysku. Nie wysyła żadnych innych danych o tobie ani o komputerze; obie strony widzą adres IP, jak przy zwykłym wejściu na stronę. Szukanie słów wyłączysz w oknie zwierzaka: **Zachowanie** → **Razem** → **Prawdziwe słowa piosenek**.
 
 ## Aktualizacje
 
@@ -76,7 +79,7 @@ Rust (wersja stabilna) i narzędzia C++ z Visual Studio:
 cargo build --release
 ```
 
-Program powstaje w `target\release\zwierzak.exe`. Dźwięki powstały w ElevenLabs (opis w [ZRODLA.md](dane/dzwieki/ZRODLA.md)), a licencje użytych bibliotek są w [LICENCJE-BIBLIOTEK.txt](LICENCJE-BIBLIOTEK.txt). Czcionka Rubik jest na licencji [SIL Open Font License 1.1](dane/czcionki/OFL.txt).
+Program powstaje w `target\release\zwierzak.exe`. Dźwięki powstały w ElevenLabs (opis w [ZRODLA.md](dane/dzwieki/ZRODLA.md)), a licencje użytych bibliotek są w [LICENCJE-BIBLIOTEK.txt](LICENCJE-BIBLIOTEK.txt). Obrazki pochodzą z domeny publicznej i z licencji CC0 albo są narysowane na potrzeby programu; autorzy i adresy są w [lista.txt](dane/obrazki/lista.txt). Czcionka Rubik jest na licencji [SIL Open Font License 1.1](dane/czcionki/OFL.txt).
 
 ## In English
 
@@ -84,4 +87,4 @@ PulPet is a small desktop pet for Windows 11 (64-bit). It walks around your scre
 
 Download **PulPet.exe** from the [latest release](../../releases/latest), put it in its own folder and run it. No installer, no admin rights. The program is not code-signed, so SmartScreen may warn you: choose *More info → Run anyway* only if you got the file from this page and trust it. You can compare its SHA-256 with `PulPet.exe.sha256`.
 
-It checks GitHub once a day for a new version and updates itself. To turn that off, open the pet's window → **Zachowanie** → **Program** → **Aktualizuj automatycznie**. To turn off autostart, use **Uruchamiaj z Windowsem** in the same place. To remove it, turn off autostart, right-click the pet → **Zakończ**, then delete `PulPet.exe` and the `PulPet-dane` folder. No telemetry.
+To show lyrics while a song plays, it sends the title and artist to LRCLIB (lrclib.net); turn that off in **Zachowanie** → **Razem** → **Prawdziwe słowa piosenek**. It checks GitHub once a day for a new version and updates itself. To turn that off, open the pet's window → **Zachowanie** → **Program** → **Aktualizuj automatycznie**. To turn off autostart, use **Uruchamiaj z Windowsem** in the same place. To remove it, turn off autostart, right-click the pet → **Zakończ**, then delete `PulPet.exe` and the `PulPet-dane` folder. No telemetry.

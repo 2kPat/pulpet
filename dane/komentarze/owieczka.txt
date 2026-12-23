@@ -1,0 +1,158 @@
+[obrazki]
+f_pies_oczy: Ojej, czy on zobaczył wilka? Proszę powiedzieć, że nie.
+f_pies_przebranie: Pamiętam pyski nawet po dwóch latach. Dzień dobry, piesku, ładny nos.
+f_pies_mruzy: Zamknął oczy i udaje, że stado samo się pilnuje. Nie powiem pasterzowi.
+f_buldog_lezak: Zasnął, zanim doszłam do drugiej owcy. Już przytrzymuję dzwonek.
+f_mops_koc: Jaki ładny, wełniany kocyk. Przepraszam, czy to ktoś z mojej rodziny?
+f_pies_glowa: Czarne loczki od uszu po łapki! Czy on na pewno jest pieskiem, a nie moją kuzynką?
+f_pies_usmiech: Pokazał mi ząbki. To miłe, prawda? Bo u wilka to nie jest miłe.
+f_kot_lata: Zwykle to mnie mylą z chmurką. Kotku, nie za wysoko ci tam?
+f_kot_kaptur: Coś mięciutkiego na oczach i mało widać. Mam tak tuż przed strzyżeniem.
+f_kot_dumny: Ukłoniłam się tej pani, ale patrzy wyżej. Ukłonię się jeszcze raz.
+f_kot_jezyk: Ziewnęła i teraz ja też muszę. Przepraszam… meeeaaa.
+f_kot_miau: Jak odważnie prosi! Ja bym najpierw trzy razy przeprosiła, a potem odeszła.
+f_wiewiorka: Jeden orzeszek, a ile szacunku! Ja tak skubię ostatnią koniczynkę.
+f_surykatki: Jakie ciasne, porządne stado! Czy znalazłoby się miejsce z brzegu?
+f_kaczatko: Puszek jak u jagniątka! Tylko czemu w wodzie? Przecież to będzie schło tydzień.
+f_kaczki_mama: Policzyłam pani dzieci dwa razy. Są wszystkie, można odpocząć.
+f_leniwiec: Czy on wie, że trawa jest na dole? Nie chciałabym się wtrącać.
+f_pingwin_spacer: Idzie całkiem bez stada. Czy możemy go zawołać? Bardzo proszę.
+f_pingwin_dmuchany: Taki duży, a wygląda łagodnie. I szalik ma w paski, pewnie po którejś z nas.
+f_alpaka_fryzura: Strzygli ją i chyba zabrakło prądu. Nic jej nie mówmy, dobrze?
+f_alpaka_nos: Dzień dobry, pani też kręcona! Przepraszam, że tak nos w nos.
+f_sowa: Patrzy na mnie surowo, a ja nic nie zrobiłam. Na wszelki wypadek przepraszam.
+r_wydra_maluch: Cichutko, maluszek śpi. Ja też już nic nie mówię. No, może jedno małe me.
+f_szop_lisc: Pan w masce to pewnie leśny pasterz. Dzień dobry, czy stado w komplecie?
+f_szop_beczka: Schował się, bo jest nieśmiały. Rozumiem go, ja tak siedzę za belą siana.
+r_panda_zza_drzewa: Proszę się nie krępować! Też wolę skubać, gdy nikt nie liczy kęsów.
+f_pies_nos: Obwąchuje, czy jestem ze stada. Jestem, jestem! Tylko proszę mi nie wciągnąć loczka.
+f_wombat_rycina: Leży w trawie tak spokojnie. Odstąpiłabym mu kawałek swojej łączki, ten lepszy.
+f_zaba_krolewna: Wasza Wysokość wybaczy, przyszłam prosto z łąki i mam siano w loczkach.
+f_dom_sowa: Ten dom marszczy brwi. Czy to dlatego, że nie wytarłam kopytek?
+f_auto_jajko: Zmieszczą się tu dwie owieczki, ale dopiero po strzyżeniu.
+r_balwan_potwor: Zęby ma z patyków, a oczy smutne. Może nikt mu nie powiedział dzień dobry?
+f_glowa_gliniana: Pan śni o czymś miłym. Stawiam na owce, to zwykle my.
+r_koza_drzewo: Kuzynko, zejdź, proszę! Trawa też jest smaczna i nie trzeba się trzymać.
+f_kosmos_plecak: Wypuścili pana na tak wysoką łąkę bez dzwonka? Jak go potem znajdą?
+f_kosmos_selfie: Szukam w tej szybce twarzy, a pamiętam ich pięćdziesiąt. Nie znam pana, przepraszam.
+f_pies_dziura: Wszedł przez papier, bo pewnie nie znalazł dzwonka. Mogę pożyczyć swój.
+r_kapibara_zrodlo: Nie chciała nikogo urazić, więc siedzi i udaje półkę. Bardzo ją rozumiem.
+r_kot_kubki: Trzy kubki i ani jednego „przepraszam”! Powiem za kotka. Przepraszam.
+r_leniwiec_wyscig: Poczekałabym na niego na mecie. Z czymś wełnianym, bo noce są chłodne.
+r_zolw_deskorolka: Wyprzedził i nawet nie zadzwonił. Ja zawsze dzwonię, mam to na szyi.
+r_smok_tort: Dmuchnął odrobinę za ciepło. Pochwalę go, ale z daleka, bo mam na sobie wełnę.
+r_owce_plot: Moja rodzina w pracy! A ciocia w czerni jak zwykle idzie na skróty.
+r_slon_drzewo: Widzę go doskonale, ale myszce nie powiem. Tak się starał.
+r_hustawka_krowka: Następnym razem usiądę ja, dobrze? Po strzyżeniu prawie nic nie ważę.
+r_jez_balonik: Jeżyku, przytul mnie! Mam tyle wełny, że kolce się zgubią po drodze.
+r_surykatki: Jedna się spóźniła i jest jej głupio. Skoczę razem z nią, będą dwie spóźnione.
+r_pingwiny_domino: Przewróciło się całe stado, ale razem. Razem to już nie jest tak strasznie.
+r_chomik_policzki: Zmieścił arbuza i piłkę, a ja się krępuję przy drugim listku.
+r_sowa_glowa: Ja widzę prawie wszystko dookoła bez kręcenia. Nie mówię, żeby się chwalić.
+r_pies_ogon: Zagonił ogonek do zagrody! Teraz trzeba przeliczyć. Jeden, zgadza się.
+r_zyrafa_szalik: Tyle wełny na jedną szyję! Czy ktoś zapytał owieczki, czy im teraz nie zimno?
+r_panda_sniezka: Toczy się i robi coraz większa. U nas tak wygląda owca przed strzyżeniem.
+r_zolw_autobus: Proszę zaczekać, jedno biegnie! Stado jedzie w komplecie albo wcale.
+r_aksolotl_babel: Rybka leci jak prababcia balonem! Też nikt jej nie pytał o zdanie.
+r_mysz_ciezary: Jeśli to owczy ser, to moja ciocia też tu trochę dźwigała. Brawo, myszko!
+r_dino_kicha: Na zdrowie! Ten puch w powietrzu to nie ja, sprawdziłam.
+r_balwan_plaza: Papuga mogła poprosić o marchewkę. Wystarczyło jedno grzeczne „czy można”.
+r_hipopotam_wanna: Postoję przy drzwiach, dobrze? Wełna wypiłaby resztę tej kałuży.
+r_karton_szpieg: Wilk w owczej skórze, kot w kartonie… Już nie wiem, komu mówić dzień dobry.
+r_szop_wata: Była taka puszysta i rozpuściła się w wodzie. Dlatego boję się kąpieli.
+r_lis_nurek: Lis mnie stamtąd nie widzi? To proszę go jeszcze chwilkę nie odkopywać.
+r_renifer_lampki: Też się raz zaplątałam w lampki. Wstydziłam się powiedzieć, więc świeciłam do rana.
+r_krolik_magik: Czy w tym kapeluszu jest jeszcze ktoś? Bo w stadzie mamy wolne miejsca.
+r_kot_choinka: Dzień dobry, panie kocie w choince! Zawiesić na panu mój dzwoneczek?
+r_wydry_lapki: Sprawdza, czy druga dalej jest. Ja tak sprawdzam ciebie, co pięć minut.
+r_pingwin_lodowka: O, nie wiedziałam, że tu ktoś mieszka! Następnym razem zapukam kopytkiem.
+r_jajko_nogi: Nogi już ma, a mamy jeszcze nie. Maleństwo, chodź na razie pod moją wełnę.
+r_zaba_mucha: Ustąpiła muszce miejsca na własnym nosie. Jaka dobrze wychowana żabka!
+r_owca_suszarka: Moja siostra po kąpieli! Zbierajmy puszek, będzie z niego sweterek.
+r_koala_budzik: Mój dzwoneczek to widział i od tej pory boi się odezwać.
+g_bizon_galop: Loczki ma pan piękne! Tylko czy mógłby pan biec obok, a nie na mnie?
+g_husky_wyje: Ktoś wyje! A, to tylko piesek w samochodzie. Już wychodzę spod łóżka.
+g_jez_drepcze: Bardzo zajęty, nie będę zatrzymywać. Otworzę mu tylko furtkę.
+g_kakadu_lot: Biała i puszysta jak ja, a w powietrzu. Z daleka wzięliby nas za siostry.
+r_koliber_kwiat: Nawet nie zgniótł płatka! Ja każdy mniszek najpierw przepraszam, a potem zjadam.
+g_kot_biegnie: Szedł, szedł i nagle biegnie! Co usłyszał? Czy ja też powinnam?
+g_kot_myje_malucha: Całe stadko w jednej misce. Najcieplej zawsze ma ten w środku.
+g_kot_slupka: Tak ślicznie prosi łapkami, że oddałabym mu własny dzwonek.
+r_kot_supel: Z moimi loczkami jest podobnie: ktoś pociągnie i nie wiadomo, gdzie koniec.
+g_kot_ziewa: Ząbki jak u lwa, a języczek różowy jak u jagniątka. Będę patrzeć na języczek.
+g_panda_bambus: Chrupie i nigdzie się nie śpieszy. Można usiąść obok, ze swoim siankiem?
+r_pandy_zapasy: Gniewają się czy bawią? Bo ja już niosę koniczynkę na zgodę.
+g_papuga_mikrofon: Jaka odważna! Ja przed każdym „me” trzy razy pytam, czy nie przeszkadzam.
+r_pies_lody: Ma lody na nosie, a mnie nie wypada mówić. Może ty mu powiesz?
+r_pingwin_mysli: Rozgląda się, chyba szuka swoich. Halo, proszę pana, ja mogę być za swoją!
+g_pingwiny_czulosci: Poprawiają sobie piórka. Nie powinnam podglądać, ale to takie ładne.
+g_slon_czlapie: Stawia nogi powoli, żeby na nikogo nie nadepnąć. Dziękuję w imieniu małych.
+g_wielblad_klus: Ma na grzbiecie dwie górki! Nasze jagniątka skakałyby po nich do wieczora.
+r_wiewiorka_chowanego: Odwracam głowę, żeby jej nie widzieć. I tak widzę, ale nie powiem.
+r_wydra_pralka: Tyle chlapania! Ja po kąpieli ważę dwa razy więcej i trzeba mnie nieść.
+r_wydra_turla: Po takim turlaniu wyjmowałabym trawę z loczków do niedzieli. Ale kusi.
+r_lew_ryk: Taka malutka, a odpowiedziała lwu! Ja na razie ćwiczę „mee” do lustra.
+r_tygrys_ogorek: Przestraszył się warzywka. Powiem mu na pocieszenie, że ja boję się wiaderka.
+r_zebra_kasa: Ja na tej taśmie zapłaciłabym za siebie sama, byle nie robić kolejki.
+r_nosorozec_wieza: Motylek usiadł leciutko i na pewno mu głupio. Pomogę zbierać kubeczki.
+r_bobr_wykalaczka: Tyle miękkich trocinek! Można się położyć czy to jeszcze potrzebne?
+r_kucyk_rog: Bez rogu też był śliczny. Powiem mu to, jak tylko zbiorę się na odwagę.
+r_foka_curling: Stanęła, bo nikt nie powiedział „proszę”. Rybka to też jest jakieś „proszę”.
+r_alpaka_aparat: Dała całusa szybce i zostawiła ślad. Wytrę wełną, zanim ktoś zauważy.
+
+[film]
+Mogę usiąść bliżej? W stadzie ogląda się odważniej.
+Zapamiętuję twarze aktorów. Poznam ich na ulicy nawet za dwa lata.
+Dzyń… Przepraszam, akurat w najcichszym momencie.
+Patrzę na film i na drzwi jednocześnie. Owieczki mają takie oczy, to nic złego.
+Gdyby się zrobiło smutno, proszę wycierać łzy w loczki. Dobrze chłoną.
+
+[film_zwierzeta]
+Czy wszystkie zwierzątka trafią na koniec do swoich stad? Inaczej nie zasnę.
+Liczę owce na ekranie, ale tylko do trzech, żeby nie przespać filmu.
+
+[film_jedzenie]
+Wygląda pysznie. A czy da się to samo, tylko z koniczyny?
+
+[film_gry]
+Jest tu poziom, na którym się tylko stoi na łące? Zagrałabym.
+
+[film_sport]
+Kibicuję obu drużynom, żeby żadnej nie było przykro. Mee! I mee!
+
+[film_auta]
+Proszę im powiedzieć, żeby zwalniali. Zza zakrętu może wyjść stado.
+
+[film_bajka]
+W bajkach bywają wilki. Czy mogę potrzymać cię za rękaw, tak na zapas?
+
+[film_straszny]
+Wsadziłam głowę we własną wełnę. Proszę powiedzieć, kiedy już.
+
+[film_smieszny]
+Zaśmiałam się i wyszło „mee”. Nikt nie słyszał, prawda?
+
+[film_nauka]
+Słucham pilnie. O owcach mówią, że niemądre, a my po prostu nie przerywamy.
+
+[film_podroze]
+Pojadę wszędzie, byle całym stadem. Czyli ty, ja i dzwonek.
+
+[piosenka]
+„{tytul}” brzmi jak coś, co nuciłaby moja mama nad sianem.
+Mogłabym dodać jedno dzyń? Malutkie, na samym końcu.
+Loczki kołyszą mi się same. Proszę przez chwilę nie patrzeć.
+
+[piosenka_szybka]
+Skaczę przez płotki do rytmu! Płotków nie ma, ale skaczę.
+Dzwonek nie nadąża za nóżkami. Ojej, ale to przyjemne!
+Wypada tak brykać? Bo ja już brykam.
+
+[piosenka_wolna]
+Przy tej piosence owce liczą się same. Jedna… druga…
+Taka miękka, jakby ktoś ją zrobił na drutach.
+Przymknę oczka na jedną zwrotkę. Obiecuję, że tylko na jedną.
+
+[piosenka_swieta]
+Dzyń, dzyń! To w piosence czy ja? Chyba obie.
+Komu zimno w święta? Mam na sobie cały zapas swetrów i chętnie się podzielę.

@@ -1,0 +1,158 @@
+[obrazki]
+f_pies_oczy: Otworzyłem przy nim paszczę. Spokojnie, piesku, tylko ziewam.
+f_pies_przebranie: Rycerz w przebraniu! Poznaję po tym, że nos nie pasuje do reszty.
+f_pies_mruzy: Ja tak wstrzymuję iskrę, kiedy stoję blisko firanek. Pełne skupienie.
+f_buldog_lezak: Leży na leżaku jak ja na skarbie. Tylko mnie kapsle wbijają się w brzuch.
+f_mops_koc: Kaptur, poważna mina… Przyszedł z zagadką! Smoki kochają zagadki, pytaj.
+f_pies_glowa: Zawieszka przy obroży! Piesku, wymienisz ją na dwa guziki i spinacz?
+f_pies_usmiech: Moje pierwsze kły wyglądały identycznie. Też nikt się ich nie bał.
+f_kot_lata: Kot bez skrzydeł lata, a ja ze skrzydłami nie. Proszę tego nie komentować.
+f_kot_kaptur: Jama z bluzy! Ciemno, ciepło, a w środku strażnik łypie jednym okiem.
+f_kot_dumny: Tak patrzy ktoś, kto ma więcej kapsli ode mnie. Ile? No ile?
+f_kot_jezyk: Paszcza na całą szerokość i żadnego płomienia. Jak ja cię rozumiem, kotku.
+f_kot_miau: Dopiero ćwiczy ryk. Nieźle, kotku, teraz dodaj trochę dymu!
+f_wiewiorka: Kolekcjonerka! Tylko czemu zjada eksponaty?
+f_surykatki: Wypatrują rycerzy ze wszystkich stron naraz. Zatrudniam całą górkę!
+f_kaczatko: Puch, dziobek, żadnych iskier. Ja w tym wieku miałem już przypalone gniazdo.
+f_kaczki_mama: Siedzą nad wodą i nie wypijają całej rzeki. Mądrzejsze od mojego kuzyna.
+f_leniwiec: Kiedyś powisiałem tak pod sufitem jamy. Wysypały mi się wszystkie kapsle.
+f_pingwin_spacer: Elegancki pan idzie prosto do mnie. Z pierwszą kategorią? Nie? Szkoda.
+f_pingwin_dmuchany: Szalik ładny, ale łatwopalny. Obiecuję chuchać w drugą stronę.
+f_alpaka_fryzura: Wygląda, jakbym jej kichnął na głowę. Nie ja! Mam świadków.
+f_alpaka_nos: Nos w nos, a mnie łapie czkawka. Hik! Uff, sam dym.
+f_sowa: Taką minę miała komisja na egzaminie ze ziania. Drugi termin mam w maju.
+r_wydra_maluch: Ja śpię na skarbie, a u niej skarb śpi na niej. Też porządny system.
+f_szop_lisc: Złodziej w masce patrzy w stronę mojej jamy! Siadam na guziku i nie mrugam.
+f_szop_beczka: Ładna jama, szopie, tylko pusto. Zacznij od jednego kapsla, potem samo pójdzie.
+r_panda_zza_drzewa: Wszystko na surowo, biedactwo! Podpiec ci tę gałązkę?
+f_pies_nos: Dwie głębokie jamy, wilgotne i z przeciągiem. Nie zamieszkam, ale zwiedziłbym.
+f_wombat_rycina: Na starych obrazkach smoki walczą z rycerzami, a on po prostu leży. Mądry!
+f_zaba_krolewna: Zielona, błyszcząca i w koronie. Do skarbca, na honorowe miejsce!
+f_dom_sowa: Groźne brwi i ślepia jak złote talerze. Zamawiam takie drzwi do skarbca.
+f_auto_jajko: Wyklułem się z bardzo podobnego. Tylko nie miało tablicy rejestracyjnej.
+r_balwan_potwor: Spokojnie, potworze, ja tylko przechodzę. Nie oddycham w twoją stronę.
+f_glowa_gliniana: Wypalona równo z każdej strony. Fachowa robota, kłaniam się temu, kto grzał.
+r_koza_drzewo: Je na samej górze, więc żaden szewc nie podrzuci jej siarki. Mądra koza!
+f_kosmos_plecak: Lata na plecaku! Czyli moje skrzydła to po prostu stary model.
+f_kosmos_selfie: Jaka błyszcząca szybka… Astronauto, co z nią robisz po locie?
+f_pies_dziura: Dziura w białej ścianie i nikt nie krzyczy? A o moją, przypaloną, było tyle hałasu!
+r_kapibara_zrodlo: Podgrzać jeszcze ciut tę wodę? Chuchnę tylko od spodu.
+r_kot_kubki: To była moja herbata! Dopiero co ją podgrzałem, kocie!
+r_leniwiec_wyscig: Zbliża się do mety jak ja do pierwszej kategorii. Pomału, ale z godnością.
+r_zolw_deskorolka: Łuskowaty krewny w okularach! W każdej rodzinie ktoś musi być fajny.
+r_smok_tort: Kto to nagrał?! Miałem wtedy sześćdziesiąt lat i straszną czkawkę!
+r_owce_plot: Pierwsza, druga, trzecia… Czarna jakoś dziwnie pachnie. Siarka? Nie biorę.
+r_slon_drzewo: Schowałem się raz za stogiem siana. Kichnąłem i nie było już stogu.
+r_hustawka_krowka: Krówko, teraz ja! Raz w życiu chcę polecieć bez machania.
+r_jez_balonik: U mnie balony też żyją krótko. Jedno czułe chuchnięcie i po przyjęciu.
+r_surykatki: Znam to. Wszyscy już poszli, a mnie dopiero wtedy wychodzi płomień. Hik!
+r_pingwiny_domino: Też tak ustawiam kapsle w skarbcu. Jedno kichnięcie i układam od nowa.
+r_chomik_policzki: Przenośny skarbiec! Pojemny, wygodny, niestety wybuchowy.
+r_sowa_glowa: Małe, świeci i lata. Ten świetlik to ja, kiedy już zdam egzamin.
+r_pies_ogon: Swój ogon też raz złapałem. Myślałem, że to wąż ze złota.
+r_zyrafa_szalik: Tyle szyi do ogrzania! Raz bym dmuchnął i myszka miałaby wolne.
+r_panda_sniezka: Moje lądowania wyglądają podobnie. Tylko nie biegnę zaraz po następne.
+r_zolw_autobus: Skorupa pełna kaczek! Najlepiej pilnowany skarb, jaki jeździ po mieście.
+r_aksolotl_babel: Mnie wychodzą kółka z dymu, a jemu całe kule, i to z wkładką. Zazdroszczę.
+r_mysz_ciezary: Dwie wielkie złote monety! Co, ser? A już zrobiłem miejsce w skarbcu.
+r_dino_kicha: Dalszy krewny, a kicha bez ognia. Dmuchawiec miał dziś szczęście.
+r_balwan_plaza: Skradziono marchewkę w biały dzień! Dlatego ja wszystkie skarby numeruję.
+r_hipopotam_wanna: Opróżnił wannę jednym skokiem! Kuzyn z Krakowa swoją rzekę pił i pił.
+r_karton_szpieg: Tak znikają najlepsze skarby: po cichu, w kartonie. Idę przeliczyć kapsle.
+r_szop_wata: Też kiedyś umyłem rubin. Okazało się, że to był lizak.
+r_lis_nurek: Skacze w zaspę jak ja w stertę kapsli. Śnieg chociaż tak nie brzęczy.
+r_renifer_lampki: Całe rogi w błyskotkach! Reniferze, mam w jamie wolny kąt, wprowadź się.
+r_krolik_magik: Rozumiem go. Chcę zrobić wielki płomień, a wychodzi hik.
+r_kot_choinka: Strażnik siedzi w samym środku skarbu, a skarb wisi na gałęziach. Genialne!
+r_wydry_lapki: Nawet przez sen sprawdza, czy skarb jest na miejscu. Moja szkoła!
+r_pingwin_lodowka: Dzień dobry, sąsiedzie z zimnej jamy! Ja mieszkam w tej ciepłej.
+r_jajko_nogi: Co za tempo! Ja po wykluciu przez dziesięć lat bałem się zdjąć skorupkę.
+r_zaba_mucha: Zielona, celuje i pudłuje. Siostro, podaj łapkę!
+r_owca_suszarka: Kiedyś to smok suszył owieczki. Teraz wszystko robią maszyny.
+r_koala_budzik: Rozsądny zwierz. Smoka też budzi się raz na sto lat, a nie co rano.
+g_bizon_galop: Pędzi tak, że aż się kurzy. U mnie kurzy się z nosa, i to na siedząco.
+g_husky_wyje: Tyle hałasu, a szyby nawet nie zaparowały. Ja bym już wszystkich podgrzał.
+g_jez_drepcze: Łuski jakieś cienkie i szpiczaste. Smok, seria oszczędnościowa.
+g_kakadu_lot: Skrzydło w górę, skrzydło w dół… Zapisuję! Egzamin z latania mam zaraz po zianiu.
+r_koliber_kwiat: Kilkadziesiąt machnięć na sekundę! Ja robię jedno na tydzień.
+g_kot_biegnie: Ponad sto lat temu? A, to ja tego kota pamiętam z podwórka.
+g_kot_myje_malucha: Małe i puchate skarby też trzeba polerować. Dobra robota!
+g_kot_slupka: Stoi na dwóch łapach jak smok na herbie! Tylko zionąć mu nie każcie.
+r_kot_supel: Nie miał skarbu, więc owinął się dookoła siebie. Praktyczny.
+g_kot_ziewa: Taka paszcza, a w środku same chrupki. Marnuje się talent!
+g_panda_bambus: Bambus w ogniu strzela jak fajerwerk. Nic jej nie mówię, niech je spokojnie.
+r_pandy_zapasy: Pojedynek bez miecza, zbroi i konia. Na taki bym się zapisał!
+g_papuga_mikrofon: Raz dmuchnąłem w mikrofon, żeby go sprawdzić. Potem nie było czego sprawdzać.
+r_pies_lody: Lody! Moje po jednym wdechu zawsze zamieniają się w zupę.
+r_pingwin_mysli: Hełm z paskiem pod brodą! Rycerz, i to zimowy. Udaję zaspę.
+g_pingwiny_czulosci: Sprawdzają sobie piórka jak ja łuski. Mnie na plecach nie ma kto. Pomożesz?
+g_slon_czlapie: Krok dorosłego smoka! Od takiego człapania spadają mi w jamie guziki z półki.
+g_wielblad_klus: Taki rozpęd bez skrzydeł! Może najpierw trzeba biegać, a dopiero potem latać?
+r_wiewiorka_chowanego: Udaje, że jej nie ma, bo pilnuje orzechów. Koleżanka po fachu!
+r_wydra_pralka: Tyle wody z własnej woli! Mnie by zgasło na tydzień.
+r_wydra_turla: Wije się jak ja, gdy swędzi mnie łuska między skrzydłami.
+r_lew_ryk: Świnka morska zionęła lepiej ode mnie! Halo, u kogo ona bierze lekcje?
+r_tygrys_ogorek: Zielony i budzi taką grozę! Ogórku, zdradź sekret, bo mnie nikt się nie boi.
+r_zebra_kasa: Ile kapsli kosztuje zebra? Paragon widzę długi, a ja mam tylko trzy.
+r_nosorozec_wieza: Wieża runęła, a żadnego smoka w pobliżu! Proszę to zapisać, na później.
+r_bobr_wykalaczka: Z całego drzewa zostawił jeden skarb i jest z niego dumny. Kolekcjoner z zasadami!
+r_kucyk_rog: Przy mnie ten róg wytrzymałby jeden oddech. Moje są bez cukru.
+r_foka_curling: Chuchnąłbym jej na lód, pojechałaby szybciej. I trochę głębiej.
+r_alpaka_aparat: Najpierw polizać, potem do jamy! Szkiełko błyszczy, wcale się jej nie dziwię.
+
+[film]
+Duży, płaski, świeci. Czy ekran można wpisać do skarbca?
+Przyniosłem popcorn. Zanim kichnąłem, to była kukurydza.
+Siedzę cicho, tylko trochę dymię. To z emocji.
+Herbata ci wystygła przy tym filmie. Chuchnąć?
+Kto tu trzyma stronę smoków? Zawsze pytam na początku.
+
+[film_zwierzeta]
+Dział ze smokami dadzą pewnie po reklamach. Poczekam.
+Mogę zagrać jaszczurkę. Skrzydła wciągnę.
+
+[film_jedzenie]
+Za blado podpieczone. Daj im mój numer.
+
+[film_gry]
+W grach na końcu zawsze czeka smok. To kuzyn, przegrywa zawodowo.
+
+[film_sport]
+Złoty medal? A kto go potem pilnuje? Bo ja mam wolne.
+
+[film_auta]
+Dym leci im z tyłu? Dziwny pomysł. Ja mam to z przodu.
+
+[film_bajka]
+Jak wyjdzie rycerz, zasłaniam oczy. Powiedz mi potem, czy się pogodzili.
+
+[film_straszny]
+Ze strachu zapaliłem wszystkie świeczki w pokoju. Proszę bardzo, jest nastrój.
+
+[film_smieszny]
+Nie rozśmieszaj mnie tak blisko zasłon! Hik!
+
+[film_nauka]
+Wyjaśnią wreszcie, skąd w gardle bierze się iskra? Bo ja tylko zgaduję.
+
+[film_podroze]
+Mają tam porządne jaskinie? Pytam mieszkaniowo.
+
+[piosenka]
+„{tytul}” brzmi jak coś, co warto trzymać w skarbcu.
+Kapsle podskakują mi do taktu. Słyszysz, jak dzwonią?
+Nucę drugi głos, stąd ten dymek.
+
+[piosenka_szybka]
+Iskry lecą do rytmu, wszystko pod kontrolą! Prawie!
+Skrzydła machają mi same. Uniosłem się! O dwa centymetry!
+Ogon wybija rytm. Za doniczkę przepraszam.
+
+[piosenka_wolna]
+Płomyk na najmniejszy, jak przy świeczce. Ładnie nam tu.
+Przy takiej kołysance smoki śpią po sto lat. Zaczynam.
+Zwijam się na skarbie i słucham. Guzik też słucha.
+
+[piosenka_swieta]
+Bombki, łańcuchy, wszystko się błyszczy! Święta wymyślił chyba jakiś smok.
+Świeczki na choinkę zapalę ja. Albo lepiej weźmy lampki.

@@ -1,6 +1,6 @@
 //! Zakładka „Zabawy” i serduszka przyjaźni. Moduł jest częścią `panel.rs` (widzi jego prywatne pola).
 use super::*;
-use crate::silnik::zabawy::{self, CHOINKA, CHOWANY, KUBKI, PREZENT, Przyjazn};
+use crate::silnik::zabawy::{self, CHOINKA, CHOWANY, KUBKI, OBRAZEK, PREZENT, Przyjazn};
 use std::collections::BTreeMap;
 
 /// Z pliku stanu zwierzaka okno czyta tylko przyjaźń i nigdy go nie zapisuje.
@@ -56,9 +56,10 @@ impl Okno {
         let (t, ppp, lg, szer) = (ctx.time(), ctx.pixels_per_point(), ui.cursor().min, ui.available_width());
         let g = wybrany(&self.u);
         let mut lista = vec![
-            (CHOWANY, "Zabawa w chowanego", "Kliknij to, co wystaje zza okna albo krawędzi ekranu."),
+            (CHOWANY, "Chowany", "Kliknij to, co wystaje zza okna albo krawędzi ekranu."),
             (KUBKI, "Trzy kubki", "Zgadnij, gdzie jest smakołyk. Z każdą rundą szybciej."),
             (PREZENT, "Prezent", "Przyniesie paczkę. Kliknij ją i zobacz, co jest w środku."),
+            (OBRAZEK, "Śmieszny obrazek", "Wyciągnie go zza ekranu. Kliknij obrazek, a zniknie."),
         ];
         if self.u.snieg && self.u.domek && zabawy::swieta(zabawy::dzis()) {
             lista.push((CHOINKA, "Ubieranie choinki", "Poprawi bombkę i przełączy lampki. Klikaj też samą choinkę."));

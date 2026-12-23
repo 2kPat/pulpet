@@ -1,0 +1,155 @@
+[rozmowy]
+pies: Ty aportujesz, ja kopię. Zagramy? | Hau! Kopnij! Przyniosę! Kopnij! Przyniosę! Kto wygrywa?
+pies: Trzy podskoki rozgrzewki i ruszamy! | Hau! Ja się rozgrzewam od urodzenia! Możemy już? A już?
+kot: Świetne rozciąganie! Ile razy dziennie trenujesz? | Między drzemkami. Czyli siedemnaście. Sport mnie nie interesuje.
+kot: Wyzywam cię na skok wzwyż! | Siedzę na szafie od rana. Kiedy zamierzasz zacząć?
+krolik: Gdy coś mnie wystraszy, tupię nogą. Ty też? | Tup! Jasne! A co się stało? Nic? To uciekajmy dla zabawy!
+krolik: Pokicamy po śniegu? Zostaną super ślady! | Moje kropki, twoje przecinki! Napiszemy całe zdanie!
+panda: Dziesięć brzuszków! Raz, dwa! | Mam jeden. Duży. Liczy się za dziesięć.
+panda: Fikołek w przód zaliczony! A teraz w tył! | W tył trzeba planować. Wpisz mnie na wiosnę.
+zolw: Ścigamy się! Dam ci fory do jutra. | Zając też mi dawał. Do dziś nie lubi o tym mówić.
+zolw: Ja robię osiem metrów jednym susem. A ty? | Też osiem. Jednym tygodniem. Za to znam po drodze każdy listek.
+pingwin: Przybij piątkę, sportowcu! | Wolę ukłon, ale niech będzie. Lewą płetwą, jak rozumiem?
+pingwin: Na lodzie nogi mi uciekają! Jak ty to robisz? | Małe kroczki, drogi panie. I zero ambicji.
+chomik: Ile dziś zrobiłeś na kołowrotku, mistrzu? | Dziewięć kilometrów! I nadal jestem tu, gdzie byłem!
+chomik: Rada trenera: przed biegiem opróżnij policzki. | To obciążenie treningowe! Po dwa orzechy na stronę!
+lis: Zapisz się do drużyny! Masz takie szybkie nogi. | Psst, a szatnię się zamyka? Pytam ze względu na skarpetki.
+lis: Zniknęła mi rękawica bokserska. Lewa! | Zawsze lewa. Straszna seria. A miękka była w środku?
+jez: Tupiesz po nocy głośniej niż ja na treningu! | Fuk. Ty tupiesz, żeby wygrać. Ja, żeby się odsunęli.
+jez: Zwiń się w kulkę, brakuje nam piłki! | Fuk. Dobrze. Przyjmij mnie na klatkę.
+wiewiorka: Skaczesz z gałęzi na gałąź! Kto cię trenował? | Nikt! Nigdy! Po prostu nie umiem przestać! Gdzie jest stop?!
+wiewiorka: Czas na krótką przerwę. | Przerwę?! Już zrobiłam! Skończyła się! Czemu jeszcze siedzisz?!
+sowa: Po co myśleć przed skokiem? Skok to skok! | Żeby wiedzieć, gdzie się wyląduje. Huu. Za późno.
+sowa: Zaliczy mi pani wuef? Skaczę bardzo wysoko! | Najpierw kartkówka z grawitacji. Huu! Kolana też piszą.
+papuga: Skomentujesz mój mecz na żywo? | Kangur przy piłce! Kangur! Strzela! A ja wyglądam świetnie!
+papuga: Kto gwizdnął? Sędzią jestem ja! | Fiuuu! Rzut karny! Fiuuu! Spalony! Ach, ta władza!
+zaba: Przed skokiem zawsze przysiad! Raz! | Kum! Królowa jest w przysiadzie od rana. To pozycja tronowa.
+zaba: Zawody w skoku na liść! Ja też mogę? | Ty na mój liść? Kum! Wtedy to będą zawody w nurkowaniu.
+kaczka: Zrobimy sztafetę? Kawałek płyniesz ty, kawałek skaczę ja! | Kwa! Zgoda! Mój odcinek to kałuża, twój: reszta świata!
+kaczka: Przeskoczyłem twoją kałużę! | Kwa! Cały ocean jednym susem i nawet bez biletu! Załoga w szoku!
+swinka: Zrobiłem ci tor przeszkód: tunel, skok, tunel! | Łiii! Zostanę w pierwszym tunelu. Tam nie ma przeszkód!
+swinka: Oj, wystraszył cię mój gwizdek! | Łiii! Nic się nie stało! A ile miałam na setkę?
+koala: Krajan z Australii! Dwa skoki i jestem przy tobie! | O… to ja cię poczekam. Jestem w tym najlepszy.
+koala: Trening! Ty wisisz, ja liczę sekundy. | Licz po cichu… i obudź mnie przy milionie.
+szop: Zręczne łapki! Nadajesz się na bramkarza! | Łapać cudze rzeczy i nie oddawać? Biorę tę robotę.
+szop: Mój puchar za skoki stał dokładnie tutaj! | Stał i ładnie wyglądał. Teraz ładnie wygląda gdzie indziej.
+wydra: Ja na lądzie, ty w wodzie. Drużyna marzeń! | Ekipo! Nie mamy przeciwników! Czyli już wygrywamy!
+wydra: Strzeliłem gola twoim kamykiem. Mój palec! | Kamykiem się żongluje, trenerze! Chodź, schłodzimy palec. Plusk!
+aksolotl: Ile pompek zrobisz na takich małych łapkach? | A po co je pompować? Są pełne!
+aksolotl: Stłukłem palec u nogi! Tydzień bez treningu! | A dlaczego nie wyhodujesz nowego? Ja tak robię!
+krowka: Jak forma? Skaczesz przez płotki? | Muuu, raz przeskoczyłam! Był narysowany, ale się liczy!
+krowka: Stań na bramce. Ja strzelam! | Muuu! Widziałam piłkę! Albo grzywkę! Jedno z nich obroniłam!
+kapibara: Rozgrzewka! Wymachy! Dołączysz? | Dołączam myślami. Są już bardzo rozciągnięte.
+kapibara: Trenowałem cały dzień i wszystko mnie boli. | Wejdź do źródła. Tu mięśnie nie muszą niczego wygrać.
+slon: Piłka utknęła na drzewie! Pożyczysz nosa? | Proszę! I jeszcze trzy z zeszłego tygodnia. Pamiętam, czyje.
+slon: Skakanka! Ty kręcisz trąbą, ja skaczę! | Tru, hop, tru, hop! Czuję się, jakbym sam skakał!
+hipopotam: Skok na bombę to nie jest dyscyplina sportu! | Bul! Zawodnik mokry, sędzia mokry, trybuny mokre! To sukces!
+hipopotam: Trzy okrążenia wokół balii! Biegiem! | A w środku się liczy? Bo robię właśnie jedno. Na siedząco.
+tygrys: Skradasz się? Na boisku się biega i krzyczy! | Grrr! Krzyczę w środku! To dużo trudniejsze!
+tygrys: Ostatnia prosta! Finiszuj, łowco! | Grrr! Finiszuję! O… karton. Biegnij dalej beze mnie!
+lew: Zapraszam króla na boisko. Na jakiej pozycji? | Na tronie! Przysuńcie mi bramkę, strzelę na siedząco!
+lew: Sędzia pokazuje królowi żółtą kartkę! | Obraza majestatu! …A ładna jest. Mogę ją zatrzymać?
+lampart: Skaczę osiem metrów! A ty? | Sześć. Z rybką w zębach, pod górę i bez świadków.
+lampart: Piłka poleciała na drzewo i nie wraca! | Przechwycona. Zwrot po podaniu hasła. Hasło jest tajne.
+zebra: Nareszcie ktoś w przepisowym stroju sędziego! | Kochany, ja nie gwiżdżę. Ja unoszę brew.
+zebra: Skaczę tylko po twoich białych paskach! | Dzieci na przejściu też tak robią. Zyskujesz w moich oczach.
+zyrafa: Kosz wisi bardzo wysoko. Podsadzisz mnie? | Och, daj piłkę. Odłożę ją tam, jak listek.
+zyrafa: Doskoczyłem ci do nosa! Widać było moją minę? | Widziałam. Masz trawkę na wąsach. Skocz jeszcze raz, to zdejmę.
+nosorozec: Ty stajesz na bramce. Nikt cię nie minie! | A gdzie ona jest? …Aha, to było to, co właśnie pękło.
+nosorozec: Falstart! Nie było jeszcze gwizdka! | Nie umiem stanąć! Przepraszam! Wygrałem?
+malpka: Pokaż salto! Świetnie! A teraz podwójne! | U-u-a-a! I potrójne gratis! Teraz ty, trenerze! No? Halo?
+malpka: Kto podmienił mi piłkę na kokos? | Ja! Ale twoja mina po kopnięciu to złoty medal!
+krokodyl: Twoi kuzyni z Australii też podobno skaczą! | Kłap! Z wody, prosto w górę! Ja na razie ćwiczę w wannie.
+krokodyl: Trening szczęki! Raz i dwa! | Kłap i kłap! Nareszcie dyscyplina, w której mam przewagę!
+pandka: Wspinaczka na czas! Do startu, gotowa… | Już jestem na górze! Groźna, szybka i… aaa… śpiąca.
+pandka: Kopnęłaś szyszkę do własnej kity. Samobój! | To nie samobój, to transfer! Szyszka przeszła do mnie na stałe!
+leniwiec: Bieg na sto metrów! Gotowy? | Gotowy. Obudź mnie na rozdanie medali.
+leniwiec: Obejrzyjmy mój skok w zwolnionym tempie! | W zwolnionym? U mnie tak wygląda transmisja na żywo.
+alpaka: Przysiad, wyskok, przysiad! Twoja kolej! | Mmm, spocona wełna? Zostanę w loży honorowej.
+alpaka: Kto trafi do kosza z pięciu metrów? | Pfff! Trafiłam. A, piłką? Trzeba było tak od razu.
+lemur: Rozgrzewka przy muzyce? A to się da? | Raz i dwa, ogon w górę! Ty swój trzymasz w dole? Smutny utwór!
+lemur: Trafiłeś mnie ogonem w czoło. Faul! | To choreografia! Twoje czoło weszło o takt za wcześnie!
+surykatka: Szukam kogoś do wypatrywania spalonego. | Melduję się! Spalony! Spalony! I trzy zaległe z wczoraj!
+surykatka: Skok z zaskoczenia! Wystraszyłem cię? | Widziałam cię przez cały lot. Zdążyłam pomachać.
+renifer: Ty latasz, a ja tylko długo nie spadam. | Dzyń! Tak samo było na mojej pierwszej lekcji. Dodaj chmurę!
+renifer: Śnieżki wolę kopać, niż rzucać. | Wieża! Śnieżka wielkości bałwana podchodzi do lądowania!
+foka: Umiesz skakać? Pokaż! | Plask! Trzy centymetry! Rekord plaży! Klask, klask, klask!
+foka: Mecz! Ty odbijasz nosem, ja nogą! | Ouu! Jeden zero! Klaszczę za obie drużyny, żeby było uczciwie!
+misio: Koniec drzemki, zaczynamy trening! | To był trening. Do snu zimowego. Jestem w życiowej formie.
+misio: Dieta sportowca: siano, marchewka, woda. | A miód? Miód jest z kwiatków. Kwiatki to sałatka.
+fenek: Skaczę po pustyni w Australii! Słychać mnie u was? | Czasem spada mi łyżeczka. To pewnie ty.
+fenek: Krzyczałem „podaj”, a ty nic! | Zatkałem uszy. Na moim końcu boiska to był huragan.
+smok: Zapalisz znicz na otwarcie zawodów? | Hik! Zapalony. Proszę tylko odsunąć zasłonę.
+smok: Zwycięzca oddaje medal do muzeum! | Oddaje?! Medal się błyszczy! Smok nie oddaje, smok wpisuje!
+dino: Też masz wielki ogon! Podpierasz się nim? | Rawr! Mój był kiedyś tak długi, że trafiał do sąsiedniej epoki!
+dino: Rekord świata w skoku należy do mojej rodziny! | Moich kuzynów po prostu nikt nie zdążył zmierzyć.
+jednorozec: Przeskoczę twoją tęczę! Zakład? | Skacz, kochany. Tylko zdejmij korki, świeżo ją rozwiesiłem.
+jednorozec: Rzut karny! Umiesz bronić? | Gwiazda nie broni. Gwiazda odwraca uwagę. Patrz: błysk!
+kucyk: Ty galopujesz, ja skaczę. Kto szybszy? | Ja! Bo ty pół trasy spędzasz w powietrzu! Prrr!
+kucyk: Rozdanie medali! Wskakuj na podium! | Sam! Bez pomocy! Prrr… No dobrze, podsadź. Ale nikomu ani słowa.
+owieczka: Zapiszesz się do naszej drużyny? | Mee… a czy tam się przytula po przegranej? To tak.
+owieczka: Potrzebuję dopingu! Krzyknij głośno „hop”! | Mee… hop. Przepraszam, jeśli za głośno.
+bobr: Potrzebuję płotków do biegu. Zrobisz? | Dębowe, na sto lat. Tylko proszę skakać wysoko, bo nie ustąpią.
+bobr: Gdzie są moje drewniane słupki od bramki?! | Słupki? No, no. A ja się dziwiłem, że takie równe. Chrup.
+kurczak: W sporcie liczą się duże stopy! Pokaż swoje! | Pi! Mam dwie! Ciągle na siebie wpadają!
+kurczak: Pierwszy trening! Podskocz! | Pi! Hop! Widać było światło między mną a podłogą?
+mysz: Wyglądasz na sprinterkę. Ile masz na setkę? | Pip! Zależy od łącza i od tego, gdzie stoi ser.
+mysz: Skaczę, a ty kiwasz głową. Liczysz? | Góra, dół, góra, dół. Myślałam, że to pasek przewijania.
+kangur: Przybijmy sobie piątkę! Lewą! | Pac! Nareszcie ktoś, z kim trafiam za pierwszym razem!
+kangur: Pamiętasz torbę mamy? Ciepło, miękko… | I śniadanie w łóżku! Najlepszy hotel, w jakim mieszkałem.
+
+[glodny]
+Energia na zero, brzuch gra hymn. Trener prosi o przerwę na jedzenie.
+Skaczę coraz niżej. To znak, że trzeba coś zjeść!
+Bez obiadu nie ma rekordu. Kto ma coś zielonego?
+[czestuje]
+Podanie do ciebie! Łap połowę mojej porcji!
+Drużyna je razem. Masz, przyda się na drugą połowę!
+Zostawiłem ci lepszy kawałek. Lewą łapką, z serca!
+[dziekuje]
+Gol! Prosto do brzucha! Dziękuję!
+Dzięki! Po czymś takim doskoczę do sufitu!
+Pyszne! Dopisuję ci asystę.
+[odmawia]
+Nie, dziękuję. Mój sportowy jadłospis tego nie obejmuje.
+Dziękuję, ale ja gram na trawie i trawę jem. Tego nie przyjmę.
+Dzięki, tym razem pas! Kangury na tym daleko nie zaskaczą.
+[co_traci]
+Taka okazja pod samą bramką i pudło! No nic, zjem sam.
+Szkoda! Ten smak stoi na podium, i to na środku.
+Nie wiesz, co tracisz! Walkower dla mojego brzucha!
+[do_zabawy]
+Kto pierwszy przy piłce, ten kapitan! Hop!
+Runda honorowa we dwoje! Goń mnie, ile sił w nogach!
+Berek! Daję ci trzy skoki przewagi!
+[goni]
+Jestem tuż za tobą! Jeszcze jeden sus!
+Doping! Potrzebuję dopingu! Już prawie cię mam!
+[ucieka]
+Hop, hop, pa! Widzimy się za osiem metrów!
+Zwód w lewo, skok w prawo! Hi, hi, obrona stoi!
+[walka]
+Ring wolny! Boks na niby, łaskotki dozwolone!
+Opieram się na ogonie i zapraszam na rundę pierwszą!
+Rękawice mam miękkie jak poduszki. Zaczynamy sparing!
+[wygrana]
+Nokaut na niby! Podaję łapkę, lewą. Piękna walka!
+Mistrz pulpitu! Medal dzielimy na pół, bo walczyliśmy razem.
+[przegrana]
+Leżę na deskach! Sędzia liczy, a ja się śmieję. Gratulacje!
+Przegrałem! Trener będzie zły. Ojej, trenerem jestem ja.
+[zazdrosc]
+Ławka rezerwowych zgłasza gotowość do głaskania!
+Czekam na swoją zmianę. Numer jeden, lewe ucho rozgrzane.
+Tam dogrywka głaskania, a ja jeszcze nie zagrałem ani minuty!
+[lubi]
+Z tobą w drużynie każdy wynik jest dobry.
+Gdybym miał torbę, nosiłbym cię w niej na wszystkie mecze.
+Skaczę wyżej, gdy patrzysz. Zmierzone!
+[nie_lubi]
+Dla ciebie mam dziś tylko ławkę rezerwowych.
+Grasz w innej lidze. Nie mówię, że w wyższej.
+Odskoczę kawałek. Osiem metrów powinno wystarczyć.
+[spi_razem]
+Koniec treningu. Kładę się obok, mięśnie rosną lepiej w parze.
+Dobranoc, drużyno. Mój ogon będzie nam za wałek pod głowę.

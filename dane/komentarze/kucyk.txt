@@ -1,0 +1,159 @@
+[obrazki]
+f_pies_oczy: Zobaczył mój czas na okrążeniu. Tak, piesku, stoper działa.
+f_pies_przebranie: Okulary, poważny nos… Dzień dobry, panie sędzio! Jak mój ostatni przejazd?
+f_pies_mruzy: Wyobraża sobie metę, stary trik przed zawodami. Ja tam zawsze widzę jabłko.
+f_buldog_lezak: Regeneracja to podstawa. A co on właściwie trenował? Leżak?
+f_mops_koc: Derka po biegu, porządna rzecz. Tylko że biegu jakoś nie zauważyłem.
+f_pies_glowa: Łeb w lewo, więc skręcamy w lewo? Czekam na sygnał, grzywa gotowa!
+f_pies_usmiech: Mniejszy ode mnie, a uśmiech ma na całe podium. Uczę się!
+f_kot_lata: Odbicie piękne! Pytanie tylko, gdzie sędziowie narysowali mu lądowanie.
+f_kot_kaptur: Kibic na podgrzewanej trybunie, a dopingu zero. Kotku, chociaż jedno „patataj”!
+f_kot_dumny: Czeka, aż zawieszą jej medal. Kotko, broda niżej, bo wstążka nie przejdzie!
+f_kot_jezyk: Jęzor na wierzchu, a nie przebiegła nawet metra. Kondycja do poprawki.
+f_kot_miau: Tak samo rżę o szóstej rano. Działa, zaraz przychodzi owies.
+f_wiewiorka: Batonik energetyczny przed startem. Ja biorę większy, z jabłka.
+f_surykatki: Pełne trybuny! Nareszcie ktoś przyszedł obejrzeć mój kłus.
+f_kaczatko: Czterech nóg nie ma, a sunie bez jednej fali. Dasz mi fory na wodzie?
+f_kaczki_mama: Młodzicy na linii startu, a trenerka stoi tyłem. Kto tu mierzy czas?
+f_leniwiec: Kopytami bym się tak nie utrzymał. Dobrze, że na zawodach nie ma drążka!
+f_pingwin_spacer: Mokry piasek, ciężka nawierzchnia. A on idzie równym stępem jak profesor.
+f_pingwin_dmuchany: Taki wielki i stoi na starcie bez ruchu. Sędzio, był już sygnał?
+f_alpaka_fryzura: Z taką grzywką nie widać przeszkody. Skacze się na pamięć, wiem coś o tym.
+f_alpaka_nos: Pyszczek prawie koński! Gdyby nie loczki, zapisałbym ją do drużyny.
+f_sowa: Trener patrzy tak samo, gdy skrócę rozgrzewkę. Już biegnę, już biegnę!
+r_wydra_maluch: Styl grzbietowy z pasażerem na brzuchu! U nas w stajni nikt tego nie umie.
+f_szop_lisc: Zamaskowany typ podgląda mój trening. Szpieg z konkurencji!
+f_szop_beczka: Schował się w boksie i udaje, że nie słyszał gwizdka. Widzę cię!
+r_panda_zza_drzewa: Za drzewem jest bufet?! Czemu nikt nie zaznaczył tego na trasie?
+f_pies_nos: Fotofinisz! Ten nos przeciął linię mety dużo przed resztą psa.
+f_wombat_rycina: Malarz czekał, aż wombat pobiegnie. Skończyło się na portrecie na leżąco.
+f_zaba_krolewna: Za skoki dali jej koronę! Mnie dają marchewkę. Nie, nie zamienię się.
+f_dom_sowa: Komisja sędziowska dostała własny budynek. I od razu patrzy krzywo.
+f_auto_jajko: Nie śmiać się, że mały! Ja mam jednego konia mechanicznego i daję radę.
+r_balwan_potwor: Dodatkowa przeszkoda na trasie, i to z zębami! Skaczę wyżej niż zwykle.
+f_glowa_gliniana: Słucha hymnu z zamkniętymi oczami. Ja w tym czasie zjadam bukiet.
+r_koza_drzewo: Skok wzwyż i od razu przekąska na poprzeczce. Czemu ja na to nie wpadłem?
+f_kosmos_plecak: Siodło ma na plecach, a jeźdźca nie widać. To kto tu na kim jedzie?
+f_kosmos_selfie: Kask zapięty, szybka czysta. Przykład dla każdego jeźdźca!
+f_pies_dziura: Przeszkoda z papieru, pokonana głową. Zaliczam, chociaż styl dyskusyjny.
+r_kapibara_zrodlo: Ciepła kąpiel i owoce to nagroda po treningu. Tylko gdzie był trening?
+r_kot_kubki: Trzy zrzutki na jednym parkurze i jeszcze dumny! U nas to dwanaście punktów karnych.
+r_leniwiec_wyscig: Minął go nawet ślimak, a on dalej w grze. Za taki charakter należy się marchewka.
+r_zolw_deskorolka: Kółka w biegu pieszym? Składam protest! I zamawiam takie same, cztery sztuki.
+r_smok_tort: Wszedł w próbę za mocno. Najpierw technika, potem moc, tak mówi trener.
+r_owce_plot: Czarna obeszła przeszkodę bokiem. U koni to wyłamanie i są punkty karne!
+r_slon_drzewo: Za takim drzewkiem to mnie naprawdę nie widać. Rozmiar kompakt ma zalety!
+r_hustawka_krowka: Wybicie idealne, lądowanie na dmuchawcu. Kurczak bierze złoto, krówka asystę.
+r_jez_balonik: Pierwsza próba spalona, dmucha drugą. Tak się hartuje zawodnik!
+r_surykatki: Start spóźniony, a łapki i tak w górze. My, najmniejsi, kończymy z fasonem!
+r_pingwiny_domino: Najmniejszy na samym szczycie! Widzisz? Wzrost nie ma nic do podium.
+r_chomik_policzki: Przed biegiem jemy lekko! Arbuz jeszcze ujdzie, ale piłka to już kolacja.
+r_sowa_glowa: Obrót o pełne koło, a nogi ani drgną. W ujeżdżeniu dostałaby dziesiątkę.
+r_pies_ogon: Wygrał gonitwę z samym sobą i nie wie, gdzie odebrać nagrodę.
+r_zyrafa_szalik: Taka szyja to na mecie trzy długości przewagi! Dobrze, że nie startuje.
+r_panda_sniezka: Kopyta ślizgają mi się na śniegu, a ona zrobiła z tego całą technikę!
+r_zolw_autobus: Spóźniony ma najlepszy trening z całej czwórki. Finisz, mały, finisz!
+r_aksolotl_babel: Zamknął rywalkę w bąblu. Sprytne, ale chyba niezgodne z regulaminem.
+r_mysz_ciezary: Mała, a wyciska dwa sery! My, niscy, mamy środek ciężkości tam, gdzie trzeba.
+r_dino_kicha: Najszybsze cofanie, jakie widziałem! Mnie do tego potrzeba trzech komend.
+r_balwan_plaza: Marchewka na wierzchu i druga w zapasie! Panie bałwanie, zostańmy przyjaciółmi.
+r_hipopotam_wanna: Po zawodach myją mnie wężem ogrodowym. O wannie nikt nigdy nie wspomniał!
+r_karton_szpieg: Stoi, biegnie, znowu stoi. A mówią koniom, że przeszkody się nie ruszają!
+r_szop_wata: U mnie cukier znika, zanim dojdzie do wody. Trzeba ćwiczyć, szopie!
+r_lis_nurek: On nie hamuje przed przeszkodą, on w niej zostaje. Trenerzy tego nie lubią.
+r_renifer_lampki: Tyle mu miga przed oczami, a on stoi! Ja spłoszyłbym się przy pierwszej.
+r_krolik_magik: Zaraz, a kto będzie woził dzieci na pokazie, słoń? To moja praca!
+r_kot_choinka: Wszedł na szczyt i dostał gwiazdę. Uczciwe zasady, ale kopytami nie wejdę.
+r_wydry_lapki: Trzymają się nawet we śnie. Tak samo idzie para w zaprzęgu, bok w bok.
+r_pingwin_lodowka: Mój boks też ma drzwi, ale w środku słomę, a nie szron. Nie zamienię się!
+r_jajko_nogi: Zderzenie z kamieniem, poprawia kask i biegnie dalej. Przyszły mistrz przełajów!
+r_zaba_mucha: Pudło! A rywalka siada jej na nosie i świętuje. Proszę o dogrywkę!
+r_owca_suszarka: Mnie po kąpieli zaplatają warkoczyki. Tutaj zaplataliby do wiosny!
+r_koala_budzik: Odwołał poranny trening jednym pacnięciem. Refleks złoty, chęci zero.
+g_bizon_galop: Waga superciężka, a idzie galopem! Proszę go nie wpuszczać na mój tor.
+g_husky_wyje: Mnie też wożą na zawody, tylko w przyczepie. Rżę wtedy dokładnie to samo!
+g_jez_drepcze: Krótkie nogi, mocne tempo, zero przerw. Znam ten styl, to mój styl.
+g_kakadu_lot: Tak samo fotografowano konia w galopie. Wyszło, że na chwilę też latamy!
+r_koliber_kwiat: Tankuje w locie, bez zatrzymania! A mnie w czasie jazdy nie wolno skubać.
+g_kot_biegnie: Ze stępa prosto w galop, a kłus gdzie? Sędzia odejmuje punkt!
+g_kot_myje_malucha: Czyszczenie całej drużyny w jednym boksie. Mała miska, wielka dyscyplina.
+g_kot_slupka: Staje dęba lepiej niż niejeden ogier! Tylko grzywy mu brakuje.
+r_kot_supel: Rozciąganie przed startem to podstawa. Oby rozplątał się do gwizdka!
+g_kot_ziewa: Ryknął i drużyna gości prosi o przełożenie meczu. A on tylko ziewał!
+g_panda_bambus: Dwunasty miesiąc śniadania przed zawodami. Kiedy ona w końcu startuje?
+r_pandy_zapasy: Zapasy w stylu dowolnym, bardzo dowolnym. Prowadzi ta z czarną łapą.
+g_papuga_mikrofon: Wywiad po zawodach! Mów: trener, drużyna, marchewka. Zawsze działa.
+r_pies_lody: Miska prawie pusta i nadal przyśpiesza. Ja tak finiszuję przy owsie!
+r_pingwin_mysli: Rozgląda się za metą. Kolego, najpierw trzeba wystartować!
+g_pingwiny_czulosci: Konie też skubią się po szyjach. To znaczy: jesteś w mojej drużynie.
+g_slon_czlapie: Kilka ton i ciągle stęp. Ja w tym czasie obiegłem go trzy razy.
+g_wielblad_klus: Siodło ma wbudowane, między garbami! Ile on czasu oszczędza przed startem…
+r_wiewiorka_chowanego: Wychyla się przed sygnałem. Falstart, wiewiórko, wszystko widziałem!
+r_wydra_pralka: Po treningu od razu kąpiel! Mnie trzeba do tego namawiać jabłkiem.
+r_wydra_turla: Tarzanie po kąpieli to końska dyscyplina narodowa. Witaj w reprezentacji!
+r_lew_ryk: Grzywa odfrunęła od jednego ryku! Moją zaplatam przed startem w warkoczyki, polecam.
+r_tygrys_ogorek: Skok na palmę bez rozbiegu! Mnie tak samo wystrzeliwuje szeleszcząca torebka.
+r_zebra_kasa: Kuzynko, nie daj się! Na bieżni się biegnie, a nie jedzie do kasy.
+r_nosorozec_wieza: Czajniczek stał, sędzia widział, rekord jest! Motyl wszedł na boisko po gwizdku.
+r_bobr_wykalaczka: Trociny! Najlepsza ściółka do boksu. Wykałaczkę zatrzymaj, ja biorę całą górę.
+r_kucyk_rog: Byłem młody i chciałem być wyższy! Z lodem miałem dziesięć centymetrów więcej.
+r_foka_curling: Na rybę trafia w sam środek! Mój trener robi to samo marchewką.
+r_alpaka_aparat: Minęła góry na ostatniej prostej i wygrała to zdjęcie o długość języka.
+
+[film]
+Siadaj wygodnie, ja postoję. Konie tak odpoczywają.
+Ile trwa ten film? Włączam stoper, bo lubię wiedzieć.
+Na napisach końcowych robimy trzy okrążenia wokół krzesła, zgoda?
+Jakaś grzywa zasłania mi ekran! A, to moja.
+Dobre tempo ma ten film. Reżyser musiał kiedyś kłusować.
+
+[film_zwierzeta]
+Jeśli będą konie, obstawiam najmniejszego. Zawsze.
+Które z nich przeskoczy krzesło? Ja przeskoczę. Chcesz zobaczyć?
+
+[film_jedzenie]
+Do każdego przepisu dodałbym marchewkę. Do deseru dwie.
+
+[film_gry]
+Jest tryb parkur? Mogę podpowiadać kopytkiem: raz to skok, dwa to też skok.
+
+[film_sport]
+Wreszcie program dla mnie! Rozgrzewam się razem z nimi.
+Trener kazał patrzeć i notować. Notuję: chcę medal.
+
+[film_auta]
+Sto koni pod maską? I żaden nie wygląda przez okno?
+
+[film_bajka]
+Królewicz zawsze bierze dużego konia, a potem nie mieści się w bramie zamku.
+
+[film_straszny]
+Nie spłoszyłem się! Ćwiczyłem akurat szybki odskok w bok.
+
+[film_smieszny]
+Iha, iha, iha! Nie udaję konia, ja się naprawdę tak śmieję.
+
+[film_nauka]
+Notuję kopytkiem. Na razie mam cztery ładne kółka.
+
+[film_podroze]
+Dobry teren na przejażdżkę! Weź mapę, ja wezmę jabłka.
+
+[piosenka]
+„{tytul}” brzmi jak hymn na moją dekorację.
+Równy rytm, jak kłus po ubitej ziemi. Raz, dwa, raz, dwa!
+Podgłośnij, robię rundę honorową!
+
+[piosenka_szybka]
+Galop! Nareszcie tempo, przy którym nie muszę hamować.
+Kopytka biją rekord, sąsiedzi biją brawo. Chyba brawo.
+Przy takim refrenie przeskoczę nawet klawiaturę!
+
+[piosenka_wolna]
+Stęp, luźne wodze, głęboki oddech. Tak się schodzi z toru.
+Muzyka na rozciąganie. Grzywa opada mi sama.
+Wolno też umiem. Nie lubię, ale umiem.
+
+[piosenka_swieta]
+Dzwonki u sań! Zaprzęgajcie, kuc pociągnie z przodu.
+Pod choinkę poproszę siodło w rozmiarze S i marchewkę w rozmiarze XL.

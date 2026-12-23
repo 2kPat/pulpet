@@ -1,0 +1,155 @@
+[rozmowy]
+pies: Ktoś na dole szczeka. Dzień dobry, słychać cię aż tutaj! | Hau! Kto to mówi? Gdzie masz głowę? Nogi już polubiłem!
+pies: Piłka utknęła na szafie. Zdjąć ci ją noskiem? | Tak! Jesteś najlepsza! A teraz niech znowu utknie!
+kot: Leżysz na szafie. Nareszcie ktoś na wysokości moich oczu. | Ja leżę wyżej. O dwa centymetry. Proszę się nie prostować.
+kot: Strąciłeś wazonik, ale złapałam go noskiem. | Popsuty eksperyment. Teraz muszę strącić drugi.
+krolik: Widzę stąd trzy marchewki i jednego królika. | Gdzie te marchewki?! A, i cześć! Hop, hop, to gdzie?!
+krolik: Zajrzałam do twojej norki. Reszta mnie została na spacerze. | Mam tu trzy wyjścia, a ty zatkałaś to z widokiem!
+panda: Bambus rośnie coraz wyżej. Obgryzać ci czubki? | Och, tak. Ty czubki, ja dół, a środek niech poleży.
+panda: Żyrafy drzemią po pięć minut i już są wyspane. | Pięć minut? Tyle to ja się układam do ziewania.
+zolw: Zanim się do ciebie schylę, minie dłuższa chwila. | Zanim podniosę głowę, też. Spotkajmy się w połowie. We wtorek.
+zolw: Masz dom na plecach! U mnie z dachu wystaje głowa. | U mnie też. Wystarczy, że dach stoi w odpowiednim miejscu.
+pingwin: Szukam muszki na moją szyję. Doradzi pan w sprawie elegancji? | Raczej krawat, łaskawa pani. Dwumetrowy, w stonowane łaty.
+pingwin: Na górze śnieg sięga mi dopiero do rzęs. A na dole? | Po samą muszkę! Cudownie! Proszę nam zazdrościć.
+chomik: Coś zapiszczało przy moim kopytku. To ty, kruszynko? | Kierowniku, nie kruszynko! I proszę zejść ze spiżarni!
+chomik: Mój kęs jedzie przez szyję całą wieczność. A twój? | Mój nigdzie nie jedzie! Stoi w policzku i czeka na zimę!
+lis: Widzę cię, lisku. Krzak jest gęsty, ale niski. | Z góry się nie liczy! Krzaki robią tylko od frontu!
+lis: Zniknęły mi cztery białe skarpetki. | Cztery? To nie ja. Ja biorę tylko lewe, czyli najwyżej dwie.
+jez: Och, jaka ładna szczotka! Komuś wypadła? | Fuk. Szczotka ma imię. I nikogo nie czesze bez pytania.
+jez: Strąciłam kilka liści na twoją stertę. Z samej góry! | Hm. Świeże. Bez dziur. Nie dziękuję, ale zauważyłem.
+wiewiorka: Ale jesteś szybka! Jeszcze nie skończyłam mówić „dzień do…” | Bry! Byłam na dachu! Już wróciłam! Mówiłaś coś? Pa!
+wiewiorka: Twoja szyszka wisi mi na różku. | To skrytka! Najwyższa w okolicy! Tylko mi przypomnij, że ją mam!
+sowa: Podam pani każdą książkę z najwyższej półki. | Huu! Zatrudniam panią. Drabina przechodzi na emeryturę.
+sowa: Czytam ci przez ramię. Trzymasz książkę do góry nogami. | To ćwiczenie dla zaawansowanych. Huu… proszę nie rozgłaszać.
+papuga: Językiem zrywam listki. A do czego służy twój? | Do plotek! Do arii! Do plotek! Mówiłam już, że do plotek?
+papuga: Nocą nucę tak nisko, że prawie nikt nie słyszy. | Ja słyszę! Ja słyszę! I od rana nucę to całemu osiedlu!
+zaba: Mrugnęłam i zrobił się wietrzyk. Nie zwiało cię z liścia? | Kum! Co za rzęsy! Mianuję cię Wachlarzem Koronnym!
+zaba: Kto tu właściwie jest wysokością, ty czy ja? | Wysokość to tytuł, a nie wzrost! Zanotuj to sobie tam na górze!
+kaczka: Widzę stąd chmurę. Dopłynie do nas za kwadrans. | Kwa! Zaciągam cię na pokład jako bocianie gniazdo!
+kaczka: Stoję w kałuży, a ty pływasz dookoła mnie. | Kwa! Jakie dookoła? Pod tobą! Jesteś najwyższym mostem na trasie!
+swinka: Nie bój się, to tylko moja głowa. Nadlatuje powoli. | Łiii! Orzeł! A nie… orły nie mają takich rzęs. Dzień dobry!
+swinka: Stoisz mi pod brzuchem od rana. Wygodnie? | Bardzo! Cztery filary i dach w łatki! Zostaję na zawsze!
+koala: Nareszcie sąsiad z mojego piętra! Dzień dobry na gałęzi. | O… sąsiadka. Proszę ciszej tupać. Albo nie, już śpię.
+koala: Skubnęłam twój listek. Pachnie jak syrop na kaszel! | Dlatego koale… nie kaszlą. Tylko… ziewają.
+szop: Masz maseczkę na oczach. Idziesz na bal? | Do pracy. A pani w tych łatach? Też działa w terenie?
+szop: Z góry widać, co chowasz za plecami. To mój balonik. | Od kiedy ochrona ma pięć metrów? Zwracam. Nie było mnie tu.
+wydra: Żeby się napić, robię szpagat. Trochę mi głupio. | Szpagat nad wodą? Ekipo, mamy gimnastyczkę! Dziesięć punktów!
+wydra: Rzuciłaś kamyk, a ja złapałam go językiem. | Pół metra języka! Od dziś stoisz na bramce!
+aksolotl: Zaglądam do akwarium. Kto mi tam macha? | Ja! A dlaczego słońce ma dzisiaj rzęsy i różki?
+aksolotl: Czy te piórka na głowie to uszy? | To skrzela! A twoja szyja to peron? O której przyjeżdża głowa?
+krowka: Ty masz na oczach grzywkę, a ja chmurę. Nic nie widać. | Muuu, to pogadajmy po omacku! Ja to ta kudłata na dole!
+krowka: Też przeżuwam wszystko dwa razy. Listek jeździ mi windą. | U mnie chodzi schodami! Cztery żołądki i na każdym piętrze postój.
+kapibara: Przyszłam do ciebie po spokój. Na górze ciągle wieje. | Połóż głowę obok mnie. Szyja niech dojdzie, kiedy zechce.
+kapibara: Weszłam do twojego źródła. Sięga mi ledwie do kostek. | Zaczekaj. Spokój idzie w górę, piętro po piętrze.
+slon: Szepczę na samej górze. Słyszysz mnie, słoniku? | Tymi uszami słyszę nawet, jak się uśmiechasz.
+slon: Wytarłam ci uszko. Miałeś tam kurz z zeszłego wtorku. | Trzymałem go na pamiątkę. Ale wolę pamiętać, że to ty wytarłaś.
+hipopotam: Widzę w wodzie dwa uszka i nosek. Gdzie reszta? | Bul! Pod wodą! A twoja? Ja widzę tylko cztery kolana!
+hipopotam: Ochlapałeś mnie aż po łatę numer siedem. | Hi, hi! Celowałem w głowę! Jutro wezmę większy rozbieg!
+tygrys: Moje łaty rosną razem ze mną. A twoje paski? | Grrr! Paski są już gotowe! To ja do nich dorastam!
+tygrys: Mogę schować się z tobą w kartonie? Chociaż głową? | Wchodź! Twierdza będzie miała wieżę! Tylko klapki nie domkniemy.
+lew: Schyliłam się, żeby zobaczyć króla. Gdzie on jest? | Tu! I to nie ja jestem za niski, to ty jesteś za bardzo!
+lew: Widać stąd całe twoje królestwo. Nieduże. | Bo patrzysz ze złej strony! Od dołu jest ogromne! Rrr!
+lampart: Po łacinie jestem trochę wielbłądem, a trochę lampartem. | Psst. Lampartem? To czemu nie umiesz się schować?
+lampart: Zjadłam liście z twojej kryjówki. Ojej, teraz cię widać. | Agent ma łyse drzewo i bardzo najedzoną sąsiadkę. Raport w drodze.
+zebra: Ja patrzę w dal, ty strzyżesz trawę. Dobrany z nas duet. | Łaty z paskami? W modzie to zbrodnia. W przyjaźni hit sezonu!
+zebra: Balonik uciekł pod sufit. Złapałam go. Twój czy mój? | Nasz! Trącam od dołu, ty od góry i niech się biedak zdecyduje.
+zyrafa: Och, nareszcie ktoś na moim piętrze. Dzień dobry! | Jak dobrze! Od lat nikt mi nie mówi, że mam listek na nosie.
+zyrafa: Spleciemy szyje i popatrzymy razem w chmury? | Tylko ostrożnie. Ostatnio rozwiązywali nas do wieczora.
+nosorozec: Halo, na dole! Przytulasz moją nogę. | To nie drzewo?! Ojej! A tak dobrze nam się rozmawiało!
+nosorozec: Skręć w prawo, teraz prosto. Uwaga, przed tobą… | Nareszcie mam nawigację! A co jest prze… Łup. Już wiem.
+malpka: Wspięłaś się na mnie, zanim zdążyłam się przywitać. | Bo windy nie było! U-u-a-a, cześć! Które to piętro?
+malpka: Kto owinął mnie papierem od kopytek po różki? | Mumia! Mumia! Nie wiem kto! Ja tylko trzymałam rolkę!
+krokodyl: Schylam się do wody, a kłoda do mnie mruga. | To ja! Pij spokojnie. Pływam tu tylko z kaczuszką.
+krokodyl: Zajrzałam ci do paszczy. Ostatni ząb jest bardzo daleko. | Naprawdę? Nigdy tam nie byłem! Pomachaj mu ode mnie!
+pandka: Stoisz na gałęzi z łapkami w górze. Mam cię zdjąć? | Nie! To była groźba! No dobrze, trochę też prośba.
+pandka: Twoją kitą świetnie odkurzyłabym sobie różki. | Moja kita nie sprząta! Moja kita wygląda! Ale proszę, jeden raz.
+leniwiec: Od rana mówię ci „dzień dobry”, a ty nic. | Odpowiadam… zacząłem od uśmiechu. Słowa już wyruszyły.
+leniwiec: Zjadłam liść tuż obok ciebie. Nawet nie drgnąłeś. | Daj mi czas do soboty. Będę oburzony.
+alpaka: Też masz długą szyję! Jak miło spotkać rodzinę. | Mmm, moja jest codzienna. Twoja to już kreacja wieczorowa.
+alpaka: Skubnęłam coś mięciutkiego. To nie był obłoczek? | To była moja grzywka! Pfff! …Chociaż równo?
+kangur: Co chwilę miga mi przed nosem twoja głowa. | Bo tak… hop!… najłatwiej… hop!… się z tobą… hop!… gada!
+kangur: Założyłeś mi na szyję obręcz. To ozdoba? | To kosz! Trzy metry, przepisowo! Stój prosto i nie oddychaj!
+lemur: Wschód słońca widzę zawsze pierwsza. | To krzyknij z balkonu, kiedy wejdzie! Zapowiem je na scenie!
+lemur: Okręciłeś mi szyję ogonem. Ciepły szalik. | Jestem w połowie refrenu i nie mogę się odplątać! Śpiewaj ze mną!
+surykatka: Mogę pełnić wartę razem z tobą. Widzę bardzo daleko. | Wieża obserwacyjna, która sama chodzi?! Melduję wzruszenie!
+surykatka: Co znaczy to twoje „pip”? Na górę dolatuje tylko kropka. | Znaczy: nie ruszaj nogą, stoisz na wyjściu numer cztery!
+renifer: Skubnęłam gałązkę, a to było twoje poroże. Wybacz. | Turbulencje! To moja antena! Bez niej nie złapię wieży!
+renifer: Znowu przeleciałeś tuż obok mojego różka. | Dzyń! Powieszę na nim czerwone światełko. Przepisy lotnicze!
+foka: Chcesz zjechać na brzuszku po mojej szyi? | Ouu! Aquapark! Brawo ty, brawo szyja, klask, klask, klask!
+foka: Podałam ci piłkę. Leci z bardzo wysoka. | Mam! Nie mam! Mam! Klask! Ile ona spadała, od wczoraj?
+misio: Czuję miód. Wisi na najwyższej gałęzi. | Na najwyższej? Właśnie zostałaś moją najlepszą przyjaciółką.
+misio: Zerwałam ci jabłko z samego czubka. Łap! | Złapałem! Brzuszkiem. Tak też się liczy.
+fenek: Co słychać w koronie mojej akacji? Ja ją tylko widzę. | Trzy mrówki. Jedna pyta, czemu zjadasz jej dom.
+fenek: Nalewasz herbatę z wysoka? Chętnie potrzymam czajniczek. | Z wysokości żyrafy? O takiej piance nie śniła cała pustynia!
+smok: Masz skrzydła! Jak wyglądają chmury od góry? | Hik! Na razie latam do parapetu. Ty masz do nich bliżej.
+smok: Puściłeś dym prosto w mój obłoczek. Zaraz kichnę! | Tylko nie na skarbiec! Kapsle leżą według blasku!
+dino: Podobno były dinozaury z jeszcze dłuższą szyją. | Były! Wujek miał dziewięć metrów i nigdy nie znalazł szalika.
+dino: Dla mnie listki z góry, dla ciebie paproć z dołu. | Rawr! Jak w jurze! Tam też komuś z góry spadał na mnie obiad.
+jednorozec: Masz jeden róg, a ja dwa różki. Pożyczyć ci? | Dziękuję, jeden lśni za trzy. A twoje są… w futerku? Urocze.
+jednorozec: Twoja tęcza zawisła mi na szyi. | Zostaw! Tęcza na żyrafie to wreszcie odpowiednia skala!
+kucyk: Gdzie jesteś, koniku? Słyszę tylko stukanie. | Kucyku! I tutaj! Patrz niżej! Jeszcze niżej! Prrr!
+kucyk: Na mecie była pierwsza moja głowa. Nogi dobiegły później. | Przegrałem o szyję! O twoją szyję! To się nie liczy! Prrr!
+owieczka: Wzięłam cię za obłoczek, który usiadł na trawie. | Mee… przepraszam, to tylko ja. Mogę udawać, jeśli trzeba.
+owieczka: Ty biała, pulpit w śniegu. Gdzie mam cię szukać? | Dzyń. Tutaj. Przepraszam, że tak dobrze pasuję.
+bobr: Budujesz z gałązek, które obgryzłam do czysta. | Fachowo okorowane. Szuka pani pracy na budowie?
+bobr: Śliczny domek! Weszła mi do niego cała prawa noga. | To przedpokój. Resztę pani dostawię do piątku.
+kurczak: Witaj, maleństwo. Widzisz mnie tam na dole? | Pi! Cztery drzewa i wszystkie mówią! Dzień dobry, lesie!
+kurczak: Policzysz mi łaty? Sama nie sięgam wzrokiem. | Jedna, dwie, osiem! Dalej jeszcze nie umiem! Mam zero lat!
+mysz: Dziś ja odwiedzę ciebie. Zmieszczę się w norce? | Pip! Nosek wejdzie. Reszta musi poczekać w kolejce do wgrania.
+mysz: Na górze bywa samotnie. Posiedzisz ze mną? | Już idę! Łata po łacie. Postęp wspinaczki: czterdzieści procent.
+
+[glodny]
+Brzuszek prosi o listek. Prośba szła do głowy pół godziny.
+Zaglądam na najwyższą półkę, a tam pusto. Zjadłabym coś zielonego.
+Zgłodniałam od góry do dołu. To naprawdę dużo głodu.
+[czestuje]
+Zerwałam dwa kąski. Ten z samego czubka jest dla ciebie.
+Schylam się z poczęstunkiem… jeszcze jedno piętro… proszę!
+Weź sobie. Przy mojej szyi i tak zdążysz, zanim przełknę swoje.
+[dziekuje]
+Och, dziękuję! Buzia już się cieszy, reszta dowie się za chwilę.
+Dla mnie? Schylam się po to z największą przyjemnością.
+Pyszne! Będę się tym cieszyć przez całą długość szyi.
+[odmawia]
+Nie, dziękuję. Jadam tylko to, co szumi na wietrze.
+Mam cztery komory w żołądku i żadna się nie zgłosiła. Ale dziękuję!
+Patrzę na to z góry i z góry dziękuję. To nie dla mnie.
+[co_traci]
+Szkoda! Przecież to smak z najwyższej półki.
+Nie wiesz, co cię omija. Ja wiem, właśnie zjeżdża mi przez szyję.
+Trudno, zjem sama. Będzie mi miło przez całe dwa metry.
+[do_zabawy]
+Pobiegamy? Nogi mówią „tak”, głowa odpowie za chwilę.
+Goń mnie do tamtej chmurki! Kto pierwszy, ten wyższy!
+Dotykam cię noskiem i uciekam. Berek z góry!
+[goni]
+Biegnę! Wygląda to jak zwolniony film, ale to złudzenie!
+Głowa już cię dogoniła! Nogi, szybciej!
+[ucieka]
+Hihi! Cztery długie nogi i każda ucieka w inną stronę!
+Widzę cię z góry! Skręcasz w lewo, to ja w prawo!
+[walka]
+Pojedynek na szyje! Ja mam swoją, ty weź, co masz.
+Siłujemy się na niby? Zapowiadam cios z dużym wyprzedzeniem.
+Rozstawiam nogi. To postawa bojowa, a nie szpagat. Zaczynamy!
+[wygrana]
+Wygrałam! I to o całą szyję!
+Zwycięstwo! Teraz ukłon. Potrwa dłużej niż cała walka.
+[przegrana]
+Upadam… upadam… jeszcze chwilę upadam… Leżę. Brawo dla ciebie!
+Przegrałam z gracją. Nogi się zaplątały, ale ładnie, prawda?
+[zazdrosc]
+Halo, tu na górze też ktoś lubi głaskanie!
+Schylam głowę prosto pod rękę. Przypadkiem. Od pięciu minut.
+Ładnie tam na dole głaszczą. Mnie od rana głaszcze tylko wiatr.
+[lubi]
+Widzę cały horyzont, a i tak wypatruję ciebie.
+Dla ciebie warto się schylać. Nawet tak nisko.
+Serce żyrafy waży jedenaście kilo. Masz w nim osobny pokój.
+[nie_lubi]
+Patrzę na to z góry. Tym razem także w przenośni.
+Och, mówiło się coś do mnie? Tu, na górze, strasznie szumi.
+Zachowajmy odległość jednej szyi. Mojej szyi.
+[spi_razem]
+Składam się obok ciebie. Nogi, szyja, głowa… gotowe. Dobranoc.
+Zanucę nam kołysankę. Bardzo nisko, żeby nie obudzić chmur.

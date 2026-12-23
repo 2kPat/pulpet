@@ -1,0 +1,158 @@
+[obrazki]
+f_pies_oczy: Też tak wyglądam, gdy ktoś obok otworzy paczkę chipsów.
+f_pies_przebranie: Nowy nos, okulary, a uszy stare. Uszu nie da się przebrać, próbowałem.
+f_pies_mruzy: Burza piaskowa? U nas wszyscy tak wtedy mrużą oczy.
+f_buldog_lezak: Chrapie tak, że słyszę go nawet ze zdjęcia.
+f_mops_koc: Owinięty jak wędrowiec na pustyni. Już nastawiam dla pana miętę.
+f_pies_glowa: Łapie sygnał jednym uchem. Unieś oba, kolego, odbierzesz Algier!
+f_pies_usmiech: Małe uszka i taki duży uśmiech! U mnie jest dokładnie odwrotnie.
+f_kot_lata: Szybuje na takich małych uszkach? A ja od rana czekam na wiatr!
+f_kot_kaptur: Kaptur! Jedyne ubranie, w którym nigdy się nie zmieszczę.
+f_kot_dumny: Patrzy, kto chodzi po dachu. Mnie wystarczy posłuchać: gołąb, jeden.
+f_kot_jezyk: Takie ziewnięcie słychać siedem wydm dalej. Aż zadrżały mi wąsy.
+f_kot_miau: Ciszej, proszę! Wystarczyło pomyśleć „miau”, a już bym przyszedł.
+f_wiewiorka: Chrup, chrup, chrup. Przez nią nie słyszę własnych myśli.
+f_surykatki: Znajomi z drugiego końca Afryki! Też piasek, też nory, tylko uszy na oszczędnym.
+f_kaczatko: Pływa po czymś, co u nas podaje się w malutkich szklaneczkach.
+f_kaczki_mama: Ostatnie w rzędzie szepcze „daleko jeszcze?”. Mam dobre uszy, wiem.
+f_leniwiec: Cii… słychać, jak mruga. Zaczął chyba wczoraj.
+f_pingwin_spacer: Pingwin na piasku! Nie parzy pana w stopy? Ja mam podeszwy z futra.
+f_pingwin_dmuchany: Czerwone nauszniki! Zapytaj, czy robią rozmiar „fenek”. Szeptem.
+f_alpaka_fryzura: Pod tą czupryną są gdzieś uszy. Słyszę, jak wołają o powietrze.
+f_alpaka_nos: Wykapany sąsiad wielbłąd, tylko garb zostawił w domu.
+f_sowa: Też mieszka w norze, tak jak ja. Zapukam do niej szeptem.
+r_wydra_maluch: Słyszę jedno pluśnięcie i dwa serduszka. Najmilszy dźwięk tygodnia.
+f_szop_lisc: Ten liść szeleści od kwadransa, panie szopie. Do mnie się nie podkrada.
+f_szop_beczka: Ładne echo w tym pniu. Każde jego mlaśnięcie słyszę dwa razy.
+r_panda_zza_drzewa: Schowała się i myśli, że nie słychać mlaskania. Słychać, proszę pani.
+f_pies_nos: On ma taki nos, ja takie uszy. Razem znajdziemy nawet pilota.
+f_wombat_rycina: Uszka jak daktyle! Pewnie do dziś nie usłyszał, że już skończyli malować.
+f_zaba_krolewna: Zielona i lśniąca, jakby dopiero co padało. Na Saharze byłaby legendą.
+f_dom_sowa: Oczy wielkie, a uszu nie dobudowali. Połowa roboty!
+f_auto_jajko: Śliczne autko, tylko gdzie są otwory na uszy?
+r_balwan_potwor: Zgrzyta patyczkami i chrupie mrozem. Uszy proszą, żeby wracać na wydmę.
+f_glowa_gliniana: Taką minę mam w południe, gdy na górze upał, a w norze chłodek.
+r_koza_drzewo: W Maroku kozy łażą po drzewach codziennie. Herbatki, sąsiadko?
+f_kosmos_plecak: W kosmosie nic nie słychać? Z moimi uszami to bezrobocie.
+f_kosmos_selfie: Jeden hełm na głowę, dwa na uszy. Mój skafander byłby drogi.
+f_pies_dziura: Papier darł się tak głośno, że przybiegłem z drugiego końca pulpitu.
+g_bizon_galop: Przyłóż ucho do biurka. Tupie tak, że słychać go przez sto lat.
+g_husky_wyje: Kolego, wystarczy szept! Od twojego śpiewu składają mi się uszy.
+g_jez_drepcze: Tup, tup, tup po listkach. Nóżki malutkie, a hałasu jak cała karawana.
+g_kakadu_lot: Zdjęcia są nieme, a mnie i tak szumi w uszach od tych skrzydeł.
+r_koliber_kwiat: Trzepocze tak szybko, że słyszę jedną długą nutę. Chyba „fa”.
+g_kot_biegnie: Miękkie łapki, cichy krok. Nawet ja musiałem nadstawić oba uszy.
+g_kot_myje_malucha: Zaczyna od uszu! U nas na uszach kąpiel trwała do wieczora.
+g_kot_slupka: Stójka na szóstkę! Mnie przy takiej uszy przeważają do tyłu.
+r_kot_supel: Złożył się w kostkę. Mnie zawsze zostają na wierzchu uszy.
+g_kot_ziewa: Otworzył pyszczek szerzej niż ja uszy. No, prawie.
+g_panda_bambus: Bambus trzaska okropnie. Ona ma piknik, a ja mam w głowie tartak.
+r_pandy_zapasy: Po takich zapasach na wydmie trzeba się nawzajem odkopywać.
+g_papuga_mikrofon: Mikrofon? Zbędny. Słyszałem ją już w garderobie.
+r_pies_lody: Mlask, mlask, mlask. Na Saharze te lody byłyby już herbatą.
+r_pingwin_mysli: Nasłuchuje wiatru, tylko czym? Nie widzę ani jednego ucha.
+g_pingwiny_czulosci: Szepczą sobie miłe rzeczy. Nie podsłuchuję, tak mi samo wpada.
+g_slon_czlapie: Nareszcie ktoś z porządnymi uszami! Dzień dobry, kolego z branży.
+g_wielblad_klus: Dwa garby? U nas jeżdżą jednogarbne. To chyba autobus przegubowy!
+r_wiewiorka_chowanego: Siedzi cichutko, ale serduszko stuka jej o korę. Lewa strona pnia.
+r_wydra_pralka: Bul, chlup, bulgot! Zupełnie jak mój czajniczek, gdy się cieszy.
+r_wydra_turla: Ona tarza się w trawie, ja w piasku. Oboje mówimy, że to kąpiel.
+r_kapibara_zrodlo: Plusk, plusk, plusk. Każda mandarynka w innej tonacji, posłuchaj!
+r_kot_kubki: Trzy razy brzdęk! Uprzedzaj, kocie, muszę zdążyć złożyć uszy.
+r_leniwiec_wyscig: Zanim zrobił krok, cztery razy zaparzyłem herbatę. Kibicuję dalej.
+r_zolw_deskorolka: Kółka do naoliwienia, piszczą od zakrętu. A szalik z klasą.
+r_smok_tort: Upał jak w południe na Saharze! Wreszcie ktoś ogrzał to przyjęcie.
+r_owce_plot: Liczę ze słuchu: tup, tup, tup. Czarnej nie słychać, więc nie śpię.
+r_slon_drzewo: Uszy wystają mu z obu stron. Dlatego i ja zawsze przegrywam w chowanego.
+r_hustawka_krowka: Ważę kilogram z kawałkiem. Po takiej krówce wylądowałbym w oazie.
+r_jez_balonik: Pękł! Ojej, wciąż mi dzwoni. W lewym uchu głośniej.
+r_surykatki: Mała nie usłyszała hasła. Pożyczyłbym jej jedno ucho, mam zapas.
+r_pingwiny_domino: Śnieg widuje się u nas raz na wiele lat. Nikt nie mówił, że tak przewraca!
+r_chomik_policzki: On nosi zapasy w policzkach, ja mógłbym w uszach. Daj jajko na próbę.
+r_sowa_glowa: Po co kręcić całą głową? Ja obracam samo ucho.
+r_pies_ogon: Próbowałem tak gonić własne uszy. Kręci się w głowie jeszcze bardziej.
+r_zyrafa_szalik: Gdyby zostało trochę wełny, poproszę dwa pokrowce na uszy.
+r_panda_sniezka: Z wydmy też tak zjeżdżam, tylko kulka nie rośnie. Rośnie piasek w futrze.
+r_zolw_autobus: Przydałaby się linia Wydma–Oaza. Wielbłądy ciągle się spóźniają.
+r_aksolotl_babel: Rybka coś woła, ale bańka tłumi. Chyba „ratunku”, a może „hura”.
+r_mysz_ciezary: Słyszałem, jak stęknął ser. Mysz nawet nie pisnęła!
+r_dino_kicha: To „a psik” słyszałem już przy „a”. Zdążyłem przytrzymać uszy.
+r_balwan_plaza: On leży na słońcu cały ze śniegu, a ja dyszę w cieniu. Jak?!
+r_hipopotam_wanna: Cała wanna wody na podłogę! U nas tyle pada przez rok.
+r_karton_szpieg: Ten karton mruczy. Pies nie słyszy, a ja nie chcę się wtrącać.
+r_szop_wata: Psss… i po wacie. Tak samo znika u nas kałuża.
+r_lis_nurek: Rodzina z północy! Oni głową w śnieg, my głową w piasek.
+r_renifer_lampki: Lampki też słychać. Ta trzecia od lewej brzęczy i zaraz się przepali.
+r_krolik_magik: Królik z takimi uszami i nie usłyszał słonia w kapeluszu? Wstyd!
+r_kot_choinka: Igły szeptały, że ktoś tam siedzi. Tylko kto słucha fenka?
+r_wydry_lapki: Ja śpię zakopany, więc nie odpływam. Za łapkę i tak bym potrzymał.
+r_pingwin_lodowka: Nora z chłodzeniem i arbuzem! A ja muszę wachlować się uszami.
+r_jajko_nogi: W środku ktoś cichutko ćwierkał. Słyszałem go na długo przed kamieniem.
+r_zaba_mucha: Bzyczy jej na samym nosie! Dla mnie to brzmi jak śmigłowiec.
+r_owca_suszarka: Huczy jak burza piaskowa, tylko zamiast piasku leci puch.
+r_koala_budzik: Popieram tę łapę. Słyszę budzik, gdy dopiero nabiera powietrza.
+r_lew_ryk: Taki ryk z takiego maleństwa! Uszy powiewały mi jak dwie flagi.
+r_tygrys_ogorek: Ten ogórek położono bardzo głośno. Tygrys naprawdę nie słyszał?
+r_zebra_kasa: Pik! Pik! Dwa razy fałszywie, słyszę po tonie. Odwróćcie ją!
+r_nosorozec_wieza: Kubki niech lecą, ratujcie czajniczek! Czajniczek!
+r_bobr_wykalaczka: Usłyszałem „wrrrr” i nagle na polanie zrobiło się słonecznie.
+r_kucyk_rog: Róg z lodów! U nas na pustyni byłby rogiem przez cztery sekundy.
+r_foka_curling: Szur, szur miotłą i nic. Plasnęła jedna rybka i foczka już słucha.
+r_alpaka_aparat: Mlaśnięcie na cały ekran! Aż odruchowo wytarłem sobie ucho.
+
+[film]
+Ścisz o połowę. I jeszcze o połowę. O, teraz słychać idealnie.
+Ktoś tu szeleści papierkiem. A, to ty. Częstuj!
+Zaparzyłem miętę na seans. Siorbię tylko w głośnych scenach.
+Reżyser oddycha za kamerą. Naprawdę, posłuchaj.
+Siadam z tyłu, żeby nikomu nie zasłaniać uszami.
+
+[film_zwierzeta]
+Porównuję uszy wszystkich na ekranie. Na razie prowadzę.
+Jeśli będzie pustynia, pomacham mamie.
+
+[film_jedzenie]
+Skwierczy! Mógłbym zjeść sam ten dźwięk.
+
+[film_gry]
+Ktoś idzie z lewej, za skałą. Kroki słyszę, przycisków nie znam.
+
+[film_sport]
+Gwizdek! Au, moje uszy. Grajcie dalej, byle na migi.
+
+[film_auta]
+Po wydmie tym nie wjedziesz. Zapytaj wielbłąda.
+
+[film_bajka]
+Babcia opowiadała mi bajki szeptem, przez trzy wydmy. Słyszałem każde słowo.
+
+[film_straszny]
+Zasłaniam oczy uszami. Starcza jeszcze na twoje.
+
+[film_smieszny]
+Twój śmiech słychać aż w mojej norze. Nie przestawaj!
+
+[film_nauka]
+Notuję na piasku. Oby dziś nie wiało.
+
+[film_podroze]
+Ładnie tam, tylko strasznie zielono. A gdzie porządna wydma?
+
+[piosenka]
+„{tytul}” brzmi jak wiatr na siódmej wydmie. Czyli pięknie.
+Lewe ucho bierze melodię, prawe słowa. Praca zespołowa.
+Słyszę każdą strunę osobno. Ta trzecia jest najmilsza.
+
+[piosenka_szybka]
+Tupię tak, że piasek sypie się z pulpitu!
+Uszy same klaszczą! Hop, hop, przez wydmy!
+Czajniczek podskakuje razem z refrenem, mięta fruwa!
+
+[piosenka_wolna]
+Tyle ciszy między nutami. Ktoś wreszcie śpiewa dla moich uszu.
+Kołysze jak karawana o zachodzie słońca.
+Dolewam mięty i składam jedno ucho. Drugie niech słucha.
+
+[piosenka_swieta]
+Te dzwoneczki słyszałem już w listopadzie, trzy ulice stąd.
+Zamiast choinki ubrałbym palmę. Pomożesz z lampkami?

@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Mam w rodzinie Reksa. Tyranozaura. A ty? | Ja też mam Reksa! Jamnika! Też ma krótkie łapki!
+pies: Kopiesz! To wykopaliska? | Zakopuję! Ty wykopuj, a ja będę zakopywać! Zabawa na wieki!
+kot: Za moich czasów kotów nie było. Jak wam poszło? | Przejęliśmy kanapy. Reszta to szczegóły.
+kot: Czemu zrzucasz kubek ze stołu? | Badam grawitację. Nadal działa. Jutro sprawdzę ponownie.
+krolik: Takie długie uszy! Łapiesz nimi wulkany? | Łapię twoje tupanie. Kic! Cała nora podskoczyła!
+krolik: Zamienisz się? Moja paproć za twój koperek. | Kic! Paproci popilnuję, a koperek zjem. Umowa?
+panda: Ile roślin zjadasz dziennie? Tak w paprociach. | Liczę w godzinach. Dwanaście godzin bambusa.
+panda: Ty się toczysz! Jesteś oponą? | W dobry dzień tak. Popchniesz mnie do bambusa?
+zolw: Nareszcie ktoś, kto pamięta moje czasy! | Pamiętam. Mówiłeś, że wrócisz za chwilę.
+zolw: Jak dobrze, że ciebie nie wycofali! | Dobre rzeczy trwają. Zostaję na następną epokę.
+pingwin: Kuzynie! Przecież ptaki to dinozaury! | Proszę, nie przy ludziach. No dobrze… kuzynie.
+pingwin: Wszędzie biało! Epoka lodowcowa wróciła? | Nareszcie porządna pogoda. Czy mogę prosić do tańca?
+chomik: Koło! I to z domkiem w środku! Kto to wynalazł? | Nie wiem, ja tu tylko biegam! Tup-tup-tup-tup!
+chomik: Odłożyłem liść na później. Skamieniał. | Mmpf! Trzeba było trzymać w policzku!
+lis: Odciski łapek! Odkryłem nowy gatunek! | Stary. To ja, wczoraj, z jajkiem. Nie pytaj.
+lis: Zakop tę skarpetkę! Za milion lat będzie w muzeum! | Dlatego biorę po jednej z pary. Drugą zostawiam nauce.
+jez: Kolce na grzbiecie! Jesteś małym stegozaurem? | Fuk. Albo ty jesteś dużym jeżem.
+jez: Pogłaskałbym cię, ale mam za krótkie rączki. | Hm. Idealna długość. Zostań.
+wiewiorka: Zakop go głęboko! Za milion lat ktoś znajdzie! | To będę ja! Bo na wiosnę na pewno nie znajdę!
+wiewiorka: Widzę trzy wiewiórki naraz! | Bo jestem tu! I tu! I tam! Najszybsza ma na imię ja!
+sowa: Czy ja naprawdę wyginąłem? Tak piszą w książkach. | Nie całkiem. Ptaki to dinozaury. Witamy w rodzinie.
+sowa: Dostałem jedynkę z historii! | Bo na całą kartkę napisałeś: „Byłem, widziałem”.
+papuga: Masz pióra jak mój wujek welociraptor! | Wujek też był gwiazdą? No tak, to u nas rodzinne!
+papuga: Rawr! Mówisz po dinozaurzemu? | Rawr! Biegle! I bez akcentu! Rawr, rawr!
+zaba: Żaby były tu przed dinozaurami? | Kum. Kto wam niby trzymał miejsce przy stawie?
+zaba: Wpadłem do kałuży. Chyba to był twój staw. | Był stawem. Teraz jest jeziorem. Dwór dziękuje.
+kaczka: Ten dziób! Miałem kolegę z identycznym! | Kapitan z rodu dinozaurów?! Podnieść nową banderę!
+kaczka: Jeden mój krok i proszę, kałuża! Podoba się? | Głęboka, okrągła, bez rekinów. Flota zostaje na noc!
+swinka: Rawr! To znaczy „cześć”, a nie „uciekaj”! | Łiii! To znaczy „cześć”, ale z tunelu!
+swinka: Podskakujesz! Trzęsienie ziemi?! | To ze szczęścia! A trzęsienie to chyba ty! Łiii!
+koala: Przespałem 66 milionów lat. | Piękny wynik… Zdradzisz, na którym boku?
+koala: Asteroida! A nie, to tylko kulka śniegu. | Obudź mnie… przy następnej.
+szop: Szukam czegoś z mojej epoki. Pamiątki. | Mam kamień. Oryginał, trias, prawie nieużywany.
+szop: Zniknęła moja opona! Toczyła się tędy! | Opona? Nie. Ale mam huśtawkę, okrągłą, z gumy.
+wydra: Znam ten kamyk! Leżał koło mnie w jurze! | Serio?! To przywitaj się i podaj, gramy dalej!
+wydra: Mój grzbiet to same schody. Zjedziesz? | Slalom między płytami! Trzy, dwa, jeden, ziuuu!
+aksolotl: Ty też wyglądasz jak z innej epoki! | A z której? A można tam wrócić na kolację?
+aksolotl: Co to jest? A po co? A dlaczego? | Ej, to moje pytania! A dlaczego je lubisz?
+krowka: Takie rogi! Triceratops to twoja rodzina? | Muuu, a trawę lubił? Jak lubił, to na pewno kuzyn.
+krowka: Za moich czasów trawy prawie nie było! | Muuu?! To co wyście przeżuwali, biedaki? Siadaj, jedz!
+kapibara: Jestem dinozaurem! Nie dziwi cię to? | Trochę. Ale obok mnie jest akurat duże miejsce.
+kapibara: Jak długo siedzimy w ciepłej wodzie? Epokę? | Może być epoka. Nie mam planów.
+slon: U nas byłbyś raczej średni. | Ojej! Jeszcze nigdy nie byłem średni! Jak fajnie!
+slon: Ty masz trąbę, ja krótkie rączki. Podasz mi liść? | Tru-tu! Ten z samej góry. Pamiętam, że taki lubisz.
+hipopotam: Duży, okrągły, z wody. Jesteś dinozaurem? | Bul! Jestem pączkiem rzecznym! Chlup!
+hipopotam: Zmieścimy się razem w tej balii? | Zmieściliśmy się! Tylko balia się nie zmieściła!
+tygrys: Rawr! Tak wita się dinozaur. A tygrys? | Grrr! Super, umiemy straszyć w dwóch językach!
+tygrys: Schowamy się przed asteroidą w twoim kartonie? | Zmieścił się tylko twój nos. Nos jest bezpieczny!
+lew: Król zwierząt? To znaczy, że mam szefa? | Rrr! Masz! Tylko… mógłbyś ukłonić się trochę niżej?
+lew: Rawr! Teraz ty. Kto głośniej? | Rrr… khe. Ty głośniej, ale ja z większym uczuciem!
+lampart: Skradasz się? U nas każdy po prostu tupał. | Zauważyłem. Mój konar dopiero przestał się bujać.
+lampart: Szukam cię od rana! Gdzie jesteś? | Na twoim grzbiecie. Między trzecią a czwartą płytą.
+zebra: Kto cię tak ładnie pokolorował? | Natura, skarbie. I ani razu nie wyjechała za linię.
+zebra: Ja mam płyty, ty paski. Zagramy coś? | Świetnie! Moja pięciolinia, twoje płyty. Mamy przebój!
+zyrafa: Ta szyja! Diplodok to twój kuzyn? | Jadał z najwyższej półki? To na pewno rodzina!
+zyrafa: Zerkniesz w niebo, czy nic nie leci? | Jedna chmurka w kształcie paproci. Możesz spać.
+nosorozec: Widzisz mnie? Stoję dwa kroki przed tobą! | Widzę górę. Góra mówi? Dzień dobry, góro!
+nosorozec: Stój! Biegniesz prosto w okno! | To okno? Wziąłem je za łąkę. Bardzo ładna tapeta!
+malpka: Banan! Co to za żółty wynalazek? | Telefon! Halo? Do ciebie. Dzwoni jura, pyta o oponę!
+malpka: Pokaż, jak wyglądam, kiedy tupię! | U-u! Tup, tup, rawr! I rączki takie malutkie, o, takie!
+krokodyl: Znam ten uśmiech! Z brzegu rzeki, z kredy! | Kłap! To po dziadku. Tylko zęby mam nowe.
+krokodyl: Wszyscy poszli do muzeum, a wy zostaliście. | Ktoś musiał popilnować rzeki. Witaj w domu.
+pandka: Znałem dinozaura z rudym ogonem w paski! | I nic mi nikt nie powiedział?! Jak mu było? Kita?
+pandka: Łapki w górę? Moje wyżej nie idą. | Malutkie i straszne! Możesz ze mną straszyć liście!
+leniwiec: W muzeum stał obok mnie leniwiec wielki jak słoń! | Pradziadek. Nie spieszył się z maleniem.
+leniwiec: Od kiedy tak się uśmiechasz? | Od twoich czasów. Zaraz kończę.
+alpaka: Co to za puch? My nosiliśmy łuski. | Wełna, skarbie. Łuski wyszły z mody razem z kredą.
+alpaka: Zrobisz mi sweter? Z miejscem na płyty. | I króciutkie rękawki… Widzę to! Cała kolekcja!
+kangur: Duże nogi, małe łapki, gruby ogon… Kuzynie?! | Kolego z drużyny! Budowa ta sama, teraz tylko skok!
+kangur: Podskoczyłem! Naprawdę! Na całą paproć! | Brawo! Boisko też podskoczyło! I obie bramki!
+lemur: Czy imprezy już wynaleziono? | Dawno! Czekaliśmy tylko na kogoś, kto tak tupie!
+lemur: Umiem tylko: tup, tup, tup. | Stary, przecież to jest bas! Najlepszy od jury!
+surykatka: Stoisz na dwóch nogach! Jak tyranozaur! | Baczność! Też mam krótkie łapki i też budzę respekt!
+surykatka: Czy horyzont jest czysty? | Nie wiem! Zasłaniasz go od rana!
+renifer: Latasz po niebie?! A asteroidy? | Omijam. Gorzej z bałwanami na pasie startowym!
+renifer: Nie dostałem prezentu od 66 milionów lat! | Dzyń! Takie zaległości?! Będę potrzebował większych sań!
+foka: Nie umiem klaskać, rączki się nie spotykają. | Klask, klask! To za ciebie! I klask, to dla ciebie!
+foka: Odbiję piłkę ogonem! Uwaga na kolce! | Ouu! Piłka zrobiła „psss”! Punkt i tak dla ciebie!
+misio: W muzeum opowiadali o mamutach. To ty? | Tylko misio. Ale przy kolacji podobno nie widać różnicy.
+misio: Śpisz do wiosny? Ja przespałem kilka epok. | I obyło się bez śniadania?! Nie umiałbym.
+fenek: Tupię cichutko. Bardzo słychać? | Od kredy.
+fenek: Kopiesz w piasku! Szukasz skamielin? | Norę kopię. Ale znalazłem muszlę z jury. Szumi, że cię zna.
+smok: Skrzydła, łuski, ogon! Dinozaur z bajki! | A ty jesteś smok, tylko naprawdę! Hik! Uściskaj mnie!
+smok: Podgrzejesz mi paproć? Ostatnią ciepłą jadłem w kredzie. | Hik! Średnio wysmażona, brzegi chrupiące. Smacznego!
+dino: Ty też?! Myślałem, że zostałem sam! | Rawr! Ja też tak myślałem! Chodź tu, kuzynie!
+dino: Przytulmy się! Raz, dwa… sięgasz? | Nie. A ty? Też nie. Stuknijmy się nosami.
+jednorozec: Mówią, że mnie już nie ma. | A że mnie nigdy nie było! I kto tu lśni? My!
+jednorozec: Jeden róg? Triceratops miał trzy. | Trzy to już tłok. Gwiazda występuje solo.
+kucyk: Ty masz lekkie kopytka, ja ciężkie stopy. | I super! Będziesz mistrzem w wadze bardzo ciężkiej!
+kucyk: Na wyścigach wszyscy zawsze mnie wyprzedzają. | Daję ci fory! 66 milionów lat wystarczy?
+owieczka: Nie bój się. Taki duży, a jem tylko paprotki. | Mee… to przyniosę listek. Duży czy bardzo duży?
+owieczka: Zagrasz mi na dzwonku do snu? | Dzyń. Cichutko, żeby żadna gwiazdka nie spadła.
+bobr: To był miłorząb! Znałem go jako patyczek! | Tylko przyciąłem. Stare drewno trzeba szanować.
+bobr: Płaski ogon! Czy to ja na niego nadepnąłem? | Fabrycznie płaski. A pan swoim mógłby grabić liście.
+kurczak: Jesteś najmniejszym dinozaurem, jakiego znam! | Pi?! Jestem dinozaurem?! Rawr! To znaczy: pi!
+kurczak: Pokażę ci, jak się tupie. Tup! | Tup! Pi! Zatrzęsło się? Bo mną tak!
+mysz: Za moich czasów ssaki były malutkie jak ty. | Pip. A teraz mamy hasła do wszystkiego.
+mysz: Ludzie głaszczą tę szarą kostkę. To jajko? | To mysz komputerowa. Imienniczka. Nie wysiaduj jej!
+
+[glodny]
+Nie jadłem nic od kredy! No dobrze, od śniadania. Ale się dłuży.
+W brzuchu mi grzmi. Albo to wulkan. Nie, jednak brzuch.
+Rosną tu gdzieś paprocie? Pytam w imieniu całego brzucha.
+
+[czestuje]
+Proszę, to dla ciebie! Zjedz, zanim skamienieje.
+Podałbym ci to do łapy, ale rączki kończą się wcześniej. Bierz!
+Stary przepis z jury: pół dla mnie, pół dla ciebie.
+
+[dziekuje]
+Dla mnie? To najlepszy dzień od 66 milionów lat!
+Chrup! Smak dzieciństwa! A to było naprawdę dawno.
+Rawr, dziękuję! W następnej epoce ja stawiam.
+
+[odmawia]
+Dziękuję, nie. Moje jedzenie musi rosnąć na gałązce.
+O, nowy wynalazek! Popatrzę z podziwem, ale nie spróbuję.
+Nie, dziękuję. Mój brzuch zatrzymał się na jurze.
+
+[co_traci]
+Nie chcesz? Za milion lat będziesz tego szukać w skałach!
+Tracisz smak całej jury! I kawałek kredy na deser!
+Wielka szkoda! U nas kłóciły się o to całe stada!
+
+[do_zabawy]
+Berek! Ostrzegam, że moje „mam cię” ma krótki zasięg!
+Kto pierwszy przy oponie? Raz, dwa, trias!
+Pobiegajmy! Ziemia tyle już wytrzymała, wytrzyma i nas!
+
+[goni]
+Tup, tup, tup! Nos już dogania, ogon dopiero rusza!
+Zwolnij troszkę! Rączkami nie sięgnę, muszę złapać cię brzuchem!
+
+[ucieka]
+Uciekam! Ostatnio goniła mnie asteroida, a ty jesteś milej!
+Rawr, hi, hi! Mój ogon jeszcze nie wie, że uciekamy!
+
+[walka]
+Zapasy gigantów! Ja jestem gigant i ty też jesteś gigant!
+Rawr! Walczę bez rączek, bo i tak nie sięgają!
+Ja pcham, ty pchasz, sejsmografy mają ubaw! Start!
+
+[wygrana]
+Wygrałem! Proszę odlać moją stopę w gipsie na pamiątkę!
+Dinozaury wracają do gry! Jeden do zera, rawr!
+
+[przegrana]
+Leżę jak wykopalisko. Proszę odkurzać pędzelkiem.
+Przegrałem! Daj mi chwilkę. Taką zwykłą, nie geologiczną.
+
+[zazdrosc]
+A ja? Mnie nikt nie głaskał przez całą erę mezozoiczną!
+Rączki mam za krótkie, sam się nie pogłaszczę. Podpowiadam tylko!
+Stoję obok i udaję eksponat. Tego eksponatu można dotykać!
+
+[lubi]
+Mam dużo lat do porównania. Te z tobą są najlepsze.
+Gdyby moje rączki były dłuższe, objęłyby cię dwa razy.
+Zostań na całą epokę, dobrze? Lubię cię tu mieć.
+
+[nie_lubi]
+W jurze było więcej miejsca. Tak tylko wspominam.
+Nie gniewam się. Po prostu stanę o jedną epokę dalej.
+Znam wiele gatunków. Ty jesteś z tych, co depczą po ogonie.
+
+[spi_razem]
+Kładę się obok. Grzbiet mam w kolcach, za to brzuch mięciutki.
+Dobranoc. Jakby coś spadało z nieba, szturchnij mnie.

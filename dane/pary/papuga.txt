@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Dzyń, dzyń! Ktoś stoi pod drzwiami! Pod drzwiami! | Hau! Nikogo nie ma! Sprawdzę jeszcze raz! Dzwoń!
+pies: Hau! Hau! Uczę się szczekać. Jak wypadłam? | Masz jamniczy akcent. Ale zrozumiałem: chcesz kość.
+kot: Kubek na krawędzi! Na krawędzi! Buduję napięcie! | Dziękuję. Bez zapowiedzi to byłoby zwykłe sprzątanie.
+kot: Zrobiłam „dzyń, dzyń” i przybiegłeś! Kolacji nie ma! Nie ma! | Nie przybiegłem. Przechodziłem. Szybko.
+krolik: Powiem ci coś na ucho. Takie wielkie, wejdzie cały akt pierwszy! | Tylko nie krzycz! Drugie ucho pilnuje lisa.
+krolik: Tupiesz mi do rytmu! Tup, tup! Masz talent! | To był alarm! Ale miło, że ktoś przy nim zatańczył.
+panda: Akrobatka na wielkiej piłce! Zapowiadam cię! Zapowiadam! | Zapowiedz przerwę. Właśnie spadłam i tu mi wygodnie.
+panda: Chrupałaś bambus przez całą moją arię! Całą! Całą! | Nieprawda. Kawałek zostawiłam na bis.
+zolw: Śpiewałam ci w poniedziałek! Podobało się? Podobało? | Jeszcze słucham. Jestem dopiero przy refrenie.
+zolw: Mówię wszystko dwa razy! Wszystko dwa razy! | Dobrze robisz. Za pierwszym razem dopiero wysuwam głowę.
+pingwin: We fraku do mojej opery! Nareszcie ktoś się ubrał! | Łaskawa pani, ja w tym nawet śpię. Ale muszkę zapiąłem dla pani.
+pingwin: Pada śnieg! Śnieg! W tropikach tego nie grali! | Proszę wejść pod płetwę. Gwiazdy ogrzewam bez kolejki.
+chomik: Ja łuskam słonecznik na scenie. A ty gdzie go chowasz? | Mmpf. W garderobie. Lewy policzek, drugie drzwi.
+chomik: Skrzypi ci kołowrotek! Pięknie! Nie ruszaj, to duet! | Miałem go dziś naoliwić. Dobrze, zapisuję: przełożone.
+lis: Znam plotkę! Lis zwinął skarpetkę! Skarpetkę! Lewą! | Ciszej! Dostaniesz prawą, jak przestaniesz powtarzać.
+lis: Gramy bajkę „Lis i winogrona”! Bierzesz główną rolę? | Biorę. Ale winogron nie tknę, na pewno są kwaśne.
+jez: Cudowna fryzura! Czym ją stawiasz? Czym? Powiedz! | Strachem. Fuk. Ty krzyczysz, ona wstaje.
+jez: Zwinąłeś się w kulę na moim koncercie! To owacja? | Owacja na leżąco. Uszy zatkałem tylko trochę.
+wiewiorka: Pamiętam, gdzie zakopałaś orzech! Pod doniczką! Doniczką! | Nareszcie ktoś pamięta! Ale czemu teraz wiedzą wszyscy?!
+wiewiorka: Skaczesz z okna na okno! To taniec czy coś zgubiłaś? | Zgubiłam! Ale odkąd śpiewasz, to szukam w rytm!
+sowa: Podobno jesteś mądra. Powiedz coś mądrego, to powtórzę! | Proszę powtórzyć: najpierw słucham, potem mówię. Huu.
+sowa: Pobudka! Poranny koncert! Gdzie moje brawa? | Śpię, koleżanko. Proszę przysłać nagranie po zmroku.
+papuga: Halo, halo! Kto mówi? | Halo, halo! Kto mówi? Nie przedrzeźniaj mnie, byłam pierwsza!
+papuga: Uczeszesz mi piórka na głowie? Sama tam nie sięgam. | Pewnie, kochana! A ty mi zrobisz irokeza na premierę.
+zaba: Wasza Wysokość! Kto tu ma donośniejszy głos? Ja! Ja! | Kum. Ja mam dwór, który krzyczy za mnie. Ty krzyczysz sama.
+zaba: W bajce buziak zmienia żabę w księżniczkę. A papugę w co? | W nadworną trąbkę. Od jutra ogłaszasz moje przybycie.
+kaczka: Kwa, kwa! Znam kaczy! Zapytałam właśnie, gdzie jest port. | Zapytałaś, gdzie jest groszek. To nawet ważniejsze.
+kaczka: Rozgłosiłam, że masz urodziny! Płynie cały staw! Cały! | Kwa?! Urodziny mam w maju! No trudno, kambuz otwarty!
+swinka: Szukam kogoś, kto zagra drzewo! Bez ruchu! Bez ruchu! | Łiii! Drzewo?! A jak ktoś przyjdzie z piłą?!
+swinka: Szeleszczę jak torebka z papryką! Szur, szur! Kto biegnie? | Łiii, jestem! A gdzie papryka? Szeleściłaś bardzo smacznie!
+koala: Gadam do ciebie od rana! Od rana! Słuchałeś? | Słuchałem. Zasnąłem… dopiero… przy „dzień dobry”.
+koala: Eukaliptus jest dobry na gardło! Dasz mi liścia? | Dam… ale zielonego. Na inne nie mam siły.
+szop: Śliczna maska! Grasz w operze czy w kryminale? | Zależy, kto pyta. I czy chce paragon.
+szop: Zniknął mój dzwonek! Dzwonek! Kto go widział? Kto? | Nie ja. A to „dzyń” pod moją pachą to czkawka.
+wydra: Kto tak klaszcze w wodzie? Moja publiczność? | To ja, stukam muszlą o brzuch! Ale mogę w twoim rytmie!
+wydra: Zagrajmy razem! Ja dzwonek, ty kamyk! Stuk! Solo! | Ups, wpadł do wody. Teraz solo gra rzeka!
+aksolotl: Śpiewam, a ty się uśmiechasz! Podoba się? Podoba? | Nie wiem, ja tak mam zawsze. A co to jest śpiewanie?
+aksolotl: Masz piórka przy głowie! Też jesteś papugą? | To skrzelka! A ty umiesz oddychać fryzurą?
+krowka: Puk, puk! Jest tam kto za tą grzywką? | Muuu, jest! Dawno nikt nie pukał. Jakiego jesteś koloru?
+krowka: Grzywka zasłania? Opowiem ci, co widać! Opowiem! | Muuu, opowiadaj! Odkąd jesteś, mam na łące radio.
+kapibara: Usiądę ci na głowie, dobrze? Stąd mnie lepiej słychać! | Siadaj. Wszyscy tu siadają. Jesteś dziś trzecia.
+kapibara: Gadam i gadam, a ty słuchasz! Nikt tyle nie wytrzymał! | Lubię, jak szumisz. Rzeka też nigdy nie milknie.
+slon: Powtarzam, żeby nie zapomnieć! A ty? A ty? | Ja nie zapominam! Pierwsze „halo” powiedziałaś o 9.04!
+slon: Ty trąbisz, ja dzwonię. Kto zagra na bębnie? | Też ja! Wystarczy, że podejdę bliżej. Tup, tup!
+hipopotam: Co za paszcza! Masz w środku echo? Halo! Halo! | Aaaa… I co, odpowiada? Ja stamtąd słyszę tylko arbuza!
+hipopotam: Siadam ci na grzbiecie! Ptak na hipciu to klasyka! | Siadaj! Tylko nabierz powietrza, bo schodzę na dno!
+tygrys: Grrr! Grrr! Kto się przestraszył? Przyznać się! | Nie ja! To karton się przestraszył. Ja w nim tylko byłem.
+tygrys: Widzę ogon w kartonie! Ogon! Ogłaszam: ogon! | Cicho! To liana! W dżungli nie krzyczy się o lianach!
+lew: Kto tu jest głośniejszy, król czy ja? Kłaaa! Ja! | Rrr… miau. Król oszczędza głos na koronację.
+lew: Z ostatniej chwili! Król zaplątał się w kłębek! W kłębek! | Mianuję cię milczkiem wielkim koronnym. Od zaraz!
+lampart: Na drzewie siedzi agent! Tam! Tam siedzi! | Właśnie spaliłaś mi trzecią kryjówkę. W tym tygodniu.
+lampart: Skradasz się po cichu? To ja podłożę dźwięk: tup, tup! | Misja odwołana. Świadek ma pióra i dzwonek.
+zebra: Masz na sobie kod kreskowy! Dzyń! Skasowane! | Proszę nie skanować. Jestem bezcenna.
+zebra: Zagram na twoich paskach jak na klawiszach! La la! | Graj. I powiedz mi wreszcie, których jest więcej.
+zyrafa: Halo, tam na górze! Słychać mnie w ostatnim rzędzie? | Słychać! Pierwszy akt dotarł przed chwilą.
+zyrafa: Połknęłaś marchewkę i widzę, jak jedzie! Jedzie! Jedzie! | Cicho, ona ma jeszcze dwa przystanki.
+nosorozec: Ten róg to mikrofon? Raz, raz! Próba! | To ty mówisz czy mój róg? Bo dotąd raczej milczał.
+nosorozec: Wjechałeś w moje kulisy! Całe leżą! Całe! | Przepraszam! Myślałem, że to wejście dla publiczności.
+malpka: Małpka i papuga! Brakuje nam tylko pirata! Pirata! | Ja będę piratem! I statkiem! Ty bądź skarbem, bo błyszczysz!
+malpka: A teraz, proszę państwa, salto na huśtawce! Salto! | Jakie salto?! No dobra, skoro już ogłosiłaś, to skaczę!
+krokodyl: Śpiewam ci z wysokiej żerdzi. To nie strach, to akustyka! | Kłap! To nie pogróżka, to brawa. Łapki mam za krótkie.
+krokodyl: Umiesz płakać na zawołanie? Dostajesz rolę w dramacie! | Byle nie drzewo. Zawsze obsadzają mnie jako kłodę.
+pandka: Ruda, puchata i w prążki! Kto ci szył ten kostium? | Mama. Uwaga, łapki w górę! To ukłon. Nie, straszenie. Oba.
+pandka: Krzyknij ze mną „buu”! Przestraszymy ostatni rząd! | Buu! Kto uciekł? Kursor? Zapisuję, że pół sali!
+leniwiec: Opowiedziałam ci dowcip! Czemu się nie śmiejesz? | Śmieję się. Będzie widać koło czwartku.
+leniwiec: Wisisz głową w dół! To przez mój repertuar? | Nie. Po prostu stąd twoje wysokie tony są niskie.
+alpaka: Dwie gwiazdy, a reflektor jeden! Jeden! | Mmm, podzielimy się. Dla mnie światło, dla ciebie dźwięk.
+alpaka: Słyszałam, że alpaki plują! Tylko pytam! Tylko pytam! | Wyłącznie na złe recenzje. Twoja była urocza, mmm.
+kangur: Masz kieszeń? Schowasz moje nagrody? Schowasz? | Kieszenie mają tylko kangurzyce! Ja mam gwizdek i zapał!
+kangur: Ty skaczesz, ja krzyczę „hop”! Hop! Hop! Hop! | Wolniej, trybuno! Nogi nie nadążają za twoim dziobem!
+lemur: Raz, dwa, próba! Kto dziś śpiewa pierwszy? Ja! Ja! | Śpiewaj! I tak wszystkie brawa zgarnie mój ogon!
+lemur: Mikrofon mi padł! Padł! Pożyczysz banana? | Bierz, ale oddaj przed refrenem. To też moja kolacja.
+surykatka: Komentuję twój patrol! Cisza! Cisza! Dalej cisza! | Pip! Była cisza. Teraz muszę zameldować hałas.
+surykatka: Stoisz na baczność! Na moją cześć? Na moją? | Na wypadek orła. Ale możesz przyjąć, że na twoją.
+renifer: Dzyń, dzyń! Kto teraz dzwonił, ty czy ja? | Ja na odlot, ty na koncert. Pasażerowie się gubią!
+renifer: Zabierz mnie w trasę po dachach! To będzie tournée! | Zapraszam. Dziób zamykamy na czas startu i lądowania.
+foka: Klaszczesz! Nareszcie prawdziwa publiczność! | Klask, klask! To było na rybkę. Ale śpiewaj, śpiewaj!
+foka: Jestem gwiazdą! Gwiazdą! Słyszysz, foczko? | U nas w morzu gwiazdy leżą cicho na dnie. Spróbujesz?
+misio: Misie podobno tańczą na balach! Zatańczysz? Zatańczysz? | Mogę się bujać. Samo wychodzi, gdy niosę arbuza.
+misio: Cały biały! Cały! Farba się komuś skończyła? | Pod futrem jestem czarny. Elegancko, tylko nikt nie widzi.
+fenek: Co za uszy! Wreszcie słuchacz w moim formacie! | Słyszę cię świetnie. Od wczoraj. Z drugiego końca miasta.
+fenek: Dla twoich uszu mówię szeptem! Kłaaa! Dobrze szepczę? | Jedno ucho zwinąłem w rulon. Drugie ci wybacza.
+smok: Ogień, dym, błysk! Kto zamawiał efekty specjalne? | Hik! To nie efekty, to czkawka. Odsuń piórka.
+smok: Mój dzwonek leży w twoim skarbcu! Oddaj! Oddaj! | Numer czterysta trzy. Możesz go odwiedzać w niedziele.
+dino: Widziałam twój występ w muzeum! Ani drgnąłeś! Brawo! | To był dziadek. On nie grał, on tak już został.
+dino: Zanuć mi przebój sprzed milionów lat! No, zanuć! | Rawr, la la, rawr… Końcówka była trochę za głośna.
+jednorozec: Ja mam tęczę na piórach, ty na grzywie! Kto od kogo? | Tęcza jest jedna, skarbie. Weź kolory, ja wezmę brokat.
+jednorozec: Schodź ze sceny! Ja schodzę ostatnia! Ostatnia! | Mogę nawet zniknąć. I tak będą pytać, czy istniałem.
+kucyk: I ruszyli! Kucyk prowadzi! Kucyk prowadzi! | Bo biegnę sam! Ale komentuj dalej, czuję medal!
+kucyk: Mały wzrostem, a głowę nosi jak gwiazda! Jak gwiazda! | Jaki mały? Zapytaj mlecze, one patrzą na mnie z dołu!
+owieczka: Zagrajmy na dwa dzwonki! Ja głośno, a ty? | A ja w przerwie przeproszę publiczność, jeśli można.
+owieczka: Ciebie liczą przed snem, a mnie nie! Czemu? Czemu? | Przy tobie nikt by nie zasnął. To miał być komplement, mee.
+bobr: Stuk, stuk ogonem! Szukam perkusisty! Perkusisty! | Gram na drewnie i na wodzie. Zaliczka w jabłkach.
+bobr: Uwaga, drzewo leci! Leci! Dobrze krzyczę? | Bardzo dobrze. Tylko ja dopiero zacząłem gryźć.
+kurczak: Kukuryku! Tak będziesz śpiewać, jak dorośniesz! | Naprawdę? Kuku… ryba! Blisko?
+kurczak: Powtórz za mną: „papuga to gwiazda”! | „Papuga to gwiazda!” Pi! A gwiazdę da się dziobnąć?
+mysz: Nauczyłam się klikać! Klik, klik! Która to myszka? | Pip! Nie podszywaj się. Mam na to uprawnienia.
+mysz: Zdradź hasło do sera! Nie powtórzę! Nie powtórzę! | Właśnie powtórzyłaś dwa razy. Odmowa dostępu.
+
+[glodny]
+W brzuszku burczy mi solo. Burczy! Słyszysz tę solówkę?
+Artystka na głodniaka nie śpiewa. Masz może coś do schrupania?
+Dziób pusty! Pusty! Ogłaszam to całej sali, ale patrzę na ciebie.
+
+[czestuje]
+Masz, połowa dla ciebie! Połowa! Gwiazda ma gest.
+Obrałam ci najlepszy kawałek. Obsługa prosto z dzioba!
+Częstuj się! W moim zespole nikt nie gra na pusty brzuch.
+
+[dziekuje]
+Dla mnie? Dla mnie! Dziękuję, dziękuję! Kłaniam się do samej łuski.
+Mniam! To lepsze niż kwiaty po premierze.
+Dziękuję! Napiszę o tobie piosenkę. Refren już mam: chrup, chrup.
+
+[odmawia]
+Nie, dziękuję. Tego nie ma na liście życzeń mojej garderoby.
+Dziękuję, ale nie. Powtórzyć? Dziękuję, ale nie.
+Miło z twojej strony, lecz mój dziób gra tylko w ziarnach i owocach.
+
+[co_traci]
+Nie chcesz? Nie chcesz?! A to danie miało pięć gwiazdek!
+Twoja strata, twoja strata! Zjem też twoją rolę w tym obiedzie.
+Nie wiesz, co tracisz! To przebój sezonu, prosto z łupinki.
+
+[do_zabawy]
+Scena pierwsza: ja uciekam, ty gonisz. Kamera… akcja!
+Berek! Berek! Powtarzam, żeby nie było wątpliwości: berek!
+Obsadzam gonitwę! Główna rola jest jeszcze wolna!
+
+[goni]
+Łapię! Łapię! Publiczność, kto widział zakręt?
+Pościg z muzyką na żywo! Dzyń, dzyń, już blisko!
+
+[ucieka]
+Nie złapiesz gwiazdy! Nie złapiesz! Ojej, prawie!
+Znikam za kulisami! La la la, do widzenia!
+
+[walka]
+Pojedynek na pióra! Scena bez dublerów!
+Próba generalna zapasów! Na trzy wszyscy ładnie upadamy!
+Walczymy na niby! Na niby! Powtarzam, bo mam świeżą fryzurę!
+
+[wygrana]
+I zwycięża… papuga! Papuga! Kto by się spodziewał? Ja!
+Kłaniam się zwycięsko. Kwiaty proszę składać pod żerdzią.
+
+[przegrana]
+Padłam! Ale jak pięknie padłam! Powtórka w zwolnionym tempie!
+Przegrałam, za to dramatycznie. Krytycy będą zachwyceni.
+
+[zazdrosc]
+Halo! Reflektor tutaj! Główki do drapania są dwie!
+A ja? A ja? A ja? Mogę tak do wieczora.
+Kto zmienił obsadę? Głaskanie miałam w kontrakcie!
+
+[lubi]
+Dobrze się przy tobie gada. I milczy też, sprawdziłam raz.
+Trzymam ci miejsce w pierwszym rzędzie. Na stałe, na stałe!
+Twoje imię powtarzam najładniej ze wszystkich słów.
+
+[nie_lubi]
+Słyszałam ładniejsze głosy. Głównie swój.
+Możesz statystować, tylko nie w moim świetle.
+Zaraz powtórzę wszystkim, jak chrapiesz. Ze szczegółami!
+
+[spi_razem]
+Przysuń się. Zagram ci kołysankę samym zgrzytaniem dziobka.
+Kładę się obok. Ciszej… ciszej… no dobrze, to ja gadam.

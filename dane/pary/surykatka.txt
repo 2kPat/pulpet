@@ -1,0 +1,155 @@
+[rozmowy]
+pies: Obszczekujesz listonosza. Według jakiej procedury? | Hau! Najpierw szczekam, potem kocham! Procedura działa!
+pies: Przejmij wartę. Idę na robaczka. | Hau! Pilnuję! Pilnuję! O, piłka! …Czego miałem pilnować?
+kot: Stój! Kto idzie i po co? | Idę ja. Po nic. Kot nie potrzebuje powodu.
+kot: Od godziny patrzysz w pustą ścianę. Co tam jest? | Nie powiem. A ty już nigdy nie przestaniesz tam zerkać.
+krolik: Piękny słupek! Kto cię uczył stać na baczność? | Marchewka! Też stoi prosto i też ma uszy na wierzchu!
+krolik: Moja nora ma piętnaście wyjść. A twoja? | Trzy. Ale w jednym leży kocyk, więc tamtędy nikt nie wychodzi.
+panda: Raport: leżysz w tej samej pozycji od rana. | Nieprawda. O dziesiątej mrugnęłam. Proszę dopisać.
+panda: Alarm! Wszyscy do nor! Czemu się nie ruszasz? | Już tam byłam. We śnie. Bardzo ładna nora.
+zolw: Nosisz na plecach własny schron?! Genialne! | W razie alarmu zawsze zdążam. To jedyna rzecz, na którą zdążam.
+zolw: Na ćwiczeniach ewakuacyjnych byłeś ostatni. O dwa dni. | Za to zwiedziłem całą trasę. Polecam zakręt przy mniszku.
+pingwin: Stoisz prosto i masz mundur. Służby specjalne? | Dyplomacja, łaskawa pani. Stoję tak z grzeczności.
+pingwin: Śnieg zasypał mi norę. Mieszkam w lodówce! | Winszuję! Nareszcie dorobiła się pani przyzwoitego adresu.
+chomik: Kontrola! Co masz w policzkach? | Mmpf… nic! Rzeczy osobiste! Czternaście osobistych orzeszków!
+chomik: Od rana przenosisz ziarenka z kąta w kąt. Powód? | Przeprowadzka magazynu! Ty zmieniasz nory, a ja półki!
+lis: Twoje ślady nagle się urywają. Jak to robisz? | Zamiatam kitą. Psst, i nie chwal tak głośno.
+lis: Zaginęła skarpetka. Jesteś głównym podejrzanym. | Lewa, szara, z dziurką na pięcie? Pierwsze słyszę.
+jez: Te kolce to uzbrojenie? | Fuk. To dystans. Można zmierzyć, ale nie polecam.
+jez: Ja mam dzienną zmianę, ty weź nocną. Zgoda? | Hm. I tak wtedy nie śpię. Fuk. Tylko bez salutowania.
+wiewiorka: Dokumenty! Dokąd biegniesz? | Tam! Albo tam! Zapomniałam! Zapisz, że biegłam bardzo szybko!
+wiewiorka: Twój orzech leży w moim wejściu numer trzy. | To ty mieszkasz w mojej skrytce?! Sprawdź resztę pokoi!
+sowa: Alarm, ptak na dwunastej! A, to tylko pani profesor. | „Tylko”? Huu! Referat o ptakach. Dwie strony. Na jutro.
+sowa: Kto lepiej pilnuje: ja w dzień czy pani w nocy? | Zważywszy, że właśnie śpisz na baczność, ja. Huu.
+papuga: Kto leci?! Wysokość, kierunek, hasło! | Ja lecę! Ja! Bez hasła! Gwiazdy wchodzą bez kolejki!
+papuga: Kto ogłosił przez dzwonek, że obiad odwołany? | Nie ja! Nie ja! Ale jaka była reakcja sali!
+zaba: Melduję wilgoć w okolicy. Dużo wilgoci. | To nie wilgoć, to dwór królewski! Proszę wytrzeć łapki. Albo zamoczyć.
+zaba: Straż królewska do usług! Stoję na baczność. | Kum! Gwardia mała, ale jaka wyprostowana! Dostaniesz własny liść.
+kaczka: Na pustyni woda jest głównie w opowieściach. | Kwa! Marynarz z pustyni? Zaczniesz od szorowania suchego pokładu!
+kaczka: Zostawiasz na wodzie kółka. Zapisać jako ślady? | Kwa! To podpis kapitana! Składam go pod każdym rejsem!
+swinka: Też ciągle nasłuchujesz? Bratnia dusza! | Łiii! Ty na wszelki wypadek, a ja dlatego, że się boję!
+swinka: Teren sprawdzony. Możesz wyjść z tunelu. | Łi… A możesz sprawdzać teren trochę bliżej mnie?
+koala: Pobudka! Na warcie się nie śpi! | Jak dobrze… że nie jestem na warcie. Chrrr…
+koala: Raport z twojej doby: spanie, spanie, liść, spanie. | Ten liść… był niepotrzebny. Wybił mnie z rytmu.
+szop: Ciemne plamy wokół oczu. Też służba? | Powiedzmy, że pracujemy po dwóch stronach tego samego płotu.
+szop: Rewizja! Czemu mój spodeczek leży w twoim pniu? | Zabezpieczyłem go. Tyle się teraz kradnie. Nie ma za co.
+wydra: Umiem kopać tunele! A ty? | A ja się w nich ślizgać! Dolej wody i mamy rynnę roku!
+wydra: Kończę wartę za godzinę. Potem jestem wolna. | Ekipo, odliczamy! Pięćdziesiąt dziewięć minut i plusk!
+aksolotl: Nie mrugasz. Bardzo podejrzane. | Nie mam powiek! A dlaczego ty mrugasz? Co ukrywasz?
+aksolotl: Melduję: na pustyni nie ma akwariów. | A dlaczego? Piasek już macie! Wystarczy dolać!
+krowka: Grzywka ogranicza ci pole widzenia. Zero punktów. | Muuu, za to jaka wyobraźnia! Dziś jesteś bardzo wysoka!
+krowka: Zasłonisz mnie przed wiatrem na posterunku? | Stań pod grzywką, kochana. Stamtąd nic nie widać, ale cieplutko.
+kapibara: Czuwam, wypatruję i liczę zagrożenia! | Ile wyszło? Zero? To usiądź. Zero najlepiej liczy się na siedząco.
+kapibara: Pięć minut odpoczynku i wracam na służbę. | Minęły dwie godziny. Nie budziłam cię. Nic się nie stało.
+slon: Drżenie gruntu, kurz, tupot! Kto nadchodzi? | To ja, słonik! I idę na palcach, żeby nikogo nie obudzić!
+slon: Zasypało mi wejście do nory. Dmuchniesz? | PFFF! Gotowe! Ojej. Teraz całe mieszkanie masz na zewnątrz.
+hipopotam: Uszy zamknięte? Moje przed piaskiem, twoje przed wodą! | Co mówisz? Bul? Nie słyszę! Mam zamknięte uszy!
+hipopotam: Posterunek zalany! Kto za to odpowiada? | Fala! Bul! Ja tylko pokazałem jej, gdzie ma iść!
+tygrys: Skradasz się od północy. Słychać karton. | Grrr! To pudło maskujące! Bez niego byłoby widać tygrysa!
+tygrys: Lekcja czatowania: ogon się nie rusza. | Ale on rusza się sam! Mianuję go samodzielnym zwiadowcą!
+lew: Surykatka i lew? W bajkach to podobno działa. | Działa! Ale robaków nie jem! To mój pierwszy dekret!
+lew: Straż melduje: królestwo śpi, miska pusta. | Pusta?! Stan wyjątkowy! Budzić kucharza! Rrr… miau!
+lampart: Z gałęzi zwisa jakiś ogon. Twój? | Psst. To liana. Proszę zapisać: liana w cętki.
+lampart: Dziś zauważyłam cię już cztery razy! | A piąty? Siedzę za tobą od śniadania. Psst. Cześć.
+zebra: Cel w paski na wprost! Płot czy szlaban? | Kolekcja stała, kochana. Możesz opuścić lornetkę.
+zebra: Potrzebny mi szlaban przed norą. Postoisz? | Szlaban ma paski ukośne. Trochę szacunku dla kroju!
+zyrafa: Ja staję na palcach, a ty po prostu stoisz. Zazdroszczę. | Zamieńmy się. Chętnie zobaczę raz mrówkę z bliska.
+zyrafa: Raport z góry proszę! | Och… chmurka jak króliczek. Druga jak but. Sytuacja spokojna.
+nosorozec: Był alarm, a ty biegniesz w złą stronę! | Zauważyłem dopiero przy trzeciej norze! Przepraszam nory!
+nosorozec: Stój! Podaj hasło! | Łup! …Ojej. A czy „łup” może być hasłem?
+malpka: Przyjmę cię na wartę. Zadanie: ani drgnąć. | U-u-a-a! Stoję! To tylko miny mi się ruszają!
+malpka: Ktoś salutuje mi bananem. | Melduję! Banan numer jeden zjedzony! Numer dwa się ukrywa!
+krokodyl: Kłody nie pływają z kaczuszką. Mam cię! | Kłap! Kaczuszka jest tu służbowo! Ona mnie pilnuje!
+krokodyl: Nie podchodź! Mam piętnaście wejść i trzy piętra! | A ja tylko chciałem zapytać, czy dobrze umyłem zęby!
+pandka: Poprawiam groźną pozę: łapki wyżej, kita sztywno. | Tak? Fuk! A masz wersję, po której ktoś się przestraszy?
+pandka: Halo, posterunek na gałęzi! Co widać z góry? | Ciebie! Jaka malutka! Nareszcie ktoś mniejszy ode mnie!
+leniwiec: Obserwuję cię trzy dni. Przesunąłeś się o gałąź. | O dwie. Byłem wtedy młody i gwałtowny.
+leniwiec: Alarm był rano. Dopiero teraz podnosisz głowę? | Podnoszę, żeby zapytać… czy to na pewno… do mnie.
+alpaka: Długa szyja, wzrok z góry. Nadajesz się na wartę! | Mmm, mogę stać i patrzeć w dal. Byle w stronę aparatu.
+alpaka: Splunęłaś celnie! W kogo? | W lustro. Pokazało mnie od złej strony. Pfff.
+kangur: Stoisz na ogonie jak na trójnogu! Ja też! | Drużyna trójnogów, zbiórka! Ty wypatruj, ja skaczę!
+kangur: W razie alarmu schowałabym się do twojej torby. | Torby mają tylko dziewczyny! Ja mam plecy. Wsiadasz na barana?
+lemur: W nocy był hałas. Podejrzany ma ogon w pierścienie. | To nie hałas, to próba generalna! Bis jest o świcie!
+lemur: Na posterunku się nie tańczy! | Ja? To twoja łapka tupie do rytmu! Wszyscy widzieli!
+renifer: Obiekt latający! Orzeł? Nie… sanki? | Dzyń! Kapitan renifer prosi wieżę o zgodę na lądowanie!
+renifer: Dzwonisz przy każdym kroku. Wróg cię usłyszy! | Dzyń! I dobrze! Na renifera czeka się z otwartym oknem!
+foka: Klaszczesz! To brawa za moją wartę? | Klask, klask! Za postawę! Ja na baczność wytrzymuję sekundę!
+foka: Przez całą plażę ciągnie się tajemniczy ślad. | Ouu, to mój brzuszek! Rozdaję autografy na całe wybrzeże!
+misio: Duży, kudłaty i burczy. Zagrożenie? | To tylko brzuszek. On grozi, że zje kolację.
+misio: Kto wyjadł robaczki z magazynu? | Nie wiem. Ale były pyszne. To znaczy: tak słyszałem.
+fenek: Też jesteś z pustyni? Jak tam twój piasek? | Słychać, że dobrze. Twój chrzęści o pół tonu wyżej.
+fenek: Ty czuwasz w nocy, ja w dzień. Dzielimy się? | Umowa. Ty pilnujesz słońca, ja ciszy i herbaty.
+smok: Obcy z nieba! A, to ty. Zdrowie po tym kichnięciu. | Hik! To było zionięcie! Proszę wpisać do raportu: potężne!
+smok: Policzyłam twój skarb. Brakuje jednego kapsla. | Niemożliwe! Którego?! Liczę od nowa! Widzimy się w piątek!
+dino: Ślad wielki jak wanna! Kto tędy szedł?! | Ja! Wczoraj albo w jurze. Trzymam się starych ścieżek.
+dino: Niebo czyste. Masz na to słowo strażniczki. | Rawr! Pierwszy raz od 66 milionów lat zasnę spokojnie.
+jednorozec: Nie ma cię w moim spisie zwierząt. Istniejesz? | Dopisz mnie złotym pisakiem. Na początku, przed literą A.
+jednorozec: Brokat na posterunku! Wszyscy nas zobaczą! | Kochana, na to właśnie liczę.
+kucyk: Zwiad konny! Tylko trochę niski. | Prrr! Nie niski, tylko trudny do zauważenia! To w zwiadzie zaleta!
+kucyk: Obiegłeś posterunek siedem razy. Co widać? | Mnie! Na prowadzeniu! Siedem razy!
+owieczka: Swój czy obcy? | Mee… a czy mogę być swoja? Bardzo bym chciała.
+owieczka: Dzwonisz na cały pulpit. To alarm? | Mee, przepraszam. To tylko radość. Nie umiem jej wyciszyć.
+bobr: Oto moja nora. Piętnaście wejść i wszystkie działają! | Piętnaście wejść, a pozwoleń na budowę ile? No, no.
+bobr: Sprawdzisz, czy strop w norze wytrzyma? | Puk, puk. No, no… A kto to pani tak porządnie wykopał?
+kurczak: Baczność, rekrucie! Ile masz lat służby? | Pi! Zero! Lat życia też zero! Ale zgłaszam się na ochotnika!
+kurczak: Czemu od rana chodzisz za mną krok w krok? | Pi! Bo jesteś pierwsza, którą dziś zobaczyłem! Mamo?
+mysz: Obcy w wejściu numer jedenaście! | Pip! Testuję zabezpieczenia. Hasło „robaczek” jest za słabe.
+mysz: Widziałam cię przy serze. Pięć razy! | Cztery to byłam ja. Piąty to odświeżenie strony.
+surykatka: Melduję się na zmianę warty! | Ja też na zmianę! To kto teraz pilnuje? Pip! PIP!
+surykatka: Jedna surykatka to za mało na kupkę. | A dwie to już kupka. Posuń się, siostro. Warta przytulania.
+
+[glodny]
+Melduję pustkę w brzuszku. Kod alarmowy: robaczek.
+Racje żywnościowe wyszły. Została dyscyplina, a ona nie chrupie.
+Trudno stać na baczność, gdy brzuszek mówi „spocznij”.
+[czestuje]
+Dzielę rację na pół. W oddziale nikt nie chodzi głodny.
+Sprawdzone, bezpieczne, smaczne. Jedz, a ja popatrzę w niebo.
+Rozkaz: częstuj się! To najmilszy rozkaz tego dnia.
+[dziekuje]
+Dostawa odebrana! Dziękuję w imieniu całej kolonii!
+Chrup! Wpisuję ci pochwałę do akt. Z pieczątką!
+Dla strażniczki? Dziękuję! Będę teraz pilnować także twojej miski.
+[odmawia]
+Nie, dziękuję. Regulamin surykatki nie przewiduje takiego menu.
+Obiekt obejrzany, obwąchany, zwrócony. Dziękuję, nie jadam.
+Dziękuję, to nie dla mnie. Ale za taki gest salutuję!
+[co_traci]
+Odnotowuję: poczęstunek odrzucony. Powód nieznany, strata ogromna.
+Szkoda! Takie chrupnięcie słychać aż na Kalahari.
+Dobrze, zabezpieczę tę porcję osobiście. Chrup. Zabezpieczona.
+[do_zabawy]
+Ćwiczenia z uciekania! Ty gonisz, ja mam piętnaście wyjść!
+Berek na rozkaz! Trzy, dwa, pip!
+Bawię się dopiero po służbie. Służba skończyła się sekundę temu!
+[goni]
+Obiekt ucieka na wschód! Podejmuję pościg!
+Stój, w imieniu norki! Albo nie stój, tak jest fajniej!
+[ucieka]
+Odwrót taktyczny! Hihi, bardzo taktyczny!
+Skręt, hop do tunelu, drugi skręt! Meldunek złożę z mety!
+[walka]
+Zapasy szkoleniowe! Regulamin dopuszcza łaskotki.
+Futro na sztorc, ogon w górę! Udaję dużą i zaczynamy!
+Ogłaszam manewry! Kto pierwszy na łopatkach, ten sprząta tunel.
+[wygrana]
+Teren zdobyty! Podaję łapkę, zgodnie z regulaminem.
+Wygrałam! Niecały kilogram, a ile strategii!
+[przegrana]
+Melduję klęskę. Nastrój wysoki, brzuszek boli ze śmiechu.
+Przegrałam na całej linii. Proszę o rewanż i robaczka.
+[zazdrosc]
+Raport: tam głaskanie, tu brak głaskania. Proszę wyrównać szeregi!
+Stoję na palcach, macham, piszczę. Czy ktoś odbiera sygnał?
+Zgłaszam lukę w głaskaniu. Dokładnie tu, za uszkiem.
+[lubi]
+Na warcie patrzę w niebo. Po warcie najchętniej na ciebie.
+Znasz hasło do wszystkich moich wejść. Nawet do siódmego.
+Przy tobie mogę zamknąć oczy. U surykatki to wielkie słowa.
+[nie_lubi]
+Mam cię na oku. Na obu. I na liście.
+Wyznaczyłam ci osobne wejście do nory. Od zewnątrz.
+Notuję każde twoje przewinienie. Kończy mi się zeszyt.
+[spi_razem]
+Śpimy w kupce, plecy do pleców. Tak nikt nas nie zaskoczy.
+Koniec warty. Kładę się przy tobie. Ty grzejesz, ja pochrapuję.

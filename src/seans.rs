@@ -3,6 +3,7 @@
 use super::*;
 use crate::{
     media::{Co, Gra, Rytm},
+    slowa::{self, Slowa},
     tyl::{self, Je},
 };
 
@@ -124,11 +125,17 @@ struct Film {
     do_gestu: f32,
 }
 
+/// O tyle przed śpiewem są zwykle wpisane czasy w bazie słów (zmierzone na 13 piosenkach).
+const ZA_WCZESNIE: f32 = 0.2;
+
 #[derive(Default)]
 pub struct Seans {
     /// Co gra i w jakim rytmie; ustawia `okna.rs`.
     pub gra: Option<Gra>,
     pub rytm: Option<Rytm>,
+    /// Prawdziwe słowa tej piosenki i jej sekunda; też ustawia `okna.rs`.
+    pub slowa: Option<Slowa>,
+    pub sekunda: Option<f32>,
     /// Co robimy razem, po odsianiu krótkich przerw.
     co: Option<Co>,
     /// Na prośbę właściciela, także gdy niczego nie wykryto.
@@ -161,13 +168,22 @@ pub struct Seans {
     tanczy: f32,
     odpoczywa: f32,
     styl: u8,
-    glowa: (f32, f32, f32),
-    merda: f32,
+    pub(super) glowa: (f32, f32, f32),
+    pub(super) merda: f32,
     do_napisu: f32,
     /// Numer dymka z przyśpiewką, takt pierwszego słowa i liczba słów.
     spiew: Option<(u32, f32, usize)>,
     tytul: String,
     od_tytulu: f32,
+    /// Ta sama sekunda bez drobnych cofnięć zegara.
+    gdzie: f32,
+    /// Ile słów bieżącej linijki już wybrzmiało i czy jeszcze trwa śpiew.
+    linijka: (usize, bool),
+    /// Ktoś kliknął dymek ze słowami: do końca tej piosenki ich nie pokazuje.
+    /// Tytuł, przy którym ktoś zamknął dymek ze słowami.
+    bez_slow: String,
+    /// Ile napisów było przy tej piosence.
+    napisow: u8,
 }
 impl Seans {
     pub fn co(&self) -> Option<Co> {
@@ -178,21 +194,44 @@ impl Seans {
     }
 }
 
+/// Od tego numeru w górę są dymki z linijkami piosenki; zwykłe nigdy tu nie dojdą.
+const SLOWA: u32 = 1 << 31;
+/// Tyle sekund po ostatniej linijce znika dymek.
+const GASNIE: f32 = 0.4;
+impl Dymek {
+    /// Linijka prawdziwej piosenki, a nie odzywka zwierzaka.
+    pub fn slowa(&self) -> bool {
+        self.nr >= SLOWA
+    }
+}
+
 /// Bez dopisków w nawiasach i nie dłużej niż mieści dymek.
 fn ladny_tytul(t: &str) -> String {
-    let (mut wynik, mut glebia) = (String::new(), 0);
-    for c in t.chars() {
-        match c {
-            '(' | '[' | '{' => glebia += 1,
-            ')' | ']' | '}' => glebia -= 1,
-            _ if glebia <= 0 => wynik.push(c),
-            _ => {}
-        }
-    }
+    // „(Intro)” bez nawiasów byłoby puste, a po tytule poznajemy zamknięty dymek.
+    let wynik = Some(slowa::bez_nawiasow(t)).filter(|w| !w.trim().is_empty()).unwrap_or_else(|| t.into());
     // „Zespół - Utwór | Gatunek | Wytwórnia”: zostaje człon z zespołem i utworem.
     let t = wynik.split(" | ").find(|x| x.contains(" - ")).unwrap_or(&wynik).split_whitespace().collect::<Vec<_>>().join(" ");
     if t.chars().count() > 46 { format!("{}…", t.chars().take(45).collect::<String>().trim_end()) } else { t }
 }
+/// O czym jest film, sądząc po tytule: sekcje w `dane/komentarze`. Pasuje początek wyrazu; spacja na końcu = cały wyraz.
+const TEMATY: [(&str, &[&str]); 10] = [
+    ("film_jedzenie", &["przepis", "gotow", "gotuj", "kuchni", "kuchar", "pizz", "ciast", "tort", "kotlet", "obiad", "burger", "jedzeni", "jem ", "zjad", "smak", "recipe", "cooking", "cook ", "baking", "food", "mukbang", "chef"]),
+    ("film_straszny", &["horror", "straszn", "strach", "duch ", "duchy", "zombie", "creepy", "scary", "ghost", "haunted", "nawiedz", "potwor", "potwór", "backrooms"]),
+    ("film_bajka", &["bajk", "baśń", "basn", "kreskówk", "kreskowk", "animacj", "cartoon", "dla dzieci", "fairy", "animated", "pixar", "disney"]),
+    ("film_gry", &["gameplay", "minecraft", "roblox", "fortnite", "let s play", "zagrajmy", "speedrun", "gta ", "cs2 ", "valorant", "league of", "gra ", "gry ", "gram ", "gramy", "gaming", "game ", "games "]),
+    ("film_sport", &["mecz", "gol ", "gole ", "piłk", "liga ", "football", "soccer", "nba ", "koszyk", "siatk", "tenis", "skoki narc", "olimp", "trening", "workout", "highlights", "ufc ", "boks", "bieg "]),
+    ("film_auta", &["samoch", "auto ", "auta ", "aut ", "motocyk", "drift", "formula 1", "f1 ", "rajd", "wyścig", "silnik", "bmw ", "audi ", "porsche", "ferrari", "car ", "cars ", "tir "]),
+    ("film_zwierzeta", &["zwierz", "pies ", "psa ", "psy ", "psów", "piesek", "pieski", "szczenia", "kot ", "kota ", "koty ", "kotów", "kotek", "kotki", "kocia", "koń ", "konie ", "ptak", "animal", "dog ", "dogs ", "puppy", "puppies", "cat ", "cats ", "kitten", "wildlife", "zoo "]),
+    ("film_podroze", &["podróż", "podroz", "wakacj", "wyjazd", "zwiedza", "lecę", "travel", "trip ", "tour ", "wycieczk", "vanlife", "w górach", "japoni", "wyspa", "hotel"]),
+    ("film_nauka", &["jak dział", "dlaczego", "nauk", "kosmos", "fizyk", "chemi", "histori", "matemat", "eksperyment", "planet", "science", "explained", "documentary", "dokument", "how to", "poradnik", "tutorial", "jak zrobić", "space "]),
+    ("film_smieszny", &["śmieszn", "smieszn", "kabaret", "komedi", "stand up", "standup", "funny", "comedy", "fails", "żart", "zart", "prank", "memy", "memes", "try not to laugh"]),
+];
+const SWIETA: [&str; 12] = ["christmas", "xmas", "świąt", "świet", "święt", "kolęd", "koled", "jingle", "santa", "mikołaj", "snowman", "pastorał"];
+fn zaczyna(tytul: &str, wyrazy: &[&str]) -> bool {
+    let t = crate::media::slowa(tytul);
+    wyrazy.iter().any(|w| t.contains(&format!(" {w}")))
+}
+
 /// Łagodne przejście 0..1 między `a` i `b`.
 fn faza(a: f32, b: f32, t: f32) -> f32 {
     let x = ((t - a) / (b - a)).clamp(0.0, 1.0);
@@ -571,10 +610,10 @@ impl Silnik {
                         c.radosc = (t > dl - 1.3) as u8 as f32;
                         c.patrz = (0.0, 0.1);
                         c.pysk = if f.gada && t > 0.5 && t < 2.8 { 0.3 + 0.3 * (t * 19.0).sin() } else { 0.0 };
-                        if t >= 0.4 && t - dt < 0.4 && self.seans.od_zerkniecia > 180.0 {
+                        if t >= 0.4 && t - dt < 0.4 && self.seans.od_zerkniecia > 150.0 {
                             self.seans.od_zerkniecia = 0.0;
                             f.gada = true;
-                            let pyta = fastrand::u8(..3) < 2;
+                            let pyta = fastrand::u8(..5) < 2;
                             f.pyta = if pyta { 10.0 } else { 0.0 };
                             mowi = Some(if pyta { "film_pytanie" } else { "film_zerka" });
                         }
@@ -680,11 +719,37 @@ impl Silnik {
         }
         // Gdy czeka ważne przypomnienie, uwagi o filmie byłyby spóźnione.
         if let Some(sekcja) = mowi.filter(|_| self.kolejka.is_empty() && !self.dymek.as_ref().is_some_and(|d| d.wazny)) {
-            let t = self.ogolne(sekcja, "");
+            let t = if sekcja == "film_zerka" { self.o_filmie() } else { self.ogolne(sekcja, "") };
             self.mow(t);
         } else if mowi.is_some() && let Some(f) = &mut self.seans.film {
             f.pyta = 0.0;
         }
+    }
+
+    /// Zdanie z `dane/komentarze` tego gatunku; `None`, gdy nie ma tam nic pasującego.
+    fn komentarz(&mut self, sekcja: &str) -> Option<String> {
+        let tytul = self.seans.tytul.clone();
+        let mut lista = teksty::sekcja(self.g.komentarze, sekcja);
+        lista.retain(|t| !tytul.is_empty() || !t.contains("{tytul}"));
+        teksty::losuj(&mut self.worki, &format!("{}/{sekcja}{}", self.g.id, lista.len()), &lista).map(|t| t.replace("{tytul}", &tytul))
+    }
+    /// Uwaga po swojemu: raz o tym, co leci, raz o filmach w ogóle, a czasem taka, jaką powiedziałby każdy.
+    fn o_filmie(&mut self) -> String {
+        let tytul = self.seans.gra.as_ref().map_or(String::new(), |g| g.tytul.clone());
+        let temat = TEMATY.iter().find(|t| zaczyna(&tytul, t.1)).map(|t| t.0).filter(|_| fastrand::u8(..4) > 0);
+        let swoje = if fastrand::u8(..6) == 0 { None } else { temat.and_then(|t| self.komentarz(t)).or_else(|| self.komentarz("film")) };
+        swoje.unwrap_or_else(|| self.ogolne("film_zerka", ""))
+    }
+    fn o_piosence(&mut self) -> Option<String> {
+        let s = &self.seans;
+        let (rytm, tempo) = (s.rytm.is_some() && fastrand::bool(), s.tempo);
+        let sekcja = match () {
+            _ if zaczyna(&s.tytul, &SWIETA) && fastrand::bool() => "piosenka_swieta",
+            _ if rytm && tempo > 2.1 => "piosenka_szybka",
+            _ if rytm && tempo < 1.45 => "piosenka_wolna",
+            _ => "piosenka",
+        };
+        self.komentarz(sekcja)
     }
 
     // ---------- Muzyka ----------
@@ -805,25 +870,30 @@ impl Silnik {
         }
     }
 
-    /// Tytuł nowej piosenki, a potem co jakiś czas własna przyśpiewka: same napisy, bez głosu.
+    /// Tytuł nowej piosenki, a potem jej słowa albo co jakiś czas własna przyśpiewka: same napisy, bez głosu.
     fn krok_napisow(&mut self, dt: f32) {
+        let zajety = !self.bez_odzywki();
         let s = &mut self.seans;
         s.odpoczywa -= dt;
         s.od_tytulu += dt;
         s.do_napisu -= dt;
-        if !self.ust.napisy || s.sluchawki < 1.0 || s.bez_rytmu > PODCAST || self.stan == Stan::WDomku || self.dymek.is_some() {
+        if !self.ust.napisy || s.sluchawki < 1.0 || s.bez_rytmu > PODCAST && s.slowa.is_none() || self.stan == Stan::WDomku || zajety {
             return;
         }
         let tytul = match &s.gra {
             // Reklama między piosenkami nie jest nową piosenką.
             Some(g) if g.co == Co::Film => s.tytul.clone(),
             Some(g) => ladny_tytul(&g.tytul),
-            None => String::new(),
+            // Pauza też nie.
+            None => s.tytul.clone(),
         };
         if tytul != s.tytul {
             // Przeskakiwanie po piosenkach: odzywa się dopiero przy tej, która została.
             if s.od_tytulu > 2.5 {
-                (s.tytul, s.do_napisu) = (tytul.clone(), s.do_napisu.max(9.0));
+                (s.tytul, s.do_napisu, s.napisow) = (tytul.clone(), s.do_napisu.max(9.0), 0);
+                if s.bez_slow != tytul {
+                    s.bez_slow.clear();
+                }
                 if !tytul.is_empty() {
                     let t = self.ogolne("muzyka_start", "").replace("{tytul}", &tytul);
                     self.mow(t);
@@ -832,10 +902,19 @@ impl Silnik {
             return;
         }
         s.od_tytulu = 0.0;
+        if s.slowa.is_some() || self.dymek.is_some() {
+            return self.krok_slow();
+        }
         if s.do_napisu > 0.0 || self.foch > 0.0 {
             return;
         }
         s.do_napisu = los(20.0, 42.0);
+        s.napisow = s.napisow.wrapping_add(1);
+        // Najpierw mówi, co o niej myśli, potem śpiewa, a czasem znowu coś wtrąci.
+        if s.napisow % 4 == 1 && let Some(t) = self.o_piosence() {
+            self.mow(t);
+            return;
+        }
         let przed = self.nr_dymka;
         self.powiedz("spiew");
         if self.nr_dymka == przed {
@@ -847,17 +926,83 @@ impl Silnik {
         d.zostalo = (slow as f32 + 4.0) / tempo;
         self.seans.spiew = Some((d.nr, takt, slow));
     }
-    /// Przyśpiewka na ekranie: ile słów już wybrzmiało. `None` = zwykły dymek.
+    /// Kolejna linijka wchodzi w ten sam dymek, więc nic nie miga; dymek, którego nikt nie odświeża, sam gaśnie.
+    fn krok_slow(&mut self) {
+        let s = &mut self.seans;
+        if s.gra.is_none() {
+            // Pauza: linijka stoi, dopóki nie zdejmie słuchawek.
+            s.linijka.1 = false;
+            if let Some(d) = &mut self.dymek {
+                d.zostalo = GASNIE;
+            }
+            return;
+        }
+        let (Some(l), Some(t)) = (&s.slowa, s.sekunda) else { return };
+        // Odtwarzacze poprawiają zegar o ułamki sekundy; słowa nie mogą się przez to cofać.
+        if !(0.0..0.7).contains(&(s.gdzie - t)) {
+            s.gdzie = t;
+        }
+        if !s.bez_slow.is_empty() && s.bez_slow == s.tytul || self.foch > 0.0 || matches!(self.stan, Stan::Spi | Stan::Zabawa) {
+            return;
+        }
+        let gdzie = s.gdzie - ZA_WCZESNIE + s.gra.as_ref().and_then(|g| self.ust.poprawki_slow.get(&slowa::znak(g))).unwrap_or(&0.0);
+        let Some((i, ile, spiewa)) = slowa::chwila(l, gdzie) else {
+            // We wstępie albo w długiej przerwie raz mówi, co o tej piosence myśli.
+            let cisza = l.iter().find(|x| x.od > s.gdzie).map_or(f32::MAX, |x| x.od - s.gdzie);
+            if s.napisow == 0 && s.do_napisu <= 0.0 && cisza > 8.0 {
+                s.napisow = 1;
+                if let Some(t) = self.o_piosence() {
+                    self.mow(t);
+                }
+            }
+            return;
+        };
+        s.linijka = (ile, spiewa);
+        // Po słowach nie odzywa się od razu.
+        s.do_napisu = s.do_napisu.max(9.0);
+        let nr = SLOWA + i as u32;
+        let d = self.dymek.get_or_insert_with(|| Dymek { tekst: String::new(), zostalo: GASNIE, wiek: 0.0, nr: 0, wazny: false });
+        if d.nr != nr {
+            (d.nr, d.tekst) = (nr, l[i].tekst.clone());
+        }
+        d.zostalo = GASNIE;
+    }
+    /// Żadna odzywka nie zajmuje dymka; linijka piosenki ustępuje każdej.
+    pub fn bez_odzywki(&self) -> bool {
+        self.dymek.as_ref().is_none_or(|d| d.slowa())
+    }
+    /// Kliknięty dymek znika, a ze słowami nie wraca do końca piosenki.
+    pub fn zamknij_dymek(&mut self) {
+        if self.dymek.as_ref().is_some_and(|d| d.slowa()) {
+            self.seans.bez_slow.clone_from(&self.seans.tytul);
+        }
+        self.dymek = None;
+    }
+    /// Czyich słów szukać; `true` = wolno zapytać bazę. Tylko piosenki, i dopiero gdy słychać ich rytm: podcast go nie ma.
+    pub fn szuka_slow(&self) -> Option<(&Gra, bool)> {
+        let (s, u) = (&self.seans, &self.ust);
+        let g = s.gra.as_ref().filter(|g| g.co == Co::Muzyka && !g.tytul.is_empty())?;
+        (u.napisy && u.slowa && !u.cisza && !u.ukryty && s.co == Some(Co::Muzyka) && !self.byl_nieobecny).then_some((g, s.rytm.is_some()))
+    }
+    /// Czy przy `n` wybrzmiałych słowach rusza pyszczkiem.
+    pub(super) fn spiewa(&self, n: usize, d: &Dymek) -> bool {
+        if d.slowa() { self.seans.linijka.1 } else { n > 0 && n < d.tekst.split_whitespace().count() }
+    }
+    /// Piosenka na ekranie: ile słów już wybrzmiało. `None` = zwykły dymek.
     pub fn wybrzmialo(&self) -> Option<usize> {
+        if self.dymek.as_ref().is_some_and(|d| d.slowa()) {
+            return Some(self.seans.linijka.0);
+        }
         let (_, takt, slow) = self.seans.spiew?;
         Some(((self.seans.takt - takt).floor() + 1.0).clamp(0.0, slow as f32) as usize)
     }
 
     /// Obrót do ekranu, słuchawki i ruch głowy; woła `krok_pozy`.
     pub(super) fn poza_seansu(&mut self, dt: f32) {
+        let (teskni, zerka) = self.odwrocony();
         let s = &mut self.seans;
-        let tylem = self.stan == Stan::Oglada && s.film.as_ref().is_some_and(|f| f.etap != Etap::Czeka);
-        let do_nas = tylem && s.film.as_ref().is_some_and(|f| f.etap == Etap::Oglada && f.do_nas);
+        let tylem = teskni || self.stan == Stan::Oglada && s.film.as_ref().is_some_and(|f| f.etap != Etap::Czeka);
+        let do_nas = zerka || tylem && s.film.as_ref().is_some_and(|f| f.etap == Etap::Oglada && f.do_nas);
         s.obejrzy += (do_nas as u8 as f32 - s.obejrzy).clamp(-4.0 * dt, 4.0 * dt);
         s.odwrot += (tylem as u8 as f32 - s.odwrot).clamp(-4.5 * dt, 4.5 * dt);
         let z = &mut self.poza;
@@ -871,7 +1016,7 @@ impl Silnik {
             (z.niesie, z.chwyt.0) = (false, 0.0);
         }
         // Poza tańcem też kiwa się do muzyki.
-        if s.sila > 0.01 && !matches!(self.stan, Stan::Tanczy(_)) {
+        if s.sila > 0.01 && !matches!(self.stan, Stan::Tanczy(_) | Stan::Czuje(_)) {
             let m = s.sila * match self.stan {
                 Stan::Stoi | Stan::Siedzi => 1.0,
                 Stan::Idzie { .. } => 0.5,
@@ -1229,9 +1374,167 @@ mod testy {
         assert!(!matches!(z.stan, Stan::Tanczy(_)) && z.poza.sluchawki > 0.9);
     }
     #[test]
+    fn poznaje_temat_filmu_po_tytule() {
+        let temat = |t: &str| TEMATY.iter().find(|x| zaczyna(t, x.1)).map(|x| x.0);
+        for (t, ma_byc) in [
+            ("Śmieszne koty i psy 2026", Some("film_zwierzeta")),
+            ("Najlepszy KOTLET schabowy, przepis babci", Some("film_jedzenie")),
+            ("Dlaczego niebo jest niebieskie?", Some("film_nauka")),
+            ("Minecraft, odc. 12: budujemy zamek", Some("film_gry")),
+            ("Automat do kawy", None),
+            ("", None),
+        ] {
+            assert_eq!(temat(t), ma_byc, "{t}");
+        }
+        assert!(zaczyna("Kolęda na dobranoc", &SWIETA) && !zaczyna("Lato", &SWIETA));
+        // Sekcje w plikach to dokładnie te, które umie wybrać kod.
+        for g in crate::gatunki::gotowe() {
+            for (s, _) in TEMATY {
+                assert_eq!(teksty::sekcja(g.komentarze, s).is_empty(), teksty::sekcja(g.komentarze, "film").is_empty(), "{} [{s}]", g.id);
+            }
+        }
+    }
+    /// Zmyślona piosenka: śpiew od 20 s, po trzeciej linijce długa przerwa, a potem jeszcze jedna zwrotka.
+    const PIOSENKA: &str = "[00:20.00] zielony kubek stoi na stole\n[00:23.00] a w kubku mieszka mały wiatr\n[00:26.00] hej\n[00:28.00]\n[00:45.00] dmucha w firanki całą noc\n[00:48.00] i nuci, że już pora spać\n";
+    /// Gra od sekundy `od` do `do_`; w każdej klatce woła `co`.
+    fn spiewaj(z: &mut Silnik, sw: &mut Atrapa, od: f32, do_: f32, mut co: impl FnMut(&Silnik, f32)) {
+        for i in 0..((do_ - od) * 60.0) as u32 {
+            let t = od + i as f32 / 60.0;
+            z.seans.gra = gra(Co::Muzyka, "Kubek");
+            z.seans.rytm = Some(Rytm { tempo: 2.0, faza: (t * 2.0).fract() });
+            (z.seans.slowa, z.seans.sekunda) = (Some(Slowa::new(slowa::czytaj(PIOSENKA).unwrap())), Some(t + ZA_WCZESNIE));
+            przez(z, sw, 1.0 / 60.0, (0.0, 0.0));
+            co(z, t);
+        }
+    }
+    fn widac(z: &Silnik) -> &str {
+        z.dymek.as_ref().map_or("", |d| &d.tekst)
+    }
+    #[test]
+    fn spiewa_prawdziwe_slowa() {
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        z.ust.gadanie_min = 0;
+        // Najpierw tytuł, potem cisza do pierwszej linijki, bez własnych przyśpiewek.
+        spiewaj(&mut z, &mut sw, 0.0, 19.65, |z, t| assert!(z.dymek.as_ref().is_none_or(|d| !d.slowa() && t < 13.0), "{t}: {}", widac(z)));
+        let (nr, mut wiek, mut ile, mut pysk, mut widziane) = (z.nr_dymka, -1.0, 0, 0.0f32, vec![]);
+        spiewaj(&mut z, &mut sw, 19.65, 27.0, |z, t| {
+            let Some(d) = &z.dymek else { return assert!(t < 19.75, "mrugnął w {t}") };
+            // Ten sam dymek z nowym tekstem: nie pojawia się od nowa i nie gaśnie.
+            assert!(d.slowa() && d.wiek > wiek && d.zostalo > 0.3, "{t}: {} {} {wiek} {}", d.tekst, d.wiek, d.zostalo);
+            wiek = d.wiek;
+            let n = z.wybrzmialo().unwrap();
+            if widziane.last() == Some(&d.tekst) {
+                assert!(n >= ile);
+            } else {
+                assert_eq!(n, 0);
+                widziane.push(d.tekst.clone());
+            }
+            (ile, pysk) = (n, pysk.max(z.poza.pysk));
+        });
+        assert!(widziane.len() == 3 && pysk > 0.3 && z.nr_dymka == nr, "{widziane:?} {pysk}");
+        // Długa przerwa bez dymka, a po niej dalszy ciąg.
+        spiewaj(&mut z, &mut sw, 30.0, 44.65, |z, t| assert!(z.dymek.is_none() || t < 30.5, "{t}: {}", widac(z)));
+        spiewaj(&mut z, &mut sw, 45.0, 46.0, |z, t| assert!(widac(z).starts_with("dmucha") || t < 45.05));
+        // Przewinięcie w tył i drobne cofnięcie zegara.
+        spiewaj(&mut z, &mut sw, 21.0, 22.5, |z, _| assert!(widac(z).starts_with("zielony")));
+        let n = z.wybrzmialo();
+        spiewaj(&mut z, &mut sw, 22.2, 22.4, |z, _| assert_eq!(z.wybrzmialo(), n));
+    }
+    #[test]
+    fn odzywki_i_przypomnienia_przed_slowami() {
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        z.ust.gadanie_min = 0;
+        spiewaj(&mut z, &mut sw, 0.0, 20.5, |_, _| ());
+        assert!(widac(&z).starts_with("zielony") && z.bez_odzywki());
+        // Linijka dopiero się pojawiła, a i tak ustępuje od razu, bez kolejki.
+        z.mow("Hej!");
+        assert!(widac(&z) == "Hej!" && z.kolejka.is_empty() && !z.bez_odzywki() && z.wybrzmialo().is_none());
+        z.przypomnij("Woda!".into());
+        spiewaj(&mut z, &mut sw, 20.5, 26.8, |z, _| assert!(matches!(widac(z), "Hej!" | "Woda!" | "hej"), "{}", widac(z)));
+        z.przypomnij("Oczy!".into());
+        assert!(widac(&z) == "Oczy!");
+        spiewaj(&mut z, &mut sw, 45.0, 50.0, |_, _| ());
+        assert!(widac(&z).starts_with("i nuci"));
+        // Kliknięcie zamyka słowa do końca piosenki; wracają przy następnej.
+        z.zamknij_dymek();
+        spiewaj(&mut z, &mut sw, 20.0, 27.0, |z, _| assert!(z.dymek.is_none()));
+        z.seans.od_nowa();
+        spiewaj(&mut z, &mut sw, 10.0, 27.0, |z, _| assert!(!z.dymek.as_ref().is_some_and(|d| d.slowa()), "po pauzie wróciły"));
+        (z.seans.tytul, z.seans.bez_slow) = ("Poprzednia".into(), "Poprzednia".into());
+        z.dymek = None;
+        spiewaj(&mut z, &mut sw, 10.0, 21.0, |_, _| ());
+        assert!(widac(&z).starts_with("zielony"));
+    }
+    /// We wstępie zdąży powiedzieć, co o piosence myśli; tuż przed śpiewem już nie zaczyna.
+    #[test]
+    fn opinia_tylko_w_dlugiej_przerwie() {
+        for (od, ma_byc) in [(5.0, 1), (15.0, 0)] {
+            let (mut z, mut sw) = (silnik(), Atrapa::default());
+            z.ust.gadanie_min = 0;
+            spiewaj(&mut z, &mut sw, 0.0, 5.0, |_, _| ());
+            (z.dymek, z.seans.do_napisu) = (None, 0.0);
+            spiewaj(&mut z, &mut sw, od, od + 0.2, |_, _| ());
+            assert_eq!(z.seans.napisow, ma_byc, "{od}");
+        }
+    }
+    #[test]
+    fn w_pauzie_slowa_stoja() {
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        z.ust.gadanie_min = 0;
+        spiewaj(&mut z, &mut sw, 0.0, 21.5, |_, _| ());
+        let n = z.wybrzmialo();
+        assert!(n.is_some());
+        let pauza = |z: &mut Silnik| (z.seans.gra, z.seans.rytm, z.seans.slowa, z.seans.sekunda) = (None, None, None, None);
+        pauza(&mut z);
+        for _ in 0..4 * 60 {
+            przez(&mut z, &mut sw, 1.0 / 60.0, (0.0, 0.0));
+            assert!(widac(&z).starts_with("zielony") && z.wybrzmialo() == n && !z.seans.linijka.1);
+        }
+        // Wznowiona od razu śpiewa dalej, a po dłuższej pauzie zdejmuje słuchawki i dymek znika.
+        spiewaj(&mut z, &mut sw, 21.5, 22.6, |z, _| assert!(widac(z).starts_with("zielony")));
+        assert!(z.wybrzmialo() > n);
+        pauza(&mut z);
+        przez(&mut z, &mut sw, 7.0, (0.0, 0.0));
+        assert!(z.dymek.is_none() && z.seans.co.is_none());
+    }
+    /// Tylko piosenka, tylko z rytmem i tylko przy włączonym przełączniku.
+    #[test]
+    fn o_slowa_pyta_tylko_dla_piosenki() {
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        assert!(z.ust.slowa && z.szuka_slow().is_none());
+        spiewaj(&mut z, &mut sw, 0.0, 5.0, |_, _| ());
+        assert!(z.szuka_slow().is_some_and(|(g, wolno)| g.tytul == "Kubek" && wolno));
+        z.ust.ukryty = true;
+        assert!(z.szuka_slow().is_none(), "schowany nie pyta");
+        z.ust.ukryty = false;
+        // Bez rytmu to może być audycja: słowa już znane pokazuje, ale nie pyta.
+        z.seans.rytm = None;
+        assert!(z.szuka_slow().is_some_and(|x| !x.1));
+        z.seans.rytm = Some(Rytm { tempo: 2.0, faza: 0.0 });
+        type Zmiana = fn(&mut Silnik);
+        let zmiany: [Zmiana; 7] = [
+            |z| z.ust.slowa = false,
+            |z| z.ust.napisy = false,
+            |z| z.seans.gra = gra(Co::Film, "Film"),
+            |z| z.seans.gra = gra(Co::Muzyka, ""),
+            |z| z.seans.gra = None,
+            |z| z.seans.co = None,
+            |z| z.byl_nieobecny = true,
+        ];
+        for (i, f) in zmiany.into_iter().enumerate() {
+            spiewaj(&mut z, &mut sw, 5.0, 8.0, |_, _| ());
+            assert!(z.szuka_slow().is_some());
+            let ust = z.ust.clone();
+            f(&mut z);
+            assert!(z.szuka_slow().is_none(), "{i}");
+            (z.ust, z.byl_nieobecny) = (ust, false);
+        }
+    }
+    #[test]
     fn tytul_bez_dopiskow() {
         assert_eq!(ladny_tytul("Zespół - Utwór (Official Video) [4K]"), "Zespół - Utwór");
         assert_eq!(ladny_tytul("Zespół - Utwór | Pop | Wytwórnia"), "Zespół - Utwór");
+        assert_eq!(ladny_tytul("(Intro)"), "(Intro)");
         assert_eq!(ladny_tytul(&"a".repeat(80)).chars().count(), 46);
     }
 }

@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: Oczy szeroko otwarte, pełna uwaga. Nareszcie student, który nie śpi.
+f_pies_przebranie: Po sztucznym nosie poznaję ucznia, który już raz oblał mój egzamin.
+f_pies_mruzy: Rozważa z zamkniętymi oczami. Stosuję tę metodę na porannych wykładach.
+f_buldog_lezak: Śpi w dzień, przy ludziach i bez skrępowania. Nadaję mu tytuł honorowej sowy.
+f_mops_koc: Okrągła głowa i same oczy? Przez chwilę myślałam, że to druga sowa.
+f_pies_glowa: Przechylenie około 40 stopni. Ładny początek, do moich 270 trochę brakuje.
+f_pies_usmiech: Notuję: dolne ząbki, uśmiech na bok. Sowa musi to wszystko wyrazić brwiami.
+f_kot_lata: Lot bez skrzydeł i bez szelestu. Proszę o wzór, sprawdzę go na tablicy.
+f_kot_kaptur: Ciemno, ciepło, wejście wąskie. Kot samodzielnie odkrył zasadę dziupli.
+f_kot_dumny: Zadziera nos jak rektor na inauguracji. A gdzie publikacje?
+f_kot_jezyk: Ziewa, bo skończył nocną zmianę. Rozumiem kolegę, sama schodzę o świcie.
+f_kot_miau: Pytanie głośne, ale niejasne. Proszę podnieść łapkę i zacząć od początku.
+f_wiewiorka: Sąsiadka z dziupli piętro niżej. Chrupie akurat wtedy, gdy śpię!
+f_surykatki: Zdjęcie klasowe, rocznik pustynny. Ten na samej górze to na pewno prymus.
+f_kaczatko: Pływa od pierwszej doby. Sowie pisklę w tym wieku nie otworzyło jeszcze oczu.
+f_kaczki_mama: Wycieczka nad wodę. Opiekunka siedzi tyłem, bo nie umie obrócić głowy jak ja.
+f_leniwiec: Wisi odwrotnie, więc czytam go od końca. Wniosek: drzemka. Wstęp: też drzemka.
+f_pingwin_spacer: Ptak w stroju wizytowym idzie plażą. Zapewne na sympozjum o śledziach.
+f_pingwin_dmuchany: Nauszniki na wierzchu? Ptasie uszy kryją się pod piórami. Błąd rzeczowy!
+f_alpaka_fryzura: Uszatka nosi na głowie dwa skromne pędzelki. Tu wyraźnie przekroczono normę.
+f_alpaka_nos: Proszę się odsunąć, z bliska widzę słabo. Kto to? Fotel? Dywan?
+f_sowa: Pójdźka ziemna! Kuzynka z nory! To spojrzenie mamy po babci.
+r_wydra_maluch: Młode uczy się na brzuchu mamy. Moje dostały gałąź i samą teorię.
+f_szop_lisc: Znam go z nocnej zmiany. On liczy kosze, ja liczę szelesty.
+f_szop_beczka: Pień wydrążony, półmrok, cisza. Szopie, czy pokój obok jest wolny?
+r_panda_zza_drzewa: Podjada pod ławką, znaczy za drzewem. Sądzi, że nauczyciel nie widzi.
+f_pies_nos: Badanie węchem, jak widzę. Mój nos to głównie ozdoba, ja pracuję uchem.
+f_wombat_rycina: Rycina z mojej ulubionej półki! Strona z wombatem jest najbardziej wytarta.
+f_zaba_krolewna: W bajce czeka na pocałunek, w podręczniku na muchę. Ufam podręcznikowi.
+f_dom_sowa: Nareszcie gmach godny nauki! Te brwi, te oczy. Który to wydział?
+f_auto_jajko: Kształt prawie jak u sowiego jaja, nasze są niemal kuliste. Koła to nowość.
+r_balwan_potwor: Straszny? Sowa śnieżna usiadłaby mu na czubku i nawet nie mrugnęła.
+f_glowa_gliniana: Popiersie słuchacza z ostatniego rzędu. Uchwycono go tuż po moim wstępie.
+r_koza_drzewo: Moja gałąź wykładowa, a na niej koza. W dodatku zjada pomoce naukowe.
+f_kosmos_plecak: Absolutna cisza w locie. Sowy pracowały nad tym miliony lat.
+f_kosmos_selfie: Kopuła hełmu odbija wszystko dookoła. Ja po prostu obracam głowę.
+r_kapibara_zrodlo: Wieża miała za wąską podstawę. Omówimy to na wykładzie z budowania.
+r_kot_kubki: Trzy kubki, trzy próby, grawitacja działa. Kot rzetelnie powtórzył doświadczenie.
+r_leniwiec_wyscig: Dzień przespałam, noc przesiedziałam na trybunie. Nic mnie nie ominęło.
+r_zolw_deskorolka: Wykładam bajkę o żółwiu i zającu od lat. Deskorolki w źródłach nie było!
+r_smok_tort: Tort zwęglony, świeczka cała. Proszę zapisać: wynik niezgodny z hipotezą.
+r_owce_plot: Całą noc nie śpię, więc doliczyłam się wszystkich. Czarną wpisuję w uwagach.
+r_slon_drzewo: Stać przy pniu i udawać korę, to moja metoda. Słoń opuścił jeden rozdział.
+r_hustawka_krowka: Pytanie z dźwigni: krówka w dół, więc kurczaczek dokąd? Brawo, do gwiazd.
+r_jez_balonik: Spotykam nocą tego jeża, zawsze ze smutnym sznurkiem. Teraz rozumiem.
+r_surykatki: Sprawdzam obecność: jedna jest, druga jest, trzecia zgłosiła się po dzwonku.
+r_pingwiny_domino: Teoria domina, wersja z piórami. Najmłodszy obronił się skokiem.
+r_chomik_policzki: Też połykam w całości, ale piłki plażowej w wypluwce jeszcze nie miałam.
+r_sowa_glowa: Pełne koło? Kuzynko, przecież kończymy na 270 stopniach! Co powie biologia?
+r_pies_ogon: Teza: ogon ucieka. Dowód: ogon złapany. I piesek został bez tematu pracy.
+r_zyrafa_szalik: Żyrafa ma w szyi siedem kręgów, ja czternaście. Dla kogo więc ten szalik?
+r_panda_sniezka: Ruch obrotowy z przyrostem śniegu. Panda zgłasza się od razu na poprawkę.
+r_zolw_autobus: Autobus szkolny ruszył bez spóźnialskiego. Usprawiedliwienie przyjmę, kwakane też.
+r_aksolotl_babel: Zadanie brzmiało: mały bąbelek. Uczeń się postarał i zabrakło rybki.
+r_mysz_ciezary: Jedna mysz, dwa sery i równowaga. Piątka z fizyki i piątka z wuefu!
+r_dino_kicha: Puch w lewo, dinozaur w prawo. A podobno to ja przynudzam o akcji i reakcji.
+r_balwan_plaza: Trzyma zapasową marchewkę, czyli odrobił lekcję z papug. Celujący!
+r_hipopotam_wanna: Ciało zanurzone wypiera wodę. Hipopotam wyparł całą, z kaczką włącznie.
+r_karton_szpieg: Lewym uchem usłyszałam karton, prawym łapki. Kot, bez wątpienia.
+r_szop_wata: Cukier rozpuszcza się w wodzie, strona dwunasta. Szop oglądał tylko obrazki.
+r_lis_nurek: Puszczyk mszarny też nurkuje w śnieg. Tylko że potem umie wstać.
+r_renifer_lampki: Oświetlenie całonocne? Protestuję! Niektórzy pracują tu po ciemku.
+r_krolik_magik: Sprawdziłam obliczenia królika. Pomylił się o jakieś pięć ton.
+r_kot_choinka: Oczy świecące w gałęziach! Przez chwilę myślałam, że to ktoś z rodziny.
+r_wydry_lapki: Uszatki zimą też nocują razem. Sprawdzamy się jednak uchem, nie łapką.
+r_pingwin_lodowka: Zamyka drzwi i gaśnie światło. Zazdroszczę, idealny gabinet dla sowy.
+r_jajko_nogi: Najpierw bieg, potem wyklucie? Muszę poprawić cały rozdział o jajkach.
+r_zaba_mucha: Mucha tuż przed nosem to najgorszy przypadek. Ja też bym jej nie widziała.
+r_owca_suszarka: Owca wciąż ta sama, tylko powietrza w wełnie więcej. Proszę zanotować.
+r_koala_budzik: Kto nastawia budzik zwierzęciu nocnemu? Koala ma moje pełne poparcie.
+r_lew_ryk: Im mniejszy, tym głośniejszy. Sóweczka powtarza mi to na każdym zebraniu.
+r_tygrys_ogorek: Odwracamy samą głowę, nie całego tygrysa. Obyłoby się bez palmy.
+r_zebra_kasa: Czytana do góry nogami wreszcie ma sens. Trzymałam tak kiedyś podręcznik.
+r_nosorozec_wieza: Nośność wieży: jeden czajniczek. Motyl przekroczył ją o dwa skrzydełka.
+r_bobr_wykalaczka: Tam była dziupla z biblioteką! Została z niej zakładka do książki.
+r_kucyk_rog: Kucyk waniliowy, gatunek nietrwały. Skreślam z atlasu, zanim wyschnie atrament.
+r_foka_curling: Szczotkowanie zmniejsza tarcie, ryba zwiększa zapał. Wygrała ryba.
+r_alpaka_aparat: Z bliska też wszystko mi się rozmazuje. Ale żeby od języka? Ciekawy przypadek.
+g_bizon_galop: Galopuje bezgłośnie, bo film jest niemy. Na żywo obudziłby mnie w południe.
+g_husky_wyje: Wypowiedź długa, głośna i bez tezy. Wolę jedno rzeczowe „hu”.
+g_jez_drepcze: Słyszę go z drugiego końca parku. Kolego, nocą chodzi się ciszej!
+g_kakadu_lot: Skrzydło na kratce, klatka po klatce. Szukam szelestu i nie znajduję!
+r_koliber_kwiat: Koliber umie lecieć nawet do tyłu. Sowa musi najpierw obejrzeć się za siebie.
+g_kot_biegnie: Dziewiętnastowieczny kot biegnie do dziś. Mysz dawno siedzi w norze.
+g_kot_myje_malucha: Kontrola czystości uszu przed lekcją. Nikt nie wychodzi z miski!
+g_kot_slupka: Zgłasza się dwiema łapami naraz. Proszę, kolega w futrze, słucham!
+r_kot_supel: Żeby umyć plecy, obracam głowę. Kot obraca całego kota.
+g_kot_ziewa: Ziewa w pełnym słońcu, na środku chodnika. Bardzo rozsądna pora na sen!
+g_panda_bambus: Czyta gałązkę od góry do dołu i przegryza każdy rozdział.
+r_pandy_zapasy: Dyskusja naukowa dwóch pand. Argumentów brak, turlania dużo.
+g_papuga_mikrofon: Wymowa bardzo dobra, treść do sprawdzenia. Proszę podać źródła!
+r_pies_lody: Nos w misce, świata nie słyszy. Mam tak nad dobrym przypisem.
+r_pingwin_mysli: W lewo, w prawo i już koniec zakresu? Kolego, to dopiero rozgrzewka szyi!
+g_pingwiny_czulosci: Wzajemne czyszczenie piór, rozdział o uczuciach. Czytam go zawsze dwa razy.
+g_slon_czlapie: Słyszę każdą stopę osobno. Raz, dwa, trzy, cztery. Słoń kompletny.
+g_wielblad_klus: Garby dwa, zatem baktrian. Kto powiedział „dromader”, ten siada.
+r_wiewiorka_chowanego: Udaje korę całkiem nieźle. Ogon jednak oblał egzamin z kamuflażu.
+r_wydra_pralka: Tyle hałasu przy pniu! Przeniosłam się z wykładem trzy drzewa dalej.
+r_wydra_turla: Bada trawę całym futrem. Próba obszerna, wnioski zielone.
+f_pies_dziura: Dziurę w kartce robi się dziurkaczem, proszę pana! Mały, okrągły otwór.
+
+[film]
+Notuję wątki na gałęzi. Po napisach będzie krótka kartkówka.
+Proszę zgasić lampę. Po ciemku oglądam najdokładniej.
+Ktoś chodzi za kanapą? Nie wstawaj, sprawdzę samą głową.
+Słyszę szelest papierka dwa pokoje dalej. Proszę o skupienie.
+Hu! Przepraszam, pohukuję, kiedy akcja się zagęszcza.
+[film_zwierzeta]
+Jeśli pomylą puszczyka z puchaczem, składam pisemną uwagę.
+Czekam na sowę. Zwykle wchodzi nocą, bez szelestu i z dużą klasą.
+[film_jedzenie]
+Przepis zanotowałam. Brakuje tylko etapu z wypluwką.
+[film_gry]
+Nocny etap proszę zostawić mnie. Po zmroku nie mam sobie równych.
+[film_sport]
+Trenuję podobnie, tylko bez kibiców i po północy.
+[film_auta]
+Silnik słychać na całą okolicę. Moje skrzydła mają tryb cichy.
+[film_bajka]
+W bajkach sowa nosi okulary i daje rady. Okularów nie mam, rady owszem.
+[film_straszny]
+Skrzypi strych, coś syczy w ciemności? Spokojnie, to kuzynka płomykówka.
+[film_smieszny]
+Ten żart wymaga przypisu. Hu hu! Już rozumiem, przypis zbędny.
+[film_nauka]
+Zgadza się, zgadza się, a tu drobna nieścisłość. Wyślę im notatkę z gałęzi.
+[film_podroze]
+Zwiedzanie proszę zaczynać o zmierzchu. Za dnia każde miasto przesypiam.
+
+[piosenka]
+„{tytul}” brzmi jak temat pracy dyplomowej. Promotorką mogę być ja.
+Jedno ucho mam wyżej, drugie niżej. Słyszę tę piosenkę piętrowo.
+Zanuciłabym z wykonawcą, lecz mój repertuar to jedna sylaba: hu.
+[piosenka_szybka]
+Tempo powyżej normy! Kiwam głową na pełne 270 stopni.
+Podskakuję w celach badawczych. Gałąź zgłasza zastrzeżenia.
+Tego rytmu nie da się analizować na siedząco. Hu-hu, hop!
+[piosenka_wolna]
+Tak gra noc, kiedy wszyscy śpią. Znam ten koncert z pierwszego rzędu.
+Miękka jak brzeg mojego skrzydła. Prawie bez szelestu.
+Zamykam górną powiekę… to znaczy dolną. Do snu zamykamy dolną.
+[piosenka_swieta]
+Zimowa noc, śnieg i gwiazdy. Ktoś opisał moje godziny pracy.
+Pod choinkę proszę pluszową mysz. Ćwiczenia terenowe same się nie zrobią.

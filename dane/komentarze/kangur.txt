@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: Taką minę miał sędzia, gdy przeskoczyłem całe boisko.
+f_pies_przebranie: Zawodnik zdjęty z boiska próbuje wejść jeszcze raz. Widzę cię, siódemko!
+f_pies_mruzy: Pełne skupienie przed skokiem. Tylko kiedy on wreszcie skoczy?
+f_buldog_lezak: W upał leżę dokładnie tak samo, tylko w cieniu i na piachu. Regeneracja!
+f_mops_koc: Owinięty po uszy jak ja kiedyś w torbie u mamy. Też miałem taką poważną minę.
+f_pies_glowa: Usłyszał słowo „trening”! Albo „spacer”. Oba zaczynamy od hopsa.
+f_pies_usmiech: Tak się uśmiecha ktoś, kto wygrał o pół skoku. Gratuluję, mały!
+f_kot_lata: Wyskoczył wyżej ode mnie! I to na tak krótkich nogach! Proszę o powtórkę.
+f_kot_kaptur: Siedzi w kieszeni i tylko łypie. Też tak robiłem, przez osiem miesięcy.
+f_kot_dumny: Minę na podium już ma. Teraz tylko wygrać jakieś zawody.
+f_kot_jezyk: Ziewa na rozgrzewce? Pięć podskoków i od razu przejdzie!
+f_kot_miau: Kłóci się z sędzią! Popieram, faul był wyraźny.
+f_wiewiorka: Je obiema łapkami naraz. Ja lewą, bo prawą przybijam piątki.
+f_surykatki: Piramida gimnastyczna! Ta na górze ma na pewno najlepszy wyskok.
+f_kaczatko: Pływam podobnie, nogami na zmianę! Na lądzie umiem tylko obiema naraz.
+f_kaczki_mama: Tyle dzieci i ani jednej torby! Mama kaczka to prawdziwa zawodniczka.
+f_leniwiec: Zwis na drążku, trzecia godzina. Powie mu ktoś, że ćwiczenie się skończyło?
+f_pingwin_spacer: Po takim piasku lepiej skakać niż dreptać. Pokazać ci, kolego?
+f_pingwin_dmuchany: Stoi na baczność i nawet nie podskoczy. Może mu zimno w stopy?
+f_alpaka_fryzura: Mnie przy skokach każda fryzura siada. Ona chyba w ogóle nie trenuje.
+f_alpaka_nos: Zagląda, czy mam coś w kieszeni. Chłopaki nie mają kieszeni, alpako!
+f_sowa: Tak patrzy trener, gdy spóźnisz się na skoki o minutę.
+r_wydra_maluch: Mama nosi malucha z przodu, jak u nas! Tylko zapomniała o kieszeni.
+f_szop_lisc: Raz, dwa, trzy, szop za drzewem! Doskoczyłem i zaklepałem!
+f_szop_beczka: Zwinął się jak w torbie, tylko że w drewnianej. Miękka lepsza, sprawdzałem.
+r_panda_zza_drzewa: Podjada na ławce rezerwowych! Pando, za pięć minut wchodzisz.
+f_pies_nos: Nos w nos, jak bokserzy przed walką! Tylko on mnie potem polizał.
+f_wombat_rycina: Sąsiad z Australii! U wombatów kieszeń jest tyłem do przodu, od piasku.
+f_zaba_krolewna: Mistrzyni skoku w dal! Koronę dostała za wynik, nie za urodzenie.
+f_dom_sowa: Hala sportowa, która patrzy, czy ćwiczę. Już robię, już robię!
+f_auto_jajko: Przeskoczę je bez rozbiegu. Wzdłuż też. Kto mierzy?
+r_balwan_potwor: Bałwan bokser! Zęby szczerzy ładnie, ale gardę ma fatalną.
+f_glowa_gliniana: Głowa wysoko, mina spokojna, tylko nogi zapomniały przyjść na trening.
+r_koza_drzewo: Mam kuzynów kangurów, którzy żyją na drzewach. Koza trenowała u nich?
+f_kosmos_plecak: Jeden hop i już nie spadasz! Gdzie są zapisy na ten trening?
+f_kosmos_selfie: Zdjęcie ze szczytu wyskoku! Gdybym ja tak doskoczył, też bym się chwalił.
+f_pies_dziura: Wbiega na boisko przez papierową bramę! Tak wchodzą gwiazdy drużyny.
+g_bizon_galop: Napastnik nie do zatrzymania! Ja bym go po prostu przeskoczył.
+g_husky_wyje: Komentator sportowy na tylnym siedzeniu. Krzyczy od pierwszej minuty!
+g_jez_drepcze: Chód sportowy, waga do kilograma. Kolano pracuje, tempo równe, brawo!
+g_kakadu_lot: Rodaczka z Australii! Ona macha, ja skaczę i widzimy się w połowie.
+r_koliber_kwiat: Wisi i nie opada! Mój najdłuższy wyskok już dawno by się skończył.
+g_kot_biegnie: Trucht, przyspieszenie, galop! A kiedy będzie hop?
+g_kot_myje_malucha: Kto nieumyty, ten nie gra! Moja mama sprzątała nawet w torbie. Językiem!
+g_kot_slupka: Stoi na tylnych, boksuje przednimi! Dorobić mu ogon do podpórki i będzie nasz.
+r_kot_supel: Mistrz rozciągania! Moje długie stopy z takiego supła wystawałyby za drzwi.
+g_kot_ziewa: Śpiewa hymn przed meczem! Wstajemy, lewa łapka na brzuszek.
+g_panda_bambus: Siedzi i podpiera się plecami. Na ogonie wygodniej, mówię jako fachowiec.
+r_pandy_zapasy: My siłujemy się na stojąco, oparci na ogonach. Na leżąco? Zaliczam!
+g_papuga_mikrofon: Wywiad po meczu, a pióra gładziutkie. Czyli siedziała na ławce.
+r_pies_lody: Weteran po ostatnim meczu! Takiemu trener nie liczy gałek.
+r_pingwin_mysli: Stoi na śniegu i nie podskakuje? Ja w taki mróz skakałbym bez przerwy!
+g_pingwiny_czulosci: Kark po meczu trzeba rozmasować! Kto masuje, ten gra w pierwszym składzie.
+g_slon_czlapie: Idzie i ani razu nie podskoczył. Trudno, poskaczę za niego!
+g_wielblad_klus: Po Australii też biegają wielbłądy, serio! Tylko tamte mają jeden garb.
+r_wiewiorka_chowanego: Trzyma się pnia samymi pazurkami! Ja bym się odbił i poleciał dalej.
+r_wydra_pralka: Dziesięć obrotów w wodzie! Po dwóch nie wiedziałbym, w którą stronę jest hop.
+r_wydra_turla: Fikołek, mostek, przewrót! Na trawie najlepiej się odbija, wiem coś o tym.
+r_kapibara_zrodlo: Równowaga na złoto! Ja z jedną mandarynką nie usiedziałbym minuty.
+r_kot_kubki: Trzy rzuty, trzy trafienia w podłogę. A łapka prawa czy lewa? Bo lewa liczy się podwójnie.
+r_leniwiec_wyscig: Jeszcze jeden krok, dasz radę! Kibicuję od wczoraj i zdarłem gardło.
+r_zolw_deskorolka: Zającu, skaczesz dobrze, tylko ogon masz za krótki! Zapraszam na trening.
+r_smok_tort: Falstart! Dmuchamy na trzy, a on odpalił na dwa.
+r_owce_plot: Białe: ładne wybicie. Czarna: dyskwalifikacja, ale z jaką klasą!
+r_slon_drzewo: Najlepsza kryjówka to torba mamy. Słoniku, twoja mama ma torbę?
+r_hustawka_krowka: Najlepszy wyskok sezonu, a on tylko siedział! Lądowanie też na dychę.
+r_jez_balonik: Do piłki też cię nie dopuszczę, jeżyku. Zostajesz naszym kibicem!
+r_surykatki: Fala na trybunach! Ostatnia się spóźniła, więc jeszcze raz, wszyscy!
+r_pingwiny_domino: Cała drużyna leży, a najmniejszy na podium. Wystarczył jeden dobry podskok!
+r_chomik_policzki: Dwie kieszenie, i to w policzkach! A mnie nie dali ani jednej.
+r_sowa_glowa: Rozgrzewka szyi, pełne koło! Ja tak potrafię najwyżej uszami.
+r_pies_ogon: Ogona się nie gryzie, na ogonie się siada! Najlepsze krzesło świata.
+r_zyrafa_szalik: Szalik kibica dla całej drużyny! Rezerwowym też starczy.
+r_panda_sniezka: Zjazd, zderzenie, uśmiech i z powrotem na górę. Biorę ją do kadry!
+r_zolw_autobus: Biegnij, czwarty, biegnij! Dłuższe susy! Ten autobus słabo przyspiesza!
+r_aksolotl_babel: Rybka opuściła boisko w bańce! Kto teraz stoi na bramce?
+r_mysz_ciezary: Plecy proste, łapki pewne, ser w górze! Rekord świata, można go zjeść.
+r_dino_kicha: Skoki do tyłu prawie mi nie wychodzą. A jemu wystarczy kichnąć!
+r_balwan_plaza: W Australii święta są latem, więc nasze bałwany tak właśnie wyglądają.
+r_hipopotam_wanna: Rozbryzg dziesięć, kaczuszka dziesięć, wanna zero. Wygrał!
+r_karton_szpieg: Też się tak skradam. Tylko że w podskokach, więc karton trochę hałasuje.
+r_szop_wata: Paliwa dla sportowca się nie kąpie! Trudno, dostaniesz pół mojej marchewki.
+r_lis_nurek: Wybicie ładne, wejście w śnieg czyste, wyjścia brak.
+r_renifer_lampki: Świeci jak tablica wyników! Jeden do zera dla czerwonego nosa.
+r_krolik_magik: Taki kapelusz to torba marzeń! Wchodzi słoń i jeszcze jest luz.
+r_kot_choinka: Wyskok z choinki i od razu gwiazda na głowę! Złoto dla rudego!
+r_wydry_lapki: Drużyna trzyma się razem nawet po gwizdku. Aż mi łapka zadrżała. Lewa.
+r_pingwin_lodowka: W upał liżę sobie łapki, żeby się schłodzić. On zamyka drzwi i gotowe!
+r_jajko_nogi: Same nogi i już biegnie! Ja w jego wieku byłem wielkości fasolki.
+r_zaba_mucha: Jeden zero dla muchy! Głowa do góry, żabko. Albo nie, bo siedzi.
+r_owca_suszarka: Z Australii znam miliony owiec. Tak napompowanej nie ma żadna drużyna!
+r_koala_budzik: Sąsiad koala! Śpi dwadzieścia godzin na dobę i nadal ma taki refleks!
+r_lew_ryk: Nokaut głosem w pierwszej rundzie! Pas mistrza dla wagi kieszonkowej!
+r_tygrys_ogorek: Skok z miejsca na palmę! Ogórek jako trener? Zapisuję ten pomysł.
+r_zebra_kasa: Ciocia na kasie! Resztę na pewno wydaje prosto z torby.
+r_nosorozec_wieza: Budowa na medal, obrona przed motylem do poprawki. Dogrywka!
+r_bobr_wykalaczka: Trening szczęki, jedna długa seria! Wykałaczka to chyba puchar.
+r_kucyk_rog: Zjeść koledze trofeum prosto z czoła! Żółta kartka dla jednorożca.
+r_foka_curling: Nie skacze, tylko sunie, a i tak trafia w środek! Zapisuję się na lód.
+r_alpaka_aparat: Podbiegła do aparatu szybciej, niż ktokolwiek zdążył powiedzieć „uśmiech”!
+
+[film]
+Zrobimy przerwę w połowie, jak na meczu? Z przysiadami.
+Siedzę na ogonie, więc krzesło jest wolne. Połóż sobie nogi.
+Powtórka! Chcę zobaczyć tę akcję w zwolnionym tempie.
+Podskoczyłem z wrażenia. Dwa metry, gdyby ktoś notował wyniki.
+Oczy oglądają, a nogi trenują. Taki mam podział w drużynie.
+[film_zwierzeta]
+Po co im wszystkim cztery nogi? Dwie i porządny ogon w zupełności starczą!
+Kangury poznasz po tym, że kamera nie nadąża.
+[film_jedzenie]
+Zapisuję do diety zawodnika tylko to, co jest trawą. Na razie pusta kartka.
+[film_gry]
+Podwójny skok na trzy kratki? Daj mi pada, pokażę osiem metrów!
+[film_sport]
+Trenerze, jestem gotowy! Mogę wejść za wszystkich naraz!
+[film_auta]
+Siedemdziesiąt na godzinę też wyciągnę. Króciutko, za to bez prawa jazdy.
+[film_bajka]
+Bajek słuchałem w torbie, przez futro. Najlepsze miejsce na sali!
+[film_straszny]
+Podskoczyłem pod sam sufit. Zejdę, jak będą napisy.
+[film_smieszny]
+Śmiech to trening brzucha! Jeszcze dwie serie, nie przestajemy.
+[film_nauka]
+Rozgrzewka dla głowy! Potem dziesięć podskoków, żeby się ułożyło.
+[film_podroze]
+Ile to stąd skoków? Po osiem metrów każdy, więc wezmę kanapki.
+
+[piosenka]
+„{tytul}” biorę na rozgrzewkę. Przysiad na każdą zwrotkę!
+Ogon wystukuje rytm, a nogi czekają na gwizdek.
+Dobra melodia, sprężysta! Odbija się prawie tak jak ja.
+[piosenka_szybka]
+Hop na raz, hop na dwa, sufit na trzy! Kocham to tempo!
+Skaczemy! Kto stoi na podłodze dłużej niż sekundę, robi pompkę!
+Nareszcie ktoś gra w tempie siedemdziesiąt na godzinę!
+[piosenka_wolna]
+Rozciąganie po treningu. Uszy luźno, ogon luźno, oddychamy.
+Kołysze jak w torbie, gdy mama skakała powolutku.
+Przy tym nawet ja nie skaczę. No, może odrobinkę, na palcach.
+[piosenka_swieta]
+U nas w Australii przy tych piosenkach jest trzydzieści stopni i plaża!
+Zamiast sań proponuję kangura. Paczka pod pachę i hop!

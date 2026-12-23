@@ -26,6 +26,12 @@ pub struct Poza {
     /// Emocje 0..1: brwi, oczy i buzia robią się smutne albo złe.
     pub smutek: f32,
     pub zlosc: f32,
+    /// Zawstydzony: czerwone policzki, 0..1.
+    pub rumieniec: f32,
+    /// Dumny: korona spada z góry na czubek głowy, 0..1.
+    pub korona: f32,
+    /// Otwarta buzia jest okrągła, a nie uśmiechnięta: dziwi się, ziewa albo ma dość.
+    pub okragle: bool,
     /// Popisowa sztuczka gatunku: 0 = nie trwa, potem rośnie do 1.
     pub trik: f32,
     /// Naturalny odruch gatunku (strach albo zabawa): 0 = nie trwa, potem rośnie do 1.
@@ -44,7 +50,7 @@ pub struct Poza {
     pub siega: P,
     /// Popcorn: jak nisko schyla się do kubełka pyszczkiem, 0..1.
     pub schyla: f32,
-    /// Popcorn: łapka (skrzydło, trąba, język) trzyma się punktu płótna: jak mocno, 0..1, i którego.
+    /// Łapka (przy popcornie też skrzydło, trąba, język) trzyma się punktu płótna: jak mocno, 0..1, i którego.
     pub chwyt: (f32, P),
     /// W łapce jest ziarno.
     pub niesie: bool,
@@ -114,6 +120,12 @@ pub fn dlugosc_kroku(k: &dyn Postac, ruch: f32, chod: f32) -> f32 {
 /// Przesunięcie stopy od zwykłego miejsca: krok albo dyndanie w powietrzu.
 /// Na ziemi stopa cofa się równo z nią, w powietrzu łukiem wraca do przodu.
 pub fn wymach(z: &Poza, lapa: usize) -> P {
+    if lapa == PRZOD_B && z.chwyt.0 > 0.0 {
+        // Bliższa przednia opiera się o coś, więc ani nie idzie, ani nie dynda.
+        let stopa = lerp_p((123., 204.), lerp_p((116., 170.), (47., 100.), z.lapki.0), z.slupek);
+        let krok = wymach(&Poza { chwyt: (0.0, stopa), ..*z }, lapa);
+        return lerp_p(krok, (z.chwyt.1.0 - stopa.0, z.chwyt.1.1 - stopa.1), z.chwyt.0);
+    }
     let (w, b) = (z.chod.min(1.0), (z.chod - 1.0).clamp(0.0, 1.0));
     let faza = if z.kica { lerp(FAZY[0][lapa], FAZY[3][lapa], w) } else { lerp(lerp(FAZY[0][lapa], FAZY[1][lapa], w), FAZY[2][lapa], b) };
     let d = podparcie(z.chod, z.kica);
@@ -535,6 +547,15 @@ pub(crate) fn glowa_na_miejscu(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
             p.przesun(0.0, -k.wyzej_czapka());
         }
         ubranka::na_glowie(p, k, z);
+        if z.korona > 0.02 {
+            // Ta sama, co w szafie, więc pasuje na każdą głowę; na wysokiej czapce siada wyżej.
+            let mut stroj = Stroj::default();
+            stroj.zaloz(ubranka::GLOWA, 5, 0);
+            let wyzej = if matches!(z.stroj.ma(ubranka::GLOWA), None | Some((2 | 3 | 5 | 8, _))) { 0.0 } else { 28.0 };
+            p.przesun(0.0, -wyzej - 26.0 * (1.0 - z.korona));
+            p.skaluj(z.korona, z.korona, 0.0, -34.0);
+            ubranka::ubierz(p, &Poza { stroj, ..*z }, ubranka::GLOWA);
+        }
     });
 }
 
@@ -552,7 +573,13 @@ pub(crate) fn glowa(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
         p.przesun(dx * 0.5, dy * 0.5);
         k.wzor_glowy(p, z);
         for x in [-30.0, 44.0] {
-            p.elipsa(x + dx * 0.5, 23.0 + dy * 0.5, 9.5, 6.2, alfa(0xFF7F86, 0.42 + 0.2 * z.radosc));
+            let (r, x, y) = (z.rumieniec, x + dx * 0.5, 23.0 + dy * 0.5);
+            p.elipsa(x, y, 9.5 + 3.5 * r, 6.2 + 2.3 * r, alfa(miks(0xFF7F86, 0xF4475A, r), 0.42 + 0.2 * z.radosc + 0.33 * r));
+            if r > 0.05 {
+                for i in [-5.0, 0.0, 5.0] {
+                    p.linia(&[(x + i + 1.5, y - 3.0), (x + i - 1.5, y + 3.0)], 1.8, alfa(0xC02840, 0.75 * r));
+                }
+            }
         }
     });
     p.grupa(|p| {
@@ -613,6 +640,9 @@ fn brwi(p: &mut Plotno, [l, r]: [P; 2], z: &Poza) {
 
 /// Uśmiech „ω” z otwieraną buzią; (x, y) = tuż pod nosem.
 pub fn usmiech(p: &mut Plotno, x: f32, y: f32, z: &Poza) {
+    if z.okragle && z.pysk > 0.05 {
+        return okragla(p, x, y + 4.0, z.pysk);
+    }
     if z.smutek.max(z.zlosc) > 0.5 && z.pysk < 0.2 {
         p.linia(&[(x - 7.5, y + 7.5), (x, y + 3.0), (x + 7.5, y + 7.5)], 3.0, CIEMNY);
         return;
@@ -626,6 +656,15 @@ pub fn usmiech(p: &mut Plotno, x: f32, y: f32, z: &Poza) {
     }
     p.linia(&[(x - 11.0, y + 2.0), (x - 6.5, y + 6.0), (x, y + 1.0)], 2.8, CIEMNY);
     p.linia(&[(x + 11.0, y + 2.0), (x + 6.5, y + 6.0), (x, y + 1.0)], 2.8, CIEMNY);
+}
+
+/// Buzia w „o”: małe przy zdziwieniu, duże przy ziewaniu; (x, y) = jej górny brzeg.
+pub fn okragla(p: &mut Plotno, x: f32, y: f32, o: f32) {
+    let (rx, ry) = (3.0 + 5.0 * o, 3.0 + 7.0 * o);
+    let buzia = elipsa(x, y + ry, rx, ry).unwrap();
+    p.wypelnij(&buzia, 0x8C3044);
+    p.przytnij(&buzia, |p| p.elipsa(x, y + ry * 2.1, rx * 0.8, ry * 0.7, 0xFF8E97));
+    p.obrysuj(&buzia, 2.4, CIEMNY);
 }
 
 #[derive(Clone, Copy)]

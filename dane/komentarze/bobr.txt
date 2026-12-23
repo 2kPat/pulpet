@@ -1,0 +1,158 @@
+[obrazki]
+f_pies_oczy: Nie przeczytał tabliczki „Uwaga, leci drzewo”. Teraz już wie.
+f_pies_przebranie: Okulary ochronne z osłoną na nos? Nareszcie ktoś dba o BHP.
+f_pies_mruzy: Nasłuchuje, czy gdzieś nie cieknie. Też wtedy zamykam oczy.
+f_buldog_lezak: Pomocnik na budowie, godzina siódma pięć. Leżak wpisałem w straty.
+f_mops_koc: Docieplenie położone równo, po same uszy. Odbieram bez uwag.
+f_pies_glowa: Sprawdza na oko, czy ściana trzyma pion. Metoda stara, ale dobra.
+f_pies_usmiech: Dolne ząbki na wierzchu, tylko blade. Moje są pomarańczowe, z żelazem!
+f_kot_lata: Lot nad placem budowy bez kasku? Proszę natychmiast lądować!
+f_kot_kaptur: Dwie nogi, na nich bluza, w środku lokator. Prosta, uczciwa konstrukcja.
+f_kot_dumny: Inspektorka nadzoru. Popatrzy w sufit, westchnie i każe poprawić.
+f_kot_jezyk: Leży, ziewa i jednym okiem pilnuje roboty. Urodzona brygadzistka.
+f_kot_miau: Woła majstra. Jeśli nie cieknie, to proszę czekać w kolejce.
+f_wiewiorka: Kuzynka gryzoń. Ona bierze orzeszki, ja całe drzewo. Umowa stoi.
+f_surykatki: Rusztowanie z kolegów, bez jednej barierki. Kto to podpisał?
+f_kaczatko: Postawisz tamę, zrobi się staw i od razu masz kaczkę. Gratis.
+f_kaczki_mama: Lokatorzy znad mojego stawu. Czynszu nie biorę, byle nie skubali tamy.
+f_leniwiec: Drążek trzyma, montaż dobry. Lokatora proszę zdjąć przed malowaniem.
+f_pingwin_spacer: Urzędnik z pozwoleniem na budowę. Idzie pieszo, więc poczekamy.
+f_pingwin_dmuchany: Laska w biało-czerwone pasy! Akurat takiego słupka brakuje na budowie.
+f_alpaka_fryzura: Takiej strzechy sam bym nie położył. Proszę o namiar na dekarza.
+f_alpaka_nos: Sprawdza nosem, czy tynk już wysechł. Nie wysechł.
+f_sowa: Biorę ją na nocnego stróża. Nie śpi, nie gada i nie podgryza desek.
+r_wydra_maluch: Kołyska bez jednego gwoździa, a unosi się równo. Szacunek, sąsiadko.
+f_szop_lisc: Widzę cię, szopie! Oddawaj młotek, pożyczałeś na pięć minut.
+f_szop_beczka: Wydrążone równiutko, słoje w porządku. Kto to gryzł? Zatrudnię.
+r_panda_zza_drzewa: Oparła się o mój materiał. Przepraszam panią, to drzewo jest zamówione.
+f_pies_nos: Kto mi tak dyszy nad robotą? Cała poziomica zaparowała!
+f_wombat_rycina: On robi kupki w kształcie sześcianów. Urodzony murarz!
+f_zaba_krolewna: Królowa mojego rozlewiska. Za darmowy staw mogłaby kiwnąć koroną.
+f_dom_sowa: Daszek poszedł za nisko i dom się obraził. Do poprawki.
+f_auto_jajko: Ładne, ale ani jednej belki tym nie przewiozę. Chyba że w zębach.
+r_balwan_potwor: Patyki w zębach rozumiem, sam tak noszę. Reszta do rozbiórki.
+f_glowa_gliniana: Glina dobra, wypalona jak trzeba. Tylko nos wyszedł poza projekt.
+r_koza_drzewo: Koza na gałęzi, a ja już nadgryzłem pień. Zejdź, przerwa techniczna!
+f_kosmos_plecak: Praca na wysokości i bez liny?! Kto jest kierownikiem tej budowy?
+f_kosmos_selfie: W szybie widać całą stację. Same śruby, ani jednego patyka. Dziwne.
+f_pies_dziura: Kto stawia ściany z papieru? Pies niewinny, proszę wezwać wykonawcę.
+g_bizon_galop: Ubijarka do ziemi, model sprzed stu lat. Takiego sprzętu już nie robią.
+g_husky_wyje: Hałas jak przy piłowaniu dębu, a ani jednego wióra. Samo gadanie!
+g_jez_drepcze: Po gwoździe idzie? Przecież nosi je na plecach.
+g_kakadu_lot: Kratka w tle równa co do milimetra. A, ptak też ładny.
+r_koliber_kwiat: Wiertarka bezprzewodowa, najmniejszy model. Kwiatek nawet nie drgnie.
+g_kot_biegnie: Ktoś zawołał „świeży beton!” i już leci. Koty zawsze muszą się podpisać.
+g_kot_myje_malucha: Narzędzia po pracy myje się od razu. Małe, białe, komplet w misce.
+g_kot_slupka: Podtrzymuje sufit? Wytrzymaj, kotku, już niosę belkę.
+r_kot_supel: Mebel do samodzielnego złożenia. Zostały dwie łapy i ogon.
+g_kot_ziewa: Tak szeroko otwieram tylko na grubą wierzbę. A on na pusty chodnik!
+g_panda_bambus: Z bambusa robi się rusztowania, a ona je zjada. Rozumiem ją za dobrze.
+r_pandy_zapasy: Dwie do jednej łopaty, a robota leży. One zresztą też.
+g_papuga_mikrofon: Pytają o termin oddania tamy? Mów, że w przyszłym tygodniu.
+r_pies_lody: Wygładził dno miski jak ja mułem ścianę. Precyzyjny język.
+r_pingwin_mysli: Kask na pasku, wzrok w górę. Wreszcie kierownik z prawdziwego zdarzenia.
+g_pingwiny_czulosci: My, bobry, też łączymy się w pary na lata. Belkę łatwiej nieść we dwoje.
+g_slon_czlapie: Dźwig z napędem na cztery nogi. Powolny, za to nigdy nie stoi w serwisie.
+g_wielblad_klus: Dwa garby i żaden nie wypoziomowany. A pędzi, jakby miał odbiór.
+r_wiewiorka_chowanego: Trzymaj się, kuzynko, tego pnia nie gryzę. No, już nie.
+r_wydra_pralka: Sąsiadka szoruje się przy moim drewnie. Proszę nie chlapać, to się suszy!
+r_wydra_turla: Ubija trawnik całą sobą, od brzegu do brzegu. Walec mogę oddać.
+r_kapibara_zrodlo: Większa kuzynka, a wieży nie umie postawić. Zaprawy zapomniała!
+r_kot_kubki: Przy krawędzi stołu daje się barierkę. Mówiłem? Mówiłem. Trzy razy brzdęk.
+r_leniwiec_wyscig: Znam ekipę, która w tym tempie robiła łazienkę. Nadal robi.
+r_zolw_deskorolka: Własny dom, i to na kółkach. Zając może najwyżej wynajmować.
+r_smok_tort: Za duży ciąg w piecu. Tu trzeba zduna, nie cukiernika.
+r_owce_plot: Płotek krótszy niż moja przerwa. Czarna znalazła lukę w projekcie.
+r_slon_drzewo: Tego drzewka nie zetnę, widzę, że zajęte. I tak za cienkie na belkę.
+r_hustawka_krowka: Źle policzone obciążenie! Krówka na dole, kurczak na orbicie.
+r_jez_balonik: Balonów nie trzyma się przy gwoździach. Podstawy, jeżyku, podstawy.
+r_surykatki: Fajrant był minutę temu, a ona dopiero zaczyna zmianę. Zapał doceniam.
+r_pingwiny_domino: Ściana bez podpórek, więc runęła. Ten na górze to chyba dach.
+r_chomik_policzki: Kuzynie chomiku, do dużych transportów mamy taczkę!
+r_sowa_glowa: Tak się wkręca śrubę, nie głowę! Jeszcze pół obrotu i zerwie gwint.
+r_pies_ogon: Ogon służy do plaskania na alarm, piesku. W pysku trzyma się patyk.
+r_zyrafa_szalik: Ocieplenie komina, dwanaście pięter. Ta mysz ma u mnie etat.
+r_panda_sniezka: Kula do wyburzania z załogą w środku. A choinka stała zgodnie z planem!
+r_zolw_autobus: Czwarty spóźniony, jak każda dostawa desek. Czekamy, czekamy.
+r_aksolotl_babel: Zbiornik szczelny, ani jednego spoju! Rybko, niczego nie dotykaj.
+r_mysz_ciezary: Udźwignie dwa sery, to i belkę poda. Od poniedziałku na budowę!
+r_dino_kicha: Pył na budowie, znam to. Do dmuchawca podchodzi się w masce.
+r_balwan_plaza: Zapasowa część zawsze przy sobie. Bałwan, a jaki fachowiec!
+r_hipopotam_wanna: I już kapie do sąsiadów z dołu. Dobrze, zaraz postawię tamę w korytarzu.
+r_karton_szpieg: Karton na ściany się nie nadaje. Na kota, jak widzę, w sam raz.
+r_szop_wata: Puściło przy pierwszej wodzie. Dlatego buduję z wierzby, nie z waty.
+r_lis_nurek: Palik wbity krzywo i jeszcze się rusza. Pingwinie, podaj poziomicę.
+r_renifer_lampki: Kto ciągnął te kable po porożu? Bez uchwytów, na słowo honoru!
+r_krolik_magik: Nośność kapelusza przekroczona o całego słonia. A rondo ani drgnęło!
+r_kot_choinka: Drzewo dostarczono z kotem w środku. Zgłaszam ukrytą wadę.
+r_wydry_lapki: Cumowanie na łapkę. Proste, tanie i nurt nie porwie.
+r_pingwin_lodowka: Izolacja świetna, okien brak, lokator zadowolony. Kawalerka roku.
+r_jajko_nogi: Ściana pękła, ale kask został na głowie. Rozsądny maluch.
+r_zaba_mucha: Strzelała na oko, bez miarki. No i ma muchę na nosie.
+r_owca_suszarka: Za dużo piany montażowej! Rośnie, rośnie i zaraz wyjdzie oknami.
+r_koala_budzik: Wyklepany na płasko, bez zagnieceń. Taki blacharz marnuje się pod kołdrą.
+r_lew_ryk: Zerwało cały dach jednym podmuchem! Źle zamocowana ta grzywa.
+r_tygrys_ogorek: Palma utrzymała tygrysa z rozbiegu. Zapisuję: dobry słup nośny.
+r_zebra_kasa: Pasuje dopiero odwrócona. Z ostatnią deską w tamie jest tak samo.
+r_nosorozec_wieza: Wieża była liczona na czajniczek, nie na motyla. Projektant niewinny!
+r_bobr_wykalaczka: Mój wujek! Zamówili wykałaczkę, dostali wykałaczkę. Rodzinna precyzja.
+r_kucyk_rog: Montaż na lody, bez jednego kołka. Musiało puścić.
+r_foka_curling: Ekipa szoruje, a robota stoi. Dopiero premia w rybach ruszyła sprawę.
+r_alpaka_aparat: Umyła okno i zostawiła smugę na pół szyby. Odbioru nie podpiszę.
+
+[film]
+Dekoracje z kartonu, poznaję po rogach. No nic, oglądamy.
+To chrupanie to ja. Zamiast popcornu mam gałązkę wierzby.
+Siadam z brzegu, bo ogon potrzebuje osobnego krzesła.
+Przez jeden taki film ścinam całą brzozę. Z przerwą.
+Stół się chwieje pod tym ekranem. Po seansie podgryzę jedną nogę.
+
+[film_zwierzeta]
+Bobra pokażą? Jak nie, to kto im postawił te wszystkie krzaki?
+Ładny teren. Ciekawe, czyja to rzeka i czy ma już tamę.
+
+[film_jedzenie]
+Podane elegancko, tylko kory ani śladu.
+
+[film_gry]
+Po co tak biegać? Najpierw stawia się mur, potem się gra.
+
+[film_sport]
+Bramka stoi krzywo, dwa patyki w lewo. Nikt tego nie widzi?
+
+[film_auta]
+Tyle koni pod maską, a błoto na budowie i tak wygra.
+
+[film_bajka]
+Zamek w chmurach, bez fundamentów? No, to dopiero bajka.
+
+[film_straszny]
+Skrzypią drzwi, skrzypią schody. Straszne, nikt tego nie naoliwił.
+
+[film_smieszny]
+Plasnąłem ogonem ze śmiechu. Spokojnie, to nie alarm.
+
+[film_nauka]
+Teoria w porządku. Teraz niech ktoś przytrzyma, a ja przykręcę.
+
+[film_podroze]
+Zwiedzam tylko mosty, tamy i tartaki. Resztę można przewinąć.
+
+[piosenka]
+„{tytul}” brzmi jak dobrze naostrzona piła. Czysto.
+Refren nośny, zwrotka prosta. Na tym można budować.
+Nucę przy robocie, a robotę mam zawsze. Graj dalej.
+
+[piosenka_szybka]
+W tym tempie tama stanęłaby przed obiadem!
+Ogon sam plaska! Sąsiedzi, bez paniki, to refren!
+Chrup, chrup, hop! Wióry lecą równo z perkusją!
+
+[piosenka_wolna]
+Zdejmuję kask. Przy takiej nucie się nie stuka.
+Spokojna jak woda za moją tamą. I nigdzie nie cieknie.
+W sam raz na fajrant, z gałązką i łapami w wodzie.
+
+[piosenka_swieta]
+Prosta ta choinka, bez sęków. Nie ruszam, tylko podziwiam.
+Pod choinkę poproszę nową miarkę. Stara była z drewna, wiadomo.

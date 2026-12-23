@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Mam przerwę na bambus. Skończę za jakieś czternaście godzin. | Poczekam! Umiem czekać! Już? A teraz? A teraz?
+pies: Rzuciłeś mi patyk? Dziękuję, był pyszny. | To był aport! Miałaś przynieść! …A dobry chociaż?
+kot: Po chińsku nazywam się „niedźwiedź-kot”. Witaj, kuzynie. | Połówkę kota przyjmuję na dwór. Niedźwiedź niech wytrze łapy.
+kot: Leżysz na mnie od rana. Wiesz, że nie jestem piłką? | Zauważyłem, że piłka chrupie. Uznałem to za masaż.
+krolik: Ty jesz koperek pół minuty, ja bambus pół dnia. Nie nudzisz się potem? | Potem mam czas się bać. To też zajmuje pół dnia.
+krolik: Schowałam się w śniegu. Widać mnie? | Widzę dwa uszka i dwie łatki. Reszta to bardzo ładna zaspa!
+panda: O, druga panda. Która z nas to lustro? | Ta, która nie żuje. Czekaj… obie żujemy. Mamy problem.
+panda: Zjadłaś mój bambus? | Nie, to ty zjadłaś mój. Zjedzmy trzeci i będzie sprawiedliwie.
+zolw: Poturlajmy się z górki. Ty tylko schowaj głowę. | Raz tak zrobiłem. Świat długo leżał do góry nogami. Ja też.
+zolw: Kto pierwszy wstanie, ten gasi światło. | Zatem zgaśnie samo. Żarówki żyją krócej niż żółwie.
+pingwin: Oboje na czarno-biało. Idziemy na bal? | Ja we fraku. Pani, jak sądzę, w piżamie. Też wypada.
+pingwin: Zjeżdżasz po śniegu na brzuchu? Ja zjeżdżam całą sobą. | Widziałem, szanowna pani. Zaspa czeka na przeprosiny.
+chomik: Po co chować w policzkach? Ja chowam od razu w brzuchu. | Brzuch nie prowadzi rejestru! W policzku wszystko się zgadza.
+chomik: Zjadłam dziś trzydzieści kilo bambusa. A ty? | Dwie pestki. Trzydzieści kilo?! Przecież to dostawa na sto lat!
+lis: Ktoś zjadł listki z mojego bambusa. Widziałeś coś? | Śledztwo skończone. Dowód masz na brodzie. Zielony.
+lis: Czemu ciągniesz mnie za tylną łapkę? | Bo wygląda jak czarna skarpetka. Mocno siedzi, przyznaję.
+jez: Zwijasz się w kulkę? Ja też! Poturlamy się razem? | Twoja kulka jest miękka. Moja robi dziury. Pomyśl.
+jez: Masz na plecach listek. Zostawiasz go na deser? | Fuk. To nie deser. To dach.
+wiewiorka: Usiądź, odpocznij. Biegasz już od śniadania. | Siedzę! Siedziałam! Długo było?
+wiewiorka: Siedzę na czymś twardym. To nie twój orzech? | Mój! Nie wstawaj nigdy! Wreszcie będę pamiętać, gdzie leży!
+sowa: Pani profesor, skąd te łatki pod oczami? Przecież śpię cały dzień. | To nie niewyspanie, to ubarwienie. Siadaj, piątka za drzemkę.
+sowa: Słucham twojego wykładu z zamkniętymi oczami. | Zauważyłam. Chrapanie proszę zgłaszać podniesieniem łapki.
+papuga: Zagraj mnie na scenie. Ciekawe, jak wypadnę. | Chrup, chrup, chrup! Koniec. Całe twoje życie w jednym akcie.
+papuga: W tobie są wszystkie kolory, we mnie tylko dwa. | Kochana, ty jesteś kino nieme. Klasyka! Klasyka!
+zaba: Też siedzisz cały dzień na liściu? Ja swoje zjadam. | Zjadać tron?! Kum! Straż, pilnować mojej lilii!
+zaba: Pocałuję cię, może zamienisz się w bambus. | W księcia, jeśli już! Bambusem panować nie wypada.
+kaczka: Ustąpisz mi trochę kałuży? Chciałabym w niej usiąść. | Kwa! Jak ty usiądziesz, to kałuża ustąpi sama!
+kaczka: Leżę na piłce i kołysze. Dokąd płyniemy? | Prosto na okno! Kapitan radzi: rzuć kotwicę albo zejdź!
+swinka: Tak, jestem niedźwiedziem. Ale jem same zielone. | Łiii! Ja też jem zielone! To czemu tylko ja się tu boję?
+swinka: Wchodziłam do twojego tunelu i utknęłam. | Łi! Zostań! Teraz nikt tu nie wejdzie. Jesteś świetnymi drzwiami!
+koala: Wszyscy mówią na nas „misie”. Tobie to nie przeszkadza? | Nie prostuj… ziew… misiom częściej robią herbatę.
+koala: Zamienimy się na jeden listek? Mój bambus, twój eukaliptus. | Mój jest trujący… twój drewniany. Zostańmy przy przytulaniu.
+szop: Też masz łatki na oczach! Jesteśmy rodziną? | Ciszej! U mnie to maska do pracy. U ciebie do spania.
+szop: Umyłeś mój bambus. Był brudny? | Usługa ekspresowa. Należy się jeden przytulas, bez paragonu.
+wydra: Ty jesz na plecach, ja na siedząco. Która wygrywa? | Remis! Obie mamy stół z brzucha! Piąteczka!
+wydra: Zjechałam twoją zjeżdżalnią. Trochę się poszerzyła. | Super! Teraz zmieszczą się na niej cztery wydry naraz!
+aksolotl: Co ci tak faluje przy głowie? Listki? | To skrzela! A ty na wszystko patrzysz jak na obiad?
+aksolotl: Urosłam dziewięćset razy, odkąd się urodziłam. | Ojej! A gdzie jest tamta malutka panda? W środku?
+krowka: Przeżuwasz drugi raz to samo? Naucz mnie. | Nic prostszego, kochana: z jednego obiadu robią się dwa!
+krowka: Tobie grzywka zasłania oczy, mnie łatki. Widzisz mnie? | Muuu… widzę czarne na białym. Druga krowa? A, to ty!
+kapibara: Masz obok trochę miejsca? Na mnie trzeba półtora. | Mam całą łąkę. Siadaj, trawa nie jest obraźliwa.
+kapibara: Wejdę do twojego źródła. Uwaga, woda może wyjść. | Niech wyjdzie. Wróci, kiedy będzie chciała.
+slon: Usiądźmy razem na tym oknie. Ciekawe, czy wytrzyma. | Tru… Chyba właśnie usiadło pod nami!
+slon: Pamiętasz, gdzie odłożyłam bambus? | Pamiętam! Wczoraj o trzeciej odłożyłaś go do brzuszka!
+hipopotam: Ładnie się zaokrągliłeś. Jak to robisz? | Jem arbuzy! Okrągłe do środka, okrągły na zewnątrz. A ty patykami?
+hipopotam: Wyszłam z twojego błotka cała brązowa. Jestem jeszcze pandą? | Jesteś hipciem! Gratuluję awansu! Chlup!
+tygrys: Skradałeś się do mnie godzinę. Zdążyłam zjeść i zasnąć. | Grrr! Tak chrupałaś, że nie słyszałem, czy skradam się cicho!
+tygrys: Wejdę do twojego kartonu. Tylko na chwilkę. | Był karton, jest dywan. Ale bardzo groźny dywan!
+lew: Nie umiem ryczeć. Umiem beczeć. Posłuchaj: bee! | Rrr… miau. Wiesz co? Twoje „bee” było groźniejsze. Dasz lekcje?
+lew: Przesypiasz całe dnie i jesteś królem? Też się nadaję. | Koronuję cię na leżąco! Wstawanie i tak psuje majestat.
+lampart: Zaraz wejdę do ciebie na gałąź. No, kiedyś. | Gałąź prosiła, żebym coś przekazał. Cytuję: „błagam, nie”.
+lampart: Jak to robisz, że cię nie widać? | Bezruch i cisza. Bezruch już masz. Popracuj nad chrupaniem.
+zebra: Łatki są wygodniejsze niż paski. Mniej rysowania. | Kochana, ty jesteś szkicem. Ja skończonym dziełem.
+zebra: Śnieg i my dwie. Ktoś wyłączył kolory? | Nareszcie! Cały pulpit nabrał dobrego gustu.
+zyrafa: Zerwiesz mi listek z góry? Nie chce mi się wstawać. | Zerwałam! Zanim doleci na dół, zdążysz się zdrzemnąć.
+zyrafa: Leżę i patrzę w chmury. Jedna ma różki. | To ja. Dzień dobry!
+nosorozec: Stój! To nie piłka, to ja! | Przepraszam! Okrągłe, czarno-białe… Byłem pewien, że gramy w nogę!
+nosorozec: Złamiesz mi tę grubą łodygę? | Łup! Proszę bardzo. Płotek obok też złamałem, gratis.
+malpka: Naśladujesz mnie? Przecież ja nic nie robię. | Właśnie! To najtrudniejsza sztuczka świata! Już mnie nosi!
+malpka: Zjadłam banana ze skórką. Po co go rozbierać? | Jak to?! A na czym ja się teraz będę ślizgać?!
+krokodyl: Masz tyle zębów. Przegryziesz mi łodygę na pół? | Kłap! Proszę. Pierwszy raz ktoś się z nich ucieszył!
+krokodyl: Leżysz jak kłoda, ja jak panda. Robimy zawody? | Zgoda. Kto pierwszy drgnie, ten przegrywa. Do wtorku?
+pandka: Moja mała imienniczko! Dzielimy bambus na pół? | Ty pień, ja listki! I każda myśli, że wygrała!
+pandka: Stanęłaś na dwóch łapkach. Mam się bać czy przytulić? | Bać się! Drżyj! …No dobrze, przytul. Tylko groźnie.
+leniwiec: Nareszcie ktoś, przy kim jestem sportsmenką. | Podziwiam cię! Widziałem twój fikołek! To znaczy jego początek!
+leniwiec: Mnie nazywają leniuchem, a ciebie nazwali tak oficjalnie. | Nic nie szkodzi! Zanim się obrażę, wszyscy zapomną.
+alpaka: Jesteś taka puszysta. Mogę się położyć obok? | Obok tak, na mnie nie. Grzywka układała się dwie godziny.
+alpaka: Podobają ci się moje cienie na powiekach? Same wyrosły. | Mmm… oko mocne, reszta skromna. Zgadzam się na wspólne zdjęcie.
+kangur: Zmęczyłam się od samego patrzenia, jak skaczesz. | Rozgrzewka oczu zaliczona! Jutro mruganie, trzy serie!
+kangur: Szkoda, że nie masz torby. Nosiłbyś mi bambus. | Torby mają tylko mamy! Ale dźwiganie bambusa to świetny trening!
+lemur: Tańcz, a ja będę się obok kołysać. | Bierz refren! Ty robisz chrup, chrup, a ja piruet!
+lemur: Grzejesz brzuszek do słońca? Mój też się zmieści? | Zmieści! Tylko zostaw trochę słońca dla Madagaskaru!
+surykatka: Stoisz tak od rana. Wejdź na mnie, będzie wyżej. | Pip! Miękki posterunek! Melduję: nie wracam na kopiec.
+surykatka: I co widać na horyzoncie? | Duży obiekt, czarno-biały, je. Od śniadania bez zmian.
+renifer: Masz gałęzie na głowie. Dobre? | Poroże, nie bambus! Kapitan prosi o odłożenie widelca.
+renifer: Zabierzesz mnie do sań? Będę udawać prezent. | Udźwig sprawdzony. Polecisz jako prezent dla całego miasta.
+foka: Biję ci brawo jedną łapką. W drugiej mam bambus. | Ouu! Pierwsze na świecie brawa z chrupaniem! Bis!
+foka: Turlałyśmy się razem i zaspa zniknęła. | Nie zniknęła, jest płaska! Od dziś to lodowisko. Klask!
+misio: Jestem tym niedźwiedziem, który woli sałatki. | W każdej rodzinie ktoś taki jest. Siadaj, kuzynko, mam arbuza!
+misio: Stańmy do siebie plecami. Kto szerszy? | Nie widzę końca. Twojego ani swojego. Remis i podwieczorek!
+fenek: Twoje uszy są ogromne. Moje to dwie okrągłe kropki. | Chyba do ozdoby. Wołałem cię na herbatę cztery razy.
+fenek: Coś mnie obudziło. Nawet nic nie mówiłeś. | Zastrzygłem uszami i zrobił się przeciąg. Wybacz.
+smok: O smokach opowiadają też w moich górach. Bywasz tam? | Hik! Bywam! Raz minął mnie tam kamień. Czarno-biały i chrupał!
+smok: Czego tak pilnujesz w tej jamie? | Trzech kapsli i guzika. A ty czego? A, brzuszka. Rozumiem.
+dino: Spróbuj bambusa. Jeden gryz, od gościa dla gościa. | Rawr! Chrup! Twarde! To jest obiad czy mebel?
+dino: Ludzie bardzo się postarali, żeby pand nie zabrakło. | Mądrze! Za moich czasów nikt nie prowadził takiej listy.
+jednorozec: Panda i jednorożec. Kogo z nas trudniej spotkać? | Ciebie! Do mnie wystarczy uwierzyć, do ciebie trzeba jechać.
+jednorozec: Nadziałeś jabłko na róg. To dla mnie? | To była ozdoba! No dobrze, częstuj się. Sztuka wymaga ofiar.
+kucyk: Ścigamy się? Ja zacznę od leżenia. | Meta! Rekord! A ty dalej na starcie? Szanuję taktykę.
+kucyk: Nie martw się wzrostem. Ja na starcie ważyłam sto gramów. | Sto gramów?! To jest nadzieja! Ile się na to czeka?
+owieczka: Też beczę, kiedy jestem wesoła. Bee! | Mee! Ojej, od razu większe stado. Wzruszyłam się.
+owieczka: Liczyłam cię na dobranoc. Doszłam do jednej i zasnęłam. | Przepraszam, że tak krótko. Jutro przejdę dwa razy.
+bobr: Oboje gryziemy patyki. Dobra dziś brzoza? | Bambus to trawa, mówię jako fachowiec. Ale szlif masz równy.
+bobr: Zjadłam kawałek twojej tamy. Myślałam, że to przystawka. | To była ściana nośna! …Dobrze wysezonowana, co?
+kurczak: Cześć, kuleczko. Ja też jestem kuleczką, tylko starszą. | Pi! Czyli wyrosnę na pandę! Wiedziałem, że coś ze mnie będzie!
+kurczak: Wdrap się na brzuszek, tu jest najcieplej. | Pi… Jak w jajku, tylko z widokiem!
+mysz: Podejdź bliżej, bo nie widzę cię zza brzuszka. | Pip! Jestem na brzuszku. Od kwadransa. Świetny widok.
+mysz: Poklikaj mi coś na sen. | Klik… klik… Przełączam pandę w stan uśpienia. Gotowe w sekundę!
+
+[glodny]
+Brzuszek mi zaburczał. Słychać było aż u ciebie?
+Skończył mi się bambus. Cały! Nawet ten odłożony na później.
+Pora na obiad numer cztery, a w miseczce tylko echo…
+
+[czestuje]
+Usiądź obok, dam ci kawałek. Ten większy.
+Mogę zjeść wszystko sama. Ale z tobą będzie milej.
+Proszę, najsmaczniejszy koniec jest twój. Chrup śmiało.
+
+[dziekuje]
+Ooo, dokładka, której nie było w planie. Dziękuję!
+Moje ulubione! Będę jeść tak powoli, żeby starczyło do jutra.
+Mmm… Masz dobre serce i dobrą kuchnię.
+
+[odmawia]
+Nie, dziękuję. To ani trochę nie przypomina bambusa.
+Bardzo mi miło, ale mój brzuszek ma swoje zasady.
+Powąchałam, doceniam, zwracam. Jedz na zdrowie.
+
+[co_traci]
+Nie chcesz? No cóż, dłuższe chrupanie dla mnie.
+Szkoda, rocznik był naprawdę wyborny.
+Nie wiesz, co tracisz. Ja wiem, bo właśnie to przeżuwam.
+
+[do_zabawy]
+Goń mnie! Uprzedzam, będę uciekać turlaniem.
+Berek! Teraz ty gonisz, a ja odpoczywam. Dobre zasady, co?
+Kto ostatni przeturla się na drugi koniec, ten łapie!
+
+[goni]
+Czekaj na mnie! Z górki jestem naprawdę szybka!
+Gonię cię! Łapki biegną, brzuszek jedzie za nimi!
+
+[ucieka]
+Hi hi, nie złapiesz! A jak złapiesz, to chociaż odpocznę.
+Turlu-turlu! Uwaga, nie mam hamulców!
+
+[walka]
+Zapasy! Zasady są proste: kładę się na tobie i wygrywam.
+Beee! To był okrzyk bojowy. Bronisz się?
+Pojedynek na brzuszki! Kto się odbije, ten przegrywa.
+
+[wygrana]
+Wygrałam na siedząco. Moja ulubiona technika.
+Zwycięstwo! Poproszę medal. Najlepiej z bambusa, do schrupania.
+
+[przegrana]
+Przegrałam i leżę. Właściwie to leżałam już wcześniej.
+Jestem na łopatkach… Ojej, jak tu wygodnie!
+
+[zazdrosc]
+Halo, tu też jest brzuszek. Większy.
+Mam dwa okrągłe uszka do drapania. Wolne od zaraz.
+Przeturlam się i położę akurat pod tą ręką. O, tak.
+
+[lubi]
+Przy tobie nawet zwykły patyk smakuje jak bambus.
+Zostań jeszcze. Dobrze mi się z tobą nic nie robi.
+Pokażę ci moje najlepsze miejsce na drzemkę. Nikt go nie zna.
+
+[nie_lubi]
+Hałasujesz jak pusta miska. A ja próbuję trawić.
+Znam bambusy, z którymi lepiej się rozmawia. I ładniej szumią.
+Odtoczę się o pół obrotu. Dla świętego spokoju.
+
+[spi_razem]
+Posuń się troszkę… albo nie, zostań. Będziesz poduszką.
+Kładę się obok. Chrapię tylko na wdechu. I na wydechu.

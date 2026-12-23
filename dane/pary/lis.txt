@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Psst! Ty masz dom, ja mam wolność. Zamiana? | A w wolności jest kanapa?! Nie ma?! To zostaję!
+pies: Zostawiłem ci fałszywy trop. Dokąd doszedłeś? | Do miski! Pachniało wszędzie, ale tam najbardziej! Hura!
+kot: Obaj chodzimy bezszelestnie. Po co ci to? | Dla elegancji. Tobie, jak sądzę, po skarpetki.
+kot: Umówmy się, że ten kubek zrzuciłem ja. | Zrzuciłem go ja. Proszę nie przypisywać sobie zasług.
+krolik: Dokąd kicasz? Chcę tylko pogadać. | Możemy pogadać! Ja z norki, a ty z sąsiedniej gminy!
+krolik: Twoja norka ma trzy wyjścia. Policzyłem. | Cztery! Ojej. Tup! Nic nie mówiłem! Kic!
+panda: Podmieniłem ci bambus na kij od szczotki. | Chrup. Twardy rocznik. Ciekawa nuta kurzu.
+panda: Ucieczka będzie szybka. Nadążysz? | Nie. Ale usiądę w drzwiach i nikt za tobą nie pobiegnie.
+zolw: Nie masz nic, co da się zwinąć. Podejrzane. | Wszystko mam na sobie. Spróbuj zwinąć dom. Zaczekam.
+zolw: Wyścig? Ja pobiegnę skrótem. | Skróty bywają długie, lisku. Do zobaczenia na mecie.
+pingwin: Elegancki strój. Szykuje się jakiś skok? | Wyłącznie do przerębla, szanowny panie.
+pingwin: Kto u was podkrada kamyki? Pytam zawodowo. | Sąsiad sąsiadowi. Konkurencji z lądu nie szukamy.
+chomik: Taki magazyn, a bez ochrony? Polecam się. | Ochrona to ja! Pii! Proszę odejść od policzków!
+chomik: Uciekasz w kółku? Marny plan ucieczki. | Uciekam tak od roku i co? Nadal niezłapany!
+lis: Kuzynie, nie ufam ci. | Rodzinna cecha. Ja tobie też nie. Uścisk?
+lis: Ktoś mi ukradł ukradzioną skarpetkę! | Skandal! Komu dziś wierzyć? Masz, weź tę. Też jest twoja.
+jez: Kula to cały twój plan? A plan B? | Fuk. Plan B to kula, tylko dłużej.
+jez: Przymierz tę skarpetkę. Będzie ci cieplej. | Fuk. Same dziury. A nie, to przeze mnie.
+wiewiorka: Oboje jesteśmy rudzi. Będzie na kogo zwalić winę. | Super! A za co? Nieważne, zaraz i tak zapomnę! Hej!
+wiewiorka: Wiem, gdzie zakopałaś orzechy. | Wiesz?! Powiedz-powiedz-powiedz! Bo ja nie wiem!
+sowa: W nocy nic nie widziałaś, prawda? | Trzy strony notatek i szkic skarpetki. W skali.
+sowa: W bajkach ja jestem chytry, a ty mądra. | Różnica? Mądra nie musi potem wychodzić ze studni.
+papuga: To był sekret. Cicho, sza, pamiętasz? | Cicho, sza! Lis ma w norze skarpetki! Cicho, sza!
+papuga: Pochwaliłem głos kruka i spadł mi ser. Zaśpiewasz? | Chętnie! Ale sera nie mam. Prowiant nosi mój agent!
+zaba: Królewno, popilnuję ci korony. Za darmo. | Poprzedni strażnik też był rudy. Szukamy go do dziś!
+zaba: Nurkuję w śniegu na główkę! Widać było? | Kum! Do stawu wchodzi się podobnie, tylko z wdziękiem.
+kaczka: Kapitanie, na brzegu czeka niespodzianka! | Ruda i z kitą? Widzę ją przez lunetę! Cała wstecz!
+kaczka: Ucz się ode mnie zacierać ślady. | Płynę po wodzie i nie zostawiam żadnych! Kwa, lisie lądowy!
+swinka: Jak na morską, jesteś jakaś sucha. | Łiii! A to źle?! Mam się zmoczyć?! Nie chcę się zmoczyć!
+swinka: Nie bój się. Szukam tylko skarpetki. | Łi? Tej w tunelu? A ja myślałam, że to dywanik!
+koala: Zabrałem ci gałąź, a ty nawet nie drgnąłeś! | Zabrałeś? To na czym ja… ziew… wygodne.
+koala: Sprzedam pobudkę na szóstą. Tanio. | A nie masz takiej… na kwiecień?
+szop: Maska w biały dzień? Zbyt oczywiste, wspólniku. | A ruda kita to niby znika w tłumie? Do roboty, szefie.
+szop: Ja znoszę skarpetki, ty guziki. Co otwieramy? | Pralnię. Nikt nie spyta, skąd to wszystko mamy.
+wydra: Zjedź pierwsza. Ja sprawdzę, czy bezpiecznie. | Zjechałam już pięć razy! Siadaj na kicie i jazda!
+wydra: Co tam trzymasz pod pachą? Coś cennego? | Kamyk! Mam na niego kieszonkę! Szukaj, nie znajdziesz!
+aksolotl: U mnie giną skarpetki. A u ciebie co? | Łapki! Potem rosną nowe! A skarpetki nie odrastają?!
+aksolotl: Zgadnij, co mam za plecami. | Ogon! A za ogonem? A za tym, co za ogonem? Bul?
+krowka: Z tą grzywką nic nie widziałaś. Doskonale. | Nie widziałam! Ale poczułam i usłyszałam. Cześć, lisku!
+krowka: Pożyczę twoją kankę. Po cichutku. | Bierz! Brzęczy tak, że cała hala będzie wiedzieć!
+kapibara: Próbuję cię podejść, a ty tylko siedzisz. | Usiądź obok. Podejdziemy razem do brzegu.
+kapibara: Zwinąłem ci mandarynkę z głowy. Zła? | Nie. Byłam ciekawa, komu jest bardziej potrzebna.
+slon: Umówmy się, że nigdy mnie tu nie było. | Ale ja pamiętam! Wtorek, deszcz, skarpetka w groszki!
+slon: Schowałem się za tobą. Nikt mnie nie znajdzie. | Ciii! Gramy w chowanego! A za kim schowam się ja?
+hipopotam: Wrzuciłem ci skarpetkę do balii. Zrób pranie. | Zrobione! Skurczyła się! I chyba ją wypiłem, hi, hi!
+hipopotam: Umiesz dochować tajemnicy? | Bul, bul, bul! Widzisz? Wszystko powiedziałem i nikt nie wie!
+tygrys: Ja rudy, ty rudy. Skąd dopłata za paski? | Grrr! To pakiet „dżungla”! Ale kitę masz lepszą.
+tygrys: Lekcja skradania: karton nie może szurać. | To nie karton! To moja odwaga tak głośno drży!
+lew: Królu, przyda ci się doradca. Chytry, ale tani. | Mianuję! Pierwsze pytanie: gdzie jest moja skarpeta?
+lew: W bajkach zawsze cię przechytrzam. | Wiem, mama czytała! Dlatego zatykam uszy! Co mówiłeś?
+lampart: Szukałem cię cały dzień. Gratuluję kryjówki. | Siedziałem nad twoją norą. Ładnie knujesz przez sen.
+lampart: Akcja „Skarpeta”. Potrzebny ktoś na wysokości. | Już tu jestem. Wisi na sznurku. Lewa, jeszcze mokra.
+zebra: To kod kreskowy? Ile kosztujesz? | Mój drogi, w tej kolekcji nie ma metek.
+zebra: Mam dla ciebie skarpetki. W kropki. | Kropki do pasków? Nigdy! Pokaż jeszcze raz te kropki.
+zyrafa: Widać stamtąd moją norę? Pytam bez powodu. | Widać! Ślicznie układasz te skarpetki kolorami.
+zyrafa: Skradam się nisko, żeby mnie nikt nie zauważył. | Ojej, to ty? Myślałam, że jesienny liść idzie na spacer.
+nosorozec: Teraz cichutko uchylimy drzwi… | Uchylone! Bardzo przepraszam, ściana też.
+nosorozec: Stoję tuż przed tobą. Nic nie widzisz? | Widzę rudy krzaczek! Dzień dobry, krzaczku! Idę prosto!
+malpka: Ty odwracasz uwagę, ja działam. | U-u-a-a! Stoję na głowie! W garnku! A co właściwie robimy?
+malpka: Kto rozwiesił moje skarpetki na gałęzi? | Ja! To girlanda! Tę najładniejszą mam na ogonie!
+krokodyl: Słynne łzy. Nauczysz mnie tej sztuczki? | To nie sztuczka! Mnie się tak je! Podać chusteczkę?
+krokodyl: Ile chcesz za tę gumową kaczuszkę? | Kłap! Nie na sprzedaż! Zakryj jej uszy, ona to słyszy!
+pandka: Po angielsku mówią na ciebie „ognisty lis”. Siostro! | Siostro?! Łapki w górę! To z radości. Cześć, bracie!
+pandka: Ruda kita, czarne łapki. Będą nas mylić. | Świetnie! Ty podwędzisz szyszkę, a ja zrobię groźną minę!
+leniwiec: Ukradłem ci chwilę uwagi. | Zauważę to pod koniec miesiąca. Nie szkodzi.
+leniwiec: Napad na spiżarnię. Ma być szybko i cicho! | Cicho umiem świetnie. Nad resztą… popracuję.
+alpaka: Ładna wełna. Ile by z niej było skarpetek? | Mmm… liczę do trzech. Raz. I celuję w kitę.
+alpaka: Moja kita kontra twoja grzywka. Kto wygrywa? | Kita jest z tyłu, mój drogi. I tam niech zostanie.
+kangur: Uciekam zygzakiem. A ty zawsze do przodu? | Zawsze! Kangur nie ma wstecznego! Hop!
+kangur: Nauczę cię zwodów. Patrz w lewo, biegnij w prawo. | Hop w lewo, hop w prawo! Ej, gdzie mój gwizdek?!
+lemur: Potrzebny mi ktoś, kto odwróci uwagę. | Panie i panowie! Lis idzie bokiem, proszę nie patrzeć!
+lemur: Moja kita ma biały koniec. Jak pędzel. | Malujemy plakat! Ja na środku, ty w rogu, malutki!
+surykatka: Psst. Tylko przechodzę. Bez celu. | Zapisuję: ósma rano, lis, bez celu, z dwiema skarpetkami.
+surykatka: Ty patrz w niebo, a ja przejdę dołem. | Jedno oko w niebo, drugie na kitę. Służba nie drużba!
+renifer: Skarpety na prezenty? Chętnie popilnuję. | Odmowa startu! Ostatnio wróciły puste. I bez pary.
+renifer: Wpadłem w zaspę po same uszy. Celowo! | Wieża widzi rudą chorągiewkę! Odkopuję kopytem, dzyń!
+foka: Stań na czatach. Daj cichy znak, gdy ktoś idzie. | Klask, klask, klask! Ktoś idzie! Dobrze było?!
+foka: Zamienię skarpetkę na śledzia. | Nie mam nóg! Ale na nosek będzie w sam raz! Umowa!
+misio: Zostaw mi na zimę klucz do spiżarni. | Śpię na kluczu. I na spiżarni. I trochę na brzuszku.
+misio: Kto zjadł jagody? Masz fioletowy nos. | A ty fioletową kitę. Powiedzmy, że to były wróble.
+fenek: Kuzynie, po kim masz takie uszy? | Po wszystkich naraz. A ty masz kitę, co ogrzeje nas obu.
+fenek: Mam lewą skarpetkę z przedpokoju. | A ja prawą! Słyszałem, jak spadała. No i jest para, jak my.
+smok: Popilnuję ci skarbca, gdy zaśniesz. | Smoki śpią z jednym okiem na kapslach. Ale miło, że pytasz!
+smok: Wysuszysz mi skarpetkę? Jedno chuchnięcie. | Hik! Umówmy się, że zawsze była brązowa.
+dino: W jurze zwinąłbym cały komplet skarpetek. | Nie było! Nikt nie robił ich w naszym rozmiarze!
+dino: Swoje ślady zacieram. A ty swoje zostawiasz? | Na 150 milionów lat! Wszyscy wiedzą, że szedłem po sałatę!
+jednorozec: Powiem, że spotkałem jednorożca. Kto uwierzy? | Nikt! Lepszego alibi nie znajdziesz. Baw się dobrze.
+jednorozec: Przez twój brokat widać moje ślady! | To nie ślady. To czerwony dywan, tylko ładniejszy.
+kucyk: Podkowa przynosi szczęście. Masz zapasową? | Mam cztery i wszystkie na nogach! Goń swoje szczęście!
+kucyk: Zaplotłem ci grzywę, gdy spałeś. | Warkoczyki! Mniejszy opór powietrza! Pobiję rekord!
+owieczka: Przebrałem się za owieczkę. I jak? | Mee… ładnie. Tylko że wilk miał to przebranie pierwszy.
+owieczka: Mam skarpetkę z prawdziwej wełny. | Mee, poznaję! To moja, z zeszłej wiosny. Dobrze ci w niej.
+bobr: Zatrudnij mnie. Umiem odwracać uwagę. | Pan mi tu nie knuje, pan mi patyk potrzyma.
+bobr: Zamawiam skrytkę z podwójnym dnem. | Drugie dno będzie w czwartek. Pierwsze też.
+kurczak: Nie bój się. Jem dziś same jagody. | Pi! A czego mam się bać? Kto to jest lis? Ty? Cześć, lis!
+kurczak: Szukam kurnika. Pytam jako turysta. | Pi! Zwiedzanie od dziesiątej! Bilet kosztuje ziarenko!
+mysz: Coś szeleści pod śniegiem. To ty? | Pip, nie! To folder „nie ma mnie tu”. Szukaj w lewo.
+mysz: Zdradzisz mi hasło do spiżarni? | „Lis-nie-wchodzi”. Bez spacji. Pip!
+
+[glodny]
+Planuję napad na lodówkę. Powód: burczy mi w planach.
+Na głodno spryt mi się kończy. Masz może coś małego?
+Nos mówi, że w twojej misce coś zostało. Nos nie kłamie, ja czasem.
+
+[czestuje]
+Proszę, połowa łupu. Nie pytaj czyjego.
+Miałem to na czarną godzinę, ale ty masz głodną. Bierz.
+Dzielę się bez haczyka. Sam szukam, gdzie jest haczyk, i nie ma!
+
+[dziekuje]
+Biorę, zanim ktoś powie, że to pomyłka. Dzięki!
+Pyszne! Mam u ciebie dług. Spłacę w skarpetkach.
+Za darmo i bez podstępu? Muszę usiąść. Mniam.
+
+[odmawia]
+Dziękuję, nie. Tego nawet ja bym nie zwinął.
+Kusisz, ale to nie na lisi ząb. Dzięki za pamięć!
+Nie, dziękuję. Mogę ci to za to ładnie zakopać.
+
+[co_traci]
+Nie chcesz? Świetnie poszło. To znaczy: ojej, jaka szkoda.
+Okazja przepadła, a dowody właśnie zjadłem.
+Odmówić takiego smakołyku! Ktoś cię musiał przechytrzyć.
+
+[do_zabawy]
+Mam coś twojego! Albo nie mam. Goń mnie i sprawdź!
+Psst, berek! Zasady wymyślę po drodze.
+Daję ci przewagę. Małą, krzywą i trochę podejrzaną.
+
+[goni]
+Biegnę skrótem! Jest dłuższy, ale chytrzejszy!
+Kita w pion, zakręt w poślizgu i prawie cię mam!
+
+[ucieka]
+Skręciłem w lewo! Nie, w to drugie lewo! Cha, cha!
+Zacieram ślady kitą! Widzisz coś? No właśnie!
+
+[walka]
+Kek-kek! Walka na niby, podstępy naprawdę!
+Uwaga, lisi chwyt numer trzy: łaskotanie kitą!
+Stań prosto. Odrobinę w lewo. Dziękuję. Hop!
+
+[wygrana]
+Wygrałem uczciwie. Sam jestem zaskoczony.
+Plan zadziałał! Szkoda, że nie pamiętam który.
+
+[przegrana]
+Przegrałem specjalnie. Dlaczego, zdradzę za kilka lat.
+Leżę, ale kita nadal stoi. Czyli prawie remis!
+
+[zazdrosc]
+Czyli tak się teraz głaszcze? Bez lisa? Ciekawe, ciekawe.
+Podmienię się, gdy nikt nie patrzy. Kita w bok i już tam leżę.
+Znikną dziś dwie skarpetki. Z żalu.
+
+[lubi]
+Niczego ci nie podkradam. To u lisa szczyt czułości.
+Tobie zdradzę, gdzie mam skrytkę. No dobrze, w którym lesie.
+Z tobą mogę iść prosto, bez zacierania śladów.
+
+[nie_lubi]
+Mam na ciebie oko. Drugie pilnuje skarpetek.
+Coś ci zginęło? Ojej. Jaka szkoda. Jaka ładna rzecz.
+Knułbym z tobą, ale szepczesz jak orkiestra dęta.
+
+[spi_razem]
+Przykryję cię kitą. Nie wciskam kitu, naprawdę grzeje.
+Śpię tuż obok. Jeśli rano czegoś zabraknie, to lunatykowałem.

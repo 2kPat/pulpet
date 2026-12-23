@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: Patrzy, jakby pierwszy raz widział fokę na suchym. Ouu, cześć!
+f_pies_przebranie: Nos sobie doczepił, a o wąsach zapomniał! Po wąsach poznaje się klasę.
+f_pies_mruzy: Wygrzewa pyszczek na słońcu. Brakuje mu tylko parawanu i piasku w uchu.
+f_buldog_lezak: Brzuszek na leżaku, broda na piasku. Trzymajcie mu miejsce koło mnie!
+f_mops_koc: Znam to! Lipiec, wiatr znad Bałtyku, a ty siedzisz na plaży w kocu.
+f_pies_glowa: Po niemiecku jestem morskim psem. Pewnie kombinuje, czy to rodzina.
+f_pies_usmiech: Ząbki do łapania śledzi już ma. Teraz nauczę go połykać w całości!
+f_kot_lata: Leci na brzuszku! Tak wyglądam pod wodą, tylko nikt nie robi mi zdjęć.
+f_kot_kaptur: Schował się przed wiatrem od morza i pilnuje, kto bierze jego ręcznik.
+f_kot_dumny: Wystawia buzię jak plażowicz w pierwszy ciepły dzień. Nosek się opali!
+f_kot_jezyk: Tak szeroko otwieram pyszczek tylko na śledzia. Uważaj, bo wleci mewa!
+f_kot_miau: Woła, że mewa zabrała mu rybkę. Znam ten ból, ouu!
+f_wiewiorka: Orzeszek? Taki suchy? Krewetkę trzyma się tak samo, a jaka soczysta!
+f_surykatki: Jeden kamień i cała rodzina. Na naszej łasze też każdy pcha się na środek.
+f_kaczatko: Maluszek pływa sam! Popłynę obok jako boja z wąsami.
+f_kaczki_mama: Kolonie nad wodą! Pani wychowawczyni, u mnie na plaży jest miejsce.
+f_leniwiec: Suszy się za nogi jak ręcznik po kąpieli. Do jutra powinien wyschnąć.
+f_pingwin_spacer: Tyle pięknego piachu, a on na nogach! Na brzuszek, kolego, na brzuszek!
+f_pingwin_dmuchany: Rusza na wyprawę z laską i w szaliku! A śledzie na drogę spakowane?
+f_alpaka_fryzura: Fryzura po całym dniu na molo. Wiatr czesał, sól utrwaliła.
+f_alpaka_nos: Nosek suchy, wąsów mało. Kochana, jak ty szukasz ryb?
+f_sowa: Mina ratownika przy czerwonej fladze. Sówko, kiedy będzie można do wody?
+r_wydra_maluch: Sąsiadka z oceanu! Maluch na brzuszku, bo brzuszek to najlepsze łóżko.
+f_szop_lisc: Szopy to moi dalecy krewni, naprawdę! Wychodź, kuzynie, mam śledzia!
+f_szop_beczka: W beczce zwykle mieszkają śledzie. Szopie, wyprowadziły się czy zjedzone?
+r_panda_zza_drzewa: Parawan z drzewa, a za nim ciche podjadanie. Cała plaża tak robi!
+f_pies_nos: Jaki piękny mokry nosek! Zamykasz go czasem? Ja swój przed nurkowaniem.
+f_wombat_rycina: Kto się tak opala? Obróć się na plecy, kolego, niech brzuszek też skorzysta!
+f_zaba_krolewna: Korona na taką małą kałużę? A ja mam cały Bałtyk i goły czubek głowy.
+f_dom_sowa: Ten domek wypatruje sztormu. Zmarszczył daszek, czyli zwijamy parawan!
+f_auto_jajko: Takim autkiem pojechałabym na Hel! Tylko czy balia wejdzie z tyłu?
+r_balwan_potwor: Chłodny, śliski i ma zielone oczka. Nareszcie ktoś do wspólnych ślizgów!
+f_glowa_gliniana: Lepiłam podobną z mokrego piasku. Przyszła fala i została sama broda.
+r_koza_drzewo: Weszła na drzewo bez drabinki, a ja mam kłopot z krawężnikiem!
+f_kosmos_plecak: Ładny gruby kombinezon! Mój jest z tłuszczyku i nigdy nie zacina się zamek.
+f_kosmos_selfie: Szybka na buzi jak w masce do nurkowania! A gdzie on ma płetwy?
+r_kapibara_zrodlo: Woda ciepła jak zupa i jeszcze owoce wpadają! Wolę Bałtyk w lutym.
+r_kot_kubki: Złapałabym te kubki na nos. No, pierwszy. Resztę na brzuszek.
+r_leniwiec_wyscig: Na lądzie mnie też wyprzedza każdy. Kładziemy się razem i mówimy, że remis?
+r_zolw_deskorolka: Po co nogi, kiedy jest poślizg! Żółwiu, moja deskorolka to brzuszek.
+r_smok_tort: Dlatego śledzia się nie podgrzewa! Chodź, smoczku, dam ci na surowo.
+r_owce_plot: Przez płotek nie skoczę, więc idę z czarną. Bokiem i na brzuszku.
+r_slon_drzewo: Słonik za patykiem, foka za muszelką. My, więksi, mamy trudniej!
+r_hustawka_krowka: Poleciał jak piłka z mojego nosa! Tylko piłka nie wraca na dmuchawcu.
+r_jez_balonik: Mam taką minę, gdy piłka plażowa odpływa w morze. Dmuchaj następny, jeżyku!
+r_surykatki: Wyglądają jak my z przerębli: hop, sprawdzić pogodę i z powrotem!
+r_pingwiny_domino: Bęc, bęc, bęc! Kto leży na brzuszku, ten nie upadnie. Mówię im od lat!
+r_chomik_policzki: Piłkę plażową trzyma się na nosie, nie w policzku! Pokazać?
+r_sowa_glowa: Żeby się tak obejrzeć, muszę przeturlać całą fokę. Zajmuje to pół plaży.
+r_pies_ogon: Kółka robię tylko w wodzie, za rybką. Rybka przynajmniej smakuje!
+r_zyrafa_szalik: Na fokę wystarczyłyby dwa oczka, bo szyję mam głównie w planach.
+r_panda_sniezka: Zjazd, bęc i jeszcze raz! Ja tak mam z wydmą, tylko wracam pół dnia.
+r_zolw_autobus: Suniemy w tym samym tempie, tylko ja co kawałek robię postój na drzemkę.
+r_aksolotl_babel: Kapturnik dmucha balon z nosa, a ten różowy bąbel z buzi. Artyści!
+r_mysz_ciezary: Klask, klask, klask! Myszko, a fokę też podniesiesz? Tylko pytam.
+r_dino_kicha: Puch na wąsach? Trzeba zanurkować i po kłopocie! Dinozaurze, za mną!
+r_balwan_plaza: Na plaży pilnuj jedzenia! Mewa czy papuga, wszystko jedna banda.
+r_hipopotam_wanna: Tak się wchodzi do balii! Woda na sąsiadach, brzuszek w środku. Mój uczeń!
+r_karton_szpieg: Karton z ogonem? Powącham, może to paczka świeżych dorszy.
+r_szop_wata: Też wzięłam raz do morza watę z deptaka. Płakałam, aż przypłynął śledź.
+r_lis_nurek: Foka obrączkowana też kopie jamkę w śniegu. Tylko wchodzi cała, lisku!
+r_renifer_lampki: Świeci jak latarnia na cyplu! Kutry płynęłyby prosto do lasu.
+r_krolik_magik: Zmieścił słonia w cylindrze! A ja w balii mieszczę się na raty.
+r_kot_choinka: Szukał rybki pod choinką i zapędził się aż na czubek.
+r_wydry_lapki: Ja śpię w wodzie pionowo jak butelka. Za płetwę jeszcze nikt mnie nie trzymał.
+r_pingwin_lodowka: Mieszka obok ryby i jej nie zjadł? Posuń się, kolego, ja się nią zajmę!
+r_jajko_nogi: Dokąd on tak biegnie? Do morza? Zaczekaj, maluchu, poturlam się z tobą!
+r_zaba_mucha: Żabko, trzeba się położyć i nic nie robić. Widzisz? Sama przyszła.
+r_owca_suszarka: Miałam takie białe futerko przez trzy tygodnie! Potem wyrosłam na gładko.
+r_koala_budzik: Pac i po budziku! Płetwą zrobiłabym to samo, gdybym go dosięgła.
+r_lew_ryk: Moja nazwa naukowa to też „morska świnka”! Ouu! Czyja grzywa następna?
+r_tygrys_ogorek: Uciekł na palmę przed dodatkiem do śledzia? Złaź, kocie, lemur już zjadł!
+r_zebra_kasa: W paski jak parawan! Kasa myślała, że to sprzęt plażowy z przeceny.
+r_nosorozec_wieza: Znam to z zamków z piasku. Stoi, stoi, siada mewa i plask!
+r_bobr_wykalaczka: Połykam rybki w całości i nie mam co dłubać. Drzewo mogło sobie stać!
+r_kucyk_rog: Trzeba było przykleić śledzia! Nie topi się i żaden jednorożec go nie ruszy.
+r_foka_curling: To ja za młodu! Stanęłam przed tarczą i czekałam na lepszą ofertę.
+r_alpaka_aparat: Buziak na całą szybę! Ja zostawiam na niej nos i komplet wąsów.
+g_bizon_galop: Taki ciężki i biegnie! Mnie po dwóch metrach plaży należy się drzemka.
+g_husky_wyje: Ouuu! Ja też ouuu! Śpiewamy na głosy, tylko że on nie zna morskich.
+g_jez_drepcze: Jeżowiec z nóżkami! I to na chodniku! Kto go wyniósł z morza?
+g_kakadu_lot: Podobna do mewy, a frytek nikomu nie zabrała. Takie skrzydła szanuję!
+r_koliber_kwiat: Tyle machania dla jednej kropelki? Po śledzia się nawet nie podnoszę.
+g_kot_biegnie: Idzie, idzie i nagle pędzi! Pewnie zobaczył, że kuter wraca z połowu.
+g_kot_myje_malucha: Balia dla maluchów! Trochę sucha, ale ciocia foka przyniesie wodę.
+g_kot_slupka: Rzućcie mu piłkę na nosek! Stoi już jak zawodowiec, klask, klask!
+r_kot_supel: Ja umiem się zwinąć tylko w banana. A on w obwarzanek!
+g_kot_ziewa: Ziewa na ciepłej płycie chodnika. Przesuń się, kotku, tu się opalam!
+g_panda_bambus: Rozłożona, z brzuszkiem i z przekąską. Bambus wymienię na dorsza i mam plan!
+r_pandy_zapasy: Kotłowanina na brzuszkach! Kto na dole, ten ma miękko. Dołączam!
+g_papuga_mikrofon: Foka Hoover też gadała po ludzku! Podsuń mi mikrofon: ouu, dzień dobry!
+r_pies_lody: Kto mu kupił lody z budki przy molo? A śledziowe dla foki były?
+r_pingwin_mysli: Patrzy, skąd wieje, i milczy. Zupełnie jak rybak przed wyjściem w morze.
+g_pingwiny_czulosci: Zakochani! Stawiam im parawan i udaję, że śpię.
+g_slon_czlapie: Słonia mam w rodzinie, ale morskiego. Ten ma nogi! Cztery! Po co aż tyle?
+g_wielblad_klus: Biegnie, bo ktoś mu powiedział, że za tym piaskiem jest morze. Dawaj, klask!
+r_wiewiorka_chowanego: Trzyma się pnia jak małż falochronu. Fala jej nie ruszy!
+r_wydra_pralka: Chlup! Obrót! Chlup! Nareszcie ktoś, kto wie, po co jest woda!
+r_wydra_turla: Turla się po trawie, bo piasku nie dowieźli. Zapraszam do mnie na plażę!
+f_pies_dziura: Wystawił głowę jak ja z przerębli! Nabierz powietrza i nurkuj z powrotem!
+
+[film]
+Zajęłam pół kanapy. Drugie pół zajmie mój brzuszek.
+Klask, klask! Nie wiem za co, ale ładnie się zrobiło.
+Podsuń miskę, bo stąd sięgam tylko wąsami.
+Łzy mi lecą, ale foki tak mają. A scena i tak piękna.
+Zasłaniam? Położę się na banana, będzie widać środkiem.
+[film_zwierzeta]
+Szukam kogoś z wąsami i bez uszu. Jeśli jest, to rodzina!
+Ile tu łapek! A płetwy ktoś ma? Halo, płetwy?
+[film_jedzenie]
+Panierka, sosik, cytrynka… A po co? Dajcie samą rybkę!
+[film_gry]
+Płetwą naciskam cztery guziki naraz. Zwykle wygrywam przypadkiem.
+[film_sport]
+Brawo wszyscy! Klaszczę obu drużynom, bo jak zacznę, to nie umiem przestać.
+[film_auta]
+Szybko byłabym nad morzem! A potem godzinę szukała parkingu przy plaży.
+[film_bajka]
+W legendach foka zdejmuje futro i tańczy na brzegu. Ja zostaję w swoim.
+[film_straszny]
+Zanurzam się w balii. Dajcie znać, kiedy zrobi się miło.
+[film_smieszny]
+Turlam się ze śmiechu! Złap mnie, bo zaraz spadnę z biurka!
+[film_nauka]
+Słucham całymi wąsami! Czy będzie coś o śledziach?
+[film_podroze]
+Ładnie tam, ale czy mają zimne morze i molo? Nie? To ja na Hel.
+
+[piosenka]
+„{tytul}” w sam raz na koncert przy molo. Przyniosę koc i śledzie.
+Klaszczę na raz i na trzy. Dwójka mi się ześlizguje.
+Foki potrafią powtórzyć melodię. Ouu, ou, ouu! Poznajesz?
+[piosenka_szybka]
+Brzuszek podskakuje sam! Ja tylko pilnuję, żeby wrócił.
+Dyskoteka na plaży! Kto tańczy, ten sypie piaskiem!
+Klaszczę tak szybko, że płetwy mi parują!
+[piosenka_wolna]
+Kołysze jak fala przy brzegu. Leżę na piasku, a i tak płynę.
+Zachód słońca w głośniku. Cicho, niech szumi.
+Przy tej nawet mewy przestały się kłócić.
+[piosenka_swieta]
+Zima, pusta plaża, śnieg na wydmach i ja. Śpiewamy na dwa głosy z wiatrem!
+Dzwonki dzwonią, foka klaszcze, śledź już na stole. Mój ulubiony miesiąc!

@@ -1,0 +1,146 @@
+[obrazki]
+f_pies_oczy: Tak patrzy poddany, który pierwszy raz usłyszał mój ryk. I słusznie!
+f_pies_przebranie: Straże, szpieg na dworze! Kto przychodzi na audiencję w cudzym nosie?
+f_pies_mruzy: Zamknął oczy, bo grzywa mi tak lśni. Normalna reakcja na króla.
+f_buldog_lezak: Dwadzieścia godzin drzemki na dobę? Przyznaję mu honorowe obywatelstwo sawanny!
+f_mops_koc: Ktoś tu przymierza mój płaszcz koronacyjny. I to z jaką poważną miną!
+f_pies_glowa: Słucha dekretu z przechyloną głową. Wzorowy poddany, dostanie order!
+f_pies_usmiech: Uśmiech na bok, ząbki na baczność. Mianuję go nadwornym wesołkiem!
+f_kot_lata: Kuzyn leci! Od jutra lwy też mają lotnictwo. Podpisano: ja.
+f_kot_kaptur: Tak król wychodzi do ludu incognito: kaptur na uszy i groźnie łypać.
+f_kot_dumny: Kto dał tej kuzynce lekcje majestatu? Moje zaczynają się dopiero za rok!
+f_kot_jezyk: Szeroko, jeszcze szerzej! A teraz dodaj głos i wyjdzie lwi ryk.
+f_kot_miau: Petycja do tronu! Słucham, kuzynie, ale jedna skarga na raz.
+f_wiewiorka: Cały ogon puszysty, a mnie dali tylko pędzelek na końcu. Żądam dopłaty!
+f_surykatki: Sąsiedzi z Afryki pozują do portretu! Brakuje tylko króla pośrodku.
+f_kaczatko: Królewska flota wypłynęła! Admirał ma na głowie puch, zupełnie jak ja.
+f_kaczki_mama: U nas maluchów też pilnuje całe stado. Ciocie lwice pozdrawiają mamę kaczkę!
+f_leniwiec: Kłania się królowi, tylko że do góry nogami. Doceniam wysiłek!
+f_pingwin_spacer: Nareszcie ktoś przyszedł na dwór we fraku! Proszę brać z niego przykład.
+f_pingwin_dmuchany: Strażnik w nausznikach! Nic dziwnego, że nie usłyszał mojego ryku.
+f_alpaka_fryzura: O rety, jaka grzywa! Adres fryzjera, natychmiast! Rozkaz królewski!
+f_alpaka_nos: Loczki aż po sam pysk! A ja mam na razie jedenaście włosów. I to prostych.
+f_sowa: Surowe żółte oczy! Mianuję ją nauczycielką ryku. Przy niej nie śmiem miauknąć.
+r_wydra_maluch: Tron na brzuchu mamy! Miękki, ciepły i pływa. Mój na razie jest z poduszki.
+f_szop_lisc: Maskę ma, zaproszenia nie ma. Bal na sawannie dopiero w sobotę!
+f_szop_beczka: Zwinął się sam w pniu? W stadzie spałby na wujku, dużo cieplej i miękko!
+r_panda_zza_drzewa: Samo zielsko, bez pieczeni? Królewski kucharz musi z tą pandą porozmawiać.
+f_pies_nos: Lew wchodzi najpierw grzywą, a ten pies nosem. Każdy ma swoje fanfary!
+f_wombat_rycina: Też chcę taki stary portret! Tylko grzywę proszę domalować na zapas.
+f_zaba_krolewna: Zaraz, zaraz! Żaba już ma koronę, a ja dalej czekam na swoją?!
+f_dom_sowa: Zamek z groźnymi brwiami! Mój też ma tak patrzeć na nieproszonych gości.
+f_auto_jajko: Karoca w sam raz dla króla! Tylko grzywie trzeba będzie otworzyć okno.
+r_balwan_potwor: Lodowy potwór! Rrr! I co, zamarzł ze strachu. Ten ryk naprawdę działa!
+f_glowa_gliniana: Pomnik poprzedniego króla? Uśmiecha się, bo już nie musi chodzić na narady.
+r_koza_drzewo: Siedzi w koronie drzewa, a korona to korona. Witam Waszą Kozią Wysokość!
+f_kosmos_plecak: Stamtąd widać całe moje królestwo naraz! Proszę mu powiedzieć, żeby pomachał.
+f_kosmos_selfie: Zamiast twarzy ma lustro. Przysuń go, sprawdzę, jak mi leży grzywa!
+r_kapibara_zrodlo: Korona z mandarynek! Wysoka, pachnąca i jadalna. Czemu nikt mi takiej nie dał?
+r_kot_kubki: Trzy kubki i zero skruchy! Kuzyn rządzi twardą łapą, a ja notuję.
+r_leniwiec_wyscig: Dzień, noc, jeden krok. Przesypiam dokładnie tyle samo, a braw nie dostaję!
+r_zolw_deskorolka: Nadaję żółwiowi tytuł Księcia Prędkości! Zając może mu nosić szalik.
+r_smok_tort: Chciał dmuchnąć, wyszedł ogień. Ja chcę ryknąć i wychodzi miau. Rozumiem go!
+r_owce_plot: Czarna owca nie skacze na rozkaz. Charakter! Biorę ją na doradczynię.
+r_slon_drzewo: Sąsiad słoń znów się chowa! Cała sawanna udaje, że go nie widzi. Ja też.
+r_hustawka_krowka: Poleciał bez fanfar, wrócił na dmuchawcu. Tak się robi królewskie wejście!
+r_jez_balonik: Wydaję dekret: baloniki dla jeży mają być z blachy. Serduszko zostaje.
+r_surykatki: Łapki w górę na mój widok? Najmniejsza dostaje order za wytrwałość!
+r_pingwiny_domino: Najmniejszy stanął na szczycie i przejął władzę. Jest dla mnie nadzieja!
+r_chomik_policzki: Skarbiec królestwa powinien być pojemny jak te policzki. Tylko bez wybuchu.
+r_sowa_glowa: Głowa dookoła, raz a dobrze! Mnie grzywa zaplątałaby się już w połowie.
+r_pies_ogon: Mój ogon ma na końcu pędzelek. Gdybym go złapał, coś bym namalował.
+r_zyrafa_szalik: Tyle włóczki na jedną szyję! A kłębek dla króla to skąd teraz wziąć?
+r_panda_sniezka: Na sawannie śniegu brak. Czy w piasku też można się tak turlać? Pytam służbowo.
+r_zolw_autobus: Czwarte kaczątko nie zdążyło? Autobus, stać! W imieniu króla!
+r_aksolotl_babel: Różowy, z grzywą na skrzelach, a dmucha tak, że ryby fruwają. Lwie płuca!
+r_mysz_ciezary: Cała się trzęsie, a się nie poddaje. Dokładnie tak ćwiczę ryk!
+r_dino_kicha: Kichnął głośniej, niż ja ryczę. Gdzie się zrywa takie dmuchawce?
+r_balwan_plaza: Kapelusz, okulary, kokos! Nawet król nie ma takich wakacji.
+r_hipopotam_wanna: Hipopotam zajmuje mi wodopój, a teraz i wannę! Kaczuszka przynajmniej ma tron.
+r_karton_szpieg: Kuzyn poluje w kartonie? U nas robią to lwice, i to bez opakowania.
+r_szop_wata: Różowa grzywa rozpuściła się w wodzie?! Od dziś nie podchodzę do stawu!
+r_lis_nurek: Ładny pędzel z tej kity! Mojego pędzelka w takiej zaspie nikt by nie znalazł.
+r_renifer_lampki: Kto śmie świecić jaśniej niż król? A, to na święta. Wybaczam!
+r_krolik_magik: Znajomy z sawanny siedział w cylindrze! A my go szukamy od rana.
+r_kot_choinka: Rudy kuzyn z gwiazdą na głowie ogłosił się królem choinki. Uznaję, do stycznia.
+r_wydry_lapki: Cicho wszyscy, wydry śpią! Kto ryknie, ten… Dobrze, ja i tak nie umiem.
+r_pingwin_lodowka: Macha do mnie ze swojego lodowego zamku! Król sawanny pozdrawia króla lodówki.
+r_jajko_nogi: W biegu, w kasku i prosto przed siebie! Takich gońców potrzebuje królestwo.
+r_zaba_mucha: Muchy siadają nawet lwom na nosie. Od tego mam pędzelek na ogonie: sio!
+r_owca_suszarka: Taka suszarka to marzenie! Pięć minut i miałbym grzywę jak dorosły lew!
+r_koala_budzik: Śpimy po tyle samo, koala i ja. Budziki uznaję za wrogów królestwa!
+g_bizon_galop: Grzywa, broda i jeszcze kudłate spodnie! Panie bizonie, jaki to szampon?
+g_husky_wyje: Zatrudniam go na herolda! Tak długo nikt jeszcze nie ogłaszał dekretu.
+g_jez_drepcze: Cały najeżony i dumnie drepcze. Też tak chodzę, kiedy ćwiczę grzywę.
+g_kakadu_lot: Skrzydła otwierają się jak kurtyna. Proszę powtórzyć to przy moim wejściu!
+r_koliber_kwiat: Od samego patrzenia muszę się położyć. Lew macha najwyżej ogonem.
+g_kot_biegnie: Portret przodka, i to ruchomy! Powieszę go w sali tronowej.
+g_kot_myje_malucha: Moją grzywę mama też układa językiem. Przy poddanych! Wstyd, ale miło.
+g_kot_slupka: Staje na dwóch łapach i macha do tłumu. Ćwiczy wyjście na królewski balkon!
+r_kot_supel: Cztery łapy w cztery strony świata. Tak król pokazuje granice królestwa!
+g_kot_ziewa: Zatkaj uszy i popatrz: przecież to jest ryk! Brakuje mu tylko grzywy.
+g_panda_bambus: Rozparta jak na tronie, przekąska w łapie. Ta panda umie rządzić!
+r_pandy_zapasy: Z rodzeństwem siłuję się identycznie. Zwykle wygrywa siostra, ale cicho o tym.
+g_papuga_mikrofon: Rzeczniczka królestwa! Proszę powtarzać: grzywa rośnie zgodnie z planem.
+r_pies_lody: Cała głowa w misce! Tak wygląda lwia część, tylko podana na zimno.
+r_pingwin_mysli: Pozuje z profilu, jak na monetę! Na drugiej stronie poproszę mnie.
+g_pingwiny_czulosci: Król grzecznie patrzy w drugą stronę. No dobrze, jednym okiem zerka.
+g_slon_czlapie: Gdy słoń idzie, nawet lew schodzi mu z drogi. Nazywam to dyplomacją.
+g_wielblad_klus: Głowa wysoko, krok dumny! Czy on też jest królem? Nikt mi nie mówił.
+r_wiewiorka_chowanego: Wychyla się i sprawdza, czy król patrzy. Patrzy, patrzy!
+r_wydra_pralka: Lwy wolą kąpiel na sucho, językiem. Halo, grzywa! Proszę nie chlapać!
+r_wydra_turla: Brzuchem do góry na oczach poddanych? W zamku wolno to tylko królowi!
+f_pies_dziura: Wchodzi prosto przez ścianę, bez zapowiedzi! To po co mi fanfary?
+r_lew_ryk: Wujku, to była peruka?! Świnko morska, kiedy masz wolny termin na lekcję ryku?
+r_tygrys_ogorek: Kuzyn uciekł przed ogórkiem! Też bym skoczył, ale dostojniej i na tron.
+r_zebra_kasa: Zebra ma kod w paski. Ciekawe, ile kasa wybije za króla? Obstawiam: bezcenny!
+r_nosorozec_wieza: Motyl zdobył całą wieżę sam jeden! Awansuję go na generała.
+r_bobr_wykalaczka: Król też tak umie… No dobrze, nie umie. Bobrze, zostań ministrem drewna!
+r_kucyk_rog: Rozumiem kucyka. Kiedyś przykleiłem sobie grzywę z makaronu.
+r_foka_curling: Leży na środku i czeka, aż ją obsłużą. Kto ją uczył rządzenia? Nie ja?
+r_alpaka_aparat: Najpierw pokłon, potem liźnięcie! Czy nikt tu nie zna królewskich zasad?
+
+[film]
+Proszę ciszej, król ogląda! Chrupać można, byle z szacunkiem.
+Ciekawe, czy główny bohater ma grzywę. Bez grzywy to tylko statysta.
+Rezerwuję lożę królewską, czyli ten wygodniejszy róg ekranu.
+Zasłaniam coś? Trudno, w królestwie najlepsze miejsce ma król.
+Gdybym tam grał, ryknąłbym w każdej scenie. Albo chociaż miauknął.
+[film_zwierzeta]
+Szukam na ekranie rodziny. Stado mamy duże, ktoś na pewno się załapał!
+Jak pokażą sawannę, to wstajemy z miejsc. Hymn zanucę sam.
+[film_jedzenie]
+A gdzie lwia część? Mogę ją odebrać osobiście, bez pudełka.
+Królewski degustator jest wolny i siedzi tuż obok. To ja!
+[film_gry]
+Kciuków nie mam, więc będę wydawał rozkazy: w lewo, w lewo, skacz!
+[film_sport]
+Tyle biegania! Lew robi jeden sprint, a potem leży do wieczora.
+[film_auta]
+Ten silnik ryczy lepiej ode mnie. Kto go uczył i ile bierze za lekcję?
+[film_bajka]
+Każda porządna bajka potrzebuje króla. Jakby co, jestem wolny we wtorki.
+[film_straszny]
+Wcale się nie boję! Grzywa stanęła mi dęba, bo tu jest przeciąg.
+Dekret: na czas filmu król siedzi pod kocem. Z odwagi!
+[film_smieszny]
+Król śmieje się dostojnie. Dopiero potem spada z tronu.
+[film_nauka]
+Uczę się, bo król musi być mądry. Trudniejsze słowa niech zapisze dwór.
+[film_podroze]
+Ładne miejsce, przyłączam do królestwa! Tylko sprawdzę, gdzie to leży.
+[piosenka]
+„{tytul}”? Królestwo akurat szuka hymnu, a to brzmi dumnie!
+Dodałbym tu jeden porządny ryk, zaraz po refrenie.
+Pędzelek na ogonie sam dyryguje. Orkiestro, patrzeć na pędzelek!
+[piosenka_szybka]
+Grzywa mi skacze do rytmu, każdy włosek z osobna!
+Cała sawanna tupie! Zebry na lewo, słonie bardzo ostrożnie!
+Otwieram bal! Kto nie tańczy, ten podpisuje za mnie dekrety.
+[piosenka_wolna]
+Do tego mogę leżeć pod akacją aż do wieczora. Dzisiejszego albo jutrzejszego.
+Walc dla króla, któremu nie chce się wstać z tronu. Idealny!
+Mruczeć jak kotek nie umiem, ale pomrukuję z uczuciem. Rrrm…
+[piosenka_swieta]
+Przywiążę dzwoneczek do pędzelka i będę ogłaszał święta z obu końców!
+Śnieg w piosence, akacja za oknem. Lwie święta też mogą być białe!

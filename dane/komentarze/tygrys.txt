@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: Zrobiłem „grrr” zza kanapy. Oto wynik. Jestem z siebie bardzo dumny!
+f_pies_przebranie: Kto to?! A, pies w okularach. Ani trochę się nie przestraszyłem!
+f_pies_mruzy: Czuwa z zamkniętymi oczami! Skąd zna moją tajną tygrysią technikę?
+f_buldog_lezak: Zaczaił się na drzemkę i upolował ją w całości. Piękna robota, buldogu!
+f_mops_koc: Groźna mina i kocyk po uszy! Nareszcie wojownik, który mnie rozumie.
+f_pies_glowa: Usłyszał szelest mojego kartonu. Teraz nikt się nie rusza!
+f_pies_usmiech: Pokazuje ząbki, ale brakuje pomruku. Porządnego „grrr” nauczę go w jeden dzień.
+f_kot_lata: Ten skok trenuję od tygodnia! Jemu wyszedł dłuższy o całe niebo.
+f_kot_kaptur: Kryjówka z bluzy, w samych kolanach. Sprytne, karton by się tu nie zmieścił.
+f_kot_dumny: Nos tak wysoko, że zdobycz przejdzie pod brodą. Błąd początkującego!
+f_kot_jezyk: Jedno oko śpi, a język wyruszył na wyprawę. Trzeba go wytropić!
+f_kot_miau: Miauczy na cały dom! Kuzynie, tygrysy witają się po cichu: pfrrr.
+f_wiewiorka: Z taką kitą nie domknąłbym żadnego kartonu. Jak ona się w ogóle chowa?
+f_surykatki: Która z was mnie pilnuje? Wszystkie?! To ja tylko tędy przechodziłem.
+f_kaczatko: Popływamy razem? Tygrysy kochają wodę, słowo! Będę tylko trochę chlapał.
+f_kaczki_mama: Mama na czatach, maluchy w kupce. Nawet dzielny łowca lubi, gdy mama patrzy.
+f_leniwiec: W zasadzce wytrzymuję minutę, a on wisi tak od wtorku. Mój nowy trener!
+f_pingwin_spacer: Zostawia na piasku ślady jak strzałki. Tropienie na poziomie przedszkola!
+f_pingwin_dmuchany: Pac! Sztuczny. Wiedziałem od początku, wcale nie uciekałem za szafę.
+f_alpaka_fryzura: Tyle włosów i ani jednego paska? Pożyczę jej dwa swoje, tylko do piątku.
+f_alpaka_nos: Podeszła bliżej niż ja w najlepszym skradaniu! Kto tu kogo tropi?
+f_sowa: Zauważyła mnie! A mówili, że w paskach jestem niewidzialny.
+r_wydra_maluch: Płynie brzuchem do góry i jeszcze wozi malucha! Ja umiem tylko paskami do góry.
+f_szop_lisc: Maska, liście i pasiasty ogon. Biorę go do drużyny łowców bez egzaminu!
+f_szop_beczka: Okrągły karton z drewna?! Gdzie się takie zamawia?
+r_panda_zza_drzewa: Duża, pazury ma, ale je samo zielsko. Uff! To znaczy: grrr!
+f_pies_nos: Taki nos wytropi wszystko! Mam dla niego pierwszą sprawę: zaginiona skarpetka.
+f_wombat_rycina: Leży w trawie bez ani jednego paska. Dlatego malarz od razu go znalazł!
+f_zaba_krolewna: Skarb z ruin w dżungli! Zielona królewna, srebrna korona. Mapa nie kłamała!
+f_dom_sowa: Mam na uszach białe plamki, które udają oczy. Ten dom zna tę samą sztuczkę!
+f_auto_jajko: Otwiera się z przodu jak klapka w kartonie! Wsiadam, ruszamy na wyprawę!
+r_balwan_potwor: Zielone oczy, zęby z patyków. Prowadź, a ja dzielnie osłaniam tyły!
+f_glowa_gliniana: Kamienny strażnik zasnął na służbie. Teraz, na palcach, po skarb!
+r_koza_drzewo: Dorosły tygrys jest za ciężki na taką gałąź, a koza stoi i je. Oburzające!
+f_kosmos_plecak: Wcale nie boję się wysokości. Po prostu popilnuję Ziemi od tej strony.
+f_kosmos_selfie: Cała stacja zmieściła się w szybce hełmu! U mnie w kartonie ledwo ja i ogon.
+r_kapibara_zrodlo: W upał też siedzę w wodzie po szyję! Tylko że mnie nikt nie obrzuca owocami.
+r_kot_kubki: Kuzyn upolował trzy kubki i patrzy, jakby to był wiatr. Zawodowiec!
+r_leniwiec_wyscig: Skrada się do mety tak wolno, że meta niczego nie podejrzewa. Geniusz!
+r_zolw_deskorolka: Przemknął bokiem i zając nawet nie drgnął. Zasadzka na kółkach!
+r_smok_tort: Do tortów się nie nadaje, ale mógłby zapalać mi lampkę na noc.
+r_owce_plot: Trzecia owieczka… czwarta… Nie śpię, tropię! Piąta… pfrrr…
+r_slon_drzewo: Trzeba mieć paski, słoniu! Stoję za tobą od godziny i nikt nie zauważył.
+r_hustawka_krowka: Kurczaczek był sam nad chmurami i nie prosił o lampkę. Bardzo odważny. Bardzo.
+r_jez_balonik: To nie ja podskoczyłem, to podłoga! Jeżyku, uprzedzaj przed takim „bum”.
+r_surykatki: Z kartonu też tak wyskakuję, z okrzykiem. I też zawsze, gdy pokój jest pusty.
+r_pingwiny_domino: Skradałbym się do nich godzinę, a śnieżka położyła wszystkich w sekundę!
+r_chomik_policzki: Ser, jajko, arbuz… i wielka piłka?! Zostaw ją, miałem na nią polować!
+r_sowa_glowa: Widzi nawet to, co ma za plecami. Podchodzenie od tyłu skreślam z planu.
+r_pies_ogon: Dzielny łowca złapał ogon. Własny. Nikomu nie powiem, też tak miałem.
+r_zyrafa_szalik: Paski! Szalik w paski! Żyrafa wreszcie ubrała się porządnie.
+r_panda_sniezka: Kuzyn z Syberii mówił: uważaj na śnieg. O pandzie w środku nie wspomniał!
+r_zolw_autobus: Jeden bilet do dżungli! Tylko domalujmy autobusowi paski, dla szybkości.
+r_aksolotl_babel: Czekałem na rybkę z łapą w wodzie, a ona odleciała górą! Nieuczciwe!
+r_mysz_ciezary: Też podnoszę dwa sery! Zawsze wtedy, gdy nikt nie patrzy. Uwierz mi.
+r_dino_kicha: Apsik i odjechał do tyłu! Mnie tak odrzuca po własnym ryku.
+r_balwan_plaza: Papuga, marchewka… Nic nie widziałem, miałem zamknięte oczy. Z odwagi!
+r_hipopotam_wanna: Uwielbiam wodę! Wchodzę do niej tyłem, żeby nie widzieć, jak jest głęboko.
+r_karton_szpieg: Halo, karton to moja technika! Kuzynie, połowa kości za pomysł.
+r_szop_wata: Wytropił, umył i po zdobyczy. Zasada łowcy: najpierw jemy, potem kąpiel!
+r_lis_nurek: Lisek schowany, kita macha na wierzchu. Skąd ja znam ten problem z ogonem?
+r_renifer_lampki: Zaplątał się w świecącą lianę! U nas w dżungli mają tylko zielone.
+r_krolik_magik: Szykowałem się na królika, a tu słoń! Zasadzka odwołana, wszyscy do domu!
+r_kot_choinka: Oczy w gałęziach, cisza, skok! Piękne, kuzynie. Tylko gwiazda była szybsza.
+r_wydry_lapki: Śpią na środku wody, bez lampki i bez kartonu. To jest prawdziwa odwaga.
+r_pingwin_lodowka: Zimna jaskinia z rybą na półce! Zajęta. Zostaje mi stary, dobry karton.
+r_jajko_nogi: Wyszedł ze skorupki, ale kawałek zabrał ze sobą. Też tak mam z kartonem!
+r_zaba_mucha: Pudło się zdarza każdemu łowcy. Mnie wczoraj motyl usiadł na ogonie.
+r_owca_suszarka: Rosła, rosła i bum! Stałem daleko, za drzwiami. Pilnowałem klamki.
+r_koala_budzik: Pac! Jednym ruchem! Koala byłby świetnym łowcą, gdyby chciał wstać.
+g_bizon_galop: Jaki rozpęd! Wchodzę do kartonu. Nie ze strachu, tylko z rozsądku.
+g_husky_wyje: Zdradził naszą pozycję całej autostradzie! Łowcy w trasie mówią szeptem.
+g_jez_drepcze: Szura liśćmi na pół ulicy i nikogo się nie boi. Tylko w kolcach tak można!
+g_kakadu_lot: Skaczę do tego skrzydła i skaczę, a ono znów na górze! I tak od stu lat?
+r_koliber_kwiat: Skok, pudło. Skok, pudło. Dobrze, koliberku, wygrywasz. Smacznego.
+g_kot_biegnie: Paski, cichy krok, nagły galop! Pradziadek łowca pokazuje, jak to się robi.
+g_kot_myje_malucha: O nie, mycie uszu! Z tej zasadzki nie uciekł jeszcze żaden tygrys.
+g_kot_slupka: Udaje niedźwiedzia, żeby zabawka się poddała. Zapisuję tę sztuczkę!
+r_kot_supel: Zawiązał się na kokardkę! U mnie po paskach chociaż widać, która łapa czyja.
+g_kot_ziewa: Cała paszcza na wierzchu! Wystraszyłby dżunglę, gdyby zaraz nie zasnął.
+g_panda_bambus: Bambus to moja najlepsza kryjówka, a ona ją zjada! Zostaw chociaż kawałek!
+r_pandy_zapasy: Żadna nie chce puścić! Wejdę tam z kartonem jako trzeci zawodnik.
+g_papuga_mikrofon: Pilnuję, żeby nikt jej nie przerywał. Grrr! Ojej, przepraszam, to ja.
+r_pies_lody: Tak się zajadł, że nie słyszy tygrysa dwa kroki dalej. Zostawi mi łyżeczkę?
+r_pingwin_mysli: Patrzy w lewo… w prawo… Leżę w śniegu i nie oddycham. Zauważył paski!
+g_pingwiny_czulosci: Myślałem, że to walka! A oni się skubią. Trochę im zazdroszczę. Ćśś.
+g_slon_czlapie: Słoń idzie prosto na mój karton! Trudno, będzie przeprowadzka.
+g_wielblad_klus: Dwa pagórki, idealne na zasadzkę! Tylko dlaczego one biegną?
+r_wiewiorka_chowanego: Kto podgląda zza drzewa, ten ma duszę tygrysa. Nawet taki mały!
+r_wydra_pralka: Przesuń się, wydro, wchodzę! Pokażę ci, jak się chlapie na cztery łapy.
+r_wydra_turla: Świetna trawa do skradania, a ona ją wałkuje! Kryjówka na płasko.
+f_pies_dziura: Przebił karton głową! Też tak robiłem, zanim odkryłem klapki.
+r_lew_ryk: Taka mała i tak ryczy?! Ja tylko przechodziłem. Szybko. Już mnie nie ma.
+r_tygrys_ogorek: To nie był strach, tylko zwiad z palmy! Ogórki bywają podstępne. Cii.
+r_zebra_kasa: Paski, które pikają?! Dobrze, że moje są ciche. Nici byłyby z zasadzki!
+r_nosorozec_wieza: Motyle znam. Przez takiego jednego spadłem kiedyś z szafy.
+r_bobr_wykalaczka: Gdy krzyknął „uwaga!”, byłem już w kartonie. Drzewo jeszcze stało.
+r_kucyk_rog: Przebranie świetne, ale jadalne. Dlatego noszę paski, tych nikt nie liże.
+r_foka_curling: Stoi i czatuje, a na rybkę skok w sam środek! Urodzona łowczyni.
+r_alpaka_aparat: Wyskoczyła zza brzegu zdjęcia! Zasadzka pierwsza klasa, tylko mokra.
+
+[film]
+Cii, skupiam się! Łowca przy filmie nawet nie mruga. Prawie.
+Oglądam przez dziurkę w kartonie. Kino na jedno oko, za to prywatne!
+Ogon mi drga z emocji. Nie zwracaj uwagi, patrz na ekran!
+Podkradam się do ekranu po troszeczku. Jutro będę oglądał od środka.
+Ciekawe, czy ktoś tam ma paski. Od razu mu kibicuję!
+[film_zwierzeta]
+Jak pokażą wysoką trawę, patrz uważnie! Na pewno siedzi w niej tygrys.
+Pfrrr! Macham do kuzynów, na wypadek gdyby mnie widzieli.
+[film_jedzenie]
+Zaczaję się na ten talerz. Tylko którędy wchodzi się do ekranu?
+[film_gry]
+Chowaj się za skrzynkę! Skrzynka to karton, tylko twardszy!
+[film_sport]
+Zachodź go z lewej! Nie z tej lewej, z tygrysiej!
+[film_auta]
+Warczy, błyszczy i ma cztery łapy z gumy. Takiego zwierza nie tropiłem!
+[film_bajka]
+Jeśli w bajce zabraknie dzielnego tygrysa, to ja mam wolny wieczór.
+[film_straszny]
+Tygrys się nie boi! Ale kolega pyta, czy możesz zapalić lampkę.
+Siedzę pod klapką kartonu, bo stąd po prostu lepiej widać.
+[film_smieszny]
+Pfrrr! Parsknąłem i tym razem wcale nie na powitanie!
+[film_nauka]
+Zapamiętam to i opowiem w dżungli. Będę profesorem w paski!
+[film_podroze]
+Pakuję mapę i kocyk! Ile to będzie skoków od kuchni?
+[piosenka]
+„{tytul}”! Doskonałe hasło do tajnej kryjówki. Nikt nie zgadnie.
+Stukam ogonem w ściankę kartonu. To jest nasza perkusja!
+Nucę po cichu, żeby nie spłoszyć refrenu.
+[piosenka_szybka]
+Przy tym nie da się skradać! Łapy same skaczą!
+Wiruję tak, że paski mi się zaraz pomieszają!
+Karton podskakuje! Ja w nim siedzę, więc też podskakuję!
+[piosenka_wolna]
+Ta melodia skrada się na miękkich łapach. Szacunek, koleżanko.
+Spokojnie jak w rzece w upał, kiedy wystaje mi tylko głowa.
+Łowcy też się wzruszają. Proszę nie patrzeć na moje wąsy.
+[piosenka_swieta]
+Kuzyni z Syberii nucą to pewnie po brzuch w śniegu. Bez szalików!
+Poluję na pierwszą gwiazdkę! I na karton po prezencie.

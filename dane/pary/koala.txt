@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Nie szczekaj na to drzewo… ja tu mieszkam. | Hau! Drzewo mówi! Najlepsze drzewo świata! Rzuć patyk!
+pies: Przyniosłeś mi piłkę… i co ja mam z nią zrobić? | Rzucić! Albo popatrzeć! Albo przytulić! Byle ze mną!
+kot: Pomrucz jeszcze trochę… dobrze się przy tym zasypia. | Mruczenie jest płatne. Biorę tę ciepłą gałąź. Posuń się.
+kot: Zrzuciłeś moją filiżankę… nawet nie zdążyłem się zdziwić. | Zdziwisz się później. Teraz proszę podziwiać tor lotu.
+krolik: Czemu tupiesz? Stało się coś? | Jeszcze nie! Ale jak się stanie, to już będę po tupaniu!
+krolik: Twoje uszy bez przerwy się ruszają. Nie męczy ich to? | To czujki! A twoje puchate chyba śpią razem z tobą.
+panda: Połóżmy się… i pomyślmy, co robić dalej. | Dalej odpoczniemy po myśleniu. Napracowałeś się.
+panda: Pożycz łapę… będzie moim nowym konarem. | Bierz. Wersja ekstra miękka, z listkiem w zestawie.
+zolw: Gonisz mnie od rana? Nie zauważyłem… | Ja też nie. Myślałem, że to ty gonisz mnie.
+zolw: Chodźmy na spacer… na przykład jutro. | Jutro to blisko. Nie wiem, czy zdążę się przygotować.
+pingwin: Zimno… mogę się do ciebie przytulić, jak do pnia? | Proszę uprzejmie. Tylko nie za klapy, frak jest po prasowaniu.
+pingwin: Cały dzień na stojąco… nie bolą cię nogi? | Leżenie gniecie frak. Panu, jak widzę, to nie grozi.
+chomik: Biegasz w kółku i jesteś tutaj. Ja leżę i też jestem tutaj. | Ale ja mam wynik! Osiem tysięcy okrążeń! Pan ma zero!
+chomik: Znajdziesz w policzku miejsce na mój listek? | Eukaliptus?! Towar niebezpieczny! Osobna półka i rękawiczki!
+lis: Zniknęła mi filiżanka. Zauważyłem po trzech dniach… | Psst! Ciebie okradam powoli, żebyś się nie przemęczył.
+lis: Opowiedz mi swój plan… ładnie się przy nim zasypia. | Najpierw wchodzimy cichutko… Halo? Wspólniku? No i znowu.
+jez: Przytulam wszystko, co się nie rusza. Ty się nie ruszasz… | Fuk. Zły pomysł. Ten pień ma igły z każdej strony.
+jez: Coś mnie ukłuło… rzuciłeś we mnie kolcem? | Fuk. Jeże nie rzucają. Oparłeś się o mnie. Wczoraj.
+wiewiorka: Przebiegłaś po mnie cztery razy. Leżę na trasie? | Jesteś skrótem! Nie, tunelem! Nie, przystankiem! Hej!
+wiewiorka: Mam po dwa kciuki. Potrzymać ci orzech? | Dwa?! W jednej łapce?! Oddaj jeden! Albo trzymaj, trzymaj!
+sowa: Pani profesor, ja w sprawie spania w dzień… | Podanie przyjęte. Sama prowadzę z tego zajęcia praktyczne.
+sowa: Mam mały mózg. Duży zużywa za dużo prądu. | Śmiała teza. Obroni ją pan? …Zasnął. Obroniona.
+papuga: Ciszej… drzemię. | Drzemię! Drzemię! Drzemię! Oj. Już nie drzemiesz?
+papuga: Zaśpiewaj coś… bez zwrotki… i bez refrenu. | Sama cisza? Trudny numer! …Koniec! Brawa! Brawa!
+zaba: Czy mogę się nie kłaniać, Wasza Wysokość? Spadłbym. | Kum! Poddany siedzi wyżej niż królowa? To spisek drzew!
+zaba: Pada… zlizuję krople prosto z pnia. | My pijemy z liścia. Deszcz to najlepszy kelner na dworze.
+kaczka: Ty się kołyszesz i ja się kołyszę. Kto z nas płynie? | Ja! Ty od urodzenia stoisz w porcie! Kwa!
+kaczka: Umiem pływać… tylko nikomu nie mów, bo mi każą. | Kwa! Sekret idzie na dno. A tu jest naprawdę głęboko.
+swinka: Czego się znowu boisz? | Łi! Ciszy! A ty robisz jej tak strasznie dużo!
+swinka: Schowaj się za mną… ja się i tak nie ruszę. | Łiii! Najlepsza kryjówka! Puchata i w dodatku ziewa!
+koala: To moje drzewo… twoje jest tam. | Wiem… ale tam jest daleko. Udawaj, że mnie nie widzisz.
+koala: Kuzynie… śpisz? | Tak… dzięki, że pytasz. Ty też śpij.
+szop: Po co myjesz ten liść? Wczoraj padało… | Deszcz robi to bez gwarancji. U mnie jest pieczątka.
+szop: Zasnąłem na twoim straganie… po ile dziś jestem? | Psst! Idziesz jako poduszka. Jest kolejka, więc nie chrap!
+wydra: Śpisz na wodzie? A jak odpłyniesz? | Trzymam kogoś za łapkę! Ty masz gałąź. Też dobra drużyna!
+wydra: Fajna zjeżdżalnia… a gdzie jest winda na górę? | Winda to ja! Wskakuj na plecy, drużyna nie zostawia śpiochów!
+aksolotl: Ty nigdy nie zamykasz oczu… to musi być okropne. | Nie mam powiek! A ty masz oczy? Jeszcze ich nie widziałem!
+aksolotl: Zadaj mi pytanie na jutro. Dziś już nie zdążę… | A dlaczego? A jutro zdążysz? A pojutrze? O, już masz trzy!
+krowka: Żujesz już kwadrans… porządna robota. | Muuu, a ty jeden listek od rana! Uczę się od mistrza, kochany.
+krowka: Mógłbym zamieszkać w twojej grzywce… | Wprowadzaj się! Czynsz jest taki: odgarniasz mi ją z oczu.
+kapibara: Co robisz? | Nic. Dosiądź się, we dwoje pójdzie nam lepiej.
+kapibara: Ziewnąłem… to było do ciebie. | Odziewnęłam. To najmilsza rozmowa w tym tygodniu.
+slon: Słyszałeś ten niski ryk? To ja wołam z drzewa… | Tru! To byłeś ty?! Już odpowiedziałem, że to mój wujek!
+slon: Zapomniałem, co chciałem powiedzieć… | „Dobranoc”! Wczoraj o tej porze też to było „dobranoc”!
+hipopotam: Twój brzuszek wygląda na wygodny… mogę? | Wskakuj! Sam się buja, gdy się śmieję! Chlup-chlup-chlup!
+hipopotam: Kąpiel? Ja się nie moczę bez powodu… | Suchy?! Od kiedy?! Biedaku! Trzymaj się, biegnę po balię!
+tygrys: Obudź mnie, jak już zrobi się groźnie… | Grrr! Już było groźnie! Najgroźniejszy moment przespałeś!
+tygrys: W tym kartonie jest ciemno i cicho… biorę. | Dobrze, ale jako jeniec! …Jeniec chrapie. Dziwny jeniec.
+lew: Królu… poddany prosi o ciszę. | Cisza w królestwie! Bo jak ryknę! Rrrr! …Pomogło?
+lew: Też umiem ryczeć. Posłuchaj… hrrraaa. | Rrr… Taki mały, a taki bas?! Pół królestwa za jedną lekcję!
+lampart: Na tej gałęzi zajęte… grzeję ją od środy. | Wiem. Obserwuję. W czwartek drgnęło ci ucho.
+lampart: Agencie, pilnuj, żeby nic się nie działo… | Nic się nie dzieje. Wszystko zgodnie z planem.
+zebra: Od twoich pasków kręci mi się w głowie… zaraz zasnę. | Moda usypia? Tego jeszcze nie słyszałam. Przykryć cię wzorem?
+zebra: Popielaty to też ładny kolor… prawda? | To czarny i biały, które wreszcie się pogodziły. Szykownie!
+zyrafa: Jesteś drzewem? Mogę wejść? | Proszę! Pierwszy postój na kolanach, drugi przy trzeciej łacie.
+zyrafa: Zasłaniasz mi słońce… nie ruszaj się, jest idealnie. | Dobrze! Zawsze chciałam być czyimś parasolem.
+nosorozec: Drzewo się zatrzęsło. To już pora wstawać? | Nie, to ja zaparkowałem! Przepraszam! Śpij dalej!
+nosorozec: Ty masz pancerz. Ja mam poduszkę na pupie, wbudowaną… | Zderzak z tyłu? Sprytne! Ja mam tylko z przodu!
+malpka: U mnie konar jest do siedzenia. A u ciebie? | Do wszystkiego oprócz siedzenia! Trzask! Ojej, to był twój?
+malpka: Robiłaś mi zdjęcia, jak spałem? | Sto! I na wszystkich jesteś taki sam! Miał wyjść film!
+krokodyl: Udajesz kłodę? To się na ciebie wdrapię… | Kłap! To znaczy: szur. Kłody nie kłapią. Wchodź śmiało.
+krokodyl: Eukaliptus daje świeży oddech. Powąchaj… | Daj mi cały worek! Jeden listek nie starczy na tyle zębów!
+pandka: Co tak podnosisz łapki? Gimnastyka? | To miało być straszne! Drżyj! …Albo chociaż mrugnij!
+pandka: Na mojej gałęzi leży szyszka. Przecież tu nie rosną… | To moja skrytka! Nikt nie szuka tam, gdzie nic się nie dzieje.
+leniwiec: Wyprzedziłeś mnie dziś na gałęzi… | Wybacz, poniosło mnie! Następnym razem włączę kierunkowskaz.
+leniwiec: Który z nas dłużej śpi? | Ty! Ja śpię tylko dziesięć godzin. Potem już tylko tak wyglądam.
+alpaka: Uszy same mi się tak puszą. Nic z nimi nie robię… | Mmm! Taka objętość bez suszarki? Muszę usiąść.
+alpaka: Nucisz… nuć dalej, aż zasnę. | Mmm… mmm… Już? Inni wytrzymują chociaż do refrenu.
+kangur: Moja mama miała torbę otwieraną od dołu… | Od dołu?! I nie wypadłeś? Trening od pierwszego dnia!
+kangur: Skacz za nas obu… ja będę kibicem. | Hop za mnie, hop za ciebie! I mamy mistrzostwo Australii!
+lemur: Grasz koncert? Posłucham… na leżąco. | Loża honorowa! Nareszcie fan, który słucha całym ciałem!
+lemur: Zagraj coś w moim tempie… | Raz… … …dwa. Ojej, zasnąłem na własnym koncercie!
+surykatka: Ty stoisz na warcie, a ja leżę. Uczciwy podział. | Melduję, że wcale nie. Ale śpij, czuwam za dwoje.
+surykatka: Był jakiś alarm? Spałem… | Były trzy! Przy drugim wpisałam cię jako część krajobrazu.
+renifer: U mnie w grudniu jest lato. Śnieg znam z opowieści… | Grudzień bez śniegu?! Proszę zapiąć pasy, zaraz ci pokażę!
+renifer: Czy te kopytka muszą tak klikać? Próbuję spać… | Klik, klik! To kołysanka pokładowa. Dobranoc od całej załogi!
+foka: Ty leżysz na plaży, ja na drzewie. Ładnie leżymy… | Klask! Wreszcie sport, w którym oboje mamy medale!
+foka: Klaszczesz… a ja przecież nic nie zrobiłem. | Ouu! I to jak pięknie! Jeszcze raz nic, proszę!
+misio: Mówią na mnie „miś koala”. To pomyłka… | Nie szkodzi. Na wszelki wypadek odłożyłem ci porcję.
+misio: Możesz mnie przytulić… tylko nie odrywaj od drzewa. | Za późno. Przytulam razem z drzewem. Ładne mieszkanie.
+fenek: Masz takie wielkie uszy… co słychać? | Dosłownie? Lodówkę, muchę i twój wczorajszy obiad.
+fenek: Mów szeptem… proszę. | Szepczę. To ty ziewasz jak burza piaskowa.
+smok: Nie chuchaj na mój eukaliptus… to cała moja kuchnia. | Przy tobie oddycham tylko do środka. Hik. Prawie.
+smok: Zrobisz mi herbatę? Czajnik strasznie długo grzeje… | Fuuu! Gotowa! Filiżanka też się ugotowała. Odkupię.
+dino: Koale siedzą na drzewach od dwudziestu milionów lat… | Rawr! Młodzież! Ledwo przyszli i już wszystkie gałęzie zajęte.
+dino: Obudź mnie, gdy coś się zmieni… | Też tak kiedyś powiedziałem. Wstaję, a tu ssaki i Internet.
+jednorozec: Śnisz mi się… czy naprawdę tu stoisz? | Jedno i drugie. Gwiazda gra na dwóch scenach naraz.
+jednorozec: Możesz trochę zgasnąć? Próbuję spać… | Zgasnąć nie umiem. Mogę świecić szeptem.
+kucyk: Wygrałeś wyścig? A z kim? | Z tobą! Nie zauważyłeś? Miałeś tor przy gałęzi!
+kucyk: Też jestem niski. Dlatego mieszkam wysoko… | Genialne! Od jutra śpię na szafie i jestem dużym koniem!
+owieczka: Nie liczę owiec. Zasypiam przed pierwszą… | Ojej, to dlatego się nie znamy! Dzień dobry, jestem pierwsza.
+owieczka: Usiądź pod moim drzewem. Jest cień… | Dziękuję. A czy mogę oddychać, czy to przeszkadza w spaniu?
+bobr: To moje drzewo… nie patrz na nie w ten sposób. | Spokojnie, tylko mierzę. Nawyk zawodowy. Ładny obwód.
+bobr: Stukasz i stukasz… co budujesz? | Ściankę wyciszającą. Dla ciebie. Jeszcze tylko trochę postukam.
+kurczak: Kiedyś byłem wielkości fasolki… | Pi! A ja jajka! Czyli byłem większy od ciebie! Hura!
+kurczak: Zdrzemnąłem się, a ty urosłeś? | Pi! O cały wtorek! Śpij dalej, a zobaczysz koguta!
+mysz: Cicho chodzisz. Lubię cię… | Pip. Tryb cichy włączyłam specjalnie dla ciebie.
+mysz: Ekran zgasł… zepsuł się? | Nie, uznał, że nikt się nie rusza. Patrzył na ciebie.
+
+[glodny]
+Zjadłbym listek… gdyby sam tu przyszedł.
+Coś zaburczało… to brzuch. A tak dobrze mi się spało.
+Głodny jestem… tak na jeden liść. No, na dwa.
+
+[czestuje]
+Weź sobie… ja i tak żuję jeszcze poprzedni kęs.
+Podzielę się. Tylko podejdź, bo ja stąd nie sięgam.
+Częstuj się… ten z lewej wygląda najlepiej. Sprawdzałem jednym okiem.
+
+[dziekuje]
+Dla mnie? I nie muszę nigdzie schodzić? Wzruszyłem się…
+Dziękuję… to akurat lubię. Zjem do wieczora.
+Mmm… dostawa pod samą gałąź. Rozpieszczasz mnie.
+
+[odmawia]
+Dziękuję… ja tylko eukaliptus. Nudny jestem, wiem.
+Nie, nie… za dużo smaku naraz. Zostanę przy liściach.
+Miło z twojej strony… ale moje menu ma jedną linijkę.
+
+[co_traci]
+Nie chcesz? Nie będę namawiał, bo to męczy. Ale szkoda…
+Nie wiesz, co tracisz… pachnie jak las po deszczu.
+Będę żuł bardzo powoli. Jest czas, żeby zmienić zdanie…
+
+[do_zabawy]
+Pobawmy się w berka… ty biegasz, a ja jestem metą.
+Goń mnie… właśnie ruszyłem. Widać?
+Mam przypływ energii! Potrwa pół minuty, korzystaj…
+
+[goni]
+Gonię cię… nie oglądaj się, bo mi głupio.
+Zwolnij trochę… ziewam w biegu.
+
+[ucieka]
+Uciekam! Kierunek: najbliższe drzewo… hi, hi.
+Nie złapiesz mnie… już się czegoś trzymam.
+
+[walka]
+Zapasy? Dobrze… chwytam i trzymam. Mogę tak do jutra.
+Uwaga, atakuję przytuleniem. Po dwa kciuki na łapkę!
+Kto pierwszy zaśnie, przegrywa… oj, to będzie trudne.
+
+[wygrana]
+Wygrałem… obudźcie mnie na wręczenie medalu.
+Nadal siedzę tam, gdzie siedziałem. To chyba zwycięstwo.
+
+[przegrana]
+Przegrałem… ale na leżąco, więc bez różnicy.
+Dobra walka. Rewanż… powiedzmy, na wiosnę.
+
+[zazdrosc]
+Ja też bym przyjął głaskanie… nawet nie trzeba mnie budzić.
+Hm… tam głaszczą. A u mnie tylko wieje.
+Nie jestem zazdrosny… po prostu patrzę. Jednym okiem. Długo.
+
+[lubi]
+Dobrze mi się przy tobie milczy.
+Przytula się ciebie prawie jak drzewo. To duży komplement…
+Dla ciebie otwieram też drugie oko. Rzadko to robię.
+
+[nie_lubi]
+Ty się kręcisz… a zmęczony od tego jestem ja.
+Hałas też jest potrzebny… tylko na innym kontynencie.
+Zamknę oczy. Tym razem nie z senności… z grzeczności.
+
+[spi_razem]
+Posuń się… to teraz nasza wspólna gałąź.
+Nareszcie coś, w czym jesteśmy zgraną drużyną… zzz…

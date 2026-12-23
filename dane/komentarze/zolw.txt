@@ -1,0 +1,144 @@
+[obrazki]
+f_pies_oczy: Zobaczył, która godzina. Mnie to nie spotyka, nie noszę zegarka.
+f_pies_przebranie: Szuka siebie w cudzych okularach. Ja już się znalazłem, byłem w środku.
+f_pies_mruzy: Medytuje. Po pierwszych pięćdziesięciu latach robi się łatwiej.
+f_buldog_lezak: Leżak trzeba najpierw rozłożyć. Moje łóżko noszę na plecach, zawsze gotowe.
+f_mops_koc: Miękka skorupa. Ciekawy wynalazek, moja nie nadaje się do prania.
+f_pies_glowa: Przechylił głowę, jakby usłyszał wielkie pytanie. Albo słowo „spacer”.
+f_pies_usmiech: Zębów nie mam wcale, więc niech on uśmiecha się za nas obu.
+f_kot_lata: Nawet ciężkie bywa lekkie. Powtarzam to sobie, dźwigając pancerz.
+f_kot_kaptur: Schował się i ogląda świat od środka. Znam ten adres.
+f_kot_dumny: Kto zadziera nos, ten mija mniszki. Ja patrzę nisko i jem lepiej.
+f_kot_jezyk: Ładne ziewnięcie. Moje zaczęło się rano i wciąż się otwiera.
+f_kot_miau: Woła „już, teraz, natychmiast”. Za jakieś sto lat mu przejdzie.
+f_wiewiorka: Zakopie orzech, zapomni, wyrośnie drzewo. Poczekam na cień.
+f_surykatki: Jedna na drugiej, jak wieża. W moim domu mieści się jedna głowa, za to wygodnie.
+f_kaczatko: Kaczątko płynie, woda płynie, czas płynie. Idę brzegiem, spotkamy się.
+f_kaczki_mama: Cały rządek czeka na mamę. Młodzież, która umie czekać. Jest nadzieja.
+f_leniwiec: Umówiliśmy się na sałatę za dziesięć lat. Nie chcę go poganiać.
+f_pingwin_spacer: Idzie powoli i z godnością. Wyprzedzi mnie, ale ładnie to zrobi.
+f_pingwin_dmuchany: Stoi, milczy i nigdzie nie pędzi. Ozdoba, a zrozumiała wszystko.
+f_alpaka_fryzura: Moda zawsze wraca. Tę fryzurę pamiętam z poprzedniego razu.
+f_alpaka_nos: Jej nos zdążył dojść aż tutaj. Mój rusza na spotkanie, proszę zaczekać.
+f_sowa: Uchodzi za mądrą, ja też. Milczymy, żeby nikt się nie rozczarował.
+r_wydra_maluch: Leżeć na plecach i nie panikować! Dla żółwia to najwyższy stopień mistrzostwa.
+f_szop_lisc: On chowa się za liściem, a ja w sobie. Nigdy nie muszę szukać krzaka.
+f_szop_beczka: Wynajmuje dom w pniu. Ja swój dostałem na własność przy wykluciu.
+r_panda_zza_drzewa: Siedzi, je zieleninę, nie spieszy się. Czarno na białym: mam rację.
+f_pies_nos: Nos już dotarł, pies jest w drodze. Też tak podróżuję, najpierw szyja.
+f_wombat_rycina: Pamiętam, jak go rysowali. Kazali nie ruszać się godzinę. Zostałem tydzień.
+f_zaba_krolewna: Korona na głowie, a jaka uśmiechnięta. Ja noszę cały dom i też nie narzekam.
+f_dom_sowa: Dom, który patrzy na drogę. Mój patrzy tylko na moje plecy.
+f_auto_jajko: Okrągłe, twarde, z kimś w środku. Ludzie wreszcie zrozumieli skorupę.
+r_balwan_potwor: Dziś potwór, jutro kałuża. A kałuże bardzo lubię.
+f_glowa_gliniana: Uśmiecha się od lat i nikt jej nie pogania. Rozważam taką karierę.
+r_koza_drzewo: Podziwiam z dołu. Liść i tak kiedyś spadnie, prosto do mnie.
+f_kosmos_plecak: Dwa żółwie okrążyły Księżyc przed ludźmi. Plecak miały wbudowany.
+f_kosmos_selfie: Schował głowę w skorupie i dopiero zrobił zdjęcie. Tak należy.
+r_kapibara_zrodlo: Wieża runęła, a ona trwa. Byłaby świetnym żółwiem.
+r_kot_kubki: Każdy kubek kiedyś spada. Kot tylko skraca oczekiwanie.
+r_leniwiec_wyscig: Po co się tak spieszy? Meta przecież nie ucieknie.
+r_zolw_deskorolka: To ja w młodości! Zając do dziś pyta, skąd miałem kółka.
+r_smok_tort: Na moim torcie jest już sto świeczek. Taki smok zapaliłby je na raz.
+r_owce_plot: Skaczą tak od wieków, a płotek wciąż ten sam. Ukłony dla stolarza.
+r_slon_drzewo: Myszka szuka za szybko. Ja zauważyłbym słonia już w okolicach środy.
+r_hustawka_krowka: Wrócił na dmuchawcu, czyli na dojrzałym mniszku. Dobrze wybrał.
+r_jez_balonik: Przytulał za mocno. Skorupa ma tę zaletę, że niczego nie przebija.
+r_surykatki: Najmniejsza się nie spóźniła. To reszta przyszła za wcześnie.
+r_pingwiny_domino: Śnieżka w skorupę? Puk. Stoję dalej. Trzeba było mnie dać na początek.
+r_chomik_policzki: Też noszę cały dobytek przy sobie. Piłka plażowa nigdy nie była potrzebna.
+r_sowa_glowa: Obejrzała się dookoła w jedną chwilę. Mnie zeszłoby całe popołudnie.
+r_pies_ogon: Dogonił to, za czym biegał, i posmutniał. Dlatego nie biegam.
+r_zyrafa_szalik: Oczko za oczkiem, aż do chmur. Myszka pracuje w moim tempie.
+r_panda_sniezka: Z górki umie każdy. Pod górkę wszyscy chodzą moim krokiem.
+r_zolw_autobus: Mój brat w komunikacji miejskiej! Rozkład jazdy ma w tygodniach.
+r_aksolotl_babel: Rybka dostała skorupę z powietrza. Piękna, tylko proszę nie pukać.
+r_mysz_ciezary: Podniosła dwa sery i sypią konfetti. Ja podnoszę dom codziennie, po cichu.
+r_dino_kicha: Żółwie widziały dinozaury. Potwierdzam, mniszek kręcił je w nosie.
+r_balwan_plaza: Ukradli mu nos, a on nawet nie drgnął. Mój najlepszy uczeń.
+r_hipopotam_wanna: Wskoczył i nie ma w czym siedzieć. Do kałuży wchodzi się po jednej łapie.
+r_karton_szpieg: Pudło, a pod pudłem nogi. Mam na to patent od dwustu milionów lat.
+r_szop_wata: Ja jadłbym tę watę do niedzieli. Też by zniknęła, tylko spokojniej.
+r_lis_nurek: Schował głowę jak żółw, tylko zapomniał o reszcie.
+r_renifer_lampki: Zaplątany, a jednak świeci. Znam filozofów, którym to nie wyszło.
+r_krolik_magik: Mały cylinder, wielki słoń. Mała skorupa, wielkie myśli. Nic dziwnego.
+r_kot_choinka: Drzewo spojrzało na mnie zielonymi oczami. Odczekałem dzień. To był kot.
+r_wydry_lapki: Jedna łapka wystarczy, żeby się nie zgubić. Moja jest wolna aż do jutra.
+r_pingwin_lodowka: Ma dom, ciszę i zamyka za sobą drzwi. Rozumiemy się bez słów.
+r_jajko_nogi: Zostawił sobie kawałek skorupki na głowie. Rozsądnie, ja wziąłem całą.
+r_zaba_mucha: Polowała na muchę, a mucha przyszła sama. Wystarczyło usiąść.
+r_owca_suszarka: Rosła, rosła, aż się rozproszyła. Na grzbiet polecam coś twardszego.
+r_koala_budzik: Budzik uczył go pośpiechu. Koala nauczył budzik spokoju.
+g_bizon_galop: Pędzi od ponad stu lat i dalej jest na tym samym zdjęciu. A mówiłem.
+g_husky_wyje: Pyta, dokąd jedziemy i czemu tak szybko. Słusznie pyta.
+g_jez_drepcze: Listek, kroczek, listek. Kolce zamiast skorupy, ale tempo rozsądne.
+g_kakadu_lot: Pokroili lot na drobne kawałki. Wreszcie nadążam.
+r_koliber_kwiat: Zanim policzę jego machnięcia, kwiat zdąży zwiędnąć. Nie liczę, patrzę.
+g_kot_biegnie: Jak on pięknie szedł! A potem wszystko zepsuł galopem.
+g_kot_myje_malucha: Mnie wystarczy przetrzeć raz na wiosnę. Miękką szmatką, po skorupie.
+g_kot_slupka: Stanął na dwóch łapach, żeby sięgnąć wyżej. Próbowałem raz. Wstawałem tydzień.
+r_kot_supel: Kto zwija się bez skorupy, ten musi się potem rozplątać.
+g_kot_ziewa: Położył się na środku drogi. Dobry początek, teraz niech zostanie do jesieni.
+g_panda_bambus: Całe popołudnie przy jednym bambusie. Taka młoda, a już wie.
+r_pandy_zapasy: Siłują się, żeby położyć jedna drugą. Od razu leżeć, byłby remis.
+g_papuga_mikrofon: Pytają papugę, bo odpowiada od razu. Moja odpowiedź byłaby na wiosnę.
+r_pies_lody: Siwa mordka wie, co ważne. Lody topnieją, więc ten pośpiech wybaczam.
+r_pingwin_mysli: Spojrzał w lewo, potem w prawo. Tyle ruchu, a jeszcze nie ma południa.
+g_pingwiny_czulosci: Szyja przy szyi. Swoją trzymam schowaną właśnie na takie okazje.
+g_slon_czlapie: Idzie, idzie i wciąż jest w tym samym miejscu. Miewam takie czwartki.
+g_wielblad_klus: Ma dwa garby i pędzi. Mam jeden, twardy, i zdążę wszędzie.
+r_wiewiorka_chowanego: Co chwilę wygląda, czy ktoś szuka. Ja raz schowałem się na całą zimę.
+r_wydra_pralka: Woda wiruje, wydra wiruje. Wejdę do tej kałuży, gdy obie skończą.
+r_wydra_turla: Turla się po łące i nie bierze ani kęsa. Młodzi nie widzą, na czym leżą.
+f_pies_dziura: Przebił ścianę, żeby wyjrzeć na świat. Moja ma otwór fabrycznie.
+r_lew_ryk: Moja skorupa jest zrośnięta z kręgosłupem. Żaden ryk jej nie zdmuchnie.
+r_tygrys_ogorek: Ogórek jeszcze nikogo nie dogonił. Wiem, bo się z nim ścigałem.
+r_zebra_kasa: Trzecie podejście i już po wszystkim? W tej kolejce stałbym z przyjemnością.
+r_nosorozec_wieza: Motyl nic nie zrobił. Wieża tylko czekała na pretekst.
+r_bobr_wykalaczka: Tyle pośpiechu dla jednej wykałaczki. A ja nawet nie mam zębów.
+r_kucyk_rog: Chciał być kimś innym i trochę się rozpuścił. Zostaję przy skorupie.
+r_foka_curling: Stanęła tuż przed celem, żeby się zastanowić. Rozumiem ją w pełni.
+r_alpaka_aparat: Zanim ktoś wytrze tę szybkę, góry zdążą podrosnąć. Poczekam.
+
+[film]
+Oglądam uważnie. Początek właśnie do mnie dociera.
+Nie przewijaj, proszę. Tam też ktoś mieszka.
+Cały film w jeden wieczór? Dokąd wam tak spieszno?
+Wyciągam szyję, żeby lepiej widzieć. Będzie gotowa przed końcem.
+Schowam na chwilę głowę. Zapukaj, gdy pojawi się sens.
+[film_zwierzeta]
+Biegają, latają, skaczą. Kto im powiedział, że trzeba?
+Żółwia niech pokażą w zwolnionym tempie. Wtedy widać sprint.
+[film_jedzenie]
+Po co tyle przypraw? Mniszek przyprawia się sam, słońcem.
+[film_gry]
+Kilka żyć w jednej grze? Mam jedno, ale długie.
+[film_sport]
+Kibicuję ostatniemu. Dobrze go znam, to zwykle ja.
+[film_auta]
+Dom na kołach to dobry pomysł. Mój jest na łapach.
+[film_bajka]
+Dawno, dawno temu… Pamiętam. Ładna była wtedy pogoda.
+[film_straszny]
+Końcówkę obejrzę od środka. Skorupy, nie filmu.
+[film_smieszny]
+Roześmieję się w czwartek. Dobry żart umie poczekać.
+[film_nauka]
+Wiedza wchodzi powoli. Nareszcie coś w moim tempie.
+[film_podroze]
+Wybierałem się tam. Zabrakło mi jakichś osiemdziesięciu lat.
+[piosenka]
+„{tytul}” to piękny temat do namysłu. Wrócę do niego jesienią.
+Skorupa ma dobrą akustykę. Słyszę wszystko dwa razy.
+Nucę razem z nią. Jestem dopiero przy pierwszej nutce.
+[piosenka_szybka]
+Kto ją goni? Proszę jej powiedzieć, że jest już bezpieczna.
+Tańczę. Będzie to widać jutro.
+Skorupa podskoczyła mi o milimetr. Szaleństwo.
+[piosenka_wolna]
+Nareszcie ktoś utrzymał porządne tempo.
+Można przy niej iść, żuć i myśleć jednocześnie. Idę.
+Trochę przyspiesza pod koniec, ale wybaczam.
+[piosenka_swieta]
+Pamiętam święta sprzed stu lat. Śnieg był taki sam, sałata gorsza.
+Wyruszam do choinki już teraz. Na przyszły rok zdążę.

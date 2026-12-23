@@ -1,0 +1,158 @@
+[obrazki]
+f_pies_oczy: Ktoś mi kiedyś podniósł grzywkę w pełnym słońcu. Miałam identyczne oczy!
+f_pies_przebranie: Po co mu sztuczny nos? Wystarczy zaczesać kudły do przodu i nikt cię nie pozna.
+f_pies_mruzy: Przeżuwa w myślach. Znam tę minę, robię ją po każdym sianku.
+f_buldog_lezak: Leżaczek ładny, ale u mnie na słomie pysk nie spada za brzeg. Zapraszam do szopki.
+f_mops_koc: Biedaczek, musiał pożyczyć koc. Mój rośnie na mnie i ma rogi w zestawie.
+f_pies_glowa: Nasłuchuje jak ja, gdy ktoś dwie łąki dalej szeleści workiem jabłek.
+f_pies_usmiech: Rudy, kudłaty i z przodu same dolne ząbki. Przecież to wypisz, wymaluj krowa!
+f_kot_lata: Podobno moja prababka przeskoczyła Księżyc. Kotku, leć w lewo, tam jest skrót!
+f_kot_kaptur: Kaptur na oczach i świat widać do połowy. Witaj w klubie grzywek!
+f_kot_dumny: Wącha, czy idzie deszcz. Tak się u nas w górach sprawdza pogodę.
+f_kot_jezyk: Ładnie wywalony języczek. Mój sięga aż do nosa, ale nie będę się chwalić.
+f_kot_miau: Głowa wyżej, kotku, i z brzucha! Wtedy usłyszy cię cała dolina.
+f_wiewiorka: Jeden orzeszek i po kolacji? Dziecko, ja się pasę osiem godzin dziennie!
+f_surykatki: Gdyby nasze stado tak usiadło na kamieniu, nie byłoby już kamienia.
+f_kaczatko: Płyń, maluszku! Moi pradziadkowie też pływali, przez morską cieśninę i z rogami.
+f_kaczki_mama: Siedzą na najlepszej trawie w okolicy! Mogą się państwo przesunąć o jeden kęs?
+f_leniwiec: Wisi głową w dół, więc grzywka nie wpada mu w oczy. Tylko która gałąź utrzyma mnie?
+f_pingwin_spacer: Idzie, idzie, a tam ani źdźbła. Powie mu ktoś, że pastwisko jest w drugą stronę?
+f_pingwin_dmuchany: Stoi na trawie i nie skubnie ani źdźbła! Częstuj się, kochany, nikt nie patrzy.
+f_alpaka_fryzura: Reszta ostrzyżona, a grzywka nietknięta. Nareszcie fryzjer, który rozumie!
+f_alpaka_nos: Z takim nosem rozpozna się każde siano. Pani kochana, z której to łąki?
+f_sowa: Poważna i cała w kropki, jak moja kuzynka z doliny. Tylko że kuzynka daje mleko.
+r_wydra_maluch: Rozczuliłam się! Ja cielaczka na brzuch nie wezmę, waży tyle co fotel.
+f_szop_lisc: Tak samo wyglądam zza liści, gdy ktoś pyta, kto zjadł żywopłot.
+f_szop_beczka: Pieniek bez słomy? Kochany, przecież tam twardo! Zaraz przyniosę snopek.
+r_panda_zza_drzewa: Koleżanko, wyjdź zza drzewa! Zielone od rana do wieczora to żaden wstyd, to zawód.
+f_pies_nos: Zaparował cały obiektyw! Ja tak załatwiam wszystkie szyby w szopce.
+f_wombat_rycina: Okrągły, kudłaty i leży w trawie. Kto namalował mnie bez rogów?
+f_zaba_krolewna: Korona? Na hali nosi się rogi, wiatr ich nie zdmuchnie.
+f_dom_sowa: Nasza szopka też mruga, gdy wiatr trzaska okiennicą. Tylko brwi nie ma.
+f_auto_jajko: Drzwi z przodu, jak w szopce! Wsiadam, a rogi pojadą na dachu.
+r_balwan_potwor: Zęby z gałązek, czyli jadalne. Jeden kęs i po potworze!
+f_glowa_gliniana: U nas na zboczu też jest glina. Ulepiłabym mu szyję, ale kopytka się ślizgają.
+r_koza_drzewo: Kózko, zejdź, bo spadniesz! Albo zrzuć mi ze dwie gałązki, skoro już tam stoisz.
+f_kosmos_plecak: Wyżej niż nasza hala, a trawy ani kępki. Po co on tam poleciał?
+f_kosmos_selfie: Cała stacja odbita w szybce! Ja tak oglądam Księżyc w kance z wodą.
+f_pies_dziura: Tak sprawdzałam kiedyś, czy drzwi od szopki są otwarte. Nie były.
+r_kapibara_zrodlo: Mandarynki na głowie? Między moje rogi wszedłby od razu cały koszyk!
+r_kot_kubki: Trzy kubki? Ja jednym machnięciem ogona strącam półkę i nawet o tym nie wiem.
+r_leniwiec_wyscig: Nie poganiajcie go! Dobry krok trzeba najpierw porządnie przeżuć.
+r_zolw_deskorolka: Domek na kółkach! Swoją szopkę też bym tak puściła, zwłaszcza z naszej górki.
+r_smok_tort: Tort na węgielek! Dobrze, że nie zaprosiłam go do szopki pełnej słomy.
+r_owce_plot: Jedne płotek skaczą, druga obchodzi. Ja przechodzę prosto, razem z płotkiem.
+r_slon_drzewo: Zasłonił oczy i już go nie ma. Działa, sprawdzam to codziennie grzywką!
+r_hustawka_krowka: Mówiłam mu: trzymaj się! I dopiero wtedy usiadłam. Kurczaczku, to same kudły, słowo!
+r_jez_balonik: Ojej, maluszku! Chodź do szopki, dostaniesz mleczka i nowy sznureczek.
+r_surykatki: Nie wstydź się, maleńka! Chodź do nas na halę, tu nikt się nie spieszy.
+r_pingwiny_domino: Dlatego w zagrodzie nie stoimy gęsiego. Jedno kichnięcie i wszystkie leżymy.
+r_chomik_policzki: W policzki? Ja mam żołądek z czterema komorami i nic mi nie wypada!
+r_sowa_glowa: Głowa dookoła, a tułów stoi. Z rogami zmiotłabym przy tym pół lasu.
+r_pies_ogon: Ogonem się macha na muchy, kochanie! Trzymać go nie trzeba.
+r_zyrafa_szalik: Tyle dziergania na jedną szyję! Mnie na zimę samo rośnie, i to w dwóch warstwach.
+r_panda_sniezka: Śnieg spadł jej na oczy i wyszła grzywka! Do twarzy, niech tak zostanie.
+r_zolw_autobus: U mnie na grzbiecie też jeżdżą ptaki. Na gapę, ale za to łapią muchy.
+r_aksolotl_babel: Puszczam takie bąble nosem w kance. Tylko nikt mi w nich nie odlatuje.
+r_mysz_ciezary: Każdy ser zaczyna się od mleka. Mam w tym rekordzie swój udział, myszko!
+r_dino_kicha: Zmarnował cały dmuchawiec! Trzeba było zjeść, póki był żółty.
+r_balwan_plaza: Plaża w pełnym słońcu? W tych kudłach roztopiłabym się przed nim.
+r_hipopotam_wanna: Znam ten skok! Po mnie łąka podlana, a potok trzeba napełnić od nowa.
+r_karton_szpieg: Wiedziałam! Jeden snopek w szopie od tygodnia dziwnie na mnie patrzy.
+r_szop_wata: Kochany, takie rzeczy je się na sucho! Siana też nikt rozsądny nie płucze.
+r_lis_nurek: Ruda kita sterczy ze śniegu! W pierwszej chwili myślałam, że to mnie zasypało.
+r_renifer_lampki: Znam to, kochany, wiecznie coś wisi na rogach! U mnie to zwykle siano.
+r_krolik_magik: Słoń z kapelusza, coś takiego! Z mojej grzywki raz wypadła kanapka i też był szum.
+r_kot_choinka: Drzewko z oczami! Dlatego zawsze najpierw wącham, a dopiero potem podgryzam.
+r_wydry_lapki: My śpimy bok w bok, zaplątane kudłami. Do rana nikt się nie zgubi.
+r_pingwin_lodowka: Jaki grzeczny sąsiad! Czapka jest, szalik jest. Może ciepłego mleczka?
+r_jajko_nogi: Cielątko też ledwo wstanie i już biegnie. Tylko kasku nie dostaje, a przydałby się!
+r_zaba_mucha: Muchy na nosie to poważna sprawa. Żabko, zapuść grzywkę, mówię ci!
+r_owca_suszarka: Po myciu wyglądam tak samo, tylko w rudym. I schnę do czwartku.
+r_koala_budzik: Śpij, kochanie, śpij. Trawa nie ucieknie, a mleko poczeka.
+g_bizon_galop: Kuzyn z Ameryki! Te same kudły, tylko jemu się gdzieś śpieszy.
+g_husky_wyje: Całą drogę muczy, że trzeba było jechać przez łąki. Popieram go!
+g_jez_drepcze: Drepcz spokojnie, kolczasty. Stoję i nie ruszę kopytkiem, póki nie przejdziesz.
+g_kakadu_lot: Skrzydła białe jak śnieg na naszej hali. I tak samo fruwają na wietrze!
+r_koliber_kwiat: Kwiatuszek ledwie tknięty! Ja zjadłabym go z łodygą i z sąsiadami.
+g_kot_biegnie: Sto lat temu, a kot tak samo gania po obejściu. Na wsi nic się nie zmienia.
+g_kot_myje_malucha: Jednym liźnięciem czeszę całe cielę, i to pod włos. Miska zbędna!
+g_kot_slupka: Na tylnych nogach stałam tylko raz, pod jabłonką. Jabłonka jest krzywa do dziś.
+r_kot_supel: Gdzie on ma przód? U mnie łatwo poznać: tam, gdzie rogi.
+g_kot_ziewa: Tak szeroko otwieram pyszczek tylko na widok mniszka. Kotku, gdzie ten mniszek?
+g_panda_bambus: Je na siedząco, oparta jak hrabina! A ja całe życie jem na stojąco.
+r_pandy_zapasy: U nas siłujemy się na rogi. Powolutku i z przerwą na trawę.
+g_papuga_mikrofon: Mikrofon? Raz mi taki podsunęli. Smaczny był, trochę druciany.
+r_pies_lody: Cały nos w misce, czyli dobre maniery. Ja w kance zanurzam się po rogi.
+r_pingwin_mysli: Śniegu po horyzont, a trawy ani źdźbła. Nic dziwnego, że tak się rozgląda!
+g_pingwiny_czulosci: Wylizujemy się z siostrą po szyjach tak samo. Kudły potem stoją przez tydzień.
+g_slon_czlapie: Ziemia dudni, czyli ktoś idzie na obiad. W naszym stadzie brzmi to tak samo.
+g_wielblad_klus: Ile on ma rzęs! Moje też są długie, tylko nikt ich nie widzi spod grzywki.
+r_wiewiorka_chowanego: Widzę cię, wiewióreczko! A skoro ja widzę, przez te kudły, to już wszyscy.
+r_wydra_pralka: Ja z moimi kudłami schłabym po tym do sianokosów! Ale popatrzeć miło.
+r_wydra_turla: Kochana, nie tarzaj się w tym! Przecież to jest obiad.
+r_lew_ryk: Świnko, u nas w górach takim głosem woła się krowy z drugiej doliny!
+r_tygrys_ogorek: Mnie tak wystraszył kiedyś balonik. Złaź, kochany, już po wszystkim.
+r_zebra_kasa: Kładźcie ją delikatnie, to nie ziemniaki! I kocyk na tę zimną taśmę.
+r_nosorozec_wieza: Rogaty, a bierze się za porcelanę! Ja kubki oglądam tylko przez okno.
+r_bobr_wykalaczka: Wykałaczka wykałaczką, ale gdzie są gałązki z tego drzewa? Pytam głodna.
+r_kucyk_rog: Rogi muszą urosnąć same, kochanie. I nie powinny kapać na nos.
+r_foka_curling: Tyle szorowania na marne! Taką miotłą wyczesaliby w tym czasie całą krowę.
+r_alpaka_aparat: Kto nie polizał, ten nie obejrzał. My tak witamy każdego gościa na łące.
+
+[film]
+Odgarnij mi grzywkę, bo na razie oglądam samym słuchem.
+Siadam obok, tylko uprzedzam: żuję dość głośno.
+Dobry film trzeba przeżuć dwa razy. Potem puścimy go od początku?
+Zasłaniam? Och, to rogi. Już się przekręcam bokiem.
+Słomy bym tu nasypała na podłogę. Zaraz inaczej by się oglądało!
+
+[film_zwierzeta]
+Jak pojawi się krowa, zawołaj mnie głośno! Choćbym była w połowie siana.
+Tyle pysków na ekranie, a czy ktoś chociaż przeżuwa?
+
+[film_jedzenie]
+Czekam na przepis na mniszek z rosą. Schylić się i jeść, więcej nie trzeba!
+
+[film_gry]
+Kopytem trafiam w osiem klawiszy naraz. W grach to chyba zaleta?
+
+[film_sport]
+Do przodu, kochani, muuu! Ja kibicuję na leżąco, ktoś musi.
+
+[film_auta]
+Szybkie, szybkie, a i tak każde stanie, gdy krowa wyjdzie na drogę.
+
+[film_bajka]
+W bajkach krowa skacze przez Księżyc. Ćwiczę, na razie na kałużach.
+
+[film_straszny]
+Grzywka w dół i nic strasznego nie widzę. Polecam ten fason.
+
+[film_smieszny]
+Muu-hu-hu! Nie rozśmieszaj mnie, bo mi sianko pójdzie nosem.
+
+[film_nauka]
+Mówią, że krowa ma cztery żołądki. Mam jeden z czterema komorami, proszę poprawić!
+
+[film_podroze]
+Zwiedzać warto tam, gdzie jest trawa. Reszta to parking.
+
+[piosenka]
+„{tytul}” brzmi jak coś, co dobrze niesie się po hali.
+Bujam się do tego cała, a kudły pół taktu za mną.
+Brakuje mi tu tylko dzwonka. Takiego krowiego, porządnego.
+
+[piosenka_szybka]
+Przy takim tempie kudły czeszą się same!
+Kopytka w tan! Deski w szopce już proszą o litość.
+Nie nadążam przeżuwać do taktu, tak gnają!
+
+[piosenka_wolna]
+Idealne tempo do przeżuwania. Wreszcie ktoś mnie rozumie.
+Słyszysz? Tak mgła schodzi z gór i siada na łące.
+Kołysze jak wysoka trawa. Podwijam kopytka i słucham.
+
+[piosenka_swieta]
+Dzwoneczki! Stado wraca z hali czy święta idą?
+Zapach siana, śnieg za progiem i ta melodia. Aż mi grzywka zwilgotniała.

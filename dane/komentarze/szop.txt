@@ -1,0 +1,158 @@
+[obrazki]
+f_pies_oczy: Mina klienta, który właśnie usłyszał moją pierwszą cenę.
+f_pies_przebranie: Okulary z nosem, model „Incognito”. Kupił je u mnie, zwrotów nie ma.
+f_pies_mruzy: Zastanawia się nad ofertą. Nie poganiaj go, zaraz dorzucę kiełbaskę.
+f_buldog_lezak: Leżak oddam tanio. Buldog w komplecie, bo nie da się go wyjąć.
+f_mops_koc: Kaptur, poważna mina, zero pytań. Ten pan zawsze płaci w smaczkach.
+f_pies_glowa: Ładny wisiorek przy obroży. Błyszczy się. Ile za niego, kolego?
+f_pies_usmiech: Prawdziwy uśmiech sprzedawcy! Od poniedziałku staje za moją ladą.
+f_kot_lata: Dostawa lotnicza! Tylko że ja zamawiałem jajka, nie kota.
+f_kot_kaptur: Łypie spod bluzy, czy nie sięgam do kieszeni. I słusznie.
+f_kot_dumny: Z takim nosem nie kupuje się na straganie. Tylko zagląda i wzdycha.
+f_kot_jezyk: Nudzi panią moja oferta? Chwileczkę, nie pokazałem jeszcze guzików!
+f_kot_miau: Krzyczy, że to ja opróżniłem miskę. Łapki mam czyste, przed chwilą myłem!
+f_wiewiorka: Hurtownia orzechów. Miła, ale targuje się o każdą łupinkę.
+f_surykatki: Kolejka do mojego stoiska. Stoją piętrowo, bo wąsko.
+f_kaczatko: Takiemu maluchowi daję wszystko gratis. Tylko nikomu nie mów, że mięknę.
+f_kaczki_mama: Wycieczka przedszkolna! Szybko, błyskotki na wyższą półkę!
+f_leniwiec: Podałem mu cenę w maju. Wczoraj zaczął kręcić głową.
+f_pingwin_spacer: Elegant, ale gdzie on w tym fraku trzyma drobne?
+f_pingwin_dmuchany: Cukrowa laska tej wielkości! Tym razem niczego nie będę moczyć.
+f_alpaka_fryzura: Peruka pierwsza klasa, biorę! Jak to, to jej własne włosy?
+f_alpaka_nos: Słucham panią. Tak, wełnę biorę w komis, prosto z grzbietu też.
+f_sowa: Nocna kontrola. Pozwolenie na kosze zostawiłem w drugim pniu, pani władzo.
+r_wydra_maluch: Obie łapki zajęte przytulaniem. A kto w tym czasie szuka skarbów?
+f_szop_lisc: Nie znam go. To kuzyn. Dobrze, to ja, ale liście miały mnie zasłonić.
+f_szop_beczka: Kuzyn wynajął pień z widokiem. Mówi, że sucho i blisko do śmietnika.
+r_panda_zza_drzewa: Je za drzewem, żeby nie wystawiać paragonu. Stara szkoła.
+f_pies_nos: Wącha towar przed zakupem. Rozsądnie, chociaż ja zawsze macam.
+f_wombat_rycina: Antyk! Ręcznie malowany wombat. Cena rośnie, gdy tak rozmawiamy.
+f_zaba_krolewna: Korona się błyszczy, żaba się błyszczy. Trzymaj mnie za łapki.
+f_dom_sowa: Ten dom patrzy na śmietniki całą dobę. Zmieniam ulicę.
+f_auto_jajko: Jajko z klamką! Otwierałem w życiu różne rzeczy, ale takiego cuda nie.
+r_balwan_potwor: Ten bałwan był przeceniony. Teraz już wiem dlaczego.
+f_glowa_gliniana: Ręczna robota, glina pierwsza klasa! Umyję ją i od razu na wystawę.
+r_koza_drzewo: Na tym drzewie miałem magazyn. Koza właśnie robi inwentaryzację.
+f_kosmos_plecak: Tyle satelitów się błyszczy, a on wraca z pustymi rękami!
+f_kosmos_selfie: Największa błyskotka, jaką widziałem, i on trzyma w niej głowę!
+f_pies_dziura: Papier z dziurą, pies gratis. Oprawiamy i sprzedajemy jako sztukę!
+g_bizon_galop: Biegnie z zapłatą czy przed zapłatą? Z kudłatymi nigdy nie wiadomo.
+g_husky_wyje: Targuje się o trasę! Głośno, z uczuciem i aż do ostatniego zakrętu.
+g_jez_drepcze: Mój kurier. Szybki nie jest, ale nikt mu paczki z grzbietu nie zdejmie.
+g_kakadu_lot: Tyle machania i nie zgubiła ani piórka? Sprawdziłem podłogę, dwa razy.
+r_koliber_kwiat: Pije bez zamawiania, odlatuje bez płacenia. Znam ten typ, to ja.
+g_kot_biegnie: Paski na ogonie jak moje! Kocie, kto od kogo kupił ten wzór?
+g_kot_myje_malucha: Maluchy myje w misce, jak ja jajka. Porządna firma.
+g_kot_slupka: Podnosi łapkę i licytuje! Zabawka za trzy chrupki, kto da więcej?
+r_kot_supel: Łapa, ogon, łapa… a gdzie kieszeń? Bez kieszeni nie biorę.
+g_kot_ziewa: Woła „świeże jajka!” na całą ulicę. Zatrudniam go od jutra.
+g_panda_bambus: Bambus w abonamencie, z dostawą pod plecy. Kto jej to załatwił?
+r_pandy_zapasy: Dwie klientki, jeden guzik. Spokojnie, panie, na zapleczu jest drugi!
+g_papuga_mikrofon: Zaraz wygada, skąd ma orzeszki. Papugo, żadnych nazwisk!
+r_pies_lody: Miska po nim będzie czystsza niż po moim myciu.
+r_pingwin_mysli: Niby patrzy na pogodę, a czeka na dostawę śledzi. Dyskretny klient.
+g_pingwiny_czulosci: Poprawiają sobie kołnierzyki całkiem za darmo? Psują mi rynek!
+g_slon_czlapie: Odkurzacz na nogach! Ile bierze za godzinę? Mam zapylony magazyn.
+g_wielblad_klus: Dwa bagażniki i oba puste! Zaraz coś do nich dołożymy.
+r_wiewiorka_chowanego: Gdy ja patrzę zza pnia, chowają śmietniki. Ona dostaje orzeszka.
+r_wydra_pralka: Szoruje się jak szop przed kolacją! Tylko gdzie ta kolacja?
+r_wydra_turla: Zgubiła w trawie drobne. Pomogę szukać, dzielimy się po połowie.
+r_kapibara_zrodlo: Mandarynki same wskakują do mycia! Tak powinna wyglądać każda dostawa.
+r_kot_kubki: Trzy dobre kubki! Mogliśmy je sprzedać, kocie, ty rujnujesz branżę!
+r_leniwiec_wyscig: Moja paczka miała być wczoraj. O, właśnie pokazują kuriera.
+r_zolw_deskorolka: Okulary i deska z mojego straganu. Zając nie chciał słuchać oferty.
+r_smok_tort: Tort lekko przypieczony, cena spada o połowę. Świeczka jak nowa!
+r_owce_plot: Nocą, bokiem i bez hałasu. Ta czarna na pewno widziała mnie przy koszach.
+r_slon_drzewo: Za duży towar na tak małą półkę. Ale klientka nie widzi, więc nic nie mówię.
+r_hustawka_krowka: Tak będę wysyłał paczki! Krówka skacze, a dmuchawiec robi za kuriera.
+r_jez_balonik: Jeżom sprzedaję baloniki na tuziny. Zawsze wracają po następny.
+r_surykatki: Promocja skończyła się minutę temu, kochana. Wszyscy już poszli.
+r_pingwiny_domino: Ten na górze ma najlepsze miejsce i nie zapłacił za bilet.
+r_chomik_policzki: Chodzący magazyn! Zatrudniam go na zapleczu, tylko bez piłek.
+r_sowa_glowa: Latający drobiazg, który świeci! Sowa też go chce, więc podbijam stawkę.
+r_pies_ogon: Łup złapany, tylko że własny. Odkupię, mam już jeden w paski.
+r_zyrafa_szalik: Mysz liczy za metr. Żyrafa jeszcze nie zna rachunku.
+r_panda_sniezka: Wjechała w choinkę, wyszła w nowej czapce. Tak się robi zakupy!
+r_zolw_autobus: Autobus bez kasownika! Mogę zostać konduktorem, biorę w jagodach.
+r_aksolotl_babel: Czysta rybka sama odleciała?! I po co ja tyle lat płuczę jedzenie!
+r_mysz_ciezary: Trzy guziki za jeden krąg sera. Tylko niech go najpierw odłoży.
+r_dino_kicha: Jedno apsik i cały towar poleciał z wiatrem. Dlatego wszystko mam w słoiku.
+r_balwan_plaza: Doradziłem mu dwie marchewki w cenie jednej. I kto miał rację?
+r_hipopotam_wanna: Cała woda na podłodze! W czym ja teraz umyję tę kaczuszkę?
+r_karton_szpieg: Karton szpiegowski, jedna dziurka. Kot wystawił mi pięć gwiazdek.
+r_szop_wata: Proszę to wyłączyć. W rodzinie do dziś o tym nie rozmawiamy.
+r_lis_nurek: Zgubił coś w śniegu. Jak znajdzie, biorę połowę za pilnowanie kity.
+r_renifer_lampki: Stój tak, reniferze! Będziesz szyldem mojego straganu.
+r_krolik_magik: Kapelusz mały, a miejsca w środku jak w hali. Taki sklep bym chciał!
+r_kot_choinka: Siedzieć w samym środku błyskotek! Ten kot spełnił moje marzenie.
+r_wydry_lapki: Śpią i trzymają się za łapki. Ja tak śpię z moim słoikiem.
+r_pingwin_lodowka: Do ciebie machał, a do mnie mrugnął. Mamy umówione na północ.
+r_jajko_nogi: Skorupka pękła, a on nosi ją jako kapelusz. Nic się nie marnuje, brawo!
+r_zaba_mucha: Mucha usiadła na nosie i negocjuje. Twarda sztuka, lubię ją.
+r_owca_suszarka: Weszła jedna owca, wyszły trzy worki wełny. Pani wspólniczko!
+r_koala_budzik: Trzeci budzik w tym tygodniu. Koala ma u mnie kartę stałego klienta.
+r_lew_ryk: Ta grzywa leży na ziemi, czyli jest bezpańska. Wszyscy widzieli.
+r_tygrys_ogorek: Straszak na tygrysy, zielony, chrupki. Sprzedaję na sztuki i na słoiki.
+r_zebra_kasa: Cena nabita w paski na całej zebrze! Ja swoje mówię tylko na ucho.
+r_nosorozec_wieza: Coś się stłukło? Skorupki też kupuję, byle błyszczały.
+r_bobr_wykalaczka: Wykałaczka z litego drzewa, jedyny egzemplarz. Trociny dorzucam.
+r_kucyk_rog: Róg był bez gwarancji. Mówiłem: trzymać w cieniu, z dala od jednorożca.
+r_foka_curling: Foczka zna się na interesach. Najpierw ryba, potem robota.
+r_alpaka_aparat: Mycie obiektywu, wersja ekspresowa. U mnie łapkami, ale drożej.
+
+[film]
+Bilet jest? Nie? Wystarczy garść popcornu do łapki.
+Popcorn przemacałem, ziarenko po ziarenku. Można jeść.
+Jeśli w filmie zginie walizka, to ja cały czas siedziałem tutaj.
+Za oknem noc i pełne kosze, a ja oglądam z tobą film. Doceń to.
+Dwa miejsca obok siebie, widok na ekran i miskę. Okazja!
+
+[film_zwierzeta]
+Znam połowę tej obsady. Wszyscy są mi winni jagody.
+Czekam na szopa. My w filmach gramy głównie w nocy, więc nas nie widać.
+
+[film_jedzenie]
+Nie obmacali składników przed gotowaniem! Skąd wiedzą, co kupili?
+
+[film_gry]
+Otwórz skrzynię! Resztą gry zajmiemy się później.
+
+[film_sport]
+Wynik mi obojętny. Interesuje mnie puchar, bo się błyszczy.
+
+[film_auta]
+Ładne felgi. Świecą. Długo to auto tam stoi?
+
+[film_bajka]
+Jaskinia pełna skarbów i zaklęcie na drzwiach? Spróbowałbym łapką.
+
+[film_straszny]
+Coś grzebie w ciemności? Spokojnie, zwykle jestem to ja.
+
+[film_smieszny]
+Dobry żart! Dałbym za niego dwa guziki i kapsel.
+
+[film_nauka]
+Szopy otworzyły jedenaście zamków z trzynastu. Tę naukę też otworzę.
+
+[film_podroze]
+Piękne miasto, a o śmietnikach ani słowa. Słaby przewodnik.
+
+[piosenka]
+„{tytul}” brzmi jak moneta wrzucona do słoika.
+Słucham na próbę. Jak się spodoba, biorę całą płytę.
+Podśpiewuję pod maską, więc oficjalnie to nie ja.
+
+[piosenka_szybka]
+Tańczy pasek za paskiem, cały ogon! Bis poproszę!
+Zwijałem kiedyś stragan w tym tempie. Było wesoło!
+Grzechoczę słoikiem z guzikami. Pasuje jak ulał!
+
+[piosenka_wolna]
+Wzruszyłem się. Zniżka na wszystko, ale tylko do końca piosenki.
+Płuczę łapki powolutku, jedną nutę po drugiej.
+Brzmi jak księżyc nad pustym parkingiem. Moje klimaty.
+
+[piosenka_swieta]
+Bombki, łańcuchy, gwiazdki! Miesiąc, w którym wszystko się świeci!
+Prezenty pakuję sam. Rozpakowuję też sam, czasem cudze.

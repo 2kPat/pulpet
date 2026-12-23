@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Rzuciłeś mi piłkę? Już ją łapię! Kiedy to było? | W poniedziałek! Nic nie szkodzi, ogon mi merda od tamtej pory!
+pies: Machasz ogonem szybciej, niż ja myślę! | Hau! A o czym myślisz? O piłce? Ja o piłce!
+kot: Ładny masz sufit! Taki z dywanem! | To podłoga, mój drogi. Wisisz do góry nogami. Jak zwykle.
+kot: Zrzuciłeś kubek! Złapię go! …O, już wylądował. | Doceniam gest. Następny zapowiem tydzień wcześniej.
+krolik: Uciekasz przede mną? Pochlebiasz mi! | Na wszelki wypadek! Uciekłem, wróciłem, a ty dalej zaczynasz!
+krolik: Podobno przegrałeś kiedyś wyścig z żółwiem! | To była bajka! I tylko raz! Dlaczego wszyscy to pamiętają?!
+panda: Zacząłem jeść o świcie! Właśnie podnoszę liść. | Ja zaczęłam wtedy piąte śniadanie. Smacznego pierwszego.
+panda: Zróbmy razem fikołka! Pasuje ci środa? | W środę mam drzemkę. Od rana do piątku.
+zolw: Wyścig, przyjacielu? Do tamtego listka! | Ruszyłem, zanim skończyłeś pytać. Dojdziemy razem, na jesień.
+zolw: Wyprzedziłeś mnie! Wczoraj, koło południa! | Wybacz tę brawurę. Byłem wtedy młodszy.
+pingwin: W wodzie jestem szybszy niż na lądzie! | Znam to, drogi panie! Na lądzie godność, w wodzie rakieta.
+pingwin: Zmarzłem! Dreszcze dotrą do mnie wieczorem. | Zatem zdąży pan jeszcze włożyć szalik. Cóż za wygoda!
+chomik: Twój kołowrotek robi miły wiaterek! Glony dziękują! | Wentylacja roślin? Wpisuję do cennika! Tup-tup-tup!
+chomik: Zanim powiem „cześć”, napełnisz całą spiżarnię! | Napełniłem! Posortowałem! Cześć! O, ty dopiero przy „cze”?
+lis: Ukradłeś mi ogórka! To znaczy zaraz to zauważę! | Psst! Ciebie okradać to żadna sztuka. Oddam, zanim zauważysz.
+lis: Mam alibi! Cały tydzień byłem na tej gałęzi! | Najlepsze alibi w branży. Wypożyczysz mi je na sobotę?
+jez: Ty masz szpice na plecach, a ja na łapach! | Fuk. Moje mówią „odejdź”. Twoje mówią „wiszę”. Każdemu swoje.
+jez: Mieszkasz w liściach? Ja też! | Ty w tych na drzewie, ja w tych, co spadły. Nie pomylmy się.
+wiewiorka: Cześć! Jak ci minął… o, już cię nie ma. | Jestem! Minął dobrze! Byłam na trzech drzewach! Cześć! Pa!
+wiewiorka: Zakopałaś orzech w moim futrze? Między glonami? | Ojej! Wyrośnie! Będziesz drzewem, które wisi na drzewie!
+sowa: Umiem obrócić głowę o 270 stopni! A pani? | Również. Nareszcie ktoś, kto patrzy na sprawy szeroko.
+sowa: Mam już odpowiedź na pytanie z zeszłego roku! | Praca po terminie, ale na temat. Czwórka z plusem.
+papuga: Co… u ciebie… sły… | Sły! Sły! Co „sły”?! Dokończ, publiczność nie wytrzyma napięcia!
+papuga: Umiem jedną piosenkę! Cała brzmi tak: „aj”! | Aj! Aj! Krótkie, chwytliwe, gramy to cały wieczór! Aj!
+zaba: Jestem zielony jak ty! Tylko hodowałem to dłużej! | Kum! Barwy dworu! Nadaję ci tytuł Hrabiego Glona.
+zaba: Wasza Wysokość skoczyła? Przegapiłem! Można jeszcze raz? | Kum! Skaczę już szósty raz! Królowa dostała zadyszki!
+kaczka: Pływam trzy razy szybciej, niż chodzę po gałęzi! | Kwa! Czyli ile? …Aha. Załoga zdąży zjeść obiad i zatęsknić.
+kaczka: Dopłynę do twojego portu jeszcze przed zimą! | Latarnia będzie się palić. Na takiego pasażera warto czekać!
+swinka: Nie bój się, ja nigdy nie wyskakuję znienacka! | Łi! Ale ty się zbliżasz! Od wczoraj! To trwa i trwa!
+swinka: Uśmiecham się do ciebie od godziny! | Łiii! Miło! Za piątym razem już się nie przestraszyłam!
+koala: Twoja gałąź czy moja, przyjacielu? | Ta bliższa… a która to, sprawdzimy jutro.
+koala: Zrobiłem dziś trzydzieści metrów! Cały dzień w drodze! | Nie opowiadaj… zmęczyłem się od samej liczby.
+szop: Umyjesz mi futro? Tylko zostaw glony i ćmy! | Mycie z pominięciem brudu? To kosztuje podwójnie.
+szop: Znalazłem błyskotkę! Zanim ją podniosłem… | …już leżała w moim słoiku. Po znaleźne zapraszam, jak dojdziesz.
+wydra: Umiem wstrzymać oddech na czterdzieści minut! | Wow! Ja na kilka! Trenerze, czemu ukrywałeś się na drzewie?!
+wydra: Zjeżdżam z twojej zjeżdżalni! Widać, że zjeżdżam? | Widać! Zjechałam już dwanaście razy i ciągle cię mijam!
+aksolotl: Ty nie dorastasz, a ja się nie spieszę! | A kto pierwszy będzie poważny? Nikt? Hura!
+aksolotl: W moim futrze mieszkają ćmy! A u ciebie ktoś mieszka? | Nie! A płacą czynsz? A mają imiona? A mogę poznać Basię?
+krowka: Jeden obiad trawię cały miesiąc! | Muuu, a ja mam żołądek z czterech części i też mi się nie spieszy!
+krowka: Masz takie długie futro! Rosną ci w nim glony? | Tylko raz znalazłam mniszek, kochany. Zjadłam i po ogródku.
+kapibara: Śpią na tobie dwa ptaki i żółw! Zmieszczę się? | Tak. Zanim dojdziesz, zdążą się wyspać.
+kapibara: Które z nas jest spokojniejsze? | Nie odpowiem. To brzmi jak wyścig.
+slon: Mój prapradziadek był wielki jak słoń! Chodził po ziemi! | Tru! Naprawdę?! To jesteśmy kuzynami na wagę!
+slon: Opowiem ci żart! Pamiętasz początek? | Pamiętam! Zacząłeś go w maju. Nie mogę się doczekać końca!
+hipopotam: W wodzie obaj jesteśmy lekcy jak piórka! | Chlup! Ty jak piórko, ja jak bardzo, bardzo duże piórko!
+hipopotam: Wykąpałbym się, ale szkoda mi glonów! | Masz ogródek na plecach?! A ja mam samo błoto! Posadź mi coś!
+tygrys: Upolowałeś mnie! Gratuluję! Długo uciekałem! | Grrr… Nie ruszyłeś się ani razu! To się nie liczy!
+tygrys: Bawimy się w chowanego? Znajdę cię do niedzieli! | Grrr! Siedzę w kartonie od środy! Podpowiem ci: karton!
+lew: Policzę ci włosy w grzywie! Skończę na wiosnę! | Jest ich jedenaście! Ale licz! Do wiosny będzie dwanaście!
+lew: Śpisz dwa razy dłużej ode mnie, a to ja jestem leniwiec! | Król nie śpi! Król rządzi z zamkniętymi oczami! Rrr… psss…
+lampart: Nikt mnie nie widzi wśród liści! | Kamuflaż na medal. Zdradził cię uśmiech.
+lampart: Ty leżysz na gałęzi, a ja wiszę pod nią! | Najlepszy sąsiad z dołu. Nigdy nie stuka w sufit.
+zebra: Te paski się ruszają czy ja tak wolno patrzę? | To ja biegłam! Patrzysz już tylko na wspomnienie.
+zebra: Przechodzę przez twoje pasy! Jestem już przy białym! | Kochany, za tobą stoją w korku trzy sezony mody.
+zyrafa: Mam w szyi więcej kręgów niż ty! Dziewięć! | Dziewięć?! A ja siedem! Gdzie ty je wszystkie chowasz?
+zyrafa: Zjemy razem akację? Ty zrywasz, ja żuję! | Zerwałam ci na cały miesiąc. Akurat na pierwszy gryz!
+nosorozec: Uwaga, tu wiszę ja! | Przepraszam! Już się zderzyliśmy. Nie poczułeś? To poczekam!
+nosorozec: Ty nie masz hamulców, a ja nie mam gazu! | Razem jesteśmy jednym porządnym samochodem! Brum!
+malpka: Pobujaj mnie, ale na pierwszym biegu! | Nie mam pierwszego! Mam piąty i fikołka! Trzymaj się!
+malpka: Ha! Dobre! To ten twój żart z wczoraj! | Hi hi! Od wczoraj opowiedziałam czterdzieści! Masz zaległości!
+krokodyl: Leżysz bez ruchu! Czy my jesteśmy rodziną? | Kłoda i leniwiec. Dwaj mistrzowie, zero publiczności.
+krokodyl: Uśmiecham się do ciebie, tylko do góry nogami! | Kłap! Jak złożyć oba uśmiechy, wychodzi całe kółko!
+pandka: Podniosłaś łapki! Zaraz zacznę klaskać! | To nie do klaskania! Drżyj! …No dobrze, klaszcz.
+pandka: Zabiorę ci szyszkę! Tylko nie ruszaj się do jutra! | Ninja nie czeka do jutra! Ale popatrzę, bo ładnie próbujesz.
+leniwiec: Cześć, kuzynie! Dawno się nie… | …widzieliśmy! Dokończyłem, żebyśmy zdążyli przed zimą.
+leniwiec: Kto pierwszy na końcu gałęzi, ten wygrywa! | Ale emocje! Serce mi wali! Kiedy startujemy? Już? O!
+alpaka: Moje futro rośnie w drugą stronę! A twoje? | Mmm… we wszystkie naraz. Ale twój przedziałek na brzuchu to klasa.
+alpaka: Uczeszesz mnie? Tylko uważaj na lokatorów! | Ćmy?! Mmm… Pozostanę przy komplementach z daleka.
+kangur: Skacz trochę wolniej, bo widzę sam ogon! | Wolniejszy skok nazywa się stanie, kolego!
+kangur: Trenerze, robię przysiad! Teraz będę wstawał! | Brawo! Ogłaszam go przysiadem tygodnia! Bo tyle potrwa!
+lemur: Tańczę z tobą! Patrz, to jest ten krok! | Czekam… czekam… Jest! Publiczność szaleje! Teraz drugi!
+lemur: Zagraj coś wolnego, nie nadążam za własną łapą! | Ballada! Jedno uderzenie na minutę! Ogon mi usnął z wrażenia.
+surykatka: Melduję się na warcie! Punktualnie, prawda? | Warta była wczoraj. Spóźnienie zapisane, uśmiech też.
+surykatka: Uwaga, leci na ciebie listeeek… | Spadł. Alarm przyjęto po fakcie. Ale dziękuję za czujność!
+renifer: Weź mnie do zaprzęgu! Rozwieziemy prezenty! | Rozwieziemy. W czerwcu. Wszyscy będą bardzo zaskoczeni.
+renifer: Wysłałem list do Mikołaja! Dwa lata temu! | Właśnie doszedł! Kapitan potwierdza: kokos już leci!
+foka: Nie klaszcz jeszcze, jestem w połowie sztuczki! | Ouu! Klaszczę na zachętę! Klask… klask… Dobre tempo?
+foka: Ja też pływam! Popłyniemy razem na wyspę? | Klask! Popłynę, zjem rybkę, wrócę i pomacham ci na starcie!
+misio: Już cię przytulam! Łapy dotrą po kolacji! | To zjem kolację i będę czekał w tej samej pozycji.
+misio: Ty śpisz pół zimy, a leniwcem nazwali mnie! | Nazwisko to nie wszystko. Moje znaczy „miodojad”, a jem arbuza.
+fenek: Dzień… | Dobry. Wybacz, usłyszałem to, jak tylko pomyślałeś.
+fenek: U mnie wilgotno i zielono! A co na pustyni? | Sucho. Kaktus kazał pozdrowić glony.
+smok: Chuchaj ostrożnie, ćmy lecą do światła! | Hik! O, krążą wokół mnie! Pierwszy raz mam fanów!
+smok: Pilnuję tej gałęzi od lat! Ani razu nie uciekła! | Mój kapsel też nie! Jesteśmy świetnymi strażnikami.
+dino: Przybijmy piątkę! Ja mam wolne łapy, a ty krótkie! | Rawr! Ty nie zdążysz, ja nie dosięgnę. Idealna para!
+dino: Spóźniłem się na epokę dinozaurów! | Rawr! Nie szkodzi. Ja się spóźniłem na jej koniec.
+jednorozec: Lśnisz! Już to widzę! Zaraz się zachwycę! | Poczekam w pozie. Na szczere „ach” zawsze warto.
+jednorozec: Brokat wpadł mi w glony! Cały się świecę! | Choinka do góry nogami! Czuję, że to moja szkoła.
+kucyk: Trzymam kciuki za twój wyścig! Kiedy startujesz? | Wygrałem go rano! I trzy następne! Ale kciuki trzymaj dalej!
+kucyk: Zwolnij na chwilę! Pokażę ci ładny widok! | Sportowiec nie zwalnia! …O. Ładny. Długo tu jest?
+owieczka: Kołyszę się na gałęzi! Policzysz mnie na dobranoc? | Jeden… Przepraszam, chyba zasnęłam przed drugim kołysaniem.
+owieczka: Usłyszałem twój dzwonek! Właśnie doszedł! | Ojej, to było wczorajsze „dzień dobry”. Nadal aktualne!
+bobr: Nie ścinaj mojego drzewa! Schodzę z niego tydzień! | Spokojnie. Drzewo z lokatorem to zabytek. Mam na to papiery.
+bobr: Pomogę na budowie! Potrzymam belkę! | Trzymaj! Pierwszy raz mam wieszak, który się uśmiecha!
+kurczak: Cześć, malutki! Zanim się przywitam, urośniesz! | Pi! Już urosłem! Cześć! A ty zawsze mieszkasz na suficie?
+kurczak: Wdrap się na mój brzuch! Jest jak hamak! | Pi-pi! Hamak, który się śmieje! Jeszcze takiego nie miałem!
+mysz: Klikasz szybciej, niż ja mrugam! | Pip! Masz po prostu mało klatek na sekundę. Urocze.
+mysz: Patrz, idę! Jestem jak pasek postępu! | Pip! Dziewięćdziesiąt dziewięć procent. Od wczoraj. Jak prawdziwy!
+
+[glodny]
+Jestem głodny! Zacząłem wczoraj, dziś już to do mnie dotarło!
+Masz może coś zielonego? Poczekam, to moja specjalność!
+Burczy mi w brzuchu, tylko bardzo powoli: buuu… rrr…
+
+[czestuje]
+Częstuj się! Zanim podniosę swój kawałek, twój już zniknie!
+Połowa dla ciebie! Podaję… jeszcze chwila… już prawie!
+Bierz śmiało! Dla mnie to i tak zapas na miesiąc!
+
+[dziekuje]
+Dziękuję! Moje „mniam” usłyszysz pod wieczór!
+Ojej, dla mnie? Zjem jeszcze w tym tygodniu!
+Pyszne! Tak mi się wydaje. Smak dotrze za chwilę!
+
+[odmawia]
+Nie, dziękuję! Brzuch pracuje jeszcze nad zeszłym tygodniem!
+To chyba nie jest listek? Popatrzę, jak jesz. Lubię patrzeć!
+Tego nie jadam, ale pachnie ślicznie! Już prawie czuję!
+
+[co_traci]
+Nie wiesz, co tracisz! Ja dowiem się za miesiąc!
+Nie chcesz? Daję ci czas do piątku, może zmienisz zdanie!
+Szkoda! Szedłem po to dwa dni i było warto!
+
+[do_zabawy]
+Berek! Już wyciągam łapę… nie ruszaj się… jeszcze…
+Ścigajmy się! Startujemy na trzy! Raz… dwa będzie po drzemce!
+Pobawmy się w zwolnione tempo! Znam wszystkie sztuczki!
+
+[goni]
+Gonię cię! Naprawdę! Godzinę temu byłem pół metra dalej!
+Zaraz cię mam! „Zaraz” to bardzo pojemne słowo!
+
+[ucieka]
+Uciekam! Wiatr w glonach! Całe cztery metry na minutę!
+Hi hi! Nie dogonisz! No dobrze, dogonisz.
+
+[walka]
+Zapasy! Mój chwyt już wyruszył, spodziewaj się go w środę!
+Walczmy! Ty zaczynasz, ja kończę. Kiedyś!
+Mam cię! Trzy pazury i ani jednego planu, co dalej!
+
+[wygrana]
+Wygrałem! Radość planuję na wieczór!
+Zwycięstwo! Nie wiem jak, dopiero się kłaniałem na początek!
+
+[przegrana]
+Przegrałem? Już? Ja się jeszcze rozgrzewałem!
+Leżę na łopatkach i wiesz co? Stąd wszystko wisi prosto!
+
+[zazdrosc]
+Zzieleniałem z zazdrości! A nie, to glony.
+Też poproszę o głaskanie! Rozkładam łapy, chwilę to potrwa!
+Może ktoś zajrzy i do mnie? Wiszę tu od ucha do pazura!
+
+[lubi]
+Lubię cię! Od zeszłego miesiąca, ale dopiero teraz mówię!
+Dla ciebie się spieszę! Tego nie widać, ale tak jest!
+Masz stałe miejsce na mojej gałęzi! Bierz to z widokiem!
+
+[nie_lubi]
+Możesz sobie iść! Zanim zauważę, i tak wrócisz!
+To nie było miłe! Odpowiem ci, jak wymyślę. Do wakacji!
+Pędzisz i pędzisz, a ładny widok został tutaj. Obok mnie!
+
+[spi_razem]
+Zawisnę obok ciebie! Ja nie chrapię, to ćmy szeleszczą.
+Dobranoc! Wysyłam ziewnięcie, dojdzie koło północy.

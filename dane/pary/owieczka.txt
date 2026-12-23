@@ -1,0 +1,169 @@
+[rozmowy]
+aksolotl: Przepraszam, czy pan tak się uśmiecha do mnie? | Do wszystkich! A ty jesteś chmurką, która się zgubiła?
+aksolotl: Mnie co roku odrasta wełna. A panu? | Łapki! Umówimy się razem do fryzjera?
+alpaka: Twoja wełna jest cieplejsza. Ja za to mam dzwonek. | Skarbie, dzwonek to biżuteria. Ty już wygrałaś.
+alpaka: Dziś strzyżenie. Trochę się boję. | Usiądę obok i będę ci nucić. Mmm… A na grzebień nakrzyczę.
+bobr: Zbudowałby pan płotek? Taki niski, do liczenia owiec. | Robi się. Na jedną owcę czy z zapasem na bezsenność?
+bobr: Oddam panu trochę wełny, żeby w tamie nie wiało. | Ocieplenie! Nareszcie ktoś się zna na budowie!
+chomik: Ile pan ma ziarenek? Ja umiem liczyć tylko owce. | Sto dwanaście owiec słonecznikowych. Zgadza się co do pestki!
+chomik: Uwiłam panu gniazdko z wełny. Czy nie za małe? | W sam raz na mnie i sto orzechów! No, na sto orzechów.
+dino: Przepraszam, czy pan jest groźny? Wolę zapytać wcześniej. | Rawr! Bardzo! Dla paproci.
+dino: Owcę już kiedyś sklonowano. Może dinozaura też się uda? | Drugi ja? Wreszcie ktoś podrapie mnie po plecach!
+fenek: Takie duże uszy, a mojego „przepraszam” pan nie słyszał. | Słyszałem czternaście razy. Od rana. Przez dwie ściany.
+fenek: Mój dzwonek jest cichutki, proszę się nie gniewać. | Cichutki? Moje uszy poprosiły o azyl w skarpetce.
+foka: Czy w wełnie można pływać? Boję się, że się skurczę. | Skurczysz się i będziesz w wersji kieszonkowej! Klask, klask!
+foka: Odcisnęłam na śniegu aniołka. Nawet ładny mi wyszedł. | Śliczny! Ojej, nie mogę zahamować! Teraz ma zjeżdżalnię!
+hipopotam: Pan jest gładki, a ja kręcona. Nie zimno panu bez wełny? | Nigdy! Noszę błotko i trzy warstwy brzuszka.
+hipopotam: Proszę nie chlapać. Mokra ważę dwa razy tyle. | Czyli prawie tyle co ja! Witaj w klubie, chlust!
+jednorozec: Czy pan jest prawdziwy? Przepraszam, jeśli nie wypada pytać. | Pytaj, pytaj! A ty? Wyglądasz jak chmurka z moich stron.
+jednorozec: Mam pański brokat w loczkach. Jak to się spiera? | Nijak. Zostajesz gwiazdą na stałe.
+jez: Pan jest kłujący, a ja mięciutka. Usiądziemy obok siebie? | Fuk. Siadaj. Szpilki i wełna to prawie sweter.
+jez: Leżał pan w liściach. Myślałam, że to kłębek wełny. | Kłębki nie chrapią. Idź sobie. Albo usiądź. Hmpf.
+kaczka: Moja prababcia leciała balonem z kaczką i kogutem. Zna pani? | Ahoj! Ta kaczka to nasz pierwszy kapitan powietrzny!
+kaczka: Ta kałuża wygląda na głęboką. Wolę popilnować brzegu. | Mianuję cię latarnią! Biała, dzwoni i nie odpływa.
+kangur: Ja też skaczę. Przez płotek, kiedy ktoś nie może zasnąć. | Nocna zmiana? Szacunek! Ile serii i ile powtórzeń?
+kangur: Proszę mnie nie boksować, jestem z wełny. | Cudownie! Szukałem worka treningowego do przytulania!
+kapibara: Czy mogę się dosiąść? Postaram się nie dzwonić. | Dzwoń. Cisza też lubi czasem posłuchać.
+kapibara: Martwię się, że za dużo się martwię. | Odłóż to na mój grzbiet. Tam wszystko zasypia.
+koala: Przepraszam, czy mój dzwonek pana obudził? | Nie… Tylko przyśniło mi się, że przyjechały lody.
+koala: Śpi pan na moim grzbiecie od śniadania. Wygodnie? | Od śniadania… którego dnia? Nieważne. Bardzo wygodnie.
+kot: Czy ja też mogę poleżeć w tym słońcu? | Słońce jest zajęte. Ale wełna może zostać pod moją głową.
+kot: Ugniata mi pan plecy łapkami. Czy coś się zgubiło? | Cisza. Wyrabiam ciasto. Jesteś drożdżówką najwyższej klasy.
+krokodyl: Ma pan bardzo dużo zębów. To dobrze, prawda? | Do uśmiechania w sam raz! Ten na przykład jest na poniedziałek.
+krokodyl: Wypolerowałam panu zęby loczkiem. Już można zamknąć. | Nie zamknę! Tak lśnią, że będę spał z otwartą paszczą!
+krolik: Pan też się boi czy tylko tak szybko rusza noskiem? | Boję się zawodowo. Możemy na zmianę, ty do południa.
+krolik: Zgubiłam kłębuszek wełny. Podobny do pana ogonka. | To za nim kicam od rana? Myślałem, że gonię siebie!
+krowka: Pasiemy się na tej samej hali. Ty jesteś tą dużą chmurą? | Tą rudą. Jak zamuczę, to znaczy, że idzie na burzę.
+krowka: Zgubiłam się i nigdzie nie widzę stada. | Stado właśnie sapie ci nad uchem. Muu, już dobrze.
+kucyk: Tak szybko pan biega. Zawsze się pan gdzieś spóźnia? | Ja? Ja zawsze jestem przed czasem! O cztery długości!
+kucyk: Pan wygrał wyścig, a ja po drodze znalazłam kwiatek. | Kwiatek?! To poproszę, zwycięzcy należy się bukiet!
+kurczak: Zimno ci, maluszku? Możesz posiedzieć w moich loczkach. | Pi! Ciepło! Miękko! To jest jajko, tylko z widokiem!
+kurczak: Policzyłam stado: ja, ty i twój cień. Trzy sztuki. | Pi! Cień jest grzeczny, wszędzie za mną chodzi!
+lampart: Przepraszam, ale widać panu ogon z tego drzewa. | To liana. Liana prosi, żebyś szła dalej.
+lampart: Skradał się pan trzy godziny, a ja mówiłam „dzień dobry”. | Uprzejmość to bardzo nieuczciwa obrona. Notuję.
+lemur: Nie umiem tańczyć. Umiem dzwonić i stać obok. | To jesteś sekcją rytmiczną! Raz, dwa, dzyń!
+lemur: Zatańczyłam! Dwa kroczki, na szczęście nikt nie widział. | Ja widziałem! Bilety na twój drugi występ już się sprzedały!
+leniwiec: Czy pan do mnie machał, czy to wiatr? | Machałem do twojej mamy. Ale zanim skończyłem, urosłaś ty.
+leniwiec: Przepraszam, zasnęłam, kiedy opowiadał pan żart. | Nie szkodzi. Puenta i tak będzie dopiero we wtorek.
+lew: Dzień dobry, królu. Czy tu się dyga, czy ucieka? | Dyga! Ucieka się dopiero po ryku. Rrr… miau. Jeszcze nie teraz.
+lew: Uszyłam królowi grzywę z wełny. Czy nie za bujna? | Sięga do podłogi! Mianuję cię Królewską Perukarką!
+lis: Proszę oddać mój dzwonek. Słyszę go pod pana kitą. | Dzwonek? Dzyń. To mi burczy w brzuchu. Dzyń. Po jagodach.
+lis: Zna pan bajkę o wilku w owczej skórze? | Znam. Amator. Nawet dzwonka sobie nie skombinował.
+malpka: Przepraszam, czy pani musi mi skakać po grzbiecie? | Muszę! To jest trampolina, która mówi „przepraszam”!
+malpka: Dlaczego mam na głowie skórkę od banana? | Bo byłaś za skromna! Teraz jesteś najmodniejszą owcą w dżungli!
+misio: Czy mogę się za panem schować? Jest pan taki duży. | Pewnie. Tylko uprzedzam: czasem się znienacka kładę.
+misio: Mogę się przytulić? Nie zajmę dużo miejsca. | Zajmij. Pod lewą pachą mam wolne do wiosny.
+mysz: Ojej, prawie na panią nadepnęłam. Taka pani malutka. | Pip! Nie malutka, tylko skompresowana.
+mysz: Zrobiłam pani sweterek. Z jednego loczka. | Aktualizacja zimowa! Instaluję od razu.
+nosorozec: Przepraszam, chyba stoję panu na drodze. | Kto to powiedział? Mgła? Nie szkodzi, przez mgłę przejadę!
+nosorozec: Nadziałam panu kłębek na róg. Teraz będzie bezpieczniej. | Mam pompon! Będę taranował na miękko!
+owieczka: Mee, przepraszam, czy my się nie znamy ze stada? | Znamy! Pamiętam pięćdziesiąt pyszczków, a twój był najmilszy.
+owieczka: Policzymy się przed snem? Ty zaczynasz. | Jedna… dwie… O nie, obie już śpimy.
+panda: Pani też jest biała. Tylko nie wszędzie. | Resztę zostawiłam na jutro. Malowanie bardzo męczy.
+panda: Zrobiłam miejsce na drzemkę, akurat na dwie. | Idealnie. Ty śpij z lewej, a ja z lewej i z prawej.
+pandka: Podniosła pani łapki. Czy pani się poddaje? | Ja cię straszę! No dobrze, możemy się poddać obie.
+pandka: Schowała się pani w mojej wełnie, ale widać kitę. | Kita nie jest schowana! Kita stoi na czatach i straszy!
+papuga: Umiem tylko „mee”. I to zwykle po cichu. | Meee! Meee! Dziewczyno, z tym głosem tylko do opery!
+papuga: Powiedziałam pani sekret i zna go już cały pulpit. | Bo był śliczny! Takie sekrety śpiewa się na bis!
+pies: Będziesz mnie zaganiał? Mogę się sama ustawić. | Hau! Stado z jednej owcy i od razu równe! Rekord!
+pies: Kto pilnuje stada, kiedy ty śpisz, piesku? | Twój dzwonek! Dzyń znaczy „znowu je kwiatki”. Śpię spokojnie.
+pingwin: Ładny frak. Ja mam tylko sweter, i to własny. | Własny! W moich kręgach mówi się na to „szyty na miarę”.
+pingwin: Tańczyliśmy na śniegu i deptałam panu po płetwach. | Doprawdy? Sądziłem, że to śnieg tak miękko pada.
+renifer: Czy to pan dzwoni, czy ja? Słyszę dwa dzwonki. | Wieża potwierdza: stereo! Lecimy w duecie.
+renifer: Prababcia leciała balonem. Czy ja mogłabym saniami? | Lotnicza rodzina! Siadasz z przodu, pani nawigator.
+slon: Nie pamiętam, czy mówiłam już „dzień dobry”. | Mówiłaś! O ósmej dwie, cichutko, i spadł wtedy listek!
+slon: Zmokłam. Czy mogę wyschnąć pod pana uchem? | Pewnie! Pod lewym suszę, a prawym robię wiaterek. Tru-tu!
+smok: Słyszałam o tym baranie z siarką. To nie był nikt od nas. | Dobrze, dobrze. A mogę cię powąchać? Kontrolnie.
+smok: Wełna słabo się pali, więc proszę sobie kichać. | Hik! Faktycznie. Pokonała mnie chmurka z dzwonkiem.
+sowa: Pani profesor, czemu ludzie liczą nas przed snem? | Bo tabliczka mnożenia wybudza. Sprawdzałam na uczniach.
+sowa: Rozpoznaję pięćdziesiąt pyszczków. Czy to dobry wynik? | Celujący. Moi studenci nie poznają nawet mnie.
+surykatka: Cicho tu i spokojnie, prawda? | Za spokojnie! Biała mgła na godzinie trzeciej! A nie, to ty.
+surykatka: Postoję z panią na warcie. Co mam robić? | Patrz w niebo. Ale chmurom nie machaj, to nie rodzina.
+swinka: Nie bój się mnie. Ja też się boję. | Łi! To kto tu jest straszny? Nikt? Uff!
+swinka: Schowaj się w mojej wełnie, jak przyjdzie burza. | A jak nie przyjdzie? Bo ja mogę też bez burzy.
+szop: Podobno pan wszystko myje. Loczki też? | Pranie ręczne, trzydzieści stopni. Wirowanie za dopłatą.
+szop: Zniknął mi kłębek, a pan ma nową czapkę. | Zbieg okoliczności. Zresztą tobie odrośnie, a mnie marzną uszy.
+tygrys: Czy pan się skrada? Mogę udawać, że nie widzę. | Udawaj, świetnie mi idzie! Grrr… Widziałaś? To nie patrz!
+tygrys: Kto wyścielił karton moją wełną? | To legowisko groźnego drapieżnika. Dołóż jeszcze pod łapki.
+wiewiorka: Dzień dobry. Czy miałaby pani chwilkę, żeby… | Hej! Cześć! Śliczny sweter! Nie mam! Pa!
+wiewiorka: Znalazłam w wełnie żołądź. To chyba pani? | Mój! Albo twój! Zasadź, będziesz mieć dąb na plecach!
+wydra: Śpi pani na wodzie? Ja bym się bała, że odpłynę. | To złap mnie za łapkę! U nas tak śpi cała drużyna.
+wydra: Zjechałam! Raz! Z zamkniętymi oczami! | Dziesięć na dziesięć! I punkt ekstra za głośne „meee”!
+zaba: Czy mam się ukłonić, Wasza Wysokość? | Nie trzeba. Zostań tak. Będziesz poduszką koronacyjną.
+zaba: Zrobiłam Waszej Wysokości płaszcz z wełny. | Grzeje, gryzie i olśniewa. Zupełnie jak władza.
+zebra: Przechodziłam grzecznie po pasach, a one sobie poszły. | Bo to byłam ja. Ale do połowy szłaś wzorowo.
+zebra: Zrobię pani szalik. Biały czy czarny? | Biały w czarne paski. Albo na odwrót. Daj mi rok na decyzję.
+zolw: Zwolnię trochę, żeby panu było milej. | Dziękuję. Nikt jeszcze nie hamował z takim wdziękiem.
+zolw: Mnie strzygą na wiosnę. Pan nigdy nie zdejmuje swetra? | Nie mogę. Mój wyrósł razem z plecami.
+zyrafa: Czy pani mnie tam słyszy? Mówię głośno: mee… | Słyszę, małe mee! Odpowiedź już jedzie, tylko szyja długa.
+zyrafa: Robię pani szalik od lutego. Jestem w połowie szyi. | Śliczny! Jak skończysz, będzie w sam raz na lato.
+
+[glodny]
+Przepraszam, że przeszkadzam, ale mój brzuszek powiedział „mee”.
+Czy masz może coś dobrego? Wystarczy mi źdźbło. No, dwa.
+Dzwonek dziś brzmi pusto. Ja chyba też jestem pusta w środku.
+
+[czestuje]
+Proszę, to dla ciebie. Ja już prawie nie byłam głodna.
+Podzieliłam na pół. Większa połowa jest twoja.
+Jedno stado, jedna miseczka. Częstuj się, proszę.
+
+[dziekuje]
+Ojej, naprawdę mogę? Dziękuję. Najpierw się wzruszę, potem zjem.
+Dziękuję trzy razy. Dzwonek też się ukłonił.
+Nikt mnie dziś tak ładnie nie poczęstował. Mee… pyszne!
+
+[odmawia]
+Bardzo dziękuję, ale nie jadam. Proszę się nie gniewać.
+Ślicznie pachnie, tylko mój brzuszek jest bardzo trawiasty.
+Nie, dziękuję. Mogę za to posiedzieć obok i popatrzeć.
+
+[co_traci]
+Ani kęska? To zjem po cichu, żeby nie było ci żal.
+Szkoda. To jest takie dobre, że aż mi się loczki wyprostowały.
+Zostawię ci okruszek. Na wypadek zmiany zdania.
+
+[do_zabawy]
+Czy masz ochotę na berka? Mogę uciekać. Albo gonić. Jak wolisz.
+Pobiegamy? Obiecuję dzwonić, żeby było wiadomo, gdzie jestem.
+Hop przez płotek! Razem będzie odważniej.
+
+[goni]
+Dzyń, dzyń! Przepraszam, ale zaraz cię złapię!
+Stado się nie rozdziela! Czekaj na mnie!
+
+[ucieka]
+Uciekam, ale niedaleko, żeby nikomu nie było smutno!
+Nie złapiesz chmurki! Mee, mee!
+
+[walka]
+Będę bodła. Leciutko. Czy możemy zaczynać?
+Zapasy? Dobrze, ale najpierw się ukłońmy.
+Ostrzegam, jestem cała z poduszki!
+
+[wygrana]
+Wygrałam? Ojej, przepraszam! To znaczy: hura!
+Mee-dal dla mnie! Podzielę się nim po połowie.
+
+[przegrana]
+Przegrałam na miękko. Wełna się przydała.
+Gratuluję! Leżę i klaszczę wszystkimi kopytkami.
+
+[zazdrosc]
+Ja też jestem miękka. Mówię to bardzo cicho.
+Nie szkodzi, poczekam w kolejce. Stoję w niej sama.
+Czy ta druga ręka jest może wolna?
+
+[lubi]
+Przy tobie nie muszę liczyć, czy stado jest w komplecie.
+Zapamiętałam cię na co najmniej dwa lata. My tak umiemy.
+Gdybym była kocykiem, to twoim. Chwila, jestem kocykiem.
+
+[nie_lubi]
+Przepraszam bardzo, ale twój żart miał dziurę w swetrze.
+Nie gniewam się. Po prostu beczę w twoją stronę.
+Grzecznie proszę o przejście trzy płotki dalej.
+
+[spi_razem]
+Położę się tutaj. Policzysz mnie na dobranoc?
+Wełny starczy dla nas obojga. Dobranoc.

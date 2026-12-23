@@ -1,0 +1,155 @@
+[rozmowy]
+pies: Kręcisz się w kółko za własnym ogonem. Nowy taniec? | Hau! Gonię modę! Sama mówiłaś, że szybko ucieka!
+pies: Umiem szczekać. Naprawdę, zebry tak wołają rodzinę. | Hau?! To ty jesteś pies w paski?! Wiedziałem! Chodź do budy!
+kot: Pionowe paski wyszczuplają. Mówię to z życzliwości. | Miau. Ja nie muszę się wyszczuplać. Ja muszę się wylegiwać.
+kot: Zostawiłeś mi sierść na paskach. Na wszystkich! | Podpisuję swoje rzeczy. Zwłaszcza te, na których leżałem.
+krolik: Twój ogonek wygląda jak pompon od projektanta. | Hop! Naprawdę? Nigdy go nie widziałem, zawsze jest za mną!
+krolik: Marchewkowy to trudny kolor. Dobrze, że go zjadasz. | Chrup-chrup! Wycofuję go z kolekcji, sztuka po sztuce!
+panda: Czerń, biel, klasyka! Kto ci to projektował? | Nie wiem, przespałam przymiarkę. Dlatego wyszły łaty.
+panda: Zrobimy sobie czarno-białą sesję zdjęciową? | Dobrze, ale na leżąco. Fotograf niech przyniesie bambus.
+zolw: Skorupa z ornamentem! To ręczna robota? | Noszę ją od urodzenia. Moda wróciła do niej już trzy razy.
+zolw: Chowasz głowę w skorupę jak w golf. Bardzo modne! | Ciepło, cicho i nikt nie pyta, kiedy dojdę.
+pingwin: Nareszcie ktoś wie, że czerń i biel pasują na każdą okazję. | Droga pani, kolory są dla tych, którzy się wahają.
+pingwin: Ten kamyk pasuje do moich białych pasków. | Wybierałem go trzy godziny. Do czarnych mam osobną kolekcję.
+chomik: Policzki jak torebki! Pojemne i w kolorze futra. | To magazyn, a nie galanteria! Choć… naprawdę pasują?
+chomik: Zgubiłeś ziarenko na moich pasach. | Na czarnym czy na białym? Muszę wpisać do protokołu!
+lis: Taka kita przy moich paskach? Śmiałe zestawienie. | Dziękuję. A te paski się zdejmuje? Pytam dla kolegi.
+lis: Moja skarpetka w paski zniknęła. Wiesz coś o tym? | W paski? Pewnie stoi gdzieś na tobie i się nie przyznaje.
+jez: Ta fryzura! Ostra, nastroszona, bez kompromisów! | Fuk. To nie fryzura. To moje zdanie na temat gości.
+jez: Drepczesz po moich paskach. Czego tam szukasz? | Robaczków. Na białym lepiej widać. Fuk. Nie podpowiadaj.
+wiewiorka: Twój ogon to przebój: puszysty i na każdą porę roku. | Ogon? Jaki ogon?! To on za mną biegnie?! Goni mnie od rana!
+wiewiorka: Kręcisz się po mnie i czegoś szukasz. | Orzecha! Schowałam pod czarnym paskiem! A one wszystkie czarne!
+sowa: Napisałam wypracowanie o prawdziwym szyku. | Całość brzmi: „Ja”. Huu! Krótko, ale na temat. Czwórka.
+sowa: Te pióra leżą na pani jak szlafrok profesora. | Bo to jest szlafrok. Huu! Wieczór to mój wczesny ranek.
+papuga: Mówisz trzy rzeczy naraz. Elegancja lubi ciszę. | Cisza! Cisza! Słyszysz, jak pięknie ją mówię? Cisza!
+papuga: Przestań powtarzać „koń w piżamie”. | Koń w piżamie! Koń w piżamie! To nie ja, to echo!
+zaba: Na tym liściu prawie cię nie widać. To celowe? | Królowa bywa tu incognito. A ty, cóż, incognito nie bywasz.
+zaba: Skaczesz mi z paska na pasek. Gramy w klasy? | W najwyższą klasę! Na biały, na czarny i hop na tron!
+kaczka: Kołyszesz biodrami jak na wybiegu. Brawo! | Kwa! To nie biodra, to sztorm! Na lądzie też go czuję!
+kaczka: Ochlapałaś mnie od grzywy po ogon! | I nic nie spłynęło! Kwa! Farba okrętowa, solidna robota.
+swinka: Śliczne futerko. W co się ubierasz na wieczór? | Łiii? Ja mam tylko jedno! Wstałam i już w nim byłam!
+swinka: Schowaj się za moimi paskami. | Łiii, ale między paskami są dziury! Białe! Wszystko widać!
+koala: Szary od stóp do głów. Minimalizm? | Nie… po prostu… nie chciało mi się wybierać.
+koala: Policz moje paski, szybciej zaśniesz. | Jeden… chrrr… przepraszam, czy był drugi?
+szop: Czemu obmacujesz mi grzywę? | Kontrola jakości. Gęsta, sterczy sama… Ile za metr?
+szop: Oddaj mi pasek od torebki. | Skąd wiadomo, że pani? Ma pani przecież całą kolekcję.
+wydra: Mokre futro, a jak z pokazu! Kto cię czesze? | Rzeka! Nurkuję, otrzepuję się i gotowe! Trzy sekundy, darmo!
+wydra: Nosisz kamyk pod pachą jak kopertówkę. Skąd ten model? | Z rzeki! Można nim żonglować! Spróbuj tak z torebką!
+aksolotl: Piórka wokół szyi! Skąd ten kołnierz? | Wyrósł sam! A dlaczego masz na sobie tylko pół kratki?
+aksolotl: Patrzysz na mnie zza szyby od godziny. | Czekam, aż się załadujesz! Na razie masz same paski!
+krowka: Fryzura zasłania ci pół świata. Jak się z tym żyje? | Muuu, cudownie! Wszyscy są piękni, gdy się nie widzi! Ty też!
+krowka: Rozczeszę ci te kudły. To zajmie cały dzień. | Muuu, czesz! A gdy dojdziesz do oczu, powiedz mi dzień dobry!
+kapibara: Jeden kolor, zero dodatków. Jaka odwaga! | Ubrałam się dziś w spokój. Pasuje do wszystkiego.
+kapibara: Od tej ciepłej pary oklapła mi grzywa. | Grzywa też ma prawo usiąść. Usiądźcie obie.
+slon: Szary i szary… Dorzućmy ci chociaż paski! | Paski na słonia? Tyle farby to ma tylko autostrada!
+slon: Ustawiam się w kolejce pod prysznic z twojej trąby. | Stoisz w niej sama. We wtorek też stałaś sama. Pamiętam.
+hipopotam: Ten czerwonawy krem na skórze to jaka marka? | Bul! Własna! Robi się sam. Filtr i połysk w jednym!
+hipopotam: Błoto od stóp do głów? To tegoroczny trend? | Zeszłoroczny też! Wskakuj, zrobimy ci białe paski na brązowo!
+tygrys: Robię okładkę do magazynu. Spójrz groźnie, łowco! | Grrr! Dobrze? A z tej strony? A widać kieł? To jeszcze raz!
+tygrys: Karton? Łowca mieszka w opakowaniu zastępczym. | To twierdza! Hasło: pasek w pasek! …O nie, ty też wejdziesz!
+lew: Grzywa królewska, a przedziałka brak. Kto cię czesze? | Nikt! Grzywa króla układa się sama, ze strachu przed królem!
+lew: Namalowałam portret króla. Po swojemu. | Rrr! Jaki dostojny! Jaki dzielny! …A czemu ma paski?!
+lampart: Cętki? W tym sezonie wszyscy wracają do pasków. | Psst. Cętek nie widać. Na tym polega ich urok.
+lampart: Zlałeś mi się w jedną wielką plamę. | A ty mi w płot. Prawie urządziłem sobie na tobie spacer.
+zebra: Cześć! Gdzie kończę się ja, a zaczynasz ty? | Przy piątym pasku. Ale nie musimy się rozliczać.
+zebra: Ta sama kreacja na tej samej imprezie. Co robimy? | Udajemy, że tak miało być. Od urodzenia.
+zyrafa: Szalik na taką szyję to tydzień dziergania, kochana! | Och, poczekam. Zacznij od dołu, na górze i tak czapka z chmur.
+zyrafa: Ty wypatrujesz, ja pierwsza biegnę. Umowa stoi? | Stoi. Melduję z góry: lew właśnie zasnął na klawiaturze.
+nosorozec: To ja, zebra, a nie furtka. Przestań pukać rogiem. | Ojej! A już myślałem, że nikogo nie ma w domu!
+nosorozec: Od twojego tupania poprzesuwały mi się paski! | Przepraszam! Stój spokojnie, zaraz dotupię je z powrotem!
+malpka: Naśladujesz mój chód? Biodro bardziej w lewo. | U-u-a-a! O tak? Teraz jesteśmy dwie, ale ja mam lepsze miny!
+malpka: Kto wytarł banana o mój biały pasek? | Banan! Sam się wytarł! Ja mu tylko pokazałam gdzie!
+krokodyl: Uśmiech szeroki, ale zęby krzywo ustawione. | Kłap! A ty masz krzywy dwunasty pasek! Każdy ma swój urok!
+krokodyl: Umiem przejść przez rzekę bez twojej pomocy. | A ja tylko uczę kaczuszkę, jak się przechodzi po pasach!
+pandka: Prążkowana kita do takiego futra? Kto cię ubierał, geniusz? | Natura! Ale minę dobierałam sama. Groźna, prawda? Prawda?
+pandka: Twoje pierścienie, moje paski. Zrobimy pokaz? | Idę pierwsza! Łapki w górę, obrót, szyszka pod kitą!
+leniwiec: Jakie długie pazury! Kto ci robił manicure? | Jeszcze nikt… Zapisałem się w marcu. Zaraz wchodzę.
+leniwiec: Pokaz był wczoraj, a ty dopiero wychodzisz na wybieg. | Zdążyłem… na przyszły sezon. Jestem pierwszy.
+alpaka: Ta grzywka! Kto jest twoim fryzjerem? | Mmm, wiatr z Andów. Terminy ma zajęte do wiosny.
+alpaka: Stańmy razem przed lustrem. Wolisz lewy czy prawy profil? | Mam dwa lewe. To kwestia talentu. A ty zasłoń tę doniczkę.
+kangur: Torba na brzuchu to świetny dodatek. Gdzie twoja? | Chłopaki nie mają! Wszystko noszę w łapkach i stąd te mięśnie!
+kangur: Skaczesz przez moje paski jak przez płotki. | Trzydzieści i żadnego nie strąciłem! Stój tak, robię rewanż!
+lemur: Ogon w pierścienie! Mamy tego samego krawca? | Tobie szył wzdłuż, mnie dookoła! Razem to prawie szachy!
+lemur: Mam balonik i styl. Czego brakuje na imprezę? | Mnie! I światła! Mnie już masz, to zadzwoń po słońce!
+surykatka: Te ciemne okulary nosisz od urodzenia? Zazdroszczę. | Sprzęt służbowy! Do patrzenia w słońce, nie do lansowania!
+surykatka: Stoję w paski na żółtym piasku. Dobrze się maskuję? | Melduję: widać cię z dwunastu wejść do nory. Z trzech aż miga.
+renifer: Poroże to odważny kapelusz. Nie za ciężki? | Dzyń! Sezonowy! Co roku zrzucam i dostaję nowy model.
+renifer: Dzwoneczek na szyi! Kolekcja świąteczna? | Dzyń! Strój roboczy! Sezon mam krótki, ale intensywny!
+foka: Futro gładkie, połysk lustrzany. Jaka odżywka? | Bałtyk! Płukać w zimnym, klaskać do wyschnięcia! Klask, klask!
+foka: Mój balonik usiadł ci na nosku. Nie ruszaj się, pięknie! | Trzymam! Ouu! A zapłata za pozowanie jest w rybkach?
+misio: Szeroki krój, miękko, na luzie. Bardzo na czasie. | To nie krój, to zapasy na zimę. Ale dziękuję, sam jadłem.
+misio: Śpisz przez całą zimę? A w jakiej piżamie? | Bez piżamy. Myślałem, że to ty prowadzisz z nimi sklep.
+fenek: Te uszy są o trzy rozmiary za duże. | Słyszałem. Słyszałem też to, co powiesz jutro.
+fenek: Skarpetka na uchu? To już nie moda, to pranie. | Słyszę zazdrość. Szeleści tuż pod czwartym paskiem.
+smok: Jedna łuska błyszczy, a reszta matowa. Tak się nosi? | Jestem dopiero przy czterdziestej! Tobie wystarczyła linijka!
+smok: Chuchnij mi na grzywę. Zrobimy szybkie suszenie. | Hik! Ojej. Masz teraz jeden pasek więcej. Gratis.
+dino: Prawdziwy styl retro! Z której epoki? | Późna kreda. Drugiej takiej skóry nie znajdziesz. Szukali.
+dino: Czy dinozaury nosiły paski? Pytam zawodowo. | Jeden kuzyn nosił, na ogonie. Sto milionów lat przed tobą!
+jednorozec: Brokat w biały dzień? Ja zostaję przy klasyce. | Klasyka też marzy o brokacie. Stań bliżej, nikomu nie powiem.
+jednorozec: Dwoje kopytnych na jednym wybiegu. Kto prowadzi? | Ty, bo ja oślepiam. Ktoś musi widzieć, dokąd idziemy.
+kucyk: Kuzynie! Wołali za mną „koń w piżamie”. Słyszysz to? | A za mną „konik na biegunach”! Prrr! Pokażmy im galop!
+kucyk: Zaplotę ci grzywę, zanim staniesz na podium. | Byle szybko! Medal już mam, tylko wyścigu jeszcze nie było!
+owieczka: Te loczki są naturalne czy na wałkach? | Mee… naturalne. Przepraszam, nie wiedziałam, że można wybrać.
+owieczka: Szukam gładkiego swetra. Tak dla odmiany. | Mee… mogę odstąpić trochę siebie. Odrosnę do wiosny.
+bobr: Pomarańczowe zęby! Do czego je dobierałeś? | Do dębu, proszę pani. To żelazo w szkliwie. Norma budowlana.
+bobr: Te gałęzie leżą krzywo. Ja dałabym równe pasy. | Pasy to się maluje na drodze. Tu ma nie cieknąć.
+kurczak: Puch od stóp do dzioba. Kto cię stylizował? | Jajko! Tam była tylko jedna przymierzalnia! Pi!
+kurczak: Jutro pokaz. Umiesz iść prosto i się nie potykać? | Pi! Iść już umiem! Prosto będzie jutro!
+mysz: Szarości są takie eleganckie. Skromnie i z tajemnicą. | Pip! To tryb prywatny. Nikt mnie w nim nie zapisze.
+mysz: Biegasz mi po boku z latarką. Czego szukasz? | Pip! Skanuję kod kreskowy. Wyszło: zebra, sztuk jeden.
+
+[glodny]
+Zjadłabym coś. Dieta z samych pasków nie działa.
+Białe paski chcą siana, czarne też. Pierwszy raz są zgodne.
+Burczy mi w brzuszku, i to zupełnie bez stylu.
+[czestuje]
+Proszę, częstuj się. Dzielenie się jest zawsze w modzie.
+Pasek dla mnie, pasek dla ciebie. To znaczy: kęs!
+Podano! Dla ciebie ta połowa, która jest ładniej ułożona.
+[dziekuje]
+Dla mnie? Cóż za gest! Chrup! Cóż za smak!
+Dziękuję! Czarne paski mlaskają, białe proszą o przepis.
+Biorę z przyjemnością. Pasuje mi do wszystkiego, zwłaszcza do brzucha.
+[odmawia]
+Nie, dziękuję. To zupełnie nie mój fason.
+Dziękuję, takich dodatków nie jadam. Zostaję przy sianku.
+Kolor ładny, ale do środka nie wezmę. Dziękuję ślicznie!
+[co_traci]
+Cóż, nie każdy ma gust. Więcej dla pasków!
+Omija cię przebój sezonu. Chrup, chrup.
+Szkoda! Za rok wszyscy będą to jedli, zobaczysz.
+[do_zabawy]
+Pościg ulicami pulpitu! Pasy mam swoje, startujemy!
+Dogoń mnie, zanim zamigam ci w oczach!
+Kopytka aż stukają. Kto w galop, ten ze mną!
+[goni]
+Nie uciekaj, przecież to ja mam tu pierwszeństwo!
+Galop w pełnej elegancji! Już prawie cię dotykam!
+[ucieka]
+Widać same smugi? O to chodzi! Iha-ha!
+Zygzakiem! Teraz nie wiadomo, który pasek gonić!
+[walka]
+Zapasy na niby! Tylko nie po fryzurze, błagam!
+Staję bokiem, bo tak mam najgroźniejszy wzór. Do boju!
+Pojedynek w dobrym stylu? Ukłon, obrót i się siłujemy!
+[wygrana]
+Wygrałam i nawet grzywa mi się nie przekrzywiła!
+Zwycięstwo w czerni i bieli. Można robić zdjęcia!
+[przegrana]
+Leżę jak przejście dla pieszych. Proszę, przejdź zwycięskim krokiem!
+Przegrałam, ale w jakim stylu!
+[zazdrosc]
+Rozumiem, że gładkie futra są dziś w promocji?
+Stoję tu pasek przy pasku, a ręka wybiera kogoś innego. Skandal!
+Ja też jestem miła w dotyku. Wzdłuż i w poprzek.
+[lubi]
+Pasujesz do mnie bardziej niż moje własne paski.
+Gdyby przyjaciół szyto na miarę, dostałabym właśnie ciebie.
+Przy tobie nawet czarne paski robią się jaśniejsze.
+[nie_lubi]
+Mam dla ciebie radę stylistki: stań trochę dalej.
+Mamy różne gusta. Mój na przykład istnieje.
+Z tobą to jak z kratą: najlepiej w małych ilościach.
+[spi_razem]
+Kładę się obok. Moje paski mogą robić za żaluzje.
+Dobranoc. Nie możesz zasnąć? Policz mi paski, jeden po drugim.

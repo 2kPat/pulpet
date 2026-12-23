@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Kum! Gdy wchodzi królowa, należy się ukłonić! | Kłaniam się! Siadam! Daję łapę! Umiem wszystko naraz!
+pies: Mój błazen nie przyszedł. Kto mnie rozbawi? | Ja! Gonię własny ogon! Patrz! Prawie! Prawie!
+kot: Na kolana przed koroną stawu! | Nie klękam. Mogę się najwyżej przeciągnąć w twoją stronę.
+kot: Wpadłeś do stawu. Cały dwór się śmiał. | Nie wpadłem. Sprawdzałem, czy woda nadal jest mokra. Jest.
+krolik: Też skaczesz? Zapraszam na dworskie zawody! | Kic! Wchodzę w to! A puchar będzie z koperku?
+krolik: Hop przez to okno, hop przez tamto! Kto za mną? | Kic! Kic! Stop. Nosek mówi, że za trzecim jest kałuża.
+panda: Dlaczego nie klęczysz przed królową? | Leżę. To jak klęczenie, tylko dokładniejsze.
+panda: Twój brzuch nadaje się na trampolinę! | Proszę skakać. Byle nie w porze posiłku. Czyli nigdy.
+zolw: Posyłam cię z listem na drugi brzeg stawu. | Doręczę. Twoja prawnuczka będzie wzruszona.
+zolw: Siedzę na twojej skorupie. Bardzo powolny tron. | Powolny tron jeszcze nigdy nie zrzucił królowej.
+pingwin: Frak! Nareszcie ktoś ubrany na bal w moim stawie! | Zaszczyt, Wasza Wysokość. Czy parkiet jest śliski?
+pingwin: Śnieg na liściu! Zapadam w sen zimowy! | Proszę spać. Stanę obok i będę odśnieżał koronę.
+chomik: Dwór szuka ministra zapasów. | Mmpf! Zgłaszam się! Ministerstwo mam już w policzkach.
+chomik: Zniknęła królewska mucha. Pokaż policzki! | Mmpf! Ziarno, ziarno, orzech… O, guzik! Muchy brak!
+lis: Pocałunku nie będzie, chytrusie. Nie jestem zaklęta. | Ja tylko pytałem, gdzie trzymasz koronę.
+lis: Moja niewidzialna korona zniknęła! | Dziwne. Nikt nic nie widział. A ja stałem najbliżej.
+jez: Podejdź i ukłoń się. Tylko bez igieł! | Fuk. Bez igieł to ja jestem jabłko. Kłaniam się z daleka.
+jez: Twoje kolce podziurawiły mi liść. To był tron! | Hm. Teraz ma wentylację.
+wiewiorka: Zaprosiłam cię na bal. Zapamiętasz datę? | Zapamiętam! Jaką datę? Jaki bal? To już? Tańczymy!
+wiewiorka: Cały dwór potyka się o twoje żołędzie! | Znalazłaś je?! Te zeszłoroczne?! Wasza Wysokość, kocham!
+sowa: Nocą śpiewa tu królowa. Kum, kum! | Rytm chwiejny, za to głos doniosły. Trzy z plusem.
+sowa: Kiedy ktoś odczaruje mnie pocałunkiem? | U Grimmów żabą rzucono o ścianę. Radzę się nie spieszyć.
+papuga: Nikt nie kumka tak dostojnie jak ja! | Kum, kum! To była wersja z wyższej półki. Dosłownie!
+papuga: Ogłoś ludowi, że królowa idzie spać. | Królowa idzie spać! Dobranoc! I bis! Dobranoc!
+zaba: Dwie królowe w jednym stawie? Wykluczone. | Mój liść, twój liść, a muchy na pół. Kum, siostro?
+zaba: Śniło mi się, że znowu jestem kijanką. | Mnie też! Takie ładne miałyśmy ogonki. Kum…
+kaczka: Kto wpuścił flotę do mojego stawu? | Kapitan wpada tylko na kawę. Kwa-wę!
+kaczka: Kum i kwa! Zróbmy orkiestrę okrętową! | Kwa na raz, kum na dwa! Byle nie zagłuszyć syreny!
+swinka: Nie piszcz, mała. Dwór cię obroni. | Łiii? A gdzie jest dwór? Na dworze?
+swinka: Mianuję cię damą dworu. Co umiesz? | Słyszeć paprykę przez trzy pokoje! Łiii! O, właśnie!
+koala: Jesteś gościem czy stopniem do mojego tronu? | Mogę być… czymkolwiek, co nie musi wstawać.
+koala: Zasnąłeś w środku mojej audiencji! | Nieprawda… Zasnąłem jeszcze przed nią.
+szop: Kto umył moją niewidzialną koronę? | Ja. Teraz jest tak czysta, że jeszcze bardziej jej nie widać.
+szop: Ile kosztuje ta lśniąca mucha? | To broszka. Ale dla pani to mucha. Z certyfikatem.
+wydra: Chlapiesz w moim stawie bez pozwolenia! | To poproszę pozwolenie! Na salto, na bombę i na glona!
+wydra: Nurkuję, a fryzura ani drgnie! | Bo nie masz fryzury, Wysokość! Ziuuu, goń mnie!
+aksolotl: Kiedyś też nosiłam skrzela. Wyrosłam z nich. | A dlaczego? Uwierały? Ja swoje noszę na wierzchu!
+aksolotl: Zamieszkaj w moim stawie. Na zawsze. | Dobrze! I tak nie planuję dorosnąć! Bul, bul!
+krowka: Dawniej wkładano żabę do mleka, żeby nie kwaśniało. | Muuu, bidulka! Ja zapraszam cię na mleko, ale obok kubka.
+krowka: Twoja grzywka to świetny dach nad moim liściem. | Zostań! Nareszcie ktoś mi powie, co jest z przodu.
+kapibara: Usiądę ci na głowie. To zaszczyt! | Proszę. Ptaszek właśnie wstał, miejsce jest ciepłe.
+kapibara: Cały dwór się kłóci! Zrób coś! | Zrobiłam. Usiadłam.
+slon: Taki duży! Zostaniesz moją karetą. | Tru-tu-tu! Wsiadaj! Miejsca przy oknie są za uszami!
+slon: Tylko nie nadepnij na mój liść! | Nigdy! Pamiętam każdy. Ten z dziurką lubisz najbardziej.
+hipopotam: Mój staw wyszedł z brzegów! To ty? | Chlup! Włożyłem dopiero jedną nogę. Mogę drugą?
+hipopotam: Twój grzbiet to najlepsza wyspa w okolicy. | Bul, bul! Uwaga, wyspa się zanurza! Trzymaj koronę!
+tygrys: Straszysz moje muchy. | Naprawdę się mnie boją?! Grrr! Kochane muchy!
+tygrys: Ogon w stawie, uszy w trawie. Kogo tropisz? | Ciebie! To znaczy… nie patrz jeszcze, nie skończyłem!
+lew: Król bez grzywy i królowa bez korony. No proszę. | Moja grzywa rośnie! A twoja korona też rośnie?
+lew: Posuń się na tym tronie. Zmieścimy się oboje. | Dobrze. Ale ryczymy na zmianę: ja „rrr”, ty „kum”.
+lampart: Widzę cię na gałęzi. Odbijasz się w moim stawie. | Hrr. Będę musiał przesłuchać tę wodę.
+lampart: Agencie, odszukaj mi księcia. | Znalazłem trzech. Dwóch to ropuchy. Trzeci śpi.
+zebra: Czarne, białe, czarne, białe… Jesteś krzyżówką? | Tak! Poziomo: pięć liter, elegancka.
+zebra: Będziesz moim dywanem na koronację! | Dywan się depcze. Mnie się podziwia.
+zyrafa: Mam najdłuższy język w całym stawie! | Mój ma pół metra i jest fioletowy. Ale staw piękny!
+zyrafa: Kum! Słychać mnie tam na górze? | Słychać! Chmura prosi o piosenkę, którą zna deszcz.
+nosorozec: To był mój pałac! Ten liść pod twoją nogą! | Liść? Uff. Bałem się, że to ktoś znajomy.
+nosorozec: Uważaj! Tu siedzi głowa stawu! | Niuch… pachnie lilią. Przepraszam cię, głowo!
+malpka: Poszukuję nadwornego błazna. Od zaraz. | U-u! Płacisz w bananach? Bo błaznuję już od rana!
+malpka: Kto zjadł moją koronę z kwiatków?! | Nie widzę… mniam… nie słyszę… mniam… nie mówię.
+krokodyl: Kum! Nie nabierzesz mnie, kłodo! | Kła… to znaczy: skrzyp. Kłody mówią „skrzyp”.
+krokodyl: Twoja gumowa kaczka zajęła mój liść! | Ona się tylko opala. Kwak! To ona, nie ja!
+pandka: Ja zielona, ty ruda. Dwór jest zachwycony! | Lato i jesień! To kto w takim razie odgarnia śnieg?
+pandka: Taka kita! Idealna na płaszcz koronacyjny. | Zajęta! Służy mi za kołdrę.
+leniwiec: Audiencja była w południe. Gdzie byłeś? | W drodze na poprzednią.
+leniwiec: Na twoim futrze rośnie coś zielonego. Mój kolor! | To glony. Do wiosny wyhoduję ci pelerynkę.
+alpaka: Moja cera to sama rosa. Żadnych kremów. | Mmm, rosa? Zapisuję. A na grzywkę też działa?
+alpaka: Uszyj mi suknię na bal. Z wełny. | Do stawu? Mmm, po pierwszym tańcu będzie skarpetką.
+kangur: Długie nogi, wielkie skoki… Jesteś żabą w futrze? | Hop! A ty kangurem na mokro? Bierzemy cię do drużyny!
+kangur: Twoja piłka wpadła mi do stawu! | Rzut z rogu! Wysokość, proszę ją odkumkać na boisko!
+lemur: Kum! Orkiestro, graj! Królowa otwiera bal! | Kto tak równo kumka? To ty? Masz etat na basie!
+lemur: U was też rządzą panie? Mądry naród. | Mama je pierwsza, a my bijemy brawo. System działa!
+surykatka: Kto dziś pełni wartę przy moim stawie? | Baczność! Ja! Lilie dwie, trzciny proste, mucha na trzeciej!
+surykatka: Salutuj, gdy królowa skacze! | Pip! Salutuję! Ale proszę już zejść mi z głowy.
+renifer: Tyle poroża dla jednej głowy? | Na bombki, Wysokość. A jeden róg na płaszcze gości.
+renifer: Zimę prześpię na dnie. Zbudź mnie na prezenty. | Dzyń! Zapisuję: jedna paczka wodoodporna.
+foka: Klaszczesz na mój widok. Wyborne maniery. | Klask, klask! Umiem też ukłon! Plask! O, to był brzuch.
+foka: Kto wygrał zawody w chlapaniu? | Sufit! Jest najbardziej mokry! Klask, klask!
+misio: Twoja łapa jest wielka jak mój balkon. | Siadaj. Tylko uprzedzam, balkon drapie się po brzuchu.
+misio: Zjadłeś cały dworski podwieczorek! | Muchy zostawiłem. Już taki jestem hojny.
+fenek: Na pustyni nie ma stawów! Jak tam żyć? | Cicho. Bardzo cicho. Bez kumkania.
+fenek: Podsłuchujesz tajną naradę dworu! | Ja nie podsłuchuję. Ja po prostu mam uszy.
+smok: Podobno smoki porywają księżniczki. Jestem gotowa. | Hik! Dziś nie porywam, inwentaryzacja. Może w czwartek?
+smok: Jedno twoje „hik” i mój staw paruje! | To nie awaria, tylko sauna. Hik! Dla dworu za darmo.
+dino: Mój ród jest starszy od twojego! | Naprawdę?! To ty kumkałaś, kiedy ja spałem w jajku?
+dino: W odcisku twojej stopy powstał nowy staw! | Rawr! Mam jeszcze drugą nogę, chcesz komplet?
+jednorozec: Korona i róg! Wyglądamy jak okładka bajki! | Ach! Stań z lewej, z prawej za mocno świecę.
+jednorozec: Rozsypałeś brokat w moim stawie! | Nie rozsypałem. Zrobiłem wodzie premierę.
+kucyk: Przeskoczysz mój staw? Ja w trzy hop! | Ja w jeden! Patrz! Plusk. Rekord w skoku do wody!
+kucyk: Kareta królowej potrzebuje czterech koni. | Mam cztery nogi! To się prawie zgadza! Wsiadaj!
+owieczka: Czemu patrzysz w ziemię, kochana? | Mee… bo korona jest niewidzialna. Boję się na nią nadepnąć.
+owieczka: Zanurzyłaś kopytko i pół stawu wsiąkło w wełnę! | Przepraszam! Wyżmę się i oddam co do kropelki.
+bobr: Zbuduj mi pałac! Z wieżą, tarasem i muszarnią! | Muszarnia bez drzwi czy z drzwiami? Bo z drzwiami uciekną.
+bobr: Woda w stawie się podniosła. I mój nastrój też. | Dzień bobry! Nastrój robimy w cenie tamy.
+kurczak: Pocałuj żabę, a może zmieni się w księżniczkę! | Pi! Cmok! Dalej żaba! To nawet lepiej!
+kurczak: Byłam kijanką. Miałam ogon i ani jednej nogi. | Pi! A ja byłem jajkiem! Miałem ściany i ani jednego okna!
+mysz: Ja tu panuję. A jaką władzę ma mysz? | Administratora. Królowa ma konto gościa. Pip.
+mysz: Wydaję dekret: dzisiaj wszyscy skaczą! | Wysłałam do drukarki. Papier się zaciął, ale też skacze.
+
+[glodny]
+Królewski brzuch kumka głośniej ode mnie. Niedopuszczalne!
+Czy ktoś widział przelatujący obiad? Ostatni bzyczał w lewo.
+Jej Wysokość jest głodna. Od korony aż po paluszki.
+
+[czestuje]
+Dworski poczęstunek! Najlepszy kąsek w całym stawie, proszę.
+Łaskawie oddaję ci połowę. Dwór niech się uczy!
+Skosztuj z mojego liścia. To zaszczyt i całkiem niezły smak.
+
+[dziekuje]
+Mlask! Dwór przyjmuje dar i prosi nie przerywać.
+Wyborne! Przyznaję ci Order Lilii pierwszej klasy.
+Ciap! Zniknęło szybciej niż moje „dziękuję”. No to: dziękuję!
+
+[odmawia]
+Dziękuję, nie. Królowa jada tylko to, co bzyka albo pełza.
+Nadworny kucharz by się obraził. Muszę odmówić.
+Mój język nawet się nie rozwinął, a on zna się na rzeczy. Nie, dziękuję.
+
+[co_traci]
+Odmawiać królowej? Masz szczęście, że jestem łaskawa. I głodna.
+Takie danie, a ty kręcisz nosem! Cóż, dokładka dla korony.
+Nie wiesz, co tracisz. Pół stawu kumkałoby za tym do rana!
+
+[do_zabawy]
+Dworskie zawody w skokach! Za mną: hop, hop, plusk!
+Rozkazuję się bawić! Ty gonisz, ja skaczę, trzciny klaszczą!
+Berek na liściach! Kto wpadnie do wody, ten wygrywa!
+
+[goni]
+Królowa w pościgu! Proszę zrobić miejsce! Hop, hop!
+Stój! Nie godzi się tak uciekać przed koroną!
+
+[ucieka]
+Rechu-rechu! Nie złapiesz mnie, jestem śliska!
+Królowa nie ucieka! Królowa skacze w innym kierunku!
+
+[walka]
+Pojedynek na nadymanie! Zaczynam ja: uffff!
+Kum! Stawaj do walki! Dozwolone: łaskotki i chlapanie!
+Królowa zakasuje rękawy. Nie mam rękawów? Tym gorzej!
+
+[wygrana]
+Staw zwyciężył! Trzciny, można się kłaniać!
+Wygrałam! Łaskawie pozwalam ci wstać i bić brawo.
+
+[przegrana]
+Przegrałam? Kum. Zmieniam zasady i zaczynamy od nowa.
+Królowa nie upada. Królowa sprawdza, czy podłoga jest miękka.
+
+[zazdrosc]
+Przepraszam bardzo, kolejka do głaskania zaczyna się od korony!
+Kum? Kum! Tu siedzi zaniedbana monarchini!
+Głaskanie w mojej obecności, a nie mnie? Skandal na cały staw!
+
+[lubi]
+Dla ciebie zejdę z lilii. A schodzę z niej tylko na obiad.
+Masz stałe zaproszenie na dwór. Bez ukłonów, wystarczy uśmiech.
+Szukałam klejnotu do korony, a on siedzi tuż obok.
+
+[nie_lubi]
+Kum. Audiencja skończyła się, zanim się zaczęła.
+Proszę stać trochę dalej, bo rosa mi wysycha z irytacji.
+Królowa ma maniery. Dlatego powie tylko: kum.
+
+[spi_razem]
+Kładę się obok. Dwór śpi, straże śpią, ja też. Kum…
+Weź pół liścia na kołdrę. Drugie pół jest dla korony.

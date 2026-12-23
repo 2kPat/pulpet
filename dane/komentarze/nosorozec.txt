@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: Z takimi wielkimi oczami widziałbym drzwi na czas. Zazdroszczę!
+f_pies_przebranie: Okulary! Gdzie takie dają? Poproszę model z miejscem na róg.
+f_pies_mruzy: Mruży oczy zupełnie jak ja, gdy szukam wyjścia. On chyba już znalazł.
+f_buldog_lezak: Zaparkował w poprzek i jeszcze wystaje przodem. Mandatu nie będzie, śpi.
+f_mops_koc: Zmarszczki na czole, gruba warstwa na grzbiecie. Mały nosorożec w kocu!
+f_pies_glowa: Myślałem, że to dywanik. Dywanik przechylił głowę. Bardzo pana przepraszam.
+f_pies_usmiech: Coś ostrego wystaje mu z pyszczka. Rośnie róg, tylko trochę za nisko!
+f_kot_lata: Szary, ciężki i rozpędzony, tylko że w powietrzu. Jak on tam hamuje?
+f_kot_kaptur: Dobrze, że spojrzał. Już brałem go za poduszkę i siadałem.
+f_kot_dumny: Nosa zadarł wysoko, a nic na nim nie rośnie. Szkoda, ładne miejsce na róg.
+f_kot_jezyk: Jedno oko zamknięte, drugie na pół gwizdka. Widzi mniej więcej tyle co ja.
+f_kot_miau: Słyszę syrenę! Zjeżdżam na bok! A, to kot. Proszę jechać.
+f_wiewiorka: Tyle zachodu z jednym orzeszkiem? Mnie otwierają się same, gdy przejdę.
+f_surykatki: Widzę kamień, a na nim mniejsze kamienie z oczami. Zgadza się?
+f_kaczatko: Szeroka trasa i ani jednego krzesła. Ten mały wie, którędy jeździć.
+f_kaczki_mama: Konwój na poboczu! Zwalniam do pięciu na godzinę i idę na palcach.
+f_leniwiec: Albo on wisi do góry nogami, albo ja znowu leżę. Sprawdzi ktoś?
+f_pingwin_spacer: Kelner na plaży! A, pingwin. Przepraszam, z daleka widzę tylko frak.
+f_pingwin_dmuchany: Mówię dzień dobry, a on nic. Aha, nauszniki! To powiem głośniej.
+f_alpaka_fryzura: Chciałem skubnąć ten rudy krzaczek, a on zamrugał.
+f_alpaka_nos: Z tej odległości nareszcie coś widzę! Dzień dobry, alpako!
+f_sowa: Żółte światła i to długie! Proszę pani, razi.
+r_wydra_maluch: Mama wozi malucha na sobie. Moja szła krok za mną i przepraszała meble.
+f_szop_lisc: Przetrzyj szybę, ma dwie czarne plamy. O, plamy mają wąsy!
+f_szop_beczka: Garaż w pniu! Wjechał przodem, a teraz cofa na lusterka.
+r_panda_zza_drzewa: Oparła się o drzewo, a ono dalej stoi! Jak ona to robi?
+f_pies_nos: Nos wielki, oczka małe, wszystko sprawdza węchem. Bracie! Niuch!
+f_wombat_rycina: Niski, krępy, blisko ziemi. Wersja miejska mojego modelu.
+f_zaba_krolewna: Trzy szpice na głowie, a ja jeden! Przepuszczam ją na skrzyżowaniach.
+f_dom_sowa: W ten dom nie wjadę, bo patrzy. Czemu inne tak nie robią?
+f_auto_jajko: Drzwi ma z przodu. Dokładnie tam, gdzie zwykle w coś trafiam!
+r_balwan_potwor: Zielone światło, więc ruszyłem. To było oko? Najmocniej pana przepraszam!
+f_glowa_gliniana: Stoi, milczy, uśmiecha się. Już trzeci raz mówię mu dzień dobry.
+r_koza_drzewo: Koza na drzewie? Dziękuję, umówię się do okulisty.
+f_kosmos_plecak: Zero ścian, zero mebli, zero hamowania. Miejsce dla mnie!
+f_kosmos_selfie: Śliczna szyba na głowie! Cofam się z rogiem. Pip, pip, pip.
+f_pies_dziura: Znam takie dziury w ścianach! Moje są większe i w kształcie mnie.
+g_bizon_galop: Kudłata ciężarówka na pełnym gazie! Ścigamy się? Biorę pas bez drzew.
+g_husky_wyje: Krzyczy do kierowcy, którędy skręcić. Mnie też by się taki pilot przydał.
+g_jez_drepcze: Całe plecy w rogach! A ja z jednym mam tyle kłopotów.
+g_kakadu_lot: Macha przy samej kratce i nic nie zahaczyła. Szacunek od nosorożca!
+r_koliber_kwiat: Zatrzymał się tuż przed kwiatem, w powietrzu! Poproszę lekcje hamowania.
+g_kot_biegnie: Wrzucił jedynkę, a potem od razu czwórkę. Dobra skrzynia biegów!
+g_kot_myje_malucha: Myjnia ręczna, kolejka w misce. Mój rozmiar też obsługują?
+g_kot_slupka: Macha do mnie! Podobno do zabawki, ale już odmachałem i się znamy.
+r_kot_supel: Gdzie on ma przód? Pytam, bo sam często muszę to ustalić.
+g_kot_ziewa: Lew! Wycofałem się bardzo grzecznie. Prosto w stojak na parasole.
+g_panda_bambus: Zamienimy się na gryza? Ona da mi bambus, ja jej akację z kolcami.
+r_pandy_zapasy: Turla się jedna duża krowa. Dwie pandy? Naprawdę? To ja podejdę bliżej.
+g_papuga_mikrofon: Udzieliłem kiedyś długiego wywiadu. Potem okazało się, że to był wieszak.
+r_pies_lody: Ta miska jeszcze stoi? Moje po obiedzie są zwykle zupełnie płaskie.
+r_pingwin_mysli: Pasek pod brodą, czyli kask zapięty. Rozsądnie, będę tędy przejeżdżał.
+g_pingwiny_czulosci: Jak delikatnie! Ja z rogiem całuję tylko na odległość.
+g_slon_czlapie: Duży, szary, gruba skóra. Tata? A, nie, trąba. Przepraszam pana.
+g_wielblad_klus: Progi zwalniające na plecach! Dlatego ja mam wypadki, a on nie.
+r_wiewiorka_chowanego: Spokojnie, może wyjść. I tak szukam jej przy innym drzewie.
+r_wydra_pralka: Ta kałuża sama chlapie! A, jest w niej wydra. Dzień dobry, słabo widzę.
+r_wydra_turla: Dachowanie na trawniku! Nic jej nie jest? Podoba jej się? To ja też!
+r_kapibara_zrodlo: Na moim rogu taka wieża by się nie chwiała. Szaszłyk z mandarynek!
+r_kot_kubki: On najpierw patrzy, potem zrzuca. U mnie kolejność jest odwrotna.
+r_leniwiec_wyscig: Meta tuż przed nosem, a on hamuje! Popchnę lekko. Mam dwie tony.
+r_zolw_deskorolka: Pancerz jak u mnie, niskie zawieszenie jak u mnie. A kółka dostał tylko on!
+r_smok_tort: Do tortu podbiegłem raz z rozpędu. Świeczkę miałem potem na rogu.
+r_owce_plot: Był tu płotek? A, to stąd to chrupnięcie. Owieczki, droga wolna!
+r_slon_drzewo: Szukam go razem z myszką. Nic. Zwykłe drzewo, trochę szare.
+r_hustawka_krowka: Krówka wskoczyła z rozpędu i kogoś wystrzeliła. Znam to z kanapy.
+r_jez_balonik: Kochałem kiedyś balonik. Z rogiem to są bardzo krótkie znajomości.
+r_surykatki: Wyskoczyła za późno, ale z pełnym gazem. Takich zawodników lubię!
+r_pingwiny_domino: Przysięgam, tym razem to nie ja. Stałem tu cały czas!
+r_chomik_policzki: Przeładowany! Z takim towarem dzwoni się po ciężarówkę. Na przykład po mnie.
+r_sowa_glowa: Gdzie ten świetlik? Przed nami? Za nami? Sowo, ty mów, ja biegnę.
+r_pies_ogon: Kręci się w kółko? Ja na jednym rondzie spędziłem cały wtorek.
+r_zyrafa_szalik: Ładny, kolorowy słup. Zaraz, na górze się uśmiecha? Dzień dobry!
+r_panda_sniezka: Choinka wyskoczyła jej na drogę! Mnie też drzewa to robią.
+r_zolw_autobus: Kaczątko prowadzi, a stłuczek zero. Mogę u niego zrobić prawo jazdy?
+r_aksolotl_babel: Rybka w szklanej kuli, a ja mam róg. Lepiej popatrzę zza rafy.
+r_mysz_ciezary: Podniosłem kiedyś ser. Razem ze stołem i obrusem.
+r_dino_kicha: Ma wsteczny na kichanie! Ja nie mam wstecznego wcale.
+r_balwan_plaza: Nos na wymianę od ręki! Mój róg też odrasta, ale trzeba czekać.
+r_hipopotam_wanna: Wanna wytrzymała?! Jaka to marka? Moje kończą się na wejściu.
+r_karton_szpieg: Zwykły karton. Nie rozumiem, co wszystkich tak śmieszy.
+r_szop_wata: Miał ją przed nosem i zniknęła? Witaj w moim świecie, szopie.
+r_lis_nurek: Wjechał przodem i utknął. Mam wprawę, podepnę linkę i wyciągniemy.
+r_renifer_lampki: Nareszcie ktoś porządnie oświetlony! Takiego to nawet ja ominę.
+r_krolik_magik: Królik mówi, że to słoń. Dla mnie to duży szary królik.
+r_kot_choinka: Ubierałem raz choinkę rogiem. Wyszło podobnie, tylko bez kota.
+r_wydry_lapki: Śpią na zaciągniętym ręcznym, żeby się nie stoczyć. Mądre!
+r_pingwin_lodowka: Mówiłem, że lodówka mi kiedyś pomachała! Nikt nie wierzył.
+r_jajko_nogi: Skorupa na oczach, pełny bieg i kamień. Mały ja!
+r_zaba_mucha: Pudło z metra? Mnie się zdarza nie trafić w otwartą bramę.
+r_owca_suszarka: Wielka, biała i miękka. Nareszcie ktoś stawia mi na trasie coś bezpiecznego!
+r_koala_budzik: Budzik jak naleśnik! Moje też tak wyglądają, bo na nich siadam.
+r_lew_ryk: Przeleciało coś rudego i kudłatego. Ptak? A, grzywa. Mam ją na rogu, proszę.
+r_tygrys_ogorek: Też podskakuję, gdy coś wyrośnie mi za plecami. Zwykle jest to szafa.
+r_zebra_kasa: Dzień dobry, pani zebro! A, to była taśma. Zebra leży wyżej. Dzień dobry!
+r_nosorozec_wieza: To ja! I stało! Wszyscy widzieli, że stało! To motyl, nie ja!
+r_bobr_wykalaczka: On przewraca drzewa zębami, ja przez roztargnienie. Wykałaczek mam cały las.
+r_kucyk_rog: Róg z wafelka? Kucyku, na pierwszych drzwiach się pokruszy.
+r_foka_curling: Stanęła tuż przed celem, sama! Ja jechałbym jeszcze przez parking.
+r_alpaka_aparat: Zamazała widok i teraz każdy widzi góry tak jak ja. Witajcie!
+
+[film]
+Kto mi zasłania? A, to mój własny róg. Już siadam bokiem.
+Opowiadaj mi szeptem, co widać. Uszy mam świetne, obracają się.
+Podszedłem bliżej ekranu. Ten ślad po nosie zaraz wytrę.
+Kanapa skrzypi, nie ja. Ja siedzę bardzo delikatnie.
+Ta postać mało mówi. A, to lampa obok ekranu.
+[film_zwierzeta]
+Czy to nosorożec? A to? A teraz? Dobrze, powiedz mi, jak będzie.
+Jeśli coś szarego przebiegnie przez kadr i kamera się zatrzęsie, to kuzyn.
+[film_jedzenie]
+Gdy pokażą sałatę, trzymaj mnie za ogon. Startuję bez ostrzeżenia.
+[film_gry]
+Ukryte przejście w ścianie? U mnie w domu takich przybywa co tydzień.
+[film_sport]
+Rozbieg rozumiem. Teraz niech pokażą, jak oni się zatrzymują!
+[film_auta]
+Silnik mruczy jak ja, ale rogu z przodu nie zamontowali. Dziwna oszczędność.
+[film_bajka]
+Cii, siedzę jak trusia. Taka dwutonowa.
+[film_straszny]
+Prawie nic nie widzę, więc prawie się nie boję. Polecam!
+[film_smieszny]
+Ze śmiechu tupnąłem. Sąsiad z dołu już wie, w którym miejscu był żart.
+[film_nauka]
+Litery mi się rozjeżdżają, ale mądrość wchodzi uszami. Podgłośnij!
+[film_podroze]
+Dużo miejsca i mało mebli. Kiedy wyjeżdżamy?
+
+[piosenka]
+Piosenka „{tytul}” wpadła mi w ucho. Zwykle to ja na coś wpadam.
+Kiwam głową do rytmu. Lampę proszę odsunąć o jeden róg.
+Te basy to nie głośnik. Przepraszam, już tupię ciszej.
+[piosenka_szybka]
+Pełny gaz! Parkiet był dziurawy już wcześniej, słowo!
+Rozpędziłem się w zwrotce, wyhamuję gdzieś za refrenem!
+Tup, tup, tup! Wreszcie ktoś gra w tempie szarży!
+[piosenka_wolna]
+Silnik na wolnych obrotach. Mrr… To znaczy: brum.
+Tańczę powolutku. Meble mają wtedy czas się odsunąć.
+Dobre to, jak błotko, tylko że dla uszu.
+[piosenka_swieta]
+Powieszę na rogu jedną bombkę. Ostrożnie. Brzdęk. Dobrze, drugą.
+Choinkę w tym roku podziwiam z dziesięciu metrów. Obiecałem.

@@ -8,7 +8,7 @@ use std::f32::consts::{PI, TAU};
 
 /// Mniejsza głowa na podniesionej szyi: stąd widać, że to żyrafa.
 const GLOWA: f32 = 0.9;
-const CALA: f32 = 0.88;
+pub const CALA: f32 = 0.88;
 
 pub struct Zwierzak {
     futro: u32,
