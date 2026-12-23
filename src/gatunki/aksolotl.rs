@@ -1,5 +1,5 @@
-use super::zolw::{plynnie, szeroki_usmiech, teczowki};
-use crate::{plotno::*, szkielet::*};
+use super::{pandka::{druga_czesc, kolysze}, zolw::{plynnie, szeroki_usmiech, teczowki}};
+use crate::{plotno::*, ptak::gorka, szkielet::*};
 use std::f32::consts::{PI, TAU};
 
 /// Umaszczenie.
@@ -33,17 +33,19 @@ impl Postac for Zwierzak {
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
         let m = rytm(z.czas, 2.4, 11.0, z.radosc, 0.0) * lerp(5.0, 13.0, z.radosc) * (1.0 - z.sen * 0.8) + (z.krok * TAU).sin() * 6.0 * z.ruch;
-        p.przesun(0.0, 4.0 - 4.0 * z.siad);
+        p.przesun(0.0, 4.0 - 4.0 * z.siad - 9.0 * z.tyl);
         p.obroc(m + 10.0 * (1.0 - z.sen) + 10.0 * z.siad - 20.0 * z.smutek, 0.0, 0.0);
         let s = lerp(1.0, 0.78, z.sen);
         p.skaluj(s, s, 0.0, 0.0);
         // Szeroka jasna płetwa z falującym brzegiem, w środku różowy ogon.
         let f = (z.czas * 3.0).sin() * 1.5;
-        p.plama(&[(30., -26.), (6., -20.), (-14., -25. + f), (-36., -24.), (-54., -12. - f), (-57., 2.), (-44., 14.), (-24., 17. + f), (12., 18.)], pion(-26.0, self.pletwa[0], 20.0, self.pletwa[1]));
+        // Od tyłu nasada zwęża się i wtapia w plecy.
+        let nasada = z.tyl;
+        p.plama(&[(30. - 14. * nasada, -26. + 10. * nasada), (6., -20.), (-14., -25. + f), (-36., -24.), (-54., -12. - f), (-57., 2.), (-44., 14.), (-24., 17. + f), (12., 18.)], pion(-26.0, self.pletwa[0], 20.0, self.pletwa[1]));
         for (a, b) in [((-20., -8.), (-26., -18.)), ((-32., -6.), (-41., -15.)), ((-24., 4.), (-32., 11.)), ((-37., 2.), (-47., 4.))] {
             p.linia(&[a, b], 2.6, alfa(self.skrzela, 0.35));
         }
-        p.plama(&[(14., -13.), (-12., -9.), (-34., -4.), (-44., -2.), (-34., 2.), (-12., 9.), (14., 14.)], ciemniej(self.futro, 0.05));
+        p.plama(&[(14. + 12. * nasada, -13.), (-12., -9. - 2. * nasada), (-34., -4.), (-44., -2.), (-34., 2.), (-12., 9.), (14. + 8. * nasada, 14. - 6. * nasada)], ciemniej(self.futro, 0.05 + 0.08 * nasada));
         if let Some(k) = self.laty {
             for (x, y, r) in [(-6., -2., 4.5), (-20., 2., 3.4), (-30., -2., 2.6), (-24., -16., 3.4), (-43., -11., 3.8), (-36., 9., 3.2)] {
                 p.elipsa(x, y, r * 1.2, r, alfa(k, 0.5));
@@ -64,12 +66,17 @@ impl Postac for Zwierzak {
         }
     }
     fn uszy_tyl(&self, p: &mut Plotno, z: &Poza) {
+        // Od tyłu rysuje je dopiero `tyl_uszu`.
+        if z.tyl > 0.5 {
+            return;
+        }
         // Sześć pierzastych skrzeli: falują jak w wodzie, w kroku doganiają głowę, w odruchu się stroszą.
         let stroszy = plynnie(0.04, 0.14, z.odruch) - plynnie(0.82, 0.96, z.odruch) + 0.25 * (PI * ((z.odruch - 0.08) / 0.12).clamp(0.0, 1.0)).sin();
         for (s, x) in [(-1.0, -44.0), (1.0, 44.0)] {
             for (i, (y, kat, d)) in [(16., 24., 33.), (-24., -48., 37.), (-4., -13., 39.)].into_iter().enumerate() {
                 p.grupa(|p| {
-                    p.przesun(x, y);
+                    // Słuchawki rozsuwają skrzela: górne w górę, dolne w dół, a środkowe wystaje zza nausznika.
+                    p.przesun(x + s * [0.0, -3.0, 9.0][i] * z.sluchawki, y + [7.0, -5.0, 6.0][i] * z.sluchawki);
                     p.skaluj(s, 1.0, 0.0, 0.0);
                     let fala = rytm(z.czas, 2.2, 9.0, z.radosc, i as f32 * 1.1 + s) * lerp(4.0, 7.0, z.radosc) + (z.krok * TAU * 2.0 - 0.8).cos() * 7.0 * z.ruch;
                     p.obroc(kat + fala * (1.0 - z.sen * 0.6) + 22.0 * z.smutek - 12.0 * z.zlosc - [-10.0, 14.0, 2.0][i] * stroszy, 0.0, 0.0);
@@ -79,6 +86,61 @@ impl Postac for Zwierzak {
                 });
             }
         }
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        for (x, y, r) in [(84., 160., 3.6), (92., 148., 2.8), (134., 156., 3.2), (127., 145., 2.6), (139., 172., 2.6), (130., 184., 3.2)] {
+            p.elipsa(x, y, r, r, alfa(self.piegi, 0.5));
+        }
+        if let Some(k) = self.laty {
+            for (x, y, r) in [(82., 146., 5.0), (92., 166., 6.0), (128., 168., 5.6), (138., 148., 5.0), (122., 192., 5.4), (80., 180., 5.0), (145., 186., 4.6)] {
+                p.elipsa(x, y, r * 1.2, r, alfa(k, 0.5));
+            }
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        for (x, y, r) in [(-18., -33., 3.8), (-7., -37., 2.8), (-27., -26., 2.6), (18., -34., 3.4), (27., -27., 2.5), (6., -29., 2.6)] {
+            p.elipsa(x, y, r, r * 0.85, alfa(self.piegi, 0.5));
+        }
+        if let Some(k) = self.laty {
+            for (x, y, r) in [(-22., -14., 6.0), (4., -18., 6.4), (24., -8., 5.4), (-8., 4., 5.0), (14., 14., 5.6), (-20., 22., 5.0), (4., 32., 4.0), (32., 22., 4.0)] {
+                p.elipsa(x, y, r * 1.2, r, alfa(k, 0.5));
+            }
+        }
+    }
+    /// Od tyłu skrzela wyrastają przed głową, bliżej nas.
+    fn tyl_uszu(&self, p: &mut Plotno, z: &Poza) {
+        self.uszy_tyl(p, &Poza { tyl: 0.0, ..*z });
+    }
+    /// Płetwa biegnie wzdłuż grzbietu aż do ogona.
+    fn tyl_grzbiet(&self, p: &mut Plotno, z: &Poza) {
+        if z.stroj.kurtka || z.stroj.plecy {
+            return;
+        }
+        let f = (z.czas * 3.0).sin() * 1.2;
+        p.plama(&[(110., 134.), (114. + f, 148.), (113., 160.), (116. - f, 174.), (112., 188.), (100., 200.), (96., 192.), (105., 178.), (106., 160.), (107., 146.)], pion(134.0, self.pletwa[0], 200.0, self.pletwa[1]));
+    }
+    /// Pływa nad ziemią, wiosłując ogonem, a potem na dwóch łapkach faluje jak wodorost.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (t, przy_dnie, bok, s) = (b.rem_euclid(8.0), druga_czesc(b), na_boki(b), (b * TAU / 4.0).sin());
+        let plynie = plynnie(0.0, 0.8, t) - plynnie(3.2, 4.0, t);
+        // W toni płynie łagodną falą: pyszczkiem w górę, potem w dół.
+        let nurkuje = -10.0 * (b * TAU / 4.0).cos();
+        // Na dnie, rozpłaszczony, wije się głową i ogonem w przeciwne strony, a na 7 wyskakuje po łyk powietrza.
+        let (lyk, wije) = (gorka(t, 6.2, 7.8), przy_dnie * (1.0 - gorka(t, 5.8, 8.2)));
+        (z.krok, z.ruch) = ((b * 0.5).rem_euclid(1.0).max(0.001), 0.7 * plynie + 0.6 * wije);
+        z.radosc = (6.9..7.7).contains(&t) as u8 as f32;
+        z.pysk = 0.8 * gorka(t, 6.4, 7.3);
+        z.patrz = (0.3, -0.5 * plynie - 0.8 * lyk);
+        z.glowa = (8.0 * bok * wije, 3.0 * bum(b) - 4.0 * lyk, 5.0 * bok * plynie + 13.0 * bok * wije - 6.0 * lyk);
+        z.merda = lerp(20.0 * na_boki(b - 0.3), 24.0 * na_boki(b - 0.3) * wije - 14.0 * lyk, przy_dnie);
+        let u = kolysze(5.0 * bok * wije, 26.0);
+        Some(Uklad {
+            dx: u.dx + 15.0 * s * plynie,
+            lot: u.lot + (24.0 + 9.0 * (1.0 - bum(b))) * plynie + 32.0 * lyk,
+            obrot: u.obrot + nurkuje * plynie - 15.0 * lyk,
+            sx: 1.0 + 0.05 * wije + 0.05 * gorka(t, 5.7, 6.5),
+            sy: 1.0 - 0.1 * wije - 0.1 * gorka(t, 5.7, 6.5) + 0.05 * lyk,
+        })
     }
     fn wzor_glowy(&self, p: &mut Plotno, _z: &Poza) {
         if let Some(k) = self.maska {

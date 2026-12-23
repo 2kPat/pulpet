@@ -153,7 +153,7 @@ impl Postac for Zwierzak {
     }
     fn uszy_tyl(&self, p: &mut Plotno, z: &Poza) {
         for (x, h) in [(-7.0, 15.0), (7.0, 19.0), (20.0, 15.0)] {
-            kolec(p, (x, -42.0), (x - 6.0) * 0.9, h, self.kolce);
+            kolec(p, (x - 7.0 * z.tyl, -42.0), (x - 6.0) * 0.9, h, self.kolce);
         }
         let kat = (z.czas * 1.7).sin() * 2.0 + (z.krok * TAU * 2.0).cos() * 4.0 * z.ruch - 8.0 * z.radosc + 26.0 * z.smutek.max(z.zlosc * 0.6) + 8.0 * z.sen;
         // Spod czapki rogi wychodzą na boki.
@@ -195,6 +195,55 @@ impl Postac for Zwierzak {
         for x in [1.0, 15.0] {
             p.elipsa(x, 17.5, 2.6, 2.0, ciemniej(self.futro, 0.6));
         }
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        for (x, y, r) in [(84., 192., 3.6), (92., 199., 2.6), (134., 190., 3.6), (127., 198., 2.6), (143., 180., 2.4), (78., 180., 2.4)] {
+            p.elipsa(x, y, r, r, alfa(ciemniej(self.futro, 0.3), 0.45));
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        for (x, y, r) in [(-34., -18., 3.6), (-26., -27., 2.6), (-39., -6., 2.4), (33., -20., 3.4), (25., -29., 2.4), (38., -8., 2.4)] {
+            p.elipsa(x, y, r, r, alfa(ciemniej(self.futro, 0.3), 0.45));
+        }
+    }
+    fn tyl_uszu(&self, p: &mut Plotno, _z: &Poza) {
+        for (y, h) in [(-26.0, 13.0), (-6.0, 13.0), (13.0, 12.0), (31.0, 11.0)] {
+            kolec(p, (0.0, y), 0.0, h, self.kolce);
+        }
+    }
+    fn tyl_grzbiet(&self, p: &mut Plotno, z: &Poza) {
+        // Złożone skrzydła po obu stronach grzebienia.
+        let drga = (z.czas * 2.1).sin() * 2.5;
+        for s in [-1.0, 1.0] {
+            p.grupa(|p| {
+                p.przesun(110.0 + s * 9.0, 160.0);
+                p.skaluj(-0.68 * s, 0.86, 0.0, 0.0);
+                p.obroc(drga - 36.0, 0.0, 0.0);
+                self.blona_skrzydla(p, self.blona, self.futro);
+            });
+        }
+        for (i, h) in [12.0, 11.0, 10.0, 9.0].into_iter().enumerate() {
+            kolec(p, (110.0, 149.0 + i as f32 * 16.0), 0.0, h, self.kolce);
+        }
+    }
+    /// Siedzi i klaszcze skrzydłami, a potem przypada do ziemi i wzbija się z uniesionymi skrzydłami, raz tu, raz tam. Skrzydła słuchają kiwania głowy, patrz `skrzydlo`.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, takt) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let lata = gladko(3.4, 4.0, takt) * (1.0 - gladko(7.4, 8.0, takt));
+        let w_gorze = 1.0 - bum;
+        z.siad = 1.0 - lata;
+        (z.radosc, z.pysk) = (lata, 0.4 * w_gorze);
+        // W powietrzu podkurcza łapy.
+        (z.ruch, z.krok) = (0.9 * w_gorze * lata, 0.2);
+        z.glowa = (4.0 * bok * (1.0 - lata), lerp(9.0 * bum - 1.0, 11.0 * bum - 6.0, lata), lerp(6.0 * bok, 7.0 * bum - 5.0, lata));
+        z.merda = lerp(14.0 * (b * PI * 0.5).sin(), 26.0 * bum - 14.0, lata);
+        Some(Uklad {
+            dx: 11.0 * bok * lata,
+            lot: 28.0 * w_gorze * lata,
+            obrot: -11.0 * w_gorze * lata,
+            sx: 1.0 + (0.02 + 0.07 * lata) * bum,
+            sy: 1.0 - (0.04 + 0.12 * lata) * bum,
+        })
     }
     fn efekty(&self, p: &mut Plotno, z: &Poza) {
         if self.baranek {
@@ -330,30 +379,37 @@ impl Zwierzak {
     fn skrzydlo(&self, p: &mut Plotno, z: &Poza, dalsze: bool) {
         let (x, y) = w_pozie(z, [(88., 152.), (88., 164.), (80., 172.), (92., 154.)]);
         let k = if dalsze { ciemniej(self.blona, 0.2) } else { self.blona };
+        let wzbity = z.radosc * z.ruch.min(1.0) * z.sluchawki;
         // W locie szerokie machnięcia, na ziemi skrzydła tylko drżą.
         let mach = (z.czas * 17.0 - if dalsze { 0.5 } else { 0.0 }).sin() * 40.0 * z.leci
             + (z.czas * 2.1).sin() * 2.5
             + (z.czas * 19.0).sin() * 9.0 * z.radosc
-            + (z.krok * TAU * 2.0).sin() * 4.0 * z.ruch;
+            + (z.krok * TAU * 2.0).sin() * 4.0 * z.ruch
+            // Do muzyki klapią w dół razem z kiwnięciem głowy.
+            - 5.5 * z.glowa.1 * z.sluchawki
+            // W podskoku tańca rozkładają się szeroko.
+            - 58.0 * wzbity;
         p.grupa(|p| {
             p.przesun(x + if dalsze { 12.0 } else { 0.0 }, y - if dalsze { 6.0 } else { 0.0 });
             p.obroc(mach + 14.0 * dalsze as u8 as f32 - 34.0 * z.sen - 26.0 * z.smutek * (1.0 - z.sen) + 12.0 * z.zlosc, 0.0, 0.0);
-            let s = 1.0 + 0.22 * z.leci - 0.12 * z.sen;
+            let s = 1.0 + 0.22 * z.leci + 0.25 * wzbity - 0.12 * z.sen;
             p.skaluj(s, s, 0.0, 0.0);
-            let blona = plama(&[(4., 4.), (1., -14.), (-8., -32.), (-24., -47.), (-41., -52.), (-38., -38.), (-46., -24.), (-35., -17.), (-36., -3.), (-22., -3.), (-14., 7.)]);
-            p.wypelnij(&blona, promien((0.0, 0.0), 62.0, ciemniej(k, 0.1), jasniej(k, 0.2)));
-            if self.gwiazdki {
-                for (x, y, r) in [(-26., -36., 3.6), (-32., -24., 2.6), (-18., -22., 3.0), (-24., -11., 2.4)] {
-                    blysk(p, x, y, r * 1.5);
-                }
-            }
-            for q in [(-43., -24.), (-33., -4.)] {
-                p.linia(&[(-7., -28.), lerp_p((-7., -28.), q, 0.5), q], 2.6, alfa(ciemniej(k, 0.35), 0.45));
-            }
-            // Kość skrzydła w kolorze skóry.
-            let kosc = if dalsze { ciemniej(self.futro, 0.22) } else { self.futro };
-            p.linia(&[(0., 2.), (-3., -16.), (-10., -31.), (-24., -44.), (-40., -50.)], 6.5, kosc);
+            self.blona_skrzydla(p, k, if dalsze { ciemniej(self.futro, 0.22) } else { self.futro });
         });
+    }
+    /// Skrzydło w lewo i w górę od barku w (0,0); kość w kolorze skóry.
+    fn blona_skrzydla(&self, p: &mut Plotno, k: u32, kosc: u32) {
+        let blona = plama(&[(4., 4.), (1., -14.), (-8., -32.), (-24., -47.), (-41., -52.), (-38., -38.), (-46., -24.), (-35., -17.), (-36., -3.), (-22., -3.), (-14., 7.)]);
+        p.wypelnij(&blona, promien((0.0, 0.0), 62.0, ciemniej(k, 0.1), jasniej(k, 0.2)));
+        if self.gwiazdki {
+            for (x, y, r) in [(-26., -36., 3.6), (-32., -24., 2.6), (-18., -22., 3.0), (-24., -11., 2.4)] {
+                blysk(p, x, y, r * 1.5);
+            }
+        }
+        for q in [(-43., -24.), (-33., -4.)] {
+            p.linia(&[(-7., -28.), lerp_p((-7., -28.), q, 0.5), q], 2.6, alfa(ciemniej(k, 0.35), 0.45));
+        }
+        p.linia(&[(0., 2.), (-3., -16.), (-10., -31.), (-24., -44.), (-40., -50.)], 6.5, kosc);
     }
 }
 
@@ -383,7 +439,8 @@ fn blysk(p: &mut Plotno, x: f32, y: f32, r: f32) {
 
 /// Baranek z legendy, z łatą i wystającą siarką; w biegu znika, żeby się nie ślizgał.
 fn baranek(p: &mut Plotno, z: &Poza) {
-    let s = (1.0 - z.ruch).clamp(0.0, 1.0) * (1.0 - z.leci) * (1.0 - z.wisi);
+    // Gdy smok skacze do muzyki, baranek nie skacze z nim.
+    let s = (1.0 - z.ruch).clamp(0.0, 1.0) * (1.0 - z.leci) * (1.0 - z.wisi) * (1.0 - z.sluchawki * z.radosc * (1.0 - z.siad));
     if s < 0.03 {
         return;
     }

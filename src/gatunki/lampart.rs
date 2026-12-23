@@ -144,10 +144,25 @@ impl Postac for Zwierzak {
             self.rozetka(p, q, if self.kropki { 9.2 } else { 7.6 }, i as f32 * 1.9);
         }
     }
+    fn za_cialem(&self, p: &mut Plotno, z: &Poza) {
+        // Skrada się w tańcu: łopatki wystają nad grzbiet, każda w innym uderzeniu; pod ubraniem ich nie widać.
+        let ile = z.sluchawki * (z.sen * z.ruch * 5.0).min(1.0);
+        if ile < 0.05 || z.stroj.kurtka || z.stroj.spodenki {
+            return;
+        }
+        let (bok, dol) = ((z.krok * TAU * 2.0).cos(), 160.0 - podskok(z));
+        for (x, s, k) in [(97.0, -1.0, ciemniej(self.futro, 0.12)), (83.0, 1.0, self.futro)] {
+            let h = ile * (17.0 + 9.0 * s * bok);
+            p.plama(&[(x - 19.0, dol), (x - 11.0, dol - 7.0 - h * 0.6), (x, dol - 9.0 - h), (x + 11.0, dol - 7.0 - h * 0.6), (x + 19.0, dol)], k);
+            for (dx, dy) in [(-6.0, 0.5), (1.0, 3.5), (7.0, -1.0)] {
+                p.elipsa(x + dx, dol - h - dy + 2.0, 2.8, 2.2, self.plamy);
+            }
+        }
+    }
     fn uszy_tyl(&self, p: &mut Plotno, z: &Poza) {
         uszy(p, z, self.ucho[0], self.biel, self.ucho[1], self.wielkosc_uszu);
         if self.puch {
-            bokobrody(p, self.biel, 1.0);
+            bokobrody(p, if z.tyl > 0.5 { ciemniej(self.futro, 0.06) } else { self.biel }, 1.0);
         }
     }
     fn wzor_glowy(&self, p: &mut Plotno, _z: &Poza) {
@@ -224,6 +239,40 @@ impl Postac for Zwierzak {
             sx: 1.0 + 0.05 * czai + 0.08 * laduje,
             sy: 1.0 - 0.06 * czai - 0.11 * laduje,
         }
+    }
+
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        // Jaguar ma ich mniej, za to są większe.
+        let (r, rozetki): (f32, &[P]) = if self.kropki {
+            (10.0, &[(110., 143.), (88., 150.), (132., 151.), (77., 171.), (101., 166.), (124., 171.), (147., 173.), (90., 188.), (113., 191.), (136., 193.)])
+        } else {
+            (7.8, &[(100., 138.), (120., 138.), (83., 146.), (137., 146.), (110., 153.), (92., 160.), (128., 160.), (75., 166.), (145., 166.), (110., 171.), (93., 178.), (127., 178.), (76., 184.), (144., 185.), (109., 189.), (91., 197.), (127., 197.)])
+        };
+        for (i, q) in rozetki.iter().enumerate() {
+            self.rozetka(p, *q, r, i as f32 * 1.9);
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        for (x, y) in [(0., -39.), (15., -36.), (-15., -35.), (29., -28.), (-29., -27.), (7., -26.), (-8., -23.), (20., -19.), (-21., -15.), (40., -15.), (-41., -13.), (3., -11.), (31., -5.), (-31., -1.), (15., -2.), (-14., 2.), (46., 2.), (-46., 5.), (2., 10.), (27., 11.), (-28., 14.), (40., 18.), (-41., 21.), (13., 23.), (-11., 24.), (27., 28.), (-26., 31.), (1., 36.)] {
+            p.elipsa(x, y, 3.9, 3.5, self.plamy);
+        }
+    }
+    /// Skrada się: krok i przysiad na każde uderzenie, łopatki na zmianę w górę, ogon bije; potem kładzie się, wybija takt ogonem i ziewa.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, t) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let lezy = gladko(3.6, 4.3, t) * (1.0 - gladko(7.2, 8.0, t));
+        let ziewa = gladko(5.6, 6.2, t) * (1.0 - gladko(6.7, 7.2, t));
+        let idzie = 1.0 - lezy;
+        // Stawia łapę i zastyga do następnego uderzenia.
+        let kroki = |b: f32| b.floor() + gladko(0.0, 0.7, b.fract());
+        z.sen = lerp(0.3, 0.48, lezy);
+        (z.ruch, z.krok) = (0.9 * idzie, (kroki(b) * 0.25).rem_euclid(1.0).max(0.001));
+        (z.pysk, z.mrug) = (ziewa, lerp(0.25, 0.35 + 0.65 * ziewa, lezy));
+        z.patrz = (lerp(1.0, 0.3, lezy), lerp(0.2, -0.3 * ziewa, lezy));
+        z.glowa = (lerp(13.0, 3.0 * bok, lezy), lerp(2.0 + 11.0 * bum, 4.0 * bum * (1.0 - ziewa) - 3.0 * ziewa, lezy), lerp(4.0 + 5.0 * bok, 4.0 * bok - 7.0 * ziewa, lezy));
+        z.merda = 26.0 * bok;
+        let dx = 22.0 * (kroki(t).min(4.0) / 4.0) * (1.0 - gladko(7.0, 8.0, t)) - 11.0;
+        Some(Uklad { dx, obrot: 3.0 * idzie, sx: 1.0 + 0.05 * bum * idzie, sy: 1.0 - lerp(0.13, 0.03, lezy) * bum, ..Default::default() })
     }
 
     fn domek(&self) -> &'static str {

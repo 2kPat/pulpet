@@ -77,7 +77,9 @@ impl Postac for Zwierzak {
         p.obroc(macha + 9.0 * z.zlosc + 14.0 * self.skok.max(0.0) - 8.0 * self.skok.min(0.0), 0.0, 0.0);
         // Gruby u nasady, zwęża się i na końcu lekko podnosi.
         let os = miedzy(&[(12., -4.), (-10., 4.), (-32., 10.), (-52., 7.), (-65., -8.)], &[(16., 2.), (-6., 10.), (-22., 12.), (-35., 4.), (-36., -14.)], z.sen);
-        let ogon = zwezany(&os, [22.0, 15.0, 10.5, 8.0, 5.5]);
+        // Od tyłu wyrasta ze środka pleców i leży na podłodze.
+        let (os, gr) = if z.tyl > 0.5 { ([(25., -18.), (8., -4.), (-18., 3.), (-44., 0.), (-58., -15.)], [10.0, 15.0, 11.5, 8.5, 5.5]) } else { (os, [22.0, 15.0, 10.5, 8.0, 5.5]) };
+        let ogon = zwezany(&os, gr);
         let (kx, ky) = kierunek(os[3], os[4]);
         p.wypelnij(&ogon, pion(-16.0, jasniej(self.futro, 0.06), 20.0, ciemniej(self.futro, 0.16)));
         p.przytnij(&ogon, |p| {
@@ -133,8 +135,8 @@ impl Postac for Zwierzak {
                 self.dlon(p, self.dlon_d(z), 1.0 - z.sen, false);
             }
         }
-        // Do boksu zakłada rękawice.
-        let s = gladko(z.odruch, 0.02, 0.1) - gladko(z.odruch, 0.88, 0.97);
+        // Do boksu zakłada rękawice, także gdy boksuje do muzyki.
+        let s = (gladko(z.odruch, 0.02, 0.1) - gladko(z.odruch, 0.88, 0.97)).max(z.sluchawki * gladko(z.zlosc, 0.1, 0.5));
         if s > 0.03 {
             // Na wełnianą rękawiczkę trzeba większej.
             let s = if z.stroj.rekawiczki { s * 1.3 } else { s };
@@ -168,7 +170,11 @@ impl Postac for Zwierzak {
                 p.skaluj(1.0, self.ucho, 0.0, 0.0);
                 let ucho = plama(&[(-11., 12.), (-16., -10.), (-15., -34.), (-4., -50.), (8., -38.), (14., -13.), (11., 12.)]);
                 p.wypelnij(&ucho, pion(-48.0, ciemniej(self.uszy, 0.12), 4.0, self.uszy));
-                p.plama(&[(-5., 8.), (-9., -10.), (-9., -30.), (-3., -40.), (3., -31.), (7., -11.), (5., 8.)], self.srodek_ucha);
+                if z.tyl > 0.5 {
+                    p.linia(&[(-2., -34.), (-1., -20.), (0., -4.)], 3.0, alfa(ciemniej(self.uszy, 0.5), 0.3));
+                } else {
+                    p.plama(&[(-5., 8.), (-9., -10.), (-9., -30.), (-3., -40.), (3., -31.), (7., -11.), (5., 8.)], self.srodek_ucha);
+                }
             });
         }
     }
@@ -199,6 +205,59 @@ impl Postac for Zwierzak {
     fn zasieg_kroku(&self) -> f32 {
         18.0
     }
+    fn je_popcorn(&self) -> crate::tyl::Je {
+        crate::tyl::Je::Lapka
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        if self.obraczki {
+            // Pręga na grzbiecie, taka jak z boku.
+            p.linia(&[(110., 112.), (111., 150.), (109., 188.)], 13.0, self.ciemne);
+            return;
+        }
+        // Ciemniejszy płaszczyk na plecach.
+        p.plama(&[(110., 104.), (134., 122.), (136., 152.), (124., 182.), (110., 192.), (96., 182.), (84., 152.), (86., 122.)], alfa(ciemniej(self.uszy, 0.2), 0.32));
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        if self.obraczki {
+            p.plama(&[(-17., -56.), (17., -56.), (12., -22.), (7., 14.), (7., 56.), (-7., 56.), (-7., 14.), (-12., -22.)], self.ciemne);
+        } else {
+            // Ciemniejszy czubek głowy między uszami.
+            p.plama(&[(-46., -40.), (-26., -60.), (26., -60.), (46., -40.), (30., -20.), (12., -8.), (0., 6.), (-12., -8.), (-30., -20.)], alfa(ciemniej(self.uszy, 0.2), 0.32));
+        }
+    }
+    fn tyl_grzbiet(&self, p: &mut Plotno, z: &Poza) {
+        // Ciemna dłoń na końcu łapki, którą sięga do kubełka; na tle pleców jeszcze jej nie widać.
+        if z.siega.0.max(z.siega.1) > 0.02 && !z.stroj.rekawiczki {
+            let d = crate::tyl::dlon(z);
+            p.elipsa(d.0 + 1.0, d.1, 11.5, 9.5, alfa(self.ciemne, gladko(d.0, 140.0, 150.0)));
+            if z.siega.1 > 0.03 && z.siega.0 > 0.5 {
+                crate::tyl::ziarno(p, d.0 + 2.0, d.1 - 7.0, 6.0, 0.4);
+            }
+        }
+    }
+    /// Boksuje w rękawicach w rytm, a potem skacze na dwóch łapach coraz wyżej.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, t) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let skacze = gladko(t, 3.6, 4.1) - gladko(t, 7.4, 8.0);
+        let boks = 1.0 - skacze;
+        // Lewa bije w parzyste uderzenia, prawa w nieparzyste.
+        let (l, p) = (bok.max(0.0).powi(2), (-bok).max(0.0).powi(2));
+        z.slupek = 1.0;
+        z.lapki = ((0.3 + 0.6 * l) * boks + 0.35 * skacze, (0.3 + 0.6 * p) * boks + 0.35 * skacze);
+        (z.zlosc, z.radosc, z.pysk) = (0.7 * boks, skacze, 0.3);
+        z.glowa = (8.0 * (p - l) * boks, 5.0 * bum, 8.0 * bok * boks);
+        z.merda = 6.0 * bok * boks - 10.0 * bum * skacze;
+        let laduje = bum * bum * skacze;
+        let wysoko = lerp(20.0, 38.0, (t - 4.0).clamp(0.0, 3.0) / 3.0);
+        Some(Uklad {
+            dx: 11.0 * (p - l) * boks,
+            lot: (1.0 - bum) * (5.0 * boks + wysoko * skacze),
+            obrot: 5.0 * (p - l) * boks,
+            sx: 1.0 + 0.07 * laduje,
+            sy: 1.0 - 0.1 * laduje + 0.03 * (1.0 - bum) * skacze,
+        })
+    }
+
     fn sztuczka(&self) -> (&'static str, f32) {
         ("Bumerang z kieszonki", 4.2)
     }

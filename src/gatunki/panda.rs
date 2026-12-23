@@ -1,4 +1,4 @@
-use crate::{plotno::*, szkielet::*};
+use crate::{plotno::*, szkielet::*, tyl::Je};
 use std::f32::consts::TAU;
 
 const BAMBUS: u32 = 0x8CC26B;
@@ -26,7 +26,8 @@ impl Postac for Zwierzak {
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
         let m = rytm(z.czas, 3.0, 14.0, z.radosc, 0.0) * lerp(1.0, 3.0, z.radosc) * (1.0 - z.sen);
-        p.elipsa(-4.0, 2.0 + m, 14.0, 12.5, pion(-10.0, self.ogon[0], 14.0, self.ogon[1]));
+        // Od tyłu ogonek siedzi na środku.
+        p.elipsa(-4.0 + 30.0 * z.tyl, 2.0 + m - 5.0 * z.tyl, 14.0, 12.5, pion(-10.0, self.ogon[0], 14.0, self.ogon[1]));
     }
     fn wzor_tulowia(&self, p: &mut Plotno, _z: &Poza) {
         // Ciemny pas na barkach przechodzi w przednie łapki.
@@ -47,7 +48,9 @@ impl Postac for Zwierzak {
                 p.obroc(s * (maj - 17.0 * z.smutek - 9.0 * z.zlosc), 0.0, 0.0);
                 p.skaluj(1.0, 1.0 - 0.2 * z.zlosc, x, -20.0);
                 p.elipsa(x, -39.0, 19.5, 19.0, pion(-58.0, self.ucho, -20.0, self.ciemny));
-                p.elipsa(x + s * 2.0, -36.0, 11.0, 11.0, self.wnetrze_ucha);
+                if z.tyl < 0.5 {
+                    p.elipsa(x + s * 2.0, -36.0, 11.0, 11.0, self.wnetrze_ucha);
+                }
             });
         }
     }
@@ -71,6 +74,26 @@ impl Postac for Zwierzak {
         usmiech(p, 8.0, 21.0, z);
         p.plama(&[(0., 14.), (8., 12.), (16., 14.), (13.5, 19.5), (8., 22.5), (2.5, 19.5)], self.nos);
         p.elipsa(5.5, 15.0, 2.8, 1.5, alfa(0xFFFFFF, 0.75));
+    }
+
+    fn je_popcorn(&self) -> Je {
+        Je::Lapka
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        // Ciemny pas biegnie w poprzek barków i schodzi na ramiona.
+        p.plama(&[(110., 106.), (140., 112.), (160., 140.), (160., 164.), (146., 160.), (128., 148.), (110., 145.), (92., 148.), (74., 160.), (60., 164.), (60., 140.), (80., 112.)], pion(118.0, self.pas[0], 164.0, self.pas[1]));
+    }
+    /// Buja się na pupie w połowie tempa, a potem staje i klepie się po brzuszku, aż cały podryguje.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, wolno, t) = (bum(b), na_boki(b), na_boki(b * 0.5), b.rem_euclid(8.0));
+        let stoi = gladko(t, 3.4, 4.0) * (1.0 - gladko(t, 7.4, 8.0));
+        let siedzi = 1.0 - stoi;
+        (z.siad, z.slupek, z.radosc) = (1.0, stoi, 1.0);
+        // Łapka opada na brzuszek dokładnie w uderzeniu, na zmianę.
+        z.lapki = (0.19 * (1.0 - bok), 0.19 * (1.0 + bok));
+        z.glowa = (4.0 * wolno * siedzi, 4.0 * bum, 9.0 * wolno * siedzi + 4.0 * bok * stoi);
+        z.merda = 6.0 * bok;
+        Some(Uklad { dx: 6.0 * wolno * siedzi, obrot: 5.0 * wolno * siedzi, sx: 1.0 + 0.045 * bum * stoi, sy: 1.0 - 0.035 * bum * stoi, ..Default::default() })
     }
 
     fn sztuczka(&self) -> (&'static str, f32) {

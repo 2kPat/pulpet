@@ -82,15 +82,21 @@ pub fn konski_ogon(p: &mut Plotno, z: &Poza, kolory: &[u32], wiatr: f32) {
     let macha = rytm(z.czas, 2.2, 8.0, z.radosc, 0.0) * lerp(4.0, 9.0, z.radosc) * (1.0 - 0.8 * z.sen);
     wlosy(p, z, &pasma, kolory, macha * (1.0 - 0.6 * lezy) + (30.0 * z.ruch.min(1.5) + 12.0 * z.radosc - 6.0 * z.smutek) * (1.0 - lezy) + wiatr);
 }
+/// Od tyłu grzywa spływa środkiem karku na plecy; schylonemu do kubełka zostaje na grzbiecie, żeby było widać popcorn.
+pub fn grzywa_z_tylu(p: &mut Plotno, z: &Poza, pasma: &[Pasmo], kolory: &[u32]) {
+    wlosy(p, z, pasma, kolory, 9.0 * z.siega.0);
+}
 pub fn konskie_uszy(p: &mut Plotno, z: &Poza, futro: u32) {
     let maj = (z.czas * 1.9).sin() * 2.0 + (z.krok * TAU * 2.0).cos() * 5.0 * z.ruch + (z.czas * 12.0).sin() * 3.5 * z.radosc;
     for (x, s) in [(-31.0, 1.0), (39.0, -1.0)] {
         p.grupa(|p| {
-            p.przesun(x, -30.0);
+            p.przesun(x - 4.0 * z.tyl, -30.0);
             p.skaluj(s, 1.0, 0.0, 0.0);
             p.obroc(maj * s - 12.0 - 38.0 * z.smutek * (1.0 - 0.6 * z.sen) - 38.0 * z.zlosc, 0.0, 0.0);
             p.plama(&[(-10., 12.), (-13., -8.), (-10., -24.), (-1., -37.), (8., -24.), (12., -8.), (10., 12.)], pion(-36.0, ciemniej(futro, 0.12), 4.0, futro));
-            p.plama(&[(-5., 8.), (-7.5, -7.), (-5., -19.), (0., -27.), (4.5, -19.), (7., -7.), (5., 8.)], miks(futro, 0xF3AEA8, 0.6));
+            if z.tyl < 0.5 {
+                p.plama(&[(-5., 8.), (-7.5, -7.), (-5., -19.), (0., -27.), (4.5, -19.), (7., -7.), (5., 8.)], miks(futro, 0xF3AEA8, 0.6));
+            }
         });
     }
 }
@@ -136,7 +142,8 @@ fn dmucha(z: &Poza) -> f32 {
 /// Grzywa odrywa się od karku przy każdym bryknięciu.
 fn wiatr(z: &Poza) -> f32 {
     let (.., u) = bryk(z.odruch);
-    54.0 * dmucha(z) + 16.0 * z.ruch.min(1.6) + 26.0 * (u * PI).sin()
+    // W tańcu grzywa podlatuje przy każdym mocnym kiwnięciu.
+    54.0 * dmucha(z) + 16.0 * z.ruch.min(1.6) + 26.0 * (u * PI).sin() + 3.0 * z.glowa.1 * z.sluchawki
 }
 /// Które bryknięcie trwa: obrót w jego szczycie, wysokość i postęp 0..1.
 fn bryk(k: f32) -> (f32, f32, f32) {
@@ -198,8 +205,64 @@ impl Postac for Zwierzak {
             ([(-10., -40.), (-38., -20.), (-46., 12.), (-40., 44.), (-41., 68.)], 21.0),
             ([(-8., -40.), (-32., -14.), (-37., 16.), (-29., 44.), (-28., 66.)], 18.0),
         ];
-        wlosy(p, z, &na_ziemi(z, &GRZYWA), &self.grzywa, wiatr(z));
+        if z.tyl < 0.5 {
+            wlosy(p, z, &na_ziemi(z, &GRZYWA), &self.grzywa, wiatr(z));
+        }
         konskie_uszy(p, z, self.futro);
+    }
+    fn tyl_kopytko(&self) -> Option<u32> {
+        Some(KOPYTO)
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        match self.wzor {
+            Wzor::Laty(k) => {
+                for (x, y, rx, ry) in [(74., 150., 20., 17.), (146., 172., 19., 22.), (92., 200., 24., 13.)] {
+                    p.elipsa(x, y, rx, ry, k);
+                }
+            }
+            Wzor::Jablka => {
+                p.elipsa(110.0, 196.0, 48.0, 34.0, alfa(ciemniej(self.futro, 0.2), 0.6));
+                for (i, (x, y)) in [(78., 176.), (142., 176.), (90., 190.), (131., 189.), (76., 194.), (145., 194.), (104., 200.), (119., 201.), (80., 158.), (140., 158.)].into_iter().enumerate() {
+                    let r = [6.0, 4.6, 5.3][i % 3];
+                    p.elipsa(x, y, r, r * 0.88, alfa(0xFFFFFF, 0.6));
+                }
+            }
+            _ => {}
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        if let Wzor::Laty(k) = self.wzor {
+            p.elipsa(-46.0, -14.0, 26.0, 30.0, k);
+            p.elipsa(48.0, 20.0, 22.0, 24.0, k);
+        }
+    }
+    fn tyl_uszu(&self, p: &mut Plotno, z: &Poza) {
+        const GRZYWA: [Pasmo; 9] = [
+            ([(-6., -46.), (-29., -38.), (-37., -14.), (-34., 14.), (-39., 38.)], 21.0),
+            ([(6., -46.), (29., -38.), (37., -14.), (34., 14.), (38., 38.)], 21.0),
+            ([(-5., -47.), (-23., -30.), (-28., 0.), (-24., 30.), (-29., 58.)], 22.0),
+            ([(5., -47.), (23., -30.), (28., 0.), (24., 30.), (28., 57.)], 22.0),
+            ([(-4., -48.), (-15., -24.), (-18., 10.), (-13., 44.), (-18., 73.)], 22.0),
+            ([(4., -48.), (15., -24.), (18., 10.), (14., 44.), (18., 72.)], 22.0),
+            ([(-2., -49.), (-7., -20.), (-8., 16.), (-4., 52.), (-8., 84.)], 21.0),
+            ([(2., -49.), (7., -20.), (8., 16.), (6., 52.), (8., 83.)], 21.0),
+            ([(0., -50.), (0., -18.), (-1., 20.), (2., 58.), (0., 90.)], 20.0),
+        ];
+        grzywa_z_tylu(p, z, &GRZYWA, &self.grzywa);
+    }
+    /// Rockman: rzuca grzywą na każde uderzenie, a potem buja się jak konik na biegunach.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, takt) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let bieguny = gladko(takt, 3.5, 4.0) * (1.0 - gladko(takt, 7.5, 8.0));
+        z.radosc = bieguny;
+        z.pysk = 0.6 * bum * (1.0 - bieguny);
+        z.glowa = (0.0, 11.0 * bum * (1.0 - bieguny), lerp(13.0 * bok * bum, -5.0 * bok, bieguny));
+        z.merda = 12.0 * bok;
+        // Nogi rozstawione jak płozy.
+        (z.ruch, z.krok) = (0.7 * bieguny, 0.8);
+        let kat = 10.0 * bok * bieguny;
+        // Tyle trzeba unieść, żeby kopytka nie weszły w ziemię.
+        Some(Uklad { obrot: kat, lot: 34.0 * kat.to_radians().sin().abs(), sy: 1.0 - 0.05 * bum * (1.0 - bieguny), ..Default::default() })
     }
     fn wzor_glowy(&self, p: &mut Plotno, _z: &Poza) {
         match self.wzor {
@@ -216,6 +279,9 @@ impl Postac for Zwierzak {
         konski_pysk(p, z, self.pysk);
     }
     fn uszy_przod(&self, p: &mut Plotno, z: &Poza) {
+        if z.tyl > 0.5 {
+            return;
+        }
         // Bujna grzywka z przedziałkiem, aż na brwi.
         const GRZYWKA: [Pasmo; 7] = [
             ([(2., -50.), (-20., -46.), (-38., -30.), (-47., -10.), (-54., 10.)], 19.0),

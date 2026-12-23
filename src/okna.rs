@@ -1,6 +1,6 @@
 //! Zwierzak na ekranie: przezroczyste okna zawsze na wierzchu, menu, ikona w zasobniku i pętla czasu.
 use crate::{
-    aktualizacje, dymek, gatunki,
+    aktualizacje, dymek, gatunki, media,
     opad::Opad,
     pokrywa::{self, Rodzaj, Warstwa},
     plotno::*,
@@ -195,7 +195,8 @@ struct App {
     dom: Okienko,
     rz: Okienko,
     dym: Okienko,
-    dym_nr: u32,
+    /// Numer dymka i ile słów przyśpiewki już wybrzmiało.
+    dym_nr: (u32, Option<usize>),
     dym_obraz: Option<Pixmap>,
     pulpit: Pulpit,
     pamiec: Pamiec,
@@ -275,7 +276,7 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
             czas_budowli: 0.0,
             podpowiedz_kuli: false,
             czas_pokryw: 0.0,
-            dym_nr: 0,
+            dym_nr: (0, None),
             dym_obraz: None,
             pulpit: Pulpit::nowy(std::mem::take(&mut pamiec.ruszone_ikony)),
             pamiec,
@@ -304,6 +305,7 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
             let _ = PostMessageW(Some(s), WM_POLECENIE, WPARAM(Polecenie::Zakoncz as usize), LPARAM(0));
         }
         aktualizacje::pilnuj();
+        media::pilnuj();
         SetTimer(Some(glowne), 1, 15, None);
         let mut m = MSG::default();
         while GetMessageW(&mut m, None, 0, 0).as_bool() {
@@ -370,6 +372,11 @@ impl App {
         let lewy = polecenia::mysz().map_or_else(|| unsafe { GetAsyncKeyState(if GetSystemMetrics(SM_SWAPBUTTON) != 0 { VK_RBUTTON } else { VK_LBUTTON }.0 as i32) } < 0, |m| m.1);
         let we = Wejscie { dt, kursor: kursor(), lewy, bezczynny, ekrany: self.ekrany.clone() };
         self.krok_chwytu(&we);
+        // Schowany albo w trybie ciszy niczego nie szuka, chyba że ktoś go poprosił.
+        let (u, r) = (&self.z.ust, self.z.seans.reczny());
+        let moze = !u.cisza && !u.ukryty && !self.pelny_ekran;
+        self.z.seans.gra = media::teraz(moze && u.oglada || r == Some(media::Co::Film), moze && u.slucha || r == Some(media::Co::Muzyka));
+        self.z.seans.rytm = media::rytm();
         if self.pelny_ekran {
             self.z.tempo_klatek = 0.25;
         } else {
@@ -611,13 +618,14 @@ impl App {
         let glowa = if self.z.w_domku() { (self.z.domek.0, self.z.domek.1 - 175.0 * s * 1.6) } else { (self.z.x + 10.0 * s, self.z.y - 158.0 * s) };
         // Najbliższy, bo w chowanego zwierzak siedzi za krawędzią ekranu.
         let e = self.z.ekran_przy((self.z.x, self.z.y));
-        if self.dym_nr != d.nr || self.dym_obraz.is_none() {
-            self.dym_nr = d.nr;
-            let proba = dymek::rysuj(&d.tekst, self.dpi, 0.5);
+        let nr = (d.nr, self.z.wybrzmialo());
+        if self.dym_nr != nr || self.dym_obraz.is_none() {
+            self.dym_nr = nr;
+            let proba = dymek::rysuj(&d.tekst, self.dpi, 0.5, nr.1);
             let w = proba.width() as f32;
             let x = (glowa.0 - w / 2.0).clamp(e.x0 + 4.0, (e.x1 - w - 4.0).max(e.x0 + 4.0));
             let ogonek = (glowa.0 - x) / w;
-            self.dym_obraz = Some(if (ogonek - 0.5).abs() < 0.02 { proba } else { dymek::rysuj(&d.tekst, self.dpi, ogonek) });
+            self.dym_obraz = Some(if (ogonek - 0.5).abs() < 0.02 { proba } else { dymek::rysuj(&d.tekst, self.dpi, ogonek, nr.1) });
         }
         let pm = self.dym_obraz.as_ref().unwrap();
         let (w, h) = (pm.width() as f32, pm.height() as f32);
@@ -912,6 +920,8 @@ impl App {
             }
             Zabawa => self.z.zabawa(arg),
             Fajerwerki => self.z.fajerwerki(),
+            Film => self.z.razem(media::Co::Film),
+            Muzyka => self.z.razem(media::Co::Muzyka),
             Zakoncz => unsafe {
                 if !self.przekazany() {
                     self.zapisz_pamiec();
@@ -1009,6 +1019,9 @@ fn menu(h: HWND) {
             zab.dodaj(&mut l, "Ubieranie choinki", false, Co::P(Polecenie::Zabawa, zabawy::CHOINKA));
         }
         m.pod("Zabawy", zab);
+        let co = a.z.seans.co();
+        m.dodaj(&mut l, if co == Some(media::Co::Film) { "Skończ oglądać" } else { "Obejrzyj ze mną film" }, false, Co::P(Polecenie::Film, 0));
+        m.dodaj(&mut l, if co == Some(media::Co::Muzyka) { "Zdejmij słuchawki" } else { "Posłuchaj ze mną muzyki" }, false, Co::P(Polecenie::Muzyka, 0));
         m.dodaj(&mut l, &format!("Sztuczka: {}", a.z.postac().sztuczka().0.to_lowercase()), false, Co::P(Polecenie::Sztuczka, 0));
         m.dodaj(&mut l, &format!("Odruch: {}", a.z.postac().odruch().0.to_lowercase()), false, Co::P(Polecenie::Odruch, 0));
         m.dodaj(&mut l, "Inna sztuczka", false, Co::P(Polecenie::Sztuczka, 1));
@@ -1071,7 +1084,7 @@ fn menu(h: HWND) {
         m.pod("Pomoc przy komputerze", pom);
         let z = Menu::nowe();
         type Opcja = fn(&mut Ustawienia) -> &mut bool;
-        let opcje: [(&str, Opcja); 12] = [
+        let opcje: [(&str, Opcja); 15] = [
             ("Łapie kursor", |u| &mut u.lapie_kursor),
             ("Rusza oknami", |u| &mut u.rusza_okna),
             ("Rusza ikonami", |u| &mut u.rusza_ikony),
@@ -1081,6 +1094,9 @@ fn menu(h: HWND) {
             ("Ma humory", |u| &mut u.emocje),
             ("Mówi ciekawostki", |u| &mut u.ciekawostki),
             ("Opowiada żarty", |u| &mut u.zarty),
+            ("Ogląda ze mną filmy", |u| &mut u.oglada),
+            ("Słucha ze mną muzyki", |u| &mut u.slucha),
+            ("Napisy przy piosenkach", |u| &mut u.napisy),
             ("Chodzi po całym ekranie", |u| &mut u.caly_ekran),
             ("Pokazuje się na pełnym ekranie", |u| &mut u.na_pelnym_ekranie),
             ("Pilnuje dysku, baterii i pamięci", |u| &mut u.czuwa),

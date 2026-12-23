@@ -108,7 +108,7 @@ impl Postac for Zwierzak {
         if self.rodzaj == Diplodok {
             let (g, u) = (srodek_glowy(self, z), self.uklad_glowy(z));
             let a = w_pozie(z, [(122., 162.), (118., 158.), (122., 184.), (112., 148.)]);
-            let b = (g.0 + u.dx - 3.0, g.1 - u.lot + 12.0);
+            let b = (g.0 + u.dx - 3.0 + z.glowa.0, g.1 - u.lot + 12.0 + z.glowa.1);
             // Szyja lekko w łuk, z cieniem głowy.
             let s = lerp_p(a, b, 0.5);
             p.linia(&[a, (s.0 - 3.0, s.1), b], 35.0, ciemniej(self.futro, 0.05));
@@ -134,25 +134,16 @@ impl Postac for Zwierzak {
         match self.rodzaj {
             Stegozaur => {
                 for (i, (x, h)) in [(-20.0, 15.0), (-3.0, 21.0), (15.0, 19.0)].into_iter().enumerate() {
-                    plytka(p, (x, -40.0), x * 0.9, h, self.plytki[i % 2]);
+                    plytka(p, (x + 3.0 * z.tyl, -40.0), x * 0.9, h, self.plytki[i % 2]);
                 }
             }
-            Triceratops => {
-                // Kryza rozkłada się z radości i ze złości, a ze smutku opada.
-                let k = 1.0 + 0.05 * z.radosc.max(z.zlosc) - 0.1 * z.smutek + 0.012 * (z.czas * 2.2).sin();
-                p.grupa(|p| {
-                    p.skaluj(k, k, 0.0, 16.0);
-                    for i in 0..9 {
-                        let a = PI + (i as f32 / 8.0) * PI * 1.16 - 0.08 * PI;
-                        p.elipsa(1.0 + a.cos() * 63.0, -6.0 + a.sin() * 57.0, 8.0, 8.0, self.plytki[1]);
-                    }
-                    let kryza = plama(&[(-52., 26.), (-65., 2.), (-61., -32.), (-36., -56.), (1., -64.), (38., -56.), (63., -32.), (67., 2.), (54., 26.), (1., 34.)]);
-                    p.wypelnij(&kryza, promien((0.0, 0.0), 68.0, ciemniej(self.plytki[0], 0.12), jasniej(self.plytki[0], 0.12)));
-                    for (x, y) in [(-54., -8.), (-47., -34.), (-24., -52.), (26., -52.), (49., -34.), (56., -8.)] {
-                        p.elipsa(x, y, 4.6, 4.6, jasniej(self.plytki[0], 0.5));
-                    }
-                });
+            // Zza kryzy wystają czubki rogów.
+            Triceratops if z.tyl > 0.5 => {
+                for s in [-1.0, 1.0] {
+                    kolec(p, (s * 26.0, -50.0), s * 14.0, 25.0, 0xFFF1D6);
+                }
             }
+            Triceratops => self.kryza(p, z),
             Rex | Diplodok => {}
         }
     }
@@ -189,11 +180,93 @@ impl Postac for Zwierzak {
         }
     }
     fn uszy_przod(&self, p: &mut Plotno, z: &Poza) {
-        if self.rodzaj == Triceratops {
+        if self.rodzaj == Triceratops && z.tyl < 0.5 {
             for (x, kat) in [(-17.0, -16.0), (33.0, 16.0)] {
                 kolec(p, (x, -26.0), kat + (z.czas * 1.7).sin(), 29.0, 0xFFF1D6);
             }
         }
+    }
+    /// Rogi stoją przed pałąkiem.
+    fn na_sluchawkach(&self, p: &mut Plotno, z: &Poza) {
+        self.uszy_przod(p, z);
+    }
+    fn tyl_uklad_glowy(&self, z: &Poza) -> Uklad {
+        let u = self.uklad_glowy(z);
+        // Do kubełka schyla całą szyję.
+        Uklad { dx: u.dx * 0.3, lot: u.lot * (1.0 - 0.6 * z.siega.0), ..u }
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        if self.rodzaj == Rex {
+            for s in [-1.0, 1.0] {
+                for (i, y) in [146.0, 163.0, 180.0, 197.0].into_iter().enumerate() {
+                    let dl = [27.0, 30.0, 32.0, 28.0][i];
+                    pasek(p, [(110.0 + s * 48.0, y - 3.0), (110.0 + s * 32.0, y), (110.0 + s * (48.0 - dl), y + 3.0)], 8.5, self.cetki);
+                }
+            }
+            return;
+        }
+        for (x, y, r) in [(80., 158., 5.5), (90., 146., 4.), (76., 178., 4.2), (140., 158., 5.5), (130., 146., 4.), (145., 178., 4.2), (134., 190., 5.), (88., 192., 5.)] {
+            p.elipsa(x, y, r, r, alfa(self.cetki, 0.7));
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        if self.rodzaj == Rex {
+            for (i, y) in [-20.0, -3.0, 14.0].into_iter().enumerate() {
+                for s in [-1.0, 1.0] {
+                    pasek(p, [(s * 56.0, y - 6.0), (s * 40.0, y - 1.0), (s * [24.0, 20.0, 26.0][i], y)], 8.5, self.cetki);
+                }
+            }
+            return pasek(p, [(0.0, -52.0), (0.0, -38.0), (0.0, -25.0)], 9.0, self.cetki);
+        }
+        for (x, y, r) in [(-34., -18., 4.2), (-24., -28., 3.0), (-41., -4., 2.8), (35., -18., 3.8), (27., -29., 2.8), (-30., 16., 3.4), (32., 12., 3.8)] {
+            p.elipsa(x, y, r, r, alfa(self.cetki, 0.65));
+        }
+    }
+    fn tyl_uszu(&self, p: &mut Plotno, z: &Poza) {
+        match self.rodzaj {
+            Stegozaur => {
+                for (i, (y, h)) in [(-20.0, 24.0), (4.0, 25.0), (28.0, 26.0)].into_iter().enumerate() {
+                    let s = [-1.0, 1.0][i % 2];
+                    plytka(p, (s * 7.0, y), s * 9.0, h, self.plytki[i % 2]);
+                }
+            }
+            Triceratops => {
+                self.kryza(p, z);
+                for x in [-34.0, -17.0, 0.0, 17.0, 34.0f32] {
+                    p.linia(&[(x * 0.35, 18.0), (x * 0.8, -12.0), (x, -38.0 + x.abs() * 0.35)], 3.0, alfa(ciemniej(self.plytki[0], 0.4), 0.3));
+                }
+            }
+            Rex | Diplodok => {}
+        }
+    }
+    fn tyl_grzbiet(&self, p: &mut Plotno, z: &Poza) {
+        if self.rodzaj == Diplodok {
+            return self.szyja_z_tylu(p, z);
+        }
+        if self.rodzaj == Stegozaur {
+            // Dwa rzędy płytek na przemian; niższe zachodzą na wyższe.
+            for (i, (y, h)) in [(152.0, 29.0), (165.0, 29.0), (178.0, 26.0), (190.0, 22.0), (201.0, 18.0)].into_iter().enumerate() {
+                let s = [1.0, -1.0][i % 2];
+                // Na ubraniu wyglądałyby jak plamy; odstające od gołej skóry też.
+                if super::owieczka::golo(z, y) && super::owieczka::golo(z, y - h) {
+                    plytka(p, (110.0 + s * 10.0, y), s * 12.0, h, self.plytki[i % 2]);
+                }
+            }
+        }
+    }
+    /// Tup, tup i wielki hop, aż ziemia się trzęsie, a potem siada i wybija rytm ogonem.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, takt) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let siedzi = gladko(3.6, 4.2, takt) * (1.0 - gladko(7.5, 8.0, takt));
+        // Między uderzeniami `bum` = 0, a na nich 1, więc każde uderzenie może mieć własną siłę bez przeskoku.
+        let hop = [7.0, 7.0, 30.0, 7.0][b.floor().rem_euclid(4.0) as usize] * (1.0 - siedzi);
+        let ciezko = [0.0, 0.0, 0.0, bum][b.round().rem_euclid(4.0) as usize] * (1.0 - siedzi);
+        (z.siad, z.radosc, z.pysk) = (siedzi, siedzi, ciezko);
+        (z.ruch, z.krok) = (0.8 * (1.0 - siedzi), (b * 0.5).rem_euclid(1.0).max(0.001));
+        z.glowa = (7.0 * (b * PI * 0.5).sin() * siedzi, 4.0 * bum + 5.0 * ciezko, lerp(5.0 * bok, 9.0 * (b * PI * 0.5).sin(), siedzi));
+        // Ogon unosi się i spada na ziemię równo z uderzeniem.
+        z.merda = lerp(8.0 * bok, 24.0 * (1.0 - bum) - 4.0, siedzi);
+        Some(Uklad { lot: hop * (1.0 - bum), obrot: 3.0 * bok * (1.0 - siedzi), sx: 1.0 + 0.03 * bum + 0.06 * ciezko, sy: 1.0 - 0.04 * bum - 0.08 * ciezko, ..Default::default() })
     }
     fn efekty(&self, p: &mut Plotno, z: &Poza) {
         let k = z.odruch;
@@ -385,6 +458,50 @@ impl Postac for Zwierzak {
 }
 
 impl Zwierzak {
+    /// Szyja diplodoka od tyłu wyrasta z barków tym samym kolorem co plecy, więc nie widać, gdzie się zaczyna.
+    fn szyja_z_tylu(&self, p: &mut Plotno, z: &Poza) {
+        let obr = |(x, y): P, kat: f32| {
+            let (s, c) = kat.to_radians().sin_cos();
+            (x * c - y * s, x * s + y * c)
+        };
+        // Podstawa głowy w układzie pleców: te same obroty co w `tyl::rysuj`.
+        let (g, u, s) = (crate::tyl::srodek_glowy(self, z), self.tyl_uklad_glowy(z), z.siega.0);
+        let v = obr((u.dx, -26.0 - u.lot), 27.0 * s + z.glowa.2);
+        let v = obr((g.0 + z.glowa.0 + v.0 - 110.0, g.1 + z.glowa.1 + 40.0 + v.1 - 205.0), -8.0 * s);
+        let (c, h) = ((110.0, 131.0), (110.0 + v.0, 205.0 + v.1));
+        let (dx, dy) = kierunek(c, h);
+        let q = |t: f32, r: f32| {
+            let (x, y) = lerp_p(c, h, t);
+            // U nasady szerokość leży w poziomie, wyżej w poprzek szyi.
+            let n = lerp_p((1.0, 0.0), (-dy, dx), (t * 2.0).min(1.0));
+            (x + n.0 * r, y + n.1 * r)
+        };
+        // W ubraniu wychodzi z kołnierza, bez poszerzenia na barki.
+        let dol: &[P] = if z.stroj.kurtka { &[(17.0, 131.0), (-17.0, 131.0)] } else { &[(26.5, 131.0), (32.5, 143.0), (22.0, 152.0), (0.0, 155.0), (-22.0, 152.0), (-32.5, 143.0), (-26.5, 131.0)] };
+        let mut os: Vec<P> = [(0.28, -19.5), (0.55, -16.5), (1.0, -15.0), (1.0, 15.0), (0.55, 16.5), (0.28, 19.5)].map(|(t, r)| q(t, r)).to_vec();
+        os.extend(dol.iter().map(|&(x, y)| (110.0 + x, y)));
+        p.plama(&os, pion(124.0, jasniej(self.futro, 0.05), 210.0, ciemniej(self.futro, 0.16)));
+        for (t, r, w) in [(0.05, -0.75, 4.0), (0.12, 0.7, 4.0)] {
+            let (x, y) = q(t, r * lerp(27.0, 16.0, (t * 2.0).min(1.0)));
+            p.elipsa(x, y, w, w, alfa(self.cetki, 0.7));
+        }
+    }
+    /// Kryza rozkłada się z radości i ze złości, a ze smutku opada.
+    fn kryza(&self, p: &mut Plotno, z: &Poza) {
+        let k = 1.0 + 0.05 * z.radosc.max(z.zlosc) - 0.1 * z.smutek + 0.012 * (z.czas * 2.2).sin();
+        p.grupa(|p| {
+            p.skaluj(k, k, 0.0, 16.0);
+            for i in 0..9 {
+                let a = PI + (i as f32 / 8.0) * PI * 1.16 - 0.08 * PI;
+                p.elipsa(1.0 + a.cos() * 63.0, -6.0 + a.sin() * 57.0, 8.0, 8.0, self.plytki[1]);
+            }
+            let kryza = plama(&[(-52., 26.), (-65., 2.), (-61., -32.), (-36., -56.), (1., -64.), (38., -56.), (63., -32.), (67., 2.), (54., 26.), (1., 34.)]);
+            p.wypelnij(&kryza, promien((0.0, 0.0), 68.0, ciemniej(self.plytki[0], 0.12), jasniej(self.plytki[0], 0.12)));
+            for (x, y) in [(-54., -8.), (-47., -34.), (-24., -52.), (26., -52.), (49., -34.), (56., -8.)] {
+                p.elipsa(x, y, 4.6, 4.6, jasniej(self.plytki[0], 0.5));
+            }
+        });
+    }
     /// Połówka jajka do sztuczki; pęknięcia przybywają z postępem `t`.
     fn skorupka(&self, p: &mut Plotno, gora: bool, t: f32) {
         let mut krawedz: Vec<P> = (0..=12).map(|i| (20.0 + i as f32 * 15.0, 138.0 + if i % 2 == 0 { 8.0 } else { -8.0 })).collect();

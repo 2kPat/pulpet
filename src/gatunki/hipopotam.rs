@@ -40,7 +40,8 @@ impl Postac for Zwierzak {
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
         // Krótki ogonek-wiosełko; hipopotamy naprawdę nim kręcą.
         let maj = rytm(z.czas, 2.0, 0.8, z.sen, 0.0) * 9.0 + (z.czas * 16.0).sin() * 16.0 * z.radosc + (z.krok * TAU).sin() * 9.0 * z.ruch;
-        p.obroc(maj + 18.0 * z.zlosc - 22.0 * z.smutek, 2.0, 0.0);
+        // Od tyłu leży w bok, żeby nie wpadał pod podłogę.
+        p.obroc(maj + 18.0 * z.zlosc - 22.0 * z.smutek + 60.0 * z.tyl, 2.0, 0.0);
         p.linia(&[(6., 0.), (-7., 2.), (-14., 12.)], 9.5, self.futro);
         p.plama(&[(-9., 9.), (-10., 20.), (-17., 25.), (-21., 18.), (-18., 9.)], ciemniej(self.futro, 0.35));
     }
@@ -65,7 +66,9 @@ impl Postac for Zwierzak {
                 p.skaluj(s, 1.0, 0.0, 0.0);
                 p.obroc(-38.0 - maj, 0.0, 9.0);
                 p.plama(&[(-6., 9.), (-10.5, -3.), (-6., -13.), (5., -13.), (10., -3.), (6., 9.)], ciemniej(self.futro, 0.12));
-                p.elipsa(0.0, -3.5, 5.2, 6.6, self.roz);
+                if z.tyl < 0.5 {
+                    p.elipsa(0.0, -3.5, 5.2, 6.6, self.roz);
+                }
             });
         }
     }
@@ -141,6 +144,55 @@ impl Postac for Zwierzak {
         z.pysk = 0.4 * (gorka(0.83, 0.89, k) + gorka(0.9, 0.96, k));
         let s = 0.05 * ziew(k) - 0.04 * gorka(0.02, 0.24, k) - 0.03 * gorka(0.76, 0.88, k);
         Uklad { sx: 1.0 - s * 0.6, sy: 1.0 + s, ..Default::default() }
+    }
+
+    fn tyl_uklad_glowy(&self, _z: &Poza) -> Uklad {
+        Uklad { lot: -42.0 * (1.0 - self.glowa), sx: self.glowa, sy: self.glowa, ..Default::default() }
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        // Różowe boczki z wałeczkami.
+        for s in [-1.0, 1.0] {
+            p.elipsa(110.0 + s * 46.0, 178.0, 15.0, 30.0, alfa(self.roz, 0.6));
+            for (y, d) in [(147., 15.), (160., 12.)] {
+                p.linia(&[(110.0 + s * 42.0, y - 2.0), (110.0 + s * (40.0 - d * 0.6), y + 2.5), (110.0 + s * (38.0 - d), y + 1.0)], 3.0, alfa(ciemniej(self.futro, 0.6), 0.3));
+            }
+        }
+        if let Some(k) = self.laty {
+            p.plama(&[(120., 142.), (131., 137.), (141., 146.), (138., 157.), (126., 158.), (119., 151.)], k);
+            for (x, y, r) in [(84., 176., 8.), (97., 187., 4.5), (112., 168., 3.8), (133., 169., 4.), (92., 149., 4.)] {
+                p.elipsa(x, y, r, r * 0.8, k);
+            }
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        if let Some(k) = self.laty {
+            p.plama(&[(-52., -20.), (-36., -44.), (-18., -50.), (-15., -36.), (-25., -26.), (-34., -12.)], k);
+            for (x, y, r) in [(-7., -28., 4.), (24., -14., 6.5), (34., -4., 3.8), (12., 6., 3.2), (-30., 14., 5.)] {
+                p.elipsa(x, y, r, r * 0.8, k);
+            }
+        }
+        // Fałdki na grubym karku.
+        for (y, d) in [(26., 19.), (35., 14.)] {
+            p.linia(&[(-d, y), (0.0, y + 3.4), (d, y)], 3.0, alfa(ciemniej(self.futro, 0.6), 0.3));
+        }
+    }
+    /// Buja się na fali i zanurza na każde uderzenie, a potem baletnica: na palcach, z łapkami nad głową.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, t) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let balet = plynnie(3.5, 4.2, t) - plynnie(7.3, 8.0, t);
+        let fala = 1.0 - balet;
+        z.slupek = balet;
+        z.lapki = (0.95, 0.95);
+        z.pysk = 0.9 * (1.0 - bum) * fala;
+        (z.radosc, z.merda) = (1.0, 26.0 * (b * TAU).sin());
+        z.glowa = (5.0 * bok * balet, 9.0 * bum * fala, 4.0 * bok * fala - 9.0 * bok * balet);
+        Some(Uklad {
+            dx: 13.0 * (b * PI / 2.0).sin() * balet,
+            lot: 14.0 * (1.0 - bum) * balet,
+            obrot: 2.5 * bok * fala + 5.0 * bok * balet,
+            sx: 1.0 + 0.08 * bum * fala + 0.03 * bum * balet,
+            sy: 1.0 - 0.15 * bum * fala - 0.04 * bum * balet,
+        })
     }
 
     fn sztuczka(&self) -> (&'static str, f32) {

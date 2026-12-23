@@ -38,6 +38,27 @@ impl Zwierzak {
             p.linia(&[(x - r, y + dy - r * 0.2), (x - r * 0.4, y + dy + r * 0.6), (x + r * 0.5, y + dy + r * 0.5), (x + r, y + dy - r * 0.4)], 2.4, alfa(k, 0.4));
         }
     }
+    /// Rogi zakręcone jak ślimaki.
+    fn rogi(&self, p: &mut Plotno) {
+        for s in [-1.0, 1.0] {
+            p.grupa(|p| {
+                p.skaluj(s, 1.0, 0.0, 0.0);
+                let os: Vec<P> = (0..=12)
+                    .map(|i| {
+                        let t = i as f32 / 12.0;
+                        let (y, x) = (-2.5 + t * 6.6).sin_cos();
+                        let r = lerp(19.0, 4.5, t);
+                        (54.0 + x * r, -25.0 + y * r)
+                    })
+                    .collect();
+                for (w, k) in [(12.5, 0xB08F66), (9.0, 0xE2C89C)] {
+                    for (i, d) in os.windows(2).enumerate() {
+                        p.linia(d, w * lerp(1.0, 0.55, i as f32 / 11.0), k);
+                    }
+                }
+            });
+        }
+    }
     /// Falujące loczki Valais zwisające z punktów `skad`.
     fn loczki(&self, p: &mut Plotno, z: &Poza, skad: &[(f32, f32, f32)]) {
         let pasma: Vec<Pasmo> = skad.iter().map(|&(x, y, dl)| ([(x, y), (x - 4.5, y + dl * 0.28), (x + 3.5, y + dl * 0.54), (x - 3.5, y + dl * 0.78), (x + 3.0, y + dl)], 15.0)).collect();
@@ -48,6 +69,35 @@ impl Zwierzak {
 fn tulow(z: &Poza) -> (P, P) {
     let w = |a, b, c, d| lerp_p(lerp_p(lerp_p(a, b, z.siad), c, z.sen), d, z.slupek);
     (w((106., 164.), (108., 176.), (93., 187.), (112., 168.)), w((40., 23.), (33., 29.), (46., 17.), (27., 36.)))
+}
+
+/// Rzędy punktów od `dol` do `gora`, trochę roztrzepane, w szerokości `szer(y)` od środka; bez zasłoniętych przez `widac`.
+/// Tym samym sposobem kładzie wełnę na plecach i z tyłu głowy owieczka i alpaka.
+pub(super) fn rzedy((dol, gora): P, ile: usize, krok: f32, szer: impl Fn(f32) -> f32, widac: impl Fn(f32) -> bool) -> Vec<P> {
+    let mut q = vec![];
+    for i in 0..ile {
+        let y = lerp(dol, gora, i as f32 / (ile - 1) as f32);
+        let w = szer(y);
+        let n = ((2.0 * w / krok).round() as usize).max(1) + i % 2;
+        if widac(y) {
+            q.extend((0..=n).map(|j| {
+                let (u, f) = (lerp(-1.0, 1.0, j as f32 / n as f32), (i * 5 + j * 3) as f32);
+                (u * w + 2.2 * (f * 1.9).sin(), y + 7.0 * u * u - 3.0 + 2.6 * (f * 1.3).cos())
+            }));
+        }
+    }
+    q
+}
+/// Połowa szerokości pleców i tyłu głowy na wysokości `y`.
+pub(super) fn szer_plecow(y: f32) -> f32 {
+    if y < 178.0 { lerp(18.0, 42.0, ((y - 118.0) / 60.0).max(0.0).powf(0.7)) } else { lerp(42.0, 35.0, (y - 178.0) / 28.0) }
+}
+pub(super) fn szer_glowy(y: f32) -> f32 {
+    50.0 * (1.0 - (y / 50.0).powi(2)).max(0.04).sqrt()
+}
+/// Czego na plecach nie zasłania ubranko: kurtka jest nad pasem, spodenki pod nim, a sweter i płaszcz wszędzie.
+pub(super) fn golo(z: &Poza, y: f32) -> bool {
+    if y < 172.0 { !z.stroj.kurtka } else { !z.stroj.spodenki && z.stroj.ma(crate::ubranka::TULOW).is_none_or(|(rzecz, _)| rzecz == 0) }
 }
 
 impl Postac for Zwierzak {
@@ -149,12 +199,14 @@ impl Postac for Zwierzak {
         let maj = (z.czas * 1.6).sin() * 3.0 - (z.krok * TAU * 2.0).cos() * 9.0 * z.ruch + (z.czas * 11.0).sin() * 6.0 * z.radosc;
         for s in [-1.0, 1.0] {
             p.grupa(|p| {
-                p.przesun(4.0, 0.0);
+                p.przesun(4.0 * (1.0 - z.tyl), 0.0);
                 p.skaluj(s, 1.0, 0.0, 0.0);
                 p.przesun(44.0, -9.0);
                 p.obroc(14.0 + maj - 16.0 * z.radosc + 34.0 * z.smutek + 10.0 * z.sen - 26.0 * z.zlosc, 0.0, 0.0);
                 p.plama(&[(-8., -8.), (8., -13.), (25., -9.), (36., 3.), (25., 10.), (8., 10.), (-8., 8.)], self.ucho.0);
-                p.plama(&[(0., -3.), (10., -7.), (22., -4.), (29., 3.), (21., 5.5), (9., 5.), (0., 4.)], self.ucho.1);
+                if z.tyl < 0.5 {
+                    p.plama(&[(0., -3.), (10., -7.), (22., -4.), (29., 3.), (21., 5.5), (9., 5.), (0., 4.)], self.ucho.1);
+                }
             });
         }
     }
@@ -184,29 +236,60 @@ impl Postac for Zwierzak {
         p.plama(&[(0., 14.0 + y), (8., 12.8 + y), (16., 14.0 + y), (13., 19.0 + y), (8., 21.8 + y), (3., 19.0 + y)], self.nos);
         p.elipsa(5.2, 15.2 + y, 2.6, 1.3, alfa(0xFFFFFF, 0.6));
     }
+    fn tyl_kopytko(&self) -> Option<u32> {
+        Some(self.kopyto)
+    }
+    fn tyl_grzbiet(&self, p: &mut Plotno, z: &Poza) {
+        p.przesun(110.0, 0.0);
+        if self.valais {
+            let skad: Vec<_> = rzedy((176.0, 124.0), 4, 10.5, szer_plecow, |y| golo(z, y)).into_iter().map(|(x, y)| (x, y, if y > 170.0 || !z.stroj.spodenki { 31.0 } else { 172.0 - y })).collect();
+            return self.loczki(p, z, &skad);
+        }
+        let kleby: Vec<_> = rzedy((195.0, 126.0), 6, 17.0, szer_plecow, |y| golo(z, y)).into_iter().map(|(x, y)| (x, y, 12.5)).collect();
+        self.chmura(p, &kleby);
+        for (x, y, r) in [(-24., 150., 6.5), (14., 160., 6.5), (-8., 178., 6.), (30., 182., 6.), (-32., 176., 5.5), (12., 194., 6.)] {
+            if golo(z, y) {
+                self.zawijas(p, (x, y), r);
+            }
+        }
+    }
+    fn tyl_uszu(&self, p: &mut Plotno, z: &Poza) {
+        let widac = |y: f32| !z.stroj.czapka || y > -28.0;
+        if self.valais {
+            let skad: Vec<_> = rzedy((10.0, -48.0), 4, 10.5, szer_glowy, widac).into_iter().map(|(x, y)| (x, y, 32.0)).collect();
+            self.loczki(p, z, &skad);
+            return self.rogi(p);
+        }
+        let kleby: Vec<_> = rzedy((33.0, -47.0), 6, 17.0, szer_glowy, widac).into_iter().map(|(x, y)| (x, y, 13.0)).collect();
+        self.chmura(p, &kleby);
+        for (x, y, r) in [(-20., -36., 6.5), (14., -42., 6.5), (-32., -10., 6.), (2., -14., 6.5), (31., -16., 6.), (-14., 14., 6.5), (22., 12., 6.5), (2., 36., 6.)] {
+            if widac(y) {
+                self.zawijas(p, (x, y), r);
+            }
+        }
+    }
+    /// Siedzi i trzęsie się jak galaretka z chmurki, a potem hopsa na boki na sztywnych nóżkach; co czwarte uderzenie „beee”.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, takt) = (bum(b), b.rem_euclid(8.0));
+        let hopsa = gladko(takt, 3.5, 4.1) * (1.0 - gladko(takt, 7.5, 8.0));
+        let nr = b.floor().rem_euclid(2.0) * 2.0 - 1.0;
+        let beee = [0.0, 0.0, 0.0, bum][b.round().rem_euclid(4.0) as usize];
+        (z.siad, z.radosc) = (1.0 - hopsa, 1.0);
+        z.pysk = beee;
+        z.glowa = (0.0, 5.0 * bum - 4.0 * beee, lerp(5.0 * na_boki(b), -4.0 * nr * (1.0 - bum), hopsa) - 6.0 * beee);
+        // Ogonek trzepie dwa razy na uderzenie.
+        z.merda = 14.0 * (b * TAU).sin();
+        let drga = (b * TAU * 2.0).sin() * 0.02 * (1.0 - hopsa);
+        Some(Uklad { dx: 13.0 * (b * PI * 0.5).sin() * hopsa, lot: 19.0 * (1.0 - bum) * hopsa, obrot: 6.0 * nr * (1.0 - bum) * hopsa, sx: 1.0 + 0.06 * bum + drga, sy: 1.0 - 0.07 * bum - drga })
+    }
     fn uszy_przod(&self, p: &mut Plotno, z: &Poza) {
+        if z.tyl > 0.5 {
+            return;
+        }
         p.przesun(4.0 + z.patrz.0 * 2.0, z.patrz.1 * 1.5);
         let goly = !z.stroj.czapka;
         if self.valais {
-            // Rogi zakręcone jak ślimaki, a między nimi loczki do samych oczu.
-            for s in [-1.0, 1.0] {
-                p.grupa(|p| {
-                    p.skaluj(s, 1.0, 0.0, 0.0);
-                    let os: Vec<P> = (0..=12)
-                        .map(|i| {
-                            let t = i as f32 / 12.0;
-                            let (y, x) = (-2.5 + t * 6.6).sin_cos();
-                            let r = lerp(19.0, 4.5, t);
-                            (54.0 + x * r, -25.0 + y * r)
-                        })
-                        .collect();
-                    for (w, k) in [(12.5, 0xB08F66), (9.0, 0xE2C89C)] {
-                        for (i, d) in os.windows(2).enumerate() {
-                            p.linia(d, w * lerp(1.0, 0.55, i as f32 / 11.0), k);
-                        }
-                    }
-                });
-            }
+            self.rogi(p);
             let x: &[(f32, f32, f32)] = if goly { &[(-34., -36., 29.), (34., -36., 29.), (-24., -46., 30.), (25., -46., 30.), (-13., -51., 32.), (14., -51., 32.), (1., -54., 34.)] } else { &[(-37., -30., 27.), (37., -30., 27.), (-22., -32., 21.), (23., -32., 21.), (0., -34., 22.)] };
             return self.loczki(p, z, x);
         }

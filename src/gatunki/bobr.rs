@@ -1,3 +1,4 @@
+use super::pandka::{druga_czesc, kolysze, kosmyki};
 use crate::{plotno::*, ptak::{gorka, od}, szkielet::*};
 use std::f32::consts::{PI, TAU};
 
@@ -26,6 +27,7 @@ impl Postac for Bobr {
         let macha = rytm(z.czas, 1.7, 9.0, z.radosc, 0.0) * lerp(1.5, 9.0, z.radosc) * (1.0 - z.sen) + (z.krok * TAU * 2.0).sin() * 4.0 * z.ruch;
         let kat = spokojny + macha.max(-3.0) - 5.0 * z.smutek + 62.0 * uniesiony(z.odruch);
         let m = 1.0 - 0.29 * z.sen;
+        p.przesun(0.0, -12.0 * self.szeroki * z.tyl);
         p.obroc(kat, 6.0, 0.0);
         p.skaluj(m, m * (1.0 - 0.2 * uderza(z.odruch)), 6.0, 0.0);
         p.linia(&[(12., 0.), (-14., 1.)], 19.0, ciemniej(self.futro, 0.12));
@@ -49,14 +51,46 @@ impl Postac for Bobr {
         let dol = 6.0 * z.smutek.max(z.zlosc);
         for (i, x) in [-36.0, 43.0].into_iter().enumerate() {
             let drga = (z.czas * 0.8 + i as f32 * 2.4).sin().max(0.0).powi(10) * (z.czas * 19.0).sin() * 2.5 * (1.0 - z.sen);
+            let x = x - 3.5 * z.tyl;
             p.elipsa(x, -35.0 + dol + drga, 14.0, 14.0, ciemniej(self.futro, 0.08));
-            p.elipsa(x + 0.5, -33.0 + dol + drga, 8.0, 8.5, ciemniej(self.futro, 0.34));
+            if z.tyl < 0.5 {
+                p.elipsa(x + 0.5, -33.0 + dol + drga, 8.0, 8.5, ciemniej(self.futro, 0.34));
+            }
         }
     }
     fn wzor_glowy(&self, p: &mut Plotno, _z: &Poza) {
         // Puszyste policzki i szeroki pyszczek.
         p.plama(&[(8., 9.), (22., 10.), (39., 20.), (46., 34.), (34., 52.), (8., 56.), (-18., 52.), (-32., 34.), (-24., 20.), (-6., 10.)], self.jasne);
         p.plama(&[(1., -50.), (15., -50.), (12., -31.), (8., -22.), (4., -31.)], ciemniej(self.futro, 0.12));
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        p.plama(&[(110., 108.), (126., 128.), (131., 160.), (122., 192.), (110., 204.), (98., 192.), (89., 160.), (94., 128.)], ciemniej(self.futro, 0.12));
+        kosmyki(p, &[(110., 142.), (99., 154.), (121., 154.), (110., 166.)], ciemniej(self.futro, 0.45));
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        p.plama(&[(-10., -52.), (10., -52.), (9., -20.), (13., 20.), (18., 56.), (-18., 56.), (-13., 20.), (-9., -20.)], ciemniej(self.futro, 0.12));
+        kosmyki(p, &[(0., -14.), (-11., -1.), (11., -1.), (0., 12.)], ciemniej(self.futro, 0.45));
+    }
+    fn je_popcorn(&self) -> crate::tyl::Je {
+        crate::tyl::Je::Lapka
+    }
+    /// Perkusista: ogon trzaska o ziemię w każde uderzenie, a potem na dwóch łapkach obgryza niewidzialną gałązkę i bębni dwa razy szybciej.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (t, gryzie, bum) = (b.rem_euclid(8.0), druga_czesc(b), bum(b));
+        // Powolny zamach i szybkie trzaśnięcie.
+        let zamach = |b: f32| od(b.rem_euclid(1.0), 0.15, 0.6) * (1.0 - od(b.rem_euclid(1.0), 0.8, 1.0));
+        z.slupek = gryzie;
+        z.lapki = (0.08, 0.1);
+        z.merda = lerp(52.0 * zamach(b), 24.0 * zamach(2.0 * b), gryzie);
+        z.pysk = gryzie * (0.5 + 0.5 * (b * TAU * 2.0).cos());
+        z.radosc = (gryzie < 0.5) as u8 as f32;
+        z.patrz = (0.3, 0.6 * gryzie);
+        // Zęby jadą wzdłuż gałązki jak po kolbie kukurydzy i wracają na początek.
+        let wzdluz = (lerp(-1.0, 1.0, (t - 4.0) / 3.0) * (1.0 - od(t, 7.0, 7.5)) - od(t, 7.0, 7.5)) * gryzie;
+        z.glowa = (10.0 * wzdluz, lerp(4.0 * bum, 4.0 + 4.0 * (b * TAU * 2.0).cos(), gryzie), lerp(5.0 * na_boki(b), 9.0 * wzdluz, gryzie));
+        let odbicie = gorka(b.rem_euclid(1.0), 0.05, 0.5) * (1.0 - gryzie);
+        let u = kolysze(6.0 * wzdluz, 14.0);
+        Some(Uklad { dx: u.dx, lot: u.lot + 8.0 * odbicie, obrot: u.obrot + 2.5 * odbicie, sx: 1.0 + 0.03 * bum, sy: 1.0 - 0.07 * bum })
     }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         usmiech(p, 8.0, 20.0, z);

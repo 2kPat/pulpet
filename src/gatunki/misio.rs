@@ -59,9 +59,14 @@ impl Postac for Zwierzak {
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
         // Mały pompon, merda szybko, gdy jest wesoło.
         let m = rytm(z.czas, 2.0, 14.0, z.radosc, 0.0) * lerp(1.0, 3.0, z.radosc) * (1.0 - z.sen);
+        // Od tyłu pompon siedzi na środku kuperka.
+        p.przesun(30.0 * z.tyl, -4.0 * z.tyl);
         for (x, y, r) in [(-5., -4., 9.), (-10., 2., 9.), (-4., 6., 9.), (0., 0., 11.)] {
             p.elipsa(x + m, y - 2.0, r, r, pion(-14.0, jasniej(self.futro, 0.1), 14.0, ciemniej(self.futro, 0.1)));
         }
+    }
+    fn za_cialem(&self, p: &mut Plotno, z: &Poza) {
+        drzewo(p, z);
     }
     fn wzor_tulowia(&self, p: &mut Plotno, z: &Poza) {
         let (x, y) = w_pozie(z, [(122., 196.), (124., 188.), (116., 212.), (122., 180.)]);
@@ -80,11 +85,13 @@ impl Postac for Zwierzak {
         for (x, s) in [(-33.0, -1.0), (47.0, 1.0)] {
             let bok = if z.stroj.czapka { 9.0 - 3.0 * s } else { 0.0 };
             p.grupa(|p| {
-                p.przesun(x + bok * s, -31.0 + bok);
+                p.przesun(x + bok * s - 7.0 * z.tyl, -31.0 + bok);
                 p.skaluj(s, 1.0, 0.0, 0.0);
                 p.obroc(kat + if s > 0.0 { strzyg } else { 0.0 }, -4.0, 12.0);
                 p.elipsa(0.0, 0.0, 18.0, 17.5, pion(-17.0, jasniej(self.futro, 0.08), 16.0, ciemniej(self.futro, 0.06)));
-                p.elipsa(0.5, 2.0, 11.0, 10.5, pion(-9.0, ciemniej(self.ucho, 0.06), 12.0, self.ucho));
+                if z.tyl < 0.5 {
+                    p.elipsa(0.5, 2.0, 11.0, 10.5, pion(-9.0, ciemniej(self.ucho, 0.06), 12.0, self.ucho));
+                }
             });
         }
         // Puszyste policzki wystają poza okrąg głowy.
@@ -107,6 +114,35 @@ impl Postac for Zwierzak {
                 p.elipsa(x, -12.0, 6.5, 4.5, alfa(self.pysk, 0.8));
             }
         }
+    }
+    fn je_popcorn(&self) -> crate::tyl::Je {
+        crate::tyl::Je::Lapka
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        self.kepki(p, &[(88., 160.), (124., 152.), (108., 173.)]);
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        for (a, b) in [((-8., -38.), (-13., -52.)), ((0., -36.), (0., -52.)), ((8., -38.), (13., -52.))] {
+            pasek(p, [a, lerp_p(a, b, 0.5), b], 5.0, ciemniej(self.futro, 0.09));
+        }
+        self.kepki(p, &[(-26., -4.), (14., -14.), (30., 10.), (-8., 20.)]);
+    }
+    /// Drapie plecy o drzewo, w dół na każde uderzenie, aż mruży oczy, a potem turla się przez głowę tam i z powrotem.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, takt) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let turla = gladko(3.4, 4.0, takt) * (1.0 - gladko(7.4, 8.0, takt));
+        (z.siad, z.slupek) = (1.0, 1.0 - turla);
+        z.krok = (b * 0.5).rem_euclid(1.0).max(0.001);
+        z.lapki = (0.1 + 0.25 * bum, 0.1 + 0.25 * bum);
+        (z.mrug, z.radosc) = (1.0 - turla, turla);
+        z.glowa = (0.0, lerp(10.0 * bum, 2.0 * bum, turla), lerp(-15.0 + 3.0 * bok, 0.0, turla));
+        z.merda = 14.0 * bok;
+        let (d, kat) = (drapie(z), 360.0 * (gladko(4.1, 5.8, takt) - gladko(6.1, 7.8, takt)));
+        // Toczy się po ziemi: podnosi się o tyle, o ile głowa, kuperek albo łapy wystają pod spód.
+        let (s, c) = kat.to_radians().sin_cos();
+        let dol = [(133.0, 98.0, 61.0), (108.0, 168.0, 41.0), (146.0, 200.0, 9.0), (66.0, 190.0, 12.0)].map(|(x, y, r): (f32, f32, f32)| 145.0 + (x - OS) * s + (y - 145.0) * c + r);
+        let lot = dol.into_iter().fold(ZIEMIA, f32::max) - ZIEMIA;
+        Some(Uklad { dx: (kat / 15.0 - 12.0) * turla, lot, obrot: d.obrot + kat, sx: d.sx, sy: d.sy })
     }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         if let Some(tecza) = self.tecza {
@@ -243,6 +279,44 @@ impl Postac for Zwierzak {
             }
         }
     }
+}
+
+impl Zwierzak {
+    /// Kępki sierści: małe „v” na plecach i karku.
+    fn kepki(&self, p: &mut Plotno, gdzie: &[P]) {
+        for &(x, y) in gdzie {
+            p.linia(&[(x - 5.0, y), (x - 1.0, y + 5.0), (x, y + 1.0), (x + 1.0, y + 5.0), (x + 5.0, y)], 2.2, alfa(ciemniej(self.futro, 0.4), 0.3));
+        }
+    }
+}
+
+/// Ugięcie i przechył przy drapaniu, policzone z samej pozy, żeby `drzewo` umiało je cofnąć i stać w miejscu.
+/// `krok` to tu faza dwóch uderzeń: łapy stoją, a on jako jedyny przechodzi przez silnik bez wygładzania.
+fn drapie(z: &Poza) -> Uklad {
+    let (bum, bok) = (bum(2.0 * z.krok) * z.slupek, na_boki(2.0 * z.krok));
+    Uklad { obrot: (1.8 * bok - 9.0) * z.slupek, sx: 1.0 + 0.06 * bum, sy: 1.0 - 0.19 * bum, ..Default::default() }
+}
+/// Pień za plecami wyrasta tylko w tańcu: nigdzie indziej miś w słuchawkach nie stoi słupka z głową odchyloną tak mocno.
+fn drzewo(p: &mut Plotno, z: &Poza) {
+    let w = z.sluchawki * z.slupek * ((-z.glowa.2 - 8.0) / 3.0).clamp(0.0, 1.0);
+    if w < 0.02 {
+        return;
+    }
+    let u = drapie(z);
+    p.grupa(|p| {
+        p.obroc(-u.obrot, OS, 145.0);
+        p.skaluj(1.0 / u.sx, w / u.sy, OS, ZIEMIA);
+        let pien = plama(&[(36., 211.), (45., 196.), (47., 150.), (46., 100.), (48., 58.), (62., 53.), (77., 58.), (78., 100.), (77., 150.), (80., 196.), (90., 211.), (62., 208.)]);
+        p.wypelnij(&pien, 0xA0714F);
+        p.przytnij(&pien, |p| {
+            p.linia(&[(74., 50.), (75., 215.)], 14.0, alfa(0x4A2C22, 0.18));
+            for (x, y, h) in [(54., 78., 24.), (63., 112., 30.), (53., 136., 26.), (62., 168., 24.), (52., 186., 16.)] {
+                p.linia(&[(x, y), (x + 1.5, y + h * 0.5), (x, y + h)], 3.0, alfa(0x4A2C22, 0.35));
+            }
+        });
+        // Czapa śniegu.
+        p.plama(&[(43., 61.), (45., 50.), (62., 44.), (79., 50.), (82., 61.), (74., 66.), (66., 61.), (56., 67.), (49., 62.)], SNIEG);
+    });
 }
 
 /// Odmiany do wyboru w oknie; pierwsza jest domyślna.

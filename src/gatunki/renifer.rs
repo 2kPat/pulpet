@@ -222,7 +222,9 @@ impl Postac for Zwierzak {
                 p.obroc(maj + 34.0 * z.smutek + 14.0 * z.sen - 14.0 * z.zlosc, 44.0, -8.0);
                 p.skaluj(1.0, 1.0 - 0.25 * z.zlosc, 44.0, -8.0);
                 p.plama(&[(38., -18.), (54., -25.), (71., -22.), (84., -11.), (72., -1.), (55., 3.), (38., 0.)], self.ciemne);
-                p.plama(&[(44., -12.), (57., -18.), (70., -15.), (77., -10.), (68., -4.), (55., -2.), (44., -4.)], ciemniej(self.jasne, 0.05));
+                if z.tyl < 0.5 {
+                    p.plama(&[(44., -12.), (57., -18.), (70., -15.), (77., -10.), (68., -4.), (55., -2.), (44., -4.)], ciemniej(self.jasne, 0.05));
+                }
             });
         }
     }
@@ -277,6 +279,36 @@ impl Postac for Zwierzak {
                 dzwonek(p, (x, y), [11.5, 9.5][i / 2] * s, 30.0 * taniec(t) * (t * 14.0 * TAU - 0.7 * i as f32).sin());
             }
         }
+    }
+
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        // Ciemne siodło na grzbiecie i jasne lusterko wokół ogonka.
+        p.plama(&[(110., 108.), (136., 122.), (143., 152.), (130., 176.), (110., 184.), (90., 176.), (77., 152.), (84., 122.)], alfa(self.ciemne, 0.6));
+        p.elipsa(90.0, 206.0, 27.0, 19.0, self.jasne);
+        for (x, y, d) in [(-14., 172., 10.), (0., 179., 12.), (14., 172., 10.)] {
+            kosmyk(p, (110.0 + x, y - 6.0), (110.0 + x * 1.1, y), (110.0 + x * 1.15, y + d), 13.0, miks(self.futro, self.ciemne, 0.55));
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        // Ciemna czapka schodzi klinem na kark.
+        p.plama(&[(-60., -8.), (-40., 2.), (-20., 7.), (0., 24.), (20., 7.), (40., 2.), (60., -8.), (44., -60.), (-44., -60.)], alfa(self.ciemne, 0.75));
+    }
+    fn tyl_na_wierzchu(&self, p: &mut Plotno, z: &Poza) {
+        super::zebra::kopyta_z_tylu(p, z, 0x4B3A40);
+    }
+    /// Dzwoni porożem na boki, a potem rozbieg jak przed saniami, skok na szóste uderzenie i lądowanie na siódme.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, t) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let start = gladko(t, 3.6, 4.2) - gladko(t, 7.4, 8.0);
+        let dzwoni = 1.0 - start;
+        let u = (t - 6.0).clamp(0.0, 1.0);
+        let (lot, przysiad) = (4.0 * u * (1.0 - u), gladko(t, 5.5, 5.9) - gladko(t, 6.0, 6.2) + gladko(t, 6.9, 7.0) - gladko(t, 7.05, 7.5));
+        (z.ruch, z.krok) = (0.5 * dzwoni + 1.15 * start, b.rem_euclid(1.0).max(0.001));
+        (z.radosc, z.pysk) = (1.0, 0.8 * lot);
+        // Dzwoneczki brzęczą jeszcze między uderzeniami.
+        z.glowa = (8.0 * bok * dzwoni, 6.0 * bum * dzwoni - 5.0 * lot + 5.0 * przysiad, (10.0 * bok + 3.5 * (b * TAU * 1.5).sin()) * dzwoni - 6.0 * lot);
+        z.merda = 14.0 * bok;
+        Some(Uklad { dx: 8.0 * bok * dzwoni, lot: 3.0 * (1.0 - bum) * dzwoni + 36.0 * lot, obrot: -10.0 * (u * TAU).cos() * lot - 2.0 * start * (1.0 - lot), sx: 1.0 + 0.05 * przysiad, sy: 1.0 - 0.1 * przysiad + 0.05 * lot, ..Default::default() })
     }
 
     fn sztuczka(&self) -> (&'static str, f32) {

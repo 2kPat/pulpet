@@ -67,9 +67,9 @@ fn fuk(k: f32) -> [f32; 3] {
 }
 
 fn dlugosc(z: &Poza) -> f32 {
-    // Złość stroszy kolce, smutek je kładzie.
+    // Złość stroszy kolce, smutek je kładzie, a w tańcu jeżą się przy każdym kiwnięciu głową.
     let s = strosz(z.odruch);
-    s * (11.0 + (z.czas * 42.0).sin() * 1.3) + 11.0 + 5.0 * z.zlosc - 4.0 * z.smutek + rytm(z.czas, 2.0, 14.0, z.radosc, 0.0) * lerp(0.7, 1.8, z.radosc)
+    s * (11.0 + (z.czas * 42.0).sin() * 1.3) + 11.0 + 5.0 * z.zlosc - 4.0 * z.smutek + 0.8 * z.glowa.1.max(0.0) + 6.0 * (-z.lapki.0).clamp(0.0, 1.0) + rytm(z.czas, 2.0, 14.0, z.radosc, 0.0) * lerp(0.7, 1.8, z.radosc)
 }
 
 /// Środek zwiniętej kulki w trakcie sztuczki: turla się w prawo, w lewo i wraca.
@@ -77,6 +77,16 @@ fn kulka_x(t: f32) -> f32 {
     112.0 + 56.0 * plynnie(0.16, 0.36, t) - 98.0 * plynnie(0.36, 0.66, t) + 42.0 * plynnie(0.66, 0.86, t)
 }
 
+impl Zwierzak {
+    /// Od tyłu cały jest w kolcach: krąg ledwo ciemniejszy od futra i jasne igiełki.
+    fn warstwy(&self, p: &mut Plotno, s: P, r: P, z: &Poza) {
+        kolce(p, s, (r.0 * 0.6, r.1 * 0.6), (0., 360.), 13, dlugosc(z) * 0.7, ciemniej(self.kolce, 0.07));
+        for (t, n) in [(0.82, 14), (0.5, 9), (0.16, 4)] {
+            let q: Vec<P> = (0..n).map(|i| ((i as f32 + 0.5) * TAU / n as f32).sin_cos()).map(|(sn, cs)| (s.0 + cs * r.0 * t, s.1 + sn * r.1 * t)).collect();
+            igly(p, self.igly, &q, |(x, y)| (y - s.1).atan2(x - s.0).to_degrees());
+        }
+    }
+}
 impl Postac for Zwierzak {
     fn futro(&self) -> u32 {
         self.kolce
@@ -85,6 +95,9 @@ impl Postac for Zwierzak {
         self.lapki
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
+        if z.tyl > 0.5 {
+            return; // Kolce na plecach rysuje wtedy `tyl_za_cialem`.
+        }
         // Kolce na grzbiecie wystają zza tułowia, więc ubranka leżą na wierzchu.
         let poza4 = |a: P, b: P, c: P, d: P| lerp_p(lerp_p(lerp_p(a, b, z.siad), c, z.sen), d, z.slupek);
         let s = poza4((38., 6.), (34., -12.), (42., 0.), (28., -28.));
@@ -111,6 +124,26 @@ impl Postac for Zwierzak {
     }
     fn uszy_tyl(&self, p: &mut Plotno, z: &Poza) {
         let d = dlugosc(z);
+        if z.tyl > 0.5 {
+            // Zza kolców wystają same koniuszki uszu; nad kubełkiem długie uszy kładą się w tył.
+            for s in [-1.0, 1.0] {
+                p.grupa(|p| {
+                    p.przesun(s * 43.0, -36.0);
+                    p.obroc(s * 28.0 - 65.0 * z.siega.0, 0.0, 0.0);
+                    // Długie uszy z przodu leżą na kolcach, więc stąd widać z nich niewiele więcej.
+                    let d = lerp(1.0, self.dlugie_uszy, 0.3);
+                    p.skaluj(1.0, d, 0.0, 9.0);
+                    p.elipsa(0.0, -8.0, 11.0, 12.0, self.ucho.0);
+                });
+            }
+            kolce(p, (0., -3.), (56., 50.), (0., 360.), 22, d, self.czubki);
+            kolce(p, (0., -2.), (52., 46.), (9., 369.), 20, d * 0.85, self.srodek);
+            if let Some(k) = self.laty {
+                kolce(p, (0., -3.), (56., 50.), (196.36, 261.82), 4, d, ciemniej(k, 0.1));
+                kolce(p, (0., -2.), (52., 46.), (189., 261.), 4, d * 0.85, k);
+            }
+            return;
+        }
         kolce(p, (-3., -4.), (57., 51.), (150., 388.), 15, d, self.czubki);
         kolce(p, (-3., -2.), (53., 47.), (156., 382.), 14, d * 0.85, self.srodek);
         if let Some(k) = self.laty {
@@ -143,6 +176,9 @@ impl Postac for Zwierzak {
         }
     }
     fn uszy_przod(&self, p: &mut Plotno, z: &Poza) {
+        if z.tyl > 0.5 {
+            return;
+        }
         // Zakrywa cienki brązowy prześwit futra na krawędzi brody.
         p.linia(&[(51., 8.), (46., 26.), (24., 42.), (0., 45.), (-25., 42.), (-41., 32.)], 3.0, self.buzia);
         let maj = (z.czas * 1.9).sin() * 3.0 + (z.krok * TAU * 2.0).cos() * 5.0 * z.ruch + 16.0 * z.smutek - 10.0 * z.zlosc;
@@ -163,6 +199,53 @@ impl Postac for Zwierzak {
         let s = if z.trik < 0.0 { 0.001 } else { 1.0 };
         Uklad { sx: s, sy: s, ..Default::default() }
     }
+    /// Z kolcami głowa jest szersza niż kubełek, więc schylona chowa się w ramiona.
+    fn tyl_uklad_glowy(&self, z: &Poza) -> Uklad {
+        let s = z.siega.0;
+        Uklad { dx: -14.0 * s, lot: 7.0 * s, sx: 1.0 - 0.16 * s, sy: 1.0 - 0.14 * s, ..Default::default() }
+    }
+    fn tyl_za_cialem(&self, p: &mut Plotno, z: &Poza) {
+        // Nad kubełkiem pochyla się razem z grzbietem, tak jak w `tyl::rysuj`.
+        p.obroc(8.0 * z.siega.0, 110.0, 205.0);
+        let d = dlugosc(z);
+        kolce(p, (110., 164.), (46., 46.), (145., 395.), 13, d, self.czubki);
+        kolce(p, (110., 166.), (43., 43.), (150., 390.), 12, d * 0.8, self.srodek);
+        if let Some(k) = self.laty {
+            kolce(p, (110., 164.), (46., 46.), (337.31, 375.77), 2, d, ciemniej(k, 0.1));
+            kolce(p, (110., 166.), (43., 43.), (330., 370.), 2, d * 0.8, k);
+        }
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, z: &Poza) {
+        self.warstwy(p, (110., 170.), (46., 44.), z);
+        if let Some(k) = self.laty {
+            p.plama(&[(122., 172.), (134., 156.), (150., 158.), (166., 154.), (168., 188.), (148., 193.), (134., 184.)], k);
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, z: &Poza) {
+        self.warstwy(p, (0., 0.), (50., 44.), z);
+        if let Some(k) = self.laty {
+            p.plama(&[(6., -56.), (0., -36.), (-13., -27.), (-24., -20.), (-34., -8.), (-60., -6.), (-60., -60.)], k);
+        }
+    }
+    /// Siedzi, buja się całym sobą i w każdym uderzeniu puchnie z nastroszonymi kolcami, a potem skacze jak na koncercie.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, skacze) = (bum(b), na_boki(b), druga_czesc(b));
+        let puchnie = 1.0 - skacze;
+        // Ujemne `lapki` czyta `dlugosc`.
+        z.lapki.0 = -bum * puchnie;
+        (z.siad, z.mrug) = (puchnie, puchnie);
+        (z.radosc, z.pysk) = (skacze, 0.7 * skacze);
+        z.glowa = (5.0 * bok * puchnie, 9.0 * bum, 12.0 * bok);
+        z.merda = 8.0 * bok;
+        Some(Uklad {
+            dx: 9.0 * bok * puchnie,
+            lot: 26.0 * (1.0 - bum) * skacze,
+            obrot: 8.0 * bok * puchnie,
+            sx: 1.0 + 0.07 * bum,
+            sy: 1.0 - 0.09 * bum,
+        })
+    }
+
     fn odruch(&self) -> (&'static str, f32) {
         ("Stroszy kolce i fuka", 2.6)
     }

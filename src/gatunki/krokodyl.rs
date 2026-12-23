@@ -99,6 +99,10 @@ impl Postac for Zwierzak {
         }
     }
     fn uszy_tyl(&self, p: &mut Plotno, z: &Poza) {
+        if z.tyl > 0.5 {
+            // Reszta grzebienia biegnie środkiem karku, patrz `tyl_uszu`.
+            return kolec(p, (0.0, -44.0), 0.0, 13.0, self.grzebien);
+        }
         let r = 10.5 + 2.5 * z.zlosc - 2.5 * z.smutek + (z.czas * 9.0).sin().abs() * 1.5 * z.radosc;
         let kiw = (z.krok * TAU * 2.0 - 0.8).sin() * 6.0 * z.ruch;
         for (x, y, k) in [(-49., -14., -72.), (-38., -31., -47.), (-19., -41.5, -22.), (3., -44., 2.)] {
@@ -117,57 +121,62 @@ impl Postac for Zwierzak {
         // Mocniejszy rumieniec: na zieleni sam róż szkieletu wychodzi brązowy.
         p.elipsa(-31.0, 23.0, 8.5, 5.6, alfa(0xFF9A98, 0.5));
         teczowki(p, self.oczy(), z, self.oko, (4.6, 8.8));
-        let (klapie, odbicie) = klap(z.odruch);
-        // Śpiący leży z brodą na ziemi, więc otwiera paszczę tylko trochę.
-        let o = z.pysk.max(z.radosc * 0.75).max(klapie * 2.1) * (1.0 - 0.6 * z.sen);
-        // W hełmie krótszy, żeby nos nie był ucięty na szybie.
-        p.skaluj(if z.stroj.w_helmie() { self.pysk.0.min(0.84) } else { self.pysk.0 }, self.pysk.1, -17.0, 24.0);
-        // Kącik buzi: w górę = uśmiech, w dół = smutek albo złość.
-        let k = lerp(23.0, 41.0, z.smutek.max(z.zlosc));
-        // Dolna szczęka opada wokół kącika.
-        let (sn, cs) = (15.0 * o).to_radians().sin_cos();
-        let obr = |x: f32, y: f32| (-16.0 + (x + 16.0) * cs - (y - 30.0) * sn, 30.0 + (x + 16.0) * sn + (y - 30.0) * cs);
-        if o > 0.03 {
-            let buzia = plama(&[(-14., 30.), (10., 34.), (34., 34.), (55., 31.), obr(55., 34.), obr(30., 36.), obr(4., 36.)]);
-            p.wypelnij(&buzia, 0x8C3044);
-            let j = obr(25.0, 37.0);
-            p.przytnij(&buzia, |p| {
-                p.grupa(|p| {
-                    p.obroc(15.0 * o, j.0, j.1);
-                    p.elipsa(j.0, j.1, 21.0, 7.0, 0xFF8E97);
-                })
-            });
+        self.paszcza(p, z);
+    }
+    /// Długi pysk wystaje przed słuchawki.
+    fn na_sluchawkach(&self, p: &mut Plotno, z: &Poza) {
+        if z.tyl < 0.5 {
+            p.przesun(z.patrz.0 * 4.0, z.patrz.1 * 3.0);
+            self.paszcza(p, z);
         }
-        p.grupa(|p| {
-            p.obroc(15.0 * o, -16.0, 30.0);
-            for x in [21.0, 36.0, 50.0] {
-                p.plama(&[(x - 4.0, 37.), (x - 2.6, 30.), (x, 26.5), (x + 2.6, 30.), (x + 4.0, 37.)], 0xFFFDF4);
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        for (x, y, r) in [(82., 152., 6.5), (88., 172., 8.), (74., 186., 6.5), (139., 150., 6.5), (133., 171., 8.), (146., 188., 6.5)] {
+            p.elipsa(x, y, r, r * 0.8, alfa(self.grzebien, 0.45));
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        for (x, y, r) in [(-24., -30., 4.6), (-36., -12., 5.4), (-25., 12., 4.4), (26., -28., 5.2), (37., -6., 4.4), (24., 14., 5.)] {
+            p.elipsa(x, y, r, r * 0.8, alfa(self.grzebien, 0.4));
+        }
+    }
+    fn tyl_uszu(&self, p: &mut Plotno, _z: &Poza) {
+        for y in [-27.0, -9.0, 9.0, 27.0] {
+            kolec(p, (0.0, y), 0.0, 9.5, self.grzebien);
+        }
+    }
+    fn tyl_grzbiet(&self, p: &mut Plotno, z: &Poza) {
+        // Dwa rzędy kolców zbiegają się ku ogonowi, jak u prawdziwego krokodyla.
+        for i in 0..4 {
+            let u = i as f32 / 3.0;
+            let y = lerp(148.0, 197.0, u);
+            // Na ubraniu wyglądałyby jak plamy.
+            if !super::owieczka::golo(z, y) || !super::owieczka::golo(z, y - 10.0) {
+                continue;
             }
-            p.plama(&[(-13., 28.), (6., 33.), (34., 33.), (55., 30.), (58., 37.), (48., 45.), (24., 49.), (0., 48.), (-14., 41.)], pion(35.0, ciemniej(self.spod, 0.2), 47.0, self.spod));
-        });
-        for x in [0.0, 14.0, 28.0] {
-            p.plama(&[(x - 4.6, 33.), (x - 3.0, 40.), (x, 44.5), (x + 3.0, 40.), (x + 4.6, 33.)], 0xFFFDF4);
-        }
-        let gora = plama(&[(-17., 21.), (-8., 13.), (12., 12.), (32., 14.), (44., 11.5), (56., 11.), (65., 19.), (65., 28.), (55., 34.), (30., 36.5), (6., 36.), (-11., 32.)]);
-        p.plama(&[(-18., 20.), (-9., 10.), (12., 9.), (32., 11.), (43., 10.), (40., 20.), (0., 24.)], alfa(self.grzebien, 0.35));
-        p.wypelnij(&gora, pion(11.0, jasniej(self.futro, 0.28), 37.0, self.futro));
-        if self.guz {
-            p.elipsa(55.0, 13.5, 11.5, 10.5, jasniej(self.futro, 0.2));
-        }
-        if self.dolny_zab {
-            p.plama(&[(43.5, 35.5), (45., 29.5), (47.5, 26.5), (50., 29.), (51.5, 34.5)], 0xFFFDF4);
-        }
-        p.linia(&[(-23., k), (-13., lerp(k, 32.0, 0.7)), (6., 36.), (30., 36.5), (55., 34.), (64., 28.5)], 2.8, CIEMNY);
-        for (x, y) in [(47.0, 17.5), (58.5, 18.5)] {
-            p.elipsa(x, y, 2.7, 3.4, CIEMNY);
-        }
-        p.linia(&[(-2., 17.5), (14., 16.5), (28., 18.)], 3.0, alfa(0xFFFFFF, 0.28));
-        // Kreski „kłap!” przy czubku pyszczka.
-        if odbicie > 0.35 {
-            for (x, y) in [(6.0, -9.0), (9.0, 1.0), (6.0, 11.0)] {
-                p.linia(&[(65.0 + x, 30.0 + y), (65.0 + x * (1.0 + odbicie), 30.0 + y * (1.0 + 0.8 * odbicie))], 3.6 * odbicie, 0xFFC93C);
+            for s in [-1.0, 1.0] {
+                kolec(p, (110.0 + s * lerp(12.0, 8.0, u), y), s * 9.0, lerp(9.5, 7.5, u), self.grzebien);
             }
         }
+    }
+    /// Kłapie na całą szerokość paszczy i wali ogonem w ziemię na każde uderzenie, a potem pełza na brzuchu z boku na bok i zamiata ogonem.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, takt) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let pelza = plynnie(3.4, 4.0, takt) * (1.0 - plynnie(7.4, 8.0, takt));
+        let (otwarta, plynie) = (1.0 - bum, (b * PI * 0.5).sin());
+        // Poniżej połowy `sen` oczy zostają otwarte.
+        (z.sen, z.radosc) = (0.49 * pelza, pelza);
+        z.pysk = 2.5 * otwarta * (1.0 - pelza);
+        (z.ruch, z.krok) = (1.2 * pelza, (b * 0.5).rem_euclid(1.0).max(0.001));
+        z.glowa = (lerp(9.0 * bum - 4.0, 0.0, pelza), lerp(9.0 * bum - 3.0, 3.0 * bum, pelza), lerp(8.0 * bum - 17.0 * otwarta, 11.0 * bok, pelza));
+        z.merda = lerp(52.0 * otwarta - 12.0, 26.0 * bok, pelza);
+        Some(Uklad {
+            dx: lerp(9.0 * bum - 5.0, 16.0 * plynie, pelza),
+            obrot: -3.0 * otwarta * (1.0 - pelza),
+            sx: 1.0 + 0.06 * bum,
+            sy: 1.0 - 0.09 * bum,
+            ..Default::default()
+        })
     }
     fn uklad_glowy(&self, z: &Poza) -> Uklad {
         // Ujemny `trik` przychodzi z `calosc`: głowa odchyla się do płaczu i drży.
@@ -300,6 +309,62 @@ impl Postac for Zwierzak {
         }
         for (x, y) in [(40., 226.), (120., 229.), (176., 225.)] {
             p.linia(&[(x, y), (x + 9.0, y + 1.5), (x + 18.0, y)], 2.4, alfa(0xFFFFFF, 0.6));
+        }
+    }
+}
+
+impl Zwierzak {
+    fn paszcza(&self, p: &mut Plotno, z: &Poza) {
+        let (klapie, odbicie) = klap(z.odruch);
+        // Śpiący leży z brodą na ziemi, więc otwiera paszczę tylko trochę.
+        let o = z.pysk.max(z.radosc * 0.75).max(klapie * 2.1) * (1.0 - 0.6 * z.sen);
+        // W hełmie krótszy, żeby nos nie był ucięty na szybie.
+        p.skaluj(if z.stroj.w_helmie() { self.pysk.0.min(0.84) } else { self.pysk.0 }, self.pysk.1, -17.0, 24.0);
+        // Kącik buzi: w górę = uśmiech, w dół = smutek albo złość.
+        let k = lerp(23.0, 41.0, z.smutek.max(z.zlosc));
+        // Dolna szczęka opada wokół kącika.
+        let (sn, cs) = (15.0 * o).to_radians().sin_cos();
+        let obr = |x: f32, y: f32| (-16.0 + (x + 16.0) * cs - (y - 30.0) * sn, 30.0 + (x + 16.0) * sn + (y - 30.0) * cs);
+        if o > 0.03 {
+            let buzia = plama(&[(-14., 30.), (10., 34.), (34., 34.), (55., 31.), obr(55., 34.), obr(30., 36.), obr(4., 36.)]);
+            p.wypelnij(&buzia, 0x8C3044);
+            let j = obr(25.0, 37.0);
+            p.przytnij(&buzia, |p| {
+                p.grupa(|p| {
+                    p.obroc(15.0 * o, j.0, j.1);
+                    p.elipsa(j.0, j.1, 21.0, 7.0, 0xFF8E97);
+                })
+            });
+        }
+        p.grupa(|p| {
+            p.obroc(15.0 * o, -16.0, 30.0);
+            for x in [21.0, 36.0, 50.0] {
+                p.plama(&[(x - 4.0, 37.), (x - 2.6, 30.), (x, 26.5), (x + 2.6, 30.), (x + 4.0, 37.)], 0xFFFDF4);
+            }
+            p.plama(&[(-13., 28.), (6., 33.), (34., 33.), (55., 30.), (58., 37.), (48., 45.), (24., 49.), (0., 48.), (-14., 41.)], pion(35.0, ciemniej(self.spod, 0.2), 47.0, self.spod));
+        });
+        for x in [0.0, 14.0, 28.0] {
+            p.plama(&[(x - 4.6, 33.), (x - 3.0, 40.), (x, 44.5), (x + 3.0, 40.), (x + 4.6, 33.)], 0xFFFDF4);
+        }
+        let gora = plama(&[(-17., 21.), (-8., 13.), (12., 12.), (32., 14.), (44., 11.5), (56., 11.), (65., 19.), (65., 28.), (55., 34.), (30., 36.5), (6., 36.), (-11., 32.)]);
+        p.plama(&[(-18., 20.), (-9., 10.), (12., 9.), (32., 11.), (43., 10.), (40., 20.), (0., 24.)], alfa(self.grzebien, 0.35));
+        p.wypelnij(&gora, pion(11.0, jasniej(self.futro, 0.28), 37.0, self.futro));
+        if self.guz {
+            p.elipsa(55.0, 13.5, 11.5, 10.5, jasniej(self.futro, 0.2));
+        }
+        if self.dolny_zab {
+            p.plama(&[(43.5, 35.5), (45., 29.5), (47.5, 26.5), (50., 29.), (51.5, 34.5)], 0xFFFDF4);
+        }
+        p.linia(&[(-23., k), (-13., lerp(k, 32.0, 0.7)), (6., 36.), (30., 36.5), (55., 34.), (64., 28.5)], 2.8, CIEMNY);
+        for (x, y) in [(47.0, 17.5), (58.5, 18.5)] {
+            p.elipsa(x, y, 2.7, 3.4, CIEMNY);
+        }
+        p.linia(&[(-2., 17.5), (14., 16.5), (28., 18.)], 3.0, alfa(0xFFFFFF, 0.28));
+        // Kreski „kłap!” przy czubku pyszczka.
+        if odbicie > 0.35 {
+            for (x, y) in [(6.0, -9.0), (9.0, 1.0), (6.0, 11.0)] {
+                p.linia(&[(65.0 + x, 30.0 + y), (65.0 + x * (1.0 + odbicie), 30.0 + y * (1.0 + 0.8 * odbicie))], 3.6 * odbicie, 0xFFC93C);
+            }
         }
     }
 }

@@ -1,5 +1,5 @@
 use super::{lis::listek, panda::gladko};
-use crate::{plotno::*, szkielet::*};
+use crate::{plotno::*, szkielet::*, tyl::Je};
 use std::f32::consts::TAU;
 
 pub struct Zwierzak {
@@ -96,6 +96,26 @@ fn drgniecie(k: f32) -> f32 {
     [0.34, 0.42, 0.5, 0.66, 0.74].iter().map(|s| gladko(k, s - 0.015, *s) * (1.0 - gladko(k, *s, s + 0.055))).sum()
 }
 
+impl Zwierzak {
+    /// Od tyłu kita stoi na plecach, a jej czubek zawija się w bok pod uchem.
+    fn kita_z_tylu(&self, p: &mut Plotno) {
+        let obrys = [(16., 7.), (9., -14.), (11., -40.), (8., -66.), (-8., -88.), (-34., -97.), (-55., -88.), (-62., -69.), (-52., -58.), (-40., -62.), (-38., -46.), (-45., -26.), (-38., -4.), (-13., 10.)];
+        let kita = plama(&obrys);
+        p.linia(&obrys[..5], 5.0, alfa(ciemniej(self.futro, 0.7), 0.22));
+        p.wypelnij(&kita, pion(-92.0, self.kita, 10.0, ciemniej(self.kita, 0.14)));
+        p.przytnij(&kita, |p| {
+            let pas = [(2., 4.), (-13., -14.), (-15., -40.), (-17., -62.), (-30., -79.), (-49., -74.)];
+            p.linia(&pas, 23.0, alfa(self.pas[0], 0.5));
+            p.linia(&pas, 9.0, alfa(self.pas[1], 0.6));
+            for (i, (dx, dy)) in [(1, (-7., 9.)), (2, (-7., 9.)), (10, (7., 8.)), (11, (8., 7.)), (12, (9., 5.))] {
+                for s in [0.25, 0.75] {
+                    let a = lerp_p(obrys[i], obrys[i + 1], s);
+                    p.linia(&[a, (a.0 + dx, a.1 + dy)], 2.4, alfa(self.kosmyki, 0.4));
+                }
+            }
+        });
+    }
+}
 impl Postac for Zwierzak {
     fn futro(&self) -> u32 {
         self.futro
@@ -109,6 +129,9 @@ impl Postac for Zwierzak {
         p.obroc(m * (1.0 - n) - 4.0 * z.zlosc - 9.0 * drgniecie(z.odruch), 0.0, 0.0);
         if self.paski {
             p.skaluj(0.74, 0.8, 0.0, 0.0);
+        }
+        if z.tyl > 0.5 {
+            return self.kita_z_tylu(p);
         }
         // Stoi: wielkie „S” nad grzbietem; śpi albo smutna: kita opada na plecy jak kołderka.
         let t = z.sen.max(z.smutek * 0.55);
@@ -166,7 +189,9 @@ impl Postac for Zwierzak {
                     p.skaluj(1.0, 0.72, 0.0, 10.0);
                 }
                 p.plama(&[(-15., 14.), (-18., -8.), (-14., -28.), (-6., -40.), (6., -26.), (16., -6.), (16., 14.)], pion(-38.0, self.ucho, 6.0, self.futro));
-                p.plama(&[(-9., 8.), (-11., -8.), (-7., -26.), (2., -17.), (9., -2.), (8., 8.)], self.srodek_ucha);
+                if z.tyl < 0.5 {
+                    p.plama(&[(-9., 8.), (-11., -8.), (-7., -26.), (2., -17.), (9., -2.), (8., 8.)], self.srodek_ucha);
+                }
             });
         }
     }
@@ -203,6 +228,47 @@ impl Postac for Zwierzak {
         }
         p.plama(&[(1.5, 13.5), (8., 11.5), (14.5, 13.5), (12.5, 18.5), (8., 21.5), (3.5, 18.5)], CIEMNY);
         p.elipsa(5.8, 14.4, 2.4, 1.4, alfa(0xFFFFFF, 0.75));
+    }
+
+    fn je_popcorn(&self) -> Je {
+        Je::Lapka
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        if self.paski {
+            for (d, k) in [(-20.0, CIEMNY_PASEK), (-10.0, self.krem), (0.0, CIEMNY_PASEK), (10.0, self.krem), (20.0, CIEMNY_PASEK)] {
+                p.linia(&[(110.0 + d * 0.6, 114.0), (110.0 + d, 148.0), (110.0 + d * 1.1, 180.0), (110.0 + d * 0.6, 203.0)], 6.5, k);
+            }
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        if self.paski {
+            p.plama(&[(0., -62.), (7., -38.), (5., 0.), (0., 30.), (-5., 0.), (-7., -38.)], CIEMNY_PASEK);
+            for s in [-1.0, 1.0] {
+                p.linia(&[(s * 60.0, -8.0), (s * 38.0, -13.0)], 7.0, self.krem);
+                p.linia(&[(s * 60.0, 5.0), (s * 42.0, 1.0)], 7.0, CIEMNY_PASEK);
+                p.linia(&[(s * 60.0, 17.0), (s * 40.0, 14.0)], 6.0, self.krem);
+            }
+        }
+    }
+    /// Przeskakuje z boku na bok, a kita leci w drugą stronę; potem staje i ogryza niewidzialny orzech dwa razy szybciej niż muzyka.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bok, szybko, t) = (na_boki(b), bum(b * 2.0), b.rem_euclid(8.0));
+        let gryzie = gladko(t, 3.5, 4.0) * (1.0 - gladko(t, 7.5, 8.0));
+        let skacze = 1.0 - gryzie;
+        z.slupek = gryzie;
+        z.lapki = (0.12 + 0.2 * szybko, 0.12 + 0.2 * szybko);
+        (z.ruch, z.krok) = (0.5 * skacze, (b * 0.5).rem_euclid(1.0).max(0.001));
+        (z.radosc, z.pysk) = (skacze, 0.6 * szybko * gryzie);
+        z.patrz = (0.0, 0.4 * gryzie);
+        z.glowa = (0.0, 2.0 * bum(b) * skacze + 8.0 * szybko * gryzie, -5.0 * bok * skacze + 13.0 * na_boki(b * 0.5) * gryzie);
+        z.merda = -13.0 * bok * skacze - 22.0 * na_boki(b * 0.5) * gryzie;
+        Some(Uklad {
+            dx: lerp(11.0 * bok, 12.0 * na_boki(b * 0.5), gryzie),
+            lot: 11.0 * (1.0 - bum(b)) * skacze,
+            obrot: lerp(3.5 * bok, 9.0 * na_boki(b * 0.5), gryzie),
+            sx: 1.0 + 0.05 * szybko * gryzie,
+            sy: 1.0 - lerp(0.05 * bum(b), 0.08 * szybko, gryzie),
+        })
     }
 
     fn odruch(&self) -> (&'static str, f32) {

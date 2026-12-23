@@ -29,6 +29,7 @@ pub const NOGI: usize = 5;
 pub const LAPKI: usize = 6;
 pub const STOPY: usize = 7;
 
+const NAUSZNIKI: usize = 2;
 const HELM: u8 = 7;
 const SLONECZNE: u8 = 3;
 pub const PELERYNA: u8 = 2;
@@ -133,6 +134,122 @@ pub fn ubierz(p: &mut Plotno, z: &Poza, m: usize) {
     if z.stroj.ma(m).is_some() {
         let (u, k) = z.stroj.rzecz(m);
         p.grupa(|p| (u.rysuj)(p, z, k));
+    }
+}
+
+/// Czapka i słuchawki. Pałąk leży na czapce, a puchate nauszniki ustępują miejsca słuchawkom.
+pub fn na_glowie(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
+    if z.sluchawki < 0.5 || z.stroj.ma(GLOWA).is_none_or(|(rzecz, _)| rzecz != NAUSZNIKI) {
+        p.grupa(|p| {
+            // Od tyłu widać drugą stronę: kokarda i pompon przechodzą na drugi bok.
+            if z.tyl > 0.5 && !z.stroj.w_helmie() {
+                p.skaluj(-1.0, 1.0, 0.0, 0.0);
+            }
+            ubierz(p, z, GLOWA);
+        });
+    }
+    if z.sluchawki > 0.01 {
+        p.grupa(|p| {
+            if z.stroj.w_helmie() {
+                p.skaluj(1.2, 1.2, 2.0, -4.0);
+            } else {
+                // Czapka żaby siedzi wyżej, ale pałąk zostaje na głowie: oczy wystają nad nim.
+                p.przesun(0.0, k.wyzej_czapka());
+            }
+            sluchawki(p, z, k.futro());
+        });
+        if !z.stroj.w_helmie() {
+            p.grupa(|p| k.na_sluchawkach(p, z));
+        }
+    }
+}
+/// Kolor najbardziej odległy od futra, żeby słuchawki było widać na każdym.
+fn sluchawki(p: &mut Plotno, z: &Poza, futro: u32) {
+    let odleglosc = |k: u32| (0..3).map(|i| ((k >> (i * 8) & 255) as i32 - (futro >> (i * 8) & 255) as i32).pow(2)).sum::<i32>();
+    let k = [0xF2607D, 0x2FA89A, 0x5B6FD8].into_iter().max_by_key(|k| odleglosc(*k)).unwrap();
+    let s = z.sluchawki;
+    // Spadają z góry szeroko rozchylone i zaciskają się na uszach.
+    p.przesun(0.0, -85.0 * (1.0 - s));
+    p.skaluj(lerp(1.35, 1.0, s) * (s * 4.0).min(1.0), (s * 4.0).min(1.0), 2.0, 0.0);
+    let srodek = 3.0 * (1.0 - z.tyl);
+    let palak = [(-52., -2.), (-47., -26.), (-27., -44.), (0., -49.5), (27., -44.), (47., -26.), (52., -2.)].map(|(x, y)| (x + srodek, y));
+    p.linia(&palak, 9.0, 0x3A3448);
+    p.linia(&palak[1..6], 3.0, alfa(jasniej(k, 0.4), 0.9));
+    for s in [-1.0, 1.0] {
+        p.grupa(|p| {
+            p.przesun(srodek + s * 53.0, 6.0);
+            p.obroc(s * -4.0, 0.0, 0.0);
+            p.elipsa(s * -4.0, 0.0, 11.0, 19.0, 0x3A3448);
+            p.elipsa(s * 3.0, 0.0, 11.5, 17.0, pion(-17.0, jasniej(k, 0.2), 17.0, ciemniej(k, 0.1)));
+            p.elipsa(s * 4.5, 0.0, 5.5, 8.5, alfa(0xFFFFFF, 0.55));
+        });
+    }
+}
+
+/// Od tyłu widać tylko pasek na karku, a szalik jest zawiązany z przodu.
+pub fn szyja_z_tylu(p: &mut Plotno, z: &Poza) {
+    let Some((rzecz, _)) = z.stroj.ma(SZYJA) else { return };
+    let kol = z.stroj.rzecz(SZYJA).1;
+    let l = [(-36., 34.), (-18., 43.), (0., 45.), (18., 43.), (36., 34.)];
+    if rzecz == 0 {
+        p.linia(&l, 19.0, ciemniej(kol, 0.1));
+        p.linia(&l.map(|(x, y)| (x, y - 2.0)), 15.0, kol);
+        for x in [-22.0, -7.0, 8.0, 23.0f32] {
+            p.linia(&[(x, 36.0 - x.abs() * 0.12), (x - 2.0, 49.0 - x.abs() * 0.2)], 3.4, jasniej(kol, 0.45));
+        }
+    } else {
+        p.linia(&l, 10.0, ciemniej(kol, 0.2));
+        p.linia(&l, 7.0, kol);
+    }
+}
+/// Plecak, skrzydełka albo peleryna widziane od tyłu; układ płótna.
+pub fn z_tylu(p: &mut Plotno, z: &Poza) {
+    let Some((rzecz, _)) = z.stroj.ma(PLECY) else { return };
+    let kol = z.stroj.rzecz(PLECY).1;
+    match rzecz as u8 {
+        PELERYNA => {
+            let f = |i: f32| (z.czas * 1.6 + i).sin() * 1.6;
+            let s = plama(&[(82., 130.), (110., 136.), (138., 130.), (158., 172.), (166. + f(0.0), 207.), (138., 203. + f(1.0)), (110., 208. + f(2.0)), (82., 203. + f(3.0)), (54. + f(4.0), 207.), (62., 172.)]);
+            p.wypelnij(&s, pion(130.0, jasniej(kol, 0.1), 208.0, ciemniej(kol, 0.12)));
+            p.przytnij(&s, |p| {
+                for x in [-26.0, 26.0] {
+                    p.linia(&[(110.0 + x * 0.5, 140.0), (110.0 + x, 175.0), (110.0 + x * 1.3, 208.0)], 3.0, alfa(ciemniej(kol, 0.6), 0.28));
+                }
+            });
+            // W grupie, bo po pelerynie rysują się jeszcze skrzydła ptaków.
+            p.grupa(|p| {
+                p.przesun(110.0, 170.0);
+                p.wypelnij(&gwiazda(15.0, 0.48), 0xFFD24D);
+            });
+        }
+        0 => p.grupa(|p| {
+            p.linia(&[(88., 132.), (84., 150.)], 7.0, ciemniej(kol, 0.36));
+            p.linia(&[(132., 132.), (136., 150.)], 7.0, ciemniej(kol, 0.36));
+            p.przesun(110.0, 188.0);
+            p.skaluj(1.4, 1.25, 0.0, 0.0);
+            p.linia(&[(-5., -37.), (0., -42.), (5., -37.)], 3.4, ciemniej(kol, 0.36));
+            let s = plama(&[(-18., 2.), (-19., -16.), (-15., -33.), (0., -37.), (15., -33.), (19., -16.), (18., 2.), (0., 5.)]);
+            p.wypelnij(&s, pion(-37.0, jasniej(kol, 0.16), 5.0, ciemniej(kol, 0.14)));
+            p.plama(&[(-12., 0.), (-12.5, -13.), (0., -15.), (12.5, -13.), (12., 0.), (0., 2.)], jasniej(kol, 0.3));
+            p.linia(&[(-17., -20.), (-8., -15.5), (0., -14.5), (8., -15.5), (17., -20.)], 3.0, ciemniej(kol, 0.3));
+            serce(p, 0.0, -5.5, 4.4, 0xFFF6E8);
+            p.elipsa(0.0, -17.0, 3.0, 3.6, 0xFFC93C);
+        }),
+        _ => {
+            let trzepot = (z.czas * 2.6).sin() * 7.0 + 8.0 * z.radosc;
+            for s in [-1.0, 1.0] {
+                for (kat, dl, sz) in [(-22.0, 66.0, 21.0), (22.0, 46.0, 16.0)] {
+                    p.grupa(|p| {
+                        p.przesun(110.0 + s * 5.0, 160.0);
+                        p.skaluj(s, 1.0, 0.0, 0.0);
+                        p.obroc(kat - trzepot, 0.0, 0.0);
+                        let c = plama(&[(0., 0.), (dl * 0.35, -sz * 0.8), (dl * 0.8, -sz), (dl, -sz * 0.1), (dl * 0.8, sz * 0.8), (dl * 0.35, sz * 0.55)]);
+                        p.wypelnij(&c, Farba::Promien { s: (dl * 0.4, -sz * 0.2), r: dl * 0.7, c0: kolor(jasniej(kol, 0.7), 0.95), c1: kolor(kol, 0.95) });
+                        p.obrysuj(&c, 2.2, miks(kol, 0x6E86C9, 0.35));
+                    });
+                }
+            }
+        }
     }
 }
 
@@ -363,6 +480,11 @@ fn zabka(p: &mut Plotno, z: &Poza, k: u32) {
     }
     let kopula = [(-48., -14.), (-45., -36.), (-26., -53.), (0., -57.), (26., -53.), (45., -36.), (49., -14.), (0., -23.)];
     p.plama(&kopula, pion(-58.0, jasniej(k, 0.12), -14.0, ciemniej(k, 0.1)));
+    p.linia(&[(-46., -15.5), (0., -24.5), (47., -15.5)], 5.0, ciemniej(k, 0.18));
+    // Buzia jest tylko z przodu.
+    if z.tyl > 0.5 {
+        return;
+    }
     for x in [-24.0, 24.0] {
         if mruga {
             p.linia(&[(x - 7.0, -56.0), (x, -53.0), (x + 7.0, -56.0)], 3.2, CIEMNY);
@@ -376,7 +498,6 @@ fn zabka(p: &mut Plotno, z: &Poza, k: u32) {
     for x in [-26.0, 26.0] {
         p.elipsa(x, -34.0, 5.5, 3.8, alfa(0xFF8E97, 0.75));
     }
-    p.linia(&[(-46., -15.5), (0., -24.5), (47., -15.5)], 5.0, ciemniej(k, 0.18));
 }
 
 // ---------- Oczy ----------
@@ -506,16 +627,19 @@ fn sweter(p: &mut Plotno, _: &Poza, k: u32) {
         p.linia(&[(-32.0, y), (-26.5, y)], 1.6, alfa(jasniej(k, 0.5), 0.5));
     }
 }
-fn plaszcz(p: &mut Plotno, _: &Poza, k: u32) {
+fn plaszcz(p: &mut Plotno, z: &Poza, k: u32) {
     material(p, -33.0, k);
     w_poprzek(p, -33.0, 5.0, jasniej(k, 0.5));
-    // Kieszeń z klapką, zatrzaski i połysk mokrego materiału.
+    p.linia(&[(-22., -20.), (0., -23.), (16., -22.)], 4.2, alfa(0xFFFFFF, 0.5));
+    if z.tyl > 0.5 {
+        return;
+    }
+    // Kieszeń z klapką i zatrzaski.
     p.linia(&[(-14., 2.), (-3., 2.), (-3., 14.), (-14., 14.), (-14., 2.)], 2.2, alfa(ciemniej(k, 0.5), 0.6));
     p.linia(&[(-2.5, 1.), (-2.5, 15.)], 5.0, ciemniej(k, 0.14));
     for x in [2.0, 18.0, 34.0] {
         p.elipsa(x + 4.0, 24.0, 3.2, 3.2, 0xFFFDF6);
     }
-    p.linia(&[(-22., -20.), (0., -23.), (16., -22.)], 4.2, alfa(0xFFFFFF, 0.5));
 }
 fn pszczolka(p: &mut Plotno, _: &Poza, k: u32) {
     material(p, -90.0, k);

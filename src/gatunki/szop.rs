@@ -1,5 +1,5 @@
-use super::panda::{gladko, jasne_powieki, obwodka_oczu};
-use crate::{plotno::*, szkielet::*};
+use super::{panda::{gladko, jasne_powieki, obwodka_oczu}, pandka::{druga_czesc, kolysze, kosmyki}};
+use crate::{plotno::*, ptak::gorka, szkielet::*};
 use std::f32::consts::TAU;
 
 pub struct Zwierzak {
@@ -29,6 +29,7 @@ impl Postac for Zwierzak {
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
         let m = rytm(z.czas, 2.4, 10.0, z.radosc, 0.0) * lerp(3.5, 5.0, z.radosc) * (1.0 - z.sen * 0.8) + ((z.krok - 0.2) * TAU).sin() * 3.5 * z.ruch;
+        p.przesun(0.0, -9.0 * z.tyl);
         p.obroc(m - 3.0 * z.zlosc, 0.0, 0.0);
         let os = miedzy(
             &[(8., 2.), (-12., 6.), (-29., -8.), (-34., -34.), (-28., -62.), (-15., -84.)],
@@ -71,10 +72,14 @@ impl Postac for Zwierzak {
         let maj = (z.czas * 1.9).sin() * 1.5 + (z.krok * TAU * 2.0).cos() * 5.0 * z.ruch + (z.czas * 12.0).sin() * 3.5 * z.radosc;
         for (x, s) in [(-35.0, 1.0), (41.0, -1.0)] {
             p.grupa(|p| {
-                p.przesun(x, -28.0);
+                p.przesun(x - 3.0 * z.tyl, -28.0);
                 p.skaluj(s, 1.0, 0.0, 0.0);
                 p.obroc(maj * s - 10.0 - 32.0 * z.smutek * (1.0 - 0.6 * z.sen) - 26.0 * z.zlosc, 0.0, 0.0);
                 p.plama(&[(-17., 14.), (-20., -8.), (-15., -26.), (-3., -33.), (11., -23.), (19., -6.), (18., 14.)], pion(-32.0, self.jasne, 4.0, self.cien));
+                if z.tyl > 0.5 {
+                    p.plama(&[(-15., 16.), (-16., -7.), (-11., -21.), (-3., -26.), (7., -19.), (14., -4.), (14., 16.)], pion(-26.0, self.pasek, 8.0, self.futro));
+                    return;
+                }
                 p.plama(&[(-10., 12.), (-13., -7.), (-9., -20.), (-2., -24.), (7., -16.), (13., -3.), (11., 12.)], pion(-24.0, self.ciemne, 8.0, self.ucho));
             });
         }
@@ -85,6 +90,33 @@ impl Postac for Zwierzak {
         p.plama(&[(8., -54.), (15., -36.), (14., -12.), (8., 6.), (2., -12.), (1., -36.)], self.pasek);
         p.plama(&[(8., 2.), (-4., -8.), (-20., -10.), (-37., 0.), (-54., 18.), (-46., 28.), (-26., 27.), (-7., 22.), (8., 13.), (23., 22.), (42., 27.), (62., 28.), (70., 18.), (53., 0.), (36., -10.), (20., -8.)], pion(-10.0, self.maska, 28.0, self.ciemne));
         obwodka_oczu(p, self.oczy(), z);
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        p.plama(&[(110., 108.), (124., 128.), (128., 160.), (119., 190.), (110., 202.), (101., 190.), (92., 160.), (96., 128.)], alfa(self.pasek, 0.45));
+        kosmyki(p, &[(110., 146.), (100., 159.), (120., 159.), (110., 172.)], self.ciemne);
+    }
+    /// Pasek z czoła biegnie przez głowę aż na kark.
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        p.plama(&[(-7., -54.), (7., -54.), (9., -26.), (8., 10.), (16., 56.), (-16., 56.), (-8., 10.), (-9., -26.)], alfa(self.pasek, 0.75));
+        kosmyki(p, &[(-22., -12.), (22., -12.), (-26., 10.), (26., 10.)], self.pasek);
+    }
+    fn je_popcorn(&self) -> crate::tyl::Je {
+        crate::tyl::Je::Lapka
+    }
+    /// Didżej: jedna łapka przy słuchawce, druga skreczuje. Potem skrada się na bok, rozgląda i wraca, jakby nigdy nic.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (t, kradnie, bum) = (b.rem_euclid(8.0), druga_czesc(b), bum(b));
+        z.slupek = 1.0 - kradnie;
+        z.lapki = (0.74 + 0.03 * bum, 0.36 + 0.26 * (b * TAU * 2.0).cos());
+        let krok = gorka(t, 4.2, 5.0) + gorka(t, 6.2, 7.0);
+        (z.krok, z.ruch) = ((b * 1.25).rem_euclid(1.0).max(0.001), 0.8 * krok * kradnie);
+        // Zatrzymany zerka przez ramię, a na końcu w drugą stronę.
+        z.patrz = lerp_p((0.5, 0.4), (gorka(t, 6.9, 7.8) - 1.3 * gorka(t, 4.9, 6.3), 0.0), kradnie);
+        z.radosc = (t < 3.6) as u8 as f32;
+        z.glowa = (0.0, lerp(9.0 * bum, 5.0 + 2.0 * bum, kradnie), lerp(-9.0 + 7.0 * bum, 6.0 * z.patrz.0, kradnie));
+        z.merda = lerp(7.0 * na_boki(b), 10.0 * bum - 6.0, kradnie);
+        let u = kolysze(7.0 * na_boki(b) * (1.0 - kradnie), 14.0);
+        Some(Uklad { dx: u.dx + 16.0 * (gladko(t, 4.2, 5.0) - gladko(t, 6.2, 7.0)), sy: 1.0 - lerp(0.08 * bum, 0.07 - 0.03 * krok, kradnie), ..u })
     }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         jasne_powieki(p, self.oczy(), z);

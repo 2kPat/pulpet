@@ -1,5 +1,5 @@
-use super::panda::gladko;
-use crate::{plotno::*, szkielet::*};
+use super::{panda::gladko, pandka::{druga_czesc, kosmyki}};
+use crate::{plotno::*, ptak::gorka, szkielet::*};
 use std::f32::consts::TAU;
 
 /// Kontur i wnętrze lewego ucha; (0,0) = nasada.
@@ -181,12 +181,19 @@ impl Postac for Zwierzak {
         let maj = (z.czas * 1.9).sin() * 1.5 + (z.krok * TAU * 2.0).cos() * 5.0 * z.ruch + (z.czas * 12.0).sin() * 3.0 * z.radosc;
         for (x, s) in [(-31.0, 1.0), (37.0, -1.0)] {
             p.grupa(|p| {
-                p.przesun(x, -24.0);
+                p.przesun(x - 3.0 * z.tyl, -24.0);
                 p.skaluj(s, 1.0, 0.0, 0.0);
                 p.obroc(maj * s - 5.0 - 32.0 * z.smutek * (1.0 - 0.7 * z.sen) - 30.0 * z.zlosc - 8.0 * z.sen, 0.0, 0.0);
                 p.skaluj(1.0, 1.0 - 0.12 * z.zlosc, 0.0, 0.0);
                 let ucho = plama(&self.uszy.0);
                 p.wypelnij(&ucho, pion(-56.0, self.ucho, 6.0, self.futro));
+                if z.tyl > 0.5 {
+                    // Lisie uszy są z tyłu ciemne prawie do nasady.
+                    if let Some(c) = self.czubki_uszu {
+                        p.przytnij(&ucho, |p| p.plama(&[(-40., -2.), (-18., -9.), (-4., -3.), (10., -11.), (30., -4.), (20., -76.), (-30., -76.)], c));
+                    }
+                    return;
+                }
                 if let Some(c) = self.czubki_uszu {
                     p.przytnij(&ucho, |p| p.plama(&[(-40., -30.), (-18., -36.), (6., -30.), (10., -70.), (-20., -76.)], c));
                 }
@@ -208,6 +215,55 @@ impl Postac for Zwierzak {
         // Dwa białe policzki schodzą się pod nosem.
         p.plama(&[(8., 12.), (-6., 15.), (-24., 13.), (-44., 4.), (-66., 6.), (-56., 44.), (-16., 56.), (8., 58.), (32., 56.), (70., 44.), (72., 6.), (58., 4.), (40., 13.), (22., 15.)], self.krem);
         p.plama(&[(8., -48.), (13., -34.), (8., -14.), (3., -34.)], alfa(self.smuga, 0.75));
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        match self.wzor {
+            Wzor::Gladki => {
+                p.plama(&[(110., 110.), (123., 130.), (125., 160.), (117., 188.), (110., 198.), (103., 188.), (95., 160.), (97., 130.)], alfa(ciemniej(self.futro, 0.14), 0.6));
+                kosmyki(p, &[(110., 148.), (101., 161.), (119., 161.), (110., 174.)], ciemniej(self.futro, 0.35));
+            }
+            Wzor::Srebro => {
+                szron(p, &[(84., 138.), (80., 160.), (84., 186.)]);
+                szron(p, &[(108., 136.), (108., 160.), (108., 190.)]);
+                szron(p, &[(128., 138.), (132., 160.), (128., 186.)]);
+            }
+            // Krzyż na łopatkach, od którego krzyżak ma nazwę.
+            Wzor::Krzyz => {
+                p.linia(&[(110., 120.), (110., 165.), (110., 200.)], 19.0, self.lapki);
+                p.linia(&[(70., 166.), (86., 149.), (110., 143.), (134., 149.), (150., 166.)], 16.0, self.lapki);
+            }
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        match self.wzor {
+            Wzor::Gladki => kosmyki(p, &[(0., -16.), (-10., -3.), (10., -3.), (0., 10.)], ciemniej(self.futro, 0.35)),
+            Wzor::Srebro => {
+                szron(p, &[(-24., -32.), (-28., -8.), (-22., 20.)]);
+                szron(p, &[(12., -36.), (15., -10.), (12., 20.)]);
+            }
+            Wzor::Krzyz => p.plama(&[(-12., -60.), (12., -60.), (8., -20.), (9., 20.), (12., 60.), (-12., 60.), (-9., 20.), (-8., -20.)], self.smuga),
+        }
+    }
+    /// Najpierw dyryguje kitą, a potem poluje na nuty: przyczaja się, kręci kuprem i skacze nosem w dół.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (poluje, bum, bok) = (druga_czesc(b), bum(b), na_boki(b));
+        // Co dwa uderzenia: jedno na przyczajenie, jedno na skok zakończony równo z muzyką.
+        let u = b.rem_euclid(2.0);
+        let (czai, skok) = (gorka(u, 0.0, 1.0) * poluje, (u - 1.0).max(0.0));
+        let lot = gorka(skok, 0.0, 1.0) * poluje;
+        z.siad = 1.0 - poluje;
+        (z.krok, z.ruch) = (0.2, 0.9 * lot);
+        z.radosc = (lot > 0.3) as u8 as f32;
+        z.patrz = lerp_p((0.8 * bok, -0.3), (0.5, 0.8), poluje);
+        z.glowa = (0.0, lerp(3.0 * bum, 7.0 * czai, poluje), -7.0 * bok * (1.0 - poluje));
+        z.merda = lerp(20.0 * bok, 12.0 * (b * TAU * 3.0).sin() * czai, poluje);
+        Some(Uklad {
+            lot: 34.0 * lot,
+            obrot: (2.5 * (b * TAU * 3.0).sin() * czai - 15.0 * gorka(skok, 0.0, 0.5) + 17.0 * gorka(skok, 0.5, 1.0)) * poluje,
+            sx: 1.0 + 0.05 * czai,
+            sy: 1.0 - 0.11 * czai + 0.05 * lot,
+            ..Default::default()
+        })
     }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         usmiech(p, 8.0, 21.0, z);

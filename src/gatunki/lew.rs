@@ -64,12 +64,12 @@ impl Zwierzak {
     fn kosmyki(&self, p: &mut Plotno, z: &Poza, ile: usize, r: f32, faza: f32, farba: u32) {
         let ryk = z.trik.min(0.0).abs();
         let (jezy, kat) = strach(z);
-        // Śpiący leży brodą na ziemi, a pod grzywą musi być widać kołnierz kurtki.
-        let dol = lerp(if z.stroj.kurtka { 50.0 } else { 66.0 }, 44.0, z.sen);
+        // Śpiący leży brodą na ziemi, a pod grzywą musi być widać kołnierz kurtki; od tyłu grzywa zakrywa kołnierz i obróżkę w całości.
+        let dol = if z.tyl > 0.5 && (z.stroj.kurtka || z.stroj.szyja) { 72.0 } else { lerp(if z.stroj.kurtka { 50.0 } else { 66.0 }, 44.0, z.sen) };
         let mut o = Vec::with_capacity(ile * 2);
         for i in 0..ile * 2 {
-            // Przy otrząsaniu grzywa zostaje w tyle za głową.
-            let k = (i as f32 + faza) / ile as f32 * TAU / 2.0 - kat * 0.018;
+            // Przy otrząsaniu i w tańcu grzywa zostaje w tyle za głową.
+            let k = (i as f32 + faza) / ile as f32 * TAU / 2.0 - (kat + z.glowa.2) * 0.018;
             let czubek = i % 2 == 0;
             let wiatr = (z.czas * 1.8 + i as f32 * 1.3).sin() * 0.012 + (z.krok * TAU * 2.0 + k).sin() * 0.03 * z.ruch + (z.czas * 15.0 + i as f32).sin() * 0.03 * ryk;
             // Czubek jest lekko skręcony, żeby kosmyki układały się jak płomyki.
@@ -128,7 +128,9 @@ impl Postac for Zwierzak {
                     miks(self.futro, self.pedzel, 0.75)
                 };
                 p.elipsa(4.0, -9.0, 18.0, 18.0, pion(-26.0, brzeg, 8.0, self.futro));
-                p.elipsa(3.0, -6.0, 11.0, 11.5, self.srodek_ucha);
+                if z.tyl < 0.5 {
+                    p.elipsa(3.0, -6.0, 11.0, 11.5, self.srodek_ucha);
+                }
             });
         }
         if let Some((_, wew, r)) = self.grzywa {
@@ -170,7 +172,7 @@ impl Postac for Zwierzak {
         p.elipsa(5.0, 13.8, 3.2, 1.6, alfa(0xFFFFFF, 0.65));
     }
     fn uszy_przod(&self, p: &mut Plotno, z: &Poza) {
-        if let Some((zew, wew, _)) = self.grzywa {
+        if let (Some((zew, wew, _)), true) = (self.grzywa, z.tyl < 0.5) {
             // Czuprynka nad czołem.
             let w = (z.czas * 1.8).sin() * 1.2 + (z.krok * TAU * 2.0).sin() * 2.0 * z.ruch;
             p.plama(&[(-26., -40.), (-20. + w, -25.), (-9., -34.), (-1. + w, -17.), (8., -33.), (19. + w, -22.), (22., -34.), (32., -38.), (18., -54.), (-10., -56.)], pion(-54.0, zew, -20.0, wew));
@@ -247,6 +249,45 @@ impl Postac for Zwierzak {
     }
     fn uklad_glowy(&self, z: &Poza) -> Uklad {
         Uklad { obrot: strach(z).1, ..Default::default() }
+    }
+
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        // Jaśniejsze boki i ciemniejszy grzbiet.
+        p.plama(&[(110., 110.), (124., 130.), (123., 170.), (110., 212.), (97., 170.), (96., 130.)], alfa(self.pedzel, 0.22));
+        if self.grzywa.is_none() {
+            for (x, y) in [(86., 150.), (134., 150.), (78., 168.), (142., 168.), (90., 178.), (130., 178.), (82., 194.), (138., 194.)] {
+                p.elipsa(x, y, 4.2, 3.4, alfa(self.pedzel, 0.3));
+            }
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        if self.grzywa.is_none() {
+            for (x, y) in [(0., -36.), (16., -30.), (-16., -30.), (7., -20.), (-8., -20.), (28., -18.), (-28., -18.), (0., -7.), (17., -8.), (-17., -8.)] {
+                p.elipsa(x, y, 3.8, 3.0, alfa(self.pedzel, 0.32));
+            }
+        }
+    }
+    /// Od tyłu grzywa zasłania całą głowę: kosmyki rosną od czubka na zewnątrz.
+    fn tyl_uszu(&self, p: &mut Plotno, z: &Poza) {
+        let Some((zew, wew, r)) = self.grzywa else { return };
+        for (i, (ile, d)) in [(12, 0.92), (11, 0.7), (9, 0.5), (7, 0.3)].into_iter().enumerate() {
+            let i = i as f32;
+            p.przesun(0.0, -3.0 * i);
+            self.kosmyki(p, z, ile, r * d, i * 0.7 + 1.0, miks(zew, jasniej(wew, 0.16), 0.55 + 0.15 * i));
+        }
+    }
+    /// Siedzi i macha grzywą jak na koncercie rockowym, potem wstaje, kręci nią kółka i kończy rykiem.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, t) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let kreci = gladko(t, 3.6, 4.1) - gladko(t, 7.5, 8.0);
+        let ryk = gladko(t, 6.6, 6.95) - gladko(t, 7.4, 7.7);
+        let wir = (b * TAU / 2.0).sin();
+        z.siad = 1.0 - kreci;
+        z.radosc = 1.0;
+        z.pysk = (0.3 * bum).max(ryk);
+        z.glowa = (8.0 * bok * kreci, lerp(13.0 * bum - 3.0, 6.0 * wir - 5.0 * ryk, kreci), lerp(13.0 * bum - 4.0, 12.0 * bok, kreci));
+        z.merda = 15.0 * bok;
+        Some(Uklad { obrot: lerp(1.5 * bum, 2.0 * bok, kreci), sy: 1.0 - 0.03 * bum + 0.03 * ryk, ..Default::default() })
     }
 
     fn domek(&self) -> &'static str {

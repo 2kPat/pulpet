@@ -2,7 +2,7 @@ use super::{
     kangur::zwezany,
     panda::{gladko, jasne_powieki, obwodka_oczu},
 };
-use crate::{plotno::*, szkielet::*};
+use crate::{plotno::*, szkielet::*, tyl::Je};
 use std::f32::consts::{PI, TAU};
 
 const PIASEK: u32 = 0xE8B86C;
@@ -68,7 +68,9 @@ impl Postac for Zwierzak {
                 p.skaluj(s, 1.0, 0.0, 0.0);
                 p.obroc(maj + 26.0 * z.smutek + 10.0 * z.sen - 22.0 * z.zlosc, 0.0, 0.0);
                 p.plama(&[(-10., -13.), (4., -16.), (13., -8.), (14., 5.), (6., 14.), (-10., 13.)], pion(-16.0, jasniej(self.ciemne, 0.12), 14.0, self.ciemne));
-                p.plama(&[(-6., -6.), (3., -9.), (8., -3.), (8., 4.), (3., 8.), (-6., 7.)], miks(self.ciemne, self.futro, 0.4));
+                if z.tyl < 0.5 {
+                    p.plama(&[(-6., -6.), (3., -9.), (8., -3.), (8., 4.), (3., 8.), (-6., 7.)], miks(self.ciemne, self.futro, 0.4));
+                }
             });
         }
     }
@@ -224,6 +226,34 @@ impl Postac for Zwierzak {
         // Sprężyście wyciąga się na palcach.
         let sprezyna = 0.07 * stoi + 0.06 * ((k - 0.04) * 45.0).sin() * (-(k - 0.04).max(0.0) * 16.0).exp() * stoi;
         Uklad { sx: 1.0 - sprezyna * 0.6, sy: 1.0 + sprezyna, ..Default::default() }
+    }
+
+    fn je_popcorn(&self) -> Je {
+        Je::Lapka
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        // Prążki w poprzek pleców, na przemian krótsze i dłuższe.
+        for i in 0..8 {
+            let (y, w) = (143.0 + 8.4 * i as f32, 22.0 + 2.2 * i as f32 - 7.0 * (i % 2) as f32);
+            p.linia(&[(110.0 - w, y + 4.0), (110.0 - w * 0.5, y + 0.6), (110.0, y), (110.0 + w * 0.5, y + 0.6), (110.0 + w, y + 4.0)], 4.4, alfa(self.pasy, 0.75));
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        p.plama(&[(0., -54.), (26., -44.), (22., -14.), (13., 14.), (0., 34.), (-13., 14.), (-22., -14.), (-26., -44.)], alfa(self.pasy, 0.28));
+    }
+    /// Najpierw warta: na palcach, spojrzenie w prawo i w lewo; potem wyskakuje jak z norki, raz tu, raz tam.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, t) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let norka = gladko(t, 3.6, 4.0) - gladko(t, 7.6, 8.0);
+        z.slupek = 1.0;
+        z.lapki = (0.75 * bum * norka, 0.75 * bum * norka);
+        z.patrz = (bok * (1.0 - 0.6 * norka), -0.3 * (1.0 - norka));
+        (z.radosc, z.pysk) = (norka, 0.7 * bum * norka);
+        z.glowa = (0.0, lerp(3.0 * bum, 9.0 * (1.0 - bum), norka), lerp(4.0, 6.0, norka) * bok);
+        z.merda = 8.0 * bok;
+        // Wysoka w chwili uderzenia, a przesuwa się skulona.
+        let wys = lerp(1.05 - 0.04 * bum, 0.84 + 0.22 * bum, norka);
+        Some(Uklad { dx: 14.0 * bok * norka, sy: wys, sx: 1.0 + 0.5 * (1.0 - wys), ..Default::default() })
     }
 
     fn domek(&self) -> &'static str {

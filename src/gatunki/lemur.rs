@@ -3,7 +3,7 @@ use super::{
     panda::gladko,
     pandka::{ogon_w_prazki, poduszki},
 };
-use crate::{plotno::*, ptak::gorka, szkielet::*};
+use crate::{plotno::*, ptak::gorka, szkielet::*, tyl::Je};
 use std::f32::consts::TAU;
 
 const CZERN: u32 = 0x3E3540;
@@ -145,7 +145,9 @@ impl Postac for Zwierzak {
                 }
                 p.obroc(maj * s - 22.0 - 26.0 * z.smutek * (1.0 - 0.6 * z.sen) - 24.0 * z.zlosc, 0.0, 0.0);
                 p.plama(&[(-17., 14.), (-20., -6.), (-13., -26.), (0., -36.), (12., -24.), (18., -5.), (17., 14.)], pion(-34.0, self.ucho, 8.0, ciemniej(self.ucho, 0.1)));
-                p.plama(&[(-9., 12.), (-11., -5.), (-6., -18.), (0., -23.), (6., -15.), (10., -2.), (9., 12.)], self.w_uchu);
+                if z.tyl < 0.5 {
+                    p.plama(&[(-9., 12.), (-11., -5.), (-6., -18.), (0., -23.), (6., -15.), (10., -2.), (9., 12.)], self.w_uchu);
+                }
             });
             // Kryza: kłębki futra od ucha po brodę.
             if let Some(k) = self.kryza {
@@ -265,6 +267,63 @@ impl Postac for Zwierzak {
             },
         );
         true
+    }
+
+    fn je_popcorn(&self) -> Je {
+        Je::Lapka
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        if let Some(k) = self.siodlo {
+            p.plama(&[(110., 146.), (134., 152.), (158., 176.), (156., 212.), (110., 216.), (64., 212.), (62., 176.), (86., 152.)], k);
+        } else if self.laty.is_none() {
+            // Ciemniejszy pas wzdłuż grzbietu.
+            p.plama(&[(110., 112.), (124., 132.), (121., 172.), (110., 206.), (99., 172.), (96., 132.)], alfa(ciemniej(self.futro, 0.4), 0.35));
+        }
+        if let Some(k) = self.laty {
+            for (x, y) in [(76., 146.), (144., 146.), (72., 192.), (148., 192.)] {
+                p.elipsa(x, y, 17.0, 21.0, k);
+            }
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        if let Some(k) = self.czepek {
+            p.plama(&[(-40., -52.), (40., -52.), (44., -24.), (24., -6.), (12., 14.), (0., 36.), (-12., 14.), (-24., -6.), (-44., -24.)], k);
+        }
+        if let Some(k) = self.kryza {
+            // Kryza schodzi się na karku.
+            p.plama(&[(-34., 52.), (-22., 34.), (0., 27.), (22., 34.), (34., 52.)], k);
+        }
+    }
+    fn tyl_uszu(&self, p: &mut Plotno, _z: &Poza) {
+        // Rudy wari: szeroka jasna łata na karku o miękkich brzegach, na wierzchu kryzy.
+        if self.kryza.is_some() && self.siodlo.is_none() {
+            p.skaluj(1.0, 0.34, 0.0, 33.0);
+            p.elipsa(0.0, 33.0, 46.0, 46.0, Farba::Promien { s: (0.0, 33.0), r: 46.0, c0: kolor(0xFFEBD6, 1.0), c1: kolor(0xFFEBD6, 0.0) });
+        }
+    }
+    /// Cztery długie susy bokiem jak sifaka: łapki przy piersi, ogon w górze; potem siada, a ogon odmierza takt jak metronom.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, t) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let siada = gladko(t, 4.0, 4.5) - gladko(t, 7.2, 7.8);
+        // Sus trwa jedno uderzenie: środek → prawo → środek → lewo → środek.
+        let (nr, u) = (t.floor() as usize, t.fract());
+        let (skad, kier): P = [(0.0, 1.0), (1.0, -1.0), (0.0, -1.0), (-1.0, 1.0)].get(nr).copied().unwrap_or((0.0, 0.0));
+        let lot = (gladko(u, 0.1, 0.5) - gladko(u, 0.5, 0.92)) * kier.abs();
+        let stoi = 1.0 - siada;
+        z.slupek = stoi;
+        z.siad = siada;
+        z.lapki = (0.3 * lot, 0.3 * lot);
+        (z.pysk, z.mrug) = (0.7 * lot, siada);
+        z.patrz = (kier, -0.4 * lot);
+        z.glowa = (-7.0 * kier * lot + 4.0 * bok * siada, lerp(9.0, 4.0, siada) * bum, -13.0 * kier * lot - 10.0 * bok * siada);
+        z.merda = lerp(-14.0 - 12.0 * kier * lot, 21.0 * bok, siada);
+        Some(Uklad {
+            dx: 28.0 * (skad + kier * gladko(u, 0.1, 0.9)),
+            lot: 30.0 * lot,
+            obrot: 12.0 * kier * lot,
+            sx: 1.0 + 0.07 * bum * stoi - 0.05 * lot,
+            sy: 1.0 - lerp(0.12, 0.04, siada) * bum + 0.07 * lot,
+        })
     }
 
     fn domek(&self) -> &'static str {

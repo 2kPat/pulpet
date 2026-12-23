@@ -1,5 +1,5 @@
 use super::{
-    kucyk::{Pasmo, grzywka, iskra, konski_ogon, konski_pysk, konskie_uszy, kopytka, na_ziemi, wlosy},
+    kucyk::{Pasmo, grzywa_z_tylu, grzywka, iskra, konski_ogon, konski_pysk, konskie_uszy, kopytka, na_ziemi, wlosy},
     panda::{gladko, jasne_powieki, obwodka_oczu},
     zebra::{na_ciele, podskok, rekawiczka_na_wierzch},
 };
@@ -30,10 +30,22 @@ const TECZA: [u32; 6] = [0xFF93AE, 0xFFBE85, 0xFFE07A, 0x96E0AE, 0x8AC8F7, 0xBFA
 /// W środku sztuczki `trik` jest ujemny (patrz `calosc`); wtedy i w odruchu róg świeci.
 fn blask(z: &Poza) -> f32 {
     let t = z.odruch.max(-z.trik);
-    gladko(t, 0.1, 0.2) - gladko(t, 0.8, 0.95)
+    // W galopie do muzyki róg błyska razem z kiwnięciem głowy, czyli w rytm.
+    gladko(t, 0.1, 0.2) - gladko(t, 0.8, 0.95) + z.sluchawki * ((z.ruch - 1.1) * 2.5).clamp(0.0, 1.0) * (z.glowa.1 / 6.0).clamp(0.0, 1.0)
 }
 fn wiatr(z: &Poza) -> f32 {
-    16.0 * z.ruch.min(1.6) + 14.0 * z.slupek
+    // Do muzyki grzywa podlatuje, gdy głowa idzie w dół.
+    16.0 * z.ruch.min(1.6) + 14.0 * z.slupek + 3.5 * z.glowa.1 * z.sluchawki
+}
+/// Róża za uchem.
+fn roza(p: &mut Plotno) {
+    for (x, y, kat) in [(-36., -30., -70.), (-22., -40., 40.)] {
+        super::lis::listek(p, (x, y), kat, 15.0, 0x7DB88A);
+    }
+    for (r, k) in [(11.0, 0xD94F7C), (7.6, 0xF0809F), (4.0, 0xFFC2CF)] {
+        p.elipsa(-29.0 + (11.0 - r) * 0.15, -36.0 - (11.0 - r) * 0.2, r, r * 0.94, k);
+    }
+    p.linia(&[(-34., -34.), (-29., -31.5), (-23.5, -35.)], 1.8, alfa(0xB03560, 0.6));
 }
 /// To samo ustawienie głowy co w szkielecie: róg ma być na wierzchu także na czapce.
 fn na_glowie(p: &mut Plotno, k: &Zwierzak, z: &Poza, f: impl FnOnce(&mut Plotno)) {
@@ -41,8 +53,8 @@ fn na_glowie(p: &mut Plotno, k: &Zwierzak, z: &Poza, f: impl FnOnce(&mut Plotno)
     let oddech = rytm(z.czas, 2.4, 1.3, z.sen, 0.0);
     let kiw = ((z.krok - 0.12) * TAU * 2.0).sin() * 1.6 * z.ruch;
     p.grupa(|p| {
-        p.przesun(gx, gy + kiw - podskok(z) + oddech * 0.7);
-        p.obroc((z.czas * 1.1).sin() * 1.2 + z.patrz.0 * 2.0 + 5.0 * z.sen, 0.0, 40.0);
+        p.przesun(gx + z.glowa.0, gy + z.glowa.1 + kiw - podskok(z) + oddech * 0.7);
+        p.obroc((z.czas * 1.1).sin() * 1.2 + z.patrz.0 * 2.0 + 5.0 * z.sen + z.glowa.2, 0.0, 40.0);
         p.przesun(k.uklad_glowy(z).dx, 0.0);
         f(p);
     });
@@ -59,23 +71,11 @@ impl Postac for Zwierzak {
         konski_ogon(p, z, self.grzywa, 0.4 * wiatr(z));
     }
     fn wzor_tulowia(&self, p: &mut Plotno, z: &Poza) {
-        let (x, y) = na_ciele(z, 0.27, 0.4);
-        match self.znak {
-            Znak::Gwiazda => gwiazda(p, (x, y), 9.5, 0xFFC95C),
-            Znak::Serce => serce(p, x, y, 8.5, 0xE8698E),
-            Znak::Slonce => {
-                for i in 0..8 {
-                    let (s, c) = (i as f32 / 8.0 * TAU).sin_cos();
-                    p.linia(&[(x + c * 8.0, y + s * 8.0), (x + c * 10.5, y + s * 10.5)], 2.8, 0xF2AE35);
-                }
-                p.elipsa(x, y, 5.8, 5.8, 0xF2AE35);
-            }
-            Znak::Ksiezyc => {
-                p.elipsa(x, y, 9.0, 9.0, 0xFFE9A8);
-                p.elipsa(x + 4.5, y - 2.5, 7.6, 7.6, self.futro);
-                for (i, (u, v)) in [(0.05, 0.6), (0.13, 0.15), (0.45, 0.15), (0.5, 0.65), (0.68, 0.35), (0.9, 0.7), (0.32, 0.85), (0.97, 0.3)].into_iter().enumerate() {
-                    self.migotka(p, z, na_ciele(z, u, v), i);
-                }
+        let q = na_ciele(z, 0.27, 0.4);
+        self.znaczek(p, q);
+        if self.znak == Znak::Ksiezyc {
+            for (i, (u, v)) in [(0.05, 0.6), (0.13, 0.15), (0.45, 0.15), (0.5, 0.65), (0.68, 0.35), (0.9, 0.7), (0.32, 0.85), (0.97, 0.3)].into_iter().enumerate() {
+                self.migotka(p, z, na_ciele(z, u, v), i);
             }
         }
     }
@@ -88,16 +88,7 @@ impl Postac for Zwierzak {
         rekawiczka_na_wierzch(p, z);
         let b = blask(z);
         na_glowie(p, self, z, |p| {
-            p.obroc(7.0, 8.0, -26.0);
-            let rog = plama(&[(0.5, -27.), (3., -44.), (7., -65.), (8.5, -68.), (10., -65.), (13.5, -44.), (15.5, -27.), (8., -23.)]);
-            p.wypelnij(&rog, pion(-66.0, jasniej(self.rog.0, 0.6 * b), -26.0, self.rog.1));
-            p.przytnij(&rog, |p| {
-                for i in 0..4 {
-                    let y = -29.0 - i as f32 * 9.5;
-                    p.linia(&[(-2., y - 1.0), (8., y - 1.5), (18., y - 7.0)], 2.2, alfa(ciemniej(self.rog.1, 0.3), 0.65));
-                }
-                p.linia(&[(4., -28.), (7.5, -60.)], 2.4, alfa(0xFFFFFF, 0.55));
-            });
+            self.rog(p, b);
             // Czubek iskrzy, gdy róg czaruje.
             iskra(p, (8.5, -66.0), (15.0 + 3.0 * (z.czas * 11.0).sin()) * b, 0xFFD65A);
             iskra(p, (8.5, -66.0), 8.0 * b, 0xFFFFFF);
@@ -117,6 +108,14 @@ impl Postac for Zwierzak {
             ([(-8., -42.), (-38., -20.), (-47., 12.), (-34., 40.), (-47., 65.)], 22.0),
             ([(-6., -40.), (-30., -14.), (-36., 18.), (-22., 42.), (-31., 63.)], 18.0),
         ];
+        if z.tyl > 0.5 {
+            // Zza głowy wystaje czubek rogu.
+            p.grupa(|p| {
+                p.skaluj(-1.0, 1.0, 0.0, 0.0);
+                self.rog(p, 0.0);
+            });
+            return konskie_uszy(p, z, self.futro);
+        }
         wlosy(p, z, &na_ziemi(z, &GRZYWA), self.grzywa, wiatr(z));
         if self.znak == Znak::Ksiezyc {
             for (i, q) in [(-60., -22.), (-54., 14.), (-66., 34.), (57., -12.)].into_iter().enumerate() {
@@ -146,7 +145,65 @@ impl Postac for Zwierzak {
         }
         konski_pysk(p, z, self.pysk);
     }
+    fn tyl_kopytko(&self) -> Option<u32> {
+        Some(self.kopyto)
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, z: &Poza) {
+        self.znaczek(p, (140.0, 182.0));
+        if self.znak == Znak::Ksiezyc {
+            for (i, q) in [(82., 154.), (90., 178.), (139., 152.), (124., 196.), (78., 192.), (147., 168.)].into_iter().enumerate() {
+                self.migotka(p, z, q, i);
+            }
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, z: &Poza) {
+        if self.znak == Znak::Ksiezyc {
+            for (i, q) in [(-41., -8.), (42., -14.), (-34., 24.), (38., 20.)].into_iter().enumerate() {
+                self.migotka(p, z, q, i + 2);
+            }
+        }
+    }
+    fn tyl_uszu(&self, p: &mut Plotno, z: &Poza) {
+        // Fale do połowy pleców, końce wywijają się na zewnątrz jak loki.
+        const GRZYWA: [Pasmo; 8] = [
+            ([(-5., -46.), (-30., -40.), (-37., -14.), (-28., 12.), (-44., 34.)], 21.0),
+            ([(5., -46.), (30., -40.), (37., -14.), (28., 12.), (43., 33.)], 21.0),
+            ([(-4., -47.), (-24., -28.), (-27., 4.), (-18., 32.), (-35., 56.)], 23.0),
+            ([(4., -47.), (24., -28.), (27., 4.), (19., 32.), (35., 55.)], 23.0),
+            ([(-3., -48.), (-14., -24.), (-17., 12.), (-7., 46.), (-22., 74.)], 23.0),
+            ([(3., -48.), (14., -24.), (17., 12.), (9., 46.), (22., 73.)], 23.0),
+            ([(-1., -49.), (-6., -18.), (-6., 20.), (3., 56.), (-8., 87.)], 22.0),
+            ([(1., -49.), (6., -20.), (7., 14.), (0., 46.), (9., 78.)], 20.0),
+        ];
+        grzywa_z_tylu(p, z, &GRZYWA, self.grzywa);
+        if self.znak == Znak::Ksiezyc {
+            for (i, q) in [(-20., -14.), (14., 6.), (-10., 34.), (12., 58.)].into_iter().enumerate() {
+                self.migotka(p, z, q, i);
+            }
+        }
+        if self.znak == Znak::Serce {
+            p.skaluj(-1.0, 1.0, 0.0, 0.0);
+            roza(p);
+        }
+    }
+    /// Paraduje dostojnie z zadartą głową, a potem galopuje w miejscu: na każde uderzenie ląduje, zarzuca grzywą i błyska rogiem.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, takt) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let galop = gladko(takt, 3.4, 4.0) * (1.0 - gladko(takt, 7.4, 8.0));
+        let (w_gorze, plynie) = (1.0 - bum, (b * PI * 0.5).sin());
+        z.radosc = galop;
+        (z.ruch, z.krok) = (lerp(0.9, 1.6, galop), (b * 0.5).rem_euclid(1.0).max(0.001));
+        z.glowa = (0.0, lerp(-5.0 * w_gorze, 10.0 * bum - 3.0, galop), lerp(-10.0 + 5.0 * bok, 12.0 * bum - 8.0, galop));
+        z.merda = lerp(9.0 * bok, 22.0 * w_gorze - 6.0, galop);
+        let kat = (11.0 * bum - 13.0 * w_gorze) * galop;
+        // Pochylony do przodu unosi się o tyle, żeby przednie kopytka nie weszły w ziemię.
+        let lot = lerp(6.0, 22.0, galop) * w_gorze + 42.0 * kat.max(0.0).to_radians().sin();
+        Some(Uklad { dx: lerp(12.0, 7.0, galop) * plynie, lot, obrot: kat, sy: 1.0 - 0.06 * bum * galop, ..Default::default() })
+    }
     fn uszy_przod(&self, p: &mut Plotno, z: &Poza) {
+        if z.tyl > 0.5 {
+            return;
+        }
         const GRZYWKA: [Pasmo; 5] = [
             ([(16., -48.), (36., -46.), (51., -31.), (49., -13.), (62., -1.)], 18.0),
             ([(4., -48.), (-20., -50.), (-41., -36.), (-43., -14.), (-60., 0.)], 20.0),
@@ -156,13 +213,7 @@ impl Postac for Zwierzak {
         ];
         grzywka(p, z, &GRZYWKA, self.grzywa, 0.3 * wiatr(z));
         if self.znak == Znak::Serce {
-            for (x, y, kat) in [(-36., -30., -70.), (-22., -40., 40.)] {
-                super::lis::listek(p, (x, y), kat, 15.0, 0x7DB88A);
-            }
-            for (r, k) in [(11.0, 0xD94F7C), (7.6, 0xF0809F), (4.0, 0xFFC2CF)] {
-                p.elipsa(-29.0 + (11.0 - r) * 0.15, -36.0 - (11.0 - r) * 0.2, r, r * 0.94, k);
-            }
-            p.linia(&[(-34., -34.), (-29., -31.5), (-23.5, -35.)], 1.8, alfa(0xB03560, 0.6));
+            roza(p);
         }
     }
 
@@ -293,6 +344,37 @@ impl Postac for Zwierzak {
     }
 }
 impl Zwierzak {
+    /// Znak na boku.
+    fn znaczek(&self, p: &mut Plotno, (x, y): P) {
+        match self.znak {
+            Znak::Gwiazda => gwiazda(p, (x, y), 9.5, 0xFFC95C),
+            Znak::Serce => serce(p, x, y, 8.5, 0xE8698E),
+            Znak::Slonce => {
+                for i in 0..8 {
+                    let (s, c) = (i as f32 / 8.0 * TAU).sin_cos();
+                    p.linia(&[(x + c * 8.0, y + s * 8.0), (x + c * 10.5, y + s * 10.5)], 2.8, 0xF2AE35);
+                }
+                p.elipsa(x, y, 5.8, 5.8, 0xF2AE35);
+            }
+            Znak::Ksiezyc => {
+                p.elipsa(x, y, 9.0, 9.0, 0xFFE9A8);
+                p.elipsa(x + 4.5, y - 2.5, 7.6, 7.6, self.futro);
+            }
+        }
+    }
+    /// Róg na czole; `b` = jak mocno świeci.
+    fn rog(&self, p: &mut Plotno, b: f32) {
+        p.obroc(7.0, 8.0, -26.0);
+        let rog = plama(&[(0.5, -27.), (3., -44.), (7., -65.), (8.5, -68.), (10., -65.), (13.5, -44.), (15.5, -27.), (8., -23.)]);
+        p.wypelnij(&rog, pion(-66.0, jasniej(self.rog.0, 0.6 * b), -26.0, self.rog.1));
+        p.przytnij(&rog, |p| {
+            for i in 0..4 {
+                let y = -29.0 - i as f32 * 9.5;
+                p.linia(&[(-2., y - 1.0), (8., y - 1.5), (18., y - 7.0)], 2.2, alfa(ciemniej(self.rog.1, 0.3), 0.65));
+            }
+            p.linia(&[(4., -28.), (7.5, -60.)], 2.4, alfa(0xFFFFFF, 0.55));
+        });
+    }
     /// Gwiazdka w sierści, każda migocze w swoim rytmie.
     fn migotka(&self, p: &mut Plotno, z: &Poza, q: P, i: usize) {
         iskra(p, q, 4.9 + 1.7 * (z.czas * 1.9 + i as f32 * 2.1).sin(), 0xFFF0B8);

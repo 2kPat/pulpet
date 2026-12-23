@@ -1,4 +1,4 @@
-use crate::{plotno::*, ptak::{self, gorka, od}, szkielet::*};
+use crate::{plotno::*, ptak::{self, gorka, od}, szkielet::*, tyl::{kuperek, piorka}};
 use std::f32::consts::{PI, TAU};
 
 const SKORUPA: u32 = 0xFFF3E2;
@@ -15,6 +15,9 @@ pub struct Kurczak {
     glowa: fn(&mut Plotno),
     /// Wielki pompon z puchu zamiast trzech piórek.
     pompon: bool,
+    /// Wzór na plecach i z tyłu głowy.
+    plecy: fn(&mut Plotno),
+    kark: fn(&mut Plotno),
 }
 impl Postac for Kurczak {
     fn futro(&self) -> u32 {
@@ -30,10 +33,17 @@ impl Postac for Kurczak {
         self.futro
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
+        if z.tyl > 0.5 {
+            return kuperek(p, z, 22.0, self.futro, None);
+        }
         let s = z.siad.max(z.sen);
         if z.stroj == Stroj::default() {
             // Puch wokół tułowia; pod ubrankiem by sterczał.
-            puch(p, lerp_p((37., -15.), (43., -12.), s), lerp_p((44., 34.), (50., 29.), s), (150.0, 390.0), 18, self.futro, z);
+            p.grupa(|p| {
+                // W tańcu macha sam kuperek, a nie cały puch.
+                p.obroc(-z.merda, 0.0, 0.0);
+                puch(p, lerp_p((37., -15.), (43., -12.), s), lerp_p((44., 34.), (50., 29.), s), (150.0, 390.0), 18, self.futro, z);
+            });
         }
         p.obroc(rytm(z.czas, 3.0, 16.0, z.radosc, 0.0) * lerp(4.0, 14.0, z.radosc) * (1.0 - z.sen * 0.8) - 22.0 * z.smutek, 0.0, 0.0);
         for (kat, d, c) in [(-20.0, 11.0, 0.14), (24.0, 12.0, 0.1), (0.0, 16.0, 0.04)] {
@@ -73,6 +83,36 @@ impl Postac for Kurczak {
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         p.przesun(0.0, 2.0);
         ptak::dziob(p, 9.0, 10.5, self.dziob, z);
+    }
+
+    fn tyl_za_cialem(&self, p: &mut Plotno, z: &Poza) {
+        if z.stroj == Stroj::default() {
+            puch(p, (108., 172.), (47., 36.), (110.0, 430.0), 20, self.futro, z);
+        }
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        (self.plecy)(p);
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        (self.kark)(p);
+    }
+    /// Podfruwa w miejscu na każde uderzenie, a potem na zmianę grzebie nóżką i dziobie ziarenka.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, szuka) = (bum(b), druga_czesc(b));
+        // Dziobie w nieparzyste uderzenia, grzebie w parzyste.
+        let dziobie = szuka * crate::szkielet::bum((b + 1.0) / 2.0);
+        let grzebie = szuka - dziobie;
+        z.slupek = 1.0;
+        let macha = 0.15 + 0.7 * (1.0 - bum);
+        z.lapki = (lerp(macha, 0.1 + 0.3 * dziobie, szuka), lerp(macha, 0.1 + 0.3 * dziobie, szuka));
+        (z.ruch, z.krok) = (1.1 * grzebie, b.rem_euclid(1.0).max(0.001));
+        (z.radosc, z.pysk) = (1.0 - szuka, 0.5 * (1.0 - bum) * (1.0 - szuka));
+        z.patrz = (0.3 * szuka, 0.8 * szuka);
+        z.glowa = (12.0 * dziobie, lerp(4.0 * bum, 26.0 * dziobie, szuka), lerp(6.0 * na_boki(b), 20.0 * dziobie, szuka));
+        z.merda = 24.0 * dziobie;
+        let obrot = 13.0 * dziobie;
+        let s = obrot.to_radians().sin();
+        Some(Uklad { dx: 60.0 * s, lot: 15.0 * (1.0 - bum) * (1.0 - szuka) + 16.0 * s, obrot, sx: 1.0 + 0.05 * bum * (1.0 - szuka), sy: 1.0 - 0.07 * bum * (1.0 - szuka) })
     }
 
     fn odruch(&self) -> (&'static str, f32) {
@@ -289,6 +329,8 @@ const ZOLTY: Kurczak = Kurczak {
         }
     },
     pompon: false,
+    plecy: |p| piorka(p, (110.0, 148.0), 5, alfa(0xE0AE3C, 0.55)),
+    kark: |p| piorka(p, (0.0, -28.0), 5, alfa(0xE0AE3C, 0.3)),
 };
 const CZARNY: Kurczak = Kurczak {
     futro: 0x4B4552,
@@ -298,6 +340,12 @@ const CZARNY: Kurczak = Kurczak {
     glowa: |p| {
         // Czarne pisklęta mają jasną buzię i brzuszek.
         p.plama(&[(8., -4.), (22., -15.), (42., -12.), (52., 8.), (46., 32.), (26., 46.), (8., 49.), (-10., 46.), (-30., 32.), (-36., 8.), (-26., -12.), (-6., -15.)], 0xFFF0C9);
+    },
+    plecy: |p| piorka(p, (110.0, 148.0), 5, alfa(0x8A7F86, 0.5)),
+    kark: |p| {
+        piorka(p, (0.0, -10.0), 5, alfa(0x8A7F86, 0.3));
+        // Jasna plamka na potylicy, znak czarnych kurcząt.
+        p.elipsa(0.0, -33.0, 13.0, 8.0, 0xFFF0C9);
     },
     ..ZOLTY
 };
@@ -318,6 +366,19 @@ const ZIELONONOZKA: Kurczak = Kurczak {
             p.linia(&[(a, 4.), (lerp(a, b, 0.5), 0.), (b, 6.)], 6.5, BRAZ);
         }
     },
+    // Pręga dzikich kuraków biegnie od czubka głowy przez całe plecy.
+    plecy: |p| {
+        for x in [-19.0, 19.0] {
+            p.linia(&[(110.0 + x * 0.8, 116.0), (110.0 + x, 165.0), (110.0 + x * 0.5, 212.0)], 6.0, 0xFFEFCB);
+        }
+        p.plama(&[(98., 108.), (122., 108.), (125., 165.), (115., 214.), (105., 214.), (95., 165.)], 0x7A4A2E);
+    },
+    kark: |p| {
+        for x in [-18.0, 18.0] {
+            p.linia(&[(x, -60.0), (x * 1.1, -10.0), (x * 0.8, 56.0)], 6.0, 0xFFEFCB);
+        }
+        p.plama(&[(-12., -60.), (12., -60.), (15., -10.), (10., 60.), (-10., 60.), (-15., -10.)], 0x7A4A2E);
+    },
     ..ZOLTY
 };
 const JEDWABISTY: Kurczak = Kurczak {
@@ -332,6 +393,8 @@ const JEDWABISTY: Kurczak = Kurczak {
         }
     },
     pompon: true,
+    plecy: |p| piorka(p, (110.0, 148.0), 5, 0xEBDFCB),
+    kark: |p| piorka(p, (0.0, -10.0), 4, alfa(0xEBDFCB, 0.7)),
 };
 
 pub const ODMIANY: &[super::Odmiana] =

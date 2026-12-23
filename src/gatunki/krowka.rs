@@ -87,7 +87,8 @@ impl Postac for Zwierzak {
         p.obroc(m, 0.0, 0.0);
         let stoi = [(6., 2.), (-12., -8.), (-23., 4.), (-24., 20.), (-22., 42.)];
         let radosny = [(6., 2.), (-12., -10.), (-24., -24.), (-26., -40.), (-14., -60.)];
-        let lezy = [(8., 6.), (-8., 2.), (-18., 6.), (-26., 11.), (-41., 15.)];
+        // Od tyłu leży wyżej, żeby nie wpadał pod podłogę.
+        let lezy = if z.tyl > 0.5 { [(8., 3.), (-8., -4.), (-19., -5.), (-28., -2.), (-43., 0.)] } else { [(8., 6.), (-8., 2.), (-18., 6.), (-26., 11.), (-41., 15.)] };
         let [a, b, c, d, e] = miedzy(&miedzy(&miedzy(&stoi, &lezy, z.siad.max(z.slupek)), &radosny, z.radosc * (1.0 - z.smutek)), &lezy, z.sen);
         p.linia(&[a, b, c, d], 8.5, self.ciemne);
         // Pędzelek dogania koniec ogona.
@@ -191,7 +192,9 @@ impl Postac for Zwierzak {
                     kosmyk(p, a, (lerp(a.0, b.0, 0.3), lerp(a.1, b.1, 0.6)), b, 13.0, self.ciemne);
                 }
                 p.plama(&[(38., -14.), (54., -18.), (70., -11.), (79., 1.), (66., 7.), (50., 6.), (38., 2.)], self.futro);
-                p.plama(&[(44., -7.), (56., -10.), (70., -2.), (60., 2.), (46., 1.)], miks(self.nos, self.futro, 0.25));
+                if z.tyl < 0.5 {
+                    p.plama(&[(44., -7.), (56., -10.), (70., -2.), (60., 2.), (46., 1.)], miks(self.nos, self.futro, 0.25));
+                }
                 kosmyk(p, (46., -12.), (56., -10.), (66., 4.), 9.0, self.jasne);
             });
         }
@@ -221,7 +224,7 @@ impl Postac for Zwierzak {
         p.linia(&[(-0.5, 15.8), (6.0, 14.6)], 2.4, alfa(0xFFFFFF, 0.65));
     }
     fn uszy_przod(&self, p: &mut Plotno, z: &Poza) {
-        p.przesun(z.patrz.0 * 3.0, z.patrz.1 * 2.0);
+        p.przesun(z.patrz.0 * 3.0 - 7.0 * z.tyl, z.patrz.1 * 2.0);
         if !z.stroj.czapka {
             p.plama(&[(-31., -33.), (-22., -47.), (-4., -53.), (14., -54.), (30., -47.), (38., -33.), (4., -24.)], self.futro);
         }
@@ -244,8 +247,10 @@ impl Postac for Zwierzak {
         let (rozrzut, szczyt) = if z.stroj.czapka { (0.8, -52.0) } else { (1.25, -88.0) };
         for (i, (a, s, b, w, k)) in pasma.into_iter().enumerate() {
             let f = i as f32;
+            // Z tyłu głowy te same pasma są długie aż po kark.
+            let (s, b, w) = if z.tyl > 0.5 { ((s.0, s.1 + 12.0), (8.0 + (b.0 - 8.0) * 0.92, b.1 * 0.6 + 38.0), w * 1.1) } else { (s, b, w) };
             let d = (1.5 * self.dmuch.abs() - (b.0 - 8.0).abs() / 100.0).clamp(0.0, 1.0);
-            let fala = (z.czas * 1.7 + f * 0.8).sin() * 1.3 - ((z.krok - 0.1) * TAU * 2.0 + f * 0.3).sin() * 3.5 * z.ruch;
+            let fala = (z.czas * 1.7 + f * 0.8).sin() * 1.3 - ((z.krok - 0.1) * TAU * 2.0 + f * 0.3).sin() * 3.5 * z.ruch + z.glowa.0 * 0.9 * z.sluchawki;
             // Zdmuchnięta leci do góry i trzepocze, nastroszona opada na oczy.
             let (s2, b2) = if self.dmuch > 0.0 {
                 (((s.0 - 8.0) * rozrzut + 8.0, szczyt * 0.7), ((b.0 - 8.0) * rozrzut + 8.0 + (z.czas * 30.0 + f).sin() * 2.5, szczyt + (b.0 - 8.0).abs() * 0.62))
@@ -253,7 +258,7 @@ impl Postac for Zwierzak {
                 (s, (b.0, b.1.max(4.0) + 13.0))
             };
             // Nad okularami kończy się wyżej, żeby nie poszatkować oprawek.
-            let dol = if z.stroj.okulary && (b.0 - 8.0).abs() < 42.0 { b.1.min(-7.0) } else { b.1 };
+            let dol = if z.stroj.okulary && z.tyl < 0.5 && (b.0 - 8.0).abs() < 42.0 { b.1.min(-7.0) } else { b.1 };
             let w = if self.dmuch < 0.0 { w * (1.0 + 0.4 * d) } else { w };
             kosmyk(p, a, lerp_p(s, s2, (1.5 * d).min(1.0)), lerp_p((b.0 + fala, dol), b2, (1.5 * d - 0.5).max(0.0)), w, k);
         }
@@ -266,6 +271,45 @@ impl Postac for Zwierzak {
                 p.linia(&[(o.0 - 9.0, o.1 + y - k * s), (o.0 + 9.0, o.1 + y + k * s)], 4.4, if self.czarna { 0xFFF6E4 } else { CIEMNY });
             }
         }
+    }
+
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        for w in 0..6 {
+            for i in 0..8 {
+                let x = 57.0 + i as f32 * 14.0 + (w % 2) as f32 * 7.0;
+                let y = 124.0 + w as f32 * 14.0 + (i as f32 * 1.9).sin() * 3.0;
+                let k = if (i + w) % 2 == 0 { self.jasne } else { self.ciemne };
+                kosmyk(p, (x, y - 4.0), (x + (x - 110.0) * 0.06, y + 8.0), (x + (x - 110.0) * 0.03, y + 19.0), 8.5, alfa(k, 0.5));
+            }
+        }
+    }
+    fn tyl_grzbiet(&self, p: &mut Plotno, z: &Poza) {
+        // Kudły na bokach psują gładki obrys, tak jak z boku.
+        for (x, y, strona, k) in [(24., 134., z.stroj.kurtka, self.futro), (34., 151., z.stroj.kurtka, self.ciemne), (39., 170., z.stroj.spodenki, self.futro), (40., 188., z.stroj.spodenki, self.ciemne)] {
+            for s in [-1.0, 1.0] {
+                if !strona {
+                    let q = |dx: f32, dy: f32| (110.0 + s * (x + dx), y + dy);
+                    kosmyk(p, q(-4.0, -7.0), q(5.0, 1.0), q(8.0, 13.0), 14.0, k);
+                }
+            }
+        }
+    }
+    fn tyl_na_wierzchu(&self, p: &mut Plotno, z: &Poza) {
+        super::zebra::kopyta_z_tylu(p, z, 0x70503F);
+    }
+    /// Dwa kroki w prawo, dwa w lewo jak na wiejskiej zabawie, a potem siada i kręci grzywką młynki.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, t) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let siedzi = gladko(t, 3.6, 4.2) - gladko(t, 7.4, 8.0);
+        let krok = 1.0 - siedzi;
+        // Młynek: jedno kółko głowy na dwa uderzenia, na boku zawsze w rytm.
+        let (kx, ky) = (bok, (b * PI).sin());
+        z.siad = siedzi;
+        (z.ruch, z.krok) = (0.8 * krok, (b * 0.5).rem_euclid(1.0).max(0.001));
+        (z.radosc, z.pysk) = (1.0, 0.25 + 0.25 * (b * TAU).sin());
+        z.glowa = (11.0 * kx * siedzi + 7.0 * bok * krok, 6.0 * ky * siedzi + 6.0 * bum * krok, 13.0 * kx * siedzi - 9.0 * bok * krok);
+        z.merda = lerp(18.0, 26.0, siedzi) * bok;
+        Some(Uklad { dx: 15.0 * (b * PI / 2.0).sin() * krok, lot: 5.0 * (1.0 - bum) * krok, obrot: 2.0 * bok, sy: 1.0 - 0.03 * bum, ..Default::default() })
     }
 
     fn sztuczka(&self) -> (&'static str, f32) {

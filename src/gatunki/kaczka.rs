@@ -1,4 +1,4 @@
-use crate::{plotno::*, ptak::{self, gorka, od}, szkielet::*};
+use crate::{plotno::*, ptak::{self, gorka, od}, szkielet::*, tyl::{kuperek, piorka}};
 use std::f32::consts::{PI, TAU};
 
 const KREM: u32 = 0xFFF3B8;
@@ -29,6 +29,9 @@ pub struct Kaczka {
     tulow: fn(&mut Plotno, f32),
     /// Pomarańczowe żagle mandarynki.
     zagle: bool,
+    /// Wzór na plecach i z tyłu głowy.
+    plecy: fn(&mut Plotno),
+    kark: fn(&mut Plotno),
 }
 impl Postac for Kaczka {
     fn futro(&self) -> u32 {
@@ -47,13 +50,12 @@ impl Postac for Kaczka {
         self.skrzydla
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
+        if z.tyl > 0.5 {
+            // Gdy nurkuje do kubełka, kuperek idzie do góry.
+            return kuperek(p, z, 21.0 + 7.0 * z.siega.0, self.kuper, self.loczek);
+        }
         if self.zagle {
-            p.grupa(|p| {
-                p.obroc((z.czas * 2.0).sin() * 2.0 + 7.0 * z.radosc - 14.0 * z.smutek - 8.0 * z.sen, 12.0, -6.0);
-                p.plama(&[(20., 0.), (-6., -4.), (-26., -26.), (-35., -62.), (-16., -56.), (8., -42.), (24., -22.)], 0xFFE3B0);
-                p.plama(&[(20., -2.), (-5., -8.), (-21., -28.), (-29., -55.), (-14., -50.), (7., -37.), (22., -19.)], pion(-56.0, 0xFFA040, 0.0, 0xE56E22));
-                p.linia(&[(10., -10.), (-8., -28.), (-20., -46.)], 2.2, alfa(0xA8431A, 0.4));
-            });
+            zagiel(p, z);
         }
         let m = rytm(z.czas, 2.6, 17.0, z.radosc, 0.0) * lerp(4.0, 15.0, z.radosc) * (1.0 - z.sen * 0.8);
         p.obroc(m - 30.0 * z.smutek - 10.0 * z.sen - 40.0 * z.leci + 34.0 * kreci(z.trik), 0.0, 0.0);
@@ -92,6 +94,43 @@ impl Postac for Kaczka {
         for x in [3.5, 12.5] {
             p.elipsa(x, 14.5, 1.7, 1.3, alfa(ciemniej(self.dziob, 0.8), 0.6));
         }
+    }
+
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        (self.plecy)(p);
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        (self.kark)(p);
+    }
+    /// Żagle mandarynki stoją po obu stronach grzbietu.
+    fn tyl_grzbiet(&self, p: &mut Plotno, z: &Poza) {
+        if !self.zagle {
+            return;
+        }
+        for s in [-1.0, 1.0] {
+            p.grupa(|p| {
+                p.przesun(110.0 + s * 14.0, 200.0);
+                p.skaluj(s * -0.8, 0.95, 0.0, 0.0);
+                p.obroc(16.0, 0.0, 0.0);
+                zagiel(p, z);
+            });
+        }
+    }
+    /// Kręci kuperkiem dwa razy szybciej niż muzyka, a potem wiosłuje skrzydłami i kołysze się jak łódka na fali.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, plynie) = (bum(b), druga_czesc(b));
+        let (kuper, fala) = ((b * TAU).cos(), (b * PI / 2.0).sin());
+        z.slupek = 1.0;
+        let wioslo = 0.42 + 0.34 * na_boki(b);
+        z.lapki = (lerp(0.22, wioslo, plynie), lerp(0.22, wioslo, plynie));
+        (z.ruch, z.krok) = (0.7 * plynie, (b * 0.5).rem_euclid(1.0).max(0.001));
+        (z.radosc, z.pysk) = (0.45 + 0.55 * plynie, 0.6 * (1.0 - bum));
+        // Głowa zostaje w miejscu, gdy tył lata na boki.
+        z.glowa = (-4.0 * kuper * (1.0 - plynie), 5.0 * bum, lerp(3.0 * kuper, -8.0 * fala, plynie));
+        z.merda = lerp(26.0 * kuper, 12.0 * fala, plynie);
+        let obrot = lerp(-4.5 * kuper, 9.0 * fala, plynie);
+        let s = obrot.to_radians().sin();
+        Some(Uklad { dx: lerp(30.0 * s, 100.0 * s, plynie), lot: 16.0 * s.abs(), obrot, sy: 1.0 - 0.03 * bum, ..Default::default() })
     }
 
     fn sztuczka(&self) -> (&'static str, f32) {
@@ -281,6 +320,16 @@ fn palka(p: &mut Plotno, x: f32, h: f32, czas: f32, faza: f32) {
     p.linia(&[(x + w - 2.5, y + 7.0), (x + w * 0.85 - 2.5, y + 26.0)], 2.5, alfa(0xFFFFFF, 0.3));
 }
 
+/// Żagiel mandarynki; (0,0) = nasada ogona.
+fn zagiel(p: &mut Plotno, z: &Poza) {
+    p.grupa(|p| {
+        p.obroc((z.czas * 2.0).sin() * 2.0 + 7.0 * z.radosc - 14.0 * z.smutek - 8.0 * z.sen, 12.0, -6.0);
+        p.plama(&[(20., 0.), (-6., -4.), (-26., -26.), (-35., -62.), (-16., -56.), (8., -42.), (24., -22.)], 0xFFE3B0);
+        p.plama(&[(20., -2.), (-5., -8.), (-21., -28.), (-29., -55.), (-14., -50.), (7., -37.), (22., -19.)], pion(-56.0, 0xFFA040, 0.0, 0xE56E22));
+        p.linia(&[(10., -10.), (-8., -28.), (-20., -46.)], 2.2, alfa(0xA8431A, 0.4));
+    });
+}
+
 fn policzki(p: &mut Plotno, k: u32) {
     for x in [-24.0, 40.0] {
         p.elipsa(x, 24.0, 23.0, 17.0, alfa(k, 0.55));
@@ -299,6 +348,8 @@ const KACZATKO: Kaczka = Kaczka {
     glowa: |p| policzki(p, KREM),
     tulow: |_, _| {},
     zagle: false,
+    plecy: |p| piorka(p, (110.0, 148.0), 5, alfa(0xDDA72C, 0.6)),
+    kark: |p| piorka(p, (0.0, -28.0), 5, alfa(0xDDA72C, 0.3)),
 };
 const KACZOR: Kaczka = Kaczka {
     futro: 0xD5D1CF,
@@ -317,6 +368,14 @@ const KACZOR: Kaczka = Kaczka {
         p.elipsa(112.0, y, 62.0, 29.0, 0x9A5238);
         p.elipsa(118.0, y - 5.0, 56.0, 13.0, 0xFFFFFF);
     },
+    plecy: |p| {
+        p.plama(&[(110., 110.), (134., 128.), (130., 160.), (122., 184.), (98., 184.), (90., 160.), (86., 128.)], 0x9C8F8B);
+        piorka(p, (110.0, 156.0), 3, alfa(0x6E6264, 0.6));
+        // Czarny kuper i biała obroża.
+        p.elipsa(110.0, 212.0, 42.0, 24.0, 0x3B3440);
+        p.elipsa(110.0, 134.0, 46.0, 15.0, 0xFFFFFF);
+    },
+    kark: |p| p.elipsa(0.0, 0.0, 75.0, 65.0, promien((-14.0, -26.0), 92.0, 0x52C48C, 0x1C8460)),
     ..KACZATKO
 };
 const SAMICA: Kaczka = Kaczka {
@@ -344,6 +403,12 @@ const SAMICA: Kaczka = Kaczka {
             }
         }
     },
+    plecy: |p| piorka(p, (110.0, 146.0), 6, alfa(0x85583A, 0.75)),
+    kark: |p| {
+        p.elipsa(0.0, 0.0, 75.0, 65.0, promien((-14.0, -26.0), 92.0, 0xEBCFA8, 0xCFA67A));
+        // Czapeczka schodzi klinem na kark.
+        p.plama(&[(-60., -20.), (-40., -66.), (40., -66.), (60., -20.), (34., -10.), (16., 14.), (8., 56.), (-8., 56.), (-16., 14.), (-34., -10.)], 0x85583A);
+    },
     ..KACZATKO
 };
 const PEKINSKA: Kaczka = Kaczka {
@@ -354,6 +419,8 @@ const PEKINSKA: Kaczka = Kaczka {
     kuper: 0xFFFDF6,
     czub: &[],
     glowa: |p| policzki(p, 0xFFF3DC),
+    plecy: |p| piorka(p, (110.0, 148.0), 5, 0xEADCC4),
+    kark: |p| piorka(p, (0.0, -28.0), 5, alfa(0xEADCC4, 0.5)),
     ..KACZATKO
 };
 const MANDARYNKA: Kaczka = Kaczka {
@@ -382,6 +449,17 @@ const MANDARYNKA: Kaczka = Kaczka {
         }
     },
     zagle: true,
+    plecy: |p| {
+        p.plama(&[(110., 108.), (142., 128.), (138., 170.), (128., 212.), (92., 212.), (82., 170.), (78., 128.)], 0x8A5A3C);
+        p.elipsa(110.0, 132.0, 52.0, 17.0, 0x7D4590);
+        p.linia(&[(66., 142.), (110., 152.), (154., 142.)], 4.0, 0xFFFAEE);
+    },
+    // Miedziany kark z zieloną pręgą, po bokach kremowy.
+    kark: |p| {
+        p.elipsa(0.0, 0.0, 75.0, 65.0, promien((-14.0, -26.0), 92.0, 0xFFFAEE, 0xEAD9C4));
+        p.plama(&[(-60., -24.), (-30., -66.), (30., -66.), (60., -24.), (36., -6.), (26., 24.), (20., 60.), (-20., 60.), (-26., 24.), (-36., -6.)], 0xC2572E);
+        p.plama(&[(-12., -66.), (12., -66.), (14., -20.), (9., 20.), (5., 60.), (-5., 60.), (-9., 20.), (-14., -20.)], 0x2C8F86);
+    },
     ..KACZATKO
 };
 

@@ -1,4 +1,4 @@
-use crate::{plotno::*, szkielet::*};
+use crate::{plotno::*, szkielet::*, tyl::Je};
 use std::f32::consts::{PI, TAU};
 
 const KAMIEN: u32 = 0xB9AE9E;
@@ -87,7 +87,7 @@ impl Postac for Zwierzak {
     }
     fn uszy_tyl(&self, p: &mut Plotno, z: &Poza) {
         uszy(p, z, self.pasy, self.biel, 0xF3A8A8, 1.0);
-        bokobrody(p, self.biel, 0.5 + 0.5 * self.puch);
+        bokobrody(p, if z.tyl > 0.5 { ciemniej(self.futro, 0.06) } else { self.biel }, 0.5 + 0.5 * self.puch);
     }
     fn wzor_glowy(&self, p: &mut Plotno, _z: &Poza) {
         for x in [-15.0, 31.0] {
@@ -189,6 +189,55 @@ impl Postac for Zwierzak {
         }
     }
 
+    fn je_popcorn(&self) -> Je {
+        Je::Lapka
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        for (i, y) in [136.0, 152.0, 168.0, 184.0, 200.0].into_iter().enumerate() {
+            for s in [-1.0, 1.0] {
+                let y = y + 2.5 * s;
+                pasek(p, [(110.0 + s * 50.0, y - 9.0), (110.0 + s * 32.0, y - 1.0), (110.0 + s * (12.0 + (i % 2) as f32 * 5.0), y + 1.0)], 7.5, self.pasy);
+            }
+        }
+        for y in [144.0, 160.0, 176.0, 192.0] {
+            pasek(p, [(101.0, y - 3.0), (110.0, y + 1.0), (119.0, y - 3.0)], 5.5, self.pasy);
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        pasek(p, [(0., -52.), (0., -36.), (0., -18.)], 7.0, self.pasy);
+        for (y, szer) in [(-32.0, 18.0), (-8.0, 13.0), (8.0, 16.0), (24.0, 13.0)] {
+            pasek(p, [(-szer, y - 5.0), (0.0, y + 1.0), (szer, y - 5.0)], 6.0, self.pasy);
+        }
+        for s in [-1.0, 1.0] {
+            for l in [[(36., -46.), (31., -34.), (24., -24.)], [(56., -20.), (42., -14.), (27., -12.)], [(58., -2.), (43., 3.), (27., 3.)], [(56., 15.), (42., 19.), (27., 18.)], [(44., 34.), (34., 34.), (22., 32.)]] {
+                pasek(p, l.map(|(x, y): P| (s * x, y)), 7.0, self.pasy);
+            }
+        }
+    }
+    /// Czai się nisko i kręci kuperkiem, cofa się i skacze na zdobycz, ryczy, po czym odskakuje z powrotem.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, t) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let skacze = gladko(3.5, 4.0, t) * (1.0 - gladko(7.3, 8.0, t));
+        // Skok w przód ląduje w piątym uderzeniu, odskok w siódmym.
+        let (u, kier): P = if (4.0..5.0).contains(&t) { (t - 4.0, 1.0) } else if (6.0..7.0).contains(&t) { (t - 6.0, -1.0) } else { (0.0, 0.0) };
+        let lot = gladko(0.1, 0.5, u) - gladko(0.5, 0.92, u);
+        let ryk = gladko(4.95, 5.2, t) * (1.0 - gladko(5.6, 5.95, t));
+        z.sen = 0.42 * (1.0 - skacze);
+        (z.ruch, z.krok) = (0.9 * lot, 0.25);
+        z.patrz = (0.5 + 0.3 * bok * (1.0 - skacze), 0.0);
+        z.pysk = ryk.max(0.4 * lot);
+        z.glowa = (6.0 * ryk, lerp(3.0, 8.0, skacze) * bum - 9.0 * ryk, -4.0 * bok * (1.0 - skacze) - 10.0 * ryk);
+        z.merda = lerp(19.0, 14.0, skacze) * bok;
+        let dx = 28.0 * (gladko(0.1, 0.9, t - 4.0) - gladko(0.1, 0.9, t - 6.0)) - 14.0;
+        Some(Uklad {
+            dx: lerp(8.0 * bok, dx, skacze),
+            lot: 28.0 * lot,
+            obrot: lerp(3.5 * bok, -13.0 * kier * (u * TAU).sin(), skacze),
+            sx: 1.0 + 0.05 * bum * skacze,
+            sy: 1.0 - lerp(0.04, 0.12, skacze) * bum + 0.05 * lot,
+        })
+    }
+
     fn domek(&self) -> &'static str {
         "ruiny w dżungli"
     }
@@ -283,7 +332,7 @@ pub(super) fn uszy(p: &mut Plotno, z: &Poza, tyl: u32, biel: u32, roz: u32, wiel
             p.obroc((kat + bok * 2.0).min(36.0) + if s > 0.0 { strzyg } else { 0.0 }, 0.0, 6.0);
             let ucho = plama(&[(-19., 8.), (-19., -10.), (-9., -23.), (6., -25.), (18., -15.), (21., 2.), (15., 16.), (0., 20.)]);
             p.wypelnij(&ucho, pion(-25.0, jasniej(tyl, 0.06), 14.0, tyl));
-            let przod = 1.0 - z.zlosc;
+            let przod = if z.tyl > 0.5 { 0.0 } else { 1.0 - z.zlosc };
             p.elipsa(lerp(3.0, 11.0, przod), lerp(-9.0, -16.5, przod), lerp(7.0, 4.0, przod), lerp(6.5, 3.4, przod), biel);
             p.elipsa(-2.0, -1.0, 13.0 * przod, 14.0 * przod, pion(-14.0, roz, 8.0, biel));
         });

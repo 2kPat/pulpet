@@ -48,6 +48,11 @@ pub struct Ustawienia {
     pub ruch_min: u32,
     /// Ostrzega o pełnym dysku, słabej baterii i zapchanej pamięci.
     pub czuwa: bool,
+    /// Ogląda z nami filmy i słucha muzyki, gdy je wykryje.
+    pub oglada: bool,
+    pub slucha: bool,
+    /// Przyśpiewki i tytuły piosenek w dymku.
+    pub napisy: bool,
     pub przypomnienia: Vec<Przypomnienie>,
 }
 
@@ -90,6 +95,9 @@ impl Default for Ustawienia {
             oczy_min: 0,
             ruch_min: 0,
             czuwa: true,
+            oglada: true,
+            slucha: true,
+            napisy: true,
             przypomnienia: vec![],
         }
     }

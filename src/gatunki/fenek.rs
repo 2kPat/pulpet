@@ -69,8 +69,11 @@ impl Postac for Zwierzak {
             let kiw = (z.czas * 1.6 + s).sin() * 1.5 + (z.krok * TAU * 2.0 - 0.6).sin() * 5.0 * z.ruch - 4.0 * z.radosc;
             let nastroj = 58.0 * z.smutek.max(z.zlosc * 0.55).max(plasko * 1.25).max(z.sen * 0.55);
             // Prawe ucho we śnie zostaje w górze, inaczej wyszłoby poza płótno.
-            let granica = if s > 0.0 { lerp(100.0, 12.0, if plasko > 0.0 { 0.22 * plasko } else { gladko(0.0, 0.2, z.sen) }) } else { 100.0 };
-            let kat = (23.0 + kiw + nastroj + 24.0 * czapka).min(granica) + if s > 0.0 { strzyg } else { 0.0 };
+            // Od tyłu, gdy nurkuje w kubełku, prawe ucho stawia prosto w górę z tego samego powodu.
+            let granica = if s > 0.0 && z.tyl > 0.5 { lerp(44.0, -16.0, z.siega.0) } else if s > 0.0 { lerp(100.0, 12.0, if plasko > 0.0 { 0.22 * plasko } else { gladko(0.0, 0.2, z.sen) }) } else { 100.0 };
+            // W rytm muzyki uszy na zmianę się kładą, a przy lądowaniu rozchylają.
+            let taniec = z.sluchawki * (0.8 * s * z.merda + 1.6 * z.glowa.1);
+            let kat = (23.0 + kiw + nastroj + 24.0 * czapka + taniec).min(granica) + if s > 0.0 { strzyg } else { 0.0 };
             // Położone ucho widać w skrócie.
             let dl = 1.0 - 0.27 * gladko(45.0, 88.0, kat);
             // Radar: każde ucho kręci się wokół własnej osi w swoim tempie.
@@ -78,12 +81,14 @@ impl Postac for Zwierzak {
             let obrot = fi.cos();
             p.grupa(|p| {
                 p.przesun(x + 9.0 * s * czapka, -22.0 + 7.0 * czapka);
-                p.skaluj(s, 1.0, 0.0, 0.0);
+                // Od tyłu głowa ma zwykłą wielkość i jest wyżej, więc to uszy muszą być mniejsze.
+                let w = 1.0 - 0.14 * z.tyl;
+                p.skaluj(s * w, w, 0.0, 12.0);
                 p.obroc(kat, 0.0, 0.0);
                 p.skaluj(obrot.abs().max(0.3), dl * (1.0 + 0.04 * radar), 0.0, 0.0);
                 let ucho = plama(&[(-20., 10.), (-29., -20.), (-25., -50.), (-9., -76.), (2., -79.), (16., -56.), (23., -24.), (20., 10.), (0., 16.)]);
                 p.wypelnij(&ucho, pion(-78.0, miks(self.futro, self.grzbiet, 0.55), 6.0, self.futro));
-                if obrot > 0.0 {
+                if obrot > 0.0 && z.tyl < 0.5 {
                     p.plama(&[(-12., 8.), (-20., -19.), (-18., -45.), (-6., -66.), (0., -67.), (10., -47.), (15., -20.), (12., 8.)], pion(-64.0, 0xF4A9A6, 6.0, 0xFFD9CF));
                     // Włoski u nasady.
                     for (a, b) in [((-15., 4.), (-13., -34.)), ((-9., 10.), (-4., -20.)), ((13., 6.), (8., -24.))] {
@@ -168,6 +173,26 @@ impl Postac for Zwierzak {
         z.patrz = (((k - 0.42) * 17.0).sin() * lezy, -0.4 * lezy);
         z.radosc = gladko(0.84, 0.9, k);
         Uklad { lot: 48.0 * lot, sx: 1.0 + 0.06 * zamach - 0.08 * lot + 0.12 * uderza + 0.04 * lezy, sy: 1.0 - 0.12 * zamach + 0.08 * lot - 0.16 * uderza - 0.05 * lezy, ..Default::default() }
+    }
+
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        p.plama(&[(110., 108.), (140., 122.), (134., 150.), (120., 176.), (110., 206.), (100., 176.), (86., 150.), (80., 122.)], alfa(self.grzbiet, 0.75));
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        p.plama(&[(0., -54.), (20., -46.), (17., -18.), (10., 12.), (0., 36.), (-10., 12.), (-17., -18.), (-20., -46.)], alfa(self.grzbiet, 0.6));
+    }
+    /// Siedzi i na zmianę kładzie uszy jak wskazówki metronomu, a potem wyskakuje wysoko i ląduje co drugie uderzenie.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, t) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let skacze = gladko(3.6, 4.0, t) * (1.0 - gladko(7.6, 8.0, t));
+        let lot = (b * PI / 2.0).sin().abs() * skacze;
+        let laduje = (1.0 - lot).powi(3) * skacze;
+        z.siad = 1.0 - skacze;
+        (z.ruch, z.krok) = (0.9 * lot, 0.25);
+        (z.radosc, z.pysk) = (1.0, 0.2 + 0.4 * lot);
+        z.glowa = (2.0 * bok, lerp(3.0 * bum, 7.0 * laduje, skacze), 7.0 * bok * (1.0 - skacze));
+        z.merda = 17.0 * bok * (1.0 - 0.6 * skacze);
+        Some(Uklad { lot: 30.0 * lot, obrot: 3.0 * (b * PI).sin() * skacze, sx: 1.0 + 0.06 * laduje - 0.04 * lot, sy: 1.0 - 0.1 * laduje + 0.05 * lot - 0.02 * bum * (1.0 - skacze), ..Default::default() })
     }
 
     fn domek(&self) -> &'static str {

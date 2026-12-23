@@ -93,6 +93,20 @@ impl Zwierzak {
             (w_pozie(z, [(140., 182.), (138., 174.), (160., 196.), (139., 152.)]), ruch(w_pozie(z, [(173., 205.), (170., 205.), (194., 206.), lerp_p((147., 176.), (186., 112.), z.lapki.1)]), 0.5, -1.0)),
         ]
     }
+    /// Cętki, obrączki albo kosmyki w podanych miejscach (x, y, promień).
+    fn znaki(&self, p: &mut Plotno, miejsca: &[(f32, f32, f32)]) {
+        for &(x, y, r) in miejsca {
+            match self.wzor {
+                Wzor::Puch => kosmyk(p, (x, y - r), (x - 3.0, y + r), (x + 3.0, y + r * 2.2), r * 1.6, self.kolor_wzoru),
+                Wzor::Cetki => p.elipsa(x, y, r, r * 0.78, self.kolor_wzoru),
+                Wzor::Obraczki => {
+                    p.elipsa(x, y, r * 1.45, r * 1.2, self.kolor_wzoru);
+                    p.elipsa(x, y, r * 0.8, r * 0.62, ciemniej(self.futro, 0.12));
+                }
+                Wzor::Harfa => {}
+            }
+        }
+    }
     fn wzor(&self, p: &mut Plotno, z: &Poza) {
         let b = w_pozie(z, [(118., 204.), (122., 200.), (92., 213.), (114., 190.)]);
         let harfa = self.wzor == Wzor::Harfa;
@@ -104,18 +118,8 @@ impl Zwierzak {
             p.skaluj(s.0, s.1, 0.0, 0.0);
             const PLAMKI: [(f32, f32, f32); 14] = [(-36., 4., 5.5), (-25., -13., 6.), (-10., -23., 4.5), (-14., -5., 5.), (-26., 18., 5.), (4., -13., 5.5), (-5., 11., 4.2), (17., -23., 5.), (24., -7., 4.5), (12., 3., 3.8), (38., -16., 4.5), (-40., 24., 4.), (-13., 27., 3.6), (42., 3., 4.)];
             match self.wzor {
-                Wzor::Puch => {
-                    for (x, y, r) in PLAMKI.into_iter().step_by(2) {
-                        kosmyk(p, (x, y - r), (x - 3.0, y + r), (x + 3.0, y + r * 2.2), r * 1.6, self.kolor_wzoru);
-                    }
-                }
-                Wzor::Cetki => PLAMKI.into_iter().for_each(|(x, y, r)| p.elipsa(x, y, r, r * 0.78, self.kolor_wzoru)),
-                Wzor::Obraczki => {
-                    for (x, y, r) in PLAMKI {
-                        p.elipsa(x, y, r * 1.45, r * 1.2, self.kolor_wzoru);
-                        p.elipsa(x, y, r * 0.8, r * 0.62, ciemniej(self.futro, 0.12));
-                    }
-                }
+                Wzor::Puch => PLAMKI.chunks(2).for_each(|c| self.znaki(p, &c[..1])),
+                Wzor::Cetki | Wzor::Obraczki => self.znaki(p, &PLAMKI),
                 // Ciemna „harfa” na grzbiecie.
                 Wzor::Harfa => p.plama(&[(-46., 14.), (-42., -8.), (-24., -25.), (0., -34.), (22., -30.), (30., -14.), (22., 3.), (14., -8.), (0., -14.), (-16., -8.), (-26., 6.), (-34., 20.)], self.kolor_wzoru),
             }
@@ -192,7 +196,7 @@ impl Postac for Zwierzak {
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
         // Tylne płetwy leżą na ziemi i trzepoczą jak wachlarz.
-        let y = w_pozie(z, [(0., 34.), (0., 12.), (0., 9.), (0., 7.)]).1;
+        let y = if z.tyl > 0.5 { 5.0 } else { w_pozie(z, [(0., 34.), (0., 12.), (0., 9.), (0., 7.)]).1 };
         let m = rytm(z.czas, 2.2, 10.0, z.radosc, 0.0) * lerp(3.0, 11.0, z.radosc) * (1.0 - 0.8 * z.sen) + (z.krok * TAU).sin() * 9.0 * z.ruch.min(1.0);
         p.przesun(0.0, y);
         for (kat, d, dalsza) in [(24.0 + m * 0.7 + 8.0 * z.radosc, 37.0, true), (-3.0 + m.max(-4.0) - 6.0 * z.smutek, 41.0, false)] {
@@ -232,6 +236,43 @@ impl Postac for Zwierzak {
             let nasada = if z.stroj.kurtka { (oko.0 - ux * 15.0, oko.1 - uy * 15.0) } else { a };
             self.pletwa_naga(p, (nasada, (oko.0 + ux * 13.0, oko.1 + uy * 13.0)), 31.0, false);
         }
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        p.elipsa(110.0, 214.0, 60.0, 30.0, alfa(self.cien, 0.7));
+        if self.wzor == Wzor::Harfa {
+            // Dwa ramiona harfy schodzą od karku po bokach grzbietu.
+            for s in [-1.0, 1.0] {
+                let q = |x: f32, y: f32| (110.0 + s * x, y);
+                p.plama(&[q(-2., 134.), q(12., 132.), q(28., 146.), q(37., 170.), q(33., 192.), q(25., 197.), q(21., 184.), q(21., 168.), q(11., 154.), q(-2., 152.)], self.kolor_wzoru);
+            }
+        }
+        self.znaki(p, &[(92., 148., 5.), (112., 146., 4.5), (130., 150., 5.5), (102., 160., 5.5), (122., 164., 4.5), (84., 166., 5.), (140., 170., 5.), (108., 176., 5.), (92., 184., 4.5), (128., 182., 5.5), (112., 193., 4.5), (78., 184., 4.)]);
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        // Szczenię ma na głowie tylko delikatny puch.
+        let ja = if self.wzor == Wzor::Puch { Zwierzak { kolor_wzoru: ciemniej(self.futro, 0.06), ..*self } } else { *self };
+        ja.znaki(p, &[(-36., -14., 4.5), (-24., -30., 5.), (-6., -37., 4.2), (13., -33., 4.8), (31., -26., 4.4), (-14., -16., 5.), (7., -14., 4.2), (28., -6., 5.), (-41., 8., 4.), (-22., 4., 4.5), (0., 6., 5.), (18., 14., 4.4), (42., 10., 4.4), (-32., 24., 4.6), (-8., 25., 4.), (33., 28., 4.)]);
+    }
+    /// Przednie płetwy podpierają ją po bokach, na miejscu łapek szkieletu.
+    fn tyl_na_wierzchu(&self, p: &mut Plotno, z: &Poza) {
+        if !z.stroj.buty {
+            for s in [-1.0, 1.0] {
+                self.pletwa(p, (110.0 + s * 34.0, 193.0), (110.0 + s * 53.0, 207.0), 25.0 * -s, false);
+            }
+        }
+    }
+    /// Klaszcze płetwami do rytmu, a potem kładzie się i śpiewa, falując całym brzuszkiem.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, faluje) = (bum(b), na_boki(b), druga_czesc(b));
+        z.slupek = 1.0 - faluje;
+        let klask = lerp(0.3, -0.2, bum);
+        z.lapki = (klask, klask);
+        z.radosc = 1.0 - faluje;
+        z.mrug = faluje;
+        z.pysk = lerp(0.3, 0.9 * (0.5 - 0.5 * bok), faluje);
+        z.glowa = (4.0 * bok * faluje, lerp(4.0 * bum, -7.0 * bok, faluje), lerp(7.0 * bok, -9.0 * bok, faluje));
+        z.merda = lerp(9.0 * bok, 15.0 * bok, faluje);
+        Some(Uklad { dx: 6.0 * bok * (1.0 - faluje), obrot: 4.0 * bok * (1.0 - faluje), sx: 1.0 + 0.05 * bok * faluje, sy: 1.0 - 0.05 * bok * faluje - 0.03 * bum * (1.0 - faluje), ..Default::default() })
     }
     fn chod(&self) -> Chod {
         Chod::Wlasny
