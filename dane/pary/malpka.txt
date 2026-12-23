@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Rzucam banana! Przynieś! | Hau! Przyniosłem połowę! Druga była za blisko pyszczka!
+pies: Wyiskałam ci cały ogon! Znalazłam w nim patyk! | To mój! Szukałem go od wtorku! Jesteś najlepsza na świecie!
+kot: Złap mnie, futrzany królu! Jestem na szafie! | Król nie gania. Król siada pod szafą i ma czas.
+kot: Zrzucam kubek! Patrz, jak to się robi! | Amatorka. A gdzie długie spojrzenie w oczy przed zrzutem?
+krolik: Pożycz mi uszy! Zrobię z siebie królika! | Nie! Bo wtedy nie usłyszę, że idziesz! A ty zawsze idziesz!
+krolik: Wyciągam cię z kapelusza! Tada! …Gdzie jesteś? | Za tobą. Każda porządna nora ma drugie wyjście.
+panda: Turlam cię! Raz, dwa, trzy! Czemu nie jedziesz? | Bo jestem po śniadaniu. Spróbuj przed, czyli nigdy.
+panda: Zamienię banana na bambus! Mam! I co teraz? | Teraz chrup. Do wieczora. Witaj w zawodzie.
+zolw: Puk, puk! Jest ktoś w tej skorupie? | Tylko ja. Cierpliwość wyszła, gdy usłyszała pukanie.
+zolw: Stoję na żółwiu! Jestem na szczycie świata! | Podobno cały świat stał kiedyś na żółwiu. Też nie skakał.
+pingwin: Chodzę jak ty! Tup, tup, ręce przy sobie! | Uderzające podobieństwo. Proszę oddać moją muszkę.
+pingwin: Rzuciłam skórkę na lód! Uwaga, ślisko! | Droga pani, na lodzie to skórka poślizgnie się na mnie.
+chomik: Makaki też mają kieszenie w policzkach! | Konkurencja?! Ile tam wchodzi? Kilka orzeszków? Uff, amatorzy.
+chomik: Zakręcę twoim kołowrotkiem! Wiii! | Stop! Przekraczasz normę! Pestki dostały choroby lokomocyjnej!
+lis: Gdzie moja skórka od banana? Zabrałeś ją? | Oddałem na podłogę. Twój następny krok będzie ciekawy.
+lis: Zróbmy razem psotę! Ty knujesz, ja krzyczę! | Psst! Właśnie dlatego zwykle pracuję sam.
+jez: Wyiskam cię! Au! Au! Au! | Fuk. Trzy „au”. Średni wynik. Kot miał pięć.
+jez: Jesteś jak owoc, tylko nie wiem, gdzie się obiera! | Fuk. Nigdzie. Wracaj do bananów.
+wiewiorka: Ścigamy się na drzewo! Gotowa? | Gotowa! Byłam! Wróciłam! Mam szyszkę! A ty dalej tu stoisz?!
+wiewiorka: Rozłupię ci orzech kamieniem! Trzask! | Kamieniem?! Genialne! A ja całe życie zębami! Daj kamień! Hej!
+sowa: Hu-hu! Zgadnij, kto to! Sowa! | Akcent poprawny, upierzenie niedostateczne. Proszę usiąść.
+sowa: Pobudka! Jest samo południe! | Dla mnie to środek nocy. Uwaga do dzienniczka: hałasuje po ciemku.
+papuga: Umiem udawać każdego! Miną! | A ja głosem! A ja głosem! Razem mamy pełną obsadę!
+papuga: Zadzwońmy tym dzwonkiem i uciekajmy! | Dzyń! Uciekamy! Czekaj, to moje mieszkanie! Moje!
+zaba: Kum, kum! Ja też jestem królową! | Samozwanka! …Chociaż kumkasz bez zarzutu. Zostań na kolację.
+zaba: Skaczę na lilię! Hop! Ups, tron się wywrócił! | Kum! Przewrót na dworze! Jeszcze raz, ale ja siedzę z przodu!
+kaczka: Skórka od banana to łódka! Płyniemy! | Dziób jest, rufa jest, przecieka z boku. Zatwierdzam! Kwa!
+kaczka: Kapitanie, ktoś wychlapał całą kałużę! Nie ja! | Masz mokry ogon, majtku. Szorujesz pokład do zachodu słońca!
+swinka: Buu! Wyskakuję z tunelu! | Łiii! Łiii! Następnym razem uprzedź mnie listem!
+swinka: Podskakujesz jak popcorn! Ja też tak chcę! | Łi! Hop! To z radości! Przy tobie mam jej tyle co strachu!
+koala: Zrób jakąś minę! Którąkolwiek! | To jest mina… nazywa się „proszę nie budzić”.
+koala: Udaję ciebie! Ziewam! Aaa… o nie, wciąga mnie… | Witaj w klubie… gałąź obok jest wolna.
+szop: Sprzedam ci skórkę! Prawie nieużywana! | Banan bez banana? Widzę, że uczysz się od najlepszych. Biorę!
+szop: Szukajmy skarbów! Ja u góry, ty na dole! | Stoi. Dzielimy uczciwie: połowa dla mnie, reszta do słoika.
+wydra: Rozłupuję orzechy kamieniem! A ty swoim co? | Muszle! Na brzuchu! Zakładamy klub kamienia! Piątka!
+wydra: Zróbmy zjeżdżalnię z tego okna! | Na brzuchu! Razem! Kto ostatni na pasku zadań, ten glon!
+aksolotl: Pokażę ci sto min! Teraz twoja kolej! | Proszę! To jest moja mina! Mam tylko tę! Ładna?
+aksolotl: Dlaczego? A dlaczego? Udaję ciebie! | A dlaczego? O! Teraz ja udaję ciebie, jak udajesz mnie!
+krowka: Muuu! Mówię po twojemu! Co powiedziałam? | Że zapraszasz całą halę na obiad. Już idą, kochana!
+krowka: Zgubiłam popcorn w twoim futrze! Oddasz? | Muuu, szukaj śmiało! Leży gdzieś koło grzebienia z lipca.
+kapibara: Siedzę ci na głowie! Mogę? | Siedzisz tam od śniadania. Pasujesz.
+kapibara: Naucz mnie siedzieć spokojnie! Już! Teraz! | Lekcja pierwsza właśnie uciekła. Nie szkodzi, wróci.
+slon: Twoja trąba to huśtawka! Wsiadam! | Tru! Bilet kosztuje banana. Pamiętam, że wisisz mi już trzy!
+slon: Mój ogon to piąta ręka! Zazdrościsz? | A moja trąba to ręka, nos i prysznic! Psik! Teraz jesteś mokra!
+hipopotam: Ile piłek zmieści się w twojej paszczy? | Aaaa! Rzucaj, policzymy! Jedna… Oj, to był arbuz. Mniam!
+hipopotam: Skaczę ci na brzuszek! Trampolina! | Boing! I prosto do balii! Dziesięć bąbelków na dziesięć!
+tygrys: Zrobiłam dziurkę w twoim kartonie! A kuku! | Grrr! To miała być tajna baza! …Dorób jeszcze drzwi.
+tygrys: Teraz ja jestem tygrysem i gonię ciebie! Grrr! | Ej, to moje „grrr”! Aaa! Ona naprawdę goni! Super!
+lew: Zrobiłam ci koronę ze skórki od banana! | Żółta! Złota! Pachnie deserem! Lud oszaleje ze szczęścia!
+lew: Ryczę razem z tobą! U-u-a-rrr! | Ej! Tobie wyszło lepiej! Ja tu jestem królem, oddawaj!
+lampart: Uwaga! Cętki na gałęzi! Wszyscy go widzą! | Misja spalona. Ta małpka ma na mnie osobny okrzyk.
+lampart: Zabrałam ci konar! Teraz to huśtawka! | Baza przejęta. Notuję w aktach: przeciwnik ma lepszą zabawę.
+zebra: Gram w klasy na twoich paskach! Hop, hop! | Kochana, to kolekcja, nie chodnik! …Wygrywasz chociaż?
+zebra: Pomaluję ci jeden pasek na żółto! | Żółty?! Skandal! …Obróć mnie do światła. Hmm. Zostaw do jutra.
+zyrafa: Zjeżdżam po twojej szyi! Wiii! | Ślicznie! Uważaj na zakręt przy ogonie, ja go nie znam.
+zyrafa: Nikt nie widział, jak psociłam! | Ja widziałam. Stąd widać wszystko. Bardzo mi się podobało!
+nosorozec: Powiesiłam ci banana na rogu! | Gdzie? Widzę! Biegnę! Ucieka! Czemu on ciągle ucieka?!
+nosorozec: Jadę na tobie! W lewo! Mówiłam, w lewo! | Lewo to tam, gdzie ściana? …To tam, gdzie była ściana?
+malpka: Cześć, siostro! Kto kogo iska? | Ja ciebie! Ty mnie! Naraz! Ojej, zrobił się supeł z ogonów!
+malpka: Ty masz winogrono, a ja ogórek?! | Skandal! Rzucamy ogórkami! Razem! U-u-a-a!
+krokodyl: Siadam na kłodzie! O, kłoda ma oczy! I uśmiech! | Kłap! Kłoda ma też łaskotki! Złaź, bo się zdradzę!
+krokodyl: Policzyłam ci zęby! Jeden się rusza! | Kłap! Żaden się nie rusza! …Który? Kaczuszko, lusterko!
+pandka: Też umiem straszyć! Uuuaaa! | Za głośno! Straszy się miną. Patrz, ucz się i drżyj.
+pandka: Zawiążę ci kokardę na kicie! | Groźne pandy nie noszą kokard! …A masz czerwoną?
+leniwiec: Wyiskam cię! O, ćma! O, glony! Cały ogródek! | Tylko proszę nie pielić! Zasiałem to na wiosnę!
+leniwiec: Wiszę tak jak ty! Kto dłużej? …Nudzi mi się! | Cztery sekundy! O całą jedną dłużej niż wczoraj! Brawo!
+alpaka: Wyiskam ci grzywkę! O, strzałka od myszki! | Mmm, zostaw. To spinka z nowej kolekcji.
+alpaka: Podobno plujesz na trzy metry! Pokaż, pokaż! | Damy nie robią tego na życzenie. Cel proszę ustawić tam.
+kangur: Boksujmy się! Mam cztery ręce i ogon! | Cztery?! Sędzia! …Dobra, od dziś grasz w mojej drużynie!
+kangur: Skaczę wyżej niż ty! Bo z huśtawki! | Sprzęt pomocniczy! Dyskwalifikacja! …Pożycz na jedną serię?
+lemur: Ludzie myślą, że jesteś małpką! Tak jak ja! | Wypraszam sobie! Jestem lemurem! …Ale imprezy mamy wspólne!
+lemur: Ty śpiewasz, a ja bębnię w brzuszek! | Zespół „Ogon i Banan”! Gramy do wschodu słońca!
+surykatka: Alarm! Żartowałam! Alarm! Znowu żart! | Raport: małpka sztuk jeden, żarty dwa, orłów zero. Podpisz tu.
+surykatka: Stoję na baczność! Długo jeszcze? | Minęło pół sekundy. Przenoszę cię do rezerwy.
+renifer: Trafiłam śnieżką w twój dzwonek! Dzyń! | Lista niegrzecznych, miejsce pierwsze. Za celność: wyróżnienie.
+renifer: Mogę poprowadzić sanie? Niczego nie nacisnę! | Dobrze, ale ostro… Dlaczego lecimy tyłem?!
+foka: Fikołek! Stanie na głowie! Klaszcz! | Klask, klask! Ouu! Jak miło raz posiedzieć na widowni!
+foka: Banan na nosie! Patrz, trzymam jak ty piłkę! | Ouu! Ładnie! Ale wąsów do równowagi to ty nie masz!
+misio: Siadam ci na plecach! Jedziemy! | Dobrze. Ale trasa jest jedna: do miseczki.
+misio: Zabębnię ci w brzuszek! Bum, bum! | Mrrr… Ładne. Tylko delikatnie, w środku jest arbuz.
+fenek: Halo! Mówię ci prosto do ucha! Haaalo! | Au. Usłyszałem cię, już gdy brałaś oddech.
+fenek: Mam twoją skarpetkę! Zgadnij, w której łapce! | W lewej tylnej. Słyszę, jak się marszczy.
+smok: Kichnij! Zrobimy pieczonego banana! | Hik! Fuuu! Podano! Z wierzchu węgielek, w środku pychota.
+smok: Zabrałam ci guzik ze skarbca! Hi hi! | Numer trzysta sześć! Mój ulubiony! …A co dasz na wymianę?
+dino: Jakie masz malutkie rączki! Przybij piątkę! | Rawr! Przybijam! Musisz tylko podejść bliżej. Jeszcze bliżej.
+dino: Zjeżdżam po twoim ogonie! Wiii! | Rawr! Zacznij dziś, a na końcu będzie już inna epoka!
+jednorozec: Hop, kółko na róg! Trafiłam! Co wygrałam? | Mój podziw. Najwyższa nagroda, bo rzadko go oddaję.
+jednorozec: Rozsypałam twój brokat! Po całym pulpicie! | Nareszcie ktoś posprzątał tak, jak trzeba.
+kucyk: Medal dla ciebie! Zrobiłam go z banana! | Iha! Siedemnasty w kolekcji i pierwszy, który pachnie!
+kucyk: Zaplotę ci ogon! Raz, dwa, gotowe! | Mniejszy opór powietrza! Będę szybszy o sekundę! Pleć dalej!
+owieczka: Schowam się w twojej wełnie! Nikomu nie mów! | Nie powiem. Tylko, przepraszam, wystaje ogon i słychać „hi hi”.
+owieczka: Nauczę cię psocić! Powiedz coś niegrzecznego! | Ojej… „Nie”. Bez „dziękuję”. Przepraszam!
+bobr: Zbuduj mi huśtawkę aż do Księżyca! | Bez pozwolenia mogę najwyżej do szafy. Ale solidnie!
+bobr: Zatkałam dziurę w tamie bananem! | Materiał nietypowy… ale trzyma. Wpisuję do norm.
+kurczak: Stań na głowie, tak jak ja! | Pi! Świat się przewrócił! Kto go teraz podniesie?
+kurczak: Powtarzaj za mną: u-u-a-a! | Pi-pi-a-a! Umiem po małpiemu! Mam zero lat i dwa języki!
+mysz: Klik, klik! Porwałam twoją kuzynkę na kabelku! | Pip! Odłóż ją, jest w pracy! Przerwę ma, gdy człowiek je obiad.
+mysz: Zgaduję twoje hasło! Banan! Banan1! Banan2! | Pip! Przestań! Jesteś niepokojąco blisko!
+
+[glodny]
+Głodna! Głodna! Zaraz zacznę podgryzać huśtawkę!
+Banana! Całe królestwo za banana! Albo pół, za pół!
+Mój brzuch zrobił u-u-a-a! Słyszysz? To on, nie ja!
+
+[czestuje]
+Łap! Rzucam! Ups. Podnieś, dalej jest dobre!
+Połówka dla ciebie, połówka dla mnie, okruszki dla podłogi!
+Masz! Dzielę się! Szybko, zanim się rozmyślę, hi hi!
+
+[dziekuje]
+Dla mnie?! Fikołek z radości! I drugi! Dzięki!
+Mniam, mniam! Za to wyiskam ci całe plecy!
+Hap! Już w brzuchu! Miało być powoli? Ojej!
+
+[odmawia]
+Ble-ojej! Znaczy: dziękuję, ale moja buzia mówi nie!
+Nie, dziękuję! Mogę za to tym pożonglować?
+A gdzie się to obiera? Nigdzie? To nie dla mnie!
+
+[co_traci]
+Nie?! To zjem podwójnie i zrobię podwójną minę szczęścia!
+Nie wiesz, co tracisz! Ja wiem! Pycha, pycha, pycha!
+Ostatnia szansa! Raz, dwa… hap! Po szansie!
+
+[do_zabawy]
+Berek! I nie ma oddawania! No dobrze, jest!
+Goń mnie! Po oknach, po ikonach, po suficie!
+Kto ostatni po drugiej stronie, ten buja huśtawkę! Start!
+
+[goni]
+Mam cię! Prawie! Teraz! Znowu prawie!
+Uciekaj szybciej, bo złapię i połaskoczę!
+
+[ucieka]
+Hi hi hi! Tu jestem! A teraz tu! A teraz nie tu!
+Nie złapiesz! Mam cztery ręce i każda ucieka!
+
+[walka]
+U-u-a-a! Bitwa na łaskotki! Kto się śmieje, ten przegrywa!
+Zapasy! Zaczynam z góry, bo już na tobie siedzę!
+Broń się! Mam skórkę od banana i nie zawaham się poślizgnąć!
+
+[wygrana]
+Wygrałam! Runda honorowa na jednej ręce!
+Zwycięstwo! Bum, bum w brzuszek! Kto chce rewanż?
+
+[przegrana]
+Przegrałam! Ale moja mina była śmieszniejsza!
+Leżę! Poddaję się! Ogon jeszcze walczy, ale zaraz mu powiem!
+
+[zazdrosc]
+Ej! Ja też mam głowę! I nawet na niej stoję! Halo!
+A ja? A ja? Podstawiam ucho! I drugie! I brzuszek!
+Wciskam się pod tę rękę! O, już! Jakby co, to byłam tu zawsze!
+
+[lubi]
+Z tobą psoty są dwa razy lepsze! Sprawdzałam!
+Dla ciebie oddam banana! Nadgryzionego, ale z serca!
+Jesteś w moim klubie! Hasło to dwa fikołki i „u-u-a-a”!
+
+[nie_lubi]
+Próbowałam udawać ciebie i sama się znudziłam!
+Bleee! Pokazuję język! Zaraz go schowam, ale na razie patrz!
+Twoje żarty mają brodę. Dłuższą niż mój ogon!
+
+[spi_razem]
+Kładę się obok! Ja się nie wiercę! To ogon się wierci!
+Dobranoc! Śpisz? Ja też! A teraz? Też! No to dobranoc!

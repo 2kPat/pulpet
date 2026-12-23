@@ -9,6 +9,7 @@ pub const CHOWANY: usize = 0;
 pub const KUBKI: usize = 1;
 pub const PREZENT: usize = 2;
 pub const CHOINKA: usize = 3;
+pub const OBRAZEK: usize = 4;
 pub const KONIEC: usize = 9;
 
 /// Serduszka uzbierane z jednym gatunkiem; nigdy nie spadają.
@@ -65,7 +66,7 @@ pub fn swieta(dzien: u32) -> bool {
 const OBIEG: f32 = 2000.0 * std::f32::consts::PI;
 
 pub struct Zabawy {
-    gra: Option<Gra>,
+    pub(super) gra: Option<Gra>,
     /// Kiedy (według `poza.czas`) zwierzak znów sam coś zaproponuje i kiedy głaskanie znów się liczy.
     nastepna: f32,
     prezent: f32,
@@ -83,12 +84,13 @@ impl Default for Zabawy {
     }
 }
 
-enum Gra {
+pub(super) enum Gra {
     Chowany(Chowany),
     Kubki(Kubki),
     Prezent(Paczka),
     /// Poprawianie bombki; liczy sekundy od dojścia do choinki.
     Bombka(f32),
+    Obrazek(wyciaga::Wyciaganie),
 }
 
 /// 0..1 z łagodnym początkiem i końcem, gdy t idzie od a do b.
@@ -108,7 +110,11 @@ impl Silnik {
                 self.zacznij(Stan::Siedzi, 3.0);
             }
         } else if self.uwaga(1.0) {
-            self.zagraj(ktora);
+            if ktora != OBRAZEK {
+                self.zagraj(ktora);
+            } else if !self.wyciagnij_obrazek() {
+                self.mow("Dziś za krawędzią ekranu pusto.");
+            }
         }
     }
     fn zagraj(&mut self, ktora: usize) {
@@ -141,7 +147,10 @@ impl Silnik {
     }
     /// Woła to każda zmiana zajęcia: podniesienie, polecenie z menu, głaskanie.
     pub(super) fn przerwij_zabawe(&mut self) {
-        if self.zabawy.gra.take().is_some() {
+        if let Some(gra) = self.zabawy.gra.take() {
+            if matches!(gra, Gra::Obrazek(_)) {
+                self.zza_krawedzi();
+            }
             (self.x, self.y) = self.w_ekranie((self.x, self.y));
             self.v = (0.0, 0.0);
         }
@@ -247,6 +256,7 @@ impl Silnik {
             Gra::Kubki(g) => self.krok_kubkow(g, dt, c),
             Gra::Prezent(g) => self.krok_prezentu(g, dt, c),
             Gra::Bombka(t) => self.krok_choinki(t, dt, c),
+            Gra::Obrazek(g) => self.krok_wyciagania(g, dt, c),
         };
         if self.stan == Stan::Zabawa {
             self.zabawy.gra = Some(gra);
@@ -258,7 +268,7 @@ impl Silnik {
         ((k.0 - self.x) / self.s + OS, (k.1 - self.y) / self.s + ZIEMIA)
     }
     /// Bieg do celu; na miejscu zwraca None.
-    fn biegnij(&self, cel: P, c: &mut Cele) -> Option<P> {
+    pub(super) fn biegnij(&self, cel: P, c: &mut Cele) -> Option<P> {
         let (d, s) = (odl((self.x, self.y), cel), self.s);
         let v = 330.0 * self.g.tempo.max(0.75) * (s / 0.625).clamp(0.7, 1.6);
         // Długie hamowanie: przy krótszym rozpęd wyniósłby go za cel, nawet za krawędź ekranu.
@@ -297,7 +307,7 @@ enum Etap {
     Siedzi,
     Wyskakuje(Koniec),
 }
-struct Chowany {
+pub(super) struct Chowany {
     k: Kryjowka,
     etap: Etap,
     t: f32,
@@ -512,7 +522,7 @@ enum Kub {
     Odkrywa,
     Zjazd,
 }
-struct Kubki {
+pub(super) struct Kubki {
     etap: Kub,
     t: f32,
     /// Na którym miejscu od lewej stoi każdy kubek. Smakołyk jest zawsze pod kubkiem 0.
@@ -767,7 +777,7 @@ enum Srodek {
     Ciekawostka,
     Gwiazdki,
 }
-struct Paczka {
+pub(super) struct Paczka {
     etap: Pak,
     t: f32,
     cel: P,
@@ -1194,11 +1204,27 @@ pub fn obrazek(p: &mut Plotno, ktora: usize, smakolyk: Rzecz) {
             p.skaluj(0.92, 0.92, 0.0, 0.0);
             choinka(p, 0.4, 1, 9.0, (1.0, 0.0));
         }
+        OBRAZEK => odbitka(p),
         _ => {
             p.skaluj(1.9, 1.9, 0.0, 0.0);
             paczka(p, PAPIERY[2], 0.0, 1.0);
         }
     }
+}
+/// Zdjęcie w białej ramce: słońce nad górkami i serduszko.
+fn odbitka(p: &mut Plotno) {
+    p.obroc(-6.0, 0.0, 0.0);
+    let r = |x: f32, y0: f32, y1: f32| wielokat(&[(-x, y0), (x, y0), (x, y1), (-x, y1)]);
+    p.wypelnij(&r(66.0, -128.0, 0.0), 0xFFFFFF);
+    p.obrysuj(&r(66.0, -128.0, 0.0), 2.0, alfa(CIEMNY, 0.16));
+    let zdjecie = r(57.0, -119.0, -25.0);
+    p.wypelnij(&zdjecie, pion(-119.0, 0x8CCBF0, -25.0, 0xDDF1FB));
+    p.przytnij(&zdjecie, |p| {
+        p.elipsa(26.0, -93.0, 13.0, 13.0, 0xFFC93C);
+        p.elipsa(-30.0, -18.0, 56.0, 40.0, 0x6CC08B);
+        p.elipsa(38.0, -14.0, 50.0, 34.0, 0x43A878);
+    });
+    serce(p, -24.0, -72.0, 15.0, 0xF25353);
 }
 impl Silnik {
     /// Cienie rekwizytów, poza białą obwódką naklejki.
@@ -1227,14 +1253,15 @@ impl Silnik {
     }
     /// Ściera to, co jest za krawędzią kryjówki. `k` = gotowa klatka zwierzaka.
     pub(super) fn zaslon(&self, k: &mut Pixmap) {
-        let Some(Gra::Chowany(g)) = &self.zabawy.gra else { return };
-        if matches!(g.etap, Etap::Zakrywa | Etap::Biegnie) {
-            return;
-        }
+        let zaslona = match &self.zabawy.gra {
+            Some(Gra::Chowany(g)) if !matches!(g.etap, Etap::Zakrywa | Etap::Biegnie) => Some(g.k.zaslona),
+            Some(Gra::Obrazek(g)) => self.za_krawedzia(g),
+            _ => None,
+        };
+        let Some(r) = zaslona else { return };
         let (w, h) = (k.width() as i32, k.height() as i32);
         let lg = ((self.x - (OS + MARG[0]) * self.s).round(), (self.y - (ZIEMIA + MARG[1]) * self.s).round());
         let na = |v: f32, bok: i32| (v.clamp(-1e5, 1e5) as i32).clamp(0, bok) as usize;
-        let r = &g.k.zaslona;
         let (x0, x1) = (na(r.x0 - lg.0, w), na(r.x1 - lg.0, w));
         let puste = tiny_skia::PremultipliedColorU8::TRANSPARENT;
         for y in na(r.y0 - lg.1, h)..na(r.y1 - lg.1, h) {

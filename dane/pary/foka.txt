@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Też umiem podać łapę! Proszę, płetwa! | Hau! Mokra i pachnie śledziem! Najlepsza łapa świata!
+pies: Na plażę nie wpuszczają psów. Schowam cię za parawanem! | Hau! To znaczy: ouu! Jestem foką! Taką z uszami!
+kot: Masz wąsy jak ja! Też łapiesz nimi fale pod wodą? | Nie wchodzę do wody. Woda stoi w misce i czeka na mnie.
+kot: Twoja rybka mieszkała w puszce? To jak ona pływała? | Kot nie pyta. Kot patrzy na puszkę, aż ktoś ją otworzy.
+krolik: Ja się turlam, ty kicasz. Kto pierwszy przy molo? | Ja! Ale wróciłem, żebyś nie turlała się sama. Kic!
+krolik: Kopiesz dołek na plaży! Będzie zamek z piasku? | Wyjście awaryjne. Zamek możesz postawić na wierzchu.
+panda: Leżę, jem, leżę. Skąd znasz mój plan dnia? | To mój plan. Ty chyba ściągałaś.
+panda: Mój parawan stoi na kijkach. Ładne, prawda? | Kijki? Drewniane? Chrupiące? Tak tylko pytam.
+zolw: Idziesz popływać w morzu? | Szedłem. Potem był odpływ i morze mnie wyprzedziło.
+zolw: Zróbmy zawody w leżeniu na piasku! | Zacząłem w maju. Ale dam ci fory.
+pingwin: Kto przychodzi na plażę we fraku? Plask! | Ktoś, kto traktuje morze poważnie, droga pani.
+pingwin: Zjechałam na brzuchu dalej niż ty! Klask dla mnie! | Owszem. Ale ja zjechałem w muszce. Liczy się styl.
+chomik: Schowasz mi śledzia w policzku? Na potem! | Mmpf?! Dział rybny nieczynny! Od zawsze i na zawsze!
+chomik: Co masz w policzkach? Muszelki? | Słonecznik! Ale na muszelki otworzę nowy dział.
+lis: Zniknęły mi klapki! A ja nawet nie mam nóg! | No właśnie. Czyli nikomu nie zrobiłem krzywdy, prawda?
+lis: Skaczesz głową w śnieg! Morze jest w drugą stronę! | Nasłuchuję. Pod śniegiem cisza, tylko foka chichocze.
+jez: Klask! Jeżowiec na plaży! | Jeż. Bez „owiec”. Fuk. Owca mieszka obok.
+jez: Kładź się na dmuchanym materacu! Jest miejsce! | Na dmuchanym? Ja? Pomyśl chwilę. Fuk.
+wiewiorka: Zakopujesz orzechy na plaży? Fala je zabierze! | Zabierze?! A odda?! Halo, morze! Mam pytanie!
+wiewiorka: Połóż się obok i odpocznij! Popatrz w niebo! | Leżę! Popatrzyłam! Już! Co dalej?!
+sowa: Klask, klask! Świetny wykład! Kiedy będzie rybka? | Po oklaskach są zwykle pytania. Ale takiego nie miałam.
+sowa: Proszę pani, co jest głębsze: morze czy nauka? | Nauka. W morzu jest chociaż ratownik.
+papuga: Siadaj mi na nosie! Umiem z piłką, to umiem i z tobą! | Wyżej! Wyżej! Tylko nie kichaj! Nie kichaj!
+papuga: Powiedz „rybka”! Proszę! Tylko powiedz! | Rybka! Rybka! Gdzie lecisz? To był tylko tekst!
+zaba: Śliska jesteś jak ja! Zjedziemy razem z wydmy? | Królowe nie zjeżdżają. Królowe są zsuwane z honorami.
+zaba: Ty robisz „chlup”, a ja „plask”! | Kum. Oto orkiestra dworska. Ty jesteś bębnem.
+kaczka: To twój port czy moja plaża? | Kwa! Rano port, po południu plaża, a jak leje, to ocean.
+kaczka: Udaję boję! Widzisz, jak ładnie się kołyszę? | Kwa! Boję się, że już do ciebie przycumowałam.
+swinka: Foka szara po łacinie to „morska świnka”! Jak ty! | Łiii! Mam w morzu ciocię?! A czy ona też się boi?
+swinka: Chodź na molo! Jest bezpieczne, stoi na palach! | A pale na czym? A dno na czym? A to coś na czym?! Łiii!
+koala: Pachniesz jak cukierek na gardło! Skąd to masz? | Z drzewa. Jeden listek… co dwie drzemki.
+koala: Klask, klask! Koniec drzemki! | Dziękuję za oklaski. Zasnę… jeszcze raz, na bis.
+szop: Foki i szopy to daleka rodzina! Klask, kuzynie! | Rodzina? To prowizja będzie mniejsza. Ale będzie.
+szop: Czemu pierzesz moją rybkę? | Całe życie w tej samej wodzie. Sama rozumiesz, szefowo.
+wydra: Na trzy wskakujemy! Raz, dwa… | Plusk! Przepraszam, nie umiem liczyć do trzech na sucho!
+wydra: Ja rzucam piłkę, ty kamyk i tak do zachodu słońca! | A po zachodzie odwrotnie! Najlepsza drużyna na fali!
+aksolotl: Wynurzam się po powietrze! A ty nie musisz? | Nie! Ale możesz mi trochę przynieść. Świeże jest?
+aksolotl: Moja woda jest słona. A twoja? | Słodka! To dlatego wszyscy mówią, że jestem słodki?
+krowka: Z gór prosto nad morze! Jak wszyscy w lipcu! | Muuu! I nic nie widzę, tylko parawan. A nie, to grzywka!
+krowka: Mleko foki jest gęste jak śmietana! A twoje? | Muuu! Ty dasz śmietanę, ja mleko, zima da resztę. Lody!
+kapibara: Poleżmy razem i nic nie róbmy! | Dobrze. Ale porządnie, bez pośpiechu.
+kapibara: Położę ci coś na głowie! Piłkę! Albo rybkę! Albo siebie! | Byle po kolei. Dziś były już dwa ptaki i żółw.
+slon: Słoń morski to też foka! Jesteśmy rodziną? | Tak! Ja od razu poznałem! Po nosie i po apetycie!
+slon: Dolejesz mi wody do balii? Troszeczkę! | Troszeczkę? Ojej. To twoja balia właśnie odpływa?
+hipopotam: To moja balia! Posuń się albo wchodzę na drugiego! | Bul! Wchodź! Woda i tak już wyszła.
+hipopotam: Mam pod skórą sześć centymetrów ciepełka! A ty? | Nie wiem! Miarka skończyła się przy śniadaniu!
+tygrys: Masz wąsy i lubisz wodę! Zostań foką na próbę! | Dobrze, ale groźną! Grr, klask! Boi się ktoś? Klask!
+tygrys: Czemu stoisz przy moim parawanie? | Paski na tle pasków! Nikt mnie tu nie znajdzie. Ćśś.
+lew: Klask, klask! To brawa na twoją koronację, królu! | Rrr, jaki wierny lud! A czemu lud patrzy w moją miskę?
+lew: Ulepiłam ci zamek z piasku, królu! | Rrr! Zasiadam na tronie! …O. Będą ładne ruiny.
+lampart: Lampart morski to foka! Znasz go? | Agent w terenie wodnym. Nie potwierdzam, nie zaprzeczam.
+lampart: Znalazłam na piasku ślady twoich łap! | To te na pokaz. Prawdziwych nie znalazłaś. Uff.
+zebra: Opaliłaś się w paski! Leżałaś pod płotem? | Taka się urodziłam. Zazdrość rozumiem.
+zebra: Galopujesz brzegiem morza jak w filmie! Klask! | W czarno-białym. Dlatego z taką klasą.
+zyrafa: Widzisz stamtąd Szwecję? | Widzę! Pozdrawiają i pytają, czyj to parawan.
+zyrafa: Woda sięga tylko do pasa! Wchodź! | Do czyjego pasa? Bo mnie do kostek, a ciebie nie widzę.
+nosorozec: Podaj piłkę! Tylko nie rog… psss. | Podałem! Teraz to jest czapka.
+nosorozec: Złaź ze mnie! Jestem foką, nie kocykiem! | Przepraszam! Szare, miękkie i leży. Byłem prawie pewien.
+malpka: Patrz, trzymam piłkę na nosie! | A ja na głowie! I na ogonie! I… gdzie jest piłka?
+malpka: Klask, klask! Umiesz po foczemu? | Klask! A ty po małpiemu? Zwiśnij na ogonie! Ojej, masz mały.
+krokodyl: Leżysz z otwartą paszczą! Czekasz na lody? | Tak się chłodzę. Ale jak coś wpadnie, to nie wypluję.
+krokodyl: Twoja gumowa kaczka pływa w mojej balii! | Jest na wakacjach! Tylko nie chlap, bo ona piszczy.
+pandka: Łapki w górę! Robimy falę na trybunach! Klask! | To miało być straszenie! …Dobra, jeszcze raz fala.
+pandka: Zamiatasz mi plażę kitą! Dziękuję! | Szukam szyszki. Nie ma? To co się tutaj pożycza?
+leniwiec: Wyścig! Ja na brzuszku, ty na pazurkach! | Nareszcie ktoś, przy kim wyglądam na sprintera.
+leniwiec: Przypływ przyszedł, odpływ poszedł. A ty? | Ja im jeszcze macham. Przy następnym zdążę.
+alpaka: Wieje od morza! Co na to twoja grzywka? | Wiatr jest umówiony. Układa mnie co środę, mmm.
+alpaka: Zrobię ci zdjęcie na tle morza! Klask! | Morze proszę trochę w lewo. Zasłaniam je sobą.
+kangur: Gramy w siatkówkę, ale bez siatki! Sieci się boję. | Bez siatki to będzie sama „kówka”! Zagrywam! Hop!
+kangur: Rozgrzewka? Super! Już leżę na brzuchu! | Teraz pompki! …Drużyno, to nie pompka, to drzemka.
+lemur: Posuń się, słońce jest wspólne! | Posuwam się! Raz boczek, dwa boczek, razem brzuszek!
+lemur: Zagraj coś morskiego, a ja klaszczę! | Klaszcz! Mój ogon zagra latarnię: raz czarno, raz biało!
+surykatka: Ratownik na posterunku! Można się kąpać? | Pip! Można. Orłów brak, mewy pod obserwacją.
+surykatka: Wykopałaś śliczny grajdołek! | To schron. Ale owszem, z widokiem na morze.
+renifer: Dzwonisz na plaży! Wieziesz lody? | Dzyń! Wiozę śnieg. To jak lody, tylko dla wszystkich naraz.
+renifer: Zrobiłam orła na śniegu! Widać go z góry? | Dzyń! Widać. Bardzo okrągły i szczęśliwy orzeł.
+foka: Klask, klask! Kto zaczął? | Klask! Nie wiem! Klask! A kto umie przestać?!
+foka: Kocyk jest na jedną fokę. Co robimy? | Piętro! Właź na mnie, będzie lepszy widok na morze.
+misio: Czemu siedzisz przy moim przeręblu? | Czekam, żeby powiedzieć „cześć”. Od rana. Z własną miską.
+misio: Przynosisz arbuza? To zawieramy pokój! | Był na zgodę. Trochę zgody zjadłem po drodze.
+fenek: Też lubisz piasek! Chodź, mamy całą plażę! | Plaża? To próbka. Całość mam w domu, na Saharze.
+fenek: Przyłóż ucho do muszli, usłyszysz morze! | Słyszę. I trzy kłótnie o parawan aż w Łebie.
+smok: Zgaś grilla! Ja jem rybkę na surowo! | Hik! Za późno. Teraz jest wędzona. Przepraszam!
+smok: Znalazłam na plaży bursztyn! Chcesz zobaczyć? | Jaki bursztyn? Nie ma bursztynu. Jest już w skarbcu.
+dino: Leżę jak skamielina! Dobrze mi idzie? | Fachowo! Jeszcze 66 milionów lat i biorą cię do muzeum.
+dino: Dinozaury też jeździły nad morze? | Tak! Wtedy morze było wszędzie, a parawanów zero.
+jednorozec: Widziałam cię na kubku! I na piżamie! I na plecaku! | Na żywo jestem większy i nie schodzę w praniu.
+jednorozec: Zachód słońca nad morzem! Klask, klask! | Dziękuję, dziękuję. A, to dla słońca? Nie szkodzi.
+kucyk: Ty jesteś ten konik na biegunach? | Na biegunie to mieszka misio! Ja jestem wyścigowy!
+kucyk: Wyścig brzegiem morza! Daję ci fory, bo leżę! | Start! Meta! Wygrałem! …Ty w ogóle wstałaś?
+owieczka: Taki gruby sweter na plaży? Nie gorąco ci? | Troszkę. Ale nie chciałam nikomu robić przykrości.
+owieczka: Liczę fale, żeby zasnąć. Ouu, ziew. | A ja liczę foki. Wyszła jedna, ale za to bardzo miła.
+bobr: Budujesz tamę na plaży? Morza nie zatrzymasz! | No, no… Duży zlew. Dajcie mi weekend i dwie wierzby.
+bobr: Te drewniane pale w morzu to twoja robota? | Nie moja. Ja bym je najpierw zaostrzył. Zębem.
+kurczak: Umiesz się turlać, mały? Klask! | Pi! Turlałem się już w jajku! Tylko bez widoków!
+kurczak: Znalazłeś muszelkę! Śliczna! | Skorupka! Ktoś się wykluł z morza! Gdzie on jest?
+mysz: Nacisnęłam klawisz brzuszkiem! Wszystkie naraz! | Pip! Proszę powoli odsunąć brzuszek od klawiatury.
+mysz: Ja surfuję na brzuchu! A ty? | Ja po internecie. Fale duże, piasku brak.
+
+[glodny]
+Ouu! Smażalnia w brzuszku stoi pusta. Masz coś?
+Klask, klask? To znaczy: czy jest rybka? Cokolwiek rybkowatego?
+Warstwa ochronna mi dziś cienieje. Słyszysz? Burczy jak sztorm!
+
+[czestuje]
+Łap! Połowa dla ciebie! I klask za dobry chwyt!
+Na mojej plaży je się na wspólnym kocu. Częstuj się!
+Masz! Dzielę się, zanim się rozmyślę. Szybciutko!
+
+[dziekuje]
+Hop do pyszczka! Dziękuję! Oklaski na leżąco!
+Dla mnie? Ouu! Klaszczę płetwami i brzuszkiem!
+Dziękuję! Jak złapię dwie rybki, jedna jest twoja. Ta mniejsza.
+
+[odmawia]
+Nie, dziękuję. Nie pachnie morzem i brzuszek się dziwi.
+Klask za pomysł! Ale nie, dziękuję, ja jestem od rybki.
+Dziękuję, mogę ci tego popilnować na kocu. Zjeść nie umiem.
+
+[co_traci]
+Nie chcesz?! Takie świeże, że jeszcze pachnie falą!
+Twoja strata! Mewy już stoją w kolejce.
+Nie wiesz, co tracisz! To smakuje jak całe lato naraz.
+
+[do_zabawy]
+Berek plażowy! Uwaga, hamuję brzuszkiem!
+Goń mnie! Turlam się, więc sama nie wiem, w którą stronę!
+Kto ostatni przy wodzie, ten składa parawan!
+
+[goni]
+Szuuu! Ślizgam się za tobą! Z drogi, piasku!
+Plask, plask, plask! Słyszysz? To ja jestem coraz bliżej!
+
+[ucieka]
+Ouu! Śliska jestem! Nie złapiesz, nie ma za co!
+Turlu, turlu, uciekam! Klask za ładny pościg!
+
+[walka]
+Zapasy na brzuszki! Kto się pierwszy ześlizgnie?
+Uwaga, nadciąga fala! Fala to ja! Plask!
+Siłujemy się! Płetwy na piasek, uwaga… klask!
+
+[wygrana]
+Kto wygrał? Ja! Kto klaszcze? Też ja!
+Morze górą! Brawo my, ale trochę bardziej ja!
+
+[przegrana]
+Plask. Leżę. I tak miałam się położyć.
+Klask dla ciebie! Zmyło mnie jak babkę z piasku.
+
+[zazdrosc]
+Halo? Tu też leży brzuszek! Duży! Trudno go przeoczyć!
+Ouu… Klaszczę sama sobie, bo ktoś ma zajęte ręce.
+Wywieszam żółtą flagę: uwaga, foka niegłaskana!
+
+[lubi]
+Zajęłam ci miejsce na kocu. Od szóstej rano!
+Klask, klask! To tak bez powodu. Powód to ty.
+Jesteś jak ciepły kamień na brzegu. U fok to wyznanie!
+
+[nie_lubi]
+Rozstaw się za tamtym parawanem. Nie, jeszcze dalej.
+Wieje od ciebie chłodem. A ja się znam na chłodzie!
+Klaszczę ci jedną płetwą. Słyszysz? No właśnie.
+
+[spi_razem]
+Kładę się obok na banana. Zmieści się i drugi banan!
+Ziew… przytul się do warstwy ochronnej, jest ciepła.

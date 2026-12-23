@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Grrr! Wystraszyłem cię? Choć ciut? | Hau! Bardzo! Zrób to jeszcze raz, tylko rzuć przy tym piłkę!
+pies: Cii! Poluję na bałwana. Podejdź go z lewej! | Już byłem! Ma patyki zamiast rąk! Mogę wziąć jeden?
+kot: Geny mamy takie same w 95 procentach! | Te brakujące pięć to dobre maniery.
+kot: Mam wielki karton. Zmieścimy się tu razem! | Owszem. Ja w środku, a ty popilnujesz klapek.
+krolik: Podchodziłem cię całą minutę! Zaskoczenie, co? | Jakie zaskoczenie? Moje uszy śledzą cię od śniadania.
+krolik: To okno dziwnie pstryknęło. Idź pierwszy! | Kic! Idę pierwszy! W przeciwną stronę!
+panda: Twój bambusowy las to świetne miejsce na zasadzki! | Było. Zjadłam twoją kryjówkę na śniadanie.
+panda: Bawimy się w chowanego? Ja wchodzę do kartonu! | A ja kładę się na śniegu i znikam. No, do połowy.
+zolw: Poddaj się! Tygrys dopadł cię jednym susem! | Spokojnie. Zacznę się bać około środy.
+zolw: Ty masz skorupę, ja karton. Czyja twierdza lepsza? | Twoja wystarczy do pierwszego deszczu. Moja na sto lat.
+pingwin: Stój, kto idzie? I czemu w garniturze?! | Swój. I to jest frak. Garnitur noszę do odśnieżania.
+pingwin: Kuzyn z Syberii mówi, że śnieg jest niegroźny. Prawda? | Prawda. Groźne bywa dopiero lato, drogi panie.
+chomik: Ja trofea trzymam w kartonie. A ty? | Mmpf! W policzkach. Cztery orzechy i klucz do spiżarni.
+chomik: Całą noc słyszę twój kołowrotek. Nie przestawaj, dobrze? | Wiedziałem! Dlatego robię nadgodziny.
+lis: Ty rudy, ja rudy. Ty się skradasz i ja się skradam! | Dlatego gdy coś zniknie, to wina tego w paski.
+lis: Ktoś wyniósł z kartonu moje trofea! | Kocyk zostawiłem. Lis też ma swoje zasady.
+jez: Upolowałem kulkę! Au! Au! Au! | Fuk. Kulka też upolowała ciebie.
+jez: Nie boję się. Stoję daleko, bo lubię szerokie widoki. | Hm. Ładnie ci tam. Jeszcze krok w tył i idealnie.
+wiewiorka: Dogonię cię! Tygrysy też włażą na drzewa! | Wejść wejdziesz! A zejść? Ja już jestem na następnym!
+wiewiorka: Kto mi nasypał żołędzi do kartonu?! | Może ja! Nie pamiętam! Zajrzyj jeszcze pod śnieg!
+sowa: Czy w ciemności ktoś jest? Pytam dla kolegi. | Tak. Ja. Proszę przekazać koledze, że czuwam.
+sowa: Ile mam pasków? Ty przecież wszystko wiesz! | Sto siedem. Ten ostatni to czekolada, proszę wytrzeć.
+papuga: Cii! Skradam się. Nie zdradź mnie! | Skrada się! Skrada się! Z lewej! Brawa dla tygrysa!
+papuga: Powtarzasz to, co mówię przez sen?! | „Kocyku, nie odchodź”. Najlepszy tekst tego sezonu!
+zaba: Tygrysy uwielbiają wodę! Wskakuję do stawu! | Staw był głęboki. Teraz jest na brzegu. Pięknie dziękuję.
+zaba: Na kogo czekasz na tym liściu? Na księcia? | Na tygrysa, który wreszcie przestanie deptać mi lilie.
+kaczka: Umiem pływać! Przyjmiesz mnie do załogi? | Przyjmę. Tylko nie machaj ogonem, bo kołyszesz całą flotą.
+kaczka: Zróbmy łódź z mojego kartonu! | Karton i woda? Kapitan już szykuje koło ratunkowe.
+swinka: Nie, nie uciekaj! To „grrr” to był uśmiech! | Łiii! To uśmiechaj się ciszej! O, tak. Dzień dobry.
+swinka: W kartonie zmieści się jeszcze ktoś odważny. | Łi? A ma drugie wyjście? Zaraz wygryzę! Chrup, chrup.
+koala: Zasadzka! Skaczę na ciebie z krzaków! | Dobrze… tylko nie na brzuch. Tam mam drzemkę.
+koala: Śpij spokojnie. Tygrys stoi na warcie! | Dziękuję… Prześpię tyle samo co zwykle, tylko dzielniej.
+szop: Maska, ciche łapki… Uczysz się od tygrysa? | Psst! Ty się skradasz do zdobyczy. Ja już ze zdobyczą.
+szop: Zniknęła mi klapka od kartonu! | Co za zbieg okoliczności. Mam klapkę na sprzedaż. Prawie nowa.
+wydra: Kocham wodę! Siedzę w niej po samą szyję! | Tylko po szyję? Nurkuj, czekam na dnie!
+wydra: Ta zjeżdżalnia ze śniegu jest… wysoka. Bardzo. | Daj łapę! Zjeżdżamy na trzy! Jeden… i już na dole!
+aksolotl: Jestem Wielkim Łowcą! Bój się! | Bul! A jak to się robi? Pokażesz mi?
+aksolotl: Zgubiłem jeden pasek! Albo źle liczę… | Mnie odrasta cała łapka! Poczekaj, pasek też odrośnie!
+krowka: W Japonii malowano krowy w paski. Na muchy! | Muuu, sprytnie. A ciebie malowano na co?
+krowka: Chowam się za twoją grzywką. Co za busz! | Proszę bardzo. Ja też cię stąd nie zobaczę, będzie uczciwie.
+kapibara: Grrr! Czemu ty się nigdy nie boisz? | Raz spróbowałam. Nie spodobało mi się.
+kapibara: Idę do wody! Tygrysy lubią siedzieć w niej w upał. | Wiem. Od rana trzymam ci miejsce.
+slon: Jeden sus i siedzę ci na grzbiecie! | Hop! Trzymaj się uszu! Dokąd podwieźć?
+slon: Słonie boją się myszy? Nikomu nie powiem. | A ja pamiętam, kto śpi przy lampce. Też nie powiem.
+hipopotam: Kto jest lepszy w wodzie: tygrys czy hipcio? | Ty pływasz górą, ja biegam dołem. Remis z bąbelkami!
+hipopotam: Ten karton jest mały. Ledwo do niego wchodzę. | A ja wszedłem! Teraz jest płaski i bardzo wygodny. Plask!
+tygrys: Hej! Skąd masz moje paski?! | To moje! Policzmy: raz, dwa… Zgubiłem się. Po połowie?
+tygrys: Wcale nie boję się ciemności. A ty? | Też nie. To czemu obaj trzymamy lampkę?
+lew: Ważę więcej, umiem pływać, a królem jesteś ty?! | Król nie pływa. Króla się przewozi. Rrr… khe!
+lew: Twoja grzywa wygląda jak śpiący jeż. | A twoje paski jak kratka, na którą zabrakło farby!
+lampart: Szkolenie ze skradania! Widać mnie? | Widać ogon, słychać oddech, czuć rybkę. Od początku.
+lampart: Weź mnie na gałąź! Tylko nie za wysoko. | Już na niej stoisz. To te trzy centymetry nad ziemią.
+zebra: Też masz paski! Kto od kogo ściągał? | Moje są czarno-białe, czyli starsze. Ty to wersja w kolorze.
+zebra: Chowam się za tobą, paski do pasków! | Twoje biegną w złą stronę. Psujesz mi cały wzorek.
+zyrafa: Skradam się! Nikt mnie nie widzi, prawda? | Widziałam cię już trzy ekrany temu, złotko.
+zyrafa: Zerknij z góry, czy w pokoju jest coś strasznego. | Jest. Pasiasty ogon. Wystaje z kartonu.
+nosorozec: Stop! Tu jest zasadzka, a ty w nią wbiegłeś! | Tu była zasadzka? Przepraszam, odkupię.
+nosorozec: Uważaj, na środku stoi mój… | Trach! Twój co? O, mam nową czapkę! Z klapkami!
+malpka: Zejdź z drzewa, pobawimy się! Słowo łowcy! | Złap mnie za ogon! Nie, to liana! To też liana!
+malpka: Paski z błota? To niby mam być ja?! | Grrr! Wystraszyłam cię? Troszkę? Cześć!
+krokodyl: Uff, wygodna kłoda. Posiedzę tu chwilę. | Kłap. Siedź, siedź, kłoda też odpoczywa.
+krokodyl: Naucz mnie groźnej miny. Moja się uśmiecha. | Moja też, od urodzenia. Zapytajmy kaczuszkę.
+pandka: Też jesteś pandą? A gdzie masz czarne łatki? | To ona ma nazwę po mnie! Byłam pierwsza! I groźniejsza!
+pandka: My, z paskami na ogonach, trzymajmy się razem! | Ekipa Pasiastej Kity! Ja dowodzę, ty jesteś groźny.
+leniwiec: Patrz, jak wolno się skradam! Mistrzostwo! | Pędzisz jak szalony. Usiądź, bo dostaniesz zadyszki.
+leniwiec: Berek! Teraz ty gonisz! | Dobrze. Wypatruj mnie w przyszły czwartek.
+alpaka: Grrr! Oto straszny tygrys! | Pionowe paski wyszczuplają. Świetny wybór. A co mówiłeś?
+alpaka: Zimno w nos. Dasz trochę wełny? Dla kolegi. | Przytulaj się, byle nie do grzywki. Kolega też się zmieści.
+kangur: Skaczę z kartonu do kartonu! A ty? | Z kontynentu na kontynent! No dobrze, z dywanu na dywan!
+kangur: Przestań kopać piłkę w moją twierdzę! | To twierdza? Myślałem, że bramka! Jest trzy do zera!
+lemur: Paski na ogonie! Tak jak u mnie! | U ciebie prążki, u mnie światła dyskoteki! Tańczymy!
+lemur: Hop! Złapałem czarno-biały sznurek! | To mój ogon! Ale łapiesz rytm, więc zostajesz w zespole.
+surykatka: Jak mnie znalazłaś?! Byłem w kartonie! | Karton miał ogon i chichotał. Wpisałam do raportu.
+surykatka: Ja pilnuję wszystkich. A kto pilnuje mnie? | Ja, od świtu. Potem kuzynka. Śpij, łowco.
+renifer: Jelenie myślą, że jestem zielony! A ty? | Ja też. Miło poznać, krzaku z wąsami!
+renifer: Przewieź mnie saniami! Tylko nisko, bo… wieje. | Kapitan rozumie. Lecimy dziesięć centymetrów nad dywanem.
+foka: Paski kontra plamki! Kto ładniej pływa? | Plamki! Paski rozmazują się na zakrętach. Klask!
+foka: Złowię rybkę, jeśli ktoś potrzyma mi łapę. | Ja potrzymam! Opłata za trzymanie: jedna rybka.
+misio: Siłujemy się? Ostrzegam, jestem groźny! | Dobrze. Ostrzegam, jestem przytulny.
+misio: W twojej gawrze jest bardzo ciemno? I co wtedy? | Wtedy nie widać, ile zjadłem. Same zalety.
+fenek: Skradam się tak cicho, że nawet ty nie słyszysz! | Słyszę twoje serce. Stuka, jakbyś się mnie bał.
+fenek: Coś skrobie pod podłogą. Powiedz, że to nic! | Kornik. Malutki. Też się boi, słyszę jego kolanka.
+smok: Tygrys i smok to w Chinach słynna para siłaczy! | Hik! To który siłacz otworzy ten słoik z papryczkami?
+smok: Zgasła mi lampka! Poświecisz mi w kartonie? | Ogień i karton? Hik! Przyniosę ci raczej latarkę.
+dino: Pokaż zęby! Są większe od moich? | Kuzyn miał jak banany. Moje są w sam raz na paproć.
+dino: Dinozaury bały się ciemności? | Skąd! My się boimy, gdy na niebie robi się za jasno.
+jednorozec: Myślałem, że jesteś z bajki! | A ja, że tygrysy niczego się nie boją. Wybaczmy sobie.
+jednorozec: Wyruszamy na wyprawę po skarb! Idziesz? | Skarb stoi przed tobą i lśni. Koniec wyprawy, brawa!
+kucyk: Pędzę jak wiatr! Tylko dość krótko. | To tylko podmuch! Ja jestem wiatr. Niski, ale wiatr!
+kucyk: Zapleciesz mi grzywę? A, prawda, nie mam. | Zaplotę ci ogon. Wzorek jest już gotowy!
+owieczka: Umiem być łagodny. Posłuchaj: pfrrr! | Mee… to było kichnięcie czy komplement?
+owieczka: Liczę owce, żeby zasnąć. Jedna… i co dalej? | Przepraszam, jestem tylko jedna. Mogę przejść kilka razy.
+bobr: Oto moja twierdza z kartonu! | No, no… A kto to panu tak zagiął? Będzie do poprawki.
+bobr: Czy dzielni łowcy noszą kaski? | Na budowie wszyscy. Ty masz już wzorek jak taśma ostrzegawcza.
+kurczak: Grrr! Jestem groźny tygrys! | Pi! A ja kurczak! Jak fajnie, że każdy kimś jest!
+kurczak: Stań za mną! To okno wygląda podejrzanie! | Pi? Ono pyta, czy zapisać zmiany. Zapisać! Lubię zmiany!
+mysz: Mam cię! Ojej, jaka ty jesteś mała. | Mała, ale mam dostęp do twojej lampki nocnej. Pip.
+mysz: Kto zrobił dziurkę w moim kartonie? | To drzwi serwisowe. Wpadam sprawdzać, czy się nie boisz.
+
+[glodny]
+W brzuchu burczy mi tak groźnie, że sam się przestraszyłem.
+Polowanie na kolację zakończone. Wynik: jeden okruszek. Pomożesz?
+Wielki łowca jest głodny. Mały łowca w środku też.
+
+[czestuje]
+Upolowałem to dla nas! No dobrze, dostałem. Bierz połowę!
+Proszę, kawałek zdobyczy. Bohaterowie dzielą się z drużyną.
+Częstuj się! Tylko zostaw mi ten kąsek z samego środka.
+
+[dziekuje]
+Pfrrr! To po tygrysiemu „dziękuję”. I trochę „mniam”.
+Dla mnie? Naprawdę? Zaraz urośnie mi od tego nowy pasek!
+Biorę! Najpierw upoluję to na niby, a potem zjem naprawdę.
+
+[odmawia]
+Nie, dziękuję. Ja powąchałem to, to powąchało mnie i rozeszliśmy się.
+Tygrysy tego nie jedzą. Nawet te najodważniejsze. Ale dziękuję!
+Wolę nie. Mogę najwyżej posiedzieć obok i popilnować.
+
+[co_traci]
+Nie chcesz? A ja to dla ciebie tropiłem przez całą kuchnię!
+Szkoda! Za taki smak oddałbym dwa kartony. Nawet z klapkami!
+Trudno, zjem podwójną porcję. Bohater musi się poświęcać.
+
+[do_zabawy]
+Bawimy się w polowanie? Ty uciekasz, a ja udaję krzak!
+Liczę do trzech i skaczę! Raz, dwa, dwa i pół…
+Kto pierwszy przy kartonie, ten siedzi przy klapce!
+
+[goni]
+Widzę twój ogonek! Zaraz będę tuż, tuż! Grrr!
+Tygrysi skok! Ojej, za daleko. Zawracam i gonię dalej!
+
+[ucieka]
+Nie uciekam! Prowadzę cię prosto w zasadzkę!
+Ratunku, ktoś mnie goni! Ale super! Jeszcze raz!
+
+[walka]
+Zapasy! Pazury schowane, miny groźne, zaczynamy!
+Uprzedzam: łaskotki to mój słaby punkt! Nie, tego nie było słychać!
+Skaczę na raz, turlam się na dwa, a na trzy proszę o przerwę!
+
+[wygrana]
+Wygrałem! Ktoś to widział? Proszę, niech ktoś powie, że widział!
+Paski górą! Daj łapę, pomogę ci wstać.
+
+[przegrana]
+Leżę na plecach i udaję dywanik. Sprytne, prawda?
+Przegrałem, bo łaskotało! Dogrywka po drzemce pod kocykiem!
+
+[zazdrosc]
+Hej! Tu też są paski do policzenia! Ponad sto, dziś nietknięte!
+Nie jestem zazdrosny. Moja głowa sama się podstawia.
+Groźny tygrys prosi o miejsce w kolejce do głaskania.
+
+[lubi]
+Z tobą obok mógłbym spać bez lampki. No, prawie.
+Zrobię ci miejsce w kartonie. Nie mam nic cenniejszego.
+Kiedy jesteś blisko, ryczę odważniej. Posłuchaj: grrr!
+
+[nie_lubi]
+Do mojego kartonu wchodzi się na hasło. A hasła ci nie podam.
+Mam cię na oku. Na jednym, bo drugie ma ciekawsze zajęcia.
+Grrr. To nie było powitanie. To było ostrzeżenie w sprawie kocyka.
+
+[spi_razem]
+Śpię obok, żeby nikt tu się nie bał ciemności. Nikt, czyli ja.
+Weź pół kocyka. Drugie pół pilnuje mi ogona.

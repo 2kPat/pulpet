@@ -70,6 +70,9 @@ fn gorka(a: f32, b: f32, t: f32) -> f32 {
 
 /// Szeroki uśmiech gadów i płazów; reaguje na te same pola pozy co `usmiech`.
 pub fn szeroki_usmiech(p: &mut Plotno, x: f32, y: f32, w: f32, z: &Poza) {
+    if z.okragle && z.pysk > 0.05 {
+        return okragla(p, x, y + 2.0, z.pysk);
+    }
     if z.smutek.max(z.zlosc) > 0.5 && z.pysk < 0.2 {
         p.linia(&[(x - w * 0.6, y + 6.0), (x, y + 1.0), (x + w * 0.6, y + 6.0)], 3.0, CIEMNY);
         return;

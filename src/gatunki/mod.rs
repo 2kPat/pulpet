@@ -1,4 +1,4 @@
-//! Lista gatunków. Rysunek siedzi w `<id>.rs`, teksty w `dane/ciekawostki` i `dane/kwestie`.
+//! Lista gatunków. Rysunek siedzi w `<id>.rs`, teksty w `dane/ciekawostki`, `dane/kwestie` i `dane/komentarze`.
 use crate::{
     rzeczy::{Rzecz, Zabawa},
     szkielet::Postac,
@@ -22,6 +22,8 @@ pub struct Gatunek {
     pub zabawki: &'static [(Rzecz, Zabawa)],
     pub ciekawostki: &'static str,
     pub kwestie: &'static str,
+    /// Co mówi o konkretnych obrazkach: linie `id: tekst` w sekcji `[obrazki]`.
+    pub komentarze: &'static str,
     /// shortcut: zaślepka rysunku to krótki plik; usunąć, gdy wszystkie gatunki będą narysowane.
     rysunek: bool,
 }
@@ -41,6 +43,7 @@ macro_rules! gatunki {
             zabawki: &[$($zabawka),*],
             ciekawostki: include_str!(concat!("../../dane/ciekawostki/", stringify!($id), ".txt")),
             kwestie: include_str!(concat!("../../dane/kwestie/", stringify!($id), ".txt")),
+            komentarze: include_str!(concat!("../../dane/komentarze/", stringify!($id), ".txt")),
             rysunek: include_str!(concat!(stringify!($id), ".rs")).len() > 1100,
         }),*];
     };

@@ -23,6 +23,17 @@ fn main() {
     let plik = PathBuf::from(env::var("OUT_DIR").unwrap()).join("zasoby.res");
     fs::write(&plik, res).unwrap();
     println!("cargo:rustc-link-arg-bins={}", plik.display());
+    obrazki();
+}
+
+/// Tablica wszystkich `dane/obrazki/*.jpg` dla `src/obrazki.rs`.
+fn obrazki() {
+    println!("cargo:rerun-if-changed=dane/obrazki");
+    let folder = PathBuf::from(env::var("CARGO_MANIFEST_DIR").unwrap()).join("dane/obrazki");
+    let mut jpg: Vec<_> = fs::read_dir(folder).unwrap().map(|p| p.unwrap().path()).filter(|p| p.extension().is_some_and(|r| r == "jpg")).collect();
+    jpg.sort();
+    let wpisy: String = jpg.iter().map(|p| format!("({:?}, include_bytes!({p:?})),\n", p.file_stem().unwrap())).collect();
+    fs::write(PathBuf::from(env::var("OUT_DIR").unwrap()).join("obrazki.rs"), format!("static PLIKI: &[(&str, &[u8])] = &[{wpisy}];")).unwrap();
 }
 
 /// Jeden wpis pliku .res o liczbowym typie i numerze.

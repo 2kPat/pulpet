@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Biegasz wokół mnie od godziny. Czego szukasz? | Ciebie! Znalazłem! Szukam dalej, bo to świetna zabawa!
+pies: Dostałem od ciebie piłkę. Odrzucę ją w niedzielę. | Poczekam! Czy to już niedziela? A teraz? A teraz?
+kot: Obaj patrzymy na kursor. Ja widzę przemijanie. | Ja widzę coś, co mnie obraziło.
+kot: Śpisz na mojej skorupie. Czy jestem jeszcze żółwiem? | Jesteś niedostatecznie wygrzany. Popraw się.
+krolik: Znasz bajkę o wyścigu z żółwiem? Wygrałem. | Bo to był zając! Królik by nie zasnął. Kic, rewanż?
+krolik: Ścigajmy się do bałwana. On poczeka, ja też. | Byłem i wróciłem! Byłem i wróciłem! Ruszyłeś już?
+zolw: Umówiliśmy się na wiosnę. | Pamiętam. A na którą?
+zolw: Nie widzieliśmy się ze sto lat. | Jak to? Ja jeszcze nie skończyłem mówić „do widzenia”.
+panda: Czerń i biel. Prawda leży gdzieś pośrodku. | Pośrodku mam brzuszek. Zgadzam się w pełni.
+panda: Nie warto biec. Świat i tak jest okrągły. | Tak jak ja! Turlu-turlu… O, to znowu ty.
+pingwin: Ty nosisz frak, ja noszę dom. Kto ubrał się lepiej? | Pan. Ja na wypadek deszczu muszę mieć parasol.
+pingwin: Dałeś mi kamyk. Rozważam jego sens trzeci dzień. | To był prezent, drogi panie. Nie zagadka.
+chomik: Biegniesz w kole i wracasz do siebie. Mądra droga. | Jaka mądra? Rekordowa! Dziewięć kilometrów do siebie!
+chomik: Policzki pełne. A czy w środku też jest pełnia? | Mmpf! W środku mam jeszcze jedną szufladę.
+lis: Prawdy nie da się ukryć na zawsze. | Jakiej prawdy? Ona już tu leżała, kiedy przyszedłem.
+lis: Kradniesz skarpetki. Mnie to nie boli, chodzę boso. | I właśnie dlatego interesy z tobą są takie nudne.
+jez: Ty masz kolce, ja skorupę. Po co nam te mury? | Żeby nikt nie zadawał takich pytań.
+jez: Razem bylibyśmy zamkiem. Ja mury, ty wieżyczki. | Fuk. Zamkiem na klucz. Dobranoc.
+wiewiorka: Zatrzymaj się. Posłuchaj ciszy. | Posłuchałam! Fajna! Co dalej? Halo? Co dalej?
+wiewiorka: Zanim skończę to zdanie, obiegniesz cały… | Obiegłam! Dwa razy! Jeszcze nie skończyłeś?! To trzeci!
+sowa: Wiem, że nic nie wiem. | To proszę usiąść w pierwszej ławce. Zaczynamy od początku.
+sowa: Moje myśli dojrzewają latami. | Sprawdziłam notatki. Od stu lat ta sama: „sałata”.
+papuga: Mowa jest srebrem, a milczenie złotem. | Złotem! Złotem! Złotem! Dużo już uzbierałam?
+papuga: Powiedz coś swojego. Nie po kimś. | Dobrze. Coś swojego! Nie po kimś! I co, brawa?
+zaba: Ile kumknięć mieści się w wieczności? | Kum. Tyle. Resztę wieczności zajmują oklaski.
+zaba: Ty masz liść, ja skorupę. Popływajmy bez celu. | Dwór zawsze ma cel. Dziś celem jest drugi liść.
+kaczka: Płyniemy obok siebie. To już jest podróż. | To dopiero port, marynarzu! Kotwica w górę!
+kaczka: Nurkowałem. Pod wodą bardzo szybko machasz nogami. | Cii! Na pokładzie kapitan ma wyglądać spokojnie!
+swinka: Skorupa chroni mnie przed światem. A ciebie co? | Łiii! Pisk, tunel i bardzo szybkie nóżki!
+swinka: Usiądź za mną, gdy się boisz. Nigdzie nie ucieknę. | Łi… Przy tobie nawet mój strach chodzi wolniej.
+koala: Kto się nie spieszy, ten zajdzie dalej. | A kto śpi… ten już jest na miejscu.
+koala: Pięknie przemilczeliśmy to popołudnie. | Milczeliśmy? Ja… spałem. Ale też pięknie.
+szop: Zaglądasz mi pod skorupę. Czego szukasz? | Szafek. Kto ma dom, ten musi mieć szafki.
+szop: Leżał tu listek mniszka. Medytowałem nad nim. | Za długo. Listek znalazł nowego właściciela.
+wydra: Woda uczy spokoju. | Serio? Mnie nauczyła salta! Patrz! Plusk!
+wydra: Twój kamyk jest starszy od nas obojga. | Wiem! I dalej świetnie lata! Łap!
+aksolotl: Ty nie dorastasz. Ja zapomniałem, jak to jest być małym. | Chodź, przypomnę ci! Najpierw robimy bąbelki!
+aksolotl: Co jest po drugiej stronie szyby? | Ty! A z twojej strony jestem ja! To kto jest w środku?
+krowka: Trawę przeżuwasz dwa razy. Czy myśli też? | Muuu, pewnie. Za drugim razem są słodsze.
+krowka: Został jeden mniszek, a nas jest dwoje. Oto dylemat. | Ty listki, ja kwiatek. I po dylemacie.
+kapibara: Siedzimy i nic się nie dzieje. Zauważyłaś? | Zauważyłam. Nie psujmy tego.
+kapibara: Śnieg pada powoli. Nareszcie ktoś mnie rozumie. | Z gorącej wody rozumie się go jeszcze lepiej.
+slon: Wolny krok, gruba skóra, dobra pamięć. Rodzina? | Zapamiętam, że tak! Będziesz moim najmniejszym wujkiem!
+slon: Pamiętasz, co ci mówiłem rok temu? | Pamiętam! „Dzień dobry”. Skończyłeś w środę!
+hipopotam: Moja kałuża była cicha. Potem przyszedłeś ty. | Chlup! Teraz ma fale! Nie ma za co!
+hipopotam: Po twojej kąpieli kałuża przestała istnieć. | Istnieje! Tylko że na ścianie! I na tobie!
+tygrys: Skaczesz, zanim pomyślisz. | A ty myślisz, zanim… Halo? Śpisz? Czy to się poddajesz?
+tygrys: Twój karton stał pusty. Zamieszkałem w nim we wtorek. | To ty tam chrapałeś?! Trzy noce spałem przy lampce!
+lew: Twój pradziadek też zaczynał od cichego ryku. | Naprawdę?! A powiedz… też mu wychodziło „miau”?
+lew: Korony spadają. Skorupy zostają. | To przykleję koronę do grzywy! Masz klej, mędrcze?
+lampart: Widzę cię na tej gałęzi. Od wiosny. | Zdemaskował mnie żółw. Nie wpisujmy tego do akt.
+lampart: Szukasz cienia, a cień masz pod sobą. | Sprawdziłem. Zajęty. Siedzisz w nim ty.
+zebra: Czy pasek to czerń, czy przerwa w bieli? | Nareszcie ktoś pyta poważnie! Siadaj, mam całą noc!
+zebra: Przechodzę właśnie przez pasy. Poczekaj, proszę. | Stoję od wtorku. Trąbi na mnie już cały autobus.
+zyrafa: Ja mam w szyi osiem kręgów, a ty tylko siedem. | Osiem?! A gdzie ty je trzymasz, kochany?
+zyrafa: Z góry widać dalej, z dołu dokładniej. | To ty czytaj kwiatki, a ja przeczytam ci chmury.
+nosorozec: Pędzisz. A wiesz dokąd? | Nie wiem! Dlatego pędzę, z bliska zobaczę!
+nosorozec: Potknąłeś się o mnie trzeci raz. | To byłeś ty? Myślałem, że za każdym razem inny kamień!
+malpka: Od rana naśladujesz, jak stoję. | U-u, najtrudniejsza rola w moim życiu! Długo tak jeszcze?
+malpka: Dlaczego na mojej skorupie leży banan? | Bo stolik nareszcie przyszedł do mnie! Nie ruszaj się!
+krokodyl: Nasi przodkowie znali dinozaury. | Mój radził: „uśmiechaj się, to sobie pójdą”. No i poszły!
+krokodyl: Leżysz jak kłoda. Ja leżę jak kamień. | A kaczuszka pływa jak kaczuszka. Piękny mamy widoczek!
+pandka: Podnosisz łapki. Poddajesz się losowi? | To ja grożę losowi! Widzisz? Już się cofa!
+pandka: Ta szyszka kiedyś będzie drzewem. Poczekajmy. | Dobrze. Potrzymam ją, a ty mnie obudź.
+leniwiec: Witaj, przyjacielu. Nie spieszyłeś się. | Dziękuję. Bałem się, że przyjdę za wcześnie.
+leniwiec: Wyścig? | Chętnie. Kto ostatni, ten wygrywa.
+alpaka: Uroda przemija. Skorupa zostaje. | Mmm, szkoda. Wolałabym, żeby było na odwrót.
+alpaka: Patrzyłem na ciebie całą godzinę. | Tylko godzinę? Poprawię grzywkę i zaczniemy od nowa.
+kangur: Skaczesz, a ziemia i tak woła cię z powrotem. | Woła, to wracam! Hop! I znowu tęskni! Hop!
+kangur: Jeden mój krok to sto twoich skoków. | Idealny duet! Ty jesteś stoperem, ja robię serię!
+lemur: Siedzisz twarzą do słońca. Jak mędrzec. | Ładuję baterie! Wieczorem mędrzec kręci ogonem do bębnów!
+lemur: Zacząłem tańczyć wczoraj. Skończę jutro. | Najdłuższy remiks świata! Didżej Żółw na scenę!
+surykatka: Stoisz na baczność i patrzysz na mnie. Czekasz na coś? | Aż się ruszysz! W raporcie mam pustą rubrykę!
+surykatka: Strzeżesz wszystkich. A kto strzeże ciebie? | Pip… Nikt jeszcze nie pytał. Posiedzisz obok?
+renifer: Latałem raz w życiu. Ktoś podniósł mnie ręką. | To się liczy! Pieczątka w książce lotów, kapitanie!
+renifer: Na święta wyruszyłem we wrześniu. Zdążę? | Dzyń! Wskakuj na sanie, i tak lecę w twoją stronę.
+foka: Fale odchodzą i wracają. Jak wszystko. | I jak moja piłka! O, już wraca! Klask, klask!
+foka: Klaszczesz, bo mrugnąłem? | To był największy numer dzisiaj! Brawo! Bis!
+misio: Przesypiasz zimę. Cenię tę mądrość. | To nie mądrość, tylko duża kolacja. Potem samo leci.
+misio: Zjadłeś mojego mniszka i zapytałeś, czy można. | Kolejność była zła. Ale jaki mniszek! Przytulas?
+fenek: Czy da się usłyszeć ciszę? | Da się. Twoja lekko skrzypi, gdzieś pod skorupą.
+fenek: Masz norę z piętnastoma wyjściami. Ja mam jedno. | I nigdy nie zapominasz, którym wejść. Zazdroszczę.
+smok: Ogień gaśnie. Kamień trwa. | Hik! O, ogień też… Nie, już nie. Miałeś rację.
+smok: Twój skarb to guziki. Mój to czas. | Czas? Hik! A błyszczy?
+dino: Moja rodzina pamięta dinozaury. Byliście mili. | Rawr… Jak dobrze, że ktoś pamięta. Zostań na dłużej.
+dino: Od milionów lat nic się nie zmieniło. | Jak to nic?! Wynaleźli koło! I sałatę! I popcorn!
+jednorozec: Nie istniejesz, a jednak rozmawiamy. | Filozofia w szoku, publiczność w zachwycie. Brokatu?
+jednorozec: Wszystko przemija. Twój brokat też. | Brokat? Nigdy, skarbie. Zajrzyj sobie pod skorupę.
+kucyk: Ty pędzisz po złoto. Moje rośnie na łące. Mniszek. | Złoto na łące?! Za które miejsce je dają?!
+kucyk: Filozof Zenon twierdzi, że mnie nie dogonisz. | Tak? To niech Zenon też stanie na starcie!
+owieczka: Dzwonisz cichutko. Słyszę w tym pytanie. | Mee… czy mogę iść obok? Twoim tempem mi w sam raz.
+owieczka: W stadzie jest raźniej, w skorupie ciszej. | To ja będę twoim stadem. Takim bardzo cichutkim.
+bobr: Zatrzymałeś rzekę. Filozof nazwałby to pychą. | A klient nazwał to stawem z tarasem.
+bobr: Mój dom zbudował się sam. | Sam?! A odbiór był? A wentylacja? No, no…
+kurczak: Co było pierwsze: jajko czy kura? | Pi! Jajko! Byłem w środku, to wiem!
+kurczak: Ty masz zero lat, a ja mam ich sto. | Pi! Dam ci moje zero! Dopisz na końcu i masz tysiąc!
+mysz: W moim domu nie ma drzwi ani zamków. | Zero zabezpieczeń?! Pip! Zakładam ci hasło.
+mysz: Klikasz bardzo szybko. A wiesz, po co? | Nie, ale mam na to skrót: Ctrl, Alt, Ser.
+
+[glodny]
+Głód przyszedł pierwszy. Dziwne, zwykle to na mnie się czeka.
+Pusta miska też coś mówi. Moja mówi: sałata.
+Zgłodniałem w poniedziałek. Właśnie dochodzę do miski.
+
+[czestuje]
+Zostawiłem ci listek. Podzielony smakuje dwa razy dłużej.
+Częstuj się. Radość jest jak ogórek: najlepsza w plasterkach.
+Połowa dla ciebie. Nie spiesz się, jedzenie też się nie spieszy.
+
+[dziekuje]
+Dobroć przyszła krótką drogą, od ciebie do mnie. Dziękuję.
+Zjem powoli, żeby wdzięczność zdążyła za smakiem.
+Właśnie na to czekałem. Możliwe, że od maja.
+
+[odmawia]
+Dziękuję, nie. Mądry żółw zna swój listek.
+Odmawiam spokojnie. To dobre jedzenie, tylko nie moje.
+Rozważyłem tę propozycję głęboko. Zostanę przy mniszku.
+
+[co_traci]
+Nie chcesz? Kiedyś zrozumiesz swój błąd. Może nawet przed zimą.
+Szkoda. Takich smaków szuka się całe życie, a moje jest długie.
+Dobrze, zjem w ciszy. Cisza nigdy nie odmawia.
+
+[do_zabawy]
+Zagramy w berka? Zacznę uciekać teraz, a ty dołącz po obiedzie.
+Pościgajmy się. Zwycięzca czeka na mecie z kocykiem.
+Gonitwa uczy pokory. Chodź, udzielę ci powolnej lekcji.
+
+[goni]
+Gonię cię. Nie widać? Na tym polega podstęp.
+Uważaj, przyspieszam! Odczujesz to najdalej wieczorem!
+
+[ucieka]
+Uciekam! Cóż za pęd! Trawa aż… stoi spokojnie!
+Hi… hi… Nie złapiesz mnie. A, już trzymasz skorupę.
+
+[walka]
+Zapasy na niby? Stanę tutaj, a ty spróbuj mnie przesunąć.
+Moja sztuka walki nazywa się Kamień. Ćwiczę ją od stu lat.
+Uderzę jak piorun! Taki, który dopiero układa się w chmurze.
+
+[wygrana]
+Wygrałem, bo nie zdążyłem się ruszyć. Jest w tym nauka.
+Zwycięstwo to chwila. Moja potrwa ze trzy dni.
+
+[przegrana]
+Leżę na plecach. Nowa perspektywa, polecam. A teraz odwróć mnie, proszę.
+Przegrana też czegoś uczy. Na przykład, jak wygląda sufit.
+
+[zazdrosc]
+Głaskanie minęło mnie o pół skorupy. Poczekam na następne.
+Zazdrość jest mi obca. Szyję wyciągam tylko tak, na zapas.
+Ręka poszła w drugą stronę. Ręce też czasem błądzą.
+
+[lubi]
+Z tobą nawet wieczność trwałaby za krótko.
+Dla ciebie wyszedłem ze skorupy. Nie dosłownie, ale z serca.
+Znam wiele rodzajów ciszy. Ta przy tobie jest najładniejsza.
+
+[nie_lubi]
+Nie przepadam za tobą. Ale jeszcze to przemyślę, mam czas.
+Wciągam głowę. Rozmowa może trwać dalej beze mnie.
+Twoje towarzystwo uczy cierpliwości. Bardzo szybko uczy.
+
+[spi_razem]
+Położę się obok. Zanim zasnę, ty zdążysz się wyspać.
+Oprzyj się o pancerz. Dom jest po to, żeby się o niego opierać.

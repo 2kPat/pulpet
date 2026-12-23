@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: Pewnie mnie powąchał. Ostrzegałem, że kłuję.
+f_pies_przebranie: Słabe przebranie. Ja udaję kasztan i jeszcze nikt się nie poznał.
+f_pies_mruzy: Udaje, że nikogo nie ma w domu. Porządny gość.
+f_buldog_lezak: Śpi brzuchem na widoku. W kuli byłoby bezpieczniej. I godniej.
+f_mops_koc: Zawinął się i nie chce rozmawiać. Od razu go polubiłem.
+f_pies_glowa: Usłyszał chrząszcza pod liściem. Fuk. Byłem tu pierwszy.
+f_pies_usmiech: Szczerzy się od rana. Jeż uśmiecha się raz na kwartał, i to pod liściem.
+f_kot_lata: Kot w powietrzu. Dobrze. Przynajmniej nie siedzi przy moim spodku.
+f_kot_kaptur: Nie wychodzi, tylko łypie. Tak samo patrzę spod liści, gdy ktoś mnie woła.
+f_kot_dumny: Zadziera nosa. Też zadzieram, ale tylko gdy pachnie dżdżownicą.
+f_kot_jezyk: Tak ziewam w październiku. A potem widzimy się w kwietniu.
+f_kot_miau: Po co tyle krzyku. Fuknąć raz, porządnie, i po sprawie.
+f_wiewiorka: Sąsiadka z góry znowu chrupie. Zgadnij, na czyje liście lecą łupinki.
+f_surykatki: Tłok. Wszyscy się przytulają. Dostałbym kolców, gdybym ich nie miał.
+f_kaczatko: Pływa. Też umiem, tylko się nie chwalę. No, teraz trochę.
+f_kaczki_mama: Kwakanie od świtu, gwarantuję. Przenoszę stertę liści na drugi brzeg.
+f_leniwiec: Nie rusza się i nie gada. Taki sąsiad to skarb.
+f_pingwin_spacer: Sam, w ciszy, bez „co słychać”. Spacer idealny.
+f_pingwin_dmuchany: Nauszniki, żeby nikogo nie słyszeć. Gdzie to się kupuje?
+f_alpaka_fryzura: Jej włosy sterczą i wszyscy chcą je głaskać. Moje też sterczą. No i co.
+f_alpaka_nos: Za blisko. Jeszcze krok i sama zrozumie dlaczego.
+f_sowa: Mało mówi i patrzy spode łba. Mamy ze sobą wiele wspólnego.
+r_wydra_maluch: Dziecko śpi na brzuchu. U nas też się da, byle maluch leżał kolcami do góry.
+f_szop_lisc: Drugi nocny typek w okolicy. Zobaczymy, kto pierwszy powie „dzień dobry”.
+f_szop_beczka: Pień, półmrok, plecy do gości. Urządzone ze smakiem.
+r_panda_zza_drzewa: Siedzi w zieleni i mlaska. Popieram, choć wolałbym żuka.
+f_pies_nos: Proszę, niech przysunie ten nos jeszcze bliżej. Robi się to tylko raz.
+f_wombat_rycina: Bez kolców wyglądałbym tak samo. Nikomu o tym nie mówić.
+f_zaba_krolewna: Korona kłuje tylko u góry. Mój model chroni całość.
+f_dom_sowa: Dom, który już od progu patrzy krzywo na gości. Biorę.
+f_auto_jajko: Autko zwinięte w kulkę. Nareszcie ktoś wziął przykład z jeża.
+r_balwan_potwor: Tak wyglądam, kiedy ktoś budzi mnie w lutym.
+f_glowa_gliniana: Oczy zamknięte, lekki uśmiech. Czyli goście już poszli.
+r_koza_drzewo: Nic nie mówię. Ale liście najlepiej sprawdzają się na ziemi, jako kołdra.
+f_kosmos_plecak: Cisza, ciemno, zero sąsiadów. Szkoda tylko, że nie ma w co się zakopać.
+f_kosmos_selfie: Zrobił sobie zdjęcie i nie pokazał twarzy. Bardzo dobre zdjęcie.
+r_kapibara_zrodlo: Proszę. Kto inny nosi owoce, a wszyscy od lat gadają o jeżach i jabłkach.
+r_kot_kubki: Dlatego piję ze spodka na podłodze. Niżej już nie spadnie.
+r_leniwiec_wyscig: Rusza się jak ja po przebudzeniu w marcu. Kibicuję. Po cichu.
+r_zolw_deskorolka: Ma skorupę, żeby się chować, a on pędzi na oczach wszystkich. Marnotrawstwo.
+r_smok_tort: Na urodziny poproszę żuka. Bez świeczki.
+r_owce_plot: Ta czarna. Nie skacze, nie udaje, idzie bokiem. Rozumiemy się.
+r_slon_drzewo: Patyk to żadna kryjówka. Potrzebna jest sterta liści. Dla niego ze cztery parki.
+r_hustawka_krowka: I dlatego bawię się rolką od papieru. Sam. Na ziemi.
+r_jez_balonik: Znam to, bracie. U mnie była dmuchana piłka. Przez sekundę.
+r_surykatki: Wyszła, dopiero gdy wszyscy zniknęli. To nie spóźnienie, to rozsądek.
+r_pingwiny_domino: Trzeba było stać osobno. Zawsze to powtarzam.
+r_chomik_policzki: Przed zimą też się zaokrąglam. Ale piłki plażowej bym nie tknął.
+r_sowa_glowa: Pilnuje świetlika i nawet nie wstaje. Ja za żukiem drepczę pół nocy.
+r_pies_ogon: Mój ogon jest krótki i mam z nim święty spokój. Polecam.
+r_zyrafa_szalik: Na mnie szalik wchodzi raz. Potem zaczepia się i zostaje na zawsze.
+r_panda_sniezka: Turlam się lepiej. Ale śniegu nie znam, wtedy śpię.
+r_zolw_autobus: Na moim grzbiecie nikt nie chce jeździć. Ciekawe czemu. Nie narzekam.
+r_aksolotl_babel: Własna bańka i odlot od towarzystwa. Rybka wygrała ten dzień.
+r_mysz_ciezary: Brawo, mała. A konfetti kto mi teraz zdejmie z kolców?
+r_dino_kicha: Też kicham od wąchania. Tylko nie robię z tego przedstawienia.
+r_balwan_plaza: Ptak podkrada mu nos. Mnie nikt nic nie podkrada. Kolce, polecam.
+r_hipopotam_wanna: Cała woda na podłodze, kaczka na głowie. A wystarczyłby spodek.
+r_karton_szpieg: Znieruchomieć i udawać przedmiot. Dobra szkoła. Tylko kość niepotrzebna.
+r_szop_wata: Kto myje jedzenie, ten chodzi głodny. Dżdżownicę jem prosto z ziemi.
+r_lis_nurek: Tak kończy ktoś, kto wtyka nos w cudze zaspy. Mnie też raz obwąchiwał.
+r_renifer_lampki: Wpadłem kiedyś w takie lampki. Każdy kolec świecił osobno. Nie wracajmy do tego.
+r_krolik_magik: Siedział spokojnie w kapeluszu, a ktoś go wyciągnął. Współczuję, słoniu.
+r_kot_choinka: Siedzi cały w igłach i myśli, że jest jeżem. Gwiazda na głowie go zdradza.
+r_wydry_lapki: Trzymają się za łapki. Hm. Nic, nic. Coś mi wpadło do oka.
+r_pingwin_lodowka: Zimno, ciemno, drzwi się zamykają. Rezerwuję od listopada do marca.
+r_jajko_nogi: Dopiero wyszedł i już biegnie. A w środku było tak spokojnie.
+r_zaba_mucha: Kolacja siedzi jej na nosie i się nie boi. Mój żuk ma więcej szacunku.
+r_owca_suszarka: Nastroszyła się bardziej ode mnie i nikt się nie boi. Hm. Pocieszające.
+r_koala_budzik: Długa łapka, jeden ruch i cisza. Muszę to przećwiczyć przed zimą.
+g_bizon_galop: Biegnie i nawet nie pomyśli, że ktoś śpi pod liśćmi. Fuk.
+g_husky_wyje: Siedzi na miękkim, wożą go, a on narzeka. Nawet ja tak nie umiem.
+g_jez_drepcze: Kuzyn idzie do pracy. Proszę nie zagadywać, żuki nie będą czekać.
+g_kakadu_lot: Tyle zdjęć, żeby pokazać, że ptak macha. Sapania jeża nikt nie bada. I dobrze.
+r_koliber_kwiat: Buczy i wisi jak tłusty chrząszcz. Zgłodniałem, a to ptak. Zawód.
+g_kot_biegnie: Popisuje się galopem. Jeż też umie szybko, tylko nikt nie pyta.
+g_kot_myje_malucha: Mycie pod przymusem. Mnie nikt jeszcze nie odważył się polizać.
+g_kot_slupka: Staje na dwóch łapach dla zabawki. Ja bym wstał najwyżej dla dżdżownicy.
+r_kot_supel: Zwinął się, a łapy zostawił na zewnątrz. Początkujący.
+g_kot_ziewa: Ziewa, jakby miał przespać całą zimę. Amator. Wytrzyma do kolacji.
+g_panda_bambus: Sama pod krzakiem, chrupie i nie częstuje. Bardzo zdrowe podejście.
+r_pandy_zapasy: Ze mną zapasy trwają krótko. Jedno „au” i mam wolny wieczór.
+g_papuga_mikrofon: Jeszcze ją pytają? Powiedziała już wszystko. Dwa razy. Przed świtem.
+r_pies_lody: Mlaska z głową w misce. Wreszcie ktoś z manierami.
+r_pingwin_mysli: Rozgląda się, czy nikt nie idzie. Nikt. Widzisz tę ulgę?
+g_pingwiny_czulosci: Skubią się po szyi. U nas to wymaga rękawic i długiego namysłu.
+g_slon_czlapie: On stawia takie kroki, a potem całe osiedle mówi, że to jeż tupie w nocy.
+g_wielblad_klus: Dwa garby na grzbiecie i nikt mu nie wmawia, że to jabłka. Szczęściarz.
+r_wiewiorka_chowanego: Myśli, że jej nie widać. Nie mówię jej, bo wreszcie jest cicho.
+r_wydra_pralka: Za dużo chlapania. Rosa na trawie też myje, i to bez hałasu.
+r_wydra_turla: Turlać się trzeba umieć. Najpierw chowamy brzuszek, droga pani.
+f_pies_dziura: Wszedł przez ścianę. A można było zapukać. Albo w ogóle nie przychodzić.
+r_lew_ryk: Małe, ciche, aż ktoś przesadzi. Moje „fuk” działa na tej samej zasadzie.
+r_tygrys_ogorek: Uciekł przed ogórkiem. Gładkim. Bez jednego kolca. Tygrysie, proszę cię.
+r_zebra_kasa: Taśma, światła, kolejka. Zakupy robię nocą w trawie. Bez paragonu.
+r_nosorozec_wieza: Było dobrze, dopóki ktoś nie wpadł z wizytą. Z gośćmi zawsze tak jest.
+r_bobr_wykalaczka: Tyle hałasu o jedną wykałaczkę. Mam ich na sobie parę tysięcy.
+r_kucyk_rog: Dokleił sobie szpic, żeby go bardziej lubili. U mnie to tak nie działa.
+r_foka_curling: Popychają, szorują, machają, a ona stoi. Szanuję tę fokę.
+r_alpaka_aparat: Ładne góry, cisza, nikogo. I oczywiście ktoś musiał się wepchnąć.
+
+[film]
+Oglądam. I proszę nie komentować, że się uśmiecham.
+Zgaś światło, jestem nocny. O. Od razu lepszy film.
+Za dużo gadają. Ale zostanę, skoro już się rozwinąłem.
+Miejsce obok wolne. Kolce złożone. Tak tylko mówię.
+Hm. Niezłe. To było pod nosem, udawaj, że nic nie słychać.
+[film_zwierzeta]
+Jeżeli pokażą jeża, niech tylko sapie. Inaczej nie uwierzę.
+Zwierzęta w porządku. Zwłaszcza te, które siedzą cicho.
+[film_jedzenie]
+Tyle garnków, a o żuku ani słowa. Fuk.
+[film_gry]
+W grach wszyscy omijają kolce. Zupełnie jak w życiu. Mnie to pasuje.
+[film_sport]
+Kibicuję temu, kto siedzi sam na ławce.
+[film_auta]
+Auta lubię tylko zaparkowane. Mówię to jako ktoś, kto chodzi nocą.
+[film_bajka]
+Bajka. No trudno. Wcale mi się nie podoba. Cicho, bo nie słyszę.
+[film_straszny]
+Zwinąłem się. Nie ze strachu. Tak mi po prostu wygodnie.
+[film_smieszny]
+Fuk. Fuk-fuk. To nie śmiech, to katar.
+[film_nauka]
+Spokojnie i do rzeczy. Tak powinny wyglądać wszystkie rozmowy. Krótkie.
+[film_podroze]
+Ładnie. Ja zwiedziłem żywopłot. Cały. W trzy noce.
+
+[piosenka]
+„{tytul}” brzmi jak coś, co nucę pod liśćmi, gdy nikt nie słucha.
+Nóżka mi chodzi. Z zimna. Proszę nie wyciągać wniosków.
+Może być. U jeża wyższej oceny nie ma.
+[piosenka_szybka]
+Tupię. W ramach protestu. Że akurat do rytmu, to przypadek.
+Kolce stukają mi o siebie jak kastaniety. Nie prosiłem o to.
+Świerszcze by nie nadążyły. Mówię to z uznaniem. Fuk.
+[piosenka_wolna]
+Cicho, wolno i nikt nie skacze. Nareszcie.
+Przy niej liście same układają się w stertę.
+Kolce mi opadły. Zaraz wstaną. Jeszcze jedna zwrotka.
+[piosenka_swieta]
+Święta zwykle przesypiam. Skoro już wstałem, to nie wyłączaj.
+Choinka pachnie lasem i kłuje. Jedyna, która mnie rozumie. Wesołych. Fuk.

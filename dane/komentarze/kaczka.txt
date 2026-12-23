@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: Takie oczy robi majtek, gdy pierwszy raz widzi kaczkę na mostku.
+f_pies_przebranie: Pirat z fałszywym nosem! Na pokład wpuszczam po okazaniu dzioba.
+f_pies_mruzy: Drzemie na wachcie z podniesioną głową. My robimy to uczciwie, na jedno oko.
+f_buldog_lezak: Pokład słoneczny zajęty, broda zwisa za burtę. Nie budzić przed portem!
+f_mops_koc: Rozbitek wyłowiony z kałuży. Dostał koc, teraz czeka na groszek.
+f_pies_glowa: Przechył na burtę, ładunek kudłów się przesunął! Prostować okręt!
+f_pies_usmiech: Brzegiem dzioba cedzę wodę. Ciekawe, co cedzi ten z dolnymi ząbkami.
+f_kot_lata: Na sześciu kilometrach spotkano kiedyś krzyżówkę. Kota nikt nie zgłaszał!
+f_kot_kaptur: Wilk morski w sztormowym kapturze! A, to kot. Boi się nawet rosy.
+f_kot_dumny: Mina admirała, a do wody nie wejdzie nawet po medal.
+f_kot_jezyk: Ładownia otwarta, język na pokładzie. Zamknąć luk, bo napada deszczu!
+f_kot_miau: Syrena alarmowa sprawna. Powód alarmu: dno w misce. Znam ten sygnał.
+f_wiewiorka: Ogon jak żagiel, prowiant w łapkach. Szkoda takiej załogi na drzewo.
+f_surykatki: Bocianie gniazdo pełne obserwatorów. Kto z was widzi staw? Meldować!
+f_kaczatko: Nasze! Kurs prosty, puch suchy, mina bojowa. Ciocia jest dumna, kwa!
+f_kaczki_mama: Liczę załogę mamy: raz, dwa, trzy, czwarte znowu w trawie. Skąd ja to znam!
+f_leniwiec: Łódka do góry dnem to wypadek, a leniwiec mówi, że to urlop.
+f_pingwin_spacer: Kołysze się w marszu jak ja. Wodniaka na lądzie poznasz po chodzie!
+f_pingwin_dmuchany: Cukrowa laska zamiast haka i szalik w paski. Najsłodszy pirat na tych wodach!
+f_alpaka_fryzura: Czym ona to natłuszcza? Ze mnie deszcz spływa, a tu zostałby na tydzień.
+f_alpaka_nos: Taki nos na przód statku i żadna mgła niestraszna. Figura galionowa jak żywa!
+f_sowa: Nocna wachta melduje się z groźną miną. Spokojnie, sowo, staw jest nasz.
+r_wydra_maluch: Mama to tratwa, łóżko i kapok w jednym. Kapitan salutuje.
+f_szop_lisc: Ten zamaskowany kręcił się koło szuwarów. Pilnować groszku!
+f_szop_beczka: Pasażer na gapę w beczce na prowiant! Wychodzić albo szorować pokład!
+r_panda_zza_drzewa: Kuchcik podjada sałatę za masztem. Widzę cię, czarno-biały!
+f_pies_nos: Nos jak u lodołamacza! Ty płyń pierwszy, marynarzu, a ja za tobą.
+f_wombat_rycina: Stara mapa z krainy wombatów. Skarb jest okrągły i siedzi w trawie.
+f_zaba_krolewna: Królowa stawu? Od kiedy? Na moim stawie rządzi się kuprem, nie koroną.
+f_dom_sowa: Latarnia morska z brwiami! Światła żółte, kurs widoczny, kwa.
+f_auto_jajko: Ładna łódeczka, tylko ktoś przykręcił jej koła. Wodować!
+r_balwan_potwor: Straszy bez załogi i bez statku? To nie potwór, to rozbitek. Koc dla pana!
+f_glowa_gliniana: Nosem mógłby sterować zamiast wiosła. Kurs na szuwary, panie sterniku!
+r_koza_drzewo: Koza na maszcie! Kto jej pozwolił objadać żagle?
+f_kosmos_plecak: Człowiek za burtą! I to za burtą całej planety. Rzucać koło!
+f_kosmos_selfie: W szybce odbija się cały okręt. Kapitan sprawdza, czy nic nie przecieka.
+r_kapibara_zrodlo: Za dużo ładunku na dziobie, to i wywrotka! Za to okręt ani drgnął.
+r_kot_kubki: Trzy kubki za burtą! Marynarzu kocie, to była cała zastawa z mesy!
+r_leniwiec_wyscig: Ślimak przed nami, meta na horyzoncie, wiatru brak. Znam takie regaty.
+r_zolw_deskorolka: Szalik łopocze jak bandera, zając został w kilwaterze. Piękny rejs!
+r_smok_tort: Ogień na pokładzie! Kwa, wiadra! Świeczkę zostawcie, jest ładna.
+r_owce_plot: Kaczki śpią na jedno oko, więc liczymy tylko połowę owiec.
+r_slon_drzewo: Myszko, przetrzyj lunetę! Kadłub wystaje mu z obu stron masztu.
+r_hustawka_krowka: Katapulta sprawna! Żółty lotnik wrócił na dmuchawcu, bez jednej lotki.
+r_jez_balonik: Kwa, jaki huk! A na moim okręcie armata strzela tylko groszkiem.
+r_surykatki: Trzecia stawiła się na apel po odwołaniu alarmu. Za karę szoruje norkę!
+r_pingwiny_domino: Fala przeszła przez całą załogę! Najmniejszy uratował się na mostek.
+r_chomik_policzki: Przeładowana ładownia! Arbuz jeszcze wszedł, piłka zatopiła statek.
+r_sowa_glowa: Peryskop obrotowy! Ja mam oczy po bokach i nie muszę niczym kręcić.
+r_pies_ogon: Złapał własną cumę i stoi w porcie. Co dalej, marynarzu?
+r_zyrafa_szalik: To miała być lina na mój maszt! Żyrafa wzięła ją na szalik.
+r_panda_sniezka: Bez steru, bez hamulca, prosto w choinkę! I płynie jeszcze raz!
+r_zolw_autobus: To moi! Trójka na pokładzie, czwarty biegnie! Kapitanie żółwiu, cała wstecz!
+r_aksolotl_babel: Pierwsza rybka w łodzi podwodnej z bąbla. Kurs: powierzchnia!
+r_mysz_ciezary: Takiej siłaczki szukam do podnoszenia kotwicy! Żołd wypłacam w serze.
+r_dino_kicha: Jedno kichnięcie i odpłynął do tyłu! Napęd tani, a żagla nie trzeba.
+r_balwan_plaza: Abordaż z powietrza! Marchewka stracona, ale kapitan bałwan miał zapas.
+r_hipopotam_wanna: Gumowa kuzynka na głowie hipopotama! Najlepszy mostek, jaki widziałam.
+r_karton_szpieg: Okręt z kartonu pod obcą banderą! Ogon na rufie, kość w ładowni.
+r_szop_wata: Też moczę jedzenie w wodzie, ale groszek nigdy mi się nie rozpuścił!
+r_lis_nurek: Kuper w górze, głowa pod spodem. Lis je po kaczemu! Kto go uczył?
+r_renifer_lampki: Na rogach światła pozycyjne, na dziobie czerwone. Gotów do nocnej żeglugi!
+r_krolik_magik: Ładowność cylindra: jeden słoń. Muszę mieć taki kapelusz kapitański!
+r_kot_choinka: Kot wszedł na maszt i zderzył się z gwiazdą. Nawigacja do poprawki.
+r_wydry_lapki: Burta w burtę, żeby prąd nie rozdzielił. Tak cumuje miłość, kwa.
+r_pingwin_lodowka: Lodówka to u nas nazwa kaczki nurkującej, a nie mieszkanie pingwina!
+r_jajko_nogi: Wodowanie na lądzie! Kadłub pękł zgodnie z planem, kask na głowie, naprzód!
+r_zaba_mucha: Sąsiadka ze stawu spudłowała! Dziobem zgarnęłabym tę muchę w locie.
+r_owca_suszarka: Dlatego ja się natłuszczam, a nie suszę. Owca skończyła jako chmura.
+r_koala_budzik: Dzwon okrętowy na płasko! Koali nie wpisuję na poranną wachtę.
+r_lew_ryk: Tę małą biorę na syrenę mgłową! Lwu zerwało z głowy cały takielunek.
+r_tygrys_ogorek: Kot na maszcie! Widzisz ląd? Nie? To złaź, ogórek zszedł już pod pokład.
+r_zebra_kasa: Odprawa celna w porcie! Towar w paski przepuszczają tylko dnem do góry.
+r_nosorozec_wieza: Cały sztorm od jednego motyla! Na okręcie kubki się przywiązuje.
+r_bobr_wykalaczka: Zamówiłam u niego maszt, a dostałam wykałaczkę. Reklamacja, kwa!
+r_kucyk_rog: Bukszpryt z wafla! Ładny, ale nie przetrwał spotkania z jednorożcem.
+r_foka_curling: Foka wpływa do portu dopiero na rybę. Holownik z miotłą może wracać!
+r_alpaka_aparat: Mgła na całym obiektywie! A nie, to język. Kwa, płyniemy na pamięć!
+g_bizon_galop: Kudłaty tankowiec na pełnej mocy! Schodzić z toru, kwa!
+g_husky_wyje: Pretensje do nawigacji? Mówiłam, żeby skręcić przy stawie!
+g_jez_drepcze: Mokro, a on bez kropli tłuszczu na kolcach! Kurs pod liść, mały!
+g_kakadu_lot: Płynie po kratce jak po mapie morskiej. Żagle białe, wiatr w kuper!
+r_koliber_kwiat: Rzucił kotwicę w powietrzu! Ja w miejscu umiem stać tylko na wodzie.
+g_kot_biegnie: Z kroku w galop, bo zaczęło kropić. Znam koty, innego powodu nie ma.
+g_kot_myje_malucha: Szorowanie załogi od najmłodszych! A wystarczyło wpuścić ich do stawu.
+g_kot_slupka: Nadaje łapami jak chorągiewkami. Czytam: rzuć… mi… ten… sznurek.
+r_kot_supel: Znam wszystkie węzły żeglarskie, ale takiego z kota jeszcze nie wiązałam!
+g_kot_ziewa: W to ziewnięcie wpłynęłaby żaglówka z całą załogą! Zamykać port!
+g_panda_bambus: Zjada maszt gałązka po gałązce! Kto ją wpuścił do stoczni?
+r_pandy_zapasy: Dwie barki zderzyły się na trawie i żadna nie chce ustąpić. Kwa, sygnał!
+g_papuga_mikrofon: Radiostacja działa! Papugo, przekaż wszystkim statkom: kwa!
+r_pies_lody: Nurkuje w misce jak ja w rzęsie. Tylko kuper zapomniał podnieść!
+r_pingwin_mysli: Stoi na brzegu i się namyśla. Kwa! Woda sama do niego nie wskoczy!
+g_pingwiny_czulosci: Czeszą się nawzajem! U nas każda kaczka sama natłuszcza swój kuper.
+g_slon_czlapie: Trap trzeszczy, statek schodzi na ląd! Trąba na dziobie, ogonek na rufie.
+g_wielblad_klus: Okręt pustyni na wysokiej fali! Dwa maszty i ani kropli wody.
+r_wiewiorka_chowanego: Obserwatorka na maszcie melduje: orzechów na horyzoncie brak.
+r_wydra_pralka: Kto tak buja moim stawem? Wydro, fala dobija aż do gniazda!
+r_wydra_turla: Wydra na mieliźnie! A nie, macha łapkami, czyli cumuje tu z wyboru.
+f_pies_dziura: Dziura w burcie! A w dziurze pies! Zatykać, póki sucho!
+
+[film]
+Siedzę na rufie kanapy i pilnuję kursu tej historii.
+Meldunek z wachty: akcja przyspiesza, okruszki na pokładzie.
+Widzę naraz ekran i miskę. Oczy po bokach głowy to skarb.
+Kwa… przepraszam. Wzruszyłam się, a u kaczek to słychać.
+Kiedy będzie woda? Dobry film ma w środku chociaż kałużę.
+[film_zwierzeta]
+Sprawdzam, czy ktoś tam ma niebieskie lusterko na skrzydle. Swoich poznam od razu.
+Kaczki w tle nigdy nie są w napisach, a przecież bez nas staw jest pusty.
+[film_jedzenie]
+Bułkę odłożyć, groszek na pokład! Kaczek nie karmi się chlebem.
+[film_gry]
+A gdzie przycisk „chlup do wody”? Bez niego nie gram.
+[film_sport]
+Trenerzy, dajcie im błony między palce! Mnie to zawsze pomaga.
+[film_auta]
+Szybkie, błyszczące i nie pływa. Kapitan zostaje przy własnym kuprze.
+[film_bajka]
+W bajkach kaczątko wyrasta na łabędzia. A co jest złego w kaczce?
+[film_straszny]
+Jedno oko zamykam, drugie zostaje na wachcie. Boję się więc w połowie.
+[film_smieszny]
+Kwa, kwa, kwa! U nas tak brzmi śmiech. I alarm. I dzień dobry.
+[film_nauka]
+Zapisuję w dzienniku pokładowym. O echu kwakania też coś powiedzą?
+[film_podroze]
+Kaczki zwiedzają świat z góry i bez walizek. Polecam tę linię.
+
+[piosenka]
+„{tytul}” pasuje na nazwę statku. Kto przyniesie farbę?
+Kołyszę się w takt. To nie taniec, ja tak chodzę.
+Do refrenu brakuje jednego „kwa”. Zaraz dołożę.
+[piosenka_szybka]
+Cała naprzód! Kuper sam trzyma rytm!
+Płetwy klaszczą o pokład: klap, klap, klap!
+Sztorm w głośnikach! Załoga tańczy, trzymać się relingu!
+[piosenka_wolna]
+Dryfuję z głową pod skrzydłem. Obudź mnie przy szuwarach.
+Spokojna jak staw o świcie, zanim ktoś kwaknie.
+Fala w lewo, fala w prawo… nawet groszek w misce się kołysze.
+[piosenka_swieta]
+Staw zamarzł, a nóżki nie marzną. Tańczymy na lodzie!
+Zimą przylatują do nas kaczki z północy. Zagrajmy im to na powitanie!

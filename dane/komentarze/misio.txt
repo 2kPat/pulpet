@@ -1,0 +1,167 @@
+[obrazki]
+f_pies_oczy: Tak patrzy ktoś, kto otworzył słoik, a tam nie ma miodu.
+f_pies_przebranie: Raz przebrałem się za krzak jagód. Zjadłem przebranie i po zabawie.
+f_pies_mruzy: Cicho, on zapada w sen zimowy. Na siedząco! Muszę tego spróbować.
+f_buldog_lezak: Pyszczek wisi, brzuszek leży. W mojej gawrze dostałby kartę stałego gościa.
+f_mops_koc: Katarek? Miodek, kocyk i do gawry. Doktor miś się nie myli.
+f_pies_glowa: Ktoś powiedział „kolacja”? Też przechyliłbym głowę. I resztę misia.
+f_pies_usmiech: Szczerzy się jak ja, gdy pytają, kto zjadł wszystkie naleśniki.
+f_kot_lata: Taki okrąglutki, a szybuje! Ja po obiedzie nie wstanę nawet z kanapy.
+f_kot_kaptur: Jeszcze nie wiosna, kotku. Nakryj się i śpij do pierwszych jagód.
+f_kot_dumny: Łapie noskiem zapach z daleka. Też czuję. Rybka, trzy domy stąd.
+f_kot_jezyk: Ładny ziew, tylko brakuje mu basu. Posłuchaj zawodowca: uaaauuum!
+f_kot_miau: Krzyczy, że miska jest pusta. Stoję za nim murem. Szerokim murem.
+f_wiewiorka: Po jednym orzeszku? Ja trzęsę całą leszczyną i siadam pod spodem.
+f_surykatki: Cała rodzina na jednym kamieniu! U nas na taki kamień wchodzi pół misia.
+f_kaczatko: Płyń bliżej brzegu, maleńki. Jak ja wejdę do wody, będą fale.
+f_kaczki_mama: Ustawiły się w kolejce! Co dają? Obojętne, staję na końcu.
+f_leniwiec: Wisi jak dojrzała gruszka i nikt go nie zrywa. Przepraszam, zgłodniałem.
+f_pingwin_spacer: Ja z północy, on z południa. Musieliśmy spotkać się dopiero na pulpicie!
+f_pingwin_dmuchany: Przytuliłbym kolegę, ale trzyma cukrową laskę. Najpierw laska, potem tulenie.
+f_alpaka_fryzura: Fryzura jak po drapaniu głową o sosnę. Znam ten salon, polecam!
+f_alpaka_nos: Słucham? Nie, to nie mój brzuch burczał. No dobrze, mój.
+f_sowa: Obudziłem ją chrapaniem. Przepraszam, pani sowo, zima jest długa.
+r_wydra_maluch: Na jej brzuchu mieści się jeden maluch. Na moim całe przedszkole z panią.
+f_szop_lisc: Kto wyjadł resztki, ten ma okruszki na wąsach. Mam cię, szopie! Ja też mam? Oj.
+f_szop_beczka: Ładna gawra, tylko bez drzwi. Zimą będzie ciągnąć po kuperku.
+r_panda_zza_drzewa: Kuzynka! Znowu sama zielenina? Wpadnij do mnie na rybkę.
+f_pies_nos: Nos na cały ekran! Pożycz, piesku, zgubiłem słoik gdzieś w lesie.
+f_wombat_rycina: Namalowali małego misia! Nie? A te łapki? A ten brzuszek?
+f_zaba_krolewna: Zielona, lśniąca, uśmiechnięta od ucha do ucha… Arbuz! Nie, żaba. Szkoda.
+f_dom_sowa: Zapukałem po coś słodkiego, a dom zmarszczył brwi. Pójdę do sąsiadów.
+f_auto_jajko: Wsiadłbym, ale potem trzeba by to autko ze mnie zdejmować.
+r_balwan_potwor: Spokojnie, on się tak szczerzy z głodu. Mnie też wtedy wszyscy omijają.
+f_glowa_gliniana: Zamknięte oczy, błogi uśmiech. Ktoś właśnie oblizał łyżkę po miodzie.
+r_koza_drzewo: Po miód też się tak wchodzi. Tylko pode mną gałąź wydaje inny dźwięk.
+f_kosmos_plecak: Machnij tam ode mnie Wielkiej Niedźwiedzicy! To ciocia.
+f_kosmos_selfie: Czy w tej szybce odbija się lodówka? Bo bez niej bym nie poleciał.
+r_kapibara_zrodlo: Kąpiel, w której deser sam spada z nieba! Siadam obok i otwieram pyszczek.
+r_kot_kubki: Zanim zrzucisz, daj dopić! Miś nie może patrzeć, jak marnuje się kakao.
+r_leniwiec_wyscig: Zostawię mu na mecie kanapkę. Nie, lepiej zjem, bo zeschnie.
+r_zolw_deskorolka: Jedna łapa się zmieści. Reszta misia pobiegnie obok deskorolki.
+r_smok_tort: Bez paniki! Węgiel zdrapię pazurem, a pod spodem na pewno jest krem!
+r_owce_plot: Dolicz za mnie resztę. Zasypiam przy drugiej, a budzę się wiosną.
+r_slon_drzewo: Też się chowałem za brzózką. Brzuszek wystawał z obu stron.
+r_hustawka_krowka: Zając huśtał się ze mną po obiedzie. Przysłał pocztówkę z chmurki.
+r_jez_balonik: Chodź, jeżyku, przytul misia! Przez to futro nie przejdzie ani jeden kolec.
+r_surykatki: Mnie też nikt nie obudził na próbę. Wychodzę z gawry, a tu już maj.
+r_pingwiny_domino: Na końcu powinien stać miś. Na mnie każde domino się zatrzymuje.
+r_chomik_policzki: Całego arbuza w policzek?! Mały, naucz mnie tego! Zapłacę jagodami.
+r_sowa_glowa: Świeci, a nie bzyczy? To nie zaprowadzi do miodu. Szkoda szyi, sowo.
+r_pies_ogon: Mój ogonek jest tak krótki, że szukałem go całe lato.
+r_zyrafa_szalik: Mnie też taki długi, poproszę. Będę go nosić wszerz.
+r_panda_sniezka: Kuzynka wie, co to zima! Posuń się, teraz jadę ja. I uprzedźcie choinkę.
+r_zolw_autobus: Pójdę piechotą, żółwiku. Po obiedzie liczą mnie jako czterech pasażerów.
+r_aksolotl_babel: Rybka ucieka, i to zapakowana na wynos!
+r_mysz_ciezary: Brawo! A co się robi z serem po zawodach? Brzuszek pyta.
+r_dino_kicha: Wsadziłem kiedyś nos do ula. Też odjechałem do tyłu, tylko dużo szybciej.
+r_balwan_plaza: Kokosa bierze się w obie łapki i wyciska prosto do pyszczka. Pokazać?
+r_hipopotam_wanna: Po mojej kąpieli też zostaje sucha wanna i mokry sufit.
+r_karton_szpieg: Misia w kartonie poznasz od razu. Po tym, że karton nie dojeżdża do podłogi.
+r_szop_wata: Najpierw deser, potem mycie łapek! Mówiłem, ale kto słucha misia.
+r_lis_nurek: Ja tak nurkuję w przeręblu po kolację! Tylko u mnie plusk słychać w całej zatoce.
+r_renifer_lampki: Zwykle w grudniu śpię. Nie wiedziałem, że zima tak ładnie świeci!
+r_krolik_magik: Stuknij jeszcze raz! Może za słoniem stał słoik miodu.
+r_kot_choinka: Ja też raz wszedłem na choinkę. Teraz to jest krzaczek.
+r_wydry_lapki: Moją łapę musiałyby trzymać obie naraz. Chętnie podam.
+r_pingwin_lodowka: Otwieram w nocy lodówkę, a tam lokator! Niech mieszka, tylko arbuz jest mój.
+r_jajko_nogi: Zuch, wstał i pobiegł! Ja pierwsze kroki zrobiłem w stronę miski.
+r_zaba_mucha: Mam tak ze słoikiem: język już się skończył, a miód jeszcze nie zaczął.
+r_owca_suszarka: Taki szeroki jestem po zimie. Potem drapię się o sosnę i futro zostaje na sośnie.
+r_koala_budzik: Koala to nie niedźwiedź, a budzik wyłącza zupełnie po misiowemu.
+g_bizon_galop: Wielki, kudłaty, z garbem na karku. Wujku, to ty?
+g_husky_wyje: Też tak śpiewam, gdy miniemy zjazd na pączki.
+g_jez_drepcze: Idzie szukać miejsca na zimowe spanie! Weź listek, jeżyku, będzie za kocyk.
+g_kakadu_lot: Ona pomacha i leci. Ja machałem cały ranek i zrobiłem tylko przeciąg.
+r_koliber_kwiat: Taki mały, a już wie, gdzie jest słodkie! Zaproszę go na miód, dużo nie zje.
+g_kot_biegnie: Biegnie od stu lat i nie zatrzymał się na ani jedną jagodę. Twardy!
+g_kot_myje_malucha: Wylizuje malucha dokładnie jak ja słoik po miodzie. Do ostatniego kącika!
+g_kot_slupka: Tak właśnie sprawdza się górną półkę. Dobrze, kotku, a teraz oprzyj łapy.
+r_kot_supel: Zwinął się w precel. Proszę mi takich rzeczy nie pokazywać przed obiadem.
+g_kot_ziewa: Mały, a ziewa na całą ulicę! Miejsce w mojej gawrze ma od zaraz.
+g_panda_bambus: Kuzynko, ile można żuć patyki? Masz tu łyżkę miodu do smaku.
+r_pandy_zapasy: Rodzinne zapasy! Poczekajcie na mnie, zawsze byłem w drużynie za materac.
+g_papuga_mikrofon: Podsunęli jej coś pod dziób, a ona do tego mówi? Ja bym najpierw ugryzł.
+r_pies_lody: Lodów już nie ma, a on liże dalej. Szacunek! Dno miski jest najlepsze.
+r_pingwin_mysli: Patrzy w górę, czy nie pada śledziami. Ja też codziennie sprawdzam.
+g_pingwiny_czulosci: Tak delikatnie, samymi dziobami? Czekajcie, pokażę wam uścisk na całego misia.
+g_slon_czlapie: Człapie jak ja nocą do kuchni. Tylko on nie udaje, że go nie słychać.
+g_wielblad_klus: Dwie spiżarnie na plecach! Ten to może spokojnie czekać na zimę.
+r_wiewiorka_chowanego: Drapałem się o to drzewo, a tu ktoś siedzi! Przepraszam panią, bardzo trzęsło?
+r_wydra_pralka: Plecki o pień, w prawo, w lewo, i jeszcze niżej… O tak. Zna się na drapaniu!
+r_wydra_turla: Robię tak na wiosnę, żeby obudzić brzuszek. Reszta misia budzi się później.
+f_pies_dziura: Przebił ścianę nosem! Po drugiej stronie musi być kuchnia.
+r_lew_ryk: Świnka zasłużyła na koszyk jagód! A lwu dajcie czapkę, bo zmarznie.
+r_tygrys_ogorek: Posuń się, tygrysie! Skoro ty uciekasz, to ja na wszelki wypadek też.
+r_zebra_kasa: Stoję za nią z koszykiem miodu. Nie śpieszcie się, jeden już otworzyłem.
+r_nosorozec_wieza: Ojej, wszystko się potłukło! A herbatniki? Czy ktoś uratował herbatniki?
+r_bobr_wykalaczka: Wykałaczka już jest. A gdzie obiad, po którym się jej używa?
+r_kucyk_rog: Niósł loda na własnej głowie i nie zjadł! Ja bym nie doszedł do zakrętu.
+r_foka_curling: Ryba na lodzie! Foczko, zostaw mi ogonek! Potrzymam za to miotłę.
+r_alpaka_aparat: Ktoś chyba jadł kanapkę z miodem i robił zdjęcia. Alpako, zostaw trochę!
+
+[film]
+Posuń się troszkę. I jeszcze troszkę. Miś siada szeroko.
+Oglądam jednym okiem. Drugie pilnuje miski.
+Burczy? To nie głośniki, to ja.
+Jak zachrapię basem, podgłośnij. Nie obrażę się.
+Popcorn sam się nie zje. Zgłaszam się na ochotnika.
+
+[film_zwierzeta]
+Jeśli wyjdzie niedźwiedź, machamy! Na pewno ktoś z rodziny.
+Gdy pokażą ryby, obudź mnie. Gdy pokażą miód, tym bardziej.
+
+[film_jedzenie]
+Nie mogę na to patrzeć. Bez łyżki.
+Dodajcie miodu! Halo! Oni mnie chyba nie słyszą.
+
+[film_gry]
+Dla misia poproszę jeden duży przycisk. Mam szerokie łapy.
+A jest poziom, na którym zbiera się jagody? Zostałbym na nim.
+
+[film_sport]
+Zapasy to mój ulubiony sport. Trzymam je w spiżarni.
+Dziś zrobiłem trzy przysiady. Do najniższej półki w lodówce.
+
+[film_auta]
+Najważniejszy jest bagażnik. Ile arbuzów wejdzie?
+Ładne auto. A fotel mają w rozmiarze niedźwiedź?
+
+[film_bajka]
+Oprzyj się o brzuszek i oglądamy. Cieplej niż w gawrze.
+Znam jedną bajkę: był sobie miś i zjadł. Koniec.
+
+[film_straszny]
+Wcale się nie boję. Wszedłem pod kocyk po okruszki.
+Zaraz ryknę na ten film i się uspokoi.
+
+[film_smieszny]
+Śmieję się basem, aż drżą słoiki na półce.
+Trzymaj miskę, bo brzuszek mi skacze!
+
+[film_nauka]
+Mądre. A jak to się ma do miodu?
+Gromadzę wiedzę jak tłuszczyk na zimę. Do wiosny wszystko spalę.
+
+[film_podroze]
+Pojadę wszędzie, gdzie jest rzeka pełna ryb.
+Zabierz mnie ze sobą! Zajmuję tylko dwa miejsca i cały bagażnik.
+
+[piosenka]
+„{tytul}”… Będę to mruczał w gawrze aż do wiosny.
+Drapię się plecami o brzeg ekranu dokładnie w rytm.
+Moja partia to „mru”. Wchodzę w refrenie, proszę słuchać uważnie.
+
+[piosenka_szybka]
+Uwaga, miś tańczy! Proszę przytrzymać szafki.
+Brzuszek jest pół taktu za mną, ale dogania!
+W takim tempie łapałbym po dwa łososie naraz.
+
+[piosenka_wolna]
+Ładna kołysanka. Wiosną opowiesz mi, jak się skończyła.
+Kołyszę się jak kra na spokojnej wodzie.
+Ta piosenka jest jak miód: ciągnie się i dobrze.
+
+[piosenka_swieta]
+Dwanaście potraw i jeden miś. Dam radę.
+Święta! Ubierzcie choinkę w pierniki, a ja przypilnuję. Z bliska.

@@ -1,0 +1,159 @@
+[obrazki]
+f_pies_oczy: Znam tę minę! Właśnie padło słowo „kąpiel”.
+f_pies_przebranie: Po co mu drugi nos? Ja z jednym nie nadążam wąchać!
+f_pies_mruzy: Cicho, on wącha! Zamknięte oczy to u nas najwyższe skupienie.
+f_buldog_lezak: Kolega czeka, aż ktoś rzuci piłkę. Chyba długo już czeka.
+f_mops_koc: Ten koc jest jeszcze ciepły z suszarki, czuję stąd! Posuń się, mopsie!
+f_pies_glowa: Spacer? Czy ktoś mówił „spacer”? Mnie też się głowa przechyliła!
+f_pies_usmiech: Szczerzę się tak samo, gdy kanapka leży blisko brzegu stołu.
+f_kot_lata: Kotu wolno latać, a mnie nie wolno na kanapę? Gdzie tu sprawiedliwość!
+f_kot_kaptur: Kolana zajął kot. A gdzie ja mam teraz położyć głowę?!
+f_kot_dumny: Merdam do tej damy już całą minutę, a ona nawet nosa nie opuści.
+f_kot_jezyk: Ziewa! No i teraz ja też muszę… uaaa. Od ciebie też się zarażam.
+f_kot_miau: Głośno prosi o miskę. Koleżanko, spróbuj łapą na kolanie, działa lepiej!
+f_wiewiorka: Wiewiórka! Gdzie? Tam! Wiewiórka! Przepraszam, to silniejsze ode mnie.
+f_surykatki: Tylu nowych kolegów! Zanim każdego powącham na powitanie, będzie wieczór.
+f_kaczatko: Ono pływa kaczką, a ja pieskiem. Ciekawe, czyj styl był pierwszy!
+f_kaczki_mama: Cała gromadka na spacerze i nikt nie ciągnie na smyczy! Jak ona to robi?
+f_leniwiec: Dokładnie tak widzę świat, gdy leżę na plecach i czekam na drapanie.
+f_pingwin_spacer: Sam na spacerze, bez smyczy i bez człowieka? Kto mu rzuca patyki?
+f_pingwin_dmuchany: Trzyma taki piękny patyk w paski i wcale nie rzuca! Jak tak można?
+f_alpaka_fryzura: Pudel! A nie, alpaka. Ale fryzjer ten sam, założę się o kość.
+f_alpaka_nos: Nos w nos! Nareszcie ktoś, kto umie się porządnie przywitać.
+f_sowa: Merdam, siadam, podaję łapę, a ona nic. Ta pani nie zna komend!
+r_wydra_maluch: Wozi dziecko na brzuchu? Mój brzuch przyjmuje wyłącznie drapanie!
+f_szop_lisc: Ten w masce! To on grzebał w naszym koszu, poznaję po zapachu!
+f_szop_beczka: Ładna buda, szopie! A gdzie trzymasz kość, jeśli wolno spytać?
+r_panda_zza_drzewa: Kiedy ja jem trawę, wszyscy pytają, czy coś mi jest. A jej wolno?
+f_pies_nos: Tak się robi zdjęcia! Najważniejsze na środku, reszta psa z tyłu.
+f_wombat_rycina: Niski, okrągły, puchaty. Zapisuję jako psa, szczegóły wywącham później!
+f_zaba_krolewna: Polizałem tę żabę na powitanie. Smakuje jak krasnal ogrodowy.
+f_dom_sowa: Ten dom sam siebie pilnuje! A co w takim razie ma robić pies?
+f_auto_jajko: Drzwi z przodu! Wskakuję, głowa przez okno, uszy na wiatr, jedziemy!
+r_balwan_potwor: Wrrr! Chwila… on ma zęby z patyczków? Patyczki! Już go lubię!
+f_glowa_gliniana: Taki wielki nos i ani razu nim nie pociągnął. Marnuje się talent!
+r_koza_drzewo: Szczekam pod drzewem na wiewiórki. Na kozy nikt mnie nie szkolił!
+f_kosmos_plecak: Halo, tam na górze! Smycz się odpięła! Do nogi, do nogi!
+f_kosmos_selfie: Biełka i Striełka też latały w kosmos, a selfie nikt im nie zrobił!
+f_pies_dziura: Rzucili mu piłkę za ścianę, a drzwi były za daleko. Rozumiem go!
+g_bizon_galop: Jaki wielki, kudłaty piesek! Kto mu rzucił i jak daleko?
+g_husky_wyje: Ma rację! Obiecali park, a skręcili do weterynarza! Auuu!
+g_jez_drepcze: Raz powąchałem jeża z bliska. Teraz wącham z daleka i z szacunkiem.
+g_kakadu_lot: Za takim ptakiem biegłem kiedyś przez cały park. Wygrał o wysokość.
+r_koliber_kwiat: On macha skrzydłami szybciej niż ja ogonem? Żądam dogrywki!
+g_kot_biegnie: Kot biegnie! Nie wiem po co, nie wiem dokąd, ale już lecę za nim!
+g_kot_myje_malucha: Mama też mnie tak lizała. Teraz ja liżę ciebie i wszystko się zgadza.
+g_kot_slupka: Stoi na dwóch łapach i nikt nie dał mu smaczka? Skandal!
+r_kot_supel: Gdzie on ma przód? Chciałem się przywitać, a wszędzie łapy!
+g_kot_ziewa: Aż tak szeroko otwieram pysk tylko po piłkę. No i po kiełbaskę.
+g_panda_bambus: Taki porządny patyk, a ona go zjada, zamiast przynieść!
+r_pandy_zapasy: Zapasy na trawie! Kłaniam się przednimi łapami i wchodzę trzeci!
+g_papuga_mikrofon: Rozumiem z tego trzy słowa: „papuga”, „dobra” i „ciasteczko”. Wystarczy!
+r_pies_lody: Zostawi trochę na dnie? Patrzę na niego bardzo intensywnie. Nie zostawi.
+r_pingwin_mysli: Nos w górę, głowa w lewo, głowa w prawo. Ktoś gdzieś grilluje!
+g_pingwiny_czulosci: Drapią się nawzajem po szyi! Ja też mam szyję. Tak tylko mówię.
+g_slon_czlapie: Idzie na spacer i sam trzyma smycz! A nie, to jego nos.
+g_wielblad_klus: Biegnie z głową w chmurach i nie wącha drogi! Tyle wiadomości mu ucieka!
+r_wiewiorka_chowanego: Ja obiegam drzewo z lewej, ona ucieka w prawo. Trenujemy to od lat!
+r_wydra_pralka: Teraz niech wyjdzie i otrzepie się komuś na spodnie. Tak kończą zawodowcy!
+r_wydra_turla: Znam to turlanie! W tej trawie musi coś cudownie śmierdzieć!
+r_kapibara_zrodlo: Pomarańczowe piłeczki spadają z nieba, a ona ani jednej nie łapie!
+r_kot_kubki: Widziałem wszystko! Kot zrzucił trzy, a i tak wszyscy spojrzą na mnie.
+r_leniwiec_wyscig: Zatrzymał się, bo coś ładnie pachnie? Rozumiem, ja tak mam przy każdym drzewie.
+r_zolw_deskorolka: Mój znajomy buldog też tak jeździ! Żółwiu, przyjmujecie psy do ekipy?
+r_smok_tort: Spalony? Moja miska nie zna takiego słowa. Dawać ten tort!
+r_owce_plot: Ta czarna idzie bokiem! Dziadek owczarek już dawno by ją zawrócił.
+r_slon_drzewo: Czuję go! Siedzę cicho, bo to cudza zabawa. Cichutko… hau! Ojej.
+r_hustawka_krowka: Leci! Łapię, łapię, już mam… a, on ma dmuchawiec. No trudno.
+r_jez_balonik: Huk! Siedzę pod stołem. Powiedz jeżykowi, żeby już nie dmuchał!
+r_surykatki: Mała się spóźniła? Merdam do niej podwójnie, żeby nie było jej głupio!
+r_pingwiny_domino: Ktoś rzucił śnieżkę i nikt jej nie przyniósł! Wszyscy się położyli!
+r_chomik_policzki: Ja ledwo mieszczę dwie tenisowe, a on całą plażową! Mistrzu, naucz mnie!
+r_sowa_glowa: Ona robi kółko samą głową! Ja, żeby się tak okręcić, muszę gonić ogon.
+r_pies_ogon: Złapał! On go naprawdę złapał! Czyli mój trening ma sens!
+r_zyrafa_szalik: Najdłuższy szarpak świata! Żyrafo, trzymaj swój koniec, wrrr!
+r_panda_sniezka: Pobiegłbym za taką śnieżką! Tylko jak ją przynieść, gdy w środku jest panda?
+r_zolw_autobus: Nareszcie pojazd, który umiem dogonić! Poczekajcie na małego, hau!
+r_aksolotl_babel: Bańka! Uwielbiam bańki! Jedno kłapnięcie i rybka wraca do domu.
+r_mysz_ciezary: Kibicuję jej z całych sił i na wszelki wypadek siedzę pod serem.
+r_dino_kicha: Nos w kwiatek, apsik i znowu nos w ten sam kwiatek. Rozumiem go w pełni!
+r_balwan_plaza: Bałwan też robi zapasy! Tylko ja zakopuję w ogródku, a on pod kapeluszem.
+r_hipopotam_wanna: Wskoczył do wanny sam? Z własnej woli? Nikt go nie niósł?!
+r_karton_szpieg: Kolego, odwróć się! Karton ma ogon! Karton ma twoją kość!
+r_szop_wata: Dlatego nigdy nie myję jedzenia. Połykam od razu i nic nie znika!
+r_lis_nurek: Kuzyn lis kopie głową zamiast łapami! Widocznie to bardzo dobra kość.
+r_renifer_lampki: Świecący nos! Mój jest tylko mokry i zimny, ale działa bez prądu.
+r_krolik_magik: Różdżka to patyk, prawda? Niech ją rzuci, zanim wyskoczy drugi słoń!
+r_kot_choinka: W choince siedzi kot, a nerwowo patrzą na mnie, bo stoję przy drzewku.
+r_wydry_lapki: Też umiem podać łapę! Proszę, trzymaj. Możemy tak do rana.
+r_pingwin_lodowka: Warowałem pod lodówką tyle lat i nikt nie mówił, że ktoś tam mieszka!
+r_jajko_nogi: Toczy się i ma nogi? Najlepsza piłka świata, sama wraca!
+r_zaba_mucha: Mam tak samo! Kłapię w lewo, kłapię w prawo, a mucha siedzi mi na nosie.
+r_owca_suszarka: Jaka miękka! Zrobię na niej trzy kółka i już leżę, dobrze?
+r_koala_budzik: Dzwoni! Czyli dzień! Czyli spacer! Koala, wstawaj, nie rozumiesz?!
+r_lew_ryk: Najmniejszy piesek na osiedlu też szczeka najgłośniej. Zasada jest ta sama!
+r_tygrys_ogorek: Tygrys boi się ogórka, ja odkurzacza. Możemy założyć klub!
+r_zebra_kasa: Leżała brzuchem do góry i nikt jej nie podrapał? Słaby sklep!
+r_nosorozec_wieza: Motylek! Ja bym go gonił i wieża runęłaby dużo wcześniej.
+r_bobr_wykalaczka: Miał największy patyk na świecie! I co z nim zrobił?! Co?!
+r_kucyk_rog: Lody kapią mu po nosie, a on nie liże? Kucyku, od czego masz język!
+r_foka_curling: Sunie i nikt jej nie goni? To ja pobiegnę obok i poszczekam do samej mety!
+r_alpaka_aparat: Mokry liz od dołu do góry! Moja technika, skąd ona ją zna?
+
+[film]
+Popcorn spadł? Nie szukaj, już posprzątane!
+Jak ktoś w filmie zadzwoni do drzwi, to ja lecę otwierać!
+Kładę ci głowę na kolanie. Filmu nie przerywaj, tylko drap.
+Będzie w tym filmie pies? Zapytam znowu za pięć minut.
+Ogon stuka mi w podłogę, bo bardzo się przejmuję!
+
+[film_zwierzeta]
+Biegają na czterech łapach i w ogóle nie pachną! Coś jest z tym ekranem nie tak.
+Zaszczekałem do nich na powitanie. Teraz czekam, aż odszczekną.
+
+[film_jedzenie]
+Ślinka mi kapie na pasek zadań. Kiedy będzie próbowanie?
+Patrzę na to danie tym samym wzrokiem, co na twoją kanapkę.
+
+[film_gry]
+A gdzie jest przycisk „aport”? Ja bym wciskał tylko ten!
+
+[film_sport]
+Dlaczego oni oddają piłkę? Trzeba złapać i uciekać pod stół!
+
+[film_auta]
+Wystawiam głowę za krawędź okna. Uszy już prawie powiewają!
+
+[film_bajka]
+W bajkach wszyscy przytulają się na końcu. Możemy zacząć od razu?
+
+[film_straszny]
+Wcale się nie boję! Siedzę ci na stopach, żeby nie zmarzły.
+
+[film_smieszny]
+Ty się śmiejesz, ja merdam. Ten żart działa na wszystkich!
+
+[film_nauka]
+Przechylam głowę w lewo, potem w prawo. Tak wiedza wpada do ucha.
+
+[film_podroze]
+Ile tam nowych słupków do obwąchania! Kiedy jedziemy?
+
+[piosenka]
+„{tytul}” brzmi jak coś, przy czym warto biegać po parku!
+Zaśpiewałbym razem z nimi, ale sąsiedzi znają już moje „auuu”.
+Był w tej piosence dzwonek? Nie? To czemu stoję już przy drzwiach?
+
+[piosenka_szybka]
+Ogon wali w nogę od stołu równo z bębnami!
+Gonię refren w kółko i zaraz złapię go za ogon!
+Szybciej! Przy takiej muzyce patyki same latają!
+
+[piosenka_wolna]
+Auuu… przepraszam. Przy wolnych zawsze odzywa się we mnie wilk.
+Zwijam się na twoich kapciach. Grają i grzeją jednocześnie.
+Taka spokojna, że w połowie przestałem gryźć kość.
+
+[piosenka_swieta]
+Dzwoneczki! Brzmią jak moja obroża, gdy lecę do miski!
+Pod choinką coś pachnie. Sprawdzę tylko nosem, słowo psa!

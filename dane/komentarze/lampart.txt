@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: Mówiłem mu: nie patrz na szafę. Spojrzał. Leżałem na szafie.
+f_pies_przebranie: Sztuczny nos z bazaru. W agencji dostałby najwyżej staż.
+f_pies_mruzy: Udaje, że mnie nie widzi na gałęzi. Dyskretny. Odwdzięczę się.
+f_buldog_lezak: Zwisa pyskiem, ja zwisam łapami. Styl podobny, tylko gałąź ma gorszą.
+f_mops_koc: Agent na emeryturze. Koc regulaminowy, spojrzenie nadal czujne.
+f_pies_glowa: Namierza mnie na słuch. Powodzenia. Chodzę na poduszkach.
+f_pies_usmiech: Ząbki na dole, uśmiech z boku. Tego szyfru jeszcze nie złamałem.
+f_kot_lata: Klasyczny skok z gałęzi. Tylko gałęzi nigdzie nie widzę. Niepokojące.
+f_kot_kaptur: Punkt obserwacyjny między kolanami. Nisko, ale ciepło. Rozważę.
+f_kot_dumny: Wypatruje czubków drzew. Dobry kierunek, kuzynko. Mam wolny konar.
+f_kot_jezyk: Ziewnięcie po nocnej zmianie. Znam to. Rozety też mi wtedy ziewają.
+f_kot_miau: Melduje za głośno. Cała okolica już wie, gdzie siedzimy.
+f_wiewiorka: Sąsiadka z niższej gałęzi. Prowiant też je na drzewie. Rozsądna.
+f_surykatki: Cała siatka wywiadowcza na jednym kamieniu. Proszę się rozproszyć.
+f_kaczatko: Obiekt puchaty, nakrapiany, kurs na trzciny. Cętki liczę mu na plus.
+f_kaczki_mama: Dowódczyni siedzi tyłem i widzi wszystko. Mamy lampartów też tak umieją.
+f_leniwiec: Wisi na drzewie, nie gada, nie wierci się. Idealny partner do patrolu.
+f_pingwin_spacer: Samotny agent w garniturze. Długi cień, kamienna twarz. Mój typ.
+f_pingwin_dmuchany: Obserwuję go trzecią godzinę. Nie mrugnął. Albo mistrz, albo ozdoba.
+f_alpaka_fryzura: Kamuflaż: krzak na głowie. Z mojej gałęzi dałbym się nabrać.
+f_alpaka_nos: Kontakt zbyt bliski. Przenoszę się piętro wyżej.
+f_sowa: Koleżanka z nocnej zmiany. Hasło znamy oboje, więc tylko patrzymy.
+r_wydra_maluch: Łóżko wodne z mamą w komplecie. Mój konar nagle zrobił się twardy.
+f_szop_lisc: Maska w porządku, liście w porządku. Ale spojrzał w obiektyw. Spalony.
+f_szop_beczka: Kryjówka w drzewie. Pochwalam. Szkoda, że wybrał parter.
+r_panda_zza_drzewa: Za drzewem szukają wszyscy. Na drzewie nikt. Zapamiętaj to, pando.
+f_pies_nos: Wyczuł mnie aż pod sufitem. Z takim nosem trzeba się zaprzyjaźnić.
+f_wombat_rycina: Stara kartoteka. Podejrzany okrągły, cętek brak, alibi: leżał w trawie.
+f_zaba_krolewna: Korona błyszczy, reszta też. O dyskrecji nikt tu nie słyszał.
+f_dom_sowa: Budynek patrzy. Wejdę dachem, tam oczu nie ma.
+f_auto_jajko: Wóz służbowy. Agent się mieści, ogon jedzie na zewnątrz.
+r_balwan_potwor: Zęby z gałązek. Sprawdzam konar. Na szczęście nie z mojego.
+f_glowa_gliniana: Przesłuchuję go od rana. Uśmiecha się i milczy. Szanuję.
+r_koza_drzewo: Na moim drzewie stoi koza. Powtarzam: koza. Czekam na instrukcje.
+f_kosmos_plecak: Siedzi wyżej ode mnie. Pierwszy raz w życiu nie mam uwag.
+f_kosmos_selfie: Twarz zasłonięta, tożsamość ukryta. Tylko takie zdjęcia sobie robię.
+r_kapibara_zrodlo: Wieża runęła, woda chlapnęła, ona ani drgnęła. Rekrutuję ją od zaraz.
+r_kot_kubki: Trzy kubki i patrzy nam prosto w oczy. Kuzyn nawet nie szuka alibi.
+r_leniwiec_wyscig: Tak wolno, że żaden czujnik go nie złapie. Zdradził go ślimak.
+r_zolw_deskorolka: Ciemne okulary, cichy napęd. Zając do dziś nie wie, co go minęło.
+r_smok_tort: Miał po cichu zdmuchnąć jedną świeczkę. Tort spalony. Świeczka zeznaje.
+r_owce_plot: Nocny ruch przy płocie. Czarna przeszła bokiem. Udaję, że nie widziałem.
+r_slon_drzewo: Na drzewo, słoniu. Nie za drzewo. Wszystko trzeba tłumaczyć.
+r_hustawka_krowka: Wystrzał, przesiadka na dmuchawiec, lądowanie na łapki. Dziesięć punktów.
+r_jez_balonik: Agent „Igła” znów przytulił balonik. Zapas w magazynie się kończy.
+r_surykatki: Trzecia wyskoczyła, gdy akcja się skończyła. Odwagę ma. Zegarek jej kupimy.
+r_pingwiny_domino: Wszyscy na dole, jeden na szczycie. Też zawsze ląduję wyżej.
+r_chomik_policzki: Przemyt: orzech, ser, arbuz, piłka. Skrytka pękła przy odprawie.
+r_sowa_glowa: Reszta nieruchoma, głowa robi pełny obrót. Zgłaszam ją na wieżę obserwacyjną.
+r_pies_ogon: Cel namierzony, cel złapany. Etapu trzeciego nikt nie zaplanował.
+r_zyrafa_szalik: Taka szyja to ruchomy punkt widokowy. Teraz jeszcze z ogrzewaniem.
+r_panda_sniezka: Drzewo zauważyła ostatnia. Ja drzewa zauważam pierwsze.
+r_zolw_autobus: Kierowca żółty, ma może tydzień. Dziękuję, pojadę gałęziami.
+r_aksolotl_babel: Rybka w przezroczystej kapsule, kurs w górę. Ewakuacja bez szmeru.
+r_mysz_ciezary: Podnosi więcej, niż waży. Lampart też tak umie, tylko bez konfetti.
+r_dino_kicha: Kichnięcie słychać w całej dolinie. Dmuchawce omijam górą, po gałęziach.
+r_balwan_plaza: Papuga zabiera nos, on wyjmuje drugi. Tak wygląda porządny plan B.
+r_hipopotam_wanna: Wejście głośne, mokre i z kaczką. Ja wchodzę tak, że wanna nie zauważa.
+r_karton_szpieg: Agent „Karton” wrócił z kością. Ogon wystawał, ale wynik się liczy.
+r_szop_wata: Zacierał ślady tak dokładnie, że zniknął też deser.
+r_lis_nurek: Rudy zszedł pod powierzchnię. Kita nadaje: wszystko pod kontrolą.
+r_renifer_lampki: Świeci w ciemności. Dusza towarzystwa, ale na nocny patrol go nie wezmę.
+r_krolik_magik: W papierach był królik. Wyszedł słoń. Ktoś podmienił akta.
+r_kot_choinka: Zielone oczy wśród gałęzi. Moja szkoła, kuzynie. Zgubiła cię gwiazda.
+r_wydry_lapki: Śpię sam, wysoko i bez trzymania. Ale popatrzę jeszcze minutę.
+r_pingwin_lodowka: Skrytka w lodówce, a on macha gościom. Adres do zmiany.
+r_jajko_nogi: Wykluty w biegu, w kasku, bez skargi. Ja zaczynałem ślepy i puszysty.
+r_zaba_mucha: Strzał niecelny. Mucha przejęła nos. Na gałęzi nikt nie skomentował.
+r_owca_suszarka: Przebranie za chmurę, bardzo udane. Eksplozja była niepotrzebna.
+r_koala_budzik: Jedno pacnięcie i znów cisza. Od razu widać kolegę z drzewa.
+g_bizon_galop: Masa duża, hamulców brak. Obserwację prowadzę z gałęzi.
+g_husky_wyje: Przesłuchanie w aucie. Mówi wszystko, a nikt o nic nie pytał.
+g_jez_drepcze: Nocny kolega wraca ze zmiany. Kolce sprawne, liść ominięty.
+g_kakadu_lot: Nagranie sprzed ponad wieku. Biała na czarnym tle. Kamuflaż: zero.
+r_koliber_kwiat: Wisi w powietrzu bez gałęzi. Nie wiem, jak to wpisać do raportu.
+g_kot_biegnie: Kuzyn z archiwum. Krok, trucht, galop i ani jednego dźwięku. Klasa.
+g_kot_myje_malucha: Kocięta w misce, wyjście zablokowane. Z mycia uszu nie ma ewakuacji.
+g_kot_slupka: Stoi na dwóch łapach i sięga. Brakuje mu tylko drzewa.
+r_kot_supel: Tajny węzeł. Rozwiązanie zna wyłącznie kot, a kot jest zajęty.
+g_kot_ziewa: Leży na chodniku, gdzie wszyscy patrzą. Na gałęzi ziewałby bez świadków.
+g_panda_bambus: Kolacja na ziemi, na widoku. Trzy metry wyżej nikt by jej nie zaglądał w bambus.
+r_pandy_zapasy: Czarne, białe, znowu czarne. Protokół z tej walki piszę ołówkiem.
+g_papuga_mikrofon: Informatorka. Powtórzy wszystko i każdemu. Przy niej milczę podwójnie.
+r_pies_lody: Siwy weteran, pełne skupienie. Miska nie miała szans.
+r_pingwin_mysli: Stoi na śniegu i myśli, że go nie widać. Czarny płaszcz go zdradza.
+g_pingwiny_czulosci: Wymiana informacji szeptem, przy kołnierzyku. Albo buziak. Nie wnikam.
+g_slon_czlapie: Kilka ton, a stąpa prawie bezgłośnie. Serio. Biorę u niego lekcje.
+g_wielblad_klus: Cztery nogi, każda z własnym planem akcji. Garby nie komentują.
+r_wiewiorka_chowanego: Dobry punkt, dobra kora, zero szelestu. Ta wiewiórka ma u mnie etat.
+r_wydra_pralka: Pierze futro i chlapie mi po aktach. Zejdę, jak wyschnie.
+r_wydra_turla: Kółko w trawie, drugie kółko w trawie… To szyfr. Albo swędzą ją plecy.
+f_pies_dziura: Miał być podsłuch w ścianie, a jest cały pies. Zgłoszę to w centrali.
+r_lew_ryk: Mała, niepozorna, głośna na rozkaz. Takich agentek szukamy.
+r_tygrys_ogorek: Kuzyn na drzewie. Powód nieważny. Liczy się, że wreszcie na drzewie.
+r_zebra_kasa: Szyfr w paski złamany na kasie. Moich rozet żaden skaner nie odczyta.
+r_nosorozec_wieza: Najwyższy punkt zajął motyl. Rozumiem go. Też siadam na samej górze.
+r_bobr_wykalaczka: Zgłaszam zaginięcie drzewa. Ostatnio widziane w zębach bobra.
+r_kucyk_rog: Fałszywy róg, smak śmietankowy. Dowód zjedzono przy świadkach.
+r_foka_curling: Obiekt odmówił współpracy. Po okazaniu ryby zmienił zdanie. Klasyka.
+r_alpaka_aparat: Kamera oślepiona jednym liźnięciem. Tego na szkoleniu nie było.
+
+[film]
+Oglądam z góry. Stąd widać też, kto podjada.
+Nie komentuję, obserwuję. No, jedno słowo: ładne.
+Ekran podświetla mi cętki. Kamuflaż zepsuty, ale zostaję.
+Wiem, jak to się skończy. Nie powiem. Tajemnica służbowa.
+Mój ogon zwisa ci przed ekranem? To wskaźnik napięcia.
+[film_zwierzeta]
+Sprawdzaj drzewa w tle. Rodzina zwykle siedzi właśnie tam.
+Jeśli pokażą lamparta, to znaczy, że sam na to pozwolił.
+[film_jedzenie]
+Wygląda smacznie. Na gałęzi wyglądałoby lepiej.
+[film_gry]
+Najwyższy punkt na mapie. Tam idź. Zawsze.
+[film_sport]
+Niezły wyskok. Z miejsca skaczę wyżej, ale nie lubię się chwalić.
+[film_auta]
+Za głośne. Moje cztery łapy robią zero decybeli na setkę.
+[film_bajka]
+Czekam, aż w bajce pojawi się las. Wtedy zaczyna się fabuła.
+[film_straszny]
+Nie boję się. Wszedłem wyżej wyłącznie dla widoku.
+Sierść stoi mi dęba. To nowy krój munduru.
+[film_smieszny]
+Drgnął mi kącik pyska. Proszę nie wpisywać tego do raportu.
+[film_nauka]
+Dopisuję do akt. Wiedza to jedyna zdobycz, której nie trzeba wciągać na drzewo.
+[film_podroze]
+Lamparty mieszkają od Afryki po Daleki Wschód. Mam tam gdzie spać.
+[piosenka]
+„{tytul}”. Brzmi jak kryptonim. Wolny czy zajęty?
+Ogon łapie rytm. Reszta agenta pozostaje nieruchoma.
+Mruczę drugi głos. Brzmi jak piła do drewna, ale z uczuciem.
+[piosenka_szybka]
+Tempo pościgowe. Cętki ledwo za mną nadążają.
+Skaczę z konara na konar. To nie taniec. To trening.
+Łapa tupie bez rozkazu. Wyciągnę konsekwencje. Po refrenie.
+[piosenka_wolna]
+Księżyc, konar i ta melodia. Misja zawieszona.
+Cicha jak mój krok. Ktoś tu zna się na rzeczy.
+Zwisają mi cztery łapy i ogon. Lepszej recenzji nie wystawiam.
+[piosenka_swieta]
+Choinka to drzewo. Drzewa to moja sprawa. Będę na czubku.
+Dzwonki psują skradanie. W święta robię wyjątek.

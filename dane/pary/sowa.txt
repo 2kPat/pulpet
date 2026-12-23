@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Po co przynosić patyk, skoro go wyrzucono? Proszę uzasadnić. | Żeby znowu go wyrzucono! Hau! Na tym polega nauka!
+pies: Przekrzywiasz głowę, kiedy mówię. Badasz źródło dźwięku? | Nie, czekam, czy powiesz „piłka”. Powiesz?
+kot: Oboje świetnie widzimy w nocy. Co pan wtedy bada? | Echo w korytarzu. O czwartej rano, galopem.
+kot: Kolego, znowu zrzucił pan kubek. Badania nad grawitacją? | Wyniki się potwierdzają. Ale próba wciąż jest za mała.
+krolik: Proszę nie tupać na wykładzie. Słyszę to z trzech gałęzi. | Tup! To nie ocena. To alarm, że wykłada sowa.
+krolik: Takie długie uszy, a słuchał pan nieuważnie. Dwója. | Słuchałem lewym. Prawe pisało ściągę.
+panda: Je pani czternaście godzin na dobę. Kiedy czas na naukę? | W przerwach. Mam dwie: przed bambusem i po.
+panda: Ma pani szósty palec! Fascynujące. Do czego służy? | Do trzymania bambusa. Pozostałe pięć też.
+zolw: Podobno wygrał pan z zającem. Proszę opisać metodę. | Zając spał. Ja szedłem. Reszta to przypisy.
+zolw: Praca domowa miała być na wczoraj. | Jest w drodze. Ja też.
+pingwin: Ptak, który nie lata? Proszę o usprawiedliwienie. | Latam, szanowna pani. Tylko pod wodą i we fraku.
+pingwin: Egzamin z geologii: który kamyk jest najgładszy? | Ten, który trzymam dla pani profesor. Reszta to żwir.
+chomik: Zgłoszono braki w spiżarni. Chętnie zbadam sprawę. | Dziękuję, kontrolę robię sam! Od środka i na klucz!
+chomik: Biegnie pan w kołowrotku od godziny. Dokąd? | Po rekord! A pani kręci głową i też nigdzie nie dojeżdża!
+lis: Lisy skaczą najcelniej na północny wschód. Zbadano! | Dobrze wiedzieć. Tam akurat suszą się skarpetki.
+lis: Zginęła mi próbka wełny. Długa, z piętą i palcami. | Moja ekspertyza: próbka jest ciepła i pasuje na łapę.
+jez: Pracę oddaje się na kartce, a nie na kolcach. | Fuk. Sama się nabiła. Proszę zdjąć i ocenić.
+jez: Odpowiedź za krótka. Proszę się rozwinąć. | Znam ten podstęp. Zostaję kulą.
+wiewiorka: Zmiata mi pani ogonem notatki. Proszę usiąść. | Siedzę! Siedziałam! Już trzy razy dzisiaj siedziałam!
+wiewiorka: Z zapomnianych żołędzi rosną dęby. Stawiam szóstkę! | To było… specjalnie! A szóstka gdzie? Już ją zakopałam!
+sowa: Hu-hu. Kto dziś prowadzi wykład, pani czy ja? | Hu. Proszę zacząć, a ja będę się mądrze nie zgadzać.
+sowa: Dwie sowy to już parlament. Otwieram obrady. | Wnoszę o drzemkę. Kto za? Przyjęto jednogłośnie.
+papuga: Powtarza pani wszystko, co mówię. Prawie jak student! | Prawie jak student! Prawie jak… Zaraz, jakie „prawie”?!
+papuga: W bibliotece obowiązuje cisza. | Cisza! Cisza! Cisza! Dobrze pilnuję?
+zaba: Kumkanie po dwudziestej drugiej. Proszę się wytłumaczyć. | Kum! To hymn państwowy. Proszę wstać z gałęzi.
+zaba: Jest pani płazem bezogonowym. To systematyka, nie obelga. | Królowe nie mają ogonów. Królowe mają tren.
+kaczka: Obaliłam mit: kwakanie ma echo. Bardzo ciche. | Kwa! Wiedziałam! Już dawno awansowałam je na bosmana.
+kaczka: Śpi pani z jednym okiem otwartym. Brak zaufania? | Wachta! Pół kapitana śpi, pół pilnuje sowy.
+swinka: Nie jest pani świnką ani nie jest pani morska. Skąd nazwa? | Nie wiem! Teraz boję się nawet własnego imienia! Łiii!
+swinka: Proszę o raport z tunelu. Czy jest tam echo? | Ktoś tam robi „łiii”! Boi się dokładnie tak jak ja!
+koala: Dwadzieścia godzin snu na dobę. Jak pan to osiągnął? | Ćwiczyłem. Latami. Codziennie po… chrrr.
+koala: Koala to nie miś, tylko torbacz. Czy pan zanotował? | W poduszce. Proszę budzić, gdyby coś się zmieniło.
+szop: Na moich notatkach widzę ślady małych rączek. | Mam alibi. I pani ołówek. To znaczy: sam przyszedł.
+szop: Pracuje pan nocą i w masce. Jaki to zawód? | Kolega z nocnej zmiany. Pani bada, ja przenoszę.
+wydra: Wydry morskie śpią, trzymając się za łapki. Potwierdza pani? | Jasne! Żeby nikt nie odpłynął z drużyny. Dać ci łapkę?
+wydra: Pytanie z geologii: co to za skała? | To Kamil! Mój kamyk! Proszę nie mówić na niego „skała”!
+aksolotl: Łapki panu odrastają. A zadanie domowe? | Zjadłem! A myślisz, że odrośnie?
+aksolotl: Poproszę o jedno pytanie, nie o czterdzieści. | Dobrze! A dlaczego jedno? A czemu nie dwa? A…
+krowka: Pod tą grzywką kryje się uczona mina. Widzę to. | Muuu, a ja ciebie nie widzę wcale! Ale głos masz mądry.
+krowka: Ma koleżanka żołądek o czterech komorach. Zachwycające! | Muuu! Trzy na siano, czwarta na deser. Nauka jest piękna.
+kapibara: Przy tobie nawet ja przestaję zadawać pytania. | Może odpowiedzi też chciały posiedzieć w ciszy.
+kapibara: Twoja łacińska nazwa to „wodna świnia”. Nie gniewasz się? | Nie. Ciebie też ktoś nazwał i nie pytał.
+slon: Proszę określić pojemność swojej pamięci. W przybliżeniu. | Cała! W środę miała pani jedno piórko w drugą stronę!
+slon: Kolego, co jest cięższe: kilogram pierza czy żelaza? | Ja! Zawsze ja! Tru-tu-tu!
+hipopotam: Na wykładzie nie wypada ziewać, proszę pana. | Uaaa! To nie ziewanie! Ja tak wietrzę głowę!
+hipopotam: Hipopotamy nie pływają. One chodzą po dnie. | Cii! Bo cała balia się dowie, że stoję!
+tygrys: Paski ma pan także na skórze, nie tylko na futrze. | Naprawdę?! To znaczy… oczywiście. Sam je tam upolowałem.
+tygrys: Proszę wyjść z kartonu. Trwają zajęcia. | Nie ma mnie. Proszę wpisać nieobecność. Grr.
+lew: Lwy śpią do dwudziestu godzin na dobę. Kto wtedy rządzi? | Ja! Przez sen wydaję najmądrzejsze rozkazy!
+lew: Udzielę panu lekcji ryku. Proszę powtarzać: hu! | Rrr… hu! O nie. Teraz jestem królem sów!
+lampart: Pański ogon leży na mojej książce. | To zakładka. Skończyłem na stronie czterdziestej.
+lampart: To moja gałąź. Mam ją w notatkach. | A ja mam ją pod łapami. Negocjujmy szeptem.
+zebra: Każda zebra ma inny układ pasków. To jak podpis! | Jak autograf. Od razu na całej mnie.
+zebra: Po zmroku widzę panią równie dobrze jak w dzień. | To świetnie. Wieczorem noszę to samo, ale z większą klasą.
+zyrafa: Proszę odpowiadać na moim poziomie. | Już się schylam! Po drodze zdążę się jeszcze zastanowić.
+zyrafa: Obracam głowę o 270 stopni. A pani? | Nie muszę. Stąd widać nawet to, czego jeszcze nie ma.
+nosorozec: Tu jestem! Kłania się pan globusowi. | Globus? A tak ładnie kręcił głową. Zupełnie jak pani.
+nosorozec: Mówiłam: w bibliotece się nie biega! | Przepraszam! Teraz książki są ułożone według odległości.
+malpka: Czy mogłaby pani siedzieć na wykładzie prosto? | Siedzę prosto! Tylko gałąź jest do góry nogami!
+malpka: Ktoś dorysował mi wąsy na tablicy. | I jak, podobają się? Bo mam jeszcze gotową brodę!
+krokodyl: Podobno krokodyl płacze po obiedzie. Dlaczego? | Bo obiad się skończył. Kłap. To chyba oczywiste.
+krokodyl: Nie mam ani jednego zęba. I świetnie sobie radzę. | Ani jednego? Weź parę moich, i tak ciągle odrastają!
+pandka: Kto zabrał szyszkę z gabinetu przyrody? | Nie zabrał, tylko wypożyczył! Jak z biblioteki!
+pandka: Łapki w górze! Zgłasza się pani do odpowiedzi? | Straszę! …No dobrze, a jakie było pytanie?
+leniwiec: Kolokwium trwa od poniedziałku. Jak panu idzie? | Świetnie. Piszę imię.
+leniwiec: Śpi pan na gałęzi i nie spada. Jaka to technika? | Prosta. Ciągle zapominam puścić.
+alpaka: Do czego służy ta grzywka? Izolacja? Kamuflaż? | Do zachwytu, mmm. Proszę zapisać i westchnąć.
+alpaka: Alpaki nucą „mmm”. Jak to przetłumaczyć? | „Proszę rysować wykres z mojego lepszego profilu”.
+kangur: Na moich zajęciach się siedzi, a nie skacze. | A na moich odwrotnie! Trzy podskoki, pani profesor!
+kangur: Ciekawostka: kangur prawie nie umie chodzić do tyłu. | Bo trener patrzy tylko w przód! Hop, następne pytanie!
+lemur: Siada pan brzuchem do słońca. Termoregulacja? | Występ! Największy reflektor świata świeci na mój brzuszek!
+lemur: Muzyka na wykładzie? Kto zaczął? | Mój ogon! Pani mówi rytmicznie i on nie wytrzymał.
+surykatka: Kto ma dziś dyżur na korytarzu? | Ja! Patrzę w niebo. Głównie na panią, bez urazy.
+surykatka: Uczy pani młode surykatki? Koleżanka po fachu! | Pip! Tylko że moi uczniowie nie zasypiają na lekcji.
+renifer: Klika pan przy każdym kroku. Czy to jakiś szyfr? | Kierunkowskaz! Uwaga, skręcam! Dzyń!
+renifer: Zimą oczy reniferów robią się niebieskie. Zbadane! | Dzyń! To tryb nocny. Reszta kokpitu też się przełącza.
+foka: W nocy zauważyłam na plaży kłodę z wąsami. | To byłam ja! Klask! Kłoda dziękuje za uwagę!
+foka: Gdzie pani ma uszy? Moje też są schowane. | Mam dziurki! To gramy w chowanego na uszy! Remis!
+misio: Pańskie futro jest przezroczyste. Udowodniono. | Przezroczyste? To co ja piorę w niedziele?
+misio: Proszę streścić lekturę. | Była o misiu. Zjadł. Zasnął. Bardzo mnie wzruszyła.
+fenek: Oboje mamy słuch absolutny. Kto słyszy więcej? | Ja. Słyszałem to pytanie, zanim je pani wymyśliła.
+fenek: Test słuchu. Upuszczam jedno sowie piórko. | Au! Proszę ciszej!
+smok: Czuję dym. Kto spalił ściągę? | Hik! Sama się spaliła! A ja się naprawdę uczyłem!
+smok: Ogień w bibliotece?! Proszę natychmiast przestać. | Ale ja chciałem tylko podświetlić ważny fragment!
+dino: Uczę historii, a pan ją przeżył. Poproszę o wspomnienia. | Było ciepło, dużo paproci. A potem coś błysnęło.
+dino: Skończyła mi się kreda. | Mnie też. 66 milionów lat temu.
+jednorozec: Jeden róg. Czyli nosorożec w wersji lekkiej? | Pani profesor! To nosorożec jest mną w wersji roboczej!
+jednorozec: Na moich notatkach jest pełno brokatu. | Nie zejdzie. Od dziś to wiedza błyskotliwa.
+kucyk: Kucyk to nie źrebię. Pan już nie urośnie. | Nieprawda! Dziś przerosłem mlecz! Proszę to sprostować!
+kucyk: Ile okrążeń? Zgubiłam rachubę przy trzecim. | Dwadzieścia! A sędzia chrapał od czwartego!
+owieczka: Czemu siedzi pani w kącie? Zapraszam do pierwszej ławki. | Mee, a czy mogę zabrać ten kąt ze sobą?
+owieczka: Dzwonek? Przecież jeszcze nie skończyłam lekcji! | Mee, to ja kiwnęłam głową, że rozumiem. Dzyń.
+bobr: Pańska tama jest zgodna z zasadami fizyki. Zaskakujące. | Bez dyplomu, proszę pani. Zębem.
+bobr: Moja gałąź jest dziś krótsza niż wczoraj. | Pobrałem próbkę. No, siedem próbek. Ładny dąb.
+kurczak: Pisklęta liczą od urodzenia. Ile to dwa dodać jeden? | Dwa ziarenka i jeden ja? Zero ziarenek!
+kurczak: Kręcę głową, a ty powtarzasz. Ambitny uczeń! | Kręcę, kręcę i… ojej, cały jestem tyłem.
+mysz: Mój konspekt nie ma jednego rogu. Czy to pani sprawka? | Pip. Zrobiłam kopię zapasową. W brzuszku.
+mysz: Proszę podejść bliżej, do pierwszej ławki. | Wolę naukę zdalną. Mam tu dobre łącze i dziurkę.
+
+[glodny]
+Zgłaszam lukę w badaniach. Znajduje się w moim żołądku.
+Na pusty brzuch źle się wykłada. Czy ktoś ma materiał pomocniczy?
+Hu… burczy. To ja, nie przerywnik muzyczny.
+
+[czestuje]
+Proszę się poczęstować. To część praktyczna zajęć.
+Dzielę na dwie równe części. Mierzyłam wzrokiem, a wzrok mam świetny.
+Oto stypendium dla zdolnych. Proszę zjeść na miejscu.
+
+[dziekuje]
+Dziękuję. Stawiam szóstkę, i to własnym piórem.
+O, materiał badawczy! Zbadam go do ostatniego kęsa.
+Hu-hu, dziękuję. Wymienię cię w przypisach.
+
+[odmawia]
+Nie, dziękuję. Sowi żołądek nie ma tego w programie nauczania.
+Mogę to opisać, sklasyfikować i pochwalić. Zjeść niestety nie.
+Dziękuję, nie skorzystam. Z całym szacunkiem dla kucharza.
+
+[co_traci]
+Odmowa poczęstunku? Błąd merytoryczny, ale szanuję.
+Szkoda. To był najsmaczniejszy punkt wykładu.
+Nie wiesz, co tracisz. A chętnie bym wyjaśniła, w trzech punktach.
+
+[do_zabawy]
+Ogłaszam wychowanie fizyczne! Ty uciekasz, ja mierzę czas.
+Berek w celach naukowych? Zgłaszam się na ochotniczkę.
+Przerwa między wykładami! Kto ostatni, ten wyciera tablicę!
+
+[goni]
+Obliczam tor ucieczki… poprawka… huu, znowu poprawka!
+Proszę nie biegać po korytarzu! Ja mogę, ja lecę!
+
+[ucieka]
+Lecę bezszelestnie! Hu-hu-hu! No, prawie, bo się śmieję!
+Nauka pędzi do przodu! Proszę nadążać!
+
+[walka]
+Czas na spór naukowy. Na skrzydła i łapy!
+Stroszę pióra i zajmuję pozycję. Gramy według regulaminu!
+Obronisz tę tezę? To ja atakuję przypisami!
+
+[wygrana]
+Teza obroniona. Dziękuję komisji.
+Zwycięstwo zgodne z obliczeniami. Nawet ja jestem pod wrażeniem.
+
+[przegrana]
+Wynik negatywny też jest wynikiem. Leżę i notuję.
+Hipoteza, że jestem niepokonana, właśnie upadła. Ja z nią, hu.
+
+[zazdrosc]
+Zgłaszam błąd w rozkładzie głaskania. Rubryka „sowa”: zero.
+Odwracam głowę, żeby nie patrzeć. I z drugiej strony też patrzę.
+Proszę o równy przydział głasków. Wniosek w trzech egzemplarzach.
+
+[lubi]
+Przy tobie nawet cisza ma ciekawe przypisy.
+Ulubione towarzystwo: ustalono. Dowód siedzi obok.
+Mam do ciebie słabość. Nie da się jej ująć w tabeli.
+
+[nie_lubi]
+Twoja wypowiedź była na temat. Tylko nie wiem na jaki.
+Siedzisz w ostatniej ławce i jeszcze zasłaniasz.
+Dopuszczający z minusem. Minus za minę.
+
+[spi_razem]
+Siadam obok. Rano ustalimy, kto chrapał i w jakiej tonacji.
+Dobranoc. Jutrzejsze kolokwium odwołuję, śpijmy spokojnie.

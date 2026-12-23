@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: Dużo naraz zobaczył. Posadziłabym go w ciepłej wodzie i nic nie mówiła.
+f_pies_przebranie: Nie muszę wiedzieć, kto to. Na brzegu jest miejsce także dla nosów.
+f_pies_mruzy: Kolega już odpłynął. Zostawmy mu miejsce w cieple.
+f_buldog_lezak: Rozlał się jak rzeka po deszczu. Pięknie leży.
+f_mops_koc: Ręcznik po kąpieli i powaga po kąpieli. Znam ten wieczór.
+f_pies_glowa: Przechylił głowę i woda wyleci z ucha. Rozsądnie.
+f_pies_usmiech: Moje zęby też rosną, jak chcą. Uśmiech i tak wychodzi.
+f_kot_lata: Unosi się bez wody. Ciekawe. Ja jednak wolę z wodą.
+f_kot_kaptur: Schowany cały, tylko oczy na wierzchu. U nas tak wygląda kąpiel.
+f_kot_dumny: Łapie słońce samą brodą. Ja łapię całą sobą, jest mnie więcej.
+f_kot_jezyk: Oko zamknięte, dywan miękki, język odpoczywa. Do ideału brakuje tylko wody.
+f_kot_miau: Ile krzyku, a ptaszek na moim grzbiecie nawet się nie obudził.
+f_wiewiorka: Mała kuzynka, wielkie skupienie. Mnie męczy samo patrzenie.
+f_surykatki: Wszyscy siedzą na jednym kamieniu. Zwykle takim kamieniem jestem ja.
+f_kaczatko: Znajomy z wody. Gdy się zmęczy, mam wolny grzbiet.
+f_kaczki_mama: Przedszkole nad brzegiem. U nas dyżur mają wszystkie ciocie po kolei.
+f_leniwiec: Sąsiad z Ameryki Południowej. To samo tempo, tylko inaczej powieszone.
+f_pingwin_spacer: Idzie do wody. Słusznie. Prawie każda droga powinna tam prowadzić.
+f_pingwin_dmuchany: Stoi na mrozie w szaliku. A wystarczy gorące źródło i trochę pary.
+f_alpaka_fryzura: Ptaki byłyby zachwycone. Na moim grzbiecie nie ma takich wygód.
+f_alpaka_nos: O coś pyta. Odpowiedź brzmi: tak, siana starczy dla obu.
+f_sowa: Dużo trosk trzyma w tych brwiach. Ciepła woda by je rozluźniła.
+r_wydra_maluch: Łóżko z wody, kołyska z mamy. Nic bym tu nie zmieniła.
+f_szop_lisc: Może spokojnie wyjść zza liści. Przy kapibarze nikt nikogo nie goni.
+f_szop_beczka: Beczkę już ma. Teraz tylko nalać ciepłej wody po szyję.
+r_panda_zza_drzewa: Zioła, cień i wygodne oparcie. Posiedzę obok, nie musimy rozmawiać.
+f_pies_nos: Przyszedł się przywitać. Siedzę dalej, niech wącha, ile chce.
+f_wombat_rycina: Okrągły, w trawie, bez planów. Ktoś dawno temu narysował moje popołudnie.
+f_zaba_krolewna: Korona ładna. Ale mandarynka na głowie lepiej pachnie.
+f_dom_sowa: Nawet dom potrafi się martwić. Posadziłabym mu obok trochę trzciny.
+f_auto_jajko: Małe auto. Nie wejdę. Nic nie szkodzi, nigdzie się nie wybierałam.
+r_balwan_potwor: On nie jest zły. Po prostu jeszcze nie odtajał.
+f_glowa_gliniana: Długi nos, zamknięte oczy, błogość. Przez chwilę myślałam, że to lustro.
+r_koza_drzewo: Tyle wspinaczki po jeden liść. Moja trawa rośnie na wysokości pyska.
+f_kosmos_plecak: Cicho tam, szeroko i bez pośpiechu. Tylko kto mu usiądzie na grzbiecie?
+f_kosmos_selfie: Cały świat odbija mu się w szybie. U mnie robi to woda, gdy siedzę cicho.
+r_kapibara_zrodlo: To ja w każdy czwartek. Mandarynki spadają, a potem i tak wracają.
+r_kot_kubki: Tak bywa z kubkami, które mieszkają wysoko. Moja czarka stoi na trawie.
+r_leniwiec_wyscig: Zrobił krok? Nie rozumiem tego pośpiechu.
+r_zolw_deskorolka: Zając sapie, żółw jedzie, ja siedzę. Każde z nas dotarło.
+r_smok_tort: Tort przeminął. Arbuza by tak łatwo nie przypalił.
+r_owce_plot: Policzyłam je do dwóch. Potem już tylko płynęłam.
+r_slon_drzewo: Drzewko wąskie, a rzeka szeroka. Zmieści się i słoń, i ja.
+r_hustawka_krowka: Zobaczył chmury i wrócił na puchu. To był dobry dzień dla kurczaka.
+r_jez_balonik: Pękł, trudno. Posiedzimy chwilę w ciszy i nadmuchamy następny.
+r_surykatki: Góra, dół, góra, dół. Od samego patrzenia chce mi się usiąść.
+r_pingwiny_domino: Leżą jeden na drugim, prawie jak moje stado na brzegu. Nareszcie wygodnie.
+r_chomik_policzki: Mały kuzynie, nie wszystko naraz. Arbuz umie poczekać.
+r_sowa_glowa: Rusza się tylko głowa, reszta odpoczywa. Dokładnie tak się kąpię.
+r_pies_ogon: Kręcił się, kręcił i usiadł. Siedzenie było z tego najlepsze.
+r_zyrafa_szalik: Rząd po rzędzie, bez nerwów, aż do chmur. Tak samo jem łąkę.
+r_panda_sniezka: Na dół i pod górę, na dół i pod górę. Poczekam w ciepłym źródle.
+r_zolw_autobus: Czwarte niech siada na mnie. Odjazd, kiedy wszyscy będą. Albo jutro.
+r_aksolotl_babel: Rybka popłynęła w górę. Woda czasem robi wyjątki.
+r_mysz_ciezary: Udało się, brawo. Teraz odłóż ser, usiądź i nic nie rób. To też ważne.
+r_dino_kicha: Kwiatek go odepchnął, a on wrócił go powąchać. Tak się buduje przyjaźń.
+r_balwan_plaza: Nos stracił, spokoju nie. Zaprosiłabym go do gorącego źródła, ale lepiej nie.
+r_hipopotam_wanna: Do wody wchodzi się powoli, kolego. Wtedy ona zostaje.
+r_karton_szpieg: Usiąść i być kartonem. Tę część planu rozumiem.
+r_szop_wata: Woda czasem coś przynosi, a czasem zabiera. Dziś zabrała watę.
+r_lis_nurek: Śnieg to woda, która się jeszcze nie zdecydowała. Lis sprawdził.
+r_renifer_lampki: Stoi, świeci, nie szarpie się. Tak właśnie nosi się rzeczy na głowie.
+r_krolik_magik: Słoń chciał gdzieś w spokoju posiedzieć. Kapelusz był wolny.
+r_kot_choinka: Jemu spadła na głowę gwiazda, mnie spadają mandarynki. Oboje mamy szczęście.
+r_wydry_lapki: Trzymają się i płyną. Więcej o życiu nie wiem.
+r_pingwin_lodowka: Miły pan. Mieszka obok arbuza. Zaprzyjaźnię się z nim, powoli.
+r_jajko_nogi: Ledwo się wykluł, a już ma sprawy na mieście. Usiądź przy mnie, maleńki.
+r_zaba_mucha: Na moim nosie też zwykle ktoś siedzi. Po chwili to już znajomość.
+r_owca_suszarka: Ja schnę na słońcu. Trwa to dłużej, ale nic nie wybucha.
+r_koala_budzik: Mnie budzi słońce, gdy dojdzie do brzegu. Nie trzeba go uciszać.
+g_bizon_galop: Taki duży, a galopuje. Też umiem biegać. Wolę o tym nie mówić.
+g_husky_wyje: Powie wszystko, co ma na sercu, i zaśnie na zakręcie. Dobra podróż.
+g_jez_drepcze: Bardzo zajęty i trochę mokry. Może iść pod moim brzuchem, tam nie kapie.
+g_kakadu_lot: Macha tak od ponad stu lat. Ja przez ten czas bym poleżała.
+r_koliber_kwiat: Tyle machania, żeby zostać w miejscu. Ja zostaję bez machania.
+g_kot_biegnie: Biegnie ponad sto lat i nikt mu nie podał wody. Zaraz nalejemy.
+g_kot_myje_malucha: Swoje czy cudze, umyć trzeba. W moim stadzie też nikt nie pyta, czyje.
+g_kot_slupka: On sięga. Ja czekam, aż samo spadnie. Z mandarynkami działa.
+r_kot_supel: Zawiązał się w supeł. Ciepła woda rozplątuje wszystko.
+g_kot_ziewa: Ładnie ziewa. Moje trwa dłużej, bo jest co otwierać.
+g_panda_bambus: Siedzi, je, siedzi. Nie mam żadnych uwag.
+r_pandy_zapasy: Nikt nie wygrał, za to trawa się ugniotła. Będzie się miękko leżało.
+g_papuga_mikrofon: Mnie też kiedyś pytali. Milczałam godzinę. Podobno piękny wywiad.
+r_pies_lody: Nic go nie goni, nic go nie woła. Jest tylko on i miska. Mistrz.
+r_pingwin_mysli: Popatrzył w lewo, popatrzył w prawo. Na dziś wystarczy.
+g_pingwiny_czulosci: Kto ma obok siebie kogoś do skubania, temu nie potrzeba trawy. No, prawie.
+g_slon_czlapie: Duży nie musi się spieszyć, i tak go widać. Sprawdzone na sobie.
+g_wielblad_klus: Biegnie i biegnie, a po drodze ani jednej kałuży. Szczerze mu współczuję.
+r_wiewiorka_chowanego: Siedzi, patrzy i nic nie robi. Kuzynko, jednak jesteśmy podobne.
+r_wydra_pralka: Energiczna kąpiel. Też się odwracam na drugi bok, zwykle po obiedzie.
+r_wydra_turla: Po kąpieli trawa, po trawie kąpiel. Innego planu dnia nie znam.
+f_pies_dziura: Wszedł przez ścianę. Nic nie szkodzi, herbaty starczy.
+r_lew_ryk: Moja mała kuzynka. Długo mrugała, krótko mówiła. Tak trzeba.
+r_tygrys_ogorek: Na palmie też ładnie. Niech posiedzi, nam się nie śpieszy.
+r_zebra_kasa: Ja nie mam pasków. Widocznie jestem bezcenna. Dobrze mi z tym.
+r_nosorozec_wieza: Motyl usiadł i wieża się położyła. Na mnie siada codziennie, a siedzę dalej.
+r_bobr_wykalaczka: Kuzyn znad wody. Tyle pracy, żeby podłubać w zębach. Trawa się nie klinuje.
+r_kucyk_rog: Jeden miał róg, drugi go zjadł. Obaj są teraz w lodach. Sprawiedliwie.
+r_foka_curling: Popychali, szorowali. A wystarczyło poczekać i podać obiad.
+r_alpaka_aparat: Góry stoją od dawna, jeszcze postoją. Alpaka przyszła się przywitać teraz.
+
+[film]
+Dobrze się ogląda. Nawet gdyby nic się nie działo.
+Zanurzyłam się w tym filmie po same nozdrza.
+Jeśli ktoś tam się spieszy, to na pewno nie przez nas.
+Mógłby trwać dłużej. Albo krócej. I tak siedzę.
+Przesuń się trochę. Kapibara ogląda całą szerokością.
+[film_zwierzeta]
+Każde z tych zwierząt mogłoby się przy mnie położyć. Trawy starczy.
+Wypatruję znajomych znad rzeki. Bez pośpiechu.
+[film_jedzenie]
+Tyle składników. Trawa ma jeden i niczego jej nie brakuje.
+[film_gry]
+W każdej grze szukam jeziora i tam zostaję. Też się liczy.
+[film_sport]
+Moja dyscyplina to długie siedzenie w kąpieli. Forma rośnie.
+[film_auta]
+Szybko jadą. Rzeka też dowozi na miejsce, tylko ciszej.
+[film_bajka]
+Dobra bajka jest jak ciepła woda. Nie pytam, dokąd płynie.
+[film_straszny]
+Usiądź za mną. Jestem szeroka.
+[film_smieszny]
+Śmieję się. W środku. Bardzo głośno.
+[film_nauka]
+Wiedza wsiąka we mnie powoli, jak deszcz w łąkę.
+[film_podroze]
+Ładne miejsca. W każdym sprawdzam jedno: czy jest się gdzie zanurzyć.
+
+[piosenka]
+„{tytul}” brzmi jak nazwa spokojnej zatoczki.
+Uszy mam małe, a zmieściła się w nich cała melodia.
+Ptaszek na moim grzbiecie też słucha. Kiwa się.
+[piosenka_szybka]
+Piosenka biegnie. Kibicuję jej z brzegu.
+Tańczę. To ten lekki ruch prawym uchem.
+Woda w źródle już podskakuje. Ja się jeszcze zastanawiam.
+[piosenka_wolna]
+Wreszcie ktoś śpiewa w tempie rzeki.
+Ta nuta płynie i niczego nie wymija.
+Para, półmrok, melodia. Zostanę do jutra.
+[piosenka_swieta]
+Śnieg na głowie, ciepła woda pod brodą. Tak spędzam święta.
+Dzwoneczki też mogą dzwonić powoli. Poczekam.

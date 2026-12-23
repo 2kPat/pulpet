@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Łapa na pokład! Przysięgasz służyć flocie? Kwa! | Przysięgam! Hau! A co to flota? Można nią rzucać?
+pies: Majtku, patyk za burtą! Aportować! | Hau! Mam patyk, boję i czyjś klapek! Co dalej, kapitanie?
+kot: Koty podobno boją się wody. Zapraszam na rejs, kwa! | Nie boję się. Po prostu woda nie została mi przedstawiona.
+kot: Gonisz czerwone światełko. Czy to latarnia morska? | Tak. I jeszcze nikt do niej nie dopłynął. Próbuję od lat.
+krolik: Ty masz koperek, ja groszek. Otwieramy wspólny kambuz? | Zgoda! Tylko kambuz musi mieć trzy wyjścia.
+krolik: Ja patrzę na horyzont, kwa. A ty czemu patrzysz w bok? | Oczy mam po bokach. Pilnuję horyzontu od zaplecza.
+panda: Czarna łata na każdym oku! Podwójny pirat? | Podwójny. Dlatego nic nie widzę i dużo śpię.
+panda: Z bambusa są świetne tratwy! Masz jakiś zbędny? | Nie ma czegoś takiego jak zbędny bambus. Chrup.
+zolw: Nosisz łódź na plecach! Czemu do góry dnem? | Bo gdy dopływam, zawsze akurat pada.
+zolw: Trzymać prędkość! Dwa węzły! | Jeden rozwiążę dziś. Drugi w przyszłym tygodniu.
+pingwin: Frak na pokładzie! Zapraszam do stołu kapitańskiego! | Zaszczyt. Dla mnie śledź, a pani groszek podam z ukłonem.
+pingwin: Kra na kursie! Omijamy ją, kwa? | Omijać? Pani kapitan, to mój salon. Proszę zacumować.
+chomik: Ładownia w policzkach! Ile ton bierzesz na pokład? | Mmpf! Siedem pestek i orzech. Kwitu nie dam, mam pełno.
+chomik: Kręcisz sterem od godziny! Jaki mamy kurs? | Prosto przed siebie! Jeszcze ani razu nie zboczyłem!
+lis: Skradasz się po śniegu jak statek widmo, kwa! | Ja? Idę do swojej miski. Okrężną drogą. Bardzo okrężną.
+lis: Zniknął mi rękaw, co pokazywał wiatr! Wisiał na maszcie! | Rękaw? A na łapie leży jak skarpetka. Lewa!
+jez: Mina na kursie! A nie, to tylko jeż. | Fuk. Proszę opłynąć. Bez wybuchów i pogawędek.
+jez: Leje! Właź pod moje skrzydło, tam jest sucho. | Podziurawię ci je. Fuk. Ale… postoję bardzo blisko.
+wiewiorka: Wdrap się na maszt i melduj, co widać! | Widzę orzech! Drugi orzech! I… po co ja tu weszłam?
+wiewiorka: Zakopałaś coś na plaży? Skarb? Był krzyżyk? | Był! Tylko że krzyżyk też zakopałam!
+sowa: Ja mam wachtę w dzień, ty w nocy. Sprawiedliwie, kwa! | Owszem. Proszę tylko nie składać raportów w południe.
+sowa: Mądra głowo, z której strony jest rufa? | Obracam się… za mną. I znowu za mną. Dziwne zjawisko.
+papuga: Kapitan szuka papugi na ramię. Umiesz milczeć? | Milczeć! Milczeć! Umiem to powiedzieć na trzy sposoby!
+papuga: Nie powtarzaj moich rozkazów tak głośno, kwa! | Cała naprzód! Cała naprzód! Ojej. Kto nas teraz zatrzyma?
+zaba: Kto chlapie w moim akwenie, kwa? | Twój akwen leży w moim królestwie. Cło: jeden ukłon.
+zaba: Leje jak z cebra! Idealny dzień na rejs! | Kum. Nareszcie ktoś na dworze zna się na pogodzie.
+kaczka: Dwóch kapitanów w jednej kałuży? Kto ustąpi? | Nikt! Płyńmy obok siebie. To się nazywa flota.
+kaczka: Ustawiamy się gęsiego! | Gęsiego?! Kwa! My się ustawiamy kaczego!
+swinka: Słyszę piski pod pokładem! Mamy przeciek? | Łiii! To ja piszczę! A gdzie jest przeciek?! Łiii!
+swinka: Do tunelu! Od dziś to nasza łódź podwodna! | Łiii! Płyniemy?! Nie? Uff. To płyńmy tak dalej.
+koala: Siedzisz wysoko, będziesz wypatrywać lądu. Widać coś? | Powieki. Obie… od środka.
+koala: Pobudka, kwa! Wszyscy do wioseł! | Będę masztem. Ktoś musi… stać w miejscu.
+szop: Kto wyprał moją banderę, kwa? | Szop pracz, do usług. Kolor zszedł, wzór pożyczyłem.
+szop: Kontrola ładowni! Co tam tak błyszczy? | Nic. Latarnia morska, wersja kieszonkowa. Dla ciebie rabat.
+wydra: Kto zrobił zjeżdżalnię z mojego pokładu? | Ja! Ta burta i tak tylko zasłaniała morze, kapitanie!
+wydra: Kamyk na pokładzie? To zbędny balast! | To najlepszy zawodnik! Chciałam mu tylko pokazać morze.
+aksolotl: Załogant pod wodą! Czemu nie wypływasz? | A po co? Tu na dole też jest góra!
+aksolotl: Widzę bąbelki. Nadajesz sygnał? | Tak! Znaczy „bul”. A ty co odpowiedziałaś? Kwa?
+krowka: Z gór prosto do portu! Jak ci się podoba woda? | Muuu, piękna! Czy to ta mokra, w której stoję?
+krowka: Mgła na kursie! Nic nie widzę, kwa! | To moja grzywka, kapitanie. Odgarnij i płyń dalej.
+kapibara: Dryfujemy! Nikt nie trzyma steru, kwa! | Spokojnie. Rzeka zna drogę, płynie tędy codziennie.
+kapibara: Tu nie ma fal, nie ma wiatru. Czym mam dowodzić? | Niczym. Zdejmij czapkę kapitana i zamknij oczy.
+slon: Pamiętasz nasz pierwszy rejs, kwa? | Pamiętam! Kałuża, wtorek, trzy pluski! Machałem uszami!
+slon: Kałuża wyschła! Kto mi doleje oceanu? | Ja! Jedna trąba to staw, dwie to morze! Tru-chlup!
+hipopotam: Otwórz paszczę, kwa! To port dla całej floty! | Aaaa! Postój gratis! Latarnia to ten ząb z lewej!
+hipopotam: Wszedłeś do kałuży i nie ma kałuży! | Jest! Tylko teraz na ścianach! Chlap!
+tygrys: Prawdziwe koty uciekają od wody. A tygrysy? | Ja ją kocham! Tylko nie mów kotu, bo mnie skreśli z rodziny.
+tygrys: W szuwarach widzę pasy! I ta trzcina sapie, kwa! | To trzcina z katarem! Grr! To znaczy: szu, szu!
+lew: Ktoś przycumował mój statek kłębkiem włóczki! | To ja! Król dba o porty! I trochę się przy tym zaplątał.
+lew: Będziesz miał grzywę jak żagiel! Łap wiatr, płyniemy! | Najpierw ją uczeszę. Król nie wypływa z kołtunem!
+lampart: Widzę cętki w szuwarach! Wyłaź, agencie! | To nie cętki. To cień. W cętki.
+lampart: Na śniegu widzę tylko swoje ślady. Gdzie twoje, kwa? | Idę w twoich. Według śladów jestem kaczką.
+zebra: Pasy! Czy tędy przechodzi się na drugi brzeg? | To kreacja, nie przejście. Ale kaczki przepuszczam.
+zebra: Od patrzenia na twoje paski mam chorobę morską, kwa! | Proszę patrzeć na horyzont. On nie jest tak modny.
+zyrafa: Peryskop nad pokładem! Co widać, wachta? | Widzę twój ocean. To ta kałuża przy moim kopytku?
+zyrafa: Szyja jak maszt! Wieszamy na niej banderę? | Proszę. Tylko nie pod nosem, bo kichnę i odpłyniemy.
+nosorozec: Od dawna szukam lodołamacza! Zaciągniesz się? | Jestem! Gdzie ten lód? Pewnie tam, gdzie zaraz trzaśnie.
+nosorozec: Hamuj! To nie meta, to moje gniazdo w szuwarach! | Przepraszam! Z daleka wyglądało na puszystą metę.
+malpka: Kto zabrał mój ster i się na nim buja? | U-u-a-a! Jaki ster? To huśtawka z kierunkami!
+malpka: Kwa! Wcale się tak nie kołyszę, kiedy idę! | Kołyszesz! Patrz: lewa, prawa, kuper! Sam wdzięk!
+krokodyl: Nosisz w zębach gumową kaczkę. Mam się martwić? | To przyjaciółka! Ty też wyglądasz miło. I mniej piszczysz.
+krokodyl: Kłoda na kursie! Kwa, ta kłoda mruga! | Dzień dobry, jestem kłoda. Kłap. Płyń, nic nie widziałaś.
+pandka: Łapki w górę? Poddajesz statek? | Nie, straszę! Ale twój statek chętnie wezmę. Ładny.
+pandka: Stoisz na dwóch łapkach jak maszt! Długo wytrzymasz? | Trzy sekundy. Potem będę pokładem.
+leniwiec: Rzuciłeś kotwicę? Stoimy od rana, kwa! | Nie, to pełna prędkość. Trzymaj czapkę.
+leniwiec: Rosną na tobie glony! Trzeba wyszorować kadłub, kwa! | Zostaw. To jedyne, co u mnie rośnie szybko.
+alpaka: Na morzu wieje! Pożyczysz kapitanowi trochę wełny? | Dostaniesz jeden kosmyk. Podpiszę go, mmm.
+alpaka: Uwaga, chlapię! Kwa! | Nie na grzywkę! Układałam ją dłużej, niż ty pływasz!
+kangur: Przestań skakać! Kołyszesz całym statkiem! | To statek skacze razem ze mną! Hop! Drużyna to drużyna!
+kangur: Zwolnij! Ja chodzę po kaczemu! | Drużyno, kaczy chód! Świetne na uda! Trzy serie!
+lemur: Kto gra w porcie szanty? | Ja! Ogon trzyma rytm, a fale robią „uuu” w chórku!
+lemur: Siedzisz brzuchem do słońca. Suszysz żagle? | Ładuję reflektory! Po zachodzie gramy bis, kapitanie!
+surykatka: Wachta, melduj! Co na horyzoncie? | Pip! Kaczka na wprost. Od godziny ta sama. Podejrzane.
+surykatka: Na maszcie jest bocianie gniazdo. Stań w nim! | Bocianie?! Bocian to ptak! Duży ptak! Alarm! Pip!
+renifer: U mnie dzwonek znaczy: zmiana wachty, kwa! | Dzyń! A u mnie: prezenty. Zgadnij, gdzie więcej chętnych.
+renifer: Staw mi zamarzł. Zabierzesz mnie na pokład? | Miejsce przy oknie. Kwakanie dopiero po starcie. Dzyń!
+foka: Klaszczesz w stronę wody. To jakiś sygnał? | To brawa dla morza! Ładnie dziś falowało.
+foka: Kto rozstawił parawan na moim pokładzie?! | Ja! O szóstej rano! Kto pierwszy, ten ma plażę!
+misio: Twój ślad na śniegu jest wielki jak zatoka! | Wlej wodę i masz basen. Zrobiłem cztery, wybierz sobie.
+misio: Po łacinie jesteś „niedźwiedź morski”. Masz staż? | Raz płynąłem na kanapie. Do kuchni i z powrotem.
+fenek: Kałuża! Znacie coś takiego na pustyni, kwa? | Raz była. Do dziś opowiadamy o niej dzieciom.
+fenek: Uszy jak żagle! Stań pod wiatr! | Raz stanąłem. Znaleźli mnie dwie wydmy dalej.
+smok: Tylko nie kichaj ogniem na wodę, kwa! | Hik! Była woda, jest para. Gratuluję, masz parowiec!
+smok: Skarb piratów! Dzielimy się po równo! | Po równo, czyli dla mnie skarb, dla ciebie mapa.
+dino: Pamiętasz pierwszą kałużę na świecie? | Pamiętam! Już wtedy stała w niej kaczka i rządziła.
+dino: Depczesz mi szuwary, wielkoludzie! Kwa! | Przepraszam! Za milion lat będzie z tego ładny odcisk.
+jednorozec: Ten róg pasuje na dziób statku! Zostaniesz ozdobą? | Z przodu? W blasku? Wszyscy patrzą? Gdzie podpisać?
+jednorozec: Po deszczu tęcza wpadła mi do kałuży! | Moja zguba! Proszę po niej nie chodzić, zaraz ją zwinę.
+kucyk: Biegasz w kółko! Statek tak robi, gdy zepsuje się ster! | To tor! Siódme okrążenie! Prowadzę przed własnym ogonem!
+kucyk: Regaty przeciw galopowi! Ja wodą, ty brzegiem! | Meta przy misce! Groszek oddam ci na pocieszenie!
+owieczka: Na morzu widać baranki! Białe, kędzierzawe! | Kuzyni? Mee! Nie mówili, że umieją pływać!
+owieczka: Zostań na brzegu, mokra wełna waży tonę. | Dobrze. Pomacham ci stąd i troszkę się pomartwię.
+bobr: Zatkałeś mi cieśninę tamą, kwa! | To śluza, kapitanie. Za groszek otwieram od ręki.
+bobr: Twój ogon to gotowe wiosło, kwa! Pożyczysz? | Nie pożyczam. Ostatnio wrócił z napisem „szalupa”.
+kurczak: Za mną, mały! Prosto, w rzędzie i kwa! | Pi! To znaczy… kwi! Jestem już trochę kaczką?
+kurczak: Ty nie pływasz, mały. Siadaj mi na plecach. | Pi! Mam własny statek! I ten statek mnie lubi!
+mysz: Szczury uciekają z okrętu. A myszki? | Pip. Ja się dopiero loguję na pokład.
+mysz: Igła kompasu zwariowała! Biega po całym ekranie! | To kursor, kapitanie. Rodzina. Proszę go nie dziobać.
+
+[glodny]
+Nadaję SOS: kapitan, groszek, pilne!
+W ładowni hula wiatr. Masz coś na ząb? Zębów nie mam, ale zjem.
+Burczy mi pod pokładem. To nie silnik, to brzuszek, kwa!
+
+[czestuje]
+Racje dzielimy po równo. Taki jest zwyczaj na moim statku!
+Kwa, częstuj się! Załoga je razem albo wcale.
+Zrzucam ci prowiant za burtę. To znaczy: pod nos. Smacznego!
+
+[dziekuje]
+Zaopatrzenie dotarło! Dziękuję, awans masz pewny.
+Dzięki po kaczemu, czyli trzy razy: kwa, kwa, kwa!
+Kłap, kłap, pycha! Za tobą popłynę nawet pod prąd.
+
+[odmawia]
+Nie, dziękuję. Tego dziób kapitański nie bierze na pokład.
+Dziękuję, ale nie. Po czymś takim kaczka nabiera wody.
+Kwa, doceniam! Zostanę jednak przy swoim prowiancie.
+
+[co_traci]
+Odmowa? Przy takim ładunku? Fale będą o tym szumieć!
+Nie wiesz, co tracisz! O taki obiad załogi robiły bunty!
+Twoja sprawa. Kambuz płacze, a ja dokładam sobie.
+
+[do_zabawy]
+Wodny berek! Wody nie ma, ale kto by się przejmował!
+Kapitan ogłasza gonitwę! Start przy tym oknie, meta przy tamtym!
+Masz wolną wachtę? To goń mnie, kwa!
+
+[goni]
+Cała naprzód! Kuper na sterze! Zaraz cię mam!
+Pełna para! Widzę twoją rufę! Kwa, kwa, już blisko!
+
+[ucieka]
+Zwiewam z wiatrem w piórach! Kwa, kwa, nie dogonisz!
+Statek odpłynął! Można pomachać chusteczką!
+
+[walka]
+Abordaż! Na niby, ale z pełnym kwakaniem!
+Bitwa morska na sucho! Skrzydła w gotowości!
+Na pokład! Kto się pierwszy przewróci, ten zmywa!
+
+[wygrana]
+Bandera na maszt! Kapitan zwyciężył, kwa!
+Wygrałam! W ramach łupów poproszę jeden uścisk.
+
+[przegrana]
+Kapitan schodzi na dno ostatni. Właśnie schodzę, bul.
+Bitwa przegrana, ale kuper wciąż na powierzchni!
+
+[zazdrosc]
+Kwa! Głaskanie minęło mój port! Proszę zawrócić!
+Macham flagami: teraz ja, teraz ja, teraz ja.
+Załoga szemrze o nierównym podziale głasków. Załoga to ja.
+
+[lubi]
+Z tobą wypłynę nawet w deszcz. Zwłaszcza w deszcz!
+Na moim statku masz kajutę z widokiem. Na mnie.
+Kompas mi oszalał. Ciągle pokazuje na ciebie.
+
+[nie_lubi]
+Kręcisz się jak ster bez kapitana, kwa.
+Taką minę to ja widziałam u dorsza. Ale on się starał.
+Szoruj pokład, a ja popatrzę. Z leżaka.
+
+[spi_razem]
+Cumuję przy twojej burcie. Kołysz delikatnie.
+Dziób pod skrzydło, bok przy boku. Dobranoc, załogo.

@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Ten patyk to belka nośna. Nie aportować. | Przyniosłem go już trzy razy! Nośna, więc noszę! Hau!
+pies: Stawiam ci budę. Gdzie dać drzwi? | Tam, skąd przychodzi jedzenie! I drugie też tam!
+kot: Kto drapał tę ścianę? Świeżo położona! | Nadałem jej fakturę. Podpisano: pazur.
+kot: Nie siadaj na mokrym betonie. Mówię trzeci raz. | Za późno. Dzieło jest podpisane łapką.
+krolik: Kto kopał ten tunel? Bez planu, bez podpór! | Ja! Nosek mówił, że prosto! To znaczy: zygzakiem!
+krolik: Zęby rosną mi bez przerwy. Też tak masz? | Też! Chrupmy razem, to się równo zetrą! Chrup-chrup!
+panda: Bambus! Pierwszorzędne rusztowanie. | Rusztowanie? Ojej. Zjadłam już pierwsze piętro.
+panda: Oboje gryziemy cały dzień. Tylko ja buduję. | Ja też. Wygniotłam legowisko, stan surowy zamknięty.
+zolw: Solidne sklepienie. Kto ci to stawiał? | Rosłem razem z nim. Ekipa była cierpliwa.
+zolw: Materiał miał być na poniedziałek! | I jest poniedziałek. Nie pytaj, który.
+pingwin: Igloo z samego lodu? Bez zaprawy? Odważnie. | Zaprawą jest elegancja. I minus dwadzieścia stopni.
+pingwin: We fraku na budowę? Włóż chociaż kask. | Cylinder, jeśli wolno. Kask gniecie maniery.
+chomik: Magazyn za ciasny. Dobudować ci piętro? | Dwa! I antresolę na pestki! Kiedy odbiór?!
+chomik: Zostały mi trociny. Bierzesz? | Dostawa roku! Kwituję obydwoma policzkami!
+lis: Rano było dziesięć patyków. Jest dziewięć. | Dziewięć to ładna liczba. Osiem jeszcze ładniejsza.
+lis: Tajne przejście gotowe. Tabliczkę też zrobiłem. | Tabliczkę?! „Tajne przejście, uwaga, stopień”?! Majstrze!
+jez: O, szczotka ryżowa! A nie, to ty. | Fuk. Tydzień temu byłem wycieraczką. Czyli awans.
+jez: Dom z liści? Zero fundamentów. | Fuk. A twój to kupa patyków. W wodzie.
+wiewiorka: Ładny dąb. Zaraz go przytnę. | Stój-stój-stój! Tam są moje orzechy! Albo ja! Albo wszystko!
+wiewiorka: Zrobiłem ci szafkę na orzechy. Dziesięć szuflad. | Cudo! Chowam! Zamykam! A w której jest orzech?!
+sowa: Nie pohukuj na ekipę. Ekipa pracuje. | Stukasz, gdy idę spać. Uwaga do dzienniczka, kolego!
+sowa: Projektu nie mam. Robię na oko. | Moje oko widzi osiemdziesiąt dziewięć stopni. Poprawka!
+papuga: Fajrant? O dziewiątej rano? Kto to krzyczał? | Fajrant! Fajrant! Ekipa mnie uwielbia! Fajrant!
+papuga: Masz tu scenę. Dębowa, wytrzyma słonia. | A owację wytrzyma? Proszę sprawdzić ogonem! Klap, klap!
+zaba: Przez moją tamę urósł ci staw. | Kum! Królestwo rośnie! Nadaję ci tytuł: Hrabia Patyk!
+zaba: Wieża dla królewny będzie za tydzień. | Kum! A smok jest w cenie czy zamawia się osobno?
+kaczka: Rozlewisko gotowe. Można wodować. | Kwa! Nareszcie port! Kapitan i zatoka dziękują, majstrze!
+kaczka: Pomost wyszedł dwa patyki za krótki. | Kwa! Dla statku za krótki, dla kaczki oceaniczny!
+swinka: Domek z siana? Znasz bajkę o trzech świnkach? | Łi! Ja jestem morska! To chyba nie o mnie?!
+swinka: Robię ci tunel. Dwa wyjścia. | Łiii! A jak przestraszę się obu? Poproszę trzecie!
+koala: Zejdź na chwilę. Drzewo idzie do przeglądu. | Zejdę… w następnym kwartale. Zapukaj.
+koala: Ten eukaliptus to dobre drewno? | Nie wiem… znam je tylko z leżenia.
+szop: Ktoś mi rozebrał rusztowanie na części. | Nikt nic nie widział. Ale mam akurat części. Dużo.
+szop: Myjesz łapki, to i zaprawę wymieszasz. | Umiem też zniknąć, gdy trzeba ją nosić. Moje uszanowanie!
+wydra: Ryb nie jem. Bierz moje, ja mam korę. | Sąsiad marzenie! O obiad nigdy się nie pokłócimy!
+wydra: Plasnąłem ogonem na alarm, a ty bijesz brawo. | Bo to był najlepszy plask w całej lidze! Bis!
+aksolotl: Plastikowy zamek? Kto to stawiał? | A z czego się robi zamki? A kto zbudował wodę?
+aksolotl: Odpadł mi patyk od tamy. | A nie odrośnie? Mnie odrasta! Może za mało go lubisz?
+krowka: W twojej szopce skrzypi deska. Naprawić? | Zostaw, kochany. Ona skrzypi mi na dobranoc.
+krowka: Drzwi wyjęte razem z futryną. Co tu zaszło? | Wchodziłam z rogami. Muuu… i drzwi weszły ze mną.
+kapibara: Podobno jest gryzoń większy ode mnie. | Jest. Posuń się trochę, to się zmieści.
+kapibara: Siadam na pięć minut i wracam na budowę. | Tama postoi bez ciebie. Po to ją zbudowałeś.
+slon: Przydałby się dźwig. Podnosisz belki? | Trąbą! Hop! Ojej, to twój ogon! Ładnie się podnosi!
+slon: Po twoim spacerze podłoga jest do wymiany. | Przepraszam! Pamiętam każdą deskę! Tę też lubiłem!
+hipopotam: Staw dopiero się napełnił. Tylko nie skacz! | Za późno! Chlup! O, a teraz jest w połowie!
+hipopotam: Wytarzałeś się w mojej zaprawie?! | Myślałem, że to błotko! Hi, hi! Czemu nie mogę się zgiąć?
+tygrys: Twierdza z kartonu? Do pierwszego deszczu. | Grrr! Do deszczu jest niezdobyta! Masz folię?
+tygrys: Ostrzysz pazury o moje pnie. Krzywo. | To nie ostrzenie, to szlaczek! Łowcy też mają szlaczki!
+lew: Tron na wymiar. Dąb, trzy nogi. | Trzy?! Król się chwieje! Dorób czwartą, zanim lud zobaczy!
+lew: Za pałac należy się dwadzieścia jabłek. | Zapłacę rykiem! Rrr… miau. Reszty nie trzeba.
+lampart: Zejdź z rusztowania. Nie ma barierek. | Mnie też tu nie ma. Czyli wszystko się zgadza.
+lampart: Ściąłem drzewo. Nie siedziałeś na nim? | Siedziałem. Do samego dołu. Z godnością.
+zebra: Maluję deski. Czarne czy białe? | Mój drogi. Dlaczego „czy”?
+zebra: Mam w planach przejście dla pieszych. | Mogę zapozować. Stawka od paska, a pasków mam sporo.
+zyrafa: Sufit na dwa metry. Standard. | Kolanom będzie wygodnie. A gdzie zamieszka reszta?
+zyrafa: Zerknij tam na górze, czy jest prosto. | Prosto. Obok siedzi gołąb. On trochę krzywo.
+nosorozec: Wstawiłem ci drzwi. Klamka po prawej. | Klamka? To drzwi się otwiera?! Bardzo przepraszam!
+nosorozec: Ta buda jest do rozbiórki. Na piątek. | Zrobione! Tup! Tamta obok też? Bo już się rozpędziłem!
+malpka: Oddaj poziomicę. To nie zabawka. | Bujam się, a bąbelek razem ze mną! Idealnie krzywo!
+malpka: Huśtawka gotowa. Udźwig: trzydzieści kilo. | A ile to w bananach?! Zaraz sprawdzę! Łaaa!
+krokodyl: Dobra kłoda. W sam raz do tamy. | Kłap! Dzień dobry! Kłoda ma dziś wolne.
+krokodyl: Mnie zęby rosną całe życie. A tobie? | Wypadają i są nowe! Wróżka Zębuszka ma mnie dość!
+pandka: Łapki wyżej. O, tak. Trzymaj tę belkę. | To miała być groźna poza! Długo mam ją trzymać?
+pandka: Gniazdko na gałęzi? Dorobię barierkę. | I tabliczkę: „Uwaga, zła pandka”! Bardzo dużą!
+leniwiec: Przyjmę pomocnika. Od zaraz. | Zgłaszam się! „Zaraz” mam wolne w marcu.
+leniwiec: Zielono ci na plecach. To zielony dach? | Sam wyrósł. Bez ekipy i bez pośpiechu.
+alpaka: Taka wełna to świetne ocieplenie ścian. | Moja wełna na ścianie? Tylko w ramie i z podpisem.
+alpaka: Na budowie kask jest obowiązkowy. | Na grzywkę? Mmm… to ja popodziwiam zza płotu.
+kangur: Uwaga, świeży strop! Nie skakać! | To próba wytrzymałości! Hop! Zdał! Hop! Ojej, nie zdał!
+kangur: Podpieram się ogonem przy ścinaniu. A ty? | Ja przy kopaniu! Trening ogonów! Trzy serie!
+lemur: Zejdź z belki. To nie scena. | A słyszysz, jak dudni?! Raz, dwa, stepujemy!
+lemur: Plaskam ogonem, gdy coś nie gra. | A u mnie wtedy gra najlepiej! Plask na raz i na trzy!
+surykatka: Wieża widokowa. Proszę o odbiór. | Weszłam. Widzę wszystko. W dachu brakuje patyka. Pip!
+surykatka: Kierowniczko, ilu nas dziś na budowie? | Dwóch: ty i wiatr. Wiatr nie ma kasku. Zapisałam.
+renifer: Dach wzmocniony. Sanie mogą lądować. | Dzyń! A komin poszerzony? Szef bardzo lubi pierniki.
+renifer: Dobre poroże. Suche, twarde, rozgałęzione. | Wieża! Mamy tu bobra z miarką! Proszę o szybki start!
+foka: Parawan ledwo stoi. Zaraz go porządnie wbiję. | Klask! Teraz nie ruszy go sztorm! Ani wycieczka szkolna!
+foka: Dębowa balia dla ciebie. Nie przecieka. | Ouu! Wskakuję! Chlup! Teraz przecieka górą!
+misio: To nie ul, to skrzynka na narzędzia. | Szkoda. Polizałem młotek. Wcale nie był słodki.
+misio: Poszerzam ci drzwi w gawrze. Ile w pasie? | Mierz w marcu. Teraz jest brzydka pora na liczby.
+fenek: Zamek z piasku? Nie przejdzie odbioru. | Stał sto lat. Potem ktoś kichnął.
+fenek: Daj znać, gdy usłyszysz inspekcję. | Idzie. Dwa buty, jedna teczka i smutne westchnienie.
+smok: Z ogniem na drewnianą budowę? Nie ma mowy. | Hik! Ja tylko… ojej. Ta deska była zapasowa?
+smok: Kominek gotowy. Brakuje tylko zapałek. | Jestem! Fuuu! To gdzie mam się wprowadzić?
+dino: Kopię fundamenty i trafiłem na coś wielkiego. | Rawr! To mój stary pokój! Nie ruszaj plakatów!
+dino: Dach odporny na meteoryty? Trochę drożej. | Biorę! Poprzedni fachowiec mówił, że „raczej nie spadnie”!
+jednorozec: W zaprawie jest brokat. Czyja to robota? | Moja! Teraz mur ma osobowość! Kiedy odsłonięcie?
+jednorozec: Prosty, twardy, spiralny. To wiertło? | Gwiazdy nie wiercą! No dobrze, jedną dziurkę. Na afisz.
+kucyk: To stos desek, a nie przeszkoda! | Przeskoczony na czysto! Dołóż dwie i jeszcze raz!
+kucyk: Koń pociągowy? To pociągnij tę belkę. | Pociągowy?! Jestem wyścigowy! Daj tę belkę, na czas!
+owieczka: Zagroda gotowa. Na całe stado. | Mee, stado to ja. I ty, jeśli zostaniesz na kolację.
+owieczka: Zostało mi trochę wełny mineralnej. Chcesz? | Mee, dziękuję, mam swoją. Po mamie.
+bobr: Krzywo pan to postawił. | Krzywo? To pan krzywo stoi, panie kolego.
+bobr: Kto tu przed nami robił? Fuszerka! | My, majstrze. W zeszły wtorek.
+kurczak: Mieszkałeś w domu bez okien i bez drzwi? | W jajku! Drzwi zrobiłem sam! Dziobem! Pi!
+kurczak: Potrzymaj ten patyczek. Jesteś przyjęty. | Pi! Mam zero lat i mam pracę! Mamo!
+mysz: Zatkałem dziurę w ścianie. Dobra robota. | Pip! To były moje drzwi! Już drugie dzisiaj!
+mysz: Kabli nie gryzę. Nie ta branża. | Ja też nie! Ten tutaj to… bardzo długi ser. Pip!
+
+[glodny]
+Zęby ostre, a nie ma co gryźć. Składamy się na drugie śniadanie?
+Ekipa głodna, robota stoi. Ekipa to ja.
+Patrzę na nogę od krzesła jak na deser. Niedobrze.
+
+[czestuje]
+Bierz połowę. Na budowie nikt nie siedzi o pustym brzuchu.
+Twoja porcja. Odgryziona równo, mierzyłem zębem.
+Częstuj się, zanim wbuduję to w ścianę.
+
+[dziekuje]
+Dziękuję. Zjem, a ogryzek wmuruję na pamiątkę.
+No, to rozumiem! Drugie śniadanie z dostawą na budowę.
+Chrup. Masz u mnie półkę. Dosłownie, zrobię ci półkę.
+
+[odmawia]
+Dzięki, ale jem tylko to, co rośnie. Najlepiej z korą.
+Nie jadam, ale szanuję. Ładnie ułożone.
+Odmawiam z uśmiechem. Pomarańczowym.
+
+[co_traci]
+Twoja strata. Taki kęs to fundament całego dnia.
+Takiego towaru się nie odrzuca! No nic, więcej dla ekipy.
+Spisuję protokół: pyszne, odmowa, zjadł majster.
+
+[do_zabawy]
+Przerwa w robocie! Berek! Kask na głowę i uciekaj!
+Kto ostatni przy tamie, ten nosi patyki!
+Plask ogonem to start. Plask! No, na co czekasz?
+
+[goni]
+Nie jestem szybki. Jestem nieunikniony!
+Trzydzieści kilo w ruchu! Z drogi, hamuję ogonem!
+
+[ucieka]
+Do wody! Na lądzie mam prędkość taczki!
+Zanurkowałem za okno! Cha, cha, szukaj bąbelków!
+
+[walka]
+Zapasy! Zęby odkładam na bok, bo poleciałyby wióry.
+Stoję na ogonie jak na trzeciej nodze. Spróbuj przewrócić!
+Uwaga, wjeżdża ciężki sprzęt! Tym razem na miękko.
+
+[wygrana]
+Wygrałem. Liczy się solidna konstrukcja.
+Zwycięstwo odebrane, protokół podpisany plaśnięciem!
+
+[przegrana]
+Runąłem. Fundament do poprawki, humor cały.
+Dobra, twoje. Ale leżę idealnie w poziomie, sprawdź!
+
+[zazdrosc]
+Tam głaszczą, a tu kto pracuje? No właśnie.
+Głaskanie miało być w kosztorysie dla całej ekipy.
+Stoję z boku jak zbędna deska. A przecież jestem miły w dotyku.
+
+[lubi]
+Z tobą postawiłbym nawet most przez cały ekran.
+Trzymasz się prosto i nie skrzypisz. Rzadki okaz.
+Zrobiłem drugie krzesło. Wiadomo dla kogo.
+
+[nie_lubi]
+Widziałem solidniejsze podpórki. Nawet z trzciny.
+Ty, ja i tama pośrodku. Idealny rozkład mieszkania.
+Gdyby twoje marudzenie było deską, miałbym już cały dom.
+
+[spi_razem]
+Kładę się obok. Podpieramy się nawzajem, stara zasada budowlana.
+Dosuń się. Szpary trzeba uszczelniać, bo ciągnie.

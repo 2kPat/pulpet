@@ -6,6 +6,7 @@
 //!   przeglad ruch plik.png <id> <akcja> [ms albo -] [od_s] [strój 0/1] – 24 klatki co `ms` (domyślnie 60; sztuczka i odruch: cała długość), od lewej do prawej;
 //!     kratka na ziemi co 40 px stoi w miejscu, więc widać, czy łapki się ślizgają. Na wyjściu położenie w każdej klatce.
 //!     akcje: idzie biegnie siada spi sztuczka inna odruch glaskany upuszczony je pije zabawka0 zabawka1 kursor balwan kula odsniez smutny zly film muzyka (120/min)
+//!     uczucia: machany duma zawroty ostrozny zaskoczenie ciekawosc poslizg wstyd tesknota tylem przytula rozespanie dosc jeszcze
 use tiny_skia::{Paint, Pixmap, PixmapPaint, Rect, Transform};
 use zwierzak::{gatunki, plotno::*, silnik::*, szkielet::*, tyl::{kubelek_przod, kubelek_wnetrze}, ubranka::*, ustawienia::Ustawienia};
 
@@ -259,7 +260,20 @@ fn ruch(plik: &str, id: &str, akcja: &str, ms: Option<f32>, od: f32, ubrany: boo
         "film" | "Trzepietrue" | "Trzepiefalse" | "Zerkatrue" => z.razem(zwierzak::media::Co::Film),
         "muzyka" => z.razem(zwierzak::media::Co::Muzyka),
         "odsniez" => { z.odsniez(false); }
-        _ => panic!("nieznana akcja {akcja}"),
+        // Mocno machany w ręce i puszczony: tak samo zrobiłby to człowiek.
+        "machany" => {
+            z.chwyc();
+            for n in 0..75 {
+                sw.kursor = (700.0 + 170.0 * (n as f32 * 0.45).sin(), 560.0);
+                krok(&mut z, &mut sw, 0.034);
+            }
+            z.pusc();
+        }
+        _ => {
+            sw.kursor = (z.x + 82.0 * z.s, z.y - 92.0 * z.s);
+            krok(&mut z, &mut sw, 0.02);
+            assert!(z.pokaz_uczucie(akcja), "nieznana akcja {akcja}");
+        }
     }
     let pr = |z: &mut Silnik, sw: &mut Atrapa, sek: f32, krok: &mut dyn FnMut(&mut Silnik, &mut Atrapa, f32)| {
         if glaszcz {

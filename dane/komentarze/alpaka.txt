@@ -1,0 +1,158 @@
+[obrazki]
+f_pies_oczy: Też tak spojrzałam, gdy fryzjer powiedział „tylko końcówki”.
+f_pies_przebranie: Okulary tak, nos stanowczo nie. Do tej czarnej grzywki coś węższego, słonko.
+f_pies_mruzy: Zamknął oczy akurat, kiedy wchodzę. Blask mojej wełny bywa męczący.
+f_buldog_lezak: Urlop w czerwieni, odważnie! Tylko ten policzek przydałoby się podpiąć spinką.
+f_mops_koc: Otulił się po uszy, ale to nie jest alpaka. Ja takie rzeczy widzę z daleka.
+f_pies_glowa: Skręt naturalny, objętość jest. Kto cię czesze, kochanie, i czy ma wolne terminy?
+f_pies_usmiech: Dolne ząbki na wierzchu! W Andach to szczyt elegancji, każda alpaka tak nosi.
+f_kot_lata: Puch rozwiany na wszystkie strony, a on się nie przejmuje. Zazdroszczę odwagi.
+f_kot_kaptur: Dzień złej grzywki, znam to. Kaptur niżej, kotku, nikt nic nie widział.
+f_kot_dumny: Broda w górę, oczy przymknięte. No proszę, ktoś był na moich lekcjach!
+f_kot_jezyk: Na sesji zdjęciowej się nie ziewa! Chyba że wychodzi się aż tak dobrze.
+f_kot_miau: U nas mówi się „mmm”, z zamkniętym pyszczkiem. Sianko przynoszą tak samo.
+f_wiewiorka: Ogon ułożony z objętością aż po czubek. Orzeszek to już tylko dodatek.
+f_surykatki: Siedzą jak publiczność na moim pokazie. Ta na górze ma najlepszy widok.
+f_kaczatko: Puszek w odcieniu miodu! Zmieni kolor, gdy dorośnie, więc niech się nim nacieszy.
+f_kaczki_mama: Mama tyłem, dzieci w nieładzie. Kto ustawiał to zdjęcie? Ja bym siedziała w środku.
+f_leniwiec: W tej pozycji grzywka sama unosi się u nasady. Zapisuję!
+f_pingwin_spacer: Krok równy, plecy proste, nawet cień ma w modnym błękicie. Zatrudniam na wybieg!
+f_pingwin_dmuchany: Zielone paski do czerwonych nauszników? Ktoś go ubierał po ciemku.
+f_alpaka_fryzura: O taką fryzurę proszę od trzech sezonów! Kuzynko, daj mi numer do salonu.
+f_alpaka_nos: Kochana, cofnij się o krok, bo widać sam nosek, a nasze loczki giną!
+f_sowa: Surowe oko, kropki na piórach. Krytyk mody, poznaję od razu.
+r_wydra_maluch: Mokre futro, a ona spokojna i czuła. Ja bym najpierw szukała suszarki.
+f_szop_lisc: Dymne oko w środku dnia i do tego zieleń? Śmiały makijaż, szanuję.
+f_szop_beczka: Drewniana garderoba na jedną osobę. Biorę, tylko proszę dostawić lustro.
+r_panda_zza_drzewa: Czerń i biel, klasyka. A podjadanie za kulisami znam z własnych pokazów.
+f_pies_nos: Do obiektywu się pozuje, słoneczko, a nie dmucha. Patrz na mnie: szyja, profil, już.
+f_wombat_rycina: Miał własnego malarza! A mnie wiecznie robią zdjęcia telefonem.
+f_zaba_krolewna: Korona na gładkiej głowie? Zsunie się! Na mojej grzywce leżałaby idealnie.
+f_dom_sowa: Daszek zrobiony na zmarszczone brwi. Poproszę tak samo, tylko z wełny.
+f_auto_jajko: Kremowe z pomarańczą, śliczne! Szyję wystawię przez dach, jak gwiazda.
+r_balwan_potwor: Zielone oczy zostają, zęby z gałązek do poprawki. Kto go wypuścił bez próby?
+f_glowa_gliniana: Długa głowa, długa szyja, błogi spokój. Ktoś próbował wyrzeźbić mój profil.
+r_koza_drzewo: Kopytka na korze? Moje paluszki mają miękkie poduszeczki, zostanę przy dywanie.
+f_kosmos_plecak: Skafander biały, krój luźny. Ocieplony alpaką? Jeśli nie, to współczuję.
+f_kosmos_selfie: Robi sobie zdjęcie i zasłania całą twarz! To po co się było czesać?
+f_pies_dziura: Wejście przez papier i fryzura nietknięta! Od dziś tylko tak wychodzę do publiczności.
+r_kapibara_zrodlo: Owoce na głowie i ani drgnie. Tak się nosi kapelusz, uczcie się!
+r_kot_kubki: Zrzuca i patrzy w oczy. Ja przynajmniej ostrzegam, zanim splunę.
+r_leniwiec_wyscig: Na wybiegu też się nie biegnie. On to rozumie, sędziowie nie.
+r_zolw_deskorolka: Szalik na wiatr, okulary na nos. Ten żółw otworzy mój następny pokaz!
+r_smok_tort: Trzeba było splunąć! Gaszę świeczkę z trzech metrów i tort zostaje cały.
+r_owce_plot: Białe skaczą hurtem, a ta w czerni idzie bokiem. Od razu widać, kto ma styl.
+r_slon_drzewo: Taki duży, a chce się chować? Ja odwrotnie, proszę mi zabrać to drzewo sprzed twarzy!
+r_hustawka_krowka: Tyle skakania, a krówce grzywka leży idealnie. Muszę z nią poważnie porozmawiać.
+r_jez_balonik: Fryzura na jeża ma jedną wadę. Właśnie ją usłyszeliśmy.
+r_surykatki: Futerka gładkie, łapki równo. Tylko zegarka nikt najmniejszej nie dobrał.
+r_pingwiny_domino: Tyle fraków leży w śniegu! Kto to teraz wyczyści i wyprasuje?
+r_chomik_policzki: Arbuz w policzku psuje owal twarzy. Ja jem po źdźble i proszę, jaki profil!
+r_sowa_glowa: Pełny obrót głowy, czyli profil z każdej strony! Ćwiczę to od dzisiaj.
+r_pies_ogon: Zarzucił ogon jak szalik i wygląda dużo lepiej! Tylko po co go żuje?
+r_zyrafa_szalik: Z mojej wełny starczyłby jeden zwój. Długa szyja musi oddychać, mówię z praktyki.
+r_panda_sniezka: Śniegowa czapka leży na niej lepiej niż beret z alpaki. Trochę mnie to boli.
+r_zolw_autobus: Kaczka na głowie zniszczyłaby mi fryzurę w pół przystanku. Podziwiam pana żółwia.
+r_aksolotl_babel: Różowe pióropusze przy głowie, przepiękne! A ta kula z rybką to torebka?
+r_mysz_ciezary: Łapki drżą, wąsiki drżą, a futerko leży idealnie. Kto ją tak uczesał?
+r_dino_kicha: Jedno kichnięcie i cała czupryna w powietrzu. Mój najgorszy koszmar, i to w kolorze!
+r_balwan_plaza: Kapelusz, ciemne szkła, nos na zmianę. Spakował się lepiej niż ja na pokaz.
+r_hipopotam_wanna: Kaczka na czubku zamiast koka. Czekałam, aż ktoś się wreszcie odważy.
+r_karton_szpieg: Prosty krój, kolor naturalny, kieszeń na kość. Karton wraca do mody.
+r_szop_wata: Puszyste pierze się ręcznie i z wyczuciem! Trzeba było zapytać alpaki.
+r_lis_nurek: Kita wyszła pięknie, a resztę lisa słusznie schowano. Bardzo dobre ujęcie.
+r_renifer_lampki: Światło prosto na twarz i nos pod kolor lampek. Myszka zna się na stylizacji!
+r_krolik_magik: Prosił o królika, dostał słonia. U fryzjera miałam dokładnie to samo.
+r_kot_choinka: Gwiazda spadła na głowę komuś innemu niż ja? Proszę powtórzyć ujęcie.
+r_wydry_lapki: Mmm… Alpaki też nie lubią spać osobno. Nucę im drugą zwrotkę.
+r_pingwin_lodowka: W czapce i szaliku nawet między arbuzem a rybą. Tak się trzyma poziom!
+r_jajko_nogi: Skorupka na głowie lekko na bok, jak beret. Młodzi mają to we krwi.
+r_zaba_mucha: Mucha na nosie to nie pieprzyk, żabko. Splunąć? Celuję znakomicie.
+r_owca_suszarka: Za gorący nawiew, owieczko! Loczek suszy się chłodno i z uczuciem.
+r_koala_budzik: Popieram! Sen dla urody to praca, a w pracy się nie przeszkadza.
+g_bizon_galop: Objętość z przodu, tył przylizany. Śmiałe cięcie jak na tamte czasy!
+g_husky_wyje: Też krzyczę, gdy ktoś w aucie otworzy okno i rozwieje mi grzywkę.
+g_jez_drepcze: Fryzura na żel, listek jako dodatek, szybki krok. Śpieszy się na pokaz!
+g_kakadu_lot: Co za rękawy! Sto lat temu wiedzieli, jak się wchodzi na wybieg.
+r_koliber_kwiat: Czerwone tło, skrzydła w ruchu, dziobek w skupieniu. Prawdziwa reklama perfum!
+g_kot_biegnie: Tyle klatek i na żadnej nie wyszedł źle! Kto to fotografował? Pytam dla siebie.
+g_kot_myje_malucha: Układa dzieciom fryzury językiem! Moja mama tylko nuciła, stąd ten mój skręt.
+g_kot_slupka: Sylwetka wyciągnięta, łapki w górze, mina pełna uczuć. Jest materiał na modela!
+r_kot_supel: Joga dla zaawansowanych. Ja taką samą pozę robię samą szyją.
+g_kot_ziewa: Opera, a ja słyszę, że nieczysto. Kotku, nuć nosem: mmm!
+g_panda_bambus: Je na leżąco i białe ma dalej białe! Ja mam źdźbło na brodzie po minucie.
+r_pandy_zapasy: Tak wygląda sobotnia kolejka do mojego fryzjera.
+g_papuga_mikrofon: Wywiad z nią, a ja stoję obok uczesana? Mmm! Proszę przysunąć ten mikrofon.
+r_pies_lody: Deser bierze się wargami, piesku, nie całą głową. Pokażę ci, tylko upnę grzywkę.
+r_pingwin_mysli: Cienka kreska i podbródek jak malowany. Genialny trik, pożyczam!
+g_pingwiny_czulosci: Poprawiają sobie kołnierzyki przed wyjściem. Do mojej szyi trzeba by drabiny.
+g_slon_czlapie: Spodnie za szerokie, materiał się marszczy, a idzie jak gwiazda. Szacunek!
+g_wielblad_klus: Rodzina z pustyni! Szyja nasza, wargi nasze, tylko garby dorobił po swojemu.
+r_wiewiorka_chowanego: Schowała wszystko oprócz twarzy. I słusznie, szkoda takiej buzi.
+r_wydra_pralka: Kąpiel, masaż i peeling korą. W spa policzyliby za to trzy marchewki.
+r_wydra_turla: Kochana, po kąpieli bierze się ręcznik! Zieleń z futra schodzi do jesieni.
+r_lew_ryk: Takiego podmuchu nie utrzyma żaden lakier! Lwie, zapraszam do fotela.
+r_tygrys_ogorek: Ogórek kładzie się na oczy, nie za plecami! Kto uczył tego lemura kosmetyki?
+r_zebra_kasa: Paski to ryzyko, zawsze mówiłam. Mnie się podziwia, a nie skanuje.
+r_nosorozec_wieza: Moją grzywkę też się tak układa: godzina pracy, a potem siada motyl.
+r_bobr_wykalaczka: Znam to od fryzjera. Też miało być tylko lekkie wyrównanie.
+r_kucyk_rog: Doczepiane dodatki zawsze płyną w słońcu. Dlatego u mnie wszystko jest naturalne.
+r_foka_curling: Biel na bieli, sunie bez kroku i staje w samym środku. Tak się otwiera pokaz!
+r_alpaka_aparat: Góry były w tle, jak należy. A szybkę przetarłam, żeby lepiej mnie było widać.
+
+[film]
+Mmm, jakie światło. Kto był operatorem? Chcę do niego kontakt.
+Główna rola źle obsadzona. Byłam wolna, wystarczyło zadzwonić.
+Nucę pod nosem. To najlepsza recenzja, jaką wystawiam.
+Cicho teraz, patrzę na fryzury.
+Trzymam szyję nisko, żeby ci nie zasłaniać. Doceń, to wbrew mojej naturze.
+
+[film_zwierzeta]
+Jeśli pokażą Andy, obudź mnie. Pomacham rodzinie.
+Ładne zwierzęta, naprawdę. Nie każdy może być alpaką.
+
+[film_jedzenie]
+Danie daniem, ale kto układał to na talerzu? Sianko też tak poproszę.
+
+[film_gry]
+Zostałabym na ekranie wyboru fryzury. Reszta gry beze mnie.
+
+[film_sport]
+Spocili się, biedni. W koszulkach z alpaki byłoby sucho i szykownie.
+
+[film_auta]
+Lakier piękny, ale gdzie miejsce na szyję?
+
+[film_bajka]
+Każda księżniczka przy alpace wyglądałaby poważniej. Taka drobna sugestia.
+
+[film_straszny]
+Nastroszyłam się ze strachu i wiesz co? Objętość jak po salonie.
+
+[film_smieszny]
+Śmieję się samym nosem, żeby grzywka nie podskakiwała. Mm-hm-hm!
+
+[film_nauka]
+Mogę oddać próbkę wełny do badań. Jedno pasemko, z autografem.
+
+[film_podroze]
+Mnie proszę pakować na wierzch, bo się gniotę.
+
+[piosenka]
+„{tytul}” brzmi jak podkład do mojego wejścia na wybieg.
+Mmm, mmm… Dołączyłam drugim głosem, nie ma za co.
+Przy tej melodii szyja sama układa mi się w łuk.
+
+[piosenka_szybka]
+Stop, loczki nie nadążają! Dobrze, jeszcze jeden refren.
+Puch lata, paluszki drepczą, wybieg drży!
+Szyja w lewo, biodra w prawo, zdjęcia proszę robić seriami!
+
+[piosenka_wolna]
+Wolna i miękka, jak rozczesywanie mnie od szyi w dół.
+Takie melodie nuciła mi mama. Mmmmm…
+Zwolnione tempo! Tak właśnie wyglądam na wietrze.
+
+[piosenka_swieta]
+Święta są jak sweter z alpaki: ciepłe i trochę na pokaz.
+Tylko bez bombek na uszach. No dobrze, jedna kokardka.

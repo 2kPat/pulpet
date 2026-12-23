@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Ty machasz ogonem, ja łapką! Kto pierwszy przestanie? | Ja nigdy! Hau! To będzie bardzo długa przyjaźń!
+pies: Zgubiłeś kość? A czy ona odrośnie? | Zakopałem ją! Może jak podleję? Jesteś genialny!
+kot: Czemu tak patrzysz na moje akwarium? | Podziwiam wnętrze. Łapkę zanurzę tylko poglądowo.
+kot: Mruczysz! Masz w środku bąbelki? | To silnik. Proszę nie pytać, kto go zamontował.
+krolik: Nie umiem się bać! Jak to się robi? | Zamierasz, tupiesz i wiejesz. Nosek liczy do trzech.
+krolik: Mój zameczek ma jedne drzwi. A twoja norka? | Siedem wyjść. Rozmawiasz ze mną przez ósme.
+panda: Małe pandy są różowe jak ja! Czemu przestałaś? | Zasnęłam różowa, obudziłam się w łatki.
+panda: Dlaczego jesz cały dzień? | Bo w nocy też jem, ale wtedy nikt nie pyta.
+zolw: Ty masz sto lat, a ja ciągle jestem mały! | Nie spiesz się. Dorosłość to głównie noszenie domu.
+zolw: A dokąd tak idziesz? | Do ciebie. Po drodze zapomniałem po co, ale miło wyszło.
+pingwin: Fruwasz pod wodą! A czemu nie w powietrzu? | W powietrzu straszny tłok, drogi panie. Same mewy.
+pingwin: Lubię chłodną wodę! Szesnaście stopni! A ty? | Szesnaście? Toż to ukrop. Dla mnie proszę z lodem.
+chomik: Masz policzki jak bąbelki! Zrobią „pyk”? | Mmpf! Nie pukać! To magazyn wysokiego składowania!
+chomik: Zbierasz na później? A kiedy jest później? | Zaraz po teraz! I wtedy wszyscy przyjdą do mnie!
+lis: Dlaczego chodzisz na paluszkach? | Żeby nikt o nic nie pytał. Nie wyszło.
+lis: Zniknęła moja plastikowa roślinka! Sama poszła? | Pożyczyłem. Muszę się za czymś chować, kiedy znikam.
+jez: A jak wypadnie ci kolec, to odrośnie? | Odrośnie. Fuk. Czyli coś nas łączy. Nie mów nikomu.
+jez: Uśmiechnij się! Ja umiem cały czas! | Uśmiecham się. Kolce zasłaniają.
+wiewiorka: Jesteś jedna czy są cztery? Wszędzie cię widzę! | Jedna! Tam! Nie, tu! A widziałeś moją szyszkę?!
+wiewiorka: Zgubiłem kiedyś łapkę i sama wróciła! | Sama?! To ja usiądę i poczekam na orzechy! …Nie umiem!
+sowa: Skąd ty to wszystko wiesz? | Z książek. A książki wzięły się z pytań takich jak twoje.
+sowa: Nie mam powiek! Zagramy, kto pierwszy mrugnie? | Ja mam po trzy na oko. Wynik znam z góry. Huu.
+papuga: Umiesz powiedzieć „bul”? | Bul! Bul! Cała rola w jednym słowie! Biorę! Biorę!
+papuga: Dlaczego mówisz wszystko dwa razy? | Bo raz jest dla ciebie, a raz dla mnie! Dla mnie!
+zaba: Byłaś mała i dorosłaś! Bolało? | Kum. Najgorsze było pożegnanie z ogonem. Trzymaj swój.
+zaba: Oboje jesteśmy płazami! Kto tu rządzi? | Ja na brzegu, ty na dnie. To się nazywa dwór piętrowy.
+kaczka: Widziałem cię od spodu! Masz śmieszne nóżki! | Kwa! Kapitana nie ogląda się od spodu! To maszynownia!
+kaczka: Dlaczego woda po tobie spływa, a po mnie nie? | Bo ja jestem statek, a ty jesteś łódź podwodna!
+swinka: Czemu się chowasz? Mnie widać z każdej strony! | Łiii! Nie masz się gdzie schować?! Chodź do mojego tunelu!
+swinka: Czego boisz się najbardziej? | Twojego następnego pytania! Łiii! …No, jakie jest?
+koala: Śpisz? A może teraz? A teraz już tak? | Spałem. Teraz liczę twoje „teraz”… chrrr.
+koala: Pokażesz mi, jak się zamyka oczy? | Popatrz… najpierw jedno… chrrr.
+szop: Myjesz jagódki w mojej wodzie? A smakują mną? | Troszkę uśmiechem. Gdzie indziej za to się dopłaca.
+szop: Moja szklanka świeci w słońcu! Ładna, prawda? | Bardzo ładna. A lokator idzie w zestawie?
+wydra: Gdzie pędzisz? Przecież woda nie ucieka! | Ucieka! Nazywa się rzeka! Goń ją ze mną!
+wydra: Twój kamyk spadł mi na zameczek! To prezent? | To był rzut życia! Czyli prezent! Oddasz po meczu?
+aksolotl: Dorosłeś już? Bo ja nie! | Ja też nie! Możemy nie dorastać razem!
+aksolotl: Lubisz mnie czy masz po prostu taki pyszczek? | Jedno i drugie! A ty? O, też się uśmiechasz!
+krowka: Widzisz mnie przez te włosy? | Muuu, widzę coś różowego. Dzień dobry, kwiatuszku!
+krowka: Trawa jest zielona. To czemu mleko jest białe? | Bo ja to w środku bardzo długo mieszam. Muuu.
+kapibara: A co ty robisz? | Siedzę w wodzie. Ty też. Nazwijmy to spotkaniem.
+kapibara: Ile zwierząt na tobie siedzi! Jesteś przystankiem? | Tak. Tylko nikt nie chce odjeżdżać.
+slon: Masz rurkę na nosie! Oddychasz przez nią w wodzie? | Tak! Tru-bul-bul! Nikt inny o to nie zapytał! Zapamiętam!
+slon: Zapomniałem, kim byłem wczoraj! | Aksolotlem! Przedwczoraj też! Możesz mnie zawsze pytać!
+hipopotam: Zrobiło się ciemno! A gdzie ty się kończysz? | Bul! Nie sprawdzałem! Opłyń mnie i opowiedz!
+hipopotam: Też skaczę do wody! A czemu mi nie robi się fala? | Trenuj, mały! Śniadanie, drugie śniadanie i chlup!
+tygrys: „Grrr”? A co to znaczy „grrr”? | Że jestem straszny! …Czemu się dalej uśmiechasz?
+tygrys: W kartonie nie ma wody! Czym tam oddychasz? | Odwagą! I przez dziurkę, którą wygryzłem.
+lew: Mam koronę ze skrzelek! Też jestem królem? | Rrr… No dobrze. Rządzisz w szklance. Do samych krawędzi!
+lew: W Meksyku jestem na banknocie! A ty? | Na banknocie?! Rrr… A ja dopiero na kubku.
+lampart: Czemu wisisz na gałęzi? Ktoś cię wyprał? | Obserwuję. A ty świecisz na różowo. Fatalny kamuflaż.
+lampart: Twoje kropki to bąbelki bez wody? Zrobią „pyk”? | Nie dotykać. Każda ma swój kryptonim.
+zebra: Dlaczego paski, a nie bąbelki? | W kropki chodzi lampart. Dwa wzory naraz to bałagan.
+zebra: Patrzę przez bąbelek i twoje paski falują! | Nowa kolekcja na wiosnę. Proszę nie bulgotać na pokazie.
+zyrafa: Co jest na samej górze? Ja znam tylko dno! | Chmury! A co jest na dnie? Tam jeszcze nie zaglądałam.
+zyrafa: Jak ty pijesz? Masz bardzo długą słomkę? | Staję w szpagacie, jakbym zgubiła kolczyk. Nie patrz.
+nosorozec: Tym szpicem przebijasz bąbelki? | Przebijam wszystko. Nawet kiedy bardzo nie chcę.
+nosorozec: Halo! Tu jestem! W szklance! | Dzień dobry, szklanko! Bardzo mądrze mówisz.
+malpka: Policzyłem twoje ręce! Pięć, razem z ogonem! | Zgadza się! Cztery do psot, piąta trzyma alibi!
+malpka: Czemu robisz moją minę? | Bo fajna! Tylko bolą mnie policzki. Jak ty to trzymasz?
+krokodyl: Ty też masz uśmiech na stałe! | Nareszcie ktoś rozumie! Kłap! To radość, nie apetyt.
+krokodyl: Udajesz kłodę? A co kłoda robi cały dzień? | Leży i się uśmiecha. Kłap. Świetnie byś się nadał.
+pandka: Schodzisz z drzewa głową w dół! Tam jest dno? | Tam jest ziemia! Ale dla mnie to na chwilę sufit!
+pandka: Czemu jesteś ruda, a nie różowa? | Bo dojrzałam, jak jagódka. Ty jeszcze trochę powiś.
+leniwiec: Macham do ciebie od rana! Widzisz? | Widzę. Odmacham, jak tylko wieść dotrze do łapy.
+leniwiec: Rosną na tobie glony! Jesteś akwarium? | Trochę. Czekam, aż rybki znajdą wejście.
+alpaka: Masz chmurkę na głowie! A pada z niej? | Mmm, nigdy. Ta chmurka ma swojego fryzjera.
+alpaka: Ty nucisz „mmm”, ja robię „bul”! Mamy piosenkę! | Mmm-bul. Ty z tyłu, ja z przodu, wiatr w grzywce.
+kangur: Skaczesz i skaczesz! A po co ci dół? | Dół jest po to, żeby się od niego odbić, maluchu!
+kangur: Też skaczę! Tylko w wodzie wychodzi mi powoli! | Drużyno, patrzcie! Powtórka w zwolnionym tempie na żywo!
+lemur: Twój ogon ma paski! A one grają? | Grają basy! Machaj skrzelkami, zrobisz wysokie tony!
+lemur: Tańczę pod wodą! Widać, że szybko? | Widać, że romantycznie! Zwalniamy, proszę państwa!
+surykatka: Pilnuję mojej szklanki! A przed czym się pilnuje? | Przed orłem! W szklance? Hm. Przed łyżeczką.
+surykatka: Co jest w tunelu, kiedy ciebie tam nie ma? | Cisza i jedno „pip”. Zostawiam na wszelki wypadek.
+renifer: Dzwonek! Kto tam? Czy to do mnie? | Dzyń! Do ciebie! Paczka bąbelków, proszę machnąć łapką.
+renifer: Czy płatki śniegu umieją pływać? | Tylko chwilkę. Potem same zostają wodą. Taki rozkład.
+foka: Wystawiasz nos z wody! Co tam jest? | Mewy, wiatr i gofry! Klask! Przyniosę ci zapach!
+foka: Wsssp i nie ma krewetki! A ty jak jesz? | Hop i też nie ma! Gryzienie wymyślił ktoś z wolnym czasem.
+misio: Ty jesteś biały, a ja różowy! Razem jesteśmy lodami! | Lody? Gdzie? A, my. Szkoda. Ale też miło.
+misio: Mieszczę się cały w twojej łapie! | Bo zrobiłem miejsce. Od rana nic w niej nie noszę.
+fenek: Masz takie duże uszy, a ja żadnych! Gdzie są moje? | Chyba je noszę. Od początku były o dwa numery za duże.
+fenek: Na pustyni nie ma wody? To w czym pływacie? | W piasku. Ostrzegam, słabo bulgocze.
+smok: Ty czkasz ogniem, ja bąbelkami! Zróbmy to razem! | Hik! Bul! Fajerwerki z pianą! Tego nie było nawet w bajkach!
+smok: Mój zameczek szuka smoka! Zamieszkasz? | Pod wodą? Hik! Wreszcie nie przypalę zasłon!
+dino: Jak to jest być takim dużym? | Wysoko i głodno. A do nogi jest cały dzień drogi.
+dino: Wymarłeś? A to odrasta? | Jak widać! Rawr! Trochę trwało, ale odrosłem cały!
+jednorozec: Wszyscy myślą, że jestem zmyślony! | Witaj w klubie. Legitymacje są z brokatu.
+jednorozec: A gdzie się kończy tęcza? | Nie wiem. Przy mnie się zaczyna, reszty nie sprzątam.
+kucyk: Ile masz w sobie koni mechanicznych? | Jednego! Małego, ale za to prawdziwego!
+kucyk: Ścigam się dookoła szklanki! Kto wygrywa? | Ty! Drugi też ty! I trzeci! Zająłeś całe podium!
+owieczka: Jesteś bąbelkiem z wełny? | Mee, chyba nie. Ale jeśli pęknę, to przepraszam.
+owieczka: W moim stadzie jestem ja i plastikowa roślinka! | To zapraszam was oboje. Roślinka może stać przy mnie.
+bobr: Stawiasz wodzie ścianę? A ona się nie obrazi? | Obrazi się i zrobi staw. Na tym to polega, młody.
+bobr: Plaskasz ogonem o wodę! Komu bijesz brawo? | To alarm, młody. Ale niech będzie, że tobie.
+kurczak: Masz tylko dwie łapki? A gdzie druga para? | To skrzydełka! Jeszcze się do końca nie rozpakowały!
+kurczak: Tak długo siedziałeś w jajku! Nie nudziło ci się? | Pi! Rosłem! To strasznie dużo roboty, nie próbuj!
+mysz: W internecie machają do mnie obcy ludzie! Czemu? | Pip! Masz tam więcej zdjęć niż koty. Szacunek.
+mysz: Czy prąd w kablach jest mokry? | Nie. I niech tak zostanie. Ty szklanka, ja kabelki.
+
+[glodny]
+Bul… w brzuszku pływa mi nic. Masz coś na to nic?
+Jestem głodny! A skąd głód wie, że to ja?
+Pyszczek mi się uśmiecha, ale brzuszek nie. Pomożesz?
+
+[czestuje]
+Masz! Dzielę na pół. A pół to dużo czy mało?
+Proszę, ta połowa jest twoja! Uśmiechała się do ciebie.
+Weź! Jak się je razem, to jedzenie kończy się weselej.
+
+[dziekuje]
+Wsssp! Dziękuję! Zniknęło tak szybko, że sam się zdziwiłem!
+Dla mnie? A dlaczego? Nie mów! Dziękuję!
+Dziękuję! Macham ci wszystkimi paluszkami, a mam osiemnaście!
+
+[odmawia]
+Nie, dziękuję! To się nie da wciągnąć, a gryźć nie umiem.
+Dziękuję, ale nie. A czy ono się nie obrazi?
+Bul, nie, dziękuję. Popływam obok, kiedy będziesz jeść!
+
+[co_traci]
+Nie chcesz? A na pewno? A teraz? A teraz?
+Nie wiesz, co tracisz! Ja wiem: pycha i jedno „wsssp”!
+Ojej, szkoda. A ono tak się starało być smaczne.
+
+[do_zabawy]
+Pobawimy się w berka? A berek to ten z przodu czy z tyłu?
+Goń mnie! Albo ja ciebie! Albo gońmy się w kółko!
+Kto szybciej przy zameczku? Trzy, dwa, bul!
+
+[goni]
+Płynę, płynę! A dlaczego tam jest tak daleko?
+Łapki, szybciej! Wszystkie cztery naraz!
+
+[ucieka]
+Hihi, uciekam! A dokąd się ucieka?
+Bul, bul! Jestem śliski i szczęśliwy!
+
+[walka]
+Zapasy! Uwaga, jestem z galaretki, trudno mnie chwycić!
+Teraz jestem straszny! A po czym to widać?
+Bul! Atakuję uśmiechem! Broń się!
+
+[wygrana]
+Wygrałem? A co się robi z wygraną? Wciąga?
+Hura! Galaretka górą! Bul, bul, bul!
+
+[przegrana]
+Przegrałem! Nic nie szkodzi, humor też mi odrasta.
+Ojej, leżę na dnie. A, to przecież mój dom!
+
+[zazdrosc]
+A ja? A kiedy ja? A teraz już ja?
+Uśmiecham się, ale w skrzelkach mi trochę zazdrośnie.
+Czy te ciepłe chmurki przypłyną też tutaj?
+
+[lubi]
+Gdybym miał jeden bąbelek, byłby twój. Cały!
+Lubię cię! A widać to? Bo uśmiech mam zawsze.
+Nie dorosnę nigdy. Z tobą to wcale nie szkoda!
+
+[nie_lubi]
+Moja plastikowa roślinka ma więcej do powiedzenia.
+Nie lubię cię dzisiaj! O jutro jeszcze się zapytam.
+Bul. To było niemiłe „bul”, żeby nie było wątpliwości.
+
+[spi_razem]
+Śpię obok z otwartymi oczami. Popilnuję twoich snów!
+Bul… tu jest miejsce. A sny mogą być wspólne?

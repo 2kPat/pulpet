@@ -1,0 +1,144 @@
+[obrazki]
+f_pies_oczy: Tę minę znam. Tak patrzyliśmy, gdy na niebie coś się zaświeciło.
+f_pies_przebranie: Nowy gatunek! Wielki nos, szklane oczy. Nazwę go Okularozaur.
+f_pies_mruzy: Zamknął oczy i czeka na następną epokę. Dobra metoda, polecam!
+f_buldog_lezak: Warstwa pierwsza: leżak. Warstwa druga: buldog. Geolog by się ucieszył.
+f_mops_koc: Gotowy na epokę lodowcową! Za dinozaurów nikt nie miał kocyka.
+f_pies_glowa: Powiedziałem mu, ile mam milionów lat. Teraz próbuje to policzyć.
+f_pies_usmiech: Ząbki na wierzchu i cały w puchu, zupełnie jak raptor sąsiadów!
+f_kot_lata: Za moich czasów latały pterozaury, a teraz koty? Co za postęp!
+f_kot_kaptur: Pierwsze ssaki też siedziały w norkach i tak na nas łypały. Pamiętam!
+f_kot_dumny: Ta mina mówi: „przetrwaliśmy, a wy nie”. No dobrze, gratuluję.
+f_kot_jezyk: Ziewnięcie na cały pysk! U nas po takim kładły się paprocie.
+f_kot_miau: Prawie rawr! Trzeba tylko dodać dwa „r” i kilka ton.
+f_wiewiorka: Zakop orzech głęboko! Za milion lat będzie z niego piękna skamielina.
+f_surykatki: Ustawiły się jak wystawa w muzeum, tylko futerka zostały. Ile za bilet?
+f_kaczatko: Prawnuczek! Dinozaury nie zniknęły, tylko nauczyły się kwakać.
+f_kaczki_mama: Zjazd rodzinny nad wodą, a mnie nikt nie zaprosił? Halo, kuzynko!
+f_leniwiec: Kiedyś leniwce były wielkie jak słonie. Ten chyba zbiegł się w praniu.
+f_pingwin_spacer: Dinozaur we fraku! Serio, pingwiny to moja rodzina. Ta elegantsza część.
+f_pingwin_dmuchany: Kuzynie, ale urosłeś! A, ozdoba. Szkoda, już chciałem się witać.
+f_alpaka_fryzura: Takiej kryzy na głowie nie miał nawet triceratops!
+f_alpaka_nos: Co to jest? A dlaczego kędzierzawe? A czemu tak blisko?
+f_sowa: Babcia raptorka patrzyła identycznie, gdy ktoś nie zjadł obiadu.
+r_wydra_maluch: Moja mama ważyła parę ton, więc na brzuchu się nie jeździło. Zazdroszczę!
+f_szop_lisc: Ładnie się schował w liściach. Oj, chyba właśnie zjadam mu kryjówkę.
+f_szop_beczka: Zerka, czy na zewnątrz już nowa epoka. Ja też zawsze sprawdzam.
+r_panda_zza_drzewa: Roślinożerca! Siadam obok, tylko gdzie podają paprocie?
+f_pies_nos: Eksponat numer jeden: „Nos, zachowany w całości”. Proszę nie dotykać!
+f_wombat_rycina: Stary obrazek? Dla mnie to wczoraj! Moje portrety robią z samych kości.
+f_zaba_krolewna: Żaby pamiętam jeszcze z jury. Koronę musiała dostać już po nas.
+f_dom_sowa: Dom wygląda jak ptak, a ptaki to dinozaury. Czyli to jest dinozaur z drzwiami!
+f_auto_jajko: Jajko na kołach! Pewnie wykluje się z niego mały autobus.
+r_balwan_potwor: Zielone oczy i krzywe zęby? U nas w klasie wszyscy tak wyglądali.
+f_glowa_gliniana: Odkopali ją, a ona się uśmiecha. Mnie też proszę odkopywać delikatnie.
+r_koza_drzewo: Obgryza drzewo od góry! Brachiozaur robił to samo, tylko z ziemi.
+f_kosmos_plecak: Halo, tam na górze! Czy nic dużego do nas nie leci? Pytam z doświadczenia.
+f_kosmos_selfie: Do selfie trzeba mieć długie ręce. Mnie na zdjęciu wychodzi sam nos.
+r_kapibara_zrodlo: Spadają na nią kule z nieba, a ona nic? My reagowaliśmy bardziej nerwowo.
+r_kot_kubki: Trzy kubki przepadły bez śladu. O dinozaury też spytajcie tego kota.
+r_leniwiec_wyscig: Zanim zrobi drugi krok, zdążą się przesunąć kontynenty. Dopinguję!
+r_zolw_deskorolka: Żółwie znam od triasu! Wtedy jeździły bez okularów.
+r_smok_tort: Smok to taki dinozaur, który przesadził z ostrym sosem.
+r_owce_plot: Do snu liczę ery: trias, jura… A ta czarna przeszła bokiem do kredy.
+r_slon_drzewo: Ja schowałem się raz w piasku. Szukali mnie parę milionów lat!
+r_hustawka_krowka: Gdyby tam skoczył tyranozaur, kurczaczek byłby już na Marsie!
+r_jez_balonik: Pękł, a on od razu dmucha drugi. Z takim uporem przetrwałby każdą epokę!
+r_surykatki: Spóźniła się o sekundę? Ja o 66 milionów lat i też mi było głupio.
+r_pingwiny_domino: Kuzyni leżą warstwami, najmłodszy na wierzchu. W skałach jest tak samo!
+r_chomik_policzki: Pcha, pcha i nagle bum! Znałem wulkan z takimi samymi policzkami.
+r_sowa_glowa: Żeby spojrzeć za siebie, muszę zawrócić cały, z ogonem. A jej wystarcza szyja!
+r_pies_ogon: Swojego nie łapię, bo ma kolce. Raz sprawdziłem. Raz wystarczy.
+r_zyrafa_szalik: Diplodok marzł w szyję całe życie. Owiec jeszcze nie wynaleziono!
+r_panda_sniezka: Okrągłe i się toczy! Moje kamienne koło w wersji zimowej.
+r_zolw_autobus: Za moich czasów jeździło się diplodokiem. Miał przystanki na szyi!
+r_aksolotl_babel: Rybka w kulce, jak komar w bursztynie! Tylko dużo weselsza.
+r_mysz_ciezary: Łapki malutkie, a podnosi dwa sery! Moje na razie podnoszą listek.
+r_dino_kicha: Hej, to ja! Kichnąłem raz, a mówią, że przesunęła się Afryka.
+r_balwan_plaza: Kuzynka papuga znów coś zwędziła. Przepraszam za rodzinę, panie bałwanie!
+r_hipopotam_wanna: Bach i wanna pusta! Tak powstają kratery, tylko zwykle bez kaczuszki.
+r_karton_szpieg: Kości się nie kradnie! Kości się podpisuje i stawia w gablocie.
+r_szop_wata: Wata wyginęła w trzy sekundy. Przykro mi, szopie, znam to uczucie.
+r_lis_nurek: Wykopaliska! Na razie widać ogon, reszta liska leży w głębszej warstwie.
+r_renifer_lampki: Coś miga na czerwono! Meteoryt? Nie? Uff, tylko nos.
+r_krolik_magik: U nas z niedużego jajka wychodził diplodok. To dopiero była sztuczka!
+r_kot_choinka: W iglakach zawsze ktoś siedział. U nas miał tylko większe zęby.
+r_wydry_lapki: Na moje rączki trzeba by podpłynąć bardzo, bardzo blisko. Ktoś chętny?
+r_pingwin_lodowka: Prywatna epoka lodowcowa, i to z arbuzem! Kuzyn się urządził.
+r_jajko_nogi: Też biegłem prosto z jajka! Moja skorupka leży teraz w muzeum.
+r_zaba_mucha: Identyczną muchę widziałem w bursztynie. Siedziała znacznie grzeczniej.
+r_owca_suszarka: Moi kuzyni też nosili puch, zanim to było modne. Ale nigdy aż tyle!
+r_koala_budzik: Budzik płaski jak skamielina. Śpij, koalo, do następnej ery!
+g_bizon_galop: Rogi triceratopsa wzięto kiedyś za rogi bizona. Cześć, kuzynie z pomyłki!
+g_husky_wyje: Moja mama poznawała nas po ryku z drugiej doliny. On też by się nie zgubił!
+g_jez_drepcze: Kolce na grzbiecie, krótkie nóżki, drepcze. Wydali mnie w wersji mini!
+g_kakadu_lot: Kuzynka z epoki czarno-białej! Moja była w kolorze, tylko nikt nie nagrał.
+r_koliber_kwiat: Cicho, najmniejszy dinozaur świata je obiad! Tak, ten bzyczący.
+g_kot_biegnie: Stary film? Słodkie. Sto lat to u nas jedna przerwa na paproć.
+g_kot_myje_malucha: Mama szorowała mi płyty na plecach, każdą z obu stron. Trwało to całą jurę!
+g_kot_slupka: Dwie nogi, małe łapki z przodu, macha. Kogoś mi przypomina… Mnie!
+r_kot_supel: Gdyby tak skamieniał, paleontolog składałby go trzy lata.
+g_kot_ziewa: Taki mały, a otwiera się jak allozaur! Na szczęście to tylko ziewanie.
+g_panda_bambus: Siedzi, chrupie zielone, nikt jej nie goni. Ona wygrała ewolucję!
+r_pandy_zapasy: Gdy my się tak siłowaliśmy, powstawały doliny. Delikatne te pandy!
+g_papuga_mikrofon: Dinozaur udziela wywiadu! Kuzynko, powiedz im o mnie. I o paprociach.
+r_pies_lody: Czyli to jest epoka lodowcowa, ale w misce? Takiej się nie boję!
+r_pingwin_mysli: Kuzyn też sprawdza niebo, lewa strona, prawa strona. Rodzinny nawyk.
+g_pingwiny_czulosci: Kto by pomyślał, że z nas, dinozaurów, wyrosną takie pieszczochy!
+g_slon_czlapie: Dudni prawidłowo. Ale czemu ma ogon z przodu? I drugi z tyłu?
+g_wielblad_klus: Dwa garby i już taki dumny? Mam siedemnaście płyt i nie biegam z tym po świecie.
+r_wiewiorka_chowanego: Zza paproci tak samo zerkałem na allozaura. Powodzenia, mała!
+r_wydra_pralka: Wir, plusk, piana! Tak powstawały oceany, tylko trwało to dłużej.
+r_wydra_turla: Wygniata kółka w trawie! Za milion lat powiedzą, że to ślad dinozaura.
+f_pies_dziura: Coś się wykluwa z papieru! Jajko byłoby wygodniejsze, ale witaj na świecie.
+r_lew_ryk: Rawr świnki: dziesięć na dziesięć. Ssaki zawsze były małe i niedoceniane.
+r_tygrys_ogorek: Zostawił warzywo i uciekł?! Lemurze, dziel się, ja też jem zielone!
+r_zebra_kasa: Mnie lepiej nie skanować. Wyskoczy: „termin ważności minął w kredzie”.
+r_nosorozec_wieza: Coś małego siada z nieba i wszystko się wali. Skądś to znam.
+r_bobr_wykalaczka: Po moim obiedzie też znikało drzewo, ale wykałaczki nikt mi nie dał!
+r_kucyk_rog: Triceratops pożyczyłby mu jeden, miał aż trzy! Tylko że bez wafelka.
+r_foka_curling: Kontynenty też tak sunęły: stoją, stoją, a potem ktoś rzuca rybę.
+r_alpaka_aparat: Pamiętam, jak te góry rosły! A teraz zasłania mi je czyjś język.
+
+[film]
+A kto to? A dlaczego? A co było przedtem? Dobrze, już cicho.
+Siadam z tyłu, bo moje płyty wszystkim zasłaniają.
+Klaskałbym, ale rączki się nie spotykają. Rawr zamiast braw!
+Mam paproć do chrupania. Paprochy pozbieram w następnej epoce.
+Za moich czasów wieczorem oglądało się gwiazdy. Obsada była duża.
+[film_zwierzeta]
+Same nowe modele! Wyszły już po mojej epoce.
+Jak zobaczysz ptaka, pomachaj. To rodzina!
+[film_jedzenie]
+Czy będzie paproć w sosie własnym? Pytam w imieniu całej jury.
+[film_gry]
+Dosięgam tylko jednego przycisku. Wciskam! Rawr!
+[film_sport]
+Podskoczyłbym z radości, ale potem trzeba by poziomować boisko.
+[film_auta]
+Koła! Nareszcie ktoś docenił mój okrągły kamień!
+[film_bajka]
+Dawno temu? Ale jak dawno? W jurze czy w kredzie?
+[film_straszny]
+Zasłoniłbym oczy, ale rączki nie sięgają! Widzę wszystko! Ratunku!
+[film_smieszny]
+Śmieję się i cały dom drży. To jeszcze śmiech czy już trzęsienie ziemi?
+[film_nauka]
+Sprawdzam, czy dobrze o nas opowiadają. W końcu tam byłem!
+[film_podroze]
+Kiedyś to był jeden kontynent i wszędzie chodziło się piechotą.
+[piosenka]
+„{tytul}”? Świeżutkie! Moje jedyne płyty są na grzbiecie.
+Kuzyni ptaki śpiewają ładniej, ale to ja robię bas. Rawr!
+Dałbym tu więcej tupania. Tup po każdym wersie!
+[piosenka_szybka]
+Tup, tup, tup! Paprocie tańczą, choć nikt ich nie prosił!
+Rączki krótkie, ale jak machają! Podejdź bliżej, to zobaczysz!
+Ogon też tańczy! Proszę odsunąć kubek i lampę!
+[piosenka_wolna]
+Spokojnie jak popołudnie w jurze, kiedy wszyscy trawili.
+Przy takiej melodii mógłbym powoli skamienieć ze szczęścia.
+Kołysze mnie jak paproć na ciepłym wietrze. Rawr, szeptem.
+[piosenka_swieta]
+Choinka pachnie domem! Iglaki to było nasze drugie danie.
+Dzwoneczki na kolcach ogona! Odwracam się i mamy koncert.

@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: Szanowny pan też właśnie zobaczył rachunek za śledzie?
+f_pies_przebranie: Bal maskowy! Nos osobliwy, ale bez muszki nie wpuszczają.
+f_pies_mruzy: Smakuje chłodny wiatr z zamkniętymi oczami. Prawdziwy koneser mrozu.
+f_buldog_lezak: Leżakowanie w pełnym słońcu? Proszę mu chociaż podać kostkę lodu.
+f_mops_koc: Koc zamiast fraka, drogi mopsie? Na mrozie wybaczam, na balu nie.
+f_pies_glowa: Skłonił głowę na powitanie! Kudłaty, a jak dobrze wychowany.
+f_pies_usmiech: Moje kolce chowam w dziobie. Ten pan pokazuje ząbki już na wejściu!
+f_kot_lata: Nawet kot dostał pozwolenie na lot, a ja dalej czekam w kolejce.
+f_kot_kaptur: Wszedł bez zaproszenia i nie zdjął kaptura. Szatnia jest po lewej!
+f_kot_dumny: Nareszcie ktoś, kto trzyma głowę jak do walca. Czy mogę prosić?
+f_kot_jezyk: W towarzystwie ziewanie zakrywamy płetwą. Łapką też wypada.
+f_kot_miau: Skarga na obsługę? Rozumiem. Mnie raz podano ciepłego śledzia.
+f_wiewiorka: Trzyma orzeszek oburącz i nie kruszy. Moje uznanie, madame.
+f_surykatki: Stoją ciasno jak nasza kolonia w mróz! Tylko skąd ten piasek?
+f_kaczatko: Młodzieniec w puchu, frak dostanie z czasem. Też tak zaczynałem.
+f_kaczki_mama: Przedszkole nad wodą, zupełnie jak u nas. Tylko nasze ma podłogę z lodu.
+f_leniwiec: Frak zsunąłby mu się na głowę. Dlatego pingwiny nie wiszą.
+f_pingwin_spacer: Kuzyn przylądkowy na plaży! Poznaję ten krok. Gdzie zgubiłeś kolonię?
+f_pingwin_dmuchany: Wujek po świątecznym obiedzie? Ach, ozdoba. Szalik i tak twarzowy.
+f_alpaka_fryzura: Kuzyn złotoczuby uchodzi za modnego. Niech lepiej nie widzi tej grzywki.
+f_alpaka_nos: Proszę o krok w tył, droga alpako. Zaczynamy od ukłonu, nie od nosa.
+f_sowa: Groźny portier. Zaproszenie mam pod płetwą, proszę tak nie patrzeć.
+r_wydra_maluch: Maleństwo na brzuchu mamy! U nas nosi się je na stopach taty.
+f_szop_lisc: Maska zamiast zaproszenia. Kelner, proszę policzyć krewetki!
+f_szop_beczka: Zerka przez ramię jak gość, który pomylił pokoje. Igloo jest obok!
+r_panda_zza_drzewa: Czarno-biały strój wieczorowy, a jada na trawie. Droga pando, gdzie obrus?
+f_pies_nos: Nos podał, łapy nie podał. Zaczniemy powitanie od nowa?
+f_wombat_rycina: Portret szlachetnego przodka. U mnie w igloo wisi podobny, z rybą.
+f_zaba_krolewna: Wasza wysokość! Kłaniam się nisko i uprzedzam: much nie jadam.
+f_dom_sowa: Budynek marszczy brwi na mój widok. Czy coś jest nie tak z muszką?
+f_auto_jajko: Wysiada się przodem i frak się nie gniecie. Biorę, jeśli jest na płozach.
+r_balwan_potwor: Cały z lodu, więc z dobrej rodziny. Nad uśmiechem popracujemy.
+f_glowa_gliniana: Uśmiecha się i nie komentuje mojej muszki. Prawdziwy dżentelmen!
+r_koza_drzewo: Jestem ptakiem i nigdy nie siedziałem na gałęzi. A koza? Proszę bardzo!
+f_kosmos_plecak: Biały strój, mróz i ani jednego drzewa. Czułbym się tam jak w domu.
+f_kosmos_selfie: W takim hełmie nie przekrzywi się muszka. Czy szyją je na pingwina?
+r_kapibara_zrodlo: Gorąca kąpiel? Dziękuję, postoję. Mandarynki poproszę mrożone.
+r_kot_kubki: Porcelana! U nas podkrada się kamyki, ale serwis zostaje w całości.
+r_leniwiec_wyscig: Drepczę równie dostojnie. Różnica w tym, że ja czasem docieram.
+r_zolw_deskorolka: Szalik, okulary, poślizg! Proszę się posunąć, dołączam na brzuchu.
+r_smok_tort: Deser podano na gorąco, nawet bardzo. Dla mnie proszę sorbet.
+r_owce_plot: Białe skaczą, czarna obchodzi z godnością. Oto siła stroju wieczorowego!
+r_slon_drzewo: Na lodzie nie ma nawet takiego drzewka. Chowamy się za sąsiadem.
+r_hustawka_krowka: Nielot, a poleciał i wrócił na dmuchawcu! Proszę o adres tej krówki.
+r_jez_balonik: Kolce nie sprzyjają czułościom. Frak jest gładki, polecam krawca.
+r_surykatki: Spóźnione wejście na bal, a jednak najładniejszy ukłon wieczoru.
+r_pingwiny_domino: Moja kolonia! Na zjeździe rodzinnym zawsze ktoś kogoś potrąci.
+r_chomik_policzki: Przy bufecie nakładamy na talerz, nie do policzków. I piłkę zostawiamy!
+r_sowa_glowa: Taniec samą głową! Elegancko i nikt nikomu nie depcze po stopach.
+r_pies_ogon: Tańczył z własnym ogonem, a muzyka ucichła. Znam tę niezręczną ciszę.
+r_zyrafa_szalik: Mój szalik kończy się po dwóch zwojach. Szyi mi poskąpiono, stylu nie.
+r_panda_sniezka: Turla się, zamiast sunąć na brzuchu. Droga pando, służę lekcją!
+r_zolw_autobus: Kierowca w puchu, autobus w skorupie. Czy zamiast biletu wystarczy ukłon?
+r_aksolotl_babel: Rybka odjechała prywatnym powozem. A miałem zaprosić ją na obiad.
+r_mysz_ciezary: Tak drobna dama i dwa sery nad głową! Odkręci mi pani słoik ze śledziem?
+r_dino_kicha: Na zdrowie! Chusteczkę? Mam w kieszonce, haftowaną w śledzie.
+r_balwan_plaza: Moi kuzyni z Galapagos też mieszkają w cieple. Ale nie są ze śniegu!
+r_hipopotam_wanna: Skok na bombę do wanny? U nas najpierw pyta się krę, czy wytrzyma.
+r_karton_szpieg: Sąsiedzi podkradają mi kamyki z gniazda. Teraz będę liczył też kartony.
+r_szop_wata: Woda i deser to złe towarzystwo, drogi szopie. Podajemy wyłącznie na lodzie.
+r_lis_nurek: Ten w szaliku to ja. Milczałem, bo wypadało poczekać, aż lis wstanie.
+r_renifer_lampki: Żyrandol na własnej głowie! Możemy zaczynać bal, panno myszko.
+r_krolik_magik: Słoń wyszedł z cylindra niewymięty. Do fraka biorę taki sam!
+r_kot_choinka: Ktoś przyszedł na przyjęcie przed czasem i czeka w dekoracji.
+r_wydry_lapki: Zasnęły w połowie tańca i żadna nie puściła partnerki. Klasa!
+r_pingwin_lodowka: Cóż, przyłapano mnie. Przed wyjęciem arbuza proszę pukać.
+r_jajko_nogi: Porządne jajo siedzi na stopach taty. A to ma własne stopy!
+r_zaba_mucha: Usiadła na nosie, choć wolnych krzeseł było pełno. Zawołać kelnera?
+r_owca_suszarka: Z puchu wyrosłem w dzieciństwie. Frak suszymy wyłącznie na wietrze.
+r_koala_budzik: Tak się nie zwalnia służby! Wystarczyło szepnąć: jeszcze pięć minut.
+r_lew_ryk: Dama powiedziała swoje, pan stracił fryzurę. Dyskusję uważam za zamkniętą.
+r_tygrys_ogorek: Sałatkę podano, a gość siedzi na palmie. Proszę zejść, już po ogórku!
+r_zebra_kasa: Czerń i biel, a takie kłopoty przy kasie? Frak przechodzi bez skanowania.
+r_nosorozec_wieza: Podwieczorek na szczycie, a motyl usiadł bez pytania. I po serwisie!
+r_bobr_wykalaczka: Dłubać w zębach przy gościach? I to całym drzewem? Drogi panie bobrze!
+r_kucyk_rog: Zjeść komuś ozdobę z czoła, i to bez serwetki! Przyznaję, wyglądała chłodno.
+r_foka_curling: Mój rzut, moja miotła, moja ryba. Foczka mówi, że to jej punkt. Ustąpiłem.
+r_alpaka_aparat: Całowanie w obiektyw już na powitanie? Wystarczyłby skromny ukłon!
+g_bizon_galop: Futro po kolana i galop w takim stroju? Podziwiam odwagę, nie krawca.
+g_husky_wyje: Zwykle ciągnie sanie, a dziś jest pasażerem. Jak widać, wymagającym!
+g_jez_drepcze: Ten krok, ten pośpiech, te krótkie nóżki! Jakbym patrzył w lustro.
+g_kakadu_lot: Biały frak i ukłon w powietrzu! Zazdroszczę po cichu, bo tak wypada.
+r_koliber_kwiat: Je w powietrzu i nie siada do stołu! Krzesło dla pana kolibra, proszę!
+g_kot_biegnie: Dostojny spacer, potem nagły galop. Spóźniony na własny portret!
+g_kot_myje_malucha: Przed przyjęciem dzieci muszą lśnić. Mnie czesano dziobem, równie stanowczo.
+g_kot_slupka: Prosto, na dwóch nogach, płetwy w górę! Brakuje mu tylko ukłonu.
+r_kot_supel: Wieczorna toaleta na oczach wszystkich? Proszę chociaż o parawan.
+g_kot_ziewa: Woła kelnera? Rybka będzie za kwadrans, można już zamknąć pyszczek.
+g_panda_bambus: Rozsiadła się jak w loży i chrupie. W czerni i bieli wypada nawet to.
+r_pandy_zapasy: Dwa eleganckie stroje tarzają się po ziemi! I kto to wyprasuje?
+g_papuga_mikrofon: Szary garnitur, pewny głos. Kto dziś przemawia? Poproszę o ciszę na sali!
+r_pies_lody: Lody bez łyżeczki, prosto z miski! Wybaczam, bo zimne.
+r_pingwin_mysli: Kuzyn maskowy! Rozgląda się za lokajem, a ten znów poszedł na ryby.
+g_pingwiny_czulosci: Poprawiają sobie kołnierzyki! U nas tak wygląda „kocham cię”.
+g_slon_czlapie: Nos do samej ziemi! Przy stole proszę go trzymać na kolanach.
+g_wielblad_klus: Futro na pustyni? Drogi panie, proponuję przerwę na krze i szklankę lodu.
+r_wiewiorka_chowanego: Podgląda przyjęcie zza drzewa. Proszę śmiało, orzeszki są na tacy!
+r_wydra_pralka: Szoruje się, jakby szła na bal u królowej. Zatańczymy, gdy wyschnie?
+r_wydra_turla: Taki talent do ślizgu, a marnuje się na trawie! Zapraszam na lód.
+f_pies_dziura: Do salonu wchodzi się drzwiami! Trudno, płaszcz proszę powiesić na dziurze.
+
+[film]
+Proszę szeptem, jesteśmy w kinie. Chrupanie krewetek się nie liczy.
+Siedzę prosto, we fraku, jak na premierze. A gdzie twoja muszka?
+Zająłem ci miejsce. Kamykiem, żeby nikt nie usiadł.
+Czy w przerwie podają lody? Przyszedłem głównie dla lodów.
+Wzruszająca scena. Proszę nie patrzeć, topnieję z godnością.
+[film_zwierzeta]
+Jeśli pokażą biegun północny, proszę mnie tam nie szukać. Mieszkam na południu.
+Oceniam ubiór: paski, cętki, futra… Frak nadal bez konkurencji.
+[film_jedzenie]
+Słodyczy nie czuję wcale, więc oceniam ułożenie na talerzu.
+[film_gry]
+Czekam na lodowy poziom. Pokażę wtedy, jak skręca się brzuchem.
+[film_sport]
+Kibicuję na stojąco. Siadanie we fraku zresztą słabo mi wychodzi.
+[film_auta]
+Zamiast kół polecam brzuch i lekki spadek terenu.
+[film_bajka]
+Porządna bajka ma bal i kogoś we fraku. Jestem do dyspozycji.
+[film_straszny]
+Nie drżę ze strachu. To frak drży, proszę go uspokoić.
+[film_smieszny]
+Zachichotałem tak, że muszka odpadła. Proszę o dyskrecję.
+[film_nauka]
+Proszę mówić wolniej, notuję na krze, a kra się topi.
+[film_podroze]
+Upały zwiedzam chętnie. Przez szybę i z wiaderkiem lodu.
+
+[piosenka]
+„{tytul}” brzmi jak hasło wielkiego balu. Stawię się punktualnie.
+Czy mogę prosić do tańca? Depczę wyłącznie własne stopy.
+Tup, tup, ukłon. Da się do tego tańczyć z fasonem.
+[piosenka_szybka]
+Ojej, tego nie uczyli na kursie walca! Tupię podwójnie!
+Frak fruwa, płetwy klapią! Udaję, że tak miało być.
+Parkiet śliski, tempo szalone. Resztę zatańczę na brzuchu!
+[piosenka_wolna]
+Nareszcie coś do przytulania. Kolonia kołysze się tak całą zimę.
+Płynie jak kra w bezwietrzny dzień. Nie popędzajmy jej.
+Bujam się ostrożnie, jakbym miał jajo na stopach. Nawyk po tacie.
+[piosenka_swieta]
+Śnieg, dzwonki, elegancja! Śpiewają o moim podwórku.
+Strój świąteczny noszę cały rok. Dodam tylko czerwoną muszkę.

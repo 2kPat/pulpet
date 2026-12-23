@@ -16,6 +16,8 @@ mod zima;
 pub mod zabawy;
 #[path = "seans.rs"]
 pub mod seans;
+#[path = "wyciaga.rs"]
+mod wyciaga;
 use std::f32::consts::{PI, TAU};
 use tiny_skia::{Pixmap, PixmapPaint, Transform};
 
@@ -23,6 +25,8 @@ use tiny_skia::{Pixmap, PixmapPaint, Transform};
 mod sluch;
 #[path = "humor.rs"]
 mod humor;
+#[path = "uczucia.rs"]
+mod uczucia;
 
 #[derive(Clone, Copy, PartialEq, Debug)]
 pub struct Prostokat {
@@ -89,6 +93,8 @@ enum Ciagane {
 enum Po {
     Nic,
     Zaczepka,
+    /// Przytulić się do kursora.
+    Przytul,
     Rzecz,
     Oddaj,
     Schowaj(u8),
@@ -134,6 +140,8 @@ enum Stan {
     Smutny,
     Zly,
     Ignoruje,
+    /// Reszta uczuć: duma, wstyd, zawroty głowy…
+    Czuje(uczucia::Uczucie),
     /// Szczegóły trzyma `zabawy.gra`.
     Zabawa,
     /// Szczegóły trzyma `seans.film`.
@@ -153,6 +161,13 @@ enum Znak {
     Iskra(u32),
     Snieg,
     Platek,
+    Ikonka(uczucia::Ikonka),
+}
+impl Znak {
+    /// Ikonka nastroju wisi dłużej, żeby dało się ją zauważyć; błyski to tylko ozdoba.
+    fn nastroj(self) -> bool {
+        matches!(self, Znak::Ikonka(i) if i != uczucia::Ikonka::Blysk)
+    }
 }
 struct Czastka {
     znak: Znak,
@@ -299,6 +314,8 @@ pub struct Silnik {
     pub sluch: sluch::Sluch,
     pub zabawy: zabawy::Zabawy,
     pub seans: seans::Seans,
+    uczucia: uczucia::Uczucia,
+    pub obrazki: wyciaga::Obrazki,
 }
 
 /// Zapas wokół płótna [lewy, górny, prawy, dolny]: odbicie, skok i obrót nie mogą niczego uciąć.
@@ -389,6 +406,8 @@ impl Silnik {
             sluch: Default::default(),
             zabawy: Default::default(),
             seans: Default::default(),
+            uczucia: Default::default(),
+            obrazki: Default::default(),
         };
         z.ustaw_skale(s_dpi);
         z
@@ -416,6 +435,9 @@ impl Silnik {
         }
         if !self.ma_domek() && self.w_domku() {
             self.wyjdz_z_domku();
+        }
+        if self.ust.cisza || self.ust.ukryty {
+            self.odloz_obrazek();
         }
         if self.ust.ukryty {
             self.przestan();
@@ -499,6 +521,7 @@ impl Silnik {
         if matches!(self.stan, Stan::Idzie { .. } | Stan::TrzymaKursor { .. } | Stan::Ciagnie { .. } | Stan::Wciska { .. }) {
             self.zacznij(Stan::Siedzi, 3.0);
         }
+        self.zabierz_obrazek();
     }
     fn wyjdz_z_domku(&mut self) {
         if self.w_domku() {
@@ -517,7 +540,7 @@ impl Silnik {
     fn mow_tak(&mut self, tekst: String, wazny: bool) {
         let nazwa = if self.ust.imie.trim().is_empty() { self.g.nazwa } else { self.ust.imie.trim() };
         let tekst = tekst.replace("{imie}", nazwa);
-        if self.dymek.as_ref().is_some_and(|d| d.wiek < 1.2 || d.wazny) {
+        if self.dymek.as_ref().is_some_and(|d| d.wiek < 1.2 && !d.slowa() || d.wazny) {
             // Przypomnienia idą przodem i żadne nie przepada; zwykłe gadanie najwyżej trzy naprzód.
             let wazne = self.kolejka.iter().filter(|k| k.1).count();
             if wazny {
@@ -575,7 +598,10 @@ impl Silnik {
         }
         let zly = self.zly();
         self.udobruchaj(0.3);
-        if self.poglaskany_na_filmie() {
+        if self.poglaskany_na_filmie() || self.poglaskany_przy_obrazku() {
+            return;
+        }
+        if !zly && self.dosc_glaskania() {
             return;
         }
         if !matches!(self.stan, Stan::Siedzi) || self.poza.radosc < 0.5 {
@@ -948,7 +974,10 @@ impl Silnik {
     // ---------- Jeden krok czasu ----------
     pub fn krok(&mut self, we: &Wejscie, sw: &mut dyn Swiat) {
         let dt = we.dt.min(0.1);
-        self.ekrany.clone_from(&we.ekrany);
+        if self.ekrany != we.ekrany {
+            self.zabierz_obrazek();
+            self.ekrany.clone_from(&we.ekrany);
+        }
         let ruch_kursora = odl(we.kursor, self.kursor);
         self.kursor_stoi = if ruch_kursora > 1.0 { 0.0 } else { self.kursor_stoi + dt };
         for (v, d) in [(&mut self.v_kursora.0, we.kursor.0 - self.kursor.0), (&mut self.v_kursora.1, we.kursor.1 - self.kursor.1)] {
@@ -969,6 +998,7 @@ impl Silnik {
         self.krok_zimy(dt);
         self.krok_nastroju(dt, we);
         self.krok_humoru(dt);
+        self.krok_uczuc(dt, we, sw);
         self.krok_seansu(dt, sw);
         // Kursor nagle śmignął tuż obok: odruch jak u prawdziwego zwierzaka.
         if self.po_strachu <= 0.0
@@ -983,6 +1013,7 @@ impl Silnik {
         let c = self.krok_stanu(dt, we, sw);
         self.wygladz_uklad(dt);
         self.krok_pozy(dt, c);
+        self.krok_obrazka(dt);
         self.posluchaj(dt);
         if self.fajerwerki > 0.0 {
             let przed = self.fajerwerki;
@@ -1000,7 +1031,7 @@ impl Silnik {
         for k in &mut self.czastki {
             k.x += k.vx * dt;
             k.y += k.vy * dt;
-            k.zycie -= dt / 1.3;
+            k.zycie -= dt / if k.znak.nastroj() { 2.3 } else { 1.3 };
             if matches!(k.znak, Znak::Okruch(_) | Znak::Snieg) {
                 k.vy += 260.0 * dt;
             }
@@ -1011,6 +1042,7 @@ impl Silnik {
             Stan::Spi | Stan::WDomku if self.czastki.is_empty() => 0.09,
             Stan::Stoi | Stan::Siedzi | Stan::Smutny | Stan::Ignoruje => 0.033,
             Stan::Oglada | Stan::Tanczy(_) => self.tempo_seansu(),
+            Stan::Zabawa if self.pokazuje_obrazek() => 0.033,
             _ => 0.016,
         };
     }
@@ -1183,7 +1215,7 @@ impl Silnik {
         self.do_gadania -= dt;
         if self.do_gadania <= 0.0 {
             self.do_gadania = self.ust.gadanie_min.max(1) as f32 * 60.0 * los(0.7, 1.3) / ch.gadula;
-            if self.ust.gadanie_min > 0 && self.foch <= 0.0 && self.dymek.is_none() {
+            if self.ust.gadanie_min > 0 && self.foch <= 0.0 && self.bez_odzywki() {
                 match (self.ust.ciekawostki, self.ust.zarty) {
                     _ if fastrand::f32() < 0.25 && self.powiedz_po_swojemu() => {}
                     (true, true) if fastrand::f32() < 0.4 => self.zart(),
@@ -1211,14 +1243,14 @@ impl Silnik {
         if self.dalej_tanczy() {
             return;
         }
-        if self.dymek.is_some() {
+        if !self.bez_odzywki() {
             return self.zacznij(Stan::Siedzi, 1.0);
         }
         let ch = self.charakter();
         let k = fastrand::f32();
         let kursor_zywy = (1.5..25.0).contains(&self.kursor_stoi) && !we.lewy;
         // Zły nie tańczy i nie robi sztuczek; chodzi nadąsany i poluje na kursor.
-        if !self.zly() && self.sam_sie_bawi(kursor_zywy) {
+        if !self.zly() && (self.sam_sie_bawi(kursor_zywy) || self.sam_wyciagnie(kursor_zywy)) {
             return;
         }
         if self.ust.cisza || self.ust.ukryty {
@@ -1299,6 +1331,7 @@ impl Silnik {
                     },
                     Po::Kursor => cel = (self.kursor.0 - self.kier * 34.0 * self.s, self.kursor.1 + 76.0 * self.s),
                     Po::Domek => cel = (self.domek.0, self.domek.1 + 4.0),
+                    Po::Przytul => cel = self.przy_kursorze(),
                     _ => {}
                 }
                 let cel = if po == Po::Domek { cel } else { self.w_ekranie(cel) };
@@ -1703,6 +1736,7 @@ impl Silnik {
             }
             Stan::Zabawa => cel_v = self.krok_zabawy(dt, sw, &mut c),
             Stan::Oglada => self.krok_ogladania(dt, &mut c),
+            Stan::Czuje(u) => cel_v = self.krok_uczucia(u, dt, &mut c),
             Stan::Tanczy(styl) => {
                 self.krok_tanca(styl, dt, &mut c);
                 if koniec && self.stan == Stan::Tanczy(styl) {
@@ -1763,7 +1797,7 @@ impl Silnik {
         if let Some(d) = &self.dymek {
             // Przy piosence rusza pyszczkiem do taktu, a na filmie nie gada z pełną buzią.
             if let Some(n) = self.wybrzmialo() {
-                c.pysk = c.pysk.max(if n > 0 && n < d.tekst.split_whitespace().count() { (self.poza.czas * 13.0).sin() * 0.4 + 0.4 } else { 0.0 });
+                c.pysk = c.pysk.max(if self.spiewa(n, d) { (self.poza.czas * 13.0).sin() * 0.4 + 0.4 } else { 0.0 });
             } else if self.stan != Stan::Oglada && d.wiek < d.tekst.chars().count() as f32 * 0.045 {
                 c.pysk = c.pysk.max((self.poza.czas * 15.0).sin() * 0.5 + 0.35);
             }
@@ -1807,6 +1841,7 @@ impl Silnik {
             }
             Po::Odsniez(kier) => self.zacznij_odsniezac(kier),
             Po::Film => self.siadaj_do_filmu(),
+            Po::Przytul => self.przytul(),
             Po::Balwan => {
                 self.kier = 1.0;
                 self.zacznij(Stan::Lepi, 9.0);
@@ -1955,6 +1990,10 @@ impl Silnik {
             self.do_mrugniecia = los(1.8, 5.0);
         }
         self.poza_seansu(dt);
+        if c.chwyt.0 > 0.0 {
+            self.poza.chwyt = c.chwyt;
+        }
+        self.poza_uczuc(dt);
         // Obrót trwa zawsze tyle samo: rusza i kończy łagodnie, bo szerokość to sinus.
         self.przod += (self.kier - self.przod).clamp(-9.0 * dt, 9.0 * dt);
     }
@@ -1988,6 +2027,7 @@ impl Silnik {
             }
             self.rysuj_zabawe(p, false);
             self.rysuj_seans(p, false);
+            self.rysuj_gwiazdki(p, false);
             p.grupa(|p| {
                 u.zastosuj(p);
                 rysuj(p, k, z);
@@ -2009,6 +2049,7 @@ impl Silnik {
             }
             self.rysuj_zabawe(p, true);
             self.rysuj_seans(p, true);
+            self.rysuj_gwiazdki(p, true);
             for c in &self.czastki {
                 rysuj_znak(p, c);
             }
@@ -2026,6 +2067,7 @@ impl Silnik {
         }
         wynik.draw_pixmap(0, 0, pm.as_ref(), &PixmapPaint::default(), Transform::identity(), None);
         self.zaslon(&mut wynik);
+        self.kartka_przed_zuchwa(&mut wynik);
         wynik
     }
     /// Skala domku: 1,6 raza większe płótno niż zwierzak, więc lokator ma swój zwykły rozmiar.
@@ -2079,6 +2121,7 @@ struct Cele {
     zakrywa: f32,
     slupek: f32,
     lapki: P,
+    chwyt: (f32, P),
     mrug: f32,
     ruch: f32,
     chod: f32,
@@ -2144,12 +2187,13 @@ fn rysuj_znak(p: &mut Plotno, c: &Czastka) {
         p.przesun(c.x, c.y);
         p.skaluj(r, r, 0.0, 0.0);
         match c.znak {
-            Znak::Serce => serce(p, 0.0, 0.0, 9.5, 0xF25353),
-            Znak::Zet => p.obrysuj(&otwarta(&[(-6., -7.), (6., -7.), (-6., 7.), (6., 7.)]), 3.6, 0x4B93D8),
+            Znak::Serce => uczucia::rysuj_ikonke(p, uczucia::Ikonka::Serce, 0.0),
+            Znak::Zet => uczucia::rysuj_ikonke(p, uczucia::Ikonka::Zet, 0.0),
             Znak::Nuta => {
                 p.elipsa(-4.0, 7.0, 5.0, 4.0, 0x6B3FA0);
                 p.obrysuj(&otwarta(&[(0., 7.), (0., -9.), (8., -5.)]), 3.0, 0x6B3FA0);
             }
+            Znak::Ikonka(i) => uczucia::rysuj_ikonke(p, i, c.zycie),
             Znak::Okruch(k) => p.elipsa(0.0, 0.0, 3.4, 3.0, k),
             Znak::Iskra(k) => p.elipsa(0.0, 0.0, 6.0, 6.0, k),
             Znak::Para => {

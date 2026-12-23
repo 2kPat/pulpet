@@ -1,0 +1,167 @@
+[obrazki]
+f_pies_oczy: Stanęłam na dwóch łapkach i patrz, jak się przestraszył! Działa!
+f_pies_przebranie: Doczepił nos, żeby wyglądać groźniej? Sprytne! Ja podnoszę łapki.
+f_pies_mruzy: Nie patrzy! Szybko, chowam szyszkę, zanim otworzy oczy.
+f_buldog_lezak: Ja w upał tak zwisam z gałęzi. Temu panu brakuje tylko kity do machania.
+f_mops_koc: Po co mu koc? Ach, nie wyrosła mu kita do owijania. Biedaczek.
+f_pies_glowa: Przechylił głowę, bo nie wie, czy się mnie bać. Podpowiadam: tak.
+f_pies_usmiech: Rudy, puchaty i szczerzy ząbki, żeby straszyć. Mój uczeń!
+f_kot_lata: Zeskoczył z jodły na skróty. A mówiłam: schodzimy głową w dół i powoli.
+f_kot_kaptur: Ukryty prawie po same oczy. Dobry ninja, tylko różowy nosek go zdradza.
+f_kot_dumny: Taka mina, jakby miał dwanaście pierścieni na ogonie. Ogona nie pokazał, podejrzane.
+f_kot_jezyk: Ryczy jak tygrys! Nie, ziewa. Mnie też ludzie mylą te dwie miny.
+f_kot_miau: Całkiem groźnie, kotku. Jeszcze łapki do góry i prawie uwierzę.
+f_wiewiorka: Kita nad plecami, orzech w łapkach. Ładnie, tylko gdzie pierścienie?
+f_surykatki: Usiadły jedna na drugiej, żeby wyglądać na większe. Mnie wystarczy podnieść łapki.
+f_kaczatko: Żółte z brązowym, czyli prawie rude. Przyjmuję do rodziny.
+f_kaczki_mama: Moja mama nosiła mnie w pyszczku z gniazdka do gniazdka. A te muszą same!
+f_leniwiec: Głową w dół, brawo! Tylko czemu stoi w miejscu? Tak się schodzi z drzewa.
+f_pingwin_spacer: Skradam się za nim już dziesiąty krok. Nie oglądaj się, pingwinie!
+f_pingwin_dmuchany: Cztery razy większy ode mnie i nikogo nie straszy! Marnuje taki wzrost.
+f_alpaka_fryzura: Kto jej położył pandkę na głowie? Halo, kuzynko, złaź stamtąd!
+f_alpaka_nos: Ja stoję z łapkami w górze, a ona podchodzi bliżej. Coś robię źle?
+f_sowa: Zaczyna kłótnię od gapienia się? To moja metoda! Gapię się z powrotem.
+r_wydra_maluch: Ona tuli na brzuchu malucha, ja szyszkę. Obie nikomu nie oddamy.
+f_szop_lisc: Kuzyn szop! Rodzina daleka, lecz maskę na pysku i gałęzie mamy wspólne.
+f_szop_beczka: Dziupla pierwsza klasa. Dołożyć mchu i mogę się wprowadzać.
+r_panda_zza_drzewa: O, ta duża, która pożyczyła ode mnie imię. Obiad pewnie też mój.
+f_pies_nos: Ratunku, węszy za moją jagodą! Połykam ją i robię niewinną minę.
+f_wombat_rycina: Narysowali go, jak leży. Mnie na starym chińskim zwoju też, tylko ładniej.
+f_zaba_krolewna: Srebrna korona i nikt jej nie pilnuje? Na mojej kicie też by ładnie leżała.
+f_dom_sowa: Dom ściągnął brwi, żeby mnie wystraszyć. Brakuje mu tylko łapek w górze.
+f_auto_jajko: Małe, okrągłe i nikogo nie straszy. Domalować mu maskę i będzie groźne!
+r_balwan_potwor: Nareszcie ktoś naprawdę groźny! Zrób nam wspólne zdjęcie, tylko ja z przodu.
+f_glowa_gliniana: Straszyłam ją pięć minut. Nawet oka nie otworzyła.
+r_koza_drzewo: Weszła na drzewo bez pazurków? A zejdzie głową w dół? Na to popatrzę!
+f_kosmos_plecak: Mieszkam cztery tysiące metrów nad morzem, lecz on trochę przesadził.
+f_kosmos_selfie: Pod taką szybą można robić groźną minę i nikt się nie dowie. Co za strata!
+r_kapibara_zrodlo: Mandarynki z nieba! Stanę obok na dwóch łapkach i będę łapać.
+r_kot_kubki: Zrzucać? Kto tak robi! Kubek zabiera się po cichu i chowa pod kitą.
+r_leniwiec_wyscig: Ślimak go minął i nawet się nie obejrzał. Mam go postraszyć łapkami?
+r_zolw_deskorolka: Szalik powiewa mu prawie jak kita. Prawie.
+r_smok_tort: Chciał dmuchnąć, a wyszło groźnie. U mnie jest zawsze na odwrót.
+r_owce_plot: Owce liczy się na noc? Ja liczę listki bambusa. Zasypiam przy dwunastym tysiącu.
+r_slon_drzewo: Trzeba się pomalować na rudo i usiąść w mchu, słoniku. Działa od wieków.
+r_hustawka_krowka: Ruda, kudłata i z grzywką na oczach! Krówko, jesteś piękna, tylko już nie skacz.
+r_jez_balonik: Huknęło tak groźnie, że stanęłam na dwóch łapkach. Naucz mnie tego!
+r_surykatki: Łapki w górę to mój numer! Najmniejszej wyszło najgroźniej, bo z zaskoczenia.
+r_pingwiny_domino: Ktoś zawołał, że idzie groźna pandka, i wszyscy padli. Nie zaprzeczam.
+r_chomik_policzki: Mnie za policzkiem mieści się jagódka. On ma tam całe wakacje nad morzem.
+r_sowa_glowa: Świetlika łapie się w łapki, a nie w szyję. Fałszywy kciuk by jej się przydał.
+r_pies_ogon: Kitą trzeba się owinąć na noc, piesku. Do pyszczka wkłada się jagody.
+r_zyrafa_szalik: Kolorowe pierścienie jeden za drugim! Przecież to moja kita w wersji dla żyrafy.
+r_panda_sniezka: Duża panda, to i duża śnieżka. Ja zjechałabym na własnej kicie.
+r_zolw_autobus: Miejsce na głowie żółwia zajęte? Szkoda, stamtąd straszyłoby się najlepiej.
+r_aksolotl_babel: Uwięził rybkę jednym dmuchnięciem! A ja fukam i fukam, i nic.
+r_mysz_ciezary: Myszka podniosła łapki, a w łapkach ser! Najgroźniejsza poza, jaką widziałam.
+r_dino_kicha: Wielki dinozaur przegrał z dmuchawcem. Przy nim ja jestem naprawdę niebezpieczna.
+r_balwan_plaza: Papuga świsnęła mu nos w biały dzień. Po mistrzowsku, robię notatki.
+r_hipopotam_wanna: Tyle wody na jedno mycie? Ja liżę łapkę, łapką myję uszko i gotowe.
+r_karton_szpieg: Ogon! Schowaj ogon! Zawsze to samo z początkującymi ninja.
+r_szop_wata: Nie płacz, kuzynie! Stań na dwóch łapkach i postrasz wodę, może odda.
+r_lis_nurek: Ruda kita wystaje ze śniegu. Przysięgam, tym razem to nie ja.
+r_renifer_lampki: Chcę takie lampki na kitę. Na każdy pierścień inny kolor!
+r_krolik_magik: Słoń wyskoczył i czarodzieja zatkało! Ten kapelusz straszy lepiej ode mnie.
+r_kot_choinka: Rudy, w iglastym drzewie, z groźną miną? Moja gałąź! Mój pomysł!
+r_wydry_lapki: Dobranoc, wydry. Dziś nikogo nie straszę, przechodzę na paluszkach.
+r_pingwin_lodowka: Ma lodówkę na jedną osobę. U mnie w górach lodówka jest za każdym drzewem.
+r_jajko_nogi: Nogi szeroko, skorupka na głowie i prosto na kamień! Groźny. Prawie jak ja.
+r_zaba_mucha: Mucha w ogóle się jej nie boi. Skądś znam to uczucie.
+r_owca_suszarka: Ja jeżę futro, żeby wyglądać groźnie. Wychodzi mi dokładnie taka owieczka.
+r_koala_budzik: Jedno pacnięcie i po budziku! Groźny, i to przez sen. Zazdroszczę.
+g_bizon_galop: Wielki, kudłaty i pędzi! Łapki w górę! Nie zwolnił. Wchodzę na drzewo.
+g_husky_wyje: Tyle krzyku z fotela? Trzeba stanąć na dwóch łapkach, wtedy zawrócą.
+g_jez_drepcze: On się jeży i ja się jeżę, ale tylko mnie potem wszyscy głaszczą.
+g_kakadu_lot: Rozkłada skrzydła, żeby wyglądać na większą. Bardzo dobrze! I jeszcze groźny dziób.
+r_koliber_kwiat: Wisi, podbiera nektar i znika. Takich ninja chcę mieć w drużynie!
+g_kot_biegnie: Zdjęcie bez koloru, więc kto wie, może był rudy? Musiał być, tak ładnie biegnie.
+g_kot_myje_malucha: Taki mały i nawet nie podniósł łapek? Pokażę mu, jak się protestuje!
+g_kot_slupka: Stój prosto! Łapki wyżej! Jeszcze mina… Pięknie, boję się!
+r_kot_supel: Tu brakuje tylko kity na nosku. Wtedy to byłabym ja w mroźną noc.
+g_kot_ziewa: Paszcza otwarta, ząbki na wierzchu, a i tak wyszło słodko. Znam ten problem.
+g_panda_bambus: Pamiętaj o umowie, duża! Grube łodygi twoje, listki z czubków moje.
+r_pandy_zapasy: Duże od razu się tarzają. My, małe, najpierw długo i groźnie na siebie patrzymy.
+g_papuga_mikrofon: Szara, spokojna i wszyscy jej słuchają! A ja muszę stawać na dwóch łapkach.
+r_pies_lody: Czy on się kiedyś odwróci? Miałam pewien plan związany z tymi lodami.
+r_pingwin_mysli: Stoi na dwóch nogach, a skrzydełka w dół. A podnieś! O, od razu groźniej.
+g_pingwiny_czulosci: Miał być pojedynek na dzioby, a wyszły czułości. Mnie tak wychodzi każde straszenie.
+g_slon_czlapie: Taki wielki to nawet łapek nie musi podnosić. Niesprawiedliwe.
+g_wielblad_klus: Dwa garby, a ogonek jak sznurek. Ja wolę odwrotnie.
+r_wiewiorka_chowanego: Też schodzę z drzewa głową w dół! Spotkajmy się w połowie pnia.
+r_wydra_pralka: Cicho, wydro! Płoszysz tę drugą pandkę, która mieszka w wodzie.
+r_wydra_turla: Pożyczyłabym jej szyszkę do tego turlania. Na minutkę. Pod nadzorem.
+f_pies_dziura: Rudy wyskakuje prosto ze ściany! No, tego jeszcze nie próbowałam.
+r_lew_ryk: Taka malutka, a zdmuchnęła lwu fryzurę! Świnko, zostań moją trenerką.
+r_tygrys_ogorek: Tyle lat ćwiczę groźne miny, a wystarczył ogórek? Skąd go wziąć?
+r_zebra_kasa: Leży na plecach i nie może podnieść łapek! Puśćcie ją, ja postraszę kasę.
+r_nosorozec_wieza: Motylek usiadł i wszystko runęło. A ja muszę aż wstawać na dwie łapki!
+r_bobr_wykalaczka: Takie zębiska i nikt się go nie boi? Bobrze, zróbmy groźną minę razem!
+r_kucyk_rog: Róg na czole dodaje grozy, to prawda. W wafelku już trochę mniej.
+r_foka_curling: Macha miotłą i foczka się nie boi. Pokażę mu, jak się podnosi łapki!
+r_alpaka_aparat: Góry! Moje góry! Alpako, przesuń się, wypatruję tam swojej jodły.
+
+[film]
+Zasłaniam kitą? To oglądaj pierścienie, też są ciekawe.
+Stanęłam na dwóch łapkach, żeby lepiej widzieć. Wcale nie ze strachu.
+Siedzę na górnej krawędzi okna jak na jodle. Najlepszy balkon!
+Kto tu jest najgroźniejszy? Poćwiczyłabym z nim miny.
+Tu była jagoda. Oglądałam film i sama weszła mi do pyszczka.
+
+[film_zwierzeta]
+Nie ma małej rudej pandy? To ja chętnie dołączę.
+Patrz, jak straszą zawodowcy! Wieczorem wypróbuję to na tobie.
+
+[film_jedzenie]
+Mój fałszywy kciuk już trzyma widelec.
+Gdyby pojawiło się jajko, zatrzymaj obraz. Muszę się z nim pożegnać.
+
+[film_gry]
+Prawdziwy ninja się skrada, a nie klika tak głośno.
+Wezmę postać z kitą. Jak takiej nie ma, to po co ta gra?
+
+[film_sport]
+Podniosłabym łapki z radości, ale wszyscy by się rozbiegli.
+Ile punktów dają za zejście z drzewa głową w dół?
+
+[film_auta]
+Czerwone jeździ najszybciej. Mówię to jako ruda.
+Brum! Silnik warczy groźniej ode mnie. Muszę więcej ćwiczyć.
+
+[film_bajka]
+W bajkach mały bohater wygrywa z wielkim. Słusznie, popieram!
+Owinę nas kitą. Kto pierwszy zaśnie, oddaje szyszkę.
+
+[film_straszny]
+Niech to oni boją się mnie! Już wstaję na dwie łapki!
+Wchodzę na najwyższą półkę. Zawołaj, gdy będzie po wszystkim.
+
+[film_smieszny]
+Zaćwierkałam ze śmiechu. Tak, pandki to potrafią.
+Próbowałam zachować groźną minę. Wytrzymałam trzy sekundy.
+
+[film_nauka]
+A wspomnieli, że to panda czerwona była pierwsza? Pytam z ciekawości.
+Słucham, słucham! Najmądrzejsze zdania chowam pod kitę, do szyszek.
+
+[film_podroze]
+Byle wysoko i z jodłami! Na plaży nie miałabym z czego zwisać.
+Spakowałam szyszkę i kitę. Możemy ruszać w Himalaje!
+
+[piosenka]
+„{tytul}” brzmi jak nazwa tajnego chwytu ninja.
+Mam siedem różnych głosów. Dziś w chórku zaśpiewam wszystkimi.
+Macham kitą: pierścień rudy, pierścień jasny, i od początku.
+
+[piosenka_szybka]
+Łapki w górę! Nareszcie nikt nie ucieka, tylko tańczy!
+Przy tym rytmie zbiegłabym z jodły w trzy sekundy.
+Skok, chwyt, obrót! To był taniec, nie potknięcie.
+
+[piosenka_wolna]
+Zwijam się w kłębek, kita na nosek. Nie ściszaj.
+Tak szumią jodły, gdy nad górami robi się ciemno.
+Od tej melodii groźna mina sama mi się rozpuszcza.
+
+[piosenka_swieta]
+Posadź mnie na choince! Ruda, puchata, w paski, czego chcieć więcej?
+Najładniejsza szyszka z choinki jest już u mnie. Nie szukajcie.

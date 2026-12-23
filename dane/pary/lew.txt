@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Rycerzu, przysięgasz mi wierność po wsze czasy? | Już od wczoraj! A dają do tej wierności jakąś piłkę?
+pies: Ryczę na tego bałwana, a on ani drgnie! | Ja szczekam od rana. On chyba ma śnieg w uszach!
+kot: Kuzynie, ty też należysz do królewskiego rodu! | Należę? To wy wszyscy należycie do mnie.
+kot: Dorosły lew ryczy na osiem kilometrów! | Ja miauczę raz i miska jest pełna. Kto tu jest królem?
+krolik: Masz w nazwie „król”! To moje słowo! | Królik znaczy „mały król”. Sprawdź, ja poczekam w norze.
+krolik: Ćwiczę ryk z zaskoczenia. Uwaga, zaraz będzie! | Uszy słyszały go, zanim go wymyśliłeś. Kic!
+panda: Czarno-białe futro! Ktoś zapomniał cię pokolorować? | Kredki były z bambusa. Zjadłam.
+panda: Królestwo wzywa! Kto przesunie ze mną to okno? | Oprę się o nie i zasnę. Samo się przesunie.
+zolw: Czekam na grzywę już całe wieki! | Wieki to moja specjalność. Tobie zostało parę lat.
+zolw: Ścigamy się do domku! Król rusza pierwszy! | Biegnij. Ja swój domek mam na sobie. Wygrałem.
+pingwin: Elegancki frak! Wreszcie ktoś zna dworską etykietę. | Dziękuję. A Wasza Wysokość zawsze tak… rozczochrana?
+pingwin: Śnieg na królewskim dywanie! Kto to posprząta?! | Proszę nie sprzątać. Nareszcie ktoś porządnie pościelił.
+chomik: Lwia część zapasów należy do króla! | Mmpf! Wszystko już w policzkach. Proszę złożyć podanie.
+chomik: Biegasz w tym kołowrotku i wciąż tu jesteś! | A ty siedzisz na tronie i wciąż nie masz grzywy.
+lis: Zginęła mi korona. Spójrz mi w oczy, lisie! | Patrzę. A to na głowie to taka czapka. Złota. Z zębami.
+lis: Pilnuj mojego popcornu, idę poćwiczyć ryk. | Popilnowałem. Teraz już nikt go nie ukradnie.
+jez: Złóż ukłon przed królem! | Fuk. Jak się ukłonię, to cię pokłuję. Wybieraj.
+jez: Moja grzywa będzie groźniejsza od twoich kolców! | Grzywę się czesze. Kolce się omija.
+wiewiorka: Mój ogon ma pędzelek, a twój to cała szczotka! | Zamiatam nim ślady! Gdzie jest orzech? Też zamiotłam!
+wiewiorka: Ogłaszam dekret! Punkt pierwszy… Halo, gdzie jesteś? | Punkt drugi poproszę! Pierwszy już przebiegłam!
+sowa: Pani profesor, lew jest królem dżungli, prawda? | Lwy mieszkają na sawannie. Dwója. Siadaj, królu.
+sowa: Król śpi, więc proszę ciszej z tym hu-hu! | To wykład nocny. Obecność obowiązkowa, chrapanie też się liczy.
+papuga: Nikt nie powtórzy mojego ryku! Rrr… khe. | Rrr… khe! Nawet kaszelek mam lepszy.
+papuga: Zejdź z mojej sceny! To znaczy: z mojego okna! | Zejdę, gdy zejdą oklaski. Czyli nigdy!
+zaba: Na tym pulpicie jest jeden władca. Ja! | Kum. A kto cię koronował? Bo mnie cały staw.
+zaba: Nie widzę tej twojej korony, żabo! | Bo trzeba się nisko ukłonić. Niżej. O, teraz.
+kaczka: Kapitanie, mianuję cię Lwem Morskim! | Kwa? Brzmi jak awans. Albo jak foka.
+kaczka: Grzywa mi zmokła, a twoje pióra są suche! Jak?! | Spływa po mnie jak po kaczce. Słowo kapitana, kwa!
+swinka: Nie drżyj, świnko. Król ma dziś łagodny humor. | Łiii! Ja nie drżę, ja wibruję z odwagi!
+swinka: Podskakujesz na moją cześć? | Podskakuję, bo papryka! No dobrze, trochę też na twoją.
+koala: Śpię dwadzieścia godzin na dobę, jak przystało na króla! | Amator… Przepraszam, ziewnąłem. Co mówiłeś?
+koala: Wstań, król przechodzi! | Przejdź jeszcze raz… po południu. Wtedy spróbuję.
+szop: Kto opróżnił królewską miskę? Ty w masce, zeznawaj! | Maska to uroda. A miskę tylko myłem. Od środka.
+szop: Ta łyżka błyszczy jak berło! Ile za nią chcesz? | Dla króla za darmo. Płaci się tylko za milczenie.
+wydra: Nie zjadę ze śniegu na brzuchu! Królowi nie wypada! | Wypada, wypada! O, już wypadłeś! Ziuuu!
+wydra: Ten kamyk to klejnot koronny! Oddaj go do skarbca. | Mam własny skarbiec. Pod pachą. Serio, tam jest kieszonka!
+aksolotl: Masz grzywę na policzkach! Jak to się robi?! | To skrzela! A twoja grzywa oddycha? A dlaczego nie?
+aksolotl: Kiedy dorosnę, będę wielkim królem. A ty? | Ja w ogóle nie dorastam! A dlaczego ty chcesz?
+krowka: Jaka grzywka, aż po nos! Marzę o takiej! | Muuu, oddam ci pół. Wreszcie zobaczę, z kim rozmawiam.
+krowka: Zaryczmy razem! Ja zacznę: rrr! | Muuuuu! Oj, przepraszam. Chyba zwiało ci koronę.
+kapibara: Król ogłasza alarm! Wszyscy na stanowiska! | Moje stanowisko jest w ciepłej wodzie. Już na nim jestem.
+kapibara: Wszyscy cię lubią. Zdradź mi, jak ty rządzisz! | Nie rządzę. Siedzę obok.
+slon: Ty jesteś większy, a królem jestem ja. Dziwne, co? | Zapamiętam! Twój pierwszy ryk też pamiętam: miau.
+slon: Potrzebuję fanfar na wejście króla! | Tru-tu-tuuu! Ojej, zdmuchnąłem króla. Jeszcze raz?
+hipopotam: Moja paszcza robi większe wrażenie niż twoja! | Aaaam! U mnie zmieści się arbuz. Cały. I twoja korona.
+hipopotam: Z rozkazu króla: koniec chlapania! | Bul. Rozkaz poszedł na dno. Zanurkować po niego?
+tygrys: Paski na twoim czole to po chińsku „król”?! | Same tak urosły! Możesz mi mówić: Wasza Paskowatość.
+tygrys: Zostaw mój kłębek i wracaj do kartonu! | Karton chciał się zaprzyjaźnić z kłębkiem. Karton, nie ja!
+lew: Kto śmie nosić moją grzywę?! | Policzmy. Ja mam dwanaście włosów. A ty jedenaście, bracie!
+lew: Ziewam, a ty od razu za mną! Małpujesz króla? | Lwuję! U nas ziewanie idzie po rodzinie. Aaach, znowu!
+lampart: Zejdź z drzewa i złóż ukłon, kuzynie! | Właśnie się kłaniam. Nie widać? Czyli robię to dobrze.
+lampart: Bałwan mnie nie słucha. Potrzebny tajny agent! | Przesłuchałem go. Powtarza w kółko: kap, kap.
+zebra: Rozwinięto dla mnie dywan w paski! | To nie dywan, to ja. A na pasach król też patrzy w lewo.
+zebra: Król rozstrzyga: jesteś biała w czarne paski! | A król w kolorze herbatnika. Widzisz, jak to boli?
+zyrafa: Król patrzy na wszystkich z góry! | Ciekawe. A jak tam pogoda na dole, królu?
+zyrafa: Schyl się! Rozkaz szepcze się prosto do ucha! | Mów. Tylko poczekaj, rozkaz wspina się po szyi.
+nosorozec: Stój! Kto wbiega na tron z takim rozpędem?! | To był tron? Przepraszam! Myślałem, że meta.
+nosorozec: Ten róg to korona, tylko noszona na nosie? | Nie wiem. Tak daleko już nie widzę.
+malpka: Nie przedrzeźniaj króla! | „Nie przedrzeźniaj króla!” U-u, groźną minę też już umiem!
+malpka: Kto powiesił mój tron na lampie?! | Nie widzę, nie słyszę, nie mówię. Ale widok masz świetny!
+krokodyl: Lew nigdy nie płacze. A ty masz łezkę! | Krokodylą. Kolacja była po prostu przepyszna.
+krokodyl: Przewieź króla przez rzekę na grzbiecie! | Wsiadaj, ale z tyłu. Z przodu zawsze siedzi kaczuszka.
+pandka: Łapki do góry! O, już masz. | Bo tak wygląda moja groźna mina! Bój się! Proszę.
+pandka: Na twojej kicie są pierścienie! Królewska biżuteria? | Tak, na co dzień! A ty malujesz tym pędzlem na ogonie?
+leniwiec: Wzywałem cię przed tron w poniedziałek! | Idę, idę. A który to był poniedziałek?
+leniwiec: Wisisz przed królem głową w dół?! | To ukłon. Zacząłem go w marcu.
+alpaka: Grzywka jak marzenie! Kto cię czesze? | Wiatr i talent. A ciebie, skarbie? Poduszka?
+alpaka: Dasz mi trochę wełny na płaszcz królewski? | Mogę. Tylko wtedy wszyscy będą patrzeć na płaszcz.
+kangur: Podobno kangur ma kieszeń. Schowasz mi koronę? | Kieszenie mają mamy! Ja mam piłkę. Podaję!
+kangur: Król nie skacze. Król kroczy! | Dobrze, to krocz! Osiem metrów jednym krokiem, start!
+lemur: U was rządzą dziewczyny? A co robi król? | To samo co u lwów. Ładnie wygląda i dużo śpi!
+lemur: Twój ogon ma pierścienie, mój pędzelek. Pojedynek? | Lepiej koncert! Mój bije rytm, twój maluje plakat!
+surykatka: Straży! Czy królestwo jest bezpieczne? | Baczność! Widzę groźnego lwa! A nie, to ty. Bezpieczne.
+surykatka: Kto się zbliża od strony paska zadań? | Kursor! Jeden, biały, uzbrojony w strzałkę!
+renifer: Poroże! Przecież to korona w rozmiarze XXL! | Co roku rośnie mi nowa. A twoja jest na gwarancji?
+renifer: Zaprzęgaj sanie! Król rusza do ludu! | Wieża zgłasza nadbagaż: tron. Lecimy na stojąco!
+foka: Czy król z grzywą może wejść do wody? | Tylko w czepku! Regulamin kąpieliska, punkt trzeci. Klask!
+foka: Wreszcie ktoś, kto klaszcze jeszcze przed występem! | Klask, klask! A po występie jest rybka, prawda?
+misio: Kto jest silniejszy: król czy niedźwiedź? | Przytulmy się. Kto pierwszy puści, ten przegrał.
+misio: Król wydaje ucztę! Co przyniesiesz? | Apetyt. I dwie łyżki, gdyby król swoją zgubił.
+fenek: Mój ryk usłyszysz nawet na końcu pustyni! | Wiem. Słyszałem, jak bierzesz oddech. Wczoraj.
+fenek: Nasłuchuj, kto podjada królewski popcorn! | Chrup, chrup… na cis. Królu, to ty.
+smok: Porządny zamek ma w piwnicy smoka. Zapraszam! | Hik! A jest tam półka na błyskotki? Bo mam czterysta.
+smok: W sali tronowej ciągnie. Rozpal kominek! | Hik! Dym już jest. Ogień dojedzie osobno.
+dino: Co jest groźniejsze: moja grzywa czy twoje płyty? | Płyty! Za to grzywę da się przytulić. Wygrywasz.
+dino: Podaj łapę na znak przymierza! | Podaję! Podejdź bliżej… bliżej… jeszcze troszkę…
+jednorozec: Skądś cię znam! Czy nie z herbu? | Razem trzymamy tarczę! Stoję z prawej, to mój lepszy profil.
+jednorozec: Potrzymaj mi koronę, idę się turlać. | Zawiesiłem na rogu. Ach! Od razu lepiej leży.
+kucyk: Królestwo za konia! Albo chociaż za kucyka! | Umowa stoi! Pół konia, więc pół królestwa.
+kucyk: Też masz grzywę? Kto ci na to pozwolił?! | Sama urosła. A tobie nie? Ojej.
+owieczka: Nie bój się, ja tylko ćwiczę groźną minę. | Mee… bardzo ładna. A ma król też uśmiechniętą?
+owieczka: Król szuka poduszki godnej tronu. | Mee… mogę nią być. Tylko proszę się nie wiercić.
+bobr: Zbuduj mi zamek! Z wieżą i fosą! | Fosa od ręki, to moja działka. Wieża na czwartek.
+bobr: Dlaczego mój tron jest dziś taki niski? | Kiwał się, to wyrównałem nogi. Cztery razy.
+kurczak: Kłaniaj się, mały! Jestem królem zwierząt! | Pi! To ja jestem zwierzęciem?! Super! Od kiedy?
+kurczak: Rrraaa! I co, strasznie było? | Pi! Zrób tak jeszcze raz! Puszek mi się ładnie ułożył!
+mysz: Znasz bajkę, w której mysz ratuje lwa z sieci? | Znam. U nas sieć jest bezprzewodowa, więc pójdzie szybciej.
+mysz: Jesteś taka mała, a przy tobie jestem odważniejszy. | To działa w obie strony. Pip. Połączenie stabilne.
+
+[glodny]
+W brzuchu mi ryczy. Głośniej niż w paszczy, a to już wstyd.
+Królewska miska świeci pustkami. Znajdzie się jakiś kąsek dla korony?
+Zjadłbym lwią część czegokolwiek. Może być nawet mała.
+
+[czestuje]
+Lwia część dla mnie i druga lwia część dla ciebie. Tak też można!
+Z mojego stołu na twój: proszę, królewski poczęstunek!
+Dobry król najpierw karmi lud. Bierz szybko, bo pokusa jest wielka!
+
+[dziekuje]
+Dar dla króla! Mniam. Dostajesz za to pół sawanny.
+Oto smak godny korony! Wpisuję cię na listę zasłużonych dla brzucha.
+Pyszne! Następne święto narodowe będzie na twoją cześć.
+
+[odmawia]
+Dziękuję, ale tego nie ma w królewskim jadłospisie.
+Król próbował tego raz, w dzieciństwie. Ryk zmienił mu się w pisk.
+Doceniam gest, lecz mój brzuch wydał zakaz wstępu.
+
+[co_traci]
+Odmówić dania z królewskiego stołu? Kronikarze będą kręcić głowami!
+Twoja strata, moja dokładka! Niech żyje król!
+Nie wiesz, co tracisz. Na sawannie ustawiłaby się po to kolejka.
+
+[do_zabawy]
+Królewskie igrzyska uważam za otwarte! Goń mnie albo uciekaj!
+Berek! Dotknięcie korony się nie liczy!
+Dosyć siedzenia na tronie. Kto ostatni przy kłębku, ten go zwija!
+
+[goni]
+Stój w imieniu korony! I w imieniu moich krótkich łapek!
+Król nadciąga! Sapie, zipie, ale nadciąga!
+
+[ucieka]
+Strategiczny odwrót! Tak królowie nazywają ucieczkę!
+Korona mi spada, brzuch mi się trzęsie, a i tak mnie nie złapiesz!
+
+[walka]
+Wyzywam cię na pojedynek! Miękkie łapy, twardy honor!
+Turniej rycerski czas zacząć! Kto na plecach, ten przegrywa!
+Szykuj się, zaraz zobaczysz groźną minę numer cztery!
+
+[wygrana]
+Zwycięstwo! Proszę wpisać do kroniki i podkreślić dwa razy!
+Król górą! Dosłownie, bo siedzę na samym wierzchu!
+
+[przegrana]
+Leżę, bo tak zarządziłem. To dekret o leżeniu.
+Przegrałem po królewsku. A teraz proszę mi oddać ogon.
+
+[zazdrosc]
+A król? Król też ma głowę do głaskania! Tu, pod koroną!
+Kto zezwolił na głaskanie bez kolejki? Kolejka zaczyna się ode mnie!
+Przysuwam tron bliżej. Jeszcze bliżej. O, moja grzywa pod twoją ręką!
+
+[lubi]
+Gdybym miał dwa trony, drugi stałby tuż obok. Dla ciebie.
+Przy tobie nie muszę ryczeć. I tak czuję się wielki.
+Mianuję cię Najlepszym Towarzystwem Królestwa. Bezterminowo!
+
+[nie_lubi]
+Zachowaj odstęp. Dwa ogony od tronu, taki jest przepis.
+W moim królestwie świeci jedno słońce i właśnie je zasłaniasz.
+Nie gniewam się. Po prostu jesteś na końcu listy do audiencji.
+
+[spi_razem]
+Kładę się obok. Lwy śpią w stadzie, a dwoje to już stado.
+Posuń się troszkę. Król chrapie, ale za to świetnie grzeje.

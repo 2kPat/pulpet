@@ -1,0 +1,167 @@
+[obrazki]
+f_pies_oczy: Tak wygląda ktoś, kto spał tylko osiemnaście godzin.
+f_pies_przebranie: Duży nos doklejony? Ja swój noszę od urodzenia, i to bez okularów.
+f_pies_mruzy: Śpi na siedząco, z głową prosto. Brakuje mu tylko pnia do objęcia.
+f_buldog_lezak: Leżak może się złożyć. Gałąź nigdy. Mówię z doświadczenia.
+f_mops_koc: Zawinięty jak maluch w torbie u mamy. Też nie chciałem wychodzić.
+f_pies_glowa: Przechyla głowę… Albo zasypia na lewą stronę. Popieram.
+f_pies_usmiech: Ziewa czy się uśmiecha? U mnie też nikt nie wie.
+f_kot_lata: Spada z drzewa i udaje, że tak miało być. Też to ćwiczyłem.
+f_kot_kaptur: Jeszcze jeden, którego obudzono w środku dnia. Zgaście światło nam obu.
+f_kot_dumny: Wącha i się zastanawia. Ja też nie ruszę liścia, póki go nie sprawdzę nosem.
+f_kot_jezyk: Dobry ziew, szczery. Zaraz mnie zara… aaach… ził.
+f_kot_miau: Kotku, tyle hałasu w południe? Południe jest do spania.
+f_wiewiorka: Orzech? Za twardy, za głośny. Listek można żuć po cichu do wieczora.
+f_surykatki: Straszny tłok. U nas jest zasada: jedno drzewo, jeden koala.
+f_kaczatko: Też umiem pływać, kaczuszko. Nie mówię głośno, bo jeszcze ktoś mnie zaprosi.
+f_kaczki_mama: Wszystkie maluchy pieszo? U nas jedzie się na plecach u mamy i śpi.
+f_leniwiec: Konkurencja… Śpi krócej ode mnie, ale przyznaję, wisi ładnie.
+f_pingwin_spacer: Idzie. Sam. Z własnej woli. Niepojęte…
+f_pingwin_dmuchany: Oddaj nauszniki, pingwinie. O świcie na moim drzewie drą się papugi.
+f_alpaka_fryzura: Jej kudły rosną na głowie, mnie z uszu. Każdy ma swój styl.
+f_alpaka_nos: Pyta o coś ważnego. Odpowiem po drzemce. Tej albo następnej.
+f_sowa: Ta sowa mieszka w norze. To kto pilnuje drzew? A, ja. Śpię, ale pilnuję.
+r_wydra_maluch: Cisza, kołysanie, sen. Gdyby nie ta woda, już bym się tam przeprowadzał.
+f_szop_lisc: Gapi się na liście i zazdrości. Spokojnie, eukaliptusa i tak by nie strawił.
+f_szop_beczka: On śpi w środku drzewa, ja na zewnątrz. Razem mamy całe.
+r_panda_zza_drzewa: Też całe życie na jednym daniu. My, smakosze, mamy krótkie listy zakupów.
+f_pies_nos: Nareszcie ktoś z porządnym nosem. Możemy sobie razem pomilczeć.
+f_wombat_rycina: Kuzyn wombat! Rzadko się widujemy. On nie wchodzi na górę, ja nie schodzę na dół.
+f_zaba_krolewna: Królowa, a siedzi nisko. Prawdziwy tron jest w rozwidleniu gałęzi.
+f_dom_sowa: Nie zasnąłbym w domu, który sam nie śpi.
+f_auto_jajko: Małe, okrągłe, w sam raz na drzemkę. Tylko gdzie tu włożyć konar?
+r_balwan_potwor: U nas turystów straszy się koalą spadającym z drzewa. Wygląda równie groźnie.
+f_glowa_gliniana: Uśmiecha się przez sen. Ktoś wyrzeźbił moją środę.
+r_koza_drzewo: Stoi na drzewie. Stoi! Gałąź jest od siedzenia, szanowna kozo.
+f_kosmos_plecak: Nie ma się czego złapać… Ani jednej gałązki. Koszmar koali.
+f_kosmos_selfie: Zdjęcie jednym kciukiem? Ja mam po dwa na łapce i nadal wychodzi mi gałąź.
+r_kapibara_zrodlo: Śpi z otwartymi oczami i z wieżą na głowie. Bardzo zaawansowana technika.
+r_kot_kubki: Trzy pobudki, jedna po drugiej… A eukaliptus na tym blacie to mój. Zostaw.
+r_leniwiec_wyscig: Widziałem start i kawałek nocy. Obudźcie mnie na finał.
+r_zolw_deskorolka: Jedzie i się nie rusza. Wreszcie sport, który mógłbym… kiedyś.
+r_smok_tort: Po co dmuchać? Świeczka sama się wypali. Trzeba tylko pospać.
+r_owce_plot: Zasypiam, zanim pierwsza wyląduje. Nie wiedziałem, że jest tam jakaś czarna.
+r_slon_drzewo: Przytulił się do drzewa i zamknął oczy. U nas to się nazywa: być koalą.
+r_hustawka_krowka: Dlatego siadam tylko na gałęziach, które nie mają drugiego końca.
+r_jez_balonik: Już prawie spałem. Następny proszę nadmuchać nad ranem. Albo wcale.
+r_surykatki: Najmniejsza wstała ostatnia. I tak o całą dobę przede mną.
+r_pingwiny_domino: Na końcu wszyscy leżą. Mogli od tego zacząć.
+r_chomik_policzki: Orzech, ser, arbuz… Za duży wybór. Zasnąłbym przy czytaniu menu.
+r_sowa_glowa: Zgaście tego świetlika. Ona nie zaśnie, a mnie skrzypienie szyi budzi.
+r_pies_ogon: Kółko, kółko, kółko… od patrzenia oczy same mi się zamy…
+r_zyrafa_szalik: Taka szyja… i do liści nie trzeba się wspinać. Zazdroszczę po cichu.
+r_panda_sniezka: Zjechała, a teraz wraca na górę? Dlatego ja od razu mieszkam na górze.
+r_zolw_autobus: Zanim to kaczątko dobiegnie, zdążę mrugnąć. Raz, a porządnie.
+r_aksolotl_babel: Miękko, cicho i samo unosi do góry. Szkoda takiego łóżka na rybkę.
+r_mysz_ciezary: Też podnoszę ciężary. Codziennie, powieki.
+r_dino_kicha: Kichnął i pojechał? Czyli można podróżować bez chodzenia. Zapamiętam.
+r_balwan_plaza: Palma nie ma ani jednej gałęzi. Nie rozumiem, jak on tam wypoczywa.
+r_hipopotam_wanna: Tyle zachodu o kąpiel. Ja siedzę na drzewie i czekam na deszcz.
+r_karton_szpieg: Stoi nieruchomo, gdy na niego patrzą. Ja też tak pracuję.
+r_szop_wata: Mył, mył i nie ma. Oto do czego prowadzi praca przed jedzeniem.
+r_lis_nurek: Głowa w śniegu, cicho, ciemno… Lisek znalazł sypialnię.
+r_renifer_lampki: Czy ten nos da się przyciemnić? Drzemię dwa metry dalej.
+r_krolik_magik: Obudzili słonia. A tak mu się dobrze spało w tym kapeluszu.
+r_kot_choinka: Mieszka na drzewie i jeszcze nim trzęsie. Takich sąsiadów nie chcę.
+r_wydry_lapki: Śpią i się trzymają. Mam tak samo, tylko z drzewem.
+r_pingwin_lodowka: Ja w upał obejmuję chłodny pień. Działa jak lodówka i nie trzeba machać.
+r_jajko_nogi: Wykluł się i od razu biegnie. A gdzie pół roku leżenia u mamy w torbie?
+r_zaba_mucha: Mucha siedzi, żaba siedzi. Nikt nie wygrał, wszyscy odpoczywają.
+r_owca_suszarka: Tak gęste futro noszę na siedzeniu. Najlepsza poduszka na twardą gałąź.
+r_koala_budzik: Mój bohater! Cała rodzina tak robi, tylko nie każdy ma taki zasięg.
+g_bizon_galop: Ruszył sto lat temu i dalej biegnie. Niech mu ktoś pokaże jakieś drzewo.
+g_husky_wyje: Trasa mu się nie podoba? Ja przesypiam każdą i jeszcze nigdy się nie zgubiłem.
+g_jez_drepcze: Depcze po liściach! Wiem, to nie eukaliptus, ale i tak przykro patrzeć.
+g_kakadu_lot: Znam ją. Biała kakadu, piąta rano, moja gałąź. Tutaj na szczęście jest cicho.
+r_koliber_kwiat: Buczy jak suszarka do włosów. Proszę wyłączyć, ktoś tu drzemie.
+g_kot_biegnie: Ja też umiem galopem. Od drzewa do drzewa, a potem dwa dni snu.
+g_kot_myje_malucha: Ja mam grzebień w tylnej łapce. Czeszę się sam i mama może spać.
+g_kot_slupka: Wyciąga łapki, żeby go wziąć na ręce. Rozumiem. Stanie jest okropne.
+r_kot_supel: Myje się i myje… Ja bym zasnął przy pierwszym uchu.
+g_kot_ziewa: Takim ziewnięciem można zgasić lampkę nocną. Dobranoc, mały.
+g_panda_bambus: Siedzi, opiera się, żuje. Nie jesteśmy rodziną, a szkoda.
+r_pandy_zapasy: Tyle energii z samego bambusa? Muszę sprawdzić, co jest w moich liściach.
+g_papuga_mikrofon: Wywiad? Mogę we wtorek. Między drzemką a drzemką mam okienko.
+r_pies_lody: Zimne i słodkie? Moje liście smakują jak syrop na kaszel i nie narzekam.
+r_pingwin_mysli: Rozgląda się za drzewem. Nie ma ani jednego. Współczuję mu całym futrem.
+g_pingwiny_czulosci: Czułości na stojąco… Ja przytulam pień i mogę tak do rana.
+g_slon_czlapie: Ryczę tak nisko jak on, a ważę tyle co jego śniadanie.
+g_wielblad_klus: Między garbami jest miejsce w sam raz na koalę. Tylko niech tak nie trzęsie.
+r_wiewiorka_chowanego: Pień objęty, łebek oparty. Bardzo dobrze. A teraz zamknij oczy.
+r_wydra_pralka: Pień jest po to, żeby się go trzymać. A ona się przy nim… kręci.
+r_wydra_turla: Szuka wygodnej pozycji. Znam to. Dopiero dziewiąta jest dobra.
+f_pies_dziura: Głowa już wstała, reszta jeszcze śpi za ścianą. Mój zwykły poranek.
+r_lew_ryk: Obudzili mnie oboje. Świnka bardziej.
+r_tygrys_ogorek: Trzyma się palmy obiema łapami. Chwyt wzorowy, tylko po co ten pośpiech.
+r_zebra_kasa: Taśma sama ją wiezie, nie musi ruszyć kopytem. Tak powinny wyglądać spacery.
+r_nosorozec_wieza: Motyl usiadł na chwilę odpocząć i od razu awantura. Skąd ja to znam…
+r_bobr_wykalaczka: Napracował się, a wykałaczka lżejsza od liścia. Idę za niego odpocząć.
+r_kucyk_rog: Zimno w czoło i jeszcze trzeba stać prosto? Ja bym się po prostu położył.
+r_foka_curling: Oni szorują i krzyczą, a ona się zatrzymała i leży. Najmądrzejsza na lodzie.
+r_alpaka_aparat: Wielki nos na środku zdjęcia? U nas w albumie rodzinnym wszystkie są takie.
+
+[film]
+Oglądam z zamkniętymi oczami. Dźwięk jest bardzo ładny.
+Opowiesz mi jutro, jak się skończyło? Albo pojutrze…
+Dużo się dzieje… Zatrzymaj, odpocznę za nich.
+Obejmuję brzeg ekranu jak pień. Nie zwracaj na mnie uwagi.
+To jeszcze ten sam film? Czy już następny? Nie odpowiadaj…
+
+[film_zwierzeta]
+Gdy pokażą drzewo, szukaj szarej kulki w rozwidleniu. To ktoś od nas.
+Jest tam koala? Nie? Pewnie śpi poza kadrem.
+
+[film_jedzenie]
+Tyle składników… A wystarczy jeden liść. Ten właściwy.
+Gotowanie to mnóstwo chodzenia. Ja jem to, na czym siedzę.
+
+[film_gry]
+Gdzie się tu włącza tryb leżący?
+Zagrałbym kimś, kto pilnuje drzewa. Bez żadnych misji.
+
+[film_sport]
+Zgrzałem się od patrzenia. Idę się schłodzić o korę.
+Jest taka funkcja: kibic śpiący? Zgłaszam się.
+
+[film_auta]
+Tylko zwolnijcie przy przejściu dla koali. Idziemy, ale powoli.
+Silnik mruczy nisko… Prawie jak ja o zmierzchu.
+
+[film_bajka]
+Bajka na dobranoc o każdej porze dnia… Świetny wynalazek.
+Zasnę w połowie, więc niech się dobrze skończy.
+
+[film_straszny]
+Żeby się bać, trzeba otworzyć oba oczy. Nie ma mowy.
+Ściskam gałąź trochę mocniej. Po prostu… ją lubię.
+
+[film_smieszny]
+Obudziłem się specjalnie, żeby się uśmiechnąć. Warto było.
+Śmieję się przez nos. Mam duży, więc słychać.
+
+[film_nauka]
+Mózg mam mały i gładki. Proszę mówić powoli.
+Ciekawe… Prześpię się z tą wiedzą. Dwadzieścia godzin.
+
+[film_podroze]
+Dla mnie wyprawa to trzecie drzewo od lewej. I tam też jest pięknie.
+Zwiedzałbym, gdyby świat podjeżdżał pod gałąź.
+
+[piosenka]
+„{tytul}”… Ładny tytuł. Miękki. Można na nim zasnąć.
+Kiwam głową do rytmu. Albo zasypiam. Sam nie wiem.
+W refrenie mogę zaryczeć basem. Małe ciało, wielki głos.
+
+[piosenka_szybka]
+Skoczne… Zatańczę jeden takt, a resztę odeśpię.
+Ruszam jednym uchem. Drugie ma dziś wolne.
+Gałąź się trzęsie, a ja na niej dopiero zasypiałem.
+
+[piosenka_wolna]
+O, to moje tempo. I moja pora. I moja gałąź…
+Przy takiej melodii żuje się najwolniej. Cudownie.
+Nie kończcie jej… jestem w połowie ziewnięcia.
+
+[piosenka_swieta]
+U nas w Australii święta wypadają latem. Drzemię wtedy w cieniu.
+Mikołaj przychodzi, gdy śpię? To ma bardzo dużo czasu.

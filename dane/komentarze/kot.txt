@@ -1,0 +1,158 @@
+[obrazki]
+f_pies_oczy: Takie oczy robi ktoś, kto zastał mnie na swoim posłaniu.
+f_pies_przebranie: Szpieg z psiego dworu. Okulary niezłe, ale dyszenie go zdradza.
+f_pies_mruzy: Mruży oczy powoli. Albo mi ufa, albo podpatrzył kocie maniery.
+f_buldog_lezak: Śpi jak amator, z pyskiem za burtą. Moja lekcja drzemki trwa szesnaście godzin.
+f_mops_koc: Nosi ten koc jak gronostaje. Dla jednego psa zrobię wyjątek i skinę głową.
+f_pies_glowa: Przechyla głowę, gdy go wołają. Urocze. My udajemy, że nie słyszymy.
+f_pies_usmiech: Pokazuje zęby i jednocześnie merda. Niech się psy wreszcie zdecydują.
+f_kot_lata: Nareszcie godny środek transportu. Bez pasów, bez transportera, z widokiem.
+f_kot_kaptur: Kolana zajęte, bluza zajęta, człowiek nie wstanie do wieczora. Mistrzostwo.
+f_kot_dumny: Moja kuzynka. Zadarty nos mamy w herbie, zaraz pod łapką.
+f_kot_jezyk: Ziewa, a jednym okiem pilnuje, czy patrzysz. Moja krew.
+f_kot_miau: Popieram tę skargę. W misce było widać kawałek dna.
+f_wiewiorka: Mój ulubiony serial z parapetu. Dziś odcinek „Orzeszek”.
+f_surykatki: Tłoczą się na ciepłym kamieniu. Ja bym po prostu wygonił resztę.
+f_kaczatko: Weszło do wody dobrowolnie. Kto wychowuje tę młodzież?
+f_kaczki_mama: Tyle dzieci i wszystkie piszczą. Pani kaczko, kiedy pani sypia?
+f_leniwiec: Wreszcie ktoś poważnie traktuje odpoczynek. Tylko kanapę powiesił odwrotnie.
+f_pingwin_spacer: Frak, dostojny krok, zapach śledzia. Zaprosić go na kolację, natychmiast.
+f_pingwin_dmuchany: Nauszniki, szalik, laska. Takiego lokaja widziałbym przy swojej misce.
+f_alpaka_fryzura: Taką grzywkę należy przylizać łapką. Zajęłoby mi to ze trzy dni.
+f_alpaka_nos: Wąchać mnie wolno po wcześniejszym umówieniu. Proszę przyjść w czwartek.
+f_sowa: Gapi się i nie mruga. Wśród kotów to szczyt złego wychowania.
+r_wydra_maluch: Dziecko na brzuchu, plecy w wodzie. Podziwiam oddanie, nie podziwiam wody.
+f_szop_lisc: Znam typa. Nocą zagląda do mojej miski, a potem myje w niej łapki.
+f_szop_beczka: Okrągło, ciasno, plecy podparte. Gratuluję, prawie jak w kartonie.
+r_panda_zza_drzewa: Sama szuka sobie jedzenia? Wystarczy usiąść przy misce i patrzeć z wyrzutem.
+f_pies_nos: Zaparował mi cały ekran. Psy i ich pojęcie o odległości, doprawdy.
+f_wombat_rycina: Mojego pradziadka też tak malowano, tylko na poduszce, nie w krzakach.
+f_zaba_krolewna: Korona na żabie? Pomyłka w dostawie. Miała przyjść do mnie.
+f_dom_sowa: Dwa okrągłe okna, dwa parapety. Kiedy się wprowadzamy?
+f_auto_jajko: Ciepła maska w rozmiarze na jednego kota. Biorę, bez jazdy próbnej.
+r_balwan_potwor: Tak wyglądam o piątej rano, kiedy miska wciąż jest pusta.
+f_glowa_gliniana: Mina kogoś, kogo właśnie drapią pod bródką. Doskonale go rozumiem.
+r_koza_drzewo: Wejść to żadna sztuka, moja droga. Teraz miaucz, aż przyjadą z drabiną.
+f_kosmos_plecak: Nikt nie woła, nikt nie odkurza. Tam powinien stać mój fotel.
+f_kosmos_selfie: Kotka Félicette była w kosmosie już w 1963 roku. Proszę o tym pamiętać.
+f_pies_dziura: Wchodzi się przez uchylone drzwi, po kwadransie miauczenia. Barbarzyńca.
+g_bizon_galop: Dywan z salonu wstał i wybiegł. Zawsze czułem, że coś ukrywa.
+g_husky_wyje: W transporterze mówię dokładnie to samo, tylko z lepszą dykcją.
+g_jez_drepcze: Szczotka do futra poszła na spacer. Oby nie wróciła w porze czesania.
+g_kakadu_lot: Obserwuję każde piórko. Naukowo, proszę się nie martwić.
+r_koliber_kwiat: Wisi w miejscu, dokładnie na wysokości łapki. Prowokacja.
+g_kot_biegnie: Prapradziadek w swojej najsłynniejszej roli. Biegł, bo ktoś otworzył puszkę.
+g_kot_myje_malucha: Uszy, szyja, znowu uszy, koniec dyskusji. Pamiętam tę kąpiel do dziś.
+g_kot_slupka: Na dwóch łapach staje się tylko dla piórka na wędce. Dla gości nigdy.
+r_kot_supel: Poranna toaleta, figura siódma. Proszę nie pytać, gdzie mam głowę.
+g_kot_ziewa: Aria o obiedzie, akt pierwszy. Najbardziej wzrusza fragment z tuńczykiem.
+g_panda_bambus: Siedzi w fotelu z klasą, ale przekąska bez ryby. Szczerze współczuję.
+r_pandy_zapasy: Oto, co się dzieje, gdy w domu jest tylko jedna plama słońca.
+g_papuga_mikrofon: Wywiad z papugą? Proszę przysunąć mikrofon do mojego mruczenia.
+r_pies_lody: Od razu cały nos w deserze. A gdzie wąchanie z powątpiewaniem?
+r_pingwin_mysli: Zadarty dziób, znudzone spojrzenie. Moglibyśmy razem milczeć przy oknie.
+g_pingwiny_czulosci: Urocze. U kotów po minucie takich czułości następuje pacnięcie.
+g_slon_czlapie: Człapie i nigdzie nie dochodzi. Ja osiągam to samo na leżąco.
+g_wielblad_klus: Między garbami widzę miejsce na kota. Niech tylko przestanie biec.
+r_wiewiorka_chowanego: Ona widzi mnie, ja widzę ją, dzieli nas szyba. Stara znajomość.
+r_wydra_pralka: Kręci się w wodzie, a nikt jej nie trzyma. Może wezwać pomoc?
+r_wydra_turla: Wyciera się w trawę. A przecież na krześle leży czyste pranie.
+r_kapibara_zrodlo: Woda i cytrusy. Uciekam od obu, a ona siedzi w tym z własnej woli.
+r_kot_kubki: Trzy kubki, trzy spojrzenia prosto w oczy. Klasyczna szkoła, szóstka.
+r_leniwiec_wyscig: Po co biec? Meta powinna sama podejść i się ukłonić.
+r_zolw_deskorolka: Okulary, szalik, ani jednego spojrzenia w bok. Ten żółw ma kocią duszę.
+r_smok_tort: Słodkiego i tak nie czuję, więc tortu mi nie żal. Za to jak grzeje!
+r_owce_plot: Skakać przez płot, skoro można go zignorować? Czarna ma klasę.
+r_slon_drzewo: Gdy wsadzam głowę pod dywanik, reszta kota też znika. Słoń zna zasady.
+r_hustawka_krowka: Dmuchawiec zamiast spadochronu? Przecież wystarczy spaść na cztery łapy.
+r_jez_balonik: Pazury chowa się przed przytulaniem. Ach, on nie ma jak? Wyrazy współczucia.
+r_surykatki: Spóźniona, sama i w centrum uwagi. Kochana, ja tak wchodzę codziennie.
+r_pingwiny_domino: Ustawiono rządek do przewrócenia i nikt mnie nie zaprosił? Hsss.
+r_chomik_policzki: Elegancko jest zjeść trzy chrupki i odejść w milczeniu. Proszę notować.
+r_sowa_glowa: Ona kręci głową za świetlikiem, a ja już wiszę na firance.
+r_pies_ogon: Mój ogon też bywa bezczelny, ale nigdy nie dałem mu tej satysfakcji.
+r_zyrafa_szalik: Kilometr włóczki! Gdzie jest koniec? Muszę za niego pociągnąć.
+r_panda_sniezka: Mokre futro, śnieg na uszach i biegnie po więcej. Popatrzę zza szyby.
+r_zolw_autobus: Kaczuszki, proszę wysiadać. Ta lektyka czekała na mnie.
+r_aksolotl_babel: Rybka sama leci w górę, w dodatku zapakowana. Przyniosę serwetkę.
+r_mysz_ciezary: Tej myszy będę się kłaniał pierwszy. Tak na wszelki wypadek.
+r_dino_kicha: Kwiaty w wazonie też mnie zaczepiają. Dlatego leżą na dywanie.
+r_balwan_plaza: Tyle piasku po horyzont! Największa kuweta świata i nikt nie korzysta.
+r_hipopotam_wanna: Woda na podłodze, wanna pusta. Teraz można się w niej położyć.
+r_karton_szpieg: Nie znam tego kartonu. A kość jest tylko pożyczona.
+r_szop_wata: Myć się należy po jedzeniu i językiem. Oto, do czego prowadzi woda.
+r_lis_nurek: Pingwin milczy z uprzejmości. Ja powiem wprost: łapy powinny być na dole.
+r_renifer_lampki: Te migające kulki wiszą za wysoko. Poproszę na wysokość łapki.
+r_krolik_magik: Siedziałem wczoraj w tym cylindrze. Żadnego słonia nie było.
+r_kot_choinka: Złota gwiazda na głowie rudego kuzyna. Koronacja przebiegła zgodnie z planem.
+r_wydry_lapki: Łapka w łapkę, wzruszające. Ja swoją kładę ci na twarzy o czwartej rano.
+r_pingwin_lodowka: Rozumiem, że ten pan pilnuje mojej rybki. Proszę otworzyć raz jeszcze.
+r_jajko_nogi: Wpadło na kamień i udaje, że tak miało być. Kocia szkoła.
+r_zaba_mucha: Mucha na nosie to zniewaga. Goniłbym ją po zasłonach do wieczora.
+r_owca_suszarka: Suszarki nie znoszę, ale tę poduszkę na końcu proszę odłożyć dla mnie.
+r_koala_budzik: Budzikiem w tym domu jestem ja. I nie mam takiego przycisku.
+r_lew_ryk: Wujek nosił perukę! A tyle lat zazdrościłem mu tej grzywy.
+r_tygrys_ogorek: On się wcale nie przestraszył. Sprawdzał, czy palma jest stabilna.
+r_zebra_kasa: Zebrę można zwrócić. Dla mnie poproszę ten długi, szeleszczący paragon.
+r_nosorozec_wieza: Motyl mnie wyprzedził. Stałem już obok z uniesioną łapką.
+r_bobr_wykalaczka: Mnie do pazurów wystarcza bok kanapy. Ale rozmach doceniam.
+r_kucyk_rog: Udawać kogoś innego? Kot nigdy nie miał takiej potrzeby.
+r_foka_curling: Szczotka nic nie dała, prośby też nie. Rybka owszem. Mam identycznie.
+r_alpaka_aparat: Językiem myje się siebie, moja droga. Nie obiektyw.
+
+[film]
+Zasłaniam napisy? Trudno. Jestem ciekawszy.
+Ten film trwa krócej niż moja drzemka przed drzemką.
+Mrużę oczy. Śpię czy oceniam? Dowiesz się po napisach.
+Popcornu nie tykam. Puste pudełko proszę zostawić dla mnie.
+Coś przebiegło po ekranie. Pac! I znowu. Pac!
+
+[film_zwierzeta]
+Jeśli wystąpi kot, proszę o ciszę. Jeśli pies, proszę przewinąć.
+Kamera kocha koty. Reszta zwierząt stoi tam dla tła.
+
+[film_jedzenie]
+Gotują i gotują, a o śledziu ani słowa. Amatorzy.
+
+[film_gry]
+Pozwól, ja zagram. Położę się na klawiaturze i zobaczymy.
+
+[film_sport]
+Tylu ludzi biega za piłką. Moja leży pod szafą od marca i nikt nie robi afery.
+
+[film_auta]
+Auto kojarzy mi się z transporterem i weterynarzem. Popatrzę z dystansu.
+
+[film_bajka]
+Za siedmioma górami mieszkał kot. Reszta to nieistotne szczegóły.
+
+[film_straszny]
+Ogon mam jak szczotka do butelek. Wyłącznie dla fasonu.
+
+[film_smieszny]
+Śmiej się, proszę, byle bez trzęsienia kolan. Na kolanach leży król.
+
+[film_nauka]
+Cenię wiedzę. Zwłaszcza otwartą książkę, na której można się położyć.
+
+[film_podroze]
+Świat zwiedzam parapetami. Dziś kuchenny, jutro ten od ulicy.
+
+[piosenka]
+„{tytul}” brzmi jak szelest otwieranej saszetki. Obiecująco.
+Poruszam w takt jednym uchem. Drugie zachowuje bezstronność.
+W pustym przedpokoju o północy zaśpiewałbym to znacznie lepiej.
+
+[piosenka_szybka]
+Z kanapy na szafę, z szafy na kanapę. Nazywam to baletem.
+Ogon wybija rytm. Reszta kota nic o tym nie wie.
+Nagle muszę biegać po mieszkaniu bez powodu. Wina tej piosenki.
+
+[piosenka_wolna]
+Mrrr. Dostroiłem mruczenie do melodii, proszę docenić.
+Ugniatam kocyk do taktu. Lewa, prawa, powolutku.
+W takim tempie plama słońca sunie po dywanie. Idę za nią.
+
+[piosenka_swieta]
+Bombki, wstążki, szeleszczący papier. Nareszcie święto na moją cześć.
+Przy tej melodii bombki same proszą się o szturchnięcie.

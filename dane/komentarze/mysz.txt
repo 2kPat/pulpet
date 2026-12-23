@@ -1,0 +1,146 @@
+[obrazki]
+f_pies_oczy: Zobaczył, jak wychodzę z dziurki w ścianie. Pip! Udajmy, że mnie tu nie było.
+f_pies_przebranie: Fałszywe konto! Nos z plastiku, a uszy prawdziwe. Zgłaszam.
+f_pies_mruzy: Śpi czy tylko udaje? Przechodzę na paluszkach, z ogonkiem w łapce. Pip.
+f_buldog_lezak: Chrapie tak, że w norce podskakują mi okruszki. Zazdroszczę leżaka!
+f_mops_koc: Zawinięty jak serek w papierek! Został tylko nosek do powąchania.
+f_pies_glowa: Przekrzywia głowę, bo szuka zasięgu. Niech spróbuje bliżej okna.
+f_pies_usmiech: Krzywy uśmiech i puch w wysokiej rozdzielczości. Biorę na tapetę!
+f_kot_lata: Koty mają już wersję latającą?! Gdzie się zgłasza taki błąd?!
+f_kot_kaptur: Kot w kapturze, czyli haker. Natychmiast zmieniam hasło do norki!
+f_kot_dumny: Udaje, że patrzy w chmury, a wąsy ma skierowane na mnie. Pip!
+f_kot_jezyk: Widzę stąd wszystkie zęby. Dziękuję, zdjęcie mi w zupełności wystarczy.
+f_kot_miau: Zgłoszenie od kota: za mało myszy w domu. Odrzucam bez podania przyczyny.
+f_wiewiorka: Kuzynka z ogonem jak miotła. Mój jest cieńszy, za to wejdzie za szafkę.
+f_surykatki: Tylko tylu was jest? Mysie zdjęcie rodzinne robi się w trybie panoramy.
+f_kaczatko: Pływa bez niczego! Ja w kałuży potrzebuję łupinki po orzechu.
+f_kaczki_mama: Ładny rządek! U nas w norce dzieci jest więcej i żadne nie stoi równo.
+f_leniwiec: Obraz się obrócił czy on tak ma? Sprawdzam ustawienia ekranu.
+f_pingwin_spacer: Idzie samym środkiem! Ja chodzę przy ścianie. Tylko gdzie tu jest ściana?
+f_pingwin_dmuchany: Ładne słuchawki. W moich słucham, czy kot jeszcze chrapie.
+f_alpaka_fryzura: Zamieszkałabym w tej grzywce z całą rodziną. Okno od strony ucha.
+f_alpaka_nos: Za duże zbliżenie! Gdzie tu jest guzik „pomniejsz alpakę”?
+f_sowa: Sowa! Ogonek pod siebie, wąsiki cicho. Powiedz, że pojechałam do cioci.
+r_wydra_maluch: Maluch wpięty w mamę, ładuje się. Nie odłączać!
+f_szop_lisc: Maska, nocna zmiana, łapki do wszystkiego. Cześć, kolego z branży!
+f_szop_beczka: Okrągła norka, prawie jak moja. Tylko gdzie on tu trzyma ser?
+r_panda_zza_drzewa: Podjada po kryjomu za drzewem, a ja za lodówką. Różni nas tylko skala.
+f_pies_nos: Takim nosem zatkałby całą moją dziurkę w ścianie. Cofnij się, piesku!
+f_wombat_rycina: Okrągły jak bochenek! Taki brzuszek utknąłby w drzwiach mojej norki.
+f_zaba_krolewna: Klikam „pocałuj” i czekam, aż pobierze się książę. Utknęło na jednym procencie.
+f_dom_sowa: Sowa wielkości domu?! A ja szukałam tylko małej dziurki w ścianie!
+f_auto_jajko: Drzwi z przodu, całkiem jak w lodówce. Sprawdź, czy w środku jest ser!
+r_balwan_potwor: Zęby ma, a nosa brak. Nie boję się kogoś, kto nie poczuje nawet sera!
+f_glowa_gliniana: Zawiesił się w bardzo miłym momencie. Proszę nie restartować.
+r_koza_drzewo: Kozy na drzewach, koty na szafach… Dobrze, że podłoga jest cała dla mnie!
+f_kosmos_plecak: Skoro już tam jest, niech sprawdzi, z jakiego sera jest Księżyc!
+f_kosmos_selfie: Zamiast twarzy widać całą stację! A okruszki w hełmie ma? Ja bym miała.
+r_kapibara_zrodlo: Kapibara to gryzoń, całkiem jak ja! Ktoś ją chyba bardzo dobrze karmił serem.
+r_kot_kubki: Trzy razy „usuń” i ani razu „cofnij”. Cały kot!
+r_leniwiec_wyscig: Pasek postępu, 99 procent, stoi od wczoraj. Każdy to zna.
+r_zolw_deskorolka: Żółw na kółkach! Dobrze, że koty jeszcze tego nie wymyśliły.
+r_smok_tort: Tort spalony, świeczka stoi. Na moje urodziny proszę serek. Na zimno!
+r_owce_plot: Czarna idzie bokiem, tuż przy płotku. Po mysiemu! Tak jest najbezpieczniej.
+r_slon_drzewo: Ona nie widzi słonia?! Kuzynko, przetrzyj wąsiki, stoi za patykiem!
+r_hustawka_krowka: Krówka hop i kurczak w chmurach! Ze mną huśtawka nawet nie drgnie.
+r_jez_balonik: Balonik i kolce to jak mysz i kot. Trudna przyjaźń! Kochany uparciuch.
+r_surykatki: Ja z norki najpierw wystawiam wąsiki, potem nosek. A one od razu całe!
+r_pingwiny_domino: Taki mały, a na samej górze! My, najmniejsi, zawsze spadamy na miękkie.
+r_chomik_policzki: Sąsiedzie, ser wkłada się na końcu! Wtedy wypada pierwszy, prosto do mnie.
+r_sowa_glowa: Głowa jak kołowrotek! Kręci się i kręci, a ja cichutko biegnę przy ścianie.
+r_pies_ogon: Ogonek służy do równowagi na sznurku od bielizny, a nie do gryzienia!
+r_zyrafa_szalik: Moja ciocia! Przyjęła zamówienie, nie pytając o rozmiar klientki.
+r_panda_sniezka: Rośnie jak mój zapas okruszków pod szafką. Tylko że mój się nie turla.
+r_zolw_autobus: Zajmuję pół miejsca, więc poproszę pół biletu. I poczekajmy na malucha!
+r_aksolotl_babel: Rybka została przesłana do chmury. Dosłownie!
+r_mysz_ciezary: Widzisz ją?! Moja krew! Ten ser po treningu jemy na spółkę!
+r_dino_kicha: Taki wielki, a odrzucił go puszek! Małe jest silne, zawsze to mówię.
+r_balwan_plaza: Zapasowa marchewka pod kapeluszem! Ja mam zapasowy serek pod łóżkiem.
+r_hipopotam_wanna: Cała wanna na podłodze! Ja kąpię się w nakrętce i nikomu nie chlapię.
+r_karton_szpieg: To pudełko ma kocie oczy! Od dziś każdy karton pytam o hasło.
+r_szop_wata: Ser jest mądrzejszy. Dziurki już ma, więc nic więcej mu nie zniknie.
+r_lis_nurek: Lis szuka myszy pod śniegiem? Dobrze, że mieszkam w domu, pod podłogą!
+r_renifer_lampki: Kuzynka elektryk! Jedna wtyczka i cały renifer na pełnej jasności!
+r_krolik_magik: Gdzie mieści się słoń, tam mysz ma pałac! Biorę ten kapelusz na norkę.
+r_kot_choinka: Choinka z zainstalowanym kotem! Mój serek poczeka do stycznia.
+r_wydry_lapki: Trzymają się za łapki! My w norce zaplatamy na noc ogonki.
+r_pingwin_lodowka: Mieszka w lodówce?! Gdzie składa się podanie o półkę z serem?
+r_jajko_nogi: Wyszedł w skorupce na głowie? Ja nosiłam tak kiedyś naparstek. Polecam!
+r_zaba_mucha: Język za krótki, a mucha na nosie. Ja takie natręty odganiam ogonkiem!
+r_owca_suszarka: Suszarka powiększa?! Daj ją na minutkę, zawsze chciałam być rozmiaru L!
+r_koala_budzik: Wcisnął „drzemkę” z całej siły. Budzik jest teraz płaskim ekranem.
+g_bizon_galop: Od tego tupotu spadł mi w norce obrazek! Można troszkę ciszej, panie bizonie?
+g_husky_wyje: Nawigacja z funkcją narzekania. „Zawróć, jeśli to możliwe, auuu!”
+g_jez_drepcze: Szczotka z własnym napędem! Zamiata chodnik i nie trzeba jej ładować.
+g_kakadu_lot: Biała jak twarożek, a lata! Dobrze, że ja muszę pilnować tylko podłogi.
+r_koliber_kwiat: Skrzydełka biją mu tak szybko, jak moje serduszko na widok kota!
+g_kot_biegnie: Koty biegały już ponad sto lat temu?! Prababcia musiała mieć kondycję!
+g_kot_myje_malucha: Pełna miska kociąt! Dobrze, że są zajęte myciem. Przemykam, pip.
+g_kot_slupka: Na dwóch łapach dosięga wyższej półki! Serek przenoszę jeszcze dziś.
+r_kot_supel: Zaplątał się jak słuchawki w kieszeni. Ja go nie rozplątuję!
+g_kot_ziewa: Kot się wyłącza! Jeszcze minutka i kuchnia jest moja. Pip!
+g_panda_bambus: Obgryza od brzegu, zupełnie jak ja! Tylko że mój bambus jest żółty i ma dziurki.
+r_pandy_zapasy: Dwie takie pandy przetoczą się i po norce! Proszę troszkę w lewo.
+g_papuga_mikrofon: Dyktafon z piórami! Nagrywa wszystko i odtwarza bez pytania.
+r_pies_lody: Cała miska lodów na jeden język! Mnie starczy to, co ma na nosie.
+r_pingwin_mysli: Dziób do góry, a okruszki leżą na dole! Kto go uczył szukać?
+g_pingwiny_czulosci: My też tak iskamy się za uszkiem! Tylko że u nas trwa to dwie sekundy.
+g_slon_czlapie: Podobno słonie boją się myszy. Idź śmiało, wielkoludzie, dziś mam wolne.
+g_wielblad_klus: Wielbłąd ma górki na plecach, a ja mam za szafką. Moje są z okruszków!
+r_wiewiorka_chowanego: Tryb incognito włączony, ale łapki widać. Do poprawki, kuzynko!
+r_wydra_pralka: Wydra na programie „futro delikatne”. Wirowanie włączyło się samo!
+r_wydra_turla: Kręci się w kółko za własnym ogonkiem! Z moim też tak robię, gdy pada.
+f_pies_dziura: Dziura w ścianie? To moje! Tylko kto zamówił taki wielki rozmiar?
+r_lew_ryk: Małe, a jaki głos! Od jutra piszczę na lwy. Najpierw potrenuję na kotach.
+r_tygrys_ogorek: Wielki kot uciekł przed ogórkiem! Zamawiam trzy skrzynki pod norkę.
+r_zebra_kasa: Kod w paski wszedł dopiero po odwróceniu. Zupełnie jak wtyczka USB.
+r_nosorozec_wieza: Nosorożec budował, motylek przewrócił. Nie lekceważcie małych!
+r_bobr_wykalaczka: Było drzewo, jest wykałaczka. Z żółtym serem robię dokładnie to samo.
+r_kucyk_rog: Podrobiony róg wykryty przy pierwszym liźnięciu. Trzeba było wziąć serowy!
+r_foka_curling: Miotła nie działa, ryba działa. Mnie też przesuwa się wyłącznie serem.
+r_alpaka_aparat: Smuga na całym ekranie! Nie patrz na mnie, mój język jest wielkości kropki.
+
+[film]
+Siedzę przy głośniku. Basy łaskoczą mnie w wąsiki.
+Nie ruszaj tą drugą myszką, bo wyskoczy pasek i zasłoni mi widok!
+Świetna jakość obrazu. Jakość okruszków na podłodze też niezła.
+Zrób pauzę, gdy skończy mi się ser. Czyli za chwilę.
+Szepczę, żeby nie przeszkadzać: pip.
+[film_zwierzeta]
+Czy gra tam jakiś kot? Pytam dla koleżanki.
+Gdyby mignęła mysz, poproszę o zrzut ekranu dla mamy.
+[film_jedzenie]
+Jeśli pokażą ser, zatrzymaj! Chcę mu się przyjrzeć w spokoju.
+[film_gry]
+Słyszę klikanie. Ktoś tu ciężko pracuje moją kuzynką!
+Bez myszy żaden gracz daleko nie zajdzie. Tak tylko przypominam.
+[film_sport]
+Dopinguję ultradźwiękami. Nikt nie słyszy, ale to ogłuszający doping!
+[film_auta]
+Ładne auto, ale pod listwą przypodłogową nie zaparkuje.
+[film_bajka]
+W bajkach myszy mówią i noszą kubraczki. Dla mnie to film dokumentalny.
+[film_straszny]
+Chowam ogonek, wąsiki też. Oglądam przez dziurkę w kartonie.
+[film_smieszny]
+Śmieję się tak piskliwie, że słyszą mnie tylko nietoperze.
+[film_nauka]
+Zapisuję w pamięci. Mam jej mało, za to jest bardzo szybka.
+[film_podroze]
+Najdalej byłam za pralką. Też egzotycznie, polecam.
+
+[piosenka]
+„{tytul}” brzmi jak hasło, którego nikt nie złamie.
+Ogonek w lewo, ogonek w prawo, enter!
+Śpiewam drugi głos, tylko tak wysoko, że musisz uwierzyć mi na słowo.
+[piosenka_szybka]
+Klik, dwuklik, trzyklik! Ledwo nadążam za perkusją!
+Bije tak szybko jak moje serduszko, a ono robi kilkaset na minutę!
+Podkręcam obroty! Wentylator w kołowrotku już szumi!
+[piosenka_wolna]
+Przechodzę w tryb oszczędzania energii. Bardzo tu miło.
+Przy takiej melodii nawet ser dojrzewa ładniej.
+Wąsiki opadają do rytmu. Transfer spokoju zakończony.
+[piosenka_swieta]
+Lampki, dzwonki, okruszki piernika. Moja ulubiona aktualizacja roku!
+Mikołaj wchodzi kominem, ja szparą pod drzwiami. Fachowcy się szanują.

@@ -411,6 +411,9 @@ Kiedy ruszasz kursorem, od razu mi weselej.
 Nasza przyjaźń nie potrzebuje ładowarki!
 Przybij łapkę! Awans na najlepszego człowieka.
 
+[nowe_slowa]
+Znam już słowa piosenek! Szukam ich w sieci po tytule i wykonawcy. Wyłączysz to w karcie Zachowanie.
+
 [aktualizacja]
 Mam nową wersję! Czuję się o numerek mądrzej.
 Aktualizacja gotowa. Nic nie bolało, dziękuję!
@@ -523,3 +526,115 @@ Teraz gra „{tytul}”. Zajmuję parkiet.
 „{tytul}”! Przy tym nie da się siedzieć prosto.
 Słyszę „{tytul}”, więc już tupię.
 Na mojej liście przebojów dziś: „{tytul}”.
+
+[obrazek]
+No i proszę, a mówili, że za ekranem nic nie ma.
+To jest dobre. Wieszam u siebie w domku.
+Ale to jest fajne! Patrzę i patrzę.
+Ktoś to zgubił za monitorem. Teraz jest nasze.
+Tyle ciągnięcia, ale popatrz tylko na to!
+Mam tam z tyłu cały album. To dopiero początek.
+Takie rzeczy leżą za ekranem i nikt mi nic nie mówi!
+Przerwa na coś ładnego. Proszę bardzo.
+Uwaga, wystawa jednego obrazka właśnie się zaczęła.
+Kurz zdmuchnięty, można oglądać.
+
+[duma]
+Proszę, proszę. Kto tak umie? Ja tak umiem!
+Oklaski można zostawić obok miski.
+Wyszło idealnie. Przybijam sobie piątkę w myślach.
+Tak wygląda sukces z profilu. Z drugiego też.
+Zapamiętaj ten moment. Ja już go oprawiam w ramki.
+Pełna dziesiątka. W skali do pięciu.
+Autografy rozdaję od zaraz. Bez kolejki.
+Skromność? Znam to słowo. Z widzenia.
+
+[zawroty]
+O rety… czemu są trzy kursory?
+Stop, wysiadam! Gdzie jest podłoga?
+Kręci się… pulpit się kręci… albo to ja.
+Proszę zatrzymać tę karuzelę.
+Widzę gwiazdki. Ta druga jest całkiem ładna.
+Lewo jest po prawej, a góra chyba wyszła na spacer.
+Chwila… niech ekran najpierw stanie prosto.
+Czy latanie zawsze kończy się tak… okrągło?
+
+[nowe_okno]
+O! Nowe okno! A co w nim widać?
+Hop! Coś tu właśnie wyrosło!
+Ojej, tego przed chwilą nie było!
+Nowe okno. Da się przez nie wyglądać?
+Kto tam? Aha, program. Dzień dobry, programie!
+Ale się wyświetliło! Zupełnie bez ostrzeżenia.
+Nowy sąsiad na pulpicie! Ciekawe, czy lubi zwierzęta.
+To okno jest całkiem świeże. Jeszcze pachnie kliknięciem.
+
+[ciekawosc]
+Hm? Ta strzałka czegoś ode mnie chce?
+A ten kursor to tak stoi… czy na coś czeka?
+Patrzę na strzałkę. Strzałka patrzy na mnie. Kto pierwszy mrugnie?
+Co tam masz? Pokaż! No pokaż!
+Z tej strony kursor wygląda inaczej. A z tej jeszcze inaczej.
+Ciekawe, o czym myśli strzałka, gdy się nie rusza.
+Ani drgnie. Śpi? Czy tylko udaje?
+Halo, strzałko! Zgubiło się coś?
+
+[wstyd]
+Nikt tego nie widział. Prawda? Prawda?!
+To było ćwiczenie. Dokładnie tak miało wyglądać.
+Ojej. Da się to wyciąć z nagrania?
+Umówmy się: w tym momencie patrzysz na coś innego.
+Ekhm. A jaka dziś ładna pogoda, prawda?
+Podłoga krzywa. Na pewno to podłoga.
+Czerwienię się? Nie, to odbicie od monitora.
+Dzisiejszy wynik: pech jeden, ja zero.
+
+[tesknota]
+Stuk, stuk, stuk… a ja tu sobie siedzę.
+Eeech. Klawiatura to ma szczęście. Tyle dotyku.
+Klawisze mają cię cały dzień. Zazdroszczę literze A.
+Nie przeszkadzam. Tylko wzdycham. Cichutko.
+Popatrzysz w moją stronę? Choćby jednym okiem?
+Jak skończysz, to jestem tutaj. Tyłem, ale jestem.
+Ciekawe, czy ten dokument też umie tak ładnie patrzeć.
+Napisz tam coś o mnie. Może być krótko.
+
+[przytulanie]
+Nic nie chcę. Po prostu jesteś i to mi się podoba.
+Ten kursor pachnie tobą. Zostaję.
+Przytulas! Bez okazji i bez kolejki.
+Obok ciebie jest najcieplejsze miejsce na pulpicie.
+Chwilkę tu postoję. Dla towarzystwa.
+Jesteś moim ulubionym człowiekiem. Nie mówię tego każdej strzałce.
+Dzień od razu robi się milszy, gdy jest się o kogo oprzeć.
+Dostawa czułości. Zwrotów nie przyjmuję.
+
+[rozespanie]
+Co? Gdzie? Jeszcze pięć minut…
+Ktoś mi zabrał sen w najlepszym momencie.
+Mhm… już wstaję… w myślach.
+Aaaach… która godzina? I kto to wymyślił?
+Cicho… sen był prawie pod koniec.
+Jedno oko już nie śpi. Drugie jest innego zdania.
+Proszę mówić powoli. Dopiero się włączam.
+Kto zapalił dzień? Proszę zgasić.
+
+[glaskanie_dosc]
+Dobrze, dobrze. Limit głasków na teraz wyczerpany.
+Stop! Od tego głaskania zaraz zacznę się świecić.
+Było miło. Teraz poproszę o trochę przestrzeni.
+Przerwa techniczna. Głaski wznowimy za jakiś czas.
+Wystarczy! Mam zapas czułości do piątku.
+Kocham cię, ale stąd. Z tej odległości.
+Hej, jeszcze chwila i wytrze się na mnie wzorek!
+Dość na teraz. Nie obrażam się, tylko odsuwam.
+
+[glaskanie_jeszcze]
+Jeszcze! To była dopiero rozgrzewka!
+Nie przestawaj! Tu jeszcze nie było głaskane!
+Więcej, więcej! Umiem tak cały dzień!
+Kto powiedział „dość”? Na pewno nie ja!
+Drugą stronę też poproszę! I pierwszą od nowa!
+Głaskanie to mój ulubiony sport. Gramy dalej?
+O tak, dokładnie tak! Proszę zapisać to miejsce!
+Możesz odłożyć mysz dopiero za godzinę. Albo dwie.

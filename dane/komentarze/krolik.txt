@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: Tup! On coś wypatrzył! Nie wiem co, ale ostrzegłem już całą norę!
+f_pies_przebranie: Ten nosek ani drgnie, więc jest sztuczny. Królika nie oszukasz!
+f_pies_mruzy: Oczy zamknięte w biały dzień? A kto pilnuje nieba?!
+f_buldog_lezak: Pac na leżak i już śpi! Też tak padam ze szczęścia, tylko na boczek.
+f_mops_koc: Schował uszy pod kocem? To jak on teraz usłyszy lodówkę?
+f_pies_glowa: Przechyla głowę, żeby lepiej słyszeć. Z moimi uszami to zbędne.
+f_pies_usmiech: Dolne ząbki śliczne, ale gdzie górne siekacze? Czym on kosi koniczynę?
+f_kot_lata: Jastrząb w kocim futrze! Wszyscy do nory! Tup, tup!
+f_kot_kaptur: Śpi na pół oka, zupełnie jak ja. Tylko że on pilnuje mnie.
+f_kot_dumny: Wystawia bródkę! Swoją pocieram meble, żeby było wiadomo, czyje.
+f_kot_jezyk: Leży na boczku i ziewa? Takie zaufanie okazuję tylko świeżemu sianku.
+f_kot_miau: Po co tak krzyczeć? Wystarczy przewrócić miseczkę.
+f_wiewiorka: Trzyma jedzonko w łapkach! Ja muszę wszystko gonić noskiem po podłodze.
+f_surykatki: Oni stoją na warcie, my tupiemy na alarm. Załóżmy wspólną firmę!
+f_kaczatko: Puszek jak mój ogonek, a moczy go bez żalu! Podziwiam.
+f_kaczki_mama: Tylko tyle maluchów? U nas to byłby spokojny wtorek.
+f_leniwiec: Cały dzień w jednym miejscu i ani jednego kic? Mnie nosi już po minucie.
+f_pingwin_spacer: Drepcze, zamiast kicać. Może nikt mu nie powiedział, że wolno?
+f_pingwin_dmuchany: Nauszniki! Na moje uszy potrzebne byłyby dwa śpiwory.
+f_alpaka_fryzura: Ta czupryna wygląda jak dorodne sianko. Mogę skubnąć z brzegu?
+f_alpaka_nos: Nosek w nosek! Tak się witają króliki. Miło mi, to ja, ten mniejszy.
+f_sowa: Zastygłem. Nawet nosek przestał. Powiedz, kiedy odleci.
+r_wydra_maluch: Przytula malucha cały dzień! Moja mama wpadała na pięć minut i kic dalej.
+f_szop_lisc: W liściach ktoś siedzi! Dobrze, że najpierw wącham, a potem skubię.
+f_szop_beczka: Drewniana nora! Ściany można obgryzać od środka. Genialne!
+r_panda_zza_drzewa: Skubie i nie nasłuchuje? Dobrze, postawię uszy za nas oboje.
+f_pies_nos: Mój nosek węszy raz-raz-raz, a ten pewnie wciąga całą łąkę naraz!
+f_wombat_rycina: Kopacz! Poznaję po pazurkach. Ciekawe, ile wyjść ma jego nora.
+f_zaba_krolewna: Skaczemy oboje, a koronę dostała ona? Kto tu w ogóle liczy hopy?!
+f_dom_sowa: Kamienica z sowimi oczami! Kicam drugą stroną ulicy, zygzakiem.
+f_auto_jajko: Czy tym jeździ zajączek wielkanocny? Pytam jako konkurencja.
+r_balwan_potwor: Nosa z marchewki brak. Nie patrz tak na mnie, to było od święta!
+f_glowa_gliniana: Po minie widzę, że cichutko zgrzyta ząbkami ze szczęścia.
+r_koza_drzewo: Ona skubie na górze, więc cała koniczyna na dole jest moja! Kic!
+f_kosmos_plecak: Podobno na Księżycu mieszka królik. Proszę go ode mnie pozdrowić!
+f_kosmos_selfie: A gdzie w tym hełmie mieszczą się uszy? Bez uszu nie lecę.
+r_kapibara_zrodlo: Plusk za pluskiem, a ona nic! Ja po pierwszym byłbym już w norce.
+r_kot_kubki: Trzy brzdęki i żaden nie był alarmem! Moje tupnięcie chociaż coś znaczy.
+r_leniwiec_wyscig: Do mety jedno kicnięcie! Aż mi łapki drżą, żeby go popchnąć!
+r_zolw_deskorolka: Zając to dalszy kuzyn. Mówiłem mu: drzemka tak, ale dopiero za metą!
+r_smok_tort: Następny proszę marchewkowy. I niech świeczkę zdmuchnie ktoś bez ognia!
+r_owce_plot: Skoki ładne, ale bez obrotu w powietrzu to dopiero rozgrzewka.
+r_slon_drzewo: Kopać norkę, słoniku! Dla ciebie trzeba zacząć ze dwa tygodnie wcześniej.
+r_hustawka_krowka: Tak wysoko to nawet ja nie kicam! Krówko, dla mnie skocz o połowę lżej.
+r_jez_balonik: Bum! Tupnąłem tak mocno, że norka ma teraz czwarte wyjście.
+r_surykatki: Wzorowe sprawdzanie okolicy z norki! Mała sprawdziła dwa razy, brawo.
+r_pingwiny_domino: Coś leci, a oni stoją w rządku?! Zygzakiem, każdy w inną stronę!
+r_chomik_policzki: Arbuz, ser, piłka, a ani jednego listka? Niezdrowo, sąsiedzie!
+r_sowa_glowa: Ona musi kręcić głową, a ja widzę dookoła bez kręcenia. Uff, remis.
+r_pies_ogon: Mój ogonek znam tylko z opowiadań. Jak on do swojego sięgnął?!
+r_zyrafa_szalik: Tyle włóczki i nikt jej nie przegryzł? Trzymaj mnie, bo swędzą mnie zęby!
+r_panda_sniezka: Po takiej kuli trzeba najpierw otrzepać uszy, a ona już zjeżdża drugi raz!
+r_zolw_autobus: Kicaj, maluchu, kicaj! Machaniem autobusu nie zatrzymasz!
+r_aksolotl_babel: Spokojnie, rybko, zaraz przegryzę tę bańkę! Od czego są siekacze?
+r_mysz_ciezary: Drży cała jak mój nosek, a podniosła dwa sery! Brawo, myszko!
+r_dino_kicha: Dmuchawców się nie wącha, tylko chrupie! Najlepsze są listki, od dołu.
+r_balwan_plaza: Dwie marchewki w jednej głowie! Mogę popilnować mu tego kapelusza?
+r_hipopotam_wanna: Królików się nie kąpie. Po takim potopie każdy rozumie dlaczego!
+r_karton_szpieg: Kartony są do gryzienia! Przy mnie szpieg nie miałby już ścian.
+r_szop_wata: Patyk został? To świetnie! Obgryzanie patyka to najlepsza część deseru.
+r_lis_nurek: Lis szuka kogoś pod śniegiem. Mnie tam nie ma. Wcale. Ani trochę.
+r_renifer_lampki: Tyle kabelków na wierzchu! Trzymaj mnie, bo ząbki same idą!
+r_krolik_magik: Wujek magik! Prosiłem, żeby sprawdził, kto jeszcze mieszka w tej norce!
+r_kot_choinka: Choinka ruszyła się sama! Ja też się ruszyłem. Prosto do norki.
+r_wydry_lapki: Śpią na plecach, brzuszki na wierzchu! Na taką odwagę jeszcze mnie nie stać.
+r_pingwin_lodowka: Nora z chłodzeniem i światłem, tylko wyjście jedno. Pukam: tup, tup!
+r_jajko_nogi: Widzisz? Jajka biegają same! Ja ich wcale nie roznoszę!
+r_zaba_mucha: Też nic nie widzę tuż przed nosem. Mucho, to nieuczciwe!
+r_owca_suszarka: Całkiem jak ja w porze linienia! Kłaczki będą nawet w herbacie.
+r_koala_budzik: Dzwoni, a on śpi dalej?! U nas cała nora stałaby już na baczność.
+g_bizon_galop: Wszystkie kopyta w powietrzu! Taki wielki, a kica!
+g_husky_wyje: Ja w podróży siedzę płasko i milczę. On chyba gada za nas obu.
+g_jez_drepcze: Tup, tup, tup! On tak chodzi, a ja co krok myślę, że to alarm.
+g_kakadu_lot: Wielkie skrzydła! Zanim doczytałem, że to papuga, byłem już pod ziemią.
+r_koliber_kwiat: Skrzydełka chodzą mu tak szybko jak mnie nosek! Kto pierwszy się zmęczy?
+g_kot_biegnie: Prapradziadek uciekał przed nim zygzakiem. Dziękuję, prapradziadku!
+g_kot_myje_malucha: Uszka! Proszę nie zapomnieć o uszkach! Moja mama zaczynała od nich.
+g_kot_slupka: Słupek prawie króliczy! Brakuje tylko uszu na czubku.
+r_kot_supel: Też myję się cały, ale co chwilę robię przerwę na nasłuchiwanie.
+g_kot_ziewa: Lew w skali mini! Uszy na wszelki wypadek położyłem po sobie.
+g_panda_bambus: Łodyżka znika jej w pyszczku jak mnie koperek. Od czubka, bez przerwy!
+r_pandy_zapasy: Turlają się jak ja z wiklinową kulą! Tylko która z nich jest kulą?
+g_papuga_mikrofon: Ona gada, a ja słucham. Z takimi uszami to uczciwy podział pracy.
+r_pies_lody: Nos w misce i zero rozglądania się?! Liźnij, sprawdź niebo, liźnij!
+r_pingwin_mysli: Sprawdza lewo, prawo i niebo. Taki wartownik przydałby się nad norką!
+g_pingwiny_czulosci: Zupełnie jak ja z siostrą! My skubiemy się za uszkami.
+g_slon_czlapie: Słychać go w całej norze! Uszy piękne, ale proszę chodzić w kapciach.
+g_wielblad_klus: Nogi długie, uszy krótkie. Gdyby było na odwrót, byłby z niego królik!
+r_wiewiorka_chowanego: Zastygła i czeka, aż sobie pójdziemy. Klasyka! Uczyłem się tego na łące.
+r_wydra_pralka: Tyle wody i to dla przyjemności?! Od samego patrzenia otrzepałem łapki.
+r_wydra_turla: Fika ze szczęścia! U nas robi się to w powietrzu, ale na trawie też zaliczam.
+f_pies_dziura: Przekopał się na drugą stronę! Jak na pierwszą norkę, bardzo ładnie.
+r_lew_ryk: Sąsiadka z klatki obok! Dokładnie tak woła, gdy czuje mój koperek.
+r_tygrys_ogorek: Zielone, chrupiące, pachnące, a on ucieka?! Lemurze, zostaw mi plasterek!
+r_zebra_kasa: Fiku na plecy i zapala się zielone! Zawsze mówiłem, że zielone jest najlepsze.
+r_nosorozec_wieza: Tak się cieszyłem, że się udało, aż tupnąłem. To chyba nie przeze mnie?
+r_bobr_wykalaczka: Też muszę ścierać ząbki, ale żeby od razu całym drzewem?
+r_kucyk_rog: Marchewka na czole by się nie stopiła! Zjadłbym mu ją, ale nie stopiła.
+r_foka_curling: Pac na brzuszek i sunie! Ja też robię pac, tylko zostaję tam, gdzie padłem.
+r_alpaka_aparat: Zasłoniła całą łąkę! A właśnie wypatrzyłem tam koniczynę!
+
+[film]
+Lewe ucho ogląda ze mną, prawe pilnuje korytarza.
+Siadam bokiem, bo tak widzę naraz film i ciebie.
+Nosek mi chodzi, czyli robi się ciekawie!
+Chrupię sianko. Za głośno? To będę chrupał szeptem.
+Kładę się jak naleśnik na dywanie. Najlepsze miejsce w całym kinie!
+[film_zwierzeta]
+Kto tam je trawę? Łapka do góry! Z tymi się zaprzyjaźnię.
+Jeśli mignie długie ucho, wołaj mnie! To może być rodzina.
+[film_jedzenie]
+Gotują i gotują, a koperek najlepszy jest prosto z grządki.
+[film_gry]
+Skoki i tunele? W tej dziedzinie jestem na najwyższym poziomie!
+[film_sport]
+Liczę tylko podskoki. Na razie wygrywam.
+[film_auta]
+Szybkie, ale na zakrętach zygzakiem nie ma ze mną szans!
+[film_bajka]
+W bajkach króliki noszą kamizelki. Mnie wystarczy własne futerko.
+[film_straszny]
+Tupię, żeby ich ostrzec! Tup! Tup! Czemu nikt mnie nie słyszy?!
+[film_smieszny]
+Podskok z obrotem! Tak właśnie wygląda królik, który się śmieje.
+[film_nauka]
+Uszy stoją na baczność. Mądre rzeczy wpadają do nich same.
+[film_podroze]
+Wybiorę kraj, w którym rośnie najwięcej koniczyny. Pokazali go już?
+
+[piosenka]
+„{tytul}” brzmi jak nazwa bardzo miłej norki.
+Jedno ucho słucha melodii, drugie słów. Po to mam dwa.
+Zgrzytam cichutko ząbkami. To moje oklaski!
+[piosenka_szybka]
+Kic, kic, obrót! Kto nagrał moje łapki?
+Tupię, ale tym razem to nie alarm, słowo królika!
+Uszy latają mi na boki jak dwie skakanki!
+[piosenka_wolna]
+Kładę uszy na plecach i płynę przez wysoką trawę.
+Mięciutka jak futerko pod moją bródką.
+Nosek mi zwolnił. A to się prawie nigdy nie zdarza.
+[piosenka_swieta]
+Dzwonki! Zostawię reniferom marchewkę. Pół. No dobrze, natkę.
+Zimą wszyscy siedzą blisko siebie, jak u nas w norce. Lubię to.

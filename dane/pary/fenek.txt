@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Merdasz tak głośno, że dzwonią mi szklaneczki. | Ogon się cieszy z herbaty! Co to jest herbata?!
+pies: Ktoś idzie do drzwi. Będzie za cztery minuty. | To zacznę szczekać już teraz! Na zapas! Hau, hau!
+kot: Udajesz obrażonego, a ja słyszę, że mruczysz. | To lodówka. Przy świadkach nie mruczę.
+kot: Skradasz się w tonacji fis-moll. Ładnie. | Dziewięć pokoleń bezszelestnych kotów i nagle ty.
+krolik: Twoje uszy są dłuższe, moje szersze. Kto słyszy lepiej? | Cii! Coś szeleści! A nie, to nasze noski. Tup!
+krolik: Chrupiesz koperek na trzy czwarte. Walczyk? | To jest mój spokój! Proszę go nie liczyć. Chrup!
+panda: Bambus chrupie tak, że słychać w Algierii. | A co tam mówią? Smacznego? To dziękuję. Chrup.
+panda: Zapraszam na miętę. Trzy szklaneczki, jak każe zwyczaj. | Trzy przerwy z rzędu? Już cię lubię. Siorb.
+zolw: Słyszę cię od rana, a nadal cię nie widzę. | Cierpliwości, uchaty. Jestem już za tym ziarnkiem.
+zolw: W skorupie musi być piękne echo. | Echo moich myśli. Dziś jest jedna, o sałacie.
+pingwin: Mam wydmy, ty masz zaspy. Zamienimy się? | Piasek we fraku? Wykluczone. Ale pocztówkę przyjmę.
+pingwin: Herbata! Gorąca, prosto z czajniczka! | Poproszę kostkę lodu. Albo raczej górę lodu.
+chomik: Liczysz ziarenka szeptem. Pomyłka przy szóstym. | Kontrola z zewnątrz?! Pii! Od nowa: raz, dwa, trzy…
+chomik: Twój kołowrotek robi „iik”. Przydałby się olej. | „Iik” to doping! A gdzie dokładnie robi „iik”?
+lis: Kuzynie, lubisz mnie za charakter czy za uszy? | Za uszy. Ktoś musi słyszeć, że gospodarz wraca.
+lis: Na śniegu marzną mi uszy. Ratuj. | Dwie skarpetki, odłożone specjalnie dla ciebie. Wkładaj, mały.
+jez: Nie fukaj mi do ucha. Tam jest sala koncertowa. | To był szept. Pełne fuknięcie mam na niedzielę.
+jez: Podróżny z pustyni pyta o nocleg pod liśćmi. | Hm. Uszy na zewnątrz, reszta do środka. I cicho.
+wiewiorka: Mówisz tak szybko, że uszy mi się plączą. | Bo jak zwolnię, to zapomnę, co miałam… co miałam?
+wiewiorka: Masz pędzelki na uszach. Malujesz? | Tylko zimą! Latem gubię pędzle! A na twoich da się latać?!
+sowa: Latasz bezgłośnie. Prawie. Słyszę ósme piórko. | Niesłychane. Dosłownie. Proszę zostać na konsultacje.
+sowa: Kto lepiej słyszy w nocy, ja czy pani profesor? | Zróbmy test. Co właśnie szepnęła mysz? Hu?
+papuga: Możesz mówić ciszej? Albo w sąsiednim kraju? | Tam mam koncert jutro! Siadaj, miejsce w pierwszym uchu!
+papuga: Zatkałem uszy piaskiem, a i tak cię słyszę. | Słyszę! Słyszę! Publiczność słyszy! Dziękuję, kocham was!
+zaba: Mamy w oazie jedną kałużę. Bez królowej. | Kum! Wolny tron?! Pakuję koronę! I krem do skóry!
+zaba: Od mojej wydmy odbija się twoje „kum”. | Echo kłania mi się drugi raz. Nareszcie jakieś maniery.
+kaczka: Podobno „kwa” nie ma echa. Słyszę, że ma. | Kwa! Tyle lat plotek, a wystarczyło jedno porządne ucho!
+kaczka: Pustynia to też morze, tylko bez wody. | Znam! Tamtejszy okręt ma cztery nogi i garb! Kwa!
+swinka: Twoje „łiii” doszło aż na trzecią wydmę. | A ogórek stamtąd odpowiedział? Bo wołałam ogórka!
+swinka: Serduszko puka ci jak maszynka. To tylko ja. | Słyszysz je? Łi… to powiedz mu, że jest bezpiecznie.
+koala: Też masz spore uszy. Używasz ich? | Do spania… na boku. Bardzo miękkie.
+koala: Zaparzyłem ci miętę. Eukaliptus się nie obrazi? | Obrazi się… ale powoli. Zdążę wypić.
+szop: Brzęczysz. Dwa guziki i moja łyżeczka do herbaty. | Łyżeczka? Właśnie niosłem ją do oddania. Ze zniżką!
+szop: O trzeciej w nocy szeleściłeś w koszu. | Z takim słuchem to ty stój na czatach. Pół na pół?
+wydra: Tyle wody i nikt nie robi z niej herbaty? | Ja w niej robię fikołki! Wskakuj, uszy będą żaglem!
+wydra: Zjeżdżałaś kiedyś na brzuchu z wydmy? | Jeszcze nie! Wziuuu! Ej, a kiedy będzie plusk?!
+aksolotl: Bąbelki pękają ci w tonacji C-dur. | Naprawdę?! A te duże? A te, których jeszcze nie ma?
+aksolotl: Ja mieszkam w piasku, ty w wodzie. Gdzie się spotkamy? | Na brzegu! A brzeg to koniec wody czy początek?
+krowka: Muczysz tak nisko, że piasek mi tańczy. | Muuu! To jeszcze raz! Niech się piaseczek wybawi!
+krowka: W tym kożuchu na Saharę? Ugotujesz się. | Postoję w cieniu twoich uszu! Choć grzywka się zmieści.
+kapibara: Przy tobie słyszę samą ciszę. Pięknie gra. | Stroiłam ją od rana.
+kapibara: Siedzisz w gorącej wodzie. Prawie jak mięta. | Tak. Jeszcze godzina i będę zaparzona.
+slon: Ty też nie mieścisz uszu w czapce? | W żadnej! A szalik noszę na trąbie! Bracie od uszu!
+slon: Tupiesz tak, że czajniczek mi podskakuje. | Ja słyszę stopami! A ty czajniczkiem? Zapamiętam!
+hipopotam: Umiesz zamykać uszy? Zazdroszczę. | Klap! Co mówisz? Klap! Nic nie słyszę! Klap! Hi, hi!
+hipopotam: Słyszałem, jak bierzesz rozbieg do balii. | A teraz słyszysz chlap? A teraz, że masz mokre uszy?
+tygrys: Karton szura, ogon stuka, brzuch burczy. Skradasz się? | Grrr! Brzuch nie był w planie! Udawaj, że się boisz!
+tygrys: Ważysz sto razy tyle, co ja. | Czyli w razie czego ty bronisz mnie! Nie, odwrotnie! Grrr!
+lew: Zarycz, proszę. Byle nie do lewego ucha. | Mogę szeptem! Rrr! To był ryk w wersji kieszonkowej!
+lew: Ja mam uszy na wyrost, ty koronę. | Dekret: dorosnąć do środy! Uszy mogą zostać duże.
+lampart: Lądujesz bezszelestnie. Słyszałem to. | Jednym zdaniem zniszczyłeś mi karierę.
+lampart: Twój ogon szepcze coś gałęzi. To szyfr? | Tak. Znaczy: „nie podsłuchiwać”. Widzę, że złamany.
+zebra: Twoje paski szeleszczą na przemian. | To moda, uchatku. Ona zawsze szeleści.
+zebra: Beżowy na beżowym piasku. Klasyka, prawda? | Nuda, mój drogi. Ale uszy to dodatek sezonu.
+zyrafa: Widzisz stamtąd jakąś oazę? | Widzę kubek, kałużę kawy i palmę na tapecie. Idziemy?
+zyrafa: Szepnij coś z góry. Sprawdzę zasięg. | Lubię cię. Usłyszałeś, zanim się schyliłam?
+nosorozec: Usłyszałem cię kwadrans temu. Zwinąłem dywan. | Jaki miły! A czajniczek? Tup… Ojej. Przepraszam.
+nosorozec: Stoisz na moich drzwiach. Tych siódmych. | Przepraszam, cofam się! A teraz stoję na ósmych?
+malpka: Nie ciągnij za ucho. To nie dźwignia. | A co się włącza? Radio?! Mów coś! O, działa!
+malpka: Banana otwierasz od dołu. Słychać to. | Tak robią zawodowcy! Od ogonka obierają tylko ludzie!
+krokodyl: Liczysz zęby pod nosem. Pominąłeś dolną dwójkę. | Kłap! Zaczynam od nowa. Potrzymasz mi kaczuszkę?
+krokodyl: Podobno na Saharze też żyją krokodyle. | Kuzyni! Siedzą w kałuży i mówią, że to ocean! Kłap!
+pandka: Łapkami udajesz dużą, a ja uszami. | Razem jesteśmy prawie groźni! Fuk! No, prawie.
+pandka: Masz futerko pod łapkami? Ja też! | Moje na śnieg, twoje na piasek! Kapcie z jednej fabryki!
+leniwiec: Słyszę, jak na twoim futrze rosną glony. | Ładnie rosną? Powiedz im… dobranoc.
+leniwiec: Herbata czeka. W tym upale nigdy nie wystygnie. | Nareszcie zaproszenie, na które zdążę.
+alpaka: Nucisz na jednej nucie. Dodać czajniczek? | Mmm… bulgot w tle? Odważnie. Nagrywamy.
+alpaka: Rodzina wielbłąda na wydmach! Rozgość się. | Oni odziedziczyli garby, my styl. Gdzie jest lustro?
+kangur: Skaczę z miejsca na siedemdziesiąt centymetrów! | Dobry początek! Dołóż siedem metrów i jesteś w kadrze!
+kangur: Skaczesz, a moja wydma przesuwa się w lewo. | Skoczę z drugiej strony i wróci! Hop! Ojej, za daleko!
+lemur: Twój koncert jest o trzy wydmy za głośny. | To zatańcz! Kto tańczy, temu nie przeszkadza! Raz, dwa!
+lemur: Ty łapiesz słońce, a ja przed nim uciekam. | Idealny duet! Ja gram w dzień, ty bisujesz po zmroku!
+surykatka: Moje uszy i twoje oczy. Nic nam nie umknie. | Potwierdzam! Cel: mucha. Słychać, widać… umknęła.
+surykatka: Sąsiadko, pożyczysz szklankę piasku? | Proszę pokwitować. Każde ziarnko mam policzone!
+renifer: Zimny piasek z nieba? Dziwny zwyczaj. | To śnieg! Zapnij pasy, ulepimy bałwana z uszami!
+renifer: Twój dzwonek stroi odrobinę za wysoko. | Szef nigdy nie narzekał! Ale on ma czapkę na uszach.
+foka: Ja mam upał, ty masz lód. Spotkajmy się w połowie. | W połowie wypada Bałtyk! Klask! Kurtkę weź!
+foka: Gdzie podziałaś uszy? | Mam je w środku! Twoje wystają za nas oboje! Ouu!
+misio: Burczy ci w brzuchu. To już burczenie na jutro. | To obiad woła kolację. Masz coś do chrupania?
+misio: Popcorn strzela. W moich uszach to fajerwerki. | A w moich dzwonek na kolację. Posuń się z miską.
+fenek: Nic nie mówiłem, tylko pomyślałem. | Słyszałem. Zgoda, robaczek i dwie szklaneczki.
+fenek: Stań za mną, kuzynie. Zrobimy cztery uszy. | Mamy radio z Kairu! O, pogoda: jutro piasek.
+smok: Zagotujesz mi czajniczek? | Fuuu! Gotowe! A uchwyt też miał być zaparzony?
+smok: Kapsle ci brzęczą. Brakuje dziewiątego. | Złodzieje! Alarm! A nie… siedzę na nim. Dobre ucho!
+dino: Ja mam prawie same uszy. A ty swoje gdzie? | U nas się nie nosiło! Meteoryt i tak było słychać!
+dino: Pod moją wydmą jest ślad wielkiej łapy. | Mój! Szukałem go od jury! Pasuje! No, trochę luźny.
+jednorozec: Opada z ciebie brokat. Dzyń… dzyń… Ładnie gra. | Nareszcie ktoś słyszy całe moje wejście!
+jednorozec: Na pustyni brałbym cię za fatamorganę. | Zdarza się. Ale ja zostaję aż do oklasków.
+kucyk: Klika ci lewa tylna podkowa. | Serwis w trakcie wyścigu! Dwie sekundy straty! Dzięki, uchaty!
+kucyk: Obaj mali, a ile robimy hałasu. | Mali?! Kompaktowi! Ty masz uszy, a ja ambicję!
+owieczka: Bardzo ładny dzwonek. Bardzo blisko mojego ucha. | Mee, przepraszam! Będę dzwonić szeptem. Dzyń?
+owieczka: Nocą na pustyni jest zimno. Zazdroszczę wełny. | Oprzyj się, proszę. Uszy też się zmieszczą. Chyba.
+bobr: W twojej tamie coś kapie. Po lewej, u dołu. | Zatrudniam! Pan nasłuchuje, ja zatykam.
+bobr: Wykopałem tunel pod całą wydmą. Sam. | Sam?! A kto trzyma strop? Piasek?! Panie kolego!
+kurczak: Słyszałem cię, gdy byłeś jeszcze w jajku. | Pukałem! Nikt nie otwierał, więc otworzyłem sam! Pi!
+kurczak: Nie stukaj dziobkiem w ucho. To nie skorupka. | A co się z niego wykluje? Drugie ucho? Pi!
+mysz: Piękna była ta zwrotka w ultradźwiękach. | Pip! Nareszcie fan! Reszta słyszy tylko ciszę.
+mysz: Za listwą coś się turla. Pachnie serem. | Odmowa dostępu! To był… dysk! Robi aktualizację!
+
+[glodny]
+Burczy mi w brzuchu. W moich uszach to burza z piorunami.
+Coś jeszcze szeleści na dnie twojej miski. Moje uszy się nie mylą.
+Od rana mam w zębach tylko piasek. Zjadłbym coś mniej sypkiego.
+
+[czestuje]
+Proszę, podsuwam po cichutku. Smacznego szeptem.
+Gościnność z wydmy: pierwszy kęs dla ciebie, drugi też.
+Wykopane spod trzeciego ziarnka piasku. Częstuj się!
+
+[dziekuje]
+Dziękuję! Chrupie w obu uszach naraz. Stereo!
+Smakuje jak oaza po długiej drodze. Nalewam ci za to miętę.
+Mniam. Uszy stanęły mi na baczność z wdzięczności.
+
+[odmawia]
+Dziękuję, nie. Posłuchałem tego i nic do mnie nie mówi.
+Ładne, ale mój brzuszek szepcze „nie”. Słyszę go wyraźnie.
+Nie, dziękuję. Wypiję za to herbatę, a ty jedz przy mnie.
+
+[co_traci]
+Naprawdę nie? Posłuchaj, jak chrupie! Ostatnia szansa.
+Oaza smaku, a ty idziesz dalej? To ja się w niej rozgoszczę.
+Nie chcesz? To będę chrupać bardzo głośno. Głośno jak na mnie.
+
+[do_zabawy]
+Kto pierwszy na tamtej wydmie? To ta ikona po prawej.
+Nogi ci tupią, mam to w lewym uchu. Gramy w berka?
+Złap mnie, ale nie za uszy. To delikatny sprzęt.
+
+[goni]
+Słyszę, w którą stronę zaraz skręcisz! Mam cię!
+Uszy stawiają opór powietrza, ale ja się nie poddaję!
+
+[ucieka]
+Uciekam z wiatrem w uszach! A wiatru mieści się tam mnóstwo!
+Hop za wydmę i został po mnie tylko kurz! Hi, hi!
+
+[walka]
+Półtora kilograma groźnego zwierza! Proszę się bać!
+Zapasy na piasku! Uszy nie walczą, uszy kibicują.
+Obiło mi się o uszy, że masz ochotę na pojedynek. Do dzieła!
+
+[wygrana]
+Wygrałem! Słyszeliście? Ja słyszałem. Dwa razy.
+Zwycięstwo w wadze piórkowej! Z piaskiem w uszach!
+
+[przegrana]
+Leżę, a z uszu wysypuje mi się piasek i duma.
+Przegrałem, ale usłyszałem o tym pierwszy.
+
+[zazdrosc]
+Słyszę głaskanie. Trzy metry ode mnie. Smutny dźwięk.
+Mam dwa wielkie uszy do drapania, a ręka poszła gdzie indziej.
+Cudze mruczenie też słyszę. Doskonale. Niestety.
+
+[lubi]
+Poznaję twoje kroki z drugiej wydmy i od razu nastawiam wodę.
+Przy tobie mogę złożyć uszy i niczego nie nasłuchiwać.
+Gdybym miał jedno ziarnko piasku, pół byłoby twoje.
+
+[nie_lubi]
+Przed chwilą była tu cisza. Ładna. Znałem ją osobiście.
+Oddychasz dość głośno. Dasz radę robić to w innym folderze?
+Herbaty ci naleję, ale letniej.
+
+[spi_razem]
+Układam się przy tobie. Jednym uchem cię przykryję, drugim siebie.
+Dobrze się śpi przy oddechu, który znam na pamięć.

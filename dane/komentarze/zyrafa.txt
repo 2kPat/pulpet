@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: Popatrzył w górę i właśnie zobaczył, gdzie się kończę.
+f_pies_przebranie: Też chodziłam w okularach i ze sztucznym nosem. Poznali mnie. Ciekawe po czym.
+f_pies_mruzy: Zamknął oczy na pięć minutek? U żyraf to już prawie cała noc.
+f_buldog_lezak: Rozłożył się w sekundę! Ja rozkładam leżak, potem nogi, a potem jest wieczór.
+f_mops_koc: Ma wszystko blisko i pod jednym kocem. Mnie marznie od trzeciego piętra w górę.
+f_pies_glowa: Śliczny przechył! Mój wymaga dwóch metrów wolnego miejsca z boku.
+f_pies_usmiech: Same dolne ząbki! Żyrafy też nie mają górnych z przodu. Przybij kopytko.
+f_kot_lata: Mijaliśmy się rano na wysokości mojego ucha. Bardzo kulturalny, ukłonił się.
+f_kot_kaptur: W kapturze zawsze utykają mi różki. Kotek jakoś te uszka poukładał.
+f_kot_dumny: Zdjęcie od samego dołu! Nareszcie ktoś ma taki portret jak ja.
+f_kot_jezyk: Różowy i taki malutki! Mój jest prawie czarny i dosięga do nosa. Z zapasem.
+f_kot_miau: Woła mnie z dołu! Już się schylam, kotku. Już. Jeszcze metr…
+f_wiewiorka: Sąsiadka z gałęzi obok. Ja biorę listki, ona orzeszki, nigdy się nie kłócimy.
+f_surykatki: Włażą jedna na drugą, żeby zobaczyć, co za górką. Wystarczyło mnie zapytać.
+f_kaczatko: Ma wodę tuż pod dziobkiem. A ja do każdego łyka robię szpagat!
+f_kaczki_mama: U nas maluch na dzień dobry ląduje z dwóch metrów. Kaczuszki miały miękko!
+f_leniwiec: Na tej wysokości wszyscy się znamy. On jeden zawsze wita się odwrotnie.
+f_pingwin_spacer: Jaki długi cień! Mój wieczorem dochodzi do sąsiedniego wodopoju.
+f_pingwin_dmuchany: Ten szalik starcza mu do kolan? U mnie wyszłaby z niego kokardka.
+f_alpaka_fryzura: Marzy mi się taka grzywka, tylko że tu na górze strasznie wieje.
+f_alpaka_nos: Tak blisko buzi? Do mnie fotograf musiałby przyjść z drabiną.
+f_sowa: Podobno mieszka w norce pod ziemią. Skrzydła ma, a do chmur jej nie ciągnie?
+r_wydra_maluch: Śpią razem na wodzie. My drzemiemy na stojąco, mniej wtedy chlupie.
+f_szop_lisc: Odchylam listek, a tam szop. Tego nie było w jadłospisie.
+f_szop_beczka: Wszedł cały do pnia! Mnie zmieściłoby się tam jedno kolano.
+r_panda_zza_drzewa: Panda wzięła parter, więc ja zajmę się górą tego drzewa. Smacznego!
+f_pies_nos: Tak wygląda każde moje powitanie, gdy szyja zjedzie za szybko.
+f_wombat_rycina: Cały wszedł na jedną kartkę! Mój portret trzeba sklejać z pięciu.
+f_zaba_krolewna: Ona nosi koronę, ja różki w futerku. Kłaniam się. To chwilę potrwa.
+f_dom_sowa: Nareszcie mogę porozmawiać z budynkiem oko w oko.
+f_auto_jajko: Urocze jajeczko! Poproszę wersję z szyberdachem. Bardzo wysokim.
+r_balwan_potwor: Gałązki zamiast zębów, a na żadnej ani listka. Nie skuszę się, dziękuję.
+f_glowa_gliniana: Długa twarz i błogi spokój. Do kompletu brakuje tylko moich rzęs.
+r_koza_drzewo: Witam nową sąsiadkę! Listki po lewej są moje, resztą się podzielimy.
+f_kosmos_plecak: Pomachałam mu, gdy przelatywał. Odmachał, więc widać mnie z orbity.
+f_kosmos_selfie: Tam dopiero świeci słońce! Mój ciemny język by się nie opalił. Reszta tak.
+f_pies_dziura: Głowa już w nowym pokoju, reszta jeszcze w starym. U mnie to codzienność.
+g_bizon_galop: Galopuje i wcale mu się szyja nie kołysze. A, nie ma szyi. Przepraszam.
+g_husky_wyje: Przy tak niskim suficie w aucie i ja bym głośno narzekała.
+g_jez_drepcze: Jeżyku, z góry widzę całą twoją trasę! Za trzecim listkiem skręć w lewo.
+g_kakadu_lot: Ta kratka z tyłu służy do mierzenia? Dla mnie trzeba by dokleić kilka arkuszy.
+r_koliber_kwiat: Długi języczek i śniadanie prosto z gałązki. Witaj w klubie, maleńki!
+g_kot_biegnie: Przyspiesza i żadna noga mu się nie plącze! Jak on to robi z czterema?
+g_kot_myje_malucha: Moja mama schylała się do kąpieli dwa metry. Zawsze był czas uciec.
+g_kot_slupka: Stanął na dwóch łapkach, żeby być wyższy. Kochanie, to dopiero początek.
+r_kot_supel: Polizać własne ucho? Umiem! Tylko potem długo odkręcam szyję.
+g_kot_ziewa: Ziewnął od razu całym pyszczkiem. Moje ziewnięcia przyjeżdżają windą.
+g_panda_bambus: Trzyma gałązkę w łapkach. Ja mam do tego tylko język i dobre maniery.
+r_pandy_zapasy: U nas chłopcy siłują się na szyje. Z daleka wygląda to jak taniec dźwigów.
+g_papuga_mikrofon: Do mnie z mikrofonem trzeba przyjść na szczudłach. Serdecznie zapraszam.
+r_pies_lody: Lody w dwumetrowym gardle… Dreszczyk miałabym od obiadu do kolacji.
+r_pingwin_mysli: Też tak oceniam pogodę, tylko że z bliska.
+g_pingwiny_czulosci: Szyja przy szyi, najmilsze powitanie. Nasze trwa dłużej, bo jest co przytulać.
+g_slon_czlapie: Dzień dobry, sąsiedzie z sawanny! Poznaję po plecach, zawsze widzę je z góry.
+g_wielblad_klus: Dawno temu żyrafę brano za wielbłąda w łatach. Kłaniam się, kuzynie!
+r_wiewiorka_chowanego: Od dołu wcale cię nie widać, kochana. Od góry widać bardzo ładnie.
+r_wydra_pralka: Wykąpała się cała, zanim ja zdążyłabym się schylić do wody.
+r_wydra_turla: Położyć się w trawie umiem. Wstawanie planuję zwykle na inny dzień.
+r_kapibara_zrodlo: Proszę układać dalej. Jeszcze cztery mandarynki i będę miała pod nosem.
+r_kot_kubki: Kubki trzymaj u mnie na górze. Tam żaden kotek nie sięgnie.
+r_leniwiec_wyscig: Tę metę minęłabym o szyję. Nogi mogłyby nawet nie startować.
+r_zolw_deskorolka: Jechałabym razem z nim, tylko że po drodze są mosty.
+r_smok_tort: Zanim mój dmuch przejdzie przez szyję, świeczka sama się wypali. A tort zostanie cały.
+r_owce_plot: Skaczą? Przez to? Myślałam, że to takie obramowanie trawnika.
+r_slon_drzewo: Ja chowam się za akacją. Znajdują mnie, bo głowa wystaje i podjada.
+r_hustawka_krowka: Kurczaczek zobaczył moje różki z góry! Nikomu się to jeszcze nie udało.
+r_jez_balonik: Z kolcami trzeba delikatnie. Ja akację obejmuję językiem, listek po listku.
+r_surykatki: Ta najmniejsza cieszy się po czasie. Moja radość też najpierw jedzie przez szyję.
+r_pingwiny_domino: Gdybym stała ostatnia, wszyscy zdążyliby wstać, zanim skończę się przewracać.
+r_chomik_policzki: Wszystko wróciło mu naraz! Moje listki wracają pojedynczo, do przeżucia.
+r_sowa_glowa: Gdybym tak zakręciła głową, zostałby ze mnie korkociąg.
+r_pies_ogon: Ma ogon pod samym nosem. Mój mieszka w zupełnie innej dzielnicy.
+r_zyrafa_szalik: Nareszcie ktoś pomyślał o moim gardle! Myszko, na którym jesteś piętrze?
+r_panda_sniezka: Panda w kulce, a wystaje tylko głowa. Ze mnie wystawałoby całe piętro.
+r_zolw_autobus: Do żadnego autobusu się nie mieszczę. Ten chociaż nie ma dachu!
+r_aksolotl_babel: Rybka jedzie na górę! Przywitam ją, gdy dotrze do mojego poziomu.
+r_mysz_ciezary: Pięknie! Ja co dzień podnoszę własną głowę z ziemi. To się liczy?
+r_dino_kicha: Kichnął i odjechał. Moje kichnięcie idzie tak długo, że zdążę przeprosić.
+r_balwan_plaza: Panie bałwanie, następnego kokosa podam panu prosto z czubka palmy.
+r_hipopotam_wanna: W takiej wannie myłabym się na raty. Dziś kopytka, w piątek szyja.
+r_karton_szpieg: Skradałabym się tak samo, tylko w dziesięciu kartonach jeden na drugim.
+r_szop_wata: Różowy obłoczek rozpuścił się w stawie! Dlatego ja swoje trzymam w niebie.
+r_lis_nurek: Hop i już ma nos w śniegu? Mój by tam jechał tak długo, że przyszłaby odwilż.
+r_renifer_lampki: Też poproszę na różki. Po jednej lampeczce, skromnie.
+r_krolik_magik: Ze mną ta sztuczka miałaby przerwę. Najpierw różki, po kawie reszta.
+r_kot_choinka: Zaglądam choinkom prosto w gwiazdę. Pierwszy raz zajrzał stamtąd do mnie kot.
+r_wydry_lapki: Ich drzemka trwa dłużej niż moja cała noc. Śpijcie, popilnuję was z góry.
+r_pingwin_lodowka: Zwykle widzę tylko wierzch lodówki. A w środku mieszka taki miły pan!
+r_jajko_nogi: Moje życie też zaczęło się od upadku, i to z dwóch metrów. Potem już z górki.
+r_zaba_mucha: Mam język na pół metra i muchy też siadają mi na nosie. Trzymaj się, żabko.
+r_owca_suszarka: Zrobili z owieczki chmurę! Proszę ją odesłać na górę, mam wolne miejsce.
+r_koala_budzik: Taka długa łapka! Rozumiem go, też mam jedną część ciała na wyrost.
+r_lew_ryk: Grzywa przeleciała mi tuż pod brodą. Odnieść ją panu lwu?
+r_tygrys_ogorek: Tygrys wskoczył na palmę i patrzymy sobie w oczy. Spokojnie, to tylko ogórek.
+r_zebra_kasa: Z góry widzę koniec kolejki. Stoi tam druga zebra i udaje, że się nie znają.
+r_nosorozec_wieza: Czajniczek postawiłabym bez wspinania. A motyla poprosiła o drugi stolik.
+r_bobr_wykalaczka: Panie bobrze, na tym drzewie było moje śniadanie. Zostały chociaż listki?
+r_kucyk_rog: Moja głowa jest tak wysoko, że nikt by mi tego loda nie zjadł. Ja też nie.
+r_foka_curling: Od góry najlepiej widać tarczę. Jeszcze metr, foczko… O, ryba pomogła.
+r_alpaka_aparat: Pół metra języka i liznęłabym aparat bez schodzenia z gór.
+
+[film]
+Usiadłam w ostatnim rzędzie, żeby nie zasłaniać. Ostatni rząd jest w ogrodzie.
+Widzę wszystko z góry, razem z okruszkami na twojej klawiaturze.
+Ten zwrot akcji zauważyłam już z daleka. Nic nie mówię.
+Przeżuwam listki, bo popcorn tak głośno chrupie. Kultura w kinie musi być.
+Wzruszyłam się na górze. Serce dowie się za momencik.
+[film_zwierzeta]
+Gdy pokazują żyrafę, kamera zawsze musi się cofnąć. Bardzo to przeżywam.
+Ładna sawanna? Sprawdź, czy akacje są równo obgryzione od góry. To my.
+[film_jedzenie]
+Pięknie podane, tylko czemu tak nisko? Najlepsze rzeczy leżą na szafie.
+[film_gry]
+Po co skakać po platformach? Wystarczy wyciągnąć szyję na następny poziom.
+[film_sport]
+Do kosza trafiłabym nosem, nie odrywając kopytek. Dlatego nie grywam, głupio mi.
+[film_auta]
+Szukam auta dla siebie. Na razie wygrywa odkryta ciężarówka i trasa bez tuneli.
+[film_bajka]
+Nucę cichutko do bajki. Żyrafy robią to nocami i mało kto o tym wie.
+[film_straszny]
+Schowałam głowę w chmurę. Kopytka niech patrzą, one są odważne.
+[film_smieszny]
+Śmiech wyruszył z brzuszka. Będzie na górze przy następnym żarcie.
+[film_nauka]
+Mam w szyi siedem kręgów, tyle co ty. Dorzucam od siebie, za darmo.
+[film_podroze]
+Ładnie tam. A chmury? Dają je bliżej głowy czy trzeba stawać na palcach?
+
+[piosenka]
+„{tytul}” niesie się aż tutaj. Chmury proszą o jeszcze jedną zwrotkę.
+Kołyszę szyją. Uprzejmie proszę o wolne miejsce po obu stronach.
+Refren dotarł mi już do kolan i bardzo im się spodobał.
+[piosenka_szybka]
+Nogi już tańczą, a głowa dopiero pyta, co gramy.
+Zabierzcie żyrandol, bo zaraz się poznamy bliżej!
+Cztery długie nogi i taki rytm? Supeł rozplączę po piosence!
+[piosenka_wolna]
+Nuta przepływa obok jak obłok. Odsuwam ucho, żeby jej nie potrącić.
+Rzęsy mi opadły. Szyja jeszcze słucha, piętro po piętrze.
+Przy takim graniu sama układam się w znak zapytania.
+[piosenka_swieta]
+Gwiazdę na choince zawieszę bez krzesła. Grajcie dalej, kochani.
+Słyszę dzwoneczki! Sanie pewnie właśnie mijają moje różki.

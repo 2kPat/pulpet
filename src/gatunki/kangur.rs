@@ -34,8 +34,25 @@ fn koniec(z: &Poza, stoi: P, siedzi: P, spi: P, slupek: P, faza: f32) -> P {
 }
 
 impl Zwierzak {
+    /// Poza, w której naprawdę stoi: słupek, tylko śpi na leżąco.
+    fn pionowo(z: &Poza) -> Poza {
+        Poza { slupek: z.slupek.max((1.0 - z.sen) * (1.0 - 0.3 * z.siad)), lapki: (z.lapki.0.max(0.13), z.lapki.1.max(0.1)), trik: 0.0, ..*z }
+    }
+    /// Jeden sus na cykl kroku, obie nogi razem.
+    fn sus(z: &Poza) -> Uklad {
+        let (sila, lot) = (z.ruch.min(1.4), (z.krok * PI).sin());
+        Uklad {
+            // W czapce jest mniej miejsca u góry.
+            lot: if z.stroj.czapka { 7.0 } else { 13.0 } * lot * sila,
+            obrot: -7.0 * (z.krok * PI).cos() * sila,
+            sx: 1.0 + 0.05 * (1.0 - lot).powi(3) * sila,
+            sy: 1.0 - 0.07 * (1.0 - lot).powi(3) * sila,
+            ..Default::default()
+        }
+    }
     fn dlon_b(&self, z: &Poza) -> P {
-        self.na_oku(z, 0, koniec(z, (123., 204.), (127., 205.), (144., 206.), lerp_p((116., 170.), (47., 100.), z.lapki.0), 0.5))
+        let q = koniec(z, (123., 204.), (127., 205.), (144., 206.), lerp_p((116., 170.), (47., 100.), z.lapki.0), 0.5);
+        self.na_oku(z, 0, lerp_p(q, z.chwyt.1, z.chwyt.0))
     }
     fn dlon_d(&self, z: &Poza) -> P {
         self.na_oku(z, 1, koniec(z, (148., 203.), (149., 204.), (166., 205.), lerp_p((146., 168.), (190., 100.), z.lapki.1), 0.0))
@@ -158,6 +175,13 @@ impl Postac for Zwierzak {
         let (dx, lot) = lerp_p((dx, lot), (-1.8, -1.9), z.zakrywa);
         Uklad { dx: dx * z.slupek - 2.0 * z.sen, lot: lot * z.slupek, sx: 0.88, sy: 0.88, obrot: 4.0 * self.skok, ..Default::default() }
     }
+    /// Punkt (8, 26) mniejszej głowy przeniesiony razem ze słupkiem i susem.
+    fn przesun_pysk(&self, z: &Poza) -> P {
+        let (g, w) = (srodek_glowy(self, z), Self::pionowo(z));
+        let (n, u) = (srodek_glowy(self, &w), self.uklad_glowy(&w));
+        let q = Self::sus(z).punkt((n.0 + u.dx + 8.0 * u.sx, n.1 - u.lot + 26.0 * u.sy));
+        (q.0 - g.0 - 8.0, q.1 - g.1 - 26.0)
+    }
     fn uszy_tyl(&self, p: &mut Plotno, z: &Poza) {
         // Każde ucho nasłuchuje osobno, w skoku kładą się do tyłu.
         let maj = (z.czas * 1.7).sin() * 2.0 + (z.czas * 12.0).sin() * 3.0 * z.radosc - 12.0 * self.skok;
@@ -263,27 +287,18 @@ impl Postac for Zwierzak {
     }
     fn calosc(&self, p: &mut Plotno, z: &Poza) -> bool {
         let t = z.trik;
-        let pion = (1.0 - z.sen) * (1.0 - 0.3 * z.siad);
-        if t <= 0.0 && z.ruch < 0.01 && z.slupek >= pion {
+        if t <= 0.0 && z.ruch < 0.01 && z.slupek >= (1.0 - z.sen) * (1.0 - 0.3 * z.siad) {
             return false;
         }
         // Łapki trochę wyżej niż w słupku, żeby nie zasłaniały kieszonki.
-        let z = Poza { slupek: z.slupek.max(pion), lapki: (z.lapki.0.max(0.13), z.lapki.1.max(0.1)), trik: 0.0, ..*z };
+        let z = Self::pionowo(z);
         if t <= 0.0 {
-            // Jeden sus na cykl kroku, obie nogi razem.
-            let sila = z.ruch.min(1.4);
-            let lot = (z.krok * PI).sin();
-            let ukl = Uklad {
-                // W czapce jest mniej miejsca u góry.
-                lot: if z.stroj.czapka { 7.0 } else { 13.0 } * lot * sila,
-                obrot: -7.0 * (z.krok * PI).cos() * sila,
-                sx: 1.0 + 0.05 * (1.0 - lot).powi(3) * sila,
-                sy: 1.0 - 0.07 * (1.0 - lot).powi(3) * sila,
-                ..Default::default()
-            };
             p.grupa(|p| {
-                ukl.zastosuj(p);
-                rysuj(p, &Zwierzak { skok: -(z.krok * PI).cos() * sila * 0.6, ..*self }, &Poza { ruch: 0.0, ..z });
+                let sus = Self::sus(&z);
+                sus.zastosuj(p);
+                // Oparta łapka zostaje w miejscu, choć reszta podskakuje.
+                let chwyt = (z.chwyt.0, (z.chwyt.1.0, z.chwyt.1.1 + sus.lot));
+                rysuj(p, &Zwierzak { skok: -(z.krok * PI).cos() * z.ruch.min(1.4) * 0.6, ..*self }, &Poza { ruch: 0.0, chwyt, ..z });
             });
             return true;
         }

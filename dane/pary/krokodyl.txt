@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Uwaga, gryzę! Żartowałem. | Ja też tak żartuję! Gryziemy razem patyk?
+pies: Kaczuszkę się podziwia, a nie aportuje! | Już przyniosłem! Rzuć ją jeszcze raz! I jeszcze raz!
+kot: Ja płaczę przy jedzeniu. A ty? | Ja przy pustej misce. Głośno i najchętniej o piątej rano.
+kot: Wskakuj do zatoczki! Woda cieplutka! | Woda służy do patrzenia na nią z niechęcią.
+krolik: Kłap! Ojej, nie uciekaj, to było powitanie! | Kic! Witam się z dziesięciu metrów. Też grzecznie!
+krolik: Moje zęby wypadają i zaraz rosną nowe. | A moje rosną bez przerwy! Dlatego ja chrupię, a ty kłapiesz.
+panda: Udaję kłodę. Dobrze mi idzie? | Zielony, leży, nie ucieka… Na pewno nie jesteś bambusem?
+panda: Połóż się obok. Dziś nic nie robimy. | Cudownie. Zacznijmy od przerwy.
+zolw: Znałeś mojego pradziadka? Podobno był straszny. | Był dłuższy. Uśmiech macie ten sam.
+zolw: Kto dłużej poleży na słońcu bez ruchu? | Zacząłem przed tobą. W zeszłym roku.
+pingwin: Ja mam ciepłą rzekę, ty lód. Zamiana na tydzień? | Dziękuję, ale nie posiadam letniego fraka.
+pingwin: Na śniegu robię się coraz… wolniejszy… | Proszę usiąść, podam panu herbatę. Nie, bez lodu.
+chomik: Myję zęby od rana do południa. A ty? | Mmpf! Ja gryzę orzech. Czyści, ostrzy i jest śniadaniem!
+chomik: Ja w paszczy noszę kaczuszkę. A ty? | Mmpf! Całą spiżarnię. Kaczuszka też by się zmieściła.
+lis: Płaczę naprawdę, a nikt mi nie wierzy. | Znam ten ból. Ja naprawdę nic nie zabrałem.
+lis: Mam na ciebie oko. Drugie właśnie śpi. | Które śpi? Pytam z troski. Wyłącznie z troski.
+jez: Mam więcej zębów niż ty kolców! | Fuk. Kolców mam z pięć tysięcy. Ty licz, ja idę spać.
+jez: Przytulisz się? Moje łuski wytrzymają! | Hm. Nareszcie ktoś z odpowiedniego materiału.
+wiewiorka: Zgubiłem ząb, ale mam zapasowe! | Zapasowe?! Gdzie zakopane? Ja swoich nigdy nie znajduję!
+wiewiorka: To nie kłoda! Usiadłaś na gadzie! | Gada?! Kłoda gada?! A nie, to ja gadam!
+sowa: Ile ja właściwie mam zębów? | Sześćdziesiąt sześć. Praca domowa: umyć wszystkie.
+sowa: Podobno krokodyle i ptaki to bliska rodzina! | Najbliższa z żyjących. Zaległe prezenty proszę pod gałąź.
+papuga: Kłap! Powtórz to dziobem, jeśli potrafisz! | Kłap, kłap! I to bez kolejki do dentysty!
+papuga: Moja kaczuszka śpiewa ładniej od ciebie. | Kwak, kwak! Umiem ją lepiej niż ona sama!
+zaba: Wasza Wysokość siedzi na kłodzie. Kłoda się uśmiecha. | Uśmiechnięty tron? Nareszcie ktoś zadbał o szczegóły.
+zaba: Też noszę zielony płaszcz! | Mój lśni od rosy. Twój wymaga prasowania. Kum.
+kaczka: Znasz moją kaczuszkę? Żółta, piszczy, nie tonie. | Najlepszy marynarz we flocie. Nigdy nie prosi o urlop.
+kaczka: Kapitanie, holuję okno z prądem! | Tylko nie w poprzek kanału, bo zrobi się korek!
+swinka: Kłap! Spokojnie, tylko ziewam! | Łiii! Spokojnie, ja tylko piszczę!
+swinka: Wsiadaj na grzbiet, przewiozę cię! | Łi? A są barierki? A pasy? A papryka na drogę?
+koala: Śpię z jednym okiem otwartym. A ty? | Marnujesz… oko. Ja śpię obydwoma.
+koala: Ty robisz za gałąź, ja za kłodę. Mamy las! | To dobranoc… lesie.
+szop: Kto umył mi zęby, kiedy spałem?! | Moczyłem łapki i coś wpadło mi pod rękę. Rachunek jutro.
+szop: Kupię szczoteczkę. Dużą. Bardzo dużą. | Mam miotłę. Dla stałych klientów kij gratis.
+wydra: Uwielbiam zjeżdżać z brzegu na brzuchu! | Serio?! Ja też! Kto ostatni w wodzie, ten glon!
+wydra: Nurkuję na godzinę. Pilnuj kaczuszki! | Godzinę?! Ja wytrzymuję osiem minut! Kaczuszko, liczymy!
+aksolotl: Ja się ciągle uśmiecham i ty się ciągle uśmiechasz! | Bul! A dlaczego inni robią sobie przerwy?
+aksolotl: Też mieszkasz w wodzie! A gdzie masz kaczuszkę? | Nie mam! A one same przypływają, jak się poczeka?
+krowka: Zazdroszczę ci języka. Mój jest przyrośnięty. | Muuu, to poliżę cię po nosie za nas oboje!
+krowka: Przewieźć cię przez rzekę? | Muuu, kochany, chyba prędzej ja przewiozę ciebie.
+kapibara: Wszyscy się mnie boją, a ty siadasz mi na grzbiecie. | Ciepły jesteś. I nie gadasz za dużo.
+kapibara: Posiedzimy dziś w wodzie, jak zwykle? | Jak zwykle. To moje ulubione dwa słowa.
+slon: Jak ty myjesz takie długie zęby?! | Trąbką! A ty swoimi łapkami sięgasz aż do tych z tyłu?
+slon: Spryskasz mi łuski? Słońce przypieka. | Tru-tu-psss! Umyłem też kaczuszkę, okno i sufit.
+hipopotam: Czyja to rzeka: moja czy twoja? | Twoja! Ale kiedy wejdę, to cała wychodzi na brzeg! Chlup!
+hipopotam: Ziewajmy razem! Kto otworzy paszczę szerzej? | Aaaaam! Widać mi już kolację. Tę wczorajszą!
+tygrys: Uwaga, jestem straszny! | Ja też! Grrr! To kto teraz ucieka?
+tygrys: Twoja twierdza z kartonu nie umie pływać. | Umie! Tylko tak bardziej… w dół.
+lew: Ty rządzisz na lądzie, ja w wodzie. A kto na brzegu? | Kaczuszka. Podpisałem już dekret.
+lew: Kłap! Tak brzmi mój ryk. | Rrr… khe. A tak mój. Założymy chór?
+lampart: Małe krokodyle też włażą na drzewa. Posuń się! | Nie takie kłody tu widziałem. Zapraszam.
+lampart: Zaginęła moja kaczuszka! | Żółta, gumowa. Ostatnio widziana pod twoją łapą.
+zebra: Zapraszam na drugi brzeg! Przecież się uśmiecham. | Właśnie dlatego pójdę mostem.
+zebra: Twoje paski są jak moje zęby: białe, czarne, białe… | Te czarne proszę natychmiast wyszorować!
+zyrafa: Kłap! Tu jestem! Przy twoim lewym kopytku! | O, dzień dobry! Myślałam, że to ozdoba ogrodowa.
+zyrafa: Widzisz z góry jakąś rzekę? | Widzę kałużę, a w niej gumową kaczkę. Kiwa się do ciebie.
+nosorozec: Stój! Nie jestem kłodą! | Gadająca kłoda! Przepraszam panią kłodę bardzo!
+nosorozec: Ja mam pancerz i ty masz pancerz. Kto pierwszy pęknie? | Ja! Ze śmiechu! Coś piszczy pod moją nogą!
+malpka: Przestań udawać, że jesteś mną! | Kłap! Uwaga, gryzę! Żartowałam. Banana?
+malpka: Kto przebrał moją kaczuszkę za banana?! | Nie ja! Ale przyznaj, że jej do twarzy!
+krokodyl: Moja kaczuszka piszczy na „fa”. A twoja? | Na „la”! Zagrajmy im kołysankę. Kłap!
+krokodyl: Płaczesz na filmie? To prawdziwe łzy? | Krokodyle, więc najprawdziwsze. Podasz popcorn?
+pandka: Odwróć się! Mam bardzo straszną paszczę! | A ja bardzo straszne łapki! O, tutaj! Remis?
+pandka: Twoja kita wygląda jak szczoteczka! Pożyczysz? | Dopiero ją wytrzepałam! No dobrze, ale tylko górne zęby.
+leniwiec: Leżę tu od rana i nikt mnie nie zauważył. | Ja zauważyłem. Właśnie miałem ci pomachać. Wczoraj.
+leniwiec: Podobno w wodzie jesteś szybszy niż na drzewie? | Trzy razy! Aż mi szumi w uszach od tej prędkości.
+alpaka: Ojej, ochlapałem ci grzywkę! | Mokre loczki? Zostaw. Jutro wszyscy będą tak chodzić.
+alpaka: Marzę o sweterku na ogon. Ciągnie od śniegu. | Zrobimy łososiowy. Zieleń już nosisz.
+kangur: W Australii krokodyle potrafią galopować. Naprawdę! | Wiem! A jak myślisz, dlaczego tak dobrze skaczę?
+kangur: Złapałem piłkę! Tylko teraz dziwnie syczy. | Czwarta w tym tygodniu! Od dziś bronisz ogonem!
+lemur: Rano leżę na słońcu, dopóki się nie rozgrzeję. | Ja siadam, łapki na boki! Joga dla dwóch, muzyka!
+lemur: Umiem jeden krok: kłap, ogon, kłap. | I to jest hit! Parkiet drży! Albo to twój ogon!
+surykatka: Nikogo tu nie ma. Jestem kłodą. | Pip! Kłoda z oczami na północnym wschodzie! Mam cię!
+surykatka: Tylko ziewnąłem, a ty zaalarmowałaś całą rzekę! | Takie procedury! Paszcza otwarta ponad normę!
+renifer: Nocą moje oczy świecą na czerwono! | Na czerwono? We mgle też? Kolego, mamy dla ciebie etat!
+renifer: Ulepiłbym bałwana, ale zasypiam z zimna. | Dzyń! Zrzucam koc! Lądowanie za trzy, dwa, jeden…
+foka: Ty klaszczesz, ja kłapię. Zakładamy zespół? | Klask-kłap, klask-kłap! Mamy przebój lata!
+foka: Przepraszam, to mój brzeg. | Już nie! Rozłożyłam parawan o szóstej rano!
+misio: Ja łowię rybki paszczą, a ty? | Łapą. Ale najlepiej wychodzi mi trzymanie wiaderka.
+misio: Uściśnij mnie, tylko uważaj na zęby! | Dobrze. A ty uważaj na okruszki, mam je wszędzie.
+fenek: Takie uszy! Słyszysz, że się uśmiecham? | Słyszę. Skrzypi ci lewy kieł.
+fenek: Bez rzeki? To gdzie ty się moczysz? | W piasku. Ciepły, suchy i nie chlupie w uszach.
+smok: Jesteś krokodylem ze skrzydłami? | A ty smokiem bez ognia? Hik! Spokojnie, ja też, zwykle.
+smok: Podgrzejesz mi zatoczkę? Tylko odrobinkę. | Hik! Ojej, bulgocze. No to teraz masz jacuzzi.
+dino: Ty jesteś gad i ja jestem gad. Pogadamy? | Rawr! Gadajmy! Mam 66 milionów lat zaległości!
+dino: Podobno moja rodzina przeczekała asteroidę w rzece. | A mówiliście, że gramy w chowanego! Do dziś szukam!
+jednorozec: Szoruję zęby godzinę, a i tak nie lśnią jak ty. | Bo szorujesz bez brokatu, skarbie. Pożyczę tubkę!
+jednorozec: Kaczuszka wstydzi się poprosić o autograf. | Ach! Dla niej podpiszę się nawet na bąbelku.
+kucyk: Ty też masz krótkie nóżki. Znamy ten ból. | Jaki ból? Ja na takich wygrywam złoto!
+kucyk: Przeskoczysz kłodę? Kłoda obiecuje leżeć. | Hop! Kłoda ziewnęła w trakcie, żądam dodatkowych punktów!
+owieczka: Nie bój się moich zębów. Są czyściutkie! | Mee… bardzo ładne. Czy pochwalić każdy osobno?
+owieczka: Kłap! Ojej, został mi w zębach kłębek wełny. | To mój loczek. Proszę go dać kaczuszce na poduszkę.
+bobr: Kto zagrodził moją rzekę?! | No, no… Jaką rzekę? Od wczoraj to jest zalew.
+bobr: Leżę jak kłoda, a tu nagle ktoś mnie mierzy! | Przepraszam, myślałem, że to dostawa. Prosty jesteś.
+kurczak: Kłap! Jesteśmy krewnymi. Naprawdę! | Pi! To gdzie masz puszek? Wyrósł ci do środka?
+kurczak: Piszczałem już w jajku, żeby mama mnie odkopała. | Pi! Ja też piszczałem w jajku! Może w tym samym?
+mysz: Kłap! Co ty robisz na moim zębie? | Przegląd systemu. Dwunasty do wymiany. Pip.
+mysz: Kto zgadł moje hasło „kaczuszka123”? | Wszyscy. Dlatego zmieniłam na „kaczuszka124”. Pip.
+
+[glodny]
+Zęby umyte, a nie ma na czym ich wypróbować. Smutno im.
+Burczy mi w brzuszku. Kaczuszka myślała, że to silnik łódki.
+Masz coś na ząb? Albo na sześćdziesiąt?
+
+[czestuje]
+Proszę, połowa dla ciebie. Paszcza mówi „kłap”, a serce mówi „daj”.
+Podaję ci to w zębach, ale bardzo delikatnie. Częstuj się!
+Aż mi łezka poleciała, takie dobre. Spróbuj!
+
+[dziekuje]
+Kłap! Dziękuję! Ta łezka to ze wzruszenia. I trochę z apetytu.
+Moje ulubione! Wszystkie zęby biją ci brawo: kłap, kłap!
+Dla strasznego krokodyla? Od razu robię się mniej straszny.
+
+[odmawia]
+Dziękuję, nie. Moje zęby zrobiły głosowanie i wyszło: nie.
+Nie jadam tego, ale ładnie pachnie. Kaczuszka też dziękuje.
+Zamykam paszczę i grzecznie odpływam od miski. Dziękuję!
+
+[co_traci]
+Nie chcesz? Oj, zaraz się popłaczę. Krokodylimi, ale szczerze!
+Takie dobre, a ty nie! No trudno, kłap. I po kłopocie.
+Nie wiesz, co tracisz! Przy tym mlaska się wszystkimi zębami!
+
+[do_zabawy]
+Rzucamy kaczuszkę, a potem gonimy się do wody! Idziesz?
+Berek! Szybko nie biegam, za to pięknie się zakradam!
+Zabawa w kłodę! Podchodzisz cichutko, a ja robię „kłap”!
+
+[goni]
+Płynę po podłodze najszybciej, jak umiem! Kłap, kłap!
+Galopuję! Krokodyle naprawdę to potrafią, tylko rzadko!
+
+[ucieka]
+Nie łap mnie za ogon, mam tam łaskotki! Kłap, hi, hi!
+Nie ma mnie, jestem kłodą! Bardzo szybką kłodą!
+
+[walka]
+Zapasy! Buzia na kłódkę, walczymy samymi brzuszkami!
+Uwaga, będę straszny! Kłap! I jak, chociaż troszkę?
+Kaczuszka sędziuje. Jeden pisk to start. Piii!
+
+[wygrana]
+Wygrałem! Uśmiecham się, ale u mnie to akurat bez zmian.
+Kłap i po walce! Kaczuszka podnosi moją łapę do góry!
+
+[przegrana]
+Leżę jak kłoda. Tym razem nie udaję.
+Przegrałem. Spokojnie, to łzy sportowe. Dogrywka w wodzie?
+
+[zazdrosc]
+A mój brzuszek? Też jest mięciutki i też tu leży!
+Głaskanie tuż obok, a mnie nic. O, leci łezka. Prawdziwa.
+Uśmiecham się, ale w środku czekam na swoją kolej.
+
+[lubi]
+Tobie pożyczyłbym kaczuszkę. Wiesz, ile to znaczy?
+Przy tobie uśmiecham się naprawdę, nie tylko z kształtu pyska.
+W mojej zatoczce jest jedno wolne miejsce. Trzymam je dla ciebie.
+
+[nie_lubi]
+Uśmiecham się, ale to nic nie znaczy. Taki mam pysk.
+Kaczuszka prosi, żeby stać od niej o jeden ogon dalej.
+Zanurzam się. Porozmawiaj z bąbelkami, one mają cierpliwość.
+
+[spi_razem]
+Jedno oko śpi, drugie pilnuje ciebie i kaczuszki. Dobranoc.
+Kładę się obok jak kłoda. Taka ciepła i z uśmiechem.

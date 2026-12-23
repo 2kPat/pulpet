@@ -1,0 +1,169 @@
+[rozmowy]
+aksolotl: Wyglądasz jak maluch! Ile masz lat? Ile, ile?! | Osiem! A ty wyglądasz jak wiatr! Jesteś wiatrem?
+aksolotl: Gdzie masz pędzelki na uszach?! | Nie mam uszu! Ale mam frędzle! Bul! Zamienimy się?
+alpaka: Mam mech, mam piórka, brakuje wełny! Daj, daj! | Do dziupli? Kochanie, zrobimy z niej apartament.
+alpaka: Mój ogon się puszy! Fru! A twój?! | Ja się puszę cała, kochanie. Charakter też.
+bobr: Stój, stój! Ja na tym drzewie mieszkam! | A, zamieszkane. Dobrze, piłuję następne.
+bobr: Masz ogon jak patelnia! Do czego?! Do czego?! | Ster, alarm i podpórka. Twój to raczej zmiotka.
+chomik: Ja noszę jeden orzech naraz! A ty ile?! Ile?! | Mmpf. Orzech i sześćdziesiąt pestek. Kwestia logistyki.
+chomik: Pamiętasz, gdzie zakopałam wczorajszy orzech? | Pozycja czterysta dwa: pod bałwanem. Od tego masz mnie.
+dino: Zaklepuję twój ogon! Najlepsza zjeżdżalnia na świecie! | Ogon? A, tamten! Krzyknij, kiedy dojedziesz!
+dino: Kopałam po orzech i znalazłam coś starego! Twoje?! | Mój ząb! Szukam go od kredy! Dziękuję!
+fenek: Uszy jak liście! Ogromne! Potrzymać ci szyszkę?! | Szeptem! Ty nawet myślisz z wykrzyknikiem!
+fenek: Zakopuję orzech, cichutko, cichutko… | Słyszałem. Poprzednie trzy też. Zrobić ci listę?
+foka: Latam między drzewami! Klaszcz, klaszcz! | Klask! Dziesięć punktów! Tylko gdzie tu jest basen?
+foka: Podrzuć szyszkę nosem! Wyżej! Wyżej! | Trzymam! Kłuje jak jeżowiec, ale trzymam! Ouu!
+hipopotam: Hop na kamień! Ojej, kamień mrugnął! | Bul! To mój nos! Skacz dalej, jest odporny!
+hipopotam: Suszysz ogon po kąpieli? Ja trzepię! Fru, fru! | Mój ma pięć włosków na krzyż. Schnie, zanim go znajdę!
+jednorozec: Nabiłeś na róg szyszkę! Moją! Moją szyszkę! | Teraz to dzieło sztuki. Zwiedzanie od dziesiątej.
+jednorozec: Widziałam cię wczoraj! Albo mi się zdawało! | Wszystkim się zdaje. Na tym zbudowałem karierę.
+jez: Chodź na drzewo! Super widok, super szyszki! | Postoję na dole. Tylko nie spadaj na mnie. Mówię to z troski.
+jez: Zakopałam żołądź w twojej stercie liści! Chyba! | Fuk. Spałem na nim trzy noce. Myślałem, że to los.
+kaczka: Gęś! Nie! Bocian! Nie! Kaczka! Pamiętam! | Kwa. Wczoraj byłam mewą. Robisz postępy, załogo.
+kaczka: Ogon to żagiel, kora to łódka! Płyniemy?! | Kwa! Nareszcie ktoś z własnym żaglem! Cała naprzód!
+kangur: Ogon mam do sterowania! A ty?! | Do siedzenia! Noszę ze sobą własne krzesełko!
+kangur: Hop, hop, hop, hop! Kto ma więcej hopów?! | Ja mam dłuższe! Twoje cztery to mój jeden, zawodniczko!
+kapibara: Zrobiłam dziś sto rzeczy! A ty? A ty? | Jedną. Ale skończyłam.
+kapibara: Siedzę ci na głowie! Już całe dziesięć sekund! | Pięknie. Prawie jak yuzu, tylko mówi.
+koala: Też mieszkasz na drzewie! To czemu nie skaczesz?! | Bo już jestem na drzewie. Dokąd tu skakać?
+koala: Nie śpisz?! Super! To co robimy?! | Teraz mam przerwę w spaniu. I już się skończyła.
+kot: Spadasz na cztery łapy? A ja na ogon! | Nie spadam. Zmieniam piętro.
+kot: Moje okno! Zejdź, zejdź, zejdź! | Zejdę, gdy powiesz to raz, a porządnie.
+krokodyl: Kłoda! Idealna kłoda! Wskakuję! | Kłoda mówi dzień dobry i prosi o wytarcie łapek.
+krokodyl: Masz łzy! Ojej, ojej! Smutno ci?! | To krokodyle. Szczypie mnie pasta do zębów.
+krolik: Kopiesz dołek? Ja też! Na orzech, tak, na orzech?! | Na siebie. Ale coś już w nim leży. Twój żołądź?
+krolik: Twój ogonek jest mini! A gdzie reszta?! | Reszta poszła w uszy.
+krowka: Nie jedz tej trawy, stop! Tam jest mój żołądź! | Muuu, coś właśnie chrupnęło. Ojej. To był ten?
+krowka: Skaczę ci po rogach! To prawie gałęzie! | Skacz, skacz. A po drodze odgarnij mi grzywkę, dobrze?
+kucyk: Ścigamy się do choinki! Start był wczoraj! | To już przegrywam?! Żądam dogrywki!
+kucyk: Wplotłam ci w grzywę żołędzie! Cztery! Albo pięć! | Trening z obciążeniem? Świetnie, dołóż jeszcze dwa!
+kurczak: Goń mnie! Tu! Nie, tu! Za tobą! | Ile was jest?! Policzyłem cztery wiewiórki!
+kurczak: Zakopałam nasionko i wyrosło drzewo! | A jak zakopię piórko, wyrośnie kurczak?
+lampart: Moje drzewo! Moje, moje, moje! | Siedzę tu od godziny. Dwa razy przebiegłaś mi po ogonie.
+lampart: Schodzę z drzewa głową w dół! A ty umiesz?! | Umiem. Tylko nie krzyczę przy tym na cały las.
+lemur: Ogony w górę! Raz, dwa, trzy! | Puszysty i pasiasty! Mamy zdjęcie na okładkę płyty!
+lemur: Siedzisz i nic nie robisz?! Nic, a nic?! | Ładuję słońce! Wieczorem oddam wszystko na parkiecie!
+leniwiec: Wyścig na gałąź! Start! Meta! Jestem! A ty?! | Jestem przy „sta…”. Nie podpowiadaj.
+leniwiec: Powiesiłam ci na pazurze grzybka do suszenia! | Dobrze. Wyschnie, zanim się odwrócę.
+lew: Grzywa jak grzywa! Ja mam fryzurę na ogonie! | Król nie nosi włosów na ogo… Hej! Też mam! Pędzelek! Ha!
+lew: Zrobiłam koronę z szyszek! Teraz ja rządzę! | Oddawaj, bo zaryczę! Rrr… khe, khe. No oddaj, proszę.
+lis: Też ruda kita?! Moja lepsza! Ma pędzelki do kompletu! | Moja ma białą końcówkę. Znak firmowy, nie do podrobienia.
+lis: To ty odkopałeś mój orzech?! Bo nie pamiętam! | Nie pamiętasz, więc nie ma sprawy. Do widzenia.
+malpka: Też skaczesz po drzewach! A ogonem machasz?! | Ogonem się trzymam! A ty swoim co, odkurzasz?
+malpka: Kto zrzucił okno?! Ty czy ja?! Ty czy ja?! | Obie naraz! U-u! Jesteśmy zgrane!
+misio: Drapiesz się o moje drzewo i wszystko się trzęsie! | Przepraszam. Swędzi dokładnie na wysokości twojej dziupli.
+misio: Prześpisz całą zimę! Co ci zachować?! | Miejsce przy śniadaniu. I śniadanie.
+mysz: Biegnę po kablu jak po gałęzi! Ziuuu! | Ostrożnie! Wiewiórki wyłączały już całe miasta. Szanuję.
+mysz: Zapomniałam, co miałam powiedzieć! Pomóż! | Mam w historii: „orzech, orzech, oj”. To chyba wszystko.
+nosorozec: Trąć drzewo, trąć! Niech polecą żołędzie! | Dobrze! Łup! Przepraszam, to była lodówka.
+nosorozec: Biegam ci po rogu! Góra, dół! Góra, dół! | A ja myślałem, że to deszcz! Miły taki, z łapkami.
+owieczka: Wpadłam ci w wełnę! Gdzie wyjście?! Gdzie?! | Drugi loczek w lewo. Ale możesz zostać na herbatę.
+owieczka: Skaczesz nocą przez płotek? Ja też chcę! | Dobrze, tylko cichutko. Oni już prawie śpią.
+panda: Wchodź na drzewo! Szybko, gałąź się zwolniła! | Już idę. Zacznij kolację beze mnie. I śniadanie.
+panda: Bambus zakopany! Będziesz mieć na potem! Na potem! | Potem? Nie znam. Jem zwykle na teraz.
+pandka: Ruda kita, ruda kita, ruda kita! Jak moja! | Twoja z pędzelkiem, moja w obrączki. Zdjęcie od tyłu?
+pandka: Schodzisz z drzewa głową w dół! Ja też! Ja też! | Naprawdę?! A ja myślałam, że to tylko mój straszny numer!
+papuga: Powiedz „orzech”! Orzech-orzech-orzech! | Orzech! Powiedziałam! To gdzie ten orzech?
+papuga: Skaczesz, latasz, gadasz! Ja umiem dwa z trzech! | Latasz! Z gałęzi na gałąź! Tylko te lądowania, te lądowania!
+pies: Nie złapiesz mnie, nie złapiesz, siedzę na oknie! | Zejdź! Chcę powąchać! I pogonić! I powąchać!
+pies: Rzuciłam w ciebie szyszką, a ty ją przyniosłeś?! | Aport! Jeszcze raz! Pokłócimy się po zabawie!
+pingwin: Gdzie masz ogon?! Czym ty sterujesz?! | Godnością, droga pani. Na zakrętach trochę brzuchem.
+pingwin: Kamyczek? To orzech! Zakopać ci go?! Zakopać?! | Stanowczo dziękuję. To zaręczynowy.
+renifer: Jakie gałęzie! Skaczę! Są na nich żołędzie?! | To poroże, pasażerko. Żołędzi brak, jest widok na Laponię.
+renifer: Zgubiłeś poroże?! Ja też wszystko gubię! | Odpada co roku i samo odrasta. Orzechy tak nie mają?
+slon: Słonie pamiętają wszystko?! Naprawdę wszystko?! | Tru! Nawet to, że pytałaś o to wczoraj. Trzy razy.
+slon: Masz uszy jak żagle! Polecimy?! | Próbowałem kiedyś z kanapy. Kanapa już nie próbuje.
+smok: Oddawaj szyszkę! To nie skarb! | Leżała na kupce, więc skarb. Takie są przepisy jamy.
+smok: Tylko nie kichaj przy sośnie! Tylko nie ki… | Apsik! Proszę bardzo, prażone nasionka.
+sowa: Mieszkasz w mojej dziupli! W mojej! Chyba! | „Chyba” to nie akt własności. Proszę wrócić z dowodami.
+sowa: Zgadnij, gdzie mam orzech! Nie wiesz? Ja też nie! | Pod trzecim oknem. Uważam na lekcjach za nas obie.
+surykatka: Stoję słupka! Ty też! Kto dłużej?! | Straż stoi do zachodu. Ty już pobiegłaś.
+surykatka: Coś zakopałam przy twojej norce! Nie wiem co! | Żołądź, godzina 9.14. Teren zabezpieczony.
+swinka: Ja też ciągle uciekam! Uciekamy razem?! | Łi! Dobrze! Tylko w którą stronę jest „razem”?!
+swinka: Rozchmurz się! Hop! Fikołek! Hop! | Śmieję się w środku. Na zewnątrz jeszcze drżę.
+szop: Widziałeś mój orzech? Okrągły, brązowy, piękny! | Taki? Przypadkiem mam identyczny. Uczciwa cena.
+szop: Myjesz orzechy?! A ja zakopuję! W brudnym! | Szepnij mi gdzie, a umyję wszystkie. Bezinteresownie.
+tygrys: W trawie są paski! Widzę paski! | Nie ma pasków! To trawa mówi! Grrr! To też trawa!
+tygrys: Rzuciłam szyszkę, a ty uciekłeś do pudełka?! | Odwrót taktyczny! W pudełku mam sztab!
+wiewiorka: To mój orzech! Twój? Mój! A może nasz?! | Zakopmy go razem! Zapomnimy o połowę mniej!
+wiewiorka: Gonimy się dookoła pnia?! To kto ucieka? | Ja! Nie, ty! Po trzech kółkach i tak nie wiadomo!
+wydra: Czym rozbijasz skorupki?! Ja zębami! | Kamieniem na brzuchu! Leżysz i masz od razu stół!
+wydra: Na zjeżdżalnię! Ja wbiegam od dołu! | A ja jadę od góry! Zderzenie w połowie, juhu!
+zaba: Kto skoczy dalej?! Raz, dwa, już! Wygrałam! | Korona zaczyna liczyć dopiero od trzech. Kum.
+zaba: Śpisz całą zimę w błocie?! Bez jednego orzecha?! | Królowa nie robi zapasów. Królowa czeka na wiosnę i muchy.
+zebra: Gram na tobie w klasy! Czarny, biały, hop! | To moje plecy. Ale równo skaczesz, nie przerywaj.
+zebra: Stój spokojnie, bo mi migasz! | Ja stoję. To ty migasz.
+zolw: Obiegłam cię już siedem razy! A ty wciąż tu! | Ty też wciąż tu jesteś. Tylko zmęczona.
+zolw: Opowiem ci dowcip! Zapomniałam! Już pamiętam! | Nie spiesz się. Śmieję się jeszcze z poprzedniego.
+zyrafa: Jesteś drzewem?! Masz na górze dziuplę?! | Nie, ale między rożkami jest wolny pokój. Z widokiem.
+zyrafa: Wbiegłam na samą górę! Ile to trwało?! | Cztery sekundy. Mój obiad jechał tędy dłużej.
+
+[glodny]
+Głodna! Głodna! Gdzie jest ten orzech z wtorku?!
+Zakopałam obiad i nie wiem gdzie! Ratunku, ratunku!
+Brzuch mi burczy szybciej, niż biegam! Jest coś do schrupania?
+
+[czestuje]
+Masz! Bierz! Szybko, zanim to zakopię!
+Dla ciebie połowa! Ta większa! Albo mniejsza! Jedz!
+Mam dwa kawałki, więc jeden twój! Proste, proste!
+
+[dziekuje]
+Dla mnie?! Dziękuję, dziękuję, dzię… chrup!
+Zjem od razu! Albo zakopię! Nie, zjem! Dzięki!
+Ogon mi się puszy ze szczęścia! Pycha!
+
+[odmawia]
+Nie, dziękuję! Tego nie da się ani schrupać, ani zakopać!
+Powąchałam trzy razy i trzy razy nie. Ale dzięki, dzięki!
+Nie jem tego, ale mogę ci to schować! Nie? Nie to nie!
+
+[co_traci]
+Naprawdę nie chcesz? Naprawdę-naprawdę? Co za strata!
+Oj, nie wiesz, co tracisz! Zaraz też zapomnę, ale pyszne było!
+Za późno! Już schrupane! Mogło być twoje!
+
+[do_zabawy]
+Berek! Berek-berek-berek! Łap, łap!
+Kto pierwszy na tamtym oknie?! Już tam jestem! A ty?
+Pobiegajmy! Tam! I z powrotem! I jeszcze raz tam!
+
+[goni]
+Goooonię! Za szybko! Minęłam cię! Zawracam!
+Stój! Nie stój! Tak jest śmieszniej! Biegiem!
+
+[ucieka]
+Hi, hi, hi! W lewo! W prawo! Zgadnij, gdzie teraz!
+Dookoła pnia! Nie ma pnia? To dookoła ikony!
+
+[walka]
+Zapasy! Turlamy się! Raz, dwa, już zaczęłam!
+Łaskoczę ogonem! Wolno mi! Sama tak ustaliłam!
+Atakuję z lewej! Nie, z góry! Nie, łaskoczę!
+
+[wygrana]
+Wygrałam! Wygrałam! A o co poszło?!
+Jestem na górze! Juhu! Szyszka zwycięstwa leci w niebo!
+
+[przegrana]
+Przegrałam, ale za minutę nie będę pamiętać! Rewanż!
+Leżę! Ogon na nosie, śmiech w brzuchu! Jeszcze raz!
+
+[zazdrosc]
+A ja?! A ja?! Tu jestem! I tu! I tu też!
+Ogon niegłaskany od całej minuty! To wieczność!
+Halo, halo! Mam wolne ucho! Nawet dwa, z pędzelkami!
+
+[lubi]
+Zapominam o orzechach, a o tobie nie! Dziwne, prawda?
+Lubię cię bardziej niż żołędzie! I prawie jak laskowe!
+Przesiedziałam przy tobie minutę! Całą! Mój rekord!
+
+[nie_lubi]
+Czuk-czuk! Przetłumaczę, jak mi przejdzie!
+Moja gałąź, moja szyszka, moje wszystko! Sio, sio!
+Obrażam się na ciebie do piątku! A co dziś mamy?!
+
+[spi_razem]
+Przykryję nas ogonem. Starczy na dwoje. Zzz…
+Posuń się, posuń… dobrze. Już nie biegam. Dobranoc.

@@ -1,0 +1,155 @@
+[rozmowy]
+pies: Mam lepszy węch niż ty. Czuję, co było u ciebie na obiad we wtorek! | Kiełbaska! Ja też ją jeszcze czuję! Najlepszy wtorek w życiu!
+pies: Rzuciłem ci patyk trąbą. Czemu niesiesz całe drzewo? | Bo rzuciłeś całe drzewo! Rzucaj jeszcze raz!
+kot: Słonie pamiętają wszystko. Pamiętam nawet, jak masz na imię. | Koty też znają swoje imię. Po prostu na nie nie reagują.
+kot: Na tę półkę nie wejdę. Stoi tam porcelana. | Spokojnie. Zaraz nie będzie stała, właśnie ją strącam.
+krolik: Ty masz wielkie uszy i ja mam wielkie uszy. Rodzina? | Daleka. Uszy masz po nas, a całą resztę po kimś innym.
+krolik: Naucz mnie kicać! Słonie nie umieją skakać. | Nie trzeba! Ty tylko tupnij, a podskoczymy wszyscy.
+panda: Słonie potrafią jeść szesnaście godzin na dobę. A wy? | Czternaście. Potem przerwa na podwieczorek.
+panda: Zrobiłem ci uszami wietrzyk. Przyjemnie? | Cudownie. Jeszcze podaj mi trąbą bambus i nie muszę wstawać.
+zolw: Słonie żyją długo, nawet siedemdziesiąt lat! | Ładny wiek. Ja w tym wieku dopiero wystawiłem głowę z domu.
+zolw: Pamiętam, że wczoraj wyruszyłeś do miski. Smakowało? | Zapytaj jutro. Jestem już za połową drogi.
+pingwin: Ładny frak! Ja od urodzenia chodzę w szarym garniturze. | Stosowny wybór. Radzę tylko oddać go do prasowania.
+pingwin: Polałem śnieg wodą z trąby i zamarzła ci zjeżdżalnia! | Wyborny lód! Nazwiemy ten tor imieniem Pańskiej trąby.
+chomik: Podniosę cię trąbą, żebyś coś zobaczył. Chcesz? | Wyżej! Muszę sprawdzić, czy na szafie nie ma zapasów!
+chomik: Kichnąłem i twoje ziarenka są teraz na całym pulpicie. | Świetnie! Znajdę je drugi raz i zapiszę jako nową dostawę!
+lis: Pamiętam, kto wczoraj wieczorem zabrał moją piłkę. | Że też ze wszystkich świadków musiał mi się trafić słoń!
+lis: Po co ci ta strasznie długa skarpeta? | To szalik na trąbę, dla ciebie. Nie pytaj, skąd mam.
+jez: Auć! Chciałem cię tylko pogłaskać trąbą. | Fuk. Od strony noska jest miękko. Zdradzam to wyjątkowo.
+jez: Nie ruszaj się, zdejmę ci trąbą listek z kolców. | Zostaw. To mój strój. Fuk. Ale miło, że ktoś zauważył.
+wiewiorka: Zapamiętałem, gdzie zakopałaś orzechy. Wszystkie siedem. | Siedem?! Ja pamiętam dwa! Zatrudniam cię! Od zaraz! Gdzie?!
+wiewiorka: Czemu mam w uchu orzech? | Stałeś tak spokojnie! Myślałam, że jesteś drzewem! Pilnuj go!
+sowa: Słyszę burzę, która jest bardzo daleko stąd. | A ja mysz pod śniegiem. Zakładamy wspólny instytut?
+sowa: Mogę zostać pani notatnikiem? Wszystko pamiętam. | Znakomicie. Zacznijmy od wykładu. Tom pierwszy z czterdziestu.
+papuga: Pewien słoń w Korei nauczył się kilku ludzkich słów. | Konkurencja! Konkurencja! Powiedz mu, że w trasę jadę sama!
+papuga: Zatrąbię, a ty powtórz. Tru-tu-tu! | Tru-tu-tu! Teraz wszyscy szukają drugiego słonia. Bis!
+zaba: Zerwałem sobie trzcinę przy twoim stawie. Można? | Kum! To były moje zasłony! …Choć ładnie teraz wpada słońce.
+zaba: Nalałem trąbą wody. Dobry staw? | Mianuję cię Królewską Fontanną. Pensja: jeden liść rocznie.
+kaczka: Wpuścisz mnie na pokład? Ważę tylko pięć ton. | Kwa! Zapraszam! Od dziś pływamy po dnie!
+kaczka: Dmucham trąbą w twoją kałużę. Są fale? | Sztorm! Cała załoga mokra, a kapitan prosi o jeszcze!
+swinka: Nie bój się. Ja też nie lubię nagłych hałasów. | Łiii! Ty jesteś nagły hałas! Ale miły. Mogę stać za tobą?
+swinka: Schowaj się pod moim uchem. Zmieścisz się cała. | Łiii! Ciemno, ciepło i szeleści. Najlepszy tunel na świecie!
+koala: Dzikie słonie śpią czasem tylko dwie godziny na dobę. | Dwie? Pożyczę ci… mam dwadzieścia i jeszcze zostanie.
+koala: Wspinasz się po mojej nodze. To nie drzewo. | Szare… grube… nie ucieka. Dla mnie drzewo. Dobranoc.
+szop: Myjesz jabłko? Mogę polać wodą z trąby. | Prysznic na telefon! Wspólniku, jutro otwieramy myjnię.
+szop: Czemu od rana stoisz za mną? | Bo zasłaniasz mnie całego. Wiesz, ile kosztuje taka kryjówka?
+wydra: Kiedy pływam, wystawiam trąbę jak fajkę do nurkowania. | Własny sprzęt?! Ekipo, mamy nurka! Zapisuję cię do drużyny!
+wydra: Zanurkowałaś i zniknęłaś! Szukam cię trąbą po dnie. | To ty tak łaskoczesz?! A ja myślałam, że węgorz ma katar!
+aksolotl: Zajrzałem trąbą do twojego akwarium. Dzień dobry! | Rura z dwiema dziurkami mówi dzień dobry! A gdzie ma resztę?
+aksolotl: Nabierałem wodę i coś mnie połaskotało w trąbę. | To ja! Jechałem windą! A dlaczego wysiedliśmy na parterze?
+krowka: Ja siano zjadam raz i koniec. Ty podobno dwa razy? | Muuu, jak coś jest dobre, to po co jeść tylko raz?
+krowka: Zatrąbiłem, ty zamuczałaś i zadrżała szyba. | Na hali odpowiedziałoby echo. Tu odpowiedzieli sąsiedzi.
+kapibara: Na grzbiecie siadają mi ptaki. Na tobie też? | Też. Na mnie siada każdy. Ty możesz się tylko oprzeć, dobrze?
+kapibara: Usiadłem obok ciebie i cała woda wyszła ze źródła. | Wróci. Woda zawsze wraca. Ty też wracaj, kiedy chcesz.
+slon: Trzymaj mnie trąbą za ogon, to się nie zgubimy. | Ale ty trzymasz mój! Chodzimy w kółko od pół godziny.
+slon: Pamiętasz dzień, w którym się poznaliśmy? | Co do minuty. Do dziś jesteś mi winien pół banana.
+hipopotam: Mam wiadro, ty masz balię. Kto pierwszy chlapie? | Razem! Na trzy! Albo na dwa, bo już nie wytrzymam! CHLAP!
+hipopotam: W biegu odrywasz wszystkie nogi od ziemi! Ja tak nie umiem. | Bul! To trzymaj mnie za ogonek, bo jeszcze odlecę!
+tygrys: Widzę twój ogon za kartonem. I uszy. I całą resztę. | Niemożliwe! Karton jest zamknięty! Z jednej strony!
+tygrys: Nie skradaj się. Czuję twoje kroki stopami. | Stopami?! Ja tu idę na palcach, a ty słuchasz piętami?!
+lew: Ty jesteś najważniejszy, ale to ja więcej ważę. | Rrr! To mianuję cię Najważącym! Taki nowy urząd!
+lew: Słonie chodzą gęsiego. Król idzie z przodu czy z tyłu? | Z przodu! Albo na górze. Tak, na górze! Podsadzisz króla?
+lampart: Znalazłem cię! Trąba sięga akurat do twojej gałęzi. | Agent zdemaskowany przez nos. Tego nie było na szkoleniu.
+lampart: Bawimy się w chowanego? Stoję za lampą! | Widzę. Lampę widzę słabiej. Zaczniemy od podstaw.
+zebra: Stoję przed pasami i czekam na zielone. | To nie pasy, to ja! Ale poczekaj, słonie i tak mają pierwszeństwo.
+zebra: Mam pełną trąbę wody. Sprawdzimy, czy się zmywasz? | Próbuj! A potem upiorę ciebie, może wyjdzie jakiś kolor.
+zyrafa: Moja trąba i twoja szyja. Kto sięgnie dalej? | Ja zrywam listki, ty podajesz niżej. Razem sięgniemy wszędzie.
+zyrafa: Mówię do ciebie bardzo niskim głosem. Dochodzi? | Kopytka już słyszą. Do uszu dotrze pewnie po obiedzie.
+nosorozec: Mam wielkie uszy, słabe oczy i miękkie serce. A ty? | To samo, tylko z rogiem! Mówię teraz do ciebie czy do szafy?
+nosorozec: Zróbmy błoto! Ja leję wodę, ty tupiesz. | Umowa! Tup, chlup, tup! Przepraszamy, dywanie, jesteś bagnem!
+malpka: Lubisz banany i ja lubię banany. Dzielimy się po połowie? | Jasne! Dla ciebie skórka, bo jest większa! Żartuję. Prawie.
+malpka: Kto narysował mi kredą uśmiech na zadku? | Nie ja! Nic nie widziałam! I wcale nie planuję wąsów na jutro!
+krokodyl: Zanucę ci trąbą kołysankę. Zamkniesz oczy? | Jedno! Drugie pilnuje kaczuszki. Krokodyle tak umieją!
+krokodyl: Policzę ci zęby. Nie zgubię się, mam pamięć. | Naprawdę? Zapisz, gdzie jest trzydziesty pierwszy. Zawsze mi ginie.
+pandka: Podniosłaś łapki! Mam się bać czy przytulić? | Bać! Jestem ogromna! Prawie do twojego kolana!
+pandka: Z gałęzi zwisa ci puszysta trąba w paski. | To kita! Nie dmucha, nie psika, za to świetnie grzeje w nos.
+leniwiec: Pamiętam cię z zeszłego roku. Wisiałeś tak samo. | Bo to… jeszcze… to samo wiszenie. Cześć.
+leniwiec: Podać ci listek? Masz go tuż przy nosie. | Poproszę. Planowałem po niego sięgnąć w czwartek.
+alpaka: Umiesz pluć wodą? Ja trąbą na pięć metrów! | Mmm, ja bez wody i celnie. Ale nie przy pierwszym spotkaniu.
+alpaka: Przepraszam, dmuchnąłem ci prosto w grzywkę. | Objętość jak z salonu. Możesz powtórzyć z lewej strony?
+kangur: Skaczesz osiem metrów? Mój rekord to zero. | Zero to świetny punkt wyjścia! Jutro robimy jeden centymetr!
+kangur: Gramy! Dziś ja stoję na bramce. | Ty jesteś bramką! Sprawdziłem, przepisy nic o tym nie mówią. Gramy!
+lemur: Kołyszę trąbą w rytm. Dobrze to robię? | Świetnie! Ja z tyłu macham ogonem, ty z przodu trąbą. Duet stulecia!
+lemur: Podłoga drży, gdy tańczę. Mam przestać? | Nigdy! To nie drży podłoga, to gra bas! Nareszcie mamy bas!
+surykatka: Czy mogę stanąć na warcie? Wszystko słyszę i pamiętam. | Przyjęty! Zadanie pierwsze: nie deptać koszar. Są pod tobą.
+surykatka: Stoisz mi na głowie. Co meldujesz? | Widoczność ze słonia doskonała! Proszę tylko nie kiwać wieżą!
+renifer: Masz na głowie gałęzie. Zahaczyłeś w locie o drzewo? | To poroże, oryginalne! A ty czemu latasz z wężem do tankowania?
+renifer: Zdmuchnąłem śnieg z twojej drogi. Może być? | Pas startowy czysty! Obsługa naziemna na medal. Trzy, dwa, dzyń!
+foka: Odbijam piłkę nosem. To znaczy trąbą. Liczy się? | Klask, klask! Z takim nosem to już siatkówka plażowa!
+foka: Zrobiłem ci trąbą morską bryzę. | Ouu! Pachnie Bałtykiem! A nie, bananem. Też ładnie.
+misio: Przyznam się: boję się pszczół. Ty też? | Ja je bardzo lubię! One mnie mniej. Poszło o miód.
+misio: Burczysz tak nisko, że słyszę to stopami. | To brzuszek cię woła. Pyta, czy masz jeszcze banana.
+fenek: Ładne uszy! Ale moje są chyba większe. | Większe. Za to moje usłyszały to „chyba”.
+fenek: Pomachajmy uszami, będzie chłodniej. Raz, dwa! | Dość! Moja herbata odleciała razem ze szklaneczką!
+smok: Ty ziejesz ogniem, a ja gaszę trąbą. | Hik! To stań blisko. Zatrudniam cię jako straż pożarną.
+smok: Pamiętam twoje pierwsze zionięcie. Wyszło małe kółko z dymu. | Trójkąt! Hik! I proszę zapamiętać, że był ogromny!
+dino: W rodzinie mam mamuta. Prawdziwego! | Mamut? Ach, ta dzisiejsza młodzież z epoki lodowcowej!
+dino: Tupnąłem. Umiesz głośniej? | Lepiej nie. Ostatnio tupnąłem i przyleciała asteroida.
+jednorozec: Pamiętam cię z bajek. Byłeś tam wyższy. | Na ilustracjach dodają wzrostu. Tobie chyba dodali nos?
+jednorozec: Brokat z twojej grzywy mam już nawet w trąbie. | To kichnij! Takiego finału ta scena jeszcze nie widziała!
+kucyk: Kiedy się urodziłem, byłem prawie twojego wzrostu. | Prrr! Za to ja jestem wyższy od wczorajszego siebie!
+kucyk: Zatrąbię na start. Gotowy? Tru-tu-tuuu! | Nie musiałem biec! Zdmuchnąłeś mnie prosto na metę!
+owieczka: Jesteś miękka jak chmurka. Mogę dotknąć trąbą? | Mee… można. Tylko proszę nie wciągać, bo zostanę bez loczka.
+owieczka: Nie mogę zasnąć. Czy mogę liczyć ciebie? | Mee… jedna. Przepraszam, że tak krótko. Mogę chodzić w kółko.
+bobr: Zjadłem kilka gałązek. Leżały tak równo nad wodą. | Panie, to była ściana! No, no… A smakowała chociaż?
+bobr: Zbudowałeś tamę w moim wiadrze. Nie mogę się napić. | Znaczy trzyma! Reklamacji na szczelność nie przyjmujemy.
+kurczak: Ale z ciebie kruszynka! Ja po urodzeniu ważyłem sto kilo. | Pi! To z jak wielkiego jajka ty wyszedłeś?!
+kurczak: Oj, dmuchnąłem trąbą za mocno! Nic ci nie jest? | Pi! Leciałem! Całe dwie sekundy! Jestem już dorosłym ptakiem!
+mysz: Ty jesteś taka malutka, a to ja się podobno boję. | Pip! Rozmiar pliku nic nie mówi o zawartości.
+mysz: Słonie boją się pszczół, a nie myszy. Naukowo sprawdzone. | Bzzz! …Żartowałam! Wracaj, to byłam tylko ja!
+
+[glodny]
+Burczy mi w brzuchu tak nisko, że czuć to w podłodze. To nie burza, to głód.
+Pamiętam każdy swój obiad. Dzisiejszego jakoś nie pamiętam…
+Trąba szuka banana sama, beze mnie. Chyba jestem głodny.
+[czestuje]
+Podaję ci trąbą kawałek. Ten najlepszy, od razu go odłożyłem.
+U słoni je się całym stadem. Chodź do mojej miski!
+Zdmuchnąłem piasek i okruszki. Proszę, twoja połowa!
+[dziekuje]
+Dziękuję! Zapamiętam to na jakieś sześćdziesiąt lat.
+Tru-tu-tu, to dla mnie? Mniam, trafiło prosto do buzi!
+Pyszne! Następnym razem ja częstuję. Nie zapomnę, słowo słonia.
+[odmawia]
+Nie, dziękuję. Słonie jedzą tylko zielone, owocowe i dużo.
+Powąchałem trąbą z daleka i grzecznie dziękuję, to nie dla mnie.
+Dziękuję, nie jadam tego. Zapamiętam za to, jakie masz dobre serce.
+[co_traci]
+Szkoda! Takiego smaku się nie zapomina. Ja na pewno nie zapomnę.
+To zjem za nas dwoje. Miejsca w brzuchu mi nie brakuje.
+Trąba mówi, że to pyszne, a ona ma tysiące genów od węchu!
+[do_zabawy]
+Goń mnie! Biegam ciężko, ale za to słychać, gdzie jestem.
+Berek trąbą też się liczy? Liczy! No to berek!
+Kto pierwszy przy baobabie? Tup, tup, start!
+[goni]
+Uwaga, nadbiega słoń! Hamować zaczynam od połowy pulpitu!
+Prawie cię mam! Trąba już dobiegła, reszta w drodze!
+[ucieka]
+Tru-tu-tu, nie złapiesz! Ojej, nadepnąłem sobie na trąbę!
+Chowam się za tamtą ikonką! Nie widać mnie, prawda?
+[walka]
+Zapasy na niby! Trąba kontra reszta świata. Tylko delikatnie!
+Rozkładam uszy! To znak, że zaczynamy udawaną bitwę.
+Siłujemy się na dywanie, bo pod podłogą mieszkają sąsiedzi. Już!
+[wygrana]
+Wygrałem! Podaję trąbę na zgodę i banana na pocieszenie.
+Tru-tu-tu, zwycięstwo! Będę o nim opowiadał co roku, z datą i godziną.
+[przegrana]
+Leżę. Piękna walka! Kto pomoże mi wstać? Najlepiej kilka osób.
+Przegrałem! Słonie nie zapominają, ale o tym mogę zapomnieć.
+[zazdrosc]
+Ja też mam głowę do głaskania. I do tego dwa bardzo duże uszy.
+Tamto głaskanie trwało dwanaście sekund. Pamiętam. Teraz moja kolej?
+Wyciągam trąbę w stronę ręki… jeszcze kawałeczek… halo, tu słoń!
+[lubi]
+Zapamiętam cię na całe życie. U słoni to naprawdę długo.
+Kiedy jesteś obok, uszy ruszają mi się same. Z radości.
+Mam w głowie półkę na najlepsze wspomnienia. Zajmujesz sporo miejsca.
+[nie_lubi]
+Pamiętam, jak ostatnio zniknęło mi jabłko. I kto stał najbliżej.
+Słyszę, co mruczysz pod nosem. Przy takich uszach szept nie działa.
+Stanę sobie tutaj. Zasłaniam ci widok? Ojej, naprawdę niechcący.
+[spi_razem]
+Kładę się obok. Moje ucho będzie kołdrą dla nas dwojga.
+Posuń się odrobinkę. No, słoniową odrobinkę. Dobranoc!

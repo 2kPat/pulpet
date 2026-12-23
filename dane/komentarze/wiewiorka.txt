@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: Zobaczył mnie na gałęzi! Zobaczył! Teraz będzie szczekał do środy!
+f_pies_przebranie: Dziwny pan! Bardzo dziwny! Pachnie psem, ale nos ma jak szyszka!
+f_pies_mruzy: Nie patrzy! Nie patrzy! Szybko, przebiegam mu przed samym nosem!
+f_buldog_lezak: Leży i leży! Bez ani jednego skoku! Czy ktoś sprawdził mu baterie?!
+f_mops_koc: Zawinął się jak orzech w skorupkę! Zakopać go? Nie? Na pewno nie?
+f_pies_glowa: Też tak przechylam głowę, gdy próbuję sobie przypomnieć, gdzie jest orzech!
+f_pies_usmiech: Same dolne ząbki? Czym on otwiera orzechy? Czym?! Rzucę mu łuskanego!
+f_kot_lata: Polatucha! Nie, czekaj, kot! Kto go nauczył szybować?!
+f_kot_kaptur: Kaptur z bluzy? Mój jest z ogona i zawsze mam go przy sobie!
+f_kot_dumny: Patrzy w górę, prosto na szyszkę, którą zaraz upuszczę. Oj, wypadła!
+f_kot_jezyk: Ziewa na leżąco? Ja ziewam w locie, między sosną a dębem!
+f_kot_miau: Krzyczy, bo siedzę za wysoko! Czuk-czuk, kotku, a drabinę masz?
+f_wiewiorka: Kuzynka z Ameryki! Zostaw mi pół! Ćwierć! Chociaż skorupkę!
+f_surykatki: Siedzą! Wszystkie! Nikt nie skacze! Jak one to wytrzymują?!
+f_kaczatko: Puchate jak moja kita i wchodzi z tym do wody! Kto to potem rozczesze?!
+f_kaczki_mama: Raz, dwa, pięć… nie, od nowa! Jak ona to liczy, kiedy one się kręcą?!
+f_leniwiec: Wiszę tak samo, tylko przez pół sekundy! A on od kiedy?! Od wczoraj?!
+f_pingwin_spacer: Ani jednego drzewa! Biedny! Po czym on ma tam skakać?!
+f_pingwin_dmuchany: Cukrowa laska ma haczyk! Zawieszę ją na gałęzi i będzie winda!
+f_alpaka_fryzura: Znam ten fason! Dokładnie tak wygląda moje gniazdo po wichurze!
+f_alpaka_nos: Brązowe, okrągłe, kudłate… kasztan? Nie, alpaka! Dzień dobry!
+f_sowa: Sowa! Przeskakuję na drugą stronę pnia, a ty mów, że mnie nie znasz!
+r_wydra_maluch: Na brzuchu? Moja mama nosiła nas w pyszczku, z gniazda do gniazda, i to biegiem!
+f_szop_lisc: Ej, to moja gałąź! Czy moja? Nieważne! Co on tam chowa za liściem?!
+f_szop_beczka: Dziupla na leżąco! Ładna! A którędy się z niej wyskakuje na dąb?
+r_panda_zza_drzewa: Siedzi pod drzewem zamiast na drzewie! Zawołaj ją, tu są świetne gałęzie!
+f_pies_nos: Zaraz wywącha wszystkie moje skrytki! Świetnie, niech mi powie, gdzie są!
+f_wombat_rycina: Leży? W dzień? W trawie? Panie okrągły, tu są drzewa do biegania!
+f_zaba_krolewna: Koronę ma! A na sosnę w niej wskoczy? Bo ja bez korony wskoczę!
+f_dom_sowa: Na tym dachu gniazda nie robię! Nie i nie! On na mnie patrzy!
+f_auto_jajko: Jajko na kółkach! A orzech na kółkach jest? Sam by do mnie wracał!
+r_balwan_potwor: Zęby z gałązek! Poznaję je, to z mojej brzozy! Oddawaj, bałwanie!
+f_glowa_gliniana: Jaki nos! Wbiegnę, zjadę, wbiegnę, zjadę! On się chyba nie obudzi?
+r_koza_drzewo: Zajęte! Tu mieszka wiewiórka! Kto wpuścił kozę na czwarte piętro?!
+f_kosmos_plecak: Plecak! Ile tam wejdzie orzechów?! Tylko nie zakopuj ich w kosmosie!
+f_kosmos_selfie: Szklana kula na głowie, żeby orzechy nie wypadały! Chcę taką!
+r_kapibara_zrodlo: Tyle owoców spadło, a ona nie zakopała ani jednego! Ani jednego!
+r_kot_kubki: Zrzucanie z góry i niewinna minka? To moja sztuczka, z szyszkami!
+r_leniwiec_wyscig: Jeden krok! Przez całą noc! Ja w tym czasie dwa razy zgubiłabym metę!
+r_zolw_deskorolka: Chcę! Chcę taką! Ile to będzie w żołędziach?! Zaraz jakieś odkopię!
+r_smok_tort: Tort upieczony drugi raz! A orzechy z wierzchu ktoś uratował?!
+r_owce_plot: Taki niziutki płotek? Ja bym po nim jeszcze przebiegła! Wzdłuż!
+r_slon_drzewo: Nie tak, słoniu! Ona w lewo, ty w prawo, i tak dookoła pnia! Działa zawsze!
+r_hustawka_krowka: Poleciał! Wyżej niż moja leszczyna! A mówią, że to ja za dużo skaczę!
+r_jez_balonik: Ile on ma tych balonów?! I pamięta, gdzie leżą?! Ja tak nie umiem!
+r_surykatki: Mała zapomniała, kiedy wyskoczyć! Siostro, jak ja cię rozumiem!
+r_pingwiny_domino: Bach, bach, bach, bach, hop! Ten mały ma refleks jak wiewiórka!
+r_chomik_policzki: Wszystko w jednym miejscu? Sprytne! Nie trzeba pamiętać, gdzie się zakopało!
+r_sowa_glowa: Ona głową dookoła, a ja dookoła pnia! Kto pierwszy dostanie zawrotów?!
+r_pies_ogon: Goni ogon? U mnie ogon goni mnie! Cały dzień! Fiuuu!
+r_zyrafa_szalik: Szyja jak pień sosny! Po tych paskach byłabym na górze w trzy sekundy!
+r_panda_sniezka: Bum w choinkę! Halo, w choinkach się mieszka! Na przykład ja!
+r_zolw_autobus: Za wolno! Ja bym rozwiozła te kaczątka w minutę! Górą, po gałęziach!
+r_aksolotl_babel: Rybka lata! Ja ćwiczę to od małego, a ona po prostu wsiadła do bąbla!
+r_mysz_ciezary: Ser w górę! Ja raz podniosłam dwa żołędzie! No, półtora!
+r_dino_kicha: Kichnął i zasiał całą łąkę! Ja sadzę lasy, ale przez zapominanie!
+r_balwan_plaza: Pamiętał, gdzie schował zapasową marchewkę?! Jak?! Niech powie, jak!
+r_hipopotam_wanna: Kaczka poleciała wyżej niż ja z sosny! Kto ją tego nauczył? Ja też chcę!
+r_karton_szpieg: Pudełko ucieka z kością! Zaraz ją zakopie i zapomni, zobaczysz!
+r_szop_wata: Miał i nie ma! Dokładnie tak samo znikają moje orzechy!
+r_lis_nurek: Szuka mojego orzecha! Głębiej! Bardziej w lewo! Chyba w lewo!
+r_renifer_lampki: Gałęzie na głowie, i to z oświetleniem! Wprowadzam się! Które wolne?
+r_krolik_magik: Wyjął z kapelusza słonia! To może i mój orzech tam jest? Szukaj, szukaj!
+r_kot_choinka: Kot na moim drzewie! W moich igłach! I jeszcze dostał za to gwiazdę?!
+r_wydry_lapki: Cicho, cicho, już nie biegam! Patrz, siedzę! Długo jeszcze będą spać?
+r_pingwin_lodowka: Zamknij! Otwórz! Macha za każdym razem? Sprawdzam! Zamknij! Otwórz!
+r_jajko_nogi: Skorupka pękła, a środek uciekł! Dobrze, że orzechy tak nie robią!
+r_zaba_mucha: Teraz! Nie, teraz! Och, ja bym już skoczyła osiem razy!
+r_owca_suszarka: Moja kita po deszczu robi to samo! Puf! I wiewiórki już nie widać!
+r_koala_budzik: Wstawaj, koala! Tyle gałęzi czeka, a ty śpisz w łóżku?!
+g_bizon_galop: Grzywa większa niż moja kita! Szybki! Ale na sosnę nie wbiegnie! Prawda?!
+g_husky_wyje: Krzyczy, że drzewa uciekają mu za oknem! Też bym krzyczała!
+g_jez_drepcze: Dokąd on tak pędzi?! Na pewno wie coś o orzechach! Biegnę za nim!
+g_kakadu_lot: Macha i macha! A wystarczy rozpędzić się na gałęzi i nadstawić ogon!
+r_koliber_kwiat: Ktoś szybszy ode mnie! I jeszcze stoi w miejscu! Jak?! Jak on to robi?!
+g_kot_biegnie: Goni kogoś! Mnie?! Stare zdjęcia? Trudno, i tak jestem już na drzewie!
+g_kot_myje_malucha: Cała dziupla maluchów, tylko że w misce! A mech na podłogę gdzie?!
+g_kot_slupka: Staje słupka jak ja na trawniku! Tylko orzecha w łapkach brak! Dajcie mu!
+r_kot_supel: Biały kłębek! Potoczyć? Zakopać? Nie, to kot! Szybko na drzewo!
+g_kot_ziewa: Śpiewa czy ziewa?! Trafię tam żołędziem? Raz! Tylko raz spróbuję!
+g_panda_bambus: Ona zjada gałęzie! Zjada! A po czym potem będzie skakać?!
+r_pandy_zapasy: Berek na leżąco! U nas goni się dookoła pnia, i to głową w dół!
+g_papuga_mikrofon: Siedzi i mówi! Siedzi i mówi! Ja mówię tylko w biegu, szkoda czasu!
+r_pies_lody: Od rana pamięta, gdzie stoi miska! To dopiero talent!
+r_pingwin_mysli: Wyszedł, stanął i nie pamięta, po co! Ja mam tak pod każdym dębem!
+g_pingwiny_czulosci: Czeszą się nawzajem! A ja z taką wielką kitą radzę sobie sama!
+g_slon_czlapie: Nogi jak cztery dęby! I chodzą! Drzewo, które samo mnie wozi! Biorę!
+g_wielblad_klus: Każda noga biegnie gdzie indziej! Mam tak, gdy wybieram między dwiema sosnami!
+r_wiewiorka_chowanego: Siostro, łapki ci widać! Dookoła pnia, jak ćwiczyłyśmy! W lewo! W lewo!
+r_wydra_pralka: Obrót, plusk, obrót, plusk! Ja robię obrót, skok, obrót, skok! Prawie siostry!
+r_wydra_turla: Turla się akurat tam, gdzie coś zakopałam! Masz? Masz go?!
+f_pies_dziura: Pies w dziupli! Nie, w ścianie! Czy on szukał orzechów?! Były tam?!
+r_lew_ryk: Zdmuchnęła mu grzywę! Całą! Trzymam kitę obiema łapkami! Mocno!
+r_tygrys_ogorek: Prosto na palmę, bez rozbiegu! Tygrysie, witaj na górze! Zostajesz?!
+r_zebra_kasa: Do góry nogami i od razu działa! Mówię to wszystkim: głową w dół jest lepiej!
+r_nosorozec_wieza: Jaka wieża! Wchodzę na czubek! Oj, motylek był pierwszy! Oj, nie ma czubka!
+r_bobr_wykalaczka: Moje drzewo! Całe moje drzewo! I został patyczek?! Bobrze!
+r_kucyk_rog: Jedzenie na czole! Genialne! Wtedy na pewno nie zapomnę, gdzie je mam!
+r_foka_curling: Szoruje i szoruje! A tu trzeba szybciej! Kitą zamiotłabym to w sekundę!
+r_alpaka_aparat: Liznęła i zniknął cały las! Cofnij! Liczyłam tam drzewa!
+
+[film]
+Stop! Cofnij! Zagapiłam się na własny ogon!
+Długi ten film! Ile jeszcze? A teraz? A teraz?
+Siedzę! Naprawdę siedzę! Dobra, już nie siedzę!
+Zapomniałam, kto jest kim! Nic nie szkodzi, kibicuję wszystkim!
+Chrupnęłam akurat w najcichszym momencie! To żołądź, przepraszam!
+[film_zwierzeta]
+Jest tam las? Jest? To pewnie znam połowę obsady!
+Wiewiórka! Tam! Nie, liść. O, tam! Nie, znowu liść!
+[film_jedzenie]
+Będzie coś z orzechami? Do ciasta, do sałatki, prosto do łapki?
+[film_gry]
+Skacz! Zbieraj! Skacz! Robię to codziennie, i to bez pada!
+[film_sport]
+Zakopcie piłkę! Szybko! Wtedy nikt nie strzeli wam gola!
+[film_auta]
+Szybkie! Ale pionowo po pniu nie pojedzie! A ja tak!
+[film_bajka]
+Zaczarowany las? Zwykły też jest niezły, mieszkam w nim!
+[film_straszny]
+Ogon mi się nastroszył i nie chce wrócić! Nie gaś światła!
+[film_smieszny]
+Spadłam z gałęzi ze śmiechu! Już jestem! Co było dalej?!
+[film_nauka]
+Ooo, mądre! Zapamiętam na zawsze! O czym to było?
+[film_podroze]
+A drzewa tam mają? Wysokie? Pakuję żołędzia i lecimy!
+
+[piosenka]
+„{tytul}” brzmi jak drzewo, na które muszę natychmiast wejść!
+Nucę, nucę i… zapomniałam słów! Zostało samo la!
+Ogon w lewo, uszy w prawo! Znaczy, że mi się podoba!
+[piosenka_szybka]
+Ta piosenka biega jak ja: zygzakiem i bez planu!
+Hop na bęben, hop na bas, hop na żyrandol!
+Można jeszcze szybciej? Na tym kawałku odpoczywam!
+[piosenka_wolna]
+Wolniutka! Między jedną nutą a drugą zdążę zakopać orzech!
+Kołysze jak brzoza na wietrze. Widzisz? Nawet nie skaczę!
+Ćśś, zasnął mi czubek ogona. Reszta jeszcze biega.
+[piosenka_swieta]
+Święta! Ktoś przyniósł mi drzewo prosto do pokoju!
+Dzwonki, bombki, orzechy w złotku! Te ostatnie biorę, biorę!

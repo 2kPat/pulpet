@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: Pierwszy raz widzi, jak królowa je muchę. Proszę się nie gapić, to deser!
+f_pies_przebranie: Książę w przebraniu? Nie całuję, póki nie zdejmie nosa.
+f_pies_mruzy: Zamknął oczka i czeka na pocałunek. Pomyłka, to ja tu jestem żabą!
+f_buldog_lezak: Na liściu lilii leżę dokładnie tak samo, gdy dwór nie patrzy.
+f_mops_koc: Etola z koca, bardzo wytwornie! Tylko czemu taka sucha?
+f_pies_glowa: Usłyszał moje kumkanie i zastygł z zachwytu. Częsty przypadek na koncertach.
+f_pies_usmiech: Ząbki na dole? Ja na dole nie mam ani jednego i też się szczerzę!
+f_kot_lata: Taki puchaty, a skacze wyżej ode mnie! Kto mu użyczył lilii?
+f_kot_kaptur: Cień elegancki, ale sucho tam jak w piecu. Proszę skropić ten kaptur!
+f_kot_dumny: Brodę trzyma wyżej niż ja, a nie ma nawet własnego stawu!
+f_kot_jezyk: Język na wierzchu i żadnej muchy? Co za marnotrawstwo!
+f_kot_miau: Głos jest, tylko słowa pomylił. Powtarzaj, kocie: kum!
+f_wiewiorka: Trzyma jedzenie w łapkach! W towarzystwie wypada łapać językiem.
+f_surykatki: Tłum gapiów na kamieniu! Proszę machać, właśnie przepływam na liściu.
+f_kaczatko: Sąsiad ze stawu! Uczę go kłaniać się, ile razy mija moją lilię.
+f_kaczki_mama: Hrabina Kaczka z całym przedszkolem. Znów zajmą mi najlepszy brzeg!
+f_leniwiec: Kuzynka rzekotka też siedzi na drzewie, ale ma przylgi na palcach i klasę.
+f_pingwin_spacer: Nareszcie kamerdyner! Poproszę rosę i dwie muszki, na liściu.
+f_pingwin_dmuchany: Odźwierny na mrozy. Królowa zimę przesypia, więc nauszniki nosi on.
+f_alpaka_fryzura: Modna peruka! Na mojej głowie jest ślisko, każda zjeżdża do stawu.
+f_alpaka_nos: Chce całusa! O nie, jeszcze zmieni się w księżniczkę i zajmie mi staw.
+f_sowa: Taki wzrok po zmierzchu znam aż za dobrze. Dwór pod liście, ale już!
+r_wydra_maluch: Mama na plecach, dziedzic na brzuchu. W moim stawie to się nazywa lektyka.
+f_szop_lisc: Ten zamaskowany maca nocą dno stawu! Proszę zamknąć wodę na klucz.
+f_szop_beczka: Sypialnia w suchym pniu? Do środka mech, kałużę i wtedy pogadamy.
+r_panda_zza_drzewa: Zjada wszystko, co zielone! Chwileczkę, ja też jestem zielona…
+f_pies_nos: Wielki i mokry, jak trzeba! Reszta psa sucha, ale nos ma szlachetny.
+f_wombat_rycina: Portret przodka? Wykluczone, za puchaty. U nas wszyscy byli gładcy.
+f_zaba_krolewna: Mój portret koronacyjny! Srebro, uśmiech i połysk, wszystko się zgadza.
+f_dom_sowa: Okna jak moje oczy, okrągłe i złote. Architekt na pewno bywał nad stawem.
+f_auto_jajko: Kareta w sam raz na żabę i jedną lilię. Tylko proszę nalać do środka wody.
+r_balwan_potwor: Ten to zamarzł! Kuzynka z Ameryki też tak umie, tylko wiosną odtaja i skacze.
+f_glowa_gliniana: Rozmarzony baron. Glina lubi wilgoć, stąd to nasze porozumienie.
+r_koza_drzewo: Doskoczyła na gałąź w kopytkach! Kto pozwolił kozie być lepszą żabą?
+f_kosmos_plecak: Skoczył raz a porządnie. Kum, to się nazywa rozmach!
+f_kosmos_selfie: Głowa okrągła i błyszcząca, prawie jak moja. Tylko uśmiech schował.
+r_kapibara_zrodlo: Kąpiel z owocami! A w moim stawie pływa sama rzęsa. Gdzie jest ochmistrzyni?
+r_kot_kubki: Zrzuca zastawę i patrzy w oczy! Na moim dworze zostałby wezwany na liść.
+r_leniwiec_wyscig: Jeden żabi skok i byłby na mecie! Tylko że skoczyłby pewnie dopiero jutro.
+r_zolw_deskorolka: Znam go ze stawu! Zawsze mówił, że kiedyś kupi sobie kółka.
+r_smok_tort: Ogień na przyjęciu? Kulturalna osoba gasi świeczkę mokrą łapką!
+r_owce_plot: Skok ładny, lądowanie sztywne. Żaba prowadzi kursy w poniedziałki.
+r_slon_drzewo: Słonia nikt nie widzi, mojej korony też nie. A oboje tu jesteśmy!
+r_hustawka_krowka: Hop i w kosmos? Moja lilia buja delikatniej. Krówek nie wpuszczam.
+r_jez_balonik: Znowu dmucha! Zna się na nadymaniu prawie jak ja, tylko kolce przeszkadzają.
+r_surykatki: Ukłoniła się pustej sali. Ja bym jej odkumkała, żeby nie było przykro.
+r_pingwiny_domino: Cały dwór padł przede mną na brzuchy! Wystarczył zwykły ukłon.
+r_chomik_policzki: Nasi śpiewacy też tak nadymają policzki, ale nigdy arbuzem!
+r_sowa_glowa: Kręci głową za świetlikiem, a wystarczyło strzelić językiem. Amatorka!
+r_pies_ogon: Ogon? Miałam, jako kijanka. Nie warto się przywiązywać, piesku.
+r_zyrafa_szalik: Zamawiam to samo na tylne nogi. Też są bardzo długie!
+r_panda_sniezka: Zimą śpię na dnie stawu, a ta się turla! Co za temperament.
+r_zolw_autobus: Kaczątka z mojego stawu zajęły karetę! Królowa ma biec na końcu?
+r_aksolotl_babel: Kuzyn płaz pakuje ryby w bąble! Najzdolniejszy w całej rodzinie.
+r_mysz_ciezary: Kto podniesie dwa sery, dostaje tytuł. Wstań, hrabino Gouda!
+r_dino_kicha: Taki podmuch zwiałby mi wszystkie lilie! Chusteczkę dla pana, szybko!
+r_balwan_plaza: Zapasik pod kapeluszem, brawo! Pod koroną trzymam muszkę na później.
+r_hipopotam_wanna: Jeden plusk i po wodzie! Na mój staw ma dożywotni zakaz skakania.
+r_karton_szpieg: Pudło ukradło kość! Podejrzewam, że w moim stawie też któryś liść to kot.
+r_szop_wata: Nie każdy deser lubi kąpiel. Muszki są wodoodporne, polecam!
+r_lis_nurek: Zimą pod spodem śpię ja, tylko że w mule. Panie lisie, proszę pukać!
+r_renifer_lampki: Do takiego nosa zlecą się wszystkie ćmy z okolicy! Usiądę tuż obok.
+r_krolik_magik: Mnie też podobno da się odczarować w kogoś większego. Dziękuję, nie.
+r_kot_choinka: Złota gwiazda prosto na głowę! Zamienię się, kotku, za dwie lilie.
+r_wydry_lapki: Zasnęły mi na wodzie, za łapki! No dobrze, dziś kumkam szeptem.
+r_pingwin_lodowka: Pałacyk ze światłem i arbuzem! Tylko chłodno, zapadłabym w sen do wiosny.
+r_jajko_nogi: Ja zaczynałam bez nóg, a ten biega, zanim się wykluł! Niebywałe.
+r_zaba_mucha: To nie ja. A nawet gdyby, ta mucha miała zaproszenie na nos.
+r_owca_suszarka: Suszarka? Aż mnie ciarki przeszły! Żaba ma być mokra i lśniąca.
+r_koala_budzik: Kto dzwoni przed południem, ląduje w stawie. Koala był i tak uprzejmy.
+g_bizon_galop: Od tego tupania faluje mi cały staw! Proszę galopować na paluszkach.
+g_husky_wyje: Solista z tylnego siedzenia! Zrobimy duet: on „auu”, a ja „kum”.
+g_jez_drepcze: Baron Jeż na spacerze! Mokry chodnik zamiast suchego, doskonały gust.
+g_kakadu_lot: Wachlarz dla królowej! Biały, wielki i sam macha.
+r_koliber_kwiat: Język mi drgnął! Przepraszam pana, z daleka bzyczał pan jak muszka.
+g_kot_biegnie: Posłaniec biegnie z listem do królowej. Już sto lat! Gdzie mój list?
+g_kot_myje_malucha: Miałam kilkaset rodzeństwa i nikt nas nie mył. Staw robił to sam!
+g_kot_slupka: Stoi na tylnych łapkach i nic? Z tylnych się skacze, kotku. Hop!
+r_kot_supel: Tak głębokiego ukłonu dwór jeszcze nie widział! Rozplątać i nagrodzić.
+g_kot_ziewa: Zamknij pyszczek, bo mucha wleci! Albo nie zamykaj. Też tak próbuję.
+g_panda_bambus: Dziś bambus, a jutro moje trzciny? Straż ma pilnować brzegu!
+r_pandy_zapasy: Turniej rycerski! Rzuciłabym zwycięzcy lilię, gdybym wiedziała któremu.
+g_papuga_mikrofon: Czemu mikrofon dostała ona? Kumkam głośniej i zawsze na temat!
+r_pies_lody: Nareszcie ktoś docenia dobry język! Lody czy muchy, liczy się technika.
+r_pingwin_mysli: Kamerdynerze, czepek zjechał panu pod brodę! Goście już płyną.
+g_pingwiny_czulosci: Narzeczeni! Ślub może być na moim liściu, tylko proszę wchodzić pojedynczo.
+g_slon_czlapie: Jeden jego krok to kałuża, jedna kałuża to nowy pałacyk. Proszę tupać dalej!
+g_wielblad_klus: Biega w takim suchym powietrzu? Od patrzenia schnie mi skóra. Rosy!
+r_wiewiorka_chowanego: Chowa się, a co chwila zerka, czy szukamy. Znam te dworskie gierki!
+r_wydra_pralka: Kto tak głośno pierze w mojej wodzie? Dzień prania jest w środę!
+r_wydra_turla: Wyciera się do sucha?! Dobrowolnie?! Medyka!
+f_pies_dziura: Psa mi ktoś wpuścił przez tapetę! Dobrze, że taki ładny. Proszę siadać!
+r_lew_ryk: Królowi spadła peruka przy gościach! Dlatego moja korona jest niewidzialna.
+r_tygrys_ogorek: Zielony, gładki i skaczą przed nim tygrysy. Ogórek musi być z mojego rodu!
+r_zebra_kasa: Damę do góry kopytkami?! W moim stawie płaci się ukłonem, bez skanowania.
+r_nosorozec_wieza: Porcelana w drobny mak, a sprawcą jest motyl. Zajmę się nim. Językiem.
+r_bobr_wykalaczka: Bobry robią najlepsze stawy! Ten zrobił wykałaczkę. Każdy ma gorszy dzień.
+r_kucyk_rog: Szlachectwa nie przykleja się do czoła, kucyku. Trzeba się z nim wykluć!
+r_foka_curling: Proszą, szorują, a ona nic. Dama rusza się dopiero, gdy podano rybę!
+r_alpaka_aparat: Nareszcie ktoś nawilżył to zdjęcie! Góry od razu wyglądają świeżej.
+
+[film]
+Królowa ogląda. Proszę nie kumkać w trakcie, mnie wolno.
+Oczy mam po bokach, więc widzę naraz film i twoje przekąski.
+Strasznie tu sucho jak na kino. Można prosić o mgiełkę?
+Ta kropka na ekranie to mucha czy kursor? Język już gotowy.
+Czemu nikt nie zapowiedział mojego wejścia na widownię?
+[film_zwierzeta]
+Czekam na staw. Przyroda bez stawu jest niedokończona.
+Jeśli pokażą bociana, proszę mnie uprzedzić minutę wcześniej.
+[film_jedzenie]
+Muszek w menu nie przewidziano? Napiszę do szefa kuchni. Zielonym atramentem.
+[film_gry]
+Skacz! Jeszcze raz! W sprawach skoków proszę słuchać żaby.
+[film_sport]
+Daję osiem kumów na dziesięć. Za żabkę w basenie dałabym więcej.
+[film_auta]
+Powóz głośniejszy niż cały staw w maju. Imponujące!
+[film_bajka]
+Jeśli ktoś tam zacznie całować żaby, wychodzę z sali.
+[film_straszny]
+Zielenieję ze strachu! A nie, zawsze taka byłam.
+Gdzie jest dno stawu, kiedy jest potrzebne?
+[film_smieszny]
+Rechoczę! Nareszcie zgodnie z przeznaczeniem.
+[film_nauka]
+Dwór się dokształca. Kijanki, siadać i notować!
+[film_podroze]
+Ile to będzie skoków? Raz, dwa… Proszę podstawić bociana. Żartowałam!
+[piosenka]
+„{tytul}”? Zezwalam grać to na moim stawie. Nawet po zmroku.
+Brakuje mi tu tylko trzystu żab w chórkach.
+Powtórzę to wieczorem z trzcin. Sąsiedzi będą zachwyceni.
+[piosenka_szybka]
+Hop, hop, hop! Lilia nie nadąża z bujaniem!
+Tylne nogi rwą się do tańca, a mam je na pół stawu!
+Bal na liściach! Kto komu nadepnie na błonę, ten przeprasza ukłonem.
+[piosenka_wolna]
+Buja mnie jak lilia na gładkiej wodzie. Grać dalej.
+Wieczór, mgła nad stawem i ta melodia. Kum, szeptem.
+Do tego kłaniamy się powoli, od czubka nosa po błony.
+[piosenka_swieta]
+Zwykle przesypiam święta w mule. W tym roku śpiewam na głos!
+Staw zamarzł, więc mam salę balową ze szkła. Dzwoneczki, proszę!

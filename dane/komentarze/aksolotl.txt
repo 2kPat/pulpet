@@ -1,0 +1,145 @@
+[obrazki]
+f_pies_oczy: Też nie masz powiek? Witaj w klubie, piesku! Patrzymy razem?
+f_pies_przebranie: Doczepił sobie nos! Ja czekam, aż części urosną same.
+f_pies_mruzy: Jak on wyłączył oczy? Ja nie mam takiego guzika.
+f_buldog_lezak: Pyszczek mu spłynął za brzeg! Czy on też jest z galaretki?
+f_mops_koc: Norka, którą można nosić na sobie! A gdzie wystają skrzelka?
+f_pies_glowa: Przekrzywił głowę, czyli ma pytanie. Ja mam sto! Zaczynamy?
+f_pies_usmiech: Uśmiecha się krzywo, bo sam to włącza. Mój jest zawsze włączony!
+f_kot_lata: On płynie, tylko woda jest niewidzialna! A gdzie ma ogon z płetwą?
+f_kot_kaptur: Siedzi w zameczku z bluzy. A wieże ma z kolan!
+f_kot_dumny: Czego szuka nad głową? Powierzchni? Tam jest powietrze, smakuje dziwnie.
+f_kot_jezyk: Otworzył pyszczek, żeby wciągnąć kolację. Kotku, a woda? Bez wody nie zassie!
+f_kot_miau: Kotek robi „bul” bez wody! Nic nie wyleciało, spróbuj jeszcze raz.
+f_wiewiorka: Ogon większy od całej reszty! To kto kogo nosi?
+f_surykatki: Tyle rodzeństwa i nikt nikomu nie podgryza łapek? To tak się da?
+f_kaczatko: Kaczuszki znam od spodu: dwie łapki i brzuszek. To jest ta druga strona?
+f_kaczki_mama: Suche maluchy! Czy mama wie, że woda jest tuż obok?
+f_leniwiec: Też nie zawsze wiem, gdzie góra. Pytaj bąbelków, leniwcu, one trafiają!
+f_pingwin_spacer: Idzie po dnie, tylko ktoś spuścił całą wodę. Kto ma korek?
+f_pingwin_dmuchany: Taki duży i ani jednego bąbelka? Zapytam, czym oddycha!
+f_alpaka_fryzura: Skrzelka na czubku głowy, rude i puszyste! Oddycha grzywką?
+f_alpaka_nos: Dzień dobry! A które z nas jest za szybą?
+f_sowa: Nie mruga! Ja też nie! Kto pierwszy przegra, ten stawia robaczka.
+r_wydra_maluch: Małe śpi na mamie, a mama na wodzie. A na czym śpi woda?
+f_szop_lisc: Namalowane okulary i deszcz ich nie zmył! Czym się to maluje?
+f_szop_beczka: Okrągło i ciemno, w sam raz na dzień! A zameczek był zajęty?
+r_panda_zza_drzewa: Chowa się, żebym nie pytał. A co jesz? A dobre? A dlaczego zielone?
+f_pies_nos: Wielka dziurka patrzy na mnie! Druga też! Który to koniec pieska?
+f_wombat_rycina: Zamieszkał na papierze! Ja mieszkam na banknocie, w Meksyku. Sąsiedzi?
+f_zaba_krolewna: Ciocia płaz dostała koronę! A kto zabrał jej ogonek?
+f_dom_sowa: Domek ma oczy i też nie ma powiek! Jak on śpi przy zapalonym świetle?
+f_auto_jajko: Akwarium na kółkach, z szybką z przodu! Nalejemy wody i jedziemy?
+r_balwan_potwor: Woda umie stać i mieć zęby! A dlaczego moja tylko pluska?
+f_glowa_gliniana: Reszta mu dopiero odrasta, prawda? Poczekam z nim, mam czas.
+r_koza_drzewo: Moja roślinka ugina się pod krewetką, a ta utrzymała całą kozę!
+f_kosmos_plecak: Nie ma góry ani dołu i wszystko się unosi. To wielkie akwarium?
+f_kosmos_selfie: Ma głowę w bąbelku! A gdy pyknie, to skąd weźmie nowy?
+r_kapibara_zrodlo: Gorąca woda? Uff! Ja lubię szesnaście stopni i zero mandarynek.
+r_kot_kubki: Kubki spadły, a nie popłynęły! Kotek też bada, jak działa sucho?
+r_leniwiec_wyscig: Za metą pewnie jest dorosłość. Też się tam nie spieszę!
+r_zolw_deskorolka: Zameczek na plecach, kółka pod łapkami. Dokąd się przeprowadza?
+r_smok_tort: Jaki jasny oddech! Mój robi tylko bul, bul. Gdzie się to włącza?
+r_owce_plot: Liczę owce, a oczy dalej otwarte, bo powiek nie mam. Dużo ich zostało?
+r_slon_drzewo: U mnie w akwarium wszystko jest ze szkła. Zazdroszczę mu nawet tego patyka!
+r_hustawka_krowka: Poleciał w górę jak bąbelek i wrócił! Moje nigdy nie wracają.
+r_jez_balonik: Suchy bąbelek też robi pyk! Nie smuć się, jeżyku, zrobię ci mokrego.
+r_surykatki: Pod ziemią mają zameczek z trzema wyjściami! W moim jest tylko jedno.
+r_pingwiny_domino: Pyk, pyk, pyk, jak bąbelki! A dlaczego ten mały jest niebieski?
+r_chomik_policzki: Wciąga jak ja, tylko nie wie, kiedy przestać. A kiedy się przestaje?
+r_sowa_glowa: Czy reszta sowy wie, że głowa wyszła na spacer?
+r_pies_ogon: Trzymaj mocno! A jak odpadnie, to odrośnie! U psów nie? Ojej.
+r_zyrafa_szalik: Szukam końca żyrafy i szukam… O, jest! A skąd ona wie, co robią nogi?
+r_panda_sniezka: Toczy się w białym bąblu! Śnieżny nie robi pyk, tylko puf?
+r_zolw_autobus: Kaczątka jadą na jednym domku! A czy żółw jest wtedy w pracy czy u siebie?
+r_aksolotl_babel: To ja! Rybko, wracaj, chciałem tylko zapytać, jak się robi małe!
+r_mysz_ciezary: Myszka też ma cztery paluszki w łapce! To ja też podniosę ser?
+r_dino_kicha: Kichnął i odjechał! Pod wodą kichnąłbym aż do Meksyku!
+r_balwan_plaza: Odrósł mu nos! Spod kapelusza! Czyli bałwany też tak umieją!
+r_hipopotam_wanna: Cała woda uciekła! Hipopotamku, gdzie ty teraz będziesz mieszkał?
+r_karton_szpieg: Karton chodzi, bo w środku ma kotka. A co ja mam w środku, że chodzę?
+r_szop_wata: Była chmurka i zrobiła się woda. Czy ja też jestem taką namoczoną chmurką?
+r_lis_nurek: Skoczył do wody, a ona była biała i twarda! Nikt mu nie powiedział?
+r_renifer_lampki: Ma na głowie gałązki jak moje skrzelka, tylko świecą! Oddycha kolorami?
+r_krolik_magik: Gdzie słoń siedział, zanim wyszedł? Ciasno mu tam było czy mokro?
+r_kot_choinka: Taka duża roślinka, a w środku kot! W mojej bywają tylko krewetki.
+r_wydry_lapki: Sprawdza, czy łapka obok dalej jest. Ja rano tak sprawdzam swoje.
+r_pingwin_lodowka: Mieszka w zimnym pudełku ze światłem! Ja też! Bul, sąsiedzie!
+r_jajko_nogi: Wyszedł od razu z nóżkami! Mnie dorastały po kolei, najpierw przednie.
+r_zaba_mucha: Kuzynko, nie strzelaj, tylko wciągaj! Wsssp i mucha w środku.
+r_owca_suszarka: Widzisz? Dlatego nigdy nie wysycham. Kto wie, co by ze mnie wyszło!
+r_koala_budzik: Budzik zrobił się płaski! Odrośnie do rana czy za parę tygodni?
+r_lew_ryk: Grzywa mu odrośnie? Mnie odrasta wszystko! Zapytam, czy chce przepis.
+r_tygrys_ogorek: Czego się przestraszył? Ogórek ma zęby? A gdzie je trzyma?
+r_zebra_kasa: Do góry nogami działa lepiej? Zaraz spróbuję! Bul! Ile kosztuję?
+r_nosorozec_wieza: W wodzie kubki spadałyby powolutku. Czemu on nie buduje u mnie?
+r_bobr_wykalaczka: Było drzewo, został patyczek. A drzewo umie sobie odrosnąć? Ktoś pytał?
+r_kucyk_rog: Zjadł mu róg i nic nie bolało? To niech odrośnie truskawkowy!
+r_foka_curling: Czemu szczotkują zamarzniętą wodę? Żeby foczka nie miała mokrego brzuszka?
+r_alpaka_aparat: Polizała szybę! A ja mieszkam za szybą. Czy to znaczy, że mnie też?
+g_bizon_galop: Taki ciężki, a nie zapada się w ziemię! Kto ją zrobił taką twardą?
+g_husky_wyje: Pyta, czy daleko jeszcze! To najlepsze pytanie świata. Pożyczę je sobie.
+g_jez_drepcze: Tyle kolców! A jak jeden zgubi, to mu odrasta? Mnie odrasta wszystko!
+g_kakadu_lot: Zrobili jej zdjęcie, drugie, trzecie i ożyła! Ze mną też tak można?
+r_koliber_kwiat: Wciąga obiad przez słomkę! Ja wciągam całym pyszczkiem. Kto szybciej?
+g_kot_biegnie: Ten kot biegnie już sto lat! Kiedy mu powiedzą, że może usiąść?
+g_kot_myje_malucha: Kąpiel w misce bez wody? To skąd się bierze mokre? Z języka?
+g_kot_slupka: Macha łapkami! Do mnie? Odmacham mu, mam cztery paluszki w pogotowiu!
+r_kot_supel: Zawiązał się! Jestem giętki, a tak nie umiem. Gdzie odłożył głowę?
+g_kot_ziewa: Wypuścił z pyszczka wielkie nic! Czy ono też robi pyk?
+g_panda_bambus: Moja roślinka jest z plastiku i nie chrupie. Pando, zamienisz się?
+r_pandy_zapasy: Czyja to łapka? A ta? Jak jakaś zostanie, oddajcie właścicielowi!
+g_papuga_mikrofon: Papuga umie odpowiadać, a ja umiem pytać! Będziemy sławni?
+r_pies_lody: Zimne jak moja woda, a jednak znika! Kto dolewa psu lodów?
+r_pingwin_mysli: Ma drugi uśmiech, narysowany pod brodą! Ja mam jeden, ale na zawsze.
+g_pingwiny_czulosci: My też trącamy się pyszczkami! A potem jest taniec. Kiedy zaczną?
+g_slon_czlapie: Nos mu urósł aż do ziemi! A gdy kicha, to w którą stronę?
+g_wielblad_klus: Dwa bąble na plecach! Nosi w nich wodę? Nie? To co, obiad?
+r_wiewiorka_chowanego: Ja chowam się za roślinkę, ona za drzewo. A kto nas szuka?
+r_wydra_pralka: Nareszcie ktoś mokry! Ona pierze siebie czy wodę?
+r_wydra_turla: Pływa w trawie! To trawa łaskocze ją czy ona trawę?
+f_pies_dziura: Zrobił dziurę w suchym! I po której stronie jest teraz piesek?
+
+[film]
+Dlaczego oni mówią, a nie lecą im bąbelki?
+Patrzę bez mrugania i nic mi nie umknie. A co się stało?
+Czy ekran to takie akwarium dla historii?
+A on jest dobry czy zły? A teraz? A skąd wiesz?
+Oglądam przez dwie szybki, swoją i twoją. Widać podwójnie dobrze!
+[film_zwierzeta]
+Czemu żaden nie nosi skrzelek na wierzchu? Wstydzą się?
+Kto z nich nie dorósł? Łapka do góry! Ja podnoszę obie.
+[film_jedzenie]
+Po co to kroić i gryźć? Wsssp i po obiedzie!
+[film_gry]
+Kto przegra, zaczyna od nowa cały i zdrowy? To gra o aksolotlu!
+[film_sport]
+Wszyscy się spieszą. Czy ktoś im mówił, że można posiedzieć na dnie?
+[film_auta]
+Czy „brum” to po naszemu „bul”, tylko na kółkach?
+[film_bajka]
+Nigdy nie dorosnę, więc bajki mam na zawsze. Zazdrościsz?
+[film_straszny]
+Boję się, a nie mam czym zamknąć oczu! Zasłonisz mi je?
+[film_smieszny]
+Nie poznasz, czy się śmieję, bo zawsze tak wyglądam. Podpowiem: tak!
+[film_nauka]
+Ciekawe, czy powiedzą, skąd moja łapka wie, że ma być łapką.
+[film_podroze]
+A czy tam są spokojne kanały? To pozdrów ode mnie wszystkie mokre miejsca!
+
+[piosenka]
+„{tytul}” pod wodą słychać jako „bul bul bul”. Też ładnie!
+Muzyka wpada do wody i łaskocze mnie po bokach!
+Kto śpiewa w tym głośniku? Ma tam czym oddychać?
+[piosenka_szybka]
+Łapki, łapki, ogonek! Jak coś odpadnie, tańczę dalej!
+Bąbelki nie nadążają za bębnem! Bulbulbulbul!
+A można tańczyć i pytać naraz? Można? A szybciej?
+[piosenka_wolna]
+Wszystko faluje. Nawet plastikowa roślinka się wzruszyła.
+Unoszę się i nie wiem, czy to woda, czy melodia.
+Tak brzmi dno, kiedy wszyscy śpią z otwartymi oczami.
+[piosenka_swieta]
+Śnieg to pokruszona woda, prawda? Zaśpiewajmy, to się sklei!
+Choinka to roślinka z kolorowymi bąbelkami! Kto je tam tak równo wydmuchał?

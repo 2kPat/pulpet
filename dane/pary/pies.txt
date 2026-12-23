@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Kto tu jest dobrym psem?! | Ja! Nie, ty! Nie, ja! Remis, idziemy biegać!
+pies: Ty rzuć piłkę, a ja przyniosę! | Nie, ty rzuć, ja przyniosę! O nie. Kto teraz rzuca?!
+kot: Machasz ogonem! Czyli mnie lubisz! | U psów może tak. U kotów to ostatnie ostrzeżenie.
+kot: Ludzie mówią, że żyjemy jak pies z kotem! | Bzdura. Ja żyję, ty hałasujesz.
+krolik: Umiem przynieść patyk! A ty? | Umiem go zjeść, zanim doniesiesz. Chrup!
+krolik: Tupię łapą, kiedy ktoś mnie drapie! Ty też?! | Ja tupię na alarm. Na przykład na ciebie. Tup!
+panda: Cały dzień gryziesz patyki! Nauczysz mnie?! | Krok pierwszy: nie biegnij po nie. Krok drugi: chrup.
+panda: Ścigamy się do tamtego rogu ekranu?! | Biegnij. Ja się poturlam i będę na podwieczorek.
+zolw: Obiegłem cię już osiem razy! | A ja w tym czasie pomyślałem jedną myśl. Ładną.
+zolw: Schowałeś się w sobie jak kość w ogródku! | Kości się zakopuje i zapomina. Mnie proszę pamiętać.
+pingwin: Ładny frak! Ja mam tylko obrożę! | Do obroży pasuje mucha. Wiązana, nie latająca.
+pingwin: Przyniosłem ci kamyk! Zwykły, spod płotu! | Zwykły? Proszę pana, od takiego zaczyna się u nas rodzina.
+chomik: W pysku mieści mi się jedna piłka! A tobie? | Czterdzieści ziarenek i jeszcze mogę o tym mówić. Mmpf!
+chomik: Biegasz w kółku! A dokąd się tam dobiega?! | Do formy! Ty gonisz ogon i też nie pytasz dokąd.
+lis: Nos masz psi, a oczy kocie! Kim ty jesteś?! | Kuzynem. Z tej strony rodziny, o której się szepcze.
+lis: Zginęła skarpetka! Pomożesz mi węszyć?! | Jasne! Ty szukaj tam. Tu nie patrz, tu już sprawdziłem.
+jez: Powąchałem cię i mam nos w kropki! | Fuk. Po to są kolce. Następnym razem wąchaj wzrokiem.
+jez: Zwinąłeś się w piłkę! Mam rzucać?! | Nie rzucać. Nie aportować. Nie lizać. Fuk.
+wiewiorka: Zejdź z drzewa! Chcę się tylko pobawić! | Wejdź ty! Nie umiesz? Ojej! To do jutra, hej!
+wiewiorka: Zakopałem kość i wiem gdzie! A ty orzechy? | Też wiem! Tam! Albo tu! Albo to była twoja kość!
+sowa: Głowa kręci ci się prawie dookoła! Dają za to nagrody?! | Dwieście siedemdziesiąt stopni. Nagrodą jest widok.
+sowa: Skończyłem szkołę! Siad, łapa, leżeć! | Trzy przedmioty? Gratuluję. Zapraszam na studia.
+papuga: Ktoś zawołał „spacer”! Byłem pod drzwiami w sekundę! | To ja! Mój numer popisowy! Zawsze pełna sala!
+papuga: Umiesz powiedzieć „dobry pies”?! | Dobry pies! Za bis biorę słonecznik. Dobry pies!
+zaba: Dasz łapę?! Ja zawsze daję łapę! | Królewnie się nie daje łapy, królewnie się kłania. Niżej!
+zaba: Polizałem cię na powitanie! Ale śliska jesteś! | Kum! Żabę się całuje, nie liże. Proszę doczytać bajkę.
+kaczka: Umiem pływać pieskiem! A ty? | Kaczką! Też dobry styl, a uszy zostają suche. Kwa!
+kaczka: Przynieść ci coś, kapitanie?! | Kwa! Nareszcie majtek z zapałem! Przynieś mi kałużę!
+swinka: Mówią, że robisz popcorn! Gdzie on jest?! | Łiii, tutaj! Tak się nazywa mój skok z radości! Hop!
+swinka: Słyszysz?! Ktoś otwiera lodówkę! | Łiii! Ty merdaj, ja piszczę! Nie ma szans, że nie dadzą!
+koala: Wstawaj! Nowy dzień! Zobacz, ile tego dnia! | Widziałem już jeden… w zeszłym tygodniu.
+koala: Pilnuję twojego drzewa! Nikt obcy nie przejdzie! | Dzięki. Obudź mnie, jak nikt nie przyjdzie.
+szop: Masz maskę! Mam szczekać, że złodziej?! | Ciszej, kolego! To okulary przeciwsłoneczne. Na noc.
+szop: Kosz się przewrócił, a ja mam winną minę! | Trzymaj ją tak. Ja w tym czasie wyjdę tyłem.
+wydra: Otrząsam się po kąpieli! Kto stoi blisko, przepraszam! | Specjalnie tu stanęłam! Jeszcze raz, od głowy!
+wydra: Rzucisz mi swój kamyk?! | Nie umiem, za bardzo go kocham! Potrzymaj. Oddaj!
+aksolotl: Uśmiechasz się! Ja też! Z czego się cieszymy?! | Nie wiem! Ja się taki urodziłem! A ty z czego?
+aksolotl: Dałbym ci łapę, ale tu jest szyba! | Przyłóż swoją, a ja swoją! Czy to jest spacer?
+krowka: Merdam do ciebie! Widzisz coś przez tę grzywkę?! | Widzę kawałek ogona! Ale bardzo wesoły kawałek!
+krowka: Zaganiam cię do szopki! Dobrze zaganiam?! | Doskonale, piesku. I tak tam szłam, ale z tobą raźniej.
+kapibara: Nie umiem usiedzieć! Jak ty to robisz?! | Siadam. Potem nie wstaję. Ta druga część jest ważniejsza.
+kapibara: Mogę oprzeć o ciebie głowę?! Tylko na sekundę! | Oprzyj. Sekundy są tu długie.
+slon: Chwaliłem się nosem, a potem zobaczyłem twój! | Duży, ale się o niego potykam! Twój chociaż siedzi!
+slon: Zapomniałem, gdzie zakopałem kość! | Trzeci kwiatek od lewej! Padało, a ty nuciłeś! Pamiętam!
+hipopotam: Wskoczyłem do kałuży, a ona mruga! | To moje oczy! Reszta mnie jest pod spodem! Chlup, cześć!
+hipopotam: Zobacz, jak szeroko się uśmiecham! | Ładnie! A teraz ja! Aaaaa! Widzisz jeszcze niebo?
+tygrys: Jesteś kotem?! Takim na sto kilo?! | Tak! Tylko nie szczekaj za głośno, bo się… zdenerwuję!
+tygrys: Mogę wejść do twojego kartonu?! | „Hau” to nie jest hasło! No dobra. Wchodź, będzie ciaśniej!
+lew: Będę twoją strażą! Umiem szczekać na listonosza! | Mianuję cię Wielkim Szczekmistrzem! Listy też aresztuj!
+lew: Jest jedna kość na nas dwóch! Co teraz?! | Lwia część dla mnie, psia radość dla ciebie! Umowa?
+lampart: Znalazłem cię! Nos mnie zaprowadził! | Byłem niewidzialny. Nos się nie liczy.
+lampart: Złapałem strzałkę! Sam! Widziałeś?! | Widziałem. To ja ją do ciebie nagoniłem.
+zebra: Umiem przechodzić przez pasy! Siad, czekam, idę! | Brawo! Ale mnie się obchodzi, nie przechodzi.
+zebra: Psy widzą mało kolorów, a ciebie widzę całą! | Nareszcie publiczność, która docenia czerń i biel!
+zyrafa: Hau! Słychać mnie tam na górze?! | Słychać! Twoje „hau” właśnie dojechało. Cześć!
+zyrafa: Polizałbym cię po nosie, ale nie dosięgnę! | To ja sięgnę. Mój język ma prawie pół metra. Mlask!
+nosorozec: Rozpędzamy się razem?! Raz, dwa, trzy! | Biegnę! A gdzie jest płot? Przepraszam, już go nie ma!
+nosorozec: Niuch, niuch! Też witasz się nosem! | Nosem widzę najlepiej! Ty jesteś pies. Albo pufa?
+malpka: Rzuciłaś?! Rzuciłaś! Gdzie ona jest?! | Za moimi plecami! Trzeci raz się nabierasz, kocham cię!
+malpka: Przyniosłem twojego banana! Trochę ośliniony! | Zatrzymaj sobie! To już jest banan w sosie własnym!
+krokodyl: Też umiem udawać kłodę! O, leżę! | Kłody nie merdają ogonem. Ale na początek nieźle!
+krokodyl: Kaczuszka! Piszczy?! Kocham piszczałki! | Kłap! Ty z jednej strony, ja z drugiej i gramy w duecie!
+pandka: Stoisz na dwóch łapkach! Kto cię nauczył „służ”?! | To nie „służ”! To moja najgroźniejsza poza! Drżyj!
+pandka: Mój ogon merda sam! A co umie twój? | Grzeje, pilnuje równowagi i jest kołdrą. Merdać nie musi!
+leniwiec: Spacer! Spacer! Idziesz?! | Idę! Smycz szykuj na piątek, w sobotę będę przy drzwiach.
+leniwiec: Goniłem cię godzinę, a ty wcale nie uciekałeś! | Uciekałem. Miło, że ktoś to wreszcie zauważył.
+alpaka: Pachniesz jak dywan! A ja kocham dywany! | Dywany marzą, żeby pachnieć jak ja. Dziękuję. Chyba.
+alpaka: Moja ślina leci na cały metr! A twoja? | Na trzy. I ja celuję, mój drogi.
+kangur: Wyskoczyłem po patyk na pół metra! Wysoko?! | Na rozgrzewkę w sam raz! Hop! Teraz patyk jest na drzewie!
+kangur: Trenerze! Zrobiłem sto kółek za ogonem! | Świetnie! A teraz sto w drugą stronę, żeby się odkręcić!
+lemur: Mój ogon wali w podłogę! Bum, bum, bum! | Perkusja! Nareszcie! Od dziś grasz w zespole!
+lemur: Mogę pogonić twój ogon?! Jest w paski! | Goń swój! Mój ma o czwartej koncert.
+surykatka: Pilnujemy razem! Ja szczekam, ty patrzysz! | Przyjęto. Ktoś się skrada. Meldunek: to twój ogon.
+surykatka: Hau! Hau! Liść spadł! | Potwierdzam liść. Dobra robota. Spocznij i merdaj.
+renifer: Też kiedyś ciągnąłem sanki! W złą stronę! | Zdarza się! Ja raz w złe województwo. Witaj w załodze!
+renifer: Masz patyki na głowie! Mogę jeden?! | Co roku je zrzucam. Odłożę ci najlepszy, dzyń!
+foka: Szczekasz jak ja! Jesteś psem morskim?! | Po niemiecku właśnie tak! A ty jesteś foką na łapach?
+foka: Klaszczesz mi?! A za co?! | Za to, że jesteś! I za rybkę, gdyby się akurat znalazła!
+misio: Miałem kiedyś misia! Szybko stracił ucho! | Moje są oba na miejscu. Proszę nie sprawdzać ząbkami.
+misio: Śpisz całą zimę?! A kto wtedy rzuca piłkę?! | Nikt. Piłka też śpi. Pod moim brzuchem.
+fenek: Ale uszy! Słyszałeś moje szczekanie?! | Słyszałem. Słyszałem też, jak je planujesz.
+fenek: Zakopałem kość! Nikomu nie mów gdzie! | Brzęknęła o kamyk, dwa kroki od płotu. Milczę jak wydma.
+smok: Ogień z pyska?! Ja mam tylko ślinę! | Stań bliżej. Będziesz moją strażą pożarną!
+smok: Też mam skarb! Jedną piłkę i pół kapcia! | Pół kapcia?! Wpisuję do rejestru! Druga połowa zaginęła?
+dino: Widziałem w muzeum kości! Nie wolno było gryźć! | To był wujek! Dzięki, że go nie zakopałeś!
+dino: Daj łapę! Daj łapę! | Daję z całych sił! Podejdź bliżej, bo krótka!
+jednorozec: Patyk utknął ci na czole! Pomóc?! | To róg, mój drogi. Legendarny. Nie aportujemy.
+jednorozec: Szczeknąłem na tęczę i zniknęła! Przepraszam! | Zeszła na przerwę. Szczeknij ładniej, wróci na bis.
+kucyk: Wyścig?! Do płotu i z powrotem?! | Do płotu wygrywam ja, z powrotem ty, a medal na pół!
+kucyk: Toczymy śnieżną kulę! Kto pierwszy?! | Ja! I zamawiam nos bałwana! Marchewka to moje paliwo!
+owieczka: Policzyłem stado! Jedna! Zgadza się! | I pies, czyli dwoje. Zawsze zapominasz o sobie, piesku.
+owieczka: W nocy cię pilnuję! Liczę cię i… zasypiam! | Wiem. Wtedy ja cichutko pilnuję ciebie. Dzyń.
+bobr: Przyniosłem patyk! Rzucisz?! | Rzucać materiałem? Siadaj. Tu będzie ściana.
+bobr: Mam jeszcze dziesięć patyków! I gałąź! I parasol! | Najlepszy dostawca w okolicy. Parasol damy na dach.
+kurczak: Cześć, żółta piłeczko! O rany, ona mówi! | Pi! Nie jestem piłeczką! Chyba! Dopiero się wyklułem!
+kurczak: Chodzisz za mną cały dzień! A dlaczego?! | Bo ty wiesz, dokąd idziemy! Nie wiesz? Jeszcze fajniej!
+mysz: Pogonię cię troszkę, dobrze?! Tylko na niby! | Goń tę przy komputerze. Ma kabel, daleko nie ucieknie.
+mysz: Mam tajne hasło! „Kto jest dobrym psem”! | Za słabe, wszyscy znają odpowiedź. Dodaj cyfrę i kość.
+
+[glodny]
+Brzuszek mi szczeka! To z głodu, nie ze złości.
+Moja miska świeci pustką, a ja świecę oczami. Pomożesz?
+Zjadłbym kość. Albo dwie. Albo powiedz, co masz, i to też!
+
+[czestuje]
+Proszę, pół mojej porcji! To większe pół, bo cię lubię!
+Masz, weź! Tylko raz polizałem. No, może trzy razy.
+Dzielę się! Łapa mi drży, ale ogon jest bardzo dumny!
+
+[dziekuje]
+Dla mnie?! Zjedzone! Dziękuję! Czemu to tak szybko znika?!
+Hau! Najlepszy poczęstunek od śniadania!
+Dziękuję! Zapamiętam to nosem na całe życie!
+
+[odmawia]
+Powąchałem, polizałem i… nie. Ale dziękuję, że o mnie myślisz!
+Nie, dziękuję! Rany, pierwszy raz w życiu to powiedziałem!
+Nie dla psa kiełbasa, a to nawet nie kiełbasa. Dziękuję!
+
+[co_traci]
+Naprawdę nie? To ja zjem za ciebie. Ktoś musi być dzielny!
+Nie chcesz? To połóż na podłodze! Podłoga jest moja!
+Oj, szkoda! Czegoś takiego nie ma nawet pod stołem!
+
+[do_zabawy]
+Berek! Ty gonisz! Albo ja! Wszystko jedno, byle biegiem!
+Przód w dół, pupa w górę! Po psiemu to znaczy „bawmy się”!
+Kto pierwszy przy pasku zadań?! Start był przed chwilą!
+
+[goni]
+Gonię cię! Nie wiem, co zrobię, jak złapię, ale gonię!
+Łapy ślizgają mi się na tapecie! Czekaj! Nie, uciekaj!
+
+[ucieka]
+Nie złapiesz mnie! A może złapiesz? Obie wersje są super!
+Uciekam, ale ogon tak merda, że mnie hamuje!
+
+[walka]
+Wrrr na niby! Merdam, więc wiadomo, że żartuję!
+Zapasy! Zasady są proste: kto upadnie, ten dostaje drapanko!
+Uwaga, atakuję nosem! Mokrym! Bez litości!
+
+[wygrana]
+Wygrałem! Jestem mistrzem! Mogę cię teraz polizać po uchu?
+Hura, moje! Rewanż za trzy sekundy, dłużej nie wytrzymam!
+
+[przegrana]
+Leżę brzuszkiem do góry. Przegrana z drapaniem to wygrana!
+Pokonany i szczęśliwy! Jeszcze raz! Jeszcze raz!
+
+[zazdrosc]
+Halo, moja głowa też tu jest! Wsuwam ją pod tę rękę!
+Może za cicho siedzę? Hau! Mnie też można głaskać! Hau!
+Cieszę się, że masz głaskanko. Ogon się cieszy. Reszta czeka.
+
+[lubi]
+Z tobą nawet nuda jest jak spacer!
+Gdyby na świecie była jedna piłka, byłaby nasza!
+Słyszę, że idziesz, i ogon startuje przede mną!
+
+[nie_lubi]
+Obszczekam cię dziś trzy razy! Albo cztery, zobaczymy!
+Twojego zapachu nie wpisuję do ulubionych. Na razie!
+Ta miska, ten koc i ten kąt są moje! Reszta też, ale mniej!
+
+[spi_razem]
+Trzy kółka i padam obok. Zostajesz moją poduszką!
+Jak będę biegał przez sen, to nie budź. Gonimy tam coś razem!

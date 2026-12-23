@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Twój ogon hałasuje. Da się go wyłączyć? | Nie wiem! Ja go nawet nie włączałem! Hau!
+pies: Szczekałeś pod moim oknem, więc je zamknąłem. | Tym krzyżykiem w rogu?! Nauczysz mnie?! Proszę!
+kot: Ten parapet jest mój. | Mój. Proponuję, by każdy z nas zajął go w całości.
+kot: Mrugasz do mnie powoli. Czyżby wyznanie, kuzynie? | Kurz mi wpadł. Ale widziałem, że odmrugnąłeś.
+krolik: Skąd ten pośpiech? Nikt cię dziś nie goni. | Dziś nie, ale ćwiczę, bo ty tak patrzysz! Kic!
+krolik: Strzepnąłeś łapki i odkicałeś. Co to znaczyło? | To królicza obelga. Wybrałem najmniejszą. Tup!
+panda: Jesz dwanaście godzin na dobę? A kiedy śpisz? | Przez pozostałe dwanaście. Grafik mam pełny. Chrup.
+panda: Biało-czarna, okrągła i nieruchoma. Dobra poduszka. | Jestem w trakcie posiłku. Połóż się po lewej stronie.
+zolw: Zaprosiłem cię na wtorek. Mamy piątek. | Wyszedłem w poniedziałek. Miałem przeczucie.
+zolw: Nosić dom na plecach? Cóż za brak służby. | Ty szukasz kartonu. Ja przyszedłem w swoim.
+pingwin: Frak przed osiemnastą? To nietakt. | A futro w lipcu, łaskawco? Ale nic nie mówiłem.
+pingwin: Śledzia podaje się w temperaturze pokojowej. | Z lodu, na lodzie i z lodem. Nie jesteśmy barbarzyńcami.
+chomik: Co chowasz w policzkach? Pytam urzędowo. | Mmpf nic! To uśmiech! Kontrola zakończona!
+chomik: Twoje kółko skrzypi o trzeciej w nocy. | A ty galopujesz o czwartej! Grafik musi się zgadzać!
+lis: Pionowe źrenice? Podejrzanie eleganckie. | Pożyczyłem od kota. Nie od ciebie, spokojnie. Chyba.
+lis: Zginęła moja czerwona kropka. Wiesz coś o tym? | Kropki nie widziałem. Mam za to skarpetkę w kropki.
+jez: Proszę usiąść przy mnie. Albo jednak dalej. | Fuk. Pierwszy raz się ze sobą zgadzamy.
+jez: Nastroszyłem futro. Przyznaj, że groźnie. | Miękko. Popatrz, jak to robią zawodowcy. Fuk!
+wiewiorka: Zejdź z drzewa, gdy do ciebie mówię. | Wejdź! Wejdź! A zejść potem umiesz? No właśnie, hej!
+wiewiorka: Twój ogon jest większy od ciebie. Przesada. | To kołdra, parasol i ster! A twój co robi? Obraża się!
+sowa: Też pracujesz nocą? Nareszcie ktoś z klasą. | Prowadzę zajęcia wieczorowe. Parapet to sala numer dwa.
+sowa: Znam wiersz o sowie i kocie. Popłynęli łódką. | Zieloną jak groszek. Ty wiosłujesz, ja recytuję.
+papuga: Powtórz: kot jest najpiękniejszy. | Papuga jest najpiękniejsza! Wybacz, taki mam akcent!
+papuga: Miauczałaś moim głosem. To plagiat. | To hołd! Miau! Słyszysz? Lepiej niż w oryginale!
+zaba: Królewna ze stawu? Na dworze nie słyszano. | Kum! Król z parapetu? W stawie też cisza na ten temat!
+zaba: Na moim oknie siedzi coś mokrego. | To rosa koronna! Proszę nie wycierać, tylko podziwiać!
+kaczka: Woda po tobie spływa. Budzi to mój podziw. | Kwa! Zamocz łapkę, szczurze lądowy! To znaczy: kocie!
+kaczka: Proszę kwakać ciszej. Drzemię od rana. | Kwa! Leżysz jak kotwica! Ale ona chociaż coś trzyma!
+swinka: Ani świnka, ani morska. Kto to podpisał? | Łiii, nie ja! A „kot” się zgadza? Na pewno?
+swinka: Spokojnie, ja tylko patrzę. | Łi! Ale to patrzenie jest strasznie głośne!
+koala: Śpię szesnaście godzin na dobę. Pobij to. | Dwadzieścia… Przepraszam, zaspałem na wręczenie medalu.
+koala: Wszedłem na twoje drzewo. Zejście rozważam. | Rozważaj… ja rozważam od roku.
+szop: Umyłeś łapki. A gdzie reszta kąpieli? | Reszta na zapleczu. Za to szef językiem po łokciach?
+szop: Leżała tu moja rybka. | Leżała? Świadków brak. Mam za to świetną okazję na rybkę.
+wydra: Wchodzisz do wody z własnej woli? Kto cię zmusza? | Woda! Woła mnie po imieniu! Ciebie też, plusk!
+wydra: Gonisz rybę osobiście? Ja mam od tego personel. | A smakuje bez pościgu?! Wskakuj, będziesz bramkarzem!
+aksolotl: Ryba z łapkami. Kto wydał na to zgodę? | Nie jestem rybą! A ty to dywan z wąsami?
+aksolotl: Oglądam akwarium, bo to mój telewizor. | Ojej! A ja oglądam ciebie! To kto z nas jest filmem?
+krowka: Podobno mleko to twoja działka. Kłaniam się. | Muuu! Dorosłym kotom lepsza woda, ale na pogaduszki wpadaj!
+krowka: Leżę na tobie, bo jesteś kanapą z ogrzewaniem. | Leż, kotku. Odgarnij mi tylko grzywkę, to cię zobaczę.
+kapibara: Z nikim nie milczy mi się tak dobrze. | Wiem. Słyszałam, jak pięknie milczysz.
+kapibara: Siedzę ci na plecach. To jest teraz tron. | Tron jest zadowolony. Król waży tyle, co miła myśl.
+slon: Duży jesteś. Zrobisz mi cień do drzemki? | Zrobię! Zapamiętuję: kot, czternasta, lewy boczek!
+slon: Strąciłeś wazon trąbą? Szanuję. | To niechcący! A ty naprawdę robisz to specjalnie?!
+hipopotam: Kąpię się w promieniu słońca. A ty w błocie. | Moje promienie są gęste! Wskakuj! No, dokąd idziesz?
+hipopotam: Proszę nie ziewać w moją stronę. Robi się przeciąg. | Aaaa! To uśmiech! Trzymaj wąsy, bo odlecą, hi, hi!
+tygrys: Kuzynie, ty lubisz wodę? I to publicznie? | Grrr! To kamuflaż! No dobra, trochę też jest fajna.
+tygrys: W jednym kartonie nie pomieści się dwóch władców. | Ty bądź władcą, a ja będę potworem z kartonu! Grrr!
+lew: Ty jesteś królem zwierząt, a ja królem domu. | Podzielmy się! Ja biorę sawannę, ty kanapę!
+lew: Posłuchaj, jak to robi zawodowiec: mrrr. | Lwy tak nie umieją! Ale ryk mam gotowy! Rrr… miau. Ojej.
+lampart: Wskoczyłem na szafę. Kto tu teraz patrzy z góry? | Ja. Z karnisza. Nie odwracaj się.
+lampart: Skradasz się znośnie jak na kogoś w kropki. | To cętki. A ty mruczysz w trakcie akcji. Słychać.
+zebra: Znam koty w paski. Noszą je swobodniej. | To pręgi, kochany. Paski to zupełnie inna kolekcja.
+zebra: Leżę na środku przejścia. Proszę mnie obejść. | Ale to ja jestem przejściem! Zielone masz za minutę.
+zyrafa: Zwykle to ja patrzę na innych z góry. | Ojej, już się schylam. Teraz stykamy się wąsami.
+zyrafa: Zrzucam kubki z szafy. Ty pewnie z chmury? | Raz strąciłam listek. Do dziś myślę, gdzie wylądował.
+nosorozec: To mój fotel. Tamten połamany jest twój. | Był cały, kiedy siadałem! Bardzo przepraszam!
+nosorozec: Wchodź cicho, właśnie zasypiam. | Tup… tup… Cicho było? Przepraszam, to była szafa.
+malpka: Przestań mnie naśladować. | Przestań mnie naśladować! Miau! Patrz, liżę łapkę!
+malpka: Pociągnęłaś mnie za ogon. Żądam wyjaśnień. | Myślałam, że to dzwonek! I popatrz, działa!
+krokodyl: Mój uśmiech jest tajemniczy. Twój… szczegółowy. | Kłap! Sześćdziesiąt sześć szczegółów i każdy umyty!
+krokodyl: Obaj umiemy leżeć godzinami bez ruchu. | Ja udaję kłodę. A ty kogo udajesz? Zajętego?
+pandka: Po łacinie zwiesz się „lśniącym kotem”. Kto pozwolił? | Nauka! Łapki w górę i proszę mnie podziwiać!
+pandka: Urocze to twoje groźne stanie na dwóch łapkach. | Fuk! Miało być straszne! A jak bardzo urocze?
+leniwiec: Przy tobie wyglądam na pracowitego. | Dziękuję… to miłe… O, już cię tu nie ma.
+leniwiec: Rzuciłem ci kłębek w poniedziałek. Złapiesz? | Łapię. Łapa już wyruszyła, kłębek niech poczeka.
+alpaka: Ktoś tu naprawdę dba o fryzurę. Moje uznanie. | Mmm, językiem zamiast grzebienia? Odważna szkoła.
+alpaka: Plują tylko wielbłądy i osoby bez ogłady. | Jestem kuzynką wielbłąda, skarbie. Odsuń się o trzy metry.
+kangur: Wskoczyłem na lodówkę bez rozbiegu. Klasa? | Klasa! A teraz trzy serie po dziesięć lodówek!
+kangur: Usiądź wreszcie. Od skakania drży mi fontanna. | Siedzenie? Nie znam tej dyscypliny! Pokażesz? Hop!
+lemur: Plama słońca na parapecie jest moja. Cała. | Leż, leż! Ja tylko usiądę na środku i rozłożę łapki!
+lemur: Trzynaście pasków na ogonie. Po co aż tyle? | Każdy na inną piosenkę! Twój gra tylko „nie teraz”.
+surykatka: Stajesz na baczność, gdy wchodzę. Słusznie. | To nie do ciebie. Za tobą leci mucha. Ale witam!
+surykatka: Ktoś doniósł, że spałem na klawiaturze. | Raport jest tajny. Ale ma czterysta liter „k”.
+renifer: To poroże to doskonały drapak. Można? | Proszę! Lewa strona szorstka, na prawej wiszą bombki!
+renifer: Ubrałem choinkę po swojemu. Teraz leży. | Wieża potwierdza awaryjne lądowanie. Straty: trzy bombki.
+foka: Masz wąsy, jadasz ryby i leżysz cały dzień. | Ouu! Czyli jestem kotem wodnym! Klask, klask!
+foka: Owacje dopiero po mojej drzemce. | Klask… ups! Płetwy mi się same… klask! Przepraszam!
+misio: Na ciebie mówią „miś”, a na mnie „kiciuś”. Skandal. | Na mnie jeszcze „kluska”. Przytulić cię?
+misio: Zajmujesz kanapę. Mnie wystarczy sam środek. | To połóż się na mnie. Ja jestem środek kanapy.
+fenek: Szeptałem o twoich uszach w drugim pokoju. | Wiem. Dziękuję za „imponujące”. Resztę też słyszałem.
+fenek: Mieszkasz w największej kuwecie świata. Gratuluję. | To Sahara! Mój salon! Proszę tu nie grzebać!
+smok: Grzejesz jak piecyk. Możesz siedzieć przy mnie. | Hik! A ty możesz siedzieć ciut dalej. Szkoda wąsów.
+smok: Zrzuciłem twój guzik. Leżał krzywo. | Numer siedemnaście?! Wpisuję cię w rubrykę „straty”!
+dino: Panuję tu od rana. A twoja rodzina? | Jakieś 160 milionów lat! Ale kanapy nie mieliśmy!
+dino: Masz krótkie rączki. Kto ci otwiera puszki? | Człowiek! Tobie też? Rawr! To się nazywa cywilizacja!
+jednorozec: Na tym pulpicie jest miejsce dla jednej gwiazdy. | Zgadzam się! Miło, że przyszedłeś mnie zobaczyć.
+jednorozec: Mam na futrze twój brokat. Proszę go zabrać. | Nie da się. Brokat sam wybiera godnych. Gratuluję!
+kucyk: Dokąd ten galop? Miska stoi tutaj. | Po medal! W leżeniu wygrywasz ty, resztę biorę ja!
+kucyk: Koń w rozmiarze kota. Rozsądny projekt. | Kota?! Mierz jeszcze raz! Staję na czubkach kopytek!
+owieczka: Wyglądasz jak moja poduszka, tylko chodzisz. | Mee… mogę chwilę postać. Długo pan zwykle śpi?
+owieczka: Liczę cię, żeby zasnąć. Raz. Już śpię. | Mee… nikt mnie jeszcze tak szybko nie policzył. Dobranoc.
+bobr: Obgryzłeś mój drapak. | Poprawiłem. Stał krzywo. Rachunek będzie jutro.
+bobr: Zbuduj mi coś godnego. Z widokiem na ptaki. | Pałac czy karton? No tak, głupie pytanie. Karton.
+kurczak: Wyglądasz, jakby świat powstał dziś rano. | Pi! Bo powstał! Byłem przy tym! A ty gdzie byłeś?
+kurczak: To jest mój kłębek, a nie twój brat. | A skąd wiesz? Jest żółty i puchaty! Pi, rodzina!
+mysz: Ogłaszam rozejm. W misce mam dziś tuńczyka. | Rozejm zapisany. Kopia zapasowa też. Pip.
+mysz: Złapałem dziś myszkę. Miała kabel i dwa przyciski. | Pip! Kuzynka mówi, że do teraz ma łaskotki!
+
+[glodny]
+Miska jest pusta od czterech minut. Zawiadamiam o katastrofie.
+Siadam przy twojej misce i wzdycham. To nie prośba, to sztuka.
+Widzę dno. Proszę natychmiast zwołać radę kuchenną.
+
+[czestuje]
+Zostawiłem ci kęs. Nie z dobroci serca, tak po prostu wyszło.
+Częstuj się. Król jada pierwszy, ale dziś robię wyjątek.
+Przesuwam ci łapką połowę porcji. Nikomu o tym nie opowiadaj.
+
+[dziekuje]
+Przyjmuję ten dar. Smakuje, jakbym sam go zamówił.
+Mrrr. To było podziękowanie. Mogę je powtórzyć najwyżej raz.
+Doskonałe. Kuchnia dworska przysyła ci ukłony. To znaczy ja.
+
+[odmawia]
+Powąchałem. Cofam się o krok. Dziękuję, nie.
+Fascynujące. I ktoś to naprawdę jada? Nie, dziękuję.
+Dziękuję, nie. Zakopuję to łapką w powietrzu, z czystej grzeczności.
+
+[co_traci]
+Twoja strata, moja kolacja. Układ idealny.
+Odmowa? Cóż, gust albo się ma, albo się go nabywa. Powoli.
+Zjem to bardzo wolno, żeby było ci odpowiednio żal.
+
+[do_zabawy]
+Uciekaj. Daję ci trzy sekundy i połowę dywanu.
+Przypadkiem trąciłem cię łapką. Przypadkiem czekam na odwet.
+Ogłaszam gonitwę. Strój dowolny, start w chwili nieuwagi.
+
+[goni]
+Nie biegnę. Poruszam się dostojnie, tylko bardzo szybko.
+Dopadnę cię za rogiem! A potem usiądę, jakby nigdy nic.
+
+[ucieka]
+To nie ucieczka! To odwrót na z góry upatrzoną szafę!
+Mrrau, za wolno! Ten dwór ma szybkie łapki!
+
+[walka]
+Staję bokiem i stroszę grzbiet. Teraz jest mnie dwa razy więcej.
+Pojedynek! Pazury schowane, honor na wierzchu.
+Przednie łapki trzymają, tylne kopią. Klasyczna szkoła, zaczynajmy.
+
+[wygrana]
+Zwycięstwo. Teraz umyję łapkę, jakby to był drobiazg.
+Wygrałem. Pomnik poproszę z tuńczyka.
+
+[przegrana]
+Pozwoliłem ci wygrać. Goście powinni mieć co wspominać.
+Nie przegrałem. Leżę dokładnie tam, gdzie zaplanowałem.
+
+[zazdrosc]
+Głaszczą tam? Widocznie ręka pomyliła adres.
+Nie jestem zazdrosny. Ten kubek stoi na krawędzi przypadkiem.
+Siedem głasków dla kogoś innego. Liczyłem. Siedem.
+
+[lubi]
+Możesz leżeć w mojej plamie słońca. To najwyższe odznaczenie.
+Mrugam do ciebie powoli. Kto zna kocie maniery, ten wie.
+Twoje towarzystwo prawie nie przeszkadza mi w drzemce.
+
+[nie_lubi]
+Toleruję cię. Od wtorku do czwartku, w godzinach urzędowych.
+Nie patrzę na ciebie z góry. Ja po prostu tak siedzę.
+Twoja obecność została odnotowana i odłożona na półkę.
+
+[spi_razem]
+Kładę się obok. Gdyby ktoś pytał, to ty leżysz przy mnie.
+Grzejesz przyzwoicie. Zostaję do rana, bez zobowiązań.

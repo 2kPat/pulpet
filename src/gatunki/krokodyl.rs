@@ -321,7 +321,8 @@ impl Zwierzak {
         // W hełmie krótszy, żeby nos nie był ucięty na szybie.
         p.skaluj(if z.stroj.w_helmie() { self.pysk.0.min(0.84) } else { self.pysk.0 }, self.pysk.1, -17.0, 24.0);
         // Kącik buzi: w górę = uśmiech, w dół = smutek albo złość.
-        let k = lerp(23.0, 41.0, z.smutek.max(z.zlosc));
+        let zdziwiony = if z.okragle { z.pysk.min(0.5) } else { 0.0 };
+        let k = lerp(23.0, 41.0, (z.smutek * 2.5).max(z.zlosc).max(zdziwiony).min(1.0));
         // Dolna szczęka opada wokół kącika.
         let (sn, cs) = (15.0 * o).to_radians().sin_cos();
         let obr = |x: f32, y: f32| (-16.0 + (x + 16.0) * cs - (y - 30.0) * sn, 30.0 + (x + 16.0) * sn + (y - 30.0) * cs);

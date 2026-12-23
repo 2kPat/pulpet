@@ -1035,18 +1035,20 @@ impl Okno {
         });
         grupa(ui, "Bawi się", false, |ui| {
             wiersz(ui, d, &mut co, &mut u.sztuczki, "Sztuczki", &popis, &[("Pokaż popis", Sztuczka, 0), ("Pokaż odruch", Odruch, 0), ("Pokaż inną", Sztuczka, 1)]);
+            wiersz(ui, d, &mut co, &mut u.obrazki, "Śmieszne obrazki", "Czasem wyciąga coś zza krawędzi ekranu i mówi, co o tym myśli.", &[("Pokaż jeden", Zabawa, crate::silnik::zabawy::OBRAZEK)]);
             let zimowe: &[_] = if u.snieg && zima() { &[("Rzuć śnieżką", Sniezka, 0), ("Ulep bałwana", Balwan, 0), ("Potocz kulę", Kula, 0), ("Posprzątaj śnieg", Odsniez, 0)] } else { &[] };
             wiersz(ui, d, &mut co, &mut u.snieg, "Śnieg i zimowe zabawy", "Od grudnia do lutego pada śnieg, a obok domku stoi bałwan.", zimowe);
             if u.snieg {
                 ile_sniegu(ui, &mut u.opad);
             }
             ui.add_enabled_ui(u.snieg, |ui| wiersz(ui, d, &mut co, &mut u.zbiera_snieg, "Śnieg się zbiera", "Leży na dole ekranu i na oknach. Potrząśnij oknem, a spadnie; kliknij śnieg i przytrzymaj, a rzucisz śnieżką.", &[]));
-            wiersz(ui, d, &mut co, &mut u.emocje, "Humory", "Smuci się bez towarzystwa, a złości o śnieżki. Pomaga głask, jedzenie i zabawa.", &[]);
+            wiersz(ui, d, &mut co, &mut u.emocje, "Humory", "Cieszy się, wstydzi, dziwi, tęskni i złości. Zły humor poprawia głask, jedzenie i zabawa.", &[]);
         });
         grupa(ui, "Razem", false, |ui| {
             wiersz(ui, d, &mut co, &mut u.oglada, "Filmy", "Gdy oglądasz YouTube, film albo stream na Discordzie, siada przed ekranem z popcornem. W Discordzie sprawdza tylko, czy obraz się rusza; niczego nie zapisuje.", &[("Obejrzyj ze mną", Film, 0)]);
             wiersz(ui, d, &mut co, &mut u.slucha, "Muzyka", "Gdy leci piosenka, zakłada słuchawki i tańczy w jej rytm. Dźwięk nie jest nagrywany i nie wychodzi z komputera.", &[("Posłuchaj ze mną", Muzyka, 0)]);
-            ui.add_enabled_ui(u.slucha, |ui| wiersz(ui, d, &mut co, &mut u.napisy, "Napisy przy piosenkach", "Pokazuje tytuł i własne przyśpiewki w dymku, bez głosu.", &[]));
+            wiersz(ui, d, &mut co, &mut u.napisy, "Napisy przy piosenkach", "Pokazuje tytuł i słowa albo własne przyśpiewki w dymku, bez głosu.", &[]);
+            ui.add_enabled_ui(u.napisy, |ui| wiersz(ui, d, &mut co, &mut u.slowa, "Prawdziwe słowa piosenek", "Szuka tekstu w internetowej bazie LRCLIB. Wysyła do niej tytuł i wykonawcę.", &[]));
         });
         grupa(ui, "Psoci", false, |ui| {
             wiersz(ui, d, &mut co, &mut u.lapie_kursor, "Łapie kursor", "Potrafi złapać strzałkę myszy i chwilę jej nie oddać.", &[]);

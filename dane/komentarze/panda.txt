@@ -1,0 +1,167 @@
+[obrazki]
+f_pies_oczy: Takie oczy robię, gdy ktoś mówi, że bambus się skończył.
+f_pies_przebranie: Mnie za okulary wystarczą czarne łatki. Nosa nie muszę doklejać.
+f_pies_mruzy: Zamknął oczy i nasłuchuje. Ja tak sprawdzam, czy bambus już urósł.
+f_buldog_lezak: Poproszę taki sam leżak, tylko z dopiskiem: wytrzymuje sto kilo pandy.
+f_mops_koc: Zawinął się jak pierożek z Syczuanu, tylko minę ma jakby bez nadzienia.
+f_pies_glowa: Też tak przechylam głowę, gdy w lesie ktoś łamie bambus beze mnie.
+f_pies_usmiech: Dolne ząbki urocze, lecz łodygi nimi nie zgniecie. Do tego trzeba moich trzonowych.
+f_kot_lata: Puszysty i lata? Czyli dla mnie też jest nadzieja. Niech mnie tylko ktoś popchnie.
+f_kot_kaptur: Czy tę bluzę szyją też w rozmiarze „panda po obiedzie”?
+f_kot_dumny: Mina jak na portrecie w galerii. Ja na wszystkich swoich portretach coś jem.
+f_kot_jezyk: Piękny ziew! Daję dziewięć na dziesięć, bo nie przewrócił się przy tym na plecy.
+f_kot_miau: On miauczy, ja beczę jak owieczka, a pytamy o to samo: gdzie obiad?
+f_wiewiorka: Siedzi, trzyma oburącz i chrupie. Nareszcie ktoś, kto je według zasad!
+f_surykatki: Ile osób na jednym kamieniu! Pandy mieszkają osobno, bo każda zajmuje całą polanę.
+f_kaczatko: Małe, puchate i samo się unosi. Ja na wodzie jestem raczej wyspą.
+f_kaczki_mama: Mama kaczka pilnuje całego rządka. Moja miała tylko mnie, a i tak się odturlałam.
+f_leniwiec: Wisi i nic nie robi? Zdolny. Ja do nicnierobienia potrzebuję jeszcze podłogi.
+f_pingwin_spacer: Czarno-biały jak ja, a chodzi pieszo. Nikt mu nie powiedział o turlaniu?
+f_pingwin_dmuchany: Ta laska w paski to cukrowy bambus? Proszę mi odłamać kawałek.
+f_alpaka_fryzura: W tej rudej czuprynie na pewno śpi moja imienniczka, panda czerwona.
+f_alpaka_nos: Podsunęła nos, żeby sprawdzić, co żuję. Bambus, moja droga. Nie oddam.
+f_sowa: Patrzy, jak jem. Proszę się częstować, sowo, tylko nie tym kawałkiem.
+r_wydra_maluch: Młode na brzuchu, reszta na plecach. Wreszcie ktoś wie, do czego służy brzuch.
+f_szop_lisc: On nosi maskę na oczach, ja łatki. Razem wyglądamy jak bardzo zaspana szajka.
+f_szop_beczka: Zmieścił się w pniu cały. Ja zmieściłabym tam jedną łapę i podwieczorek.
+r_panda_zza_drzewa: Ciocia! Znowu je za drzewem, żeby nikt nie liczył jej dokładek!
+f_pies_nos: Obwąchał mnie i kichnął. To nie perfumy, piesku, to świeży bambus.
+f_wombat_rycina: Leży w trawie i nawet nie skubie? Malarz pewnie zabrał mu obiad na chwilę.
+f_zaba_krolewna: Ładna korona, tylko jak się w niej turlać? Zgubi ją przy pierwszym fikołku.
+f_dom_sowa: Wystarczy domalować czarne obwódki przy oknach i mamy dom-pandę.
+f_auto_jajko: Okrągłe autko! Silnik zbędny, wystarczy górka i jedna panda w środku.
+r_balwan_potwor: Kto mu zrobił zęby z gałązek? Trzy razy odchodziłam, żeby ich nie schrupać.
+f_glowa_gliniana: Taka długa głowa i ani jednej łapy! Bambus podam mu prosto do buzi.
+r_koza_drzewo: Też włażę na drzewa! Tylko że zasypiam tam, zanim znajdę coś do jedzenia.
+f_kosmos_plecak: Tam nie ma się o co oprzeć przy jedzeniu! Biedaczek, pewnie dlatego tak wisi.
+f_kosmos_selfie: Tyle kieszeni w skafandrze i z żadnej nie wystaje łodyżka. Kto go pakował?
+r_kapibara_zrodlo: Ona nosi mandarynki na głowie, ja jabłka w brzuszku. Moje nigdy nie spadają.
+r_kot_kubki: Moje kubki są z bambusa. Kot nie zdążyłby ich zrzucić, bo je schrupałam.
+r_leniwiec_wyscig: Po co iść? Niech się położy i turla do mety. U mnie to zawsze działa.
+r_zolw_deskorolka: Deskorolka to turlanie dla tych, którzy nie są okrągli. Szanuję.
+r_smok_tort: U nas w Chinach smoki przynoszą szczęście. Ten przyniósł węgiel. Też ładnie.
+r_owce_plot: Kilka białych i jedna czarna. Zsumowałam i wyszła mi jedna śpiąca panda.
+r_slon_drzewo: Chowam się tak samo, za jednym bambusem. Zawsze znajdują mnie po chrupaniu.
+r_hustawka_krowka: Po co się huśtać, skoro można się turlać? Nikt wtedy nie leci w kosmos.
+r_jez_balonik: Mam tak z bambusem. Jeden chrup i już go nie ma, więc biorę następny.
+r_surykatki: Trzy podskoki pod rząd? Ja po pierwszym zrobiłabym przerwę na bambus.
+r_pingwiny_domino: Czarno-białe i wszystkie się przewracają. Jestem prawie pewna, że to pandy.
+r_chomik_policzki: Arbuz w policzku! Ja też robię zapasy, tylko od razu piętro niżej.
+r_sowa_glowa: Kręci głową, żeby nie ruszać pupy. Od jutra biorę u niej lekcje.
+r_pies_ogon: Mój ogon jest biały i cały dzień na nim siedzę. Niech spróbuje uciec.
+r_zyrafa_szalik: Taka długa zjeżdżalnia i nikt się z niej nie turla? Zacznę od samej góry!
+r_panda_sniezka: Patrz, nasza rodzinna dyscyplina! Choinka na mecie też się zawsze zgadza.
+r_zolw_autobus: Autobus, w którym leży się na dachu? Jeden bilet i trzy miejsca poproszę.
+r_aksolotl_babel: Dla mnie taki sam bąbel, w rozmiarze panda. Turlanie bez zielonych plam!
+r_mysz_ciezary: Podnosi jedzenie i go nie je? Dziwny ten sport.
+r_dino_kicha: Kichnięcie małej pandy stawia na nogi całą rodzinę. Wiem, bo to byłam ja.
+r_balwan_plaza: Pod kapeluszem trzyma zapas marchewek? Od jutra też noszę kapelusz. Duży.
+r_hipopotam_wanna: Gdy ja wejdę do wanny, też zostaje w niej tylko panda.
+r_karton_szpieg: Nawet karton rusza się dziś więcej niż ja.
+r_szop_wata: Mycie przed jednym gryzem? Ja zjadłabym w tym czasie dwa śniadania.
+r_lis_nurek: Jemu z zaspy wystaje tylko kuper. U mnie w zaspę weszłaby tylko głowa.
+r_renifer_lampki: Ładne lampki. Owinęłabym nimi bambus, tylko po godzinie zostałby mi sam kabel.
+r_krolik_magik: Słoń miał w kapeluszu lepszą kryjówkę niż ja za drzewem. Zazdroszczę!
+r_kot_choinka: Siedzi w środku choinki i czeka. Ja w bambusie tak samo, tylko podjadam ściany.
+r_wydry_lapki: Trzymają się za łapki przez sen. Ja tak ściskam łodyżkę, też sprawdzam w nocy.
+r_pingwin_lodowka: Zamieszkać w spiżarni! Myślałam, że tylko ja na to wpadłam.
+r_jajko_nogi: On biegnie i nie wie dokąd. Siadaj, mały, mam jabłko.
+r_zaba_mucha: Obiad usiadł jej na nosie. Bambus nigdy mi czegoś takiego nie zrobił.
+r_owca_suszarka: Puchata i okrągła, o to chodzi! Teraz lekcja druga: turlanie.
+r_koala_budzik: Mój budzik też by tak skończył, ale nie chce mi się po niego sięgać.
+g_bizon_galop: Taki duży i jeszcze biega? Kolego, przy tej wadze wolno już tylko siedzieć.
+g_husky_wyje: Krzyczy i krzyczy, bez żadnej przerwy na przekąskę. Skąd on bierze siły?
+g_jez_drepcze: Tyle drobnych kroczków po mokrym! Zmęczyłam się za niego i usiadłam.
+g_kakadu_lot: Rozłożyli jej lot na części. Ze mną wyszłoby dwanaście zdjęć tego samego siedzenia.
+r_koliber_kwiat: Obiad na wisząco? Ja jem na siedząco i proszę, jaka figura.
+g_kot_biegnie: Kot zrobił karierę bieganiem. Ja czekam na kogoś, kto wreszcie sfilmuje żucie.
+g_kot_myje_malucha: Moja mama też mnie tak szorowała. Czarne łatki nie zeszły.
+g_kot_slupka: Wstawać po zabawkę? Ja leżę i czekam, aż sama się przyturla.
+r_kot_supel: Ja też nie wiem, gdzie się zaczynam. Brzuch wszystko zasłania.
+g_kot_ziewa: W tak otwarty pyszczek weszłyby trzy łodygi naraz. Marnuje się miejsce.
+g_panda_bambus: Babcia! Ta sama poza, ta sama gałązka i ten wzrok: wrócę do was po deserze.
+r_pandy_zapasy: To ja i kuzynka! Ta na wierzchu to ja. Nie, czekaj, ja to ta druga.
+g_papuga_mikrofon: Do mikrofonu powiedziałabym: chrup. I to byłaby cała prawda o pandach.
+r_pies_lody: Nos w misce, reszta świata poczeka. U mnie to się nazywa etat.
+r_pingwin_mysli: Znowu ktoś czarno-biały! I też się zastanawia, czy iść, czy jednak nie.
+g_pingwiny_czulosci: Dwoje czarno-białych i nikt się nie kłóci o obiad. Piękny widok.
+g_slon_czlapie: Nie podnosi nóg ani trochę wyżej, niż trzeba. Mój mistrz chodu.
+g_wielblad_klus: Biegnie, zamiast jeść. Wielbłądzie, wszystko w porządku?
+r_wiewiorka_chowanego: Za pniem chowam się tak samo. Wystaje mi tylko głowa, boki i plecy.
+r_wydra_pralka: Szoruje się o pień z takim chlupotem! Ja o pień tylko się opieram. Do kolacji.
+r_wydra_turla: Obrót ładny, widać dobrą szkołę. Teraz to samo z obiadem w łapie.
+f_pies_dziura: Głowa przeszła, a co z resztą? Pytam, bo sama tak utknęłam w bambusach.
+r_lew_ryk: Ja w takiej kłótni beczę, siadam i proponuję przerwę na bambus.
+r_tygrys_ogorek: Bać się czegoś zielonego i chrupiącego? To jakbym ja uciekła przed obiadem.
+r_zebra_kasa: Trzymaj się, czarno-biała siostro! Paski czy łatki, wszyscy się na nas gapią.
+r_nosorozec_wieza: Runęło od jednego motylka! Dobrze, że to nie ja chciałam tam usiąść.
+r_bobr_wykalaczka: Z mojego bambusa też zostaje tylko wykałaczka. Cała reszta to był obiad.
+r_kucyk_rog: Deser na czole? Przekąskę trzyma się szóstym palcem, wtedy nikt jej nie podje.
+r_foka_curling: Szorują przed nią lód, a ona sobie leży. Gdzie się zapisać na taki sport?
+r_alpaka_aparat: Liźnięta szybka! Też tak sprawdzam, czy coś przypadkiem nie jest bambusem.
+
+[film]
+Dobre miejsce, żeby się oprzeć i chrupać. Film też może być.
+Gryzę cicho, słowo pandy. Jak zagłuszę dialog, to przewiń.
+Obejrzę do końca, jeśli na kanapie znajdzie się miejsce na sto kilo.
+Przerwa! Wiem, że nikt nie prosił, ale skończyła mi się łodyga.
+Pół filmu widziałam na siedząco, pół na plecach. W obu wersjach dobry.
+
+[film_zwierzeta]
+Szukaj tej, która siedzi i je, gdy inni biegają. To będzie panda.
+Zwierzęta w filmie! Ciekawe, czy karmią na planie.
+
+[film_jedzenie]
+Zapisz przepis! Wszystkie składniki zamienimy na bambus.
+Też gotuję: zrywam, siadam, jem. Trzy kroki i gotowe.
+
+[film_gry]
+Daj mi pada. Mój szósty palec wreszcie się do czegoś przyda.
+A można w tej grze usiąść pod drzewem i nic nie robić? Byłabym mistrzynią.
+
+[film_sport]
+Zmęczyłam się od patrzenia. Muszę uzupełnić bambus.
+Turlanie z górki powinno być na igrzyskach. Jestem w formie. Okrągłej.
+
+[film_auta]
+Koła to dobry pomysł. Sama jestem jednym dużym.
+Szybkie auto, a gdzie w nim położyć pandę i jej drugie śniadanie?
+
+[film_bajka]
+W dobrej bajce na końcu jest uczta. Poczekam, mam łodyżkę na drogę.
+Bajkę oglądam na plecach, z łapkami do góry. Tak się lepiej wierzy.
+
+[film_straszny]
+Zasłoniłam łapkami czarne łatki. Oczy pod nimi też, na wszelki wypadek.
+Gdy coś mnie goni, turlam się w dół. Przekaż to bohaterom.
+
+[film_smieszny]
+Zabeczałam ze śmiechu. U pand to najwyższa ocena.
+Brzuszek mi podskoczył i bambus spadł na podłogę. Warto było.
+
+[film_nauka]
+Tyle wiedzy naraz! Muszę ją gryźć jak bambus, po kawałku.
+Ciekawe! Zapamiętam wszystko, co da się zjeść.
+
+[film_podroze]
+Daleko? To mnie potoczcie, byle w stronę gór Syczuanu.
+Ładne widoki. A ile się tam idzie od śniadania do obiadu?
+
+[piosenka]
+„{tytul}” brzmi jak nazwa nowej odmiany bambusa. Skosztowałabym.
+Kiwam się na boki. Najpierw brzuszek, potem dojeżdża reszta pandy.
+Chrupię do rytmu. Jak się pomylę, to przez twardą łodygę.
+
+[piosenka_szybka]
+Za szybko na łapki, więc tańczę samymi uszkami.
+Przy takim tempie łodygi łamią się same: chrup, chrup, chrup!
+Raz się przeturlałam, a tu już refren. Dajcie pandzie wstać!
+
+[piosenka_wolna]
+Nareszcie coś w tempie pandy.
+Szumi jak bambusowy las po deszczu. Kładę się tam, gdzie stoję.
+Przy takiej nucie jedna łodyga starcza na całą piosenkę.
+
+[piosenka_swieta]
+Święta? U nas w zagajniku ubiera się bambus, a potem zjada dekoracje.
+Dzwonki słyszę! Brakuje tylko śniegu i górki do turlania.

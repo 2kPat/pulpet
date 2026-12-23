@@ -1,0 +1,169 @@
+[rozmowy]
+aksolotl: Cztery nogi na cztery nogi, równe szanse! Startujemy? | Startujemy! A dlaczego meta jest sucha?
+aksolotl: Też nie urosłeś? Podaj łapkę, maluch maluchowi! | Ja nie rosnę specjalnie! A ty czemu?
+alpaka: Długa szyja na finiszu to oszustwo! | To nie szyja, to klasa. Zawsze wchodzi pierwsza.
+alpaka: Zrobię trzy okrążenia, zanim uczeszesz tę grzywkę! | Biegaj, biegaj. Ktoś musi robić wiatr do moich zdjęć.
+bobr: Z drogi, szefie! Tędy idzie tor wyścigowy! | Tędy idzie tama. Masz pozwolenie na budowę?
+bobr: Skoczyłem przez twoją tamę! Zero zrzutek! | Zrzuciłeś trzy patyki. W tym nośny.
+chomik: Ile kilometrów dziennie, kolego z kołowrotka? | Kilka! A adres ciągle ten sam!
+chomik: Zmierz mnie od kopyt do uszu. Ile wyszło? | Czterdzieści orzechów! W moim fachu to jest wieżowiec!
+dino: Wielkość nie ma znaczenia. Prawda, wielkoludzie? | Prawda. Nam akurat nie pomogła.
+dino: Jak się biega z takim długim ogonem? | Normalnie. Ja jestem na mecie, a on dopiero wchodzi w zakręt.
+fenek: Stoję na starcie tak cicho, że nikt mnie nie słyszy. | Słyszę twoje serce. Robi patataj.
+fenek: Z takimi uszami masz straszny opór powietrza! | Za to z wiatrem wygrywam bez ruszania łapą.
+foka: Ty na brzuchu, ja na kopytach. Kto szybciej? | Na lodzie ja, na trawie ty, a na kanapie remis! Klask!
+foka: Klaskałaś mi na mecie! Mój pierwszy kibic! | Klaszczę wszystkim! Ale tobie obiema płetwami i brzuszkiem!
+hipopotam: Taki silnik! Ile masz koni mechanicznych? | Jednego! Rzecznego! Ale za to na pełny bak! Chlup!
+hipopotam: Skok przez balię? Dla mnie żaden prob… chlup. | Dziesięć punktów za plusk! Skacz jeszcze raz, prawie doleciałeś!
+jednorozec: Mówią na ciebie „koń z dodatkiem”. Nie słuchaj ich! | A na ciebie „pół konia”. Nie słuchajmy ich razem.
+jednorozec: Założyłem na czoło wafelek od lodów. Jestem jak ty! | Lepszy! Mój róg nigdy nie był waniliowy.
+jez: Kto postawił na torze kolczastą przeszkodę? | Nikt. Sama przyszła. Fuk. Omijać z lewej.
+jez: Przeskoczyłem cię bez jednego draśnięcia! | Położyłem kolce. Nie mów nikomu, że ci pomogłem.
+kaczka: W wodzie też umiem galopować. Tylko trochę w dół. | Kwa! Konik morski na pokładzie! Rzucić koło!
+kaczka: Zróbmy triatlon: ty pływasz, ja biegnę. A kto rower? | Rower zatonął przy pierwszej próbie! Kwa! Zostaje dwubój!
+kangur: Skaczesz na dwóch nogach, ja mam cztery. Wygrywam! | A ogon pcha mnie jak piąta. Przelicz jeszcze raz!
+kangur: Ty skoczyłeś osiem metrów, a ja osiem razy po metrze! | Suma się zgadza! Sędzia ogłasza remis i marchewkę!
+kapibara: Ścigamy się? Na trzy! Raz, dwa… | Już jestem na mecie. Wybrałam bliższą.
+kapibara: Na tobie siadają ptaszki, a na mnie nie. Dlaczego? | Pytają, o której odjeżdżasz. Ja nie mam rozkładu.
+koala: Ile okrążeń dziś zrobiłeś, kolego? | Jedno… Na drugi bok.
+koala: Kibicowałeś mi z gałęzi? Nic nie słyszałem. | Krzyczałem… w myślach. Aż się zmęczyłem.
+kot: Kto pierwszy na parapecie? No dalej, futrzaku! | Byłem. Nie warto. Słońce już sobie poszło.
+kot: Zrzuciłeś z półki mój puchar! | Leciał bardzo szybko. Powinieneś być z niego dumny.
+krokodyl: W wodzie jesteś mocny. Zapraszam na suchy tor! | Kłap! Umiem biegać, tylko uśmiech mi wtedy podskakuje.
+krokodyl: Zaraz start, a ty leżysz! Gdzie rozgrzewka? | Właśnie trwa. Leżę na słońcu i się rozgrzewam. Dosłownie.
+krolik: Ty kicasz, ja galopuję. Kto będzie pierwszy przy marchewce? | Ja. Wiesz, ile razy dziennie trenuję ucieczkę?
+krolik: Czemu biegasz zygzakiem? Prosto jest szybciej! | Prosto biega ten, kogo nikt nie goni. Kic w bok!
+krowka: Przy tobie wyglądam na jeszcze mniejszego. Stań dalej! | Stanę bliżej i dam ci grzywkę. Od razu będziesz wyższy.
+krowka: Obiegłem cię dookoła! Zauważyłaś? | Tak, kochanie. Akurat zdążyłam obrócić głowę.
+kucyk: O, zawodnik! Stań przy ścianie, zmierzymy się. | Równo co do włoska! To znaczy, że obaj jesteśmy wysocy!
+kucyk: Dwudziesty remis z rzędu! Jak dzielimy medale? | Ty złoto, ja złoto, a srebro damy kanapie.
+kurczak: Dołączasz do drużyny? Kapitan jest mały, ale szybki! | Pi! Mały? Przecież sięgasz do nieba!
+kurczak: Wsiadaj, dżokeju! Trzymaj się grzywy! | Pi! To mój pierwszy koń i od razu prawdziwy!
+lampart: Widzę cię na tej gałęzi! Zejdź i ścigaj się uczciwie! | Widzisz to, co chciałem ci pokazać.
+lampart: Wygrałem! Na ziemi rządzą kopyta! | Meta była na drzewie. Nikt ci nie powiedział?
+lemur: Dasz sygnał do startu? Machnij tą chorągiewką w paski. | Macham! Raz, dwa, trzy… Ej, czemu biegniesz? Miał być taniec!
+lemur: Ty grasz, a kopytka same mi tupią! | Perkusja na czterech pałeczkach! Zatrudniam na trasę!
+leniwiec: Na miejsca, gotowi, start! | Chwila… Jestem jeszcze przy „na miejsca”.
+leniwiec: Wygrałem z tobą we wtorek. I ani słowa gratulacji? | Biegnę ci pogratulować. Od wtorku.
+lew: Prowadziłeś całe trzy sekundy! A co było potem? | Potem była drzemka. Królewska, więc liczy się do wyniku.
+lew: Król na końcu stawki? Dziwne to królestwo! | Król puszcza poddanych przodem. To się nazywa łaska.
+lis: Popilnujesz mi medali, kiedy będę biegał? | Z rozkoszą. Biegnij daleko i nie oglądaj się za siebie.
+lis: Skróciłeś trasę przez krzaki! Dyskwalifikacja! | Jaką trasę? Ja wracałem z twoją marchewką. Dzięki.
+malpka: Kto zmienił tabelę wyników? Na pierwszym miejscu jest banan! | Bo zniknął najszybciej! Sama mierzyłam!
+malpka: Kto tak galopuje po biurku? Nie ma tu innego konia! | Patataj, patataj! To moje ręce! A rżenie robię bananem!
+misio: Siądź po drugiej stronie huśtawki, potrenujemy! | Usiadłem. Gdzie jesteś? O, leci kucyk.
+misio: Nie śpij na mecie, bo nie mam gdzie wbiec! | Wbiegnij we mnie. Nikt jeszcze nie miał miększej mety.
+mysz: Wreszcie ktoś niższy ode mnie! To znaczy: cześć! | Pip! Nie niższa. Mam tylko mniejszą rozdzielczość.
+mysz: Co szybsze: moje kopytka czy twój Internet? | Internet. Ale na twoje „patataj” nie trzeba hasła.
+nosorozec: Rozpędzasz się bez patrzenia? Szanuję! | Patrzenie spowalnia! Halo? Jesteś tu jeszcze?
+nosorozec: Ścigajmy się! Tylko ustalmy, gdzie hamujesz. | Hamuję? To jakaś nowa dyscyplina?
+owieczka: Skaczesz przez płotek tylko nocą. A treningi w dzień? | W dzień odpoczywamy. Nocą liczy nas cały świat.
+owieczka: Odbijasz się jak piłka! Kto jest twoim trenerem? | Nikt, przepraszam. To wełna mnie odbija.
+panda: Rusz się! Chociaż jedno okrążenie! | Zrobiłam fikołka. To okrążenie, tylko na miejscu.
+panda: Dam ci medal, jeśli wstaniesz przed południem! | A czy ten medal jest z bambusa? Bo inaczej leżę.
+pandka: Łapki w górze! Zgłaszasz się do biegu? | Zgłaszam groźbę! Ale numer startowy też poproszę.
+pandka: Stoisz na podium, a nie było cię na torze! | Bo to był wyścig na podium. Wygrałam.
+papuga: Szukam komentatora sportowego. Umiesz krzyczeć? | Gooool! Gooool! Powiedz tylko, kto strzelił!
+papuga: Krzyknęłaś „falstart” i wszyscy stanęli! | A ja poczęstowałam się na mecie! Falstart! Falstart!
+pies: Biegasz jak ja, a nie chcesz medalu? | Ja biegnę za tobą! Ty jesteś medalem! Hau!
+pies: Rzucili jeden patyk, a nas jest dwóch! | Ty lewy koniec, ja prawy! Najlepszy patyk w życiu!
+pingwin: We fraku na wyścigi? Będzie panu niewygodnie! | Ja się ślizgam. Proszę mi tylko potrzymać godność.
+pingwin: Podium stoi! Kto wręczy medale? | Pozwoli pan, że ja. Od lat chodzę ubrany na tę okazję.
+renifer: Cały świat w jedną noc? Kto ci mierzył czas?! | Strefy czasowe. Zawsze mam kilka godzin w zapasie.
+renifer: Latasz? To nieuczciwe! Skok liczy się do lądowania! | To będzie długi skok. Ląduję dopiero w Laponii.
+slon: Uwaga na nogi, duży! Ja tu trenuję! | Zawsze pamiętam, gdzie stoisz! Nawet jak cię nie widzę! Tru!
+slon: Ile wyścigów wygrałem? Przestałem już liczyć. | Dwa! Ja liczyłem! W tym jeden z krzesłem!
+smok: Rycerze na smoka jeżdżą konno. Boisz się? | Na takim koniu? Rycerz musiałby biec obok.
+smok: Przeskoczyłem twój ogień! Widziałeś?! | To była świeczka na babeczce. Ale lądowanie miałeś ładne.
+sowa: Trening o świcie! Pobudka, pani profesor! | Pobudka? Dopiero kończę wykład. Proszę tupać ciszej.
+sowa: Jaką mam prędkość? Proszę o naukową odpowiedź! | Dużą. Ale biegasz w kółko, więc przemieszczenie wynosi zero.
+surykatka: Stań na mecie i wypatruj zwycięzcy! | Pip! Widzę go! Mały, kudłaty i strasznie tupie!
+surykatka: Zmierzysz mi czas? Umiesz stać jak słupek. | Umiem! Wynik: trzy minuty i dwa podejrzane ptaki.
+swinka: Zapisałem cię na skoki przez ogórka! | Łi! Przeskoczyć ogórka?! I go nie zjeść?! To nieludzkie!
+swinka: Trening: ja gonię, ty uciekasz. Gotowa? | Łii… Dobrze. Ale na końcu powiedz, że to byłeś tylko ty.
+szop: Gdzie moje medale? Rano wisiały na gwoździku! | Medale? Mam tu świetne. Prawie jak twoje. Tanio.
+szop: Sprzedałeś mi „szybkie podkowy” i nie działają! | Działają! Trzeba tylko w nich szybko biegać.
+tygrys: Skradasz się czy biegniesz? Zdecyduj się, pasiasty! | Skradam się bardzo szybko! Tego nikt się nie spodziewa. Grrr!
+tygrys: Twój karton to świetna przeszkoda. Skaczę! | Nad moją twierdzą?! Skandal! Jeszcze raz, proszę!
+wiewiorka: Stój, nie zdążyłem powiedzieć „start”! | Start? Już byłam! I wróciłam! I zapomniałam po co!
+wiewiorka: Pobiegłaś po ścianie! To się nie liczy! | To policz płot! I drzewo! I twoją głowę, tam też byłam!
+wydra: Gramy razem? Ja w ataku, ty na bramce! | Zgoda! Tylko piłką jest mój kamyk, więc podawaj z uczuciem!
+wydra: Zjazd po śniegu! Ty na brzuchu, ja na kopytach! | Ja na brzuchu, ty na… też na brzuchu. Brawo, kolego!
+zaba: Taka mała, a skacze tak daleko! Zdradź metodę! | Metoda królewska: nie pytam podłogi o zgodę.
+zaba: Wasza Wysokość wręczy mi puchar? | Wręczę. Jak tylko skończę się w nim kąpać.
+zebra: Galop mamy rodzinny, tylko skąd ty masz te paski? | Ja, kuzynie, jestem koniem z kodem kreskowym.
+zebra: Wygrałaś o jeden pasek! Pokaż na powtórce, który! | Trzeci od noska. Zawsze puszczam go przodem.
+zolw: Znam bajkę o zającu! Ja nie zasnę na trasie! | Nie zaśniesz. Zatrzymasz się przy jabłku. Poczekam na mecie.
+zolw: Byłem na mecie i z powrotem, a ty ciągle przy starcie! | Dwa razy minąłeś mniszek. Szkoda. Był pyszny.
+zyrafa: Halo, tam na górze! Daleko jeszcze do mety? | Niedaleko! Jakieś dwa moje kroki. Czyli twoje dwadzieścia.
+zyrafa: Podasz mi jabłko? Skakałem po nie czternaście razy. | Proszę. I gratuluję, ostatnio minąłeś moje kolano.
+
+[glodny]
+Bak pusty, forma spada. Poproszę o doping w miseczce.
+Brzuch gra mi hymn. Chyba pora na posiłek mistrza.
+Sportowiec bez jedzenia biega na wspomnieniach. Masz coś?
+
+[czestuje]
+Trzymaj! Jedna drużyna, jedna miska!
+Weź połowę. Fair play obowiązuje też przy jedzeniu.
+Dla ciebie większy kawałek. Ja wolę być lekki na starcie.
+
+[dziekuje]
+Dziękuję! Taki kęs to plus dziesięć do prędkości.
+O, punkt żywieniowy na trasie! Ratujesz mi sezon.
+Chrup! Dedykuję ci następne zwycięstwo.
+
+[odmawia]
+Dzięki, ale nie. Mojej diety pilnuje bardzo surowy trener. Ja.
+Nie, dziękuję. Na tym nie pobiegnę nawet do drzwi.
+Miło z twojej strony, tylko to nie jest paliwo dla koni.
+
+[co_traci]
+Pudło! Omija cię najlepsza przekąska sezonu.
+Nie? To biorę twoją porcję i twoje podium.
+Walkower przy misce. Pierwszy raz wygrałem bez biegu.
+
+[do_zabawy]
+Berek! Dostajesz ode mnie pół kopytka przewagi!
+Do krawędzi i z powrotem! Kto przegra, mówi „iha”!
+Nogi same mnie niosą! Zrobisz ze mną rundkę?
+
+[goni]
+Patataj! Patrz w lusterko, już cię mam!
+Skracam dystans! Zostały dwa kopytka!
+
+[ucieka]
+Widać już tylko mój ogon! Hi, hi!
+Za wolno! Mniejszy znaczy zwrotniejszy!
+
+[walka]
+Zapasy! Waga kucykowa, ambicja ciężka.
+Gong! Przepychamy się na boczki!
+Stawaj! Mały nie znaczy przesuwalny!
+
+[wygrana]
+Wygrałem! Proszę wpisać do tabeli i podkreślić!
+Złoto! Runda honorowa będzie krótka, bo już zgłodniałem.
+
+[przegrana]
+Srebro! Zawsze lubiłem srebro. Od teraz.
+Przegrałem o włos z grzywy. Kiedy rewanż?
+
+[zazdrosc]
+Sędzia! Głaskanie poza kolejnością!
+Ja też tu stoję! Niżej, jeszcze niżej. O, tu!
+Liczę te głaski. Przegrywam siedem do zera.
+
+[lubi]
+Z tobą nawet czwarte miejsce smakuje jak podium.
+Biorę cię do drużyny. Bez eliminacji!
+Serce masz do galopu. Nawet kiedy siedzisz.
+
+[nie_lubi]
+Zaraz wyprzedzę cię dwa razy, żeby było wiadomo.
+Takie tempo widziałem ostatnio u szafy.
+Żółta kartka za samo spojrzenie!
+
+[spi_razem]
+Przerwa w zawodach. Ja grzeję ci bok, ty grzejesz mnie.
+Kładę się obok. Kto pierwszy zaśnie, ten wygrywa.

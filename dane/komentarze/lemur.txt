@@ -1,0 +1,167 @@
+[obrazki]
+f_pies_oczy: Tak patrzy publiczność, gdy wchodzę na scenę bez zapowiedzi.
+f_pies_przebranie: Wielki nos, okulary, brwi… Do kostiumu brakuje tylko ogona w paski.
+f_pies_mruzy: Wystawił pyszczek do słońca! Rozłóż jeszcze łapki i mamy poranną jogę.
+f_buldog_lezak: Po mojej imprezie wszyscy tak wyglądają. Znaczy, że była udana.
+f_mops_koc: Artysta po koncercie: cisza, koc i ciepła herbatka yuzu.
+f_pies_glowa: Głowa w lewo! Teraz w prawo! Piesku, masz wyczucie rytmu!
+f_pies_usmiech: On ma zęby jak płotek, ja jak grzebień. Dosłownie, czeszę się nimi.
+f_kot_lata: Skok ze sceny w tłum! Widownio, łapki w górę i łapiemy!
+f_kot_kaptur: Gwiazda w ukryciu. Też noszę kaptur, gdy fani czekają pod drzewem.
+f_kot_dumny: Moja łacińska nazwa jest po kocie. Patrząc na tę minę, nie protestuję.
+f_kot_jezyk: Wysokie C! Trochę fałszuje, ale z jakim językiem!
+f_kot_miau: Śpiewa do sufitu, czysto i z wyrzutem. Angaż do chórku!
+f_wiewiorka: Chrup, chrup, pauza, chrup… To ma rytm! Biorę ją na perkusję.
+f_surykatki: One też zaczynają dzień od słońca! Posuńcie się, gdzie moje miejsce?
+f_kaczatko: Do wody, gdy tak świeci słońce? U nas najpierw pół godziny grzania brzuszka.
+f_kaczki_mama: Mama prowadzi, reszta słucha. U lemurów identycznie i nikt nie dyskutuje.
+f_leniwiec: Zwisa i ani drgnie. Kto na mojej imprezie puścił wolny kawałek?
+f_pingwin_spacer: Frak włożył, a scena jest w drugą stronę! Zawróćcie solistę!
+f_pingwin_dmuchany: Nauszniki na moim koncercie? Uraziłbym się, ale szalik w paski ratuje sprawę.
+f_alpaka_fryzura: Z taką grzywą śpiewa się tylko przeboje sprzed lat. Gdzie jej mikrofon?
+f_alpaka_nos: Raz, dwa, próba… Alpako, nie tak blisko mikrofonu, bo zapiszczy!
+f_sowa: Krytyk muzyczny. Siada w pierwszym rzędzie i nigdy się nie uśmiecha.
+r_wydra_maluch: Maluch jedzie u mamy na brzuchu, jak u nas przez pierwsze dni. Potem plecy!
+f_szop_lisc: Ciemne plamy wokół oczu? Panie szop, to mój makijaż sceniczny!
+f_szop_beczka: Garderoba ciasna, ale własna. Moja ma jeszcze wieszak na ogon.
+r_panda_zza_drzewa: Czarno-biała, a bez pasków? Ktoś tu nie dokończył kostiumu.
+f_pies_nos: Powąchaj mój ogon, świeżo natarty! Nie? Tym zwykle wygrywam pojedynki.
+f_wombat_rycina: Okładka płyty z czasów prapradziadka. Tytuł: „Ballady z trawy”.
+f_zaba_krolewna: U nas koronę nosi mama. Radzę oddać, zanim się dowie.
+f_dom_sowa: Sala koncertowa marszczy na mnie brwi. Zaraz ją rozbawię!
+f_auto_jajko: Limuzyna w sam raz! Drzwi z przodu, więc wysiadam prosto na scenę.
+r_balwan_potwor: Lodowa scenografia, zielone światła, trochę grozy… Dobra, to kto śpiewa?
+f_glowa_gliniana: Zamknął oczy i słucha mojej ballady. Nareszcie ktoś z gustem.
+r_koza_drzewo: Loża na balkonie zajęta! Koza ma najlepszy widok na cały koncert.
+f_kosmos_plecak: Bliżej słońca i bez ani jednej chmurki! Rozłóż łapki, grzej brzuszek!
+f_kosmos_selfie: W tej szybie odbija się wszystko oprócz mnie. Poprawcie ujęcie.
+r_kapibara_zrodlo: Tyle utrzymała bez ogona! Ja do takiego numeru potrzebuję wszystkich pasków.
+r_kot_kubki: Brzdęk, brzdęk, brzdęk i spojrzenie w widownię. Rasowy perkusista!
+r_leniwiec_wyscig: Będę tańczył na mecie, dopóki nie dojdzie. Mam repertuar na tydzień.
+r_zolw_deskorolka: Ciemne okulary, szalik, zero tremy. Tak się wjeżdża na scenę!
+r_smok_tort: Efekty specjalne za wcześnie! Miały być dopiero w refrenie!
+r_owce_plot: Hop, hop, hop, równo jak w balecie. A czarna ma dziś występ solowy.
+r_slon_drzewo: Kurtyna jest trochę za wąska, panie słoniu. Publiczność widzi wszystko.
+r_hustawka_krowka: Lot, pauza w chmurach i lądowanie z dmuchawcem! Dajcie temu kurczaczkowi scenę!
+r_jez_balonik: Huk, cisza i smutny sznurek… Wzruszyłem się. Najkrótsza ballada świata.
+r_surykatki: Zespół zszedł, a ona dała solo. Mała, masz to we krwi!
+r_pingwiny_domino: Cały chór padł, a najmniejszy kłania się na szczycie. Urodzony artysta!
+r_chomik_policzki: Takich policzków nie miał nawet nasz trębacz.
+r_sowa_glowa: Reflektor lata, a gwiazda stoi? Odwrotnie, proszę państwa!
+r_pies_ogon: Piruet znakomity. Tylko ogona się nie gryzie, ogonem się dyryguje!
+r_zyrafa_szalik: Jedziemy w górę i jedziemy, a w windzie nie ma muzyki? Zaraz coś zaśpiewam!
+r_panda_sniezka: Kula, łup i wyskok w białej czapce! Ten numer biorę na swój koncert.
+r_zolw_autobus: Autobus na mój koncert! Poczekajcie na tego malucha, bez niego nie zaczynam.
+r_aksolotl_babel: Maszyna do baniek! Wynajmuję go na poranną imprezę.
+r_mysz_ciezary: Konfetti dokładnie w punkt! Kto jej robi oprawę?
+r_dino_kicha: Apsik i dwa metry ślizgu do tyłu. Nowy krok, zatańczę go w sobotę!
+r_balwan_plaza: Też wystawiam brzuszek do słońca. Tylko że mnie potem nie ubywa.
+r_hipopotam_wanna: Pierwsze rzędy przemoczone, kaczuszka na głowie. Co za wodowisko!
+r_karton_szpieg: Ogon się nie zmieścił. Mój też by nie chciał, on musi być na widoku.
+r_szop_wata: Główna atrakcja zniknęła w połowie numeru. Dajcie mu mojego banana, niech bisuje.
+r_lis_nurek: Solista pod sceną, kita bisuje, a pingwin nie klaszcze. Trudna publiczność.
+r_renifer_lampki: Światła gotowe! Renifer miga, ja śpiewam, myszka zostaje przy wtyczce!
+r_krolik_magik: Na próbie wychodził królik, na występie słoń. Trema, znam to.
+r_kot_choinka: Wyskoczył prosto z dekoracji, z gwiazdą na głowie! Tak się robi wejście!
+r_wydry_lapki: My śpimy całym stadem w jednej pasiastej kuli. We dwoje też ładnie.
+r_pingwin_lodowka: Drzwi się otwierają, pada światło, gwiazda macha. Uczcie się od niego!
+r_jajko_nogi: Wyszedł do ludzi przed premierą, i to w kapeluszu ze skorupki. Odważnie!
+r_zaba_mucha: Mucha dostała się na scenę i nie chce zejść. Doskonale ją rozumiem.
+r_owca_suszarka: Prosiłem fryzjera o trochę objętości. Teraz wiem, czemu odmówił.
+r_koala_budzik: Pacnął pierwszy utwór dnia! A ja wstaję tylko przy muzyce i słońcu.
+g_bizon_galop: Rzuca grzywą lepiej niż niejeden gitarzysta! Wzmacniacz też by uniósł.
+g_husky_wyje: Refren zna, słów nie zna, ale ile w tym serca! Radio może się schować.
+g_jez_drepcze: Szybkie nóżki, liście szeleszczą jak grzechotki. Przecież to samba!
+g_kakadu_lot: Skrzydła w górę, skrzydła w dół, w tle kratka. Teledysk sprzed stu lat!
+r_koliber_kwiat: Tyle machnięć na jeden takt? Nawet mój ogon by się pomylił.
+g_kot_biegnie: Zaczął spokojnie, a potem przyspieszył. Tak się układa koncert!
+g_kot_myje_malucha: Czesanie przed występem! U nas robi się to zębami, też nikt nie ucieknie.
+g_kot_slupka: Łapki w górze! Poznaję, to mój fan z pierwszego rzędu!
+r_kot_supel: Moja poranna joga to przy tym zwykłe siedzenie. Kto uczył tego kota?
+g_kot_ziewa: Tenor! Słyszysz tę arię? Ja też nie, ale widać, że trudna.
+g_panda_bambus: Gra na flecie? Nie, zjada go. Szkoda, trzymała prawidłowo.
+r_pandy_zapasy: My rozstrzygamy spory, machając ogonem. One mają za krótkie, to się tarzają.
+g_papuga_mikrofon: Mikrofon dla papugi, a ja stoję obok z gotową piosenką?! Halo, redakcja!
+r_pies_lody: Gwiazda po występie je i nie rozmawia z prasą. Szanuję.
+r_pingwin_mysli: Wypatruje reflektora. Kolego, tam jest słońce, tylko niech ktoś włączy grzanie!
+g_pingwiny_czulosci: Ćśś, to ballada! Dwa dzioby, jeden rytm i żadnej perkusji.
+g_slon_czlapie: Bum, bum, bum, bum. Najlepsza sekcja rytmiczna, nie zmieniaj tempa!
+g_wielblad_klus: Noga w lewo, noga w prawo, głowa do góry! Naucz mnie tego układu!
+r_wiewiorka_chowanego: Zerka zza kurtyny, ile ludzi przyszło. Klasyczna trema!
+r_wydra_pralka: Śpiewa pod prysznicem! Nie słyszę słów, ale po ruchach poznaję przebój.
+r_wydra_turla: Solówka na plecach, i to na zielonym parkiecie! Zostawcie jej światło!
+f_pies_dziura: Wejście przez własny plakat! Od dziś ja też nie używam drzwi.
+r_lew_ryk: Peruka spadła mu w środku arii! Lwie, dobry klej to podstawa zawodu.
+r_tygrys_ogorek: Kuzyn! Wejście, pauza, ogórek i ukłon! Uczyliśmy się tego numeru razem!
+r_zebra_kasa: Mojego ogona na taśmę nie położę. Takie paski są bezcenne.
+r_nosorozec_wieza: Motyl zajął scenę na sekundę i zwinął całą dekorację. Co za finał!
+r_bobr_wykalaczka: Zamawiałem scenę z drewna! No dobrze, wezmę to na pałeczkę dyrygenta.
+r_kucyk_rog: Zjadł mu rekwizyt w trakcie występu! Mnie się to zdarza z bananem.
+r_foka_curling: Ślizg na brzuchu, zwrot po rybę i idealny finisz! Dziesiątki od wszystkich!
+r_alpaka_aparat: Kto się tak pcha do kadru?! To jest moje zajęcie!
+
+[film]
+Cisza na widowni! Mówię głównie do siebie.
+Ładnie grają, tylko kiedy ktoś wreszcie zatańczy?
+Przestaw ekran do słońca, łapki mi stygną.
+Ogon sam mi wybija rytm do dialogów. Nie przeszkadzaj sobie.
+W obsadzie zabrakło lemura. Da się to jeszcze naprawić?
+
+[film_zwierzeta]
+Wypatruj ogona w paski! Jak będzie, wstajemy i bijemy brawo.
+Ciekawe, kto tam rządzi. U nas mama i bardzo to polecam.
+
+[film_jedzenie]
+Kucharz też artysta! Tylko brawa bije mu brzuszek.
+Owoce proszę podawać przy muzyce. Smakują wtedy podwójnie.
+
+[film_gry]
+Gdzie się wybiera postać w paski?
+Mam cztery łapki i ogon. Gram za całą drużynę!
+
+[film_sport]
+Zawody w machaniu śmierdzącym ogonem też pokazują? Jestem w formie.
+Skaczę razem z nimi, tylko ładniej i bokiem.
+
+[film_auta]
+Dach w dół, ogon na wiatr i muzyka na cały głos!
+Dwa klaksony, silnik i wycieraczki. Toż to gotowy zespół!
+
+[film_bajka]
+Rozgrzewam głos. W bajkach zawsze ktoś w końcu śpiewa.
+Szukają króla? Mam odpowiedni ogon do peleryny.
+
+[film_straszny]
+Zapalcie słońce! Lemury nie występują po ciemku.
+Kto złapie mnie za łapkę, dostanie autograf. Byle szybko!
+
+[film_smieszny]
+Śmieję się i mruczę naraz. Wyszedł z tego niezły utwór.
+Dobry żart! Kupuję go do swojego programu.
+
+[film_nauka]
+Dodajcie wykład o paskach. Mogę być pomocą naukową.
+Tyle wiedzy bez podkładu? Zanucę to, szybciej zapamiętasz.
+
+[film_podroze]
+Trasa koncertowa! Zacznijmy od Madagaskaru, mam tam fanów.
+Byle okna były na wschód. Resztę zwiedzę z leżaka.
+
+[piosenka]
+„{tytul}”! Zapowiem to ze sceny, tylko poprawię ogon.
+Mruczę drugi głos. Tak, lemury mruczą, posłuchaj uważnie.
+Kto tu śpiewa beze mnie? No dobrze, wejdę w refrenie.
+
+[piosenka_szybka]
+Na parkiet! Paski zlewają mi się w jedną smugę!
+Raz w lewo, raz w prawo, ogon w górę i od początku!
+To jest rytm! Nawet mama kiwa głową, a mama nigdy nie kiwa.
+
+[piosenka_wolna]
+Siadam przodem do słońca, łapki na boki. Muzyka w sam raz na jogę.
+Światła w dół, ogony w górę i kołyszemy się razem.
+Przy takiej balladzie całe stado zwija się w jedną kulę.
+
+[piosenka_swieta]
+Owinę ogon wokół choinki. Najładniejszy łańcuch w paski!
+Święta po madagaskarsku: słońce, bębenek i ja w roli gwiazdki.

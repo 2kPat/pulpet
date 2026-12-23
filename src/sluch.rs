@@ -42,7 +42,7 @@ impl Sluch {
         }
     }
     /// Tylko wtedy, gdy ktoś się nim zajmuje.
-    fn przy_okazji(&mut self, d: &'static str) {
+    pub(super) fn przy_okazji(&mut self, d: &'static str) {
         if self.slychac > 0.0 {
             self.dodaj(d);
         }

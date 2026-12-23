@@ -1,0 +1,158 @@
+[obrazki]
+f_pies_oczy: Tak patrzy pies, który odkrył pusty kosz na pranie. Nic o tym nie wiem.
+f_pies_przebranie: Amator. Przebranie zaczyna się od ogona, nos to ostatni etap.
+f_pies_mruzy: Strażnik zamknął oczy. Idziemy na palcach, ty niesiesz skarpetę.
+f_buldog_lezak: Sprawdziłem, śpi twardo. Niestety leżak nie wejdzie mi do nory.
+f_mops_koc: Koc po uszy, mina ponura. Szef konkurencyjnej szajki, jak nic.
+f_pies_glowa: Usłyszał nas. Udawaj krzaczek i nie szeleść.
+f_pies_usmiech: Rudy, puchaty i coś kombinuje. Na pewno mieliśmy wspólną prababkę.
+f_kot_lata: Kot wybrał drogę powietrzną. Dopisuję niebo do planu ucieczki.
+f_kot_kaptur: Kaptur na oczach i udaje, że śpi. Znam ten numer, jest mój.
+f_kot_dumny: Z nosem tak wysoko nie zauważy, że spod łap znika jej poduszka.
+f_kot_jezyk: Jedno oko zamknięte, drugie na warcie. Nareszcie ktoś pracuje fachowo.
+f_kot_miau: Hałas robi szary, a posądzą rudego. Zawsze posądzają rudego.
+f_wiewiorka: Popatrz, gdzie zakopie resztę. Pytam z czystej zawodowej ciekawości.
+f_surykatki: Tyle par oczu na jednym kamieniu. Od tej strony dziś nie podchodzimy.
+f_kaczatko: Spokojnie, tylko patrzę. Lis też może się wzruszyć nad wodą.
+f_kaczki_mama: Siedzi tyłem, a i tak wie, że tu jestem. Skąd mamy to mają?
+f_leniwiec: Idealny wspólnik. Wszystko widzi, a doniesie najwcześniej za tydzień.
+f_pingwin_spacer: Garnitur na plaży? Tylko udaje turystę. Podejrzany numer jeden.
+f_pingwin_dmuchany: Szalik mam, nauszniki w drodze. Laskę mu zostawiam, trzeba mieć honor.
+f_alpaka_fryzura: Ruda czupryna i wszyscy się gapią. Spokojnie, kuzynko, przyzwyczaisz się.
+f_alpaka_nos: Nie, nie widziałem żadnej skarpetki z alpaki. Proszę tak nie patrzeć.
+f_sowa: Widzi w nocy wszystko, nawet mnie. Zaproponuję jej połowę serka.
+r_wydra_maluch: Ja maluchy chowałbym w norze, a ona na środku wody. Odważna!
+f_szop_lisc: Maska w biały dzień? Kolego, to się nosi po zmroku!
+f_szop_beczka: Jedno wejście i żadnego tylnego? Szopie, porozmawiajmy o bezpieczeństwie.
+r_panda_zza_drzewa: Czarno-biała chowa się w zieleni. Mam dla niej kurs kamuflażu.
+f_pies_nos: Taki nos znajdzie każdą skrytkę. Przekopuję wszystko jeszcze dziś.
+f_wombat_rycina: Kopie nory lepsze od moich, a udaje pluszaka. Genialna przykrywka.
+f_zaba_krolewna: Korona ze srebra, straży brak. Nic nie mówię, tylko głośno myślę.
+f_dom_sowa: Kto stawia dom, który się gapi? Obejdziemy go od tyłu.
+f_auto_jajko: Jajko na kołach! Zawsze marzyłem, żeby jajka same przyjeżdżały.
+r_balwan_potwor: W tę zaspę akurat nie skaczę. Ona ma zęby.
+f_glowa_gliniana: Zamknięte oczy i uśmieszek. Wie, kto wziął skarpetki, i nie powie.
+r_koza_drzewo: Kuzyn urocjon łazi po drzewach, ale koza? Nigdzie już nie ma spokoju.
+f_kosmos_plecak: Cały biały na czarnym tle, widać go z daleka. Kto mu doradzał przebranie?
+f_kosmos_selfie: W szybce odbija się cała stacja. Policzyłem drzwi i okna. Tak tylko.
+f_pies_dziura: Zrobił sobie wyjście zapasowe! Nie doceniałem tego psa.
+g_bizon_galop: Za takim można iść w biały dzień i nikt cię nie zauważy. Zasłona z futrem.
+g_husky_wyje: Krewny, a wszystko wygada. Na tajną akcję go nie zabieramy.
+g_jez_drepcze: Zwija się, zanim powiem „dzień dobry”. Kto mu o mnie naopowiadał?
+g_kakadu_lot: Tyle piór! Ja mam w norze tylko jedno. Znalezione, słowo lisa.
+r_koliber_kwiat: Podjada, nie zostawia śladów i znika. Zawodowiec w wersji kieszonkowej.
+g_kot_biegnie: Uciekał z czymś w pysku? Od stu lat nikt mu tego nie udowodnił.
+g_kot_myje_malucha: Zaciera ślady z całej gromadki naraz. Mama zna się na rzeczy.
+g_kot_slupka: Łapy w górze, wzrok niewinny. Znam tę pozę. Kurnik, trzecia w nocy.
+r_kot_supel: Zaplątał się we własny ogon. Kita nigdy by mi tego nie zrobiła.
+g_kot_ziewa: Umaszczenie jak moje, czyli rodzina. Ziewa po nocnej akcji, nie budźmy go.
+g_panda_bambus: Je głośno, w dzień i na widoku. Odwaga albo brak doświadczenia.
+r_pandy_zapasy: Nie mogą podzielić łupu. Dlatego pracuję sam.
+g_papuga_mikrofon: Tylko nie mikrofon! Ona widziała mnie przy sznurku z praniem!
+r_pies_lody: Stróż ma nos w lodach. Mamy jakieś cztery minuty.
+r_pingwin_mysli: Rozgląda się, czy nikt nie widzi. Ja widzę! I proszę o połowę śledzia.
+g_pingwiny_czulosci: Szepczą sobie na ucho. Albo miłość, albo plan. Oby jedno i drugie.
+g_slon_czlapie: Po takich śladach trafi do nas każdy. Kita tego nie zamiecie.
+g_wielblad_klus: Biegnie w dzień, środkiem pustyni i z bagażem. O dyskrecji nie słyszał.
+r_wiewiorka_chowanego: Łebek wystaje! Za drzewem chowa się całość, a nie większość.
+r_wydra_pralka: Pierze futro, żeby zgubić zapach. Stary, dobry numer z potokiem.
+r_wydra_turla: Turla się po własnych śladach i już ich nie ma. Zapisuję metodę.
+r_kapibara_zrodlo: Siedzi pod stertą mandarynek i nie ucieka z nimi do lasu? Nie pojmuję.
+r_kot_kubki: Błąd! Po wszystkim nie patrzy się w oczy, tylko znika za rogiem.
+r_leniwiec_wyscig: Cała doba na jeden krok. Tak skrada się prawdziwy mistrz.
+r_zolw_deskorolka: Okulary, szalik, szybki pojazd. On skądś ucieka, znam się na tym.
+r_smok_tort: Dowody spalone, świeczka udaje niewiniątko. Czysta robota, smoku.
+r_owce_plot: Czarna nie skacze, tylko obchodzi. Przyjmuję ją do szajki.
+r_slon_drzewo: Uszy złożyć, ogon pod siebie, wydech. Słoniu, zapraszam na korepetycje.
+r_hustawka_krowka: Katapulta i odlot na dmuchawcu. Biorę ten plan ucieczki w całości.
+r_jez_balonik: Dobrze, że jeż nie zbiera skarpetek. Miałby same dziurawe.
+r_surykatki: Reszta już w norach, a ona wiwatuje. Miałem tak raz, przed kurnikiem.
+r_pingwiny_domino: Kto rzucił śnieżkę? Nie ja. Kita może poświadczyć.
+r_chomik_policzki: Skrytka w policzkach! Bez kopania i bez mapy. Tylko ta piłka go zgubiła.
+r_sowa_glowa: Do takiej szyi nikt się nie podkradnie od tyłu. Sprawdziłem. Dwa razy.
+r_pies_ogon: Naprawdę go złapał! Moja kita jest na to za sprytna.
+r_zyrafa_szalik: Z tego szalika wyszłoby czterysta skarpetek. Policzyłem w pamięci.
+r_panda_sniezka: Turla się, więc nie zostawia śladów łap. Genialne, jutro próbuję.
+r_zolw_autobus: Jechałem nim kiedyś na gapę. Kontroler ślimak goni mnie do dziś.
+r_aksolotl_babel: Rybka zniknęła w bańce, cicho i bez śladu. Zdolny ten różowy.
+r_mysz_ciezary: Od jutra mówię do myszy „proszę pani”.
+r_dino_kicha: Kichnięcie zdradza każdą kryjówkę. Dlatego wącham wyłącznie jagody.
+r_balwan_plaza: Nosi zapas pod kapeluszem i nikomu nie mówi. Bałwan, a myśli jak lis!
+r_hipopotam_wanna: Mokre ślady na całej podłodze, a sprawca siedzi w wannie. Nowicjusz.
+r_karton_szpieg: Karton z dziurką! A ja od lat noszę na głowie krzak.
+r_szop_wata: Zdobyczy się nie myje, tylko zakopuje. Chociaż wata w ziemi… hmm.
+r_lis_nurek: Kita prosto, wejście czyste, kurs na północny wschód. Dziesięć punktów!
+r_renifer_lampki: Czerwony nos i jeszcze świeci? W moim zawodzie to katastrofa.
+r_krolik_magik: Słoń w kapeluszu! A mnie w norze nie mieści się szósta para skarpet.
+r_kot_choinka: Rudy, w gałęziach, tylko oczy błyszczą. Kocie, szukasz pracy?
+r_wydry_lapki: One trzymają się za łapki, ja trzymam się za kitę. Też nie odpływam.
+r_pingwin_lodowka: Kryjówka pół metra od ryby! Czemu ja wciąż siedzę w lesie?
+r_jajko_nogi: Mówią, że wyniosłem jajko. Proszę bardzo, samo uciekło, jest nagranie!
+r_zaba_mucha: Mucha schowała się pod samym nosem. Tam nikt nigdy nie szuka.
+r_owca_suszarka: Wilk w takiej owczej skórze suszyłby się do wiosny.
+r_koala_budzik: Długa łapa, cicha akcja, zero świadków. Zmarnowany talent do skarpetek.
+r_lew_ryk: Mała, cicha i nagle taki ryk! Świnkę biorę do odwracania uwagi.
+r_tygrys_ogorek: Jeden ogórek i tygrys siedzi na palmie. Podkradam pomysł, nie ogórek.
+r_zebra_kasa: Czerwone światło przy kasie? W takiej chwili jestem już za rogiem.
+r_nosorozec_wieza: Dlatego moje zdobycze leżą płasko pod ziemią. Motyle tam nie siadają.
+r_bobr_wykalaczka: Było drzewo, nie ma drzewa. Takiego zniknięcia nawet ja nie umiem.
+r_kucyk_rog: Przebranie, które wspólnik może zjeść, to słabe przebranie.
+r_foka_curling: Każdego da się na coś zwabić. Ją na rybę, mnie na jagody. Cicho!
+r_alpaka_aparat: Zasłoniła widok i zamazała nagranie. Alpako, od kiedy pracujesz dla mnie?
+
+[film]
+Siadam blisko wyjścia. Taki nawyk.
+Wiem, jak to się skończy. Zdradzę za garść jagód.
+Oglądaj spokojnie. Ja przejrzę w tym czasie szufladę ze skarpetami.
+Ten bohater zostawia ślady! Kitą się zamiata, kitą!
+Zgaś światło. Niech moje pionowe źrenice też coś z tego mają.
+
+[film_zwierzeta]
+Jeśli pokażą lisa, to nie byłem ja. Mam alibi, siedzę tutaj.
+Znam ich wszystkich z lasu. Połowa liczy przy mnie kury.
+
+[film_jedzenie]
+Zapamiętuję przepis i adres kuchni. Głównie adres.
+
+[film_gry]
+Ja szedłbym bokiem, przez krzaki. Nikt nigdy nie pilnuje krzaków.
+
+[film_sport]
+Zwinąć piłkę, uciec do nory i mecz wygrany. Czemu nikt na to nie wpadł?
+
+[film_auta]
+Szybkie, tylko za głośne. Na poważną akcję chodzi się na łapkach.
+
+[film_bajka]
+W bajkach lis ma najlepszy plan i najgorszy koniec. Kto to pisze?
+
+[film_straszny]
+Zasłoniłem oczy kitą, bo wieje. W pokoju. Od ekranu.
+
+[film_smieszny]
+Śmiej się głośno, śmiej. Rozbawiony człowiek nie pilnuje szuflad.
+
+[film_nauka]
+Wiedza to jedyny łup, którego nie trzeba zakopywać.
+
+[film_podroze]
+Jedźmy tam, gdzie suszą pranie na dworze.
+
+[piosenka]
+„{tytul}” brzmi jak hasło do tajnej skrytki. Zapamiętane.
+Nucę pod kitą, żeby nikt nie odkrył, że lis ma słuch.
+Dobra melodia zagłusza kroki. Mówię to całkiem bez powodu.
+
+[piosenka_szybka]
+Rytm jak przy ucieczce z pralni! Lewa, prawa, hop przez płot!
+Tańczę w dwóch skarpetkach, każda z innej pary!
+Kita wiruje, łapy skaczą, nikt nie patrzy na szufladę!
+
+[piosenka_wolna]
+Przy takiej nucie nawet mnie odechciewa się knuć.
+Zwijam się w rude kółko i słucham spod kity.
+Brzmi jak wieczór na skraju lasu, kiedy nikt mnie nie goni.
+
+[piosenka_swieta]
+Ludzie sami wieszają skarpety przy kominku? Wzruszyłem się.
+Pada śnieg, dzwonią dzwonki, a ja wybieram zaspę do skoku.

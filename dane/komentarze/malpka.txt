@@ -1,0 +1,167 @@
+[obrazki]
+f_pies_oczy: Umiem taką minę! Patrz! I jeszcze z podwiniętymi uszami!
+f_pies_przebranie: Kto mu dał moje okulary? Szukam ich od karnawału!
+f_pies_mruzy: Śpi! Zaplotę mu warkoczyki na uszach, zanim się zorientuje.
+f_buldog_lezak: Dobrze, że to leżak, a nie huśtawka. Już bym go rozbujała do chmur!
+f_mops_koc: Wygląda jak banan, który nie chce wyjść ze skórki.
+f_pies_glowa: Ja przechylę głowę jeszcze bardziej! I… bum. Fikołek.
+f_pies_usmiech: Ząbki na wierzchu! U małp to nie zawsze uśmiech, więc pytam: żartujesz?
+f_kot_lata: Mówiłam, żeby puścić huśtawkę na dole, a nie na górze!
+f_kot_kaptur: A kuku! Nie bawisz się? To teraz ja pod bluzę, a ty szukasz!
+f_kot_dumny: Położę mu jagodę na nosku. Zobaczymy, jak długo będzie taki dumny.
+f_kot_jezyk: Język na brodzie, jedno oko zamknięte. Dziesięć punktów w konkursie min!
+f_kot_miau: Kłóci się z sufitem! Wejdę na lampę i odpowiem mu z góry.
+f_wiewiorka: Weź kamień i stuknij! Kapucynki tak robią. Raz, a dobrze!
+f_surykatki: Piramida! Ja na samą górę! Trzymajcie mnie za ogon!
+f_kaczatko: Kaczuszka do kąpieli, która sama pływa! Gdzie się ją nakręca?
+f_kaczki_mama: Tyle dzieci i nikt nie rozrabia? Zaraz im pokażę, jak się to robi.
+f_leniwiec: Też wisisz? Super! Teraz się rozbujaj! No dalej! Halo?
+f_pingwin_spacer: Idę za nim i robię tak samo: tup, tup, łapki w tył. Nie zauważył!
+f_pingwin_dmuchany: Laska w paski z haczykiem na górze! Zaczepię ogon i się pobujam!
+f_alpaka_fryzura: W takiej czuprynie iskałabym do wieczora. I znalazła ze dwa grzebienie.
+f_alpaka_nos: Pstryk w nosek! Nie zrobiłam tego. Tylko bardzo, bardzo chciałam.
+f_sowa: Gramy w niemruganie? Raz, dwa… Przegrałam. Jeszcze raz! Znowu przegrałam!
+r_wydra_maluch: Maluchu, łaskocz mamę w brzuszek! Będzie łódka z falami!
+f_szop_lisc: Mój wspólnik! Ja robię miny, a ty bierzesz banany. Jak zawsze.
+f_szop_beczka: Siedzi w beczce i nikt jej nie turla? Jaka strata!
+r_panda_zza_drzewa: Widzę cię, łaciata! Teraz ja się chowam, a ty licz do stu!
+f_pies_nos: Za blisko aparatu! Mnie na selfie też wychodzą same dziurki od nosa.
+f_wombat_rycina: Ktoś go pokolorował i ani razu nie wyjechał za linię! Ja bym nie wytrzymała.
+f_zaba_krolewna: Pożycz koronę na chwilę! Królowa Małpka ogłasza dzień bez sprzątania!
+f_dom_sowa: Wejdę na dach i dorobię mu wąsy ze skórek od banana.
+f_auto_jajko: Otwiera się z przodu jak lodówka! Są tam banany?
+r_balwan_potwor: Zrobiłam mu straszną minę, a on mnie przedrzeźnia! Lubię go!
+f_glowa_gliniana: Łaskoczę, łaskoczę, a ona nic. Najtrudniejszy klient w karierze!
+r_koza_drzewo: Halo, to mój dział! Kozy na skały, małpy na gałęzie!
+f_kosmos_plecak: Jedna małpka też była w kosmosie! Założę się, że zrobiła tam sto fikołków.
+f_kosmos_selfie: Selfie w kosmosie i ani jednej głupiej miny? Zmarnowany lot!
+r_kapibara_zrodlo: Jeszcze jedna mandarynka! I jeszcze jedna! O… To nie ja dołożyłam.
+r_kot_kubki: Psoci i patrzy prosto w oczy! Ja zawsze zachichoczę i wpadam.
+r_leniwiec_wyscig: No idź! No idź! Popchnę go. Tylko troszkę. Ogonem.
+r_zolw_deskorolka: Na deskorolce stoję na rękach, a okulary trzymam ogonem! Żółwiu, przebij to!
+r_smok_tort: U-u-a-a, ognisko! Kto przyniósł banany do pieczenia?
+r_owce_plot: Zamieńmy im płotek na trampolinę! Kto by wtedy chciał spać!
+r_slon_drzewo: Psst, słoniku! Widać ci uszy, trąbę i całego słonia!
+r_hustawka_krowka: Teraz ja, teraz ja! Krówko, skacz! Chcę wyżej niż kurczaczek!
+r_jez_balonik: Dajcie mu do przytulania banana! Najwyżej wyjdzie koktajl.
+r_surykatki: Teraz! Nie, za późno! Jeszcze raz, mała, powiem ci, kiedy. Teraz! Oj.
+r_pingwiny_domino: Jeszcze raz! Teraz ja rzucam śnieżką, a wy stójcie równo. Równiutko!
+r_chomik_policzki: Makaki też noszą jedzenie w policzkach, ale żeby piłkę plażową? Próbuję!
+r_sowa_glowa: Kręci głową jak zakrętką od słoika! Co jest w środku?
+r_pies_ogon: Złapał! Teraz niech się na nim pohuśta. Nie? Dziwne, u nas to działa.
+r_zyrafa_szalik: Najlepsza lina do wspinania na świecie! Kto pierwszy na głowie żyrafy?
+r_panda_sniezka: Jeszcze raz! Jeszcze raz! Ta panda mówi moim językiem!
+r_zolw_autobus: Bilety do kontroli! Można płacić bananem. Kaczątka jadą za skórkę.
+r_aksolotl_babel: Dmucham w słomkę od rana i ani jednej rybki w bąblu. Jak on to robi?
+r_mysz_ciezary: Daj mi podnieść! Cały ser! Nie? To pół sera! To może plasterek?
+r_dino_kicha: Podłożę mu drugi dmuchawiec. Dla nauki! I dla śmiechu.
+r_balwan_plaza: Papuga wzięła nos, więc ja biorę kokosa. Kapelusz zostawiam, jestem grzeczna!
+r_hipopotam_wanna: Na bombę do wanny! A mnie mówili, że nie wolno!
+r_karton_szpieg: Karton z ogonem! Wskakuję do środka, będzie karton z dwoma.
+r_szop_wata: Nie płacz, szopie! Patyk to pół zabawy. Zaraz zrobimy z niego pałeczkę do bębna.
+r_lis_nurek: Zakręćcie nim mocno, będzie wiatraczek! Kita już gotowa.
+r_renifer_lampki: Ja chcę wtyczkę! Włącz, wyłącz, włącz, wyłącz, włącz!
+r_krolik_magik: Teraz stuknij we mnie! Może zrobią się dwie małpki!
+r_kot_choinka: Posuń się, rudy! W tej choince zmieści się jeszcze jedna psota.
+r_wydry_lapki: Małpki titi splatają sobie ogony, wydry łapki. Ja też chcę się z kimś splątać!
+r_pingwin_lodowka: Czyli to pingwin gasi światło w lodówce! Wiedziałam, że ktoś tam siedzi!
+r_jajko_nogi: Ścigamy się? Ja na rękach, ty w skorupce. Start!
+r_zaba_mucha: Mucha robi lepsze żarty ode mnie! Biorę ją do bandy.
+r_owca_suszarka: Ile puchu! Wskakuję z rozbiegu! Raz, dwa… pff!
+r_koala_budzik: Podłożę mu drugi budzik. I trzeci. I czwarty na szafie!
+g_bizon_galop: Podwieź mnie! Złapię się kudłów i będę krzyczeć: szybciej!
+g_husky_wyje: Umiem tak samo! Auuu! A teraz razem, na dwa głosy i przez okno!
+g_jez_drepcze: Tego pana nie wyiskam. Próbowałam. Raz.
+g_kakadu_lot: Kakadu umie tańczyć do muzyki, serio! Ona macha skrzydłami, ja ogonem!
+r_koliber_kwiat: Ma słomkę wbudowaną w buzię! Gdzie takie dają? Ja swoją ciągle gubię!
+g_kot_biegnie: Goni kogoś, kto uciekł z obrazka! Na pewno małpkę, robimy to od stu lat.
+g_kot_myje_malucha: Rodzinne iskanie w misce! Posuńcie się, znam się na tym!
+g_kot_slupka: Chodzi na dwóch nogach! Jeszcze tydzień i obierze banana. Mamy konkurencję!
+r_kot_supel: Noga, ogon, ucho, noga… Ja też tak umiem! Auć. Kto mnie rozplącze?
+g_kot_ziewa: Buzia jak u wyjca! Włącz dźwięk, sprawdzimy, czy słychać go za rzeką.
+g_panda_bambus: Siedzi i je, siedzi i je… Ja w tym czasie wymyśliłam jedenaście psot!
+r_pandy_zapasy: Łaskotki z prawej, łaskotki z lewej! Wchodzę jako sędzia i też łaskoczę!
+g_papuga_mikrofon: Daj, daj, daj mikrofon! Halo? U-u-a-a! Dziękuję, to wszystko.
+r_pies_lody: Ma lody na nosie! Nie ruszaj się, piesku, zaraz cię wyczyszczę. Mniam.
+r_pingwin_mysli: Czego szuka? Banana? Wejdę mu na głowę i popatrzę wyżej!
+g_pingwiny_czulosci: Iskają się dziobami! I nie mów, że to szukanie paproszków. To miłość!
+g_slon_czlapie: Trąba to huśtawka, plecy to zjeżdżalnia. Przecież to chodzący plac zabaw!
+g_wielblad_klus: Nogi mu się plączą tak śmiesznie, że sama tak pobiegnę do kuchni!
+r_wiewiorka_chowanego: Biegam wokół pnia, a ona zawsze po drugiej stronie! Oszukuje lepiej ode mnie!
+r_wydra_pralka: Chlap, chlap! A teraz prosto w publiczność! Kto siedzi w pierwszym rzędzie?
+r_wydra_turla: Trawa łaskocze ją w brzuszek! Posuń się, ja mam łaskotki wszędzie!
+f_pies_dziura: Najpierw się sprawdza, czy ściana jest z papieru! Moja nie była.
+r_lew_ryk: Grzywa się zdejmuje! Wiedziałam! Dawaj, teraz ja przymierzam!
+r_tygrys_ogorek: Lemurze, jesteś geniuszem! Jutro robimy to samo z bananem!
+r_zebra_kasa: Pik! Pik! Teraz mnie! Ile kosztuje małpka? A ogon osobno?
+r_nosorozec_wieza: To był motyl! Raz w życiu to naprawdę nie byłam ja!
+r_bobr_wykalaczka: Całe drzewo na wykałaczkę? To na patyczek do lodów zetnie cały las!
+r_kucyk_rog: Przykleję sobie banana! Będę bananorożcem i sama się zjem.
+r_foka_curling: Dajcie mi miotłę! Pozamiatam w złą stronę i zobaczymy, dokąd zajedzie!
+r_alpaka_aparat: Ja z drugiej strony szybki odcisnę nos i dwie łapy! Będzie dzieło!
+
+[film]
+Siedzę spokojnie! Już całą minutę! No, prawie! O, wstałam.
+Robię te same miny co aktorzy. Patrz na mnie, jestem bliżej!
+Mogę nacisnąć pauzę? A teraz znowu? A jeszcze raz?
+Skórka spadła na klawiaturę. Oglądaj dalej, nic nie widać!
+Usiądę ci na głowie, stamtąd jest najlepszy widok.
+
+[film_zwierzeta]
+Jak wyjdzie małpa, krzyczę „ciocia!”. Uprzedzam!
+Umiem udawać każde zwierzę! Zgadnij, co to: muuu! Źle, to był lew.
+
+[film_jedzenie]
+Polizałam ekran. Smakuje jak ekran.
+A gdzie banan? Banan pasuje do wszystkiego! Nawet do zupy. Chyba.
+
+[film_gry]
+Daj pada! Nacisnę wszystko naraz, to zawsze działa!
+Skakanie i zbieranie? Ja to mam codziennie, i to bez prądu!
+
+[film_sport]
+Dajcie mi piłkę! Umiem kopać ręką i rzucać nogą!
+Po każdym punkcie fikołek! Kto nie fika, ten nie kibicuje.
+
+[film_auta]
+Prowadziłabym nogami, a rękami obierała banana.
+Zatrąb! No zatrąb! I jeszcze raz! Ti-tiii!
+
+[film_bajka]
+W dobrej bajce ktoś musi psocić. Jakby brakowało, jestem wolna!
+Ja wymyślę dalszy ciąg! Będzie w nim liana i sto bananów.
+
+[film_straszny]
+Nie widzę, nie słyszę, nie mówię! Powiedz, kiedy koniec!
+Ogon mi się zjeżył jak szczotka. Ktoś chce pozamiatać?
+
+[film_smieszny]
+Zapamiętuję wszystkie wygłupy! Jutro premiera u nas w kuchni.
+Spadłam z huśtawki ze śmiechu! Cofnij, spadnę jeszcze raz!
+
+[film_nauka]
+A dlaczego? A po co? A można to rozkręcić?
+Róbmy doświadczenie! Mam kamień, orzech i mnóstwo zapału.
+
+[film_podroze]
+Pakuję walizkę: banan, banan, szczoteczka, banan.
+Są tam liany? Bo schodami to ja nie zwiedzam.
+
+[piosenka]
+„{tytul}” brzmi jak hasło do tajnej skrytki z bananami!
+Ja gram na brzuszku, ty bierz łyżki i pokrywkę!
+Śpiewam chórek: u-u! Teraz ty: a-a!
+
+[piosenka_szybka]
+Hop, hop, fikołek! Kto pierwszy stanie, oddaje banana!
+Nogi tańczą, ręce klaszczą, ogon robi całą resztę!
+Szybciej! Jeszcze szybciej! Zaraz zatańczę na suficie!
+
+[piosenka_wolna]
+Huśtam się powolutku… Nie, nie umiem powolutku. Ziuuu!
+Cichutko… Iskam cię do rytmu. Ani jednego paproszka.
+Od tej melodii ogon zwija mi się w ślimaczka.
+
+[piosenka_swieta]
+Powieszę na choince banany! Są żółte, prawie jak gwiazdki.
+Słyszysz? To nie ja potrząsam prezentami! To dzwoneczki w piosence!

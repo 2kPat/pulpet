@@ -1,0 +1,169 @@
+[rozmowy]
+aksolotl: Kapitan wita! Pasażer mokry, ale uśmiechnięty. | Bul! A czy w chmurach jest głęboko?
+aksolotl: Co roku rośnie mi nowe poroże. Pochwal się, co tobie! | Łapka! Ogonek! A poroże też umiem? Spróbuję w środę!
+alpaka: Uszy jak antena, szyja jak wieża. Kontrola lotów? | Kontrola stylu. Poroże proszę przesunąć w lewo.
+alpaka: Wieje z północy! Twoja grzywka wytrzyma start? | Grzywka startuje pierwsza. My dolecimy za nią.
+bobr: Potrzebuję pasa startowego. Drewno, osiemset metrów. | Mamy tamę na osiemset pięćdziesiąt. Skrócić?
+bobr: Właśnie zrzuciłem poroże. Przyda się na budowie? | No, no… Konar z uchwytem! Kiedy następna dostawa?
+chomik: Kontrola bagażu! Dlaczego policzki są takie wypchane? | Mmpf! Bagaż podręczny! Słonecznik, zero płynów!
+chomik: Rozwiozłem wszystkie prezenty. Worek pusty. | Pusty?! Siadaj, biedaku. Pożyczę ci pół policzka.
+dino: Szukam przodków lotników. Ktoś z twojej rodziny latał? | Dalej latają! Mówisz na nich „wróble”.
+dino: Jakie ślady na śniegu! Każdy jak wanna! To twoje? | Moje! Dzwoń do muzeum, zanim się roztopią!
+fenek: Klik, klik. Słychać moje nogi? | Od samej Laponii. Lewa tylna klika odrobinę wyżej.
+fenek: Pasażer proszony jest o złożenie uszu do startu. | Nie radzę. Bez nich nie mamy skrzydeł.
+foka: Ląduję na lodzie! Czy pas jest gotowy? | Gotowy! Wypolerowałam brzuszkiem! Klask!
+foka: Mróz, lód i wiatr w nos. Czego chcieć więcej? | Leżaka! Plaża jest, foka jest, tylko leżaka brak! Klask!
+hipopotam: Masa startowa przekroczona. Mówię to z szacunkiem. | Super! A jest na pokładzie basen? Zajmę cały!
+hipopotam: Balia ci zamarzła. Skuć lód? | Zostaw! Będę pierwszym hipciem na łyżwach! Hop… i bum!
+jednorozec: Zimą ja ciągnę sanie. A ty kiedy masz dyżur? | Po każdym deszczu. Ale oklaski dzielimy po połowie!
+jednorozec: W ciebie też nie wszyscy wierzą? Znam to z grudnia. | To ja wierzę w ciebie, a ty we mnie. I wystarczy.
+jez: Przesypiasz całą zimę? Omija cię najlepszy sezon! | Fuk. Dlatego śpię. Wszyscy wtedy dzwonią.
+jez: Zostawiłem ci prezent pod choinką. | Śpię do wiosny. Postaw bliżej. Jeszcze bliżej. Mhm.
+kaczka: Kapitan kapitanowi! Moje powietrze, pani woda. | Ahoj! A kto dowodzi, gdy pada deszcz?
+kaczka: Stoisz na lodzie boso! Nie marzną ci płetwy? | Kwa! Ciepła krew grzeje zimną. Maszynownia działa!
+kangur: Trzy metry w górę?! U nas to już prawie odlot! | Odlot to pestka! Ja mam po każdym skoku lądowanie. Hop!
+kangur: Święta wypadają u was latem? To na czym jadą sanie? | Na piasku! W krótkich spodenkach i z wyskoku!
+kapibara: Kapitan prosi o spokój na pokładzie. | Spokój już siedzi. Zajął miejsce przy oknie.
+kapibara: Śnieg pada mi na poroże, a tobie na nos. Zamiana? | Zostańmy. Każdy płatek wie, gdzie kto siedzi.
+koala: Lot do Australii! Obudzić pana na miejscu? | Nie… Tam śpi mi się najlepiej. Lećcie cicho.
+koala: Śpisz w saniach od listopada. Obudzić cię na święta? | Jeszcze pięć minut… Albo pięć świąt.
+kot: Proszę nie strącać bombek. To oświetlenie pasa! | Ta czerwona spojrzała na mnie pierwsza.
+kot: Ktoś dzwoni moim dzwonkiem. O piątej rano! | Wzywałem obsługę. Miska była w połowie pusta.
+krokodyl: Nie za zimno ci na północy, zielony kolego? | Szczękam zębami. Wszystkimi. To potrwa, mam ich dużo.
+krokodyl: Dałem ci pod choinkę szczoteczkę. Dobra? | Kłap! Starczyła na górę z lewej. Poproszę jeszcze trzy.
+krolik: Te uszy to stateczniki? Z takimi można latać! | Latałem! Wszystkie łapki w powietrzu, całą sekundę!
+krolik: Twoja norka jest gdzieś pod śniegiem. Zadzwonić? | Dzwoń! Jeden dzwonek: znajomy. Zero dzwonków: uciekam!
+krowka: Futro jak na biegun! Skąd pani leci? | Ze Szkocji, pieszo. Deszcz zabrałam ze sobą, żeby nie tęsknić.
+krowka: Mgła gęsta jak wata. Widzisz mnie, krówko? | Tak samo jak zawsze, kochanie. Czyli po dzwonku.
+kucyk: Szukam kogoś do zaprzęgu. Wzrost bez znaczenia. | Bez znaczenia?! Nareszcie prawdziwy trener! Gdzie podpisać?
+kucyk: Dlaczego nasz zaprzęg skręca w stronę jabłek? | To nie zaprzęg. To mój cel strategiczny.
+kurczak: Nowy pasażer! To twój pierwszy lot? | Pi! Skrzydła mam swoje! Tylko jeszcze niczego nie umieją!
+kurczak: Co chcesz dostać pod choinkę, maluchu? | Pi! A co to choinka? A „pod”? A „dostać”? Chcę wszystko!
+lampart: Radar nic nie pokazuje. Lampart gdzieś tu jest? | Dokładnie nad tobą. Siedzę na twoim porożu.
+lampart: Zostawiłeś ślady na śniegu, agencie. | Celowo. Prowadzą do lodówki. Potrzebne mi było alibi.
+lemur: Dzyń, dzyń! To sygnał do odlotu. | Sygnał? To gotowy refren! Jeszcze raz, od „dzyń”!
+lemur: Opalasz się? Przecież mamy noc polarną. | Siadam, rozkładam łapki i czekam. Do lutego, tak?
+leniwiec: Drzwi się zamykają! Gdzie ostatni pasażer? | Idę, idę! Jestem już przy pierwszym schodku.
+leniwiec: Ten lot miał wystartować w październiku! | Dziękuję, że czekaliście. Zapomniałem tylko… biletu.
+lew: Zapraszam króla do pierwszej klasy. | Król leci w złotym fotelu! A mogę przy oknie? Proszę, proszę!
+lew: Sanie nie ruszą. Wasza Wysokość siedzi na hamulcu. | Król nie siedzi! Król zasiada! Ojej, to jest hamulec?
+lis: Zniknęła lista niegrzecznych. Pomożesz szukać? | Już szukałem. Bardzo dokładnie i na długo przed tobą.
+lis: Skaczesz w zaspę zawsze na północ? Masz kompas? | Mam nos, kitę i przeczucie. Dwa z trzech się mylą.
+malpka: Miałaś rozpakować prezent, a rozpakowałaś mnie! | Bo miałeś kokardkę na dzwonku! Skąd miałam wiedzieć?
+malpka: Kto powiesił na choince banany? | Ja! Bombki były niedojrzałe! Sprawdzałam!
+misio: Pierwszy śnieg! Cieszysz się czy już śpisz? | Cieszę się na leżąco. Tak mieści się więcej.
+misio: Zajrzałem do worka z prezentami, a tam ty. | Jestem prezentem. Rozpakować i od razu przytulać.
+mysz: Lot do Laponii. Czy ma pani bilet, mała pasażerko? | Pip! Mam uprawnienia administratora. I kawałek sera.
+mysz: Nawigacja oszalała. Dokąd nas prowadzi ta strzałka? | Do spiżarni. Wszystkie moje trasy tam prowadzą.
+nosorozec: Taki rozbieg! Jeszcze trochę i byś wystartował. | Próbowałem! Ziemia mnie lubi i nie puszcza.
+nosorozec: Mgła, nic nie widać! Kto poprowadzi? | Ja! U mnie zawsze tak jest! Trzymaj się!
+owieczka: Biała, puszysta… Zgłaszam chmurę na niskim pułapie! | Mee… przepraszam. Obiecuję dziś nie padać.
+owieczka: Zasypało cię śniegiem! Gdzie jesteś? | Tutaj. To ta zaspa, która mówi „mee” i przeprasza.
+panda: Na pokładzie podajemy sianko albo sianko. | Poproszę bambus i miejsce leżące. Dwa miejsca leżące.
+panda: Na śniegu widać tylko pół pani! | Druga połowa odpoczywa. Nie wołaj jej.
+pandka: Łapki w górę! Zupełnie jak przy odprawie. | Drżyj, lotnisko! Tylko nie przeszukuj kity, mam łaskotki.
+pandka: Zasnęłaś na choince. Myślałem, że to łańcuch. | Zapal lampki od strony kity. Będę groźnie błyszczeć.
+papuga: Kto nadał komunikat „wszyscy wysiadać”?! | Wysiadać! Wysiadać! Chciałam miejsce przy oknie!
+papuga: Kolędy w lipcu? Nie za wcześnie? | Próba! Próba! W grudniu każdy umie, a ja w lipcu!
+pies: Psy też ciągną sanie. Kolega po fachu! | Hau! Ja ciągnę wszystko! Smycz, kapeć, twój dzwonek!
+pies: Biegłeś za saniami całą drogę?! | Hau! Pomachałeś dzwonkiem! To było zaproszenie!
+pingwin: Ja z północy, pan z południa. Kto pilnuje środka? | Obawiam się, że nikt. Dlatego jest tam tak gorąco.
+pingwin: Zatańczmy na lodzie. Klikam do rytmu, sam z siebie. | Wyśmienicie. Partner z wbudowanymi kastanietami.
+renifer: Tu kapitan. Kto leci moim korytarzem? | Też kapitan. Klik, klik. To który z nas jest dziś pasażerem?
+renifer: Zaplątaliśmy się porożami pod choinką. Co robimy? | Udajemy żyrandol. Może ktoś przyniesie marchewkę.
+slon: Pan ma trąbę, ja mam dzwonek. Gramy? | Tru-tu-dzyń! Zapamiętam to na zawsze i zagram ci w sierpniu!
+slon: Komu ja obiecałem konika na biegunach? | Zosi! A kolejkę Jasiowi! A mnie banana, w marcu!
+smok: Latasz i grzejesz? Idealny kolega na styczeń! | Hik! Grzeję, owszem. Latam na razie teoretycznie.
+smok: Powiedziałeś bałwanowi „dzień dobry” i się roztopił. | Chciałem być ciepły i serdeczny. Wyszło tylko pierwsze.
+sowa: Lot nocny. Kto usiądzie przy nawigacji? | Ja. Widzę w ciemności i nie zasypiam na wykładach.
+sowa: Czy nauka potwierdza, że renifery latają? | Potwierdza, że skaczą. Resztę proszę obronić w grudniu.
+surykatka: Wieża kontrolna, zgłoś się. Czy niebo wolne? | Pip! Wolne! Jeden motyl pod ścisłą obserwacją!
+surykatka: W nocy przyjdzie ktoś z workiem. Bez alarmu, proszę. | Z workiem?! Kominem?! I ja mam nie podnosić alarmu?!
+swinka: Dlaczego nie otwierasz prezentu? To dla ciebie. | Łi! Bo ma kokardkę i milczy! Na pewno coś knuje!
+swinka: Skaczesz po śniegu! Popcorn na zimno? | Hop, bo zimno w łapki! I hop, bo fajnie! Już sama nie wiem!
+szop: Worek z prezentami jest jakiś lżejszy. | Oferuję ochronę worka. Za jedyne trzy prezenty dziennie.
+szop: Kupiłem od ciebie śnieg i się roztopił! | Bo to był jednorazowy. Wielorazowy mam pod ladą, za dopłatą.
+tygrys: Na śniegu widać cię z kosmosu, kolego. | To zamknę oczy. Grrr… I co? Zniknąłem?
+tygrys: Dostałeś prezent, a bawisz się kartonem? | To prezentem nie był karton? Coś w nim przeszkadzało.
+wiewiorka: Ile masz spiżarni? Potrzebuję adresów do paczek. | Sto! Nie, dwieście! Adresów brak, sama ich szukam!
+wiewiorka: Wykopałem spod śniegu orzech. Szukałem porostów. | Mój! Z października! Kop dalej, świetnie ci idzie!
+wydra: Co szybsze: sanie czy zjeżdżalnia? | Brzuch! Zawsze brzuch! Bez zaprzęgu i bez rozkładu!
+wydra: Moje futro unosi się na wodzie. Płyniemy? | Boja z porożem! Ekipa, trzymamy się renifera!
+zaba: Zima idzie. Czy Wasza Wysokość ma płaszcz? | Mam muł na dnie stawu. Pięć gwiazdek i cisza do marca.
+zaba: Uwaga, staw zamarzł! Proszę nie skakać! | Nareszcie wypolerowali mi parkiet. Hop! Aj. Twardy.
+zebra: Przelatuję nad Afryką. Pomachać komuś od pani? | Rodzinie. Poznasz ją po tym, że wszyscy stoją najlepszym bokiem.
+zebra: Na śniegu widać tylko twoje czarne paski. | Ha, czyli jestem czarna! Zimą. Latem wrócimy do tematu.
+zolw: Lot opóźniony. Czekamy na pasażera w pancerzu. | Ja się nie spóźniam. To lot jest niecierpliwy.
+zolw: Prześpi pan święta! A prezent? | Otworzę w maju. Radość lubi dojrzeć.
+zyrafa: Wieża, tu kapitan! Jaki wiatr na pięciu metrach? | Lekki, pachnie akacją! Można lądować, byle nie na mnie!
+zyrafa: Zawiesi pani gwiazdę na choince? Ja nie sięgam. | Już wisi. Tylko przez pomyłkę wzięłam jedną z nieba.
+
+[glodny]
+Rezerwa paliwa! Kapitan prosi o tankowanie.
+Brzuch burczy mi głośniej niż silniki. Jest coś na pokładzie?
+Szukałem porostów pod śniegiem. Znalazłem tylko śnieg.
+
+[czestuje]
+Poczęstunek pokładowy! Dla ciebie bez biletu.
+Dzielę na pół. Tak się robi na północy, gdy mróz trzyma.
+Proszę, mały prezent. Nie trzeba czekać do świąt.
+
+[dziekuje]
+Dzyń! Dziękuję, wpisuję to na listę dobrych uczynków.
+O, prezent! I to jadalny! Najlepszy rodzaj.
+Dziękuję, mam siłę na jeszcze jedno okrążenie nieba.
+
+[odmawia]
+Dziękuję, nie. Takiego paliwa mój silnik nie zna.
+Nie, dzięki. W Laponii tego nie podają i brzuch się dziwi.
+Odmawiam z ukłonem. Uwaga na poroże.
+
+[co_traci]
+Szkoda. Taki smak trafia się raz na tysiąc kilometrów.
+Pasażer rezygnuje z posiłku? Kapitan zje podwójny.
+Nie wiesz, co tracisz. Aż mi się nos zaświecił.
+
+[do_zabawy]
+Trzy, dwa, jeden, gonimy się! Pas startowy wolny!
+Berek na śniegu albo bez śniegu! Lecimy?
+Kopyta rozgrzane. Kto złapie mój dzwonek?
+
+[goni]
+Klik, klik, klik! Słyszysz? Już jestem blisko!
+Uwaga, podchodzę do lądowania! Prosto na ciebie!
+
+[ucieka]
+Odlatuję nisko i bardzo szybko! Hi, hi!
+Dzyń! Tu byłem, tam jestem! Łap!
+
+[walka]
+Siłujemy się! Poroże trzymam z daleka, słowo kapitana.
+Małe turbulencje, same przyjazne. Zapnij pasy!
+Kto pierwszy wpadnie w zaspę? Przepychanka!
+
+[wygrana]
+Wygrałem! Dzwonek dzwoni sam, ze szczęścia.
+Udane lądowanie na pierwszym miejscu. Dziękuję za lot!
+
+[przegrana]
+Awaryjne lądowanie w zaspie. Gratulacje!
+Przegrałem, ale nos mam nadal wesoły.
+
+[zazdrosc]
+Kontrola głaskania! Jeden pasażer został pominięty.
+Dzyń? Dzyń? Tu też jest futro. Ciepłe, zimowe.
+Czekam na głaskanie. Lot, jak widzę, opóźniony.
+
+[lubi]
+Z tobą poleciałbym nawet w największą mgłę.
+Zostawiłem ci miejsce w saniach. To najcieplejsze.
+Jesteś na liście grzecznych. Na samej górze.
+
+[nie_lubi]
+Mam dla ciebie miejsce. W luku bagażowym.
+Wpisałem cię na listę rezerwową. Bardzo daleko.
+Na twój widok zapala mi się kontrolka.
+
+[spi_razem]
+Kładę się od strony wiatru. Śpij spokojnie.
+Razem cieplej. Noc polarna może sobie trwać.
