@@ -1,0 +1,41 @@
+[klient]
+Liga! Czekaj, wezmę karton! Bez kartonu nie oglądam!
+Grrr, gramy! To był ryk na rozgrzewkę. Słychać było?
+Też umiem siedzieć w krzakach! Popatrzę, jak ty to robisz.
+[ladowanie]
+Czaję się w rogu. Wystają mi tylko uszy i ciekawość.
+Ładuje się i ładuje… Dobry łowca umie czekać. Już? Nie?
+[kibic]
+Upolowałem popcorn! Całą miskę! Wcale się nie broniła.
+Siedzę cichutko. Nawet ogon siedzi. Prawie.
+Skradamy się? To ja też! Na siedząco!
+Przesunąłem się o pół kartonu bliżej. Stąd lepiej widać!
+[zabojstwo]
+GRRR! Co za skok! To znaczy: co za kliknięcie!
+Mamy go! Trzy kroki, skok i ryk! Ryk był mój!
+Upolowany! Znaczy pokonany. Znaczy hurra!
+Też bym tak umiał. No, prawie. Uczę się od ciebie!
+[seria]
+Kilku naraz! Nawet moja mama tak nie poluje!
+Ryczę tak głośno, że słychać aż w trzecim pokoju!
+[smierc]
+Bohaterom też się zdarza. Trzymaj mój kocyk.
+To nie koniec, to zasadzka! Zaraz wyskakujemy.
+Kurz spod szafy też mi dziś uciekł. Poluję dalej!
+Policzyłem: żaden pasek nie odpadł. Wracamy!
+Otrzepać futro, groźna mina i znowu na wyprawę!
+[wygrana]
+Wygrana! To będzie największe trofeum w kartonie!
+ZWYCIĘSTWO! Dzwonię do mamy! Jak się dzwoni łapą?
+Grrr! Pfrrr! Grrr! Wygraliśmy i nie wiem, co ryczeć najpierw!
+[przegrana]
+Dorosłe tygrysy też częściej pudłują, niż trafiają. Serio!
+Posuwam się w kartonie. Zmieścisz się ty i cały smutek.
+Smutek się skrada. Ale my skradamy się lepiej!
+[karta]
+Jako {postac} skaczę na „{karta}”! Łapy już w powietrzu!
+{postac} i „{karta}”? Bałby się mnie nawet mój własny cień!
+[przedmiot]
+Jako {postac} zaciągam do kartonu „{przedmiot}”.
+Zwąchałem w sklepie „{przedmiot}”. Jako {postac} atakuję!
+{postac} i „{przedmiot}”! Grrr! Wyglądam groźnie, prawda?

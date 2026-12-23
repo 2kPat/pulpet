@@ -1,0 +1,41 @@
+[klient]
+Liga otwarta! Próba mikrofonu! To znaczy banana!
+Liga? A mama wie? U nas o takich sprawach decyduje mama!
+Panie i panowie, dziś na scenie: mój człowiek i komputerowa myszka!
+[ladowanie]
+Zajmuję miejsce pod sceną! Stąd najlepiej widać i najszybciej się wbiega!
+Pasek ładowania! Ładny, ale jeden. Ja mam ich trzynaście!
+[kibic]
+Ty grasz na klawiaturze, ja na kubełku po popcornie! Jest duet!
+Wolniejszy moment, czyli ballada! Kołyszę ogonem zamiast światełka.
+Monitor grzeje mi brzuszek jak słońce! Najlepsze miejsce na sali!
+Robię z popcornu marakasy! Cziki, cziki! Połowa już na podłodze!
+[zabojstwo]
+Co za obrót! Wpisuję go do choreografii!
+Brawo! Ogon sam zagrał werbel na podłodze!
+Pokonany w rytmie! Raz, dwa i ukłon!
+Ten numer zostaje w programie na stałe!
+[seria]
+DJ, głośniej! Ogon mi się z radości zakręcił w precel!
+Parkiet pustoszeje, a my tańczymy dalej! Co za noc!
+[smierc]
+To tylko pauza w piosence. Zaraz wchodzi refren!
+Ogon w górę! Nie masz? To głowa w górę i na scenę!
+Zły krok? Tancerz robi z niego nowy układ!
+Mama mówi: otrzep się i tańcz. Mamy się słucha!
+Płyta się zacięła! Pstryk i gramy dalej!
+[wygrana]
+Wygrana! Skaczę w tłum! Tłum to ty! Łap!
+Zwycięstwo! Kłaniamy się razem! Ty głową, ja ogonem!
+Konfetti z mniszka! Sypię i od razu zjadam! Co za zwycięstwo!
+[przegrana]
+Przegrana. Zagram coś smutnego… Ojej, nie umiem. Wyszła samba!
+Na sali cicho, ale ja klaszczę! Tylnymi łapkami też!
+Mama powiedziałaby: ładnie było, a teraz obiad. Zapraszam na banany!
+[karta]
+Na bis gramy „{karta}”! {postac} na wokalu, ja na ogonie!
+Werble… Oddaję głos na „{karta}”! {postac}, zapraszam na scenę!
+[przedmiot]
+Kostium na drugi akt: „{przedmiot}”! {postac}, garderoba otwarta!
+W jednej łapce banan, w drugiej „{przedmiot}”! {postac}, to jest wejście!
+W roli głównej {postac}! Rekwizyt: „{przedmiot}”! Dobór rekwizytów: ja!

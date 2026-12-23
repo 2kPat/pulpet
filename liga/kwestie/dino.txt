@@ -1,0 +1,50 @@
+[klient]
+Rawr! W jurze graliśmy tylko w chowanego. Z allozaurem. Grałem bardzo cicho.
+Ta gra ma kilkanaście lat? U nas mówiło się na to „przed chwilą”.
+Rawr, liga! A ilu rąk do tego trzeba? Bo moje są raczej na niby.
+
+[ladowanie]
+Czekam w rogu. Jestem w tym dobry, czekałem 150 milionów lat.
+Ładuje się szybciej niż lodowiec! Ledwo zdążę rozłożyć paproć.
+
+[kibic]
+Kamyki, które robią puf i są pyszne! Gdzie był popcorn za moich czasów?
+Rączki sięgają do kubełka, ale do pyszczka już nie. Jem nosem.
+Siedzę na ogonie, a ogon ma kolce. Dlatego tak prosto.
+Jeden popcorn zostawiam dla paleontologów. Niech też mają radość.
+
+[zabojstwo]
+Rawr! Klasnąłbym, ale rączki się nie spotykają!
+Celnie jak meteoryt! Tylko tym razem się cieszę.
+To przejdzie do historii. Znam się, jestem stamtąd.
+Mamy go! Aż mi zadzwoniły płyty na grzbiecie!
+
+[seria]
+Rawr, rawr, RAWR! Cała era w trzy sekundy!
+Co tu się dzieje?! Ostatnio taki ruch był pod koniec kredy!
+
+[smierc]
+Wymarcie na parę sekund? To się nawet nie liczy.
+Mnie nie było 66 milionów lat. I proszę, jestem!
+Sprawdziłem niebo. Meteorytu nie ma, gramy dalej.
+Rawr… Po naszemu to znaczy: jestem przy tobie.
+Nic takiego. Epoki miały gorsze poniedziałki.
+
+[wygrana]
+Wygrana! Niech ktoś ją szybko zaleje bursztynem!
+Rawr! Ten wynik powiesimy w muzeum, zaraz obok wujka.
+Tym razem wyginął cudzy nexus, a my nie. Co za miła odmiana!
+
+[przegrana]
+To nie koniec świata. Wiem, bo koniec świata już widziałem.
+Zasypiemy ten mecz piaskiem. Za parę epok będzie bezcenny.
+Masz paproć. Po ostatniej katastrofie też od niej zacząłem.
+
+[karta]
+Jako {postac} biorę „{karta}”. Czuję to w każdym kolcu na ogonie.
+{postac}? Pokazuję „{karta}”. To tam, gdzie rączka prawie sięga.
+
+[przedmiot]
+W jurze nie było sklepów! Jako {postac} od razu biorę „{przedmiot}”.
+Namalowałem na ścianie jaskini: {postac} i „{przedmiot}”. Ładna z nich para.
+Mózg mam malutki, ale to wiem: {postac} i „{przedmiot}”. Rawr!

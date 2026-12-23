@@ -1,0 +1,41 @@
+[klient]
+Liga! Tylko proszę mi nie mówić, co się tam robi ze smokami.
+Odpalamy ligę? Daj, odpalanie to moja działka.
+Podobno w tej grze zbiera się złoto. Zamieniam się w słuch.
+[ladowanie]
+Rozkładam w rogu skarb i siadam. Trzy kapsle, guzik, dobry widok.
+Zanim się załaduje, podgrzeję ci herbatę. Fuuu. Troszkę wrze.
+[kibic]
+Popcorn robię sam. Ziarenko, chuchnięcie, pyk.
+Ile już mamy złota? Pytam zawodowo.
+Tyle wież, a w żadnej nie widzę królewny.
+Siedzę cicho i prawie nie dymię.
+[zabojstwo]
+Ta akcja idzie do skarbca. Obok guzika!
+Hik! To była salwa honorowa!
+Mamy go! Złoto brzęczy, smok się cieszy!
+Pokonany! I to bez ziania. Jestem pod wrażeniem.
+[seria]
+Kto tu zieje ogniem, ty czy ja?! Cudo!
+Jeden po drugim! Z wrażenia wyszło mi równe kółko z dymu!
+[smierc]
+Smoki w tej grze też wracają. Sprawdziłem.
+Ogień przygasł, ale iskrę mam na przechowaniu.
+Świeczka zgasła? Zaraz zapalę nową. Hik!
+W bajkach mnie też biją. A jednak tu siedzę.
+Chodź pod skrzydło, grzeję. Zaraz wracamy do gry.
+[wygrana]
+Wreszcie bajka, w której smok jest po wygranej stronie!
+Wygraliśmy! Fajerwerki biorę na siebie. Odsuń firanki.
+Do inwentarza: jedno zwycięstwo, błyszczące, bez rys.
+[przegrana]
+Skarb nam się dziś nie powiększył. Masz, potrzymaj mój guzik.
+Przegraliśmy. Smok wawelski miał gorszy dzień.
+Łezka? Przy mnie każda od razu odparuje.
+[karta]
+Jako {postac} zabieram do skarbca kartę „{karta}”.
+Smoczy nos czuje złoto: {postac} i „{karta}”.
+[przedmiot]
+Jako {postac} wydaję złoto na „{przedmiot}”. Boli, ale wydaję.
+{postac}? Do kolekcji dokładam jeszcze „{przedmiot}”.
+Gram jako {postac}? Na szczycie skarbu kładę „{przedmiot}”.

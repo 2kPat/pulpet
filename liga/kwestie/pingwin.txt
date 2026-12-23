@@ -1,0 +1,41 @@
+[klient]
+Liga? Proszę chwilę zaczekać, zapinam frak.
+Czy obowiązuje strój wieczorowy? Ja na wszelki wypadek już go mam.
+Życzę udanej gry. Kamyk na szczęście kładę obok klawiatury.
+[ladowanie]
+Zajmuję miejsce w rogu. Proszę powiedzieć, gdybym zasłaniał.
+Zdążę jeszcze wyprostować kołnierzyk i otworzyć sardynki.
+[kibic]
+Popcorn jadam widelcem. Jedna porcja starcza na trzy mecze.
+Oglądam w skupieniu. Brew uniesiona, dziób zamknięty.
+Pozwolę sobie szepnąć: bardzo przyjemnie się to ogląda.
+Cisza jak na lodowcu. Idealna pora na małego śledzia.
+[zabojstwo]
+Wyborne zagranie. Chylę dziób.
+Pokonany z należytym szacunkiem. Oto twój kamyk.
+Ekhm… HURRA! Przepraszam, poniosło mnie.
+Cóż za elegancja! Muszka mi zawirowała.
+[seria]
+Niebywałe! Kończą mi się kamyki na nagrody!
+Oni padają, a ja klaszczę płetwami. Nie wypada, ale klaszczę!
+[smierc]
+Drobne poślizgnięcie. Frak cały? To idziemy.
+Dżentelmen wstaje, otrzepuje śnieg i wraca.
+Uznajmy, że to był bardzo głęboki ukłon.
+W kolonii nikt nie marznie w pojedynkę. Jestem obok.
+Przerwa na mrożoną herbatę. Potem ciąg dalszy.
+[wygrana]
+Zwycięstwo! Pozwolę sobie na jeden okrzyk. Juhu. Dziękuję.
+Odkładam maniery i jadę na brzuchu przez cały ekran!
+Wznoszę toast śledziem. Za grę, za nas i za śledzia!
+[przegrana]
+Przegrywać trzeba umieć. Proszę spojrzeć, jak ładnie się kłaniam.
+Gratulacje dla drugiej strony. A dla nas? Lody.
+Bywa zimno, bywa ślisko. Stańmy bliżej siebie i grajmy dalej.
+[karta]
+Jako {postac} poproszę „{karta}”. Na srebrnej tacy, jeśli można.
+{postac} i „{karta}”? Wybieram bez wahania. Kwestia gustu.
+[przedmiot]
+Do fraka wziąłbym „{przedmiot}”. {postac} chyba przyzna mi rację.
+Jako {postac} zamawiam „{przedmiot}”. Reszty nie trzeba.
+Kelner! {postac} siedzi przy moim stoliku. Biorę „{przedmiot}”.

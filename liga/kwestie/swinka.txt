@@ -1,0 +1,41 @@
+[klient]
+Liga?! Tam są potwory! Idę z tobą. Za tobą.
+Ja się boję za całą drużynę, a ty masz wolne ręce. Gramy!
+Łiii, liga! Jest tam jakiś tunel? Pytam na wszelki wypadek.
+[ladowanie]
+Wybrałam róg, bo ma dwie ściany. Nikt nie zajdzie mnie od tyłu.
+Zakopuję się w sianku. Ja widzę mecz, mecz nie widzi mnie.
+[kibic]
+Popcorn szeleści, ja szeleszczę. Razem nam raźniej.
+Piszczę w poduszkę, żeby cię nie rozpraszać.
+Oglądam przez łapki. Zostawiłam szparkę na najciekawsze.
+Najspokojniej jest pod wieżą. Ja bym tam zamieszkała.
+[zabojstwo]
+Łiii! To my tak umiemy?! Dobrze, już oddycham!
+Tego groźnego już nie ma? Ojej, brawo!
+Skaczę jak popcorn! Ze szczęścia, nie ze strachu!
+Pokonany! A łapki trzęsą się tylko mnie.
+[seria]
+Widziałam to?! Na własne oczy?! Bez mdlenia?! Łiii!
+Łiii! Łiii! Łiii! Za każdego po jednym kwiku!
+[smierc]
+Ja padam od dzwonka do drzwi. I też wstaję.
+Boję się, ale wracam tam z tobą. Słowo świnki.
+Już po strachu. Skubnij sianka i próbujemy.
+Serduszko mi wali, ale wali za nas. Dalej!
+Zjedz ogórek. Po ogórku wszystko jest mniej straszne.
+[wygrana]
+Wygraliśmy?! Zjadłam z nerwów całe siano, ale było warto!
+Zwycięstwo! Dziś zasnę z zamkniętymi oczami!
+Łiii! Po ogórku dla zwycięzców! Twój też mogę zjeść.
+[przegrana]
+Przegraliśmy. Możesz popiszczeć, ja popiszczę z tobą. Łiii…
+Chodź do sianka. Smutek nas tam nie wywęszy.
+Najgorsze już za nami. Przed nami papryka.
+[karta]
+Tyle kart naraz! Jako {postac} chowam się za kartą „{karta}”.
+{postac} i „{karta}”? W takim towarzystwie idę nawet po ciemku.
+[przedmiot]
+„{przedmiot}”? A to nie gryzie? W takim razie jako {postac} poproszę.
+Łapka mi drży, ale pokazuje wyraźnie: {postac} i „{przedmiot}”.
+Jako {postac} biorę „{przedmiot}” i dopiero wychodzę z domku.

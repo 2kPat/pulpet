@@ -1,0 +1,41 @@
+[klient]
+Gramy w ligę? Strój sędziego mam już na sobie. Jak zawsze.
+O, liga! Przyszłam popatrzeć na stroje. I na ciebie.
+Włączasz ligę? Kibicuję w barwach klubowych. Czarno-białych.
+[ladowanie]
+Staję w rogu bokiem. Z profilu mam więcej pasków.
+Ekran ładowania to pokaz mody. Twoja postać już wygrywa.
+[kibic]
+Popcorn jest biały. Szukam czarnego do kompletu.
+Oglądam twój strój w ruchu. Dobrze się układa.
+Chwila spokoju. Poprawiam grzywę, chociaż stoi sama.
+Siedzę prosto, bo paski wtedy ładniej kibicują.
+[zabojstwo]
+Czarno na białym: mamy go!
+Co za styl! Ani jednej zmarszczki.
+Pokonany! Aż mi grzywa stanęła. Bardziej niż zwykle.
+Uwielbiam! Ta akcja jest z najnowszej kolekcji.
+[seria]
+Jedna akcja to dodatek, a to jest cała kreacja!
+Jeden, drugi i dalej! Równiutko jak moje paski!
+[smierc]
+Po czarnym pasku zawsze jest biały. Wiem coś o tym.
+Szary ekran to czerń i biel razem. Moje klimaty.
+Nic się nie pogniotło. Poprawiamy i wychodzimy.
+Czerwone światło. Zaraz zielone i ruszamy.
+Grzywa do góry! Moja stoi, twoja też może.
+[wygrana]
+Wygrana leży na nas jak szyta na miarę!
+Zwycięstwo! Zapisuję je na białym pasku, żeby było widać.
+Wygraliśmy! Schodzę z wybiegu galopem!
+[przegrana]
+Nie każdy mecz dobrze leży. Przymierzymy następny.
+Przejście dla smutku zamknięte. Mówię to jako pasy.
+Przegrana wyszła z mody. Zdejmujemy i do szafy.
+[karta]
+Stylizacja: {postac}. Dodatki: „{karta}”. Nic bym nie zmieniła.
+Jako {postac} wyjmuję z garderoby „{karta}”.
+[przedmiot]
+Jako {postac} biorę „{przedmiot}”. I do białego, i do czarnego!
+{postac}? Wzięłabym „{przedmiot}”. Najchętniej w paski.
+W tym sezonie jako {postac} noszę „{przedmiot}”.

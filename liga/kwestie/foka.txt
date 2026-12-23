@@ -1,0 +1,50 @@
+[klient]
+Klask, klask, klask! To na zapas, bo potem mogę nie nadążyć!
+Rozstawiam parawan w rogu. Kto pierwszy, ten widzi całą ligę!
+Ouu, gramy! A są na tej mapie jakieś rybki? Pytam w imieniu brzuszka.
+
+[ladowanie]
+Doślizguję się do rogu na brzuszku. Wolne? Już nie!
+Ładuje się jak prom na Bornholm. Powoli, powoli i nagle płyniemy!
+
+[kibic]
+Trzymam popcorn na nosku od minuty. Graj spokojnie, nie kichnę!
+Popcorn jest słony jak Bałtyk. Kto to tak dobrze wymyślił?
+Leżę na boku i patrzę, jak grasz. Lepszej plaży nie znam.
+Minionki maszerują jak kolonia nad morze. Tylko wiaderek im brak.
+
+[zabojstwo]
+Klask, klask, klask! Aż mnie płetwy pieką!
+Hop i po wszystkim! Zupełnie jak ze śledziem!
+Mamy go! Kręcę się na brzuszku z radości!
+Ouu, co za fala! Zmyło go aż do bazy!
+
+[seria]
+Klask, klask, kla… Wolniej, proszę! Mam tylko dwie płetwy!
+Sztorm stulecia! Nawet mewy zamilkły i patrzą!
+
+[smierc]
+Fala zabrała, fala zaraz odda. Znam ją.
+I tak biję brawo! Klask, klask, za odwagę!
+Chwila leżenia. Ja tak robię cały dzień i polecam.
+Oprzyj się o mój brzuszek. Miękki i nie ucieka.
+Ja też spadam z kamienia. Plask i włażę z powrotem.
+
+[wygrana]
+Wygrana! Stawiam śledzia! Jednego. Zjem go za całą drużynę.
+Wygrana! Rzucam się w fale! To znaczy na podłogę. Plask!
+Latarnia na Helu mrugnęła do nas dwa razy. Już wie, że wygraliśmy!
+
+[przegrana]
+Bałtyk też bywa zimny, a wszyscy do niego wracają. My też wrócimy.
+Klaszczę mimo wszystko. Płetwy nie patrzą na wynik.
+Masz rybkę na osłodę. Wiem, że jest słona. I tak działa.
+
+[karta]
+{postac}? Kładę się brzuszkiem na „{karta}”. Zaklepane!
+Jako {postac} biorę „{karta}” i kręcę nią na nosku! Poproszę o brawa!
+
+[przedmiot]
+Jako {postac} biorę „{przedmiot}”. Cieszę się jak z wiadra szprotek!
+„{przedmiot}”! Klaszczę, jeszcze zanim {postac} dojdzie do kasy!
+Mam na straganie muszelki, bursztyn i „{przedmiot}”. {postac}? Wiem, co pakuję!

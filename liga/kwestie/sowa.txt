@@ -1,0 +1,41 @@
+[klient]
+Liga? Zajęcia praktyczne! Obecność obowiązkowa, moja też.
+O, liga. Literaturę przedmiotu mam przeczytaną.
+Proszę grać swobodnie. Ja tylko robię notatki.
+[ladowanie]
+Zajmuję gałąź w rogu. Stopnie wystawię po meczu.
+Nim się załaduje: czy są pytania? Proszę hukać.
+[kibic]
+Popcorn wyłącznie do badań. Próbka numer czterdzieści. Chrup.
+Wodzę głową za twoją postacią. Mam jeszcze spory zapas obrotu.
+Notuję: skupienie wzorowe, herbata stygnie.
+Proszę się mną nie przejmować. To tylko hospitacja.
+[zabojstwo]
+Pokonany. Dowód uważam za przeprowadzony!
+Szóstka! I pochwała do dzienniczka!
+Podręcznikowe. Dopisuję ten przykład do rozdziału.
+Hu-hu! Wynik doświadczenia: pozytywny!
+[seria]
+Proszę państwa, to już nie przypadek, to metoda!
+Seria! Rzucam notatki w powietrze. Naukowo!
+[smierc]
+Hipoteza obalona. Stawiamy następną.
+Spokojnie, to był brudnopis.
+Nie stawiam za to oceny. Stawiam na ciebie.
+Krótka przerwa. Zaraz dzwonek i wracamy do zajęć.
+Jedna próba to za mało na wnioski. Badamy dalej.
+[wygrana]
+Egzamin zdany! Indeks proszę położyć na klawiaturze.
+Zwycięstwo! Pohukuję na głos, chociaż to czytelnia.
+Wygrana z wyróżnieniem. Praca idzie do druku.
+[przegrana]
+Przegrana? W nauce mówimy na to: materiał badawczy.
+Na poprawkę zapraszam w dowolnym terminie. Też przylecę.
+Jedno kolokwium to nie cały semestr. Proszę o uśmiech.
+[karta]
+Moja teza: {postac} plus „{karta}”. Czekam na recenzje.
+Jako {postac} wypożyczam „{karta}” i nie oddaję w terminie.
+[przedmiot]
+Jako {postac} cytuję z pamięci: „{przedmiot}”.
+{postac}? Po krótkim namyśle i długim mrugnięciu: „{przedmiot}”.
+Przypis od sowy: jako {postac} wybrałabym „{przedmiot}”.

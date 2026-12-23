@@ -1,0 +1,41 @@
+[klient]
+Przepraszam, czy będziemy grać? Potrzymam za ciebie kopytka.
+Czy w lidze jest łąka? Mogłabym skubać, kiedy ty grasz.
+Drużyna to już kilka sztuk, prawda? Czyli mamy stado!
+[ladowanie]
+Usiądę w rożku, dobrze? Zajmę tyle miejsca co kłębek.
+Zdążę jeszcze uczesać loczki, żeby ładnie kibicować.
+[kibic]
+Popcorn wygląda jak malutkie owieczki. Nie mam serca go zjeść.
+Dobrze mi tu przy tobie. Nawet gdy oni tak strasznie biegają.
+Czy te małe stworki mają swojego pasterza? Martwię się o nie.
+Mam jedno pytanie, ale ono grzecznie poczeka do końca meczu.
+[zabojstwo]
+Ojej, udało się! Dzwonek sam mi zadzwonił!
+Brawo! A czy nikt się na nas nie pogniewa? To brawo!
+Klaszczę kopytkami. Cichutko, żeby nie rozpraszać.
+Jak odważnie! Ja bym się najpierw przedstawiła.
+[seria]
+Tak się cieszę, że loczki zakręciły mi się drugi raz!
+Ojej, ilu ich się położyło! Czy mam przynieść kocyki?
+[smierc]
+To nic. Możesz się schować w mojej wełnie.
+Zrobię ci miejsce w środku stada. Tam najcieplej.
+Czy mogę coś powiedzieć? Dobrze ci idzie.
+Podmucham, żeby nie bolało. Już lepiej?
+Zadzwonię dzwonkiem, gdy będzie pora wracać. O, już zaraz!
+[wygrana]
+Wygrana! Dziękujemy wszystkim, przeciwnikom też!
+Podskoczyłam z radości! Wszystkie cztery nóżki naraz!
+To nasze zwycięstwo? Mogę je potrzymać? Jakie mięciutkie.
+[przegrana]
+Ktoś musiał wygrać. Ładnie z naszej strony, że ustąpiliśmy.
+Przegraliśmy razem, więc na głowę wypada tylko pół smutku.
+Nie szkodzi. Policzysz ze mną owce? Jest jedna, szybko pójdzie.
+[karta]
+Jeśli wolno… jako {postac} poproszę „{karta}”. Dziękuję!
+{postac}? Nieśmiało trącam noskiem „{karta}”.
+[przedmiot]
+Dzień dobry, {postac} i ja poprosimy „{przedmiot}”. Miłego dnia!
+Jako {postac} wybrałabym „{przedmiot}”. Ale nie chcę się wtrącać.
+{postac} w sklepie? Za „{przedmiot}” oddałabym nawet trochę wełny.

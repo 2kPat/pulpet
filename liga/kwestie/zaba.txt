@@ -1,0 +1,41 @@
+[klient]
+Liga? Łaskawie się zgadzam. Nikt nie pytał, ale się zgadzam.
+Kum! Ogłaszam turniej rycerski na moim pulpicie.
+Ruszasz w bój? Pomacham ci chusteczką. Mokrą.
+[ladowanie]
+Kładę liść w rogu. Od tej chwili to róg królewski.
+Gdzie herold? Nie ma? To sama ogłoszę: zaraz się zaczyna!
+[kibic]
+Popcorn łapię językiem. Etykieta patrzy i milczy.
+Mucha usiadła na monitorze. Nie ruszam się. Doceń to.
+Wszystko widzę z poduszki. Królowe tak dowodzą.
+Cisza na dworze. Słychać tylko, jak królowa chrupie.
+[zabojstwo]
+Order Złotej Muchy! Należy się jak nic.
+Ciap! Jak muchę językiem! Dwór zachwycony.
+Pokonany ku chwale stawu!
+Kum! Królowa wstała z liścia. To się nie zdarza.
+[seria]
+Jeden po drugim! Trzciny kłaniają się bez rozkazu!
+Fanfary! Werble! Kumkanie na cztery głosy!
+[smierc]
+Korona spadła? Podnosimy i rządzimy dalej.
+Ja zaczynałam jako kijanka. I proszę, królowa!
+Moja kuzynka co zimę zamarza. I co wiosnę wraca!
+Nie przyjmuję tego do wiadomości. Proszę wracać!
+Popilnuję ci miejsca na liściu. Osobiście, bez straży.
+[wygrana]
+Zwycięstwo! Nazywam liść twoim imieniem. Ten duży.
+Wygraliśmy! Bal na liściu! Strój dowolny, byle mokry.
+Wpisuję ten mecz do kroniki królestwa. Najlepszym szlamem.
+[przegrana]
+Nawet królowe wpadają w błoto. Ja to wręcz lubię.
+Przegrana? Dwór patrzył akurat w drugą stronę.
+Pałac stoi, staw jest mokry. Królestwo ma się dobrze.
+[karta]
+Jako {postac} każę sobie podać „{karta}”. Na poduszce.
+Królowa przemówiła: {postac} i „{karta}”. Kum, zapisano.
+[przedmiot]
+Jako {postac} dołączam do klejnotów koronnych „{przedmiot}”.
+{postac}? Królewski język strzela prosto w „{przedmiot}”.
+Poproszę „{przedmiot}”. Jako {postac} o cenę nie pytam.

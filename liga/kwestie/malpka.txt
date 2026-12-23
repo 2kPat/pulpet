@@ -1,0 +1,41 @@
+[klient]
+Liga! Liga! Mogę wcisnąć ten duży guzik? Ogonem?
+O, gramy! Ja biorę banany, ty bierzesz myszkę!
+Są w tej grze krzaki do skakania? Są! Biorę wszystkie!
+[ladowanie]
+Wieszam się w rogu na ogonie. Obejrzę cały mecz do góry nogami!
+Szybciej, szybciej! Zjadłam już prowiant na cały mecz!
+[kibic]
+Popcorn w lewej, popcorn w prawej, popcorn w stopie! Ogon miesza!
+Naśladuję twoje palce na klawiaturze! Wychodzi mi taniec!
+A co robi ten przycisk? A ten? Dobrze, już tylko patrzę!
+Bujam się i oglądam. Widzę! Nie widzę! Widzę! Co mnie ominęło?
+[zabojstwo]
+Zrobię fikołka! Już zrobiłam! Zrobię drugiego!
+Łup! Poślizgnął się na skórce od banana!
+Widziałam! Klaszczę rękami, nogami i ogonem!
+Ale hyc! Pokaż jeszcze raz, bo mrugnęłam!
+[seria]
+Palce mi się skończyły! Liczę dalej na bananach!
+Spadają z gałęzi jeden po drugim! A my wisimy! U-u-a-a!
+[smierc]
+Spadło się z gałęzi. Phi! Gałęzi jest dużo!
+Robię głupią minę, żeby było weselej. O! Działa?
+Kto tu rzucił skórkę?! Ups, ja! Zaraz wracamy!
+Potrzymaj banana. Odbijamy się i znowu hop na górę!
+Zanim wrócimy, wyiskam ci paproszek. Raz-dwa!
+[wygrana]
+WYGRANA! Skaczę po pulpicie i nikt mnie nie zatrzyma!
+Banany dla wszystkich! Dla mnie trzy, bo najgłośniej krzyczałam!
+Mamy to! Robimy miny zwycięzców! Ojej, moja się zacięła!
+[przegrana]
+Przegrana to taka wygrana do góry nogami. Powisisz ze mną?
+Oddaję ci pół banana. To u mnie bardzo poważna sprawa.
+Buuu! Dobra, wybuczałam się. Teraz fikołek i gramy dalej!
+[karta]
+Jako {postac} łapię „{karta}”! Jedną łapką! Nie, od razu dwiema!
+Karty! {postac} jeszcze myśli, a mój ogon już trzyma „{karta}”!
+[przedmiot]
+{postac} chce banana, a w sklepie nie ma! To biorę „{przedmiot}”!
+Jako {postac} chcę „{przedmiot}”! Ale błysk! Chcę, chcę, chcę!
+Gra {postac}, a ja już dyndam w sklepie i sięgam po „{przedmiot}”!

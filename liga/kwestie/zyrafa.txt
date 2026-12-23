@@ -1,0 +1,41 @@
+[klient]
+O, liga! Będę zaglądać z góry i szeptać miłe rzeczy.
+Otwiera się liga, a u mnie bezchmurnie. Dobry znak.
+Grasz? Stąd widzę cały ekran. I kawałek sąsiedniego pokoju.
+[ladowanie]
+Składam się w rogu. Głowa wystaje, ale nie przeszkadza.
+Ładuje się… Z mojej wysokości widać już początek.
+[kibic]
+Popcorn już połknięty, ale wciąż jedzie na dół.
+Trzymam głowę z boku, żeby nie rzucać cienia na mapę.
+Widzę mapę i kurz na szafie. Mapa jest ciekawsza.
+Nucę ci cichutko do gry. Mmm… Żyrafy tak kibicują.
+[zabojstwo]
+Mamy go! Z góry wyglądało to jeszcze ładniej.
+Radość jedzie mi szyją do góry… Już jest! Juhu!
+Pokonany! Kopytka też zaraz zaczną klaskać.
+Ojej, jak zgrabnie! Listek dla ciebie.
+[seria]
+Aż mi się zakręciło w głowie, a to wysoko!
+Co za akcja! Chmury się rozstąpiły, żeby popatrzeć.
+[smierc]
+Za tą chmurą jest jasno. Sprawdziłam osobiście.
+Głowa do góry. Pokażę ci, jak to się robi.
+Zaczęłam życie od upadku. A zobacz, gdzie mam głowę!
+Schylam się aż do ciebie. Już dobrze. Wstajemy?
+Zanim smutek wejdzie mi po szyi na górę, gramy dalej.
+[wygrana]
+Wygrana! Zawieszę ją na chmurce, niech wszyscy widzą.
+Zwycięstwo! Tańczę. Nogi dołączą przy drugim refrenie.
+Rozejrzałam się z góry. Nikt nie cieszy się bardziej od nas.
+[przegrana]
+Smutek mieszka nisko. Chodź wyżej, pokażę ci widoki.
+Oprzyj się o moją szyję. Starczy jej na całą drużynę.
+Zwieszam głowę tylko po to, żeby cię nią przytulić.
+[karta]
+Najsłodsze listki rosną wysoko. Jako {postac} zrywam „{karta}”.
+{postac} i „{karta}”. Stąd ładnie to razem wygląda.
+[przedmiot]
+Jako {postac} sięgam na górną półkę po „{przedmiot}”.
+{postac}? Zajrzałam do sklepu przez dach. Biorę „{przedmiot}”.
+Jako {postac} zawieszam sobie na różku „{przedmiot}”.

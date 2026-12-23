@@ -1,0 +1,41 @@
+[klient]
+Liga? Drżyjcie, idziemy! Znaczy ty idziesz, ja straszę stąd.
+Potrzebny ci ktoś groźny do kibicowania? Właśnie zeszłam z drzewa.
+Ty otwierasz ligę, a ja ćwiczę okrzyk bojowy. Fuk! Straszne, co?
+[ladowanie]
+Siadam w rogu i robię groźną minę. Niech wiedzą, z kim grają.
+Owijam się kitą i patrzę. Cierpliwości mam tyle co pierścieni.
+[kibic]
+Popcorn w jednej łapce, druga w górze. Straszę na pół etatu.
+Obserwuję ich z rogu. Nikt nie wie, że tu jestem. Fuk.
+Prawdziwa ninja nie mruga. O, mrugnęłam. Od teraz nie mruga.
+Chrupię bardzo groźnie. Słychać różnicę?
+[zabojstwo]
+Ha! Zobaczył moje łapki w górze i zrezygnował!
+Cios ninja! Nawet szyszka nie drgnęła!
+Łapki w górę! Tym razem z podziwu!
+Pokazałam ci groźną minę i proszę, jakie efekty!
+[seria]
+Jesteśmy postrachem lasu! Całego! Nawet tych wysokich jodeł!
+Od początku tej serii stoję na dwóch łapkach! Mój rekord!
+[smierc]
+Który to? Idę na niego krzywo popatrzeć.
+Zejście głową w dół! Ja zawsze tak schodzę z drzewa.
+Masz, potrzymaj moją szyszkę. Dodaje odwagi.
+Nakryj się na chwilę moją kitą. A potem: drżyjcie!
+Nie płaczę, to mech mi wpadł do oka. Gramy dalej!
+[wygrana]
+Wygrana! Straszyłam ich z rogu przez cały mecz. Nie ma za co!
+Ukłon mistrzyni! Ojej, kita przeważyła. Fikołek mistrzyni!
+Zwycięstwo chowam pod kitę, obok szyszki. Tam jest bezpieczne.
+[przegrana]
+Byłam za mało groźna. Idę poćwiczyć przed lustrem.
+W każdym filmie o mistrzach jest taki moment. Zaraz będzie trening!
+Straszyłam ich, straszyłam, a oni na to: „ojej, jaka słodka”.
+[karta]
+Jako {postac} chwytam „{karta}” fałszywym kciukiem. Nie puszczę!
+{postac} i „{karta}”? Biorę! Zaraz sama się siebie przestraszę!
+[przedmiot]
+Jako {postac} biorę „{przedmiot}”. Miejsce pod kitą jest, mierzyłam!
+{postac}? Mistrzyni zamyka oczy i wskazuje „{przedmiot}”.
+Gra {postac}, więc oddaję szyszkę za „{przedmiot}”. Wielkie poświęcenie!

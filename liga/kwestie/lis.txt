@@ -1,0 +1,41 @@
+[klient]
+Liga otwarta. Nikt tam nie podejrzewa, że masz lisa.
+O, szykuje się wyprawa! Mam plan. Punkt pierwszy: krzaki.
+Idziemy na łowy? Kita uczesana, spryt naładowany.
+[ladowanie]
+Zaszywam się w rogu ekranu. Z ukrycia ogląda się najlepiej.
+Ładuje się? To zdążę skoczyć po jagody i wrócić niezauważony.
+[kibic]
+Zakopałem popcorn w trzech miejscach. Czwarte to mój brzuch.
+Cicho chrupię i zapamiętuję wszystkie twoje sztuczki.
+Widzę, że się skradasz. Kita odrobinę niżej i będzie idealnie.
+Pilnuję popcornu. Ciągle go ubywa, bardzo dziwna sprawa.
+[zabojstwo]
+Mamy go! I żadnych śladów, zamiotłem kitą.
+Wpadł w zasadzkę! Czyj to był plan? No nasz!
+Chytre! Takiego numeru nawet ja nie znałem.
+Podejście, skok i cisza. Lisia szkoła!
+[seria]
+Jeden, drugi, następny… Znikają szybciej niż skarpetki z suszarki!
+Kolejni wyprowadzeni w pole! A pole to ja znam!
+[smierc]
+Cii… To podstęp. Niech myślą, że nas nie ma.
+Spokojnie. Każda dobra nora ma drugie wyjście.
+Szary ekran? Idealna pora na nowy plan.
+Wracamy z nową sztuczką. Tego się nie spodziewają.
+Zamiatam to kitą i nie było sprawy. Gramy dalej!
+[wygrana]
+Wygrana! A tak niewinnie wyglądaliśmy na początku!
+Plan zadziałał od początku do końca! No dobrze, od połowy.
+Mamy zwycięstwo! Chowam je do kolekcji, obok lewych skarpetek.
+[przegrana]
+Tym razem to nas przechytrzyli. Szanuję. Robię notatki.
+Przegrana? Podmienię tabliczki, nikt nie zauważy.
+Zwycięstwa nie ma, ale wyniosłem im skarpetkę. Lewą.
+[karta]
+Psst… Inne karty są tylko dla zmyłki. Jako {postac} zwijam „{karta}”.
+Gra {postac}? Mój chytry plan zaczyna się tak: „{karta}”.
+[przedmiot]
+Jako {postac} wymykam się ze sklepu, a pod kitą mam „{przedmiot}”.
+{postac}? Obszedłem sklep od tyłu i wybrałem „{przedmiot}”.
+Dziś gra {postac}, więc w skrytce trzymam już „{przedmiot}”.

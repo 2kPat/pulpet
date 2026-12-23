@@ -30,7 +30,8 @@ jobs:
         run: |
           $wersja = (cargo metadata --no-deps --format-version 1 | ConvertFrom-Json).packages[0].version
           if ("v$wersja" -ne $env:GITHUB_REF_NAME) { throw "Tag $env:GITHUB_REF_NAME, a w Cargo.toml $wersja" }
-      - run: cargo test --locked --lib -- --skip nic_nie --skip mieszcza
+      # Testy dodatku do ligi zostają poza repozytorium (obrazy z gry), więc tu sprawdza się reszta.
+      - run: cargo test --locked --lib --no-default-features -- --skip nic_nie --skip mieszcza
       - run: cargo build --locked --profile wydanie --bin zwierzak
       - name: Plik i jego skrót
         run: |

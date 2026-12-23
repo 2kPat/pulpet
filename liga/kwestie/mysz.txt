@@ -1,0 +1,41 @@
+[klient]
+Pip! Wykryto uruchomienie ligi. Podłączam wąsiki.
+Będziesz klikać tą drugą myszką? To moja kuzynka. Delikatnie!
+Liga działa. Sprawdziłam od środka, siedzę w kablach.
+[ladowanie]
+Popycham ten pasek ładowania noskiem. Ciężki!
+Zajmuję dwadzieścia pikseli w rogu. Więcej nie potrzebuję.
+[kibic]
+Jedno ziarenko popcornu i mam kolację na trzy dni.
+Śledzę twój kursor. To rodzina, muszę mieć na niego oko.
+Chrupię po cichutku, żeby nie zakłócać sygnału.
+Klikasz szybciej, niż ja biegam w kołowrotku. Szacunek.
+[zabojstwo]
+Co za klik! Kuzynka pod twoją ręką pęka z dumy!
+Cel usunięty. Kosz opróżniony. Pip!
+Pip! Zapisuję ten moment. I robię kopię zapasową.
+Trafienie potwierdzone. Wąsiki łapią pełny zasięg!
+[seria]
+Delete, Delete, Delete! Klawisz mi się zaciął! Pip!
+Licznik mi się przegrzał! Chłodzę go wodą z nakrętki!
+[smierc]
+Restart. Po restarcie zawsze działa lepiej.
+Zniknęliśmy z mapy? Zaraz wczytam nas ponownie, pip.
+Błąd tymczasowy. Ty działasz bez zarzutu.
+Mam okruszek sera na pocieszenie. Cały dla ciebie.
+Jestem mała, ale kibicuję w pełnej rozdzielczości.
+[wygrana]
+Wygrana zapisana na dysku! I na karteczce, dla pewności.
+PIP! Tym razem wielkimi literami z radości!
+Dostęp do zwycięstwa przyznany! Hasło brzmiało: ser.
+[przegrana]
+Ten mecz miał parę dziur. Ser też ma, a jaki dobry!
+Proponuję wyłączyć smutek i włączyć ponownie. Na mnie działa.
+Raport: punktów brak, zabawa była, sera starczy dla dwojga.
+[karta]
+Obliczam… {postac}, kilka kart, jedna mysz. Wynik: „{karta}”.
+Jako {postac} klikam „{karta}”. Raz łapką, raz ogonkiem.
+[przedmiot]
+Przegryzłam się do sklepu! {postac} i ja celujemy w „{przedmiot}”.
+{postac}? Jedno zapytanie do bazy i znajduję „{przedmiot}”.
+Jako {postac} instaluję „{przedmiot}”. Miejsca na dysku starczy.

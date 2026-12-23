@@ -27,6 +27,13 @@ pub struct Ustawienia {
     /// false = trzyma się dolnej krawędzi ekranu.
     pub caly_ekran: bool,
     pub na_pelnym_ekranie: bool,
+    /// Psoci też wtedy, gdy na ekranie jest gra albo film.
+    pub psoci_w_grze: bool,
+    /// Ogląda mecz League of Legends z rogu ekranu i mówi, co sam by kupił i wybrał.
+    #[cfg(feature = "liga")]
+    pub liga_oglada: bool,
+    #[cfg(feature = "liga")]
+    pub liga_radzi: bool,
     pub domek: bool,
     /// Zimą: płatki na ekranie, bałwan przy domku i zabawy na śniegu.
     pub snieg: bool,
@@ -119,6 +126,12 @@ impl Default for Ustawienia {
             rusza_ikony: true,
             caly_ekran: true,
             na_pelnym_ekranie: false,
+            psoci_w_grze: false,
+            #[cfg(feature = "liga")]
+            // Czyta obraz gry i dane konta z programu ligi, więc każdy włącza to sam.
+            liga_oglada: false,
+            #[cfg(feature = "liga")]
+            liga_radzi: true,
             domek: true,
             dzwieki: true,
             glosnosc: 40,

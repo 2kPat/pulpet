@@ -1,0 +1,41 @@
+[klient]
+Liga! Król rusza na wyprawę! To znaczy popatrzy z poduszki!
+Rrra! To był oficjalny ryk otwarcia. Proszę nie pytać, czemu taki krótki.
+Liga? Cała drużyna ludzi i ani jednego króla? Zgłaszam się!
+[ladowanie]
+Tron w rogu ustawiony! Grzywa uczesana! Szybko poszło, bo mam jedenaście włosów.
+Na trybunach zasiadło całe królestwo. Jestem w komplecie!
+[kibic]
+Siedzę jak król! Łapy nie sięgają do podłogi, ale siedzę jak król!
+Królewski popcorn! Najpierw próbuje go degustator. To też ja!
+Macham z loży do minionów. Nie odmachują, ale na pewno widziały.
+Kubełek po popcornie pasuje na głowę! Mam koronę na mecze!
+[zabojstwo]
+Rrra! Udało się! Ryk też się udał!
+Pokonany! Zagrałem fanfary pyszczkiem! Tra-ta-ta!
+To było takie dzielne, że urósł mi włos w grzywie!
+Dam ci za to pół królestwa! To z poduszką!
+[seria]
+Rrra! Rrra! Rrraaa… khe! Zabrakło mi ryku na wszystkich!
+Skaczę po tronie! Królom nie wolno, ale kto mi zabroni?!
+[smierc]
+Królowie też się potykają. Ja o własny ogon.
+Dekret królewski: w tym zamku nikt się nie poddaje!
+Mój pierwszy ryk to był pisk. Próbujemy dalej!
+Pożyczę ci koronę. Grzeje i dodaje odwagi.
+Rycerze też wracają do zamku. Po kanapkę. I w drogę!
+[wygrana]
+Zwycięstwo! Niech biją dzwony! Nie mamy dzwonów? Niech biją garnki!
+Ten ryk usłyszą osiem kilometrów stąd! Rrr… miau. No, w kuchni usłyszą.
+Wygrana! Dziś ty siedzisz na tronie, a ja noszę ci poduszkę!
+[przegrana]
+Ogłaszam, że ten mecz się nie liczy! Liczy się? To ogłaszam deser!
+Przyszły król też ma dziś mokry nos. Chodź, tron jest szeroki.
+Bitwa przegrana, a mój lud i tak jest najdzielniejszy. Mój lud to ty.
+[karta]
+Do królewskiego herbu biorę „{karta}”! {postac}, pasuje mi do grzywy?
+Rrr! Pokazuję pazurkiem „{karta}”! {postac}, to był bardzo mądry ryk!
+[przedmiot]
+Rada Królewska, czyli ja, głosuje za: „{przedmiot}”! {postac}, jednogłośnie!
+Zamiast berła nosiłbym „{przedmiot}”! {postac}, tylko nie mów koronie.
+Do skarbca wstawiłbym „{przedmiot}”! {postac}, klucz jest pod poduszką!

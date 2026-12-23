@@ -1,0 +1,41 @@
+[klient]
+Liga?… Już? Dopiero co zamknąłem oko. To drugie.
+Gramy… świetnie. Ja w tym czasie rozgrzeję powieki.
+Dzisiaj liga? Nastawiłem budzik co pięć minut, żeby nic nie przegapić.
+[ladowanie]
+Ładuje się… to ja tylko… na momencik… chrrr. Jestem, jestem!
+Wtulam się w róg ekranu. Obejrzę wszystko, co się zmieści między drzemkami.
+[kibic]
+Nie śpię. Oglądam przez powieki.
+Ile tam biegania… dobrze, że ty to robisz, a nie ja.
+Popcorn… chrup… cisza… chrup. O, to ja tak chrupałem.
+Popcorn z eukaliptusem. Nie częstuję, bo dla ludzi trujący… to z troski.
+[zabojstwo]
+Mamy go… z emocji ścisnąłem gałąź. Trzeszczy.
+Brawo!… O. Obudziłem się od własnego krzyku.
+Położony spać… trochę mu zazdroszczę.
+Takie szybkie ruchy… ja bym po tym spał do środy.
+[seria]
+Jeden… drugi… trzeci… a ja właśnie miałem ziewać. Odwołuję ziewanie!
+Lewe oko otwarte, prawe też! Naraz! Ostatnio tak było na wiosnę.
+[smierc]
+Szary ekran… przytulny. Krótka drzemka i wracamy.
+Parę sekund leżenia… dla mnie to ledwo pół ziewnięcia.
+Pożyczyć ci moją gałąź? Świetnie się na niej czeka.
+Łapka za łapką… tak wchodzę na drzewo. Tak wrócimy.
+To nie koniec… na koniec ktoś by mnie obudził.
+[wygrana]
+Wygrana! Należy się nam nagroda… po dwadzieścia godzin snu na głowę.
+Mokro mi w oku… to ze szczęścia. Albo od ziewania. Nie, ze szczęścia.
+Cały mecz bez drzemki! No… prawie. Wygrana piękna, środek mi opowiesz.
+[przegrana]
+Przegrana… trzeba się z tym przespać. Ja zacznę, pokażę, jak to się robi.
+Na przegraną pomaga nicnierobienie. Długie. W kocyku. Zrobię ci miejsce.
+Nie martw się… po jednej drzemce nie będę pamiętał, że był jakiś mecz.
+[karta]
+Mam dwa kciuki na jednej łapce i oba wskazują „{karta}”. Widzisz, {postac}?
+{postac}… karty… ziew… „{karta}”. Tę wziąłbym nawet przez sen.
+[przedmiot]
+Śnił mi się sklep, {postac} i „{przedmiot}”. Ja swoim snom wierzę.
+Zanim zasnę… {postac}, złoto, „{przedmiot}”. To moje zdanie na dziś. Chrrr.
+Po „{przedmiot}” zszedłbym nawet z drzewa. {postac}, doceń, jakie to wyznanie…

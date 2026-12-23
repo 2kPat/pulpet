@@ -1,8 +1,13 @@
 [package]
 name = "zwierzak"
-version = "1.4.3"
+version = "1.5.0"
 edition = "2024"
 description = "PulPet, zwierzak na pulpicie"
+
+[features]
+default = ["liga"]
+# Kibicowanie w League of Legends. Bez niego: --no-default-features.
+liga = ["windows/Media_Ocr", "windows/Graphics_Imaging", "windows/Storage_Streams", "windows/Globalization"]
 
 [dependencies]
 eframe = { version = "0.38.1", default-features = false, features = ["glow", "accesskit"] }

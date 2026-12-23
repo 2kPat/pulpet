@@ -1,0 +1,41 @@
+[klient]
+Coś się świeci na ekranie! Liga? Widzę plamę, ale się cieszę!
+Gramy? Rozgrzewam silnik! Przepraszam za ten kubek.
+Słyszę ligę! Tup, tup, już biegnę! Gdzie tu jest hamulec?
+[ladowanie]
+Parkuję w rogu ekranu. Róg do rogu, pasujemy.
+Ładuje się? To podejdę bliżej. Jeszcze bliżej. O, szyba.
+[kibic]
+Ten popcorn jest pyszny. Albo to styropian. Pyszny!
+Kibicuję temu małemu, kolorowemu! To ty, prawda?
+Od początku meczu niczego nie potrąciłem. Sam jestem w szoku.
+Zielony pasek to dobrze? To kibicuję zielonemu paskowi!
+[zabojstwo]
+Łup! Nie wiem kogo, ale pięknie!
+Trafiony! Ja tak celnie trafiam tylko w szafę.
+Co za szarża! Zadąłbym w róg, ale mam go na nosie!
+Hurra! Tupię z radości, trzymaj biurko!
+[seria]
+Ilu ich było? Mnie się zlali w jednego, ale dużego!
+Uwaga, ciężarówka bez hamulców! A, to my? To jedziemy!
+[smierc]
+Pancerz się wyklepie i jedziemy dalej.
+Ja wpadam na ściany codziennie. I co? I wstaję!
+Stłuczka. Zdarza się najlepszym kierowcom.
+Weźmiemy większy rozbieg i jeszcze raz!
+To ziemia podskoczyła. Znam ją, często tak robi.
+[wygrana]
+Wygrana! Będę tańczyć! Proszę zabrać wazon!
+Meta! Minąłem ją dawno temu, ale jeszcze hamuję!
+Zwycięstwo! Tak tupałem, że sąsiedzi z dołu też już wiedzą!
+[przegrana]
+Ściana okazała się twardsza. Ukłony dla ściany. Cofamy i jeszcze raz.
+Przegrana? Z mojej odległości wygląda zupełnie jak wygrana.
+Skóra gruba, a też mi przykro. Posiedźmy chwilę, potem tupniemy.
+[karta]
+Jako {postac} biorę „{karta}”! O ile to nie plama na szybie.
+{postac}? Pokazuję rogiem: „{karta}”. Przepraszam za dziurkę.
+[przedmiot]
+Jako {postac} wjeżdżam do sklepu po „{przedmiot}”. Drzwi odkupię.
+Mrużę oczy… Gra {postac}, a na półce widzę „{przedmiot}”? Biorę!
+{postac} w sklepie, a ja nadziewam na róg „{przedmiot}”. Nie oddam!

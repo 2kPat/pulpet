@@ -1,0 +1,50 @@
+[klient]
+Mmm… premiera! Proszę o miejsce w loży i dyskretne światło.
+Liga? Chwileczkę, to nie jest grzywka meczowa.
+Zaczynamy od wyboru skórki. Strój to połowa sukcesu, mówię jako znawczyni.
+
+[ladowanie]
+Składam nóżki, rozkładam wełnę. Róg ekranu właśnie zyskał na urodzie.
+Oglądam portrety przed meczem. Fryzury ładne. Moja ładniejsza.
+
+[kibic]
+Jem popcorn po jednym ziarenku. Damy się nie spieszą.
+Ćwiczę pozę kibica: szyja lekko w bok, wzrok zamyślony. I jak?
+Podoba mi się ten spacer przez krzaki. Wykorzystam go na wybiegu.
+Popcorn w kolorze kości słoniowej. Świetnie wygląda przy mojej wełnie.
+
+[zabojstwo]
+Mmm! Tyle gracji widuję zwykle tylko w lustrze.
+Pokonany, a nam ani loczek nie drgnął!
+Zachwycające! Przez chwilę nie myślałam o sobie.
+To było eleganckie. Kłaniam się całą szyją.
+
+[seria]
+Rzucam na scenę własny loczek! Proszę go oprawić w ramkę!
+Jeden po drugim, jak na wybiegu! Grzywka stanęła mi dęba i niech stoi!
+
+[smierc]
+Ekran zrobił się szary. Nam w szarym do twarzy.
+Mmm… zanucę ci coś, zanim wrócimy.
+Szybka zmiana fryzury i znów na wybieg.
+W Andach też się potykamy. Byle z wdziękiem.
+Szyja wysoko. Stamtąd upadki wyglądają na malutkie.
+
+[wygrana]
+Wygrana! Proszę o wspólne zdjęcie: mój lewy profil i twój wynik.
+Mmm-mmm-mistrzostwo! Nuciłam o tym od pierwszej minuty.
+Wygrana! Do zagrody wracam po płatkach róż. Albo po sianku, byle równo.
+
+[przegrana]
+Przegrana jest jak nieudane strzyżenie. Odrośnie i będzie jeszcze ładniej.
+Przegraliśmy, ale z klasą. Nie plunęłam ani razu, a miałam ochotę.
+Oprzyj się o moją wełnę. Pochłania smutki i nie gryzie.
+
+[karta]
+Jako {postac} biorę „{karta}”. Pasuje mi do oczu i do planów.
+{postac} i „{karta}”? Mmm, co za zestaw. Wyszłabym w tym na wybieg.
+
+[przedmiot]
+{postac}? Dobieram „{przedmiot}” pod kolor wełny. Pasuje.
+Jako {postac} biorę „{przedmiot}”. Proszę nie pakować, wychodzę w tym.
+Przeszłam cały sklep i wzdycham tylko raz: „{przedmiot}”. {postac} też ma gust.

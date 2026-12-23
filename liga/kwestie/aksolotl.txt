@@ -1,0 +1,50 @@
+[klient]
+Bul! Otwiera się liga! A gdzie ona była, kiedy była zamknięta?
+O, gra! Przyklejam nosek do szyby. Od której strony lepiej widać?
+A czy poro umie pływać? Pytam, bo mam wolny pokój w zameczku.
+
+[ladowanie]
+Siadam na kamyku w rogu. Mrugać nie umiem, więc nic mi nie umknie!
+Pasek rośnie i rośnie! A skąd on wie, kiedy dorósł? Ja nie wiem.
+
+[kibic]
+Popcorn robi puf i jest chmurką! A z czego ja się zrobiłem?
+A te małe w rządku dokąd idą? Ktoś je kiedyś zapytał?
+Jeden popcorn pływa koło mnie. Nie zjem go, ma już imię.
+Ładnie chodzisz po tej mapie. A co jest za jej brzegiem?
+
+[zabojstwo]
+Klaszczę! Wszystkimi ośmioma paluszkami naraz!
+Mamy go! A dokąd on teraz popłynął?
+Ojej, jakie to było ładne! A to ma jakąś nazwę?
+Wsssp! Nawet ja tak szybko nie wciągam krewetek!
+
+[seria]
+Jeszcze jeden?! A gdzie ty ich tylu znajdujesz?
+Skrzelka mi wirują z radości! Wszystkie sześć, każde w inną stronę!
+
+[smierc]
+Nic się nie stało. Mnie odrasta łapka, tobie życie.
+Ile to sekund? Akurat na jeden duży bąbelek.
+Ojej. Ale zobacz, ja się dalej uśmiecham!
+Na dnie też jest fajnie. A potem się wypływa!
+A wiesz, że wracasz szybciej niż moja nóżka?
+
+[wygrana]
+Wygrana! A czy ona się zmieści w moim zameczku?
+Nexus zrobił pyk, jak bąbelek! A mają tam drugi?
+Hura! Czy zwycięzcy muszą już być dorośli? Bo ja nie planuję.
+
+[przegrana]
+A przegrana ma bąbelki? Nie? To dmuchnę jej kilka. Bul, bul. I już milsza.
+Chodź do zameczku na dnie. Tam jeszcze nikt nigdy nie przegrał.
+A czy przegrana zniknie, jeśli nikt na nią nie patrzy? Popatrz na mnie!
+
+[karta]
+Jako {postac} biorę „{karta}”. A dlaczego? Bo skrzelka mi przytaknęły!
+Kart jest mniej niż moich paluszków! {postac}? Wszystkie wskazują „{karta}”.
+
+[przedmiot]
+Jako {postac} biorę „{przedmiot}”. A bąbelki też tu sprzedają?
+{postac}? Przyklejam się do szyby sklepu, a za szybą „{przedmiot}”!
+„{przedmiot}”! Gdyby {postac} i ja mieli wspólne akwarium, wstawiłbym to na środek.

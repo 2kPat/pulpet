@@ -1,0 +1,41 @@
+[klient]
+Drużyno, zbiórka! Ty grasz, ja chlapię z trybun!
+Gramy? Mój kamyk już ma na sobie szalik kibica!
+Liga! Mecz! Sprawdzam, czy ekran nie jest za suchy.
+[ladowanie]
+Kładę się w rogu na plecach. Najlepsze trybuny!
+Zanim się załaduje: łapka na łapkę i okrzyk! Plusk!
+[kibic]
+Popcorn na brzuchu, łapki za głową. Można kibicować.
+Moczę łapki w misce, żeby lepiej klaskały. Plask!
+Szukam na mapie rzeki. Zawsze zaczynam od rzeki.
+Komentuję mecz kamykowi. Bardzo się wciągnął.
+[zabojstwo]
+Goool! Sędzia kamyk uznaje!
+Klaszczę wszystkim, co mam mokre! Czyli wszystkim!
+Co za zagranie! Aż padłam z wrażenia na plecki.
+Pokonany! Przybij łapkę! Tak, jest mokra.
+[seria]
+Kilka goli w jednej akcji! Rzucam rybę na boisko!
+Fala za falą! Zaraz zaleje mi trybunę! Niech zalewa!
+[smierc]
+Chwila na brzegu i znowu skaczemy na główkę!
+Trzymam cię za łapkę. Nigdzie nas nie zniesie.
+Na zjeżdżalni czasem ląduje się pod wodą. Wypływamy!
+Woda w uszach? Potrząsamy głową i jazda dalej!
+Dopóki gra trwa, dopinguję. Potem zresztą też.
+[wygrana]
+Wygrana! Zjeżdżam po niej jak po mokrej skale, ziuuu!
+Mamy to! Puchar z muszli dla całej ekipy!
+Mistrzostwo! Wszyscy do wody, kto w ubraniu, ten też!
+[przegrana]
+Przegraliśmy, ale zjeżdżalnia jest czynna. Idziesz?
+Tamci wygrali mecz, ale to ja mam ciebie w drużynie.
+Kamyk mówi, że było blisko. Kamyk zna się na sporcie.
+[karta]
+Jako {postac} wyławiam „{karta}”! Śliska, ale moja!
+{postac} plus „{karta}” to mój skład marzeń!
+[przedmiot]
+Jako {postac} chowam pod pachę „{przedmiot}”. Obok kamyka.
+{postac} wchodzi na boisko, a ja podaję „{przedmiot}”!
+Nurkuję po „{przedmiot}”! Jako {postac} bez tego nie wypływam.

@@ -1,0 +1,41 @@
+[klient]
+Liga! Moje ulubione słowo! Zaraz po „spacer”, „piłka” i „kość”!
+Idziesz grać? A mogę z tobą? Już siedzę! Już siedzę!
+Czy w tej grze coś się rzuca? Bo ja mogę przynosić!
+[ladowanie]
+Siad! Sam sobie powiedziałem! Siedzę w rogu i patrzę!
+Pasek się ładuje, ogon merda! Zobaczymy, kto szybciej!
+[kibic]
+Popcorn spadł na podłogę! Już nie leży na podłodze!
+Patrzę na ciebie. Na ekran. Na ciebie! Na ekran! Na ciebie!
+Popatrz na mnie! Nie, nie patrz, graj! Ale potem popatrz!
+Coś szeleści! Smakołyki?! A, popcorn! Popcorn to też smakołyki!
+[zabojstwo]
+Hau! Wiedziałem! Od szczeniaka wiedziałem!
+Kto jest dobrym człowiekiem? No kto? Ty!
+Złapany! Hau! A teraz przynieś! Ja bym przyniósł!
+Ogonem przewróciłem miskę! Warto było!
+[seria]
+Tyle radości naraz! Nie wiem, w którą stronę merdać!
+Skaczę! Szczekam! Skaczę i szczekam! Umiem wszystko naraz!
+[smierc]
+Poczekam tu na ciebie. Umiem świetnie czekać.
+I tak jesteś najlepszym człowiekiem na świecie!
+Liżę cię po ręce. Lepiej? A teraz? To jeszcze raz!
+Wrócimy! Piłka też zawsze wraca! Sam ją noszę!
+Nic się nie stało! Merdam za nas dwoje!
+[wygrana]
+WYGRANA! Szczekam przez okno, niech cała ulica wie!
+Najlepszy dzień w życiu! Wczoraj też był, ale dziś lepszy!
+Wygrana! Czyli teraz spacer?! Idę po smycz!
+[przegrana]
+Przegrana? A co to? Bo ja się świetnie bawiłem!
+Kładę ci głowę na kolanach i nie zdejmę, aż się uśmiechniesz.
+Nie umiem być smutny, gdy tu siedzisz! Próbowałem! Nie wychodzi!
+[karta]
+Jako {postac} biorę „{karta}”! Albo wszystkie! Nie, „{karta}”!
+{postac}? Wywąchałem „{karta}”! Nos mówi, że to ta!
+[przedmiot]
+Jako {postac} biegnę po „{przedmiot}”! Już niosę! Już niosę!
+{postac} w sklepie, a ja szczekam na półkę: „{przedmiot}”! Hau!
+O, „{przedmiot}”! {postac} i ja złapalibyśmy to w locie!

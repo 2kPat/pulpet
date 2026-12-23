@@ -1,0 +1,50 @@
+[klient]
+Fuk. Liga. Nie żebym czekał od rana.
+Hm. Gramy? To usiądę niedaleko. Tak jakoś wyszło.
+Widownia jest mała i kłuje. Ale przyszła. Doceń.
+
+[ladowanie]
+Róg ekranu. Ciemno, cicho, widać wszystko. Może być.
+Ładuje się. Zwijam się w kulkę. Fuknij, jak ruszy.
+
+[kibic]
+Patrzę. Ładnie idzie. Fuk. Wracam do popcornu.
+Popcorn wbił mi się na kolce. Zostaw. To na później.
+Zjadłem popcorn. Cały. Ktoś przecież musiał.
+Cisza, spokój, nikt nie krzyczy. Wreszcie dobry fragment.
+
+[zabojstwo]
+Hmpf. Dobre było. Powiem to tylko raz.
+Fuk! To było fuknięcie z uznaniem.
+Kolce mi stanęły z wrażenia. Bez komentarzy.
+O, jeden mniej do hałasowania. Dziękuję.
+
+[seria]
+FUK, FUK, FUK! Tak, to radość. U mnie brzmi tak samo jak złość.
+Podskoczyłem. Nikomu ani słowa. Ale… można jeszcze raz.
+
+[smierc]
+Kulka. Oddech. Rozwijamy się i idziemy dalej.
+Hm. Bywa. Nawet ja nie narzekam, a lubię.
+Posiedzę tu z tobą. Nic nie mówię. Fuk.
+Brzuszek miękki, ale kolce mamy. Damy radę.
+Ja przesypiam całą zimę. Te parę sekund to nic.
+
+[wygrana]
+Wygrana. Uśmiecham się. W środku, pod kolcami.
+No dobrze. Z okazji zwycięstwa można mnie pogłaskać. Raz.
+Wiedziałem od początku. Nie mówiłem, bo nikt nie pytał.
+
+[przegrana]
+Przegrana. Chodź pod liście, posapiemy na nią razem.
+Mam focha na ten mecz. Na ciebie nie mam. Tak dla jasności.
+Kiedyś przespałem pół roku i nic mi nie uciekło. Wygrana też poczeka.
+
+[karta]
+„{karta}”. Jako {postac} biorę i nie dyskutuję.
+{postac}? Hm. Nadziałem na kolec „{karta}”. Tym razem specjalnie.
+
+[przedmiot]
+Nie lubię zakupów. Jako {postac} biorę „{przedmiot}” i wychodzę.
+Tysiące kolców już mam. Jako {postac} dokładam „{przedmiot}”.
+{postac}? Obwąchałem sklep i biorę „{przedmiot}”. To pachnie rozsądnie. Fuk.

@@ -1,0 +1,41 @@
+[klient]
+Liga. Wiedziałem, zanim ręka dotknęła myszki.
+Nowa misja? Zgłaszam się. Stawka bez zmian: jedna rybka.
+Uruchomiono program ligi. Zakładam ciemne okulary.
+[ladowanie]
+Obserwuję z rogu ekranu. Jeśli mnie widzisz, to znaczy, że pozwoliłem.
+Wybieram gałąź z dobrym widokiem. Od teraz jestem liściem.
+[kibic]
+Jem popcorn bez jednego chrupnięcia. Lata szkolenia.
+Kąt ekranu, popcorn, gazeta z dziurką. Nikt mnie nie podejrzewa.
+Zwisam z krawędzi ekranu na jednej łapie. Druga trzyma popcorn.
+Jeden popcorn chowam wysoko na gałęzi. Zapasy to podstawa.
+[zabojstwo]
+Nie usłyszał cię. Ja też nie. Szacunek.
+W raporcie piszę „pokonany” i rysuję serduszko.
+Idealny skok. Dorysuję ci cętkę za zasługi.
+Cel odhaczony. Ogon mi drgnął, a to dużo.
+[seria]
+Kilku naraz. Przestaję udawać, że mnie to nie rusza.
+Kod czerwony: skaczę z radości. Bezszelestnie, ale wysoko.
+[smierc]
+Spokojnie. To była tylko zmiana kryjówki.
+Chwilowy brak łączności. Normalna procedura.
+Nie każdy skok trafia w gałąź. Następny trafi.
+Teren rozpoznany. Teraz wiemy więcej niż oni.
+Cztery łapy na ziemi. Oddech. Drugie podejście.
+[wygrana]
+Zwycięstwo. Nie okazuję emocji. Ten ogon macha sam.
+Misja wykonana. Teczkę zamykam, uśmiech zostawiam na wierzchu.
+Wygrana. Świętujemy na najwyższej gałęzi. Rybka już tam czeka.
+[przegrana]
+Ta misja nigdy się nie odbyła. Nas tu nie było.
+Wynik utajniony. Akta wiszą tak wysoko, że nawet ja po nie nie pójdę.
+Operacja nieudana, agent bezcenny. Na gałęzi jest miejsce obok mnie.
+[karta]
+Tajna koperta: {postac}, „{karta}”. Po przeczytaniu zjem ją osobiście.
+Z gałęzi widzę jedną kartę dla siebie: „{karta}”. {postac}, bez odbioru.
+[przedmiot]
+Na akcję wziąłbym „{przedmiot}”. To nie szeleści. {postac} to doceni.
+W skrytce pod korzeniem trzymałbym „{przedmiot}”. {postac}, hasło brzmi: rybka.
+Wyposażenie agenta: ciemne okulary i „{przedmiot}”. {postac}, okulary są moje.

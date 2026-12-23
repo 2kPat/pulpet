@@ -10,6 +10,7 @@ Mały zwierzak, który mieszka na ekranie komputera z Windows. Chodzi po pulpici
 - **Film i muzyka razem:** gdy leci YouTube, film albo stream na Discordzie, siada przodem do ekranu, obok spada kubełek, wpada do niego popcorn, a on co chwilę sięga po niego łapką (słoń trąbą, żaba językiem). Gdy kubełek jest pusty, trzepie nim do góry dnem w nadziei na ostatnie ziarenko. Czasem ogląda się przez ramię i pyta, czy film się podoba; głaskanie znaczy „tak”. Gdy gra piosenka, zakłada słuchawki i tańczy w jej rytmie, każdy gatunek po swojemu, a w dymku pokazuje tytuł i prawdziwe słowa piosenki, równo z muzyką. Gdy ich nie znajdzie, śpiewa własne przyśpiewki.
 - **Obrazki zza ekranu:** co jakiś czas wyciąga zza brzegu monitora śmieszne zdjęcie albo gif (jest ich 100) i mówi, co o nim myśli. Przy dwóch monitorach zawsze z zewnętrznej strony. Każdy gatunek ma własne zdanie o każdym obrazku, o filmach i o piosenkach.
 - **Humory:** za dużo śnieżek, zburzony bałwan albo brak uwagi go złości. Zły tupie, nie tańczy, a kursor oddaje dopiero po porządnym szarpaniu. Humor wraca po głaskaniu, czymś dobrym do jedzenia, zabawie albo przeprosinach. Bywa też dumny, zawstydzony, zdziwiony, ciekawski, stęskniony albo zaspany, zależnie od tego, co się dzieje.
+- **League of Legends:** w czasie meczu siada z popcornem w rogu gry i kibicuje. Gdy go klikniesz, mówi, jaki przedmiot by teraz kupił, a przy wyborze kart w ARAM: Mayhem, którą by wziął, gdzie leży i jakie oceny (S, A, B, C) mają wszystkie trzy dla twojej postaci. Trzeba go najpierw włączyć, opis [niżej](#league-of-legends).
 - **Ubranka:** 27 rzeczy w kilku kolorach. Każdy zwierzak pamięta swój strój, a gotowy strój zapiszesz jako naklejkę PNG.
 - **Pomoc:** minutnik z dowolnym czasem, przypomnienia o wodzie, oczach i ruchu, stan komputera.
 - **Spokój:** jedna opcja wycisza wszystko, zwierzak sam milknie, gdy gra albo mówi inny program, śnieg pada mało, średnio, dużo albo wcale, a na czas filmu albo gry na pełnym ekranie zwierzak sam znika (da się to przełączyć).
@@ -48,12 +49,27 @@ Wynik powinien być taki sam jak w pliku `PulPet.exe.sha256` przy wydaniu (wielk
 
 Gdy w Windows działa Inteligentna kontrola aplikacji (Smart App Control), może zablokować program bez możliwości obejścia. Nie warto jej wyłączać dla zwierzaka.
 
+## League of Legends
+
+Włączenie: okno zwierzaka → **Pomocnik** → **Liga** → **Ogląda ze mną ligę**. Gra musi działać w trybie **Borderless** (bez ramek).
+
+- **Przedmiot teraz:** kliknij zwierzaka w lewym dolnym rogu gry. Odpowie, co by kupił i ile złota brakuje. Sam odzywa się na początku meczu i po śmierci.
+- **Karty w ARAM: Mayhem:** gdy pojawi się wybór, mówi, którą kartę by wziął. Nazwy czyta z obrazu gry, więc Windows musi mieć zainstalowany język, w którym masz grę.
+- **Nazwy** przedmiotów i kart są w języku gry, np. po polsku albo po angielsku.
+- **To tylko opinia zwierzaka.** Liczy ją z wyników meczów ARAM ([aramhex-data](https://github.com/czgreat/aramhex-data), CC BY-NC 4.0), więc w zwykłej grze i na Arenie rady są słabsze.
+- **Psoty** są w czasie gry wyłączone, a myszy zwierzak w lidze nigdy nie rusza.
+
+Program nie czyta pamięci gry i niczego w niej nie zmienia. Korzysta z danych, które gra sama udostępnia na komputerze (Live Client Data API). Riot go jednak nie sprawdzał i nie ma gwarancji, że zawsze będzie go tolerował. Używasz na własną odpowiedzialność.
+
+PulPet isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
+
 ## Co program robi na komputerze
 
 - Dla zabawy łapie kursor, przesuwa albo zwija okna i przestawia ikony na pulpicie. Każdą psotę można wyłączyć: okno zwierzaka → **Zachowanie** → **Psoci**. Ikony wracają na miejsce przyciskiem **Odłóż na miejsce**.
 - Żeby poznać film i piosenkę, pyta Windows o tytuł tego, co właśnie gra, i sprawdza, który program wydaje dźwięk. Tempo piosenki liczy z głośności dźwięku na głośnikach, a stream na Discordzie poznaje po tym, że w jego oknie coś się rusza (obraz zmniejszony do 32×18 punktów). Mikrofonu nie używa, dźwięku ani obrazu nie nagrywa, nie zapisuje i nie wysyła. Wyłączenie: okno zwierzaka → **Zachowanie** → **Razem**.
 - Ustawienia i pamięć zwierzaka zostają w folderze `PulPet-dane` obok programu.
-- Z internetem łączy się w dwóch sprawach: sprawdza i pobiera nową wersję z GitHuba oraz szuka słów piosenek w otwartej bazie LRCLIB (lrclib.net). Do LRCLIB wysyła tylko tytuł i wykonawcę piosenki, która właśnie gra (krótki podcast może czasem wziąć za piosenkę); słowa trzyma w pamięci i nie zapisuje ich na dysku. Nie wysyła żadnych innych danych o tobie ani o komputerze; obie strony widzą adres IP, jak przy zwykłym wejściu na stronę. Szukanie słów wyłączysz w oknie zwierzaka: **Zachowanie** → **Razem** → **Prawdziwe słowa piosenek**.
+- Po włączeniu dodatku do League of Legends pyta grę na tym samym komputerze o przebieg meczu, a otwarty program ligi o poziom i rangę (kluczem, który program ligi zostawia na czas działania w pliku `lockfile`). W trakcie wyboru kart patrzy na pas obrazu gry z ich nazwami. Nic z tego nie zapisuje ani nie wysyła.
+- Z internetem łączy się w dwóch sprawach: sprawdza i pobiera nową wersję z GitHuba oraz szuka słów piosenek w otwartej bazie LRCLIB (lrclib.net). Z włączonym dodatkiem do ligi raz dziennie pobiera też listy przedmiotów i kart z GitHuba, Data Dragon i CommunityDragon, bez wysyłania im czegokolwiek o graczu. Do LRCLIB wysyła tylko tytuł i wykonawcę piosenki, która właśnie gra (krótki podcast może czasem wziąć za piosenkę); słowa trzyma w pamięci i nie zapisuje ich na dysku. Nie wysyła żadnych innych danych o tobie ani o komputerze; obie strony widzą adres IP, jak przy zwykłym wejściu na stronę. Szukanie słów wyłączysz w oknie zwierzaka: **Zachowanie** → **Razem** → **Prawdziwe słowa piosenek**.
 
 ## Aktualizacje
 

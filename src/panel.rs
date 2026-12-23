@@ -1146,6 +1146,7 @@ impl Okno {
             wiersz(ui, d, &mut co, &mut u.lapie_kursor, "Łapie kursor", "Potrafi złapać strzałkę myszy i chwilę jej nie oddać.", &[]);
             wiersz(ui, d, &mut co, &mut u.rusza_okna, "Rusza oknami", "Czasem przeciągnie albo zwinie otwarte okno.", &[("Przeciągnij", PrzesunOkno, 0), ("Zminimalizuj", ZminimalizujOkno, 0)]);
             wiersz(ui, d, &mut co, &mut u.rusza_ikony, "Rusza ikonami", "Przestawia ikony na pulpicie. Zawsze da się je odłożyć.", &[("Przesuń jedną", PrzesunIkone, 0), ("Odłóż na miejsce", IkonyNaMiejsce, 0)]);
+            wiersz(ui, d, &mut co, &mut u.psoci_w_grze, "Psoci też w czasie gry", "Gdy wyłączone, przy grze i filmie na pełnym ekranie nie wyciąga obrazków, nie łapie kursora i nie rusza oknami. W League of Legends myszy nie dotyka nigdy.", &[]);
         });
         grupa(ui, "Mieszka", false, |ui| {
             wiersz(ui, d, &mut co, &mut u.ukryty, "Schowany", "Znika z ekranu, a jego domek zostaje.", &[]);
@@ -1214,6 +1215,8 @@ impl Okno {
             minuty(ui, &mut u.ruch_min, 45, &[20, 30, 45, 60, 90, 120], "Ruch", "Przypomni, żeby wstać i się przeciągnąć.");
             wiersz(ui, self.dziala, &mut co, &mut u.czuwa, "Komputer", "Ostrzeże, gdy kończy się miejsce na dysku, bateria albo pamięć.", &[("Jak się ma?", Polecenie::StanKomputera, 0)]);
         });
+        #[cfg(feature = "liga")]
+        self.liga(ui);
         grupa(ui, "Zapamięta", false, |ui| self.wlasne_przypomnienia(ui, t));
         grupa(ui, "Odliczy", false, |ui| {
             ui.add_space(4.0);
@@ -1262,6 +1265,17 @@ impl Okno {
                 self.powiedz(t, format!("Odlicza {ile} min"));
             }
         }
+    }
+
+    #[cfg(feature = "liga")]
+    fn liga(&mut self, ui: &mut Ui) {
+        let (u, d) = (&mut self.u, self.dziala);
+        grupa(ui, "Liga", false, |ui| {
+            wiersz(ui, d, &mut None, &mut u.liga_oglada, "Ogląda ze mną ligę", "W czasie meczu League of Legends siada z popcornem w lewym dolnym rogu gry i kibicuje. Zna też poziom i rangę z otwartego programu ligi; te dane nie opuszczają komputera. Gra musi być w trybie Borderless.", &[]);
+            ui.add_enabled_ui(u.liga_oglada, |ui| wiersz(ui, d, &mut None, &mut u.liga_radzi, "Mówi, co by kupił i wybrał", "Kliknij go w grze, a powie, jaki przedmiot teraz. Sam odzywa się w sklepie, po śmierci i przy wyborze kart w ARAM: Mayhem, z oceną S, A, B albo C dla Twojej postaci. Nazwy kart czyta z obrazu gry i niczego nie zapisuje.", &[]));
+            let dane = crate::liga::dane::latka().map_or("Dane pobiorą się przy pierwszym meczu".into(), |l| format!("Dane z gier ARAM, łatka {l}"));
+            drobne(ui, &format!("{dane}. Źródło: github.com/czgreat/aramhex-data (CC BY-NC 4.0). PulPet nie jest produktem Riot Games i Riot go nie sprawdzał ani nie poleca."));
+        });
     }
 
     fn wlasne_przypomnienia(&mut self, ui: &mut Ui, t: f64) {
@@ -1559,6 +1573,11 @@ fn przelacznik(ui: &mut Ui, wl: &mut bool, nazwa: &str, opis: &str, szer: f32) -
     r.clicked()
 }
 
+#[cfg(feature = "liga")]
+fn drobne(ui: &mut Ui, t: &str) {
+    ui.add(egui::Label::new(egui::RichText::new(t).size(13.5)).wrap());
+    ui.add_space(6.0);
+}
 /// Przełącznik, a po prawej to samo zachowanie „na już”.
 fn wiersz(ui: &mut Ui, dziala: bool, co: &mut Option<Rozkaz>, wl: &mut bool, nazwa: &str, opis: &str, teraz: &[(&str, Polecenie, usize)]) {
     let guziki: f32 = teraz.iter().map(|(n, ..)| napis(ui, n, 15.0, false, TUSZ, f32::INFINITY).size().x + 38.0).sum();

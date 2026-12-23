@@ -152,6 +152,11 @@ impl Okienko {
             let _ = unsafe { SetWindowPos(self.h, None, x, y, 0, 0, SWP_NOSIZE | SWP_NOZORDER | SWP_NOACTIVATE) };
         }
     }
+    /// Kliknięcia trafiają w to, co jest pod spodem.
+    #[cfg(feature = "liga")]
+    fn na_wylot(&self) {
+        unsafe { SetWindowLongPtrW(self.h, GWL_EXSTYLE, GetWindowLongPtrW(self.h, GWL_EXSTYLE) | WS_EX_TRANSPARENT.0 as isize) };
+    }
     fn na_wierzch(&self) {
         // Otwarte menu ma zostać nad zwierzakiem i dymkiem.
         if self.widoczne && !MENU.load(Relaxed) {
@@ -167,6 +172,21 @@ impl Drop for Okienko {
             let _ = DeleteDC(self.dc);
             let _ = DeleteObject(self.bmp.into());
         }
+    }
+}
+
+#[cfg(feature = "liga")]
+#[path = "../liga/widz.rs"]
+mod widz;
+#[cfg(all(test, feature = "liga"))]
+pub use widz::{o_kartach, pytany as pytany_do_testu};
+#[cfg(not(feature = "liga"))]
+impl App {
+    fn w_meczu(&self) -> bool {
+        false
+    }
+    fn tempo_widza(&self) -> Option<f32> {
+        None
     }
 }
 
@@ -206,6 +226,8 @@ struct Zwierz {
     czubek: (Option<(&'static str, usize, crate::szkielet::Stroj)>, f32),
     dom_kiedy: f32,
     dpi: f32,
+    /// Klikać można tylko samego zwierzaka, reszta okienek przepuszcza kliknięcia.
+    na_wylot: bool,
 }
 impl Zwierz {
     fn nowy(z: Silnik, klasa: PCWSTR, dpi: f32) -> windows::core::Result<Self> {
@@ -222,8 +244,16 @@ impl Zwierz {
             dym_uklad: (0.5, 0.0),
             dom_kiedy: 0.0,
             dpi,
+            na_wylot: false,
             z,
         })
+    }
+    #[cfg(feature = "liga")]
+    fn na_wylot(&mut self) {
+        self.na_wylot = true;
+        for o in [&self.dom, &self.rz, &self.dym] {
+            o.na_wylot();
+        }
     }
     fn moje(&self, h: HWND) -> bool {
         [Some(&self.zw), Some(&self.dom), Some(&self.rz), Some(&self.dym), self.ob.as_ref()].into_iter().flatten().any(|o| o.h == h)
@@ -256,7 +286,7 @@ impl Zwierz {
                 // Laser nie może zabierać kliknięć temu, co jest pod kursorem.
                 let mut styl = unsafe { GetWindowLongPtrW(self.rz.h, GWL_EXSTYLE) };
                 let bylo = styl;
-                styl = if r.zabawa == Some(Zabawa::Kropka) { styl | WS_EX_TRANSPARENT.0 as isize } else { styl & !(WS_EX_TRANSPARENT.0 as isize) };
+                styl = if self.na_wylot || r.zabawa == Some(Zabawa::Kropka) { styl | WS_EX_TRANSPARENT.0 as isize } else { styl & !(WS_EX_TRANSPARENT.0 as isize) };
                 if styl != bylo {
                     unsafe { SetWindowLongPtrW(self.rz.h, GWL_EXSTYLE, styl) };
                 }
@@ -315,6 +345,10 @@ impl Zwierz {
         let nowe = self.ob.is_none();
         if nowe {
             self.ob = Okienko::nowe(w!("ZwierzakDodatek"), w!("Obrazek")).ok();
+            #[cfg(feature = "liga")]
+            if let Some(o) = self.ob.as_ref().filter(|_| self.na_wylot) {
+                o.na_wylot();
+            }
         }
         if let Some(o) = &mut self.ob {
             o.pokaz(&pm, x, y, 1.0);
@@ -391,8 +425,11 @@ struct App {
     exe: Option<SystemTime>,
     /// Kiedy wystartowała nowsza wersja, która ma przejąć zwierzaka.
     przekazany: Option<Instant>,
-    wolny_zegar: bool,
+    /// Co ile milisekund budzi się zegar.
+    zegar: u32,
     ikona: HICON,
+    #[cfg(feature = "liga")]
+    widz: Option<widz::Widz>,
 }
 
 thread_local! {
@@ -465,8 +502,10 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
             ostrzezenia: [None; 4],
             exe: czas_exe(),
             przekazany: None,
-            wolny_zegar: false,
+            zegar: 15,
             ikona: HICON::default(),
+            #[cfg(feature = "liga")]
+            widz: None,
         };
         app.dopasuj_drugiego(stary.is_none(), None);
         app.ustaw_ikone(NIM_ADD);
@@ -480,6 +519,8 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
         }
         aktualizacje::pilnuj();
         media::pilnuj();
+        #[cfg(feature = "liga")]
+        crate::liga::pilnuj();
         SetTimer(Some(glowne), 1, 15, None);
         let mut m = MSG::default();
         while GetMessageW(&mut m, None, 0, 0).as_bool() {
@@ -553,6 +594,8 @@ impl App {
         let lewy = polecenia::mysz().map_or_else(|| unsafe { GetAsyncKeyState(if GetSystemMetrics(SM_SWAPBUTTON) != 0 { VK_RBUTTON } else { VK_LBUTTON }.0 as i32) } < 0, |m| m.1);
         let we = Wejscie { dt, kursor: kursor(), lewy, bezczynny, ekrany: self.ekrany.clone() };
         self.krok_chwytu(&we);
+        #[cfg(feature = "liga")]
+        self.krok_ligi(dt, self.co2s == 0.0);
         // Schowany albo w trybie ciszy niczego nie szuka, chyba że ktoś go poprosił.
         let (u, pelny) = (self.p.z.ust.clone(), self.pelny_ekran);
         let moze = !u.cisza && !u.ukryty && !pelny;
@@ -890,8 +933,17 @@ impl App {
         if self.przyjaznie() != self.pamiec.przyjazn {
             self.zapisz_pamiec();
         }
-        self.pelny_ekran = !self.p.z.ust.na_pelnym_ekranie
-            && unsafe { SHQueryUserNotificationState() }.is_ok_and(|s| s == QUNS_RUNNING_D3D_FULL_SCREEN || s == QUNS_PRESENTATION_MODE || s == QUNS_BUSY);
+        let zajety = unsafe { SHQueryUserNotificationState() }.is_ok_and(|s| s == QUNS_RUNNING_D3D_FULL_SCREEN || s == QUNS_PRESENTATION_MODE || s == QUNS_BUSY);
+        // Program, który w League of Legends sam rusza myszą, wygląda jak oszustwo, więc przy tej grze nigdy jej nie dotyka.
+        let liga = unsafe { FindWindowW(w!("RiotWindowClass"), None) }.is_ok();
+        self.pulpit.nie_rusza_myszy = liga;
+        for z in [Some(&mut self.p.z), self.drugi.as_mut().map(|d| &mut d.z)].into_iter().flatten() {
+            z.grzeczny = liga || zajety && !z.ust.psoci_w_grze;
+            if z.grzeczny {
+                z.zostaw_kursor();
+            }
+        }
+        self.pelny_ekran = self.w_meczu() || zajety && !self.p.z.ust.na_pelnym_ekranie;
         if self.pelny_ekran {
             self.p.z.przestan();
             if let Some(d) = &mut self.drugi {
@@ -906,6 +958,10 @@ impl App {
             for o in [Some(&p.dom), p.ob.as_ref(), Some(&p.rz), Some(&p.zw), Some(&p.dym)].into_iter().flatten() {
                 o.na_wierzch();
             }
+        }
+        #[cfg(feature = "liga")]
+        for o in self.widz.iter().flat_map(|w| w.okienka()) {
+            o.na_wierzch();
         }
         self.pilnuj(dt, bezczynny);
         self.sprawdz_nowa_wersje();
@@ -1081,6 +1137,8 @@ impl App {
                 let Some(u) = Ustawienia::sprobuj() else { return };
                 let para = self.zapamietaj_pare();
                 self.p.z.przeladuj(u, self.p.dpi);
+                #[cfg(feature = "liga")]
+                self.oddaj_widza();
                 self.co2s = 9.0;
                 if stary != (self.p.z.g.id, self.p.z.ust.odmiana()) {
                     self.ustaw_ikone(NIM_MODIFY);
@@ -1383,7 +1441,7 @@ fn menu(h: HWND) {
         m.pod("Pomoc przy komputerze", pom);
         let z = Menu::nowe();
         type Opcja = fn(&mut Ustawienia) -> &mut bool;
-        let opcje: [(&str, Opcja); 18] = [
+        let opcje: &[(&str, Opcja)] = &[
             ("Łapie kursor", |u| &mut u.lapie_kursor),
             ("Rusza oknami", |u| &mut u.rusza_okna),
             ("Rusza ikonami", |u| &mut u.rusza_ikony),
@@ -1401,9 +1459,14 @@ fn menu(h: HWND) {
             ("Milknie, gdy inny program gra", |u| &mut u.ustepuje),
             ("Chodzi po całym ekranie", |u| &mut u.caly_ekran),
             ("Pokazuje się na pełnym ekranie", |u| &mut u.na_pelnym_ekranie),
+            ("Psoci w czasie gry", |u| &mut u.psoci_w_grze),
+            #[cfg(feature = "liga")]
+            ("Ogląda ze mną ligę", |u| &mut u.liga_oglada),
+            #[cfg(feature = "liga")]
+            ("Podpowiada w lidze", |u| &mut u.liga_radzi),
             ("Pilnuje dysku, baterii i pamięci", |u| &mut u.czuwa),
         ];
-        for (nazwa, pole) in opcje {
+        for &(nazwa, pole) in opcje {
             z.dodaj(&mut l, nazwa, *pole(&mut u.clone()), Co::Zmien(Box::new(move |u| { let p = pole(u); *p = !*p; })));
         }
         m.pod("Zachowanie", z);
@@ -1459,20 +1522,24 @@ fn otworz(co: &str) {
 static PASEK_WSTAL: std::sync::LazyLock<u32> = std::sync::LazyLock::new(|| unsafe { RegisterWindowMessageW(w!("TaskbarCreated")) });
 
 unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> LRESULT {
+    #[cfg(feature = "liga")]
+    if (m == WM_LBUTTONDOWN || m == WM_RBUTTONUP) && z_app(|a| a.klik_widza(h)) == Some(true) {
+        return LRESULT(0);
+    }
     match m {
         WM_TIMER => {
             z_app(|a| {
                 let dt = a.ostatnio.elapsed().as_secs_f32();
                 // Schowany albo pod grą na cały ekran nie ma czego animować.
                 let spokoj = a.pelny_ekran || a.p.z.ust.ukryty && a.pokrywy.is_empty() && a.budowle.is_empty();
-                let tempo = if spokoj { 0.25 } else { a.tempo() };
+                let tempo = a.tempo_widza().unwrap_or(if spokoj { 0.25 } else { a.tempo() });
                 if dt >= tempo - 0.004 {
                     a.ostatnio = Instant::now();
                     a.krok(dt);
                     // Gdy nic się nie rusza, procesor też może spać. Tylko przy zmianie, bo ustawienie liczy czas od nowa.
-                    if a.wolny_zegar != (tempo > 0.2) {
-                        a.wolny_zegar = !a.wolny_zegar;
-                        unsafe { SetTimer(Some(h), 1, if a.wolny_zegar { 250 } else { 15 }, None) };
+                    let zegar = if tempo > 0.2 { 250 } else if a.w_meczu() { 50 } else { 15 };
+                    if std::mem::replace(&mut a.zegar, zegar) != zegar {
+                        unsafe { SetTimer(Some(h), 1, zegar, None) };
                     }
                 }
             });
