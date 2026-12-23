@@ -613,7 +613,7 @@ impl Para {
             let o = 1 - k;
             let (r, temu) = self.jadl[k];
             if let Some(r) = r
-                && temu > 5.0
+                && (5.0..40.0).contains(&temu)
                 // Zapach jedzenia budzi nawet śpiocha.
                 && z[k].wolny()
                 && (z[o].wolny() || matches!(z[o].stan, Stan::Spi | Stan::WDomku) && z[o].seans.co().is_none() && z[o].foch <= 0.0)
@@ -634,7 +634,7 @@ impl Para {
             if za < 0.0 {
                 if za < -12.0 {
                     self.zazdrosny = None;
-                } else if z.iter().all(|z| z.wolny()) {
+                } else if self.jadl.iter().all(|j| j.0.is_none()) && z.iter().all(|z| z.wolny()) {
                     (self.zazdrosny, self.po_zazdrosci) = (None, los(150.0, 400.0));
                     let t = z[k].kwestia("zazdrosc");
                     let mut g = [Gest::Siedzi; 2];
@@ -938,11 +938,22 @@ mod testy {
                 // Pora na losową zabawę wypada akurat przy misce.
                 if !z[0].para && matches!(z[0].stan, Stan::Je(_)) {
                     p.do_sceny = 0.0;
+                    // A co drugi raz drugi jest akurat zazdrosny o głaskanie.
+                    p.zazdrosny = (n % 2 == 1).then_some((1, 0.0));
                 }
                 dostal |= z[1].para && z[1].stan == Stan::Je(r);
             });
             assert!(dostal, "ziarno {n}");
         }
+    }
+    /// Zjadł i oba poszły do domków: po godzinie nie ma już czym częstować.
+    #[test]
+    fn dawno_zjedzonym_nie_czestuje() {
+        let (mut p, mut z) = (Para::nowa(0.7), dwa("krolik", "swinka"));
+        p.do_sceny = f32::MAX;
+        graj(&mut p, &mut z, 10.0, |_, _, _| {});
+        p.jadl[0] = (Some(z[0].g.jedzenie[0]), 3600.0);
+        graj(&mut p, &mut z, 20.0, |p, _, _| assert!(!p.trwa()));
     }
     #[test]
     fn sniezka_od_czlowieka_trafia_drugiego() {
