@@ -268,10 +268,10 @@ impl Silnik {
         let s = self.s;
         if wszystko && self.odsniezanie <= 0.0 {
             self.odsniezanie = 240.0;
-            // Pod sufitem nie ma gdzie stanąć, więc te nawisy zlatują od samego tupnięcia.
-            for w in &mut self.pokrywy {
-                if w.rodzaj == Rodzaj::Nawis {
-                    w.zrzuc();
+            // Pod sufitem nie ma gdzie stanąć, więc nawisy i śnieg z najwyższych okien zlatują od samego tupnięcia.
+            for i in 0..self.pokrywy.len() {
+                if !self.siegnie(&self.pokrywy[i]) {
+                    self.pokrywy[i].zrzuc();
                 }
             }
         }
@@ -279,8 +279,7 @@ impl Silnik {
         let mut gdzie = None::<(f32, f32, f32, f32)>;
         for w in &self.pokrywy {
             let okno = w.rodzaj == Rodzaj::Okno;
-            let miesci = w.y > self.ekran_przy(((w.x0 + w.x1) / 2.0, w.y)).y0 + 110.0 * s;
-            if w.rodzaj == Rodzaj::Nawis || w.spada() || w.srednia() < prog || !miesci || !(wszystko || okno) {
+            if w.spada() || w.srednia() < prog || !self.siegnie(w) || !(wszystko || okno) {
                 continue;
             }
             let m = (50.0 * s).min((w.x1 - w.x0) / 4.0);
@@ -296,6 +295,10 @@ impl Silnik {
         self.wyjdz_z_domku();
         self.zacznij(Stan::Idzie { cel: (x, y), bieg: true, po: Po::Odsniez(kier) }, 14.0);
         true
+    }
+    /// Czy zwierzak zmieści się nad tym śniegiem.
+    fn siegnie(&self, w: &Warstwa) -> bool {
+        w.rodzaj != Rodzaj::Nawis && w.y > self.ekran_przy(((w.x0 + w.x1) / 2.0, w.y)).y0 + 110.0 * self.s
     }
     pub(super) fn zacznij_odsniezac(&mut self, kier: f32) {
         let styl = self.styl_odsniezania();
@@ -373,6 +376,10 @@ impl Silnik {
             }
             self.odsniezanie = 0.0;
             self.bez_sniegu = 300.0;
+            // Radosny podskok strąca resztki z brzegów.
+            for w in self.pokrywy.iter_mut().filter(|w| w.srednia() > 0.01) {
+                w.zrzuc();
+            }
             self.zacznij(Stan::Trik(Trik::Podskoki), 1.4);
         } else {
             self.zacznij(Stan::Siedzi, 2.5);
@@ -454,6 +461,10 @@ mod testy_zimy {
                 w.rosnij(1e4);
                 z.pokrywy.push(w);
             }
+            // Okno pod samą górną krawędzią ekranu, nad którym nie ma gdzie stanąć.
+            let mut w = Warstwa::nowa(98, Rodzaj::Okno, 100.0, 900.0, EKRANY[0].y0 + 30.0, 1.0);
+            w.rosnij(1e4);
+            z.pokrywy.push(w);
             z.g = gatunki::znajdz(id).unwrap();
             assert!(z.odsniez(true));
             for _ in 0..2400 {
