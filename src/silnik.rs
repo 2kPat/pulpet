@@ -14,6 +14,8 @@ use crate::{
 mod zima;
 #[path = "zabawy.rs"]
 pub mod zabawy;
+#[path = "seans.rs"]
+pub mod seans;
 use std::f32::consts::{PI, TAU};
 use tiny_skia::{Pixmap, PixmapPaint, Transform};
 
@@ -100,6 +102,7 @@ enum Po {
     Podziw(f32),
     /// Zrzucać śnieg, idąc w tę stronę.
     Odsniez(f32),
+    Film,
 }
 #[derive(Clone, Copy, PartialEq, Debug)]
 enum Stan {
@@ -131,6 +134,10 @@ enum Stan {
     Ignoruje,
     /// Szczegóły trzyma `zabawy.gra`.
     Zabawa,
+    /// Szczegóły trzyma `seans.film`.
+    Oglada,
+    /// Numer kroku tanecznego.
+    Tanczy(u8),
 }
 
 #[derive(Clone, Copy, PartialEq)]
@@ -285,6 +292,7 @@ pub struct Silnik {
     /// Dźwięki, które słychać przy tym, co robi.
     pub sluch: sluch::Sluch,
     pub zabawy: zabawy::Zabawy,
+    pub seans: seans::Seans,
 }
 
 /// Zapas wokół płótna [lewy, górny, prawy, dolny]: odbicie, skok i obrót nie mogą niczego uciąć.
@@ -372,6 +380,7 @@ impl Silnik {
             byl_nieobecny: false,
             sluch: Default::default(),
             zabawy: Default::default(),
+            seans: Default::default(),
         };
         z.ustaw_skale(s_dpi);
         z
@@ -545,7 +554,7 @@ impl Silnik {
         true
     }
     pub fn poglaszcz(&mut self) {
-        if !self.uwaga(1.0) {
+        if !self.uwaga(1.0) || self.poglaskany_na_filmie() {
             return;
         }
         if !matches!(self.stan, Stan::Siedzi) || self.poza.radosc < 0.5 {
@@ -703,9 +712,11 @@ impl Silnik {
         }
     }
     pub fn spij(&mut self) {
+        self.daj_spokoj();
         self.zacznij(Stan::Spi, 120.0);
     }
     pub fn do_domku(&mut self) {
+        self.daj_spokoj();
         self.zwiniety = false;
         if self.ma_domek() && !self.w_domku() {
             self.powiedz("domek");
@@ -799,6 +810,7 @@ impl Silnik {
             // Wisiał nad ziemią, więc zanim siądzie na łapki, chwilę spada.
             self.y += SPADEK * self.s;
             self.poprzedni.0.lot += SPADEK;
+            self.postawiony();
             self.zacznij(Stan::Laduje, 0.7);
         }
     }
@@ -890,6 +902,7 @@ impl Silnik {
         self.krok_rzeczy(dt);
         self.krok_zimy(dt);
         self.krok_nastroju(dt, we);
+        self.krok_seansu(dt, sw);
         // Kursor nagle śmignął tuż obok: odruch jak u prawdziwego zwierzaka.
         if self.po_strachu <= 0.0
             && !self.ust.cisza
@@ -930,6 +943,7 @@ impl Silnik {
             Stan::Spi | Stan::WDomku if self.byl_nieobecny => 0.25,
             Stan::Spi | Stan::WDomku if self.czastki.is_empty() => 0.09,
             Stan::Stoi | Stan::Siedzi | Stan::Smutny | Stan::Ignoruje => 0.033,
+            Stan::Oglada | Stan::Tanczy(_) => self.tempo_seansu(),
             _ => 0.016,
         };
     }
@@ -1047,7 +1061,8 @@ impl Silnik {
     fn krok_nastroju(&mut self, dt: f32, we: &Wejscie) {
         let zajety = !matches!(self.stan, Stan::Stoi | Stan::Siedzi | Stan::Idzie { po: Po::Nic, .. });
         // Nikogo nie ma: drzemka. Po powrocie przywitanie.
-        if we.bezczynny > 240.0 {
+        let razem = self.razem_z_nami(we.bezczynny);
+        if we.bezczynny > 240.0 && !razem {
             if !self.byl_nieobecny && !zajety {
                 self.byl_nieobecny = true;
                 if self.ma_domek() { self.idz_do_domku() } else { self.zacznij(Stan::Spi, 1e6) }
@@ -1061,8 +1076,11 @@ impl Silnik {
             self.zacznij(Stan::Trik(Trik::Przeciaganie), 1.8);
             self.powiedz("powitanie");
         }
+        // Ktoś właśnie puścił film albo piosenkę, więc jednak jest, tylko nie rusza myszą.
+        self.byl_nieobecny &= !razem;
         let ch = self.charakter();
-        self.od_uwagi += dt * ch.pieszczoch;
+        // Wspólny film to też wspólny czas.
+        self.od_uwagi += if razem { 0.0 } else { dt * ch.pieszczoch };
         self.foch = (self.foch - dt / 60.0).max(0.0);
         if self.ust.cisza || self.ust.ukryty || zajety {
             return;
@@ -1120,6 +1138,9 @@ impl Silnik {
             return self.ulep_balwana();
         }
         if self.odsniezanie > 0.0 && self.odsniez(true) {
+            return;
+        }
+        if self.dalej_tanczy() {
             return;
         }
         if self.dymek.is_some() {
@@ -1596,6 +1617,13 @@ impl Silnik {
                 }
             }
             Stan::Zabawa => cel_v = self.krok_zabawy(dt, sw, &mut c),
+            Stan::Oglada => self.krok_ogladania(dt, &mut c),
+            Stan::Tanczy(styl) => {
+                self.krok_tanca(styl, dt, &mut c);
+                if koniec && self.stan == Stan::Tanczy(styl) {
+                    self.nastepne(we, sw);
+                }
+            }
             Stan::Smutny => {
                 (c.siad, c.smutek, c.patrz) = (1.0, 1.0, (0.0, 0.8));
                 if koniec {
@@ -1648,7 +1676,10 @@ impl Silnik {
             }
         }
         if let Some(d) = &self.dymek {
-            if d.wiek < d.tekst.chars().count() as f32 * 0.045 {
+            // Przy piosence rusza pyszczkiem do taktu, a na filmie nie gada z pełną buzią.
+            if let Some(n) = self.wybrzmialo() {
+                c.pysk = c.pysk.max(if n > 0 && n < d.tekst.split_whitespace().count() { (self.poza.czas * 13.0).sin() * 0.4 + 0.4 } else { 0.0 });
+            } else if self.stan != Stan::Oglada && d.wiek < d.tekst.chars().count() as f32 * 0.045 {
                 c.pysk = c.pysk.max((self.poza.czas * 15.0).sin() * 0.5 + 0.35);
             }
         }
@@ -1690,6 +1721,7 @@ impl Silnik {
                 self.mow(t);
             }
             Po::Odsniez(kier) => self.zacznij_odsniezac(kier),
+            Po::Film => self.siadaj_do_filmu(),
             Po::Balwan => {
                 self.kier = 1.0;
                 self.zacznij(Stan::Lepi, 9.0);
@@ -1823,6 +1855,7 @@ impl Silnik {
         if self.do_mrugniecia < -0.1 {
             self.do_mrugniecia = los(1.8, 5.0);
         }
+        self.poza_seansu(dt);
         // Obrót trwa zawsze tyle samo: rusza i kończy łagodnie, bo szerokość to sinus.
         self.przod += (self.kier - self.przod).clamp(-9.0 * dt, 9.0 * dt);
     }
@@ -1839,7 +1872,7 @@ impl Silnik {
         u.lot += z.leci * (44.0 + 5.0 * (z.czas * 25.0).sin());
         // Obrót jest w układzie ekranu, a odbicie liczy się wcześniej, stąd znak.
         u.obrot *= self.przod.signum();
-        u.sx *= self.przod.signum() * (self.przod.abs() * PI / 2.0).sin().max(0.35);
+        u.sx *= self.przod.signum() * (self.przod.abs() * PI / 2.0).sin().max(0.35) * self.zwrot();
         u
     }
     /// Klatka zwierzaka; punkt (OS, ZIEMIA) płótna leży na (x, y) ekranu.
@@ -1852,6 +1885,7 @@ impl Silnik {
                 rzeczy::duza_tyl(p, r, self.t);
             }
             self.rysuj_zabawe(p, false);
+            self.rysuj_seans(p, false);
             p.grupa(|p| {
                 u.zastosuj(p);
                 rysuj(p, k, z);
@@ -1872,6 +1906,7 @@ impl Silnik {
                 rzeczy::duza_przod(p, r, self.t);
             }
             self.rysuj_zabawe(p, true);
+            self.rysuj_seans(p, true);
             for c in &self.czastki {
                 rysuj_znak(p, c);
             }
@@ -1883,6 +1918,10 @@ impl Silnik {
             Plotno::nowe(&mut wynik, Transform::from_row(self.s, 0.0, 0.0, self.s, MARG[0] * self.s, MARG[1] * self.s)).elipsa(x, 211.0, 60.0 * c, 7.0 * c, alfa(0x14261D, 0.16 * c));
         }
         self.cienie_zabawy(&mut wynik);
+        let k = self.cien_kubelka();
+        if k > 0.0 {
+            Plotno::nowe(&mut wynik, Transform::from_row(self.s, 0.0, 0.0, self.s, MARG[0] * self.s, MARG[1] * self.s)).elipsa(182.0, 210.0, 24.0 * k, 5.0 * k, alfa(0x14261D, 0.16 * k));
+        }
         wynik.draw_pixmap(0, 0, pm.as_ref(), &PixmapPaint::default(), Transform::identity(), None);
         self.zaslon(&mut wynik);
         wynik
@@ -2333,6 +2372,16 @@ mod testy {
     }
     fn uciecia(g: &'static Gatunek, nr: usize) -> Vec<String> {
         let mut zle = vec![];
+        let mut sprawdz = |z: &Silnik, opis: String| {
+            let pm = z.klatka();
+            let (w, h) = (pm.width() as usize, pm.height() as usize);
+            let pelny = |x: usize, y: usize| pm.pixels()[y * w + x].alpha() > 90;
+            let bok = (0..h).any(|y| pelny(0, y) || pelny(w - 1, y));
+            let gora = (0..w).any(|x| pelny(x, 0) || pelny(x, h - 1));
+            if bok || gora {
+                zle.push(format!("{} odmiana {nr}: {opis} boki={bok} góra/dół={gora}", g.id));
+            }
+        };
         let mut z = silnik();
         z.ust.gatunek = g.id.into();
         z.ust.odmiany.insert(g.id.into(), nr);
@@ -2351,15 +2400,28 @@ mod testy {
                     }
                     q.trik = if t == Trik::Popisowa { k } else { 0.0 };
                     z.poza = q;
-                    let pm = z.klatka();
-                    let (w, h) = (pm.width() as usize, pm.height() as usize);
-                    let pelny = |x: usize, y: usize| pm.pixels()[y * w + x].alpha() > 90;
-                    let bok = (0..h).any(|y| pelny(0, y) || pelny(w - 1, y));
-                    let gora = (0..w).any(|x| pelny(x, 0) || pelny(x, h - 1));
-                    if bok || gora {
-                        zle.push(format!("{} odmiana {nr}: {t:?} k={k:.2} przod={przod} sen={sen} strój={} boki={bok} góra/dół={gora}", g.id, stroj.czapka));
-                    }
+                    sprawdz(&z, format!("{t:?} k={k:.2} przod={przod} sen={sen} strój={}", stroj.czapka));
                 }
+            }
+            if sen > 0.0 {
+                continue;
+            }
+            // Film i muzyka: od tyłu przy kubełku, wspólne kroki w największym wychyleniu i własny taniec.
+            let b = Poza { stroj: stroj.clone(), ..Default::default() };
+            for (siega, pysk) in [((0.0, 0.0), 0.0), ((1.0, 0.0), 1.0), ((1.0, 1.0), 1.0)] {
+                (z.uklad, z.poza) = (Uklad::default(), Poza { tyl: 1.0, siad: 1.0, siega, pysk, patrz: (1.0, 0.0), ..b });
+                sprawdz(&z, format!("tyłem {siega:?} strój={}", stroj.czapka));
+            }
+            for s in [1.0, -1.0] {
+                z.uklad = Uklad { dx: 17.0 * s, lot: 17.0, obrot: 5.5 * s, ..Default::default() };
+                z.poza = Poza { sluchawki: 1.0, glowa: (3.0 * s, 0.0, 9.0 * s), merda: 22.0 * s, slupek: (s + 1.0) / 2.0, lapki: (1.0, 1.0), ..b };
+                sprawdz(&z, format!("taniec {s} przod={przod} strój={}", stroj.czapka));
+            }
+            for i in 0..if nr == 0 { 32 } else { 8 } {
+                let mut q = Poza { sluchawki: 1.0, ..b };
+                let Some(u) = z.postac().ruch_tanca(i as f32 / if nr == 0 { 2.0 } else { 0.5 }, &mut q) else { break };
+                (z.uklad, z.poza) = (Uklad { dx: u.dx * przod, obrot: u.obrot * przod, ..u }, q);
+                sprawdz(&z, format!("własny taniec {i} przod={przod} strój={}", stroj.czapka));
             }
         }
         zle

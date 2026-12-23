@@ -115,43 +115,7 @@ impl Zwierzak {
         let szew = if self.tarczki == Tarczki::Linie { self.znak } else { ciemniej(sk, 0.42) };
         p.wypelnij(&ksztalt, szew);
         p.przytnij(&ksztalt, |p| {
-            for (x, y) in [(-20., -34.), (-20., -65.), (-20., -3.), (-47., -18.5), (-47., -49.5), (7., -18.5), (7., -49.5), (34., -34.), (34., -65.), (34., -3.), (61., -18.5)] {
-                let szesc = |r: f32| wielokat(&std::array::from_fn::<P, 6, _>(|i| {
-                    let (s, c) = (i as f32 * FRAC_PI_3).sin_cos();
-                    (x + c * r, y + s * r)
-                }));
-                let k = miks(jasniej(sk, 0.18), ciemniej(sk, 0.14), ((y + 60.0) / 60.0).clamp(0.0, 1.0));
-                p.wypelnij(&szesc(11.0), k);
-                p.obrysuj(&szesc(11.0), 6.5, k);
-                let promien = |p: &mut Plotno, od: f32, do_: f32, g: f32, kolor: Farba| {
-                    for i in 0..6 {
-                        let (s, c) = ((i as f32 + 0.5) * FRAC_PI_3).sin_cos();
-                        p.linia(&[(x + c * od, y + s * od), (x + c * do_, y + s * do_)], g, kolor);
-                    }
-                };
-                match self.tarczki {
-                    Tarczki::Zwykle => {
-                        p.obrysuj(&szesc(5.5), 5.0, jasniej(k, 0.28));
-                        p.wypelnij(&szesc(5.5), jasniej(k, 0.28));
-                    }
-                    Tarczki::Plamy => {
-                        p.plama(&[(x - 8.5, y - 1.0), (x - 2.0, y - 7.0), (x + 7.0, y - 5.0), (x + 8.0, y + 3.0), (x + 1.0, y + 7.5), (x - 6.0, y + 5.5)], self.znak);
-                    }
-                    Tarczki::Gwiazdy => {
-                        promien(p, 0.0, 11.5, 2.8, self.znak.into());
-                        p.elipsa(x, y, 4.2, 4.2, self.znak);
-                    }
-                    Tarczki::Linie => p.obrysuj(&szesc(6.0), 2.0, alfa(self.znak, 0.7)),
-                    Tarczki::Kropki => {
-                        for i in 0..5 {
-                            let (s, c) = (i as f32 * TAU / 5.0 + x).sin_cos();
-                            p.elipsa(x + c * 7.6, y + s * 7.6, 1.8, 1.8, self.znak);
-                        }
-                        p.elipsa(x, y, 2.0, 2.0, self.znak);
-                    }
-                    Tarczki::Smugi => promien(p, 3.0, 11.5, 2.8, alfa(self.brzeg.1, 0.6)),
-                }
-            }
+            self.rysuj_tarczki(p, &[(-20., -34.), (-20., -65.), (-20., -3.), (-47., -18.5), (-47., -49.5), (7., -18.5), (7., -49.5), (34., -34.), (34., -65.), (34., -3.), (61., -18.5)]);
             p.elipsa(-24.0, -56.0, 17.0, 6.0, alfa(0xFFFFFF, 0.22));
         });
         p.linia(&[(-48., -3.), (-26., 5.), (0., 8.), (26., 5.), (48., -3.)], 12.0, self.brzeg.0);
@@ -166,6 +130,64 @@ impl Zwierzak {
             p.elipsa(20.0, -20.0, 22.5 * otwor, 19.0 * otwor, pion(-38.0, 0x4A2A30, -2.0, 0x70443F));
         }
     }
+    /// Sześciokątne tarczki w podanych miejscach; kolor ciemnieje ku dołowi, od y = -60 do 0.
+    fn rysuj_tarczki(&self, p: &mut Plotno, srodki: &[P]) {
+        let sk = self.skorupa;
+        for &(x, y) in srodki {
+            let szesc = |r: f32| wielokat(&std::array::from_fn::<P, 6, _>(|i| {
+                let (s, c) = (i as f32 * FRAC_PI_3).sin_cos();
+                (x + c * r, y + s * r)
+            }));
+            let k = miks(jasniej(sk, 0.18), ciemniej(sk, 0.14), ((y + 60.0) / 60.0).clamp(0.0, 1.0));
+            p.wypelnij(&szesc(11.0), k);
+            p.obrysuj(&szesc(11.0), 6.5, k);
+            let promien = |p: &mut Plotno, od: f32, do_: f32, g: f32, kolor: Farba| {
+                for i in 0..6 {
+                    let (s, c) = ((i as f32 + 0.5) * FRAC_PI_3).sin_cos();
+                    p.linia(&[(x + c * od, y + s * od), (x + c * do_, y + s * do_)], g, kolor);
+                }
+            };
+            match self.tarczki {
+                Tarczki::Zwykle => {
+                    p.obrysuj(&szesc(5.5), 5.0, jasniej(k, 0.28));
+                    p.wypelnij(&szesc(5.5), jasniej(k, 0.28));
+                }
+                Tarczki::Plamy => {
+                    p.plama(&[(x - 8.5, y - 1.0), (x - 2.0, y - 7.0), (x + 7.0, y - 5.0), (x + 8.0, y + 3.0), (x + 1.0, y + 7.5), (x - 6.0, y + 5.5)], self.znak);
+                }
+                Tarczki::Gwiazdy => {
+                    promien(p, 0.0, 11.5, 2.8, self.znak.into());
+                    p.elipsa(x, y, 4.2, 4.2, self.znak);
+                }
+                Tarczki::Linie => p.obrysuj(&szesc(6.0), 2.0, alfa(self.znak, 0.7)),
+                Tarczki::Kropki => {
+                    for i in 0..5 {
+                        let (s, c) = (i as f32 * TAU / 5.0 + x).sin_cos();
+                        p.elipsa(x + c * 7.6, y + s * 7.6, 1.8, 1.8, self.znak);
+                    }
+                    p.elipsa(x, y, 2.0, 2.0, self.znak);
+                }
+                Tarczki::Smugi => promien(p, 3.0, 11.5, 2.8, alfa(self.brzeg.1, 0.6)),
+            }
+        }
+    }
+    /// Cały pancerz widziany od tyłu; (0,0) = środek dolnej krawędzi.
+    fn skorupa_z_tylu(&self, p: &mut Plotno) {
+        let ksztalt = plama(&[(0., -70.), (27., -63.), (43., -36.), (42., -8.), (27., 10.), (0., 16.), (-27., 10.), (-42., -8.), (-43., -36.), (-27., -63.)]);
+        p.wypelnij(&ksztalt, if self.tarczki == Tarczki::Linie { self.znak } else { ciemniej(self.skorupa, 0.42) });
+        p.przytnij(&ksztalt, |p| {
+            self.rysuj_tarczki(p, &[(0., -59.), (0., -28.), (0., 3.), (-27., -74.5), (-27., -43.5), (-27., -12.5), (-27., 18.5), (27., -74.5), (27., -43.5), (27., -12.5), (27., 18.5), (-54., -28.), (54., -28.), (-54., 3.), (54., 3.)]);
+            p.elipsa(-17.0, -57.0, 14.0, 5.0, alfa(0xFFFFFF, 0.22));
+        });
+        p.obrysuj(&ksztalt, 11.0, self.brzeg.0);
+        p.obrysuj(&ksztalt, 4.5, self.brzeg.1);
+        if self.tarczki == Tarczki::Linie || self.tarczki == Tarczki::Gwiazdy {
+            for i in 0..16 {
+                let (s, c) = ((i as f32 + 0.5) * TAU / 16.0).sin_cos();
+                p.linia(&[(c * 40.0, -27.0 + s * 40.0), (c * 46.0, -27.0 + s * 45.0)], 3.4, self.znak);
+            }
+        }
+    }
 }
 
 impl Postac for Zwierzak {
@@ -178,7 +200,7 @@ impl Postac for Zwierzak {
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
         let m = rytm(z.czas, 3.0, 13.0, z.radosc, 0.0) * lerp(5.0, 14.0, z.radosc) * (1.0 - z.sen * 0.9);
         let q = lerp_p(lerp_p((-19.0, 19.0), (-24.0, 14.0), z.siad), (0.0, 6.0), z.sen);
-        let q = lerp_p(q, (-14.0, 6.0), z.slupek);
+        let q = lerp_p(lerp_p(q, (-14.0, 6.0), z.slupek), (-12.0, 4.0), z.tyl);
         p.przesun(q.0, q.1);
         p.obroc(m - 14.0 * z.smutek, 0.0, 0.0);
         p.plama(&[(8., -9.), (-10., -8.), (-27., -5.), (-32., 0.), (-22., 5.), (8., 9.)], ciemniej(self.lapki, 0.06));
@@ -250,6 +272,64 @@ impl Postac for Zwierzak {
     }
     fn uklad_glowy(&self, z: &Poza) -> Uklad {
         Uklad { dx: 4.0 - 4.0 * z.sen, lot: -4.0 * z.smutek, ..Default::default() }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        match self.glowa {
+            Glowa::Plamki => {
+                for (x, y, r) in [(-17., -34., 8.), (4., -38., 6.), (-33., -20., 5.), (23., -31., 7.), (-5., -20., 5.), (36., -14., 4.5), (12., -12., 4.)] {
+                    p.elipsa(x, y, r, r * 0.75, alfa(ciemniej(self.futro, 0.35), 0.55));
+                }
+            }
+            Glowa::Paski => {
+                for (x, y) in [(-13.0, -20.0), (0.0, -14.0), (13.0, -20.0)] {
+                    p.linia(&[(x * 0.8, -50.0), (x, y)], 3.0, self.znak);
+                }
+                for x in [-30.0, -10.0, 10.0, 30.0f32] {
+                    p.linia(&[(x, 22.0), (x * 0.9, 50.0)], 3.0, self.znak);
+                }
+                for s in [-1.0, 1.0] {
+                    p.linia(&[(s * 46.0, 2.0), (s * 60.0, -2.0)], 10.0, 0xE8503F);
+                }
+            }
+            Glowa::Czapeczka => p.elipsa(0.0, -40.0, 34.0, 27.0, self.skorupa),
+            Glowa::Kropki => {
+                for i in 0..34 {
+                    // Rozsiane po spirali, więc równo i bez rządków.
+                    let (s, c) = (i as f32 * 2.4).sin_cos();
+                    let r = 9.0 * (i as f32 + 0.6).sqrt();
+                    let w = 1.9 + 0.8 * (i % 3) as f32 * 0.5;
+                    p.elipsa(c * r, s * r * 0.9 - 4.0, w, w, self.znak);
+                }
+            }
+            Glowa::Luski => {
+                for (y, xs) in [(-37., &[-16., 0., 16.][..]), (-21., &[-32., -11., 11., 32.]), (-3., &[-43., -22., 0., 22., 43.]), (15., &[-34., -12., 12., 34.])] {
+                    for &x in xs {
+                        p.elipsa(x, y, 10.8, 9.8, alfa(self.broda, 0.9));
+                        p.elipsa(x, y, 8.8, 7.8, self.znak);
+                    }
+                }
+            }
+        }
+    }
+    fn tyl_grzbiet(&self, p: &mut Plotno, z: &Poza) {
+        for s in [-1.0, 1.0] {
+            p.linia(&[(110.0 + s * 30.0, 138.0), (110.0 + s * 49.0, 157.0)], 17.0, z.stroj.rekaw().unwrap_or(ciemniej(self.lapki, 0.05)));
+        }
+        p.przesun(110.0, 188.0);
+        self.skorupa_z_tylu(p);
+    }
+    /// W uderzeniu chowa głowę w skorupę i powoli ją wysuwa, a potem staje i kiwa się dostojnie jak wahadło zegara.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, wolno, t) = (bum(b), na_boki(b * 0.5), b.rem_euclid(8.0));
+        let stoi = plynnie(3.3, 4.0, t) * (1.0 - plynnie(7.3, 8.0, t));
+        let chowa = bum * (1.0 - stoi);
+        z.slupek = stoi;
+        // Łapki szeroko, dla równowagi.
+        z.lapki = (0.4, 0.4);
+        (z.radosc, z.mrug, z.pysk) = (stoi, chowa, 0.25 * stoi);
+        z.glowa = (-9.0 * chowa, 13.0 * chowa - 4.0 * (1.0 - stoi) + 6.0 * bum * stoi, 14.0 * wolno * stoi);
+        z.merda = 14.0 * na_boki(b);
+        Some(Uklad { dx: 15.0 * wolno * stoi, obrot: 12.0 * wolno * stoi, sx: 1.0 + 0.05 * bum * stoi, sy: 1.0 - lerp(0.05, 0.08, stoi) * bum, ..Default::default() })
     }
     fn sztuczka(&self) -> (&'static str, f32) {
         ("A kuku ze skorupy", 3.0)

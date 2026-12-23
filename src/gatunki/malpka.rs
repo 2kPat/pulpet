@@ -1,5 +1,5 @@
 use super::panda::gladko;
-use crate::{plotno::*, szkielet::*};
+use crate::{plotno::*, szkielet::*, tyl::Je};
 use std::f32::consts::TAU;
 
 #[derive(PartialEq)]
@@ -143,8 +143,10 @@ impl Postac for Zwierzak {
                 p.skaluj(s * self.wielkosc_uszu, self.wielkosc_uszu, 0.0, 0.0);
                 p.obroc(maj, -6.0, 6.0);
                 p.elipsa(4.0, 0.0, 18.0, 19.5, pion(-18.0, self.futro, 20.0, ciemniej(self.futro, 0.14)));
-                p.elipsa(5.0, 1.0, 11.5, 13.0, self.ucho);
-                p.elipsa(2.0, 2.0, 7.5, 9.0, alfa(ciemniej(self.ucho, 0.5), 0.35));
+                if z.tyl < 0.5 {
+                    p.elipsa(5.0, 1.0, 11.5, 13.0, self.ucho);
+                    p.elipsa(2.0, 2.0, 7.5, 9.0, alfa(ciemniej(self.ucho, 0.5), 0.35));
+                }
             });
         }
         if let Some(k) = self.baki {
@@ -292,6 +294,33 @@ impl Postac for Zwierzak {
             }
             lapka(p, self, (lokiec, dlon), false, z.stroj.rekaw(), z.stroj.rekawiczki.then_some(But::Rekawiczka));
         }
+    }
+
+    fn je_popcorn(&self) -> Je {
+        Je::Lapka
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        // Ciemniejszy grzbiet i barki, jak rozlana peleryna.
+        let k = self.czapeczka.unwrap_or(ciemniej(self.futro, 0.3));
+        p.plama(&[(70., 112.), (150., 112.), (148., 138.), (127., 150.), (118., 178.), (110., 204.), (102., 178.), (93., 150.), (72., 138.)], alfa(k, 0.4));
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        if let Some(k) = self.czapeczka {
+            p.plama(&[(-60., -56.), (60., -56.), (58., -12.), (34., -2.), (16., 18.), (0., 34.), (-16., 18.), (-34., -2.), (-58., -12.)], k);
+        }
+    }
+    /// Bębni łapkami w brzuszek i kołysze się ciężko na boki, potem skacze z rękami w górze: „u-u-a-a!”.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, t) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let skacze = gladko(t, 3.6, 4.0) - gladko(t, 7.6, 8.0);
+        // Jedna łapka trafia w brzuszek w uderzenie, druga pomiędzy.
+        let beben = |f: f32| 0.17 - 0.17 * (f * TAU).cos();
+        z.slupek = 1.0;
+        z.lapki = (lerp(beben(b), 0.8 + 0.2 * bok, skacze), lerp(beben(b + 0.5), 0.8 - 0.2 * bok, skacze));
+        (z.radosc, z.pysk) = (1.0, lerp(0.25, 0.8, skacze) * bum);
+        z.glowa = (3.0 * bok, 4.0 * bum, 7.0 * bok);
+        z.merda = 14.0 * bok;
+        Some(Uklad { dx: 6.0 * bok, lot: 17.0 * (b * TAU / 2.0).sin().abs() * skacze, obrot: lerp(5.0, 7.0, skacze) * bok, sy: 1.0 - 0.05 * bum, ..Default::default() })
     }
 
     fn domek(&self) -> &'static str {

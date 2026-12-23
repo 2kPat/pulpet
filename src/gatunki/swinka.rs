@@ -1,3 +1,4 @@
+use super::pandka::{druga_czesc, kosmyki, na_lapie};
 use crate::{plotno::*, szkielet::*};
 use std::f32::consts::{PI, TAU};
 
@@ -90,7 +91,7 @@ impl Postac for Zwierzak {
     }
     /// Świnka nie ma ogona, tylko okrągły kuperek.
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
-        if z.stroj.spodenki {
+        if z.stroj.spodenki || z.tyl > 0.5 {
             return;
         }
         p.obroc((z.czas * 15.0).sin() * 3.0 * z.radosc, 10.0, 14.0);
@@ -141,6 +142,15 @@ impl Postac for Zwierzak {
     /// Pucołowate policzki poszerzają głowę u dołu.
     fn uszy_tyl(&self, p: &mut Plotno, z: &Poza) {
         let [l, r] = self.policzki();
+        if z.tyl > 0.5 {
+            // Czubek stoi na czole, więc zza głowy wystaje tylko jego góra.
+            if let Some(k) = self.czub.filter(|_| !z.stroj.czapka) {
+                p.grupa(|p| {
+                    p.przesun(-8.0, 2.0);
+                    czubek(p, z, k);
+                });
+            }
+        }
         policzek(p, -32.0, l);
         policzek(p, 32.0, r);
         if self.nastroszona {
@@ -166,6 +176,69 @@ impl Postac for Zwierzak {
             }
         }
     }
+    fn tyl_za_cialem(&self, p: &mut Plotno, z: &Poza) {
+        if !self.nastroszona || z.stroj.kurtka || z.stroj.spodenki {
+            return;
+        }
+        for (x, y, kat) in [(80., 150., 96.), (72., 166., 104.), (68., 182., 110.), (72., 196., 122.)] {
+            for s in [-1.0, 1.0] {
+                kosmyk(p, (110.0 - s * (110.0 - x), y), -s * kat, 15.0, 9.0, ciemniej(self.futro, 0.09));
+            }
+        }
+    }
+    /// Kolorowy kuperek i pas przechodzą z boków na plecy.
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        if let Some(pas) = self.pas {
+            p.plama(&[(50., 132.), (84., 140.), (110., 134.), (136., 141.), (170., 134.), (170., 160.), (138., 166.), (112., 160.), (84., 166.), (50., 158.)], pas);
+        }
+        if self.kuper != self.futro {
+            p.plama(&[(40., 178.), (72., 180.), (90., 172.), (110., 177.), (130., 171.), (150., 180.), (180., 178.), (180., 230.), (40., 230.)], self.futro_kupra());
+        }
+        let k = ciemniej(self.futro, 0.55);
+        if self.nastroszona {
+            for (x, y, r) in [(110., 146., 13.), (91., 174., 13.), (130., 176., 12.)] {
+                wir(p, x, y, r, k);
+            }
+        } else if self.laty.is_none() {
+            kosmyki(p, &[(110., 142.), (100., 154.), (120., 154.), (110., 166.)], k);
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        let Some([l, r]) = self.laty else {
+            let k = ciemniej(self.futro, 0.55);
+            if self.nastroszona {
+                wir(p, 0.0, -2.0, 15.0, k);
+            } else {
+                kosmyki(p, &[(0., -14.), (-10., -2.), (10., -2.)], k);
+            }
+            return;
+        };
+        // Jasna strzałka z czoła zwęża się na karku.
+        p.plama(&[(-70., -60.), (-9., -64.), (-8., -30.), (-6., -4.), (-10., 20.), (-20., 60.), (-70., 60.)], r);
+        p.plama(&[(70., -60.), (9., -64.), (8., -30.), (6., -4.), (10., 20.), (20., 60.), (70., 60.)], l);
+    }
+    /// Najpierw drobi łapkami i niucha w rytm, a potem popcorning: skoki z zakręceniem kuprem, za każdym razem w inną stronę.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (skacze, bum, u) = (druga_czesc(b), bum(b), b.rem_euclid(1.0));
+        let hop = 4.0 * u * (1.0 - u);
+        let (lot, pupa) = (hop * skacze, hop * (1.0 - skacze));
+        let strona = if b.rem_euclid(2.0) < 1.0 { 1.0 } else { -1.0 };
+        z.krok = u.max(0.001);
+        z.ruch = 0.75 * (1.0 - skacze) + 1.1 * lot;
+        (z.radosc, z.pysk) = (skacze, 0.3 * skacze);
+        z.patrz = (0.4 * (1.0 - skacze), 0.0);
+        // Podwójne niuchnięcie na każde uderzenie.
+        z.glowa = (6.0 * na_boki(b) * (1.0 - skacze), lerp(4.0 + 4.0 * (b * TAU * 2.0).cos(), 3.0 * bum, skacze), 11.0 * na_boki(b) * (1.0 - skacze));
+        // Przednie łapki stoją, a pupa podskakuje i ląduje równo z uderzeniem.
+        let u = na_lapie(13.0 * pupa, 26.0);
+        Some(Uklad {
+            dx: u.dx + 13.0 * (b * TAU / 4.0).sin() * (1.0 - skacze) + 7.0 * strona * lot,
+            lot: u.lot + 29.0 * lot,
+            obrot: u.obrot + 13.0 * strona * lot,
+            sx: 1.0 + 0.06 * bum,
+            sy: 1.0 - 0.09 * bum + 0.05 * lot,
+        })
+    }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         usmiech(p, 8.0, 21.5, z);
         let n = (z.czas * 9.0).sin() * (z.czas * 0.7).sin().max(0.0) * (1.0 - z.sen);
@@ -176,29 +249,40 @@ impl Postac for Zwierzak {
         p.elipsa(7.0, 14.8, 3.0, 1.1, alfa(0xFFFFFF, 0.7));
     }
     fn uszy_przod(&self, p: &mut Plotno, z: &Poza) {
-        // Jeszcze raz brzegi policzków, żeby nie było widać krawędzi głowy pod łatami.
-        let [lewy, prawy] = self.policzki();
-        let (dx, dy) = (z.patrz.0 * 4.0, z.patrz.1 * 3.0);
-        let r = dx + if z.stroj.okulary { 52.0 } else if z.smutek > 0.5 || self.laty == CZARNO_BIALA.laty { 46.0 } else { 43.5 };
-        p.przytnij(&wielokat(&[(-90., 8.), (-43., 8.), (-41., 35.), (-90., 60.)]), |p| policzek(p, -32.0, lewy));
-        p.przytnij(&wielokat(&[(90., 8.), (r, 8.), (r, 18.), (r.min(42.0), 35.), (90., 60.)]), |p| {
-            policzek(p, 32.0, prawy);
-            p.elipsa(44.0 + dx, 23.0 + dy, 9.5, 6.2, alfa(0xFF7F86, 0.42 + 0.2 * z.radosc));
-        });
+        if z.tyl > 0.5 {
+            // Od tyłu lewa i prawa strona zamieniają się kolorami; policzki poruszają się przy chrupaniu.
+            let [prawy, lewy] = self.policzki();
+            for (s, k) in [(-1.0, lewy), (1.0, prawy)] {
+                p.przytnij(&wielokat(&[(90. * s, -4.), (46. * s, -4.), (48. * s, 8.), (44. * s, 28.), (30. * s, 41.), (30. * s, 60.), (90. * s, 60.)]), |p| p.elipsa(33.0 * s, 19.0, 23.0 + 4.0 * z.pysk, 22.0 + 2.0 * z.pysk, k));
+            }
+        } else {
+            // Jeszcze raz brzegi policzków, żeby nie było widać krawędzi głowy pod łatami.
+            let [lewy, prawy] = self.policzki();
+            let (dx, dy) = (z.patrz.0 * 4.0, z.patrz.1 * 3.0);
+            let r = dx + if z.stroj.okulary { 52.0 } else if z.smutek > 0.5 || self.laty == CZARNO_BIALA.laty { 46.0 } else { 43.5 };
+            p.przytnij(&wielokat(&[(-90., 8.), (-43., 8.), (-41., 35.), (-90., 60.)]), |p| policzek(p, -32.0, lewy));
+            p.przytnij(&wielokat(&[(90., 8.), (r, 8.), (r, 18.), (r.min(42.0), 35.), (90., 60.)]), |p| {
+                policzek(p, 32.0, prawy);
+                p.elipsa(44.0 + dx, 23.0 + dy, 9.5, 6.2, alfa(0xFF7F86, 0.42 + 0.2 * z.radosc));
+            });
+        }
         // Ujemny `trik` to faza podskoku z `calosc`: płatki uszu łopoczą.
         let lot = (1.0 - (z.trik.min(0.0) * TAU).cos()) * 0.5;
         let kiw = (z.czas * 1.6).sin() * 2.5 + (z.krok * TAU * 2.0).cos() * 9.0 * z.ruch + (z.czas * 12.0).sin() * 4.0 * z.radosc
             - 42.0 * lot + 16.0 * z.smutek - 22.0 * z.zlosc + 8.0 * z.sen;
-        for (x, s, k) in [(-41.0, -1.0, self.uszy[0]), (47.0, 1.0, self.uszy[1])] {
+        let [a, b] = if z.tyl > 0.5 { [self.uszy[1], self.uszy[0]] } else { self.uszy };
+        for (x, s, k) in [(-41.0 - 3.0 * z.tyl, -1.0, a), (47.0 - 3.0 * z.tyl, 1.0, b)] {
             p.grupa(|p| {
                 p.przesun(x, -24.0);
                 p.skaluj(s, 1.0, 0.0, 0.0);
                 p.obroc(52.0 + kiw, 0.0, 0.0);
                 p.plama(&[(-6., -8.), (6., -13.), (18., -12.), (27., -3.), (23., 6.), (24., 12.), (13., 14.), (2., 10.), (-7., 4.)], pion(-13.0, jasniej(k, 0.08), 18.0, ciemniej(k, 0.22)));
-                p.plama(&[(1., -4.), (9., -7.), (17., -6.), (20., -1.), (17., 6.), (8., 6.)], alfa(ROZ, 0.9));
+                if z.tyl < 0.5 {
+                    p.plama(&[(1., -4.), (9., -7.), (17., -6.), (20., -1.), (17., 6.), (8., 6.)], alfa(ROZ, 0.9));
+                }
             });
         }
-        if let Some(k) = self.czub.filter(|_| !z.stroj.czapka) {
+        if let Some(k) = self.czub.filter(|_| !z.stroj.czapka && z.tyl < 0.5) {
             czubek(p, z, k);
         }
     }

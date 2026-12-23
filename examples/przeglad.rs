@@ -1,10 +1,13 @@
 //! Arkusze do oceny ruchu i ubranek, prosto z silnika, bez ruszania pulpitu.
 //!   przeglad ubranka plik.png <id> [poza]        – 27 ubranek (rzędy po 9, kolejno jak w `MIEJSCA`); poza: stoi siad sen slupek bieg wisi zly
+//!   przeglad tyl plik.png <id>                    – od tyłu z popcornem i w słuchawkach
+//!   przeglad odmiany plik.png <id>                – każda odmiana z przodu, od tyłu i przy kubełku
+//!   przeglad taniec plik.png <id>                 – własny taniec, klatka co 1/3 uderzenia
 //!   przeglad ruch plik.png <id> <akcja> [ms albo -] [od_s] [strój 0/1] – 24 klatki co `ms` (domyślnie 60; sztuczka i odruch: cała długość), od lewej do prawej;
 //!     kratka na ziemi co 40 px stoi w miejscu, więc widać, czy łapki się ślizgają. Na wyjściu położenie w każdej klatce.
-//!     akcje: idzie biegnie siada spi sztuczka inna odruch glaskany upuszczony je pije zabawka0 zabawka1 kursor balwan kula odsniez smutny zly
+//!     akcje: idzie biegnie siada spi sztuczka inna odruch glaskany upuszczony je pije zabawka0 zabawka1 kursor balwan kula odsniez smutny zly film muzyka (120/min)
 use tiny_skia::{Paint, Pixmap, PixmapPaint, Rect, Transform};
-use zwierzak::{gatunki, plotno::*, silnik::*, szkielet::*, ubranka::*, ustawienia::Ustawienia};
+use zwierzak::{gatunki, plotno::*, silnik::*, szkielet::*, tyl::kubelek, ubranka::*, ustawienia::Ustawienia};
 
 struct Atrapa {
     kursor: P,
@@ -34,6 +37,8 @@ fn ubrania(plik: &str, id: &str, poza: &str) {
         "bieg" => Poza { krok: 0.2, ruch: 1.6, ..b },
         "wisi" => Poza { wisi: 1.0, ..b },
         "zly" => Poza { zlosc: 1.0, ..b },
+        "tyl" => Poza { tyl: 1.0, ..b },
+        "sluchawki" => Poza { sluchawki: 1.0, ..b },
         _ => b,
     };
     let bok = 192u32;
@@ -45,6 +50,97 @@ fn ubrania(plik: &str, id: &str, poza: &str) {
         stroj.zaloz(m, i, 0);
         let pm = obraz(bok as f32 / 240.0, |p| rysuj(p, g.postac, &Poza { stroj, ..b }));
         ark.draw_pixmap((n as u32 % 9 * bok) as i32, (n as u32 / 9 * bok) as i32, pm.as_ref(), &PixmapPaint::default(), Transform::identity(), None);
+    }
+    ark.save_png(plik).unwrap();
+}
+
+/// Tył i słuchawki: spokojnie, sięga, przy pyszczku, chrupie, ubrany | słuchawki spadają, z przodu na stojąco i siedząco, z tyłu, w stroju, w czapce.
+fn tyl(plik: &str, id: &str) {
+    let g = gatunki::znajdz(id).unwrap();
+    let b = Poza { czas: 0.4, siad: 1.0, tyl: 1.0, ..Default::default() };
+    let s = Poza { czas: 0.4, sluchawki: 1.0, patrz: (0.3, 0.0), ..Default::default() };
+    let w = |r: &[(usize, usize)]| {
+        let mut s = Stroj::default();
+        r.iter().for_each(|(m, i)| s.zaloz(*m, *i, 0));
+        s
+    };
+    let pozy = [
+        b, Poza { siega: (0.55, 0.0), ..b }, Poza { siega: (1.0, 0.0), pysk: 0.6, ..b }, Poza { siega: (1.0, 1.0), pysk: 1.0, ..b }, Poza { stroj: Stroj::PELNY, ..b }, Poza { stroj: Stroj::PELNY, siega: (1.0, 0.3), ..b },
+        Poza { sluchawki: 0.5, ..s }, s, Poza { siad: 1.0, glowa: (5.0, 3.0, 8.0), radosc: 1.0, ..s }, Poza { sluchawki: 1.0, ..b }, Poza { stroj: Stroj::PELNY, siad: 1.0, ..s }, Poza { stroj: w(&[(GLOWA, 0), (SZYJA, 1)]), sluchawki: 1.0, ..b },
+    ];
+    let bok = 270u32;
+    let mut ark = Pixmap::new(bok * 6, bok * 2).unwrap();
+    ark.fill(kolor(0xD6E7F3, 1.0));
+    for (n, z) in pozy.iter().enumerate() {
+        let pm = obraz(bok as f32 / 240.0, |p| {
+            if z.tyl > 0.5 && n < 6 {
+                kubelek(p, 1.0);
+            }
+            rysuj(p, g.postac, z);
+        });
+        ark.draw_pixmap((n as u32 % 6 * bok) as i32, (n as u32 / 6 * bok) as i32, pm.as_ref(), &PixmapPaint::default(), Transform::identity(), None);
+    }
+    ark.save_png(plik).unwrap();
+}
+
+/// Każda odmiana: z przodu, od tyłu i jak sięga.
+fn odmiany(plik: &str, id: &str) {
+    let o = gatunki::znajdz(id).unwrap().odmiany;
+    let bok = 210u32;
+    let mut ark = Pixmap::new(bok * o.len().max(1) as u32, bok * 3).unwrap();
+    ark.fill(kolor(0xD6E7F3, 1.0));
+    for (n, (nazwa, k)) in o.iter().enumerate() {
+        println!("{n} {nazwa}");
+        let b = Poza { czas: 0.4, siad: 1.0, ..Default::default() };
+        for (i, z) in [b, Poza { tyl: 1.0, ..b }, Poza { tyl: 1.0, siega: (0.9, 0.0), pysk: 0.5, ..b }].iter().enumerate() {
+            let pm = obraz(bok as f32 / 240.0, |p| {
+                if z.tyl > 0.5 {
+                    kubelek(p, 1.0);
+                }
+                rysuj(p, *k, z);
+            });
+            ark.draw_pixmap((n as u32 * bok) as i32, (i as u32 * bok) as i32, pm.as_ref(), &PixmapPaint::default(), Transform::identity(), None);
+        }
+    }
+    ark.save_png(plik).unwrap();
+}
+/// Własny taniec: 24 klatki co 1/3 uderzenia, czyli osiem uderzeń.
+fn taniec(plik: &str, id: &str) {
+    let g = gatunki::znajdz(id).unwrap();
+    let (w, h) = (230u32, 220u32);
+    let mut ark = Pixmap::new(w * 6, h * 4).unwrap();
+    ark.fill(kolor(0xD6E7F3, 1.0));
+    for n in 0..24u32 {
+        let b = n as f32 / 3.0;
+        let mut z = Poza { czas: 0.4 + b / 2.0, sluchawki: 1.0, ..Default::default() };
+        let u = g.postac.ruch_tanca(b, &mut z).expect("brak własnego tańca");
+        let pm = obraz_z(0.75, [30.0, 40.0, 30.0, 10.0], |p| {
+            u.zastosuj(p);
+            rysuj(p, g.postac, &z);
+        });
+        ark.draw_pixmap((n % 6 * w) as i32, (n / 6 * h) as i32, pm.as_ref(), &PixmapPaint::default(), Transform::identity(), None);
+    }
+    ark.save_png(plik).unwrap();
+}
+
+/// Wszystkie gatunki na jednym arkuszu: od tyłu z popcornem, sięga, a obok w słuchawkach.
+fn wszystkie(plik: &str) {
+    let bok = 150u32;
+    let g: Vec<_> = gatunki::gotowe().collect();
+    let mut ark = Pixmap::new(bok * 12, bok * g.len().div_ceil(4) as u32).unwrap();
+    ark.fill(kolor(0xD6E7F3, 1.0));
+    for (n, g) in g.iter().enumerate() {
+        let b = Poza { czas: 0.4, siad: 1.0, ..Default::default() };
+        for (i, z) in [Poza { tyl: 1.0, ..b }, Poza { tyl: 1.0, siega: (0.9, 0.0), pysk: 0.5, ..b }, Poza { sluchawki: 1.0, siad: 0.0, ..b }].iter().enumerate() {
+            let pm = obraz(bok as f32 / 240.0, |p| {
+                if z.tyl > 0.5 {
+                    kubelek(p, 1.0);
+                }
+                rysuj(p, g.postac, z);
+            });
+            ark.draw_pixmap((n as u32 % 4 * 3 + i as u32) as i32 * bok as i32, (n as u32 / 4 * bok) as i32, pm.as_ref(), &PixmapPaint::default(), Transform::identity(), None);
+        }
+        print!("{} ", g.id);
     }
     ark.save_png(plik).unwrap();
 }
@@ -65,8 +161,12 @@ fn ruch(plik: &str, id: &str, akcja: &str, ms: Option<f32>, od: f32, ubrany: boo
         _ => 60.0,
     });
     let mut sw = Atrapa { kursor: (2300.0, 60.0) };
+    let mut takt = 0.0f32;
     let mut krok = |z: &mut Silnik, sw: &mut Atrapa, sek: f32| {
         for _ in 0..(sek * 60.0).round() as u32 {
+            // Udawana piosenka: 120 uderzeń na minutę.
+            takt += 1.0 / 30.0;
+            z.seans.rytm = (akcja == "muzyka").then_some(zwierzak::media::Rytm { tempo: 2.0, faza: takt % 1.0 });
             let we = Wejscie { dt: 1.0 / 60.0, kursor: sw.kursor, lewy: z.trzymany(), bezczynny: 1.0, ekrany: vec![e] };
             z.krok(&we, sw);
         }
@@ -105,6 +205,8 @@ fn ruch(plik: &str, id: &str, akcja: &str, ms: Option<f32>, od: f32, ubrany: boo
         "kursor" => sw.kursor = (900.0, 660.0),
         "balwan" => z.ulep_balwana(),
         "kula" => { z.tocz_kule(); }
+        "film" => z.razem(zwierzak::media::Co::Film),
+        "muzyka" => z.razem(zwierzak::media::Co::Muzyka),
         "odsniez" => { z.odsniez(false); }
         _ => panic!("nieznana akcja {akcja}"),
     }
@@ -150,6 +252,20 @@ fn main() {
     let l = |n: usize, d: f32| a.get(n).map_or(d, |x| x.parse().unwrap());
     match a[0].as_str() {
         "ubranka" => ubrania(&a[1], &a[2], a.get(3).map_or("stoi", |s| s)),
+        "tyl" => tyl(&a[1], &a[2]),
+        "dymek" => {
+            // Napisy do piosenki w trzech chwilach: nic, połowa, całość.
+            let mut ark = Pixmap::new(1300, 160).unwrap();
+            ark.fill(kolor(0xD6E7F3, 1.0));
+            for (i, ile) in [0, a[2].split_whitespace().count() / 2, 99].into_iter().enumerate() {
+                let pm = zwierzak::dymek::rysuj(&a[2], 1.25, 0.5, Some(ile));
+                ark.draw_pixmap(i as i32 * 430 + 10, 10, pm.as_ref(), &PixmapPaint::default(), Transform::identity(), None);
+            }
+            ark.save_png(&a[1]).unwrap();
+        }
+        "wszystkie" => wszystkie(&a[1]),
+        "odmiany" => odmiany(&a[1], &a[2]),
+        "taniec" => taniec(&a[1], &a[2]),
         "ruch" => ruch(&a[1], &a[2], &a[3], a.get(4).filter(|x| *x != "-").map(|x| x.parse().unwrap()), l(5, 0.0), l(6, 0.0) > 0.0),
         _ => panic!("ubranka albo ruch"),
     }

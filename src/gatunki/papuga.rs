@@ -1,4 +1,4 @@
-use crate::{plotno::*, ptak::{self, gorka, od}, szkielet::*};
+use crate::{plotno::*, ptak::{self, gorka, od}, szkielet::*, tyl::{piorka, Je}};
 use std::f32::consts::{PI, TAU};
 
 const CZERWIEN: u32 = 0xF2545B;
@@ -22,6 +22,9 @@ pub struct Papuga {
     ogon: [(f32, f32, u32); 4],
     czub: &'static [(f32, f32, u32)],
     glowa: fn(&mut Plotno),
+    /// Brzegi piór na plecach i wzór z tyłu głowy.
+    luski: u32,
+    kark: fn(&mut Plotno),
 }
 impl Postac for Papuga {
     fn futro(&self) -> u32 {
@@ -106,6 +109,28 @@ impl Postac for Papuga {
         for x in [4.5, 11.5] {
             p.elipsa(x, 13.0, 1.6, 1.5, alfa(ciemniej(self.dziob[0], 0.8), 0.55));
         }
+    }
+
+    fn je_popcorn(&self) -> Je {
+        Je::Noga
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        piorka(p, (110.0, 146.0), 6, alfa(self.luski, 0.6));
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        (self.kark)(p);
+    }
+    /// Macha głową jak na koncercie i tupie, a potem rozkłada skrzydła i puszcza nimi falę.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, fala) = (bum(b), na_boki(b), druga_czesc(b));
+        z.slupek = 1.0;
+        z.lapki = (lerp(0.12, 0.66 + 0.3 * bok, fala), lerp(0.12, 0.66 - 0.3 * bok, fala));
+        (z.ruch, z.krok) = (1.1 * (1.0 - fala), (b * 0.5).rem_euclid(1.0).max(0.001));
+        (z.radosc, z.pysk) = (1.0, 0.7 * (1.0 - bum));
+        z.glowa = (lerp(5.0 * bum, -5.0 * bok, fala), lerp(17.0 * bum - 6.0, 2.0 * bum, fala), lerp(13.0 * bum - 4.0, -13.0 * bok, fala));
+        z.merda = lerp(10.0 * bum, 16.0 * bok, fala);
+        let obrot = 7.0 * bok * fala;
+        Some(Uklad { dx: 60.0 * obrot.to_radians().sin(), lot: 7.0 * (1.0 - bum) * fala, obrot, sy: 1.0 - 0.04 * bum, ..Default::default() })
     }
 
     fn sztuczka(&self) -> (&'static str, f32) {
@@ -268,6 +293,8 @@ const ZIELONA: Papuga = Papuga {
     ogon: [(13.0, 45.0, NIEBIESKI), (-13.0, 41.0, ZOLTY), (-4.0, 50.0, CZERWIEN), (6.0, 43.0, 0x3FA950)],
     czub: &[(-52.0, 25.0, NIEBIESKI), (-28.0, 31.0, ZOLTY), (-4.0, 34.0, CZERWIEN)],
     glowa: |p| glowa_ary(p, [CZERWIEN, ZOLTY]),
+    luski: 0x3FA950,
+    kark: |p| p.plama(&[(-15., -60.), (15., -60.), (17., -36.), (9., -14.), (0., 2.), (-9., -14.), (-17., -36.)], CZERWIEN),
 };
 const CZERWONA: Papuga = Papuga {
     futro: 0xEE4B50,
@@ -278,6 +305,8 @@ const CZERWONA: Papuga = Papuga {
     ogon: [(13.0, 45.0, NIEBIESKI), (-13.0, 41.0, 0xD93A44), (-4.0, 52.0, CZERWIEN), (6.0, 43.0, 0x57B6F5)],
     czub: &[(-46.0, 14.0, 0xD93A44), (-24.0, 17.0, CZERWIEN), (-2.0, 15.0, CZERWIEN)],
     glowa: |p| glowa_ary(p, [0xF7646A, 0xE8454E]),
+    luski: 0xC2303F,
+    kark: |p| piorka(p, (0.0, -26.0), 5, alfa(0xC2303F, 0.35)),
     ..ZIELONA
 };
 const ARARAUNA: Papuga = Papuga {
@@ -288,6 +317,8 @@ const ARARAUNA: Papuga = Papuga {
     brzuch: [0xFFC93A, 0xFFB52E, 0xE08A22],
     ogon: [(13.0, 45.0, 0x2467C9), (-13.0, 41.0, 0xFFB52E), (-4.0, 52.0, NIEBIESKI), (6.0, 43.0, 0x57B6F5)],
     czub: &[(-46.0, 14.0, 0x3FA4EE), (-24.0, 17.0, 0x45BFA0), (-2.0, 15.0, 0x5CC96A)],
+    luski: 0x2467C9,
+    kark: |p| p.plama(&[(-30., -60.), (30., -60.), (26., -38.), (12., -30.), (0., -24.), (-12., -30.), (-26., -38.)], 0x5CC96A),
     glowa: |p| {
         glowa_ary(p, [0x5CC96A, CZARNY]);
         // Cienkie czarne piórka na białym policzku.
@@ -310,6 +341,15 @@ const FALISTA: Papuga = Papuga {
     brzuch: [0x9BE05C, 0x7CCB43, 0x5BA632],
     ogon: [(13.0, 45.0, 0x2C5FB8), (-13.0, 38.0, 0xFFE25C), (-4.0, 52.0, 0x3473D0), (6.0, 42.0, 0x3E9FB0)],
     czub: &[],
+    luski: 0x4B5A3C,
+    // Żółty kark w czarne fale, które przechodzą na plecy.
+    kark: |p| {
+        p.elipsa(0.0, 0.0, 70.0, 60.0, pion(10.0, 0xFFE760, 46.0, 0xA6D94E));
+        for i in 0..7 {
+            let y = -36.0 + i as f32 * 12.0;
+            p.linia(&[(-60., y + 9.0), (-30., y + 1.0), (0., y - 2.0), (30., y + 1.0), (60., y + 9.0)], 2.8, 0x5A5148);
+        }
+    },
     glowa: |p| {
         const ZOLC: u32 = 0xFFE760;
         p.elipsa(0.0, 0.0, 70.0, 60.0, ZOLC);
@@ -340,6 +380,8 @@ const KAKADU: Papuga = Papuga {
     brzuch: [0xFFFFFF, 0xFFF6E2, 0xE8D3B4],
     ogon: [(13.0, 34.0, 0xF3E6D2), (-13.0, 32.0, 0xFFE98F), (-4.0, 37.0, 0xFFFFFF), (6.0, 33.0, 0xFFF3CF)],
     czub: &[(-92.0, 40.0, 0xFFBE1F), (-70.0, 45.0, 0xFFCB2C), (-48.0, 46.0, 0xFFD53A), (-26.0, 43.0, 0xFFDE4C), (-4.0, 36.0, 0xFFE469)],
+    luski: 0xE8D3B4,
+    kark: |p| piorka(p, (0.0, -26.0), 5, alfa(0xE8D3B4, 0.4)),
     glowa: |p| {
         for x in [-30.0, 46.0] {
             p.elipsa(x, 20.0, 17.0, 14.0, alfa(0xFFE469, 0.55));
@@ -356,6 +398,8 @@ const ZAKO: Papuga = Papuga {
     brzuch: [0xBEC4D0, 0xA9B0C0, 0x6B7389],
     ogon: [(13.0, 32.0, 0xC92F3D), (-13.0, 30.0, 0xD93A44), (-4.0, 35.0, 0xF04450), (6.0, 31.0, 0xE23D49)],
     czub: &[],
+    luski: 0xD5DAE4,
+    kark: |p| piorka(p, (0.0, -34.0), 6, alfa(0xE4E7EE, 0.6)),
     glowa: |p| {
         for x in [-18.0, 34.0] {
             p.elipsa(x, 9.0, 21.0, 21.0, 0xF6F4F2);

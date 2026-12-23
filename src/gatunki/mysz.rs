@@ -1,4 +1,4 @@
-use crate::{plotno::*, ptak::{gorka, od}, szkielet::*};
+use crate::{plotno::*, ptak::{gorka, od}, szkielet::*, tyl::Je};
 use std::f32::consts::{PI, TAU};
 
 const SKORA: u32 = 0xF5A9A6;
@@ -59,8 +59,13 @@ impl Postac for Mysz {
                 p.skaluj(s, 1.0, 0.0, 0.0);
                 p.obroc(26.0 + kiw + 34.0 * cofniete, 0.0, 0.0);
                 p.skaluj(1.0 - 0.2 * cofniete, 1.0 - 0.12 * cofniete, 0.0, 0.0);
-                p.elipsa(0.0, -20.0, 27.0, 28.0, pion(-48.0, self.uszy[i], 6.0, ciemniej(self.uszy[i], 0.14)));
-                p.elipsa(0.5, -18.0, 19.0, 20.5, pion(-38.0, SKORA, 4.0, jasniej(SKORA, 0.4)));
+                // Od tyłu bliższe ucho jest po prawej i nie widać różu.
+                let tyl = z.tyl > 0.5;
+                let k = self.uszy[if tyl { 1 - i } else { i }];
+                p.elipsa(0.0, -20.0, 27.0, 28.0, pion(-48.0, k, 6.0, ciemniej(k, 0.14)));
+                if !tyl {
+                    p.elipsa(0.5, -18.0, 19.0, 20.5, pion(-38.0, SKORA, 4.0, jasniej(SKORA, 0.4)));
+                }
             });
         }
     }
@@ -90,6 +95,45 @@ impl Postac for Mysz {
         }
         p.elipsa(8.0, 16.5, 6.2 + n * 0.6, 5.0 - n * 0.4, 0xEE7F8E);
         p.elipsa(6.0, 14.8, 2.1, 1.3, alfa(0xFFFFFF, 0.8));
+    }
+
+    fn je_popcorn(&self) -> Je {
+        Je::Lapka
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        if let Some(k) = self.laty {
+            p.plama(&[(120., 156.), (136., 146.), (158., 152.), (162., 186.), (140., 194.), (122., 180.)], k);
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        if let Some(k) = self.laty {
+            p.plama(&[(60., -60.), (-4., -60.), (-3., -32.), (2., -10.), (6., 14.), (24., 26.), (60., 16.)], k);
+        }
+    }
+    /// Drepcze na paluszkach w prawo i w lewo, a potem na zmianę robi piruet i kręci ogonkiem.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, t, wiruje) = (bum(b), na_boki(b), b.rem_euclid(8.0), druga_czesc(b));
+        let drepcze = 1.0 - wiruje;
+        // Piruet kończy się równo z uderzeniem; w następnym ogonek i pupa kręcą kółko.
+        let piruet = gorka(t, 4.0, 5.0) + gorka(t, 6.0, 7.0);
+        let kreci = (b * TAU).sin() * wiruje * (1.0 - piruet);
+        let obrot = ((od(t, 4.0, 5.0) + od(t, 6.0, 7.0)) * TAU).cos() * 1.6;
+        z.slupek = wiruje;
+        z.lapki = (0.12 + 0.3 * piruet, 0.12 + 0.3 * piruet);
+        (z.ruch, z.krok) = (0.9 * drepcze, b.rem_euclid(1.0).max(0.001));
+        (z.radosc, z.pysk) = (wiruje, 0.2 + 0.5 * piruet);
+        let droga = (b * PI / 2.0).sin();
+        z.patrz = (0.6 * droga * drepcze, 0.0);
+        z.glowa = (0.0, 4.0 * bum, 3.0 * bok * drepcze + 12.0 * kreci);
+        z.merda = 9.0 * bok * drepcze - 30.0 * kreci + 25.0 * piruet;
+        Some(Uklad {
+            dx: 15.0 * droga * drepcze + 10.0 * kreci,
+            lot: 4.0 * (1.0 - bum) * drepcze + 16.0 * piruet,
+            obrot: -9.0 * kreci,
+            // Bokiem do nas jest węższa, ale nie znika.
+            sx: obrot.abs().clamp(0.35, 1.0).copysign(obrot) * (1.0 + 0.04 * bum),
+            sy: 1.0 - 0.05 * bum + 0.05 * piruet,
+        })
     }
 
     fn odruch(&self) -> (&'static str, f32) {

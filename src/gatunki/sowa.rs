@@ -1,4 +1,4 @@
-use crate::{plotno::*, ptak::{self, gorka, od}, szkielet::*};
+use crate::{plotno::*, ptak::{self, gorka, od}, szkielet::*, tyl::{piorka, Je}};
 use std::f32::consts::{PI, TAU};
 
 const KREM: u32 = 0xFFF0D6;
@@ -143,6 +143,71 @@ impl Postac for Zwierzak {
         }
     }
 
+    fn je_popcorn(&self) -> Je {
+        Je::Lapka
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        piorka(p, (110.0, 146.0), 6, alfa(self.ciemny, if self.rodzaj == Rodzaj::Sniezna { 0.9 } else { 0.55 }));
+        let k = match self.rodzaj {
+            Rodzaj::Sniezna => self.znaki,
+            Rodzaj::Uszatka => self.ciemny,
+            _ => self.brzuch,
+        };
+        // Plamki na końcach piór, w kolorze gatunku.
+        for i in 0..5 {
+            for j in [-1.0, 0.0, 1.0] {
+                p.elipsa(110.0 + j * 15.0 + (i % 2) as f32 * 7.5, 147.0 + i as f32 * 12.0, 2.6, 2.0, alfa(k, 0.85));
+            }
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, z: &Poza) {
+        if !matches!(self.rodzaj, Rodzaj::Sniezna | Rodzaj::Plomykowka) {
+            p.elipsa(0.0, -44.0, if self.rodzaj == Rodzaj::Uszatka { 40.0 } else { 54.0 }, 24.0, self.ciemny);
+        }
+        for i in 0..5 {
+            for j in 0..7 {
+                let (x, y) = (-48.0 + j as f32 * 16.0 + (i % 2) as f32 * 8.0, -20.0 + i as f32 * 13.0);
+                p.linia(&[(x - 6.0, y), (x, y + 6.0), (x + 6.0, y)], 3.0, alfa(self.ciemny, 0.45));
+            }
+        }
+        self.czubek(p, 0.0);
+        match self.rodzaj {
+            // Pójdźka naprawdę ma na karku „drugą twarz”.
+            Rodzaj::Pojdzka => {
+                for x in [-20.0, 20.0] {
+                    // W kinie to tylko małe ciemne plamki, żeby nie czytały się jak zamknięte oczy.
+                    if z.tyl > 0.5 {
+                        p.elipsa(x * 0.8, -4.0, 6.0, 4.5, ciemniej(self.ciemny, 0.15));
+                    } else {
+                        p.elipsa(x, -2.0, 15.0, 11.0, self.brzuch);
+                        p.elipsa(x, 0.0, 10.0, 8.0, self.ciemny);
+                    }
+                }
+            }
+            // Jasne pasy na ciemieniu puszczyka schodzą też z tyłu.
+            Rodzaj::Puszczyk => {
+                for s in [-1.0, 1.0] {
+                    p.linia(&[(s * 11.0, -50.0), (s * 13.0, -34.0), (s * 9.0, -22.0)], 5.5, self.brzuch);
+                }
+            }
+            _ => {}
+        }
+    }
+    /// Ciało prawie stoi, tańczy głowa: sunie na boki, a potem przechyla się po sowiemu, gdy skrzydła otwierają się jak książka.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, czyta) = (bum(b), na_boki(b), druga_czesc(b));
+        let wolno = na_boki(b / 2.0);
+        z.glowa = (lerp(15.0 * bok, 5.0 * wolno, czyta), 4.0 * bum, lerp(-7.0 * bok, 31.0 * wolno, czyta));
+        z.slupek = czyta;
+        let otwarta = 0.08 + 0.72 * (0.5 + 0.5 * bok);
+        z.lapki = (otwarta, otwarta);
+        z.radosc = czyta;
+        // Mruga raz na cztery uderzenia, dokładnie w rytm.
+        z.mrug = if (b.rem_euclid(4.0) - 3.0).abs() < 0.15 { 1.0 } else { 0.0 };
+        z.merda = 9.0 * bok;
+        Some(Uklad { sy: 1.0 - 0.03 * bum, ..Default::default() })
+    }
+
     fn sztuczka(&self) -> (&'static str, f32) {
         ("Kręci głową dookoła", 2.6)
     }
@@ -270,25 +335,7 @@ impl Zwierzak {
         let f = self.futro();
         let ksztalt = plama(&[(0., -46.), (34., -36.), (53., -4.), (47., 26.), (24., 43.), (0., 46.), (-25., 43.), (-48., 26.), (-54., -4.), (-34., -36.)]);
         p.wypelnij(&ksztalt, promien((-14.0, -26.0), 92.0, jasniej(f, 0.22), ciemniej(f, 0.10)));
-        p.przytnij(&ksztalt, |p| {
-            if !matches!(self.rodzaj, Rodzaj::Sniezna | Rodzaj::Plomykowka) {
-                p.elipsa(0.0, -44.0, if self.rodzaj == Rodzaj::Uszatka { 40.0 } else { 54.0 }, 24.0, self.ciemny);
-            }
-            for i in 0..5 {
-                for j in 0..7 {
-                    let (x, y) = (-48.0 + j as f32 * 16.0 + (i % 2) as f32 * 8.0, -20.0 + i as f32 * 13.0);
-                    p.linia(&[(x - 6.0, y), (x, y + 6.0), (x + 6.0, y)], 3.0, alfa(self.ciemny, 0.45));
-                }
-            }
-            self.czubek(p, 0.0);
-            if self.rodzaj == Rodzaj::Pojdzka {
-                // Pójdźka naprawdę ma na karku „drugą twarz”.
-                for x in [-20.0, 20.0] {
-                    p.elipsa(x, -2.0, 15.0, 11.0, self.brzuch);
-                    p.elipsa(x, 0.0, 10.0, 8.0, self.ciemny);
-                }
-            }
-        });
+        p.przytnij(&ksztalt, |p| self.tyl_glowy(p, z));
         let sx = (1.0 + kat.cos()) / 2.0;
         if sx < 0.06 {
             return;

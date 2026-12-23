@@ -63,7 +63,7 @@ impl Postac for Zwierzak {
         p.obroc(m, 0.0, 0.0);
         let stoi = [(6., 3.), (-7., -1.), (-13., 9.), (-14., 21.)];
         let wesoly = [(6., 3.), (-8., -5.), (-15., -14.), (-15., -26.)];
-        let lezy = [(8., 5.), (-4., 4.), (-11., 8.), (-19., 12.)];
+        let lezy = if z.tyl > 0.5 { [(8., 3.), (-5., -4.), (-16., -5.), (-26., -2.)] } else { [(8., 5.), (-4., 4.), (-11., 8.), (-19., 12.)] };
         let os = miedzy(&miedzy(&miedzy(&stoi, &lezy, z.siad.max(z.slupek)), &wesoly, z.radosc * (1.0 - z.smutek)), &lezy, z.sen);
         p.linia(&os, 7.0, ciemniej(self.futro, 0.12));
         let n = kierunek(os[2], os[3]);
@@ -142,6 +142,14 @@ impl Postac for Zwierzak {
         Uklad { dx: 5.0 * celuje, lot: 5.0 * wdech - 13.0 * psik - 15.0 * celuje, obrot: -8.0 * wdech + 10.0 * psik + 11.0 * celuje, ..Default::default() }
     }
     fn uszy_tyl(&self, p: &mut Plotno, z: &Poza) {
+        if z.tyl > 0.5 {
+            // Zza czubka głowy wystaje róg: po nim od razu widać, kto siedzi.
+            p.grupa(|p| {
+                p.przesun(4.0, -36.0);
+                // Kudłatemu zasłania go czupryna, więc jest dłuższy.
+                Self::rog(p, 13.0, 14.0 + 0.8 * self.rogi.0 + if self.skora == Skora::Wlosy { 17.0 } else { 0.0 });
+            });
+        }
         // Uszka kręcą się osobno jak małe radary.
         for (x, s) in [(-31.0, 1.0), (41.0, -1.0)] {
             let nasluch = ((z.czas * 0.8 + s).sin().max(0.0).powi(6)) * (z.czas * 9.0).sin() * 9.0 * (1.0 - z.sen);
@@ -151,7 +159,9 @@ impl Postac for Zwierzak {
                 p.skaluj(s, 1.0, 0.0, 0.0);
                 p.obroc(-20.0 - maj, 0.0, 8.0);
                 p.plama(&[(-9., 9.), (-12.5, -6.), (-6., -20.), (1., -25.), (8., -18.), (11., -5.), (9., 9.)], pion(-24.0, ciemniej(self.futro, 0.04), 6.0, ciemniej(self.futro, 0.18)));
-                p.plama(&[(-4.5, 5.), (-7., -6.), (-2.5, -15.), (1., -18.), (4.5, -13.), (6., -4.), (4.5, 5.)], 0xE7A9A6);
+                if z.tyl < 0.5 {
+                    p.plama(&[(-4.5, 5.), (-7., -6.), (-2.5, -15.), (1., -18.), (4.5, -13.), (6., -4.), (4.5, 5.)], 0xE7A9A6);
+                }
                 if self.skora == Skora::Wlosy {
                     // Frędzle na brzegu ucha.
                     for (a, b, k) in [((4., -20.), (9., -32.), 0.2), ((-3., -20.), (-9., -33.), 0.5), ((-8., -13.), (-20., -9.), 0.2), ((-9., -5.), (-19., 5.), 0.5)] {
@@ -211,6 +221,77 @@ impl Postac for Zwierzak {
                 kudel(p, a, (b.0 + maj, b.1), w, miks(self.futro, self.faldy, k));
             }
         }
+    }
+
+    fn tyl_tulowia(&self, p: &mut Plotno, z: &Poza) {
+        // Te same fałdy co z boku: nad łopatkami i nad zadem.
+        let lopatki = [(60., 142.), (86., 152.), (110., 155.), (134., 152.), (160., 142.)];
+        let zad = [(56., 186.), (84., 176.), (110., 172.), (136., 176.), (164., 186.)];
+        match self.skora {
+            Skora::Gladka => {
+                for os in [lopatki, zad] {
+                    p.linia(&os, 3.0, alfa(self.faldy, 0.75));
+                }
+            }
+            Skora::Plyty => {
+                for (os, dy) in [(lopatki, -3.8), (zad, 3.8)] {
+                    p.linia(&os.map(|q| (q.0, q.1 + dy)), 5.0, jasniej(self.futro, 0.24));
+                    p.linia(&os, 4.2, self.faldy);
+                }
+                p.linia(&[(110., 156.), (111., 164.), (110., 171.)], 4.2, self.faldy);
+                for (x, y) in [(8., 140.), (20., 137.), (15., 146.), (28., 145.), (12., 184.), (24., 187.), (17., 194.), (31., 196.), (7., 196.), (22., 163.), (32., 165.)] {
+                    for s in [-1.0, 1.0] {
+                        p.elipsa(110.0 + s * x, y, 2.5, 2.3, alfa(self.faldy, 0.6));
+                    }
+                }
+            }
+            Skora::Wlosy => {
+                for i in 0..34 {
+                    let f = i as f32;
+                    let (x, y) = (66.0 + (f * 37.0) % 90.0, 130.0 + (f * 23.0) % 72.0);
+                    kudel(p, (x, y - 3.0), (x + (x - 110.0) * 0.08, y + 13.0), 7.5, alfa(if i % 2 == 0 { self.faldy } else { jasniej(self.futro, 0.35) }, 0.5));
+                }
+            }
+        }
+        // Mocny cień głowy na karku idzie za nią do kubełka i odcina ją od tułowia.
+        let (x, y) = crate::tyl::srodek_glowy(self, z);
+        p.obroc(-8.0 * z.siega.0, 110.0, 205.0);
+        p.elipsa(x - 3.0 * z.siega.0, y + 14.0, 57.0, 45.0, alfa(ciemniej(self.futro, 0.6), 0.4));
+    }
+    fn tyl_grzbiet(&self, p: &mut Plotno, z: &Poza) {
+        if self.skora == Skora::Wlosy && !z.stroj.kurtka && !z.stroj.spodenki {
+            for s in [-1.0, 1.0] {
+                for (i, (x, y)) in [(27., 134.), (34., 152.), (40., 170.), (41., 187.)].into_iter().enumerate() {
+                    kudel(p, (110.0 + s * (x - 3.0), y - 5.0), (110.0 + s * (x + 9.0), y + 9.0), 12.0, if i % 2 == 0 { self.futro } else { miks(self.futro, self.faldy, 0.45) });
+                }
+            }
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        if self.skora == Skora::Wlosy {
+            for i in 0..22 {
+                let f = i as f32;
+                let (x, y) = (-46.0 + (f * 37.0) % 92.0, -18.0 + (f * 17.0) % 52.0);
+                kudel(p, (x, y - 3.0), (x * 1.06, y + 13.0), 8.0, alfa(if i % 2 == 0 { self.faldy } else { jasniej(self.futro, 0.35) }, 0.5));
+            }
+            return;
+        }
+        for (y, d) in [(24., 24.), (34., 18.)] {
+            p.linia(&[(-d, y), (0.0, y + 4.0), (d, y)], if self.skora == Skora::Plyty { 4.0 } else { 2.8 }, alfa(self.faldy, if self.skora == Skora::Plyty { 0.8 } else { 0.55 }));
+        }
+    }
+    /// Rockman: trzepie głową na całego, a potem szarżuje w miejscu i co drugie uderzenie dźga rogiem powietrze.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, t) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let szarza = plynnie(3.6, 4.1, t) - plynnie(7.5, 8.0, t);
+        let trzepie = 1.0 - szarza;
+        // Dźgnięcie w uderzenia 4, 6 i 8, cofnięcie w nieparzyste.
+        let dzga = (0.5 + 0.5 * bok) * szarza;
+        (z.ruch, z.krok) = (1.1 * szarza, b.rem_euclid(1.0).max(0.001));
+        (z.radosc, z.pysk) = (1.0, 0.5 * bum * trzepie);
+        z.glowa = (4.0 * bum * trzepie + 7.0 * dzga, (17.0 * bum - 5.0) * trzepie + 5.0 * dzga, 15.0 * bum * trzepie + 9.0 * dzga);
+        z.merda = 16.0 * bok;
+        Some(Uklad { dx: 13.0 * bok * szarza, lot: 4.0 * (1.0 - bum) * szarza, obrot: 2.0 * bum * trzepie + 4.0 * dzga, sy: 1.0 - 0.05 * bum, ..Default::default() })
     }
 
     fn sztuczka(&self) -> (&'static str, f32) {

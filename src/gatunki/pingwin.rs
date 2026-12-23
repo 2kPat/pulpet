@@ -1,4 +1,4 @@
-use crate::{plotno::*, ptak::{self, gorka, od}, szkielet::*};
+use crate::{plotno::*, ptak::{self, gorka, od}, szkielet::*, tyl::{piorka, Je}};
 
 const POMARANCZ: u32 = 0xFF9A3C;
 const BIEL: u32 = 0xFFF9F0;
@@ -19,6 +19,8 @@ pub struct Pingwin {
     glowa: fn(&mut Plotno, &Poza),
     /// Pióropusze nad oczami.
     brwi: Option<u32>,
+    /// Co z barw twarzy widać od tyłu po bokach głowy.
+    boki: fn(&mut Plotno),
 }
 impl Postac for Pingwin {
     fn futro(&self) -> u32 {
@@ -42,6 +44,9 @@ impl Postac for Pingwin {
         p.elipsa(114.0, y, 32.0, 36.0, pion(150.0, self.brzuch.0, self.brzuch.1, self.brzuch.2));
     }
     fn uszy_tyl(&self, p: &mut Plotno, z: &Poza) {
+        if z.tyl > 0.5 {
+            self.pioropusze(p, z, [(-14.0, -1.0), (14.0, 1.0)]);
+        }
         // Piórka na czubku kładą się w smutku i w biegu.
         let m = (z.czas * 2.1).sin() * 3.0 - (12.0 * z.ruch).min(18.0) - 22.0 * z.smutek - 10.0 * z.sen;
         for (kat, h) in self.czub.iter().copied() {
@@ -56,17 +61,32 @@ impl Postac for Pingwin {
         (self.glowa)(p, z);
     }
     fn uszy_przod(&self, p: &mut Plotno, z: &Poza) {
-        let Some(k) = self.brwi else { return };
-        // Końce pióropuszy podskakują w kroku i opadają w smutku.
-        let m = (z.czas * 2.1 - 0.6).sin() * 2.0 + (z.krok * std::f32::consts::TAU * 2.0).sin() * 3.0 * z.ruch - 7.0 * z.radosc + 10.0 * z.smutek + 3.0 * z.sen;
-        for (x, s) in [(-3.0, -1.0), (19.0, 1.0)] {
-            for (d, y, c) in [(47.0, 20.0, 0.18), (57.0, 11.0, 0.09), (61.0, -2.0, 0.0)] {
-                // W ślizgu pęd powietrza kładzie pióra bliżej głowy.
-                let d = d * (1.0 - 0.3 * lezy(z.trik));
-                let q = |a: f32, b: f32| (x + s * a, b);
-                p.plama(&[q(0.0, -19.0), q(18.0, -28.0), q(d * 0.72, -25.0 + y * 0.35 + m * 0.4), q(d, -12.0 + y + m), q(d * 0.66, -16.0 + y * 0.5 + m * 0.4), q(18.0, -19.0)], ciemniej(k, c));
-            }
+        if z.tyl < 0.5 {
+            self.pioropusze(p, z, [(-3.0, -1.0), (19.0, 1.0)]);
         }
+    }
+    fn je_popcorn(&self) -> Je {
+        Je::Lapka
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        piorka(p, (110.0, 148.0), 5, alfa(jasniej(self.futro, 0.35), 0.35));
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        (self.boki)(p);
+    }
+    /// Kołysze się z nogi na nogę z rozłożonymi skrzydłami, a potem stepuje i dostojnie kiwa głową.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, step) = (bum(b), na_boki(b), druga_czesc(b));
+        z.slupek = 1.0;
+        z.lapki = (lerp(0.7 + 0.12 * bok, 0.24 + 0.1 * bum, step), lerp(0.7 - 0.12 * bok, 0.24 + 0.1 * bum, step));
+        (z.ruch, z.krok) = (0.9 * step, b.rem_euclid(1.0).max(0.001));
+        z.radosc = 1.0 - step;
+        z.glowa = (0.0, 7.0 * bum * step, lerp(-6.0 * bok, 5.0 * bok, step));
+        z.merda = 14.0 * bok;
+        // Przechyla się nad jedną stopą, więc druga odrywa się od ziemi.
+        let obrot = lerp(11.0, 2.0, step) * bok;
+        let s = obrot.to_radians().sin();
+        Some(Uklad { dx: 60.0 * s, lot: 16.0 * s.abs(), obrot, sy: 1.0 - 0.03 * bum * step, ..Default::default() })
     }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         ptak::dziob(p, 11.0, 12.0, self.dziob, z);
@@ -186,6 +206,22 @@ impl Postac for Pingwin {
     }
 }
 
+impl Pingwin {
+    fn pioropusze(&self, p: &mut Plotno, z: &Poza, nasady: [P; 2]) {
+        let Some(k) = self.brwi else { return };
+        // Końce pióropuszy podskakują w kroku i opadają w smutku.
+        let m = (z.czas * 2.1 - 0.6).sin() * 2.0 + (z.krok * std::f32::consts::TAU * 2.0).sin() * 3.0 * z.ruch - 7.0 * z.radosc + 10.0 * z.smutek + 3.0 * z.sen;
+        for (x, s) in nasady {
+            for (d, y, c) in [(47.0, 20.0, 0.18), (57.0, 11.0, 0.09), (61.0, -2.0, 0.0)] {
+                // W ślizgu pęd powietrza kładzie pióra bliżej głowy.
+                let d = d * (1.0 - 0.3 * lezy(z.trik));
+                let q = |a: f32, b: f32| (x + s * a, b);
+                p.plama(&[q(0.0, -19.0), q(18.0, -28.0), q(d * 0.72, -25.0 + y * 0.35 + m * 0.4), q(d, -12.0 + y + m), q(d * 0.66, -16.0 + y * 0.5 + m * 0.4), q(18.0, -19.0)], ciemniej(k, c));
+            }
+        }
+    }
+}
+
 /// Odruch: jak mocno drepcze.
 fn panika(k: f32) -> f32 {
     od(k, 0.18, 0.26) * (1.0 - od(k, 0.74, 0.84))
@@ -204,7 +240,17 @@ const ADELI: Pingwin = Pingwin {
     czub: &[(-24.0, 15.0), (22.0, 14.0), (0.0, 20.0)],
     glowa: |p, _| serce_na_twarzy(p, BIEL),
     brwi: None,
+    boki: |_| {},
 };
+/// Pomarańczowe plamy za oczami cesarskiego.
+fn ucha(p: &mut Plotno, x: [f32; 2]) {
+    for (x, k) in [(x[0], -10.), (x[1], 10.)] {
+        p.grupa(|p| {
+            p.obroc(k, x, 20.0);
+            p.plama(&[(x, -8.), (x + 11., 4.), (x + 12., 22.), (x, 44.), (x - 12., 22.), (x - 11., 4.)], pion(-8.0, 0xFF9A2E, 40.0, 0xFFDD62));
+        });
+    }
+}
 const CESARSKI: Pingwin = Pingwin {
     futro: 0x363B50,
     lapki: 0x5A5668,
@@ -213,13 +259,9 @@ const CESARSKI: Pingwin = Pingwin {
     czub: &[],
     glowa: |p, _| {
         serce_na_twarzy(p, BIEL);
-        for (x, k) in [(-37., -10.), (53., 10.)] {
-            p.grupa(|p| {
-                p.obroc(k, x, 20.0);
-                p.plama(&[(x, -8.), (x + 11., 4.), (x + 12., 22.), (x, 44.), (x - 12., 22.), (x - 11., 4.)], pion(-8.0, 0xFF9A2E, 40.0, 0xFFDD62));
-            });
-        }
+        ucha(p, [-37.0, 53.0]);
     },
+    boki: |p| ucha(p, [-46.0, 46.0]),
     ..ADELI
 };
 const SKALNY: Pingwin = Pingwin {
@@ -238,6 +280,7 @@ const MASKOWY: Pingwin = Pingwin {
     lapki: 0xF5A79A,
     dziob: 0x4A4552,
     czub: &[],
+    boki: |p| [-54.0, 54.0].into_iter().for_each(|x| p.elipsa(x, 20.0, 11.0, 24.0, BIEL)),
     glowa: |p, _| {
         p.plama(&[(8., -12.), (26., -17.), (46., -10.), (64., 8.), (64., 60.), (8., 70.), (-60., 60.), (-60., 14.), (-34., -8.), (-14., -17.)], BIEL);
         p.linia(&[(-45., 0.), (-42., 12.), (-33., 26.), (-14., 37.), (8., 40.5), (30., 37.), (46., 26.), (51., 12.), (51., -2.)], 3.0, 0x353A4C);
@@ -249,6 +292,7 @@ const MALY: Pingwin = Pingwin {
     lapki: 0xF8BFB0,
     dziob: 0x4A4F66,
     czub: &[],
+    boki: |p| [-46.0, 46.0].into_iter().for_each(|x| p.elipsa(x, 36.0, 13.0, 14.0, BIEL)),
     glowa: |p, z| {
         p.plama(&[(8., 24.), (30., 20.), (62., 26.), (62., 60.), (8., 70.), (-60., 60.), (-56., 30.), (-20., 20.)], BIEL);
         ptak::teczowka(p, [(-15.0, 7.5), (31.0, 7.5)], z, 0xDDEBF5);

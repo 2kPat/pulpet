@@ -69,11 +69,14 @@ pub enum Polecenie {
     Zabawa,
     /// Życzenia noworoczne i fajerwerki.
     Fajerwerki,
+    /// Wspólne oglądanie i słuchanie; drugie wywołanie kończy.
+    Film,
+    Muzyka,
 }
 impl Polecenie {
     pub fn z_liczby(n: usize) -> Option<Self> {
         use Polecenie::*;
-        [Przeladuj, Ciekawostka, Zart, Sztuczka, Zabawka, Zawolaj, Spij, PrzesunOkno, ZminimalizujOkno, PrzesunIkone, IkonyNaMiejsce, StanKomputera, Zakoncz, Nakarm, Napoj, DoDomku, Minutnik, Sniezka, Balwan, Kula, Odruch, Odsniez, Zabawa, Fajerwerki]
+        [Przeladuj, Ciekawostka, Zart, Sztuczka, Zabawka, Zawolaj, Spij, PrzesunOkno, ZminimalizujOkno, PrzesunIkone, IkonyNaMiejsce, StanKomputera, Zakoncz, Nakarm, Napoj, DoDomku, Minutnik, Sniezka, Balwan, Kula, Odruch, Odsniez, Zabawa, Fajerwerki, Film, Muzyka]
             .into_iter()
             .find(|p| *p as usize == n)
     }

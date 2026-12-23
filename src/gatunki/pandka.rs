@@ -33,6 +33,7 @@ impl Postac for Zwierzak {
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
         let m = rytm(z.czas, 2.2, 9.0, z.radosc, 0.0) * lerp(3.0, 5.0, z.radosc) * (1.0 - z.sen * 0.8) + ((z.krok - 0.2) * TAU).sin() * 3.5 * z.ruch;
+        p.przesun(0.0, -11.0 * z.tyl);
         p.obroc(m - 3.0 * z.zlosc, 0.0, 0.0);
         let os = miedzy(
             &[(8., 2.), (-12., 6.), (-28., -6.), (-34., -33.), (-29., -62.), (-17., -86.)],
@@ -49,10 +50,15 @@ impl Postac for Zwierzak {
         let maj = (z.czas * 1.8).sin() * 1.5 + (z.krok * TAU * 2.0).cos() * 5.0 * z.ruch + (z.czas * 12.0).sin() * 3.5 * z.radosc;
         for (x, s) in [(-38.0, 1.0), (46.0 - 3.0 * z.sen, -1.0)] {
             p.grupa(|p| {
-                p.przesun(x, -24.0);
+                p.przesun(x - 4.0 * z.tyl, -24.0);
                 p.skaluj(s, 1.0, 0.0, 0.0);
                 p.obroc(maj * s - 16.0 - 28.0 * z.smutek * (1.0 - 0.6 * z.sen) - 24.0 * z.zlosc, 0.0, 0.0);
                 p.plama(&[(-20., 14.), (-23., -8.), (-15., -29.), (-1., -36.), (13., -27.), (21., -7.), (19., 14.)], pion(-34.0, self.biel, 6.0, self.cien));
+                if z.tyl > 0.5 {
+                    // Od tyłu rude, z białą obwódką.
+                    p.plama(&[(-16., 16.), (-17., -7.), (-11., -23.), (-1., -29.), (9., -22.), (15., -5.), (15., 16.)], pion(-28.0, ciemniej(self.futro, 0.2), 10.0, ciemniej(self.futro, 0.06)));
+                    return;
+                }
                 p.plama(&[(-12., 12.), (-14., -6.), (-8., -20.), (0., -24.), (8., -17.), (13., -3.), (11., 12.)], self.w_uchu);
                 // Biały kosmyk w środku ucha.
                 p.plama(&[(-13., 12.), (-12., -5.), (-5., -13.), (-4., -4.), (1., -8.), (2., 12.)], self.biel);
@@ -79,6 +85,44 @@ impl Postac for Zwierzak {
         usmiech(p, 8.0, 21.0, z);
         p.plama(&[(0., 13.5), (8., 11.5), (16., 13.5), (13.5, 19.5), (8., 23.), (2.5, 19.5)], CIEMNY);
         p.elipsa(5.5, 14.8, 2.8, 1.6, alfa(0xFFFFFF, 0.75));
+    }
+
+    fn je_popcorn(&self) -> crate::tyl::Je {
+        crate::tyl::Je::Lapka
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        // Ciemne nogi zachodzą na biodra, wzdłuż grzbietu biegnie ciemniejsza pręga.
+        for x in [64.0, 156.0] {
+            p.elipsa(x, 208.0, 27.0, 31.0, miks(self.ciemne, self.futro, 0.22));
+        }
+        p.plama(&[(110., 110.), (122., 130.), (124., 160.), (117., 188.), (110., 198.), (103., 188.), (96., 160.), (98., 130.)], ciemniej(self.futro, 0.09));
+        kosmyki(p, &[(110., 148.), (101., 161.), (119., 161.), (110., 174.)], ciemniej(self.futro, 0.3));
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        p.plama(&[(-9., -52.), (9., -52.), (15., -20.), (12., 20.), (0., 56.), (-12., 20.), (-15., -20.)], alfa(ciemniej(self.futro, 0.16), 0.5));
+        kosmyki(p, &[(0., -16.), (-10., -3.), (10., -3.), (0., 10.)], ciemniej(self.futro, 0.3));
+    }
+    /// Najsłodsza groźba świata: na dwóch łapkach straszy w rytm i przekrzywia głowę, a potem z radości skacze.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (cieszy, bum, bok, u) = (druga_czesc(b), bum(b), na_boki(b), b.rem_euclid(1.0));
+        // Co drugie uderzenie „grr!” na całą wysokość, a pomiędzy nimi tupie raz prawą, raz lewą nogą.
+        let (grr, s) = (gladko(bok, 0.3, 1.0), (b * TAU / 4.0).sin());
+        let lot = 4.0 * u * (1.0 - u) * cieszy;
+        z.slupek = 1.0;
+        // Straszy z łapkami w górze (po stronie przechyłu niżej, żeby nie wpaść na słuchawkę), a skacze z łapkami przy brzuszku.
+        z.lapki = (lerp(0.88 + 0.42 * s.min(0.0), 0.02 + 0.22 * lot, cieszy), lerp(0.88 - 0.42 * s.max(0.0), 0.02 + 0.22 * lot, cieszy));
+        z.pysk = lerp(0.85 * grr, 0.4, cieszy);
+        z.radosc = cieszy;
+        z.glowa = (3.0 * s, lerp(-4.0 * grr, 7.0 * bum, cieszy), lerp(8.0 * s, 9.0 * bok, cieszy));
+        z.merda = lerp(-12.0 * s, 20.0 * bok, cieszy);
+        let u = kolysze(9.0 * s * (1.0 - cieszy), 14.0);
+        Some(Uklad {
+            dx: u.dx + 15.0 * s * cieszy,
+            lot: u.lot + 26.0 * lot,
+            obrot: u.obrot + 7.0 * s * lot,
+            sx: 1.0 + lerp(-0.02 * grr, 0.07 * bum, cieszy),
+            sy: 1.0 + lerp(0.07 * grr, -0.11 * bum, cieszy),
+        })
     }
 
     fn efekty(&self, p: &mut Plotno, z: &Poza) {
@@ -229,6 +273,30 @@ impl Postac for Zwierzak {
                 p.elipsa(x, 58.0, 6.0, 6.0, 0xFFDB7E);
             });
         }
+    }
+}
+
+/// Do tańca: 0 przez pierwsze cztery uderzenia, 1 przez następne cztery, z płynnym przejściem.
+pub(super) fn druga_czesc(b: f32) -> f32 {
+    let t = b.rem_euclid(8.0);
+    gladko(t, 3.5, 4.0) - gladko(t, 7.5, 8.0)
+}
+/// Przechyla całego zwierzaka wokół łapy, która stoi na ziemi o `x` od osi.
+pub(super) fn na_lapie(kat: f32, x: f32) -> Uklad {
+    let ((s, c), y) = (kat.to_radians().sin_cos(), ZIEMIA - 145.0);
+    Uklad { obrot: kat, dx: x * (1.0 - c) + y * s, lot: x * s - y * (1.0 - c), ..Default::default() }
+}
+/// Kołysze z nogi na nogę: ta po stronie przechyłu stoi, druga się odrywa. `x` = pół rozstawu łap.
+pub(super) fn kolysze(kat: f32, x: f32) -> Uklad {
+    na_lapie(kat, x.copysign(kat))
+}
+pub(super) fn na_stopach(kat: f32) -> Uklad {
+    na_lapie(kat, 0.0)
+}
+/// Kilka ząbków sierści, żeby plecy nie były gołe.
+pub(super) fn kosmyki(p: &mut Plotno, gdzie: &[P], k: u32) {
+    for &(x, y) in gdzie {
+        p.linia(&[(x - 4.5, y - 3.0), (x, y + 2.5), (x + 4.5, y - 3.0)], 2.4, alfa(k, 0.5));
     }
 }
 

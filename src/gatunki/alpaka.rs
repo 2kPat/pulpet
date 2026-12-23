@@ -1,4 +1,4 @@
-use super::{panda::{gladko, jasne_powieki, obwodka_oczu}, smok::w_pozie};
+use super::{owieczka::{golo, rzedy, szer_glowy, szer_plecow}, panda::{gladko, jasne_powieki, obwodka_oczu}, smok::w_pozie};
 use crate::{plotno::*, szkielet::*, ubranka};
 use std::f32::consts::{PI, TAU};
 
@@ -150,11 +150,13 @@ impl Postac for Zwierzak {
         let maj = (z.czas * 1.6).sin() * 2.0 + (z.krok * TAU * 2.0).cos() * 5.0 * z.ruch + (z.czas * 11.0).sin() * 4.0 * z.radosc;
         for (x, s) in [(-31.0, 1.0), (41.0, -1.0)] {
             p.grupa(|p| {
-                p.przesun(x, -30.0);
+                p.przesun(x - 5.0 * z.tyl, -30.0);
                 p.skaluj(s, 1.0, 0.0, 0.0);
                 p.obroc(maj * s - 9.0 - 62.0 * z.smutek * (1.0 - z.sen) - 44.0 * z.zlosc - 22.0 * z.sen, 0.0, 0.0);
                 p.plama(&[(-9., 10.), (-12., -12.), (-10., -32.), (-1., -47.), (7., -34.), (11., -12.), (9., 10.)], pion(-46.0, ciemniej(self.welna, 0.08), 0.0, ciemniej(self.welna, 0.16)));
-                p.plama(&[(-4., 6.), (-6., -12.), (-5., -28.), (-1., -38.), (3., -28.), (5., -12.), (4., 6.)], self.ucho);
+                if z.tyl < 0.5 {
+                    p.plama(&[(-4., 6.), (-6., -12.), (-5., -28.), (-1., -38.), (3., -28.), (5., -12.), (4., 6.)], self.ucho);
+                }
             });
         }
         // Szyja, a pod kołnierzem tylko jej początek.
@@ -213,7 +215,53 @@ impl Postac for Zwierzak {
         p.plama(&[(1.5, 15.5), (8., 14.), (14.5, 15.5), (12., 20.), (8., 23.), (4., 20.)], if self.ciemna { CIEMNY } else { 0x6B4246 });
         p.elipsa(5.8, 16.4, 2.2, 1.2, alfa(0xFFFFFF, 0.6));
     }
+    fn tyl_uklad_glowy(&self, z: &Poza) -> Uklad {
+        let u = self.uklad_glowy(z);
+        // Do kubełka schyla całą szyję.
+        Uklad { dx: 0.0, lot: u.lot * (1.0 - 0.7 * z.siega.0), ..u }
+    }
+    fn tyl_grzbiet(&self, p: &mut Plotno, z: &Poza) {
+        p.przesun(110.0, 0.0);
+        if self.suri {
+            for (i, (x, y)) in rzedy((180.0, 134.0), 4, 10.0, szer_plecow, |y| golo(z, y)).into_iter().enumerate() {
+                let fala = (z.czas * 1.6 + i as f32 * 0.7).sin() * 1.2;
+                self.kedzior(p, (x, y), (x * 1.1 + fala, y + if z.stroj.spodenki { 172.0 - y } else { 28.0 }), 13.0, i);
+            }
+            return;
+        }
+        for (x, y) in rzedy((195.0, 132.0), 6, 18.0, szer_plecow, |y| golo(z, y)) {
+            self.loczek(p, x, y, 12.5);
+        }
+    }
+    fn tyl_uszu(&self, p: &mut Plotno, z: &Poza) {
+        let widac = |y: f32| !z.stroj.czapka || y > -26.0;
+        if self.suri {
+            // Przedziałek na środku, kędziory spływają na obie strony.
+            for (i, (x, y)) in rzedy((14.0, -46.0), 5, 11.0, szer_glowy, widac).into_iter().enumerate() {
+                self.kedzior(p, (x * 0.92, y), (x * 1.12, y + 32.0), 14.0, i);
+            }
+            return;
+        }
+        for (x, y) in rzedy((32.0, -46.0), 6, 18.0, szer_glowy, widac) {
+            self.loczek(p, x, y, 13.0);
+        }
+    }
+    /// Szyja sunie szeroko na boki i ugina się na każde uderzenie, jak u tancerki, a potem alpaka idzie jak po wybiegu i zarzuca grzywką.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, takt) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let wybieg = gladko(takt, 3.5, 4.2) * (1.0 - gladko(takt, 7.4, 8.0));
+        let rzut = [0.0, 0.0, bum, 0.0][b.round().rem_euclid(4.0) as usize] * wybieg;
+        // Przymrużone oczy gwiazdy.
+        (z.mrug, z.pysk) = (0.45, 0.35 * (1.0 - bum) * (1.0 - wybieg));
+        z.glowa = (17.0 * bok * (1.0 - wybieg), lerp(15.0 * bum - 5.0, 2.0 * bum - 4.0 * rzut, wybieg), lerp(12.0, 4.0, wybieg) * bok - 17.0 * rzut);
+        (z.ruch, z.krok) = (wybieg, (b * 0.5).rem_euclid(1.0).max(0.001));
+        z.merda = lerp(-18.0 * bok, 16.0 * bok, wybieg);
+        Some(Uklad { dx: lerp(-8.0 * bok, 11.0 * (b * PI * 0.5).sin(), wybieg), obrot: 3.0 * bok * wybieg, sx: 1.0 + 0.04 * bum * (1.0 - wybieg), sy: 1.0 - lerp(0.09, 0.03, wybieg) * bum, ..Default::default() })
+    }
     fn uszy_przod(&self, p: &mut Plotno, z: &Poza) {
+        if z.tyl > 0.5 {
+            return;
+        }
         p.przesun(z.patrz.0 * 2.5, z.patrz.1 * 2.0);
         if self.suri {
             self.grzywa(p, z);

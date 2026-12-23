@@ -6,9 +6,12 @@ Mały zwierzak, który mieszka na ekranie komputera z Windows. Chodzi po pulpici
 
 - **49 gatunków i 215 odmian:** od pieska (także pudla) i kota po aksolotla, pandę czerwoną i jednorożca. Każdy ma własny domek, ulubione jedzenie, picie, zabawki, sztuczkę, odruch i charakter.
 - **Zabawy:** chowany, trzy kubki, prezenty, piłka, laser, śnieżki, lepienie bałwana i walka o kursor.
+- **Film i muzyka razem:** gdy leci YouTube, film albo stream na Discordzie, siada przodem do ekranu i je popcorn, który spada z nieba. Gdy gra piosenka, zakłada słuchawki i tańczy w jej rytmie, każdy gatunek po swojemu, a w dymku pokazuje tytuł i własne przyśpiewki.
 - **Ubranka:** 27 rzeczy w kilku kolorach, a gotowy strój zapiszesz jako naklejkę PNG.
 - **Pomoc:** minutnik, przypomnienia o wodzie, oczach i ruchu, stan komputera.
 - **Spokój:** jedna opcja wycisza wszystko, a na czas filmu albo gry na pełnym ekranie zwierzak sam znika (da się to przełączyć).
+
+![Zwierzaki oglądają film z popcornem i tańczą w słuchawkach](zrzuty/film-i-muzyka.gif)
 
 ![Ubranka](zrzuty/ubranka.png)
 
@@ -41,6 +44,7 @@ Gdy w Windows działa Inteligentna kontrola aplikacji (Smart App Control), może
 ## Co program robi na komputerze
 
 - Dla zabawy łapie kursor, przesuwa albo zwija okna i przestawia ikony na pulpicie. Każdą psotę można wyłączyć: okno zwierzaka → **Zachowanie** → **Psoci**. Ikony wracają na miejsce przyciskiem **Odłóż na miejsce**.
+- Żeby poznać film i piosenkę, pyta Windows o tytuł tego, co właśnie gra, i sprawdza, który program wydaje dźwięk. Tempo piosenki liczy z głośności dźwięku na głośnikach, a stream na Discordzie poznaje po tym, że w jego oknie coś się rusza (obraz zmniejszony do 32×18 punktów). Mikrofonu nie używa, niczego nie nagrywa, nie zapisuje i nie wysyła. Wyłączenie: okno zwierzaka → **Zachowanie** → **Razem**.
 - Ustawienia i pamięć zwierzaka zostają w folderze `PulPet-dane` obok programu.
 - Z internetem łączy się tylko po to, żeby sprawdzić i pobrać nową wersję z GitHuba. Nie wysyła żadnych danych o tobie ani o komputerze; GitHub widzi adres IP, jak przy zwykłym wejściu na stronę.
 

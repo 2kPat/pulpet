@@ -383,3 +383,43 @@ Wszystkiego dobrego! Będzie dużo zabawy, już ja o to zadbam.
 Nowy rok zaczynamy od przeciągnięcia się. Najpierw łapki!
 Życzę ci tyle spokoju, ile ja mam podczas drzemki.
 Postanowienie noworoczne: więcej głaskania. Trzeba nad tym popracować razem.
+
+[film_start]
+Miejsce zajęte, popcorn jest. Możemy zaczynać!
+O, seans! Popcorn stoi po mojej stronie, przypadkiem.
+Ciii, zaczyna się. Chrupię najciszej, jak umiem.
+Najlepsze miejsce w całym kinie: tuż przy Tobie.
+Kto przyniósł popcorn? Popcorn przyniósł się sam!
+Siadam z przodu, bo z tyłu nic nie widać zza mojej głowy.
+Oglądamy razem? To ja biorę popcorn.
+Światła zgaszone? To udajmy, że zgaszone.
+
+[film_zerka]
+Widzisz to samo co ja?
+Podzieliłbym się popcornem, ale szyba przeszkadza.
+Jeszcze tu jesteś? To dobrze, razem raźniej.
+Komu kibicujesz? Ja temu z największym popcornem.
+Jak zasnę, to mnie szturchnij przy najlepszej scenie.
+Wiedziałem, że tak będzie. No dobrze, nie wiedziałem.
+Tylko nie przewijaj, ja oglądam nawet napisy.
+To ziarenko patrzyło na mnie pierwsze.
+
+[film_koniec]
+I koniec? Akurat zostało trochę popcornu.
+Pięć gwiazdek. Za popcorn sześć.
+Dobre było! Oglądamy coś jeszcze?
+Łapki mi zdrętwiały, ale było warto.
+Najbardziej podobał mi się początek, środek i koniec.
+Kto teraz posprząta te okruszki? Bo ja widzę okno.
+Następnym razem ja wybieram. Będzie film o jedzeniu.
+Prostuję kości i idę opowiedzieć to domkowi.
+
+[muzyka_start]
+„{tytul}”? Zakładam słuchawki!
+O, leci „{tytul}”. Łapki same chodzą.
+„{tytul}”. Dobry wybór, kiwam głową.
+Podkręcam w wyobraźni: „{tytul}”.
+Teraz gra „{tytul}”. Zajmuję parkiet.
+„{tytul}”! Przy tym nie da się siedzieć prosto.
+Słyszę „{tytul}”, więc już tupię.
+Na mojej liście przebojów dziś: „{tytul}”.

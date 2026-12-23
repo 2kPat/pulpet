@@ -35,7 +35,12 @@ impl Postac for Zwierzak {
         p.obroc(m + 14.0 * z.radosc.max(z.ruch.min(1.0)) + 46.0 * z.siad.max(z.sen).max(z.slupek) + 14.0 * z.sen, 0.0, 0.0);
         let s = 1.0 - 0.2 * z.sen;
         p.skaluj(s, s, 0.0, 0.0);
-        p.linia(&[(6., 0.), (-10., 0.), (-20., 10.), (-24., 22.)], 9.0, ciemniej(self.futro, 0.05));
+        let os = [(6., 0.), (-10., 0.), (-20., 10.), (-24., 22.)];
+        if z.tyl > 0.5 {
+            // Na pasiastych plecach jasny ogon ginąłby bez obwódki.
+            p.linia(&os, 12.5, miks(self.futro, self.pas, 0.35));
+        }
+        p.linia(&os, 9.0, ciemniej(self.futro, 0.05));
         for (a, b) in [((-6., -4.), (-7., 4.)), ((-16., 1.), (-11., 8.)), ((-24., 11.), (-17., 13.))] {
             kreska(p, &[a, b], 3.6 * self.sila(z), self.pas);
         }
@@ -77,14 +82,16 @@ impl Postac for Zwierzak {
             let a = (-62.0 - i as f32 * 12.5 + w * r / 66.0).to_radians();
             (a.cos() * r, a.sin() * r)
         };
-        let grzywa: Vec<P> = (0..=10).map(|i| luk([65.0, 69.0][i % 2] - 0.05 * (i as f32 - 4.0).powi(2), i)).chain([(-30., 20.), (20., -20.)]).collect();
-        let grzywa = plama(&grzywa);
-        p.wypelnij(&grzywa, miks(ciemniej(self.futro, 0.12), self.pas, self.sila(z)));
-        p.przytnij(&grzywa, |p| {
-            for i in (1..10).step_by(2) {
-                p.linia(&[luk(20.0, i), luk(80.0, i)], 7.0, self.futro);
-            }
-        });
+        if z.tyl < 0.5 {
+            let grzywa: Vec<P> = (0..=10).map(|i| luk([65.0, 69.0][i % 2] - 0.05 * (i as f32 - 4.0).powi(2), i)).chain([(-30., 20.), (20., -20.)]).collect();
+            let grzywa = plama(&grzywa);
+            p.wypelnij(&grzywa, miks(ciemniej(self.futro, 0.12), self.pas, self.sila(z)));
+            p.przytnij(&grzywa, |p| {
+                for i in (1..10).step_by(2) {
+                    p.linia(&[luk(20.0, i), luk(80.0, i)], 7.0, self.futro);
+                }
+            });
+        }
         let maj = (z.czas * 1.9).sin() * 2.0 + (z.krok * TAU * 2.0).cos() * 5.0 * z.ruch + (z.czas * 12.0).sin() * 3.5 * z.radosc;
         for (x, s) in [(-35.0, 1.0), (41.0, -1.0)] {
             p.grupa(|p| {
@@ -95,7 +102,12 @@ impl Postac for Zwierzak {
                 let ucho = plama(&[(-9., 12.), (-16., -8.), (-13., -28.), (-2., -39.), (9., -28.), (13., -8.), (9., 12.)]);
                 p.wypelnij(&ucho, self.futro);
                 p.przytnij(&ucho, |p| p.elipsa(-2.0, -39.0, 20.0, 13.0, self.pas));
-                p.plama(&[(-5., 8.), (-10., -7.), (-7., -22.), (-1., -28.), (5., -21.), (8., -7.), (5., 8.)], 0xEBC3BE);
+                if z.tyl > 0.5 {
+                    // Z tyłu ucho ma jeszcze ciemny pasek w poprzek.
+                    p.przytnij(&ucho, |p| p.linia(&[(-20., -8.), (-1., -12.), (20., -8.)], 6.5, self.pas));
+                } else {
+                    p.plama(&[(-5., 8.), (-10., -7.), (-7., -22.), (-1., -28.), (5., -21.), (8., -7.), (5., 8.)], 0xEBC3BE);
+                }
             });
         }
     }
@@ -131,12 +143,69 @@ impl Postac for Zwierzak {
             for (x, y, kat, dl) in [(-47., 10., -112., 17.), (-44., 21., -126., 17.), (-37., 31., -142., 16.), (49., 10., 112., 14.), (46., 21., 126., 14.)] {
                 super::lis::listek(p, (x, y), kat + w * 2.0, dl, self.futro);
             }
-            for (x, kat, dl) in [(-12., 212., 30.), (-1., 194., 35.), (24., 154., 28.), (10., 176., 38.)] {
+            for (x, kat, dl) in [(-12., 212., 30.), (-1., 194., 35.), (24., 154., 28.), (10., 176., 38.)].into_iter().filter(|_| z.tyl < 0.5) {
                 super::lis::listek(p, (x, -52.0), kat + w * 2.0, dl, miks(self.futro, self.pas, self.sila(z)));
             }
             return;
         }
+        if z.tyl > 0.5 {
+            return;
+        }
         p.plama(&[(-10., -46.), (2., -62.), (18., -58.), (22., -44.), (17. + w, -31.), (11., -41.), (6. + w, -27.), (1., -40.), (-6. + w, -33.)], miks(ciemniej(self.futro, 0.12), self.pas, self.sila(z)));
+    }
+
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        // Na przemian pas przez całe plecy i dwa kliny z boków; na zadzie coraz bardziej opadają.
+        for i in 0..self.ile {
+            let u = (i as f32 + 0.5) / self.ile as f32;
+            let (y, w) = (lerp(118.0, 206.0, u), self.szer);
+            let opada = 4.0 + 8.0 * u;
+            if i % 2 == 1 {
+                p.plama(&[(58., y + opada), (84., y - w), (110., y - 3.0 - w * 0.7), (136., y - w), (162., y + opada), (137., y + w * 0.9), (110., y - 3.0 + w * 0.7), (83., y + w * 0.9)], self.pas);
+                continue;
+            }
+            for s in [-1.0, 1.0] {
+                pasek(p, (110.0 + s * 50.0, y + opada), (110.0 + s * 32.0, y + 1.0), (110.0 + s * 12.0, y - 4.0), w, self.pas);
+            }
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        let n = (5.5 * self.ile as f32 / 7.0).round() as i32;
+        for i in 0..n {
+            let u = i as f32 / (n - 1) as f32;
+            let y = lerp(-31.0, 33.0, u);
+            for s in [-1.0, 1.0] {
+                pasek(p, (s * 56.0, y + lerp(-2.0, 9.0, u)), (s * 38.0, y + 1.0), (s * if i % 2 == 0 { 15.0 } else { 23.0 }, y - 7.0), self.szer * 0.9, self.pas);
+            }
+        }
+    }
+    fn tyl_uszu(&self, p: &mut Plotno, z: &Poza) {
+        // Grzywa jak szczotka: od czubka głowy środkiem aż po kark.
+        let w = (z.czas * 2.1).sin() * 1.2;
+        let bok = |s: f32| move |i: usize| (s * ([7.5, 11.0][i % 2] - 0.4 * i as f32), -50.0 + i as f32 * 12.5);
+        let czub = [(-9.0 + w, -65.0), (-4.0 + w * 0.5, -59.0), (w * 1.3, -70.0), (4.0 + w * 0.5, -59.0), (9.0 + w, -65.0)];
+        let grzywa = plama(&czub.into_iter().chain((0..8).map(bok(1.0))).chain([(0.0, 52.0)]).chain((0..8).rev().map(bok(-1.0))).collect::<Vec<P>>());
+        p.obrysuj(&grzywa, 5.0, self.futro);
+        p.wypelnij(&grzywa, ciemniej(self.pas, 0.1));
+    }
+    fn tyl_na_wierzchu(&self, p: &mut Plotno, z: &Poza) {
+        kopyta_z_tylu(p, z, KOPYTO);
+    }
+    /// Defiluje z zadartym noskiem i zamkniętymi oczami, a potem stepuje kopytkami i zarzuca zadem na boki.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, t) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let stepuje = gladko(t, 3.6, 4.2) - gladko(t, 7.4, 8.0);
+        let defiluje = 1.0 - stepuje;
+        // Przy stepowaniu nóżki przebierają cztery razy szybciej.
+        (z.ruch, z.krok) = (0.95 * defiluje + stepuje, (t * 0.5 + 1.5 * (t - 4.0).max(0.0)).rem_euclid(1.0).max(0.001));
+        (z.mrug, z.radosc) = (defiluje, stepuje);
+        z.patrz = (0.5 * defiluje, -0.9 * defiluje);
+        z.pysk = 0.5 * bum * stepuje;
+        // Głowa zostaje w miejscu, a zad jeździ pod nią z boku na bok i co drugie uderzenie podskakuje.
+        let kat = 4.5 * (1.0 - bok) * stepuje;
+        z.glowa = (-18.0 * bok * stepuje, (6.0 * bum - 8.0) * defiluje + 5.0 * bum * stepuje, (6.0 * bok - 6.0) * defiluje - 1.3 * kat);
+        z.merda = 20.0 * bok * defiluje - 34.0 * bok * stepuje;
+        Some(Uklad { dx: 13.0 * (b * PI / 2.0).sin() * defiluje + 19.0 * bok * stepuje, lot: 3.0 * (1.0 - bum) * defiluje + 5.0 * (1.0 - bum) * stepuje + 34.0 * kat.to_radians().sin(), obrot: kat, sx: 1.0 - 0.05 * bok * stepuje, sy: 1.0 - 0.03 * bum - 0.03 * bum * stepuje })
     }
 
     fn sztuczka(&self) -> (&'static str, f32) {
@@ -302,6 +371,14 @@ pub fn kopyto(p: &mut Plotno, (a, (x, y)): (P, P), k: u32) {
     });
 }
 
+/// Kopytka siedzącego tyłem: tam, gdzie `tyl.rs` stawia stopy.
+pub(super) fn kopyta_z_tylu(p: &mut Plotno, z: &Poza, k: u32) {
+    for x in [70.0, 150.0] {
+        if !z.stroj.buty {
+            p.plama(&[(x - 14.0, 205.0), (x, 202.5), (x + 14.0, 205.0), (x + 11.0, 211.5), (x, 213.4), (x - 11.0, 211.5)], k);
+        }
+    }
+}
 /// Dokąd na nóżce od biodra (0) do stopy (1) widać sierść: kalosz i rękawiczka zakrywają ostatnie 19 punktów.
 pub fn goly((ax, ay): P, (bx, by): P, but: bool) -> f32 {
     if but { 1.0 - 19.0 / (ax - bx).hypot(ay - by).max(19.0) } else { 1.0 }

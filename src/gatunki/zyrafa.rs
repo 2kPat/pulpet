@@ -91,7 +91,9 @@ impl Postac for Zwierzak {
                 p.skaluj(s, 1.0, 0.0, 0.0);
                 p.obroc(maj + 8.0 - 30.0 * z.smutek * (1.0 - 0.6 * z.sen) + 26.0 * z.zlosc - 10.0 * z.sen, 0.0, 0.0);
                 p.plama(&[(12., -9.), (-10., -14.), (-28., -11.), (-40., 0.), (-28., 9.), (-10., 11.), (12., 9.)], pion(-14.0, self.futro, 11.0, ciemniej(self.futro, 0.12)));
-                p.plama(&[(4., -3.), (-12., -7.), (-26., -5.), (-32., 0.), (-24., 4.), (-10., 5.), (4., 4.)], 0xF2B7A4);
+                if z.tyl < 0.5 {
+                    p.plama(&[(4., -3.), (-12., -7.), (-26., -5.), (-32., 0.), (-24., 4.), (-10., 5.), (4., 4.)], 0xF2B7A4);
+                }
             });
         }
         // Różki; czapka rozpycha je na boki.
@@ -156,6 +158,61 @@ impl Postac for Zwierzak {
         let (s, c) = u.obrot.to_radians().sin_cos();
         let (x, y) = (g.0 + u.dx + (8.0 * c - 26.0 * s) * u.sx, g.1 - u.lot + (8.0 * s + 26.0 * c) * u.sy);
         (lerp(OS, x, CALA) - g.0 - 8.0, lerp(ZIEMIA, y, CALA) - g.1 - 26.0)
+    }
+
+    fn je_popcorn(&self) -> crate::tyl::Je {
+        crate::tyl::Je::Jezyk
+    }
+    fn tyl_uklad_glowy(&self, z: &Poza) -> Uklad {
+        // Do kubełka trochę się nachyla, resztę załatwia język.
+        let s = z.siega.0;
+        Uklad { dx: 7.0 * s, lot: 45.0 - 17.0 * s, obrot: 9.0 * s, sx: GLOWA, sy: GLOWA }
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        for (i, (x, y)) in [(82., 146.), (139., 147.), (74., 168.), (96., 163.), (124., 165.), (147., 169.), (84., 187.), (107., 184.), (131., 187.), (68., 201.), (97., 203.), (121., 204.), (151., 193.)].into_iter().enumerate() {
+            self.lata(p, (x, y), (self.r, self.r), i);
+        }
+    }
+    fn tyl_grzbiet(&self, p: &mut Plotno, z: &Poza) {
+        // Długa szyja wyrasta z pleców; środkiem biegnie grzywa.
+        let u = self.tyl_uklad_glowy(z);
+        let gora = (110.0 + u.dx + z.glowa.0, 98.0 - u.lot + z.glowa.1);
+        let q = |t: f32, bok: f32| {
+            let (x, y) = lerp_p((110.0, if z.stroj.kurtka { 132.0 } else { 150.0 }), gora, t);
+            (x + bok * lerp(24.0, 14.5, (t * 1.5).min(1.0)), y)
+        };
+        let szyja = plama(&[q(0.0, -1.0), q(0.3, -1.0), q(0.6, -1.0), q(1.0, -1.0), q(1.0, 1.0), q(0.6, 1.0), q(0.3, 1.0), q(0.0, 1.0)]);
+        p.wypelnij(&szyja, pion(60.0, jasniej(self.futro, 0.05), 210.0, ciemniej(self.futro, 0.16)));
+        p.przytnij(&szyja, |p| {
+            for (i, (t, bok)) in [(0.1, -0.62), (0.2, 0.66), (0.4, -0.75), (0.52, 0.72), (0.7, -0.7), (0.84, 0.75)].into_iter().enumerate() {
+                self.lata(p, q(t, bok), (self.r * 0.8, self.r * 0.8), i + 3);
+            }
+        });
+        // Na plecach zwęża się w szpic.
+        let zab = |s: f32| move |i: usize| (i as f32 / 8.0, s * [0.03, 0.2, 0.17, 0.34, 0.22, 0.4, 0.24, 0.42, 0.26][i]);
+        p.plama(&(0..9).map(zab(-1.0)).chain((0..9).rev().map(zab(1.0))).map(|(t, bok)| q(t, bok)).collect::<Vec<P>>(), self.grzywa);
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        for (i, (x, y, r)) in [(-26., -28., 0.95), (27., -29., 0.9), (-45., -4., 0.8), (44., -3., 0.85), (-22., 0., 0.85), (22., 2., 0.8), (-36., 23., 0.85), (37., 24., 0.8), (-15., 27., 0.7), (17., 29., 0.75)].into_iter().enumerate() {
+            self.lata(p, (x, y), (self.r * r, self.r * r), i + 2);
+        }
+        let zab = |s: f32| move |i: usize| (s * if i % 2 == 0 { 4.0 } else { 7.5 }, -52.0 + i as f32 * 13.0);
+        p.plama(&(0..9).map(zab(-1.0)).chain((0..9).rev().map(zab(1.0))).collect::<Vec<P>>(), self.grzywa);
+    }
+    fn tyl_na_wierzchu(&self, p: &mut Plotno, z: &Poza) {
+        super::zebra::kopyta_z_tylu(p, z, ciemniej(self.grzywa, 0.25));
+    }
+    /// Szyja kołysze się jak wahadło, a potem robi peryskop: w dół na uderzenie i z powrotem do góry.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, t) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let peryskop = gladko(t, 3.5, 4.0) - gladko(t, 7.5, 8.0);
+        let wahadlo = 1.0 - peryskop;
+        (z.ruch, z.krok) = (0.45, (b * 0.5).rem_euclid(1.0).max(0.001));
+        (z.radosc, z.pysk) = (1.0, 0.5 * (1.0 - bum) * peryskop);
+        // W peryskopie na zmianę zerka w lewo i w prawo.
+        z.glowa = (5.0 * bok * peryskop + 8.0 * bok * wahadlo, 4.0 * bum * wahadlo + (31.0 * bum - 6.0) * peryskop, 13.0 * bok * wahadlo + 5.0 * bok * peryskop);
+        z.merda = -16.0 * bok;
+        Some(Uklad { dx: -8.0 * bok * wahadlo, sy: 1.0 - 0.02 * bum - 0.03 * bum * peryskop, ..Default::default() })
     }
 
     fn sztuczka(&self) -> (&'static str, f32) {
@@ -316,7 +373,8 @@ impl Zwierzak {
     fn na_szyi(&self, z: &Poza, u: f32, v: f32) -> P {
         let dol = lerp_p(lerp_p(lerp_p((124., 156.), (122., 152.), z.siad), (120., 188.), z.sen), (114., 140.), z.slupek);
         let (g, k) = (srodek_glowy(self, z), self.uklad_glowy(z));
-        let gora = (g.0 + k.dx, g.1 - k.lot + 6.0);
+        // W tańcu głowa wychyla się z całą szyją, a nie sama.
+        let gora = (g.0 + k.dx + z.glowa.0 + (40.0 + k.lot) * z.glowa.2.to_radians().sin(), g.1 - k.lot + 6.0 + z.glowa.1);
         let (dx, dy) = kierunek(dol, gora);
         let s = lerp(21.0, 14.5, (u * 1.6).clamp(0.0, 1.0));
         // Lekki łuk, jak u łabędzia.

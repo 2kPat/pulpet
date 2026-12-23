@@ -36,7 +36,7 @@ fn scena(z: &Silnik, kursor: P) -> Pixmap {
     }
     naloz(&z.klatka(), z.x - (OS + MARG[0]) * z.s, z.y - (ZIEMIA + MARG[1]) * z.s);
     if let Some(d) = &z.dymek {
-        let k = zwierzak::dymek::rysuj(&d.tekst, 1.2, 0.5);
+        let k = zwierzak::dymek::rysuj(&d.tekst, 1.2, 0.5, None);
         let (x, y) = (z.x + 10.0 * z.s, z.y - 158.0 * z.s);
         naloz(&k, (x - k.width() as f32 / 2.0).clamp(4.0, 996.0 - k.width() as f32), (y - k.height() as f32).max(2.0));
     }

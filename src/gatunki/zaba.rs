@@ -1,5 +1,5 @@
 use super::zolw::{plynnie, szeroki_usmiech, teczowki};
-use crate::{plotno::*, szkielet::*};
+use crate::{plotno::*, szkielet::*, tyl::Je};
 use std::f32::consts::{PI, TAU};
 
 #[derive(PartialEq)]
@@ -131,6 +131,111 @@ impl Postac for Zwierzak {
                 }
             }
         }
+    }
+    fn je_popcorn(&self) -> Je {
+        Je::Jezyk
+    }
+    /// Złożone tylne nogi wystają po bokach.
+    fn tyl_za_cialem(&self, p: &mut Plotno, _z: &Poza) {
+        for (x, k) in [(70.0, 24.0), (149.0, -24.0)] {
+            p.grupa(|p| {
+                p.obroc(k, x, 186.0);
+                p.elipsa(x, 186.0, 15.0, 22.0, pion(164.0, self.futro, 208.0, ciemniej(self.futro, 0.2)));
+            });
+        }
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        match self.wzor {
+            Wzor::Plamki => {
+                p.linia(&[(110., 110.), (110., 165.), (110., 215.)], 8.0, alfa(jasniej(self.futro, 0.55), 0.8));
+                for (x, y, r) in [(92., 152., 6.), (128., 158., 6.5), (87., 172., 5.), (96., 188., 6.), (133., 180., 5.), (124., 196., 5.)] {
+                    p.elipsa(x, y, r, r * 0.8, alfa(ciemniej(self.futro, 0.3), 0.5));
+                }
+            }
+            // Pas z boku widać na obu brzegach pleców.
+            Wzor::Pas => {
+                for s in [-1.0, 1.0] {
+                    let q = [(110.0 + s * 24.0, 124.0), (110.0 + s * 33.0, 152.0), (110.0 + s * 38.0, 184.0), (110.0 + s * 32.0, 212.0)];
+                    p.linia(&q.map(|(x, y)| (x - s * 4.0, y)), 9.0, 0xF4F3C4);
+                    p.linia(&q, 8.0, self.znak);
+                }
+            }
+            Wzor::Prazki => {
+                for s in [-1.0, 1.0] {
+                    p.linia(&[(110.0 + s * 36.0, 140.0), (110.0 + s * 43.0, 172.0), (110.0 + s * 42.0, 210.0)], 25.0, self.znak);
+                    for i in 0..5 {
+                        let y = 148.0 + i as f32 * 12.0;
+                        p.linia(&[(110.0 + s * 26.0, y + 1.0), (110.0 + s * 48.0, y + 5.0)], 4.2, 0xFFE27A);
+                    }
+                }
+            }
+            Wzor::Laty => {
+                for (x, y, r) in [(95., 150., 8.), (124., 146., 6.5), (112., 166., 9.), (134., 168., 7.), (86., 174., 7.5), (102., 188., 7.), (126., 190., 8.), (142., 194., 5.), (78., 194., 5.)] {
+                    lata(p, x, y, r, self.znak);
+                }
+            }
+            Wzor::Maska => {
+                // Dwie wypukłe listwy wzdłuż grzbietu i cętki między nimi.
+                for s in [-1.0, 1.0] {
+                    p.linia(&[(110.0 + s * 17.0, 120.0), (110.0 + s * 23.0, 160.0), (110.0 + s * 18.0, 208.0)], 4.0, alfa(jasniej(self.futro, 0.5), 0.7));
+                }
+                for (x, y, r) in [(110., 150., 7.), (101., 168., 6.), (119., 176., 6.5), (108., 194., 6.), (82., 162., 5.5), (140., 160., 5.), (80., 186., 6.), (142., 184., 6.)] {
+                    p.elipsa(x, y, r, r * 0.75, alfa(self.znak, 0.75));
+                }
+            }
+            Wzor::Brodawki => {
+                for (x, y, r) in [(98., 148., 5.), (120., 150., 5.5), (110., 162., 4.), (88., 164., 5.5), (132., 166., 5.), (102., 176., 5.), (122., 178., 4.5), (84., 184., 4.), (112., 190., 5.5), (138., 184., 4.5), (96., 196., 4.), (128., 197., 4.)] {
+                    brodawka(p, x, y, r, self);
+                }
+            }
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, z: &Poza) {
+        for x in [-27.0, 27.0] {
+            p.elipsa(x, -20.0, 22.5, 27.0, alfa(ciemniej(self.futro, 0.35), 0.3));
+        }
+        self.wypuklosci(p, z);
+        match self.wzor {
+            Wzor::Plamki => {
+                p.linia(&[(0., -60.), (0., 60.)], 8.0, alfa(jasniej(self.futro, 0.55), 0.8));
+                for (x, y, r) in [(-24., 18., 5.), (22., 14., 5.5), (-12., 30., 4.), (34., 26., 4.)] {
+                    p.elipsa(x, y, r, r * 0.8, alfa(ciemniej(self.futro, 0.3), 0.5));
+                }
+            }
+            Wzor::Pas => [-1.0, 1.0].into_iter().for_each(|s| p.linia(&[(s * 60.0, 0.0), (s * 44.0, 12.0), (s * 34.0, 30.0), (s * 28.0, 56.0)], 8.5, self.znak)),
+            Wzor::Prazki => {}
+            Wzor::Laty => {
+                for (x, y, r) in [(0., -28., 7.), (-6., 2., 6.5), (-32., 18., 8.), (14., 16., 8.), (40., 12., 6.), (-12., 32., 6.), (32., 34., 5.5)] {
+                    lata(p, x, y, r, self.znak);
+                }
+            }
+            Wzor::Maska => {
+                for (x, y, r) in [(-50., 12., 9.), (50., 12., 9.), (0., 4., 6.5), (-20., 22., 5.), (18., 26., 6.)] {
+                    p.elipsa(x, y, r, r * 0.75, alfa(self.znak, 0.75));
+                }
+            }
+            Wzor::Brodawki => {
+                for (x, y, r) in [(0., -22., 4.), (-8., 4., 4.5), (12., 10., 5.), (-28., 18., 5.), (34., 18., 4.5), (-10., 26., 4.), (20., 30., 4.), (-42., 6., 3.6), (46., 4., 3.6)] {
+                    brodawka(p, x, y, r, self);
+                }
+            }
+        }
+    }
+    /// Dwa przysiady i wielki sus w rytm, a potem królewskie pozdrowienie: obie łapki w górę na każde uderzenie.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, macha) = (bum(b), na_boki(b), druga_czesc(b));
+        let skacze = 1.0 - macha;
+        // Wybija się po drugim uderzeniu i ląduje dokładnie na czwarte.
+        let sus = gorka(1.2, 3.0, b.rem_euclid(8.0)) * skacze;
+        let kuca = bum * skacze;
+        z.siad = 0.8 * (1.0 - sus) * skacze;
+        z.slupek = macha;
+        let gora = 0.3 + 0.6 * bum;
+        z.lapki = (gora, gora);
+        z.radosc = sus.max(macha);
+        z.pysk = 0.9 * bum * (1.0 - sus);
+        z.glowa = (0.0, lerp(7.0 * kuca, 3.0 * bum, macha), 9.0 * bok * macha);
+        Some(Uklad { dx: 9.0 * bok * macha, lot: 34.0 * sus, obrot: 0.0, sx: 1.0 + 0.07 * kuca - 0.05 * sus, sy: 1.0 - 0.1 * kuca + 0.07 * sus })
     }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         if let Some((kolor, zrenica)) = self.oko {
@@ -270,8 +375,10 @@ impl Zwierzak {
     /// Oczy żaby siedzą w jasnych wypukłościach na czubku głowy.
     fn wypuklosci(&self, p: &mut Plotno, z: &Poza) {
         let y = -21.0 + (z.krok * TAU * 2.0).cos() * 1.2 * z.ruch + 3.0 * z.smutek + (z.czas * 1.8).sin() * 0.5;
-        for x in [-21.0, 34.0] {
-            p.elipsa(x, y, 21.0, 33.0, pion(y - 33.0, jasniej(self.futro, 0.36), y + 33.0, jasniej(self.futro, 0.08)));
+        // Od tyłu widać krótsze kopułki, które gładko przechodzą w kark.
+        let (xs, dol, h) = if z.tyl > 0.5 { ([-27.0, 27.0], 0.0, 27.0) } else { ([-21.0, 34.0], 0.08, 33.0) };
+        for x in xs {
+            p.elipsa(x, y - 33.0 + h, 21.0, h, pion(y - 33.0, jasniej(self.futro, 0.36), y - 33.0 + 2.0 * h, jasniej(self.futro, dol)));
             // Znaki na czubku wypukłości: tu, bo wzór głowy jest przycięty do jej obrysu.
             let s = if x < 0.0 { 1.0 } else { -1.0 };
             match self.wzor {

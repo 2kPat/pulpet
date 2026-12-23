@@ -1,5 +1,5 @@
-use super::{lis::listek, zolw::plynnie};
-use crate::{plotno::*, szkielet::*};
+use super::{lis::listek, pandka::{druga_czesc, kolysze}, zolw::plynnie};
+use crate::{plotno::*, ptak::gorka, szkielet::*};
 use std::f32::consts::{PI, TAU};
 
 /// Przechył głowy w stopniach podczas balansowania.
@@ -42,19 +42,22 @@ impl Postac for Zwierzak {
         }
     }
     fn uszy_tyl(&self, p: &mut Plotno, z: &Poza) {
-        // Kapibara jest spokojna: uszka tylko czasem drgną.
+        // Kapibara jest spokojna: uszka tylko czasem drgną, a w rytm muzyki strzyże nimi zamiast merdać.
         let drgniecie = ((z.czas * 0.9).sin().max(0.0).powi(12)) * (z.czas * 30.0).sin() * 9.0;
-        let maj = drgniecie + (z.krok * TAU * 2.0).cos() * 4.0 * z.ruch + 22.0 * z.smutek - 14.0 * z.zlosc + 5.0 * z.radosc;
+        let maj = drgniecie + (z.krok * TAU * 2.0).cos() * 4.0 * z.ruch + 22.0 * z.smutek - 14.0 * z.zlosc + 5.0 * z.radosc + z.merda;
         // Jedyna reakcja na spadający listek: trzepnięcie uchem.
         let trzep = (plynnie(0.6, 0.63, -z.odruch) - plynnie(0.7, 0.76, -z.odruch)) * (z.odruch * 130.0).sin() * 24.0;
         for (x, s) in [(-34.0, 1.0), (40.0, -1.0)] {
             p.grupa(|p| {
-                p.przesun(x, -34.0);
+                // Pałąk słuchawek leży za nimi, więc wystają nad niego.
+                p.przesun(x - 3.0 * z.tyl, -34.0 - 6.0 * z.sluchawki);
                 p.obroc(if s < 0.0 { trzep } else { 0.0 }, 0.0, 8.0);
                 p.skaluj(s, 1.0, 0.0, 0.0);
                 p.obroc(-22.0 - maj, 0.0, 8.0);
                 p.plama(&[(-8.5, 8.), (-9., -4.), (0., -11.), (9., -4.), (8.5, 8.)], ciemniej(self.futro, 0.2));
-                p.elipsa(0.0, -1.5, 4.5, 5.6, self.ucho);
+                if z.tyl < 0.5 {
+                    p.elipsa(0.0, -1.5, 4.5, 5.6, self.ucho);
+                }
             });
         }
     }
@@ -67,6 +70,36 @@ impl Postac for Zwierzak {
         for (x, y, k) in [(-12., -40., -3.), (-3., -43., 0.), (7., -43., 1.), (16., -40., 4.), (2., -35., 0.5)] {
             p.linia(&[(x, y), (x + k, y + 7.0)], 3.2, alfa(self.szczecina, 0.55));
         }
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        p.elipsa(110.0, 212.0, 38.0, 24.0, ciemniej(self.futro, 0.14));
+        // Szorstka sierść układa się w dół, na obie strony od grzbietu.
+        for y in 0..5 {
+            for x in -2..=2 {
+                let (x, y) = (x as f32 * 15.0 + 7.5 * (y % 2) as f32 - 3.7, 140.0 + y as f32 * 13.0);
+                p.linia(&[(110.0 + x, y), (110.0 + x * 1.08, y + 7.0)], 3.0, alfa(self.szczecina, 0.55));
+            }
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        for (x, y) in [(-16., -38.), (-5., -42.), (6., -42.), (17., -38.), (-11., -26.), (0., -29.), (11., -26.), (-6., -13.), (6., -13.), (0., 1.)] {
+            p.linia(&[(x, y), (x * 1.15, y + 8.0)], 3.2, alfa(self.szczecina, 0.55));
+        }
+    }
+    /// Spokój ponad wszystko: przeżuwa w rytm, potem z zamkniętymi oczami ugina kolana, a na finał jeden malutki podskok.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (t, stoi, bum) = (b.rem_euclid(8.0), druga_czesc(b), bum(b));
+        // Głowa dojeżdża chwilę po tułowiu.
+        let (s, glowa) = ((b * TAU / 4.0).sin(), ((b - 0.35) * TAU / 4.0).sin());
+        let hop = gorka(t, 6.4, 7.0);
+        z.siad = 1.0 - stoi;
+        z.pysk = 0.5 * bum * (1.0 - stoi) + 0.4 * hop;
+        z.mrug = stoi * (1.0 - plynnie(6.3, 6.5, t));
+        z.radosc = (6.9..7.7).contains(&t) as u8 as f32;
+        z.merda = 38.0 * bum * (1.0 - stoi);
+        z.glowa = (lerp(6.0 * glowa, 0.0, stoi), lerp(4.0, 11.0, stoi) * bum - 6.0 * hop, lerp(11.0 * glowa, 5.0 * s, stoi));
+        let u = kolysze(lerp(10.0, 3.0, stoi) * s, 34.0);
+        Some(Uklad { lot: u.lot + 20.0 * hop, sx: 1.0 + lerp(0.04, 0.07, stoi) * bum, sy: 1.0 - lerp(0.06, 0.13, stoi) * bum, ..u })
     }
     fn oczy(&self) -> [P; 2] {
         [(-18.0, -2.0), (34.0, -2.0)]

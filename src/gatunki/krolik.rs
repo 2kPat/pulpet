@@ -93,6 +93,11 @@ impl Postac for Zwierzak {
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
         let m = (z.czas * 2.0).sin() * 1.0 + (z.czas * 17.0).sin() * 3.0 * z.radosc;
+        if z.tyl > 0.5 {
+            // Od tyłu puszek siedzi na samym środku.
+            p.przesun(34.0, -6.0);
+            p.skaluj(1.25, 1.25, 0.0, 0.0);
+        }
         p.przesun(-7.0 + z.sen * 4.0, -4.0 + m - 3.0 * z.zlosc + 5.0 * z.smutek);
         for (x, y, r) in [(-7., 5., 9.), (-9., -5., 9.), (1., -10., 9.), (3., 7., 9.), (-1., -1., 13.)] {
             p.elipsa(x, y, r, r, promien((-4.0, -6.0), 24.0, self.ogon[0], ciemniej(self.ogon[1], 0.16)));
@@ -161,6 +166,37 @@ impl Postac for Zwierzak {
         let n = (z.czas * 9.0).sin() * (z.czas * 0.8).sin().max(0.0) * (1.0 - z.sen);
         p.plama(&[(1.0 - n, 14.5), (8., 13.0), (15.0 + n, 14.5), (12., 19.0 - n * 0.6), (8., 21.5), (4., 19.0 - n * 0.6)], self.nos);
         p.elipsa(6.0, 15.6, 2.4, 1.2, alfa(0xFFFFFF, 0.7));
+    }
+
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        if let Some(lata) = self.lata {
+            p.plama(&[(110., 134.), (134., 140.), (143., 158.), (130., 175.), (110., 170.), (88., 178.), (76., 160.), (88., 140.)], lata);
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        if let Some(lata) = self.lata {
+            p.plama(&[(-34., -56.), (0., -62.), (34., -56.), (22., -34.), (9., -20.), (0., -4.), (-9., -20.), (-22., -34.)], lata);
+        }
+    }
+    /// Tupie i na zmianę strzyże uszami, a potem kica dwa razy w prawo i dwa razy w lewo.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, t) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let kica = gladko(3.6, 4.1, t) * (1.0 - gladko(7.5, 8.0, t));
+        z.slupek = 1.0 - kica;
+        z.lapki = (0.1 + 0.1 * bum, 0.1 + 0.1 * bum);
+        (z.ruch, z.krok) = (0.8 * kica, b.rem_euclid(1.0).max(0.001));
+        (z.radosc, z.pysk) = (kica, 0.2);
+        z.glowa = (0.0, 4.0 * bum, 7.0 * bok);
+        z.merda = 10.0 * bok;
+        let droga = (b * PI / 2.0).sin();
+        Some(Uklad {
+            dx: 15.0 * droga * kica,
+            // Tupnięcie: krótko w górze i mocno w ziemię.
+            lot: lerp(6.0, 15.0, kica) * (1.0 - bum),
+            obrot: 4.0 * na_boki(b * 0.5) * kica * (1.0 - bum),
+            sx: 1.0 + 0.04 * bum,
+            sy: 1.0 - 0.06 * bum,
+        })
     }
 
     fn odruch(&self) -> (&'static str, f32) {
@@ -309,6 +345,18 @@ fn marchewka(p: &mut Plotno, x: f32, y: f32, kat: f32, s: f32) {
 
 impl Zwierzak {
     fn uszy(&self, p: &mut Plotno, z: &Poza) {
+        if z.tyl > 0.5 {
+            if self.baran {
+                // Futro w załamaniu ucha: bez niego między uchem a głową prześwituje tło.
+                let r = 12.0 * (1.0 - z.siega.0);
+                for x in [-43.0, 43.0] {
+                    p.elipsa(x, -21.0, r, r, promien((-14.0, -26.0), 92.0, jasniej(self.futro, 0.2), ciemniej(self.futro, 0.12)));
+                }
+            }
+            // Od tyłu oklapnięte ucho jest po lewej, a całość niżej, żeby zmieściła się na obrazku.
+            p.przesun(0.0, 1.0);
+            p.skaluj(-0.92, 0.88, 0.0, -30.0);
+        }
         // Nasada oraz kąt u nasady i na czubku (0 = w górę, dodatnie = w prawo).
         let c = z.stroj.czapka;
         let zwykle = if self.baran { [(-20., -38., -84., -177.), (30., -38., 84., 177.)] } else if c { [(-36., -22., -84., -34.), (40., -26., 50., 134.)] } else { [(-20., -34., -15., -3.), (27., -34., 9., 112.)] };
@@ -329,12 +377,19 @@ impl Zwierzak {
             let (x, y, k0, k1) = mix(mix(mix(zwykle[i], smutne[i], z.smutek), tyl[i], t), czujne(i), nas);
             let f = i as f32 * 1.3;
             let kiw = (z.czas * 1.5 - f).sin() * 2.0 + (z.krok * TAU * 2.0 - f).sin() * 6.0 * z.ruch * (1.0 - t) + (z.czas * 8.0 - f).sin() * 3.0 * z.radosc;
-            self.ucho(p, (x, y), k0 + kiw * 0.4, k1 + kiw * 2.0);
+            // W rytm muzyki uszy strzygą na zmianę: raz lewe, raz prawe.
+            let s = if (i == 0) != self.baran { -1.0 } else { 1.0 };
+            let strzyg = (s * z.glowa.2).max(0.0) * s;
+            // Nad kubełkiem głowa się pochyla, a uszy zostają w tyle (od tyłu są odbite, stąd plus).
+            // Prawe ucho barana zwisa wtedy przy samej głowie.
+            let zostaje = if self.baran && i == 0 { (-20.0, 15.0) } else { (26.0, 40.0) };
+            let w = z.siega.0 * z.tyl;
+            self.ucho(p, (x, y), k0 + kiw * 0.4 + strzyg * 1.5 + zostaje.0 * w, k1 + kiw * 2.0 + strzyg * 5.0 + zostaje.1 * w, z.tyl);
         }
     }
 
     /// Długie ucho, które może się zginać mniej więcej w połowie.
-    fn ucho(&self, p: &mut Plotno, baza: P, k0: f32, k1: f32) {
+    fn ucho(&self, p: &mut Plotno, baza: P, k0: f32, k1: f32, tyl: f32) {
         const N: usize = 8;
         let krok = if self.baran { 11.2 } else { 7.2 };
         let mut os = [(baza, 0.0f32); N + 1];
@@ -359,7 +414,7 @@ impl Zwierzak {
             plama(&v)
         };
         let futro = ksztalt(0, N, 12.5);
-        if self.baran {
+        if self.baran && tyl < 0.5 {
             // Ucho wisi wnętrzem do policzka, więc róż widać tylko na brzegu.
             p.grupa(|p| {
                 p.przesun(-3.0 * k0.signum(), 2.0);
@@ -371,7 +426,7 @@ impl Zwierzak {
             let (x, y) = os[N].0;
             p.przytnij(&futro, |p| p.elipsa(x, y, 14.0, 14.0, c));
         }
-        if !self.baran {
+        if !self.baran && tyl < 0.5 {
             p.wypelnij(&ksztalt(1, N - 1, 6.2), promien(baza, 60.0, ROZ, jasniej(ROZ, 0.35)));
         }
     }

@@ -1,5 +1,5 @@
-use super::{lis::listek, panda::gladko};
-use crate::{plotno::*, szkielet::*};
+use super::{lis::listek, panda::gladko, pandka::{druga_czesc, kosmyki, na_stopach}};
+use crate::{plotno::*, ptak::gorka, szkielet::*};
 use std::f32::consts::{PI, TAU};
 
 const NOS: u32 = 0x40353F;
@@ -59,16 +59,24 @@ impl Postac for Zwierzak {
         for (x, s) in [(-45.0, 1.0), (53.0 - 6.0 * z.sen, -1.0)] {
             p.grupa(|p| {
                 p.obroc(s * (maj - 24.0 * z.smutek * (1.0 - 0.7 * z.sen) - 8.0 * z.zlosc), 0.0, 0.0);
-                p.przesun(x, -24.0);
+                p.przesun(x - 4.0 * z.tyl, -24.0);
                 let duze = lerp(1.15, 1.03, z.sen);
                 p.skaluj(s * duze, duze * (1.0 - 0.2 * z.zlosc), 0.0, 0.0);
-                // Kłaczki dookoła dużego okrągłego ucha.
+                // Kłaczki dookoła dużego okrągłego ucha; od tyłu widać tylko ich jasne końce i ciemniejszy środek.
+                let (klaczki, srodek) = if z.tyl > 0.5 {
+                    (miks(self.klaczki, self.puch, 0.55), Farba::from(ciemniej(self.lapki, 0.03)))
+                } else {
+                    (self.klaczki, pion(-24.0, self.ucho, 24.0, self.lapki))
+                };
                 for i in 0..8 {
                     let a = (150.0 + i as f32 * 30.0).to_radians();
                     let r = 18.0 + self.kudly * (1.0 - 0.5 * (i % 2) as f32);
-                    p.elipsa(a.cos() * r, a.sin() * r, 9.0, 9.0, self.klaczki);
+                    p.elipsa(a.cos() * r, a.sin() * r, 9.0, 9.0, klaczki);
                 }
-                p.elipsa(0.0, 0.0, 22.5, 22.5, pion(-24.0, self.ucho, 24.0, self.lapki));
+                p.elipsa(0.0, 0.0, 22.5 - 4.0 * z.tyl, 22.5 - 4.0 * z.tyl, srodek);
+                if z.tyl > 0.5 {
+                    return;
+                }
                 for (dx, dy, r) in [(-10., 4., 9.), (-9., -7., 9.), (1., -11., 9.), (0., 9., 10.), (5., 0., 11.)] {
                     p.elipsa(dx, dy, r, r, self.puch);
                 }
@@ -84,6 +92,34 @@ impl Postac for Zwierzak {
     }
     fn wzor_glowy(&self, p: &mut Plotno, _z: &Poza) {
         p.elipsa(8.0, 41.0, 27.0, 15.0, alfa(self.puch, 0.9));
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        // Koale mają jasny, nakrapiany kuperek.
+        p.elipsa(110.0, 210.0, 33.0, 19.0, alfa(self.puch, 0.7));
+        for (x, y, r) in [(83., 190., 3.5), (95., 184., 4.), (110., 182., 3.2), (125., 185., 4.), (138., 191., 3.3)] {
+            p.elipsa(x, y, r, r * 0.85, alfa(self.puch, 0.75));
+        }
+        kosmyki(p, &[(110., 140.), (99., 151.), (121., 151.), (110., 162.)], ciemniej(self.lapki, 0.25));
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        kosmyki(p, &[(0., -18.), (-11., -5.), (11., -5.), (0., 8.)], ciemniej(self.lapki, 0.25));
+    }
+    fn je_popcorn(&self) -> crate::tyl::Je {
+        crate::tyl::Je::Lapka
+    }
+    /// Kołysze się przytulona sama do siebie, a potem przysypia: głowa opada z każdym uderzeniem, aż nagle się podrywa.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (t, spi, s) = (b.rem_euclid(8.0), druga_czesc(b), (b * TAU / 4.0).sin());
+        let budzi = gladko(t, 7.0, 7.2);
+        let opada = [4.0, 5.0, 6.0].map(|od| gladko(t, od, od + 0.45)).iter().sum::<f32>() * (1.0 - budzi);
+        (z.siad, z.slupek) = (spi, 1.0 - spi);
+        z.lapki = (-0.08, 0.06);
+        // Zaspane, półprzymknięte oczy; szeroko otwarte tylko przy pobudce.
+        z.mrug = lerp(0.34, 1.0, gladko(t, 4.0, 4.5)) * (1.0 - budzi) + 0.34 * gladko(t, 7.7, 8.0);
+        z.pysk = 0.6 * gorka(t, 7.0, 7.8);
+        z.glowa = (4.0 * s * (1.0 - spi) + 2.0 * opada, 5.0 * opada - 5.0 * gorka(t, 7.0, 7.6) + 2.0 * bum(b) * (1.0 - spi), lerp(10.0 * s, 4.5 * opada, spi));
+        let u = na_stopach(6.0 * s * (1.0 - spi));
+        Some(Uklad { lot: 9.0 * gorka(t, 7.0, 7.5), sy: 1.0 - 0.012 * opada, ..u })
     }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         // `pysk` ponad 1 to wielkie ziewnięcie: nos ucieka w górę, buzia rośnie.

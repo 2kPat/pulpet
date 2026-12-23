@@ -284,6 +284,41 @@ impl Postac for Zwierzak {
         p.elipsa(110.0, 84.0, 11.0, 11.0, 0xFFF4E2);
         kostka(p, 110.0, 84.0, 0.42, 0xC2414B);
     }
+    /// Tupie w miejscu, a potem staje na tylnych łapach i macha przednimi; ogon bije dwa razy szybciej niż muzyka.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok) = (bum(b), na_boki(b));
+        let stoi = gladko(3.6, 4.0, b.rem_euclid(8.0)) * (1.0 - gladko(7.6, 8.0, b.rem_euclid(8.0)));
+        z.slupek = stoi;
+        z.lapki = (0.55 + 0.45 * bok, 0.55 - 0.45 * bok);
+        (z.ruch, z.krok) = (0.9 * (1.0 - stoi), (b * 0.5).rem_euclid(1.0).max(0.001));
+        (z.radosc, z.pysk) = (1.0, 0.3);
+        z.glowa = (0.0, 4.0 * bum, 7.0 * bok);
+        z.merda = 16.0 * (b * std::f32::consts::TAU).sin();
+        Some(Uklad { lot: 7.0 * (1.0 - bum), sy: 1.0 - 0.04 * bum, dx: 5.0 * bok * stoi, ..Default::default() })
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        if let Some(k) = self.czaprak {
+            p.plama(&[(110., 112.), (140., 124.), (146., 160.), (134., 192.), (110., 200.), (86., 192.), (74., 160.), (80., 124.)], k);
+        }
+        if let Some(k) = self.kropki {
+            for (x, y, r) in [(84., 146., 5.5), (103., 158., 6.5), (128., 144., 5.), (141., 164., 6.), (118., 178., 5.), (90., 180., 6.), (76., 166., 4.), (136., 190., 4.5), (100., 196., 4.), (112., 138., 4.)] {
+                p.elipsa(x, y, r, r * 0.92, k);
+            }
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        match self.twarz {
+            // Od tyłu z maski zostaje ciemna czapka na karku.
+            Pysk::Husky => p.elipsa(0.0, 46.0, 40.0, 12.0, self.pysk),
+            Pysk::Wilczy => p.plama(&[(-54., -20.), (-30., -56.), (30., -56.), (54., -20.), (30., -8.), (16., 24.), (0., 56.), (-16., 24.), (-30., -8.)], self.ucho),
+            _ => {}
+        }
+        if let Some(k) = self.kropki {
+            for (x, y, r) in [(-20., -26., 5.), (8., -34., 4.5), (27., -14., 6.), (-4., -8., 5.5), (-30., 6., 4.5), (14., 12., 5.), (-14., 24., 5.5), (32., 24., 4.5)] {
+                p.elipsa(x, y, r, r * 0.92, k);
+            }
+        }
+    }
     /// Pudel ma puchatą kryzę na piersi i mankiety nad łapkami, resztę ciała ostrzyżoną.
     fn na_tulowiu(&self, p: &mut Plotno, z: &Poza) {
         if !self.pudel() {
@@ -369,7 +404,9 @@ impl Postac for Zwierzak {
                 p.obroc(maj * s - 6.0 - 34.0 * z.smutek * (1.0 - 0.6 * z.sen) - 28.0 * z.zlosc, 0.0, 0.0);
                 p.skaluj(sz, wys, 0.0, 0.0);
                 p.plama(&[(-14., 14.), (-19., -8.), (-16., -32.), (-8., -43.), (3., -33.), (17., -12.), (21., 6.), (4., 16.)], pion(-42.0, ciemniej(self.ucho, 0.12), 8.0, self.ucho));
-                p.plama(&[(-8., 8.), (-12., -8.), (-10., -24.), (-5., -31.), (2., -23.), (10., -8.), (12., 6.)], 0xF6C6B4);
+                if z.tyl < 0.5 {
+                    p.plama(&[(-8., 8.), (-12., -8.), (-10., -24.), (-5., -31.), (2., -23.), (10., -8.), (12., 6.)], 0xF6C6B4);
+                }
             });
         }
     }

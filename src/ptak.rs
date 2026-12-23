@@ -45,11 +45,14 @@ pub fn skrzydla(z: &Poza) -> [f32; 2] {
     let kat = kat.max(0.0) * (1.0 - z.sen);
     // W locie od 35° poniżej poziomu do 60° powyżej; dalsze niżej, bo wyżej schowałoby się za głową.
     let lot = 12.5 + 47.5 * machniecie(z).cos();
-    [lerp(kat, 90.0 + lot, z.leci), lerp(kat, 90.0 + lot * 0.8, z.leci)]
+    // Ptak nie staje słupka, więc `slupek` oddaje skrzydła `lapkom`: 0 = przy ciele, 1 = wysoko.
+    let kat = |lapka: f32, lot: f32| lerp(lerp(kat, 5.0 + 115.0 * lapka, z.slupek), 90.0 + lot, z.leci);
+    [kat(z.lapki.0, lot), kat(z.lapki.1, lot * 0.8)]
 }
 
 pub fn cialo(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
-    cialo_ze_skrzydlami(p, k, z, skrzydla(z));
+    // Podniesione w tańcu skrzydła trochę się rozkładają.
+    cialo_rozpostarte(p, k, z, skrzydla(z), z.leci.max(0.5 * z.slupek * z.lapki.0.max(z.lapki.1)));
 }
 
 /// Jak `cialo`, ale sztuczka sama ustawia skrzydła.
@@ -95,7 +98,7 @@ pub fn cialo_rozpostarte(p: &mut Plotno, k: &dyn Postac, z: &Poza, [blizsze, dal
     p.grupa(|p| {
         pochyl(p, 1.0);
         p.przesun(lerp(70.0, 64.0, z.siad.max(z.sen)), lerp(188.0, 194.0, z.siad.max(z.sen)) - podskok);
-        p.obroc(-34.0 * z.leci, 0.0, 0.0);
+        p.obroc(-34.0 * z.leci + z.merda, 0.0, 0.0);
         k.ogon(p, z);
     });
     let nogi = [(122.0, TYL_D, true), (90.0, TYL_B, false)].map(|(x, nr, dalsza)| {

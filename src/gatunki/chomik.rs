@@ -1,4 +1,4 @@
-use crate::{plotno::*, szkielet::*};
+use crate::{plotno::*, szkielet::*, tyl::Je};
 use std::f32::consts::{PI, TAU};
 
 const KREM: u32 = 0xFFF5E6;
@@ -70,6 +70,16 @@ fn ojej(k: f32) -> f32 {
     gladko(0.5, 0.57, k) * (1.0 - gladko(0.79, 0.86, k))
 }
 
+/// Ujemne `lapki` podaje `ruch_tanca`: pierwsza = kołowrotek za chomikiem.
+fn kolowrotek(z: &Poza) -> f32 {
+    (-z.lapki.0).clamp(0.0, 1.0) * (1.0 - z.slupek)
+}
+/// Druga: do połowy obie łapki idą na policzki, od połowy policzki pęcznieją.
+fn upycha(z: &Poza) -> P {
+    let u = (-z.lapki.1).clamp(0.0, 1.0) * z.slupek;
+    ((u * 2.0).min(1.0), (u * 2.0 - 1.0).max(0.0))
+}
+
 impl Postac for Zwierzak {
     fn futro(&self) -> u32 {
         self.futro
@@ -79,6 +89,8 @@ impl Postac for Zwierzak {
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
         let m = (z.czas * 3.0).sin() * 3.0 + (z.czas * 16.0).sin() * 8.0 * z.radosc;
+        // Od tyłu krótki ogonek wystaje zza biodra.
+        p.przesun(-15.0 * z.tyl, -7.0 * z.tyl);
         p.obroc(m - 12.0 * z.smutek, 0.0, 0.0);
         p.linia(&[(6., 6.), (-4., 1.), (-10., -5.)], 11.0, self.skora);
     }
@@ -107,8 +119,18 @@ impl Postac for Zwierzak {
                 p.obroc(18.0 + kiw + 26.0 * cofniete + bok * 2.0, 0.0, 6.0);
                 p.skaluj(1.0, 1.0 - 0.25 * cofniete, 0.0, 6.0);
                 p.elipsa(0.0, -8.0, 16.0, 17.0, pion(-24.0, ciemniej(self.futro, 0.2), 8.0, self.futro));
-                p.elipsa(0.5, -5.5, 10.0, 11.5, pion(-16.0, self.skora, 6.0, jasniej(self.skora, 0.3)));
+                if z.tyl < 0.5 {
+                    p.elipsa(0.5, -5.5, 10.0, 11.5, pion(-16.0, self.skora, 6.0, jasniej(self.skora, 0.3)));
+                }
             });
+        }
+        if z.tyl > 0.5 {
+            // Zza głowy wystają same napchane policzki, w kolorze futra; rosną przy chrupaniu.
+            for x in [-43.0, 43.0] {
+                let r = 18.0 + 5.0 * z.pysk;
+                p.elipsa(x, 24.0, r, r * 0.93, pion(8.0, self.futro, 42.0, ciemniej(self.futro, 0.14)));
+            }
+            return;
         }
         p.grupa(|p| {
             p.przesun(z.patrz.0 * 2.0, z.patrz.1 * 1.5);
@@ -136,6 +158,9 @@ impl Postac for Zwierzak {
 
     /// Policzki wystają poza głowę: tu przykrywają jej krawędź, omijając oczy i okulary.
     fn uszy_przod(&self, p: &mut Plotno, z: &Poza) {
+        if z.tyl > 0.5 {
+            return;
+        }
         let (dx, dy) = (z.patrz.0 * 4.0, z.patrz.1 * 3.0);
         let brzeg: [P; 5] = if z.stroj.okulary {
             [(-49., -30.), (-49., 8.), (-37., 12.), (-26., 26.), (-8., 29.)]
@@ -162,6 +187,64 @@ impl Postac for Zwierzak {
         }
     }
 
+    fn za_cialem(&self, p: &mut Plotno, z: &Poza) {
+        let w = kolowrotek(z);
+        if w < 0.02 {
+            return;
+        }
+        p.grupa(|p| {
+            p.przesun(112.0, 120.0);
+            p.skaluj(w, w, 0.0, 92.0);
+            p.elipsa(0.0, 0.0, 88.0, 88.0, alfa(0xFFFFFF, 0.45));
+            for i in 0..8 {
+                // Szczebelki jadą razem z krokiem.
+                let (s, c) = ((i as f32 + z.krok) * TAU / 8.0).sin_cos();
+                p.linia(&[(0., 0.), (c * 88.0, s * 88.0)], 4.0, 0xB4BEE8);
+            }
+            p.obrysuj(&elipsa(0.0, 0.0, 88.0, 88.0).unwrap(), 9.0, 0x7F8DD6);
+            p.obrysuj(&elipsa(0.0, 0.0, 89.5, 89.5).unwrap(), 2.5, 0xB4BEE8);
+        });
+    }
+    fn wlasne_lapki(&self, z: &Poza) -> (bool, bool) {
+        let swoje = upycha(z).0 > 0.05;
+        (swoje, swoje)
+    }
+    fn je_popcorn(&self) -> Je {
+        Je::Lapka
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        if let Some(k) = self.grzbiet {
+            p.linia(&[(110., 110.), (110., 196.)], 13.0, k);
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        if let Some(k) = self.klin {
+            // Klin z czoła schodzi na kark, a u pręgowanych łączy się z pręgą na grzbiecie.
+            let dol = if self.grzbiet.is_some() { 60.0 } else { 14.0 };
+            p.plama(&[(0., -60.), (8., -40.), (6.5, dol - 26.0), (0., dol), (-6.5, dol - 26.0), (-8., -40.)], k);
+        }
+    }
+    /// Pędzi w kołowrotku, dwa razy szybciej niż muzyka, a potem obiema łapkami upycha policzki, które w rytm rosną.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, wolno, stoi) = (bum(b), na_boki(b), na_boki(b * 0.5), druga_czesc(b));
+        let biega = 1.0 - stoi;
+        // Z każdym uderzeniem w buzi jest więcej, na końcu wszystko naraz znika.
+        let pelne = 0.6 * ((b.rem_euclid(8.0) - 4.0) / 3.4).clamp(0.0, 1.0) + 0.4 * bum;
+        z.slupek = stoi;
+        z.lapki = (-biega, -stoi * (0.5 + 0.5 * pelne));
+        (z.ruch, z.krok) = (1.5 * biega, b.rem_euclid(1.0).max(0.001));
+        z.radosc = biega;
+        z.glowa = (0.0, 5.0 * bum, 6.0 * bok * biega + 5.0 * wolno * stoi);
+        z.merda = 16.0 * bok;
+        Some(Uklad {
+            dx: 8.0 * wolno * stoi,
+            obrot: 4.0 * bok * biega + 6.0 * wolno * stoi,
+            sx: 1.0 + 0.07 * bum * stoi,
+            sy: 1.0 - lerp(0.03, 0.08, stoi) * bum,
+            ..Default::default()
+        })
+    }
+
     fn odruch(&self) -> (&'static str, f32) {
         ("Łapie się za policzki", 2.8)
     }
@@ -184,16 +267,22 @@ impl Postac for Zwierzak {
     }
     /// Dłonie na policzkach: szkielet chowa łapki za głową, więc ich końce są tu, na wierzchu.
     fn efekty(&self, p: &mut Plotno, z: &Poza) {
-        let o = ojej(z.odruch) * z.slupek;
+        let (upycha, pelne) = upycha(z);
+        let o = (ojej(z.odruch) * z.slupek).max(upycha);
         if o < 0.05 {
             return;
         }
         for (a, b, dlon, cien) in [((146., 168.), (190., 100.), (157., 118.), 0.12), ((116., 170.), (47., 100.), (83., 119.), 0.0)] {
-            let a = lerp_p(a, b, if cien > 0.0 { z.lapki.1 } else { z.lapki.0 });
-            let q = lerp_p(a, dlon, o);
+            let a = lerp_p(a, b, if cien > 0.0 { z.lapki.1 } else { z.lapki.0 }.max(0.0));
+            // W tańcu dłonie jadą na pęczniejących policzkach.
+            let bok = if cien > 0.0 { 1.0 } else { -1.0 };
+            let q = lerp_p(a, (dlon.0 + (z.glowa.0 + 15.0 * bok * pelne) * upycha, dlon.1 + (z.glowa.1 + 3.0) * upycha), o);
             let k = ciemniej(if z.stroj.rekawiczki { 0x3FB68B } else { self.lapki }, cien);
-            p.linia(&[(a.0, a.1 + 1.5), (q.0, q.1 + 1.5)], 22.0, alfa(ciemniej(self.futro, 0.75), 0.22 * o));
+            p.linia(&[(a.0, a.1 + 1.5), (q.0, q.1 + 1.5)], lerp(22.0, 25.0, upycha), alfa(ciemniej(self.futro, 0.75), lerp(0.22, 0.5, upycha) * o));
             p.linia(&[a, q], 20.0, k);
+            if let (true, Some(r)) = (upycha > 0.0, z.stroj.rekaw()) {
+                p.linia(&[a, lerp_p(a, q, 0.5)], 23.0, ciemniej(r, cien));
+            }
             for d in if z.stroj.rekawiczki { &[][..] } else { &[-3.5, 3.5] } {
                 p.linia(&[(q.0 + d, q.1 - 8.0), (q.0 + d, q.1 - 4.0)], 1.8, alfa(ciemniej(k, 0.7), 0.5));
             }
@@ -301,7 +390,8 @@ impl Postac for Zwierzak {
 }
 
 fn policzki(p: &mut Plotno, z: &Poza) {
-    let n = (-z.trik).max(0.0);
+    // W tańcu pompują w rytm kiwania głową.
+    let n = (-z.trik).max(0.0) + 0.045 * z.glowa.1.max(0.0) + 0.8 * upycha(z).1;
     let drga = (z.czas * 14.0).sin() * n * z.pysk;
     for (x, s) in [(-35.0, -1.0), (42.0, 1.0)] {
         let r = 19.0 + 15.0 * n + drga;

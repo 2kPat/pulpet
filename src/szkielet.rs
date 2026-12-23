@@ -38,6 +38,16 @@ pub struct Poza {
     pub leci: f32,
     /// Zakrywa oczy łapkami albo skrzydłami, 0..1.
     pub zakrywa: f32,
+    /// 1 = widać go od tyłu, bo patrzy razem z nami w ekran. Uszy i ogon rysują wtedy swoją drugą stronę.
+    pub tyl: f32,
+    /// Popcorn: jak blisko kubełka jest łapka albo pyszczek i jak blisko pyszczka jest łapka, 0..1.
+    pub siega: P,
+    /// Słuchawki: 0 = brak, 1 = na uszach; pomiędzy zjeżdżają z góry.
+    pub sluchawki: f32,
+    /// Ruch głowy w rytm muzyki: w bok, w dół i przechył w stopniach.
+    pub glowa: (f32, f32, f32),
+    /// O ile stopni ogon odchyla się w rytm muzyki.
+    pub merda: f32,
     pub stroj: Stroj,
 }
 
@@ -45,6 +55,20 @@ pub struct Poza {
 /// Samo `czas * lerp(a, b, w)` po godzinie działania przeskakiwałoby o setki obrotów i ogon by migotał.
 pub fn rytm(czas: f32, a: f32, b: f32, w: f32, faza: f32) -> f32 {
     lerp((czas * a + faza).sin(), (czas * b + faza).sin(), w)
+}
+
+/// Do tańca, gdy `b` = ile uderzeń minęło: 1 w chwili uderzenia, 0 w połowie drogi do następnego.
+pub fn bum(b: f32) -> f32 {
+    (0.5 + 0.5 * (b * std::f32::consts::TAU).cos()).powf(1.4)
+}
+/// Na przemian 1 i -1 w kolejnych uderzeniach, pomiędzy nimi płynnie.
+pub fn na_boki(b: f32) -> f32 {
+    (b * std::f32::consts::PI).cos()
+}
+/// Do tańca w dwóch częściach: 0 w pierwszych czterech uderzeniach, 1 w następnych, z płynnym przejściem na końcu każdej.
+pub fn druga_czesc(b: f32) -> f32 {
+    let b = b.rem_euclid(8.0);
+    crate::ptak::od(b, 3.4, 4.0) - crate::ptak::od(b, 7.4, 8.0)
 }
 
 // ---------- Chód ----------
@@ -277,6 +301,39 @@ pub trait Postac: Sync {
         Uklad::default()
     }
 
+    // --- Od tyłu, przy oglądaniu filmów (`tyl.rs`). Uszy i ogon to te same metody co z przodu, tylko z `z.tyl` = 1. ---
+    /// Czym bierze popcorn z kubełka.
+    fn je_popcorn(&self) -> crate::tyl::Je {
+        crate::tyl::Je::Pysk
+    }
+    /// Wzór przycięty do pleców; układ płótna, plecy 66..154 × 118..210, środek x = 110.
+    fn tyl_tulowia(&self, _p: &mut Plotno, _z: &Poza) {}
+    /// Wzór przycięty do tyłu głowy; układ głowy, środek x = 0.
+    fn tyl_glowy(&self, _p: &mut Plotno, _z: &Poza) {}
+    /// Na głowie, ale bez przycinania (rogi, grzywa, czub); układ głowy.
+    fn tyl_uszu(&self, _p: &mut Plotno, _z: &Poza) {}
+    /// Na plecach, bez przycinania (skorupa, kolce); układ płótna.
+    fn tyl_grzbiet(&self, _p: &mut Plotno, _z: &Poza) {}
+    /// Gdzie od tyłu jest głowa względem zwykłego miejsca i jak duża (długa szyja); szyję rysuje `tyl_grzbiet`.
+    fn tyl_uklad_glowy(&self, _z: &Poza) -> Uklad {
+        Uklad::default()
+    }
+    /// Pod całym zwierzakiem i na samym wierzchu; układ płótna.
+    fn tyl_za_cialem(&self, _p: &mut Plotno, _z: &Poza) {}
+    fn tyl_na_wierzchu(&self, _p: &mut Plotno, _z: &Poza) {}
+    /// Kopytko zamiast łapki z palcami: jego kolor.
+    fn tyl_kopytko(&self) -> Option<u32> {
+        None
+    }
+    /// Co na głowie zasłania słuchawki (rogi przed pałąkiem, długi pysk); układ głowy.
+    fn na_sluchawkach(&self, _p: &mut Plotno, _z: &Poza) {}
+
+    /// Własny taniec gatunku; `b` = ile uderzeń minęło (całkowite = uderzenie, pomocne `bum` i `na_boki`), `z` zaczyna jako zwykłe stanie.
+    /// Z `z` liczą się: siad, sen, ruch, krok, radosc, zlosc, pysk, patrz, slupek, lapki, mrug, glowa, merda. Zwierzak patrzy w prawo.
+    fn ruch_tanca(&self, _b: f32, _z: &mut Poza) -> Option<Uklad> {
+        None
+    }
+
     // --- Domek: osobne płótno 240×240 pokazywane 1,6 raza większe; zwierzak w środku ma skalę 0,625. ---
     fn domek(&self) -> &'static str {
         "domek"
@@ -336,6 +393,9 @@ pub fn rysuj(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
     if k.calosc(p, z) {
         return;
     }
+    if z.tyl > 0.5 {
+        return crate::tyl::rysuj(p, k, z);
+    }
     k.za_cialem(p, z);
     if k.ptak() {
         crate::ptak::cialo(p, k, z);
@@ -366,6 +426,7 @@ fn cialo(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
     p.grupa(|p| {
         let nasada = slup(poza3((68., 160.), (74., 186.), (50., 188.)), (84., 192.));
         p.przesun(nasada.0, nasada.1 - podskok);
+        p.obroc(z.merda, 0.0, 0.0);
         k.ogon(p, z);
     });
 
@@ -445,8 +506,8 @@ pub(crate) fn glowa_na_miejscu(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
     p.grupa(|p| {
         // Głowa dogania tułów z małym opóźnieniem (follow-through).
         let kiw = ((z.krok - 0.12) * TAU * 2.0).sin() * 1.6 * z.ruch;
-        p.przesun(gx, gy + kiw - podskok + oddech * 0.7);
-        p.obroc((z.czas * 1.1).sin() * 1.2 + z.patrz.0 * 2.0 + 5.0 * z.sen, 0.0, 40.0);
+        p.przesun(gx + z.glowa.0, gy + z.glowa.1 + kiw - podskok + oddech * 0.7);
+        p.obroc((z.czas * 1.1).sin() * 1.2 + z.patrz.0 * 2.0 + 5.0 * z.sen + z.glowa.2, 0.0, 40.0);
         if z.stroj.kurtka {
             p.grupa(|p| {
                 p.skaluj(k.szer_kolnierza(z), 1.0, -34.0, 0.0);
@@ -465,7 +526,7 @@ pub(crate) fn glowa_na_miejscu(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
         if !z.stroj.w_helmie() {
             p.przesun(0.0, -k.wyzej_czapka());
         }
-        ubranka::ubierz(p, z, ubranka::GLOWA);
+        ubranka::na_glowie(p, k, z);
     });
 }
 

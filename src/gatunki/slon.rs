@@ -55,6 +55,9 @@ const SMUTNA: Traba = [(8., 6.), (6., 30.), (7., 48.), (3., 64.)];
 const LEZY: Traba = [(8., 6.), (6., 42.), (24., 46.), (52., 33.)];
 const PIJE: Traba = [(8., 6.), (6., 60.), (58., 24.), (63., 79.)];
 const PRYSZNIC: Traba = [(8., 6.), (18., 92.), (118., 0.), (32., -68.)];
+/// Do muzyki zwisa pod słuchawkami i buja się w rytm: skrajnie w lewo i w prawo.
+const W_LEWO: Traba = [(8., 6.), (6., 40.), (-10., 66.), (-34., 48.)];
+const W_PRAWO: Traba = [(8., 6.), (8., 40.), (22., 68.), (50., 47.)];
 const TRABI: Traba = [(8., 6.), (20., 84.), (118., 36.), (76., -66.)];
 
 /// Odruch: jak bardzo słonik trąbi, 0..1.
@@ -75,7 +78,10 @@ impl Zwierzak {
         // Między kałużą a głową trąba idzie łukiem, żeby nie przejeżdżała po oku.
         k[2].0 += 160.0 * gora * (1.0 - gora);
         k[3].0 += 160.0 * gora * (1.0 - gora);
-        let alarm = alarm(z.odruch);
+        // Do muzyki kołysze się z ogonem, a w słupku unosi się nad głowę.
+        let buja = miedzy(&W_LEWO, &W_PRAWO, 0.5 + z.merda / 44.0);
+        k = miedzy(&k, &buja, z.sluchawki * (1.0 - z.sen) * (1.0 - z.smutek));
+        let alarm = alarm(z.odruch).max(z.sluchawki * z.slupek);
         k = miedzy(&k, &TRABI, alarm);
         // Końcówka kołysze się w czasie i spóźnia za krokiem.
         let maj = rytm(z.czas, 1.7, 7.0, z.radosc, 0.0) * 4.0 * (1.0 - z.sen * 0.8) * (1.0 - pije) - (z.krok * TAU * 2.0 - 1.2).sin() * 6.0 * z.ruch;
@@ -139,7 +145,8 @@ impl Postac for Zwierzak {
         p.obroc(m, 0.0, 0.0);
         let stoi = [(6., 2.), (-10., -3.), (-18., 9.), (-19., 27.)];
         let wesoly = [(6., 2.), (-10., -6.), (-20., -16.), (-22., -32.)];
-        let lezy = [(8., 6.), (-4., 4.), (-11., 8.), (-19., 12.)];
+        // Od tyłu leży wyżej, żeby nie wpadał pod podłogę.
+        let lezy = if z.tyl > 0.5 { [(8., 3.), (-5., -5.), (-17., -6.), (-28., -2.)] } else { [(8., 6.), (-4., 4.), (-11., 8.), (-19., 12.)] };
         let os = miedzy(&miedzy(&miedzy(&stoi, &lezy, z.siad.max(z.slupek)), &wesoly, z.radosc * (1.0 - z.smutek)), &lezy, z.sen);
         p.linia(&os, 6.5, ciemniej(self.futro, 0.12));
         // Kitka dogania koniec ogonka.
@@ -200,7 +207,15 @@ impl Postac for Zwierzak {
                 p.skaluj((1.0 + wach) * (1.0 - 0.16 * z.sen - 0.2 * z.zlosc - 0.06 * z.smutek + 0.2 * alarm), 1.0 - 0.1 * z.sen + 0.1 * alarm, 42.0, -8.0);
                 p.plama(&self.uszy, pion(-46.0, jasniej(self.futro, 0.06), 46.0, ciemniej(self.futro, 0.14)));
                 let srodek = lerp_p(self.uszy[4], self.uszy[9], 0.42);
-                p.plama(&self.uszy.map(|q| lerp_p(srodek, q, 0.74)), pion(-34.0, self.roz, 34.0, ciemniej(self.roz, 0.1)));
+                if z.tyl > 0.5 {
+                    // Od tyłu gładka skóra z fałdkami rozchodzącymi się od głowy.
+                    for i in [2, 4, 6] {
+                        let os = [0.5, 0.65, 0.8].map(|d| lerp_p((40.0, -6.0), self.uszy[i], d));
+                        p.linia(&[os[0], (os[1].0, os[1].1 + 1.5), os[2]], 2.6, alfa(ciemniej(self.futro, 0.5), 0.26));
+                    }
+                } else {
+                    p.plama(&self.uszy.map(|q| lerp_p(srodek, q, 0.74)), pion(-34.0, self.roz, 34.0, ciemniej(self.roz, 0.1)));
+                }
                 if let Some(k) = self.piegi {
                     for (i, d) in [(1, 2.2), (2, 2.8), (3, 2.0), (4, 2.6), (5, 2.0), (6, 2.6)] {
                         let q = lerp_p(self.uszy[i], srodek, 0.13);
@@ -222,7 +237,7 @@ impl Postac for Zwierzak {
     }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         // Gdy trąba idzie w bok, buzia wychodzi spod niej.
-        let w = z.radosc.max(z.pysk * 0.8).max(etapy(-z.trik).1).max(alarm(z.odruch)) * (1.0 - z.sen);
+        let w = (z.radosc.max(z.pysk * 0.8) * (1.0 - z.sluchawki)).max(etapy(-z.trik).1).max(alarm(z.odruch)).max(z.sluchawki * z.slupek) * (1.0 - z.sen);
         szeroki_usmiech(p, lerp(8.0, -5.0, w), lerp(27.0, 30.0, w), if z.smutek.max(z.zlosc) > 0.5 { 32.0 } else { lerp(20.0, 11.5, w) }, z);
         self.traba(p, z);
     }
@@ -234,6 +249,44 @@ impl Postac for Zwierzak {
                 p.linia(&[(x, -44.0), (x + dx * 0.4, -45.0 - h * 0.6), (x + dx + maj, -45.0 - h)], 3.2, self.kitka);
             }
         }
+    }
+
+    fn je_popcorn(&self) -> crate::tyl::Je {
+        crate::tyl::Je::Traba
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        // Skóra o numer za duża: fałdki na bokach i nad ogonem.
+        let k = alfa(ciemniej(self.futro, 0.5), 0.34);
+        for s in [-1.0, 1.0] {
+            for (x, y, d) in [(31., 147., 13.), (34., 155., 10.), (37., 163., 7.)] {
+                p.linia(&[(110.0 + s * x, y), (110.0 + s * (x - d * 0.5), y + 3.0), (110.0 + s * (x - d), y + 2.0)], 2.6, k);
+            }
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        for (y, d) in [(25., 15.), (33., 11.)] {
+            p.linia(&[(-d, y), (0.0, y + 2.6), (d, y)], 2.6, alfa(ciemniej(self.futro, 0.5), 0.3));
+        }
+        if let Some(k) = self.piegi {
+            for (x, y, r) in [(-14., -32., 2.6), (-5., -37., 2.0), (11., -34., 2.4), (19., -28., 1.9), (-22., -25., 2.0), (3., -29., 1.8)] {
+                p.elipsa(x, y, r, r, alfa(k, 0.7));
+            }
+        }
+    }
+    /// Przestępuje ciężko z nogi na nogę i macha trąbą, a potem staje na tylnych i trąbi w sufit.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, t) = (bum(b), na_boki(b), b.rem_euclid(8.0));
+        let stoi = plynnie(4.2, 4.9, t) - plynnie(7.2, 7.9, t);
+        // Przysiad przed wstaniem i ciężkie lądowanie.
+        let ugiecie = plynnie(3.7, 4.2, t) - plynnie(4.2, 4.6, t);
+        z.slupek = stoi;
+        z.lapki = (0.45, 0.45);
+        (z.ruch, z.krok) = (0.6 * (1.0 - stoi), (b * 0.5).rem_euclid(1.0).max(0.001));
+        (z.radosc, z.pysk) = (1.0, stoi);
+        z.glowa = (8.0 * bok * (1.0 - stoi), 8.0 * bum * (1.0 - 0.5 * stoi), 10.0 * bok * (1.0 - 0.5 * stoi));
+        z.merda = 22.0 * bok;
+        let ciezar = bum * bum * (1.0 - 0.7 * stoi) + 1.4 * ugiecie;
+        Some(Uklad { dx: 11.0 * bok * (1.0 - stoi), obrot: 4.0 * bok, sx: 1.0 + 0.045 * ciezar, sy: 1.0 - 0.06 * ciezar, ..Default::default() })
     }
 
     fn sztuczka(&self) -> (&'static str, f32) {

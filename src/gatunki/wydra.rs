@@ -1,5 +1,5 @@
 use super::zolw::plynnie;
-use crate::{plotno::*, szkielet::*};
+use crate::{plotno::*, szkielet::*, tyl::Je};
 use std::f32::consts::{PI, TAU};
 
 /// Jak rozkłada się jasne futro na głowie i pod szyją.
@@ -26,14 +26,8 @@ pub struct Zwierzak {
     /// Długość i grubość ogona.
     ogon: (f32, f32),
 }
-impl Postac for Zwierzak {
-    fn futro(&self) -> u32 {
-        self.futro
-    }
-    fn lapki(&self) -> u32 {
-        self.lapki
-    }
-    fn ogon(&self, p: &mut Plotno, z: &Poza) {
+impl Zwierzak {
+    fn gruby_ogon(&self, p: &mut Plotno, z: &Poza) {
         // Gruby ogon zwężający się ku końcowi, ciągnie się nisko nad ziemią.
         let m = rytm(z.czas, 2.6, 12.0, z.radosc, 0.0) * lerp(4.0, 11.0, z.radosc) * (1.0 - z.sen * 0.85) + (z.krok * TAU).sin() * 5.0 * z.ruch;
         // W słupku kładzie się na ziemi tak jak na siedząco, a na plecach leży pod grzbietem.
@@ -44,8 +38,23 @@ impl Postac for Zwierzak {
         p.obroc(lerp(kat, -96.0 - bujanie(z.odruch), na_plecach(z.odruch)), 0.0, 0.0);
         let s = lerp(1.0, 0.78, z.sen);
         p.skaluj(s * self.ogon.0, s * self.ogon.1, 0.0, 0.0);
-        p.plama(&[(14., -15.), (-10., -14.), (-34., -10.), (-52., -8.), (-57., -1.), (-49., 5.), (-26., 11.), (14., 17.)], pion(-14.0, jasniej(self.futro, 0.06), 16.0, ciemniej(self.futro, 0.2)));
+        let barwa = pion(-14.0, jasniej(self.futro, 0.06), 16.0, ciemniej(self.futro, 0.2));
+        p.plama(&[(14., -15.), (-10., -14.), (-34., -10.), (-52., -8.), (-57., -1.), (-49., 5.), (-26., 11.), (14., 17.)], barwa);
         p.linia(&[(2., -8.), (-24., -6.), (-44., -3.)], 3.5, alfa(jasniej(self.futro, 0.5), 0.35));
+    }
+}
+impl Postac for Zwierzak {
+    fn futro(&self) -> u32 {
+        self.futro
+    }
+    fn lapki(&self) -> u32 {
+        self.lapki
+    }
+    fn ogon(&self, p: &mut Plotno, z: &Poza) {
+        // Od tyłu rysuje go `tyl_za_cialem`: nasada chowa się pod zadem.
+        if z.tyl < 0.5 {
+            self.gruby_ogon(p, z);
+        }
     }
     fn wzor_tulowia(&self, p: &mut Plotno, z: &Poza) {
         if self.gdzie == Jasne::Policzki {
@@ -67,7 +76,9 @@ impl Postac for Zwierzak {
                 p.skaluj(s * self.uszy.0, self.uszy.0, 0.0, 0.0);
                 p.obroc(-30.0 - maj, 6.0, 6.0);
                 p.elipsa(-2.0, -5.0, 12.5, 13.0, ciemniej(self.futro, 0.12));
-                p.elipsa(-1.5, -4.0, 7.0, 7.5, 0xE9A48F);
+                if z.tyl < 0.5 {
+                    p.elipsa(-1.5, -4.0, 7.0, 7.5, 0xE9A48F);
+                }
             });
         }
     }
@@ -89,6 +100,50 @@ impl Postac for Zwierzak {
                 }
             }
         }
+    }
+    fn je_popcorn(&self) -> Je {
+        Je::Lapka
+    }
+    fn tyl_za_cialem(&self, p: &mut Plotno, z: &Poza) {
+        p.przesun(80.0, 187.0);
+        p.obroc(z.merda - 12.0, 0.0, 0.0);
+        self.gruby_ogon(p, z);
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        // Mokre futerko: ciemniejszy grzbiet i połyskujące kosmyki.
+        p.plama(&[(110., 112.), (128., 130.), (134., 168.), (126., 214.), (94., 214.), (86., 168.), (92., 130.)], alfa(ciemniej(self.futro, 0.3), 0.45));
+        for (x, y) in [(98., 152.), (120., 158.), (106., 170.), (126., 180.), (94., 184.), (112., 192.)] {
+            p.linia(&[(x, y - 5.0), (x + 1.0, y + 1.0), (x - 1.0, y + 6.0)], 3.0, alfa(jasniej(self.futro, 0.5), 0.4));
+        }
+        if self.gdzie == Jasne::Glowa {
+            p.elipsa(110.0, 130.0, 42.0, 22.0, self.jasne);
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        if self.gdzie == Jasne::Glowa {
+            // Trzy warstwy, jak z przodu.
+            (0..3).for_each(|_| p.elipsa(0.0, 0.0, 70.0, 60.0, promien((-14.0, -26.0), 92.0, jasniej(self.jasne, 0.4), ciemniej(self.jasne, 0.1))));
+        }
+        let k = if self.gdzie == Jasne::Glowa { alfa(ciemniej(self.jasne, 0.4), 0.35) } else { alfa(jasniej(self.futro, 0.5), 0.35) };
+        for (x, y) in [(-14., -26.), (10., -30.), (-2., -14.), (22., -12.), (-26., -6.), (-10., 6.), (14., 8.)] {
+            p.linia(&[(x, y - 5.0), (x + 1.0, y + 1.0), (x - 1.0, y + 6.0)], 3.0, k);
+        }
+    }
+    /// Jeździ ślizgiem z boku na bok, ogon ciągnie się z tyłu, a potem staje słupka i giętko faluje całym ciałem, z łapkami przy piersi.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, faluje) = (bum(b), na_boki(b), druga_czesc(b));
+        let jedzie = 1.0 - faluje;
+        let (x, v) = ((b * PI / 2.0).sin(), (b * PI / 2.0).cos());
+        z.slupek = faluje;
+        z.lapki = (0.12, 0.12);
+        (z.radosc, z.pysk) = (faluje, 0.4 * jedzie * v.abs());
+        z.patrz.0 = 0.8 * v * jedzie;
+        // Tułów kładzie się w bok, głowa kontruje przechyłem, a ogon zamiata w drugą stronę; stopy zostają na ziemi.
+        let kat = lerp(-5.0 * v, 10.0 * bok, faluje);
+        let s = kat.to_radians().sin() * faluje;
+        z.glowa = (9.0 * bok * faluje, 5.0 * bum, lerp(9.0 * v, -14.0 * bok, faluje));
+        z.merda = lerp(-16.0 * v, 18.0 * bok, faluje);
+        Some(Uklad { dx: 20.0 * x * jedzie + 60.0 * s, lot: 16.0 * s.abs(), obrot: kat, sy: 1.0 - 0.04 * bum, ..Default::default() })
     }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         // Pulchne poduszki z wąsami i szeroki, płaski nos.

@@ -1034,6 +1034,11 @@ impl Okno {
             ui.add_enabled_ui(u.snieg, |ui| wiersz(ui, d, &mut co, &mut u.zbiera_snieg, "Śnieg się zbiera", "Leży na dole ekranu i na oknach. Potrząśnij oknem, a spadnie; kliknij śnieg i przytrzymaj, a rzucisz śnieżką.", &[]));
             wiersz(ui, d, &mut co, &mut u.emocje, "Humory", "Gdy długo nikt się nim nie zajmuje, smuci się, obraża albo zaczepia.", &[]);
         });
+        grupa(ui, "Razem", false, |ui| {
+            wiersz(ui, d, &mut co, &mut u.oglada, "Filmy", "Gdy oglądasz YouTube, film albo stream na Discordzie, siada przed ekranem z popcornem. W Discordzie sprawdza tylko, czy obraz się rusza; niczego nie zapisuje.", &[("Obejrzyj ze mną", Film, 0)]);
+            wiersz(ui, d, &mut co, &mut u.slucha, "Muzyka", "Gdy leci piosenka, zakłada słuchawki i tańczy w jej rytm. Dźwięk nie jest nagrywany i nie wychodzi z komputera.", &[("Posłuchaj ze mną", Muzyka, 0)]);
+            ui.add_enabled_ui(u.slucha, |ui| wiersz(ui, d, &mut co, &mut u.napisy, "Napisy przy piosenkach", "Pokazuje tytuł i własne przyśpiewki w dymku, bez głosu.", &[]));
+        });
         grupa(ui, "Psoci", false, |ui| {
             wiersz(ui, d, &mut co, &mut u.lapie_kursor, "Łapie kursor", "Potrafi złapać strzałkę myszy i chwilę jej nie oddać.", &[]);
             wiersz(ui, d, &mut co, &mut u.rusza_okna, "Rusza oknami", "Czasem przeciągnie albo zwinie otwarte okno.", &[("Przeciągnij", PrzesunOkno, 0), ("Zminimalizuj", ZminimalizujOkno, 0)]);

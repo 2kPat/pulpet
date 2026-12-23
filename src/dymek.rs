@@ -13,15 +13,20 @@ static CZCIONKA: LazyLock<Font> = LazyLock::new(|| {
 
 /// Miejsce na ogonek dymka pod spodem (w punktach).
 const OGONEK: f32 = 13.0;
+/// Ten sam kolor co nutki nad głową.
+const FIOLET: u32 = 0x6B3FA0;
 
-/// `ogonek_x` = położenie czubka w ułamku szerokości.
-pub fn rysuj(tekst: &str, dpi: f32, ogonek_x: f32) -> Pixmap {
+/// `ogonek_x` = położenie czubka w ułamku szerokości. `spiew` = przyśpiewka: tyle pierwszych słów już wybrzmiało.
+pub fn rysuj(tekst: &str, dpi: f32, ogonek_x: f32, spiew: Option<usize>) -> Pixmap {
     let (rozmiar, margines) = (15.5 * dpi, 15.0 * dpi);
+    let nuta = if spiew.is_some() { 20.0 * dpi } else { 0.0 };
+    // Koniec wybrzmiałej części w bajtach.
+    let koniec = spiew.map_or(0, |n| tekst.split_whitespace().take(n).last().map_or(0, |s| s.as_ptr() as usize - tekst.as_ptr() as usize + s.len()));
     let mut uklad = Layout::new(CoordinateSystem::PositiveYDown);
     uklad.reset(&LayoutSettings { max_width: Some(285.0 * dpi), line_height: 1.12, ..Default::default() });
     uklad.append(&[&*CZCIONKA], &TextStyle::new(tekst, rozmiar, 0));
     let szer = uklad.glyphs().iter().map(|g| g.x + g.width as f32).fold(0.0, f32::max).ceil();
-    let (w, h) = (szer + margines * 2.0 + 8.0, uklad.height() + margines * 1.5 + OGONEK * dpi + 8.0);
+    let (w, h) = (szer + nuta + margines * 2.0 + 8.0, uklad.height() + margines * 1.5 + OGONEK * dpi + 8.0);
     let mut pm = Pixmap::new(w as u32, h as u32).unwrap();
     let (x0, y0, x1, y1) = (4.0, 3.0, w - 4.0, h - OGONEK * dpi - 5.0);
     let r = (17.0 * dpi).min((y1 - y0) / 2.0);
@@ -55,15 +60,23 @@ pub fn rysuj(tekst: &str, dpi: f32, ogonek_x: f32) -> Pixmap {
     p.wypelnij(&ksztalt, 0xFFFFFF);
     p.obrysuj(&ksztalt, 1.2, alfa(0x14261D, 0.25));
 
-    let (ox, oy) = (x0 + margines, y0 + margines * 0.7);
+    if nuta > 0.0 {
+        let (x, y) = (x0 + margines + 4.0 * dpi, (y0 + y1) / 2.0);
+        p.elipsa(x, y + 5.0 * dpi, 4.2 * dpi, 3.3 * dpi, FIOLET);
+        p.linia(&[(x + 3.2 * dpi, y + 5.0 * dpi), (x + 3.2 * dpi, y - 7.0 * dpi)], 2.0 * dpi, FIOLET);
+        p.linia(&[(x + 3.2 * dpi, y - 6.5 * dpi), (x + 8.5 * dpi, y - 3.0 * dpi)], 2.8 * dpi, FIOLET);
+    }
+    let (ox, oy) = (x0 + margines + nuta, y0 + margines * 0.7);
     for g in uklad.glyphs() {
         let (m, pokrycie) = CZCIONKA.rasterize_config(g.key);
+        // Słowa, które dopiero przyjdą, są bledsze.
+        let kol = if spiew.is_none() { [0x14, 0x26, 0x1D] } else if g.byte_offset < koniec { [0x6B, 0x3F, 0xA0] } else { [0x9A, 0x9F, 0xA8] };
         for (i, &a) in pokrycie.iter().enumerate() {
             let (x, y) = ((ox + g.x) as usize + i % m.width, (oy + g.y) as usize + i / m.width);
             if a > 0 && x < w as usize && y < h as usize {
                 let px = &mut pm.pixels_mut()[y * w as usize + x];
                 let f = |t: u8, z: u8| ((t as u32 * a as u32 + z as u32 * (255 - a as u32)) / 255) as u8;
-                *px = PremultipliedColorU8::from_rgba(f(0x14, px.red()), f(0x26, px.green()), f(0x1D, px.blue()), px.alpha().max(a)).unwrap();
+                *px = PremultipliedColorU8::from_rgba(f(kol[0], px.red()), f(kol[1], px.green()), f(kol[2], px.blue()), px.alpha().max(a)).unwrap();
             }
         }
     }

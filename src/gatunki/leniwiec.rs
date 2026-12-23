@@ -1,5 +1,10 @@
 use super::{lis::listek, panda::gladko};
-use crate::{plotno::*, szkielet::*, ubranka};
+use crate::{
+    plotno::*,
+    szkielet::*,
+    tyl::{self, Je},
+    ubranka,
+};
 use std::f32::consts::TAU;
 
 const PAZUR: u32 = 0xEBD6A8;
@@ -25,6 +30,15 @@ const DWU: Zwierzak = Zwierzak { futro: 0xD9B27C, kosmyki: 0xBE9159, lapki: 0xC7
 const ZIELONY: Zwierzak = Zwierzak { futro: 0xA3AA72, kosmyki: 0x7D9152, lapki: 0x929A68, buzia: 0xF7EFCB, smugi: Some(0x6B5A3C), pysk: 0xFDF8E2, glony: true, ..TROJ };
 
 impl Zwierzak {
+    /// Rzędy kudłów widziane od tyłu, od najniższego; (wysokość, połowa szerokości).
+    fn sierc(&self, p: &mut Plotno, (x0, y0): P, rzedy: &[P]) {
+        for (nr, &(y, w)) in rzedy.iter().enumerate() {
+            for i in 0..5 {
+                let x = (i as f32 - 2.0 + 0.5 * (nr % 2) as f32) * w / 2.0;
+                kosmyk(p, (x0 + x, y0 + y), 180.0 - x * 0.5, 23.0 + 3.0 * self.dlugie, ciemniej(self.futro, 0.04 + 0.07 * ((i + nr) % 2) as f32));
+            }
+        }
+    }
     /// Trzy (albo dwa) długie pazury; (0,0) = łapka, pazury idą w górę i zakrzywiają się w prawo.
     fn pazury(p: &mut Plotno, ile: usize, start: f32, s: f32) {
         for i in 0..ile {
@@ -43,8 +57,11 @@ impl Postac for Zwierzak {
     fn lapki(&self) -> u32 {
         self.lapki
     }
-    fn ogon(&self, p: &mut Plotno, _z: &Poza) {
-        // Ogonek leniwca to krótki kikut schowany w futrze.
+    fn ogon(&self, p: &mut Plotno, z: &Poza) {
+        // Ogonek leniwca to krótki kikut schowany w futrze; od tyłu wcale go nie widać.
+        if z.tyl > 0.5 {
+            return;
+        }
         for (y, kat) in [(-3.0, -84.0), (6.0, -108.0)] {
             kosmyk(p, (6.0, y), kat, 24.0, ciemniej(self.futro, 0.12));
         }
@@ -280,6 +297,81 @@ impl Postac for Zwierzak {
             }
         }
         true
+    }
+
+    fn je_popcorn(&self) -> Je {
+        Je::Lapka
+    }
+    fn tyl_za_cialem(&self, p: &mut Plotno, z: &Poza) {
+        // Kudły wystające zza boków, poza ubraniem.
+        for (i, (x, y, kat)) in [(26., 146., 118.), (34., 162., 126.), (38., 178., 132.), (36., 192., 138.)].into_iter().enumerate() {
+            if if i < 2 { !z.stroj.kurtka } else { !z.stroj.spodenki } {
+                for s in [-1.0, 1.0] {
+                    kosmyk(p, (110.0 + s * x, y), s * kat + (z.czas * 1.4 + i as f32).sin() * 3.0, 20.0 * self.dlugie, ciemniej(self.futro, 0.12));
+                }
+            }
+        }
+        // Pazury łapki, która sięga po popcorn; samą łapkę rysuje `tyl.rs`.
+        if z.siega.0.max(z.siega.1) > 0.02 && !z.stroj.rekawiczki {
+            let (x, y) = tyl::dlon(z);
+            p.grupa(|p| {
+                p.przesun(x, y);
+                p.obroc(lerp(125.0, -30.0, z.siega.1), 0.0, 0.0);
+                Zwierzak::pazury(p, self.pazury, 7.0, 0.9);
+            });
+        }
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        self.sierc(p, (110.0, 0.0), &[(194., 40.), (177., 38.), (160., 34.), (143., 28.), (126., 20.)]);
+        if self.glony {
+            for (x, y, rx) in [(92., 150., 15.), (126., 164., 14.), (100., 184., 13.)] {
+                p.elipsa(x, y, rx, 8.0, alfa(0x6FA04A, 0.75));
+            }
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        self.sierc(p, (0.0, 0.0), &[(24., 42.), (6., 46.), (-12., 44.)]);
+        // Na czubku ciemniejsza czupryna, taka jak grzywka z przodu.
+        for (x, y, kat) in [(-30., -26., -140.), (30., -26., 140.), (-15., -28., -160.), (15., -28., 160.), (0., -30., 180.)] {
+            kosmyk(p, (x, y), kat, 34.0, self.kosmyki);
+        }
+        p.elipsa(0.0, -40.0, 42.0, 16.0, self.kosmyki);
+        if self.glony {
+            for (x, y, rx) in [(-22., -30., 14.), (28., -20., 14.), (4., 8., 13.)] {
+                p.elipsa(x, y, rx, 7.0, alfa(0x6FA04A, 0.75));
+            }
+        }
+    }
+    fn tyl_na_wierzchu(&self, p: &mut Plotno, z: &Poza) {
+        if !z.stroj.buty {
+            for (x, s) in [(70.0, -1.0), (150.0, 1.0)] {
+                p.grupa(|p| {
+                    p.przesun(x, 205.0);
+                    p.obroc(s * 95.0, 0.0, 0.0);
+                    p.skaluj(s, 1.0, 0.0, 0.0);
+                    Zwierzak::pazury(p, 3, 11.0, 0.7);
+                });
+            }
+        }
+    }
+    /// Wszystko w połowie tempa: kiwa się i przysypia, a potem powoli wstaje i przechyla się jak drzewo na wietrze, z głową w tyle za resztą.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, t) = (bum(b * 0.5), na_boki(b * 0.5), b.rem_euclid(8.0));
+        let stoi = gladko(t, 3.2, 4.4) - gladko(t, 7.0, 8.0);
+        let drzemie = gladko(t, 1.2, 2.4) - gladko(t, 2.9, 3.3);
+        // Przechył w prawo w piątym uderzeniu, w lewo w siódmym; głowa spóźnia się o pół uderzenia.
+        let wahanie = |b: f32| 24.0 * (b * TAU / 4.0).sin();
+        let kat = wahanie(b) * stoi;
+        z.siad = 1.0 - stoi;
+        z.slupek = stoi;
+        z.mrug = drzemie;
+        z.radosc = stoi;
+        z.pysk = 0.25 * stoi;
+        z.glowa = (8.0 * bok * (1.0 - stoi), 3.0 * bum + 12.0 * drzemie, lerp(11.0 * bok, wahanie(b - 0.5) - wahanie(b), stoi));
+        z.merda = 6.0 * bok;
+        // Silnik obraca wokół środka tułowia, a leniwiec ma się chwiać na stopach: jedna się odrywa, druga nie wchodzi w ziemię.
+        let s = kat.to_radians().sin();
+        Some(Uklad { dx: 6.0 * bok * (1.0 - stoi) + 60.0 * s, lot: 25.0 * s * s, obrot: kat + 4.0 * bok * (1.0 - stoi), sy: 1.0 - 0.03 * bum, ..Default::default() })
     }
 
     fn domek(&self) -> &'static str {

@@ -1,5 +1,5 @@
 use super::pies::Cialo;
-use crate::{plotno::*, szkielet::*};
+use crate::{plotno::*, szkielet::*, tyl::Je};
 use std::f32::consts::{PI, TAU};
 
 const KREM: u32 = 0xFFF3E6;
@@ -177,6 +177,18 @@ const GRZBIET: Cialo = Cialo {
     ogon: (64., 132.),
     glowa: (156., 134.),
 };
+/// Przednie łapki daleko, pierś przy ziemi, pupa w górze.
+const PRZECIAGA: Cialo = Cialo {
+    tulow: [(56., 150.), (60., 124.), (80., 112.), (112., 132.), (144., 162.), (156., 186.), (140., 203.), (102., 192.), (66., 174.)],
+    tyl: [((74., 160.), (72., 204.)), ((96., 166.), (97., 203.))],
+    przod: [((126., 190.), (174., 206.)), ((146., 186.), (194., 203.))],
+    ogon: (62., 134.),
+    glowa: (152., 150.),
+};
+/// Ujemne `lapki` podaje `ruch_tanca`: jak mocno kot się przeciąga i jak mocno wygina grzbiet.
+fn prezy(z: &Poza) -> P {
+    ((-z.lapki.0).clamp(0.0, 1.0), (-z.lapki.1).clamp(0.0, 1.0))
+}
 /// Jak mocno kot jest wygięty: szybko w górę z przegięciem, powoli z powrotem.
 fn grzbiet(k: f32) -> f32 {
     (gladko(0.05, 0.15, k) * 1.1 - gladko(0.15, 0.24, k) * 0.1) * (1.0 - gladko(0.8, 0.98, k))
@@ -203,8 +215,13 @@ impl Postac for Zwierzak {
             q.0 += fala * i * (1.0 - 0.85 * z.sen);
         }
         let n = grzbiet(z.odruch);
+        let (przeciaga, garb) = prezy(z);
+        if przeciaga + garb > 0.02 {
+            // Tę pozę rysuje `Cialo`, które samo nie macha ogonem.
+            p.obroc(z.merda, 0.0, 0.0);
+        }
         // Ze strachu ogon staje jak szczotka do butelek.
-        o = miedzy(&o, &[(6., 8.), (-6., -8.), (-13., -26.), (-16., -46.), (-15., -66.), (-10., -84.), (-5., -96.)], n);
+        o = miedzy(&o, &[(6., 8.), (-6., -8.), (-13., -26.), (-16., -46.), (-15., -66.), (-10., -84.), (-5., -96.)], n.max(garb));
         let g = self.grubosc_ogona + 5.0 * z.zlosc * (1.0 - n) + 9.0 * n;
         if n > 0.05 {
             for i in 0..18 {
@@ -240,7 +257,7 @@ impl Postac for Zwierzak {
         ];
         let luk = [[(56., 130.), (78., 136.)], [(58., 100.), (80., 112.)], [(80., 72.), (94., 96.)]];
         for ([stoi, siedzi, spi], luk) in paski.into_iter().zip(luk) {
-            p.linia(&miedzy(&miedzy(&miedzy(&stoi, &siedzi, z.siad), &spi, z.sen), &luk, grzbiet(z.odruch)), 7.5, pregi);
+            p.linia(&miedzy(&miedzy(&miedzy(&stoi, &siedzi, z.siad), &spi, z.sen), &luk, grzbiet(z.odruch).max(prezy(z).1)), 7.5, pregi);
         }
     }
     fn uszy_tyl(&self, p: &mut Plotno, z: &Poza) {
@@ -248,7 +265,9 @@ impl Postac for Zwierzak {
         let strzyg = (z.czas * 0.9).sin().max(0.0).powi(24) * (z.czas * 26.0).sin() * 7.0 * (1.0 - z.sen);
         let kat = (z.czas * 1.7).sin() * 1.5 + (z.krok * TAU * 2.0).cos() * 3.0 * z.ruch - 4.0 * z.radosc
             + 34.0 * z.smutek.max(z.zlosc * 0.85) + 8.0 * z.sen;
-        for (x, s, futro) in [(-29.0, -1.0, self.uszy[0]), (33.0, 1.0, self.uszy[1])] {
+        // Od tyłu lewe i prawe ucho zamieniają się miejscami.
+        let tyl = z.tyl > 0.5;
+        for (x, s, futro) in [(-29.0, -1.0, self.uszy[tyl as usize]), (33.0, 1.0, self.uszy[!tyl as usize])] {
             p.grupa(|p| {
                 // Spod czapki uszy wychodzą na boki, lewe dalej, bo tam wisi pompon.
                 let bok = if z.stroj.czapka { 9.0 - 3.0 * s } else { 0.0 };
@@ -257,7 +276,9 @@ impl Postac for Zwierzak {
                 p.obroc((kat + bok * 2.6).min(33.0) + if s > 0.0 { strzyg } else { 0.0 }, 0.0, 4.0);
                 p.skaluj(self.wielkosc_uszu, self.wielkosc_uszu, 0.0, 6.0);
                 p.plama(&[(-22., 8.), (-12., -16.), (4., -39.), (10., -42.), (14., -37.), (20., -12.), (22., 14.), (0., 20.)], pion(-42.0, ciemniej(futro, 0.12), 6.0, futro));
-                p.plama(&[(-10., 6.), (-3., -12.), (7., -29.), (10., -28.), (13., -10.), (14., 8.), (2., 14.)], pion(-28.0, self.w_uszach, 6.0, jasniej(self.w_uszach, 0.35)));
+                if !tyl {
+                    p.plama(&[(-10., 6.), (-3., -12.), (7., -29.), (10., -28.), (13., -10.), (14., 8.), (2., 14.)], pion(-28.0, self.w_uszach, 6.0, jasniej(self.w_uszach, 0.35)));
+                }
             });
         }
     }
@@ -303,6 +324,51 @@ impl Postac for Zwierzak {
         p.elipsa(6.0, 15.6, 2.4, 1.2, alfa(0xFFFFFF, 0.7));
     }
 
+    fn je_popcorn(&self) -> Je {
+        Je::Lapka
+    }
+    fn tyl_tulowia(&self, p: &mut Plotno, _z: &Poza) {
+        if self.laty {
+            p.elipsa(134.0, 150.0, 25.0, 20.0, RUDE);
+            p.elipsa(92.0, 178.0, 21.0, 18.0, CZARNE);
+        }
+        let Some(pregi) = self.pregi else { return };
+        p.linia(&[(110., 112.), (110., 203.)], 8.0, pregi);
+        for y in [142.0, 159.0, 176.0, 193.0] {
+            for s in [-1.0, 1.0] {
+                p.linia(&[(110.0 + s * 50.0, y - 4.0), (110.0 + s * 34.0, y), (110.0 + s * 20.0, y + 6.0)], 7.0, pregi);
+            }
+        }
+    }
+    fn tyl_glowy(&self, p: &mut Plotno, _z: &Poza) {
+        if self.laty {
+            p.plama(&[(60., -50.), (-2., -54.), (-3., -36.), (7., -16.), (12., 10.), (30., 20.), (60., 12.)], RUDE);
+            p.plama(&[(-16., -54.), (-60., -50.), (-62., -6.), (-46., -8.), (-28., -14.), (-18., -30.)], CZARNE);
+        }
+        let Some(pregi) = self.pregi else { return };
+        for (x, y) in [(-17.0, -22.0), (0.0, -12.0), (17.0, -22.0)] {
+            p.linia(&[(x, -52.0), (x * 0.8, y)], 7.0, pregi);
+        }
+        for s in [-1.0, 1.0] {
+            for y in [-4.0, 11.0] {
+                p.linia(&[(s * 58.0, y - 3.0), (s * 37.0, y + 2.0)], 6.0, pregi);
+            }
+        }
+    }
+    /// Ugniata łapkami i kołysze się z zamkniętymi oczami, a potem na zmianę wygina koci grzbiet i przeciąga się z ziewnięciem.
+    fn ruch_tanca(&self, b: f32, z: &mut Poza) -> Option<Uklad> {
+        let (bum, bok, prezy_sie) = (bum(b), na_boki(b), druga_czesc(b));
+        let ugniata = 1.0 - prezy_sie;
+        let (grzbiet, przeciaga) = (bok.max(0.0).powf(0.7) * prezy_sie, (-bok).max(0.0).powf(0.7) * prezy_sie);
+        z.lapki = (-przeciaga, -grzbiet);
+        z.siad = ugniata;
+        (z.ruch, z.krok) = (1.1 * ugniata, (b * 0.5).rem_euclid(1.0).max(0.001));
+        (z.mrug, z.pysk) = (ugniata.max(przeciaga), przeciaga);
+        z.glowa = (8.0 * bok * ugniata, 6.0 * bum * ugniata, 10.0 * bok * ugniata + 10.0 * grzbiet - 12.0 * przeciaga);
+        z.merda = 16.0 * bok;
+        Some(Uklad { dx: 8.0 * bok * ugniata, obrot: 6.0 * bok * ugniata, sx: 1.0 + 0.04 * bum * ugniata, sy: 1.0 - 0.06 * bum * ugniata, ..Default::default() })
+    }
+
     fn odruch(&self) -> (&'static str, f32) {
         ("Robi koci grzbiet", 2.8)
     }
@@ -344,6 +410,11 @@ impl Postac for Zwierzak {
                 }
             }
             c.rysuj(p, self, z);
+            return true;
+        }
+        let (przeciaga, garb) = prezy(z);
+        if przeciaga + garb > 0.02 {
+            Cialo::szkielet(z).ku(&PRZECIAGA, przeciaga).ku(&GRZBIET, garb).rysuj(p, self, z);
             return true;
         }
         if z.trik <= 0.0 || z.trik >= 1.0 {
