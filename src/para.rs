@@ -48,13 +48,17 @@ pub fn jada(g: &Gatunek, r: Rzecz) -> bool {
 impl Silnik {
     /// Ma teraz czas dla drugiego zwierzaka.
     fn wolny(&self) -> bool {
+        self.rzecz.is_none() && self.wolny_przy_zabawce()
+    }
+    /// To samo, ale obok może leżeć odłożona zabawka.
+    fn wolny_przy_zabawce(&self) -> bool {
         // Kto chwilę pospał w domku, da się obudzić.
         (matches!(self.stan, Stan::Stoi | Stan::Siedzi | Stan::Idzie { po: Po::Nic, .. }) || self.stan == Stan::WDomku && self.t > 25.0)
             && self.foch <= 0.0
             && !self.zly()
             && self.dymek.is_none()
             && self.kolejka.is_empty()
-            && self.rzecz.is_none()
+            && self.rzecz.as_ref().is_none_or(|r| !r.w_rece && r.zabawa.is_some_and(|q| q != Zabawa::Kropka) && r.pocisk.is_none() && r.v.0.hypot(r.v.1) < 20.0)
             && self.poza.radosc < 0.5
             && !(self.ust.cisza || self.ust.ukryty || self.byl_nieobecny)
             && self.seans.co().is_none()
@@ -310,6 +314,8 @@ impl Para {
                 && r != z[i].g.picie
             {
                 *j = (Some(r), 0.0);
+                // Choćby długo czekali na zabawę, na poczęstunek czekają od nowa.
+                self.czekaja = 0.0;
             }
         }
         // Śnieżka od człowieka trafia tego, kto jest na jej drodze, nie tylko tego, od którego ją wziął.
@@ -577,7 +583,7 @@ impl Para {
         self.kroki.clear();
         self.do_sceny = los(20.0, 70.0);
         for z in z {
-            if z.stoi_w_parze() && z.rzecz.is_some() {
+            if z.stoi_w_parze() && z.rzecz.as_ref().is_some_and(|r| r.rozprysk <= 0.0) {
                 // Scena się urwała, a jedzenie leży: zjada je ten, kto je wyciągnął.
                 z.zjedz();
             }
@@ -616,10 +622,15 @@ impl Para {
                 && (5.0..40.0).contains(&temu)
                 // Zapach jedzenia budzi nawet śpiocha.
                 && z[k].wolny()
-                && (z[o].wolny() || matches!(z[o].stan, Stan::Spi | Stan::WDomku) && z[o].seans.co().is_none() && z[o].foch <= 0.0)
+                && (z[o].wolny_przy_zabawce() || matches!(z[o].stan, Stan::Spi | Stan::WDomku) && z[o].seans.co().is_none() && z[o].foch <= 0.0)
             {
                 self.jadl[k].0 = None;
                 if self.jadl[o].1 > 60.0 {
+                    match &mut z[o].rzecz {
+                        Some(r) if r.r == Rzecz::Sniezka => r.rozprysk = 0.01,
+                        // Jedzenie położone dla niego zostaje.
+                        r => drop(r.take_if(|r| r.zabawa.is_some())),
+                    }
                     self.kroki = self.dzieli_sie(z, k, r).into();
                     return;
                 }
@@ -946,12 +957,57 @@ mod testy {
             assert!(dostal, "ziarno {n}");
         }
     }
+    /// Drugi kończy sztuczkę, ma obok piłkę albo kulę, albo para długo czekała na zabawę: poczęstunek i tak rusza od razu.
+    #[test]
+    fn dzieli_sie_zaraz_po_jedzeniu() {
+        for n in (0..32).chain([171, 251, 343]) {
+            fastrand::seed(n);
+            let (mut p, mut z) = (Para::nowa(0.7), dwa("krolik", "swinka"));
+            p.do_sceny = f32::MAX;
+            graj(&mut p, &mut z, 3.0, |_, _, _| {});
+            let r = z[0].g.jedzenie[0];
+            z[0].daj(r, None);
+            let (mut skonczyl, mut po) = (false, None);
+            graj(&mut p, &mut z, 60.0, |p, z, _| {
+                if !z[0].para && matches!(z[0].stan, Stan::Je(_)) && !skonczyl {
+                    skonczyl = true;
+                    match n % 4 {
+                        0 => z[1].zacznij(Stan::Trik(Trik::Podskoki), 1.5),
+                        1 => z[1].rzecz = Some(NaEkranie { r: Rzecz::Pilka, zabawa: Some(Zabawa::Aport), x: 1200.0, y: 1026.0, z: 0.0, v: (0.0, 0.0, 0.0), obrot: 0.0, w_rece: false, skala: 1.0, wiek: 0.0, kopniecia: 0, pocisk: None, rozprysk: 0.0 }),
+                        2 => z[1].rzecz = Some(NaEkranie { r: Rzecz::Sniezka, zabawa: Some(Zabawa::Turla), x: 1200.0, y: 1026.0, z: 0.0, v: (0.0, 0.0, 0.0), obrot: 0.0, w_rece: false, skala: 2.0, wiek: 0.0, kopniecia: 0, pocisk: None, rozprysk: 0.0 }),
+                        _ => (p.do_sceny, p.czekaja) = (0.0, 40.0),
+                    }
+                }
+                if p.trwa() && po.is_none() {
+                    po = Some(p.jadl[0].1);
+                }
+            });
+            assert!(po.is_some_and(|po| po < 10.0), "ziarno {n}: {po:?}");
+        }
+    }
+    /// Jedzenie, po które drugi nie doszedł, nie znika tylko dlatego, że pierwszy zjadł swoje.
+    #[test]
+    fn jedzenie_drugiego_nie_znika() {
+        fastrand::seed(1);
+        let (mut p, mut z) = (Para::nowa(0.7), dwa("krolik", "swinka"));
+        p.do_sceny = f32::MAX;
+        graj(&mut p, &mut z, 3.0, |_, _, _| {});
+        let (r, jego) = (z[0].g.jedzenie[0], z[1].g.jedzenie[0]);
+        // Zrezygnował i siedzi; bez tego mógłby zasnąć i obudzić się dopiero na poczęstunek.
+        z[1].zacznij(Stan::Siedzi, 1e6);
+        z[1].poloz(jego, 1200.0, 1200.0);
+        z[0].daj(r, None);
+        graj(&mut p, &mut z, 45.0, |_, z, _| assert!(z[1].rzecz.as_ref().is_some_and(|q| q.r == jego)));
+        assert!(p.jadl[0].1 < 40.0, "pierwszy miał zjeść swoje");
+    }
     /// Zjadł i oba poszły do domków: po godzinie nie ma już czym częstować.
     #[test]
     fn dawno_zjedzonym_nie_czestuje() {
         let (mut p, mut z) = (Para::nowa(0.7), dwa("krolik", "swinka"));
         p.do_sceny = f32::MAX;
         graj(&mut p, &mut z, 10.0, |_, _, _| {});
+        // Zjedzone dawno, bo oba siedziały w domkach; teraz wyszedł tylko pierwszy.
+        (z[0].stan, z[1].stan) = (Stan::Siedzi, Stan::WDomku);
         p.jadl[0] = (Some(z[0].g.jedzenie[0]), 3600.0);
         graj(&mut p, &mut z, 20.0, |p, _, _| assert!(!p.trwa()));
     }

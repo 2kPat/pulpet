@@ -1276,6 +1276,11 @@ impl Silnik {
         if self.dalej_tanczy() {
             return;
         }
+        // Czekając na drugiego siedzi dalej, a nie siada od nowa: inaczej radość nigdy by nie minęła.
+        if self.czeka_na_pare && self.bez_odzywki() && self.stan == Stan::Siedzi {
+            self.dl = self.t + 1.0;
+            return;
+        }
         if !self.bez_odzywki() || self.czeka_na_pare {
             return self.zacznij(Stan::Siedzi, 1.0);
         }
