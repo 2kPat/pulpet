@@ -1,7 +1,7 @@
 use super::{
     kucyk::{Pasmo, kopytka, wlosy},
     panda::{gladko, jasne_powieki, obwodka_oczu},
-    zebra::{nogi, podskok},
+    zebra::{nogi, podskok, rekawiczka_na_wierzch},
 };
 use crate::{plotno::*, szkielet::*};
 use std::f32::consts::{PI, TAU};
@@ -58,7 +58,7 @@ impl Postac for Zwierzak {
         self.lapki
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
-        let m = (z.czas * lerp(2.4, 14.0, z.radosc)).sin() * lerp(4.0, 15.0, z.radosc) * (1.0 - z.sen * 0.85) + ((z.krok - 0.2) * TAU).sin() * 8.0 * z.ruch;
+        let m = rytm(z.czas, 2.4, 14.0, z.radosc, 0.0) * lerp(4.0, 15.0, z.radosc) * (1.0 - z.sen * 0.85) + ((z.krok - 0.2) * TAU).sin() * 8.0 * z.ruch;
         p.obroc(m + 24.0 * z.radosc - 8.0 * z.smutek + 24.0 * z.sen.max(z.slupek), 0.0, 0.0);
         if self.valais {
             self.loczki(p, z, &[(-14., -6., 30.), (-4., -8., 32.), (-10., -8., 35.)]);
@@ -68,39 +68,49 @@ impl Postac for Zwierzak {
     }
     fn na_tulowiu(&self, p: &mut Plotno, z: &Poza) {
         let (s, r) = tulow(z);
-        let (dol, gora) = (!z.stroj.spodenki, !z.stroj.kurtka);
+        // Sweter i płaszcz sięgają zadu, kurtka tylko do pasa.
+        let caly = z.stroj.kurtka && z.stroj.jakie[crate::ubranka::TULOW].0 != 0;
+        let (dol, gora) = (!z.stroj.spodenki && !caly, !z.stroj.kurtka);
         let pas = lerp(lerp(lerp(101.0, 100.0, z.siad), 86.0, z.sen), 108.0, z.slupek);
+        // Jak daleko punkt jest przed pasem; w słupku pas leży w poprzek.
+        let przed = |q: P| lerp(q.0 - pas, 173.0 - q.1, z.slupek);
+        let welna = |q: P| if przed(q) < 0.0 { dol } else { gora };
+        // Dokąd zwisa: nad kaloszami jest podwinięta, a w słupku kończy się nad spodenkami.
+        let ziemia = if !dol { lerp(207.0, 180.0, z.slupek) } else if z.stroj.buty { 194.0 } else { 207.0 };
         if self.valais {
             let mut skad = vec![];
             for (rzad, (v, dl)) in [(0.15, 27.0), (-0.42, 28.0), (-0.98, 27.0)].into_iter().enumerate() {
                 for i in 0..9 {
                     let u = i as f32 / 4.0 - 1.0 + 0.1 * (rzad % 2) as f32;
                     let q = (s.0 + u * r.0, s.1 + r.1 * (v * lerp(1.0, 1.5, z.sen) + 0.4 * u * u));
-                    if if q.0 < pas { dol } else { gora } {
-                        skad.push((q.0, q.1, (206.0 - q.1).clamp(8.0, dl)));
+                    if welna(q) {
+                        skad.push((q.0, q.1, (ziemia - 1.0 - q.1).clamp(8.0, dl)));
                     }
                 }
             }
             self.loczki(p, z, &skad);
         } else {
             let mut kleby = vec![];
+            let mut klab = |x: f32, y: f32, kr: f32| {
+                let q = (s.0 + x * r.0, (s.1 + y * r.1).min(ziemia - kr));
+                if welna(q) {
+                    // Przy ubranku kłąb cofa się tak, żeby kończył się na pasie.
+                    let za = if !gora { (przed(q) + kr - 3.0).max(0.0) } else if !dol { (przed(q) - kr + 3.0).min(0.0) } else { 0.0 };
+                    kleby.push((q.0 - za * (1.0 - z.slupek), q.1 + za * z.slupek, kr));
+                }
+            };
             for i in 0..13 {
                 let (y, x) = (i as f32 / 13.0 * TAU + 0.2).sin_cos();
-                let kr = [14.0, 12.0, 13.0][i % 3];
-                let q = (s.0 + x * r.0, (s.1 + y * r.1).min(207.0 - kr));
-                if if q.0 < pas { dol } else { gora } {
-                    kleby.push((q.0, q.1, kr));
-                }
+                klab(x, y, [14.0, 12.0, 13.0][i % 3]);
             }
-            for (x, widac) in [(-0.55, dol), (-0.15, dol), (0.2, gora), (0.6, gora)] {
-                if widac {
-                    kleby.push((s.0 + x * r.0, s.1, r.1.min(r.0) * 0.98));
-                }
+            for x in [-0.55, -0.15, 0.2, 0.6] {
+                klab(x, 0.0, r.1.min(r.0) * 0.98);
             }
             self.chmura(p, &kleby);
-            for (x, y, w, widac) in [(-0.72, -0.35, 7.5, dol), (-0.3, 0.3, 6.5, dol), (-0.22, -0.7, 6.0, dol), (0.3, 0.5, 6.0, gora), (0.75, 0.1, 6.5, gora)] {
-                if widac {
-                    self.zawijas(p, (s.0 + x * r.0, s.1 + y * r.1), w);
+            for (x, y, w) in [(-0.72, -0.35, 7.5), (-0.3, 0.3, 6.5), (-0.22, -0.7, 6.0), (0.3, 0.5, 6.0), (0.75, 0.1, 6.5)] {
+                let q = (s.0 + x * r.0, s.1 + y * r.1);
+                if welna(q) {
+                    self.zawijas(p, q, w);
                 }
             }
         }
@@ -110,12 +120,15 @@ impl Postac for Zwierzak {
     fn efekty(&self, p: &mut Plotno, z: &Poza) {
         // Wełniane portki na bliższych nóżkach; w leżeniu chowają się pod tułowiem i głową.
         let [.., tyl, przod] = nogi(z);
-        let zostaje = (1.0 - 2.5 * z.sen).max(0.0);
-        for ((biodro, stopa), slupek, ubrana) in [(tyl, (97., 192.), z.stroj.spodenki), (przod, (100., 150.), z.stroj.kurtka)] {
+        let widac = (1.0 - 2.5 * z.sen).max(0.0);
+        // Na dwóch łapkach ramię jest tuż pod brodą, więc kłębek ustępuje temu, co na szyi.
+        let ramie = if z.stroj.ma(crate::ubranka::SZYJA).is_some() { widac * (1.0 - z.slupek) } else { widac };
+        for ((biodro, stopa), slupek, ubrana, but, zostaje) in [(tyl, (97., 192.), z.stroj.spodenki, z.stroj.buty, widac), (przod, (100., 150.), z.stroj.kurtka, z.stroj.rekawiczki, ramie)] {
             if ubrana || zostaje < 0.1 {
                 continue;
             }
             let (x, y) = lerp_p(lerp_p(biodro, stopa, 0.12), slupek, z.slupek);
+            let y = if but { y - 11.0 } else { y };
             p.grupa(|p| {
                 p.skaluj(zostaje, zostaje, x, y - 22.0);
                 if self.valais {
@@ -126,6 +139,7 @@ impl Postac for Zwierzak {
             });
         }
         kopytka(p, z, false, self.kopyto, self.lapki);
+        rekawiczka_na_wierzch(p, z);
     }
     fn uklad_glowy(&self, z: &Poza) -> Uklad {
         Uklad { dx: -6.0 * z.sen, sx: 0.95, sy: 0.95, ..Default::default() }

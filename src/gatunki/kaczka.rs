@@ -55,7 +55,7 @@ impl Postac for Kaczka {
                 p.linia(&[(10., -10.), (-8., -28.), (-20., -46.)], 2.2, alfa(0xA8431A, 0.4));
             });
         }
-        let m = (z.czas * lerp(2.6, 17.0, z.radosc)).sin() * lerp(4.0, 15.0, z.radosc) * (1.0 - z.sen * 0.8);
+        let m = rytm(z.czas, 2.6, 17.0, z.radosc, 0.0) * lerp(4.0, 15.0, z.radosc) * (1.0 - z.sen * 0.8);
         p.obroc(m - 30.0 * z.smutek - 10.0 * z.sen - 40.0 * z.leci + 34.0 * kreci(z.trik), 0.0, 0.0);
         // Kuperek: trzy piórka zadarte do góry.
         for (kat, d, c) in [(-24.0, 20.0, 0.16), (26.0, 19.0, 0.10), (0.0, 25.0, 0.03)] {

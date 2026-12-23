@@ -86,7 +86,7 @@ pub fn szeroki_usmiech(p: &mut Plotno, x: f32, y: f32, w: f32, z: &Poza) {
 
 /// Kolorowe tęczówki na otwartych oczach szkieletu; `zrenica` = półosie źrenicy.
 pub fn teczowki(p: &mut Plotno, oczy: [P; 2], z: &Poza, kolor: u32, zrenica: P) {
-    if z.radosc > 0.5 || z.sen > 0.5 || z.mrug > 0.7 {
+    if z.radosc > 0.5 || z.sen > 0.5 || z.mrug > 0.7 || z.stroj.ciemne_szkla() {
         return;
     }
     for (x, y) in oczy {
@@ -176,7 +176,7 @@ impl Postac for Zwierzak {
         self.lapki
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
-        let m = (z.czas * lerp(3.0, 13.0, z.radosc)).sin() * lerp(5.0, 14.0, z.radosc) * (1.0 - z.sen * 0.9);
+        let m = rytm(z.czas, 3.0, 13.0, z.radosc, 0.0) * lerp(5.0, 14.0, z.radosc) * (1.0 - z.sen * 0.9);
         let q = lerp_p(lerp_p((-19.0, 19.0), (-24.0, 14.0), z.siad), (0.0, 6.0), z.sen);
         let q = lerp_p(q, (-14.0, 6.0), z.slupek);
         p.przesun(q.0, q.1);
@@ -272,7 +272,13 @@ impl Postac for Zwierzak {
         }
         p.grupa(|p| {
             p.skaluj(1.0 - h, 1.0 - h, OTWOR.0, OTWOR.1);
-            rysuj(p, self, &Poza { trik: -h, odruch: 0.0, ruch: 0.0, ..*z });
+            let z = Poza { trik: -h, odruch: 0.0, ruch: 0.0, ..*z };
+            // Prawie schowany żółw byłby tylko kropką w wejściu.
+            if h > 0.95 {
+                self.na_tulowiu(p, &z);
+            } else {
+                rysuj(p, self, &z);
+            }
         });
         // Z ciemności widać same oczy: zerkają na boki i mrugają.
         let widac = plynnie(0.28, 0.33, z.odruch) - plynnie(0.7, 0.76, z.odruch);
@@ -292,7 +298,7 @@ impl Postac for Zwierzak {
         }
         // Wychyla się z otworu, zerka w lewo i w prawo, na koniec się śmieje.
         let w = plynnie(0.32, 0.42, z.trik) - plynnie(0.68, 0.76, z.trik);
-        if w > 0.0 {
+        if w > 0.05 {
             let bok = 1.0 - 2.0 * plynnie(0.48, 0.55, z.trik);
             p.przesun(OTWOR.0 - 9.0 * bok * w, OTWOR.1 - 3.0 * w);
             p.skaluj(0.62 * w, 0.62 * w, 0.0, 0.0);

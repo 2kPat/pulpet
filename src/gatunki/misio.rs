@@ -58,7 +58,7 @@ impl Postac for Zwierzak {
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
         // Mały pompon, merda szybko, gdy jest wesoło.
-        let m = (z.czas * lerp(2.0, 14.0, z.radosc)).sin() * lerp(1.0, 3.0, z.radosc) * (1.0 - z.sen);
+        let m = rytm(z.czas, 2.0, 14.0, z.radosc, 0.0) * lerp(1.0, 3.0, z.radosc) * (1.0 - z.sen);
         for (x, y, r) in [(-5., -4., 9.), (-10., 2., 9.), (-4., 6., 9.), (0., 0., 11.)] {
             p.elipsa(x + m, y - 2.0, r, r, pion(-14.0, jasniej(self.futro, 0.1), 14.0, ciemniej(self.futro, 0.1)));
         }

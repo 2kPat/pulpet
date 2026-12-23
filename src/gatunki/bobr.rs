@@ -23,7 +23,7 @@ impl Postac for Bobr {
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
         let spokojny = lerp(lerp(lerp(-30.0, -7.0, z.siad), -5.0, z.sen), -3.0, z.slupek);
-        let macha = (z.czas * lerp(1.7, 9.0, z.radosc)).sin() * lerp(1.5, 9.0, z.radosc) * (1.0 - z.sen) + (z.krok * TAU * 2.0).sin() * 4.0 * z.ruch;
+        let macha = rytm(z.czas, 1.7, 9.0, z.radosc, 0.0) * lerp(1.5, 9.0, z.radosc) * (1.0 - z.sen) + (z.krok * TAU * 2.0).sin() * 4.0 * z.ruch;
         let kat = spokojny + macha.max(-3.0) - 5.0 * z.smutek + 62.0 * uniesiony(z.odruch);
         let m = 1.0 - 0.29 * z.sen;
         p.obroc(kat, 6.0, 0.0);
@@ -92,6 +92,10 @@ impl Postac for Bobr {
         }
     }
     fn efekty(&self, p: &mut Plotno, z: &Poza) {
+        // W sztuczce (`trik` ujemny) bóbr rusza się inaczej niż w odruchu.
+        if z.odruch > 0.0 && z.trik >= 0.0 {
+            super::renifer::bez_ruchu(p, self, z);
+        }
         for u in UDERZENIA {
             let f = (z.odruch - u) / 0.2;
             if !(0.0..1.0).contains(&f) || z.odruch <= 0.0 {
@@ -125,7 +129,7 @@ impl Postac for Bobr {
         let rzut = od(t, 0.67, 0.75);
         let lezy = gorka(t, 0.74, 0.8);
         let poza = Poza {
-            trik: 0.0,
+            trik: -t,
             siad: z.siad * (1.0 - w),
             sen: z.sen * (1.0 - w),
             krok: z.krok + 2.5 * idzie,

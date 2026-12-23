@@ -34,7 +34,7 @@ impl Postac for Zwierzak {
         self.lapki
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
-        let m = (z.czas * lerp(2.4, 10.0, z.radosc)).sin() * lerp(4.0, 9.0, z.radosc) * (1.0 - 0.85 * z.sen) + ((z.krok - 0.2) * TAU).sin() * 6.0 * z.ruch;
+        let m = rytm(z.czas, 2.4, 10.0, z.radosc, 0.0) * lerp(4.0, 9.0, z.radosc) * (1.0 - 0.85 * z.sen) + ((z.krok - 0.2) * TAU).sin() * 6.0 * z.ruch;
         p.obroc(m - 12.0 * z.smutek - 6.0 * z.zlosc, 0.0, 0.0);
         let stoi: [P; 9] = [(9., 7.), (-10., 14.), (-30., 9.), (-44., -8.), (-46., -28.), (-37., -42.), (-25., -27.), (-14., -10.), (4., -8.)];
         let spi: [P; 9] = [(10., 14.), (-10., 17.), (-26., 11.), (-33., -4.), (-26., -20.), (-9., -29.), (0., -22.), (2., -12.), (12., -4.)];

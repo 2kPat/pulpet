@@ -24,7 +24,7 @@ impl Postac for Zwierzak {
         self.futro
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
-        let m = (z.czas * lerp(2.0, 12.0, z.radosc)).sin() * lerp(4.0, 10.0, z.radosc) * (1.0 - z.sen * 0.85) * (1.0 - 0.7 * z.slupek) + ((z.krok - 0.2) * TAU).sin() * 7.0 * z.ruch;
+        let m = rytm(z.czas, 2.0, 12.0, z.radosc, 0.0) * lerp(4.0, 10.0, z.radosc) * (1.0 - z.sen * 0.85) * (1.0 - 0.7 * z.slupek) + ((z.krok - 0.2) * TAU).sin() * 7.0 * z.ruch;
         p.obroc(m - 16.0 * z.zlosc, 0.0, 0.0);
         // Cienki; w słupku leży na ziemi jak trzecia noga.
         let stoi = [(8., 6.), (-12., 2.), (-29., -10.), (-39., -30.), (-36., -52.)];

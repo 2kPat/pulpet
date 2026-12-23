@@ -44,11 +44,10 @@ impl Postac for Papuga {
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
         // Długie pióra rozkładają się w wachlarz z radości, a końcówki dociągają z opóźnieniem.
-        let faza = z.czas * lerp(1.9, 9.0, z.radosc);
         let sila = lerp(3.0, 8.0, z.radosc) * (1.0 - z.sen * 0.8);
         let wachlarz = 1.0 + 0.7 * z.radosc - 0.3 * z.smutek;
         for (i, (kat, d, c)) in self.ogon.into_iter().enumerate() {
-            let m = |op: f32| (faza - op - i as f32 * 0.25).sin() * sila;
+            let m = |op: f32| rytm(z.czas, 1.9, 9.0, z.radosc, -op - i as f32 * 0.25) * sila;
             p.grupa(|p| {
                 p.obroc(kat * wachlarz + 5.0 - 7.0 * z.smutek + 6.0 * z.siad.max(z.sen), 0.0, 0.0);
                 p.linia(&[(8., -4.), (-d * 0.4, -4.0 + m(0.3) * 0.4), (-d * 0.75, -9.0 + m(0.8)), (-d, -19.0 + m(1.3) * 1.5)], 11.0, c);

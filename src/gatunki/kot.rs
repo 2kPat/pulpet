@@ -145,7 +145,9 @@ pub(super) fn oczy(p: &mut Plotno, oczy: [P; 2], z: &Poza, tecza: [u32; 2], kres
     let sila = z.smutek.max(z.zlosc);
     let zly = z.zlosc > z.smutek;
     for (i, (x, y)) in oczy.into_iter().enumerate() {
-        if z.radosc > 0.5 {
+        if z.stroj.ciemne_szkla() {
+            // Zostają same brwi.
+        } else if z.radosc > 0.5 {
             p.linia(&[(x - 9.0, y + 3.0), (x, y - 5.5), (x + 9.0, y + 3.0)], 4.2, kreska);
         } else if z.sen > 0.5 || z.mrug > 0.7 {
             let r = 9.0 - 5.0 * z.zakrywa;

@@ -28,7 +28,7 @@ impl Postac for Zwierzak {
         self.ciemne
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
-        let m = (z.czas * lerp(2.4, 10.0, z.radosc)).sin() * lerp(3.5, 5.0, z.radosc) * (1.0 - z.sen * 0.8) + ((z.krok - 0.2) * TAU).sin() * 3.5 * z.ruch;
+        let m = rytm(z.czas, 2.4, 10.0, z.radosc, 0.0) * lerp(3.5, 5.0, z.radosc) * (1.0 - z.sen * 0.8) + ((z.krok - 0.2) * TAU).sin() * 3.5 * z.ruch;
         p.obroc(m - 3.0 * z.zlosc, 0.0, 0.0);
         let os = miedzy(
             &[(8., 2.), (-12., 6.), (-29., -8.), (-34., -34.), (-28., -62.), (-15., -84.)],
@@ -56,9 +56,12 @@ impl Postac for Zwierzak {
     fn wzor_tulowia(&self, p: &mut Plotno, z: &Poza) {
         p.elipsa(lerp(134.0, 122.0, z.sen), lerp(186.0, 212.0, z.sen), 33.0, lerp(34.0, 19.0, z.sen), self.brzuch);
     }
+    fn wlasne_lapki(&self, z: &Poza) -> (bool, bool) {
+        (z.odruch > 0.0 && z.slupek > 0.9, false)
+    }
     fn na_tulowiu(&self, p: &mut Plotno, z: &Poza) {
-        // Dalsza łapka pociera o bliższą: leży na brzuszku, a ta ze szkieletu chowa się za tułowiem.
-        if z.odruch > 0.0 && z.slupek > 0.9 {
+        // Dalsza łapka pociera o bliższą: leży na brzuszku.
+        if self.wlasne_lapki(z).0 {
             let (w, t) = pocieranie(z.odruch);
             let (rekaw, but) = (z.stroj.rekaw(), z.stroj.rekawiczki.then_some(But::Rekawiczka));
             lapka(p, self, ((138.0, 150.0), lerp_p((146.0, 168.0), (128.0 - 7.0 * t, 171.0 + 6.0 * t), w)), true, rekaw, but);
@@ -99,7 +102,7 @@ impl Postac for Zwierzak {
     fn ruch_odruchu(&self, k: f32, z: &mut Poza) -> Uklad {
         let (w, t) = pocieranie(k);
         z.slupek = 1.0;
-        z.lapki = (0.13 * t, -0.5 * w);
+        z.lapki = (0.13 * t, 0.0);
         // Najpierw rozgląda się, czy nikt nie widzi, potem knuje, na końcu jest z siebie zadowolony.
         z.patrz = lerp_p(((k * 26.0).sin(), 0.0), (0.4, 0.8), w);
         z.radosc = gladko(k, 0.62, 0.68) - gladko(k, 0.94, 1.0);

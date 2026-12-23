@@ -1,7 +1,7 @@
 //! Wspólny szkielet wszystkich zwierzaków: ta sama głowa, oczy, łapki, pozy i ubranka.
 //! Gatunek dokłada tylko kolory, uszy, ogon, pyszczek i wzór futra (cecha `Postac`).
 use crate::{plotno::*, ubranka};
-use std::f32::consts::TAU;
+use std::f32::consts::{PI, TAU};
 
 /// Co zwierzak akurat robi. Wszystkie pola płynnie przechodzą między wartościami.
 #[derive(Clone, Copy, Default)]
@@ -10,6 +10,10 @@ pub struct Poza {
     /// Faza kroku 0..1 i siła ruchu: 0 stoi, 1 idzie, 1.6 biegnie.
     pub krok: f32,
     pub ruch: f32,
+    /// Rodzaj chodu: 0 poza w sztuczce, 1 idzie, 2 galopuje. Decyduje o kolejności łap.
+    pub chod: f32,
+    /// Kica zamiast iść: rusza wszystkie łapki prawie razem.
+    pub kica: bool,
     pub siad: f32,
     pub sen: f32,
     pub mrug: f32,
@@ -35,6 +39,79 @@ pub struct Poza {
     /// Zakrywa oczy łapkami albo skrzydłami, 0..1.
     pub zakrywa: f32,
     pub stroj: Stroj,
+}
+
+/// Wahanie w czasie, które płynnie zmienia tempo z `a` na `b`, gdy `w` rośnie od 0 do 1.
+/// Samo `czas * lerp(a, b, w)` po godzinie działania przeskakiwałoby o setki obrotów i ogon by migotał.
+pub fn rytm(czas: f32, a: f32, b: f32, w: f32, faza: f32) -> f32 {
+    lerp((czas * a + faza).sin(), (czas * b + faza).sin(), w)
+}
+
+// ---------- Chód ----------
+/// Numery łap dla `wymach`.
+pub const TYL_B: usize = 0;
+pub const TYL_D: usize = 1;
+pub const PRZOD_B: usize = 2;
+pub const PRZOD_D: usize = 3;
+/// O jaką część cyklu łapa wyprzedza tylną bliższą: w sztuczkach na krzyż, w chodzie jedna po drugiej,
+/// w galopie tylne i przednie parami, w kicaniu prawie razem.
+const FAZY: [[f32; 4]; 4] = [[0.0, 0.5, 0.5, 0.0], [0.0, 0.5, 0.75, 0.25], [0.0, 0.12, 0.45, 0.57], [0.0, 0.0, 0.15, 0.15]];
+/// Kiedy w cyklu wszystkie łapy są w powietrzu: galop i kicanie.
+const LOT_GALOPU: f32 = 0.715;
+const LOT_KICANIA: f32 = 0.925;
+
+/// Jak gatunek się porusza.
+#[derive(Clone, Copy, PartialEq)]
+pub enum Chod {
+    /// Idzie, a w biegu galopuje.
+    Lapy,
+    Kica,
+    /// Bez galopu: ptaki przebierają nóżkami, kangur i foka same rysują ruch tułowia.
+    Wlasny,
+}
+
+/// Przez jaką część cyklu stopa stoi na ziemi.
+fn podparcie(chod: f32, kica: bool) -> f32 {
+    let (idzie, biegnie) = if kica { (0.42, 0.25) } else { (0.56, 0.3) };
+    lerp(idzie, biegnie, (chod - 1.0).clamp(0.0, 1.0))
+}
+/// Droga w jednym cyklu kroku, w jednostkach rysunku: dokładnie taka, żeby stojąca stopa nie ślizgała się po ziemi.
+pub fn dlugosc_kroku(k: &dyn Postac, ruch: f32, chod: f32) -> f32 {
+    2.0 * k.zasieg_kroku() * ruch / podparcie(chod, k.chod() == Chod::Kica)
+}
+/// Przesunięcie stopy od zwykłego miejsca: krok albo dyndanie w powietrzu.
+/// Na ziemi stopa cofa się równo z nią, w powietrzu łukiem wraca do przodu.
+pub fn wymach(z: &Poza, lapa: usize) -> P {
+    let (w, b) = (z.chod.min(1.0), (z.chod - 1.0).clamp(0.0, 1.0));
+    let faza = if z.kica { lerp(FAZY[0][lapa], FAZY[3][lapa], w) } else { lerp(lerp(FAZY[0][lapa], FAZY[1][lapa], w), FAZY[2][lapa], b) };
+    let d = podparcie(z.chod, z.kica);
+    // 0 = stopa właśnie dotyka ziemi, `d` = odrywa się.
+    let f = (z.krok + faza - 0.5 + d / 2.0).rem_euclid(1.0);
+    let zwis = ((z.czas * 7.0 + FAZY[0][lapa] * TAU).sin() * 4.0 * z.wisi, 5.0 * z.wisi);
+    if f < d {
+        return (ZASIEG * z.ruch * (1.0 - 2.0 * f / d) + zwis.0, zwis.1);
+    }
+    let u = (f - d) / (1.0 - d);
+    // Tuż po oderwaniu jeszcze chwilę ucieka do tyłu, a przed postawieniem już się cofa.
+    let x = 2.0 * u * u * (3.0 - 2.0 * u) - 1.0 - 1.5 * u * (1.0 - u) * (1.0 - 2.0 * u);
+    (ZASIEG * z.ruch * x + zwis.0, zwis.1 - if z.kica { 10.0 } else { 7.0 } * z.ruch * (u * PI).sin())
+}
+/// Wysokość tułowia w kroku: w chodzie dwa małe wahnięcia na cykl, najniżej przy stawianiu łap; w galopie i kicaniu jeden sus.
+pub fn podskok(z: &Poza) -> f32 {
+    let sus = if z.kica {
+        // Parabola w locie, ugięcie na ziemi.
+        let w = (0.85 - podparcie(z.chod, true)) / 2.0;
+        let u = ((z.krok - LOT_KICANIA + 0.5).rem_euclid(1.0) - 0.5).abs();
+        if u < w { 13.0 * (1.0 - (u / w).powi(2)) } else { -2.5 * ((u - w) / (0.5 - w) * PI / 2.0).sin() }
+    } else {
+        2.5 + 2.5 * ((z.krok - LOT_GALOPU) * TAU).cos()
+    };
+    lerp((z.krok * TAU).cos().abs() * 3.0, sus, if z.kica { z.chod.min(1.0) } else { (z.chod - 1.0).clamp(0.0, 1.0) }) * z.ruch
+}
+/// Kołysanie całego ciała w susach, w stopniach: przód w górę przy wybiciu, w dół przy lądowaniu.
+pub fn pochylenie(z: &Poza) -> f32 {
+    let (sila, lot) = if z.kica { (3.6 * z.chod.min(1.0), LOT_KICANIA) } else { (2.6 * (z.chod - 1.0).clamp(0.0, 1.0), LOT_GALOPU) };
+    sila * z.ruch * ((z.krok - lot) * TAU).sin()
 }
 
 /// Jak silnik układa całego zwierzaka: obrót, podskok, zgniatanie, odbicie w lustrze.
@@ -101,6 +178,8 @@ impl Stroj {
 }
 
 pub const CIEMNY: u32 = 0x3A2430;
+/// Wymach stopy w przód i w tył przy `ruch` 1, w jednostkach rysunku.
+pub const ZASIEG: f32 = 13.0;
 
 pub trait Postac: Sync {
     fn futro(&self) -> u32;
@@ -126,6 +205,13 @@ pub trait Postac: Sync {
     fn ptak(&self) -> bool {
         false
     }
+    fn chod(&self) -> Chod {
+        if self.ptak() { Chod::Wlasny } else { Chod::Lapy }
+    }
+    /// Zmień tylko razem z rysunkiem łap: z tego silnik liczy tempo przebierania nogami.
+    fn zasieg_kroku(&self) -> f32 {
+        ZASIEG
+    }
     /// Umie latać: dłuższą drogę pokonuje w powietrzu (`z.leci` = 1), machając skrzydłami.
     fn lata(&self) -> bool {
         false
@@ -139,6 +225,14 @@ pub trait Postac: Sync {
     fn za_cialem(&self, _p: &mut Plotno, _z: &Poza) {}
     /// Na tułowiu i ubranku, ale bez przycinania (np. skorupa); układ płótna.
     fn na_tulowiu(&self, _p: &mut Plotno, _z: &Poza) {}
+    /// O ile w bok od środka stoi cień, gdy sztuczka przenosi zwierzaka po płótnie.
+    fn cien_x(&self, _z: &Poza) -> f32 {
+        0.0
+    }
+    /// Które przednie łapki (dalszą, bliższą) gatunek rysuje w tej pozie sam.
+    fn wlasne_lapki(&self, _z: &Poza) -> (bool, bool) {
+        (false, false)
+    }
     /// Na samym wierzchu, układ płótna (np. bąbelki, język łapiący muchę).
     fn efekty(&self, _p: &mut Plotno, _z: &Poza) {}
     /// Przesunięcie, obrót i skala głowy (np. chowanie w skorupie, kręcenie głową sowy).
@@ -157,6 +251,13 @@ pub trait Postac: Sync {
     /// O ile pyszczek leży gdzie indziej niż u reszty (długa szyja, wysunięta głowa).
     fn przesun_pysk(&self, _z: &Poza) -> P {
         (0.0, 0.0)
+    }
+
+    /// Tuż pod głową, na łapkach; układ płótna (np. brzuszek foki).
+    fn pod_glowa(&self, _p: &mut Plotno, _z: &Poza) {}
+    /// O ile wyżej siedzi czapka, gdy oczy są prawie na czubku głowy (żaba).
+    fn wyzej_czapka(&self) -> f32 {
+        0.0
     }
 
     /// Szerokość kołnierza kurtki; mniejsza, gdy z kurtki wystaje cienka szyja.
@@ -212,7 +313,9 @@ pub fn srodek_glowy(k: &dyn Postac, z: &Poza) -> P {
     if k.ptak() {
         crate::ptak::glowa_w(z)
     } else {
-        lerp_p(lerp_p(lerp_p((134., 105.), (132., 100.), z.siad), (150., 163.), z.sen), (118., 86.), z.slupek)
+        // Śpiący kładzie brodę na tym, co ma pod szyją, zamiast wciskać to w ziemię.
+        let pod_broda = if z.stroj.w_helmie() { 14.0 } else if z.stroj.szyja || z.stroj.kurtka { 9.0 } else { 0.0 };
+        lerp_p(lerp_p(lerp_p((134., 105.), (132., 100.), z.siad), (150., 163. - pod_broda), z.sen), (118., 86.), z.slupek)
     }
 }
 pub fn miejsce_pyska(k: &dyn Postac, z: &Poza) -> P {
@@ -243,24 +346,22 @@ pub fn rysuj(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
 }
 
 fn cialo(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
-    let oddech = (z.czas * lerp(2.4, 1.3, z.sen)).sin();
-    let podskok = (z.krok * TAU).sin().abs() * 3.0 * z.ruch;
+    let oddech = rytm(z.czas, 2.4, 1.3, z.sen, 0.0);
+    let podskok = podskok(z);
     let tulow = miedzy(&miedzy(&miedzy(&TULOW_STOI, &TULOW_SIEDZI, z.siad), &TULOW_SPI, z.sen), &TULOW_SLUPEK, z.slupek);
     let poza3 = |stoi: P, siedzi: P, spi: P| lerp_p(lerp_p(stoi, siedzi, z.siad), spi, z.sen);
 
     // Łapki: biodro i stopa w trzech pozach plus wymach w kroku.
-    let lapa = |biodro: P, stopa: P, faza: f32| {
-        let a = (z.krok + faza) * TAU;
-        let (dx, dy) = (a.sin() * 12.0 * z.ruch, -a.cos().max(0.0) * 7.0 * z.ruch);
-        let zwis = (z.czas * 7.0 + faza * TAU).sin() * 4.0 * z.wisi;
-        ((biodro.0, biodro.1 - podskok), (stopa.0 + dx + zwis, stopa.1 + dy + 5.0 * z.wisi))
+    let lapa = |biodro: P, stopa: P, nr: usize| {
+        let (dx, dy) = wymach(z, nr);
+        ((biodro.0, biodro.1 - podskok), (stopa.0 + dx, stopa.1 + dy))
     };
     let slup = |q: P, s: P| lerp_p(q, s, z.slupek);
-    let tyl_d = lapa(slup(poza3((99., 184.), (106., 192.), (84., 196.)), (128., 192.)), slup(poza3((102., 203.), (116., 204.), (90., 205.)), (131., 204.)), 0.5);
-    let tyl_b = lapa(slup(poza3((78., 184.), (86., 190.), (66., 196.)), (97., 192.)), slup(poza3((77., 204.), (97., 205.), (72., 206.)), (96., 206.)), 0.0);
+    let tyl_d = lapa(slup(poza3((99., 184.), (106., 192.), (84., 196.)), (128., 192.)), slup(poza3((102., 203.), (116., 204.), (90., if z.stroj.buty { 197. } else { 205. })), (131., 204.)), TYL_D);
+    let tyl_b = lapa(slup(poza3((78., 184.), (86., 190.), (66., 196.)), (97., 192.)), slup(poza3((77., 204.), (97., 205.), (72., 206.)), (96., 206.)), TYL_B);
     // W słupku przednie łapki leżą na piersi albo unoszą się na boki, obok głowy.
-    let przod_d = lapa(slup(poza3((144., 178.), (139., 172.), (136., 194.)), (136., 150.)), slup(poza3((148., 203.), (149., 204.), (166., 205.)), lerp_p((146., 168.), (190., 100.), z.lapki.1)), 0.0);
-    let przod_b = lapa(slup(poza3((124., 180.), (122., 172.), (122., 196.)), (100., 150.)), slup(poza3((123., 204.), (127., 205.), (144., 206.)), lerp_p((116., 170.), (47., 100.), z.lapki.0)), 0.5);
+    let przod_d = lapa(slup(poza3((144., 178.), (139., 172.), (136., 194.)), (136., 150.)), slup(poza3((148., 203.), (149., 204.), (166., 205.)), lerp_p((146., 168.), (190., 100.), z.lapki.1)), PRZOD_D);
+    let przod_b = lapa(slup(poza3((124., 180.), (122., 172.), (122., 196.)), (100., 150.)), slup(poza3((123., 204.), (127., 205.), (144., 206.)), lerp_p((116., 170.), (47., 100.), z.lapki.0)), PRZOD_B);
 
     p.grupa(|p| {
         let nasada = slup(poza3((68., 160.), (74., 186.), (50., 188.)), (84., 192.));
@@ -269,13 +370,14 @@ fn cialo(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
     });
 
     let (rekaw, nogawka) = (z.stroj.rekaw(), z.stroj.spodenki.then_some(SPODENKI));
+    let (swoja_d, swoja_b) = k.wlasne_lapki(z);
     // Łapki na oczach leżą na głowie, więc rysują się na końcu.
     let (g, oczy, na_oczach) = (srodek_glowy(k, z), k.oczy(), z.zakrywa > 0.3);
     let na_oko = |q: (P, P), o: P| (lerp_p(q.0, (q.0.0, q.0.1 - 8.0), z.zakrywa), lerp_p(q.1, (g.0 + o.0, g.1 + o.1 + 1.0), z.zakrywa));
     let (przod_d, przod_b) = (na_oko(przod_d, oczy[1]), na_oko(przod_b, oczy[0]));
     let przednia = |p: &mut Plotno, l: (P, P), dalsza: bool| lapka(p, k, l, dalsza, rekaw, z.stroj.rekawiczki.then_some(But::Rekawiczka));
     lapka(p, k, tyl_d, true, nogawka, z.stroj.buty.then_some(But::Kalosz));
-    if !na_oczach {
+    if !na_oczach && !swoja_d {
         przednia(p, przod_d, true);
     }
 
@@ -289,17 +391,28 @@ fn cialo(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
             // Cień głowy na tułowiu osadza ją na szyi.
             let g = slup(poza3((136., 151.), (134., 147.), (152., 176.)), (118., 132.));
             p.elipsa(g.0, g.1, 46.0, 14.0, alfa(ciemniej(k.futro(), 0.8), 0.14));
-            if z.stroj.spodenki {
-                spodenki(p, &tulow);
-            }
-            if z.stroj.kurtka {
-                if z.stroj.jakie[ubranka::TULOW].0 == 0 {
-                    kurtka(p, &tulow);
+            p.grupa(|p| {
+                // W słupku pas leży w poprzek brzucha: kurtka u góry, spodenki na dole.
+                let (a, b) = pas(&tulow);
+                p.obroc(-81.0 * z.slupek, (a.0 + b.0) / 2.0, (a.1 + b.1) / 2.0);
+                if z.stroj.spodenki {
+                    spodenki(p, &tulow);
                 }
-                ubranka::na_tulowiu(p, z, pas(&tulow));
+                if z.stroj.kurtka {
+                    if z.stroj.jakie[ubranka::TULOW].0 == 0 {
+                        kurtka(p, &tulow);
+                    }
+                    ubranka::na_tulowiu(p, z, (a, b));
+                }
+            });
+            if z.stroj.kurtka && z.stroj.jakie[ubranka::TULOW].0 == 0 {
+                for i in 0..3 {
+                    let q = lerp_p(tulow[4], tulow[5], i as f32 * lerp(0.55, 0.28, z.slupek) + lerp(0.15, -0.1, z.slupek));
+                    p.elipsa(q.0 - 7.0, q.1, 3.0, 3.0, 0xFFD24D);
+                }
             }
             // Cień bliższych łapek, żeby nie zlewały się z brzuszkiem.
-            for ((a, b), ubranie) in [(tyl_b, nogawka), (przod_b, rekaw)] {
+            for ((a, b), ubranie) in [(tyl_b, nogawka), (przod_b, rekaw)].into_iter().take(2 - swoja_b as usize) {
                 let d = podskok;
                 p.linia(&[(a.0 - 1.0, a.1 + d - 1.5), (b.0 - 1.0, b.1 + d)], 26.0, alfa(ciemniej(k.futro(), 0.75), 0.30));
                 if let Some(m) = ubranie {
@@ -313,10 +426,11 @@ fn cialo(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
     });
 
     lapka(p, k, tyl_b, false, nogawka, z.stroj.buty.then_some(But::Kalosz));
-    if !na_oczach {
+    if !na_oczach && !swoja_b {
         przednia(p, przod_b, false);
     }
 
+    k.pod_glowa(p, z);
     glowa_na_miejscu(p, k, z);
     if na_oczach {
         przednia(p, przod_d, false);
@@ -326,8 +440,8 @@ fn cialo(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
 
 pub(crate) fn glowa_na_miejscu(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
     let (gx, gy) = srodek_glowy(k, z);
-    let oddech = (z.czas * lerp(2.4, 1.3, z.sen)).sin();
-    let podskok = (z.krok * TAU).sin().abs() * 3.0 * z.ruch;
+    let oddech = rytm(z.czas, 2.4, 1.3, z.sen, 0.0);
+    let podskok = if k.ptak() { crate::ptak::podskok(z) } else { podskok(z) };
     p.grupa(|p| {
         // Głowa dogania tułów z małym opóźnieniem (follow-through).
         let kiw = ((z.krok - 0.12) * TAU * 2.0).sin() * 1.6 * z.ruch;
@@ -347,6 +461,9 @@ pub(crate) fn glowa_na_miejscu(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
             ubranka::pod_szyba(p, |p| glowa(p, k, z));
         } else {
             glowa(p, k, z);
+        }
+        if !z.stroj.w_helmie() {
+            p.przesun(0.0, -k.wyzej_czapka());
         }
         ubranka::ubierz(p, z, ubranka::GLOWA);
     });
@@ -379,7 +496,13 @@ fn glowa(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
         if z.stroj.okulary {
             ubranka::na_oczach(p, oczy, z);
         }
-        k.pyszczek(p, z);
+        p.grupa(|p| k.pyszczek(p, z));
+        // Powieki, rzęsy i kolor oczu z `pyszczek` wracają pod szkła, a nos, róg i dziób zostają na wierzchu.
+        if z.stroj.okulary {
+            for (x, y) in oczy {
+                p.przytnij(&elipsa(x, y, 14.0, 16.0).unwrap(), |p| ubranka::na_oczach(p, oczy, z));
+            }
+        }
     });
     k.uszy_przod(p, z);
 }
@@ -520,16 +643,12 @@ fn pas(t: &[P; 9]) -> (P, P) {
 fn kurtka(p: &mut Plotno, t: &[P; 9]) {
     let (g, d) = pas(t);
     // Przód tułowia od pasa w prawo, z zapasem poza sylwetkę (i tak przycięte).
-    p.plama(&[(g.0, g.1 - 12.0), (200.0, g.1 - 30.0), (205.0, d.1 + 12.0), (d.0, d.1 + 10.0), (lerp(g.0, d.0, 0.5) - 5.0, lerp(g.1, d.1, 0.5))], pion(g.1, jasniej(KURTKA, 0.12), d.1, ciemniej(KURTKA, 0.12)));
+    p.plama(&[(g.0 + 3.0, g.1 - 12.0), (200.0, g.1 - 30.0), (205.0, d.1 + 12.0), (d.0 + 3.0, d.1 + 10.0), (lerp(g.0, d.0, 0.5) - 5.0, lerp(g.1, d.1, 0.5))], pion(g.1, jasniej(KURTKA, 0.12), d.1, ciemniej(KURTKA, 0.12)));
     for i in 1..3 {
         let x = i as f32 * 15.0;
         p.linia(&[(g.0 + x, g.1 - 8.0), (lerp(g.0, d.0, 0.5) - 4.0 + x, lerp(g.1, d.1, 0.5)), (d.0 + x, d.1 + 8.0)], 2.2, alfa(ciemniej(KURTKA, 0.5), 0.45));
     }
-    p.linia(&[(g.0, g.1 - 6.0), (lerp(g.0, d.0, 0.5) - 5.0, lerp(g.1, d.1, 0.5)), (d.0, d.1 + 6.0)], 8.0, 0xFFF3DC);
-    for i in 0..3 {
-        let q = lerp_p(t[4], t[5], i as f32 * 0.55 + 0.15);
-        p.elipsa(q.0 - 7.0, q.1, 3.0, 3.0, 0xFFD24D);
-    }
+    p.linia(&[(g.0, g.1 - 12.0), (lerp(g.0, d.0, 0.5) - 5.0, lerp(g.1, d.1, 0.5)), (d.0, d.1 + 10.0)], 8.0, 0xFFF3DC);
 }
 
 fn kolnierz(p: &mut Plotno, k: u32) {
@@ -537,6 +656,7 @@ fn kolnierz(p: &mut Plotno, k: u32) {
         p.elipsa(x, y, 12.0, 9.5, ciemniej(k, 0.1));
         p.elipsa(x - 1.0, y - 1.5, 10.5, 8.0, k);
     }
+    p.linia(&[(-36., 37.), (-20., 44.), (0., 47.), (22., 44.), (34., 39.)], 7.0, alfa(ciemniej(k, 0.6), 0.4));
 }
 
 fn spodenki(p: &mut Plotno, t: &[P; 9]) {
@@ -568,6 +688,8 @@ pub(crate) fn czapka(p: &mut Plotno, z: &Poza) {
         p.obroc(-7.0, 0.0, 0.0);
         p.skaluj(0.94, 0.9, 0.0, 0.0);
         let czubek = (-52.0 + maj, -14.0 + maj.abs() * 0.4);
+        // Cień w zagięciu; bez niego w szparze widać ucho albo tło.
+        p.plama(&[(-34., 2.), (-45., -8.), (-46., -22.), (-34., -37.), (-14., -38.), (-22., -8.)], 0xA92238);
         p.plama(&[(-36., 2.), (-31., -20.), (-22., -33.), (-36., -30.), (czubek.0 + 7.0, czubek.1 - 6.0), (czubek.0 - 6.0, czubek.1 - 14.0), (czubek.0 + 8.0, czubek.1 - 36.0), (-14., -58.), (14., -47.), (31., -20.), (37., 2.)], promien((0.0, -40.0), 62.0, 0xF25353, 0xC92B3E));
         p.elipsa(czubek.0, czubek.1 - 8.0, 11.0, 11.0, 0xE9DFD6);
         p.elipsa(czubek.0 - 1.0, czubek.1 - 9.5, 9.6, 9.4, 0xFFFFFF);

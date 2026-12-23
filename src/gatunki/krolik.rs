@@ -197,6 +197,9 @@ impl Postac for Zwierzak {
             }
         }
     }
+    fn chod(&self) -> Chod {
+        Chod::Kica
+    }
     fn sztuczka(&self) -> (&'static str, f32) {
         ("Radosny hops", 2.0)
     }

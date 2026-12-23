@@ -1,5 +1,5 @@
 use super::{lis::listek, panda::gladko};
-use crate::{plotno::*, szkielet::*};
+use crate::{plotno::*, szkielet::*, ubranka};
 use std::f32::consts::TAU;
 
 const PAZUR: u32 = 0xEBD6A8;
@@ -65,7 +65,9 @@ impl Postac for Zwierzak {
         if !z.stroj.spodenki {
             // Kudły na zadzie i grzbiecie.
             let k = punkty(&[(68., 184.), (65., 171.), (69., 156.), (82., 145.)], &[(74., 200.), (70., 186.), (74., 168.), (86., 152.)], &[(47., 198.), (47., 184.), (58., 170.), (76., 162.)], &[(84., 196.), (81., 180.), (82., 160.), (88., 142.)]);
-            for (i, q) in k.into_iter().enumerate() {
+            // Pod swetrem, płaszczem i pszczółką kudły się chowają.
+            let ile = match z.stroj.ma(ubranka::TULOW) { Some((1 | 2, _)) => 2, Some((3, _)) => 0, _ => 4 };
+            for (i, q) in k.into_iter().take(ile).enumerate() {
                 let i = i as f32;
                 kosmyk(p, (q.0 + 7.0, q.1 - 4.0), -150.0 + 12.0 * i + (z.czas * 1.4 + i).sin() * 3.0, 19.0 * self.dlugie, ciemniej(self.futro, 0.12 - 0.03 * i));
             }
@@ -169,22 +171,26 @@ impl Postac for Zwierzak {
     fn efekty(&self, p: &mut Plotno, z: &Poza) {
         // Stopy tak, jak stawia je szkielet: bliższa tylna, dalsza i bliższa przednia; dalsza tylna jest zasłonięta.
         let stopy = [
-            ((77., 204.), (97., 205.), (72., 206.), (96., 206.), 0.0, 0.0, 95.0, z.stroj.buty),
-            ((148., 203.), (149., 204.), (166., 205.), lerp_p((146., 168.), (190., 100.), z.lapki.1), 0.0, z.lapki.1, 47.0, z.stroj.rekawiczki),
-            ((123., 204.), (127., 205.), (144., 206.), lerp_p((116., 170.), (47., 100.), z.lapki.0), 0.5, z.lapki.0, -47.0, z.stroj.rekawiczki),
+            ((77., 204.), (97., 205.), (72., 206.), (96., 206.), TYL_B, 0.0, 95.0, z.stroj.buty),
+            ((148., 203.), (149., 204.), (166., 205.), lerp_p((146., 168.), (190., 100.), z.lapki.1), PRZOD_D, z.lapki.1, 47.0, z.stroj.rekawiczki),
+            ((123., 204.), (127., 205.), (144., 206.), lerp_p((116., 170.), (47., 100.), z.lapki.0), PRZOD_B, z.lapki.0, -47.0, z.stroj.rekawiczki),
         ];
-        for (i, (stoi, siedzi, spi, slupek, faza, uniesiona, kat, zakryta)) in stopy.into_iter().enumerate() {
+        for (i, (stoi, siedzi, spi, slupek, nr, uniesiona, kat, zakryta)) in stopy.into_iter().enumerate() {
             // Przednie pazury chowają się we śnie pod głową i gdy łapki zakrywają oczy.
             let s = if i > 0 { (1.0 - z.sen * (1.0 - z.slupek)) * (1.0 - z.zakrywa) } else { 1.0 };
-            if zakryta || s < 0.05 {
+            // Pazury tylnej stopy nie leżą na rękawiczce, więc maluje się ją jeszcze raz.
+            let na_wierzch = i == 2 && zakryta && z.slupek < 0.3 && s > 0.7;
+            if (zakryta || s < 0.05) && !na_wierzch {
                 continue;
             }
             let q = lerp_p(lerp_p(lerp_p(stoi, siedzi, z.siad), spi, z.sen), slupek, z.slupek);
-            let a = (z.krok + faza) * TAU;
-            let zwis = (z.czas * 7.0 + faza * TAU).sin() * 4.0 * z.wisi;
+            let (dx, dy) = wymach(z, nr);
             let w_gore = uniesiona * z.slupek;
             p.grupa(|p| {
-                p.przesun(q.0 + a.sin() * 12.0 * z.ruch + zwis, q.1 - a.cos().max(0.0) * 7.0 * z.ruch + 5.0 * z.wisi);
+                p.przesun(q.0 + dx, q.1 + dy);
+                if na_wierzch {
+                    return rekawiczka(p, (0.0, 0.0), false);
+                }
                 p.obroc(lerp(95.0, kat, w_gore), 0.0, 0.0);
                 Zwierzak::pazury(p, if i == 0 { 3 } else { self.pazury }, lerp(13.0, 8.0, w_gore), s);
             });

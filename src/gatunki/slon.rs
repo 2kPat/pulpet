@@ -53,7 +53,7 @@ const ZWISA: Traba = [(8., 6.), (4., 44.), (14., 70.), (37., 47.)];
 const WESOLA: Traba = [(8., 6.), (5., 50.), (40., 54.), (63., 17.)];
 const SMUTNA: Traba = [(8., 6.), (6., 30.), (7., 48.), (3., 64.)];
 const LEZY: Traba = [(8., 6.), (6., 42.), (24., 46.), (52., 33.)];
-const PIJE: Traba = [(8., 6.), (6., 60.), (50., 30.), (52., 88.)];
+const PIJE: Traba = [(8., 6.), (6., 60.), (58., 24.), (63., 79.)];
 const PRYSZNIC: Traba = [(8., 6.), (18., 92.), (118., 0.), (32., -68.)];
 const TRABI: Traba = [(8., 6.), (20., 84.), (118., 36.), (76., -66.)];
 
@@ -72,10 +72,13 @@ impl Zwierzak {
         let mut k = miedzy(&miedzy(&miedzy(&ZWISA, &WESOLA, wesola), &SMUTNA, z.smutek), &LEZY, z.sen);
         let (pije, gora) = etapy(-z.trik);
         k = miedzy(&miedzy(&k, &PIJE, pije), &PRYSZNIC, gora);
+        // Między kałużą a głową trąba idzie łukiem, żeby nie przejeżdżała po oku.
+        k[2].0 += 160.0 * gora * (1.0 - gora);
+        k[3].0 += 160.0 * gora * (1.0 - gora);
         let alarm = alarm(z.odruch);
         k = miedzy(&k, &TRABI, alarm);
         // Końcówka kołysze się w czasie i spóźnia za krokiem.
-        let maj = (z.czas * lerp(1.7, 7.0, z.radosc)).sin() * 4.0 * (1.0 - z.sen * 0.8) * (1.0 - pije) - (z.krok * TAU * 2.0 - 1.2).sin() * 6.0 * z.ruch;
+        let maj = rytm(z.czas, 1.7, 7.0, z.radosc, 0.0) * 4.0 * (1.0 - z.sen * 0.8) * (1.0 - pije) - (z.krok * TAU * 2.0 - 1.2).sin() * 6.0 * z.ruch;
         k[3].0 += maj;
         k[2].0 += maj * 0.5;
         k[3].1 += (z.czas * 1.3).cos() * 2.0 * (1.0 - z.sen) * (1.0 - pije);
@@ -132,7 +135,7 @@ impl Postac for Zwierzak {
         self.lapki
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
-        let m = (z.czas * lerp(2.2, 10.0, z.radosc)).sin() * lerp(6.0, 14.0, z.radosc) * (1.0 - z.sen * 0.9) + ((z.krok - 0.2) * TAU).sin() * 9.0 * z.ruch;
+        let m = rytm(z.czas, 2.2, 10.0, z.radosc, 0.0) * lerp(6.0, 14.0, z.radosc) * (1.0 - z.sen * 0.9) + ((z.krok - 0.2) * TAU).sin() * 9.0 * z.ruch;
         p.obroc(m, 0.0, 0.0);
         let stoi = [(6., 2.), (-10., -3.), (-18., 9.), (-19., 27.)];
         let wesoly = [(6., 2.), (-10., -6.), (-20., -16.), (-22., -32.)];
@@ -156,7 +159,7 @@ impl Postac for Zwierzak {
         }
     }
     fn na_tulowiu(&self, p: &mut Plotno, z: &Poza) {
-        p.przesun(0.0, (z.krok * TAU).sin().abs() * 3.0 * z.ruch);
+        p.przesun(0.0, podskok(z));
         paznokcie(p, z, true, ciemniej(self.brzuch, 0.12));
     }
     fn efekty(&self, p: &mut Plotno, z: &Poza) {
@@ -189,7 +192,7 @@ impl Postac for Zwierzak {
         let alarm = alarm(z.odruch);
         for s in [-1.0, 1.0] {
             // Ucho jest ciężkie: rusza później niż głowa i dłużej się buja.
-            let wach = (z.czas * lerp(1.5, 8.0, z.radosc)).sin() * lerp(0.05, 0.11, z.radosc) * (1.0 - z.sen * 0.7) + (z.trik * 110.0 - 1.2).sin() * 0.16 * otrzep;
+            let wach = rytm(z.czas, 1.5, 8.0, z.radosc, 0.0) * lerp(0.05, 0.11, z.radosc) * (1.0 - z.sen * 0.7) + (z.trik * 110.0 - 1.2).sin() * 0.16 * otrzep;
             let maj = -((z.krok - 0.22) * TAU * 2.0).sin() * 7.0 * z.ruch * s + (z.czas * 1.5 - 0.7).sin() * 2.0 * (1.0 - z.sen) - z.patrz.0 * 4.0 * s + 15.0 * z.smutek - 9.0 * z.zlosc + 6.0 * z.sen - 9.0 * alarm;
             p.grupa(|p| {
                 p.skaluj(s, 1.0, 0.0, 0.0);
@@ -248,7 +251,7 @@ impl Postac for Zwierzak {
             ruch: z.ruch * (1.0 - w),
             siad: z.siad * (1.0 - w),
             sen: z.sen * (1.0 - w),
-            radosc: if t > 0.4 && t < 0.97 { 1.0 } else { z.radosc },
+            radosc: z.radosc.max(plynnie(0.36, 0.44, t) - plynnie(0.92, 1.0, t)),
             patrz: lerp_p(lerp_p(z.patrz, (0.9, 0.8), pije), (0.3, -0.7), gora),
             ..*z
         };
@@ -359,22 +362,21 @@ impl Postac for Zwierzak {
 
 /// Jasne paznokcie na stopach; szkielet stawia stopy w tych samych punktach.
 pub(super) fn paznokcie(p: &mut Plotno, z: &Poza, dalsze: bool, kolor: u32) {
-    let ([tyl, przod], [f_tyl, f_przod]) = if dalsze {
-        ([[(102., 203.), (116., 204.), (90., 205.)], [(148., 203.), (149., 204.), (166., 205.)]], [0.5, 0.0])
+    let ([tyl, przod], [nr_tyl, nr_przod]) = if dalsze {
+        ([[(102., 203.), (116., 204.), (90., 205.)], [(148., 203.), (149., 204.), (166., 205.)]], [TYL_D, PRZOD_D])
     } else {
-        ([[(77., 204.), (97., 205.), (72., 206.)], [(123., 204.), (127., 205.), (144., 206.)]], [0.0, 0.5])
+        ([[(77., 204.), (97., 205.), (72., 206.)], [(123., 204.), (127., 205.), (144., 206.)]], [TYL_B, PRZOD_B])
     };
     // Dalszą tylną stopę zasłania siedzący tułów, a bliższą przednią śpiąca głowa. W słupku widać tylko bliższą tylną.
     let tyl_schowany = z.stroj.buty || dalsze && z.siad.max(z.sen).max(z.slupek) > 0.3;
     let przod_schowany = z.stroj.rekawiczki || z.slupek > 0.3 || !dalsze && z.sen > 0.3;
-    for ([stoi, siedzi, spi], faza, schowane) in [(tyl, f_tyl, tyl_schowany), (przod, f_przod, przod_schowany)] {
+    for ([stoi, siedzi, spi], nr, schowane) in [(tyl, nr_tyl, tyl_schowany), (przod, nr_przod, przod_schowany)] {
         if schowane {
             continue;
         }
         let q = lerp_p(lerp_p(lerp_p(stoi, siedzi, z.siad), spi, z.sen), (96.0, 206.0), z.slupek);
-        let a = (z.krok + faza) * TAU;
-        let zwis = (z.czas * 7.0 + faza * TAU).sin() * 4.0 * z.wisi;
-        let (x, y) = (q.0 + a.sin() * 12.0 * z.ruch + zwis, q.1 - a.cos().max(0.0) * 7.0 * z.ruch + 5.0 * z.wisi);
+        let (dx, dy) = wymach(z, nr);
+        let (x, y) = (q.0 + dx, q.1 + dy);
         for (dx, dy, r) in [(0.5, 4.2, 3.0), (7.5, 3.8, 3.0), (13.3, 1.4, 2.3)] {
             p.elipsa(x + dx, y + dy, r, 2.5, kolor);
         }

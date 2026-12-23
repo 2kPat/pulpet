@@ -23,8 +23,9 @@ pub struct Zwierzak {
     wzor: Wzor,
     kolor_wzoru: u32,
     wasy: u32,
-    /// Ustawia `calosc`: rysunek już przygotowany; głowa zadarta 0..1 (nos w górze).
+    /// Ustawia `calosc`: rysunek już przygotowany; rękawiczki na gołych płetwach; głowa zadarta 0..1 (nos w górze).
     gotowa: bool,
+    na_pletwach: bool,
     zadarta: f32,
 }
 const SZARA: Zwierzak = Zwierzak {
@@ -36,6 +37,7 @@ const SZARA: Zwierzak = Zwierzak {
     kolor_wzoru: 0xE3E7EE,
     wasy: 0x8E99A8,
     gotowa: false,
+    na_pletwach: false,
     zadarta: 0.0,
 };
 const POSPOLITA: Zwierzak = Zwierzak { futro: 0xAAB4C0, cien: 0x8794A3, jasne: 0xEEF1F4, pletwy: 0x8C99A8, wzor: Wzor::Cetki, kolor_wzoru: 0x657282, wasy: 0x5D6876, ..SZARA };
@@ -54,6 +56,9 @@ fn w_pozie(z: &Poza, [stoi, siedzi, spi, slupek]: [P; 4]) -> P {
     lerp_p(lerp_p(lerp_p(stoi, siedzi, z.siad), spi, z.sen), slupek, z.slupek)
 }
 
+/// Wymach płetwy w kroku: dłuższy niż zwykłej łapy.
+const WYMACH: f32 = 17.0;
+
 impl Zwierzak {
     /// Płetwa od nasady `a` do palców `b`, na końcu wachlarz z pięciu palców.
     fn pletwa(&self, p: &mut Plotno, a: P, b: P, w: f32, dalsza: bool) {
@@ -66,14 +71,22 @@ impl Zwierzak {
             p.linia(&[q((0.76, v * 0.9)), q((0.97, v))], 1.9, alfa(ciemniej(k, 0.5), 0.45));
         }
     }
+    /// Przednia płetwa bez rękawa, w razie czego z rękawiczką na końcu.
+    fn pletwa_naga(&self, p: &mut Plotno, (a, b): (P, P), w: f32, dalsza: bool) {
+        self.pletwa(p, a, b, w, dalsza);
+        if self.na_pletwach {
+            rekawiczka(p, b, dalsza);
+        }
+    }
     /// Przednie płetwy: bliższa i dalsza, nasada i palce.
     fn przednie(z: &Poza) -> [(P, P); 2] {
         let ruch = |q: P, faza: f32, s: f32| {
-            let a = (z.krok + faza) * TAU;
+            // Płetwy stawia razem i podciąga na nich brzuch.
+            let (dx, dy) = wymach(&Poza { wisi: 0.0, ..*z }, TYL_B);
             let macha = (z.czas * 7.0 + faza * TAU).sin() * 7.0 * z.wisi;
             // Z radości klepie płetwami o ziemię.
             let klepie = (z.czas * 11.0 + faza * 3.0).sin().max(0.0) * 9.0 * z.radosc * (1.0 - z.slupek) * (1.0 - z.sen);
-            (q.0 + a.sin() * 24.0 * z.ruch + s * macha, q.1 - a.cos().max(0.0) * 16.0 * z.ruch - klepie + 3.0 * z.wisi)
+            (q.0 + dx * WYMACH / ZASIEG + s * macha, q.1 + dy * 1.6 - klepie + 3.0 * z.wisi)
         };
         [
             (w_pozie(z, [(110., 180.), (110., 174.), (112., 188.), (97., 152.)]), ruch(w_pozie(z, [(143., 207.), (141., 207.), (82., 207.), lerp_p((116., 176.), (52., 112.), z.lapki.0)]), 0.0, 1.0)),
@@ -111,12 +124,12 @@ impl Zwierzak {
     /// Brzuszek i bliższe płetwy: na łapkach szkieletu, pod głową. Układ płótna.
     fn brzuszek(&self, p: &mut Plotno, z: &Poza) {
         let goly = !z.stroj.kurtka && !z.stroj.spodenki;
-        let ([.., (tyl, _), (przod, _)], na_oczach) = (stopy(z, oczy_na_plotnie(self, z)), z.zakrywa > 0.3);
+        let ([(tyl_d, _), _, (tyl, _), (przod, _)], na_oczach) = (stopy(z, oczy_na_plotnie(self, z)), z.zakrywa > 0.3);
         if goly {
             let t = miedzy(&miedzy(&miedzy(&TULOW[0], &TULOW[1], z.siad), &TULOW[2], z.sen), &TULOW[3], z.slupek);
-            let oddech = (z.czas * lerp(2.4, 1.3, z.sen)).sin();
+            let oddech = rytm(z.czas, 2.4, 1.3, z.sen, 0.0);
             p.grupa(|p| {
-                p.przesun(0.0, -(z.krok * TAU).sin().abs() * 3.0 * z.ruch);
+                p.przesun(0.0, -podskok(z));
                 p.skaluj(1.0, 1.0 + oddech * 0.012 + 0.05 * z.wisi, 108.0, 206.0);
                 // Brzuszek trzęsie się po każdym klepnięciu.
                 let trzesie = klepie(z.odruch).0 * (z.odruch * TAU * 10.0 - 0.8).sin();
@@ -140,6 +153,7 @@ impl Zwierzak {
                 crate::ubranka::na_plecach(p, self, z);
             });
             if z.stroj.buty {
+                kalosz(p, tyl_d, true);
                 kalosz(p, tyl, false);
             }
         } else if !z.stroj.spodenki && !z.stroj.buty {
@@ -153,21 +167,18 @@ impl Zwierzak {
             return;
         }
         let [(a, b), dalsza] = Self::przednie(z);
-        if goly && z.slupek > 0.5 && !z.stroj.rekawiczki {
-            self.pletwa(p, dalsza.0, dalsza.1, 25.0, true);
+        if goly && z.slupek > 0.5 {
+            self.pletwa_naga(p, dalsza, 25.0, true);
         }
         if z.stroj.rekawiczki {
-            if goly {
-                p.linia(&[lerp_p((124., 180.), a, z.slupek), przod], 21.0, self.pletwy);
-                rekawiczka(p, przod, false);
-            }
+            // Rysuje je szkielet na łapkach wystających z ubranka.
         } else if z.stroj.kurtka {
             let (ux, uy) = lerp_p((0.9, 0.35), kierunek(a, przod), z.slupek);
             self.pletwa(p, (przod.0 - ux * 9.0, przod.1 - uy * 9.0 - 5.0 * (1.0 - z.slupek)), (przod.0 + ux * 19.0, przod.1 + uy * 12.0), 26.0, false);
         } else {
             // Cień odcina płetwę od brzuszka.
             p.linia(&[(a.0 - 2.0, a.1 + 3.0), lerp_p(a, b, 0.86)], 25.0, alfa(ciemniej(self.cien, 0.5), 0.22));
-            self.pletwa(p, a, b, 27.0, false);
+            self.pletwa_naga(p, (a, b), 27.0, false);
         }
     }
 }
@@ -182,7 +193,7 @@ impl Postac for Zwierzak {
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
         // Tylne płetwy leżą na ziemi i trzepoczą jak wachlarz.
         let y = w_pozie(z, [(0., 34.), (0., 12.), (0., 9.), (0., 7.)]).1;
-        let m = (z.czas * lerp(2.2, 10.0, z.radosc)).sin() * lerp(3.0, 11.0, z.radosc) * (1.0 - 0.8 * z.sen) + (z.krok * TAU).sin() * 9.0 * z.ruch.min(1.0);
+        let m = rytm(z.czas, 2.2, 10.0, z.radosc, 0.0) * lerp(3.0, 11.0, z.radosc) * (1.0 - 0.8 * z.sen) + (z.krok * TAU).sin() * 9.0 * z.ruch.min(1.0);
         p.przesun(0.0, y);
         for (kat, d, dalsza) in [(24.0 + m * 0.7 + 8.0 * z.radosc, 37.0, true), (-3.0 + m.max(-4.0) - 6.0 * z.smutek, 41.0, false)] {
             p.grupa(|p| {
@@ -207,8 +218,7 @@ impl Postac for Zwierzak {
         } else if z.stroj.kurtka {
             self.pletwa(p, (przod.0 - 4.0, przod.1 - 7.0), (przod.0 + 20.0, przod.1 + 1.0), 24.0, true);
         } else {
-            let (a, b) = Self::przednie(z)[1];
-            self.pletwa(p, a, b, 25.0, true);
+            self.pletwa_naga(p, Self::przednie(z)[1], 25.0, true);
         }
     }
     fn efekty(&self, p: &mut Plotno, z: &Poza) {
@@ -220,26 +230,24 @@ impl Postac for Zwierzak {
         for ((a, _), oko) in [(dalsza, d), (blizsza, b)] {
             let (ux, uy) = kierunek(a, oko);
             let nasada = if z.stroj.kurtka { (oko.0 - ux * 15.0, oko.1 - uy * 15.0) } else { a };
-            self.pletwa(p, nasada, (oko.0 + ux * 13.0, oko.1 + uy * 13.0), 31.0, false);
+            self.pletwa_naga(p, (nasada, (oko.0 + ux * 13.0, oko.1 + uy * 13.0)), 31.0, false);
         }
+    }
+    fn chod(&self) -> Chod {
+        Chod::Wlasny
+    }
+    fn zasieg_kroku(&self) -> f32 {
+        WYMACH
     }
     fn uklad_glowy(&self, z: &Poza) -> Uklad {
         // W sztuczce głowa schodzi niżej, żeby piłka zmieściła się nad nosem; ugina się przy odbiciu.
         let t = z.trik;
         Uklad { lot: -25.0 * popis(t) - 5.0 * odbicie(t).1, obrot: 5.0 * popis(t) * chybot(t), ..Default::default() }
     }
-    fn uszy_tyl(&self, p: &mut Plotno, z: &Poza) {
-        // Cofnięcie układu głowy (patrz `glowa_na_miejscu`), żeby narysować brzuszek tuż pod nią.
-        p.grupa(|p| {
-            let (u, g) = (self.uklad_glowy(z), srodek_glowy(self, z));
-            p.obroc(-u.obrot, 0.0, 0.0);
-            p.przesun(-u.dx, u.lot);
-            p.obroc(-(z.czas * 1.1).sin() * 1.2 - z.patrz.0 * 2.0 - 5.0 * z.sen, 0.0, 40.0);
-            let oddech = (z.czas * lerp(2.4, 1.3, z.sen)).sin();
-            let kiw = ((z.krok - 0.12) * TAU * 2.0).sin() * 1.6 * z.ruch;
-            p.przesun(-g.0, -(g.1 + kiw - (z.krok * TAU).sin().abs() * 3.0 * z.ruch + oddech * 0.7));
-            self.brzuszek(p, z);
-        });
+    fn pod_glowa(&self, p: &mut Plotno, z: &Poza) {
+        self.brzuszek(p, z);
+    }
+    fn uszy_tyl(&self, p: &mut Plotno, _z: &Poza) {
         if self.wzor == Wzor::Puch {
             for s in [-1.0, 1.0] {
                 for (x, y, dx, dy) in [(44., 18., 10., 11.), (37., 29., 9., 12.)] {
@@ -352,6 +360,7 @@ impl Postac for Zwierzak {
         let naga = !z.stroj.kurtka && !z.stroj.spodenki;
         if naga {
             z1.ruch *= 0.35; // schowane nogi nie mogą wystawać spod brzuszka
+            ja.na_pletwach = std::mem::take(&mut z1.stroj.rekawiczki);
         }
         if t > 0.0 {
             // W czapce nie zadziera głowy (nos wszedłby pod futerko), tylko trzyma piłkę na jej rąbku.
@@ -368,7 +377,7 @@ impl Postac for Zwierzak {
         }
         let zamach = gladko(t, 0.0, 0.05) * (1.0 - gladko(t, 0.06, 0.13)) + 0.5 * odbicie(t).1;
         // Idzie jak foka: brzuszek sunie falą, na zmianę spłaszczony i wyciągnięty.
-        let fala = if naga { (z.krok * TAU * 2.0).sin() * 0.05 * z.ruch } else { 0.0 };
+        let fala = if naga { (z.krok * TAU).sin() * 0.06 * z.ruch } else { 0.0 };
         p.grupa(|p| {
             p.skaluj(1.0 + fala + 0.05 * zamach, 1.0 - fala - 0.07 * zamach, OS, ZIEMIA);
             rysuj(p, &ja, &z1);

@@ -198,6 +198,7 @@ impl Postac for Zwierzak {
         let s = gladko(z.odruch, 0.05, 0.2) - gladko(z.odruch, 0.86, 0.98);
         if s > 0.02 {
             p.grupa(|p| {
+                super::renifer::bez_ruchu(p, self, z);
                 p.przesun(217.0, 24.0);
                 p.skaluj(s, s, 0.0, 0.0);
                 p.obroc(z.odruch * 100.0, 0.0, 0.0);

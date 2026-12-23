@@ -23,13 +23,13 @@ impl Postac for Mysz {
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
         // Ogonek z krótkich kroków, które skręcają coraz mocniej; fala biegnie po nim do czubka.
         let zwiniety = z.sen.max(z.slupek);
-        let faza = z.czas * lerp(2.2, 8.0, z.radosc.max(z.ruch * 0.6));
+        let zywo = z.radosc.max(z.ruch * 0.6).min(1.0);
         let sila = lerp(7.0, 16.0, z.radosc) * (1.0 - 0.8 * z.sen) * (1.0 - zastyga(z.odruch));
         let mut q = (6.0, 2.0);
         let mut v = vec![q];
         for i in 1..=16 {
             let f = i as f32 / 16.0;
-            let kat = lerp(150.0, 128.0, z.smutek) + lerp(225.0, 205.0, z.smutek) * f.powf(1.4) + (faza - f * 4.0).sin() * sila * f;
+            let kat = lerp(150.0, 128.0, z.smutek) + lerp(225.0, 205.0, z.smutek) * f.powf(1.4) + rytm(z.czas, 2.2, 8.0, zywo, -f * 4.0) * sila * f;
             let (s, c) = kat.to_radians().sin_cos();
             let krok = lerp(7.0, 5.2, zwiniety.max(z.smutek * 0.6));
             q = (q.0 + krok * c, q.1 + krok * s);

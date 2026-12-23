@@ -104,7 +104,7 @@ impl Postac for Zwierzak {
         self.lapki
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
-        let m = (z.czas * lerp(2.2, 9.0, z.radosc)).sin() * lerp(2.0, 3.5, z.radosc) * (1.0 - z.sen * 0.7) + ((z.krok - 0.2) * TAU).sin() * 3.0 * z.ruch;
+        let m = rytm(z.czas, 2.2, 9.0, z.radosc, 0.0) * lerp(2.0, 3.5, z.radosc) * (1.0 - z.sen * 0.7) + ((z.krok - 0.2) * TAU).sin() * 3.0 * z.ruch;
         let n = parasol(z.odruch);
         p.obroc(m * (1.0 - n) - 4.0 * z.zlosc - 9.0 * drgniecie(z.odruch), 0.0, 0.0);
         if self.paski {

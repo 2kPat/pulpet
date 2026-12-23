@@ -30,6 +30,7 @@ pub const LAPKI: usize = 6;
 pub const STOPY: usize = 7;
 
 const HELM: u8 = 7;
+const SLONECZNE: u8 = 3;
 pub const PELERYNA: u8 = 2;
 
 /// Numery rzeczy i kolorów są w zapisanych ustawieniach, więc nowe dopisuj na końcu.
@@ -118,6 +119,10 @@ impl Stroj {
     pub fn rekaw(&self) -> Option<u32> {
         self.kurtka.then(|| self.rzecz(TULOW).1)
     }
+    /// Oczu nie widać zza szkła; ważne dla oczu rysowanych w `pyszczek`, czyli już po okularach.
+    pub fn ciemne_szkla(&self) -> bool {
+        self.okulary && self.jakie[OCZY].0 == SLONECZNE
+    }
     pub fn w_helmie(&self) -> bool {
         self.czapka && self.jakie[GLOWA].0 == HELM
     }
@@ -143,7 +148,21 @@ pub fn na_plecach(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
     p.grupa(|p| {
         p.przesun(-0.5 * k.grzbiet(), -0.87 * k.grzbiet());
         ubierz(p, z, PLECY);
+        if !k.ptak() {
+            zapiecie(p, z, w_pozie(z, [(136., 142.), (130., 140.), (146., 196.), (122., 126.)]), k.szer_kolnierza(z).powi(2));
+        }
     });
+}
+/// Sznurek i klamra peleryny na piersi, pod brodą; `c` = środek szyi.
+pub fn zapiecie(p: &mut Plotno, z: &Poza, c: P, szer: f32) {
+    if z.stroj.ma(PLECY).is_none_or(|(rzecz, _)| rzecz != PELERYNA as usize) {
+        return;
+    }
+    let k = z.stroj.rzecz(PLECY).1;
+    let sznur = [(-30., -2.), (-14., 11.), (4., 14.), (20., 9.), (30., -3.)].map(|(x, y)| ((x + 34.0) * szer - 34.0 + c.0, y + c.1));
+    p.linia(&sznur, 7.0, jasniej(k, 0.12));
+    p.elipsa(sznur[2].0, sznur[2].1, 6.5, 6.5, 0xE9A92C);
+    p.elipsa(sznur[2].0 - 0.5, sznur[2].1 - 1.0, 5.0, 5.0, 0xFFD66B);
 }
 
 // ---------- Kształty ----------
@@ -207,11 +226,11 @@ fn otwarta(q: &[P]) -> tiny_skia::Path {
 }
 
 fn nauszniki(p: &mut Plotno, _: &Poza, k: u32) {
-    let palak = [(-52., 0.), (-44., -34.), (-24., -52.), (0., -57.), (25., -51.), (44., -33.), (52., 0.)];
+    let palak = [(-52., 0.), (-45., -29.), (-26., -45.), (0., -50.), (27., -44.), (45., -33.), (55., 0.)];
     p.linia(&palak, 7.0, ciemniej(k, 0.34));
     p.linia(&palak[1..6], 2.2, alfa(0xFFFFFF, 0.5));
     puch(p, (-52.0, 5.0), 16.0, k);
-    puch(p, (53.0, 5.0), 15.0, k);
+    puch(p, (58.0, 6.0), 14.0, k);
 }
 
 fn wianek(p: &mut Plotno, _: &Poza, k: u32) {
@@ -407,7 +426,7 @@ fn sloneczne(p: &mut Plotno, _: &Poza, k: u32) {
 fn szalik(p: &mut Plotno, z: &Poza, k: u32) {
     let jasny = jasniej(k, 0.62);
     // Końce zostają w tyle za biegiem, a we śnie leżą przed łapkami.
-    let fala = |f: f32| (z.czas * lerp(1.7, 9.0, z.ruch.min(1.0)) + f).sin() * lerp(3.0, 7.0, z.ruch.min(1.0)) * (1.0 - z.sen);
+    let fala = |f: f32| rytm(z.czas, 1.7, 9.0, z.ruch.min(1.0), f) * lerp(3.0, 7.0, z.ruch.min(1.0)) * (1.0 - z.sen);
     for (dx, baza, dl, f) in [(-3.0, 20.0, 32.0, 0.0), (3.0, 2.0, 38.0, 1.1)] {
         p.grupa(|p| {
             p.przesun(-14.0 + dx, 47.0);
@@ -437,7 +456,7 @@ fn szalik(p: &mut Plotno, z: &Poza, k: u32) {
     p.plama(&[(-24., 42.), (-13., 39.), (-4., 45.), (-6., 56.), (-16., 59.), (-25., 53.)], pion(40.0, jasniej(k, 0.12), 58.0, ciemniej(k, 0.04)));
 }
 fn muszka(p: &mut Plotno, z: &Poza, k: u32) {
-    p.linia(&[(-40., 32.), (-18., 45.), (6., 50.), (28., 45.), (43., 32.)], 6.0, 0xFFF6E8);
+    p.linia(&[(-34., 37.), (-18., 45.), (6., 50.), (26., 46.), (37., 36.)], 6.0, ciemniej(k, 0.2));
     p.przesun(7.0, 53.0);
     p.obroc((z.czas * 1.7).sin() * 2.0 + (z.krok * TAU).sin() * 5.0 * z.ruch, 0.0, 0.0);
     for b in [-1.0, 1.0] {
@@ -455,7 +474,8 @@ fn obroza(p: &mut Plotno, z: &Poza, k: u32) {
     let pasek = [(-42., 32.), (-22., 45.), (4., 50.5), (28., 45.), (44., 32.)];
     p.linia(&pasek, 10.0, ciemniej(k, 0.2));
     p.linia(&pasek.map(|(x, y)| (x, y - 1.0)), 7.0, k);
-    p.obroc((z.czas * 2.3).sin() * 3.0 + (z.krok * TAU + 0.6).sin() * 14.0 * z.ruch, 6.0, 50.0);
+    // W śnie dzwoneczek leży obok brody, a nie pod ziemią.
+    p.obroc((z.czas * 2.3).sin() * 3.0 * (1.0 - z.sen) + (z.krok * TAU + 0.6).sin() * 14.0 * z.ruch + 60.0 * z.sen, 6.0, 50.0);
     dzwoneczek(p, 6.0, 59.5, 8.5);
 }
 
@@ -531,7 +551,7 @@ fn plecaczek(p: &mut Plotno, z: &Poza, k: u32) {
 }
 fn skrzydelka(p: &mut Plotno, z: &Poza, k: u32) {
     na_grzbiecie(p, z);
-    let trzepot = (z.czas * lerp(2.6, 15.0, z.radosc.max(z.ruch * 0.6).min(1.0))).sin() * lerp(7.0, 13.0, z.radosc) * (1.0 - 0.7 * z.sen);
+    let trzepot = rytm(z.czas, 2.6, 15.0, z.radosc.max(z.ruch * 0.6).min(1.0), 0.0) * lerp(7.0, 13.0, z.radosc) * (1.0 - 0.7 * z.sen);
     for (dalsze, x) in [(true, 9.0), (false, 0.0)] {
         for (kat, dl, sz) in [(-58.0, 50.0, 15.0), (-100.0, 34.0, 12.0)] {
             p.grupa(|p| {
@@ -549,7 +569,7 @@ fn skrzydelka(p: &mut Plotno, z: &Poza, k: u32) {
     }
 }
 fn peleryna(p: &mut Plotno, z: &Poza, k: u32) {
-    let fala = |i: f32| ((z.czas * lerp(1.8, 10.0, z.ruch.min(1.0)) - i).sin() * lerp(2.0, 4.5, z.ruch.min(1.0))) * (1.0 - z.sen);
+    let fala = |i: f32| (rytm(z.czas, 1.8, 10.0, z.ruch.min(1.0), -i) * lerp(2.0, 4.5, z.ruch.min(1.0))) * (1.0 - z.sen);
     let bieg = z.ruch.min(1.6) * (1.0 - z.siad.max(z.sen).max(z.slupek));
     // Brzeg od karku po grzbiecie do luźnego końca i z powrotem bokiem; ostatni kształt to bieg.
     let ksztalty = [
@@ -579,12 +599,6 @@ fn peleryna(p: &mut Plotno, z: &Poza, k: u32) {
         }
         p.linia(&[brzeg[3], brzeg[4], brzeg[5], brzeg[6]], 6.0, alfa(jasniej(k, 0.55), 0.8));
     });
-    // Zapięcie na piersi; u większości gatunków wystaje spod brody.
-    let c = w_pozie(z, [(136., 142.), (130., 140.), (146., 196.), (122., 126.)]);
-    let sznur = [(-30., -2.), (-14., 11.), (4., 14.), (20., 9.), (30., -3.)].map(|(x, y)| (x + c.0, y + c.1));
-    p.linia(&sznur, 7.0, jasniej(k, 0.12));
-    p.elipsa(sznur[2].0, sznur[2].1, 6.5, 6.5, 0xE9A92C);
-    p.elipsa(sznur[2].0 - 0.5, sznur[2].1 - 1.0, 5.0, 5.0, 0xFFD66B);
     // Gwiazda bohatera na środku.
     let g = lerp_p(lerp_p(brzeg[2], brzeg[7], 0.42), brzeg[4], 0.18);
     p.przesun(g.0, g.1);

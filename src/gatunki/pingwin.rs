@@ -34,7 +34,7 @@ impl Postac for Pingwin {
         self.futro()
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
-        p.obroc((z.czas * lerp(3.0, 14.0, z.radosc)).sin() * lerp(4.0, 14.0, z.radosc) * (1.0 - z.sen * 0.8), 0.0, 0.0);
+        p.obroc(rytm(z.czas, 3.0, 14.0, z.radosc, 0.0) * lerp(4.0, 14.0, z.radosc) * (1.0 - z.sen * 0.8), 0.0, 0.0);
         p.plama(&[(6., -8.), (-8., -6.), (-17., 2.), (-8., 8.), (6., 10.)], ciemniej(self.futro(), 0.1));
     }
     fn wzor_tulowia(&self, p: &mut Plotno, z: &Poza) {

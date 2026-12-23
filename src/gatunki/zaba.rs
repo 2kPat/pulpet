@@ -81,6 +81,9 @@ impl Postac for Zwierzak {
             }
         }
     }
+    fn wyzej_czapka(&self) -> f32 {
+        8.0
+    }
     fn oczy(&self) -> [P; 2] {
         [(-18.0, -7.5), (33.0, -7.5)]
     }
@@ -160,6 +163,9 @@ impl Postac for Zwierzak {
         Uklad { lot: 42.0 * lot, sx: 1.0 - 0.7 * s, sy: 1.0 + s, ..Default::default() }
     }
 
+    fn chod(&self) -> Chod {
+        Chod::Kica
+    }
     fn sztuczka(&self) -> (&'static str, f32) {
         ("Łapie muchę", 2.4)
     }

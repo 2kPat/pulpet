@@ -35,7 +35,7 @@ impl Postac for Kurczak {
             // Puch wokół tułowia; pod ubrankiem by sterczał.
             puch(p, lerp_p((37., -15.), (43., -12.), s), lerp_p((44., 34.), (50., 29.), s), (150.0, 390.0), 18, self.futro, z);
         }
-        p.obroc((z.czas * lerp(3.0, 16.0, z.radosc)).sin() * lerp(4.0, 14.0, z.radosc) * (1.0 - z.sen * 0.8) - 22.0 * z.smutek, 0.0, 0.0);
+        p.obroc(rytm(z.czas, 3.0, 16.0, z.radosc, 0.0) * lerp(4.0, 14.0, z.radosc) * (1.0 - z.sen * 0.8) - 22.0 * z.smutek, 0.0, 0.0);
         for (kat, d, c) in [(-20.0, 11.0, 0.14), (24.0, 12.0, 0.1), (0.0, 16.0, 0.04)] {
             p.grupa(|p| {
                 p.obroc(kat, 4.0, -4.0);

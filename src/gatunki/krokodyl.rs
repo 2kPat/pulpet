@@ -46,9 +46,8 @@ impl Postac for Zwierzak {
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
         // Gruby ogon z grzebieniem; fala idzie od nasady ku końcowi.
         let sila = 3.0 * (1.0 - 0.6 * z.sen) + 5.0 * z.radosc + 4.0 * z.ruch.min(1.0) + 3.0 * z.zlosc;
-        let tempo = lerp(1.8, 0.9, z.sen);
         let punkt = |u: f32| {
-            let maj = ((z.czas * tempo + z.krok * TAU).sin() * (1.0 - u) + (z.czas * tempo + z.krok * TAU - 1.6).sin() * u) * sila * u * u;
+            let maj = (rytm(z.czas, 1.8, 0.9, z.sen, z.krok * TAU) * (1.0 - u) + rytm(z.czas, 1.8, 0.9, z.sen, z.krok * TAU - 1.6) * u) * sila * u * u;
             let q = [(10., 6.), (-14., 13.), (-34., 12.), (-50., -4.)];
             let k = u * 3.0;
             let i = (k as usize).min(2);
@@ -77,7 +76,7 @@ impl Postac for Zwierzak {
         let siedzi = [(69., 180., -78.), (74., 163., -66.), (83., 150., -50.), (95., 142., -38.)];
         let spi = [(48., 178., -62.), (58., 166., -38.), (72., 160., -16.), (87., 158., -4.)];
         let slupek = [(79., 184., -92.), (79., 168., -90.), (81., 152., -82.), (87., 138., -62.)];
-        let podskok = (z.krok * TAU).sin().abs() * 3.0 * z.ruch;
+        let podskok = podskok(z);
         for i in 0..4 {
             let m = |f: fn(&(f32, f32, f32)) -> f32| lerp(lerp(lerp(f(&stoi[i]), f(&siedzi[i]), z.siad), f(&spi[i]), z.sen), f(&slupek[i]), z.slupek);
             kolec(p, (m(|k| k.0), m(|k| k.1) - podskok), m(|k| k.2), 11.0, self.grzebien);
@@ -121,7 +120,8 @@ impl Postac for Zwierzak {
         let (klapie, odbicie) = klap(z.odruch);
         // Śpiący leży z brodą na ziemi, więc otwiera paszczę tylko trochę.
         let o = z.pysk.max(z.radosc * 0.75).max(klapie * 2.1) * (1.0 - 0.6 * z.sen);
-        p.skaluj(self.pysk.0, self.pysk.1, -17.0, 24.0);
+        // W hełmie krótszy, żeby nos nie był ucięty na szybie.
+        p.skaluj(if z.stroj.w_helmie() { self.pysk.0.min(0.84) } else { self.pysk.0 }, self.pysk.1, -17.0, 24.0);
         // Kącik buzi: w górę = uśmiech, w dół = smutek albo złość.
         let k = lerp(23.0, 41.0, z.smutek.max(z.zlosc));
         // Dolna szczęka opada wokół kącika.

@@ -175,7 +175,7 @@ impl Postac for Zwierzak {
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
         let u = uklon(z.odruch).max(0.0);
-        let m = (z.czas * lerp(5.0, 16.0, z.radosc)).sin() * lerp(7.0, 16.0, z.radosc) * (1.0 - z.sen * 0.9) + ((z.czas * 19.0).sin() * 14.0 + 14.0) * u;
+        let m = rytm(z.czas, 5.0, 16.0, z.radosc, 0.0) * lerp(7.0, 16.0, z.radosc) * (1.0 - z.sen * 0.9) + ((z.czas * 19.0).sin() * 14.0 + 14.0) * u;
         match self.ogon {
             Ogon::Prosty(w) => {
                 p.obroc(m - 40.0 * z.sen, 0.0, 0.0);
@@ -252,7 +252,8 @@ impl Postac for Zwierzak {
         let f = (k * std::f32::consts::TAU * 5.0).cos();
         // Odbity pies jest szerszy z lewej, więc odsuwa się od krawędzi.
         p.przesun(5.0 * (1.0 - f) * (z.trik * std::f32::consts::PI).sin(), 0.0);
-        p.skaluj(if f.abs() < 0.15 { 0.15 * f.signum() } else { f }, 1.0, OS, ZIEMIA);
+        // Pies ma swoją grubość, więc bokiem nie robi się z niego kreska.
+        p.skaluj(f.signum() * f.abs().max(0.45), 1.0, OS, ZIEMIA);
         p.obroc((z.trik * std::f32::consts::PI).sin() * 7.0, OS, ZIEMIA);
         rysuj(p, self, &Poza { trik: 0.0, radosc: 1.0, smutek: z.smutek * (1.0 - (z.trik * std::f32::consts::PI).sin()), ruch: 1.0, krok: (z.trik * 6.0).fract(), ..*z });
         true
@@ -425,12 +426,11 @@ impl Zwierzak {
         let c = STOI.ku(&UKLON, uklon(z.odruch));
         let (t, d) = (c.tyl[dalsze as usize], c.przod[dalsze as usize]);
         let (tyl, przod) = if dalsze {
-            (([t.0, (106., 192.), (84., 196.)], [t.1, (116., 204.), (90., 205.)], 0.5), ([d.0, (139., 172.), (136., 194.)], [d.1, (149., 204.), (166., 205.)], 0.0))
+            (([t.0, (106., 192.), (84., 196.)], [t.1, (116., 204.), (90., 205.)], TYL_D), ([d.0, (139., 172.), (136., 194.)], [d.1, (149., 204.), (166., 205.)], PRZOD_D))
         } else {
-            (([t.0, (86., 190.), (66., 196.)], [t.1, (97., 205.), (72., 206.)], 0.0), ([d.0, (122., 172.), (122., 196.)], [d.1, (127., 205.), (144., 206.)], 0.5))
+            (([t.0, (86., 190.), (66., 196.)], [t.1, (97., 205.), (72., 206.)], TYL_B), ([d.0, (122., 172.), (122., 196.)], [d.1, (127., 205.), (144., 206.)], PRZOD_B))
         };
-        let tau = std::f32::consts::TAU;
-        for ((biodro, stopa, faza), ubrana, r) in [
+        for ((biodro, stopa, nr), ubrana, r) in [
             (tyl, z.stroj.spodenki || z.stroj.buty, 1.0),
             // Przednie łapki śpiącego psa są pod głową.
             (przod, z.stroj.kurtka || z.stroj.rekawiczki, 1.0 - z.sen),
@@ -438,9 +438,8 @@ impl Zwierzak {
             if ubrana || r < 0.05 {
                 continue;
             }
-            let a = (z.krok + faza) * tau;
-            let (b, s) = (poza3(biodro), poza3(stopa));
-            let s = (s.0 + a.sin() * 12.0 * z.ruch + (z.czas * 7.0 + faza * tau).sin() * 4.0 * z.wisi, s.1 - a.cos().max(0.0) * 7.0 * z.ruch + 5.0 * z.wisi);
+            let (b, s, (dx, dy)) = (poza3(biodro), poza3(stopa), wymach(z, nr));
+            let s = (s.0 + dx, s.1 + dy);
             let (x, y) = lerp_p(s, b, 0.42);
             let k = if dalsze { ciemniej(self.koniec_ogona, 0.18) } else { self.koniec_ogona };
             loczki(p, &[(-9., 0., 7.), (9., 0., 7.), (-5., -5., 7.), (5., -5., 7.), (-4., 4., 7.), (4., 4., 7.)].map(|(dx, dy, w)| (x + dx * r, y + dy * r, w * r)), k);

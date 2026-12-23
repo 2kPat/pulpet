@@ -25,7 +25,7 @@ impl Postac for Zwierzak {
         self.ciemny
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
-        let m = (z.czas * lerp(3.0, 14.0, z.radosc)).sin() * lerp(1.0, 3.0, z.radosc) * (1.0 - z.sen);
+        let m = rytm(z.czas, 3.0, 14.0, z.radosc, 0.0) * lerp(1.0, 3.0, z.radosc) * (1.0 - z.sen);
         p.elipsa(-4.0, 2.0 + m, 14.0, 12.5, pion(-10.0, self.ogon[0], 14.0, self.ogon[1]));
     }
     fn wzor_tulowia(&self, p: &mut Plotno, _z: &Poza) {
@@ -36,6 +36,7 @@ impl Postac for Zwierzak {
         // Zakrywa jasny włosek na krawędzi piersi, tam gdzie pas styka się z tłem.
         if !z.stroj.kurtka {
             let brzeg = miedzy(&miedzy(&[(146., 151.), (149., 174.), (135., 190.)], &[(142., 151.), (146., 176.), (138., 200.)], z.siad), &[(136., 173.), (143., 191.), (128., 206.)], z.sen);
+            let brzeg = miedzy(&brzeg, &[(141., 147.), (145., 178.), (136., 200.)], z.slupek);
             p.linia(&brzeg, 3.0, self.pas[2]);
         }
     }
@@ -81,8 +82,6 @@ impl Postac for Zwierzak {
     fn ruch_odruchu(&self, k: f32, z: &mut Poza) -> Uklad {
         let (w, zerka) = zaslania(k);
         z.slupek = 1.0;
-        // Łapki rysuje `efekty`, te ze szkieletu chowają się pod nimi i za tułowiem.
-        z.lapki = (0.25 * w, -0.5 * w);
         z.patrz = lerp_p((0.0, 0.0), (0.5, 0.0), zerka);
         z.pysk = 0.6 * (gladko(k, 0.0, 0.06) - gladko(k, 0.14, 0.2));
         z.radosc = gladko(k, 0.86, 0.9) - gladko(k, 0.97, 1.0);
@@ -90,17 +89,21 @@ impl Postac for Zwierzak {
         let kuli = w * (1.0 - zerka);
         Uklad { dx: 0.8 * (k * 90.0).sin() * kuli, obrot: -4.0 * kuli + 3.0 * zerka, sx: 1.0 + 0.04 * kuli, sy: 1.0 - 0.07 * kuli, ..Default::default() }
     }
+    fn wlasne_lapki(&self, z: &Poza) -> (bool, bool) {
+        let w = zaslania(z.odruch).0 >= 0.01 && z.slupek >= 0.8;
+        (w, w)
+    }
     fn efekty(&self, p: &mut Plotno, z: &Poza) {
-        let (w, zerka) = zaslania(z.odruch);
-        if w < 0.01 || z.slupek < 0.8 {
+        if !self.wlasne_lapki(z).0 {
             return;
         }
+        let (w, zerka) = zaslania(z.odruch);
         let (rekaw, but) = (z.stroj.rekaw(), z.stroj.rekawiczki.then_some(But::Rekawiczka));
         let g = srodek_glowy(self, z);
-        for (a, spod, oko, dalsza) in [((134.0, 150.0), (140.0, 166.0), (g.0 + 31.0 + 9.0 * zerka, g.1 + 9.0 + 27.0 * zerka), true), ((101.0, 150.0), (112.0, 166.0), (g.0 - 15.0, g.1 + 9.0), false)] {
+        for (a, spod, oko, dalsza) in [((136.0, 150.0), (146.0, 168.0), (g.0 + 31.0 + 9.0 * zerka, g.1 + 9.0 + 27.0 * zerka), true), ((100.0, 150.0), (116.0, 170.0), (g.0 - 15.0, g.1 + 9.0), false)] {
             let q = lerp_p(spod, oko, w);
             let (dx, dy) = if but.is_some() { (3.5, -5.0) } else { (-2.0, 4.0) };
-            lapka(p, self, (a, (q.0 + dx, q.1 + dy)), dalsza, rekaw, but);
+            lapka(p, self, (a, (q.0 + dx * w, q.1 + dy * w)), dalsza, rekaw, but);
             if but.is_none() {
                 // Puchata piąstka większa niż oko.
                 let k = jasniej(self.ciemny, 0.1);
@@ -111,6 +114,10 @@ impl Postac for Zwierzak {
             }
         }
     }
+    fn cien_x(&self, z: &Poza) -> f32 {
+        let t = z.trik;
+        -24.0 * gladko(t, 0.0, 0.12) + 48.0 * gladko(t, 0.12, 0.48) - 24.0 * gladko(t, 0.54, 0.9)
+    }
     fn calosc(&self, p: &mut Plotno, z: &Poza) -> bool {
         let t = z.trik;
         if t <= 0.0 {
@@ -120,7 +127,7 @@ impl Postac for Zwierzak {
         let zwiniecie = gladko(t, 0.0, 0.12) - gladko(t, 0.88, 1.0);
         let (tam, wstecz) = (gladko(t, 0.12, 0.48), gladko(t, 0.54, 0.9));
         let kat = 360.0 * (tam - wstecz) - 14.0 * gladko(t, 0.04, 0.12) * (1.0 - gladko(t, 0.12, 0.2));
-        let dx = -24.0 * gladko(t, 0.0, 0.12) + 48.0 * tam - 24.0 * wstecz;
+        let dx = self.cien_x(z);
         let skala = 1.0 - 0.2 * zwiniecie;
         // Kółka z grubsza pokrywające kulkę: najniższe z nich zawsze dotyka ziemi.
         const S: P = (122.0, 146.0);
@@ -208,6 +215,9 @@ pub fn obwodka_oczu(p: &mut Plotno, oczy: [P; 2], z: &Poza) {
 
 /// Zamknięte oczy na ciemnej łatce muszą być jasne; wołać na początku `pyszczek`.
 pub fn jasne_powieki(p: &mut Plotno, oczy: [P; 2], z: &Poza) {
+    if z.stroj.ciemne_szkla() {
+        return;
+    }
     for (x, y) in oczy {
         if z.radosc > 0.5 {
             p.linia(&[(x - 9.0, y + 3.0), (x, y - 5.5), (x + 9.0, y + 3.0)], 4.4, 0xFFF6E4);

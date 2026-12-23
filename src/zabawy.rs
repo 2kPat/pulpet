@@ -61,6 +61,9 @@ pub fn swieta(dzien: u32) -> bool {
     matches!(dzien % 10000, 1201..=1231 | 101..=106)
 }
 
+/// Ok. 1 h 45 min: wielokrotność okresu dla prędkości do trzech miejsc po przecinku.
+const OBIEG: f32 = 2000.0 * std::f32::consts::PI;
+
 pub struct Zabawy {
     gra: Option<Gra>,
     /// Kiedy (według `poza.czas`) zwierzak znów sam coś zaproponuje i kiedy głaskanie znów się liczy.
@@ -89,7 +92,7 @@ enum Gra {
 }
 
 /// 0..1 z łagodnym początkiem i końcem, gdy t idzie od a do b.
-fn plynnie(t: f32, a: f32, b: f32) -> f32 {
+pub(super) fn plynnie(t: f32, a: f32, b: f32) -> f32 {
     let x = ((t - a) / (b - a)).clamp(0.0, 1.0);
     x * x * (3.0 - 2.0 * x)
 }
@@ -1017,6 +1020,16 @@ impl Silnik {
     pub(super) fn choinka_w_ruchu(&self) -> bool {
         self.choinka() && (self.poza.czas - self.zabawy.lampki.1 < 1.0 || matches!(self.zabawy.gra, Some(Gra::Bombka(t)) if t > 0.0))
     }
+    /// Zegar animacji. `f32` po kilku dniach gubiłby klatki, więc cofa się o pełny obieg, w którym każdy sinus wraca w to samo miejsce.
+    pub(crate) fn tyknij(&mut self, dt: f32) {
+        self.poza.czas += dt;
+        if self.poza.czas > OBIEG {
+            let g = &mut self.zabawy;
+            for t in [&mut self.poza.czas, &mut g.nastepna, &mut g.prezent, &mut g.po_glaskaniu, &mut g.lampki.1] {
+                *t -= OBIEG;
+            }
+        }
+    }
     fn przelacz_lampki(&mut self) {
         self.zabawy.lampki = ((self.zabawy.lampki.0 + 1) % 4, self.poza.czas);
     }
@@ -1364,6 +1377,16 @@ mod testy {
         assert!(!z.sam_sie_bawi(true));
         z.ust.cisza = false;
         assert!(z.sam_sie_bawi(true) && matches!(z.zabawy.gra, Some(Gra::Prezent(_))));
+    }
+    #[test]
+    fn zegar_zawija_sie_bez_przeskoku() {
+        let mut z = silnik();
+        (z.poza.czas, z.zabawy.nastepna) = (OBIEG - 0.01, OBIEG + 100.0);
+        let machnal = |z: &Silnik| (z.poza.czas * 16.0).sin();
+        let przed = machnal(&z);
+        z.tyknij(0.02);
+        assert!(z.poza.czas < 1.0 && (z.zabawy.nastepna - z.poza.czas - 99.99).abs() < 0.01);
+        assert!((machnal(&z) - przed).abs() < 0.35, "{przed} -> {}", machnal(&z));
     }
     #[test]
     fn choinka_stoi_w_swieta_i_ma_lampki() {

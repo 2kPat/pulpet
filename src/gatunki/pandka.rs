@@ -32,7 +32,7 @@ impl Postac for Zwierzak {
         self.ciemne
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
-        let m = (z.czas * lerp(2.2, 9.0, z.radosc)).sin() * lerp(3.0, 5.0, z.radosc) * (1.0 - z.sen * 0.8) + ((z.krok - 0.2) * TAU).sin() * 3.5 * z.ruch;
+        let m = rytm(z.czas, 2.2, 9.0, z.radosc, 0.0) * lerp(3.0, 5.0, z.radosc) * (1.0 - z.sen * 0.8) + ((z.krok - 0.2) * TAU).sin() * 3.5 * z.ruch;
         p.obroc(m - 3.0 * z.zlosc, 0.0, 0.0);
         let os = miedzy(
             &[(8., 2.), (-12., 6.), (-28., -6.), (-34., -33.), (-29., -62.), (-17., -86.)],
@@ -109,7 +109,7 @@ impl Postac for Zwierzak {
         }
     }
 
-    fn na_tulowiu(&self, p: &mut Plotno, _z: &Poza) {
+    fn na_tulowiu(&self, p: &mut Plotno, z: &Poza) {
         // Bambus przechodzi przed brzuszkiem, a za łapkami i głową.
         let (rosnie, wysoko) = self.bambus;
         if rosnie > 0.02 {
@@ -128,6 +128,10 @@ impl Postac for Zwierzak {
             }
             for kat in [-36.0, 4.0, 40.0] {
                 listek(p, (120., gora + 3.0), kat, 24.0 * rosnie, 0x79B85F);
+            }
+            // Dalsza łapka obejmuje łodygę od przodu; ta ze szkieletu chowa się wtedy za tułowiem (ujemne `lapki`).
+            if z.slupek > 0.7 && z.lapki.1 < 0.0 {
+                lapka(p, self, ((146., 152.), (124., 144.0 - 60.0 * z.lapki.1)), true, z.stroj.rekaw(), z.stroj.rekawiczki.then_some(But::Rekawiczka));
             }
         }
     }
@@ -161,7 +165,7 @@ impl Postac for Zwierzak {
                 trik: 0.0,
                 ruch: 0.0,
                 slupek: z.slupek.max(trzyma),
-                lapki: (lapki(0.0), lapki(3.14) + 0.9 * (gladko(t, 0.52, 0.56) - gladko(t, 0.66, 0.7))),
+                lapki: (lapki(0.0), lapki(3.14) - 0.45 * trzyma + 1.35 * (gladko(t, 0.52, 0.56) - gladko(t, 0.66, 0.7))),
                 sen: z.sen * zwykle,
                 smutek: z.smutek * zwykle,
                 zlosc: z.zlosc * zwykle,

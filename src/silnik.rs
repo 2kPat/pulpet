@@ -254,6 +254,10 @@ pub struct Silnik {
     kier: f32,
     przod: f32,
     uklad: Uklad,
+    /// Resztka poprzedniego układu: gaśnie w ułamku sekundy, więc żaden stan nie zaczyna się przeskokiem.
+    reszta: Uklad,
+    /// Układ z poprzedniej klatki i stan, w którym powstał.
+    poprzedni: (Uklad, Stan),
     w_pysku: Option<Rzecz>,
     stan: Stan,
     t: f32,
@@ -287,6 +291,10 @@ pub struct Silnik {
 pub const MARG: [f32; 4] = [76.0, 72.0, 72.0, 34.0];
 /// Miejsce obok domku, po lewej.
 pub const MARG_DOMKU: [f32; 4] = [100.0, 0.0, 0.0, 0.0];
+
+/// Z jakiej wysokości spada puszczony, w jednostkach rysunku, i ile to trwa.
+const SPADEK: f32 = 16.0;
+const CZAS_SPADKU: f32 = 0.13;
 
 /// Ile pikseli szarpania trzeba, żeby odebrać kursor.
 const MOC_CHWYTU: f32 = 2600.0;
@@ -338,6 +346,8 @@ impl Silnik {
             kier: 1.0,
             przod: 1.0,
             uklad: Uklad::default(),
+            reszta: Uklad { sx: 0.0, sy: 0.0, ..Default::default() },
+            poprzedni: (Uklad::default(), Stan::Stoi),
             w_pysku: None,
             stan: Stan::Stoi,
             t: 0.0,
@@ -786,6 +796,9 @@ impl Silnik {
         if self.trzymany() {
             let max = 1400.0;
             self.v = (self.v_kursora.0.clamp(-max, max) * 0.7, self.v_kursora.1.clamp(-max, max) * 0.7);
+            // Wisiał nad ziemią, więc zanim siądzie na łapki, chwilę spada.
+            self.y += SPADEK * self.s;
+            self.poprzedni.0.lot += SPADEK;
             self.zacznij(Stan::Laduje, 0.7);
         }
     }
@@ -865,7 +878,7 @@ impl Silnik {
         }
         self.kursor = we.kursor;
         self.t += dt;
-        self.poza.czas += dt;
+        self.tyknij(dt);
         self.glaskanie = (self.glaskanie - 90.0 * dt).max(0.0);
         self.po_kursorze -= dt;
         self.po_sniegu -= dt;
@@ -888,6 +901,7 @@ impl Silnik {
             self.odruch();
         }
         let c = self.krok_stanu(dt, we, sw);
+        self.wygladz_uklad(dt);
         self.krok_pozy(dt, c);
         self.posluchaj(dt);
         if self.fajerwerki > 0.0 {
@@ -918,6 +932,24 @@ impl Silnik {
             Stan::Stoi | Stan::Siedzi | Stan::Smutny | Stan::Ignoruje => 0.033,
             _ => 0.016,
         };
+    }
+
+    /// Różnica między ostatnim układem poprzedniego stanu a pierwszym nowego rozkłada się na kilka klatek.
+    fn wygladz_uklad(&mut self, dt: f32) {
+        let (r, u, (przed, stan)) = (&mut self.reszta, self.uklad, self.poprzedni);
+        let k = (-15.0 * dt).exp();
+        for q in [&mut r.dx, &mut r.lot, &mut r.obrot, &mut r.sx, &mut r.sy] {
+            *q *= k;
+        }
+        if self.t <= dt || stan != self.stan {
+            r.dx += przed.dx - u.dx;
+            r.lot += przed.lot - u.lot;
+            // Pełny obrót to ta sama poza.
+            r.obrot += (przed.obrot - u.obrot + 180.0).rem_euclid(360.0) - 180.0;
+            r.sx += przed.sx - u.sx;
+            r.sy += przed.sy - u.sy;
+        }
+        self.poprzedni = (u, self.stan);
     }
 
     fn krok_dymka(&mut self, dt: f32, bezczynny: f32) {
@@ -1181,16 +1213,19 @@ impl Silnik {
                 let cel = if po == Po::Domek { cel } else { self.w_ekranie(cel) };
                 let d = odl((self.x, self.y), cel);
                 let predkosc = if self.w_locie { 260.0 } else if bieg { 300.0 } else { 88.0 } * self.g.tempo * (self.s / 0.625).clamp(0.7, 1.6);
-                let k = (d / (28.0 * self.s)).min(1.0) * predkosc / d.max(0.01);
+                // Im szybciej biegnie, tym wcześniej hamuje, więc nie przelatuje celu i nie musi zawracać.
+                let k = (d / (28.0 * self.s).max(predkosc / 4.5)).min(1.0) * predkosc / d.max(0.01);
                 cel_v = ((cel.0 - self.x) * k, (cel.1 - self.y) * k);
                 c.patrz = (0.5, 0.0);
                 c.radosc = if matches!(po, Po::Rzecz | Po::Oddaj | Po::Schowaj(_)) { 0.45 } else { 0.0 };
                 c.zlosc = if self.foch > 0.0 { 1.0 } else { 0.0 };
                 // Ląduje tuż przed celem.
                 c.leci = (self.w_locie && d > 48.0 * self.s) as u8 as f32;
+                // Jedzenie doturlało się bliżej: zaczyna jeść i cofa się pyszczkiem do niego, zamiast zawracać.
+                let przy_misce = po == Po::Rzecz && self.rzecz.as_ref().is_some_and(|r| r.zabawa.is_none() && r.z < 2.0 && odl((self.x, self.y), (r.x, r.y + 14.0 * self.s)) < 78.0 * self.s);
                 if we.lewy && po == Po::Kursor {
                     self.zacznij(Stan::Siedzi, 3.0);
-                } else if d < 9.0 * self.s + 3.0 {
+                } else if d < 9.0 * self.s + 3.0 || przy_misce {
                     self.doszedl(po, sw);
                 } else if self.t > self.dl {
                     self.zacznij(Stan::Siedzi, 2.0);
@@ -1205,7 +1240,9 @@ impl Silnik {
                 if t == Trik::Odruch {
                     let mut z = Poza { czas: self.poza.czas, patrz: c.patrz, ..Default::default() };
                     self.uklad = self.postac().ruch_odruchu(k, &mut z);
+                    // Odruch opisuje ruch zwierzaka patrzącego w prawo.
                     self.uklad.dx *= self.przod.signum();
+                    self.uklad.obrot *= self.przod.signum();
                     self.poza.mrug = self.poza.mrug.max(z.mrug);
                     self.poza.odruch = k.max(0.001);
                     self.poza.krok = if z.krok > 0.0 { z.krok } else { self.poza.krok };
@@ -1320,8 +1357,10 @@ impl Silnik {
                 c.pysk = 0.55;
                 let s = self.s;
                 // Wisi za kark: kark (130, 62) jest dokładnie pod kursorem.
-                self.x = self.kursor.0 - self.kier * 20.0 * s;
-                self.y = self.kursor.1 + 148.0 * s;
+                // Podniesiony dolatuje do ręki, a potem już się jej trzyma.
+                let tempo = 16.0 + 900.0 * self.t * self.t;
+                dojdz(&mut self.x, self.kursor.0 - self.kier * 20.0 * s, tempo, dt);
+                dojdz(&mut self.y, self.kursor.1 + 148.0 * s, tempo, dt);
                 let w = (self.v_kursora.0 * 0.045).clamp(-34.0, 34.0);
                 dojdz(&mut self.uklad.obrot, w + (self.t * 6.0).sin() * 3.0, 9.0, dt);
                 self.v = (0.0, 0.0);
@@ -1333,8 +1372,10 @@ impl Silnik {
                 cel_v = self.v;
                 let tarcie = (-3.4 * dt).exp();
                 self.v = (self.v.0 * tarcie, self.v.1 * tarcie);
-                let k = 0.2 * (-self.t * 7.0).exp() * (self.t * 24.0).cos();
-                self.uklad = Uklad { sx: 1.0 + k, sy: 1.0 - k, ..Default::default() };
+                // Najpierw krótki spadek, potem spłaszczenie i sprężynowanie.
+                let po = (self.t - CZAS_SPADKU).max(0.0);
+                let k = 0.24 * (-po * 7.0).exp() * (po * 22.0).sin();
+                self.uklad = Uklad { lot: SPADEK * (1.0 - (self.t / CZAS_SPADKU).powi(2)).max(0.0), sx: 1.0 + k, sy: 1.0 - k, ..Default::default() };
                 let p = self.w_ekranie((self.x, self.y));
                 (self.x, self.y) = (lerp(self.x, p.0, 0.3), lerp(self.y, p.1, 0.3));
                 if koniec {
@@ -1359,8 +1400,8 @@ impl Silnik {
                 (self.x, self.y) = p;
                 self.v = (0.0, 0.0);
                 self.kier = v.0.signum();
-                c.ruch = tempo * 1.2;
-                self.poza.krok = (self.poza.krok + dt * 2.2 * tempo).fract();
+                c.ruch = tempo * 1.6;
+                self.przebieraj(v.0.hypot(v.1) * tempo * dt);
                 self.uklad.obrot = (self.t * 26.0).sin() * (2.0 + 9.0 * zmeczenie) * (szarpniecie / 6.0).min(1.0);
                 c.radosc = if zmeczenie < 0.5 { 0.45 } else { 0.0 };
                 c.zlosc = if zmeczenie > 0.6 { 0.7 } else { 0.0 };
@@ -1401,7 +1442,7 @@ impl Silnik {
                 droga += krok;
                 self.x += kier * krok;
                 c.ruch = 0.5 + 0.9 * sila;
-                self.poza.krok = (self.poza.krok + przodem * kier * krok / (50.0 * self.s)).rem_euclid(1.0);
+                self.przebieraj(przodem * kier * krok);
                 if krok > 0.0 {
                     if fastrand::f32() < dt * 7.0 {
                         self.znak(Znak::Para, if pcha { 65.0 } else { 90.0 }, 200.0);
@@ -1465,7 +1506,8 @@ impl Silnik {
                 // Zamach do tyłu, potem szybki wyrzut całym ciałem.
                 let k = (self.t / 0.6).min(1.0);
                 let wyrzut = (-(self.t - 0.6).max(0.0) * 5.0).exp();
-                self.uklad.obrot = if self.t < 0.6 { -20.0 * k * k * (3.0 - 2.0 * k) } else { 18.0 * wyrzut } * self.kier;
+                let zamach = -20.0 * k * k * (3.0 - 2.0 * k);
+                self.uklad.obrot = lerp(zamach, 18.0 * wyrzut, zabawy::plynnie(self.t, 0.56, 0.66)) * self.kier;
                 c.radosc = if self.t > 0.6 { 1.0 } else { 0.0 };
                 if self.t > 0.6 && !rzucona {
                     self.stan = Stan::Rzuca { rzucona: true };
@@ -1525,8 +1567,8 @@ impl Silnik {
                 };
                 self.x = nowy;
                 self.uklad.obrot = kier * (7.0 + 2.0 * k + 2.0 * (self.t * 9.0).sin());
-                c.ruch = 0.9;
-                self.poza.krok = (self.poza.krok + v * dt / (50.0 * s)).fract();
+                c.ruch = 1.2;
+                self.przebieraj(v * dt);
                 c.patrz = (0.7, 0.3);
                 if fastrand::f32() < dt * 8.0 {
                     self.znak(Znak::Snieg, 165.0, 205.0);
@@ -1591,9 +1633,16 @@ impl Silnik {
             self.y += self.v.1 * dt;
             let predkosc = self.v.0.hypot(self.v.1);
             if self.stan != Stan::Laduje && predkosc > 6.0 {
-                c.ruch = c.ruch.max((predkosc / (95.0 * self.g.tempo.max(0.5))).clamp(0.35, 1.6));
-                self.poza.krok = (self.poza.krok + predkosc * dt / (78.0 * self.s)).fract();
-                if self.v.0.abs() > 14.0 {
+                // 1,3 to zwykły chód, a od 1,6 bieg, niezależnie od wielkości zwierzaka na ekranie.
+                let v = predkosc / (68.0 * self.g.tempo.max(0.5) * (self.s / 0.625).clamp(0.7, 1.6));
+                c.ruch = c.ruch.max(v.clamp(0.35, 1.6));
+                // Ciężcy i powolni w biegu tylko wydłużają krok.
+                let galop = if self.postac().chod() == Chod::Wlasny { 0.0 } else if self.g.tempo < 0.8 { 0.4 } else { 1.0 };
+                c.chod = 1.0 + galop * ((v - 1.8) / 1.4).clamp(0.0, 1.0);
+                // Do miski poprawia się przodem do niej, więc czasem tyłem.
+                let je = matches!(self.stan, Stan::Je(_));
+                self.przebieraj(if je { self.v.0 * self.kier } else { predkosc } * dt);
+                if self.v.0.abs() > 14.0 && !je {
                     self.kier = self.v.0.signum();
                 }
             }
@@ -1604,6 +1653,11 @@ impl Silnik {
             }
         }
         c
+    }
+
+    /// Łapki przebierają dokładnie tak szybko, jak przesuwa się ciało; `droga` w pikselach, ujemna = tyłem.
+    fn przebieraj(&mut self, droga: f32) {
+        self.poza.krok = (self.poza.krok + droga / (dlugosc_kroku(self.postac(), self.poza.ruch.max(0.35), self.poza.chod) * self.s)).rem_euclid(1.0);
     }
 
     fn miejsce_przy_rzeczy(&self, p: P) -> P {
@@ -1742,10 +1796,13 @@ impl Silnik {
     }
 
     fn krok_pozy(&mut self, dt: f32, c: Cele) {
+        let kica = self.postac().chod() == Chod::Kica;
         let z = &mut self.poza;
         z.stroj = self.ust.stroj;
+        z.kica = kica;
         dojdz(&mut z.leci, c.leci, 6.0, dt);
         dojdz(&mut z.ruch, c.ruch * (1.0 - z.leci), 10.0, dt);
+        dojdz(&mut z.chod, c.chod, 7.0, dt);
         dojdz(&mut z.siad, c.siad, 9.0, dt);
         dojdz(&mut z.sen, c.sen, 5.0, dt);
         dojdz(&mut z.radosc, c.radosc, 12.0, dt);
@@ -1766,18 +1823,29 @@ impl Silnik {
         if self.do_mrugniecia < -0.1 {
             self.do_mrugniecia = los(1.8, 5.0);
         }
-        dojdz(&mut self.przod, self.kier, 22.0, dt);
+        // Obrót trwa zawsze tyle samo: rusza i kończy łagodnie, bo szerokość to sinus.
+        self.przod += (self.kier - self.przod).clamp(-9.0 * dt, 9.0 * dt);
     }
 
     // ---------- Obrazki ----------
-    /// Klatka zwierzaka; punkt (OS, ZIEMIA) płótna leży na (x, y) ekranu.
-    pub fn klatka(&self) -> Pixmap {
-        let (k, z) = (self.postac(), &self.poza);
-        let mut u = self.uklad;
+    fn uklad_klatki(&self) -> Uklad {
+        let z = &self.poza;
+        let (mut u, r) = (self.uklad, &self.reszta);
+        (u.dx, u.lot, u.obrot, u.sx, u.sy) = (u.dx + r.dx, u.lot + r.lot, u.obrot + r.obrot, u.sx + r.sx, u.sy + r.sy);
+        // Kołysanie w biegu wokół łap na ziemi, a nie wokół środka ciała.
+        let kat = pochylenie(z) * self.przod.signum();
+        u.obrot += kat;
+        u.dx += (ZIEMIA - 145.0) * kat.to_radians().sin();
         u.lot += z.leci * (44.0 + 5.0 * (z.czas * 25.0).sin());
         // Obrót jest w układzie ekranu, a odbicie liczy się wcześniej, stąd znak.
         u.obrot *= self.przod.signum();
-        u.sx *= if self.przod.abs() < 0.15 { 0.15 * self.przod.signum() } else { self.przod };
+        u.sx *= self.przod.signum() * (self.przod.abs() * PI / 2.0).sin().max(0.35);
+        u
+    }
+    /// Klatka zwierzaka; punkt (OS, ZIEMIA) płótna leży na (x, y) ekranu.
+    pub fn klatka(&self) -> Pixmap {
+        let (k, z) = (self.postac(), &self.poza);
+        let u = self.uklad_klatki();
         let pm = obraz_z(self.s, MARG, |p| {
             let miejsce = if let Stan::Miejsce(r) = self.stan { Some(r) } else { None };
             if let Some(r) = miejsce {
@@ -1810,8 +1878,9 @@ impl Silnik {
         });
         let mut wynik = Pixmap::new(pm.width(), pm.height()).unwrap();
         if self.stan != Stan::Trzymany {
-            let c = 1.0 / (1.0 + u.lot / 60.0);
-            Plotno::nowe(&mut wynik, Transform::from_row(self.s, 0.0, 0.0, self.s, MARG[0] * self.s, MARG[1] * self.s)).elipsa(OS, 211.0, 60.0 * c, 7.0 * c, alfa(0x14261D, 0.16 * c));
+            let c = 1.0 / (1.0 + u.lot.max(0.0) / 60.0);
+            let x = OS + k.cien_x(z) * u.sx.signum();
+            Plotno::nowe(&mut wynik, Transform::from_row(self.s, 0.0, 0.0, self.s, MARG[0] * self.s, MARG[1] * self.s)).elipsa(x, 211.0, 60.0 * c, 7.0 * c, alfa(0x14261D, 0.16 * c));
         }
         self.cienie_zabawy(&mut wynik);
         wynik.draw_pixmap(0, 0, pm.as_ref(), &PixmapPaint::default(), Transform::identity(), None);
@@ -1871,6 +1940,7 @@ struct Cele {
     lapki: P,
     mrug: f32,
     ruch: f32,
+    chod: f32,
     siad: f32,
     sen: f32,
     radosc: f32,
@@ -1892,7 +1962,7 @@ fn uklad_triku(t: Trik, k: f32) -> Uklad {
         Trik::Popisowa | Trik::Odruch => {}
         Trik::Salto => {
             let lot = (k - 0.25) / 0.5;
-            let g = if lot < 0.0 { 0.15 * gladko(0.0, 0.2) } else if lot < 1.0 { -0.07 * (lot * PI).sin() } else { 0.17 * (-(k - 0.75) * 12.0).exp() * ((k - 0.75) * 26.0).cos() };
+            let g = if lot < 0.0 { 0.15 * gladko(0.0, 0.2) * (1.0 - gladko(0.2, 0.25)) } else if lot < 1.0 { -0.07 * (lot * PI).sin() } else { 0.2 * (-(k - 0.75) * 12.0).exp() * ((k - 0.75) * 26.0).sin() };
             (u.sx, u.sy) = (1.0 + g, 1.0 - g);
             if (0.0..1.0).contains(&lot) {
                 u.lot = 34.0 * 4.0 * lot * (1.0 - lot) * 0.9;
@@ -2097,6 +2167,27 @@ mod testy {
         }
     }
     #[test]
+    fn lapki_nie_slizgaja_sie_po_ziemi() {
+        for (id, bieg) in [("pies", false), ("pies", true), ("krolik", false), ("krolik", true), ("kaczka", false), ("slon", true)] {
+            let (mut z, mut sw) = (silnik(), Atrapa::default());
+            z.ust.gatunek = id.into();
+            z.g = gatunki::znajdz(id).unwrap();
+            (z.x, z.y) = (100.0, 700.0);
+            z.zacznij(Stan::Idzie { cel: (1800.0, 700.0), bieg, po: Po::Nic }, 60.0);
+            z.w_locie = false;
+            przez(&mut z, &mut sw, 1.0, (0.0, 0.0));
+            for _ in 0..60 {
+                let (x, a) = (z.x, wymach(&z.poza, TYL_B));
+                przez(&mut z, &mut sw, 1.0 / 60.0, (0.0, 0.0));
+                let b = wymach(&z.poza, TYL_B);
+                if a.1 == 0.0 && b.1 == 0.0 {
+                    let slizg = (z.x - x) / z.s + b.0 - a.0;
+                    assert!(slizg.abs() < 0.1, "{id}, bieg {bieg}: {slizg}");
+                }
+            }
+        }
+    }
+    #[test]
     fn przynosi_pilke() {
         let (mut z, mut sw) = (silnik(), Atrapa::default());
         przez(&mut z, &mut sw, 0.1, (900.0, 500.0));
@@ -2255,6 +2346,7 @@ mod testy {
                     let mut q = Poza { sen, stroj: stroj.clone(), ..Default::default() };
                     if t == Trik::Odruch {
                         z.uklad = z.postac().ruch_odruchu(k, &mut q);
+                        (z.uklad.dx, z.uklad.obrot) = (z.uklad.dx * przod, z.uklad.obrot * przod);
                         q.odruch = k;
                     }
                     q.trik = if t == Trik::Popisowa { k } else { 0.0 };

@@ -119,9 +119,10 @@ impl Postac for Zwierzak {
         let t = zaslona(z.odruch);
         if t > 0.12 {
             // Kita owija się z przodu i zakrywa pyszczek; biały koniec na nosie.
-            let k = |t: P| (t.0 * 0.95 + 74.0, t.1 * 0.97 + 186.0);
-            let obrys = miedzy(&KITA_STOI.map(k), &[(66., 192.), (88., 213.), (146., 215.), (194., 192.), (196., 120.), (90., 118.), (92., 148.), (88., 170.), (74., 184.)], t);
+            let obrys: [P; 9] = [(66., 192.), (88., 213.), (146., 215.), (194., 192.), (196., 120.), (90., 118.), (92., 148.), (88., 170.), (74., 184.)];
             p.grupa(|p| {
+                // Wysuwa się zza biodra, gdy ta z tyłu się chowa.
+                p.skaluj(t, t, 78.0, 206.0);
                 p.obroc((z.czas * 2.6).sin() * 1.5, 120.0, 190.0);
                 // Kosmyk na nosku, między oczami.
                 let s = gladko(t, 0.75, 1.0).max(0.01);
@@ -134,18 +135,20 @@ impl Postac for Zwierzak {
                 });
                 self.kita(p, &obrys);
                 p.przytnij(&plama(&obrys), |p| {
-                    p.linia(&[(172., 149.), (204., 170.)], 24.0, alfa(ciemniej(self.kita, 0.12), s));
-                    p.plama(&[(176., 92.), (168., 112.), (179., 122.), (166., 131.), (174., 143.), (156., 148.), (150., 162.), (128., 154.), (108., 166.), (92., 156.), (60., 160.), (60., 92.)], alfa(self.koniec_kity, s));
+                    p.linia(&[(172., 149.), (204., 170.)], 24.0, ciemniej(self.kita, 0.12));
+                    p.plama(&[(176., 92.), (168., 112.), (179., 122.), (166., 131.), (174., 143.), (156., 148.), (150., 162.), (128., 154.), (108., 166.), (92., 156.), (60., 160.), (60., 92.)], self.koniec_kity);
                 });
                 p.plama(&kosmyk, self.koniec_kity);
             });
         }
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
-        if zaslona(z.odruch) > 0.12 {
+        let chowa = 1.0 - zaslona(z.odruch) / 0.5;
+        if chowa < 0.01 {
             return;
         }
-        let m = (z.czas * lerp(2.6, 11.0, z.radosc)).sin() * lerp(5.0, 11.0, z.radosc) * (1.0 - z.sen * 0.85)
+        p.skaluj(chowa, chowa, 0.0, 0.0);
+        let m = rytm(z.czas, 2.6, 11.0, z.radosc, 0.0) * lerp(5.0, 11.0, z.radosc) * (1.0 - z.sen * 0.85)
             + ((z.krok - 0.2) * TAU).sin() * 6.0 * z.ruch;
         p.obroc(m * (1.0 - 0.7 * z.smutek) - 8.0 * z.zlosc * (1.0 - z.radosc), 0.0, 0.0);
         p.skaluj(0.95, 0.97, 0.0, 0.0);
@@ -214,6 +217,10 @@ impl Postac for Zwierzak {
 
     fn sztuczka(&self) -> (&'static str, f32) {
         ("Nurkuje w śnieg", 3.0)
+    }
+    fn cien_x(&self, z: &Poza) -> f32 {
+        // Do zaspy i z powrotem.
+        -34.0 * gladko(z.trik, 0.02, 0.16) + 88.0 * gladko(z.trik, 0.16, 0.325) - 54.0 * gladko(z.trik, 0.72, 0.93)
     }
     fn calosc(&self, p: &mut Plotno, z: &Poza) -> bool {
         let t = z.trik;

@@ -1,7 +1,7 @@
 use super::{
     lis::listek,
     panda::gladko,
-    zebra::{kopyto, na_ciele, na_oczach, nogi},
+    zebra::{goly, kopyto, na_ciele, na_oczach, nogi, rekawiczka_na_wierzch},
 };
 use crate::{plotno::*, szkielet::*};
 use std::f32::consts::{PI, TAU};
@@ -32,7 +32,7 @@ impl Postac for Zwierzak {
         self.lapki
     }
     fn ogon(&self, p: &mut Plotno, z: &Poza) {
-        let m = (z.czas * lerp(2.0, 8.0, z.radosc)).sin() * lerp(5.0, 13.0, z.radosc) * (1.0 - 0.8 * z.sen) + ((z.krok - 0.2) * TAU).sin() * 7.0 * z.ruch;
+        let m = rytm(z.czas, 2.0, 8.0, z.radosc, 0.0) * lerp(5.0, 13.0, z.radosc) * (1.0 - 0.8 * z.sen) + ((z.krok - 0.2) * TAU).sin() * 7.0 * z.ruch;
         p.obroc(m + 14.0 * z.radosc.max(z.ruch.min(1.0)) + 44.0 * z.siad.max(z.sen).max(z.slupek) + 14.0 * z.sen, 0.0, 0.0);
         p.linia(&[(8., 0.), (-9., 0.), (-18., 10.), (-21., 26.)], 6.5, ciemniej(self.futro, 0.08));
         p.plama(&[(-19., 20.), (-13., 30.), (-15., 42.), (-23., 51.), (-30., 43.), (-29., 30.), (-24., 21.)], self.grzywa);
@@ -57,7 +57,8 @@ impl Postac for Zwierzak {
         let mut grzywa: Vec<P> = (0..=8).map(|i| self.na_szyi(z, 0.12 + i as f32 * 0.11, if i % 2 == 0 { -1.22 } else { -1.62 + w })).collect();
         grzywa.extend([self.na_szyi(z, 1.0, 0.0), self.na_szyi(z, 0.1, 0.0)]);
         p.plama(&grzywa, self.grzywa);
-        let boki = [(0.0, -1.0), (0.3, -1.0), (0.6, -1.0), (1.0, -1.0), (1.0, 1.0), (0.6, 1.0), (0.3, 1.0), (0.0, 1.0), (-0.12, 0.0)];
+        let dol = if z.stroj.kurtka { 0.12 } else { 0.0 };
+        let boki = [(dol, -1.0), (0.3, -1.0), (0.6, -1.0), (1.0, -1.0), (1.0, 1.0), (0.6, 1.0), (0.3, 1.0), (dol, 1.0), (dol - 0.12, 0.0)];
         let szyja = plama(&boki.map(|(u, v)| self.na_szyi(z, u, v)));
         p.wypelnij(&szyja, pion(138.0, self.futro, 208.0, ciemniej(self.futro, 0.16)));
         let (a, b) = (self.na_szyi(z, 0.0, 0.0), self.na_szyi(z, 1.0, 0.0));
@@ -72,6 +73,7 @@ impl Postac for Zwierzak {
     fn efekty(&self, p: &mut Plotno, z: &Poza) {
         let [_, przod_d, tyl, przod] = nogi(z);
         self.noga(p, z, tyl, false, false);
+        rekawiczka_na_wierzch(p, z);
         if na_oczach(z) {
             self.noga(p, z, przod_d, false, true);
         }
@@ -133,7 +135,7 @@ impl Postac for Zwierzak {
         let odskok = (1.0 - z.sen) * 16.0 * (po * 34.0).sin() * (-po * 11.0).exp() + 7.0 * gladko(z.odruch, 0.02, 0.09) * (1.0 - gladko(z.odruch, 0.1, 0.2)) + 2.5 * pije * (z.odruch * 60.0).sin();
         let w_gorze = gladko(t, 0.28, 0.36) - gladko(t, 0.48, 0.57);
         // Zamach w dół, wystrzał w górę i powrót na sprężynie.
-        let sztuczka = 74.0 * w_gorze - 16.0 * (gladko(t, 0.17, 0.26) - gladko(t, 0.28, 0.32)) - 20.0 * (o * 58.0).sin() * (-o * 13.0).exp();
+        let sztuczka = 56.0 * w_gorze - 16.0 * (gladko(t, 0.17, 0.26) - gladko(t, 0.28, 0.32)) - 20.0 * (o * 58.0).sin() * (-o * 13.0).exp();
         // Do zakrywania oczu głowa schodzi tam, gdzie sięgają łapki.
         let skala = lerp(GLOWA, 1.0, z.zakrywa);
         Uklad {
@@ -160,7 +162,7 @@ impl Postac for Zwierzak {
         ("Sięga po listek", 3.6)
     }
     fn calosc(&self, p: &mut Plotno, z: &Poza) -> bool {
-        // Ujemny `trik` = rysunek w środku: całość zmniejszona, żeby zmieściła się długa szyja.
+        // Ujemny `trik` = rysunek w środku: całość zmniejszona tak samo jak na co dzień.
         if z.trik < 0.0 {
             return false;
         }
@@ -178,9 +180,8 @@ impl Postac for Zwierzak {
             radosc: z.radosc.max(gladko(t, 0.57, 0.6) - gladko(t, 0.92, 1.0)),
             ..*z
         };
-        let s = lerp(CALA, 0.64, gladko(t, 0.0, 0.1) - gladko(t, 0.6, 0.74));
         p.grupa(|p| {
-            p.skaluj(s, s, OS, ZIEMIA);
+            p.skaluj(CALA, CALA, OS, ZIEMIA);
             rysuj(p, self, &z0);
             // Listek spada kołysząc się, a po złapaniu znika w pyszczku.
             let rosnie = gladko(t, 0.08, 0.16) * (1.0 - gladko(t, 0.52, 0.8));
@@ -188,7 +189,7 @@ impl Postac for Zwierzak {
                 let u = self.uklad_glowy(&z0);
                 let g = srodek_glowy(self, &z0);
                 let pysk = (g.0 + u.dx + 9.0, g.1 - u.lot + 29.0);
-                let leci = (160.0 + (t * 34.0).sin() * 13.0, lerp(-34.0, 6.0, (t / 0.34).min(1.0)));
+                let leci = (174.0 + (t * 34.0).sin() * 13.0, lerp(-16.0, 24.0, (t / 0.34).min(1.0)));
                 let (x, y) = lerp_p(leci, pysk, gladko(t, 0.31, 0.35));
                 p.przesun(x, y);
                 // W pyszczku układa się w bok, żeby nie zasłaniać oka.
@@ -295,18 +296,18 @@ impl Zwierzak {
     }
     fn noga(&self, p: &mut Plotno, z: &Poza, (a, b): (P, P), dalsza: bool, przod: bool) {
         let (nogawka, but) = if przod { (z.stroj.kurtka, z.stroj.rekawiczki) } else { (z.stroj.spodenki, z.stroj.buty) };
-        if but {
-            return;
-        }
         if !self.skarpetki && !nogawka {
             let (dx, dy) = kierunek(a, b);
             for (i, (v, bok, r)) in [(-0.05, -2.0, 0.62), (0.4, 3.5, 0.54), (0.68, -4.5, 0.42)].into_iter().enumerate() {
-                if !dalsza || v > 0.5 {
+                if (!dalsza || v > 0.5) && v < goly(a, b, but) {
                     let s = lerp_p(a, b, v);
                     let r = self.r * r;
                     self.lata(p, (s.0 - dy * bok, s.1 + dx * bok), (r, r), i + przod as usize);
                 }
             }
+        }
+        if but {
+            return;
         }
         let k = ciemniej(self.grzywa, 0.25);
         kopyto(p, (a, b), if dalsza { ciemniej(k, 0.2) } else { k });
