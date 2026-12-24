@@ -1,0 +1,73 @@
+[rysunek]
+domek: Domek. Drzwi się zamykają, to najważniejsze. Wyglądam tylko, czy wszyscy poszli.
+namiot: Namiot. Biwak w pojedynkę, wreszcie. Fuk. No dobrze, ty możesz zajrzeć.
+podest: Półka. Hop. Siedzę. Tu na górze nikt nie zagaduje. Fuk.
+schody: Schody. Sapię, sapię, sapię… No, wszedłem. Bisu nie będzie.
+lozko: Łóżko. Kładę się. Za dziurki w prześcieradle nie odpowiadam.
+krzeslo: Krzesło. Siadam. Po mnie lepiej sprawdzić, czy nie został kolec.
+chmura: Chmurka. Miękko. Leżę. Jak zacznie padać, to nie ja ją przekłułem.
+jablko: Jabłko. Zjem normalnie, pyszczkiem. Na plecach nosi się tylko plotki.
+marchewka: Marchewka. Nie ucieka, czyli to nie robaczek. Smakuje kredką. Bywało gorzej.
+ryba: Ryba. Ja robię w chrząszczach. Skubnę kontur i udam zadowolenie.
+kosc: Kość. Gdzie kość, tam pies. Zjadam kreski szybko i znikam.
+lody: Lody. Mleczne nie dla jeża, zimne tym bardziej. Te są z kresek. Ujdą.
+tort: Tort. Czyli przyjdą goście. Zjadam kreski, zanim zdążą zapukać.
+grzyb: Grzyb. Najlepszy byłby z robaczkiem w środku. A tu same kreski. Mlask.
+pilka: Piłka. Okrągła, milczy, ucieka od ludzi. Pcham. Polubiliśmy się.
+balon: Balon. Podszedłem. Dotknąłem noskiem. Odleciał. Rozsądny balon.
+slonce: Słońce. Grzeję brzuszek, jedyne miejsce bez kolców. Nie patrz.
+ksiezyc: Księżyc. Moja lampa. Ziewam, bo dopiero wstałem. U mnie to ranek.
+serce: Serce. Fuk. Coś mi kapie z noska. Nieważne. Zostaw je tu, dobrze?
+gwiazda: Gwiazda. Życzenie: cisza. I żeby ktoś siedział w niej obok. Tyle.
+kwiatek: Kwiatek. Niuch. Ładny. Niuch. Nie mów nikomu, że powąchałem dwa razy.
+drzewo: Drzewo. Daje cień, daje liście, nic nie mówi. Siadam. Ideał sąsiada.
+choinka: Choinka. Też kłuje, a wszyscy ją lubią. Jest nadzieja. Tańczę. Krótko.
+balwan: Bałwan. Czyli zima, a ja nie śpię. Hop. Tak, to był podskok z radości.
+buzka: Buźka się uśmiecha. No dobrze. Proszę. Taka sama mina. Wystarczy.
+ludzik: To ty. Hm. Z kresek też miło cię widzieć. Cześć. I nic więcej nie powiem.
+kotek: Kot. Cześć. Jedna zasada: bez pacania łapą. To dla twojego dobra.
+prezent: Prezent. Nie trzeba było. Fuk. A co w środku? Pytam z nudów.
+auto: Auto. Skoro już muszą jeździć, to niech prowadzi jeż. Brum. Powoli.
+duch: Duch! FUK! Zwiewam! Gości bez zapowiedzi nie przyjmuję!
+parasol: Parasol. Wielki liść z rączką. Wchodzę pod spód i proszę nie pukać.
+spirala: Spirala. Zwija się lepiej ode mnie. Kręci mi się w głowie. Z zazdrości.
+strzalka: Strzałka. Nikt mi nie będzie mówił, gdzie iść. Biegnę tam, bo sam chcę.
+blyskawica: Błyskawica! Pstryk, kulka! Wołaj mnie, jak niebo się uspokoi!
+
+[rysuje]
+Hm. Coś tu powstaje. Siedzę obok. Zupełnym przypadkiem.
+Kreska w lewo, kreska w prawo. Nie żebym był ciekaw. Co to będzie?
+
+[nie_wiem]
+Nie wiem, co to. Stoi, milczy, nic nie chce. Już lubię.
+Kopiec kreta? Kapeć? Powiedz, to przestanę zgadywać. Fuk.
+Niuch, niuch. Pachnie kreską. Więcej nie wywąchałem, pomóż.
+
+[zmazane]
+Zmazane. Hm. Porządek jest. Rysunku trochę szkoda. Trochę bardzo.
+
+[uwieziony]
+Kółko dookoła jeża. Cicho, pusto, miło… Zaraz. A którędy do liści?
+O nie. Pułapka. Fuk. Lubię być sam, ale wolę sam o tym decydować.
+Obwąchałem całą kreskę. Drzwi brak. Dzwonka też. To akurat dobrze.
+
+[prosi]
+Młotek. Kreska. Puk. Więcej nie powiem. No dobrze: proszę.
+Gumką też można. Nie ponaglam. Tylko sapię w twoją stronę.
+
+[wolny]
+Wyszedłem. Dziękuję. Drugi raz tego nie powiem, więc proszę zapamiętać.
+Wolność. Pachnie liśćmi. W nagrodę można mnie pogłaskać. Raz. Krótko.
+
+[sam_wyszedl]
+Nudno było. Wylazłem górą. Tak, jeże się wspinają. Nie, nie powtórzę.
+
+[zepsute]
+Huk. Kawałki. A ten rysunek nikomu nie wadził. Szanowałem go za to.
+Rozbite. Kto to pozamiata? Ja mam kolce, nie miotłę.
+
+[mlotek]
+Fuk! Młotkiem w jeża? Mnie nic nie jest. Za to młotek ma dziurki.
+
+[sciana]
+Kreska w poprzek drogi. Sapię i włażę. Omijać nie będę, mam swoją dumę.

@@ -1,0 +1,73 @@
+[rysunek]
+domek: Domek! Nora, tylko że nad ziemią. Przez okno pierwsze wyglądają uszy.
+namiot: Namiot na pustyni! Wchodzę, parzę miętę, a karawana niech poczeka.
+podest: Podest! Wskakuję i siadam. Od razu mam lepszy zasięg w uszach!
+schody: Schody! Każdy stopień gra inną nutę. Na samej górze słyszę już sąsiadów.
+lozko: Łóżko bez ziarenka piasku? Luksus! Jedno ucho pod głowę, drugie za kołdrę.
+krzeslo: Krzesło! Siadam. Oparcie na plecy jest, a gdzie oparcie na uszy?
+chmura: Chmura! Na Saharze widuję jedną na rok. Leżę i boję się mrugnąć.
+jablko: Jabłko! Ugryzłem, a echo wróciło zza trzeciej wydmy. Soczyste!
+marchewka: Marchewka! Chrupię, a w uszach mam całą kopalnię. Pyszny hałas!
+ryba: Ryba na pustyni! Ktoś się bardzo zgubił. Zjadam, zanim zapyta o drogę.
+kosc: Kość! Lis by ją zakopał, ale szkoda pulpitu. Schrupię same kreski.
+lody: Lody! U nas wytrzymują cztery sekundy. Liżę kreski, szybko, szybko!
+tort: Tort! Słyszę, jak trzeszczą świeczki. Chrup… a krem trzeszczy jak kredka!
+grzyb: Grzyb! Czyli gdzieś padało? Opowiedz mi o deszczu, a ja schrupię kreski.
+pilka: Piłka! Turla się i dudni jak bęben. Pcham ją łapką, delikatnie!
+balon: Balon! Dotknąłem i poleciał. Uff, uszy już się szykowały na wielkie BUM.
+slonce: Słońce! Stare znajome z Sahary. Rozkładam uszy jak dwa leżaki.
+ksiezyc: Księżyc nad wydmami… Słyszę, jak cicho świeci. Ziewam po czubki uszu.
+serce: Serce! Cii… słyszę, jak bije. A nie, to moje. Zawsze tak przy tobie.
+gwiazda: Gwiazda! Życzenie mówię szeptem. Kto ma słyszeć, ten usłyszy.
+kwiatek: Kwiatek! Wącham i słyszę w środku pszczołę. Przepraszam, ja tylko na chwilkę.
+drzewo: Drzewo! Dla fenka to już cała oaza. Rozsiadam się i nalewam herbatę.
+choinka: Choinka! Bombki dzwonią, uszy klaszczą, a ja tańczę. Hop, hop!
+balwan: Bałwan! U nas lepi się z piasku i gorzej stoi. Skaczę, aż uszy łopoczą!
+buzka: Buźka z uśmiechem od ucha do ucha! Powtarzam, a u mnie to kawał drogi.
+ludzik: Salam! To ty! Podobieństwo świetne, tylko uszy mogłyby być większe.
+kotek: Salam, kotku! Ładne uszka, takie kieszonkowe. Napijesz się mięty?
+prezent: Prezent! Przykładam ucho… coś szeleści! Mogę rozpakować? Po cichutku?
+auto: Auto! Ja w środku, uszy za oknem. Brum przez wydmy, tylko nie trąb!
+duch: Duch! Uciekam! W ogóle go nie słyszałem, a ja słyszę WSZYSTKO!
+parasol: Parasol! Chowam się. Lewe ucho weszło, prawe też… no, prawie.
+spirala: Spirala jak muszla! Przyłożyłem ucho i teraz szumi, i kręci się cały ekran.
+strzalka: Strzałka! Tam jest oaza? Biegnę! Uszy już dobiegły.
+blyskawica: Błyskawica! Zaraz będzie grzmot, a ja mam TAKIE uszy! Kulę się!
+
+[rysuje]
+Skrob, skrob… Słyszę, jak rośnie ta kreska. Co to będzie?
+Patrzę cichutko zza wydmy. Nawet uszy wstrzymały oddech.
+
+[nie_wiem]
+Przyłożyłem ucho, a to nic nie mówi. Zdradzisz mi szeptem, co to?
+Wielbłąd bez garbów? Garby bez wielbłąda? Poddaję się!
+Fatamorgana! Widzę, że coś jest, tylko nie wiem co. Pomożesz?
+
+[zmazane]
+Szur i po rysunku. Wiatr na wydmach robi dokładnie tak samo.
+
+[uwieziony]
+Kreska dookoła? Słyszę echo własnych uszu. O nie, pułapka!
+Nora bez wyjścia! A ja zawsze kopię cztery. Kto to projektował?
+Krążę jak karawana bez mapy: kreska, kreska i znowu ta sama kreska.
+
+[prosi]
+Stuknij młotkiem w kreskę. Tylko cichutko, bo uszy mam tuż obok!
+Szepczę: gumka. Szepczę głośniej: młotek! Słychać mnie po tamtej stronie?
+
+[wolny]
+Otwarte! Słyszę wiatr, wydmy i własną radość! Dziękuję!
+Uszy wyszły pierwsze, reszta za nimi! Za ratunek stawiam herbatę!
+
+[sam_wyszedl]
+Herbata mi stygła, więc przeskoczyłem górą. Uszy robiły za skrzydła.
+
+[zepsute]
+TRZASK! Dla ciebie to rysunek, a dla mnie bęben przy samym uchu!
+Rozsypał się jak zamek z suchego piasku. Słyszałem każdy okruszek.
+
+[mlotek]
+Ajaj, tylko nie w ucho! Dzwoni mi teraz jak cała karawana!
+
+[sciana]
+Kreska? Dla mnie to wydma, tylko chudsza. Wdrapuję się, uszy trzymają pion.

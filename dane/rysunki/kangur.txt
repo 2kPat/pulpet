@@ -1,0 +1,73 @@
+[rysunek]
+domek: Domek! Szatnia z okienkiem! Wyglądam i pytam: kiedy gramy?
+namiot: Namiot! Obóz sportowy! Wchodzę, a o szóstej wszyscy na poranne skoki!
+podest: Podium! Hop i jestem pierwszy! Posiedzę tu, dopóki nie zagrają hymnu.
+schody: Schody! Po jednym stopniu? Nigdy! Hop, hop i melduję się na szczycie!
+lozko: Łóżko! Sen to też trening. Zaczynam od trzech godzin leżenia na boku.
+krzeslo: Krzesło! Zwykle siadam na ogonie, ale niech i on ma przerwę.
+chmura: Chmura! Trampolina z waty! Wskoczyłem, leżę i nie wracam na ziemię!
+jablko: Jabłko! Przerwa na witaminy! Gryz w pierwszej połowie, gryz w drugiej.
+marchewka: Marchewka! Trzymam lewą, chrupię całą buzią. Dieta mistrzów!
+ryba: Ryba! Bez nóg, a taka szybka! Zjem kontur i może też się tak nauczę.
+kosc: Kość! Fajna do rzutów na odległość, gorsza do jedzenia. Schrupię kreski!
+lody: Lody po meczu! Trener pozwala tylko na kreski. Trenerze, zmień zdanie!
+tort: Tort dla zwycięzców! Kreski zjem od razu, za krem zrobię sto przysiadów.
+grzyb: Grzyb! Jedna nóżka, i to bez kolana. Nie poskacze! Chrupię go na niby.
+pilka: Piłka! Moja! Pcham, gonię, pcham! Kto stoi na bramce? No kto?!
+balon: Balon! Podanie w górę i… nie spada! Sędzio, co teraz?!
+slonce: Słońce! Australijska pogoda! Grzeję mięśnie, lewą stronę najpierw.
+ksiezyc: Księżyc! Czyli koniec meczu na dziś. Aaach, ziewam aż po czubek ogona.
+serce: Serce! Moje wali jak po sprincie, a przecież stoję. To przez ciebie!
+gwiazda: Gwiazda! Życzę sobie do niej doskoczyć. Dziś spróbuję do połowy.
+kwiatek: Kwiatek dla mistrza? Wącham i dziękuję mamie oraz kibicom!
+drzewo: Drzewo! Ławka rezerwowych w cieniu! Zerkam w górę, czy nie śpi tam koala.
+choinka: Choinka! Kto wyżej, gwiazda czy ja? Hop w lewo, hop w prawo, tańczymy!
+balwan: Bałwan! W Australii takich nie mamy! Hop, hop, hop, przybij patyk!
+buzka: Uśmiechnięta buźka, jak po wygranej! Mam taką samą, popatrz! Remis!
+ludzik: To ty! Siema! Piątka lewą! O, jesteś z kresek, to przybiję delikatnie.
+kotek: Siema, kocie! Podobno zawsze lądujesz na cztery łapy. Nauczysz mnie?
+prezent: Prezent! Puchar? Rękawice? Kieszonka?! Skaczę, dopóki nie otworzymy!
+auto: Auto! Tak podróżują ci, którzy nie skaczą? Brum! Wolno coś.
+duch: Duch! Odskok na osiem metrów! Z takim się nie boksuję, nie ma w co trafić!
+parasol: Parasol! Mecz przerwany z powodu deszczu. Chowam się i czekam na gwizdek!
+spirala: Spirala! Dziesięć okrążeń samym wzrokiem i… ojej, boisko się przechyla.
+strzalka: Strzałka! Kierunek jest, start! Hop, hop, kangury nie mają wstecznego!
+blyskawica: Błyskawica! Unik! Kulę się za ogonem i proszę o przerwę w grze!
+
+[rysuje]
+Kreska wystartowała! Siedzę na trybunach i kibicuję!
+Co to będzie, co to będzie? Nie umiem czekać bez podskakiwania!
+
+[nie_wiem]
+Obejrzałem to nawet z wyskoku i dalej nie wiem. Co to?
+Narada drużyny! Płotek? Puchar? Kangur do góry nogami?
+Sędziowie sprawdzają powtórkę. Ja stawiam na trampolinę! Zgadłem?
+
+[zmazane]
+Rysunek zszedł z boiska! Wpuszczamy rezerwowego, rysuj!
+
+[uwieziony]
+O nie, pułapka! Boisko mniejsze niż ja! Jak tu wziąć rozbieg?
+Kreska dookoła, czyli ring! Dobrze, a gdzie jest przeciwnik?
+Zamknięto mnie w polu karnym! Sędzio, którędy się stąd wychodzi?
+
+[prosi]
+Młotek! Podaję do ciebie, uderzasz w kreskę i wracam do gry!
+Proszę o gumkę albo młotek! W zamian nauczę cię lewego prostego!
+
+[wolny]
+Jestem z powrotem na boisku! Dziękuję! Hop, hop, piątka lewą!
+Zwycięska akcja w ostatniej minucie! Dziękuję, ten punkt jest twój!
+
+[sam_wyszedl]
+Doliczony czas minął, więc wyskoczyłem górą. Skok wzwyż zaliczony!
+
+[zepsute]
+Faul na rysunku! Młotek dostaje czerwoną kartkę i siada na ławce!
+Rysunek rozbity na części! Czas na przerwę i dobry klej!
+
+[mlotek]
+Ej, gong wisi obok ringu, a nie na mojej głowie! Która to runda?
+
+[sciana]
+Płotek na trasie! Zamiast przeskoczyć, wskakuję na niego. Punkty za styl!

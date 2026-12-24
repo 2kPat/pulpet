@@ -1,0 +1,73 @@
+[rysunek]
+domek: Domek z kresek. Wejdę na chwilę, czyli do wieczora, i popatrzę przez okno.
+namiot: Namiot. W środku cicho, na zewnątrz rzeka. Biwak można uznać za udany.
+podest: Równa półka. Siadam. Stąd świat wygląda na jeszcze spokojniejszy.
+schody: Na schody wchodzę jak na górę, czyli bez zegarka. O, już szczyt. Ładna tu cisza.
+lozko: Łóżko pojawiło się samo. Nie będę się sprzeczać z przeznaczeniem. Dobranoc.
+krzeslo: Całe życie siadam na ziemi, a tu proszę, krzesło. Miła odmiana.
+chmura: Chmura wygląda na kogoś, kto się nie spieszy. Położę się, odpoczniemy razem.
+jablko: Gryzę jabłko powoli, żeby każda kreska miała swoją chwilę.
+marchewka: Marchewka przyszła do mnie sama. Chrup. Dobrze, że jest takie popołudnie.
+ryba: Znam się z rybami z rzeki, to dobre sąsiadki. Podjadam więc same kreski.
+kosc: Kość zostawiam psom. Zjem sam kontur, smakuje jak kredka po deszczu.
+lody: Po gorącym źródle lody są w sam raz. Zlizuję kreski, reszta niech płynie.
+tort: Tort bez okazji to najlepsza okazja. Skubię kreski, świeczki niech migoczą.
+grzyb: Ten grzyb rósł bez pośpiechu i tak go zjem. Smakuje ołówkiem i ciszą.
+pilka: Szturcham piłkę nosem i patrzę, dokąd popłynie. Niech sama wybierze.
+balon: Dotknęłam balonu, a on poszedł do nieba. Nie zatrzymuję. Każdy ma swoją drogę.
+slonce: Słońce na wyciągnięcie łapki. Mrużę oczy i grzeję boki, najpierw jeden.
+ksiezyc: Rzeka lubi nosić księżyc na plecach. Aaach, ziewnęłam mu na dobranoc.
+serce: Serce. Ciepło mi jak w źródle, a przecież jeszcze nie weszłam do wody.
+gwiazda: Proszę gwiazdę, żeby jutro było takie jak dziś. Może z arbuzem.
+kwiatek: Nie zrywam kwiatka i nie jem. Wącham i jestem mu wdzięczna, że stoi.
+drzewo: Siadam w cieniu drzewa. Ono szumi, ja słucham. Bardzo udana rozmowa.
+choinka: Choinka pachnie lasem. Kołyszę się obok niej. To taniec, tylko spokojny.
+balwan: Bałwan to woda, która wstała popatrzeć na świat. Aż sobie podskoczę z radości. O.
+buzka: Miła buźka. Oddaję jej ten sam uśmiech, niech krąży po ekranie.
+ludzik: Znam tę twarz, zwykle patrzy na mnie z drugiej strony szyby. Dzień dobry.
+kotek: Dzień dobry, kocie. Możesz położyć się na moim grzbiecie, wszyscy tak robią.
+prezent: Nie muszę wiedzieć, co jest w prezencie. Chociaż kokarda trochę mnie kusi.
+auto: Jadę autem tak wolno, że mijają mnie żółwie. Machamy sobie i jest miło.
+duch: Duch. Cofam się o krok, spokojnie, ale jednak. No dobrze, o trzy kroki.
+parasol: Lubię deszcz. Pod parasolem lubię go jeszcze bardziej, tak ładnie stuka.
+spirala: Spirala. Woda też tak krąży, zanim się uspokoi. Usiądę, bo krążę razem z nią.
+strzalka: Strzałka wie, dokąd iść, więc jej zaufam. Biegnę. Jak na mnie, to biegnę.
+blyskawica: Błyskawica. Kulę się cicho i liczę do grzmotu. Każda burza kiedyś się wypada.
+
+[rysuje]
+Twoja ręka rysuje, moje oczy odpoczywają. Dobrze nam razem idzie.
+Nie pytam, co to będzie. Rysunek sam powie, kiedy skończy.
+
+[nie_wiem]
+Nie wiem, co to jest. I wiesz, można z tym spokojnie żyć.
+Może arbuz, a może góra. Obie odpowiedzi są przyjemne. Która jest twoja?
+Patrzę i patrzę. Kamień? Obłok? Powiedz mi, gdy znajdziesz chwilę.
+
+[zmazane]
+Był rysunek i odpłynął. Ekran znowu jest gładki jak woda o świcie.
+
+[uwieziony]
+Kreska dookoła. Można powiedzieć: pułapka. Ja powiem: basen, tylko bez wody.
+O nie, nie da się wyjść. Dobrze, że i tak nigdzie się nie wybierałam.
+Zamknięta w kółku. Arbuz też siedzi w skórce i nie narzeka.
+
+[prosi]
+Posiedziałam, pomyślałam. Młotek leży w przyborniku i chyba też się nudzi.
+Gdyby gumka przepłynęła przez tę kreskę, popłynęłabym za nią. Bez pośpiechu.
+
+[wolny]
+Znowu mam całą rzekę dla siebie. Dziękuję. To był ładny gest.
+Jestem wolna. Czuję się tak samo, tylko szerzej. Dobra z ciebie dusza.
+
+[sam_wyszedl]
+Czekałam, aż ściana odejdzie. Nie odeszła, więc wyszłam górą.
+
+[zepsute]
+Stuk i po rysunku. Nic nie trwa wiecznie, nawet ołówek.
+Rozsypał się na same kreski. Posiedźmy przy nim chwilę w ciszy.
+
+[mlotek]
+To był młotek? Myślałam, że ptaszek siada mi na głowie. Poproszę lżej.
+
+[sciana]
+Kreska stoi na drodze. Nie spieram się z nią, po prostu na nią wejdę.

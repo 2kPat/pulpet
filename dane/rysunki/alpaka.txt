@@ -1,0 +1,73 @@
+[rysunek]
+domek: Domek! Garderoba z okienkiem. Wyglądam co chwilę, żeby nikt się nie stęsknił.
+namiot: Namiot! Biwak z klasą, mmm… Szukam tylko haczyka na lusterko.
+podest: Podest! Nareszcie ktoś pomyślał o cokole. Siadam i proszę podziwiać.
+schody: Schody! Idę powoli, jak po nagrodę. Kwiaty odbiorę na samej górze.
+lozko: Łóżko! Sen dla urody zaczynam natychmiast. Budzić tylko z grzebieniem.
+krzeslo: Krzesło jak u fryzjera! Siadam. Tylko końcówki, proszę, ani milimetra więcej.
+chmura: Chmurka! Kładę się i już nie widać, gdzie kończy się ona, a zaczynam ja.
+jablko: Jabłuszko! Gryzę od najładniejszej strony. Czyli od każdej, mmm…
+marchewka: Marchewka! Chrupię z lewego profilu, wtedy smakuje najlepiej.
+ryba: Rybka? Ja jestem na sianku, skarbie. Skubnę tylko kreskę, dla towarzystwa.
+kosc: Kość? To chyba pomyłka w zamówieniu. Zjem sam kontur, on nie tuczy.
+lody: Lody! Od prawdziwych skleiłaby mi się grzywka. Kreski liżę śmiało.
+tort: Tort dla gwiazdy! Zjadam same kreski, bo trzeba dbać o linię.
+grzyb: Grzyb w kapeluszu! Nóżkę z kresek schrupię, a kapelusz przymierzę. Twarzowy.
+pilka: Piłka! Popycham ją noskiem, krok, obrót. To nie mecz, to choreografia.
+balon: Balonik! Musnęłam go noskiem i odleciał. Tak działam na wszystkich.
+slonce: Słońce, mój osobisty reflektor! Grzeję loczki i proszę nie zasłaniać.
+ksiezyc: Księżyc! Jaki profil, prawie jak mój. Mmm… aaa… i już ziewam.
+serce: Serce! Od wielbicieli? Mmm… aż mi się wełna zakręciła ze wzruszenia.
+gwiazda: Gwiazda dla gwiazdy! Życzę sobie stu lat dobrej fryzury.
+kwiatek: Kwiatek! Wącham, mmm… Pasowałby mi za ucho, prawda?
+drzewo: Drzewo! Siadam w cieniu, bo na słońcu widać mi odrosty.
+choinka: Choinka! Tańczymy obie, ja kołyszę szyją, a ona bombkami.
+balwan: Bałwan! Skaczę z zachwytu, a on marznie. Kto mu zrobi szalik z mojej wełny?
+buzka: Uśmiechnięta buźka! Robię taką samą minę. Zdjęcie, szybko, póki trzymam!
+ludzik: Toż to ty, skarbie! Witaj! Podobieństwo jest, tylko fryzurę bym poprawiła.
+kotek: Dzień dobry, kotku! Wąsy cudne, uszka też. Kto cię czesze?
+prezent: Prezent! Jeśli to nowy grzebień, rozpłaczę się z wdziękiem. Można rozpakować?
+auto: Auto! Wsiadam jak na premierę. Tylko powoli, bo wiatr mi zdejmie grzywkę!
+duch: Duch! Proszę nie podchodzić, pluję na trzy metry! Nawet przez prześcieradło!
+parasol: Parasol! Chowam się, grzywka pierwsza. Po deszczu wyglądałabym jak mop.
+spirala: Spirala! Jaki skręt, jak świeży loczek! Patrzę i kręci mi się w szyi.
+strzalka: Strzałka pokazuje, gdzie wybieg! Biegnę, a przed publicznością zwolnię.
+blyskawica: Błyskawica! Kulę się! Jedna taka i mam trwałą do Wielkanocy!
+
+[rysuje]
+Mmm… Portret? Jeśli mój, to proszę nie żałować miejsca na grzywkę.
+Wcale nie podglądam, tylko prostuję szyję. Co to będzie?
+
+[nie_wiem]
+Sztuka nowoczesna! Kiwam głową, jakbym rozumiała. Co to jest?
+Peruka? Kapelusz na wesele? Zdradź mi, nikomu nie wynucę.
+Mmm? To było „mmm” ze znakiem zapytania. Podpowiesz?
+
+[zmazane]
+Rysunek starty! A ja już wybierałam do niego ramę. Dobrze, że zostałam ja.
+
+[uwieziony]
+Kreska z każdej strony? Mmm… rozumiem, cenne eksponaty się ogradza.
+O nie, pułapka! I to bez lustra! Tak się nie traktuje gwiazdy.
+Bez sianka, bez wyjścia, wszystko w jednym kolorze. Kto urządzał to wnętrze?
+
+[prosi]
+Młotek jest w przyborniku, skarbie. Jedno eleganckie stuknięcie i wychodzę.
+Proszę gumką, delikatnie, jak przy cieniowaniu grzywki. Mmm?
+
+[wolny]
+Wolna! Teraz poproszę wiatr we włosy i werble. Dziękuję, skarbie!
+Mmm, mmm! To hymn wdzięczności. Zanuciłabym głośniej, ale się wzruszyłam.
+
+[sam_wyszedl]
+Wyszłam górą, z gracją. Szyja długa, tylko cierpliwość krótka.
+
+[zepsute]
+Młotkiem w dzieło sztuki? Nawet ja nie pluję na obrazy!
+Rysunek w kawałkach… Szkoda, tak korzystnie przy nim wyglądałam.
+
+[mlotek]
+Młotkiem we fryzurę?! Nic nie poczułam przez wełnę, ale ta grzywka!
+
+[sciana]
+Kreska w poprzek wybiegu? Wchodzę na nią. Z góry i tak wyglądam lepiej.

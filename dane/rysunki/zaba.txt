@@ -1,0 +1,63 @@
+[rysunek]
+domek: Domek, czyli mój letni pałacyk! Wchodzę i pozdrawiam tłumy z okna.
+namiot: Namiot na królewskie łowy! Wchodzę, a muchy proszę wpuszczać pojedynczo.
+podest: Kładka dla monarchini! Hop, zasiadam na kresce. Proszę o ukłon.
+schody: Schody pałacowe! Wspinam się dostojnie, hop po hopie. Szczyt! Fanfary!
+lozko: Królewskie łóżko! Baldachim dorysujemy później. Kum… dobranoc.
+krzeslo: Krzesło? W mojej obecności każde krzesło to tron. Zasiadam!
+chmura: Chmura! Mokra i miękka, taka lilia na niebie. Dwór przenosi się wyżej!
+jablko: Jabłko królewskie, znak władzy! Zjadam samą kredkę, władza zostaje.
+marchewka: Marchewka? Podniebienie królowej zna tylko muchy. Skosztuję kreski, kum.
+ryba: Ryba! Sąsiadka ze stawu?! Zjem tylko kredkę, a jej wyślę przeprosiny.
+kosc: Kość na królewskim stole? Co za kucharz! Kredkę jednak dokończę.
+lody: Lody! Nareszcie coś zimniejszego ode mnie. Język w ruch, mlask!
+tort: Tort na moją koronację! Która to już? Nieważne, ciap i po torcie!
+grzyb: Grzyb! Zwykle siadam pod nim w deszcz. Dziś mój daszek idzie na deser.
+pilka: Złota kula z bajki! To znaczy piłka. Toczę ją i księcia nie szukam!
+balon: Balon! Dotknęłam łapką i odleciał. Mianuję go posłem do chmur!
+slonce: Król Słońce i Królowa Żaba! Wygrzewamy się na równych prawach.
+ksiezyc: Księżyc! Pora na wieczorny koncert. Kum… uaaa… koncert odwołany.
+serce: Serce! Poddani mnie kochają! Kum… korona zsunęła mi się ze wzruszenia.
+gwiazda: Gwiazda! Życzenie wydaję dekretem: codziennie mucha, w niedzielę dwie!
+kwiatek: Kwiat dla królowej! Wącham, przyjmuję hołd i pytam, gdzie muszka.
+drzewo: Drzewo! Też nosi koronę, więc to rodzina. Siadam w cieniu krewnego.
+choinka: Choinka! Otwieram bal dworski! Kum w lewo, kum w prawo, obrót!
+balwan: Bałwan! Ambasador zimy, którą zwykle przesypiam! Hop na powitanie, hop!
+buzka: Uśmiechnięta buźka! Odwzajemniam najszerszym uśmiechem w stawie.
+ludzik: Portret nadworny! To ty! Wieszamy nad tronem, kłaniam się pierwsza.
+kotek: Kot! Witam na dworze. Nadaję ci tytuł Pierwszego Mruczącego.
+prezent: Prezent, dar dla korony! Rozpakuję osobiście. Czy w środku coś bzyczy?
+auto: Kareta bez koni! Auto dla królowej! Brum-kum, dookoła stawu!
+duch: Duch! Nie ma go na liście gości! Królowa wycofuje się do stawu, kum!
+parasol: Parasol! Ja deszcz uwielbiam, ale korona rdzewieje. Chowam się.
+spirala: Spirala! Kręgi na wodzie, kręgi w głowie… Zatrzymajcie królestwo!
+strzalka: Strzałka! Orszak rusza tam! Królowa na przedzie, hop, hop, hop!
+blyskawica: Błyskawica bez zapowiedzi! Kum! Kulę się, ale z godnością!
+[rysuje]
+Coś powstaje nad moim stawem! Kum, przyglądam się zza liścia.
+Zamówienia nie składałam, ale ciekawość korony rośnie z każdą kreską.
+[nie_wiem]
+Dzieło wybitne, dwór zachwycony. A teraz szeptem… co to właściwie jest?
+Czy to mucha? Proszę powiedzieć, że mucha. A jeśli nie, to co?
+Rada stawu obradowała i nie zgadła. Proszę o wyjaśnienie na piśmie. Kum?
+[zmazane]
+Rysunek zniknął szybciej niż mucha! Kum! Ogłaszam żałobę do obiadu.
+[uwieziony]
+Królową zamknięto w kółku! Kum, gdzie moja straż i gdzie mój liść?!
+Fosa dookoła mnie, tylko ktoś zapomniał nalać wody! Skandal!
+Moje królestwo zmalało do jednego kółka. Kum… poddanych zero.
+[prosi]
+Nakazuję użyć młotka! Kum, to znaczy uprzejmie proszę. Bardzo uprzejmie.
+Kto zmaże ten mur gumką, otrzyma pół stawu i tytuł do kompletu!
+[wolny]
+Królowa wolna! Dziękuję i odznaczam cię Orderem Złotej Muchy!
+Kum, kum, hurra! Granice otwarte! Korona jest ci dozgonnie wdzięczna.
+[sam_wyszedl]
+Królowe nie czekają. Skoczyłam górą, to w końcu moja specjalność. Kum!
+[zepsute]
+Kto burzy moje królestwo młotkiem?! Kum! Pozwolenia nie podpisywałam!
+Łup! Zabytek w gruzach! Ogłaszam zbiórkę muszek na odbudowę.
+[mlotek]
+Proszę nie pukać w majestat! Guza nie ma, ale korona się przekrzywiła!
+[sciana]
+Szlaban? Dla królowej? Hop na kreskę, stąd lepiej widać poddanych!

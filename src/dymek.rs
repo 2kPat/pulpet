@@ -92,20 +92,32 @@ fn maluj(tekst: &str, dpi: f32, ogonek_x: f32, spiew: Option<usize>, staly: bool
         p.linia(&[(x + 3.2 * dpi, y - 6.5 * dpi), (x + 8.5 * dpi, y - 3.0 * dpi)], 2.8 * dpi, FIOLET);
     }
     let (ox, oy) = (x0 + margines + nuta, y0 + margines * 0.7);
+    // Słowa, które dopiero przyjdą, są bledsze.
+    wpisz(&mut pm, &uklad, (ox, oy), |bajt| if spiew.is_none() { 0x14261D } else if bajt < koniec { FIOLET } else { 0x9A9FA8 });
+    pm
+}
+/// Jeden wiersz tekstu wyśrodkowany w punkcie.
+pub fn napis(pm: &mut Pixmap, tekst: &str, rozmiar: f32, (cx, cy): P, kolor: u32) {
+    let mut uklad = Layout::new(CoordinateSystem::PositiveYDown);
+    uklad.append(&[&*CZCIONKA], &TextStyle::new(tekst, rozmiar, 0));
+    let szer = uklad.glyphs().iter().map(|g| g.x + g.width as f32).fold(0.0, f32::max);
+    wpisz(pm, &uklad, (cx - szer / 2.0, cy - uklad.height() / 2.0), |_| kolor);
+}
+/// `kolor` dostaje położenie litery w bajtach tekstu.
+fn wpisz(pm: &mut Pixmap, uklad: &Layout, (ox, oy): P, kolor: impl Fn(usize) -> u32) {
+    let (w, h) = (pm.width() as i32, pm.height() as i32);
     for g in uklad.glyphs() {
         let (m, pokrycie) = CZCIONKA.rasterize_config(g.key);
-        // Słowa, które dopiero przyjdą, są bledsze.
-        let kol = if spiew.is_none() { [0x14, 0x26, 0x1D] } else if g.byte_offset < koniec { [0x6B, 0x3F, 0xA0] } else { [0x9A, 0x9F, 0xA8] };
+        let kol = kolor(g.byte_offset).to_be_bytes();
         for (i, &a) in pokrycie.iter().enumerate() {
-            let (x, y) = ((ox + g.x) as usize + i % m.width, (oy + g.y) as usize + i / m.width);
-            if a > 0 && x < w as usize && y < h as usize {
-                let px = &mut pm.pixels_mut()[y * w as usize + x];
+            let (x, y) = ((ox + g.x).floor() as i32 + (i % m.width) as i32, (oy + g.y).floor() as i32 + (i / m.width) as i32);
+            if a > 0 && (0..w).contains(&x) && (0..h).contains(&y) {
+                let px = &mut pm.pixels_mut()[(y * w + x) as usize];
                 let f = |t: u8, z: u8| ((t as u32 * a as u32 + z as u32 * (255 - a as u32)) / 255) as u8;
-                *px = PremultipliedColorU8::from_rgba(f(kol[0], px.red()), f(kol[1], px.green()), f(kol[2], px.blue()), px.alpha().max(a)).unwrap();
+                *px = PremultipliedColorU8::from_rgba(f(kol[1], px.red()), f(kol[2], px.green()), f(kol[3], px.blue()), f(255, px.alpha())).unwrap();
             }
         }
     }
-    pm
 }
 
 /// Ocena na karcie w grze, w jej stylu: ciemna, kanciasta płytka w metalowej ramce koloru `ramka` i ozdobna litera.

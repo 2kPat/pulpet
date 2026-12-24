@@ -1,0 +1,73 @@
+[rysunek]
+domek: W tym domku urządzam garderobę! Wchodzę, a z okna ślę fanom całusy!
+namiot: Namiot! Lemury jadą na festiwal! Biorę ogon, banana i dobry humor!
+podest: To przecież scena! Hop na deski i siadam na brzegu. Publiczność może szaleć!
+schody: Wejście gwiazdy po schodach! Krok, ogon, krok, ogon, finał na samym szczycie!
+lozko: Po trzydziestu bisach należy mi się łóżko. Światła… ogon pod nos… psss…
+krzeslo: Krzesło w pierwszym rzędzie! Siadam i oklaskuję samego siebie!
+chmura: Kto włączył maszynę do dymu? Leżę na chmurze jak w teledysku!
+jablko: Antrakt! Gryzę jabłko na trzy czwarte: chrup-pa-pa, chrup-pa-pa!
+marchewka: Śpiewam do marchewki jak do mikrofonu, a potem mikrofon znika. Mniam!
+ryba: Ryba? Mama by nie pozwoliła! Zjem tylko kreski, za to w rytmie fal!
+kosc: Kość to idealna pałeczka do bębna! Chrupię tylko kreski. Bum, cyk, bum!
+lody: Gwiazda musi chronić gardło, więc z lodów zlizuję same kreski. La, la, brr!
+tort: Miałem w finale wyskoczyć z tego tortu, a zjadłem kreski w pierwszym akcie!
+grzyb: Pan grzyb w kapeluszu, elegant jak z kabaretu! Skubię kredkę i biję brawo!
+pilka: Popycham piłkę, obrót, klask! Toczy się prosto w światła reflektorów!
+balon: Ledwo tknąłem balon, a poszybował! Tak się otwiera imprezę! Kto ma konfetti?
+slonce: Słońce! Nareszcie porządny reflektor! Brzuszek gotowy do opalania!
+ksiezyc: Księżyc to kula dyskotekowa, która gra same kołysanki. Aaach, la, la…
+serce: Serce od fanów? Od ciebie? Paski mi się rozmazały ze wzruszenia!
+gwiazda: Gwiazda poznaje gwiazdę! Życzę nam wielu bisów i słońca bez przerwy!
+kwiatek: Publiczność rzuciła mi kwiatek! Wącham, kłaniam się, dziękuję, dziękuję!
+drzewo: Pod drzewem świetna akustyka! Siadam w cieniu i ćwiczę głos: mi-mi-mi!
+choinka: Choinko, te cekiny to specjalnie dla mnie? Tańczymy, raz, dwa, trzy!
+balwan: Skaczę, klaszczę, wiruję! Bałwan stoi sztywno, ale co za chłodny styl!
+buzka: Tę buźkę mam opanowaną! Taki sam uśmiech dostaje u mnie nawet ostatni rząd!
+ludzik: Twój portret wieszam w garderobie! Witaj na liście najważniejszych gości!
+kotek: Kotek! Z takimi wąsami na pewno śpiewasz. Robimy duet czy od razu zespół?
+prezent: Prezent od wielbicieli! Werble! Mogę rozpakować? Mogę, mogę, mogę?
+auto: Limuzyna gwiazdy odjeżdża spod sceny! Prowadzę auto i macham ogonem!
+duch: Aaa! Duch w operze! Przerywam występ, nawet czarne paski mi zbladły!
+parasol: Gramy deszczową piosenkę! Ogon pod parasol, ja pod parasol i nucimy!
+spirala: Tyle piruetów na tej spirali, że mam już dwadzieścia sześć pasków! Oj, siadam.
+strzalka: Strzałka pokazuje, gdzie się dziś tańczy! Biegnę, publiczność już tupie!
+blyskawica: Kto zamawiał efekty specjalne?! Błyskawica! Owijam się ogonem i nie wychodzę!
+
+[rysuje]
+Kreska w górę, kreska w dół, a ja kiwam się do rytmu! Co to za utwór?
+Ćśś, orkiestra stroi ołówek! Zaraz premiera, już przebieram łapkami!
+
+[nie_wiem]
+Piękne! Cudowne! Brawo, bis! A… kto mi powie, co ja właśnie oklaskuję?
+Zgaduję na melodię: to wąż? To most? To mój ogon? Podpowiedz mi refren!
+Kurtyna w górę, a ja nie wiem, co dziś gramy! Zdradzisz tytuł?
+
+[zmazane]
+Scenografia zniknęła w jednej chwili! Oklaski i czekamy na drugi rysunek!
+
+[uwieziony]
+O nie, jestem w pułapce! Za kreską czekają trzy tysiące fanów!
+Kółko taneczne, a w środku tylko ja! I nikt nie wie, którędy na zewnątrz!
+Dramat w trzech aktach! Akt pierwszy: lemur, kreska i brak wyjścia!
+
+[prosi]
+Młotek na perkusję! Jedno bum w kreskę i znów jestem w trasie koncertowej!
+Śpiewam balladę o wolności! Refren: gumko, gumko, zetrzyj mi tę kreskę!
+
+[wolny]
+Wielki powrót na scenę! Dziękuję! Ta piosenka jest dla ciebie, la, la, la!
+Wolny i wdzięczny! Ogon w górę! Masz wejściówkę za kulisy na zawsze!
+
+[sam_wyszedl]
+Ile można czekać na wywołanie? Wyszedłem górą, jak przystało na gwiazdę!
+
+[zepsute]
+Łubudu! Rockowy finał! Po rysunku zostały tylko kreski i echo!
+Dekoracja w kawałkach! Nic to, zatańczę między odłamkami, na paluszkach!
+
+[mlotek]
+Ej, to nie gong, to moja głowa! Chociaż młotek trafił w czyste C, przyznaję!
+
+[sciana]
+Kreska? Nie, podwyższenie dla solisty! Wskakuję i kłaniam się w obie strony!

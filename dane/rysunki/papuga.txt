@@ -1,0 +1,63 @@
+[rysunek]
+domek: Domek! Domek! Z tego okna będę machać do wielbicieli. Ustawiać się!
+namiot: Namiot! Cyrk przyjechał, a w środku już czeka główna atrakcja. Ja!
+podest: Scena! Nareszcie! Wskakuję, siadam i czekam, aż ucichną oklaski.
+schody: Schody! Gwiazda wchodzi na górę, a orkiestra gra coraz głośniej! Fanfary!
+lozko: Łóżko! Gwiazda musi spać, żeby świecić. Cisza na widowni… chrrr… kłaaa…
+krzeslo: Krzesło reżysera! Siadam i od razu mam uwagi. Akcja! Akcja! Akcja!
+chmura: Chmura! Loża nad wszystkimi lożami! Leżę i czekam, aż ktoś poda słonecznik.
+jablko: Jabłko! Jabłko! Pestki zostawiam na bis, reszta znika. Chrup, łup!
+marchewka: Marchewka! Podobna do mikrofonu, więc najpierw piosenka, a potem chrup!
+ryba: Ryba? Ona milczy, ja gadam, nic z tego nie będzie. Dziobnę tylko kreski!
+kosc: Kość? Pomylono rekwizyty, to sztuka o psie! Dziobię, bo artystka gra do końca.
+lody: Lody! Dla głosu zabronione, dla gwiazdy obowiązkowe. Brrr! Pycha! Brrr!
+tort: Tort! A ja miałam z niego wyskoczyć! Trudno, wyjem sobie wejście.
+grzyb: Grzyb! Ukłonił mi się kapeluszem, więc go odznaczam: dziób, dziób, dziób!
+pilka: Piłka! Numer z toczeniem, bez siatki! Dziobem, łapką i proszę o brawa!
+balon: Balon! Dziobem nie wolno, bo bum! Skrzydełkiem… poleciał! I to bez prób!
+slonce: Słońce! Reflektor na mnie! Cieplej! Cieplej! Trochę w lewo i idealnie!
+ksiezyc: Księżyc! Światło na finał. Uaaa… Nie ziewam, to ćwiczenia głosowe.
+serce: Serce od publiczności! Zaniemówiłam. Ja! Zaniemówiłam! Zaniemówiłam!
+gwiazda: Gwiazda! Druga? Przecież ja już tu jestem! Dobrze, życzenie: wieczny bis!
+kwiatek: Kwiatek po występie! Wącham, kłaniam się, wącham. Naprawdę nie trzeba było!
+drzewo: Drzewo! Kulisy z liści! Siadam w cieniu, bo piórka nie mogą wypłowieć.
+choinka: Choinka! Cała w ozdobach, a i tak mam więcej kolorów. Tańczymy w duecie!
+balwan: Bałwan! Stoi jak wryty, tak się zasłuchał! Skaczę specjalnie dla niego!
+buzka: Buźka! Uśmiech do kamery! Ja też! Jeszcze raz! I jeszcze raz!
+ludzik: Moja publiczność ma portret! Dzień dobry! Dobry! Ty to ty! Ty to ty!
+kotek: Kot na widowni! Miau! To znaczy: witam! Łapki trzymamy na kolanach.
+prezent: Prezent dla artystki! Rozpakuj! Rozpakuj! Kto to mówi? Ja to mówię!
+auto: Auto dla gwiazdy! Brum! Brum! Klakson robię osobiście: kłaaa!
+duch: Duch w teatrze! „Buuu”! Kto buczy na mój występ?! Kłaaa, uciekam!
+parasol: Parasol! Fryzura uratowana! Chowam się i śpiewam w deszczu, la la!
+spirala: Kręci się! Kręci się! Spirala czy papuga? Widownia mi wiruje…
+strzalka: Strzałka! Wejście na scenę tam! Biegnę! Nie zaczynajcie beze mnie!
+blyskawica: Błyskawica! Tylu fotografów naraz?! Nie, burza! Głowa pod skrzydło!
+[rysuje]
+Robisz mi plakat? Plakat! Plakat! Patrzę, ale udaję, że nie patrzę.
+Nic nie mówię! Nic nie mówię! Komentuję tylko szeptem. Szeptem!
+[nie_wiem]
+Co to? Co to? Co to? Będę powtarzać, aż ktoś odpowie!
+Krytycy milczą. Ja milczę! To się nie zdarza! Powie ktoś, co to jest?
+Zgaduję! To ja? Ja z profilu? Ja od tyłu? No to nie wiem!
+[zmazane]
+Kto zabrał dekoracje?! Rysunek zniknął w połowie mojej kwestii!
+[uwieziony]
+Klatka?! Klatka! Klatka! Gwiazda w klatce, co za tani scenariusz!
+Dookoła kreska, a widownia po drugiej stronie! Kto tak ustawia scenę?!
+Nie ma wyjścia! Nie ma wyjścia! Powtarzam, bo brzmi dramatycznie!
+[prosi]
+Młotek! Młotek! Młotek! To nie echo, to prośba artystki!
+Zmaż kreskę gumką, a zadedykuję ci piosenkę. Albo ciszę, do wyboru!
+[wolny]
+Wolna! Wolna! Drugi akt gramy bez krat! Dziękuję ekipie ratunkowej!
+Brawo ty! Brawo ja! Gwiazda wolna, publiczność szlocha ze wzruszenia!
+[sam_wyszedl]
+Skoro nikt nie otwiera, gwiazda wychodzi górą! I to bez dublerki!
+[zepsute]
+Trach! Trach! Ładny dźwięk, włączę go do repertuaru. Trach!
+Kto rozbija dekoracje przed premierą?! Krytyk z młotkiem, no tak!
+[mlotek]
+Młotkiem w artystkę?! Reklamacja! Piórka całe, tylko duma wgnieciona!
+[sciana]
+Kreska na środku sceny? Znakomicie, podwyższenie dla mnie! Wchodzę!

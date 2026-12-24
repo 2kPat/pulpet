@@ -1,0 +1,63 @@
+[rysunek]
+domek: Domek! Wchodzę, tylko szyję muszę wystawić przez komin. Ładny widok!
+namiot: Namiot! Zmieściłam się do połowy, reszta będzie spała pod gwiazdami.
+podest: Podest dla żyrafy? Jakbym była za niska! Siadam, nogi zwijam w supełek.
+schody: Schody! Głowa już na górze, czeka na nogi. Są! Cała na szczycie!
+lozko: Łóżko! Kopytka wystają z jednej strony, głowa z drugiej. Śpię pośrodku.
+krzeslo: Krzesełko! Siadam na raty: najpierw ogonek, potem kolana. Gotowe!
+chmura: Chmurka! Znałyśmy się tylko z widzenia, a teraz na niej leżę.
+jablko: Jabłko tak nisko? Zwykle zrywam je z góry. Chrup, i zjeżdża windą!
+marchewka: Marchewka! Ona rośnie w dół, ja w górę, a spotkałyśmy się tutaj. Mniam!
+ryba: Rybka? Nie rosła na akacji, więc skubnę tylko kreski. Łaskoczą!
+kosc: Kość! Żyrafy czasem takie podgryzają, słowo. Ta z kredki też dobra.
+lody: Lody! Zimno ruszyło w dół szyi. Dam znać, kiedy dojedzie do brzuszka.
+tort: Tort piętrowy! Nareszcie ciasto na mojej wysokości. Mniam, od góry!
+grzyb: Grzybek! Taki niziutki, że schylałam się minutę. Chrup, same kreski!
+pilka: Piłka! Popchnęłam ją noskiem i toczy się, zanim nogi pojęły, że gramy.
+balon: Balonik! Trąciłam go noskiem i poleciał. Pomacham mu, będę miała blisko.
+slonce: Słońce! U mnie na górze grzeje odrobinę wcześniej. Suszę łaty.
+ksiezyc: Księżyc! Dobry wieczór, sąsiedzie. Uaaach… ziewam na całą długość.
+serce: Serduszko! Ciepło mi od różków po kopytka, a to naprawdę kawał drogi.
+gwiazda: Gwiazdka! Szepnęłam jej życzenie prosto do ucha, mam blisko.
+kwiatek: Kwiatek! Schylam się, schylam… jest! Pachnie. Warto było jechać.
+drzewo: Drzewo! Cień, chłodek i listki tuż przy nosie… Jeden mogę skubnąć?
+choinka: Choinka! Tańczę obok, a gwiazdę na czubek założę bez drabiny!
+balwan: Bałwanek! Podskakuję! Oddam mu szalik, starczy na dziesięć bałwanków.
+buzka: Buźka się uśmiecha! Odsyłam taki sam uśmiech z samej góry. Łap, leci!
+ludzik: To ty! Z mojej wysokości zawsze tak wyglądasz. Dzień dobry!
+kotek: Kotek! Dzień dobry! Gdy znów utkniesz na drzewie, wołaj mnie.
+prezent: Prezent! Oby szalik! Chociaż mój przyszedłby w trzech pudłach. Otwieramy?
+auto: Autko! Szyberdach otwarty, szyja na zewnątrz, widzę wszystkie korki. Brum!
+duch: Duch! Uciekam! Nogi już biegną, a głowa jeszcze mówi mu dzień dobry!
+parasol: Parasol! Chowam się na raty. Kopytka już suche, różki jeszcze mokną.
+spirala: Spirala! Zakręciło mi się w głowie, a stąd daleko do ziemi… Ojej!
+strzalka: Strzałka pokazuje tam! Ja to miejsce już widzę. Nogi, gonimy!
+blyskawica: Błyskawica! A ja tu najwyższa! Składam się do samej ziemi, szybciutko!
+[rysuje]
+Zaglądam ci przez ramię, z góry. Śliczna kreska! Co to będzie?
+Jeszcze nie wiem, co powstaje, ale mam najlepsze miejsce na widowni.
+[nie_wiem]
+Z góry wygląda jak placek. Schylam się… z bliska też placek. Co to?
+Czy to czyjś szalik? Za krótki! A może makaron? Powiedz mi na ucho.
+Pytam chmury, też nie wiedzą. A z góry widać wszystko! Co to jest?
+[zmazane]
+Rysunek zniknął! Szukam z góry i nigdzie go nie widać. Narysujemy nowy?
+[uwieziony]
+Ojej, zamknięta! To znaczy nogi są zamknięte, głowa jest na wolności.
+Kółko wokół kopytek! Szukam furtki, ale z góry widać, że jej nie ma.
+Ktoś mnie ogrodził jak młode drzewko w parku! Podlewać też będą?
+[prosi]
+Młotek leży w przyborniku, widzę go stąd. Stukniesz w kreskę przy kopytku?
+Zetrzyj mi gumką kawałek płotka, proszę. Nogi tęsknią za spacerem.
+[wolny]
+Dziękuję! Kopytka już tańczą, radość dojedzie do głowy za chwilę. O, jest!
+Wypuszczona! Schylam się aż do ciebie, żeby podziękować z bliska.
+[sam_wyszedl]
+Dopiero teraz widzę, że ten płotek sięga mi do kostek. Wyszłam górą.
+[zepsute]
+Ojej, stłukło się! Z góry wygląda jak puzzle. Może ktoś je ułoży?
+Młotek zrobił łup, a uszy usłyszały po chwili. Szkoda ślicznego rysunku!
+[mlotek]
+Stuk w kopytko? Głowa dowie się jutro i dopiero wtedy się oburzę!
+[sciana]
+Kreska na drodze? Jedna noga, druga, trzecia… czwarta! Stoję na niej cała!

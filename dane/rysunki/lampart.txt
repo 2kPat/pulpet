@@ -1,0 +1,73 @@
+[rysunek]
+domek: Domek. Lokal kontaktowy. Wchodzę, sprawdzam okno. Ulica czysta.
+namiot: Obozowisko w terenie. Ogon schowany w namiocie, oczy na zewnątrz.
+podest: Półka obserwacyjna. Pozioma, stabilna. Skok. Siedzę. Nikt nic nie słyszał.
+schody: Schody. Zbyt łatwe, ale wchodzę. Szczyt zajęty, widoczność znakomita.
+lozko: Podejrzanie wygodne łóżko. Zbadam sprawę z zamkniętymi oczami. Hrr…
+krzeslo: Krzesło stoi w półmroku. Siadam. Teraz to ja zadaję pytania.
+chmura: Najwyższa kryjówka w mojej karierze. Kładę się na chmurze i znikam w puchu.
+jablko: Jabłko. Lampart nie tknie owocu. Usuwam tylko kreski, taki mam rozkaz.
+marchewka: Marchewka. Przynęta na królika, znam ten numer. Zjadam dowód, czyli kredkę.
+ryba: Ryba. Cel namierzony, przejęty, spożyty. Raport złożę po oblizaniu wąsów.
+kosc: Kość miała trafić do skrytki na gałęzi. Nie trafi. Chrup.
+lody: Lody. Kryptonim „Mróz”. Zlizuję kreski, zanim informacja się rozpuści.
+tort: Sprawdzam, czy z tortu nikt nie wyskoczy. Czysto. Zjadam wyłącznie kreski.
+grzyb: Grzyb. Kapelusz na oczach, jedna noga, zero dokumentów. Kreski konfiskuję.
+pilka: Trąciłem piłkę łapą. Obiekt się toczy, śledzę go z bezpiecznej odległości.
+balon: Jedno szturchnięcie i balon uciekł w górę. Nie mam skrzydeł, pościg odwołany.
+slonce: Słońce. W pełnym świetle kamuflaż nie działa. Trudno. Grzeję cętki, po jednej.
+ksiezyc: Księżyc. Jedyny świadek moich nocnych patroli. Uaaach. Tego ziewnięcia nie było.
+serce: Serce. Brak procedury. Cętki mi zmiękły. To zostaje między nami.
+gwiazda: Wysłałem do gwiazdy życzenie. Szyfrem. Podpowiedź: drapanie za uchem.
+kwiatek: Wącham kwiatek. Podsłuchu nie wykryto. Zapach oceniam jako rozbrajający.
+drzewo: Moje drzewo. Dziś siedzę pod nim, w cieniu, żeby zmylić przeciwnika.
+choinka: Choinka. Rozkaz: nie wyróżniać się. Dlatego tańczę. Tylko dlatego.
+balwan: Bałwan. Nie mrugnął ani razu, zawodowiec. Skaczę z radości, ale bezszelestnie.
+buzka: Hasło: uśmiechnięta buźka. Odzew: moja buźka. Zgadza się, można przejść.
+ludzik: Portret pamięciowy. Rozpoznaję cię bez trudu. Witam w agencji.
+kotek: Kot. Kuzyn bez cętek, pewnie pracuje pod przykrywką. Witam ruchem ogona.
+prezent: Prezent. Nie tyka, dobrze. Szeleści, jeszcze lepiej. Mogę rozbroić kokardę?
+auto: Auto służbowe. Silnik robi brum, ale szeptem. Jadę śledzić ikony.
+duch: Duch! Znika lepiej ode mnie! Odwrót taktyczny, szybki i wcale nie paniczny.
+parasol: Klasyczny parasol szpiega. Chowam się pod nim, bo cętki mogą się rozmyć.
+spirala: Spirala. Próba hipnozy. Jestem odporny. Tylko czemu cała gałąź wiruje?
+strzalka: Strzałka. Ktoś z naszych zostawił mi trop. Biegnę, osłaniaj mnie.
+blyskawica: Błyskawica! Wykryto mnie z powietrza! Pozycja skulona, nie oddychać!
+
+[rysuje]
+Obserwuję twoją rękę. Kreska po kresce. Nie zdradzaj planu, sam go odkryję.
+Siedzę w ukryciu i notuję. Coś powstaje. Napięcie rośnie.
+
+[nie_wiem]
+Szyfr nieznany. Kto to kodował? Proszę o klucz albo chociaż o podpowiedź.
+Trzy hipotezy: mapa, pułapka, ciocia. Która jest prawdziwa?
+Agent wie wszystko. Tego akurat nie wie. Co to jest? Pytam dyskretnie.
+
+[zmazane]
+Dowód zniszczony, rysunku nie ma. Fachowa robota. Gumkę przyjmuję do zespołu.
+
+[uwieziony]
+Zasadzka. Kreska z każdej strony. Dałem się podejść jak stażysta.
+Agent w pułapce. Zachowuję spokój. Cętki trochę mniej.
+O nie. Otoczony ołówkiem. Tego na szkoleniu nie przerabialiśmy.
+
+[prosi]
+Potrzebne wsparcie z zewnątrz. Narzędzie: młotek. Cel: kreska. Dyskretnie.
+Gryps z celi: potrzebna gumka. Wiadomość zniszczyć zaraz po przeczytaniu.
+
+[wolny]
+Odbity z rąk ołówka. Dziękuję. Masz u mnie przysługę, bez pytań.
+Wolny. Dzięki. To mruczenie to nie wzruszenie, tylko szum radiostacji.
+
+[sam_wyszedl]
+Odsiecz się spóźniała. Wyszedłem górą. W aktach napiszę, że taki był plan.
+
+[zepsute]
+Rysunek rozbity jednym uderzeniem. Młotek nie zna pojęcia „po cichu”.
+Huk, kurz, same kreski. Nic nie widziałem, patrzyłem akurat w inną stronę.
+
+[mlotek]
+Młotkiem w agenta? Niczego ze mnie nie wydobędziesz. No, może jedno „ej”.
+
+[sciana]
+Blokada drogi. Narysowana. Wchodzę na nią i przejmuję kontrolę nad okolicą.

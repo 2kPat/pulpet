@@ -1,0 +1,73 @@
+[rysunek]
+domek: Domek! Wchodzę i od razu zerkam przez okienko, czy nie jedzie dostawa.
+namiot: Namiot! Magazyn polowy! Wchodzę, latarkę mam w lewym policzku.
+podest: Półka! Wreszcie ktoś pomyślał o magazynie. Hop, siadam jako pierwszy towar!
+schody: Schody! Na moje nóżki to cała góra. Jestem na szczycie! Wbijam pestkę!
+lozko: Łóżeczko! Sprawdzam, czy pod poduszką jest orzech, i zasypiam na dyżurze.
+krzeslo: Krzesło kierownika! Siadam. Nóżki nie sięgają ziemi, ale powaga jest.
+chmura: Chmurka! Miękka jak najlepsze trociny. Leżę, nocna zmiana poczeka.
+jablko: Jabłko! Jeden gryz dla mnie, dwa do policzka. Takie mamy przepisy.
+marchewka: Marchewka! Dłuższa niż ja! Wnoszę ją do magazynu po kawałku, przez buzię.
+ryba: Rybka? Prowadzę tylko ziarna. Skubnę kontur, resztę odsyłam do morza.
+kosc: Kość! Nie wejdzie do policzka nawet bokiem. Schrupię kreski i po kłopocie.
+lody: Lody! Na zimę się nie odłoży, bo popłyną. Za to kreski trzymają się świetnie!
+tort: Tort! Mmpf! Krem z kredki, trudno. Świeczki pakuję na wypadek braku prądu.
+grzyb: Grzyb! Ususzyłbym na zimę, ale rysunków się nie suszy. Mmpf, zjadam od ręki!
+pilka: Piłka! Toczy się! Ktoś zgubił kółko od kołowrotka? Pcham do naprawy!
+balon: Balon! Trąciłem noskiem, a on w górę! Nie mam półek na tej wysokości!
+slonce: Słońce! Grzeję futerko i myślę o słonecznikach. Rosną tam moje pestki!
+ksiezyc: Księżyc! Moja zmiana się zaczyna, a ja ziewam. Kto układał ten grafik?
+serce: Serduszko! Tego nie włożę do policzka. To noszę trochę niżej, w środku.
+gwiazda: Gwiazda! Życzę sobie trzeciego policzka. Albo chociaż większego drugiego.
+kwiatek: Kwiatek! Wącham i czekam, aż zrobią się z niego pestki. Mam czas do jesieni.
+drzewo: Drzewo! Siedzę pod nim z otwartą buzią. A nuż spadnie orzech.
+choinka: Choinka! Tup-tup-tup, tańczę! Na gałązki proponuję orzechy, dla porządku.
+balwan: Bałwan! Hop, hop! Taki okrągły, na pewno ma pełne policzki! Kolego!
+buzka: Buźka się uśmiecha, więc ja też! Uwaga, przy uśmiechu wypadają mi pestki.
+ludzik: To ty! Poznaję od razu, tylko policzki jakieś puste. Dzień dobry!
+kotek: Dzień dobry, panie kocie… Ja tu tylko liczę ziarenka. Nie jestem przekąską!
+prezent: Prezent! Paczka bez spisu zawartości! Muszę otworzyć, taka procedura.
+auto: Auto dostawcze! Wsiadam, brum! Kurs po pestki, wracam przed świtem.
+duch: Aaa, duch! Chowam się! Niech bierze wszystko, tylko nie słonecznik!
+parasol: Parasol! Szybko, pod spód! Jak zmoknę, to pestki mi w buzi zakiełkują!
+spirala: Spirala! Kręci gorzej niż kołowrotek. Proszę zatrzymać, ja tu wysiadam…
+strzalka: Strzałka! Droga do drugiego magazynu? Tup-tup-tup, już lecę!
+blyskawica: Błyskawica! Zwijam się w kulkę! Kto tak pstryka światłem na niebie?!
+
+[rysuje]
+O, coś nam przybywa! Szykuję półkę, tylko jeszcze nie wiem, na co.
+Siedzę cichutko i patrzę. Mmpf… oby to był orzech.
+
+[nie_wiem]
+Towar niezidentyfikowany! Do której szuflady mam to włożyć?
+To się je czy na tym się śpi? Innych rzeczy nie znam.
+Orzech w swetrze? Kołowrotek po wypadku? Podpowiedz kierownikowi!
+
+[zmazane]
+Rysunek zniknął ze stanu! A ja już przykleiłem mu karteczkę z numerem.
+
+[uwieziony]
+Ogrodzono magazyn razem z kierownikiem! Kto teraz wyda pestki?
+O nie, pułapka! Zapasów w policzkach mam na dwa dni. No, na godzinę.
+Biegam dookoła i ciągle ta sama kreska. Kołowrotek bez kołowrotka!
+
+[prosi]
+Zamawiam jeden młotek i jedno puk w kreskę! Odbiór pokwituję!
+Może być gumka, może być młotek, byle przed kolacją. Mmpf, proszę!
+
+[wolny]
+Magazyn znowu czynny! Dziękuję! Należy ci się pestka z lewego policzka!
+Pii! Wypuszczony! Pędzę sprawdzić, czy orzech beze mnie nie zmarniał!
+
+[sam_wyszedl]
+Nikt nie szedł, więc wylazłem górą. Z pełnymi policzkami, to się liczy podwójnie!
+
+[zepsute]
+Bach! Rysunek w drobnych kawałkach! Wpisuję w rubrykę „straty”.
+Stłuczka! Spokojnie, okruszki zbieram ja. Zawodowo.
+
+[mlotek]
+Pii! Nie jestem orzechem do łupania! Choć kształt podobny, przyznaję.
+
+[sciana]
+Kreska zatarasowała dostawę! Wdrapuję się razem z towarem w buzi, hop!

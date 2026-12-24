@@ -1,0 +1,63 @@
+[rysunek]
+domek: Domek! Prosta kreska, dobry gust. Wchodzę i od razu ładniej w oknie.
+namiot: Namiot! Krój trapezowy, szyk biwakowy. Wchodzę i robię za podszewkę.
+podest: Pasek! Jeden, poziomy, samotny! Siadam na nim, przecież to rodzina.
+schody: Schody to paski ułożone w górę! Wchodzę jak po wybiegu. Finał na szczycie!
+lozko: Łóżko! Pościel gładka, zebra w paski, komplet gotowy. Dobranoc…
+krzeslo: Krzesło! Siadam bokiem, bo z tej strony paski wyszczuplają.
+chmura: Chmurka! Miękka, puszysta, bez metki. Leżę jak na okładce magazynu.
+jablko: Jabłko! Fason zaokrąglony, wnętrze soczyste. Chrup, już niemodne.
+marchewka: Marchewka! Pomarańczowy pasek! Zjadam, może wyjdzie mi na grzywie.
+ryba: Ryba! Łuski zachwycające, ale jem tylko zielone. Skubnę kredkowy kontur.
+kosc: Kość! Fason ponadczasowy, kuchnia nie moja. Schrupię sam szkic.
+lody: Lody! Pastele w wafelku! Kapnęło mi na czarny pasek, ma ktoś chusteczkę?
+tort: Tort w warstwach, czyli w paski! Krem, biszkopt, krem. Zjadam krewnego!
+grzyb: Grzyb! Kapelusz trochę zeszłoroczny. Schrupię kredkę i po sprawie.
+pilka: Piłka! Trącam kopytkiem, a ona turla się prosto po pasach. Wzorowo!
+balon: Balon! Musnęłam go i odpłynął w górę. Elegancko, bez pożegnania.
+slonce: Słońce! Opalam się i ryzykuję, że białe paski dogonią czarne.
+ksiezyc: Księżyc! Srebro do czerni, klasyka wieczorowa. Uaaa… zasłonię kopytkiem.
+serce: Serduszko! Noszę je jak broszkę, na najbielszym pasku. Iii-ha…
+gwiazda: Gwiazda! Marzy mi się jeden różowy pasek. Na próbę, na weekend.
+kwiatek: Kwiatek! Wącham i już go widzę za swoim uchem. Dodatek sezonu!
+drzewo: Drzewo! Siadam, a cień kładzie mi się w paski na paskach. Niesamowite!
+choinka: Choinka! Ta to umie nosić biżuterię! Tańczę obok, stuk, stuk, obrót!
+balwan: Bałwan! Cały na biało, czarne guziki, moja szkoła! Skaczę z zachwytu!
+buzka: Buźka z uśmiechem! Zakładam taki sam, pasuje do wszystkiego.
+ludzik: Twój portret! Świetna linia, dobry humor. Witam na wybiegu!
+kotek: Kotek! Wąsy symetryczne, uszy w szpic, klasa. Zdradzisz fryzjera?
+prezent: Prezent! Rozpakujmy ostrożnie, bo wstążka idzie prosto na moją grzywę.
+auto: Auto! Jadę i sama się przepuszczam, bo pasy mam przy sobie. Brum!
+duch: Duch! Prześcieradło bez kroju i bez nóg! Iii! Galopem stąd!
+parasol: Parasol! Grzywa na deszczu traci fason, więc stoję równiutko pod spodem.
+spirala: Spirala! Pasek bez końca! Patrzę i kręci mi się od grzywy po ogon.
+strzalka: Strzałka! Kierunek mody ustalony, pędzę, zanim się zmieni!
+blyskawica: Błyskawica! Zygzak do prostych pasków? Zgroza! Kulę się w kratkę!
+[rysuje]
+Szkic nowej kolekcji? Zerkam przez ramię i wstrzymuję oddech.
+Ładnie prowadzona linia. Co to będzie? Oby coś w paski!
+[nie_wiem]
+Awangarda! Nic nie rozumiem, więc na pewno modne. Co to jest?
+To kapelusz? Kapeć? Kapeć na kapeluszu? Stylistka prosi o opis.
+Obejrzałam na czarno i na biało, a to nadal zagadka. Podpowiesz?
+[zmazane]
+Rysunek zmazany! Minimalizm poszedł dziś odrobinę za daleko.
+[uwieziony]
+Ten pasek jest za długi i idzie dookoła mnie! Kto to tak skroił?
+Iii! Zapięli mnie w obręcz! Ładna linia, tylko nie mogę jej zdjąć!
+Zebra w kółku. Wyglądam jak znak drogowy i nikt nie może przejść!
+[prosi]
+Potrzebne poprawki krawieckie! Młotkiem w lewy szew i będzie luźniej.
+Odprujesz gumką kawałek tego kółka? Dam ci za to autograf w paski!
+[wolny]
+Nareszcie luźniejszy krój! Dziękuję, w galopie mi najbardziej do twarzy!
+Iii-ha! Pasy znów otwarte dla ruchu! Masz gust i dobre serce.
+[sam_wyszedl]
+Kółko wyszło z mody, zanim ktoś przyszedł. Przestąpiłam górą, z gracją.
+[zepsute]
+Łup! Styl zburzony, dosłownie. A tak ładnie pasował do pulpitu!
+Rysunek w strzępach! Krytycy powiedzą, że to sztuka. Ja, że bałagan.
+[mlotek]
+Od stukania są moje kopytka! Proszę nie wbijać mi pasków głębiej!
+[sciana]
+Na mojej drodze leży pasek! Wchodzę na niego dumnie, jak na dywan.

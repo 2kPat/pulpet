@@ -1,0 +1,63 @@
+[rysunek]
+domek: Domek! Większy niż mój karton! Wyglądam z okna i groźnie macham łapą.
+namiot: Namiot! Wyprawa łowcy nocuje tutaj, a ja pilnuję od środka. Grrr!
+podest: Kreska? Nie, gałąź! Hop i siedzę w zasadzce, więc mnie nie widać.
+schody: Schody! Szczyt zdobyty! Stąd ryczy się najlepiej. Grrr! Słychać?
+lozko: Łóżko! Sprawdzę tylko, czy miękkie… pfrrr… poduszka upolowana.
+krzeslo: Krzesło! Podszedłem je z boku i proszę, siedzę. Nawet nie uciekało!
+chmura: Chmura! Skoczyłem i trafiłem! Leżę, a łapy dyndają mi po niebie.
+jablko: Jabłko! Tygrysy nie jedzą owoców, więc pożarłem samą kredkę. Grr-chrup!
+marchewka: Marchewka? Pomarańczowa jak ja, więc z szacunku zjem tylko kreski.
+ryba: Ryba! Pac łapą i mam! Nikt nie musi wiedzieć, że się nie ruszała.
+kosc: Kość! Ślad po wielkiej uczcie! Chrupię i warczę, żeby było groźniej.
+lody: Lody! Atakuję językiem! Au, zimne! Atakuję wolniej! Mniam!
+tort: Tort! Zaczaiłem się na wisienkę. Skok i cały jestem w kremie!
+grzyb: Grzyb stoi w trawie i udaje, że go nie ma. Mój numer! Zjadam kreski.
+pilka: Piłka! Im mocniej ją pcham, tym szybciej ucieka. Wie, kto tu rządzi!
+balon: Balon! Pacnąłem bez pazurów i odleciał. Jeszcze na ciebie zapoluję!
+slonce: Słońce! Leżę plackiem. Od tego futro robi się takie pomarańczowe.
+ksiezyc: Księżyc! Pora nocnych łowów! Uaaach… Zaczniemy jutro, dobrze?
+serce: Serce? Dla groźnego tygrysa? Grrr… pfrrr… no i po groźnym.
+gwiazda: Gwiazda! Chcę największy ryk w dżungli i nowy karton. To już dwa życzenia?
+kwiatek: Kwiatek! Podkradam się nosem… Niuch! Apsik! Ale dzielnie kichnąłem.
+drzewo: Drzewo! Rozsiadam się pod nim i liżę łapę. Łowcy też mają przerwy.
+choinka: Choinka! Dżungla z bombkami! Tańczę i wcale ich nie pacam. No, jedną.
+balwan: Bałwan! Skaczę wokół niego, a on ani drgnie. Co za nerwy, szacunek!
+buzka: Uśmiechnięta buźka! Patrz, robię tak samo! Kły są tylko do ozdoby.
+ludzik: To ty z kresek! Tygrysie oko pozna wszędzie! Przybij łapę!
+kotek: Mały kuzyn! Bez pasków, ale wąsy rodzinne. Pfrrr, kotku!
+prezent: Prezent! W środku skarb, a na zewnątrz pudełko! Mogę dostać oba?
+auto: Auto! Jedziemy na safari, tylko że tygrys prowadzi! Grrrum, grrrum!
+duch: D-duch! Nie uciekam! To jest bieg taktyczny! Do kartonu!
+parasol: Parasol! Tygrys deszczu się nie boi. Chowam się dla towarzystwa.
+spirala: Spirala! Goniłem ją oczami, a teraz cały pulpit goni mnie. Ojej… grrr.
+strzalka: Trop! Strzałka pokazuje, gdzie uciekła przygoda! Za nią, biegiem!
+blyskawica: Błyskawica! Niebo na mnie ryknęło! Kulę się, ale bardzo odważnie!
+[rysuje]
+Ćśśś… Przyczaiłem się i patrzę, dokąd biegnie ta dzika kreska.
+Coś się rodzi w tej dżungli ikon! Ogon mi drga z ciekawości.
+[nie_wiem]
+Nigdy czegoś takiego nie tropiłem. Z której strony to ma ogon?
+Dziki makaron? Potwór spod kanapy? Powiedz, bo nie wiem, jak warczeć!
+Obszedłem to dwa razy i nic. Zdradzisz, co to? Nikomu nie ryknę!
+[zmazane]
+Rysunek uciekł bez śladu! A właśnie miałem na niego skoczyć!
+[uwieziony]
+GRRR! Łowca złapany w sidła! Kto śmiał?! I jak to się otwiera?!
+Klatka na tygrysa! Nie boję się! Tylko proszę nie gasić światła!
+Krążę wzdłuż kreski bardzo groźnie. Trzecie okrążenie i dalej nic. Grr.
+[prosi]
+Stuknij młotkiem w kreskę! Sam bym ją pokonał, ale mam świeżo umyte łapy.
+Wytrzyj gumką małe wyjście, a nauczę cię najtajniejszego pomruku. Pfrrr?
+[wolny]
+Grrr-hura! Tygrys znów w dżungli! Dziękuję, należysz do mojej wyprawy!
+Pfrrr! Uratowany! To znaczy… i tak miałem plan. Ale dziękuję!
+[sam_wyszedl]
+Dość czekania! Jeden tygrysi skok górą i po klatce. Szkoda, że bez widowni!
+[zepsute]
+ŁUP! Rysunek poległ w walce z młotkiem. Cześć jego kreskom, grrr.
+Kto tak huknął?! Wcale nie podskoczyłem! To ogon, on tak ma!
+[mlotek]
+Hej! Młotkiem poluje się na gwoździe, nie na tygrysy! Paski mi odpadną!
+[sciana]
+Kreska chciała mnie zatrzymać! Ha! Stoję na niej jak zdobywca!

@@ -1,0 +1,73 @@
+[rysunek]
+domek: Ten domek od dziś jest zamkiem! Wchodzę i macham ludowi z okna! Rrr!
+namiot: Namiot królewskiej wyprawy! W środku śpi król, a przy wejściu czuwa… też król.
+podest: Podwyższenie w sam raz dla władcy! Hop! Siedzę i panuję, proszę klaskać!
+schody: Po tych schodach wchodzi się na tron! Godnie, powoli… oj, łapka! Nikt nie widział!
+lozko: Królewskie łóżko! Dekret: cisza nocna obowiązuje od… rrr… psss…
+krzeslo: To nie krzesło, to tron w wersji podróżnej! Siadam i przyjmuję petycje!
+chmura: Zajmuję tę chmurę w imieniu króla, czyli swoim! I od razu się na niej kładę!
+jablko: Jabłko? Władcy sawanny jedzą mięso! Zjem kreski, ale tylko z grzeczności!
+marchewka: Kto podał królowi marchewkę?! Chociaż… kredka chrupie całkiem dostojnie!
+ryba: Ryba na królewski stół! Lwia część dla mnie, reszta dla… ojej, nie ma reszty!
+kosc: Kość prosto ze skarbca! Chrup, chrup! Skarbiec pusty, za to brzuszek pełny!
+lody: Lody kapią na królewskie łapki! Ratuję państwo i zlizuję kreski!
+tort: Tort koronacyjny! Zjadam kreski, a krem rozdaję ludowi! Niech żyję ja!
+grzyb: Ten grzyb ma kapelusz większy od mojej korony! Zjadam kredkę i jest remis!
+pilka: Piłko, rozkazuję ci się toczyć! Toczy się! Widzisz? Słucha króla!
+balon: Balonie, stój, to rozka… Poleciał. Widocznie dostał ważniejszy rozkaz z góry!
+slonce: Słońce też ma grzywę dookoła buzi! Grzejemy się razem, jak król z królem!
+ksiezyc: Kłaniam się, księżycu, królu nocnej zmiany! Aaa… to był ryk! Taki cichy!
+serce: Serce?! Królowie nie płaczą, to grzywa mi się spociła. Chodź, przytul!
+gwiazda: Gwiazdo, chcę ryku, który słychać aż w kuchni! I grzywy chociaż do brody!
+kwiatek: Kwiatku, mianuję cię Kwiatem Państwowym! Pachnij dalej, a-psik, to rozkaz!
+drzewo: Prawdziwy lew leży pod drzewem i rozmyśla. Rozmyślam… o kotlecie!
+choinka: Bal przy choince uważam za otwarty! Łapka, ogonek, obrót, król prosi do tańca!
+balwan: Bałwanie, pasuję cię na śniegowego rycerza! Hop, hop, hurra!
+buzka: Tę buźkę robi się tak: uśmiech od ucha do ucha, aż widać mleczaki!
+ludzik: Portret mojej ulubionej osoby w królestwie! Witaj, wisisz w sali tronowej!
+kotek: Kuzynie kocie, witaj na dworze! Nauczysz mnie mruczeć bez chrypki?
+prezent: Prezent dla króla! Berło? Korona? A może kłębek? Oby kłębek!
+auto: Królewska kareta na cztery koła i jeden ryk! Auto rusza! Brum-rrr!
+duch: Duch w zamku! Straże! A, straż to ja… No to uciekam!
+parasol: Parasol to baldachim! Chowam się, bo mokra grzywa odbiera mi powagę.
+spirala: Całe królestwo wiruje od tej spirali! Stać, to rozkaz! Czemu nikt nie słucha?
+strzalka: Strzałka pokazuje niezdobyte ziemie! Naprzód, wojsko! Czyli ja!
+blyskawica: Błyskawica! Ryczy głośniej ode mnie! Król zwija się w kulkę pod własnym ogonem!
+
+[rysuje]
+Nadworna pracownia działa! Król patrzy i nawet nie podpowiada. Prawie!
+Czy to będę ja? Grzywę proszę narysować dużą! Jeszcze większą!
+
+[nie_wiem]
+Rada królewska obraduje, co to takiego. Jednogłośnie: nie mam pojęcia!
+Smok? Zamek? Smok w zamku? Królowi można zdradzić, nikomu nie powie!
+Rrr! Rysunku, przedstaw się! Milczy. To może ty powiesz, kto to?
+
+[zmazane]
+Kto zmazał królewskie dzieło? Ogłaszam śledztwo! A potem rysujemy nowe!
+
+[uwieziony]
+Zdrada! Król w lochu! A loch nawet nie ma okienka!
+O nie, jestem w pułapce! Całe królestwo skurczyło się do jednego kółka!
+Otoczyła mnie wroga kreska! Nie poddam się! No, najwyżej do kolacji!
+
+[prosi]
+Kto rozbije ten mur młotkiem, dostanie pół królestwa i całą kanapkę!
+Rozkazuję gumce zetrzeć tę kreskę! Nie słucha… To może ty jej powiesz?
+
+[wolny]
+Król wraca na tron! Dziękuję! Ogłaszam dzisiaj Święto Odzyskanej Wolności!
+Rrraa, wolny! Dostajesz order, uścisk łapy i najlepsze miejsce przy grzywie!
+
+[sam_wyszedl]
+Król nie czeka, król wychodzi górą! Trochę się zaklinowałem, ale dostojnie!
+
+[zepsute]
+Zamach na zabytek! Ten rysunek był na liście skarbów królestwa!
+Bum i gruzy! Trzeba wszystko odbudować. Kto w tym królestwie ma klocki?
+
+[mlotek]
+Ej! Króla koronuje się koroną, a nie młotkiem! Trochę powagi, rrr!
+
+[sciana]
+Mur na mojej drodze? Wchodzę na szczyt i ogłaszam go wieżą królewską!

@@ -1,0 +1,73 @@
+[rysunek]
+domek: Domek jak z bajki, bo ja w nim jestem! Wyglądam i macham do niedowiarków.
+namiot: Namiot! Zapalam róg i opowiadam straszną historię: nikt nie patrzył.
+podest: Scena! Wskakuję, siadam i czekam na owację. Mam dużo czasu.
+schody: Wielkie schody! Ja już na górze, a grzywa jeszcze dwa stopnie za mną.
+lozko: Łóżko! Ziarnka grochu nie wyczuwam, baldachim dowieziecie jutro. Dobranoc.
+krzeslo: Krzesło? Mówmy: tron. Siadam ja, a potem siada brokat.
+chmura: Chmurka! Leżę na niej jak na obrazku. Brakuje tylko tęczy z lewej.
+jablko: Jabłko! Zatrute, jak w bajce? Trudno, jest za ładne. Chrup!
+marchewka: Marchewka! Wygląda jak mały róg. Chrupię i trochę mi nieswojo.
+ryba: Złota rybka? Zjem tylko kreski, bo z życzeniami się nie zadziera.
+kosc: Kość? Ja jestem na babeczkach. Skubnę sam obrys, dla dramaturgii.
+lody: Lody! Rożek jak mój, tylko jadalny! Liżę i sprawdzam, czy mój na miejscu.
+tort: Tort! Na moją cześć, nie zaprzeczaj! Zaczynam od posypki.
+grzyb: Grzyb! W bajkach mieszka w nim krasnal. Pukam, przepraszam i zjadam kreski.
+pilka: Piłka! Toczę ją kopytkiem. Róg trzymam wysoko, z wiadomych powodów.
+balon: Balon! Delikatnie… noskiem… i odleciał cały! Mój sukces roku!
+slonce: Słońce! Wygrzewam się, a blaskiem dzielimy się po połowie. Prawie.
+ksiezyc: Księżyc! On też ma rogi, a nikt go nie pyta, czy istnieje. Aaach, ziew…
+serce: Serce! Legendy nie płaczą. One tylko skraplają się brokatem.
+gwiazda: Gwiazda! Życzę sobie, żeby wszyscy wierzyli. We mnie, ale w siebie też.
+kwiatek: Kwiatek rzucony na scenę! Wącham, kłaniam się i udaję zaskoczenie.
+drzewo: Drzewo! Zaczarowany las w wersji kameralnej. W cieniu lepiej widać, jak lśnię.
+choinka: Choinka! Tyle błysku i ani grama ode mnie? Tańczę, zaraz to naprawimy!
+balwan: Bałwan! Przesunąć mu marchewkę na czoło i mamy jednorożca! Hop, hop!
+buzka: Buźka ćwiczy uśmiech sceniczny! Mam identyczny, tylko z iskierką. Dzyń!
+ludzik: To ty, moja publiczność! Witaj! Autograf złożę w lewym górnym rogu.
+kotek: Dzień dobry, kocie! Ten od butów czy inny? Bajki to mała branża.
+prezent: Prezent! Udaję, że nie patrzę. Patrzę. Czy do rozpakowania będą fanfary?
+auto: Auto! Kareta bez koni, i słusznie. Wsiadam, róg wystawiam przez dach!
+duch: Duch! Płoszę się, i to artystycznie! Kto to widział, żeby bajki straszyły!
+parasol: Parasol! Chowam się. Tylko nie ruszać rogiem… nie ruszać… uff, cały.
+spirala: Spirala! Róg też mam skręcony, ale od tego kręci mi się cała grzywa.
+strzalka: Strzałka! Tam jest koniec tęczy? Galopuję! Kamera za mną!
+blyskawica: Błyskawica! Kulę się! Mam na czole piorunochron i to jest problem!
+
+[rysuje]
+Och, narodziny dzieła! Wstrzymuję oddech, brokat też.
+Cisza na widowni! Kreska wchodzi na scenę. Ciekawe, kogo zagra?
+
+[nie_wiem]
+Czy to coś w ogóle istnieje? Mnie też o to pytają, więc rozumiem.
+Zaczarowany czajnik? Smok bez smoka? Proszę o podpowiedź zza kulis!
+Nie poznaję, ale biję brawo na wszelki wypadek. Jaki to ma tytuł?
+
+[zmazane]
+Kurtyna! Rysunek zszedł ze sceny, a ja zostaję na bis.
+
+[uwieziony]
+Legenda zamknięta w kręgu! W baśniach robi to zła wróżka. Gdzie jest?
+O nie, pułapka! Dramat w jednym akcie, w roli głównej: ja!
+Wieży brak, smoka brak, a ja czekam na ratunek. Za to jak oświetlony!
+
+[prosi]
+Zamiast miecza może być młotek! Jedno puk i baśń kończy się dobrze.
+Albo gumka! Byle z rozmachem, widownia już wstrzymuje oddech.
+
+[wolny]
+Wolny! Fanfary, brokat, łzy! Dziękuję, nazwę po tobie tęczę!
+Czar prysł! Dziękuję! Galopuję rundę honorową, można rzucać kwiaty!
+
+[sam_wyszedl]
+Ratunek się spóźniał, więc uratowałem się sam, górą. Obie role zagrałem świetnie.
+
+[zepsute]
+Zniszczono scenografię! W samym środku mojego monologu!
+Rysunek w okruchach… Minuta ciszy. Dobrze, starczy, patrzmy na mnie.
+
+[mlotek]
+Proszę nie stukać w legendę! Brokat się sypie, a róg dzwoni na „la”!
+
+[sciana]
+Kreska na mojej drodze? To podwyższenie dla gwiazdy! Wchodzę.

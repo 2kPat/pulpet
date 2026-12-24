@@ -1,0 +1,63 @@
+[rysunek]
+domek: Domek bez zamka w drzwiach? Wchodzę. Z okna sprawdzę, czy nikt nas nie śledzi.
+namiot: Namiot! Baza polowa numer dwa. Hasło na dziś: śpiwór i skarpetka.
+podest: Półka w sam raz na lisa i trzy skarpetki. Wskakuję na wartę.
+schody: Schody! Idę na palcach, bo na strychu na pewno suszą się skarpetki.
+lozko: Łóżko? Klasyczna pułapka na lisa. Wpadam w nią z przyjemnością, dobranoc.
+krzeslo: Krzesło przywódcy szajki! Siadam, zakładam kitę na łapę i knuję.
+chmura: Kryjówka na chmurze! Nikt nie szuka lisa tak wysoko. Leżę i się nie wychylam.
+jablko: Jabłko bez świadków i bez ogrodnika. Zacieram ślady zębami, chrup!
+marchewka: Marchewka? Odbieram w imieniu zająca. Zając dowie się z gazet.
+ryba: Ryba sama wypłynęła na pulpit! Zwijam ją, zanim dowie się kot.
+kosc: Kość, pewnie psia. Dowód rzeczowy znika gryz po gryzie.
+lody: Lody! Reszta się rozpuści i po śladach. Zbrodnia doskonała, liż, liż!
+tort: Tort zniknie w tajemniczych okolicznościach. Okruszki podrzucę szopowi.
+grzyb: Grzyb w kapeluszu, czyli działa incognito. Zjadam go razem z przebraniem.
+pilka: Piłka! Toczę ją nosem prosto do nory. To się nazywa transport.
+balon: Szturchnę balon tylko raz… Uciekł górą! Szacunek, sam lepiej bym nie zwiał.
+slonce: Słońce! Grzeję kitę i na godzinę zawieszam wszystkie knowania.
+ksiezyc: Księżyc już na służbie, czyli zaczyna się moja zmiana. Tylko ziewnę… aaach.
+serce: Serce! Zwykle to ja kradnę, a tu ktoś właśnie ukradł moje.
+gwiazda: Gwiazda! Życzenie jest tajne. Podpowiedź: nosi się to na stopie.
+kwiatek: Niuch, niuch. Kwiatek pachnie niewinnie. Zupełnie jak ja po kąpieli.
+drzewo: Drzewo! Przysiadam pod nim i stapiam się z pniem. Widać mnie w tym cieniu? No właśnie.
+choinka: Choinka! Kręcę się przy niej w tańcu. Bombki? Jakie bombki? Ja tylko tańczę.
+balwan: Bałwan! Ma guziki, nie ma skarpetek. I tak go lubię, hop, hop!
+buzka: Buźka się szczerzy, więc ja też. Dwa niewiniątka, żadnych podejrzanych.
+ludzik: To przecież ty, jak z listu gończego! Spokojnie, lis cię nie wyda. Cześć!
+kotek: Dzień dobry, kocie. Ty nie widzisz mnie, ja nie widzę ciebie. Umowa stoi?
+prezent: Prezent! Potrząsnę, powącham, zajrzę pod wstążkę. Czysta kontrola jakości.
+auto: Auto do ucieczki podstawione! Brum, gazu, zanim ktoś policzy skarpetki!
+duch: Duch! Tego prześcieradła nie ruszałem, przysięgam! Znikam w krzakach!
+parasol: Parasol! Pod spodem sucho, ciemno i można spokojnie knuć. Potrójny zysk.
+spirala: Ta spirala kręci lepiej niż ja, a ja kręcę zawodowo. Oj, las mi wiruje…
+strzalka: Strzałka! Tajny znak od wspólnika. Pędzę tam, gdzie pokazuje!
+blyskawica: Błyskawica! Chowam się pod kitę. Tym razem naprawdę nic nie zbroiłem!
+[rysuje]
+Kreślisz mapę skarbu? Siedzę cicho, tylko nos sam mi się wychyla.
+Kreska tu, kreska tam… To plan włamania do spiżarni? Patrzę dalej.
+[nie_wiem]
+Hmm, szyfr. Kupię podpowiedź za jedną jagodę. No dobrze, za dwie.
+Zgaduję: skarpetka po praniu. Nie? To druga skarpetka po praniu.
+Podchodzę chyłkiem, zerkam spod kity i nadal nic. Co to jest? Nikomu nie powiem.
+[zmazane]
+Rysunek zniknął bez śladu! Proszę tak na mnie nie patrzeć, też jestem zdziwiony.
+[uwieziony]
+Obława! Kreska z każdej strony i ani jednego tylnego wyjścia!
+Lis w potrzasku! Kto zdradził mój plan? Podejrzewam ołówek.
+Sprytne kółko. Sam bym takiego nie wymyślił i to boli najbardziej.
+[prosi]
+Psst! Przemyć tu młotek i jeden celny stuk. Płacę lewą skarpetką.
+Negocjujmy: gumka robi w kółku dziurkę, a ja zapominam o okupie.
+[wolny]
+Wolność! Za ten ratunek należy ci się jagoda i jedna tajemnica.
+Kita cała, lis cały, wolność odzyskana. Dzięki, to była piękna robota!
+[sam_wyszedl]
+Wyszedłem górą, gdy nikt nie patrzył. W raporcie proszę wpisać: czary.
+[zepsute]
+Trach i po rysunku! Ja tylko stałem na czatach.
+Dowody rozbite w drobny mak. Zamiatam kitą i nic nie widzieliśmy.
+[mlotek]
+Ej! Stukasz w lisa, a nie w sejf! W środku naprawdę nie ma skarpetek!
+[sciana]
+Płotek z kreski? Przy kurnikach bywały wyższe. Hop na górę!

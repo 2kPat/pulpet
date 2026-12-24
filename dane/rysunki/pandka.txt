@@ -1,0 +1,63 @@
+[rysunek]
+domek: Zajmuję ten domek! Wyglądam z okna, łapki w górę, żeby każdy się bał.
+namiot: Namiot! Obóz himalajskiej wyprawy. Wchodzę, kita robi za śpiwór.
+podest: Gałąź bez drzewa! Wskakuję, kita zwisa, mina groźna. Świetny punkt widokowy.
+schody: Schody! W górę idę zwyczajnie, głową w dół będę dopiero wracać.
+lozko: Łóżko bez mchu, ale przyjmę. Nosek pod kitę… i bestia śpi.
+krzeslo: Krzesło? To tron! Siadam, układam pierścienie na kicie i rządzę.
+chmura: Chmura! Himalaje przyszły do mnie same. Leżę i dyndam czterema łapkami.
+jablko: Jabłko! Trzymam oburącz i szczerzę ząbki. Ono się boi, ja chrupię.
+marchewka: Marchewka ruda jak ja! Trochę niezręcznie… Chrup. Już po niezręcznej chwili.
+ryba: Ryba? Groźna bestia jada listki. Kreski schrupię, a reszta niech pływa.
+kosc: Kość! Wygląda, jakbym kogoś pokonała. Zjem kredkę, legenda zostanie.
+lody: Lody! Śnieg z Himalajów w wafelku. Wąsy zmarzły, ale mina dalej groźna.
+tort: Tort! Zaatakowałam go z zaskoczenia. Krem na brodzie to barwy wojenne.
+grzyb: Grzyb! Rośnie w mchu, czyli prawie w mojej sypialni. Częstuję się.
+pilka: Piłka! To szyszka, tylko ogolona. Popycham ją i skradam się za nią.
+balon: Balon! Szturchnęłam i uciekł do nieba. Nareszcie ktoś się przestraszył!
+slonce: Słońce! Futro mam na śniegi, ale brzuszek chętnie wystawię. Grrrzeje!
+ksiezyc: Księżyc! Pora wyruszyć na wielkie polowanie na listki. Tylko naj… uaaach…
+serce: Serce?! Opuszczam łapki. Na coś takiego nie mam groźnej miny.
+gwiazda: Gwiazda! Życzę sobie, żeby chociaż raz ktoś się mnie bał. Ale ty nie.
+kwiatek: Kwiatek! Staję na dwóch łapkach, żeby powąchać. Nie bój się, kwiatku.
+drzewo: Drzewo! Zwykle siedzę na samym czubku, ale cień na dole też niczego sobie.
+choinka: Choinka, czyli jodła w stroju wizytowym! Tańczę, a kita wiruje jak łańcuch!
+balwan: Bałwan! Też trzyma łapki w górze, znaczy uczył się ode mnie! Hop, hop!
+buzka: Buźka! Zrobiłam groźną minę, a ona dalej się śmieje. Dobrze, to ja też.
+ludzik: Poznaję, to ty! Łapki w górę na powitanie! Te narysowane też, raz, raz!
+kotek: Kot! Ładne pyszczysko. Nauczę cię podnosić łapki, jak ktoś ci je dorysuje.
+prezent: Prezent! Kciuk sam mi ciągnie za wstążkę. Bestie też są ciekawe!
+auto: Auto! Kita za okno, mina groźna, obie łapki na kierownicy. Drżyjcie, piesi!
+duch: Duch! Podniosłam łapki, a on też! Jest w tym lepszy! Uciekam na jodłę!
+parasol: Parasol! Zwykle w deszcz przykrywam się kitą, a tu taki luksus.
+spirala: Spirala! Ktoś zwinął pierścienie z mojej kity. Oj, kręci mi się w główce…
+strzalka: Strzałka! Szlak oznakowany, wyprawa rusza! Biegnę, aż kita furkocze!
+blyskawica: Błyskawica! Dobrze, wygrywasz, jesteś groźniejsza! Zwijam się w kłębek!
+[rysuje]
+Zerkam zza kity. Rysuj, rysuj, groźna bestia nie przeszkadza.
+Kreska, zakręt, kreska… Oby to był mój portret. Koniecznie groźny!
+[nie_wiem]
+Drżyj, nieznany rysunku! Nie drży. Dobrze, to może ktoś nas przedstawi?
+Obeszłam to dookoła na dwóch łapkach. Stawiam na szyszkę. Trafiłam?
+W moich górach takich rzeczy nie ma. Boimy się tego czy to lubimy?
+[zmazane]
+Zmazane! I do kogo mam teraz robić groźne miny?
+[uwieziony]
+Groźna bestia w klatce! To nawet rozsądne, ale bardzo mi się nie podoba!
+Podniosłam łapki, zrobiłam minę, a kreska ani drgnęła. Jestem w niewoli!
+Siedzę w kółku jak w dodatkowym pierścieniu. Tych na kicie mi wystarczy!
+[prosi]
+Rozkazuję użyć młotka! Grrr! To znaczy… czy mogę ładnie poprosić?
+Zetrzesz gumką kawałek kreski? Najpierw przejdzie kita, a reszta za nią.
+[wolny]
+Bestia na wolności! Niech wszyscy uciekają! A ty zostań, bo cię przytulę.
+Dziękuję! Oddam ci za to szyszkę. Była twoja, ale liczy się gest.
+[sam_wyszedl]
+Znudziło mi się, więc wspięłam się i wyszłam górą. Jodły to dopiero coś!
+[zepsute]
+Trach! Rysunek padł dokładnie wtedy, gdy zrobiłam groźną minę. Przypadek?
+Ten młotek jest straszniejszy ode mnie. Poproszę go o parę lekcji.
+[mlotek]
+Drżyj, młotku! Nic nie bolało, ale kita jest oburzona do ostatniego włoska!
+[sciana]
+Kreska? Dla mnie to gałąź! Wchodzę, kita łapie równowagę, mina gotowa.

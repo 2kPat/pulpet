@@ -1,0 +1,73 @@
+[rysunek]
+domek: Domek letniskowy! Wślizguję się i wyglądam. Z okna widać morze? Prawie!
+namiot: Namiot! Szuuu na brzuszku do środka! Piasek wniosłam ze sobą, gratis.
+podest: Pomost! Hop i siedzę! Kto rzuca rybkę, a kto bije brawo?
+schody: Schody jak w latarni! Plask, plask, plask… uff! Widzę stąd cały Bałtyk!
+lozko: Łóżko! Miękkie jak piasek po zachodzie. Kładę brzuszek i… ouu… chrrr…
+krzeslo: Krzesło! Siadam ja, a obok siada brzuszek. Jakoś się mieścimy.
+chmura: Chmurka! Puszysta kra! Brzuszek na środek i dryfuję nad plażą.
+jablko: Jabłko? Ani płetw, ani łusek. Zjem kreski, a ogryzek oddam mewom.
+marchewka: Marchewka! A liczyłam na rybkę z natką. Smakuje kredką, nie śledziem.
+ryba: RYBKA! Klask, klask, klask! Była i już jej nie ma! Narysuj całą ławicę!
+kosc: Kość? Ość to ja rozumiem, ale coś takiego? Kreski zjem, resztę oddam psu.
+lody: Lody z budki przy molo! Dziwny smak. Kredkowy? Wolałabym szprotkowy.
+tort: Tort! Kto zapomniał o śledziu na czubku? Zjem kreski i klaszczę na sto lat!
+grzyb: Grzybek! Czy on umie pływać? Nie? To ja schrupię tylko kreski.
+pilka: Piłka! Moja! Pcham nosem i gonię! Cała plaża wstaje z ręczników!
+balon: Balonik! Trąciłam noskiem i poleciał do mew. Ouu, wracaj, to miał być numer!
+slonce: Słońce! Brzuszek do góry, płetwy na boki. Za godzinę proszę mnie obrócić.
+ksiezyc: Księżyc! To on robi przypływy, wiesz? A mnie robi ziewanie. Ouuaaa…
+serce: Serduszko! Mam mokre oczy. Foki tak mają, ale dziś to przez ciebie.
+gwiazda: Gwiazda! Morska czy z nieba? Wszystko jedno, życzę sobie śledzia!
+kwiatek: Kwiatek! Wącham wąsami. Nie pachnie rybką, a i tak mi się podoba!
+drzewo: Drzewo! Parawan z liśćmi! Cała plaża się smaży, a ja mam najlepszy cień.
+choinka: Choinka! Tańczę, klask, klask! Podobno na Wigilię podają śledzie!
+balwan: Bałwan! Taka gruba warstwa ochronna, to ja rozumiem! Podskakuję aż plaska!
+buzka: Ale roześmiana buźka! Moja już też, tylko z wąsami i pachnie rybką.
+ludzik: Ouu, to ty! Klask, klask! Tylko gdzie się podziało wiaderko z rybkami?
+kotek: Kotek! Mamy takie same wąsy! Cześć! Lubię cię, ale rybką się nie dzielę.
+prezent: Prezent! Nie chlupie i nie pachnie śledziem. Rozpakujmy mimo wszystko!
+auto: Auto! Klaszczę w klakson: tut, tut! Na Hel, i to z otwartym oknem!
+duch: Duch! Ouu, uciekam! A może to mewa w prześcieradle? Nie sprawdzam!
+parasol: Parasol! Szuuu pod spód! Cień, chłód i nikt mi nie sypie piaskiem w wąsy.
+spirala: Spirala jak wir! Kręci mną… Ouu, gdzie mam brzuszek, a gdzie plecy?
+strzalka: Strzałka! Do morza w tamtą stronę? Szuuu, brzuszkiem po pulpicie!
+blyskawica: Błyskawica! Burza nad plażą! Zakrywam oczy płetwami i udaję kamień!
+
+[rysuje]
+Tak się rysuje patykiem po mokrym piasku! Co tam powstaje?
+Ouu, kreska płynie jak fala. Aż mi wąsy drżą z ciekawości!
+
+[nie_wiem]
+Klaszczę, bo ładne. Ale co to właściwie jest?
+Morze wyrzuca różne rzeczy, a takiej jeszcze nie widziałam. Co to?
+Śledź po przejściach? Parawan na wietrze? Podpowiedz, ouu!
+
+[zmazane]
+Przyszła fala i zmyła rysunek. Na plaży tak bywa, rysuj dalej!
+
+[uwieziony]
+Parawan ze wszystkich stron! Kto go tak rozstawił, i to bez furtki?
+O nie, foka w pułapce! Ouu! A przypływ dopiero wieczorem!
+Turlam się w lewo: bęc. Turlam się w prawo: bęc. Ciasna ta plaża!
+
+[prosi]
+Klask, klask! Proszę młotkiem w kreskę, a ja pokażę sztuczkę z piłką!
+Gumką ciach i po parawanie? Proszę płetwami, proszę wąsami!
+
+[wolny]
+Droga do morza wolna! Klask, klask, klask! Dziękuję!
+Szuuu, wyślizgnęłam się! Za ratunek oddaję pół śledzia. To mniejsze pół.
+
+[sam_wyszedl]
+Nikt nie przyszedł, to zrobiłam hop górą. Plask słychać było aż na Helu!
+
+[zepsute]
+Ouu! Rysunek rozbił się jak łódka o falochron!
+Tyle odłamków! Zaraz mewy pomyślą, że to frytki.
+
+[mlotek]
+Boing! Młotek odbił się od brzuszka! Warstwa ochronna działa, klask!
+
+[sciana]
+Kreska jak falochron! Wciągam brzuszek na górę, uff, i mam widok na morze!

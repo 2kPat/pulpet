@@ -107,6 +107,15 @@ impl Okno {
         }
         ui.allocate_space(vec2(szer, rzedy * (kom.y + PODPIS)));
         ui.add_space(6.0);
+        let (u, d) = (&mut self.u, self.dziala);
+        let mut co = None;
+        grupa(ui, "Rysowanie", false, |ui| {
+            let opis = "Ołówek, gumka i młotek w pudełku. Zwierzak zgaduje, co powstało, i się tym bawi, a przez kreski nie przejdzie. Narysuj kółko wokół niego!";
+            wiersz(ui, d, &mut co, &mut u.przybornik, "Przybornik na ekranie", opis, &[("Rysuj", Polecenie::Rysuj, 0), ("Zmaż rysunki", Polecenie::Zmaz, 0)]);
+        });
+        if let Some(r) = co {
+            self.kaz(t, r);
+        }
         if self.u.drugi.is_some() {
             let sniezki = self.u.sniezy() && zima();
             grupa(ui, "We dwójkę", false, |ui| {

@@ -1,0 +1,73 @@
+[rysunek]
+domek: Wejdę do tego domku jeszcze dziś, jeśli się sprężę. Z okna pomacham w czwartek.
+namiot: Ktoś już rozbił namiot? To jestem trzy dni do przodu! Wchodzę.
+podest: Siedzę na tej półce, zamiast pod nią wisieć. Postęp czy pomyłka? Dam znać jutro.
+schody: Zanim wszedłem na górę tych schodów, pierwszy stopień porósł mchem. Warto było.
+lozko: Łóżko! Dziwnie tak leżeć, zamiast wisieć. Zasypianie potrwa… już… po…
+krzeslo: Siadam na krześle… jeszcze siadam… dalej siadam… no i proszę, siedzę!
+chmura: Płynie wolniutko i nikogo nie pogania. W takiej chmurze można się zakochać. Leżę!
+jablko: Pierwszy gryz jabłka dziś, ogryzek planuję na przyszły miesiąc.
+marchewka: Z mojej strony marchewka rośnie do góry. Chrupię od końca, czyli od początku.
+ryba: Ryby są dla mnie za szybkie. Ta narysowana nie ucieka, więc zjem chociaż kreski.
+kosc: Kość trawiłbym do emerytury. Zjem samą kredkę, wyrobię się do jesieni.
+lody: Zwykle, zanim dotrę do lodów, jest z nich zupa. Tym razem zdążę, to tylko kreski!
+tort: Tort! Urodziny miałem wiosną, akurat dojechał. Zjem kreski, krem zostawię gościom.
+grzyb: Taki grzyb rośnie mi w futrze, zaraz za glonami. Zjem ołówek, sąsiada nie ruszam.
+pilka: Pchnąłem piłkę i uciekła! Gonię ją. Spodziewaj się nas po niedzieli.
+balon: Ledwo musnąłem balon pazurem, a on już w niebie. Młodzi zawsze się tak spieszą.
+slonce: Moje glony klaszczą, bo wyszło słońce! Grzeję brzuch, plecy czekają w kolejce.
+ksiezyc: Księżyc? Dopiero skończyłem mówić „dzień dobry”! Aaa… aaa… to wciąż jedno ziewnięcie.
+serce: Serce! Wzruszyłem się od razu, a to u mnie rzadkość. Łza dotrze jutro.
+gwiazda: Gwiazdo, życzę sobie… chwileczkę… życzenie w przygotowaniu. Tylko nie spadaj!
+kwiatek: Zacząłem wąchać kwiatek rano i właśnie dochodzi zapach. Mmm, piękny!
+drzewo: Tyle lat wiszę na górze, a nie wiedziałem, że drzewo ma parter! Siadam w cieniu.
+choinka: Tańczę przy choince, naprawdę! Puść mnie w przyspieszonym tempie, to zobaczysz szał!
+balwan: Nareszcie ktoś wolniejszy ode mnie! Bałwanku, skaczę z radości, już prawie widać!
+buzka: Ta buźka ma mój uśmiech! U mnie jest fabryczny i nie schodzi nawet do spania.
+ludzik: Ludzik ma twoje oczy, więc to ty. Zaczynam machać, skończę wieczorem.
+kotek: Kotku, nie uciekaj, powitanie mam długie. „Dzieee…” Ciąg dalszy jutro.
+prezent: Prezent! Gdybym teraz zaczął rozwiązywać kokardę, zdążyłbym na następne święta.
+auto: Wsiadam do auta i pędzę! Cztery metry na minutę, proszę zapiąć pasy!
+duch: Uciekam przed duchem! Właśnie uciekam! Nie patrz tak, duchu, to jest mój sprint!
+parasol: Zanim wejdę pod parasol, przestanie padać. Trudno, schowam się na następny deszcz.
+spirala: Od tej spirali kręci mi się w głowie. Nic szybszego mi się w życiu nie przydarzyło.
+strzalka: Strzałka mówi, żebym biegł. Biegnę! Daj znać, gdyby po drodze zmieniła zdanie.
+blyskawica: Błyskawica to moje zupełne przeciwieństwo! Kulę się, połowa mnie już skulona!
+
+[rysuje]
+Rysujesz tak szybko! Ja dopiero oglądam pierwszą kreskę. Bardzo udana.
+Czekam, co z tego będzie. Czekanie to moja specjalność, nie spiesz się.
+
+[nie_wiem]
+Daj mi chwilę… dzień, dwa… Nie, jednak nie wiem. Co to jest?
+Może trzeba na to patrzeć do góry nogami? Patrzę. Dalej nie wiem!
+Liść? Większy liść? Bardzo dziwny liść? To już wszystkie moje typy. Podpowiesz?
+
+[zmazane]
+Rysunek zniknął? A ja dopiero szykowałem zachwyt! Zostawię go na następny.
+
+[uwieziony]
+O nie, pułapka! Zauważyłem ją dopiero teraz. Długo już tu stoi?
+Jestem zamknięty! Chociaż w moim tempie obejście tego kółka zajmie cały rok.
+Widziałem, jak ta kreska mnie okrąża. Chciałem uskoczyć. Może w maju.
+
+[prosi]
+Młotek załatwiłby to w sekundę. Ja pazurem skończę za jakieś trzy lata.
+Zetrzesz tę kreskę gumką? Nie pali się. Środa też mi pasuje.
+
+[wolny]
+Wolny! Dziękuję! Wybiegam na wolność! Zobaczysz, do wieczora wybiegnę!
+Już? Nie zdążyłem się nawet zadomowić! Dziękuję z całego futra i glonów!
+
+[sam_wyszedl]
+Znudziło mi się, a mnie mało co nudzi. Wyszedłem górą. Kto widział, ten świadek.
+
+[zepsute]
+Trach! Podskoczę ze strachu, jak tylko ten huk do mnie dojdzie.
+Rysunek w kawałkach! Ułożyłbym go z powrotem, mam wolne do wiosny.
+
+[mlotek]
+Stuknięcie młotkiem przyjąłem. „Ej!” powiem, gdy dotrze do głowy. O… ej!
+
+[sciana]
+O, kreska! Ani drgnie, od razu ją polubiłem. Wejdę na nią, mam cały dzień.

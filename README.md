@@ -6,6 +6,7 @@ Mały zwierzak, który mieszka na ekranie komputera z Windows. Chodzi po pulpici
 
 - **49 gatunków i 215 odmian:** od pieska (także pudla) i kota po aksolotla, pandę czerwoną i jednorożca. Każdy ma własny domek, ulubione jedzenie, picie, zabawki, sztuczkę, odruch i charakter.
 - **Zabawy:** chowany, trzy kubki, prezenty, piłka, laser, śnieżki, lepienie bałwana i walka o kursor.
+- **Rysowanie po pulpicie:** przybornik z ołówkiem, gumką i młotkiem stoi na ekranie, a kreski powstają wprost na pulpicie. Zwierzak podchodzi, zgaduje, co to jest (zna 34 rzeczy), i bawi się tym: wchodzi do domku, wskakuje na półkę, kładzie się w łóżku. Gdy zgadnie źle, powiesz mu prawym przyciskiem na rysunku: **To jest…**. Przez kreski nie przejdzie, może na nie tylko wskoczyć, a obrysowany dookoła siedzi w pułapce, dopóki jej nie rozbijesz młotkiem albo nie przetrzesz gumką (po dłuższej chwili sam wyskakuje górą). Włączenie: prawy przycisk na zwierzaku → **Narysuj coś** albo okno zwierzaka → **Zabawy** → **Rysowanie**.
 - **Dwa zwierzaki naraz:** drugiego zaprosisz przyciskiem **Zaproś drugiego** w oknie zwierzaka (nad domkiem) albo w menu pod prawym przyciskiem myszy: **Drugi zwierzak**. Zagadują się i odpowiadają sobie, a każda para gatunków ma własne rozmowy. Bawią się w berka, siłują na niby, zimą rzucają w siebie śnieżkami, a słowa piosenki śpiewają na zmianę, linijka jeden, linijka drugi. Gdy nakarmisz tylko jednego, drugi podejdzie i zwykle dostanie kęs: zje, jeśli to lubi, a jeśli nie, grzecznie odmówi. Jedne pary lubią się od początku, inne to rywale, którzy wolą się droczyć, ale wspólne zabawy i poczęstunki powoli to zmieniają. Możesz też wybrać im zabawę: **We dwójkę** w menu albo w karcie **Zabawy**.
 - **Film i muzyka razem:** gdy leci YouTube, film albo stream na Discordzie, siada przodem do ekranu, obok spada kubełek, wpada do niego popcorn, a on co chwilę sięga po niego łapką (słoń trąbą, żaba językiem). Gdy kubełek jest pusty, trzepie nim do góry dnem w nadziei na ostatnie ziarenko. Czasem ogląda się przez ramię i pyta, czy film się podoba; głaskanie znaczy „tak”. Gdy gra piosenka, zakłada słuchawki i tańczy w jej rytmie, każdy gatunek po swojemu, a w dymku pokazuje tytuł i prawdziwe słowa piosenki, równo z muzyką. Gdy ich nie znajdzie, śpiewa własne przyśpiewki.
 - **Obrazki zza ekranu:** co jakiś czas wyciąga zza brzegu monitora śmieszne zdjęcie albo gif (jest ich 100) i mówi, co o nim myśli. Przy dwóch monitorach zawsze z zewnętrznej strony. Każdy gatunek ma własne zdanie o każdym obrazku, o filmach i o piosenkach.
@@ -14,6 +15,8 @@ Mały zwierzak, który mieszka na ekranie komputera z Windows. Chodzi po pulpici
 - **Ubranka:** 27 rzeczy w kilku kolorach. Każdy zwierzak pamięta swój strój, a gotowy strój zapiszesz jako naklejkę PNG.
 - **Pomoc:** minutnik z dowolnym czasem, przypomnienia o wodzie, oczach i ruchu, stan komputera.
 - **Spokój:** jedna opcja wycisza wszystko, zwierzak sam milknie, gdy gra albo mówi inny program, śnieg pada mało, średnio, dużo albo wcale, a na czas filmu albo gry na pełnym ekranie zwierzak sam znika (da się to przełączyć).
+
+![Kot przy narysowanym domku, na półce i w pułapce rozbitej młotkiem](zrzuty/rysowanie.gif)
 
 ![Zwierzaki oglądają film z popcornem i tańczą w słuchawkach](zrzuty/film-i-muzyka.gif)
 

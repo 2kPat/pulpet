@@ -33,7 +33,7 @@ use windows::{
         },
         UI::{
             HiDpi::{DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2, GetDpiForMonitor, MDT_EFFECTIVE_DPI, SetProcessDpiAwarenessContext},
-            Input::KeyboardAndMouse::{GetAsyncKeyState, GetLastInputInfo, LASTINPUTINFO, ReleaseCapture, SetCapture, VK_LBUTTON, VK_RBUTTON},
+            Input::KeyboardAndMouse::{GetAsyncKeyState, GetLastInputInfo, LASTINPUTINFO, ReleaseCapture, SetCapture, VK_ESCAPE, VK_LBUTTON, VK_RBUTTON},
             Shell::*,
             WindowsAndMessaging::*,
         },
@@ -66,6 +66,10 @@ struct Pamiec {
     relacje: std::collections::BTreeMap<String, f32>,
     /// Serduszka dla każdego gatunku; czyta je też okno ustawień.
     przyjazn: std::collections::BTreeMap<String, zabawy::Przyjazn>,
+    /// Lewy górny róg przybornika do rysowania.
+    przybornik: Option<P>,
+    /// Ile razy ktoś sam odłożył narzędzie; dopóki się nie nauczy, podpowiedź idzie za kursorem.
+    odlozone: u8,
 }
 
 fn teraz() -> u64 {
@@ -146,6 +150,35 @@ impl Okienko {
             let _ = unsafe { ShowWindow(self.h, SW_HIDE) };
         }
     }
+    /// Podmienia prostokąt w pokazanym już oknie; reszta zostaje, więc kreska nadąża za ręką także na dużym ekranie.
+    fn popraw(&mut self, pm: &Pixmap, x: i32, y: i32) {
+        let (w, h) = (pm.width() as i32, pm.height() as i32);
+        if self.bity.is_null() || x < 0 || y < 0 || x + w > self.w || y + h > self.wys {
+            return;
+        }
+        unsafe {
+            for (i, z) in pm.data().chunks_exact(w as usize * 4).enumerate() {
+                let cel = std::slice::from_raw_parts_mut(self.bity.add((((y + i as i32) * self.w + x) * 4) as usize), w as usize * 4);
+                for (c, z) in cel.chunks_exact_mut(4).zip(z.chunks_exact(4)) {
+                    c.copy_from_slice(&[z[2], z[1], z[0], z[3]]);
+                }
+            }
+            let mieszanie = BLENDFUNCTION { BlendOp: AC_SRC_OVER as u8, BlendFlags: 0, SourceConstantAlpha: 255, AlphaFormat: AC_SRC_ALPHA as u8 };
+            let _ = UpdateLayeredWindowIndirect(
+                self.h,
+                &UPDATELAYEREDWINDOWINFO {
+                    cbSize: size_of::<UPDATELAYEREDWINDOWINFO>() as u32,
+                    psize: &SIZE { cx: self.w, cy: self.wys },
+                    hdcSrc: self.dc,
+                    pptSrc: &POINT::default(),
+                    pblend: &mieszanie,
+                    dwFlags: ULW_ALPHA,
+                    prcDirty: &RECT { left: x, top: y, right: x + w, bottom: y + h },
+                    ..Default::default()
+                },
+            );
+        }
+    }
     fn przesun(&mut self, x: i32, y: i32) {
         if (x, y) != (self.x, self.y) {
             (self.x, self.y) = (x, y);
@@ -153,9 +186,9 @@ impl Okienko {
         }
     }
     /// Kliknięcia trafiają w to, co jest pod spodem.
-    #[cfg(feature = "liga")]
-    fn na_wylot(&self) {
-        unsafe { SetWindowLongPtrW(self.h, GWL_EXSTYLE, GetWindowLongPtrW(self.h, GWL_EXSTYLE) | WS_EX_TRANSPARENT.0 as isize) };
+    fn na_wylot(&self, tak: bool) {
+        let (styl, t) = (unsafe { GetWindowLongPtrW(self.h, GWL_EXSTYLE) }, WS_EX_TRANSPARENT.0 as isize);
+        unsafe { SetWindowLongPtrW(self.h, GWL_EXSTYLE, if tak { styl | t } else { styl & !t }) };
     }
     fn na_wierzch(&self) {
         // Otwarte menu ma zostać nad zwierzakiem i dymkiem.
@@ -196,6 +229,10 @@ impl App {
     }
 }
 
+#[path = "przybornik.rs"]
+mod przybornik;
+use przybornik::{Kartka, PLIK_RYSUNKOW, Przybornik};
+
 /// Okienko z zebranym śniegiem; `id` wskazuje warstwę w silniku.
 struct Pokrywa {
     id: isize,
@@ -208,6 +245,8 @@ struct Pokrywa {
 enum Chwyt {
     /// Gotowy bałwan użytkownika: przeciągnięty jedzie, kliknięty się rozsypuje.
     Budowla { nr: usize, start: P, skad: P, ruszony: bool },
+    /// Rysunek użytkownika: przeciągnięty jedzie, kliknięty woła zwierzaka.
+    Rysunek { id: u32, start: P, skad: P, ruszony: bool },
     Zwierzak { start: P, kiedy: Instant },
     Domek { start: P, domek: P, ruszony: bool },
     Rzecz,
@@ -223,6 +262,11 @@ struct Zwierz {
     /// Obrazek zza krawędzi ekranu i to, co ostatnio pokazywał.
     ob: Option<Okienko>,
     ob_widok: Option<(usize, i32, i32)>,
+    kartki: Vec<Kartka>,
+    /// Skala przybornika, więc i grubość nowych kresek.
+    kreda: f32,
+    /// Rysunek pokazany nad zwierzakiem, bo ten siedzi w środku.
+    nad: Option<u32>,
     /// Numer dymka i ile słów przyśpiewki już wybrzmiało.
     dym_nr: (u32, Option<usize>),
     dym_obraz: Option<Pixmap>,
@@ -234,9 +278,12 @@ struct Zwierz {
     dpi: f32,
     /// Klikać można tylko samego zwierzaka, reszta okienek przepuszcza kliknięcia.
     na_wylot: bool,
+    /// Ktoś trzyma narzędzie z przybornika.
+    pod_narzedziem: bool,
 }
 impl Zwierz {
-    fn nowy(z: Silnik, klasa: PCWSTR, dpi: f32) -> windows::core::Result<Self> {
+    fn nowy(mut z: Silnik, klasa: PCWSTR, dpi: f32) -> windows::core::Result<Self> {
+        z.malowanie.swoje = std::fs::read_to_string(ustawienia::folder().join(PLIK_RYSUNKOW)).unwrap_or_default();
         Ok(Zwierz {
             zw: Okienko::nowe(klasa, w!("Zwierzak"))?,
             dom: Okienko::nowe(w!("ZwierzakDodatek"), w!("Domek"))?,
@@ -244,6 +291,9 @@ impl Zwierz {
             dym: Okienko::nowe(w!("ZwierzakDodatek"), w!("Dymek"))?,
             ob: None,
             ob_widok: None,
+            kartki: vec![],
+            kreda: dpi,
+            nad: None,
             dym_nr: (0, None),
             czubek: (None, 0.0),
             dym_obraz: None,
@@ -251,6 +301,7 @@ impl Zwierz {
             dom_kiedy: 0.0,
             dpi,
             na_wylot: false,
+            pod_narzedziem: false,
             z,
         })
     }
@@ -258,11 +309,20 @@ impl Zwierz {
     fn na_wylot(&mut self) {
         self.na_wylot = true;
         for o in [&self.dom, &self.rz, &self.dym] {
-            o.na_wylot();
+            o.na_wylot(true);
+        }
+    }
+    /// Z narzędziem w ręku rysuje się, ściera i uderza także po zwierzaku: widać go nad płachtą, ale mysz przez niego przelatuje.
+    fn pod_narzedziem(&mut self, tak: bool) {
+        if std::mem::replace(&mut self.pod_narzedziem, tak) != tak {
+            self.zw.na_wylot(tak);
+            for o in [&self.dym].into_iter().chain(self.ob.as_ref()).chain(self.kartki.iter().map(|k| &k.o)) {
+                o.na_wylot(tak || self.na_wylot);
+            }
         }
     }
     fn moje(&self, h: HWND) -> bool {
-        [Some(&self.zw), Some(&self.dom), Some(&self.rz), Some(&self.dym), self.ob.as_ref()].into_iter().flatten().any(|o| o.h == h)
+        [Some(&self.zw), Some(&self.dom), Some(&self.rz), Some(&self.dym), self.ob.as_ref()].into_iter().flatten().any(|o| o.h == h) || self.rysunek_pod(h).is_some()
     }
     /// `obok` to czubek głowy drugiego zwierzaka.
     fn pokaz(&mut self, dt: f32, kursor: P, pelny: bool, obok: Option<P>) {
@@ -276,6 +336,7 @@ impl Zwierz {
             }
         }
         self.krok_obrazka();
+        self.pokaz_rysunki(pelny);
         if self.z.ust.ukryty || pelny {
             for o in [&mut self.zw, &mut self.rz, &mut self.dym] {
                 o.ukryj();
@@ -351,9 +412,8 @@ impl Zwierz {
         let nowe = self.ob.is_none();
         if nowe {
             self.ob = Okienko::nowe(w!("ZwierzakDodatek"), w!("Obrazek")).ok();
-            #[cfg(feature = "liga")]
-            if let Some(o) = self.ob.as_ref().filter(|_| self.na_wylot) {
-                o.na_wylot();
+            if let Some(o) = self.ob.as_ref().filter(|_| self.na_wylot || self.pod_narzedziem) {
+                o.na_wylot(true);
             }
         }
         if let Some(o) = &mut self.ob {
@@ -423,6 +483,9 @@ struct App {
     ekrany: Vec<Prostokat>,
     pelny_ekran: bool,
     chwyt: Option<Chwyt>,
+    przybornik: Option<Przybornik>,
+    /// Przy jakiej wersji kresek oba zwierzaki ostatnio o nich wiedziały.
+    wersja_kresek: (u32, Option<u32>),
     /// Chwyt dotyczy drugiego zwierzaka.
     chwyt_drugiego: bool,
     ostatni_ruch: P,
@@ -505,6 +568,8 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
             ekrany,
             pelny_ekran: false,
             chwyt: None,
+            przybornik: None,
+            wersja_kresek: Default::default(),
             chwyt_drugiego: false,
             ostatni_ruch: (0.0, 0.0),
             aktywny_s: [0.0; 3],
@@ -562,6 +627,18 @@ pub fn ekrany() -> Vec<Prostokat> {
     }
     v
 }
+/// Gra albo film bez ramki. Zmaksymalizowane okno ma ramkę, a przełącznik okien i menu Start to nie gra.
+fn aktywne_na_calym_ekranie() -> bool {
+    unsafe {
+        let h = GetForegroundWindow();
+        let (mut r, mut i) = (RECT::default(), MONITORINFO { cbSize: size_of::<MONITORINFO>() as u32, ..Default::default() });
+        let jest = GetWindowRect(h, &mut r).is_ok() && GetMonitorInfoW(MonitorFromWindow(h, MONITOR_DEFAULTTONEAREST), &mut i).as_bool();
+        let m = i.rcMonitor;
+        jest && r.left <= m.left && r.top <= m.top && r.right >= m.right && r.bottom >= m.bottom
+            && GetWindowLongPtrW(h, GWL_STYLE) as u32 & WS_THICKFRAME.0 == 0
+            && !matches!(pulpit::klasa(h).as_str(), "Progman" | "WorkerW" | "XamlExplorerHostIslandWindow" | "Windows.UI.Core.CoreWindow")
+    }
+}
 fn dpi_w((x, y): P) -> f32 {
     let (mut a, mut b) = (96, 96);
     unsafe {
@@ -605,6 +682,7 @@ impl App {
         let lewy = polecenia::mysz().map_or_else(|| unsafe { GetAsyncKeyState(if GetSystemMetrics(SM_SWAPBUTTON) != 0 { VK_RBUTTON } else { VK_LBUTTON }.0 as i32) } < 0, |m| m.1);
         let we = Wejscie { dt, kursor: kursor(), lewy, bezczynny, ekrany: self.ekrany.clone() };
         self.krok_chwytu(&we);
+        self.krok_przybornika(dt);
         #[cfg(feature = "liga")]
         self.krok_ligi(dt, self.co2s == 0.0);
         // Schowany albo w trybie ciszy niczego nie szuka, chyba że ktoś go poprosił.
@@ -874,6 +952,9 @@ impl App {
         }
     }
     fn tempo(&self) -> f32 {
+        if self.przybornik.as_ref().is_some_and(|b| b.rusza_sie()) {
+            return 0.016;
+        }
         self.drugi.as_ref().map_or(f32::MAX, |d| d.z.tempo_klatek).min(self.p.z.tempo_klatek)
     }
 
@@ -908,6 +989,13 @@ impl App {
                     (b.x, b.y) = (skad.0 + dx, skad.1 + dy);
                     self.chwyt = Some(Chwyt::Budowla { nr, start, skad, ruszony: true });
                     self.czas_budowli = 2.0;
+                }
+            }
+            Some(Chwyt::Rysunek { id, start, skad, ruszony }) if we.lewy => {
+                let (dx, dy) = (we.kursor.0 - start.0, we.kursor.1 - start.1);
+                if ruszony || dx.hypot(dy) > 6.0 {
+                    kto.z.przesun_rysunek(id, (skad.0 + dx, skad.1 + dy));
+                    self.chwyt = Some(Chwyt::Rysunek { id, start, skad, ruszony: true });
                 }
             }
             // Okienko, z którego zaczął się rzut, mogło w międzyczasie zniknąć razem ze śniegiem.
@@ -946,7 +1034,8 @@ impl App {
         if self.przyjaznie() != self.pamiec.przyjazn {
             self.zapisz_pamiec();
         }
-        let zajety = unsafe { SHQueryUserNotificationState() }.is_ok_and(|s| s == QUNS_RUNNING_D3D_FULL_SCREEN || s == QUNS_PRESENTATION_MODE || s == QUNS_BUSY);
+        let stan = unsafe { SHQueryUserNotificationState() }.unwrap_or_default();
+        let zajety = [QUNS_RUNNING_D3D_FULL_SCREEN, QUNS_PRESENTATION_MODE, QUNS_BUSY].contains(&stan);
         // Program, który w League of Legends sam rusza myszą, wygląda jak oszustwo, więc przy tej grze nigdy jej nie dotyka.
         let liga = unsafe { FindWindowW(w!("RiotWindowClass"), None) }.is_ok();
         self.pulpit.nie_rusza_myszy = liga;
@@ -956,7 +1045,8 @@ impl App {
                 z.zostaw_kursor();
             }
         }
-        self.pelny_ekran = self.w_meczu() || zajety && !self.p.z.ust.na_pelnym_ekranie;
+        // Płachta do rysowania też zajmuje cały ekran, ale to nie gra. Gra włączona z ołówkiem w ręku musi jednak dostać mysz.
+        self.pelny_ekran = self.w_meczu() || zajety && !self.p.z.ust.na_pelnym_ekranie && (!self.rysuje() || stan != QUNS_BUSY || aktywne_na_calym_ekranie());
         if self.pelny_ekran {
             self.p.z.przestan();
             if let Some(d) = &mut self.drugi {
@@ -967,11 +1057,7 @@ impl App {
         if self.p.z.zima && gestosc > 0.0 && self.opad.as_ref().is_none_or(|o| !o.aktualny(&self.ekrany, gestosc)) {
             self.opad = Opad::nowy(w!("ZwierzakDodatek"), &self.ekrany, self.p.dpi, gestosc).ok();
         }
-        for p in [self.drugi.as_ref(), Some(&self.p)].into_iter().flatten() {
-            for o in [Some(&p.dom), p.ob.as_ref(), Some(&p.rz), Some(&p.zw), Some(&p.dym)].into_iter().flatten() {
-                o.na_wierzch();
-            }
-        }
+        self.uloz_okna();
         #[cfg(feature = "liga")]
         for o in self.widz.iter().flat_map(|w| w.okienka()) {
             o.na_wierzch();
@@ -1004,13 +1090,14 @@ impl App {
         if self.pamiec.wersja != aktualizacje::WERSJA {
             let nowsza = aktualizacje::nowsza(aktualizacje::WERSJA, &self.pamiec.wersja);
             let stara_bez_slow = aktualizacje::nowsza("1.3.0", &self.pamiec.wersja);
-            self.pamiec.wersja = aktualizacje::WERSJA.into();
+            let stara = std::mem::replace(&mut self.pamiec.wersja, aktualizacje::WERSJA.into());
             if nowsza {
                 // Od 1.3.0 tytuły piosenek wychodzą do sieci, więc mówi o tym raz i wprost.
                 let slowa = stara_bez_slow && self.p.z.ust.slowa && self.p.z.ust.napisy && self.p.z.ust.slucha;
-                let t = self.p.z.ogolne(if slowa { "nowe_slowa" } else { "aktualizacja" }, "");
+                let rysunki = aktualizacje::nowsza("1.6.0", &stara);
+                let t = self.p.z.ogolne(if slowa { "nowe_slowa" } else if rysunki { "nowe_rysunki" } else { "aktualizacja" }, "");
                 // Ważna wiadomość czeka na powrót człowieka i nic jej nie zasłoni.
-                return if slowa { self.p.z.przypomnij(t) } else { self.p.z.mow(t) };
+                return if slowa || rysunki { self.p.z.przypomnij(t) } else { self.p.z.mow(t) };
             }
         }
         let u = &self.p.z.ust;
@@ -1086,10 +1173,27 @@ impl App {
     }
 
     /// Podmiana programu w locie: nowa wersja startuje obok, przejmuje pamięć i dopiero wtedy ta się kończy.
+    /// Od spodu: domki i rysunki, przybornik z płachtą, a nad nimi zwierzaki i dymki.
+    fn uloz_okna(&self) {
+        let oba = || [self.drugi.as_ref(), Some(&self.p)].into_iter().flatten();
+        for p in oba() {
+            for o in std::iter::once(&p.dom).chain(p.kartki.iter().filter(|k| Some(k.id) != p.nad).map(|k| &k.o)).chain(p.ob.as_ref()).chain([&p.rz]) {
+                o.na_wierzch();
+            }
+        }
+        if let Some(b) = &self.przybornik {
+            b.na_wierzch();
+        }
+        for p in oba() {
+            for o in std::iter::once(&p.zw).chain(p.kartki.iter().filter(|k| Some(k.id) == p.nad).map(|k| &k.o)).chain([&p.dym]) {
+                o.na_wierzch();
+            }
+        }
+    }
     fn sprawdz_nowa_wersje(&mut self) {
         let Some(nowy) = czas_exe() else { return };
         let zapisany = nowy.elapsed().is_ok_and(|d| d.as_secs() >= 1);
-        if Some(nowy) != self.exe && zapisany && self.chwyt.is_none() {
+        if Some(nowy) != self.exe && zapisany && self.chwyt.is_none() && !self.rysuje() {
             self.exe = Some(nowy);
             self.zapisz_pamiec();
             self.przekazany = uruchom_siebie(&["--zwierzak", "--przejmij"]).then(Instant::now);
@@ -1107,13 +1211,8 @@ impl App {
         p.przesun(-55.0, -30.0);
         rysuj(&mut p, k, &Poza::default());
         let pm = naklejka(&pm, 1.0);
-        let bgra: Vec<u8> = pm.pixels().iter().flat_map(|q| { let c = q.demultiply(); [c.blue(), c.green(), c.red(), c.alpha()] }).collect();
+        let ikona = ikona_z(&pm, None);
         unsafe {
-            let kolor = CreateBitmap(32, 32, 1, 32, Some(bgra.as_ptr() as *const c_void));
-            let maska = CreateBitmap(32, 32, 1, 1, Some([0u8; 128].as_ptr() as *const c_void));
-            let ikona = CreateIconIndirect(&ICONINFO { fIcon: true.into(), hbmMask: maska, hbmColor: kolor, ..Default::default() }).unwrap_or_default();
-            let _ = DeleteObject(kolor.into());
-            let _ = DeleteObject(maska.into());
             let mut n = NOTIFYICONDATAW {
                 cbSize: size_of::<NOTIFYICONDATAW>() as u32,
                 hWnd: self.p.zw.h,
@@ -1226,6 +1325,8 @@ impl App {
             Film => kto.z.razem(media::Co::Film),
             Muzyka => kto.z.razem(media::Co::Muzyka),
             Para => self.para.popros(arg),
+            Rysuj => self.rysuj_na_pulpicie(),
+            Zmaz => self.zmaz_wszystko(),
             Zakoncz => unsafe {
                 if !self.przekazany() {
                     self.zapisz_pamiec();
@@ -1257,8 +1358,28 @@ impl App {
 
 // ---------- Menu ----------
 /// Pozycja menu to po prostu czynność; numer w Windows = miejsce na liście.
+/// Ikona, a z podanym czubkiem kursor: `czubek` to odległość od lewego i górnego brzegu.
+fn ikona_z(pm: &Pixmap, czubek: Option<u32>) -> HICON {
+    let (w, h) = (pm.width() as i32, pm.height() as i32);
+    let bgra: Vec<u8> = pm.pixels().iter().flat_map(|q| { let c = q.demultiply(); [c.blue(), c.green(), c.red(), c.alpha()] }).collect();
+    let zera = vec![0u8; (w as usize).div_ceil(16) * 2 * h as usize];
+    let c = czubek.unwrap_or(0);
+    unsafe {
+        let kolor = CreateBitmap(w, h, 1, 32, Some(bgra.as_ptr() as *const c_void));
+        let maska = CreateBitmap(w, h, 1, 1, Some(zera.as_ptr() as *const c_void));
+        let ikona = CreateIconIndirect(&ICONINFO { fIcon: czubek.is_none().into(), xHotspot: c, yHotspot: c, hbmMask: maska, hbmColor: kolor }).unwrap_or_default();
+        let _ = DeleteObject(kolor.into());
+        let _ = DeleteObject(maska.into());
+        ikona
+    }
+}
+
 enum Co {
     P(Polecenie, usize),
+    /// „To jest…” z menu rysunku.
+    ToJest(u32, usize),
+    Zmaz(u32),
+    BezPrzybornika,
     Zmien(Box<dyn FnOnce(&mut Ustawienia)>),
     /// Zaprasza drugiego zwierzaka.
     Drugi(&'static str),
@@ -1302,6 +1423,25 @@ fn menu(h: HWND) {
     let d = z_app(|a| a.drugiego(h)).unwrap_or(false);
     let mut l: Vec<Co> = vec![];
     let Some(m) = z_app(|a| {
+        if a.przybornik.as_ref().is_some_and(|b| b.o.h == h) {
+            let m = Menu::nowe();
+            m.dodaj(&mut l, "Zmaż wszystkie rysunki", false, Co::P(Polecenie::Zmaz, 0));
+            m.dodaj(&mut l, "Schowaj przybornik", false, Co::BezPrzybornika);
+            return m;
+        }
+        if let Some(id) = a.wez(d).rysunek_pod(h) {
+            let (m, to) = (Menu::nowe(), Menu::nowe());
+            let jest = a.wez(d).z.malowanie.rysunki.iter().find(|r| r.id == id).and_then(|r| r.co);
+            for (i, r) in crate::rysunek::RZECZY.iter().enumerate() {
+                to.dodaj(&mut l, r.1, jest == Some(i), Co::ToJest(id, i));
+            }
+            m.pod("To jest…", to);
+            m.dodaj(&mut l, "Zmaż ten rysunek", false, Co::Zmaz(id));
+            m.dodaj(&mut l, "Zmaż wszystkie rysunki", false, Co::P(Polecenie::Zmaz, 0));
+            m.kreska();
+            m.dodaj(&mut l, "Rysuj dalej", false, Co::P(Polecenie::Rysuj, 0));
+            return m;
+        }
         let (g, u) = (a.wez(d).z.g, a.wez(d).z.ust.clone());
         let m = Menu::nowe();
         if u.emocje {
@@ -1320,6 +1460,13 @@ fn menu(h: HWND) {
         m.pod("Nakarm i napój", jedz);
         for (i, (r, _)) in g.zabawki.iter().enumerate() {
             m.dodaj(&mut l, &format!("Zabawka: {}", r.nazwa()), false, Co::P(Polecenie::Zabawka, i));
+        }
+        m.dodaj(&mut l, "Narysuj coś", false, Co::P(Polecenie::Rysuj, 0));
+        if u.przybornik {
+            m.dodaj(&mut l, "Schowaj przybornik", false, Co::BezPrzybornika);
+        }
+        if a.sa_rysunki() {
+            m.dodaj(&mut l, "Zmaż wszystkie rysunki", false, Co::P(Polecenie::Zmaz, 0));
         }
         if a.wez(d).z.zima {
             m.dodaj(&mut l, "Rzuć śnieżką", false, Co::P(Polecenie::Sniezka, 0));
@@ -1508,6 +1655,9 @@ fn menu(h: HWND) {
     }
     match l.swap_remove(nr - 1) {
         Co::P(p, arg) => { z_app(|a| a.wykonaj(d, p, arg)); }
+        Co::ToJest(id, co) => { z_app(|a| a.naucz_rysunku(d, id, co)); }
+        Co::BezPrzybornika => { z_app(|a| a.zmien(false, |u| u.przybornik = false)); }
+        Co::Zmaz(id) => { z_app(|a| { let z = &mut a.wez(d).z; z.malowanie.zmaz(Some(id)); z.rysunek_zmazany(); }); }
         Co::Zmien(f) => { z_app(|a| a.zmien(d, f)); }
         Co::Drugi(id) => { z_app(|a| a.zmien(false, |u| u.zapros(id))); }
         Co::Okno => { uruchom_siebie(&["--okno"]); }
@@ -1539,12 +1689,15 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
     if (m == WM_LBUTTONDOWN || m == WM_RBUTTONUP) && z_app(|a| a.klik_widza(h)) == Some(true) {
         return LRESULT(0);
     }
+    if matches!(m, WM_LBUTTONDOWN | WM_LBUTTONUP | WM_MOUSEMOVE | WM_RBUTTONUP | WM_SETCURSOR | WM_CAPTURECHANGED) && z_app(|a| a.mysz_przybornika(h, m, wp)).flatten().is_some() {
+        return LRESULT((m == WM_SETCURSOR) as isize);
+    }
     match m {
         WM_TIMER => {
             z_app(|a| {
                 let dt = a.ostatnio.elapsed().as_secs_f32();
                 // Schowany albo pod grą na cały ekran nie ma czego animować.
-                let spokoj = a.pelny_ekran || a.p.z.ust.ukryty && a.pokrywy.is_empty() && a.budowle.is_empty();
+                let spokoj = a.pelny_ekran || a.p.z.ust.ukryty && a.pokrywy.is_empty() && a.budowle.is_empty() && !a.rysuje();
                 let tempo = a.tempo_widza().unwrap_or(if spokoj { 0.25 } else { a.tempo() });
                 if dt >= tempo - 0.004 {
                     a.ostatnio = Instant::now();
@@ -1587,6 +1740,8 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
                 } else if kto.ob.as_ref().is_some_and(|o| o.h == h) {
                     kto.z.klik_obrazka();
                     None
+                } else if let Some((id, r)) = kto.rysunek_pod(h).and_then(|id| Some((id, kto.z.malowanie.rysunki.iter().find(|r| r.id == id)?))) {
+                    Some(Chwyt::Rysunek { id, start: k, skad: (r.x, r.y), ruszony: false })
                 } else if h == kto.rz.h {
                     kto.z.podnies_rzecz();
                     Some(Chwyt::Rzecz)
@@ -1622,7 +1777,7 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
         }
         // Mysz zabrał ktoś inny (UAC, blokada ekranu), więc puszczenie już nie przyjdzie.
         WM_CAPTURECHANGED => {
-            z_app(|a| if matches!(a.chwyt, Some(Chwyt::Domek { .. } | Chwyt::Budowla { .. })) { a.chwyt = None });
+            z_app(|a| if matches!(a.chwyt, Some(Chwyt::Domek { .. } | Chwyt::Budowla { .. } | Chwyt::Rysunek { .. })) { a.chwyt = None });
         }
         WM_LBUTTONUP => {
             let k = kursor();
@@ -1664,6 +1819,9 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
                     Some(Chwyt::Domek { .. }) => a.zapisz_pamiec(),
                     Some(Chwyt::Rzecz) => kto.z.rzuc(),
                     Some(Chwyt::Budowla { nr, ruszony: false, .. }) => a.p.z.rozwal_budowle(nr),
+                    Some(Chwyt::Rysunek { id, ruszony: false, .. }) => kto.z.klik_rysunku(id),
+                    // W nowym miejscu kreska może kogoś zamknąć albo wypuścić.
+                    Some(Chwyt::Rysunek { .. }) => kto.z.malowanie.wersja += 1,
                     Some(Chwyt::Budowla { .. }) => {}
                     None => {}
                 }

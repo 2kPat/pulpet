@@ -1,0 +1,73 @@
+[rysunek]
+domek: Domek! To taka jaskinia, ale z oknem? Wyglądam, czy z nieba nic nie leci.
+namiot: Namiot! Z boku podobny do mojej cioci. Wchodzę, tylko ostrożnie z kolcami.
+podest: Półka skalna! Hop, siedzę! Jestem eksponatem, bilety przy wejściu.
+schody: Schody! Warstwa po warstwie, od triasu aż do dziś! Jestem na górze! Rawr!
+lozko: Łóżko! Za moich czasów była paproć i już. Dobranoc, do następnej ery.
+krzeslo: Krzesło! Siadam, tylko gdzie tu jest dziurka na ogon?
+chmura: Chmura, i to nie z wulkanu! Leżę sobie i nic nie dymi. Co za epoka!
+jablko: Jabłko! Owoc z przyszłości! Czekałem na nie całą kredę. Chrup!
+marchewka: Marchewka! Ktoś ją musiał wykopać. Lubię takie wykopaliska! Chrup!
+ryba: Ryba! Jedna taka wyszła kiedyś na brzeg i teraz mamy was. Zjem tylko kreski.
+kosc: Kość! Wujku, to ty?! Uff, tylko rysunek. Zjadam i nikomu nie mówimy.
+lody: Lody! Epoka lodowcowa w wafelku! Liżę kreski i wypatruję mamuta.
+tort: Tort! Zmieści się na nim 66 milionów świeczek? Szybko, bo już zjadam rysunek!
+grzyb: Grzyb! Stara rodzina, starsza niż moja. Ukłon… i chrup, samą kreseczkę.
+pilka: Piłka! A może jajko? Toczę ostrożnie, bo jeszcze ktoś się wykluje.
+balon: Balon! Szturch brodą, bo rączki nie sięgają. Odleciał jak pterodaktyl!
+slonce: Słońce! To samo co w jurze, poznaję! Nastawiam płyty i ładuję się do pełna.
+ksiezyc: Księżyc! Za moich czasów wisiał trochę bliżej. Aaaach… ziewam od kredy.
+serce: Serce! Moje jest większe niż rączki, dlatego trudno mi je pokazać.
+gwiazda: Gwiazda! Tylko nie spadaj, proszę! To jest całe moje życzenie.
+kwiatek: Kwiatek! Pamiętam, jak je wprowadzali. Wącham, dla mnie to dalej nowość!
+drzewo: Drzewo! Rozkładam się w cieniu i czekam, aż diplodok zrzuci mi gałązkę.
+choinka: Choinka! Iglaki pamiętam z jury, ale nikt ich tak nie stroił! Tup, tup, tańczę!
+balwan: Bałwan! Czyli ktoś przetrwał epokę lodowcową! Hop, hop, gratuluję!
+buzka: Wesoła buźka! Szczerzę się dokładnie tak samo. Spokojnie, to zęby na sałatę.
+ludzik: To ty! Ssak, dwie nogi, miła twarz. Rawr, czyli dzień dobry!
+kotek: Rawr, kotku! Podobno twoi przodkowie mieli zęby jak szable. Pokażesz?
+prezent: Prezent! Rączki krótkie, wstążka długa. Pomożesz, zanim skamienieję?
+auto: Auto! Podobno jeździ na resztkach z moich czasów. To ja prowadzę! Brrrum!
+duch: Duch! Uciekam! A jeśli to ktoś od nas, z muzeum?!
+parasol: Parasol! Czy to działa też na meteoryty? Chowam się, na wszelki wypadek.
+spirala: Spirala! Znałem takiego jednego, amonit. Od niego też kręciło mi się w głowie.
+strzalka: Strzałka! Szkoda, że 66 milionów lat temu nikt nam takiej nie dał. Biegnę!
+blyskawica: Błyskawica! Kulę się! Poprzednio też zaczęło się od światełka na niebie!
+
+[rysuje]
+Malowidło na skale! Siadam i patrzę, jak powstaje prehistoria.
+Kreska, druga kreska… Czy wykluwa się nam nowy gatunek?
+
+[nie_wiem]
+Nie znam tego, a znam wszystko do końca kredy. Co to jest?
+Skamielina? Mapa? Ogon bez właściciela? A dlaczego? A po co?
+Naukowcy pokłócą się o to za milion lat. A mnie powiesz dzisiaj?
+
+[zmazane]
+Rysunek wymarł! Znam to uczucie. Narysujesz następny gatunek?
+
+[uwieziony]
+O nie, pułapka! Jak tu utknę na milion lat, to trafię do gabloty!
+Kreska dookoła… Czy to już muzeum? A gdzie tabliczka z moim imieniem?
+Zagroda dla dinozaura! Widziałem taki film. Zagroda nie wytrzymała.
+
+[prosi]
+Młotek! Tak się wydobywa dinozaury! Puk w kreskę i jestem odkryty!
+Może być też gumka. Rączkami nie sięgam, próbowałem całą epokę.
+
+[wolny]
+Wykopaliska udane! Cały, zdrowy, żadnej kości nie brakuje! Dziękuję!
+Rawr! Wolność! Będę tupał ze szczęścia, więc przytrzymaj kubek!
+
+[sam_wyszedl]
+Minęły dwie ery, to wyszedłem górą. Na tym polega ewolucja.
+
+[zepsute]
+Bum! Rysunek w drobny mak! To nie ja, ja mam za krótkie rączki!
+Takie malutkie kawałki… Paleontolog będzie to sklejał do emerytury.
+
+[mlotek]
+Stuk, stuk? Tu nie ma skamieliny, tu jestem ja! Jeszcze ciepły! Rawr!
+
+[sciana]
+Nowe pasmo górskie na trasie! Tup, tup pod górę i stoję na kresce!

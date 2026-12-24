@@ -20,6 +20,10 @@ pub mod para;
 pub mod seans;
 #[path = "wyciaga.rs"]
 mod wyciaga;
+#[path = "maluje.rs"]
+pub mod maluje;
+#[path = "przeszkody.rs"]
+pub mod przeszkody;
 use std::f32::consts::{PI, TAU};
 use tiny_skia::{Pixmap, PixmapPaint, Transform};
 
@@ -115,6 +119,8 @@ enum Po {
     Film,
     /// Do drugiego zwierzaka.
     Para,
+    /// Do rysunku o tym numerze.
+    Rysunek(u32),
 }
 #[derive(Clone, Copy, PartialEq, Debug)]
 enum Stan {
@@ -154,6 +160,10 @@ enum Stan {
     Tanczy(u8),
     /// Scena z drugim zwierzakiem; prowadzi ją `para`.
     Para(para::Gest),
+    /// Bawi się rysunkiem; szczegóły trzyma `malowanie`.
+    Rysunek,
+    /// Zamknięty w narysowanym kółku; szczegóły trzyma `przeszkody`.
+    Pulapka,
 }
 
 #[derive(Clone, Copy, PartialEq)]
@@ -260,6 +270,8 @@ pub struct Silnik {
     pub balwan: f32,
     /// Kule i bałwany postawione przez użytkownika.
     pub budowle: Vec<zima::Budowla>,
+    pub malowanie: maluje::Malowanie,
+    pub przeszkody: przeszkody::Przeszkody,
     /// Rozpad bałwana przy domku 0..1; 0 = nie trwa.
     rozpad: f32,
     /// Ile razy z rzędu ktoś go rozwalił i ile sekund temu ostatnio.
@@ -380,6 +392,8 @@ impl Silnik {
             zima: false,
             balwan: 1.0,
             budowle: vec![],
+            malowanie: Default::default(),
+            przeszkody: Default::default(),
             rozpad: 0.0,
             zburzenia: 0,
             od_zburzenia: 1e6,
@@ -442,7 +456,7 @@ impl Silnik {
         z
     }
     pub fn ustaw_skale(&mut self, dpi: f32) {
-        self.s = self.ust.rozmiar as f32 / BOK * dpi * self.g.wielkosc;
+        self.s = self.ust.rozmiar as f32 / BOK * dpi * self.g.wielkosc * self.malowanie.skala();
     }
     /// Nowe ustawienia z okna; zmiana gatunku to przywitanie nowego zwierzaka.
     pub fn przeladuj(&mut self, ust: Ustawienia, dpi: f32) {
@@ -539,6 +553,10 @@ impl Silnik {
         if s != Stan::Zabawa {
             self.przerwij_zabawe();
         }
+        if s != Stan::Rysunek {
+            self.przerwij_rysunek();
+        }
+        self.przeszkody.przeskok = None;
         // Przerwane lepienie nie zostawia połowy bałwana.
         if self.stan == Stan::Lepi && s != Stan::Lepi {
             self.balwan = 1.0;
@@ -734,7 +752,7 @@ impl Silnik {
     pub fn zawolaj(&mut self) {
         if self.uwaga(1.0) {
             self.wyjdz_z_domku();
-            let cel = (self.kursor.0 + 50.0 * self.s, self.kursor.1 + 60.0 * self.s);
+            let cel = self.obok_kresek((self.kursor.0 + 50.0 * self.s, self.kursor.1 + 60.0 * self.s));
             self.zacznij(Stan::Idzie { cel, bieg: true, po: Po::Zaczepka }, 12.0);
         }
     }
@@ -922,6 +940,7 @@ impl Silnik {
         self.wyjdz_z_domku();
         self.od_uwagi = 0.0;
         self.chwyt = (0.0, 0.0);
+        self.przeszkody.wyjety = self.przeszkody.pulapka.take().is_some();
         self.zacznij(Stan::Trzymany, f32::MAX);
         self.powiedz("podniesienie");
     }
@@ -998,6 +1017,17 @@ impl Silnik {
         }
     }
     fn losowy_cel(&self) -> P {
+        // Nie staje tak, żeby narysowana kreska przechodziła mu przez środek.
+        let mut p = self.gdziekolwiek();
+        for _ in 0..8 {
+            match self.wolne_miejsce(p) {
+                Some(w) => return w,
+                None => p = self.gdziekolwiek(),
+            }
+        }
+        p
+    }
+    fn gdziekolwiek(&self) -> P {
         let e = if self.ekrany.len() > 1 && fastrand::f32() < 0.12 { *fastrand::choice(&self.ekrany).unwrap() } else { self.ekran_przy((self.x, self.y)) };
         let y = if self.ust.caly_ekran { los(e.y0, e.y1) } else { e.y1 };
         // Raczej krótkie spacery niż ciągłe bieganie od ściany do ściany.
@@ -1049,6 +1079,8 @@ impl Silnik {
         self.krok_humoru(dt);
         self.krok_uczuc(dt, we, sw);
         self.krok_seansu(dt, sw);
+        self.krok_rysunkow(dt);
+        self.krok_przeszkod(dt);
         // Kursor nagle śmignął tuż obok: odruch jak u prawdziwego zwierzaka.
         if self.po_strachu <= 0.0
             && !self.ust.cisza
@@ -1059,8 +1091,10 @@ impl Silnik {
         {
             self.odruch();
         }
+        let przed = (self.x, self.y);
         let c = self.krok_stanu(dt, we, sw);
         self.wygladz_uklad(dt);
+        self.pilnuj_kresek(przed, dt);
         self.krok_pozy(dt, c);
         self.krok_obrazka(dt);
         self.posluchaj(dt);
@@ -1094,6 +1128,9 @@ impl Silnik {
             Stan::Zabawa if self.pokazuje_obrazek() => 0.033,
             _ => 0.016,
         };
+        if self.malowanie.rysunki.iter().any(|r| r.rozpad.is_some() || r.znika) {
+            self.tempo_klatek = 0.016;
+        }
     }
 
     /// Różnica między ostatnim układem poprzedniego stanu a pierwszym nowego rozkłada się na kilka klatek.
@@ -1290,10 +1327,17 @@ impl Silnik {
         if std::mem::take(&mut self.do_lepienia) && self.zima && self.ma_domek() {
             return self.ulep_balwana();
         }
+        if self.wroc_do_pulapki() {
+            return;
+        }
         if self.odsniezanie > 0.0 && self.odsniez(true) {
             return;
         }
-        if self.dalej_tanczy() {
+        // Ktoś rysuje: siedzi i patrzy na kredkę.
+        if self.malowanie.kartka {
+            return self.zacznij(Stan::Siedzi, 1.0);
+        }
+        if self.nastepny_rysunek() || self.dalej_tanczy() {
             return;
         }
         // Czekając na drugiego siedzi dalej, a nie siada od nowa: inaczej radość nigdy by nie minęła.
@@ -1308,7 +1352,7 @@ impl Silnik {
         let k = fastrand::f32();
         let kursor_zywy = (1.5..25.0).contains(&self.kursor_stoi) && !we.lewy;
         // Zły nie tańczy i nie robi sztuczek; chodzi nadąsany i poluje na kursor.
-        if !self.zly() && (self.sam_sie_bawi(kursor_zywy) || self.sam_wyciagnie(kursor_zywy)) {
+        if !self.zly() && (self.wroc_do_rysunku() || self.sam_sie_bawi(kursor_zywy) || self.sam_wyciagnie(kursor_zywy)) {
             return;
         }
         if self.ust.cisza || self.ust.ukryty {
@@ -1394,6 +1438,10 @@ impl Silnik {
                     _ => {}
                 }
                 let cel = if po == Po::Domek { cel } else { self.w_ekranie(cel) };
+                if self.przeskakuje(cel, po, dt, &mut c) {
+                    self.dl += dt;
+                    return c;
+                }
                 let d = odl((self.x, self.y), cel);
                 let predkosc = if self.w_locie { 260.0 } else if bieg { 300.0 } else { 88.0 } * self.g.tempo * (self.s / 0.625).clamp(0.7, 1.6);
                 // Im szybciej biegnie, tym wcześniej hamuje, więc nie przelatuje celu i nie musi zawracać.
@@ -1570,6 +1618,7 @@ impl Silnik {
                 if koniec {
                     self.v = (0.0, 0.0);
                     self.zacznij(Stan::Stoi, 1.0);
+                    self.po_ladowaniu();
                 }
             }
             Stan::TrzymaKursor { v, ostatni, opor } => {
@@ -1801,6 +1850,8 @@ impl Silnik {
                 }
             }
             Stan::Zabawa => cel_v = self.krok_zabawy(dt, sw, &mut c),
+            Stan::Rysunek => cel_v = self.krok_rysunku(dt, &mut c),
+            Stan::Pulapka => cel_v = self.krok_pulapki(dt, &mut c),
             Stan::Oglada => self.krok_ogladania(dt, &mut c),
             Stan::Czuje(u) => cel_v = self.krok_uczucia(u, dt, &mut c),
             Stan::Tanczy(styl) => {
@@ -1895,6 +1946,7 @@ impl Silnik {
         match po {
             Po::Nic => self.zacznij(Stan::Stoi, los(0.8, 2.5)),
             Po::Para => self.zacznij(Stan::Para(para::Gest::Stoi), 0.6),
+            Po::Rysunek(id) => self.przy_rysunku(id),
             Po::Zaczepka => {
                 self.zacznij(Stan::Trik(Trik::Podskoki), 1.2);
                 self.kier = if self.kursor.0 > self.x { 1.0 } else { -1.0 };

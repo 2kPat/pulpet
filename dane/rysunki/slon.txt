@@ -1,0 +1,63 @@
+[rysunek]
+domek: Domek! Trąba weszła pierwsza, reszta słonia wchodzi na wdechu.
+namiot: Namiot! Rozkładam uszy jak drugi daszek i biwakujemy do rana.
+podest: Półeczka! Siadam ostrożnie… Kreska utrzymała słonia! Brawo, kresko!
+schody: Raz, dwa, trzy… Zapamiętałem każdy schodek i jestem na samej górze!
+lozko: Łóżko w słoniowym rozmiarze! Trąbka pod poduszkę i dobranoc.
+krzeslo: Krzesełko! Mama uczyła: najpierw sprawdź nogą, potem siadaj słoniem.
+chmura: Leżę na chmurce! Tylko niech nikt jej nie mówi, ile ważę.
+jablko: Jabłuszko! Zrywam je trąbką prosto z ekranu i chrupię z ogonkiem.
+marchewka: Marchewka! Krótsza od mojej trąby, ale za to dużo smaczniejsza.
+ryba: Rybka? Słonie ryb nie jedzą, więc schrupię same kreski. Smakują kredką!
+kosc: Kość? Zawołajmy pieska! A ja zjem kredkę, bo ona jest roślinna.
+lody: Lody! Zimno idzie mi przez całą trąbę, a trąba jest baaardzo długa.
+tort: Tort! Ktoś ma dziś urodziny? Przecież ja bym pamiętał! Mniam!
+grzyb: Grzybek! Kapelusz zjadam pierwszy, bo na moją głowę i tak za mały.
+pilka: Piłka! Czoło nisko, trąba w bok i tru-tu-turlamy!
+balon: Balonik! Dotknąłem samym czubkiem trąby, a on już jest pod sufitem.
+slonce: Słoneczko! Rozkładam uszy na płasko, niech się równo przypieką.
+ksiezyc: Księżyc! Pamiętam go z wczoraj, był troszkę grubszy. Uaaach…
+serce: Serduszko? Dla mnie? Tru… coś mi wpadło do oka. I do trąby.
+gwiazda: Gwiazdka! Mam życzenie. Zaczyna się na „ba”, a kończy na „nan”.
+kwiatek: Kwiatek! Z takim nosem wącham go dzisiaj, jutro i trochę w czwartek.
+drzewo: Drzewo! Siadam w cieniu i obiecuję, że nie będę się o nie drapał.
+choinka: Choinka! Tańczę ostrożnie, żeby nie pozdmuchiwać uszami bombek.
+balwan: Bałwanek! Nos długi, tylko że z marchewki. Kuzyn z zimnych krajów, hop!
+buzka: Uśmiechnięta buźka! Robię taką samą, tylko za trąbą słabo widać.
+ludzik: Przecież to twój portret! Poznałbym wszędzie. Podaję trąbkę na powitanie!
+kotek: Kotek! Dzień dobry! Spokojnie, patrzę pod nogi, na nikogo nie nadepnę.
+prezent: Prezent! Kokardkę umiem rozwiązać trąbką. Można? Można już?
+auto: Autko! Kierownica w trąbie, klakson w trąbie, tru-tuuut, jedziemy!
+duch: Duch! Tru-ratunku! Chowam się za własnym uchem!
+parasol: Parasol! Zmieściło się jedno ucho. Drugie niech moknie dzielnie.
+spirala: Spirala zwinięta jak moja trąbka do snu. Uch, kręci mi się w głowie…
+strzalka: Strzałka mówi, że tam! Biegnę, tup-tup-tup, ziemio, trzymaj się!
+blyskawica: Błyskawica! Zakrywam oczy uszami i udaję bardzo mały kamień.
+[rysuje]
+Coś tam powstaje! Wyciągam szyję, trąbę i całą ciekawość.
+Pierwsza kreska już w pamięci, druga też. Ciekawe, co z tego będzie?
+[nie_wiem]
+Szukam w pamięci… szukam… Takiego czegoś jeszcze nie widziałem. Co to?
+Może to banan po przejściach? Albo mapa do banana? Podpowiesz mi?
+Dotykam trąbą tu, dotykam tam i nie wiem. To się je czy się w tym śpi?
+[zmazane]
+Rysunek zniknął! Nic nie szkodzi, ja go i tak będę pamiętał.
+[uwieziony]
+O nie, kółko dookoła słonia! Trąbka nie ma się gdzie rozprostować!
+Tru-tu… utknąłem! Ktoś pomylił mnie z bananem i zapakował na później?
+Chodzę w kółko i pamiętam każdy krok. Przy żadnym nie było wyjścia!
+[prosi]
+Podasz młotek? Stuk w kreskę i słoń wolny. Zapamiętam to na zawsze!
+Wystawiam trąbkę nad kreską i macham. Może być gumka, może być banan!
+[wolny]
+Tru-tu-tuuu! Wolny słoń! Dziękuję, ściskam cię trąbką z całych sił!
+Uszy znowu mieszczą się po bokach! Dziękuję, tego się nie zapomina.
+[sam_wyszedl]
+Czekałem, czekałem, a potem przelazłem górą, noga za nogą. Słonie też umieją!
+[zepsute]
+Łup i po rysunku! Dobrze, że mam go całego w pamięci.
+Ojej, same okruszki kredki! Pozbieram trąbką, byle nie kichnąć… psik!
+[mlotek]
+Puk, puk? To nie drzwi, to moja głowa! I nie kokos, od razu mówię!
+[sciana]
+Kreska na drodze słonia? Noga w górę, hop i już na niej stoję!

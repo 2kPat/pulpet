@@ -813,6 +813,11 @@ impl Silnik {
         if self.zly() {
             return false;
         }
+        // Poproszony o taniec nie zdąży pójść spać, zanim założy słuchawki.
+        if self.seans.reczny == Some(Co::Muzyka) && self.seans.co == Some(Co::Muzyka) && self.seans.sluchawki < 1.0 {
+            self.zacznij(Stan::Stoi, 0.3);
+            return true;
+        }
         let s = &mut self.seans;
         if s.co != Some(Co::Muzyka) || s.sluchawki < 1.0 || s.odpoczywa > 0.0 || s.bez_rytmu > PODCAST {
             return false;

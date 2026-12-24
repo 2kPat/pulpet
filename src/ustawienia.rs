@@ -44,6 +44,8 @@ pub struct Ustawienia {
     #[cfg(feature = "liga")]
     pub liga_spiewa: bool,
     pub domek: bool,
+    /// Pudełko z ołówkiem, gumką i młotkiem na pulpicie.
+    pub przybornik: bool,
     /// Zimą: płatki na ekranie, bałwan przy domku i zabawy na śniegu.
     pub snieg: bool,
     /// Ile śniegu pada: numer z `OPADY`.
@@ -149,6 +151,7 @@ impl Default for Ustawienia {
             #[cfg(feature = "liga")]
             liga_spiewa: true,
             domek: true,
+            przybornik: false,
             dzwieki: true,
             glosnosc: 40,
             ustepuje: true,

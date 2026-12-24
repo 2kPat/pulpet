@@ -1,0 +1,73 @@
+[rysunek]
+domek: Domek! Kajuta z bulajem! Wyglądam: wiatr słaby, humor dobry, kwa!
+namiot: Namiot! Ktoś rozbił żagiel na lądzie! Wchodzę, załoga schodzi na biwak.
+podest: Podest! Mostek kapitański zajęty! Siadam i wypatruję groszku na horyzoncie.
+schody: Schody! Trap opuszczony, człap, człap! Melduję się na górnym pokładzie!
+lozko: Łóżko! Koja jak dla admirała! Dziób pod skrzydło, jedno oko na warcie.
+krzeslo: Krzesło! Kuper zacumowany. Kapitan przyjmuje meldunki na siedząco.
+chmura: Chmura! Puch prawie tak dobry jak mój. Leżę, a wiatr niech steruje.
+jablko: Jabłko! Kulisty prowiant! Dziobię od lewej burty aż do ogryzka.
+marchewka: Marchewka! Dłuższa od dzioba, ale załoga da radę. Kłap, kłap, kłap!
+ryba: Ryba! Zamawiałam groszek, ale kontur dziobnę. Kwa, przynajmniej bez ości!
+kosc: Kość! Wpłynęliśmy na psie wody. Zjadam kreski i cichutko odpływam.
+lody: Lody! Góra lodowa w wafelku! Omijać? Nigdy! Taranuję dziobem od szczytu!
+tort: Tort! Ciasta kaczki nie biorą na pokład, ale kreski owszem. Sto lat, kwa!
+grzyb: Grzyb! Kapelusz jak u pirata! Dziobię tylko kreski, reszta za burtę.
+pilka: Piłka! Boja zerwała się z łańcucha! Pcham ją dziobem z powrotem do portu!
+balon: Balon! Dziobnęłam i wystartował. Sterowiec odleciał bez kapitana, kwa!
+slonce: Słońce! Cała załoga suszy pióra! Kuper obracać co kwadrans.
+ksiezyc: Księżyc! Obejmuję nocną wachtę. Kwaaaach… to było ziewnięcie, nie alarm.
+serce: Serce! Kapitanowi zaszkliło się oko. To tylko wiatr od morza, załogo.
+gwiazda: Gwiazda! Według takich się pływa. Życzę sobie stu mil groszku!
+kwiatek: Kwiatek! Wącham dziobem. Kapitan też ma prawo do chwili słabości.
+drzewo: Drzewo! Maszt z liśćmi zamiast żagli. Siadam pod nim i czekam na wiatr.
+choinka: Choinka! Świeci jak latarnia morska! Kuper w tan, kwa, kwa, kolęda!
+balwan: Bałwan! Marynarz ze śniegu! Skaczę z radości, bierzemy go! Byle do marca!
+buzka: Uśmiechnięta buźka! Dziobem trudno, ale melduję: taka sama mina gotowa!
+ludzik: Ahoj, to ty! Portret zawisa nad sterem. Załoga, baczność!
+kotek: Ahoj, kocie okrętowy! Łapy z dala od piór i będziemy przyjaciółmi.
+prezent: Prezent! Skarb ze wstążką zamiast kłódki! Czekam na rozkaz: otwierać!
+auto: Auto! Nie pływa? Trudno. Kwa, kwa, z drogi, kapitan jedzie lądem!
+duch: Duch! Latający Holender! Cała wstecz! Cała wstecz, kwa!
+parasol: Parasol! Woda i tak po mnie spływa, ale rozkaz to rozkaz. Pod pokład!
+spirala: Spirala! Wir na kursie! Ster nie słucha, a kapitan widzi dwa dzioby…
+strzalka: Strzałka! Nareszcie ktoś wyznaczył kurs! Cała naprzód, człap, człap!
+blyskawica: Błyskawica! Sztorm! Zwijam żagle, dziób i całą resztę siebie!
+
+[rysuje]
+Czyżby mapa skarbów? Kapitan patrzy z boku i ani kwaknie.
+Kreska wypłynęła z portu. Ciekawe, dokąd dopłynie!
+
+[nie_wiem]
+Nieznany obiekt przed dziobem! Proszę podać nazwę i banderę!
+Patrzę przez lunetę i dalej nic. Wyspa? Wieloryb? Kalosz?
+Na żadnej mapie tego nie ma. Kwa? Nazwij to, a ja dopiszę!
+
+[zmazane]
+Rysunek poszedł na dno! Strat w załodze brak, rysujemy nowy.
+
+[uwieziony]
+Blokada portu! Kreska z dziobu, kreska z rufy, ani jednej śluzy!
+O nie, kapitan w pułapce! Kwa! Kto wsadził mój statek do butelki?
+Płynę w kółko i wszędzie brzeg. Załogo, to chyba bardzo mały staw!
+
+[prosi]
+SOS, kwa, SOS! Stuknąć młotkiem w burtę i zrobić mi wyjście!
+Rozkaz dnia: gumka albo młotek! I ładnie proszę, kwa.
+
+[wolny]
+Kurs na pełne morze! Dziękuję! Od dziś masz u mnie stopień admirała!
+Śluza otwarta! Dziękuję! Trzy kwaknięcia na cześć ratunku: kwa, kwa, kwa!
+
+[sam_wyszedl]
+Pomoc utknęła na mieliźnie, więc wyfrunęłam górą. Od czego są skrzydła!
+
+[zepsute]
+Rozbity wrak tuż przy burcie! Rysunek nie zdążył nadać SOS!
+Ktoś rozłupał rysunek młotkiem! Zbieramy deski, będzie tratwa.
+
+[mlotek]
+Kwa! To kuper kapitana, a nie dzwon okrętowy! Proszę nie wybijać godzin!
+
+[sciana]
+Rafa na kursie! Nie opływam, włażę na kreskę, człap, człap, i lustruję wody!

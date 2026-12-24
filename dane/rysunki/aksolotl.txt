@@ -1,0 +1,73 @@
+[rysunek]
+domek: Domek bez wody i bez szyby! Wchodzę i wyglądam. A kto teraz patrzy na kogo?
+namiot: Namiot! Zameczek z materiału! A czy na biwaku też oddycha się skrzelami?
+podest: Półeczka! Hop, siedzę! Czy ja jestem teraz ozdobą do akwarium?
+schody: Schody! W moim zameczku ich nie ma. Jestem na górze! A dokąd idą dalej?
+lozko: Łóżeczko! Śpię z otwartymi oczami. Nie bój się, tak ma być.
+krzeslo: Krzesło ma cztery nogi, ja też! Siadam. A jemu też odrastają?
+chmura: Chmura to woda, która się zapomniała, prawda? Leżę na niej i nie tonę!
+jablko: Jabłko! Zjem kreski dookoła i poszukam robaczka. Robaczku, jesteś tam?
+marchewka: Krewetka bez nóżek? A, marchewka! Wsssp… A dlaczego smakuje kredką?
+ryba: Rybka! Chciałem zapytać, jak ma na imię, ale już się wciągnęła. Wsssp!
+kosc: Kość! U mnie w środku jest głównie galaretka. Zjem kreski, może zgęstnieję?
+lody: Lody! Czyli woda, która wstrzymała oddech? Liżę kreskę i wcale nie jest zimna!
+tort: Tort! Czyje urodziny? Moje? Znowu kończę zero lat! Am, kreska z kremem!
+grzyb: Grzyb! Czy krewetki chowają się pod nim przed deszczem? Podgryzam tylko kreski.
+pilka: Piłka! Bąbelek, który nie pęka! Pcham go i pcham, a on się nie obraża!
+balon: Balon! Szturch! O, poleciał. A o której wróci?
+slonce: Słońce! Grzeję brzuszek. A czy ono umie pływać? Co wieczór wpada do morza!
+ksiezyc: Księżyc! Raz jest rogalikiem, raz kulką. Też mu wszystko odrasta? Bul… ziew…
+serce: Serce! Dla mnie? Uśmiechnąłbym się szerzej, ale skończyła mi się buzia.
+gwiazda: Gwiazda! Życzę sobie… a można poprosić o więcej życzeń? I o krewetkę?
+kwiatek: Kwiatek! Wącham go skrzelkami. A on wącha mnie? Czym pachnę?
+drzewo: Drzewo! Gubi listek i odrasta mu nowy? To my rodzina! Posiedzę w jego cieniu.
+choinka: Choinka! Ja tańczę, a ona stoi. Wstydzi się czy nie zna kroków?
+balwan: Bałwan! Cały z wody i stoi na baczność! Ja skaczę, a on? Umie podskoczyć?
+buzka: Buźka z uśmiechem! Zaraz, ja mam taką od urodzenia! Kto od kogo ściągał?
+ludzik: To ty, tylko po mojej stronie szyby! Cześć! Macham wszystkimi paluszkami!
+kotek: Dzień dobry, kotku! Jestem płazem, nie rybką. To ważne, zapamiętasz?
+prezent: Prezent! A co jest w środku? A w środku tego środka? Mogę zajrzeć? Mogę?
+auto: Auto! Brum, bul, brum! A który guzik jest od pływania?
+duch: Duch! Ojej, uciekam! On jest jeszcze bardziej przezroczysty ode mnie!
+parasol: Parasol! Chowam się, żeby nie zmoknąć. Zaraz, przecież ja lubię moknąć!
+spirala: Spirala kręci się i kręci… Ojej, czy ktoś wyjął korek z akwarium?
+strzalka: Strzałka! Biegnę, gdzie pokazuje! A skąd ona wie, dokąd chcę?
+blyskawica: Błyskawica! Kulę się! Prąd nie lubi się z wodą, a ja jestem cały z wody!
+
+[rysuje]
+O, kreska! A dokąd ona idzie? Mogę iść z nią?
+Rysunek rośnie po kawałku, zupełnie jak moja łapka! Co z niego będzie?
+
+[nie_wiem]
+Nie wiem, co to jest! Hura, coś nowego! A ono wie, czym jest?
+Bąbelek z kolanem? Skarpetka dla ryby? Podpowiedz mi, bul!
+Patrzę z przodu, patrzę z tyłu, a to dalej tajemnica. Co to?
+
+[zmazane]
+Rysunek zniknął! Bul? Nie szkodzi, mnie wszystko odrasta. Jemu też?
+
+[uwieziony]
+Ojej, kreska dookoła! Czy to moje nowe akwarium? A gdzie woda?
+Płynę w lewo: kreska. Płynę w prawo: kreska. A kto ma drzwi?
+O nie, jestem w pułapce! A ona wie, że ja się tylko tak uśmiecham?
+
+[prosi]
+A co robi ten młotek? A zrobi puk w moją kreskę? A teraz?
+Gumką też można! Bul, proszę! Macham czterema paluszkami naraz!
+
+[wolny]
+Jestem na zewnątrz! Czy to teraz wszystko inne jest w środku? Dziękuję!
+Hura, bul, bul! Dziękuję! A dostanę kawałek kreski na pamiątkę?
+
+[sam_wyszedl]
+Czekałem, czekałem i wypłynąłem górą, jak bąbelek. A tak wolno?
+
+[zepsute]
+Trzask! Rysunek się rozsypał! A jak dostanie krewetkę, to odrośnie?
+Ojej, same kawałki! Który z nich jest teraz tym rysunkiem?
+
+[mlotek]
+Puk? Kto tam? Jestem z galaretki, młotek się odbija! Jeszcze raz?
+
+[sciana]
+Kreska na drodze! A kto mieszka na górze? Wchodzę zapytać!

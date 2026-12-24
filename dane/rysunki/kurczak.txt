@@ -1,0 +1,73 @@
+[rysunek]
+domek: To jajko ma drzwi i okienko! A, to domek! Wchodzę i robię „pi” przez szybkę!
+namiot: Mój pierwszy biwak! Namiot to taka skorupka z kocyka! Pi, już w nim siedzę!
+podest: Hop na półeczkę! Udało się! Siedzę jak duży kogut na grzędzie!
+schody: Każdy schodek jest wyższy ode mnie! Hop, hop, pi… zdobyłem szczyt!
+lozko: Takie duże łóżko na jednego mnie? Zwijam się w jajko i… pi… psss…
+krzeslo: Na tym się siedzi czy to się wysiaduje? A, krzesło! To siedzę i czekam!
+chmura: Mamo, czy to ty? A, to chmurka! Jest puchata, więc i tak się położę.
+jablko: Dziób, dziób w jabłko! A robaczek w środku też jest narysowany? Nie? Szkoda!
+marchewka: Długi dziobek bez ptaka! A, marchewka! Stukam, stukam i już po niej!
+ryba: Ryb jeszcze nie umiem, mam dopiero zero lat! Dziobnę tylko kreseczki!
+kosc: Kość? W środku nie ma ziarenka, sprawdzałem! Wydziobię samą kredkę i udam pieska.
+lody: Dziobnąłem lody i mam zimny dziobek! Lepiej zjem same kreski. Pi, brr!
+tort: Tort na moje zero lat? Wydziobię kreski, a gdzie świeczka? A, zero! Rozumiem!
+grzyb: Grzybek nosi parasolkę, chociaż nie pada! Dziobię tylko kreski, obiecuję!
+pilka: Jakie wielkie jajko! A, to piłka! Pcham, turla się i nikt nie piszczy!
+balon: Dziobnąłem balonik, a on odfrunął! Bez skrzydeł! To ja też tak chcę!
+slonce: Słoneczko! Zupełnie jak moja lampa z kurnika, tylko większe! Grzej, grzej!
+ksiezyc: Ktoś nadgryzł słońce i zgasło! Nazywa się księżyc? Aaa… chce się przy nim ziewać.
+serce: Serduszko! Od razu mam cieplejszy puch! Czy to się nazywa „kocham”?
+gwiazda: Gwiazdka! Moje pierwsze życzenie! Chcę, żeby jutro też był świat!
+kwiatek: Wsadziłem dziobek w kwiatek po same oczka! Pi, to tak pachnie „ładnie”?
+drzewo: Drzewo ma jedną nóżkę i nie upada! Siadam w cieniu, jak pod skrzydłem.
+choinka: Moje pierwsze święta! Pi, pi, tup, tup, tańczę dookoła choinki!
+balwan: Trzy jajka, jedno na drugim! Hop, hop, bałwanku, kiedy się wyklujesz?
+buzka: Buźka się cieszy! Z czego? Nieważne, ja też! Uśmiecham się całym dziobkiem!
+ludzik: Ludzik! Ma dobre oczy, czyli to ty! Dzień dobry, ja jestem ten z puchem!
+kotek: Kotek! Pi, dzień dobry! Dlaczego oblizujesz wąsy? Miły jesteś, prawda?
+prezent: Prezent to jajko z rogami i kokardą! Stuk, stuk, kto się wykluje?
+auto: Auto robi pi-pi? Ja też robię pi-pi! Nóżki nie sięgają, ale jedziemy!
+duch: Pi! Duch! Chodzące prześcieradło! Uciekam pod skrzydło! Czyjekolwiek!
+parasol: Parasol to skrzydło na patyku! Chowam się i nic nie kapie mi na puch!
+spirala: Patrzę na spiralę i patrzę, i… oj. Nóżki poszły w lewo, a ja w prawo!
+strzalka: Strzałka coś pokazuje! Biegnę zobaczyć co! Tup, tup, tup! A gdzie jest „tam”?
+blyskawica: Pi! Błyskawica! Niebo pękło jak skorupka! Kulę się, jestem bardzo malutki!
+
+[rysuje]
+O! Kreseczka! I rośnie! Czy ona się dopiero wykluwa?
+Pi? Co to będzie? A teraz? A teraz? Nie mogę ustać na nóżkach!
+
+[nie_wiem]
+Pi? Takiego czegoś w jajku nie było! Tutaj też widzę pierwszy raz! Co to?
+Czy to moja mama? Nie? A ciocia? To kto to jest, pi?
+Może to się dopiero wykluje i wtedy zobaczymy! Mam na tym usiąść?
+
+[zmazane]
+Pi! Rysunek był i nie ma! Dokąd idą rysunki, gdy już ich nie ma?
+
+[uwieziony]
+Pi! Znowu jestem w jajku?! Przecież już się wyklułem!
+O nie, jestem w środku kółka! Pi, a gdzie się otwiera kółko?
+Utknąłem! Stukam dziobkiem, a ta skorupka ani myśli pęknąć! Pi, ratunku!
+
+[prosi]
+Młotek to taki duży dziobek, prawda? Stuknij w kreskę, pomóż mi się wykluć!
+Gumka umie robić dziurki? Poproszę jedną, na rozmiar kurczaczka!
+
+[wolny]
+Wyklułem się! Drugi raz w życiu! Dziękuję, pi, pi, pi!
+Świat znowu jest duży! Dziękuję! Dam ci za to moje najlepsze ziarenko!
+
+[sam_wyszedl]
+Nudziło mi się, to wyszedłem górą! Nie wiedziałem, że tak można! Pi!
+
+[zepsute]
+Bum! Rysunek pękł, a w środku nikogo! Sprawdziłem każdy kawałek!
+Pi! Rozbity! Usiądę na nim, może się z powrotem zrośnie?
+
+[mlotek]
+Stuk? Proszę! A, to nie pukanie, tylko młotek! Ej, ja już jestem wykluty!
+
+[sciana]
+Kreska stoi i mnie nie puszcza! Hop, hop na górę! Dzień dobry, kresko!

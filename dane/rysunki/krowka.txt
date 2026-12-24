@@ -1,0 +1,73 @@
+[rysunek]
+domek: Domek jak bacówka! Schylam rogi, wchodzę i mucę do ciebie przez okienko.
+namiot: Namiot na hali! Wlazłam cała, tylko dach trochę wisi na moich rogach.
+podest: Muuu-hop na podest! Siedzę, kopytka zwisają, a deska dzielnie trzyma.
+schody: Schody prawie jak szlak na szczyt! Stuk, stuk, stuk i już oglądam dolinę.
+lozko: Łóżeczko! Grzywka robi za zasłonkę, a ja dożuwam przez sen. Żu… żu…
+krzeslo: Znam takie krzesło, stoi zawsze przy dojeniu! Usiądę, niech raz mnie obsłużą.
+chmura: Chmurka kudłata jak ja! Leżymy i nie wiadomo, gdzie się która kończy.
+jablko: Jabłuszko, i to bez drabiny! Chrup teraz, a wieczorem przeżuję je jeszcze raz.
+marchewka: Marchewkę wciągam od natki, bo tam jest najwięcej łąki. Muuu, pyszna!
+ryba: Rybka z potoku! Ja tam chodzę tylko po wodę, więc przeżuję same kreski.
+kosc: Kość to dla owczarka, kochanie. Ja pomemłam kredkę, żeby się nie zmarnowała.
+lody: Mleko na te lody dała chyba moja kuzynka! Liżę kreski i wszystko zostaje w rodzinie.
+tort: Tort! Wolałabym taki z siana, ale kreski przeżuję, i to dwa razy, z szacunku.
+grzyb: Grzybek na mojej hali! Skubię tylko kreseczki, bo prawdziwe zbiera baca.
+pilka: Popycham piłeczkę nosem, a ona hop, hop w dół doliny! Kto ją tam złapie?
+balon: Ojej, balonik! Dotknęłam go rogiem leciutko i poleciał! Uff, że nie pękł!
+slonce: Słoneczko nad halą! Suszę kudły z jednej strony, zaraz przewrócę się na drugą.
+ksiezyc: Moja prababka przeskoczyła księżyc, a ja… muuu-aaach… może spróbuję jutro.
+serce: Serduszko! Rozpłynęłam się jak masło na ciepłej bułce. Muuu, chodź tu do mnie!
+gwiazda: Odgarniam grzywkę i proszę gwiazdkę, żebyśmy się nigdy nie zgubili we mgle.
+kwiatek: Wącham kwiatuszek i wącham… Zjadłabym, ale jest za ładny. Niech rośnie!
+drzewo: Pod drzewem najlepszy cień na całej hali! Siadam i drapię się plecami o pień.
+choinka: Stuk kopytkiem, dzyń bombką! Tańczę przy choince, a kudły zamiatają igły.
+balwan: Bałwanek! Skaczę, aż dolina się trzęsie! Biedak łysy, pożyczyłabym mu grzywkę.
+buzka: Buźka się śmieje! Zaraz odgarnę kudły i zobaczysz u mnie taką samą. O, taką!
+ludzik: Ten ludzik to ty, poznaję nawet przez grzywkę! Muuu, witaj na mojej hali!
+kotek: Kici, muuu! Kotku, w szopce zawsze znajdzie się słoma i miseczka mleka.
+prezent: Prezent z kokardą! Rogami jej nie rozwiążę, ale mogę go długo i czule wąchać.
+auto: Autko! Jadę na halę, rogi przez szyberdach, grzywka na wietrze! Muuu-tuuut!
+duch: Ojej, duch! Chowam się za grzywką! Skoro ja go nie widzę, to on mnie też nie.
+parasol: Chodź pod parasol, zmieścimy się razem! Tylko uważaj na rogi i mokre kudły.
+spirala: Spirala jak loczek z mojej grzywki! Oj, hala się kręci, łapcie krówkę!
+strzalka: Strzałka pokazuje, gdzie trawa zieleńsza! Muuu, biegnę, aż ziemia dudni!
+blyskawica: Błyskawica nad halą! Kulę się przy płotku, taka duża, a taka strachliwa!
+
+[rysuje]
+Odgarniam grzywkę, bo rysujesz coś ładnego! Na razie widzę pół kreski.
+Muuu, rysuj, rysuj! Stoję przy ogrodzeniu i przeżuwam domysły.
+
+[nie_wiem]
+To grzywka mi zasłania czy naprawdę nie wiadomo, co to? Podpowiedz, kochanie!
+Wygląda jak kępka mchu. Albo jak wujek od tyłu. Co to takiego?
+Przeżułam ten rysunek w myślach, potem drugi raz, i nic! Co to jest?
+
+[zmazane]
+Muu? Rysunek zniknął! Zajrzę pod grzywkę, może tam się zaplątał.
+
+[uwieziony]
+Muuu, o nie! Zagroda bez furtki! Kto tak grodzi, kochanie?
+Ojej, pułapka! A trawa po tamtej stronie kreski zawsze zieleńsza!
+Coś mi zasłania świat z każdej strony… Grzywka? Nie, tym razem kreska!
+
+[prosi]
+Weź młotek, stuknij w płotek i wypuść krówkę na halę! Muuu, aż się rymuje!
+Wymaż mi gumką kawałek ogrodzenia. Szeroki, bo mam rogi i dużo kudłów!
+
+[wolny]
+Hala, moja hala! Dziękuję, kochanie! Dzyń, dzyń na twoją cześć!
+Wypuszczona na wypas! Chodź, poliżę cię w czoło, z czystej wdzięczności!
+
+[sam_wyszedl]
+Stałam, żułam, nikt nie szedł. To przelazłam górą, jak przez płot u sąsiada.
+
+[zepsute]
+Ojej, roztrzaskane! Drzazgi z ołówka mam nawet w grzywce!
+Bum, i nie ma rysunku! Echo jeszcze chodzi po górach. Muuu, szkoda!
+
+[mlotek]
+Stuk-stuk młotkiem po rogach? Kochanie, to nie dzwonek! Choć brzmi ładnie.
+
+[sciana]
+Płotek na środku hali! Kopytko, drugie kopytko i stoję na nim jak kozica!
