@@ -39,3 +39,11 @@ Jako {postac} biorę „{karta}”! Albo wszystkie! Nie, „{karta}”!
 Jako {postac} biegnę po „{przedmiot}”! Już niosę! Już niosę!
 {postac} w sklepie, a ja szczekam na półkę: „{przedmiot}”! Hau!
 O, „{przedmiot}”! {postac} i ja złapalibyśmy to w locie!
+[zakup]
+„{przedmiot}” w torbie! Hau! Mogę to ponieść?
+Zakupy! „{przedmiot}”! A dla mnie coś jest? Nie? I tak super!
+„{przedmiot}”! Zaszczekałem ze szczęścia! Sklepikarz też!
+[zmiana]
+O, „{przedmiot}”! Nowy patyk, nowy plan! Teraz „{cel}”!
+„{przedmiot}”! Najlepszy pomysł na świecie! Biegniemy po „{cel}”? Biegniemy!
+Skręcasz? Skręcam! „{przedmiot}”, super! A teraz wywęszę „{cel}”!

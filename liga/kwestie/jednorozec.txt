@@ -48,3 +48,13 @@ Jako {postac} biorę „{karta}”. Błyszczy prawie jak ja. Prawie.
 W roli głównej {postac}, w kopytku „{przedmiot}”. Tak bym to wystawił.
 Jako {postac} biorę „{przedmiot}”. To pasuje do rogu, a innych warunków nie mam.
 Zaświecił mi róg, a nie świeci przy byle czym. {postac}? „{przedmiot}”!
+
+[zakup]
+„{przedmiot}”. Szczypta brokatu i mamy legendarny rekwizyt.
+Publiczność wstrzymuje oddech: „{przedmiot}”! Publiczność to ja.
+„{przedmiot}”… Przyznaję, przez chwilę patrzono nie na mnie.
+
+[zmiana]
+„{przedmiot}”! Cudowny zwrot akcji. W następnym akcie: „{cel}”.
+Legenda pisze się na nowo. Rozdział pierwszy: „{przedmiot}”. Drugi: „{cel}”.
+Improwizacja? Uwielbiam. Dziś na scenie „{przedmiot}”, na afiszu już „{cel}”.

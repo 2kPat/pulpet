@@ -39,3 +39,11 @@ Rozejrzałam się na wszystkie strony. Jako {postac} biorę „{karta}”.
 Jako {postac} pobieram z magazynu „{przedmiot}”. Kwituję łapką.
 {postac} na warcie? Ja zabieram „{przedmiot}”.
 Cel namierzony: „{przedmiot}”. Jako {postac} już tam biegnę.
+[zakup]
+Melduję dostawę: „{przedmiot}”! Cała nora wiwatuje!
+Pip! „{przedmiot}” na stanie. Od teraz pilnuję podwójnie.
+Oględziny zakończone. „{przedmiot}”: zakup wzorowy!
+[zmiana]
+Zmiana rozkazów! „{przedmiot}” odhaczam, teraz na celowniku „{cel}”.
+Melduję: „{przedmiot}” to świetny ruch. Nowy punkt na mapie: „{cel}”.
+Pip! Robię pół obrotu: tu „{przedmiot}”, a przed lornetką „{cel}”!

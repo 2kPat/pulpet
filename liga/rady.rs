@@ -1,6 +1,7 @@
 //! Co zwierzak kupiłby teraz na miejscu gracza. Czyste liczenie, bez sieci i ekranu.
-use super::dane::{Baza, Postac};
+use super::dane::{Baza, Postac, Rzecz};
 
+#[derive(Clone)]
 pub struct Sytuacja {
     /// Identyfikator postaci małymi literami, np. `drmundo`.
     pub postac: String,
@@ -48,6 +49,14 @@ fn rozbij(b: &Baza, nr: u32, pula: &mut Vec<u32>, brak: &mut Vec<(u32, i32)>) ->
     let ile = r.baza + r.z.iter().map(|z| rozbij(b, *z, pula, brak)).sum::<i32>();
     brak.push((nr, ile));
     ile
+}
+/// Moc umiejętności po jednej stronie, siła ataku po drugiej; rzeczy z obojgiem i bez obojga pasują wszędzie.
+fn strona(b: &Baza, nr: u32) -> i32 {
+    b.rzeczy.get(&nr).map_or(0, |r| r.tag("SpellDamage") as i32 - r.tag("Damage") as i32)
+}
+/// Czy `nr` wzmacnia akurat to, czego reszta plecaka nie używa.
+fn obca(b: &Baza, nr: u32, mam: &[u32]) -> bool {
+    strona(b, nr) * mam.iter().map(|m| strona(b, *m)).sum::<i32>() < 0
 }
 /// Plecak po oddaniu części na ten przedmiot.
 #[cfg(test)]
@@ -128,8 +137,115 @@ pub fn plan(b: &Baza, s: &Sytuacja) -> Vec<String> {
     rdzen(b, p, s).iter().filter_map(|i| Some(b.rzeczy.get(i)?.nazwa.clone())).collect()
 }
 
+/// Cały plecak w kolejności kupowania, zanim jeszcze wiadomo, kto jest po drugiej stronie.
+pub fn lista(b: &Baza, postac: &str, mapa: u32) -> Vec<u32> {
+    let mut s = Sytuacja { postac: postac.into(), mapa, zloto: i32::MAX, mam: vec![], wolne: 6, cel: None, wrogowie: vec![] };
+    while s.wolne > 0 && let Some(r) = przedmiot(b, &s) {
+        s.mam.push(r.nr);
+        s.wolne -= 1;
+    }
+    s.mam
+}
+
+/// Sposoby grania, które gracze nazywają tak samo w każdym języku.
+const STYLE: [(&str, fn(u32, &Rzecz) -> bool); 7] = [
+    ("AP", |_, r| r.tag("SpellDamage") && !r.tag("Damage") && !r.leczy),
+    ("On-Hit", |nr, _| [3124, 3153, 6672, 3302, 3091, 3115].contains(&(nr % 10_000))),
+    ("Crit", |_, r| r.tag("CriticalStrike")),
+    ("Lethality", |_, r| r.zabojcza),
+    ("Bruiser", |_, r| r.tag("Damage") && r.tag("Health")),
+    ("Support", |_, r| r.leczy),
+    ("Tank", |_, r| (r.tag("Armor") || r.tag("SpellBlock") || r.tag("Health")) && !r.tag("Damage") && !r.tag("SpellDamage") && !r.tag("AttackSpeed") && !r.leczy),
+];
+/// Zestaw do sklepu: styl, a gdy w tym stylu jest ich kilka, także rzecz, od której się różni.
+pub struct Zestaw {
+    pub styl: &'static str,
+    pub inaczej: Option<u32>,
+    pub rzeczy: Vec<u32>,
+}
+/// Zestawy do sklepu; pierwszy to lista, którą zwierzak sam by wybrał.
+pub fn zestawy(b: &Baza, postac: &str, mapa: u32) -> Vec<Zestaw> {
+    let glowna = lista(b, postac, mapa);
+    let (Some(p), 6) = (b.postacie.get(postac), glowna.len()) else { return vec![] };
+    let w = |v: &[u32], s: usize| v.iter().filter(|i| !b.rzeczy[i].buty() && STYLE[s].1(**i, &b.rzeczy[i])).count();
+    let styl = |v: &[u32]| (0..STYLE.len()).rev().max_by_key(|s| w(v, *s)).filter(|s| w(v, *s) * 2 >= v.len());
+    let ad = |v: &[u32]| v.iter().filter(|i| b.rzeczy[i].tag("Damage")).count() * 2 >= v.len();
+    let nazwa = |s: Option<usize>, v: &[u32]| s.map_or(if ad(v) { "AD" } else { "Mix" }, |s| STYLE[s].0);
+    let swoj = styl(&glowna);
+    let but = b.na_mapie(buty(p, &Wrogowie::nowi(b, &[])), mapa).filter(|_| p.nr != BOSA && mapa != 30);
+    let czeste: Vec<(u32, f32, f32)> = b.polecane.get(&p.nr).into_iter().flatten().filter_map(|(i, ocena, czesto)| Some((b.na_mapie(*i, mapa)?, *ocena, *czesto))).filter(|k| b.rzeczy[&k.0].gotowa()).collect();
+    let wejdzie = |z: &[u32], i: u32| z.len() < 5 && !z.contains(&i) && !z.iter().any(|m| b.rzeczy[m].jedyne.iter().any(|j| b.rzeczy[&i].jedyne.contains(j)));
+    let dokoncz = |mut z: Vec<u32>, s: Option<usize>, podobny: &[u32]| {
+        // Brakujące miejsca zajmuje to, co na tej postaci i tak się sprawdza, najpierw z zestawu w tym samym stylu.
+        for i in podobny.iter().chain(&glowna).filter(|i| b.rzeczy[i].gotowa()) {
+            if wejdzie(&z, *i) && !obca(b, *i, &z) {
+                z.push(*i);
+            }
+        }
+        // Buty pod styl, a nie pod klasę postaci: moc umiejętności albo prędkość ataku.
+        let but = match (nazwa(s, &z), but.map(|b| b % 10_000)) {
+            ("AP", Some(3006)) => b.na_mapie(3020, mapa),
+            ("On-Hit" | "Crit", Some(3020)) => b.na_mapie(3006, mapa),
+            _ => but,
+        };
+        if let Some(but) = but {
+            z.insert(1, but);
+        }
+        z
+    };
+    let mut inne: Vec<(f32, Zestaw)> = (0..STYLE.len())
+        .filter(|s| Some(*s) != swoj)
+        .filter_map(|s| {
+            let mut v: Vec<_> = czeste.iter().filter(|k| k.2 > 0.01 && STYLE[s].1(k.0, &b.rzeczy[&k.0])).collect();
+            // Styl istnieje, gdy gracze naprawdę kupują w nim trzy różne rzeczy.
+            v.sort_by(|a, b| b.2.total_cmp(&a.2));
+            let popularny = v.get(2)?.2;
+            // Najpierw to, co kupuje wielu, potem to, co najlepiej działa.
+            v[3..].sort_by(|a, b| b.1.total_cmp(&a.1));
+            let mut z: Vec<u32> = vec![];
+            for k in v {
+                if wejdzie(&z, k.0) {
+                    z.push(k.0);
+                }
+            }
+            let rzeczy = dokoncz(z, Some(s), &[]);
+            (popularny > 0.03 && rzeczy.len() >= 5 && w(&rzeczy, s) >= 3).then_some((popularny, Zestaw { styl: STYLE[s].0, inaczej: None, rzeczy }))
+        })
+        .collect();
+    inne.sort_by(|a, b| b.0.total_cmp(&a.0));
+    let mut v: Vec<_> = std::iter::once(Zestaw { styl: nazwa(swoj, &glowna), inaczej: None, rzeczy: glowna.clone() }).chain(inne.into_iter().take(3).map(|k| k.1)).collect();
+    // Postać z jednym stylem też ma w czym wybierać: częste początki z rzeczą, której nie ma w żadnym zestawie.
+    for (rdzen, _) in b.rdzenie.get(&p.nr).into_iter().flatten() {
+        let Some(rdzen) = rdzen.iter().map(|i| b.na_mapie(*i, mapa).filter(|i| b.rzeczy[i].gotowa())).collect::<Option<Vec<_>>>() else { continue };
+        if v.len() < 3 && let Some(nowa) = rdzen.iter().find(|i| !v.iter().any(|z| z.rzeczy.contains(i))).copied() {
+            let s = styl(&rdzen);
+            let styl = nazwa(s, &rdzen);
+            let podobny = v.iter().find(|z| z.styl == styl).map_or(vec![], |z| z.rzeczy.clone());
+            let rzeczy = dokoncz(rdzen, s, &podobny);
+            if rzeczy.len() >= 5 {
+                v.push(Zestaw { styl, inaczej: Some(nowa), rzeczy });
+            }
+        }
+    }
+    v
+}
+/// Rzeczy na szczególnych przeciwników: sekcja z powodem i do trzech najlepszych przedmiotów spoza `mam`, pasujących do stylu.
+pub fn na_okazje(b: &Baza, postac: &str, mapa: u32, styl: &str, mam: &[u32]) -> Vec<(&'static str, Vec<u32>)> {
+    let Some(p) = b.postacie.get(postac) else { return vec![] };
+    let pasuje = |r: &Rzecz| match styl {
+        "AP" => !r.tag("Damage"),
+        "Tank" | "Support" | "Mix" => true,
+        _ => !r.tag("SpellDamage") || r.tag("Damage"),
+    };
+    let wszyscy = Wrogowie { magia: 5, fizyczni: 5, lecza: 5, twardzi: 5 };
+    let mut v: Vec<_> = b.polecane.get(&p.nr).into_iter().flatten().filter_map(|(i, ocena, czesto)| Some((b.na_mapie(*i, mapa)?, *ocena, *czesto))).filter(|k| k.2 > 0.01 && !mam.contains(&k.0) && b.rzeczy[&k.0].gotowa() && pasuje(&b.rzeczy[&k.0])).collect();
+    v.sort_by(|a, b| b.1.total_cmp(&a.1));
+    let grupa = |powod| v.iter().map(|k| k.0).filter(|i| wszyscy.powod(b, *i) == Some(powod)).take(3).collect::<Vec<_>>();
+    ["leczenie", "magia", "fizyczne", "pancerz"].map(|k| (k, grupa(k))).into_iter().filter(|g| !g.1.is_empty()).collect()
+}
+
 /// Rzeczy z plecaka pod numerami ze sklepu.
-fn ze_sklepu(b: &Baza, s: &Sytuacja) -> Vec<u32> {
+pub fn ze_sklepu(b: &Baza, s: &Sytuacja) -> Vec<u32> {
     let zwykly = |m: &u32| {
         let m = *b.przemiany.get(m).unwrap_or(m);
         // Tryby specjalne mają te same rzeczy pod numerem z przedrostkiem, np. 773031.
@@ -137,6 +253,20 @@ fn ze_sklepu(b: &Baza, s: &Sytuacja) -> Vec<u32> {
     };
     s.mam.iter().map(zwykly).collect()
 }
+/// Czy `czesc` wchodzi w skład `nr`, także przez inną część.
+pub fn zawiera(b: &Baza, nr: u32, czesc: u32) -> bool {
+    b.rzeczy.get(&nr).is_some_and(|r| r.z.iter().any(|z| *z == czesc || zawiera(b, *z, czesc)))
+}
+/// Co gracz pewnie składa, skoro kupił `czesc` spoza rady: najczęściej kupowany na tej postaci przedmiot z tą częścią.
+/// Nie zmienia zdania, gdy `dotad` jest już złożony w większej części.
+pub fn w_strone(b: &Baza, s: &Sytuacja, czesc: u32, dotad: u32) -> Option<Rada> {
+    let p = b.postacie.get(&s.postac)?;
+    let mam = ze_sklepu(b, s);
+    let mut v: Vec<(u32, f32)> = b.polecane.get(&p.nr)?.iter().filter_map(|(i, _, czesto)| Some((b.na_mapie(*i, s.mapa)?, *czesto))).filter(|k| zawiera(b, k.0, czesc)).collect();
+    v.sort_by(|a, b| b.1.total_cmp(&a.1));
+    v.into_iter().filter(|k| zaczete(b, k.0, &mam) >= zaczete(b, dotad, &mam)).find_map(|(i, _)| przedmiot(b, &Sytuacja { cel: Some(i), ..s.clone() }).filter(|r| r.nr == i))
+}
+
 /// Sześć gotowych przedmiotów, licząc buty: nie ma już czego kupować.
 pub fn pelny(b: &Baza, s: &Sytuacja) -> bool {
     ze_sklepu(b, s).iter().filter_map(|m| b.rzeczy.get(m)).filter(|r| r.gotowa() || r.buty()).count() >= 6
@@ -182,7 +312,7 @@ pub fn przedmiot(b: &Baza, s: &Sytuacja) -> Option<Rada> {
             };
             let plus = if powod.is_some() { 0.025 } else { 0.0 } + 0.05 * zaczete(b, nr, &s.mam);
             // Przy pełnym plecaku pierwszeństwo ma to, co da się złożyć z jego zawartości.
-            (wolno && wolny(&nr)).then_some((ocena + plus + miesci(nr) as u8 as f32, nr))
+            (wolno && wolny(&nr)).then_some((ocena + plus + miesci(nr) as u8 as f32 - 0.5 * obca(b, nr, &s.mam) as u8 as f32, nr))
         });
         dobre.max_by(|a, b| a.0.total_cmp(&b.0)).map(|d| d.1)
     })?;

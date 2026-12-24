@@ -39,3 +39,11 @@ Inne karty zrzucam na podłogę. {postac} i ja mamy ten sam gust: „{karta}”.
 Wybieram „{przedmiot}”. To lśni, brzęczy i da się strącić ze stołu. {postac} zrozumie.
 Kazałbym sobie podać „{przedmiot}”. {postac} płaci, ja aprobuję.
 Dwór obejrzał towar i wskazał ogonem „{przedmiot}”. {postac} może się ukłonić.
+[zakup]
+„{przedmiot}”. Dwór aprobuje. A pudełko biorę ja.
+Obwąchałem „{przedmiot}” i nie odszedłem z niesmakiem. To komplement.
+„{przedmiot}”. Nawet nie próbuję strącić tego ze stołu.
+[zmiana]
+„{przedmiot}”? Służba miewa gust. Zatem teraz łaskawie poczekam na „{cel}”.
+Zmieniłem zdanie, zanim ktokolwiek spytał. „{przedmiot}”, a następnie „{cel}”.
+Oczywiście, że „{przedmiot}”. Koty wiedziały to od początku. Teraz „{cel}”.

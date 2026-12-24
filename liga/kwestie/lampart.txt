@@ -39,3 +39,11 @@ Z gałęzi widzę jedną kartę dla siebie: „{karta}”. {postac}, bez odbioru
 Na akcję wziąłbym „{przedmiot}”. To nie szeleści. {postac} to doceni.
 W skrytce pod korzeniem trzymałbym „{przedmiot}”. {postac}, hasło brzmi: rybka.
 Wyposażenie agenta: ciemne okulary i „{przedmiot}”. {postac}, okulary są moje.
+[zakup]
+Odebrano przesyłkę: „{przedmiot}”. Nikt nic nie widział.
+„{przedmiot}”. Dobry wybór. Kiwam głową zza liścia.
+Sprzęt potwierdzony: „{przedmiot}”. Ogon mówi „tak”.
+[zmiana]
+„{przedmiot}”. Wariant B, mój ulubiony. Nowy cel operacji: „{cel}”.
+Stary plan zjadłem, był poufny. Mamy „{przedmiot}”, namierzam „{cel}”.
+„{przedmiot}”? Tego nie przewidział nikt, nawet ja. Brawo. Teraz „{cel}”.

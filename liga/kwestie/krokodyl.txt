@@ -39,3 +39,11 @@ Kaczuszka kwaknęła, ja kłapnąłem, czyli zgoda: „{karta}”! {postac}, sł
 Zanurkowałem w sklepie i wyłowiłem „{przedmiot}”. {postac}, zobacz, jak to błyszczy!
 {postac} szuka czegoś groźnego? Ja bym wziął „{przedmiot}”. I kaczuszkę.
 Mam na półce szczoteczkę i miejsce na „{przedmiot}”. {postac}, to musi być znak!
+[zakup]
+„{przedmiot}”! Kaczuszka kwacze z zachwytu, a ja kłapię!
+Ojej, „{przedmiot}”! Potrzymam w zębach. Delikatnie, słowo!
+„{przedmiot}”! Teraz wyglądamy groźnie. Kaczuszka też!
+[zmiana]
+„{przedmiot}”! Kaczuszka mówi, że to lepszy plan. Teraz płyniemy po „{cel}”!
+Kłap! Przegryzłem stary plan na pół. Nowy to „{przedmiot}”, a potem „{cel}”!
+Uśmiecham się o dwa zęby szerzej! Jeden za „{przedmiot}”, drugi na „{cel}”!

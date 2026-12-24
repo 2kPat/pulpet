@@ -48,3 +48,13 @@ Jako {postac} biorę „{karta}”. Czuję to w każdym kolcu na ogonie.
 W jurze nie było sklepów! Jako {postac} od razu biorę „{przedmiot}”.
 Namalowałem na ścianie jaskini: {postac} i „{przedmiot}”. Ładna z nich para.
 Mózg mam malutki, ale to wiem: {postac} i „{przedmiot}”. Rawr!
+
+[zakup]
+„{przedmiot}”! Rawr! Za moich czasów był tylko kamień!
+„{przedmiot}”! Paleontolodzy oszaleją, kiedy to wykopią!
+„{przedmiot}”! Macham ogonem z radości! Uwaga, kolce!
+
+[zmiana]
+„{przedmiot}”! Tak działa ewolucja: plan też się zmienia. Teraz „{cel}”!
+Rawr, „{przedmiot}”! Dostosowuję się, drugi raz nie wyginę! Teraz „{cel}”!
+Mój plan przeszedł do prehistorii! W łapce „{przedmiot}”, na horyzoncie „{cel}”!

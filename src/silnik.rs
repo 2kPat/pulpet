@@ -575,6 +575,16 @@ impl Silnik {
         self.dymek = None;
         self.mow(tekst);
     }
+    /// Dymek, który wisi przez podany czas; zwraca swój numer. Przerwane przypomnienie wraca po nim.
+    #[cfg(feature = "liga")]
+    pub fn pokaz_dlugo(&mut self, tekst: String, sekund: f32) -> u32 {
+        if let Some(d) = self.dymek.take_if(|d| d.wazny) {
+            self.kolejka.insert(0, (d.tekst, true));
+        }
+        self.nr_dymka += 1;
+        self.dymek = Some(Dymek { zostalo: sekund, wiek: 0.0, nr: self.nr_dymka, tekst, wazny: true });
+        self.nr_dymka
+    }
     pub fn przypomnij(&mut self, tekst: String) {
         self.mow_tak(tekst, true);
     }

@@ -39,3 +39,11 @@ Na mojej derce wyszyłbym „{karta}”. {postac}, biegniemy w jednych barwach!
 Mały jestem, ale „{przedmiot}” bym uciągnął. {postac} też da radę!
 {postac} zjeżdża do boksu po sprzęt! Ja podałbym „{przedmiot}” i marchewkę.
 Do siodła przypiąłbym „{przedmiot}”. {postac} na start, ja na trybuny!
+[zakup]
+„{przedmiot}”! Sam pociągnę to na wózku! No, prawie sam!
+Patataj! „{przedmiot}”! Runda honorowa wokół sklepu!
+„{przedmiot}”! Za to należy się kokarda! Przypinam największą!
+[zmiana]
+Zwrot w galopie! Umiem! Na siodle „{przedmiot}”, na mecie „{cel}”!
+„{przedmiot}”! Nowy tor, te same szybkie kopytka! Na następnym okrążeniu „{cel}”!
+Parsk! „{przedmiot}” to wybór na medal! Siodło na grzbiet i pędzimy po „{cel}”!

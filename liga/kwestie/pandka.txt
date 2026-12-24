@@ -39,3 +39,11 @@ Jako {postac} chwytam „{karta}” fałszywym kciukiem. Nie puszczę!
 Jako {postac} biorę „{przedmiot}”. Miejsce pod kitą jest, mierzyłam!
 {postac}? Mistrzyni zamyka oczy i wskazuje „{przedmiot}”.
 Gra {postac}, więc oddaję szyszkę za „{przedmiot}”. Wielkie poświęcenie!
+[zakup]
+Fuk! „{przedmiot}”! Teraz boją się nas podwójnie!
+„{przedmiot}”… Cichy zakup, prawdziwie w stylu ninja.
+„{przedmiot}”! Zasłaniam kitą, żeby nikt nie podejrzał!
+[zmiana]
+Ha, „{przedmiot}”! Tego się po nas nie spodziewali! Skradamy się po „{cel}”.
+„{przedmiot}”? Groźniej, niż wymyśliłam! Następny cel: „{cel}”. Fuk!
+Mistrzyni zmienia plan bez mrugnięcia: „{przedmiot}” dziś, „{cel}” wkrótce!

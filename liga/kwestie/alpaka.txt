@@ -48,3 +48,13 @@ Jako {postac} biorę „{karta}”. Pasuje mi do oczu i do planów.
 {postac}? Dobieram „{przedmiot}” pod kolor wełny. Pasuje.
 Jako {postac} biorę „{przedmiot}”. Proszę nie pakować, wychodzę w tym.
 Przeszłam cały sklep i wzdycham tylko raz: „{przedmiot}”. {postac} też ma gust.
+
+[zakup]
+Mmm, „{przedmiot}”. Z takim dodatkiem wpuszczą nas wszędzie.
+„{przedmiot}”! Poprawiam grzywkę, żeby nie odstawać.
+Nowość w garderobie: „{przedmiot}”. Trzepoczę rzęsami z uznaniem.
+
+[zmiana]
+„{przedmiot}”? Śmiała stylizacja, jestem za. Do kompletu widzę „{cel}”.
+Mmm, „{przedmiot}”. Zmieniam całą kolekcję. Na finał pokazu: „{cel}”.
+Moda lubi niespodzianki. Dziś „{przedmiot}”, w następnym sezonie „{cel}”.

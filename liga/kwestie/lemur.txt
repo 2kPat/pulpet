@@ -39,3 +39,11 @@ Werble… Oddaję głos na „{karta}”! {postac}, zapraszam na scenę!
 Kostium na drugi akt: „{przedmiot}”! {postac}, garderoba otwarta!
 W jednej łapce banan, w drugiej „{przedmiot}”! {postac}, to jest wejście!
 W roli głównej {postac}! Rekwizyt: „{przedmiot}”! Dobór rekwizytów: ja!
+[zakup]
+„{przedmiot}”! Publiczność szaleje! Ogon klaszcze!
+„{przedmiot}”! Stukam i słucham! Cziki, bum! Ale brzmienie!
+Mamo, patrz! „{przedmiot}”! Mama mówi, że bardzo ładnie!
+[zmiana]
+Zmiana melodii! W zwrotce „{przedmiot}”, w refrenie „{cel}”!
+„{przedmiot}”! To się nazywa solówka! Stroję ogon i gramy o „{cel}”!
+Nowa lista przebojów! Numer jeden: „{przedmiot}”! Numer dwa: „{cel}”! Mama już nuci!

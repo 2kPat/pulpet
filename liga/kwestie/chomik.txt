@@ -48,3 +48,13 @@ Liczyłem dwa razy. {postac} plus „{karta}” i wszystko się zgadza!
 {postac}? Na liście zakupów mam „{przedmiot}”. Podkreślone dwa razy.
 Jako {postac} wydaję oszczędności na „{przedmiot}”. A ja nie wydaję byle kiedy!
 Zwolniłem najlepszą półkę w spiżarni. {postac}? Wstawiam tam „{przedmiot}”.
+
+[zakup]
+„{przedmiot}”! Robię miejsce w policzku! Mmpf… prawie weszło!
+Dziś w dostawie „{przedmiot}”! Pokwitowałem łapką.
+Pii! „{przedmiot}”! Taki zakup to ja rozumiem!
+
+[zmiana]
+Skreślam, dopisuję! Na półce „{przedmiot}”, na liście zakupów „{cel}”.
+„{przedmiot}”? Dobry towar, znam się! A teraz pestka do pestki na „{cel}”.
+Kierownik magazynu zatwierdza „{przedmiot}”! Kolejne zamówienie: „{cel}”.

@@ -39,3 +39,11 @@ Mam dwa kciuki na jednej łapce i oba wskazują „{karta}”. Widzisz, {postac}
 Śnił mi się sklep, {postac} i „{przedmiot}”. Ja swoim snom wierzę.
 Zanim zasnę… {postac}, złoto, „{przedmiot}”. To moje zdanie na dziś. Chrrr.
 Po „{przedmiot}” zszedłbym nawet z drzewa. {postac}, doceń, jakie to wyznanie…
+[zakup]
+„{przedmiot}”… otworzyłem jedno oko. Warto było.
+„{przedmiot}”? Ładne… można się do tego przytulić?
+Mmm… „{przedmiot}”. Idealnie na poduszkę… to znaczy do walki!
+[zmiana]
+„{przedmiot}”… dobrze, przyśnię sobie nowy plan. Już. „{cel}”.
+O, „{przedmiot}”… ziew… to mi się podoba. Po drzemce zbieramy na „{cel}”.
+Przekręcam się na drugi bok i plan też… W łapce „{przedmiot}”, w głowie „{cel}”.

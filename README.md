@@ -53,13 +53,16 @@ Gdy w Windows działa Inteligentna kontrola aplikacji (Smart App Control), może
 
 Włączenie: okno zwierzaka → **Pomocnik** → **Liga** → **Ogląda ze mną ligę**. Gra musi działać w trybie **Borderless** (bez ramek).
 
-- **Przedmiot teraz:** kliknij zwierzaka w lewym dolnym rogu gry. Odpowie, co by kupił i ile złota brakuje. Sam odzywa się na początku meczu i po śmierci.
-- **Karty w ARAM: Mayhem:** gdy pojawi się wybór, mówi, którą kartę by wziął. Nazwy czyta z obrazu gry, więc Windows musi mieć zainstalowany język, w którym masz grę.
+- **Lista przed grą:** po wyborze postaci pokazuje przedmioty w kolejności kupowania, a na ekranie ładowania jeszcze raz.
+- **Listy w sklepie gry:** po włączeniu dopisuje zestawy „PulPet”, np. AP i On-Hit, z podpowiedziami na tanki, magię i leczenie. Domyślnie wyłączone, bo program ligi zapisuje je na twoim koncie. Innych zestawów nie rusza, a swoje z poprzedniej postaci zastępuje.
+- **Przedmiot teraz:** kliknij zwierzaka w lewym dolnym rogu gry. Odpowie, co by kupił i ile złota brakuje. Sam odzywa się na początku meczu i po śmierci. Patrzy też, co kupujesz: gdy idziesz w coś innego, zmienia plan.
+- **Karty w ARAM: Mayhem:** gdy pojawi się wybór, mówi, którą kartę by wziął, i rysuje na każdej ocenę S, A, B albo C dla twojej postaci. Litery wyłączysz osobno: **Litery na kartach**. Nazwy czyta z obrazu gry, więc Windows musi mieć zainstalowany język, w którym masz grę.
 - **Nazwy** przedmiotów i kart są w języku gry, np. po polsku albo po angielsku.
 - **To tylko opinia zwierzaka.** Liczy ją z wyników meczów ARAM ([aramhex-data](https://github.com/czgreat/aramhex-data), CC BY-NC 4.0), więc w zwykłej grze i na Arenie rady są słabsze.
+- **Piosenki:** gdy leci muzyka, zakłada słuchawki i pokazuje jej słowa, a rady mają pierwszeństwo.
 - **Psoty** są w czasie gry wyłączone, a myszy zwierzak w lidze nigdy nie rusza.
 
-Program nie czyta pamięci gry i niczego w niej nie zmienia. Korzysta z danych, które gra sama udostępnia na komputerze (Live Client Data API). Riot go jednak nie sprawdzał i nie ma gwarancji, że zawsze będzie go tolerował. Używasz na własną odpowiedzialność.
+Program nie czyta pamięci gry i niczego w niej nie zmienia. Korzysta z danych, które gra sama udostępnia na komputerze (Live Client Data API). Riot go jednak nie sprawdzał i nie ma gwarancji, że zawsze będzie go tolerował. Riot zabrania pokazywać procenty wygranych kart i ten program ich nie pokazuje, ale o ocenach literowych zasady nie mówią nic wprost. Używasz na własną odpowiedzialność.
 
 PulPet isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
 
@@ -68,7 +71,7 @@ PulPet isn't endorsed by Riot Games and doesn't reflect the views or opinions of
 - Dla zabawy łapie kursor, przesuwa albo zwija okna i przestawia ikony na pulpicie. Każdą psotę można wyłączyć: okno zwierzaka → **Zachowanie** → **Psoci**. Ikony wracają na miejsce przyciskiem **Odłóż na miejsce**.
 - Żeby poznać film i piosenkę, pyta Windows o tytuł tego, co właśnie gra, i sprawdza, który program wydaje dźwięk. Tempo piosenki liczy z głośności dźwięku na głośnikach, a stream na Discordzie poznaje po tym, że w jego oknie coś się rusza (obraz zmniejszony do 32×18 punktów). Mikrofonu nie używa, dźwięku ani obrazu nie nagrywa, nie zapisuje i nie wysyła. Wyłączenie: okno zwierzaka → **Zachowanie** → **Razem**.
 - Ustawienia i pamięć zwierzaka zostają w folderze `PulPet-dane` obok programu.
-- Po włączeniu dodatku do League of Legends pyta grę na tym samym komputerze o przebieg meczu, a otwarty program ligi o poziom i rangę (kluczem, który program ligi zostawia na czas działania w pliku `lockfile`). W trakcie wyboru kart patrzy na pas obrazu gry z ich nazwami. Nic z tego nie zapisuje ani nie wysyła.
+- Po włączeniu dodatku do League of Legends pyta grę na tym samym komputerze o przebieg meczu, a otwarty program ligi o poziom, rangę, postać wybraną przed meczem i mapę (kluczem, który program ligi zostawia na czas działania w pliku `lockfile`). W programie ligi zapisuje tylko zestawy przedmiotów „PulPet”, i to dopiero gdy włączysz **Listy w sklepie gry**. W trakcie wyboru kart patrzy na pas obrazu gry z ich nazwami. Nic z tego nie zapisuje ani nie wysyła.
 - Z internetem łączy się w dwóch sprawach: sprawdza i pobiera nową wersję z GitHuba oraz szuka słów piosenek w otwartej bazie LRCLIB (lrclib.net). Z włączonym dodatkiem do ligi raz dziennie pobiera też listy przedmiotów i kart z GitHuba, Data Dragon i CommunityDragon, bez wysyłania im czegokolwiek o graczu. Do LRCLIB wysyła tylko tytuł i wykonawcę piosenki, która właśnie gra (krótki podcast może czasem wziąć za piosenkę); słowa trzyma w pamięci i nie zapisuje ich na dysku. Nie wysyła żadnych innych danych o tobie ani o komputerze; obie strony widzą adres IP, jak przy zwykłym wejściu na stronę. Szukanie słów wyłączysz w oknie zwierzaka: **Zachowanie** → **Razem** → **Prawdziwe słowa piosenek**.
 
 ## Aktualizacje

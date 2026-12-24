@@ -48,3 +48,13 @@ Jako {postac} biorę „{karta}”. Solidna rzecz, nie będzie się chwiać.
 {postac}? Z hurtowni biorę „{przedmiot}”. Reszta to wykończeniówka.
 Postukałem, powąchałem, nadgryzłem. Jako {postac} biorę „{przedmiot}”.
 U mnie na budowie {postac} dostaje „{przedmiot}”. Na sprzęcie nie oszczędzam.
+
+[zakup]
+Dostawa na budowę: „{przedmiot}”. Stuknąłem, nic nie trzeszczy.
+„{przedmiot}”. No, to się nazywa porządne narzędzie.
+„{przedmiot}”! Zdejmuję kask z szacunku. Na chwilę, bo BHP.
+
+[zmiana]
+„{przedmiot}”? Dobry materiał. Poprawiam projekt, następny etap: „{cel}”.
+Inwestor wybiera „{przedmiot}”, majster przytakuje. Dalej w kosztorysie „{cel}”.
+Ołówek zza ucha i nowy rysunek: tu „{przedmiot}”, a tu zostawiam miejsce na „{cel}”.

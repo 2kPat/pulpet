@@ -39,3 +39,11 @@ Smoczy nos czuje złoto: {postac} i „{karta}”.
 Jako {postac} wydaję złoto na „{przedmiot}”. Boli, ale wydaję.
 {postac}? Do kolekcji dokładam jeszcze „{przedmiot}”.
 Gram jako {postac}? Na szczycie skarbu kładę „{przedmiot}”.
+[zakup]
+„{przedmiot}”! Złoto wydane, ale jak to błyszczy!
+Do skarbca! „{przedmiot}” kładę obok kapsla. Honorowe miejsce.
+Hik! „{przedmiot}”! Przepraszam, to z zachwytu.
+[zmiana]
+„{przedmiot}”? Znam się na skarbach: pięknie! Teraz odkładamy na „{cel}”.
+Liczę skarb od nowa! „{przedmiot}”, kapsel, guzik… i kiedyś „{cel}”.
+Hik! Stary plan spłonął, nowy lepszy: mamy „{przedmiot}”, teraz „{cel}”.

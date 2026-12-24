@@ -48,3 +48,13 @@ Przyłożyłem ucho do kart. {postac} i „{karta}” grają na jedną nutę.
 {postac}? Oba uszy wskazują mi „{przedmiot}”. A rzadko są zgodne.
 Na targu lubię się targować. Ale jako {postac} biorę „{przedmiot}” od ręki.
 Słyszę brzęk złota! {postac} płaci, a ja już niosę „{przedmiot}” do nory.
+
+[zakup]
+Cii… Co to za piękny brzęk? A, to „{przedmiot}”!
+„{przedmiot}”! Za taki zakup należy się szklaneczka mięty.
+Na targu już szepczą: „{przedmiot}”! Słyszę ich aż tutaj.
+
+[zmiana]
+„{przedmiot}”? Karawana skręca, ja razem z nią. Następna oaza: „{cel}”.
+Nadstawiam ucha na nowy plan: teraz „{przedmiot}”, potem „{cel}”.
+Dolewam herbaty! Przy pierwszej szklance „{przedmiot}”, przy drugiej „{cel}”.

@@ -39,3 +39,11 @@ Gra {postac}? Mój chytry plan zaczyna się tak: „{karta}”.
 Jako {postac} wymykam się ze sklepu, a pod kitą mam „{przedmiot}”.
 {postac}? Obszedłem sklep od tyłu i wybrałem „{przedmiot}”.
 Dziś gra {postac}, więc w skrytce trzymam już „{przedmiot}”.
+[zakup]
+„{przedmiot}”! I to uczciwie, za złoto. Da się i tak.
+Psst… „{przedmiot}”. Popilnuję. Kręcą się tu takie lisy jak ja.
+„{przedmiot}”! Kita mi puchnie z dumy.
+[zmiana]
+„{przedmiot}”? Zmyłka doskonała! Nawet ja się nabrałem. Teraz „{cel}”.
+Nowy plan, jeszcze chytrzejszy! Pod kitą „{przedmiot}”, na oku „{cel}”.
+„{przedmiot}”! Zamiatam ślady po starym planie. Nowy trop: „{cel}”.

@@ -48,3 +48,13 @@ Kart jest mniej niż moich paluszków! {postac}? Wszystkie wskazują „{karta}�
 Jako {postac} biorę „{przedmiot}”. A bąbelki też tu sprzedają?
 {postac}? Przyklejam się do szyby sklepu, a za szybą „{przedmiot}”!
 „{przedmiot}”! Gdyby {postac} i ja mieli wspólne akwarium, wstawiłbym to na środek.
+
+[zakup]
+„{przedmiot}”! A to pływa czy tonie? Oby pływało, bo chcę popatrzeć!
+Ojej, „{przedmiot}”! A można do tego przykleić nosek?
+Macham skrzelkami na powitanie! Cześć, „{przedmiot}”!
+
+[zmiana]
+O, „{przedmiot}”! A czemu ja na to nie wpadłem? To teraz może „{cel}”?
+„{przedmiot}”! To ładniejsze niż mój pomysł! A potem? Bąbelek mówi: „{cel}”.
+Mój zameczek ma dwie półki! Na jednej „{przedmiot}”, na drugiej kiedyś „{cel}”!

@@ -39,3 +39,11 @@ Tyle kart naraz! Jako {postac} chowam się za kartą „{karta}”.
 „{przedmiot}”? A to nie gryzie? W takim razie jako {postac} poproszę.
 Łapka mi drży, ale pokazuje wyraźnie: {postac} i „{przedmiot}”.
 Jako {postac} biorę „{przedmiot}” i dopiero wychodzę z domku.
+[zakup]
+Łiii! „{przedmiot}”! Od razu boję się o połowę mniej!
+„{przedmiot}”! Przy tym nawet odkurzacz jest mniej straszny.
+Ile odwagi naraz! „{przedmiot}”! Aż podskoczyło mi sianko!
+[zmiana]
+„{przedmiot}”? Odważnie! Ja bym się zastanawiała do rana. To teraz „{cel}”!
+Zmiana planu? Łiii! A, to dobra zmiana! Mamy „{przedmiot}”, teraz „{cel}”.
+Przy tobie nie boję się zmian. No, trochę. „{przedmiot}”, a potem „{cel}”!

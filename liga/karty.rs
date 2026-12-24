@@ -1,6 +1,7 @@
 //! Rozpoznaje karty do wyboru na środku ekranu. Gra ich nie podaje, więc czyta ich nazwy tak jak człowiek: z obrazu.
 //! Obraz zostaje w pamięci i od razu znika; niczego nie dotyka w grze.
 use super::dane::Karta;
+use crate::plotno::P;
 use windows::{
     Globalization::Language,
     Graphics::Imaging::{BitmapPixelFormat, SoftwareBitmap},
@@ -14,10 +15,14 @@ use windows::{
     core::HSTRING,
 };
 
+#[derive(Default)]
 pub struct Obraz {
     pub bgra: Vec<u8>,
     pub w: i32,
     pub h: i32,
+    /// Lewy górny róg na ekranie.
+    pub x: i32,
+    pub y: i32,
 }
 
 /// Gdzie zaczyna się pas z nazwami kart, w ułamku wysokości okna. Zwykle pierwszy; pozostałe na wypadek innego układu gry.
@@ -58,7 +63,7 @@ pub fn zdjecie(okno: HWND, pas: usize) -> Option<Obraz> {
             let bgra = std::slice::from_raw_parts(bity as *const u8, (w * h * 4) as usize).to_vec();
             SelectObject(dc, stare);
             let _ = DeleteObject(bmp.into());
-            udane.then_some(Obraz { bgra, w, h })
+            udane.then_some(Obraz { bgra, w, h, x, y })
         });
         let _ = DeleteDC(dc);
         ReleaseDC(None, ekran);
@@ -217,17 +222,77 @@ fn gdzie(x: f32, szer: i32) -> &'static str {
         _ => "środkowa",
     }
 }
-/// Karty od lewej do prawej; `szer` to szerokość zdjęcia. Mniej niż dwie to na pewno nie wybór kart.
-pub fn wybor(napisy: &[Napis], katalog: &Katalog, szer: i32) -> Vec<Widoczna> {
+/// Karty od lewej do prawej i środki ich tytułów na zdjęciu o szerokości `szer`. Mniej niż dwie to na pewno nie wybór kart.
+pub fn wybor(napisy: &[Napis], katalog: &Katalog, szer: i32) -> Vec<(Widoczna, P)> {
     let trafione = trafione(napisy, katalog);
     // Nazwa może paść też w opisie, ale tylko tytuły stoją w jednym rzędzie i daleko od siebie.
-    let rzad = |t: &Tytul| -> Vec<(f32, usize)> {
+    let rzad = |t: &Tytul| -> Vec<(P, usize)> {
         let obok = |q: &&Tytul| q.gora - t.dol < t.wys * 1.2 && t.gora - q.dol < t.wys * 1.2;
-        let mut v: Vec<_> = trafione.iter().filter(obok).map(|q| (q.srodek, q.karta)).collect();
-        v.sort_by(|a, b| a.0.total_cmp(&b.0));
-        v.dedup_by(|b, a| b.0 - a.0 < t.wys * 6.0);
+        let mut v: Vec<_> = trafione.iter().filter(obok).map(|q| ((q.srodek, (q.gora + q.dol + q.wys) / 2.0), q.karta)).collect();
+        v.sort_by(|a, b| a.0.0.total_cmp(&b.0.0));
+        v.dedup_by(|b, a| b.0.0 - a.0.0 < t.wys * 6.0);
         v
     };
     let v = trafione.iter().map(rzad).max_by_key(|v| v.len()).unwrap_or_default();
-    if (2..=3).contains(&v.len()) { v.into_iter().map(|k| (k.1, gdzie(k.0, szer))).collect() } else { vec![] }
+    if (2..=3).contains(&v.len()) { v.into_iter().map(|(p, k)| ((k, gdzie(p.0, szer)), p)).collect() } else { vec![] }
+}
+
+/// Litera przy dolnej ramce karty, w pikselach ekranu.
+#[derive(Clone, PartialEq, Debug)]
+pub struct Znaczek {
+    pub gdzie: &'static str,
+    /// `None` = o tej karcie nic nie wiadomo.
+    pub litera: Option<char>,
+    pub x: f32,
+    pub y: f32,
+    pub promien: f32,
+    /// Kolor ramki tej karty.
+    pub ramka: u32,
+}
+/// Znaczki kart bez liter. Ramka karty kończy się 0,77 odstępu między kartami pod jej tytułem, a zaraz niżej jest przycisk wymiany.
+pub fn znaczki(o: &Obraz, v: &[(Widoczna, P)]) -> Vec<Znaczek> {
+    let (Some(a), Some(b)) = (v.first(), v.last()) else { return vec![] };
+    let szer = b.1.0 - a.1.0;
+    // Z dwóch kart nie wiadomo, czy leżą obok siebie, czy brakuje środkowej; karty mają około jednej trzeciej wysokości gry.
+    let zwykle = o.h as f32 / WYS_PASA * 0.33;
+    let odstep = if v.len() == 3 || (szer / 2.0 - zwykle).abs() < (szer - zwykle).abs() { szer / 2.0 } else { szer };
+    // Długi tytuł ma dwa rzędy, więc wysokość bierze się ze środkowego z trzech.
+    let mut wys: Vec<f32> = v.iter().map(|k| k.1.1).collect();
+    wys.sort_by(f32::total_cmp);
+    let y = o.y as f32 + wys[(wys.len() - 1) / 2] + 0.72 * odstep;
+    v.iter().map(|((_, gdzie), p)| Znaczek { gdzie, litera: None, x: o.x as f32 + p.0, y, promien: 0.075 * odstep, ramka: ramka(o, *p, odstep) }).collect()
+}
+/// Średni kolor bocznych ramek karty na wysokości tytułu: srebrny, złoty albo pryzmatyczny.
+fn ramka(o: &Obraz, (x, y): P, odstep: f32) -> u32 {
+    let (mut suma, mut ile) = ([0u32; 3], 0);
+    for bok in [-0.425, 0.425] {
+        for i in 0..80 {
+            let (px, py) = ((x + (bok + 0.0025 * (i % 8) as f32 - 0.009) * odstep) as i32, (y + (i / 8 - 5) as f32 * 0.012 * odstep) as i32);
+            if (0..o.w).contains(&px) && (0..o.h).contains(&py) && let Some(k) = o.bgra.get(((py * o.w + px) * 4) as usize..).and_then(|b| b.first_chunk::<3>()) {
+                (0..3).for_each(|i| suma[i] += k[i] as u32);
+                ile += 1;
+            }
+        }
+    }
+    let k = suma.map(|s| s / ile.max(1));
+    // Za ciemny kolor to tło, a nie ramka.
+    if k.iter().sum::<u32>() < 180 { 0xB59A6A } else { k[2] << 16 | k[1] << 8 | k[0] }
+}
+/// Nowy odczyt poprawia litery na ekranie; przy każdej jest liczba odczytów, w których jej karty nie było widać, bo zasłoniła ją mysz.
+pub fn odswiez(litery: &mut Vec<(Znaczek, u8)>, nowe: Vec<Znaczek>) {
+    let nic = nowe.is_empty();
+    litery.iter_mut().for_each(|l| l.1 += 1);
+    for n in nowe {
+        match litery.iter_mut().find(|l| l.0.gdzie == n.gdzie) {
+            Some(l) => {
+                // Czytnik co raz myli się o parę pikseli, a tytuł w dwóch rzędach przesuwa środek o pół rzędu; litera nie powinna drżeć.
+                let stoi = (l.0.x - n.x).abs().max((l.0.y - n.y).abs()) < n.promien * 0.6;
+                *l = (if stoi { Znaczek { litera: n.litera, ..l.0.clone() } } else { n }, 0);
+            }
+            None => litery.push((n, 0)),
+        }
+    }
+    // Gdy nie widać żadnej, to raczej już po wyborze.
+    let cierpliwosc = if nic { 2 } else { 4 };
+    litery.retain(|l| l.1 < cierpliwosc);
 }

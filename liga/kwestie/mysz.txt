@@ -39,3 +39,11 @@ Jako {postac} klikam „{karta}”. Raz łapką, raz ogonkiem.
 Przegryzłam się do sklepu! {postac} i ja celujemy w „{przedmiot}”.
 {postac}? Jedno zapytanie do bazy i znajduję „{przedmiot}”.
 Jako {postac} instaluję „{przedmiot}”. Miejsca na dysku starczy.
+[zakup]
+Pip! „{przedmiot}”: pobrano, sprawdzono, gotowe.
+Nowy sprzęt! „{przedmiot}” i ani jednego wirusa.
+„{przedmiot}”… Nie ser, ale zaciągnęłabym do norki od razu!
+[zmiana]
+Plan w wersji 2.0: „{przedmiot}” odhaczam, „{cel}” wpisuję. Pip!
+„{przedmiot}”? Sprytniej niż mój algorytm! Przeliczam… Teraz „{cel}”.
+Wykryto dobry pomysł: „{przedmiot}”. Otwieram nowy folder: „{cel}”.

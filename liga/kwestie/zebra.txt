@@ -39,3 +39,11 @@ Jako {postac} wyjmuję z garderoby „{karta}”.
 Jako {postac} biorę „{przedmiot}”. I do białego, i do czarnego!
 {postac}? Wzięłabym „{przedmiot}”. Najchętniej w paski.
 W tym sezonie jako {postac} noszę „{przedmiot}”.
+[zakup]
+„{przedmiot}”! Taki dodatek robi całą stylizację.
+Co za zakup! „{przedmiot}” i paski, czysta klasyka.
+„{przedmiot}”. Aż mi paski pojaśniały. Te białe.
+[zmiana]
+„{przedmiot}”? Na to nie wpadł żaden projektant! Następny wzór: „{cel}”.
+Grzywa zwrócona w nową stronę! Mamy „{przedmiot}”, przymierzam „{cel}”.
+Biały pasek: „{przedmiot}”. Czarny pasek: „{cel}”. Nowy plan mi pasuje!

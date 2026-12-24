@@ -48,3 +48,13 @@ Aaam! Jako {postac} biorę „{karta}” w paszczę i nie puszczam!
 Jako {postac} biorę „{przedmiot}”. I jedno mydełko do tego, hi, hi!
 Utknąłem w drzwiach sklepu! Ale jako {postac} i tak sięgam po „{przedmiot}”!
 {postac} i „{przedmiot}”? Mniam! To jak pierwszy arbuz w lecie!
+
+[zakup]
+Chlup! „{przedmiot}”! Wskakuję z radości do balii!
+„{przedmiot}”! Mniam! To znaczy: ojej, jakie ładne!
+Puszczam bąbelek na cześć zakupu! Bul! „{przedmiot}”!
+
+[zmiana]
+„{przedmiot}”! Hi, hi, co za niespodzianka! To teraz chlup po „{cel}”!
+Stary plan mi się rozmoczył! Na nowym „{przedmiot}”, a pod spodem „{cel}”!
+Obrót na paluszkach i zmiana planu! Teraz „{przedmiot}”, po arbuzie „{cel}”!

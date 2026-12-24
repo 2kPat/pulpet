@@ -83,6 +83,10 @@ pub struct Rzecz {
     pub tagi: Vec<String>,
     /// Osłabia leczenie.
     pub rany: bool,
+    /// Przebija stałą liczbę pancerza.
+    pub zabojcza: bool,
+    /// Wzmacnia leczenie i tarcze.
+    pub leczy: bool,
     /// Umiejętności, których nie wolno mieć podwójnie.
     pub jedyne: Vec<String>,
     mapy: Vec<u32>,
@@ -100,6 +104,7 @@ impl Rzecz {
 }
 pub struct Postac {
     pub nr: u32,
+    pub nazwa: String,
     pub klasy: Vec<String>,
     pub magia: bool,
 }
@@ -168,6 +173,7 @@ struct Zloto {
 #[derive(Deserialize)]
 struct Bohater {
     key: String,
+    name: String,
     info: Info,
     tags: Vec<String>,
 }
@@ -245,7 +251,7 @@ pub fn zbuduj(wez: &dyn Fn(&str) -> Option<Vec<u8>>) -> Option<Baza> {
                 let id = id.to_lowercase();
                 let remis = b.info.magic == b.info.attack && b.tags.first().is_some_and(|t| t == "Mage");
                 let magia = MAGICZNE.contains(&id.as_str()) || !FIZYCZNE.contains(&id.as_str()) && (b.info.magic > b.info.attack || remis);
-                Some((id, Postac { nr: b.key.parse().ok()?, magia, klasy: b.tags }))
+                Some((id, Postac { nr: b.key.parse().ok()?, nazwa: b.name, magia, klasy: b.tags }))
             })
             .collect(),
         rzeczy: przedmioty
@@ -267,6 +273,8 @@ pub fn zbuduj(wez: &dyn Fn(&str) -> Option<Vec<u8>>) -> Option<Baza> {
                     z: nr(&p.from),
                     do_czegos: zlozone.contains(&id),
                     rany: p.description.contains("Wounds"),
+                    zabojcza: p.description.contains("Lethality"),
+                    leczy: p.description.contains("Heal and Shield Power"),
                     tagi: p.tags,
                     jedyne,
                     mapy: p.maps.into_iter().filter(|m| m.1).map(|m| m.0).collect(),

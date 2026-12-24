@@ -39,3 +39,11 @@ Jako {postac} obsadzam „{karta}” w głównej roli!
 Rekwizyt dla artystki! Jako {postac} biorę „{przedmiot}”!
 {postac} bez nowej kreacji? Skandal! Wybieram „{przedmiot}”!
 Kto gra? {postac}! Co biorę? „{przedmiot}”! Powtórzyć?
+[zakup]
+„{przedmiot}”! „{przedmiot}”! Jak to pięknie brzmi!
+Nowy kostium! „{przedmiot}”! Z zazdrości nastroszyłam piórka!
+Z ostatniej chwili: „{przedmiot}”! Komentatorka bije brawo!
+[zmiana]
+Genialne! Genialne! „{przedmiot}”! Zapowiadam kolejny numer: „{cel}”!
+Przepisuję scenariusz, bo „{przedmiot}” to hit! Dalej gramy „{cel}”!
+Umiem nowe słowa! „{przedmiot}”! A teraz ćwiczę następne: „{cel}”!
