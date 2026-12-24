@@ -39,3 +39,11 @@ Jako {postac} skaczę na „{karta}”! Łapy już w powietrzu!
 Jako {postac} zaciągam do kartonu „{przedmiot}”.
 Zwąchałem w sklepie „{przedmiot}”. Jako {postac} atakuję!
 {postac} i „{przedmiot}”! Grrr! Wyglądam groźnie, prawda?
+[zakup]
+Grrr! „{przedmiot}”! Taka zdobycz, i to bez skradania!
+„{przedmiot}”! Mogę dotknąć? Pazury schowane, słowo!
+Łowy w sklepie udane! „{przedmiot}”! Opowiem mamie!
+[zmiana]
+Ślad skręcił, my też! Mamy „{przedmiot}”, teraz tropimy „{cel}”!
+„{przedmiot}”? Grrr, sprytnie! Tak polują dorośli! Czaję się na „{cel}”!
+Nowy plan wydrapałem na kartonie: tu „{przedmiot}”, a przy pazurze „{cel}”!

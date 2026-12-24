@@ -5,13 +5,15 @@
 pub mod dane;
 pub mod karty;
 pub mod rady;
+mod sklep;
 
 use crate::{
-    aktualizacje::lokalnie,
+    aktualizacje::{lokalnie, zapisz_lokalnie},
     silnik::Silnik,
     teksty,
 };
 use dane::Baza;
+use karty::Znaczek;
 use rady::{Rada, Sytuacja};
 use serde::Deserialize;
 use std::{
@@ -84,11 +86,16 @@ pub enum Wiesc {
     CalaDruzyna,
     Smierc,
     Przedmiot { postac: String, rada: Rada },
+    /// Kupił gotowy przedmiot.
+    Zakup { przedmiot: String },
+    /// Kupił część czegoś innego, niż radził zwierzak; `cel` to nowy kierunek.
+    Zmiana { przedmiot: String, cel: String },
     Koniec(bool),
 }
 
 const OGLADA: u8 = 1;
 const RADZI: u8 = 2;
+const SKLEP: u8 = 4;
 static CHCE: AtomicU8 = AtomicU8::new(0);
 /// Co kupić teraz, na pytanie gracza.
 #[derive(Clone, Default, PartialEq, Debug)]
@@ -101,6 +108,14 @@ pub enum Teraz {
     Pelny,
     Rada(Rada),
 }
+/// Przedmioty w kolejności kupowania, gotowe jeszcze przed grą.
+#[derive(Clone, PartialEq, Debug)]
+pub struct Lista {
+    pub postac: String,
+    pub rzeczy: Vec<String>,
+    /// Style zestawów, które naprawdę są już w sklepie gry.
+    pub w_sklepie: Vec<String>,
+}
 /// Chwila meczu. Ładowanie i karty to stan, a nie nowina: zwierzak mógł akurat zniknąć, bo ktoś wyszedł z gry na pulpit.
 pub struct Chwila {
     /// Okno trwającego meczu; 0 = nie ma.
@@ -108,12 +123,16 @@ pub struct Chwila {
     pub laduje: bool,
     /// Wybór kart, który wisi na ekranie.
     pub karty: Option<Wybor>,
+    /// Litery do położenia na tych kartach.
+    pub litery: Vec<Znaczek>,
+    /// W poczekalni i na ekranie ładowania.
+    pub lista: Option<Lista>,
     pub wiesci: Vec<Wiesc>,
     teraz: Teraz,
 }
 impl Chwila {
     const fn nowa(okno: isize) -> Self {
-        Chwila { okno, laduje: false, karty: None, wiesci: vec![], teraz: Teraz::Licze }
+        Chwila { okno, laduje: false, karty: None, litery: vec![], lista: None, wiesci: vec![], teraz: Teraz::Licze }
     }
 }
 static WSPOLNE: Mutex<Chwila> = Mutex::new(Chwila::nowa(0));
@@ -121,12 +140,12 @@ pub fn teraz() -> Teraz {
     WSPOLNE.lock().map(|w| w.teraz.clone()).unwrap_or_default()
 }
 
-pub fn ustaw(oglada: bool, radzi: bool) {
-    CHCE.store(oglada as u8 * OGLADA | radzi as u8 * RADZI, Relaxed);
+pub fn ustaw(oglada: bool, radzi: bool, sklep: bool) {
+    CHCE.store(oglada as u8 * OGLADA | radzi as u8 * RADZI | sklep as u8 * SKLEP, Relaxed);
 }
 /// Stan meczu i nowiny od ostatniego pytania.
 pub fn nowiny() -> Chwila {
-    WSPOLNE.lock().map_or(Chwila::nowa(0), |mut w| Chwila { okno: w.okno, laduje: w.laduje, karty: w.karty.clone(), wiesci: std::mem::take(&mut w.wiesci), teraz: Teraz::Licze })
+    WSPOLNE.lock().map_or(Chwila::nowa(0), |mut w| Chwila { okno: w.okno, laduje: w.laduje, karty: w.karty.clone(), litery: w.litery.clone(), lista: w.lista.clone(), wiesci: std::mem::take(&mut w.wiesci), teraz: Teraz::Licze })
 }
 fn zmien(co: impl FnOnce(&mut Chwila)) {
     if let Ok(mut w) = WSPOLNE.lock() {
@@ -256,6 +275,14 @@ pub struct Sedzia {
     pub czas_kart: bool,
     /// Plan na mecz już padł albo jest na niego za późno.
     po_planie: bool,
+    /// Plecak z poprzedniego spojrzenia.
+    plecak: Option<Vec<u32>>,
+    /// Trwające zakupy: do czego zwierzak radził dążyć przed nimi, co przybyło i kiedy ostatnio.
+    zakupy: Option<(u32, Vec<u32>, f32)>,
+    /// Dokąd zmierza gracz, gdy kupuje po swojemu.
+    cel: Option<u32>,
+    /// Przedmioty, które już pochwalił.
+    pochwalone: Vec<u32>,
 }
 impl Sedzia {
     /// Trzy pierwsze cele, raz na początku; dane mogą dojść chwilę po starcie.
@@ -280,6 +307,7 @@ impl Sedzia {
             (self.postac, self.wstal) = (ja.champion_name.clone(), -99.0);
             w.push(Wiesc::Start);
             self.zaplanuj(m, ja, baza, &mut w);
+            self.obejrzyj_zakupy(m, ja, baza, &mut w);
             self.doradz(m, ja, baza, t < POCZATEK || ja.is_dead, false, &mut w);
             self.czas_kart = m.game_data.map_number == OTCHLAN && (t < POCZATEK + 60.0 || ja.is_dead);
             return w;
@@ -306,6 +334,7 @@ impl Sedzia {
         if zginal {
             w.push(Wiesc::Smierc);
         }
+        self.obejrzyj_zakupy(m, ja, baza, &mut w);
         self.doradz(m, ja, baza, t < POCZATEK || ja.is_dead, zginal, &mut w);
         self.czas_kart = m.game_data.map_number == OTCHLAN && (t < POCZATEK + 60.0 || ja.is_dead || t - self.wstal < 12.0);
         if !self.koniec && let Some(z) = nowe.iter().find(|z| z.event_name == "GameEnd") {
@@ -314,10 +343,49 @@ impl Sedzia {
         }
         w
     }
+    /// Zakupy komentuje raz, gdy gracz skończy klikać w sklepie.
+    fn obejrzyj_zakupy(&mut self, m: &Mecz, ja: &Gracz, baza: Option<&Baza>, w: &mut Vec<Wiesc>) {
+        let Some(b) = baza else {
+            // Kupionego przy wyłączonych radach nie komentuje po ich włączeniu.
+            (self.plecak, self.zakupy) = (None, None);
+            return;
+        };
+        let (t, s) = (m.game_data.game_time, sytuacja(m, ja, None));
+        let mam = rady::ze_sklepu(b, &s);
+        let Some(mut stare) = self.plecak.replace(mam.clone()) else { return };
+        let mut nowe = mam.clone();
+        nowe.retain(|i| stare.iter().position(|s| s == i).map(|p| stare.swap_remove(p)).is_none());
+        // Część, która wróciła po cofnięciu złożonego przedmiotu, to nie zakup.
+        nowe.retain(|i| !stare.iter().any(|s| rady::zawiera(b, *s, *i)));
+        if !nowe.is_empty() {
+            let dotad = if let Teraz::Rada(r) = &self.teraz { r.nr } else { 0 };
+            let z = self.zakupy.get_or_insert((dotad, vec![], t));
+            z.1.extend(nowe);
+            z.2 = t;
+        }
+        let Some((dotad, nowe, _)) = self.zakupy.take_if(|z| t - z.2 > 1.5) else { return };
+        // Kupione, więc następna rada nie musi czekać.
+        if let Some(r) = &mut self.rada {
+            r.1 = f32::MIN;
+        }
+        // Mikstury i oddane zakupy się nie liczą; z reszty najdroższy.
+        let co = nowe.into_iter().filter(|i| mam.contains(i)).filter_map(|i| Some((i, b.rzeczy.get(&i)?))).filter(|(_, r)| !r.tag("Consumable") && !r.tag("Trinket")).max_by_key(|(_, r)| r.cena);
+        let Some((nr, r)) = co else { return };
+        if r.gotowa() || r.buty() {
+            // Cofnięta sprzedaż oddaje rzecz, o której już mówił.
+            if !self.pochwalone.contains(&nr) {
+                self.pochwalone.push(nr);
+                w.push(Wiesc::Zakup { przedmiot: r.nazwa.clone() });
+            }
+        } else if !rady::zawiera(b, dotad, nr) && let Some(nowy) = rady::w_strone(b, &s, nr, dotad) {
+            self.cel = Some(nowy.nr);
+            w.push(Wiesc::Zmiana { przedmiot: r.nazwa.clone(), cel: nowy.cel });
+        }
+    }
     /// W sklepie mówi od razu i drugi raz dopiero, gdy rada się zmieni. Poza sklepem tylko wtedy, gdy uzbiera się na cały przedmiot.
     fn doradz(&mut self, m: &Mecz, ja: &Gracz, baza: Option<&Baza>, w_sklepie: bool, od_nowa: bool, w: &mut Vec<Wiesc>) {
         let t = m.game_data.game_time;
-        let cel = if let Teraz::Rada(r) = &self.teraz { Some(r.nr) } else { None };
+        let cel = self.cel.take().or(if let Teraz::Rada(r) = &self.teraz { Some(r.nr) } else { None });
         let Some(b) = baza else { return };
         let s = sytuacja(m, ja, cel);
         let Some(rada) = rady::przedmiot(b, &s) else {
@@ -329,7 +397,8 @@ impl Sedzia {
         let powrot = rada.caly && rada.nr != self.ogloszony && m.game_data.map_number != OTCHLAN;
         let inna = self.rada.as_ref().is_none_or(|(r, kiedy)| (r.nr, &r.kup) != (rada.nr, &rada.kup) && t - kiedy > 6.0);
         // Bez złota na cokolwiek mówi tylko raz, zaraz po śmierci.
-        if w_sklepie && (od_nowa || inna && rada.kup.is_some()) || powrot {
+        // Póki trwają zakupy, nowa rada czeka na ich koniec.
+        if w_sklepie && od_nowa || self.zakupy.is_none() && (w_sklepie && inna && rada.kup.is_some() || powrot) {
             if rada.caly {
                 self.ogloszony = rada.nr;
             }
@@ -360,12 +429,12 @@ pub fn wybierz(b: &Baza, nr: u32, postac: &str, na_ekranie: &[karty::Widoczna]) 
     let litery = na_ekranie.iter().map(|(i, gdzie)| (*gdzie, ocena(*i).map(|o| litera(oceny, o)))).collect();
     Some(Wybor { postac: postac.into(), karta: v.first()?.1.clone(), druga: v.get(1).map(|k| k.1.clone()), oceny: litery })
 }
-/// Czy karty zmieniły się tak, że trzeba odezwać się od nowa; `razy` to ile odczytów z rzędu było takich samych.
-fn inne_karty(widzi: &[karty::Widoczna], teraz: &[karty::Widoczna], razy: u32, mowi: &Option<Wybor>, wybor: &Option<Wybor>) -> bool {
+/// Czy karty zmieniły się tak, że trzeba odezwać się od nowa; `dlugo` to ile sekund odczyt jest taki sam.
+fn inne_karty(widzi: &[karty::Widoczna], teraz: &[karty::Widoczna], dlugo: f32, mowi: &Option<Wybor>, wybor: &Option<Wybor>) -> bool {
     let karta = |w: &Option<Wybor>| w.as_ref().map(|w| w.karta.clone());
     let same_znane = teraz.iter().all(|k| widzi.contains(k));
     // Trzy karty mówią same za siebie; gdy widać dwie, upewnia się, że trzeciej naprawdę nie odczyta. Zasłoniętej myszą daje więcej czasu.
-    teraz != widzi && (teraz.len() == 3 || razy >= if same_znane { 6 } else { 3 }) && !(same_znane && karta(mowi) == karta(wybor))
+    teraz != widzi && (teraz.len() == 3 || dlugo >= if same_znane { 5.0 } else { 2.0 }) && !(same_znane && karta(mowi) == karta(wybor))
 }
 
 // ---------- Konto: poziom i ranga ----------
@@ -380,7 +449,41 @@ fn jezyk() -> String {
     z_instalacji("locale").filter(|j| j.len() == 5 && j.is_ascii()).unwrap_or("en_US".into())
 }
 /// Program ligi zostawia obok siebie klucz do rozmowy na tym komputerze, ważny do zamknięcia. Trafia tylko z powrotem do niego.
-fn konto(plik: &str) -> Option<Wiesc> {
+fn dostep() -> Option<(u16, String)> {
+    let probny = if cfg!(debug_assertions) { std::env::var("PULPET_LIGA_KLIENT").ok() } else { None };
+    let plik = probny.or_else(|| Some(format!("{}/lockfile", z_instalacji("product_install_full_path")?)))?;
+    let klucz = fs::read_to_string(plik).ok()?;
+    let mut czesci = klucz.split(':').skip(2);
+    let (port, haslo) = (czesci.next()?.parse().ok()?, czesci.next()?);
+    Some((port, format!("Authorization: Basic {}\r\n", base64(format!("riot:{haslo}").as_bytes()))))
+}
+fn klient(sciezka: &str) -> Option<Vec<u8>> {
+    let (port, naglowek) = dostep()?;
+    lokalnie(port, sciezka, &naglowek).ok()
+}
+/// Numer postaci wybranej w poczekalni; `None` = nie trwa wybór albo jeszcze żadnej nie ma.
+fn wybrana_postac() -> Option<u32> {
+    serde_json::from_slice::<u32>(&klient("/lol-champ-select/v1/current-champion")?).ok().filter(|nr| *nr > 0)
+}
+/// Mapa, na której odbędzie się mecz.
+fn mapa_meczu() -> Option<u32> {
+    #[derive(Deserialize, Default)]
+    #[serde(default)]
+    struct Mapa {
+        id: u32,
+    }
+    #[derive(Deserialize)]
+    struct Przebieg {
+        map: Mapa,
+    }
+    serde_json::from_slice::<Przebieg>(&klient("/lol-gameflow/v1/session")?).ok().map(|p| p.map.id).filter(|m| *m > 0)
+}
+fn lista(b: &Baza, nr: u32, mapa: u32) -> Option<Lista> {
+    let (id, p) = b.postacie.iter().find(|p| p.1.nr == nr)?;
+    let rzeczy: Vec<String> = rady::lista(b, id, mapa).iter().map(|i| b.rzeczy[i].nazwa.clone()).collect();
+    (rzeczy.len() > 2).then(|| Lista { postac: p.nazwa.clone(), rzeczy, w_sklepie: vec![] })
+}
+fn konto() -> Option<Wiesc> {
     #[derive(Deserialize)]
     #[serde(rename_all = "camelCase")]
     struct Przywolywacz {
@@ -399,13 +502,8 @@ fn konto(plik: &str) -> Option<Wiesc> {
         division: String,
         league_points: i32,
     }
-    let klucz = fs::read_to_string(plik).ok()?;
-    let mut czesci = klucz.split(':').skip(2);
-    let (port, haslo) = (czesci.next()?.parse().ok()?, czesci.next()?);
-    let naglowek = format!("Authorization: Basic {}\r\n", base64(format!("riot:{haslo}").as_bytes()));
-    let wez = |sciezka| lokalnie(port, sciezka, &naglowek).ok();
-    let poziom = serde_json::from_slice::<Przywolywacz>(&wez("/lol-summoner/v1/current-summoner")?).ok()?.summoner_level;
-    let rangi = serde_json::from_slice::<Rangi>(&wez("/lol-ranked/v1/current-ranked-stats")?).ok()?.queue_map;
+    let poziom = serde_json::from_slice::<Przywolywacz>(&klient("/lol-summoner/v1/current-summoner")?).ok()?.summoner_level;
+    let rangi = serde_json::from_slice::<Rangi>(&klient("/lol-ranked/v1/current-ranked-stats")?).ok()?.queue_map;
     let r = ["RANKED_SOLO_5x5", "RANKED_FLEX_SR"].iter().filter_map(|k| rangi.get(*k)).find(|r| !matches!(r.tier.as_str(), "" | "NONE" | "UNRANKED"));
     let (ranga, wysoka) = r.map_or((None, false), |r| {
         let nazwa = r.tier[..1].to_uppercase() + &r.tier[1..].to_lowercase();
@@ -433,8 +531,101 @@ struct Klient {
     kiedy: Instant,
     proby: u8,
     konto: Option<Wiesc>,
+    /// Postać z poczekalni.
+    wybrana: Option<u32>,
+    baza: Option<Baza>,
+    /// Zestawy, które mają trafić do sklepu, ile zostało prób i co program ligi miał przy poprzednim spojrzeniu.
+    sklep: Option<(sklep::Zestawy, u8, serde_json::Value)>,
+    /// Czy przy poprzednim spojrzeniu wolno było pisać do sklepu.
+    pisze: bool,
+    /// Kiedy znowu wolno pobierać dane, których brakuje.
+    pobierz: Instant,
+    pobiera: Option<std::thread::JoinHandle<Option<Baza>>>,
+    /// Lista na najbliższy mecz i kiedy ostatnio była aktualna.
+    lista: Option<(Lista, Instant)>,
 }
 impl Klient {
+    fn nowy() -> Self {
+        let teraz = Instant::now();
+        Klient { kiedy: teraz, proby: 0, konto: None, wybrana: None, baza: None, sklep: None, pisze: false, pobierz: teraz, pobiera: None, lista: None }
+    }
+    /// W poczekalni układa listę zakupów, i od nowa po każdej zmianie postaci.
+    fn poczekalnia(&mut self, sklep: bool) {
+        let postac = wybrana_postac();
+        // Włączone albo wyłączone w trakcie wyboru: układa od nowa, a niedokończony zapis przepada.
+        if std::mem::replace(&mut self.pisze, sklep) != sklep {
+            (self.wybrana, self.sklep) = (None, None);
+        }
+        if let (Some(_), Some(l)) = (postac, &mut self.lista) {
+            l.1 = Instant::now();
+        }
+        if self.pobiera.as_ref().is_some_and(|p| p.is_finished()) {
+            self.baza = self.pobiera.take().and_then(|p| p.join().ok()).flatten();
+            // Teraz jest z czego ułożyć listę dla postaci, która już czeka.
+            self.wybrana = None;
+        }
+        if postac == self.wybrana && (postac.is_none() || self.baza.is_some()) {
+            return self.do_sklepu();
+        }
+        (self.wybrana, self.sklep) = (postac, None);
+        if postac.is_some() && self.baza.is_none() && Instant::now() >= self.pobierz {
+            self.pobierz = Instant::now() + Duration::from_secs(180);
+            // Na wolnym łączu to potrwa, a mecz może ruszyć w każdej chwili.
+            self.pobiera = Some(std::thread::spawn(|| {
+                najnizszy_priorytet();
+                let _ = dane::odswiez(&jezyk());
+                dane::wczytaj()
+            }));
+        }
+        let znana = postac.and_then(|_| mapa_meczu());
+        if znana.is_none() {
+            // Bez odpowiedzi o mapie lista jest na próbę, a przy następnym spojrzeniu pyta znowu.
+            self.wybrana = None;
+        }
+        let mapa = znana.unwrap_or(OTCHLAN);
+        let nowa = postac.zip(self.baza.as_ref()).and_then(|(nr, b)| lista(b, nr, mapa));
+        if sklep && znana.is_some() {
+            self.sklep = postac.zip(self.baza.as_ref()).and_then(|(nr, b)| sklep::Zestawy::nowe(b, nr, mapa)).map(|z| (z, 5, serde_json::Value::Null));
+        }
+        if postac.is_some() {
+            self.lista = nowa.clone().map(|l| (l, Instant::now()));
+        }
+        zmien(|w| w.lista = nowa);
+        self.do_sklepu();
+    }
+    /// Dopisuje zestawy i przy następnym spojrzeniu sprawdza, czy tam są: inny program mógł w tej samej chwili zapisać swoje.
+    fn do_sklepu(&mut self) {
+        let Some((z, proby, bylo)) = &mut self.sklep else { return };
+        let gotowe = (|| {
+            // Jeden klucz na całość: po zmianie konta program ligi ma już inny, więc zapis nie trafi do kogoś innego.
+            let (port, naglowek) = dostep()?;
+            let wez = |s: &str| serde_json::from_slice::<serde_json::Value>(&lokalnie(port, s, &naglowek).ok()?).ok();
+            let polka = format!("/lol-item-sets/v1/item-sets/{}/sets", wez("/lol-summoner/v1/current-summoner")?["summonerId"].as_u64()?);
+            let zapisane = wez(&polka)?;
+            if z.sa_w(&zapisane) {
+                return Some(true);
+            }
+            // Inne programy też piszą zaraz po wyborze postaci, więc czeka, aż przez jedno spojrzenie nic się nie zmieni.
+            if *proby > 0 && bylo["itemSets"] == zapisane["itemSets"] {
+                let _ = zapisz_lokalnie(port, &polka, &naglowek, z.dopisz_do(zapisane)?.to_string().as_bytes());
+            } else {
+                *bylo = zapisane;
+            }
+            Some(false)
+        })();
+        if gotowe == Some(true) {
+            if let Some((l, _)) = &mut self.lista {
+                l.w_sklepie.clone_from(&z.style);
+                let l = l.clone();
+                zmien(|w| w.lista = Some(l));
+            }
+            self.sklep = None;
+        } else if *proby == 0 {
+            self.sklep = None;
+        } else {
+            *proby -= 1;
+        }
+    }
     /// Program ligi potrzebuje chwili, zanim zna konto; po meczu też liczy punkty.
     fn zapytaj_znowu(&mut self) {
         (self.kiedy, self.proby) = (Instant::now() + Duration::from_secs(12), 6);
@@ -444,7 +635,7 @@ impl Klient {
             return;
         }
         (self.kiedy, self.proby) = (Instant::now() + Duration::from_secs(15), self.proby - 1);
-        if let Some(nowe) = z_instalacji("product_install_full_path").and_then(|f| konto(&format!("{f}/lockfile"))) {
+        if let Some(nowe) = konto() {
             self.proby = 0;
             if self.konto.as_ref() != Some(&nowe) {
                 powiedz(nowe.clone());
@@ -461,27 +652,41 @@ pub fn pilnuj() {
         loop {
             sleep(Duration::from_secs(3));
             let chce = CHCE.load(Relaxed);
+            if chce & RADZI == 0 {
+                zmien(|w| w.lista = None);
+            }
             if chce == 0 {
                 klient = None;
                 continue;
             }
             if let Some(gra) = okno(&klasa_gry(), PCWSTR::null()) {
-                mecz(gra);
+                // Lista z poczekalni, z której nie wyszła gra, nic nie znaczy dla następnej.
+                let (baza, lista) = klient.as_mut().map_or((None, None), |k| (k.baza.take(), k.lista.take().filter(|l| l.1.elapsed().as_secs() < 240)));
+                mecz(gra, baza, lista.map(|l| l.0));
                 ustaw_okno(0);
                 // Po meczu ranga mogła się zmienić.
                 if let Some(k) = &mut klient {
+                    (k.wybrana, k.sklep) = (None, None);
                     k.zapytaj_znowu();
                 }
                 continue;
             }
             // Program ligi ma naraz kilkanaście okien o tej nazwie, więc liczy się tylko to, czy jest jakiekolwiek.
-            if okno(&HSTRING::from("RCLIENT"), w!("League of Legends")).is_none() {
-                klient = None;
+            let probny = cfg!(debug_assertions) && std::env::var_os("PULPET_LIGA_KLIENT").is_some();
+            if !probny && okno(&HSTRING::from("RCLIENT"), w!("League of Legends")).is_none() {
+                if klient.take().is_some() {
+                    zmien(|w| w.lista = None);
+                }
             } else if let Some(k) = &mut klient {
                 k.krok();
+                if chce & RADZI != 0 {
+                    k.poczekalnia(chce & SKLEP != 0);
+                } else {
+                    (k.wybrana, k.sklep) = (None, None);
+                }
             } else {
                 powiedz(Wiesc::Klient);
-                let mut k = Klient { kiedy: Instant::now(), proby: 0, konto: None };
+                let mut k = Klient::nowy();
                 k.zapytaj_znowu();
                 klient = Some(k);
             }
@@ -502,16 +707,17 @@ fn najnizszy_priorytet() {
 }
 
 /// Jeden mecz od ekranu ładowania do zamknięcia okna gry.
-fn mecz(gra: HWND) {
+fn mecz(gra: HWND, mut baza: Option<Baza>, lista: Option<Lista>) {
     ustaw_okno(gra.0 as isize);
+    zmien(|w| w.lista = lista);
     let jezyk = jezyk();
-    let mut baza: Option<Baza> = None;
     let mut pobiera: Option<std::thread::JoinHandle<Option<Baza>>> = None;
     let (mut pobierz, mut odpowiada) = (Instant::now(), false);
     let mut sedzia = Sedzia::default();
     let mut oczy: Option<(windows::Media::Ocr::OcrEngine, karty::Katalog)> = None;
-    // Karty, o których już mówił; ostatni odczyt i ile razy z rzędu był taki sam; ile razy z rzędu nic nie było.
-    let (mut widzi, mut odczyt, mut razy, mut brak): (Vec<karty::Widoczna>, Vec<karty::Widoczna>, u32, u32) = (vec![], vec![], 0, 0);
+    // Karty, o których już mówił; ostatni odczyt i od kiedy jest taki sam; od kiedy nic nie widać.
+    let (mut widzi, mut odczyt, mut od, mut brak): (Vec<karty::Widoczna>, Vec<karty::Widoczna>, Instant, Option<Instant>) = (vec![], vec![], Instant::now(), None);
+    let mut litery: Vec<(Znaczek, u8)> = vec![];
     let mut mowi: Option<Wybor> = None;
     let mut pas = 0;
     let mut pytaj = Instant::now();
@@ -525,7 +731,10 @@ fn mecz(gra: HWND) {
             let odpowiedz = lokalnie(port(), "/liveclientdata/allgamedata", "").ok();
             odpowiada |= odpowiedz.is_some();
             // Gra jeszcze ani razu nie odpowiedziała, czyli trwa ekran ładowania.
-            zmien(|w| w.laduje = !odpowiada);
+            zmien(|w| {
+                w.laduje = !odpowiada;
+                w.lista.take_if(|_| odpowiada);
+            });
             if let Some(m) = odpowiedz.and_then(|b| serde_json::from_slice::<Mecz>(&b).ok()) {
                 for w in sedzia.krok(&m, baza.as_ref().filter(|_| chce & RADZI != 0)) {
                     if chce & OGLADA != 0 || matches!(w, Wiesc::Przedmiot { .. } | Wiesc::Cel { .. }) {
@@ -565,33 +774,48 @@ fn mecz(gra: HWND) {
                 let znane = |nr: u32| b.karty.get(&sedzia.nr_postaci).is_some_and(|k| k.contains_key(&nr));
                 oczy = karty::oczy(&jezyk).map(|o| (o, karty::Katalog::nowy(&b.nazwy_kart, znane)));
             }
-            let teraz = oczy.as_ref().and_then(|(o, k)| {
-                let obraz = karty::zdjecie(gra, pas).filter(karty::moze_sa)?;
-                let v = karty::wybor(&karty::czytaj(&obraz, o).ok()?, k, obraz.w);
+            let obraz = oczy.as_ref().and_then(|_| karty::zdjecie(gra, pas)).filter(karty::moze_sa);
+            if obraz.is_none() {
+                // Kart już nie ma, więc litery nie mogą wisieć nad walką.
+                litery.clear();
+            }
+            let (mut znaczki, mut teraz) = (vec![], vec![]);
+            if let (Some((o, k)), Some(obraz)) = (&oczy, &obraz) {
+                let v = karty::wybor(&karty::czytaj(obraz, o).unwrap_or_default(), k, obraz.w);
                 // Tło jest, a nazw nie widać: następnym razem patrzy trochę wyżej albo niżej.
                 pas += v.is_empty() as usize;
-                Some(v)
-            });
-            let teraz = teraz.unwrap_or_default();
+                znaczki = karty::znaczki(obraz, &v);
+                teraz = v.into_iter().map(|k| k.0).collect();
+            }
+            let wybor = wybierz(b, sedzia.nr_postaci, &sedzia.postac, &teraz);
+            for (z, o) in znaczki.iter_mut().zip(wybor.iter().flat_map(|w| &w.oceny)) {
+                z.litera = o.1;
+            }
+            karty::odswiez(&mut litery, znaczki);
             if teraz.is_empty() {
-                (razy, brak) = (0, brak + 1);
-                if brak == 2 && !widzi.is_empty() {
+                odczyt.clear();
+                if brak.get_or_insert_with(Instant::now).elapsed().as_secs_f32() > 0.9 && !widzi.is_empty() {
                     widzi.clear();
                     zmien(|w| w.karty = None);
                 }
             } else {
-                brak = 0;
-                razy = if teraz == odczyt { razy + 1 } else { 1 };
-                odczyt.clone_from(&teraz);
-                let wybor = wybierz(b, sedzia.nr_postaci, &sedzia.postac, &teraz);
-                if inne_karty(&widzi, &teraz, razy, &mowi, &wybor) {
+                brak = None;
+                if teraz != odczyt {
+                    (od, odczyt) = (Instant::now(), teraz.clone());
+                }
+                if inne_karty(&widzi, &teraz, od.elapsed().as_secs_f32(), &mowi, &wybor) {
                     mowi.clone_from(&wybor);
                     zmien(|w| w.karty = wybor);
                     widzi = teraz;
                 }
             }
+        } else {
+            litery.clear();
         }
-        sleep(Duration::from_millis(1000));
+        let widoczne = litery.iter().map(|l| l.0.clone()).collect();
+        zmien(|w| w.litery = widoczne);
+        // Przy kartach patrzy częściej, żeby litera znikła razem z kartą.
+        sleep(Duration::from_millis(if litery.is_empty() && widzi.is_empty() { 1000 } else { 350 }));
     }
 }
 

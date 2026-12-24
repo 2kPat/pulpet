@@ -3,7 +3,7 @@
 //! To osobny silnik z pustym światem: nie umie ruszyć myszą ani oknem.
 use super::*;
 use crate::{
-    liga::{self, Teraz, Wiesc, Wybor, rady::Rada, tekst},
+    liga::{self, Lista, Teraz, Wiesc, Wybor, karty::Znaczek, rady::Rada, tekst},
     silnik::{Ikona, Okno},
 };
 
@@ -22,6 +22,17 @@ impl Swiat for Nic {
     fn ustaw_kursor(&mut self, _: P) {}
 }
 
+/// Litera leżąca na karcie.
+struct Naklejka {
+    co: Znaczek,
+    o: Okienko,
+    /// Sekundy od pojawienia; ujemne = jeszcze czeka na swoją kolej.
+    wiek: f32,
+    gotowa: bool,
+}
+/// Tyle trwa wyskoczenie litery.
+const WYSKOK: f32 = 0.24;
+
 pub(super) struct Widz {
     kto: Vec<Zwierz>,
     okno: isize,
@@ -35,6 +46,11 @@ pub(super) struct Widz {
     od_pochwaly: f32,
     /// Wisi wybór kart: dymek z radą czeka razem z nimi, a reszta zdań aż do końca wyboru.
     karty: Option<Wybor>,
+    litery: Vec<Naklejka>,
+    /// Leci piosenka, której słowa pokazuje. Wtedy odzywa się tylko z radą i przy wielkich chwilach, a resztę wyraża ruchem.
+    spiewa: bool,
+    /// Lista zakupów na ekran ładowania; zostaje po nim, żeby planu nie mówić drugi raz.
+    lista: Option<Lista>,
     /// Plan na mecz i ile już czeka; zaraz po starcie wyskakują karty i ucięłyby go w połowie.
     plan: Option<(String, f32)>,
     /// Postać, której należy się rada, i ile ta rada już czeka.
@@ -71,8 +87,11 @@ impl App {
     pub(super) fn krok_ligi(&mut self, dt: f32, zagladaj: bool) {
         let u = &self.p.z.ust;
         let oglada = u.liga_oglada && !u.ukryty && !u.cisza;
-        liga::ustaw(oglada, oglada && u.liga_radzi);
-        let liga::Chwila { okno, laduje, karty, wiesci, .. } = liga::nowiny();
+        liga::ustaw(oglada, oglada && u.liga_radzi, oglada && u.liga_radzi && u.liga_sklep);
+        let liga::Chwila { okno, laduje, karty, mut litery, lista, wiesci, .. } = liga::nowiny();
+        if !u.liga_litery {
+            litery.clear();
+        }
         if zagladaj || okno == 0 {
             let ekran = gdzie(okno).filter(|_| oglada);
             let ten_sam = |w: &Widz| ekran.is_some_and(|e| w.okno == okno && (e.x0, e.y0, e.x1, e.y1) == (w.ekran.x0, w.ekran.y0, w.ekran.x1, w.ekran.y1));
@@ -90,7 +109,8 @@ impl App {
         }
         match &mut self.widz {
             Some(w) => {
-                w.chwila(laduje, karty);
+                w.chwila(laduje, karty, lista);
+                w.poloz_litery(litery);
                 for n in wiesci {
                     w.nowina(n);
                 }
@@ -100,8 +120,22 @@ impl App {
                 for n in wiesci {
                     self.na_pulpicie(n);
                 }
+                self.lista_na_pulpicie(lista);
             }
         }
+    }
+    pub(super) fn spiewa_w_meczu(&self) -> bool {
+        let u = &self.p.z.ust;
+        self.widz.is_some() && u.liga_spiewa && u.slucha && u.napisy && u.slowa
+    }
+    /// Piosenka dla zwierzaka w rogu gry; `false` = nie ma go tam i słowa są dla tych na pulpicie.
+    pub(super) fn slowa_w_meczu(&mut self, gra: &Option<media::Gra>, rytm: Option<media::Rytm>) -> bool {
+        let spiewa = self.spiewa_w_meczu();
+        // Po aktualizacji najpierw mówi, że będzie pytać o słowa, a dopiero potem pyta.
+        let wolno = self.pamiec.wersja == aktualizacje::WERSJA;
+        let Some(w) = &mut self.widz else { return false };
+        w.muzyka(gra.as_ref().filter(|g| spiewa && g.co == media::Co::Muzyka), rytm, wolno);
+        true
     }
     /// Kliknięto zwierzaka w rogu gry.
     pub(super) fn klik_widza(&mut self, h: HWND) -> bool {
@@ -117,6 +151,34 @@ impl App {
             if let Some(wygrana) = w.wynik {
                 self.na_pulpicie(Wiesc::Koniec(wygrana));
             }
+        }
+    }
+    /// W poczekalni lista wisi nad zwierzakiem, dopóki trwa wybór postaci; kliknięta znika.
+    fn lista_na_pulpicie(&mut self, lista: Option<Lista>) {
+        if self.pelny_ekran || lista.as_ref() == self.lista.as_ref().map(|l| &l.0) {
+            return;
+        }
+        let z = &mut self.p.z;
+        // Zamknięta kliknięciem nie wraca tylko po to, żeby dopisać zdanie o sklepie.
+        if let (Some(l), Some((stara, nr))) = (&lista, &mut self.lista) && (&l.postac, &l.rzeczy) == (&stara.postac, &stara.rzeczy) && z.dymek.as_ref().is_none_or(|d| d.nr != *nr) {
+            stara.clone_from(l);
+            return;
+        }
+        let mut wstep = None;
+        if let Some((stara, nr)) = self.lista.take() && let Some(d) = z.dymek.as_mut().filter(|d| d.nr == nr) {
+            // Ta sama lista z dopiskiem o sklepie nie zaczyna się od nowego zdania.
+            wstep = d.tekst.lines().next().filter(|_| lista.as_ref().is_some_and(|l| l.postac == stara.postac)).map(String::from);
+            if lista.is_some() {
+                // Ważny dymek wróciłby z kolejki po nowym, czyli ze starą listą.
+                z.dymek = None;
+            } else {
+                d.zostalo = d.zostalo.min(0.2);
+            }
+        }
+        if let Some(l) = lista {
+            let t = lista_zakupow(z, &l);
+            let t = wstep.map_or(t.clone(), |w| format!("{w}{}", t.find('\n').map_or("", |i| &t[i..])));
+            self.lista = Some((l, z.pokaz_dlugo(t, 90.0)));
         }
     }
     /// Przed meczem i po nim odzywa się zwykły zwierzak na pulpicie.
@@ -163,7 +225,7 @@ impl Widz {
             let nr = kto.len();
             // Wbiega zza lewej krawędzi i siada w rogu; drugi obok pierwszego.
             let mut s = Silnik::nowy(u, z.worki.clone(), dpi, (ekran.x0 + 10.0, ekran.y1 - 2.0), (ekran.x0, ekran.y1));
-            s.seans.bez_uwag = true;
+            (s.seans.bez_uwag, s.seans.podspiewuje) = (true, true);
             s.ogladaj_tutaj(miejsce(&ekran, nr, s.s));
             let mut zw = Zwierz::nowy(s, w!("ZwierzakDodatek"), dpi).ok()?;
             zw.na_wylot();
@@ -180,6 +242,9 @@ impl Widz {
             do_psoty: los(240.0, 420.0),
             od_pochwaly: 99.0,
             karty: None,
+            litery: vec![],
+            spiewa: false,
+            lista: None,
             plan: None,
             rada: None,
             po_radzie: None,
@@ -189,11 +254,60 @@ impl Widz {
     }
     /// Klatka co tyle sekund: gdy siedzi spokojnie, rzadziej, bo procesor jest potrzebny grze.
     pub fn tempo(&self) -> f32 {
+        if self.litery.iter().any(|l| !l.gotowa) {
+            return 0.02;
+        }
         let t = self.kto.iter().map(|k| k.z.tempo_klatek).fold(1.0, f32::min);
-        if t >= 0.05 && self.kto.iter().all(|k| k.z.dymek.as_ref().is_none_or(|d| d.wiek > 0.3 && d.zostalo > 0.3)) { 0.1 } else { 0.05 }
+        // W rytm piosenki kiwa się płynnie.
+        if t >= 0.05 && !self.spiewa && self.kto.iter().all(|k| k.z.dymek.as_ref().is_none_or(|d| d.wiek > 0.3 && d.zostalo > 0.3)) { 0.1 } else { 0.05 }
     }
     pub fn okienka(&self) -> impl Iterator<Item = &Okienko> {
-        self.kto.iter().flat_map(|k| [Some(&k.zw), k.ob.as_ref(), Some(&k.rz), Some(&k.dym)].into_iter().flatten())
+        self.kto.iter().flat_map(|k| [Some(&k.zw), k.ob.as_ref(), Some(&k.rz), Some(&k.dym)].into_iter().flatten()).chain(self.litery.iter().map(|l| &l.o))
+    }
+    fn poloz_litery(&mut self, nowe: Vec<Znaczek>) {
+        self.litery.retain(|l| nowe.iter().any(|n| n.gdzie == l.co.gdzie && n.litera.is_some()));
+        for n in nowe {
+            let kolej = self.litery.len() as f32;
+            match self.litery.iter_mut().find(|l| l.co.gdzie == n.gdzie) {
+                Some(l) if l.co == n => {}
+                Some(l) => {
+                    // Wymieniona karta: nowa litera wyskakuje od nowa.
+                    l.wiek = if l.co.litera == n.litera { l.wiek } else { 0.0 };
+                    (l.co, l.gotowa) = (n, false);
+                }
+                None => if let Some(o) = Okienko::nowe(w!("ZwierzakDodatek"), w!("Litera")).ok().filter(|_| n.litera.is_some()) {
+                    o.na_wylot();
+                    // Wchodzą po kolei, od lewej.
+                    self.litery.push(Naklejka { co: n, o, wiek: -0.07 * kolej, gotowa: false });
+                }
+            }
+        }
+    }
+    fn krok_liter(&mut self, dt: f32) {
+        for l in self.litery.iter_mut().filter(|l| !l.gotowa) {
+            // Pierwsza klatka po długiej przerwie nie może zjeść całego ruchu.
+            l.wiek += dt.min(0.04);
+            l.gotowa = l.wiek >= WYSKOK;
+            if let Some(litera) = l.co.litera.filter(|_| l.wiek > 0.0) {
+                let t = (l.wiek / WYSKOK).min(1.0) - 1.0;
+                // Rośnie trochę ponad miarę i wraca.
+                let pm = dymek::litera(litera, l.co.promien, 1.0 + 2.4 * t * t * t + 1.4 * t * t, l.co.ramka);
+                l.o.pokaz(&pm, l.co.x - pm.width() as f32 / 2.0, l.co.y - pm.height() as f32 / 2.0, 1.0);
+            }
+        }
+    }
+    /// Słowa ustępują każdej odzywce i wracają, gdy zwierzak skończy mówić.
+    fn muzyka(&mut self, gra: Option<&media::Gra>, rytm: Option<media::Rytm>, wolno: bool) {
+        // Rytm miesza się z odgłosami gry, więc o tym, czy to piosenka, decyduje jej źródło.
+        let slowa = crate::slowa::dla(gra.filter(|_| wolno).map(|g| (g, media::piosenka())));
+        self.spiewa = gra.is_some() && slowa.0.is_some();
+        let cicho = self.cicho();
+        let razem = self.kto.len() > 1 && self.kto.iter().all(|k| k.z.moze_spiewac());
+        for (nr, k) in self.kto.iter_mut().enumerate() {
+            let s = &mut k.z.seans;
+            (s.gra, s.rytm, s.glos) = (gra.cloned(), rytm, razem.then_some(nr));
+            (s.slowa, s.sekunda) = if cicho { slowa.clone() } else { (None, None) };
+        }
     }
 
     fn sekcja(&mut self, nr: usize, sekcja: &str) -> String {
@@ -219,6 +333,10 @@ impl Widz {
         if self.karty.is_some() {
             return;
         }
+        if self.spiewa && !matches!(sekcja, "wygrana" | "przegrana" | "pentakill") {
+            self.kto.iter_mut().for_each(|k| k.z.kibicuj(Some(dobrze)));
+            return;
+        }
         let nr = fastrand::usize(..self.kto.len());
         let t = self.sekcja(nr, sekcja);
         self.mow(nr, t, Some(dobrze));
@@ -228,11 +346,16 @@ impl Widz {
         // Przy kartach dymek z radą i tak wisi, dopóki trwa wybór.
         if self.karty.is_none() {
             self.rada = None;
-            let t = self.odpowiedz();
+            // Na ekranie ładowania nie ma jeszcze czego kupować, ale jest lista na cały mecz.
+            let lista = self.lista.clone().filter(|_| self.laduje);
+            let t = match &lista {
+                Some(l) => lista_zakupow(&mut self.kto[nr].z, l),
+                None => self.odpowiedz(),
+            };
             self.mow(nr, t, None);
             // Do spokojnego przeczytania w środku gry.
             if let Some(d) = &mut self.kto[nr].z.dymek {
-                d.zostalo = 9.0;
+                d.zostalo = if lista.is_some() { 20.0 } else { 9.0 };
             }
         }
         true
@@ -255,6 +378,7 @@ impl Widz {
     fn nowina(&mut self, n: Wiesc) {
         match n {
             Wiesc::Klient | Wiesc::Konto { .. } | Wiesc::Start => {}
+            Wiesc::Cel { .. } if self.lista.is_some() => {}
             Wiesc::Cel { postac, przedmioty } => {
                 let nazwy = przedmioty.iter().map(|p| format!("„{p}”")).collect::<Vec<_>>();
                 let lista = match nazwy.split_last() {
@@ -301,6 +425,20 @@ impl Widz {
                     self.rada = Some((postac, 0.0));
                 }
             }
+            Wiesc::Zakup { .. } | Wiesc::Zmiana { .. } if self.karty.is_some() || self.wynik.is_some() => {}
+            Wiesc::Zakup { przedmiot } => {
+                // Pochwała to nie rada, więc piosenki nie przerywa.
+                if self.spiewa {
+                    self.kto.iter_mut().for_each(|k| k.z.kibicuj(Some(true)));
+                } else {
+                    let t = self.sekcja(0, "zakup").replace("{przedmiot}", &przedmiot);
+                    self.mow(0, t, Some(true));
+                }
+            }
+            Wiesc::Zmiana { przedmiot, cel } => {
+                let t = self.sekcja(0, "zmiana").replace("{przedmiot}", &przedmiot).replace("{cel}", &cel);
+                self.mow(0, t, None);
+            }
             Wiesc::Koniec(wygrana) => {
                 (self.karty, self.wynik) = (None, Some(wygrana));
                 (self.rada, self.plan, self.po_radzie) = (None, None, None);
@@ -309,7 +447,7 @@ impl Widz {
         }
     }
     fn cicho(&self) -> bool {
-        self.karty.is_none() && self.kto.iter().all(|k| k.z.dymek.is_none())
+        self.karty.is_none() && self.kto.iter().all(|k| k.z.bez_odzywki())
     }
     fn o_przedmiocie(&mut self, postac: String, r: &Rada) {
         let t = self.zdanie_o_przedmiocie(&postac, r);
@@ -333,10 +471,18 @@ impl Widz {
         }
     }
     /// Ładowanie i karty; także wtedy, gdy zwierzak dopiero wrócił do rogu.
-    fn chwila(&mut self, laduje: bool, karty: Option<Wybor>) {
+    fn chwila(&mut self, laduje: bool, karty: Option<Wybor>, lista: Option<Lista>) {
         if laduje != self.laduje {
             (self.laduje, self.do_ciekawostki) = (laduje, 9.0);
-            if laduje {
+            if let Some(l) = lista.filter(|_| laduje) {
+                let t = lista_zakupow(&mut self.kto[0].z, &l);
+                self.mow(0, t, None);
+                // Potem przychodzi czas na ciekawostki, a lista wraca po kliknięciu.
+                if let Some(d) = &mut self.kto[0].z.dymek {
+                    d.zostalo = 20.0;
+                }
+                self.lista = Some(l);
+            } else if laduje {
                 let t = self.sekcja(0, "ladowanie");
                 self.mow(0, t, None);
             }
@@ -360,6 +506,11 @@ impl Widz {
             k.z.krok(&we, &mut Nic);
             k.z.sluch.graj.clear();
         }
+        // Siedzą blisko, więc gasnąca linijka jednego zasłoniłaby nową drugiego.
+        if let [a, b] = &mut self.kto[..] && let (Some(x), Some(y)) = (&a.z.dymek, &b.z.dymek) && x.slowa() && y.slowa() {
+            let stary = if x.zostalo < y.zostalo { a } else { b };
+            stary.z.dymek = None;
+        }
         self.od_pochwaly += dt;
         self.do_kibicowania -= dt;
         for t in [self.plan.as_mut().map(|p| &mut p.1), self.rada.as_mut().map(|r| &mut r.1), self.po_radzie.as_mut().map(|r| &mut r.1)].into_iter().flatten() {
@@ -378,13 +529,13 @@ impl Widz {
             self.mow(0, t, None);
         } else if self.laduje {
             self.do_ciekawostki -= dt;
-            if cicho && self.do_ciekawostki <= 0.0 {
+            if cicho && !self.spiewa && self.do_ciekawostki <= 0.0 {
                 self.do_ciekawostki = 16.0;
                 let nr = fastrand::usize(..self.kto.len());
                 let t = self.sekcja(nr, "ciekawostka");
                 self.mow(nr, t, None);
             }
-        } else if cicho && self.do_kibicowania <= 0.0 {
+        } else if cicho && !self.spiewa && self.do_kibicowania <= 0.0 {
             let nr = fastrand::usize(..self.kto.len());
             let t = self.sekcja(nr, "kibic");
             self.mow(nr, t, None);
@@ -404,11 +555,22 @@ impl Widz {
                 z.ogladaj_tutaj(cel);
             }
         }
+        self.krok_liter(dt);
         let glowy: Vec<P> = self.kto.iter_mut().map(|k| k.glowa()).collect();
         for (nr, k) in self.kto.iter_mut().enumerate() {
             k.pokaz(dt, we.kursor, false, glowy.get(1 - nr.min(1)).copied().filter(|_| glowy.len() > 1));
         }
     }
+}
+pub fn lista_zakupow(z: &mut Silnik, l: &Lista) -> String {
+    let mut t = tekst(z, z.g.id, "lista").replace("{postac}", &l.postac);
+    for (i, r) in l.rzeczy.iter().enumerate() {
+        t += &format!("\n{}. {r}", i + 1);
+    }
+    if !l.w_sklepie.is_empty() {
+        t += &format!("\nW sklepie gry: {}.", l.w_sklepie.join(", "));
+    }
+    t
 }
 pub fn o_kartach(z: &mut Silnik, w: &Wybor) -> String {
     let id = z.g.id;

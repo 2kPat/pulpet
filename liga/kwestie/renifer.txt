@@ -39,3 +39,11 @@ Jako {postac} obieram kurs na „{karta}”. Bez międzylądowań.
 Jako {postac} biorę na pokład „{przedmiot}”. Waga w normie.
 {postac} leci ze mną? To do sań pakuję „{przedmiot}”.
 List do Mikołaja. Podpis: {postac}. Proszę o „{przedmiot}”.
+[zakup]
+Dzyń! „{przedmiot}” w saniach! Ładunek jak marzenie.
+„{przedmiot}”! Taki prezent, i to bez listu do Mikołaja!
+Tu wieża: przyjęto „{przedmiot}”. Nos świeci z uznania.
+[zmiana]
+Korekta kursu! Mamy „{przedmiot}”, następny przystanek: „{cel}”.
+„{przedmiot}”? Piękny manewr! Wieża już namierza „{cel}”.
+Nowy plan lotu: za nami „{przedmiot}”, przed nami „{cel}”. Dzyń!

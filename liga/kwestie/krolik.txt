@@ -39,3 +39,11 @@ Obwąchałem wszystkie karty, {postac}. Najbezpieczniej pachnie ta: „{karta}�
 Na zapas biorę koperek i „{przedmiot}”. {postac} może wziąć bez koperku.
 Z czymś takim jak „{przedmiot}” bałbym się o połowę mniej. {postac} pewnie też!
 {postac} ma złoto! Ja wziąłbym za nie „{przedmiot}” i drugie wyjście z nory.
+[zakup]
+Tup, tup! „{przedmiot}”! Od razu się za tym chowam!
+„{przedmiot}”! Nosek sprawdził: czuć odwagę!
+Ojej, „{przedmiot}”! A to nie gryzie? Nie? To jest piękne!
+[zmiana]
+„{przedmiot}”? Zapasowy plan mam zawsze! Nawet pięć! Pierwszy z brzegu: „{cel}”!
+Kic w bok! My, króliki, tak robimy! Mamy „{przedmiot}”, teraz kicamy po „{cel}”!
+„{przedmiot}”! Odważny wybór! Kopię nowy tunel, a na jego końcu „{cel}”!

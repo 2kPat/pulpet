@@ -39,3 +39,11 @@ Jako {postac} biorę „{karta}”. Powąchałam wszystkie, ta najświeższa.
 Jako {postac} biorę „{przedmiot}”. Na deser, po bambusie.
 {postac}… chrup… myślę… chrup… „{przedmiot}”. Tak, stanowczo.
 Gra {postac}, a ja przyturlałam sobie „{przedmiot}”. Będzie jak znalazł.
+[zakup]
+„{przedmiot}”. Świeży towar, chrupiący. Pochwalam.
+Udane zakupy. „{przedmiot}”, a ja nawet nie wstałam.
+„{przedmiot}”. Odkładam bambus na chwilę. To zaszczyt.
+[zmiana]
+„{przedmiot}”? Też pyszne. Sięgam łapką dalej, nie wstając, po „{cel}”.
+Zmiana menu: „{przedmiot}”. Doskonale. Na drugie danie „{cel}”.
+Plan się przeturlał i leży wygodniej. Mamy „{przedmiot}”, teraz „{cel}”.

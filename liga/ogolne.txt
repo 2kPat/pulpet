@@ -182,3 +182,8 @@ Patrzę na wynik i uśmiech sam mi wychodzi.
 Taki mecz opowiada się potem innym zwierzakom.
 Wszystko dziś siedzi: ruchy, ciosy i ja w rogu.
 Bilans jak malowany! Wieszam go sobie na ścianie.
+[lista]
+{postac}! Mam już gotową listę zakupów:
+{postac} w grze, więc piszę listę do sklepu:
+Zanim ruszymy, {postac}, oto moja lista:
+{postac}? To biorę po kolei:

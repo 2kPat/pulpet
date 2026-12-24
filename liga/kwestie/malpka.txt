@@ -39,3 +39,11 @@ Karty! {postac} jeszcze myśli, a mój ogon już trzyma „{karta}”!
 {postac} chce banana, a w sklepie nie ma! To biorę „{przedmiot}”!
 Jako {postac} chcę „{przedmiot}”! Ale błysk! Chcę, chcę, chcę!
 Gra {postac}, a ja już dyndam w sklepie i sięgam po „{przedmiot}”!
+[zakup]
+„{przedmiot}”! Błyszczy! Mogę polizać? Tylko raz!
+Hop do plecaka! „{przedmiot}” i jeszcze banan na wierzch!
+„{przedmiot}”! Ja też chcę! Dobra, pobujam się z zazdrości!
+[zmiana]
+„{przedmiot}”? O, ale fajne! Puszczam jedną lianę, łapię drugą: „{cel}”!
+Zwisam do góry nogami i widzę nowy plan! Mamy „{przedmiot}”, teraz „{cel}”!
+Ha, „{przedmiot}”! Sprytne! To ja już wyciągam ogon po „{cel}”!

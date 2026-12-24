@@ -39,3 +39,11 @@ Jako {postac} biorę „{karta}”! O ile to nie plama na szybie.
 Jako {postac} wjeżdżam do sklepu po „{przedmiot}”. Drzwi odkupię.
 Mrużę oczy… Gra {postac}, a na półce widzę „{przedmiot}”? Biorę!
 {postac} w sklepie, a ja nadziewam na róg „{przedmiot}”. Nie oddam!
+[zakup]
+Co tak błyszczy? „{przedmiot}”! Świetny zakup, nawet ja widzę!
+Tup, tup! „{przedmiot}”! Cieszę się ostrożnie, bo tu są półki!
+„{przedmiot}”! Powąchałem, bo nie dowidzę. Czuć solidną robotę!
+[zmiana]
+„{przedmiot}”? Pięknie! Skręcam! Teraz szarżuję po „{cel}”!
+To „{przedmiot}”? Z daleka myślałem, że wazon. Super! Kierunek: „{cel}”!
+Hamuję, cofam, kiwam rogiem: „{przedmiot}” to jest to! Dalej „{cel}”!

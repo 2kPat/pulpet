@@ -48,3 +48,13 @@ Kiedyś przespałem pół roku i nic mi nie uciekło. Wygrana też poczeka.
 Nie lubię zakupów. Jako {postac} biorę „{przedmiot}” i wychodzę.
 Tysiące kolców już mam. Jako {postac} dokładam „{przedmiot}”.
 {postac}? Obwąchałem sklep i biorę „{przedmiot}”. To pachnie rozsądnie. Fuk.
+
+[zakup]
+Hm. „{przedmiot}”. Nie mam się do czego przyczepić. A szukałem.
+„{przedmiot}”. Rozsądnie. I bez stania w kolejce.
+O. „{przedmiot}”. Rozwinąłem się z kulki, żeby popatrzeć.
+
+[zmiana]
+„{przedmiot}”. Może być. Z moich ust to dużo. Teraz „{cel}”.
+Zmieniam plan. Bez focha. Mamy „{przedmiot}”, zbieramy na „{cel}”.
+„{przedmiot}”? Fuk. Dobry wybór. Stary plan idzie pod liście, nowy to „{cel}”.

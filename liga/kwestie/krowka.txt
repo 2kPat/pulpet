@@ -39,3 +39,11 @@ Rogiem wskazuję „{karta}”. Ostrożnie, {postac}, żeby nie podziurawić.
 Na jarmarku wzięłabym „{przedmiot}”. {postac} idzie, a ja popilnuję owiec.
 Na lewy róg wianek, na prawy „{przedmiot}”. {postac}, ładnie mi?
 Spod grzywki widzę tylko jedno: „{przedmiot}”. {postac} widzi pewnie więcej.
+[zakup]
+„{przedmiot}”! Ślicznie, kochanie! Aż mi dzwonek zadzwonił!
+Muuu! „{przedmiot}”! Odgarniam grzywkę, żeby się napatrzeć!
+„{przedmiot}”, kochanie! Cały jarmark będzie zazdrościł!
+[zmiana]
+„{przedmiot}”? Dobra decyzja, kochanie. Przeżułam to i już wiem: teraz „{cel}”.
+Muuu, „{przedmiot}”! Na tej łące też rośnie dobra trawa. Teraz idziemy po „{cel}”!
+Zaplatam w grzywkę nowy plan. Jedno pasmo to „{przedmiot}”, drugie to „{cel}”.

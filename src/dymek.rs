@@ -108,6 +108,75 @@ fn maluj(tekst: &str, dpi: f32, ogonek_x: f32, spiew: Option<usize>, staly: bool
     pm
 }
 
+/// Ocena na karcie w grze, w jej stylu: ciemna, kanciasta płytka w metalowej ramce koloru `ramka` i ozdobna litera.
+/// `r` to połowa wysokości płytki, `k` = jaka część już wyskoczyła.
+#[cfg(feature = "liga")]
+pub fn litera(litera: char, r: f32, k: f32, ramka: u32) -> Pixmap {
+    // Szeryfowe pismo jak na kartach jest w każdym Windowsie; bez niego zostaje własne.
+    static OZDOBNA: LazyLock<Font> = LazyLock::new(|| {
+        let folder = std::env::var("WINDIR").unwrap_or("C:\\Windows".into());
+        let z_windowsa = ["constanb.ttf", "georgiab.ttf"].iter().find_map(|n| Font::from_bytes(std::fs::read(format!("{folder}\\Fonts\\{n}")).ok()?, FontSettings::default()).ok());
+        z_windowsa.unwrap_or_else(|| Font::from_bytes(include_bytes!("../dane/czcionki/Rubik-Bold.ttf") as &[u8], FontSettings::default()).unwrap())
+    });
+    // Góra i dół litery oraz jej poświata.
+    let (jasny, ciemny, blask) = match litera {
+        'S' => (0xFFF3B8, 0xF0982A, 0xFF9D1E),
+        'A' => (0xD6FFE2, 0x3CC98A, 0x1FD18A),
+        'B' => (0xD8EEFF, 0x4F9BEF, 0x2B8CFF),
+        _ => (0xEDEAF2, 0x9A94A6, 0x8E879C),
+    };
+    let (w, h) = ((r * 4.2).ceil(), (r * 2.9).ceil());
+    let (cx, cy) = (w / 2.0, h / 2.0);
+    let mut pm = Pixmap::new(w as u32, h as u32).unwrap();
+    let mut p = Plotno::nowe(&mut pm, Transform::identity());
+    let r = r * k.max(0.01);
+    // Wydłużony sześciokąt ze ściętymi bokami, jak narożniki karty; `o` = o ile w głąb.
+    let plytka = |o: f32| {
+        let (x, y, u) = (1.62 * r - o * 1.3, r - o, 0.78 * r - o * 0.55);
+        let mut b = tiny_skia::PathBuilder::new();
+        for (i, (px, py)) in [(-u, -y), (u, -y), (x, 0.0), (u, y), (-u, y), (-x, 0.0)].into_iter().enumerate() {
+            if i == 0 { b.move_to(cx + px, cy + py) } else { b.line_to(cx + px, cy + py) }
+        }
+        b.close();
+        b.finish().unwrap()
+    };
+    for i in 1..5 {
+        p.obrysuj(&plytka(0.0), i as f32 * 0.11 * r, alfa(0x02060A, 0.2));
+    }
+    p.wypelnij(&plytka(0.0), pion(cy - r, jasniej(ramka, 0.62), cy + r, ciemniej(ramka, 0.34)));
+    p.obrysuj(&plytka(0.02 * r), 0.045 * r, alfa(jasniej(ramka, 0.85), 0.8));
+    p.wypelnij(&plytka(0.17 * r), pion(cy - r, 0x02090C, cy + r, 0x0C2A30));
+    p.obrysuj(&plytka(0.25 * r), 0.05 * r, alfa(ramka, 0.75));
+    // Romby na ostrych końcach płytki.
+    for s in [-1.0, 1.0] {
+        let (x, d) = (cx + s * 1.5 * r, 0.21 * r);
+        let mut b = tiny_skia::PathBuilder::new();
+        b.move_to(x, cy - d);
+        b.line_to(x + d, cy);
+        b.line_to(x, cy + d);
+        b.line_to(x - d, cy);
+        b.close();
+        let romb = b.finish().unwrap();
+        p.wypelnij(&romb, pion(cy - d, jasny, cy + d, ciemny));
+        p.obrysuj(&romb, 0.06 * r, 0x02090C);
+    }
+    p.wypelnij(&plytka(0.28 * r), Farba::Promien { s: (cx, cy), r: 1.15 * r, c0: kolor(blask, 0.36), c1: kolor(blask, 0.0) });
+    let (m, pokrycie) = OZDOBNA.rasterize(litera, r * 1.72);
+    let kolor = |a: u32, b: u32, t: f32| (0..3).fold(0, |s, i| s | (lerp((a >> (8 * i) & 255) as f32, (b >> (8 * i) & 255) as f32, t) as u32) << (8 * i));
+    for (dy, cien) in [(0.07 * r, true), (0.0, false)] {
+        let mut obraz = Pixmap::new(m.width.max(1) as u32, m.height.max(1) as u32).unwrap();
+        for (i, (px, &a)) in obraz.pixels_mut().iter_mut().zip(&pokrycie).enumerate() {
+            let t = (i / m.width.max(1)) as f32 / m.height.max(1) as f32;
+            let kol = if cien { 0x000305 } else { kolor(jasny, ciemny, t) };
+            let f = |i: u32| ((kol >> i & 255) * a as u32 / 255) as u8;
+            *px = PremultipliedColorU8::from_rgba(f(16), f(8), f(0), a).unwrap();
+        }
+        let gdzie = Transform::from_translate(cx - m.width as f32 / 2.0, cy - m.height as f32 / 2.0 + dy);
+        pm.draw_pixmap(0, 0, obraz.as_ref(), &tiny_skia::PixmapPaint { quality: tiny_skia::FilterQuality::Bilinear, ..Default::default() }, gdzie, None);
+    }
+    pm
+}
+
 #[cfg(test)]
 mod testy {
     use super::*;

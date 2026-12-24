@@ -39,3 +39,11 @@ Najsłodsze listki rosną wysoko. Jako {postac} zrywam „{karta}”.
 Jako {postac} sięgam na górną półkę po „{przedmiot}”.
 {postac}? Zajrzałam do sklepu przez dach. Biorę „{przedmiot}”.
 Jako {postac} zawieszam sobie na różku „{przedmiot}”.
+[zakup]
+„{przedmiot}”! Nawet z góry widać, że to dobry zakup.
+Ojej, „{przedmiot}”! Schylam się, żeby zobaczyć z bliska.
+Za „{przedmiot}” daję ci listek z samego czubka drzewa.
+[zmiana]
+„{przedmiot}”! Z góry tego nie wypatrzyłam, a to takie ładne. Dalej „{cel}”.
+Mamy „{przedmiot}”, więc obracam szyję. Chwileczkę… O, już widzę „{cel}”!
+Wiatr powiał w dobrą stronę: „{przedmiot}”! Teraz sięgamy wyżej, po „{cel}”.

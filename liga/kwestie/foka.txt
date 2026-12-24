@@ -48,3 +48,13 @@ Jako {postac} biorę „{karta}” i kręcę nią na nosku! Poproszę o brawa!
 Jako {postac} biorę „{przedmiot}”. Cieszę się jak z wiadra szprotek!
 „{przedmiot}”! Klaszczę, jeszcze zanim {postac} dojdzie do kasy!
 Mam na straganie muszelki, bursztyn i „{przedmiot}”. {postac}? Wiem, co pakuję!
+
+[zakup]
+Klask, klask! „{przedmiot}”! Kładę obok bursztynów!
+„{przedmiot}”! Ouu, zaraz spróbuję utrzymać to na nosku!
+Mewy, patrzcie: „{przedmiot}”! Tylko bez podkradania!
+
+[zmiana]
+Ouu, „{przedmiot}”! Co za połów! A teraz nurkujemy po „{cel}”!
+Klask za „{przedmiot}”! I klask na zapas za „{cel}”! Dwie płetwy, dwa plany!
+Przebudowuję zamek z piasku! Na dole „{przedmiot}”, a na wieżę szykuję „{cel}”!

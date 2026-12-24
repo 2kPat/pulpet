@@ -179,7 +179,7 @@ impl Drop for Okienko {
 #[path = "../liga/widz.rs"]
 mod widz;
 #[cfg(all(test, feature = "liga"))]
-pub use widz::{o_kartach, pytany as pytany_do_testu};
+pub use widz::{lista_zakupow, o_kartach, pytany as pytany_do_testu};
 #[cfg(not(feature = "liga"))]
 impl App {
     fn w_meczu(&self) -> bool {
@@ -187,6 +187,12 @@ impl App {
     }
     fn tempo_widza(&self) -> Option<f32> {
         None
+    }
+    fn spiewa_w_meczu(&self) -> bool {
+        false
+    }
+    fn slowa_w_meczu(&mut self, _: &Option<media::Gra>, _: Option<media::Rytm>) -> bool {
+        false
     }
 }
 
@@ -430,6 +436,9 @@ struct App {
     ikona: HICON,
     #[cfg(feature = "liga")]
     widz: Option<widz::Widz>,
+    /// Lista zakupów, która wisi nad zwierzakiem w poczekalni ligi, i numer jej dymka.
+    #[cfg(feature = "liga")]
+    lista: Option<(crate::liga::Lista, u32)>,
 }
 
 thread_local! {
@@ -506,6 +515,8 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
             ikona: HICON::default(),
             #[cfg(feature = "liga")]
             widz: None,
+            #[cfg(feature = "liga")]
+            lista: None,
         };
         app.dopasuj_drugiego(stary.is_none(), None);
         app.ustaw_ikone(NIM_ADD);
@@ -601,12 +612,14 @@ impl App {
         let moze = !u.cisza && !u.ukryty && !pelny;
         let chce = |z: &Silnik, co| moze && (if co == media::Co::Film { u.oglada } else { u.slucha }) || z.seans.reczny() == Some(co);
         let oba = |co| chce(&self.p.z, co) || self.drugi.as_ref().is_some_and(|d| chce(&d.z, co));
-        let (gra, rytm) = (media::teraz(oba(media::Co::Film), oba(media::Co::Muzyka)), media::rytm());
+        let (gra, rytm) = (media::teraz(oba(media::Co::Film), oba(media::Co::Muzyka) || self.spiewa_w_meczu()), media::rytm());
         for z in [Some(&mut self.p.z), self.drugi.as_mut().map(|d| &mut d.z)].into_iter().flatten() {
             z.seans.gra = gra.clone().filter(|g| chce(z, g.co));
             z.seans.rytm = rytm;
         }
-        self.napisy();
+        if !self.slowa_w_meczu(&gra, rytm) {
+            self.napisy();
+        }
         for z in [Some(&mut self.p.z), self.drugi.as_mut().map(|d| &mut d.z)].into_iter().flatten() {
             if pelny {
                 z.tempo_klatek = 0.25;
@@ -1537,7 +1550,7 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
                     a.ostatnio = Instant::now();
                     a.krok(dt);
                     // Gdy nic się nie rusza, procesor też może spać. Tylko przy zmianie, bo ustawienie liczy czas od nowa.
-                    let zegar = if tempo > 0.2 { 250 } else if a.w_meczu() { 50 } else { 15 };
+                    let zegar = if tempo > 0.2 { 250 } else if tempo >= 0.05 && a.w_meczu() { 50 } else { 15 };
                     if std::mem::replace(&mut a.zegar, zegar) != zegar {
                         unsafe { SetTimer(Some(h), 1, zegar, None) };
                     }

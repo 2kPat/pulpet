@@ -39,3 +39,11 @@ Rrr! Pokazuję pazurkiem „{karta}”! {postac}, to był bardzo mądry ryk!
 Rada Królewska, czyli ja, głosuje za: „{przedmiot}”! {postac}, jednogłośnie!
 Zamiast berła nosiłbym „{przedmiot}”! {postac}, tylko nie mów koronie.
 Do skarbca wstawiłbym „{przedmiot}”! {postac}, klucz jest pod poduszką!
+[zakup]
+Rrra! „{przedmiot}”! Ogłaszam święto państwowe!
+„{przedmiot}”! To zakup godny króla! Nawet takiego małego!
+Straż, baczność! Na dziedzińcu „{przedmiot}”!
+[zmiana]
+Zmieniam dekret! Tamten i tak był o drzemce. Mamy „{przedmiot}”, teraz „{cel}”!
+„{przedmiot}”! Mądry król słucha swojego ludu! A teraz wyprawa po „{cel}”!
+Po prawej stronie tronu „{przedmiot}”! Po lewej trzymam miejsce na „{cel}”!

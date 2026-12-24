@@ -39,3 +39,11 @@ Ta! Nie, ta! Nie, tamta! Jako {postac} biorę „{karta}”!
 Sklep! Szybko! Jako {postac} porywam „{przedmiot}” i pędzę!
 Jako {postac} chowam w dziupli „{przedmiot}”! Zapamiętasz gdzie?
 {postac}? Najpierw orzech, potem „{przedmiot}”! Albo odwrotnie!
+[zakup]
+„{przedmiot}”! Szybko, zakopujemy! Nie? Nosimy? Też super!
+Nowość! Nowość! „{przedmiot}”! Prawie tak dobre jak orzech!
+„{przedmiot}”! Z radości przebiegłam po suficie! Dwa razy!
+[zmiana]
+Stary plan? Jaki stary plan? „{przedmiot}”, super! Teraz „{cel}”, biegnę!
+„{przedmiot}”! Hop na inną gałąź! Tam „{cel}”! Szybko, szybko!
+Zapomniałam, co mówiłam! Ale „{przedmiot}” to strzał w orzech! Dalej „{cel}”!

@@ -48,3 +48,13 @@ Jako {postac} biorę „{karta}” na pokład. Bez cła i bez kolejki.
 {postac} przy sterze, „{przedmiot}” w ładowni. Tak bym wypłynęła.
 Jako {postac} ładuję w porcie „{przedmiot}”. Suchary zostają na brzegu.
 Mój dziób działa jak kompas. {postac}? Pokazuje „{przedmiot}”, kwa!
+
+[zakup]
+„{przedmiot}” na pokładzie! Kwa! Bosman już salutuje!
+Kwa-rewelacja! W ładowni „{przedmiot}”! Można płynąć!
+Za „{przedmiot}” cała załoga dostaje podwójny groszek!
+
+[zmiana]
+Ster w prawo! Mamy „{przedmiot}”, więc nowy kurs: „{cel}”, kwa!
+„{przedmiot}”! Dobry kapitan słucha wiatru. Luneta pokazuje teraz „{cel}”!
+Rysuję nową mapę! Ten port to „{przedmiot}”, a krzyżyk na wyspie to „{cel}”.

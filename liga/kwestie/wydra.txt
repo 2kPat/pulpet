@@ -39,3 +39,11 @@ Jako {postac} wyławiam „{karta}”! Śliska, ale moja!
 Jako {postac} chowam pod pachę „{przedmiot}”. Obok kamyka.
 {postac} wchodzi na boisko, a ja podaję „{przedmiot}”!
 Nurkuję po „{przedmiot}”! Jako {postac} bez tego nie wypływam.
+[zakup]
+Plusk! „{przedmiot}”! Robię falę na trybunach!
+Kamyk obejrzał „{przedmiot}” i kiwa głową. Ja też!
+„{przedmiot}”! Przybijam mokrą łapkę za ten zakup!
+[zmiana]
+Zmiana w składzie! „{przedmiot}” na boisku, „{cel}” na rozgrzewce!
+Płyniemy z twoim prądem! Mamy „{przedmiot}”, a na drugim brzegu „{cel}”.
+„{przedmiot}”! Kamyk zachwycony! Szalik na szyję i dopingujemy „{cel}”!

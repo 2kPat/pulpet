@@ -39,3 +39,11 @@ Dziobnąłem „{karta}” i dobrze stuka! {postac}, posłuchaj!
 Kiedy będę duży jak {postac}, będę nosić „{przedmiot}”! Czyli jutro!
 Oddałbym za „{przedmiot}” wszystkie ziarenka! {postac}, ile to jest wszystkie?
 Pi! „{przedmiot}”! Nie wiem, co to, ale tupię nóżką, że chcę! {postac}, a ty?
+[zakup]
+Pi! „{przedmiot}”! Moje pierwsze zakupy w życiu!
+„{przedmiot}”! Jakie duże! A z jakiego jajka to się wykluło?
+Ojej, „{przedmiot}”! Dziobnę raz, na szczęście! Stuk!
+[zmiana]
+Pi! „{przedmiot}”! Nowy plan! Kocham nowe! A potem „{cel}”, tak?
+„{przedmiot}”? Nie znałem! Teraz znam! A jak uzbieramy, poznam „{cel}”!
+Umiem zmieniać plany! Od teraz! W skrzydełku „{przedmiot}”, w marzeniach „{cel}”!

@@ -39,3 +39,11 @@ Jako {postac} sięgam trąbką prosto po „{karta}”.
 Jako {postac} łapię trąbą „{przedmiot}” i nie oddaję.
 {postac}? Wziąłbym „{przedmiot}” i banana na drogę.
 Pamiętam ten sklep. Jako {postac} biorę w nim „{przedmiot}”.
+[zakup]
+„{przedmiot}”! Zapamiętam ten zakup na zawsze. Z datą.
+Tru-tu! „{przedmiot}”! Uszy mi zafalowały z zachwytu.
+Ładny zakup. „{przedmiot}” obejrzałem trąbą z każdej strony.
+[zmiana]
+„{przedmiot}”! Zapominam stary plan. Pierwszy raz w życiu! Teraz „{cel}”.
+Mamy „{przedmiot}”, pięknie! Wiążę supełek na trąbie, żeby pamiętać: „{cel}”.
+Za „{przedmiot}” trąbię z uznaniem! Dalszą drogę też znam: „{cel}”.

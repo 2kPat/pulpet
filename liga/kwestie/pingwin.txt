@@ -39,3 +39,11 @@ Jako {postac} poproszę „{karta}”. Na srebrnej tacy, jeśli można.
 Do fraka wziąłbym „{przedmiot}”. {postac} chyba przyzna mi rację.
 Jako {postac} zamawiam „{przedmiot}”. Reszty nie trzeba.
 Kelner! {postac} siedzi przy moim stoliku. Biorę „{przedmiot}”.
+[zakup]
+„{przedmiot}”. Nienaganny gust. Poprawiam muszkę z uznaniem.
+Znakomity zakup! „{przedmiot}” i frak, cóż za duet.
+Za „{przedmiot}” należy się kamyk. Ten najgładszy.
+[zmiana]
+„{przedmiot}”? Wytwornie! Zmieniam zamówienie: teraz poproszę „{cel}”.
+Dżentelmen umie zmienić zdanie. Brawo za „{przedmiot}”, przed nami „{cel}”.
+Poprawiam notatkę wiecznym piórem. Mamy „{przedmiot}”, dalej „{cel}”.

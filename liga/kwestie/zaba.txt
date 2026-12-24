@@ -39,3 +39,11 @@ Królowa przemówiła: {postac} i „{karta}”. Kum, zapisano.
 Jako {postac} dołączam do klejnotów koronnych „{przedmiot}”.
 {postac}? Królewski język strzela prosto w „{przedmiot}”.
 Poproszę „{przedmiot}”. Jako {postac} o cenę nie pytam.
+[zakup]
+„{przedmiot}”! Kładę na największym liściu i podziwiam.
+Kum! „{przedmiot}”! Cały staw bulgocze z zachwytu.
+„{przedmiot}”. Dwór zazdrości. Ja nie, królowej nie wypada.
+[zmiana]
+„{przedmiot}”? Królowa zachwycona! Herold ogłasza nowy plan: „{cel}”.
+Kum! „{przedmiot}”, cóż za gest! Królewski język mierzy już w „{cel}”.
+Plany są jak kijanki, szybko się zmieniają. „{przedmiot}”, a potem „{cel}”.

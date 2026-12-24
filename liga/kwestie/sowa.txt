@@ -39,3 +39,11 @@ Jako {postac} wypożyczam „{karta}” i nie oddaję w terminie.
 Jako {postac} cytuję z pamięci: „{przedmiot}”.
 {postac}? Po krótkim namyśle i długim mrugnięciu: „{przedmiot}”.
 Przypis od sowy: jako {postac} wybrałabym „{przedmiot}”.
+[zakup]
+„{przedmiot}”. Wybór dobrze uargumentowany.
+Hu-hu! „{przedmiot}”! Stawiam plusik na marginesie.
+Pozycja obowiązkowa w każdej bibliotece: „{przedmiot}”.
+[zmiana]
+Ciekawa teza: „{przedmiot}”! Poprawiam notatki, następny rozdział: „{cel}”.
+„{przedmiot}”? Tego nie było w podręczniku, a szkoda! Nowy temat: „{cel}”.
+Errata do planu: najpierw „{przedmiot}”, potem „{cel}”. Brzmi rozsądnie.

@@ -39,3 +39,11 @@ Wyciągam pazur po „{karta}”. {postac} na pewno będzie tam przede mną.
 Na pazurze powiesiłbym „{przedmiot}”. {postac} ma pewnie plecak.
 Do sklepu idę dwa dni, ale po „{przedmiot}” warto. {postac} ma bliżej.
 Ja zamówiłbym „{przedmiot}” z dostawą na marzec. {postac} nie musi tyle czekać.
+[zakup]
+„{przedmiot}”! Już? Ja dopiero szukałem portfela.
+„{przedmiot}”. Kiwam głową z uznaniem. Proszę chwilę poczekać.
+Ćmy z mojego futra szepczą: „{przedmiot}”, ale elegancko!
+[zmiana]
+„{przedmiot}”! Świetnie, mój plan i tak jeszcze nie ruszył. No to teraz „{cel}”.
+Nowy plan wieszam na gałęzi obok siebie. Wyżej „{przedmiot}”, niżej „{cel}”.
+„{przedmiot}”, pięknie! Po „{cel}” też pójdziemy. Ja wyruszam już dziś.

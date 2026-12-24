@@ -39,3 +39,11 @@ Psst, spod lady: {postac} i „{karta}”. Ja bym nie wypuścił z łapek.
 Za „{przedmiot}” daję dwie błyskotki. Jako {postac} nawet trzy.
 {postac}? Mam oko do towaru: „{przedmiot}”, stan idealny.
 Pod ladą mają „{przedmiot}”. Jako {postac} biorę bez targowania.
+[zakup]
+„{przedmiot}”! Dobry interes. A znam się na interesach.
+Towar pierwszej klasy: „{przedmiot}”. Nawet nie trzeba myć.
+Psst, „{przedmiot}”? U mnie na targu to majątek!
+[zmiana]
+„{przedmiot}”? To się nazywa nos do okazji! Zmieniam listę, teraz „{cel}”.
+Interes się kręci: „{przedmiot}” w kieszeni, odkładamy na „{cel}”.
+Klient ma zawsze rację! „{przedmiot}” biorę w ciemno. Teraz „{cel}”.

@@ -39,3 +39,11 @@ Karty leżą, ja patrzę, czas płynie. Jako {postac} biorę „{karta}”.
 Jako {postac} biorę „{przedmiot}”. Dom już mam na plecach.
 Sklep pyta, {postac} milczy. Ja odpowiadam: „{przedmiot}”.
 {postac}? Rozważyłem każdą rzecz z osobna. Wybieram „{przedmiot}”.
+[zakup]
+„{przedmiot}”. Dobra rzecz. Takie rzeczy nosi się sto lat.
+Zakup bez pośpiechu i bez żalu. „{przedmiot}”. Pięknie.
+„{przedmiot}”… Mrugam z uznaniem. Drugie mrugnięcie wieczorem.
+[zmiana]
+Rzeka skręca i dalej jest rzeką. „{przedmiot}” dziś, „{cel}” z czasem.
+Dwie ścieżki, jedna góra. „{przedmiot}”, a potem „{cel}”.
+„{przedmiot}”. Nowa droga, ładne widoki. Na jej końcu widzę „{cel}”.

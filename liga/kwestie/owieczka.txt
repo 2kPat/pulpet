@@ -39,3 +39,11 @@ Jeśli wolno… jako {postac} poproszę „{karta}”. Dziękuję!
 Dzień dobry, {postac} i ja poprosimy „{przedmiot}”. Miłego dnia!
 Jako {postac} wybrałabym „{przedmiot}”. Ale nie chcę się wtrącać.
 {postac} w sklepie? Za „{przedmiot}” oddałabym nawet trochę wełny.
+[zakup]
+Ojej, „{przedmiot}”! Jaki ładny wybór. Mogę pogłaskać?
+„{przedmiot}”, jak ślicznie! A podziękowaliśmy sprzedawcy?
+Aż mi się loczki ucieszyły: „{przedmiot}”!
+[zmiana]
+Och, „{przedmiot}”! Nie pomyślałam o tym, a to takie mądre. To teraz „{cel}”?
+Całe stado jest za: „{przedmiot}”! A potem, jeśli wolno, „{cel}”.
+„{przedmiot}”! Bardzo ładnie. Czy teraz pozbieramy na „{cel}”?

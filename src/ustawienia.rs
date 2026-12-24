@@ -34,6 +34,15 @@ pub struct Ustawienia {
     pub liga_oglada: bool,
     #[cfg(feature = "liga")]
     pub liga_radzi: bool,
+    /// Ocena S, A, B albo C narysowana na karcie.
+    #[cfg(feature = "liga")]
+    pub liga_litery: bool,
+    /// Dopisuje zestawy do sklepu w grze.
+    #[cfg(feature = "liga")]
+    pub liga_sklep: bool,
+    /// Pokazuje w meczu słowa piosenek.
+    #[cfg(feature = "liga")]
+    pub liga_spiewa: bool,
     pub domek: bool,
     /// Zimą: płatki na ekranie, bałwan przy domku i zabawy na śniegu.
     pub snieg: bool,
@@ -132,6 +141,13 @@ impl Default for Ustawienia {
             liga_oglada: false,
             #[cfg(feature = "liga")]
             liga_radzi: true,
+            #[cfg(feature = "liga")]
+            liga_litery: true,
+            #[cfg(feature = "liga")]
+            // Zapisuje coś na koncie gracza, więc bez pytania się nie włącza.
+            liga_sklep: false,
+            #[cfg(feature = "liga")]
+            liga_spiewa: true,
             domek: true,
             dzwieki: true,
             glosnosc: 40,

@@ -39,3 +39,11 @@ Patrzę na karty jak na wodę. Najładniej lśni ta: „{karta}”. Widzisz to, 
 W moim koszyku leżą arbuz, siano i „{przedmiot}”. Częstuj się, {postac}.
 Gdybym nazywała się {postac}, wzięłabym „{przedmiot}”. A potem kąpiel.
 {postac} ma złoto, ja mam zdanie: „{przedmiot}”. Wypowiadam je szeptem.
+[zakup]
+„{przedmiot}”. Ładnie. Woda od razu zrobiła się cieplejsza.
+O, „{przedmiot}”. Przesunę się, zmieścimy się wszyscy.
+„{przedmiot}”. Kiwnęłam głową. Yuzu też kiwnęło.
+[zmiana]
+Plan się rozpuścił jak sól w kąpieli. I dobrze. „{przedmiot}”, a potem „{cel}”.
+„{przedmiot}”. To mi się podoba. Dopijam herbatę i bez pośpiechu idziemy po „{cel}”.
+Zmiana planu? Nawet nie mrugnęłam. Mamy „{przedmiot}”, powoli zbieramy na „{cel}”.

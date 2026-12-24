@@ -48,3 +48,13 @@ Jako {postac} biorę „{karta}” w jedną łapkę! Drugą przybijam piątkę!
 {postac}? Do sportowej torby pakuję ręcznik, wodę i „{przedmiot}”.
 Hop do sklepu i z powrotem! Jako {postac} przynoszę „{przedmiot}”.
 Robię zmianę! {postac} gra dalej, ściągam złoto, wpuszczam „{przedmiot}”!
+
+[zakup]
+„{przedmiot}”! Transfer sezonu! Trener klaszcze łapami i ogonem!
+Hop z radości! „{przedmiot}” w pierwszym składzie!
+„{przedmiot}”! Z takim sprzętem nawet rozgrzewka cieszy!
+
+[zmiana]
+„{przedmiot}”? Świetne wyczucie gry! Trener zmienia taktykę: teraz „{cel}”!
+Ścieram tablicę i rysuję od nowa: tu „{przedmiot}”, strzałka i „{cel}”!
+Skręt w locie? Umiem! Jedna łapka trzyma „{przedmiot}”, druga celuje w „{cel}”!

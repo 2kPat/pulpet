@@ -140,6 +140,8 @@ pub struct Seans {
     pub glos: Option<usize>,
     /// Sam nic nie mówi o tym, co ogląda; robi to za niego ktoś inny.
     pub bez_uwag: bool,
+    /// Ogląda mecz, a do piosenki tylko zakłada słuchawki i pokazuje jej prawdziwe słowa; niczego o niej nie mówi.
+    pub podspiewuje: bool,
     /// Co robimy razem, po odsianiu krótkich przerw.
     co: Option<Co>,
     /// Na prośbę właściciela, także gdy niczego nie wykryto.
@@ -195,6 +197,9 @@ impl Seans {
     }
     pub fn reczny(&self) -> Option<Co> {
         self.reczny
+    }
+    fn slucha(&self) -> bool {
+        self.co == Some(Co::Muzyka) || self.podspiewuje && self.gra.as_ref().is_some_and(|g| g.co == Co::Muzyka)
     }
 }
 
@@ -346,7 +351,7 @@ impl Silnik {
         s.od_zerkniecia += dt;
 
         // Zegar rytmu biegnie równo, a wykryte uderzenia tylko go korygują.
-        let slucha = s.co == Some(Co::Muzyka);
+        let slucha = s.slucha();
         s.bez_rytmu = if s.reczny.is_none() && s.gra.is_some() && s.rytm.is_none() { s.bez_rytmu + dt } else { 0.0 };
         dojdz(&mut s.sila, if !slucha || s.bez_rytmu > PODCAST { 0.0 } else if s.rytm.is_some() { 1.0 } else { 0.55 }, 2.5, dt);
         // Gdy perkusja milknie, trzyma ostatnie tempo.
@@ -389,8 +394,10 @@ impl Silnik {
             }
             _ => {}
         }
-        if slucha {
+        if slucha && !self.seans.podspiewuje {
             self.krok_napisow(dt);
+        } else if slucha && self.seans.sluchawki >= 1.0 && self.bez_odzywki() {
+            self.krok_slow();
         }
     }
 
@@ -985,7 +992,7 @@ impl Silnik {
         let Some((i, ile, spiewa)) = slowa::chwila(l, gdzie).filter(|c| s.glos.is_none_or(|g| c.0 % 2 == g)) else {
             // We wstępie albo w długiej przerwie raz mówi, co o tej piosence myśli.
             let cisza = l.iter().find(|x| x.od > s.gdzie).map_or(f32::MAX, |x| x.od - s.gdzie);
-            if s.napisow == 0 && s.do_napisu <= 0.0 && cisza > 8.0 {
+            if !s.podspiewuje && s.napisow == 0 && s.do_napisu <= 0.0 && cisza > 8.0 {
                 s.napisow = 1;
                 if let Some(t) = self.o_piosence() {
                     self.mow(t);
@@ -1029,7 +1036,7 @@ impl Silnik {
     /// Gdy jeden nie może śpiewać, drugi bierze wszystkie linijki.
     pub fn moze_spiewac(&self) -> bool {
         let s = &self.seans;
-        s.co == Some(Co::Muzyka) && s.sluchawki >= 1.0 && self.foch <= 0.0 && !matches!(self.stan, Stan::Spi | Stan::Zabawa | Stan::WDomku)
+        s.slucha() && s.sluchawki >= 1.0 && self.foch <= 0.0 && !matches!(self.stan, Stan::Spi | Stan::Zabawa | Stan::WDomku)
     }
     /// Czy przy `n` wybrzmiałych słowach rusza pyszczkiem.
     pub(super) fn spiewa(&self, n: usize, d: &Dymek) -> bool {
@@ -1063,12 +1070,16 @@ impl Silnik {
             (z.niesie, z.chwyt.0) = (false, 0.0);
         }
         // Poza tańcem też kiwa się do muzyki.
-        if s.sila > 0.01 && !matches!(self.stan, Stan::Tanczy(_) | Stan::Czuje(_)) {
-            let m = s.sila * match self.stan {
-                Stan::Stoi | Stan::Siedzi => 1.0,
-                Stan::Idzie { .. } => 0.5,
-                _ => 0.0,
-            };
+        let kiwa = match self.stan {
+            Stan::Tanczy(_) | Stan::Czuje(_) => None,
+            Stan::Stoi | Stan::Siedzi => Some(1.0),
+            Stan::Idzie { .. } => Some(0.5),
+            // Sięganie po popcorn ma własne ruchy głowy.
+            Stan::Oglada if s.podspiewuje => s.film.as_ref().filter(|f| f.etap == Etap::Oglada && f.gest == Gest::Nic).map(|_| 0.8),
+            _ => Some(0.0),
+        };
+        if let Some(kiwa) = kiwa.filter(|_| s.sila > 0.01) {
+            let m = s.sila * kiwa;
             let b = s.takt + 0.05 * s.tempo;
             s.glowa = (0.0, 8.0 * bum(b) * m, 6.0 * na_boki(b) * m);
             s.merda = 14.0 * na_boki(b) * m;
@@ -1538,6 +1549,27 @@ mod testy {
             spiewaj(&mut z, &mut sw, od, od + 0.2, |_, _| ());
             assert_eq!(z.seans.napisow, ma_byc, "{od}");
         }
+    }
+    /// W meczu siedzi z popcornem w słuchawkach: słowa ustępują każdej odzywce i wracają po niej.
+    #[test]
+    fn podspiewuje_przy_ogladaniu() {
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        (z.seans.podspiewuje, z.seans.bez_uwag) = (true, true);
+        z.ogladaj_tutaj((900.0, 1000.0));
+        przez(&mut z, &mut sw, 12.0, (0.0, 0.0));
+        assert!(z.stan == Stan::Oglada && z.dymek.is_none() && z.poza.sluchawki == 0.0);
+        spiewaj(&mut z, &mut sw, 0.0, 19.0, |z, t| assert!(z.dymek.is_none(), "{t}: {}", widac(z)));
+        assert!(z.stan == Stan::Oglada && z.poza.sluchawki > 0.9 && z.moze_spiewac());
+        spiewaj(&mut z, &mut sw, 19.0, 21.0, |_, _| ());
+        assert!(widac(&z).starts_with("zielony") && z.bez_odzywki());
+        z.mow_teraz("Rada".into());
+        spiewaj(&mut z, &mut sw, 21.0, 23.0, |z, _| assert!(widac(z) == "Rada" && !z.bez_odzywki()));
+        spiewaj(&mut z, &mut sw, 23.0, 25.5, |_, _| ());
+        assert!(widac(&z).starts_with("a w kubku") && z.stan == Stan::Oglada, "{}", widac(&z));
+        // Koniec piosenki: zdejmuje słuchawki i dalej ogląda.
+        (z.seans.gra, z.seans.slowa) = (None, None);
+        przez(&mut z, &mut sw, 2.0, (0.0, 0.0));
+        assert!(z.dymek.is_none() && z.poza.sluchawki < 0.1 && z.stan == Stan::Oglada);
     }
     #[test]
     fn w_pauzie_slowa_stoja() {
