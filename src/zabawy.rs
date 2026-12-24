@@ -101,6 +101,7 @@ pub(super) enum Gra {
     /// Poprawianie bombki; liczy sekundy od dojścia do choinki.
     Bombka(f32),
     Obrazek(wyciaga::Wyciaganie),
+    ZaIkona(skrytki::ZaIkona),
 }
 
 /// 0..1 z łagodnym początkiem i końcem, gdy t idzie od a do b.
@@ -148,8 +149,11 @@ impl Silnik {
                 Gra::Prezent(Paczka { etap: Pak::Wyciaga, t: 0.0, cel: (self.x, self.y), kolor: fastrand::usize(..PAPIERY.len()), co: self.srodek_paczki(), nad: 0.0 })
             }
             _ => {
-                self.rzeknij("chowany_start");
-                Gra::Chowany(Chowany { k: self.kryjowka(&[]), etap: Etap::Zakrywa, t: 0.0, razem: 0.0, gleb: 0.0, wyglada: false, zmiana: 0.0, okna: 0.0, zasieg: (90.0, 150.0) })
+                let pulpit = fastrand::bool();
+                if !pulpit {
+                    self.rzeknij("chowany_start");
+                }
+                Gra::Chowany(Chowany { pulpit, ikona: None, k: self.kryjowka(&[]), etap: Etap::Zakrywa, t: 0.0, razem: 0.0, gleb: 0.0, wyglada: false, zmiana: 0.0, okna: 0.0, zasieg: (90.0, 150.0) })
             }
         };
         self.zacznij(Stan::Zabawa, f32::MAX);
@@ -166,7 +170,7 @@ impl Silnik {
         }
     }
     /// Tekst ogólny, o ile taka sekcja istnieje.
-    fn rzeknij(&mut self, sekcja: &str) {
+    pub(super) fn rzeknij(&mut self, sekcja: &str) {
         let t = self.ogolne(sekcja, "");
         if !t.is_empty() {
             self.mow(t);
@@ -261,12 +265,20 @@ impl Silnik {
             self.zacznij(Stan::Siedzi, 2.0);
             return (0.0, 0.0);
         };
+        if let Gra::Chowany(g) = &mut gra && g.t > 2.6 && let Some(i) = g.ikona.take() {
+            self.uklad = Uklad::default();
+            gra = Gra::ZaIkona(i);
+        }
         let v = match &mut gra {
             Gra::Chowany(g) => self.krok_chowanego(g, dt, sw, c),
             Gra::Kubki(g) => self.krok_kubkow(g, dt, c),
             Gra::Prezent(g) => self.krok_prezentu(g, dt, c),
             Gra::Bombka(t) => self.krok_choinki(t, dt, c),
             Gra::Obrazek(g) => self.krok_wyciagania(g, dt, c),
+            Gra::ZaIkona(g) => {
+                self.krok_za_ikona(g, dt, sw, c);
+                (0.0, 0.0)
+            }
         };
         if self.stan == Stan::Zabawa {
             self.zabawy.gra = Some(gra);
@@ -302,7 +314,7 @@ struct Kryjowka {
     okno: Option<(isize, Prostokat)>,
 }
 #[derive(Clone, Copy, PartialEq, Debug)]
-enum Koniec {
+pub(super) enum Koniec {
     Znaleziony,
     /// Nikt go nie znalazł: wychodzi dumny.
     Dumny,
@@ -318,6 +330,9 @@ enum Etap {
     Wyskakuje(Koniec),
 }
 pub(super) struct Chowany {
+    /// Pyta jeszcze, czy na pulpicie są ikony, za którymi da się schować.
+    pub(super) pulpit: bool,
+    ikona: Option<skrytki::ZaIkona>,
     k: Kryjowka,
     etap: Etap,
     t: f32,
@@ -397,11 +412,22 @@ impl Silnik {
         };
         match g.etap {
             Etap::Zakrywa => {
+                if g.pulpit && let Some(ikony) = if g.t < 1.0 { sw.skrytki(true) } else { Some(vec![]) } {
+                    g.pulpit = false;
+                    g.ikona = self.skrytka(ikony);
+                    if g.ikona.is_none() {
+                        self.rzeknij("chowany_start");
+                    } else if teksty::sekcja(self.g.kwestie, "za_ikonka").is_empty() {
+                        self.rzeknij("za_ikonka");
+                    } else {
+                        self.powiedz("za_ikonka");
+                    }
+                }
                 // Zakrywa oczy, buja się w rytm liczenia, na koniec zerka.
                 (c.slupek, c.patrz) = (1.0, (0.2, 0.2));
                 c.zakrywa = (0.12..1.75).contains(&g.t) as u8 as f32;
                 self.uklad = Uklad { sy: 1.0 - 0.06 * plynnie(g.t, 0.0, 0.1) * (1.0 - plynnie(g.t, 0.1, 0.3)), obrot: (g.t * 5.0).sin() * 4.0 * c.zakrywa, ..Default::default() };
-                if g.t > 2.0 {
+                if g.t > 2.0 && g.ikona.is_none() {
                     self.uklad = Uklad::default();
                     g.zasieg = self.zmierz();
                     g.k = self.kryjowka(&sw.okna());
@@ -472,7 +498,8 @@ impl Silnik {
                 if g.okna <= 0.0 {
                     g.okna = 0.2;
                     if let Some((id, r)) = g.k.okno {
-                        let ruszone = sw.okna().into_iter().find(|o| o.id == id).is_none_or(|o| odl((o.r.x0, o.r.y0), (r.x0, r.y0)) > 3.0 || (o.r.x1 - r.x1).abs() > 3.0);
+                        // Zakryte innym oknem też już nie jest kryjówką.
+                        let ruszone = self.widoczne_okna(sw).into_iter().find(|o| o.id == id).is_none_or(|o| odl((o.r.x0, o.r.y0), (r.x0, r.y0)) > 3.0 || (o.r.x1 - r.x1).abs() > 3.0);
                         if ruszone {
                             (g.etap, g.t) = (Etap::Wyskakuje(Koniec::Odkryty), 0.0);
                         }
@@ -499,7 +526,7 @@ impl Silnik {
         }
         (0.0, 0.0)
     }
-    fn koniec_chowanego(&mut self, jak: Koniec) {
+    pub(super) fn koniec_chowanego(&mut self, jak: Koniec) {
         self.uklad = Uklad::default();
         match jak {
             Koniec::Znaleziony => {
@@ -728,7 +755,7 @@ impl Silnik {
                     }
                     let r = 0.78 * (1.0 - 0.55 * zjadany);
                     p.skaluj(r, r, 0.0, 0.0);
-                    rzeczy::mala(p, self.g.jedzenie[0], self.poza.czas);
+                    rzeczy::mala(p, self.je()[0], self.poza.czas);
                 });
             }
             let ucisk = if g.etap == Kub::Odkrywa && i == g.wybrany { 0.10 * plynnie(t, 0.0, 0.03) * (1.0 - plynnie(t, 0.05, 0.12)) } else { 0.0 };
@@ -806,7 +833,7 @@ fn na_paczce((x, y): P, przod: f32) -> bool {
 
 impl Silnik {
     fn srodek_paczki(&self) -> Srodek {
-        let smakolyk = *fastrand::choice(self.g.jedzenie).unwrap();
+        let smakolyk = *fastrand::choice(self.je()).unwrap();
         let zabawka = self.g.zabawki.iter().filter(|(_, z)| matches!(z, Zabawa::Aport | Zabawa::Turla | Zabawa::Kradnie)).nth(fastrand::usize(..3));
         match fastrand::u8(..5) {
             0 => Srodek::Zart,
@@ -1266,6 +1293,7 @@ impl Silnik {
         let zaslona = match &self.zabawy.gra {
             Some(Gra::Chowany(g)) if !matches!(g.etap, Etap::Zakrywa | Etap::Biegnie) => Some(g.k.zaslona),
             Some(Gra::Obrazek(g)) => self.za_krawedzia(g),
+            Some(Gra::ZaIkona(g)) => return self.za_ikone(g, k, self.s * self.glebia()),
             _ => None,
         };
         let Some(r) = zaslona else { return };
@@ -1282,7 +1310,7 @@ impl Silnik {
 
 #[cfg(test)]
 mod testy {
-    use super::super::testy::{Atrapa, przez, silnik};
+    use super::super::testy::{Atrapa, EKRANY, przez, silnik};
     use super::*;
 
     fn etap(z: &Silnik) -> Option<Etap> {
@@ -1294,6 +1322,31 @@ mod testy {
     /// Ile pikseli zwierzaka widać.
     fn widac(z: &Silnik) -> usize {
         z.klatka().pixels().iter().filter(|q| q.alpha() > 200).count()
+    }
+    /// Gdy kryjówkę zakryje inne okno, wyskakuje, zamiast siedzieć za czymś, czego nie widać.
+    #[test]
+    fn wychodzi_zza_zakrytego_okna() {
+        let mut za_oknem = 0;
+        for ziarno in 0..40 {
+            let (mut z, mut sw) = (silnik(), Atrapa::default());
+            fastrand::seed(ziarno);
+            przez(&mut z, &mut sw, 0.1, (900.0, 500.0));
+            z.zabawa(CHOWANY);
+            for _ in 0..200 {
+                przez(&mut z, &mut sw, 0.1, (100.0, 100.0));
+                if etap(&z) == Some(Etap::Siedzi) {
+                    break;
+                }
+            }
+            if etap(&z) != Some(Etap::Siedzi) || !matches!(&z.zabawy.gra, Some(Gra::Chowany(g)) if g.k.okno.is_some()) {
+                continue;
+            }
+            za_oknem += 1;
+            sw.nad = vec![Okno { id: 9, r: EKRANY[0], powiekszone: true, aktywne: true }];
+            przez(&mut z, &mut sw, 1.0, (100.0, 100.0));
+            assert!(!z.zabawa_trwa(), "ziarno {ziarno}: dalej się chowa");
+        }
+        assert!(za_oknem > 5, "za oknem był {za_oknem} razy");
     }
     #[test]
     fn chowany_znaleziony_przerwany_i_do_konca() {

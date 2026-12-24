@@ -20,7 +20,7 @@ fn unoszenie(z: &Poza) -> f32 {
 
 /// Tułów unosi się nad nogą, na której ptak akurat stoi.
 pub fn podskok(z: &Poza) -> f32 {
-    (z.krok * TAU).cos().abs() * 3.0 * z.ruch + na_plozach(z)
+    (z.krok * TAU).cos().abs() * 3.0 * crate::usposobienie::podskok(z) * z.ruch + na_plozach(z)
 }
 
 pub fn glowa_w(z: &Poza) -> P {

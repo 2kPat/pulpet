@@ -32,9 +32,6 @@ Wygrana. Świętujemy na najwyższej gałęzi. Rybka już tam czeka.
 Ta misja nigdy się nie odbyła. Nas tu nie było.
 Wynik utajniony. Akta wiszą tak wysoko, że nawet ja po nie nie pójdę.
 Operacja nieudana, agent bezcenny. Na gałęzi jest miejsce obok mnie.
-[karta]
-Tajna koperta: {postac}, „{karta}”. Po przeczytaniu zjem ją osobiście.
-Z gałęzi widzę jedną kartę dla siebie: „{karta}”. {postac}, bez odbioru.
 [przedmiot]
 Na akcję wziąłbym „{przedmiot}”. To nie szeleści. {postac} to doceni.
 W skrytce pod korzeniem trzymałbym „{przedmiot}”. {postac}, hasło brzmi: rybka.

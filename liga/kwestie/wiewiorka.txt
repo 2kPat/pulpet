@@ -32,9 +32,6 @@ Wygraliśmy! Rzucam szyszki w górę! Oj, teraz spadają!
 Będzie mi smutno całe trzy sekundy! Raz, dwa… już!
 Przegraliśmy? Zapomnę o tym szybciej niż o orzechach!
 Ze zgubionych orzechów rosną drzewa! Z meczów pewnie też!
-[karta]
-Ta! Nie, ta! Nie, tamta! Jako {postac} biorę „{karta}”!
-{postac} i „{karta}”! Szybko, zanim zapomnę, co wybrałam!
 [przedmiot]
 Sklep! Szybko! Jako {postac} porywam „{przedmiot}” i pędzę!
 Jako {postac} chowam w dziupli „{przedmiot}”! Zapamiętasz gdzie?

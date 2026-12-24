@@ -128,10 +128,12 @@ W bajkach lis ma najlepszy plan i najgorszy koniec. Kto to pisze?
 
 [film_straszny]
 Zasłoniłem oczy kitą, bo wieje. W pokoju. Od ekranu.
-
+Plan ucieczki: ty w lewo, ja pod koc. Albo oboje pod koc.
+Pójdę sprawdzić, czy nora na pewno jest zamknięta. Trzeci raz.
 [film_smieszny]
 Śmiej się głośno, śmiej. Rozbawiony człowiek nie pilnuje szuflad.
-
+Śmiałem się tak, że wypadły mi wszystkie schowane skarpetki! Ups.
+Dobry numer! Ja bym się jeszcze na koniec poślizgnął na skarpetce.
 [film_nauka]
 Wiedza to jedyny łup, którego nie trzeba zakopywać.
 
@@ -153,6 +155,14 @@ Przy takiej nucie nawet mnie odechciewa się knuć.
 Zwijam się w rude kółko i słucham spod kity.
 Brzmi jak wieczór na skraju lasu, kiedy nikt mnie nie goni.
 
+[piosenka_smutna]
+Sprytny plan: nie wzruszać się. Plan nie wyszedł.
+Chowam nos w kitę. Zupełnie przypadkiem przy smutnej piosence.
+
 [piosenka_swieta]
 Ludzie sami wieszają skarpety przy kominku? Wzruszyłem się.
 Pada śnieg, dzwonią dzwonki, a ja wybieram zaspę do skoku.
+[film_smutny]
+Wytrzyj oczy moją kitą. Tylko oddaj, mam jedną.
+Biedacy. Zakradnę się tam w nocy i podrzucę im jagody.
+Chusteczki? Mam ich sto. Nie pytaj skąd. Płaczmy śmiało.

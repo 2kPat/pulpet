@@ -32,9 +32,6 @@ Hurra! Teraz płaczę naprawdę, słowo krokodyla!
 Przegrana. Łezka mi leci. Kaczuszka mówi, że woda zawsze się przyda.
 Chodź do zatoczki. Popluskamy się i zapomnimy, kto komu co zburzył.
 Kaczuszka mówi, że grasz pięknie. A ona nie kwacze po próżnicy.
-[karta]
-Kłap! Mam w zębach „{karta}”! Proszę, {postac}, tylko trochę mokra.
-Kaczuszka kwaknęła, ja kłapnąłem, czyli zgoda: „{karta}”! {postac}, słychać było?
 [przedmiot]
 Zanurkowałem w sklepie i wyłowiłem „{przedmiot}”. {postac}, zobacz, jak to błyszczy!
 {postac} szuka czegoś groźnego? Ja bym wziął „{przedmiot}”. I kaczuszkę.

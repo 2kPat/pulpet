@@ -105,3 +105,46 @@ Tup tup tup przez tunel, kuperek w rytm!
 Co tak stuka?! A, to ty piszesz! Uff. A co piszesz? Coś o ogórkach?
 Czy w tym tekście jest coś strasznego? Jeśli nie, to poproszę o streszczenie.
 Serduszko stuka mi do taktu z klawiszami! To ciekawa historia? Kończy się dobrze?
+[spada]
+Łiiiii! Kto wyłączył podłogę?!
+Łi! Nie patrzę! Powiedz, kiedy będzie bęc!
+[pierwszy_raz]
+Łi? Dzień dobry. Jestem świnką morską i trochę się wstydzę. Ale chętnie pomogę i cichutko posiedzę obok.
+Mam na imię {imie}. Boję się wielu rzeczy, ale pomagania ani trochę. Mogę dotrzymać ci towarzystwa?
+[laduje]
+Cześć! Bałam się, że spadnę, więc spadłam od razu, żeby mieć to z głowy.
+Łi! Usłyszałam wielkie bęc i uciekłam. A potem się okazało, że bęc to ja!
+Łiii, ktoś tu jest! A, to ty. Uff. Ja nic, ja tylko spadłam z sufitu. Hej!
+Pani podłogo, przepraszam, że tak bez pukania! Tobie też dzień dobry.
+[laduje_lubi]
+Łiii, to ty! Lecąc, miałam zamknięte oczy, a i tak trafiłam prosto do ciebie!
+Tęskniłam tak bardzo, że zapomniałam się bać! Przypomniało mi się tuż nad ziemią.
+Słyszysz, jak mi serduszko stuka? To nie ze strachu. To na twój widok!
+[laduje_zly]
+Gniewam się! Cała drżę ze złości. No dobrze, trochę też dlatego, że było wysoko.
+Spadłam tyłem, żeby było widać, że się nie odzywam. Łi! Ojej, odezwałam się.
+[za_ikonka]
+Wcisnę się za ikonkę. Ciasno, ciemno, cudownie! Poszukasz mnie?
+Idę się schować za ikonką! Jeśli coś tam zapiszczy, to ja. Szukaj!
+[pyta_kolega]
+We dwójkę boję się o połowę mniej, a w trójkę wcale. Zaprosimy jeszcze kogoś?
+Zaprosimy tu drugiego zwierzaka? Takiego, który na pewno nie jada świnek?
+[czyta_start]
+Łi! Literki na mnie patrzą! Przeczytam je, to przestaną.
+Tam coś jest napisane. Podejdę na paluszkach, literka po literce…
+[czyta_wie]
+{slowo}! Bałam się tylko pierwszej literki, reszta była bardzo miła.
+{slowo}! Po każdej literce chowałam się w sianku, ale doczytałam do końca!
+Łiii! {slowo}! To ja przeczytałam! Taka mała, a taka oczytana!
+[czyta_nie_wie]
+{slowo}? Wyślę tam najpierw ogórek. Jak wróci cały, to znaczy, że bezpieczne!
+Może {slowo} to taka odmiana sianka? Powąchałabym, ale ekran nie pachnie.
+{slowo}… Brzmi trochę strasznie. Najpierw się poboję, a potem zapytam, co to.
+[na_tak]
+Tak?! Odważyłam się zapytać i nic strasznego się nie stało! Łi!
+Łiii! Naprawdę? Podskakuję na wszystkich czterech łapkach!
+Ojej, ojej, zaraz pisnę ze szczęścia! O, już! Łiii!
+[na_nie]
+Dobrze! Uff, najtrudniej było zapytać. Idę skubnąć sianka.
+Nie? To nic. Kwiknę sobie wesoło i tuptam dalej.
+W porządeczku! I tak jestem dumna, że się odezwałam.

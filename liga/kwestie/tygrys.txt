@@ -32,9 +32,6 @@ Grrr! Pfrrr! Grrr! Wygraliśmy i nie wiem, co ryczeć najpierw!
 Dorosłe tygrysy też częściej pudłują, niż trafiają. Serio!
 Posuwam się w kartonie. Zmieścisz się ty i cały smutek.
 Smutek się skrada. Ale my skradamy się lepiej!
-[karta]
-Jako {postac} skaczę na „{karta}”! Łapy już w powietrzu!
-{postac} i „{karta}”? Bałby się mnie nawet mój własny cień!
 [przedmiot]
 Jako {postac} zaciągam do kartonu „{przedmiot}”.
 Zwąchałem w sklepie „{przedmiot}”. Jako {postac} atakuję!

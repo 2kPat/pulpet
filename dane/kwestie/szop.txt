@@ -106,3 +106,46 @@ Maska na nosie, rytm w ogonie, hejże ha!
 Psst, co tam piszesz? Jeśli umowę, to drobny druk robię najlepszy w okolicy.
 Długi ten tekst? Kupię w ciemno. Daję słoik i dwa prawie nowe kapsle.
 Ja nie podglądam, ja badam rynek. Coś ciekawego dziś w tych klawiszach?
+[spada]
+Psst! Leci towar! Łapać, nie pytać!
+Nic nie spada! Nic nie widać! Aaaa!
+[pierwszy_raz]
+Moje uszanowanie! {imie}, szop, drobny handel i duże serce. Chętnie pomogę, pierwsza przysługa gratis.
+Dzień dobry! Jestem szopem, ale łapki mam czyste. Myłem. Pomogę, doradzę i posiedzę dla towarzystwa.
+[laduje]
+Dzień dobry! Dostawa z nieba: jeden szop, lekko obity. Zwrotów nie przyjmujemy.
+Psst! Mnie tu nie ma, a to głośne bęc to była konkurencja. Cześć!
+O, klientela! Proszę nie pytać, skąd spadłem. Dostawców się nie zdradza.
+Kto wystawił tu taką twardą podłogę? Nie kupię. Hej, miło cię widzieć!
+[laduje_lubi]
+Dla ciebie skaczę nawet bez spadochronu! Sprzedałem go wczoraj, ale liczy się gest.
+Miałem dla ciebie worek prezentów, ale w locie wszystko pogubiłem. Został guzik i ja!
+To ty! Z tęsknoty liczyłem guziki i za każdym razem brakowało mi ciebie.
+[laduje_zly]
+Nie odzywam się do ciebie. To mówi moja maska, ja w niej tylko siedzę.
+Interesy między nami zawieszone! A ta podłoga? Właśnie ją sprawdzam. Solidna.
+[za_ikonka]
+Psst! Chowam za ikonką mój najlepszy towar, czyli siebie. Poszukasz?
+Znikam na zapleczu, czyli za ikonką. Szukaj mnie, tylko dyskretnie.
+[pyta_kolega]
+Potrzebuję wspólnika do interesów. Zaprosimy tu drugiego zwierzaka?
+Psst! Handel idzie lepiej, gdy ma się z kim targować. Zawołamy kogoś?
+[czyta_start]
+Psst! Jakiś napis leży bez opieki. Obmacam go literka po literce.
+Ktoś zostawił tu słowo. Sprawdzę, czy literki są prawdziwe.
+[czyta_wie]
+{slowo}! Literki w komplecie, żadnej nie zwinąłem. Możesz policzyć!
+Proszę bardzo, przeczytane: {slowo}. Za taką usługę biorę dwie jagody.
+{slowo}! Szop, który czyta, to już nie szop. To profesor handlu!
+[czyta_nie_wie]
+{slowo}? Zero pojęcia, co to jest. Dla ciebie pół ceny!
+{slowo}… Świeci się? Dzwoni? Mieści się w słoiku? Proszę o szczegóły!
+Handluję od lat, a takiego towaru nie miałem: {slowo}. Drogie to?
+[na_tak]
+Sprzedane! To znaczy: kupione! To znaczy: hurra!
+Interes życia! Zaraz zatańczę z własnym ogonem!
+Tak? Powiedz to jeszcze raz do słoika, zachowam na pamiątkę!
+[na_nie]
+Szanuję! Dobry handlarz wie, kiedy zwinąć stragan. Z uśmiechem.
+Nie to nie! Oferta wraca do słoika, a ja do pogwizdywania.
+Bywa! Na pocieszenie sprzedam sobie jagodę. Po znajomości.

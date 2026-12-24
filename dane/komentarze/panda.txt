@@ -134,11 +134,13 @@ Bajkę oglądam na plecach, z łapkami do góry. Tak się lepiej wierzy.
 [film_straszny]
 Zasłoniłam łapkami czarne łatki. Oczy pod nimi też, na wszelki wypadek.
 Gdy coś mnie goni, turlam się w dół. Przekaż to bohaterom.
-
+Uciekałabym, ale już siedzę. Niech potwór przyjdzie, może też usiądzie.
+Zatkałam uszy bambusem. Teraz słyszę tylko „chrup”. Też trochę straszne.
 [film_smieszny]
 Zabeczałam ze śmiechu. U pand to najwyższa ocena.
 Brzuszek mi podskoczył i bambus spadł na podłogę. Warto było.
-
+Śmieję się od razu na leżąco, bo i tak bym się przewróciła. Oszczędność ruchu.
+Ha… ha… ha. Rozkładam śmiech na raty, starczy mi do wieczora.
 [film_nauka]
 Tyle wiedzy naraz! Muszę ją gryźć jak bambus, po kawałku.
 Ciekawe! Zapamiętam wszystko, co da się zjeść.
@@ -162,6 +164,14 @@ Nareszcie coś w tempie pandy.
 Szumi jak bambusowy las po deszczu. Kładę się tam, gdzie stoję.
 Przy takiej nucie jedna łodyga starcza na całą piosenkę.
 
+[piosenka_smutna]
+Oczy podkrążone mam zawsze, ale teraz mają powód.
+Bambus przy tej piosence smakuje jakoś słono.
+
 [piosenka_swieta]
 Święta? U nas w zagajniku ubiera się bambus, a potem zjada dekoracje.
 Dzwonki słyszę! Brakuje tylko śniegu i górki do turlania.
+[film_smutny]
+Łatki mi się rozmazały od płaczu. A nie, one tak mają. Masz chusteczkę?
+Połóż się obok. Smutek na leżąco waży o połowę mniej.
+Oddałabym bohaterowi swój bambus. Cały! Widzisz, jak mnie wzięło?

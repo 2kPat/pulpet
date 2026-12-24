@@ -32,9 +32,6 @@ Konfetti z mniszka! Sypię i od razu zjadam! Co za zwycięstwo!
 Przegrana. Zagram coś smutnego… Ojej, nie umiem. Wyszła samba!
 Na sali cicho, ale ja klaszczę! Tylnymi łapkami też!
 Mama powiedziałaby: ładnie było, a teraz obiad. Zapraszam na banany!
-[karta]
-Na bis gramy „{karta}”! {postac} na wokalu, ja na ogonie!
-Werble… Oddaję głos na „{karta}”! {postac}, zapraszam na scenę!
 [przedmiot]
 Kostium na drugi akt: „{przedmiot}”! {postac}, garderoba otwarta!
 W jednej łapce banan, w drugiej „{przedmiot}”! {postac}, to jest wejście!

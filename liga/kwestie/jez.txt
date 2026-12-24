@@ -40,10 +40,6 @@ Przegrana. Chodź pod liście, posapiemy na nią razem.
 Mam focha na ten mecz. Na ciebie nie mam. Tak dla jasności.
 Kiedyś przespałem pół roku i nic mi nie uciekło. Wygrana też poczeka.
 
-[karta]
-„{karta}”. Jako {postac} biorę i nie dyskutuję.
-{postac}? Hm. Nadziałem na kolec „{karta}”. Tym razem specjalnie.
-
 [przedmiot]
 Nie lubię zakupów. Jako {postac} biorę „{przedmiot}” i wychodzę.
 Tysiące kolców już mam. Jako {postac} dokładam „{przedmiot}”.

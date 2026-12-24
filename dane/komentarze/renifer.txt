@@ -128,10 +128,12 @@ Latające renifery w bajce? U mnie to się nazywa film dokumentalny.
 
 [film_straszny]
 Nos poczerwieniał mi ze strachu. Przynajmniej mamy lampkę.
-
+Proszę zapiąć pasy i zamknąć oczy. Ja już zamknąłem, a to ja prowadzę.
+Klik, klik, klik! To nie potwór, to moje nogi. A to „uuu”? To już nie ja!
 [film_smieszny]
 Uwaga, turbulencje! Nie, to ja się tak trzęsę ze śmiechu.
-
+Śmieję się tak, że dzwonek sam dzwoni. Sąsiedzi zaczęli ubierać choinkę.
+Ha, ha! Zapisuję ten żart w dzienniku pokładowym. Dwa razy, na zapas.
 [film_nauka]
 Oczy zmieniam na zimę ze złotych na niebieskie. Niech o tym zrobią odcinek!
 
@@ -153,6 +155,14 @@ Gdyby zorza umiała grać, brzmiałaby tak samo.
 Pada śnieg, duży i powolny. Przynajmniej w mojej głowie.
 Silniki wyłączone, szybujemy. Cicho i miło.
 
+[piosenka_smutna]
+Dzwoneczki ucichły. Nawet one słuchają.
+Nos mi zmarkotniał. Świeci teraz tak na pół gwizdka.
+
 [piosenka_swieta]
 Moja branża! Proszę o ciszę, leci piosenka służbowa.
 W grudniu słyszę to sto razy dziennie. Włącz sto pierwszy!
+[film_smutny]
+Tu kapitan. Na pokładzie pada z oczu. Proszę podać chusteczki do pierwszego rzędu.
+Zawracamy tę scenę! Kapitan nie zgadza się na smutne zakończenie. Chlip.
+Okryj się moim futrem z lewej strony. Prawa jest już mokra od wzruszenia.

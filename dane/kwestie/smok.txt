@@ -101,3 +101,46 @@ Lecę nad chmurką, ogon pisze kółka, la la!
 Hik! Od tego stukania aż iskrzy. To legenda o smoku? Byle nie ta z baranem.
 Długo już klepiesz w te klawisze. Spis skarbów? Moich kapsli nie podawaj!
 Ciekawość mnie pali, dosłownie. Pokaż jedno zdanie, a podgrzeję ci herbatę.
+[spada]
+Proszę odsunąć wszystko, co się pali!
+Z drogi! Ląduje smok! Hik! Raczej spada!
+[pierwszy_raz]
+Dzień dobry! Jestem {imie}, smok, ale zupełnie niegroźny. Chętnie pomogę, ogrzeję ręce i dotrzymam towarzystwa.
+Proszę się nie bać, to tylko dymek. Jestem małym smokiem, szukam miłego towarzystwa i chętnie się na coś przydam.
+[laduje]
+Hik! Ta dziura w chmurze była tam przede mną. Dzień dobry!
+Leciałem! Naprawdę! Przez całe pół sekundy, zanim zacząłem spadać!
+Na smoczej lekcji było dziś latanie. Lądowanie mamy dopiero za rok. Au, cześć!
+Proszę nie klaskać, to nie był pokaz. Ogon mi się jeszcze dymi? Nie? To cześć!
+[laduje_lubi]
+Wracam do największego skarbu w kolekcji, czyli do ciebie. Kapsel numer dwa się obraził.
+Miał być wielki płomień powitalny, ale z radości dostałem czkawki. Hik! Tęskniłem!
+Chciałem spaść ci na kolana, trafiłem w podłogę. Podłoga już ciepła, teraz ogrzeję ciebie!
+[laduje_zly]
+Dymię na ciebie. Mały dymek, bo mały foch, ale proszę go zauważyć. Khe, khe.
+Foch to foch! Spadłem tu, bo grawitacja nie pyta smoków o zdanie.
+[za_ikonka]
+Skarb, czyli ja, będzie ukryty za ikonką. Znajdziesz mnie po dymku!
+Ukryję się na pulpicie. Znalazca dostaje na własność smoka. Szukaj!
+[pyta_kolega]
+Ktoś musi potwierdzić, że naprawdę zionąłem. Zaprosimy drugiego zwierzaka na świadka?
+Mam ognisko w nosie i nikogo do pieczenia kiełbasek. Zaprosimy tu kolegę?
+[czyta_start]
+Runy! Albo zwykłe litery. Smok zaraz je odczyta, proszę o świecę.
+O, tajemny napis! Może prowadzi do skarbu? Czytam!
+[czyta_wie]
+{slowo}! Odczytałem i nic nie przypaliłem. Podwójny sukces!
+{slowo}! W smoczej szkole siedziałem przy oknie, a jednak coś zostało.
+Wpisuję do skarbca słowo: {slowo}. Przeczytane własnym okiem, sztuk jeden!
+[czyta_nie_wie]
+{slowo}? Podgrzeję to trochę, może wtedy zrozumiem. Hik! Dalej nie rozumiem.
+{slowo}… Smok z dyplomem by wiedział. Ja mam dopiero kartkówkę z dymienia.
+Żaden rycerz nie ma w skarbcu czegoś takiego jak {slowo}! Ja też nie. Co to?
+[na_tak]
+Tak?! Hurra! Zaraz wystrzelę fajerwerk! Hik! O, to był on.
+Cudnie! Wpisuję to do najlepszych chwil stulecia!
+Rrraaa! To był ryk szczęścia, proszę się nie chować!
+[na_nie]
+Dobrze. Smoki żyją długo i prawie niczym się nie martwią.
+Nie ma sprawy! Płomyk pali się dalej.
+W porządku! Idę sprawdzić, czy guzik nadal jest okrągły.

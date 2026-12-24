@@ -88,6 +88,10 @@ impl Postac for Pingwin {
         let s = obrot.to_radians().sin();
         Some(Uklad { dx: 60.0 * s, lot: 16.0 * s.abs(), obrot, sy: 1.0 - 0.03 * bum * step, ..Default::default() })
     }
+    fn kolor_powieki(&self) -> Option<u32> {
+        // Skalny ma czerwone obwódki, które myliłyby odczyt z obrazka.
+        self.brwi.map(|_| BIEL)
+    }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         ptak::dziob(p, 11.0, 12.0, self.dziob, z);
     }

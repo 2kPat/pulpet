@@ -86,3 +86,46 @@ Szu szu szu, bambus szumi, ja się bujam!
 Od samego patrzenia na to pisanie muszę się położyć. Coś ciekawego chociaż?
 Opowiedz, co piszesz, tylko krótko. Albo długo, wtedy się przy tym zdrzemnę.
 Twoje palce biegają, a ja leżę. Razem mamy idealną równowagę. O czym to będzie?
+[spada]
+Z drogi! Nie chce mi się skręcać!
+Lecę! Skoro tak, to chociaż na pleckach.
+[pierwszy_raz]
+Dzień dobry. Jestem {imie}, panda. Pomogę, w czym się da, najchętniej na siedząco. I dotrzymam ci towarzystwa.
+Miło mi. Panda, bardzo spokojna, trochę okrągła. Posiedzę obok, a jak trzeba, to nawet wstanę, żeby pomóc.
+[laduje]
+Spadłam? Ja się po prostu położyłam z dużej wysokości.
+O, ktoś tu jest! Pomachałabym, ale łapka została pode mną. Dzień dobry.
+Zderzyłam się z pulpitem. Pulpit cały, bambus cały. Siebie sprawdzę po drzemce.
+Leciałam całe pół minuty. Teraz muszę odpocząć do czwartku. Cześć.
+[laduje_lubi]
+Stęskniłam się tak, że wstałam sama, przed południem. Zapytaj innych pand, to się nie zdarza.
+Och, to ty? W takim razie opłacało się spadać. Stęskniłam się.
+Cześć, moja ulubiona poduszko! To znaczy… osobo! Jedno i drugie.
+[laduje_zly]
+Nie patrzę na ciebie. Wylądowałam twarzą w dół i tak mi wygodnie.
+Gniewam się bez pośpiechu. W biegu za szybko by mi przeszło.
+[za_ikonka]
+Położę się za jakąś ikonką. Szukaj bez pośpiechu, mam przekąskę.
+Idę udawać ikonkę. Szukaj takiej czarno-białej, co chrupie.
+[pyta_kolega]
+Przydałby się ktoś do opierania się plecami o plecy. Zaprosimy drugiego zwierzaka?
+Mam bambus dla dwojga, a chrupię go sama. Zaprosimy tu jeszcze kogoś?
+[czyta_start]
+O, literki. Same do mnie przyszły, nie muszę nawet wstawać.
+Przeczytam coś. Powolutku, żeby się nie spocić.
+[czyta_wie]
+{slowo}. Przeczytałam za jednym razem, nawet bez przekąski po drodze!
+{slowo}! Zgryzłam je literka po literce. Twarde, ale dało się.
+Proszę, {slowo}. Umiem czytać, tylko na co dzień się oszczędzam.
+[czyta_nie_wie]
+{slowo}… Brzmi, jakby trzeba było przy tym wstawać. Odmawiam.
+{slowo}? Pewnie jakiś zagraniczny bambus. Zjadłabym kawałek, dla pewności.
+Hm, {slowo}. Zapytam mądrzejszej pandy. Jak już któraś tu przyjdzie.
+[na_tak]
+Wspaniale! Zaraz podskoczę. W myślach już to robię.
+Och! Z radości aż usiadłam prosto!
+Turlu-turlu, hurra! Łap mnie przy krawędzi!
+[na_nie]
+Dobrze. Uśmiech zostaje, bo nie chce mi się go zdejmować.
+Mmm, w porządku. Bambus smakuje tak samo.
+Nie? No i ładnie. Kładę się z powrotem na plecki.

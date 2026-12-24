@@ -85,3 +85,46 @@ Rrr, rrr, pomruk nisko, wąsy wysoko, rrr!
 Skradam się do klawiatury… Mam cię! Co piszesz? Są tam tygrysy?
 Palce ci skaczą jak małe zające! Nie zapoluję, jeśli powiesz, co piszesz. Grr!
 Zgaduję z kartonu: piszesz opowieść o dzielnym łowcy! Albo maila. Co wygrałem?
+[spada]
+Grrr-aaaa! Tygrys atakuje z sufitu!
+To nie spadanie! To bardzo długi skoook!
+[pierwszy_raz]
+Grr! To znaczy: dzień dobry. {imie}, tygrys, na razie nieduży. Chętnie pomogę i obronię cię przed kurzem.
+Nie bój się, ryczę tylko na niby. Jestem tygrysem i lubię pomagać. Dzielny kompan przyda się każdemu!
+[laduje]
+Cześć! To był słynny skok tygrysa. Tak, na pupę. Tak skaczą najlepsi.
+Ha! Zaskoczenie! Ja też jestem zaskoczony, bo to miała być kuchnia.
+Ćśś, zaczaiłem się! Z góry nikt się mnie nie spodziewa. Hej!
+Grrr! O, hej. Dobrze się skradałem? To głośne na końcu to był ogon.
+[laduje_lubi]
+Wielki łowca tęsknił. Tylko troszkę. Tak na sto kartonów.
+Tropiłem cię przez trzy chmury! Na czwartej się potknąłem i proszę, już jestem.
+To ty! Chciałem groźnie ryknąć, a wyszło mi mruczenie. Nie mów nikomu!
+[laduje_zly]
+Obrażony tygrys ląduje bardzo groźnie. Proszę zapomnieć o tym fikołku na końcu.
+Grrr, dalej się gniewam! Ląduję ci przed nosem tylko po to, żeby było to dobrze widać.
+[za_ikonka]
+Zaczaję się za ikonką! Ogona wcale nie będzie widać. Poszukasz mnie?
+Znikam w dżungli ikonek! Kto wytropi tropiciela? No kto? Szukaj!
+[pyta_kolega]
+Wielka wyprawa potrzebuje drugiego łowcy. Zaprosimy jakiegoś zwierzaka?
+Mam karton na dwie osoby! No, na półtorej. Zawołamy kogoś do towarzystwa?
+[czyta_start]
+Cii! Wytropiłem napis! Podchodzę od pierwszej literki…
+Te literki jeszcze nie wiedzą, że zaraz je upoluję. Grr!
+[czyta_wie]
+{slowo}! Upolowane w całości, ani jedna literka nie uciekła!
+Grrr, {slowo}! Umiem czytać i ryczeć naraz! Kto mnie pochwali?
+{slowo}! Wieszam w kartonie obok trofeów. Pierwsza zdobycz, której nie ugryzłem!
+[czyta_nie_wie]
+{slowo}? Nie znam takiego zwierza! Ma pazury? Goni czy ucieka?
+Może {slowo} to po ludzku karton? Bardzo bym chciał, żeby karton.
+{slowo}… Na wszelki wypadek się nastroszę. Grr! I co, boi się?
+[na_tak]
+Tak! Zwycięstwo! Ryczę z radości: graaau!
+Juhu! Trzy skoki szczęścia i jeden fikołek przez pomyłkę!
+Wiedziałem! Tygrysie wąsy nigdy się nie mylą!
+[na_nie]
+Dobrze! Dzielny łowca przyjmuje to z podniesionym ogonem.
+Nie? Nic nie szkodzi, idę skradać się za własnym cieniem.
+Grr… to znaczy: w porządku! Grr było z przyzwyczajenia.

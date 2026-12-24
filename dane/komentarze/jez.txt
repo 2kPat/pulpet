@@ -121,8 +121,12 @@ Auta lubię tylko zaparkowane. Mówię to jako ktoś, kto chodzi nocą.
 Bajka. No trudno. Wcale mi się nie podoba. Cicho, bo nie słyszę.
 [film_straszny]
 Zwinąłem się. Nie ze strachu. Tak mi po prostu wygodnie.
+Ciemno, szeleści, ktoś sapie. Spokojnie, to sapię ja.
+Potwór. Phi. Niech spróbuje mnie pogłaskać.
 [film_smieszny]
 Fuk. Fuk-fuk. To nie śmiech, to katar.
+Pyszczek mi drgnął. To skurcz. Nie uśmiech. Skurcz.
+Hi, hi. Nie odwracaj się. Nikt się tu nie śmieje.
 [film_nauka]
 Spokojnie i do rzeczy. Tak powinny wyglądać wszystkie rozmowy. Krótkie.
 [film_podroze]
@@ -140,6 +144,14 @@ Kolce stukają mi o siebie jak kastaniety. Nie prosiłem o to.
 Cicho, wolno i nikt nie skacze. Nareszcie.
 Przy niej liście same układają się w stertę.
 Kolce mi opadły. Zaraz wstaną. Jeszcze jedna zwrotka.
+[piosenka_smutna]
+Zwinę się w kulkę, dobrze? Tylko na tę jedną piosenkę.
+Kolce na zewnątrz, a w środku samo „ojej”.
+
 [piosenka_swieta]
 Święta zwykle przesypiam. Skoro już wstałem, to nie wyłączaj.
 Choinka pachnie lasem i kłuje. Jedyna, która mnie rozumie. Wesołych. Fuk.
+[film_smutny]
+Coś mi wpadło do oka. Cały ten film mi wpadł.
+Daj chusteczkę. Nie pytaj po co. Kolcami nosa nie wytrę.
+Smutno ci? Hm. Masz tu mój liść. To najlepszy, jaki mam.

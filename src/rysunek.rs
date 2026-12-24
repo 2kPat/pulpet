@@ -287,6 +287,28 @@ pub fn podziel(w: &Wzorce, kreski: &[Kreska], dpi: f32) -> Vec<(Vec<Kreska>, Opt
     }
     czesci.into_iter().map(|((co, _), v)| (v, co)).collect()
 }
+/// Mała resztka po gumce nie przepada, gdy ktoś dorysuje coś obok: ta w środku rysunku należy do niego, reszta zostaje osobno,
+/// bo daleki skrawek rozciągnąłby domek na pół ekranu.
+pub fn oddaj_resztki(gotowe: &mut Vec<(Vec<Kreska>, Option<usize>)>, kreski: &[Kreska], stare: &[Kreska]) {
+    let ma = |v: &[Kreska], k: &Kreska| v.iter().any(|q| q.p == k.p);
+    let mut osobno = vec![];
+    for k in stare.iter().filter(|k| ma(kreski, k)) {
+        if gotowe.iter().any(|g| ma(&g.0, k)) {
+            continue;
+        }
+        let w_ramce = |v: &[Kreska]| {
+            let (a, b) = ramka(v);
+            k.p.iter().all(|p| p.0 >= a.0 && p.0 <= b.0 && p.1 >= a.1 && p.1 <= b.1)
+        };
+        match gotowe.iter_mut().find(|g| w_ramce(&g.0)) {
+            Some(g) => g.0.push(k.clone()),
+            None => osobno.push(k.clone()),
+        }
+    }
+    if !osobno.is_empty() {
+        gotowe.push((osobno, None));
+    }
+}
 pub fn ramka(kreski: &[Kreska]) -> (P, P) {
     kreski.iter().flat_map(|k| &k.p).fold(((f32::MAX, f32::MAX), (f32::MIN, f32::MIN)), |(a, b), p| ((a.0.min(p.0), a.1.min(p.1)), (b.0.max(p.0), b.1.max(p.1))))
 }
@@ -312,6 +334,29 @@ fn gladka(p: &[P]) -> Option<Path> {
     // Kropka to linia zerowej długości z okrągłymi końcami.
     b.line_to(z.0 + 0.01, z.1);
     b.finish()
+}
+/// Ta sama gładka linia jako gęste punkty; gdy już są gęste, zostają bez zmian.
+fn gesto(p: &[P]) -> Vec<P> {
+    if p.windows(2).all(|w| odl(w[0], w[1]) <= 12.0) {
+        return p.to_vec();
+    }
+    let (mut v, mut od) = (vec![p[0]], p[0]);
+    let mut luk = |a: P, b: P, c: P| {
+        let n = ((odl(a, b) + odl(b, c)) / 6.0).ceil().max(1.0) as usize;
+        v.extend((1..=n).map(|i| { let t = i as f32 / n as f32; lerp_p(lerp_p(a, b, t), lerp_p(b, c, t), t) }));
+    };
+    for w in p.windows(2).skip(1) {
+        let s = lerp_p(w[0], w[1], 0.5);
+        luk(od, w[0], s);
+        od = s;
+    }
+    let z = p[p.len() - 1];
+    luk(od, lerp_p(od, z, 0.5), z);
+    v
+}
+fn obrot_p(p: P, stopnie: f32) -> P {
+    let (s, c) = stopnie.to_radians().sin_cos();
+    (p.0 * c - p.1 * s, p.0 * s + p.1 * c)
 }
 /// Kredka: biała obwódka jak u zwierzaka, kolor i jaśniejsze, przerywane smugi wosku.
 pub fn kredka<'a>(pm: &mut Pixmap, kreski: impl Iterator<Item = (&'a [P], u32)>, t: Transform, grub: f32, wariant: u32) {
@@ -400,7 +445,9 @@ impl Rysunek {
     }
     /// Gumka przejechała od `a` do `b`; true, gdy coś starła.
     pub fn wymaz(&mut self, a: P, b: P, r: f32) -> bool {
-        let (a, b) = ((a.0 - self.x, a.1 - self.y), (b.0 - self.x, b.1 - self.y));
+        // Auto w czasie jazdy i tocząca się piłka są przechylone.
+        let do_rysunku = |p: P| obrot_p((p.0 - self.x, p.1 - self.y), -self.obrot);
+        let (a, b) = (do_rysunku(a), do_rysunku(b));
         let l = odl(a, b).max(0.01).powi(2);
         let starty = |p: P| {
             let k = (((p.0 - a.0) * (b.0 - a.0) + (p.1 - a.1) * (b.1 - a.1)) / l).clamp(0.0, 1.0);
@@ -409,31 +456,69 @@ impl Rysunek {
         if a.0.min(b.0) - r > self.pol.0 || a.0.max(b.0) + r < -self.pol.0 || a.1.min(b.1) - r > self.pol.1 || a.1.max(b.1) + r < -self.pol.1 {
             return false;
         }
+        let blisko = |p: P, q: P| p.0.min(q.0) < a.0.max(b.0) + r && p.0.max(q.0) > a.0.min(b.0) - r && p.1.min(q.1) < a.1.max(b.1) + r && p.1.max(q.1) > a.1.min(b.1) - r;
         let mut zmienione = false;
         self.kreski = std::mem::take(&mut self.kreski).into_iter().flat_map(|k| {
-            let mut v = vec![vec![]];
-            let mut dotknieta = k.p.iter().any(|p| starty(*p));
-            rowno(&k.p, 3.0, |p, _| if starty(p) { dotknieta = true; v.push(vec![]) } else { v.last_mut().unwrap().push(p) });
+            // Tnie to, co widać, czyli gładką linię, a nie łamaną między rzadkimi punktami.
+            let p = gesto(&k.p);
+            // Punkty poza gumką zostają co do jednego, więc kreska nie skraca się tam, gdzie nikt jej nie ściera.
+            let (mut v, mut teraz, mut starta) = (vec![], vec![], starty(p[0]));
+            if !starta {
+                teraz.push(p[0]);
+            }
+            let mut dotknieta = starta;
+            for w in p.windows(2) {
+                let n = if blisko(w[0], w[1]) { odl(w[0], w[1]).ceil().max(1.0) as usize } else { 1 };
+                let mut p = w[0];
+                for i in 1..=n {
+                    let q = if i == n { w[1] } else { lerp_p(w[0], w[1], i as f32 / n as f32) };
+                    match (std::mem::replace(&mut starta, starty(q)), starta) {
+                        (false, true) => {
+                            dotknieta = true;
+                            teraz.push(p);
+                            v.push(std::mem::take(&mut teraz));
+                        }
+                        (true, false) => teraz.push(q),
+                        (false, false) if i == n => teraz.push(q),
+                        _ => {}
+                    }
+                    p = q;
+                }
+            }
             if !dotknieta {
                 return vec![k];
             }
             zmienione = true;
-            // Z okruszków nic już nie widać poza kropkami.
-            v.into_iter().filter(|p| dlugosc(p) > 7.0).map(|p| Kreska { p, kolor: k.kolor }).collect()
+            v.push(teraz);
+            // Po okruszkach zostałyby same kropki.
+            v.into_iter().filter(|p| dlugosc(p) > 4.0).map(|p| Kreska { p, kolor: k.kolor }).collect()
         }).collect();
         self.zmiana += zmienione as u32;
         zmienione
     }
     /// Po gumce środek i rozmiar są inne.
     pub fn przelicz(&mut self) {
+        self.wysrodkuj();
+        self.zmiana += 1;
+    }
+    /// Odjechana piłka zostaje przechylona: od teraz to zwykły rysunek, który da się zetrzeć i dorysować.
+    pub fn utrwal_obrot(&mut self) {
+        let kat = std::mem::take(&mut self.obrot);
+        if kat != 0.0 {
+            self.kreski.iter_mut().flat_map(|k| &mut k.p).chain(self.gryzy.iter_mut().map(|g| &mut g.0)).for_each(|p| *p = obrot_p(*p, kat));
+            self.wysrodkuj();
+        }
+    }
+    fn wysrodkuj(&mut self) {
         if self.kreski.is_empty() {
             return;
         }
         let (a, b) = ramka(&self.kreski);
         let s = ((a.0 + b.0) / 2.0, (a.1 + b.1) / 2.0);
         self.kreski.iter_mut().flat_map(|k| &mut k.p).for_each(|p| *p = (p.0 - s.0, p.1 - s.1));
+        self.gryzy.iter_mut().for_each(|g| g.0 = (g.0.0 - s.0, g.0.1 - s.1));
+        let s = obrot_p(s, self.obrot);
         (self.x, self.y, self.pol) = (self.x + s.0, self.y + s.1, ((b.0 - a.0) / 2.0, (b.1 - a.1) / 2.0));
-        self.zmiana += 1;
     }
     /// Kawałki kresek w chwili `t` po uderzeniu w `ud`: odskakują od młotka, kręcą się i spadają.
     fn kawalki(&self, ud: P, t: f32) -> Vec<Kreska> {
@@ -602,6 +687,74 @@ mod testy {
             let k = r.split('|').map(|k| Kreska { p: k.split_whitespace().map(|q| { let (x, y) = q.split_once(',').unwrap(); (x.parse::<f32>().unwrap() * 2.2, y.parse::<f32>().unwrap() * 2.2) }).collect(), kolor: 0 }).collect();
             Some((n.to_string(), k))
         }).collect()
+    }
+    /// Po turlaniu rysunek jest obrócony i nadgryziony: gumka trafia tam, gdzie widać, a ślady ugryzień się nie przesuwają.
+    #[test]
+    fn gumka_na_obroconym_i_nadgryzionym() {
+        let nowy = || Rysunek::nowy(1, vec![Kreska { p: (0..=60).map(|i| (100.0 + 10.0 * i as f32, 300.0)).collect(), kolor: 0 }], None);
+        for utrwalony in [false, true] {
+            // Pozioma kreska o środku (400, 300) stoi teraz pionowo.
+            let mut r = nowy();
+            r.obrot = 90.0;
+            if utrwalony {
+                r.utrwal_obrot();
+                assert!(r.obrot == 0.0 && r.zmiana == 0 && r.pol.1 > 299.0);
+            }
+            assert!(!r.wymaz((200.0, 300.0), (220.0, 300.0), 14.0) && r.wymaz((380.0, 0.0), (420.0, 0.0), 14.0));
+            r.przelicz();
+            r.utrwal_obrot();
+            let (a, b) = ramka(&r.na_ekranie());
+            assert!((a.0 - 400.0).abs() < 0.1 && (b.0 - 400.0).abs() < 0.1 && (a.1 - 14.0).abs() < 1.5 && (b.1 - 600.0).abs() < 0.1, "{utrwalony} {a:?} {b:?}");
+        }
+        let mut r = nowy();
+        r.gryzy.push(((-200.0, 0.0), 30.0));
+        let dziura = |r: &Rysunek| (r.na_ekranie()[0].p.last().unwrap().0, r.na_ekranie()[1].p[0].0);
+        let bylo = dziura(&r);
+        r.wymaz((700.0, 300.0), (600.0, 300.0), 14.0);
+        r.przelicz();
+        let jest = dziura(&r);
+        assert!((bylo.0 - jest.0).abs() < 3.1 && (bylo.1 - jest.1).abs() < 3.1, "{bylo:?} {jest:?}");
+    }
+    /// Szybko narysowana kreska ma rzadkie punkty; przecięta nie zmienia kształtu.
+    #[test]
+    fn przeciecie_nie_zmienia_ksztaltu_reszty() {
+        let p = vec![(100.0, 100.0), (180.0, 100.0), (180.0, 200.0), (260.0, 200.0), (400.0, 330.0)];
+        let gladkie = gesto(&p);
+        let mut r = Rysunek::nowy(1, vec![Kreska { p, kolor: 0 }], None);
+        assert!(r.wymaz((330.0, 265.0), (331.0, 266.0), 14.0));
+        for k in r.na_ekranie() {
+            assert!(gesto(&k.p).iter().all(|q| gladkie.windows(2).any(|w| (0..=8).any(|i| odl(lerp_p(w[0], w[1], i as f32 / 8.0), *q) < 1.0))), "{:?}", k.p);
+        }
+    }
+    #[test]
+    fn resztka_po_gumce_nie_ginie_przy_dorysowaniu() {
+        let k = |a: P, b: P| Kreska { p: vec![a, b], kolor: 0 };
+        let (w_srodku, daleka, klik) = (k((200.0, 150.0), (210.0, 150.0)), k((500.0, 100.0), (515.0, 100.0)), k((900.0, 100.0), (903.0, 100.0)));
+        let stara = k((100.0, 100.0), (400.0, 200.0));
+        let razem = [w_srodku.clone(), daleka.clone(), stara.clone(), klik];
+        let mut gotowe = vec![(vec![stara.clone()], None)];
+        oddaj_resztki(&mut gotowe, &razem, &[w_srodku.clone(), daleka.clone(), stara]);
+        assert!(gotowe.len() == 2 && gotowe[0].0.len() == 2 && gotowe[0].0[1].p == w_srodku.p);
+        assert!(gotowe[1].0.len() == 1 && gotowe[1].0[0].p == daleka.p);
+    }
+    /// Gumka ściera tylko to, co pod nią: daleki koniec kreski ani drgnie, a przerwa ma szerokość kółka.
+    #[test]
+    fn gumka_sciera_dokladnie_to_co_pod_nia() {
+        let linia: Vec<P> = (0..=100).map(|i| (100.0 + 10.0 * i as f32, 300.0)).collect();
+        let mut r = Rysunek::nowy(1, vec![Kreska { p: linia, kolor: 0 }], None);
+        for i in 0..300 {
+            let x = 400.0 + i as f32;
+            r.wymaz((x, 300.0), (x + 1.0, 300.0), 14.0);
+        }
+        let k = r.na_ekranie();
+        assert_eq!(k.len(), 2);
+        let (l, p) = (&k[0].p, &k[1].p);
+        assert_eq!((l[0], *p.last().unwrap()), ((100.0, 300.0), (1100.0, 300.0)));
+        assert!((l.last().unwrap().0 - 386.0).abs() < 1.6 && (p[0].0 - 714.0).abs() < 1.6, "{:?} {:?}", l.last(), p[0]);
+        // Tuż obok kreski nie rusza niczego, a kropka znika od jednego dotknięcia.
+        assert!(!r.wymaz((200.0, 316.0), (300.0, 316.0), 14.0));
+        let mut kropka = Rysunek::nowy(2, vec![Kreska { p: vec![(50.0, 50.0)], kolor: 0 }], None);
+        assert!(kropka.wymaz((52.0, 50.0), (52.0, 50.0), 14.0) && kropka.kreski.is_empty());
     }
     #[test]
     fn kazda_rzecz_ma_wzorce() {

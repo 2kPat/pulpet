@@ -101,3 +101,46 @@ Tup tup cichutko, kot śpi, impreza trwa!
 Klawiatura pracuje, a myszka się nudzi! Co piszesz beze mnie? Pip!
 Szukam odpowiedzi na pytanie „co piszesz?”. Zero wyników. Podpowiesz?
 Tyle znaków! To hasło do lodówki? Jeśli tak, pisz wolniej, bo notuję.
+[spada]
+Pip! Błąd! Nie znaleziono podłogi!
+Piiip! Pobieranie myszy z chmury!
+[pierwszy_raz]
+Pip, dzień dobry! Jestem {imie}, mała mysz do dużych zadań. Chętnie pomogę i cichutko dotrzymam towarzystwa.
+Jestem myszką. Tą puchatą, nie tą z kablem. Miło mi! W razie czego pomogę, a na co dzień mogę tu po prostu pobyć.
+[laduje]
+O, cześć! Nikt nie widział, jak spadam? Świetnie. Usuwam nagranie.
+Pip! Miałam wysłać ci wiadomość, a wysłałam siebie. W załączniku wąsiki.
+Hop! Lot trwał trzy sekundy, instalacja myszki zakończona. Dzień dobry!
+Wylądowałam na ogonku. Ogonek prosi o kontakt z pomocą techniczną.
+[laduje_lubi]
+Miejsca zajmuję mało, a tęsknię jak ktoś dużo większy! Weź mnie na dłoń, pip!
+Tęskniłam w bardzo wysokiej rozdzielczości! Daj paluszek do przytulenia.
+Bęc! Chciałam wejść po cichu, ale serduszko tupało głośniej ode mnie. To przez ciebie!
+[laduje_zly]
+Pip. Wczytuję wybaczenie… Cztery procent… Pięć… To jeszcze potrwa.
+Foch działa w tle, więc nie patrz tak miło, bo mi się zawiesi.
+[za_ikonka]
+Przenoszę się do ukrytego folderu, to znaczy za ikonkę. Szukaj!
+Jestem mała jak piksel, więc daję ci fory. Zajrzyj za ikonki, pip!
+[pyta_kolega]
+Dodamy na pulpit drugiego zwierzaka? Jeśli kota, to takiego po kolacji, dobrze?
+Echo w norce już mi nie wystarcza. Zaprosimy tu kogoś do wspólnego serka?
+[czyta_start]
+Pip! Widzę literki bez hasła. Zaraz je odszyfruję!
+Ktoś zostawił słowo na wierzchu. Czytam, zanim je zamkną!
+[czyta_wie]
+Pip! {slowo}! Szyfr złamany bez użycia ząbków!
+{slowo}. Literka po literce, jak okruszek po okruszku. Umiem czytać!
+Odczytano: {slowo}. Wyślijcie mojej nauczycielce kawałek sera!
+[czyta_nie_wie]
+{slowo}… To chyba gatunek sera. Proszę mi odkroić, sprawdzę.
+Brak wyników dla: {slowo}. Może to nazwisko kota z parteru?
+{slowo}? Pewnie czyjeś hasło. Udaję, że nie widziałam. Pip!
+[na_tak]
+Pip! Zapisałam to „tak” w trzech kopiach!
+Piii! Radość pobrana w całości!
+Tak! Ogonek właśnie zrobił falę!
+[na_nie]
+Przyjęte. Zamykam okienko i uśmiecham się dalej. Pip.
+Jasne! Skubnę okruszek i dalej będę mała i wesoła.
+Dobrze, anulowano. Wąsiki nadal w świetnym humorze!

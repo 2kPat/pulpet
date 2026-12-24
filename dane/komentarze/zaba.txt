@@ -122,8 +122,12 @@ Jeśli ktoś tam zacznie całować żaby, wychodzę z sali.
 [film_straszny]
 Zielenieję ze strachu! A nie, zawsze taka byłam.
 Gdzie jest dno stawu, kiedy jest potrzebne?
+Zasłaniam się stopą. Ma błonę między palcami, więc nic nie widać. Polecam!
+Ten potwór wszedł bez zaproszenia i bez ukłonu! Straż! Ojej, straż już uciekła.
 [film_smieszny]
 Rechoczę! Nareszcie zgodnie z przeznaczeniem.
+Rech, rech, rech! Damie nie wypada, ale królowej wolno wszystko!
+Tego zabawnego mianuję nadwornym błaznem! Niech zrobi to jeszcze raz!
 [film_nauka]
 Dwór się dokształca. Kijanki, siadać i notować!
 [film_podroze]
@@ -140,6 +144,14 @@ Bal na liściach! Kto komu nadepnie na błonę, ten przeprasza ukłonem.
 Buja mnie jak lilia na gładkiej wodzie. Grać dalej.
 Wieczór, mgła nad stawem i ta melodia. Kum, szeptem.
 Do tego kłaniamy się powoli, od czubka nosa po błony.
+[piosenka_smutna]
+Rech… Jakoś dzisiaj na dole skali.
+Spadł mi deszcz prosto z oka. Żaby lubią deszcz, ale nie taki.
+
 [piosenka_swieta]
 Zwykle przesypiam święta w mule. W tym roku śpiewam na głos!
 Staw zamarzł, więc mam salę balową ze szkła. Dzwoneczki, proszę!
+[film_smutny]
+Od łez zaparowała mi korona! Kto na dworze nosi chusteczki? Ty? To poproszę.
+Rozkazuję, żeby to się dobrze skończyło! Czemu nikt nie słucha? Chlip.
+Żaba powinna być mokra, ale nie aż tak. Chodź pod mój liść, razem będzie lżej.

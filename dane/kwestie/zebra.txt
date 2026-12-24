@@ -101,3 +101,46 @@ Krok, krok, poza, i jeszcze jedna poza!
 Czarne na białym? Świetny gust! A o czym tak piszesz, jeśli wolno spytać?
 Wers za wersem, pasek za paskiem… Piszesz coś ciekawego czy coś w moim stylu?
 Kopytkiem tak szybko nie umiem! Co to będzie, felieton o modzie?
+[spada]
+Uwaga! Przejście dla pieszych z góry!
+Iha! Łapcie moje paski, bo pospadają!
+[pierwszy_raz]
+Dzień dobry! Jestem zebrą, a nie koniem w piżamie. Chętnie pomogę, doradzę i dotrzymam ci towarzystwa.
+Miło mi, {imie}, zebra. Dużo pasków i dobre maniery. Przyda się pomoc albo towarzystwo? Stoję z boku.
+[laduje]
+Dzień dobry! Te gwiazdki nad moją głową to nowa ozdoba. Zaraz znikną.
+Właśnie weszłam na wybieg. Nosem. Dobrze, że patrzysz tylko ty. Cześć!
+Hej! Kto przesunął podłogę o jeden pasek? Celowałam idealnie!
+Cześć! Sprawdź, proszę, czy paski mam po właściwej stronie. Trochę mną trzepnęło.
+[laduje_lubi]
+Z góry wypatrywałam kogoś bez pasków, za to z miłym uśmiechem. I jesteś!
+Tęskniłam w paski: pasek tęsknoty, pasek radości, pasek tęsknoty, pasek bęc!
+Ustroiłam się dla ciebie, ale w locie zwiało mi wszystko oprócz pasków. I jak?
+[laduje_zly]
+Dziś mówią do ciebie tylko czarne paski. Białe chciały się od razu przytulić.
+Wylądowałam w szpagacie. W obrażonym szpagacie! Proszę nie bić brawa. Phrr!
+[za_ikonka]
+Schowam się za ikonką. Te paski z boku to firanka, nie ja! Szukaj!
+Mój nowy kamuflaż to ikonka! Zgadnij, za którą stoję, i mnie znajdź.
+[pyta_kolega]
+Do zdjęcia grupowego brakuje nam grupy. Zawołamy drugiego zwierzaka?
+Same paski i paski. Zaprosimy dla odmiany kogoś w łatki albo w kropki?
+[czyta_start]
+Literki stoją równiutko jak moje paski. Muszę je przeczytać!
+Ktoś tu elegancko ustawił literki! Przejdę się wzdłuż nich.
+[czyta_wie]
+{slowo}! Czytam płynnie i jeszcze ładnie przy tym wyglądam!
+Przeczytałam: {slowo}! Starczyło po literce na pasek, reszta pasków czeka.
+{slowo}! Bez okularów, bez podpowiedzi i z podniesioną grzywą.
+[czyta_nie_wie]
+{slowo}? Nosi się to na grzywie czy na kopytkach?
+{slowo}… Nie znam takiej marki. Droga?
+Udam, że wiem, co to {slowo}. Kiwam głową. Kiwam. No dobrze, nie wiem.
+[na_tak]
+Iha! Tańczę na wszystkich pasach naraz!
+Cudownie! Od dziś radość nosi się w paski!
+Tak! Grzywa stoi mi z zachwytu! Zawsze stoi, ale teraz bardziej!
+[na_nie]
+Dobrze! Raz biały pasek, raz czarny, takie życie zebry.
+Nie? Przyjmuję to z gracją i obrotem na jednym kopytku.
+Nic się nie stało! Paski na miejscu, uśmiech też.

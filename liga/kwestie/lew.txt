@@ -32,9 +32,6 @@ Wygrana! Dziś ty siedzisz na tronie, a ja noszę ci poduszkę!
 Ogłaszam, że ten mecz się nie liczy! Liczy się? To ogłaszam deser!
 Przyszły król też ma dziś mokry nos. Chodź, tron jest szeroki.
 Bitwa przegrana, a mój lud i tak jest najdzielniejszy. Mój lud to ty.
-[karta]
-Do królewskiego herbu biorę „{karta}”! {postac}, pasuje mi do grzywy?
-Rrr! Pokazuję pazurkiem „{karta}”! {postac}, to był bardzo mądry ryk!
 [przedmiot]
 Rada Królewska, czyli ja, głosuje za: „{przedmiot}”! {postac}, jednogłośnie!
 Zamiast berła nosiłbym „{przedmiot}”! {postac}, tylko nie mów koronie.

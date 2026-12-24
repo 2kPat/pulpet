@@ -128,10 +128,12 @@ Babcia opowiadała mi bajki szeptem, przez trzy wydmy. Słyszałem każde słowo
 
 [film_straszny]
 Zasłaniam oczy uszami. Starcza jeszcze na twoje.
-
+Coś chrupnęło! Coś chrupnęło! A, to ja. Jem ciasteczko.
+Ten duch ma katar, słychać od początku. Od razu mniej straszny!
 [film_smieszny]
 Twój śmiech słychać aż w mojej norze. Nie przestawaj!
-
+Ha, ha! Uszy klapią mi ze śmiechu! Przynajmniej masz przewiew!
+Hi, hi! Najlepszy żart powiedział pan w tle, bardzo cichutko.
 [film_nauka]
 Notuję na piasku. Oby dziś nie wiało.
 
@@ -153,6 +155,14 @@ Tyle ciszy między nutami. Ktoś wreszcie śpiewa dla moich uszu.
 Kołysze jak karawana o zachodzie słońca.
 Dolewam mięty i składam jedno ucho. Drugie niech słucha.
 
+[piosenka_smutna]
+Takie duże uszy, a do nich taka smutna nuta. Chlip.
+Na pustyni łza to skarb. Oddaję jedną tej piosence.
+
 [piosenka_swieta]
 Te dzwoneczki słyszałem już w listopadzie, trzy ulice stąd.
 Zamiast choinki ubrałbym palmę. Pomożesz z lampkami?
+[film_smutny]
+Słyszę, jak ta łza spada na dywan. Daj chusteczkę, moja jest już mokra.
+Weź jedno moje ucho i się przykryj. Drugim wytrę nos.
+Chlip. Na pustyni żadna kropla się nie marnuje. Popłaczmy nad kaktusem.

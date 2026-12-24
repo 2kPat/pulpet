@@ -85,3 +85,46 @@ Pam pam, orkiestro, proszę walca na śniegu!
 Przepraszam za ciekawość: czy to powstaje zaproszenie na bal? Frak mam gotowy.
 Ekhm, cóż to się pisze? Jeśli list do mojej babci, proszę dodać ukłony.
 Pozwolę sobie zapytać: to powieść czy lista zakupów? Do obu warto dopisać śledzia.
+[spada]
+Proszę wybaczyć, spadam bez zapowiedzi!
+Gdzie w tym fraku otwiera się spadochron?!
+[pierwszy_raz]
+Kłaniam się. Nazywam się {imie}, jestem pingwinem. Służę pomocą, płetwą i miłym towarzystwem, gdy będzie potrzebne.
+Moje uszanowanie, pozwolę się przedstawić: pingwin. Pomogę z przyjemnością, a wolne chwile umilę rozmową.
+[laduje]
+Dzień dobry! Ukłoniłem się na chmurze trochę za nisko i oto jestem.
+Och, goście? A ja w samym środku upadania. Proszę o minutkę, wstanę z klasą.
+Pingwiny nie latają. Przed chwilą sprawdziłem to osobiście.
+Proszę się nie śmiać, frak pękł tylko trochę. Stoję przodem, to nie widać.
+[laduje_lubi]
+Wypatrywałem cię z krawędzi góry lodowej. Trochę za bardzo z krawędzi. Bęc!
+Spóźniłem się z ukłonem, bo najpierw wypadało spaść. Jakże miło cię widzieć!
+Stęskniłem się nieprzyzwoicie. Proszę o uścisk, byle z fasonem. Albo i bez!
+[laduje_zly]
+To nie jest ukłon, to poślizgnięcie. Tobie się dziś nie kłaniam!
+Muszkę zawiązałem dziś krzywo, na znak protestu. Cierpimy oboje: ja i muszka.
+[za_ikonka]
+Oddalę się dyskretnie za pewną ikonkę. Proszę mnie odszukać, jeśli łaska.
+Skryję się na pulpicie. Będę tym najelegantszym. Proszę szukać do skutku!
+[pyta_kolega]
+Do walca trzeba dwojga, a ja tańczę z wieszakiem. Czy zaprosimy drugiego zwierzaka?
+Przygotowałem dwa kamyki i dwa śledzie. Czy wypada zaprosić tu jeszcze kogoś?
+[czyta_start]
+Cóż widzę, napis! Pozwolę sobie odczytać go na głos.
+Litery ustawiły się jak goście na balu. Witam się z każdą po kolei.
+[czyta_wie]
+{slowo}. Odczytane bez jednego potknięcia! Zwykle potykam się wszędzie.
+Mam zaszczyt ogłosić: {slowo}! Brawa proszę składać do cylindra.
+{slowo}! Szkoła na krze jest krótka, ale jak widać, bardzo porządna.
+[czyta_nie_wie]
+{slowo}? Zapewne francuska potrawa ze śledzia. Poproszę dwie porcje.
+{slowo}… Jeśli to nazwisko, kłaniam się. Jeśli taniec, to już tańczę.
+{slowo}? W mojej kolonii tego się nie nosi. A może wypadałoby zacząć?
+[na_tak]
+Cudownie! Z wrażenia zatańczyłem pół walca!
+Jestem zaszczycony! Frak wyprasował mi się ze szczęścia!
+Wyborna odpowiedź! Stuknijmy się płetwami, byle elegancko!
+[na_nie]
+Naturalnie. Przyjmuję z ukłonem i bez poślizgu.
+Rozumiem w zupełności. Muszka ani drgnęła.
+Dziękuję za szczerość. Podrepczę sobie z wdziękiem dalej.

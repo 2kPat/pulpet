@@ -90,3 +90,46 @@ Fiu fiu, szyszka toczy się prosto w refren!
 Stój! Kto tam tak groźnie stuka? A, to ty! Piszesz czy odstraszasz wrogów?
 Piszesz o mnie? To proszę: „groźna”, „dzika” i „straszna”. Słowo „puchata” skreślamy.
 Skradam się zobaczyć, co piszesz… Ojej, widać mnie. To może po prostu powiesz?
+[spada]
+Łapki w górę! Podłogo, poddaj się!
+Uciekajcie! Spadam! I to groźnie!
+[pierwszy_raz]
+Dzień dobry, jestem {imie}, mała ruda panda. Tylko wyglądam groźnie! Pomogę, w czym trzeba, i nie będzie nudno.
+Miło mi poznać. Pandka czerwona, pół metra kity i dużo dobrych chęci. Pomogę, popilnuję, posiedzę obok.
+[laduje]
+Bój się, spadam z… o, cześć! Nie zauważyłam cię. To kogo ja właściwie straszę?
+Z drzewa schodzę głową w dół, więc z nieba też spróbowałam. Nie polecam.
+Kita miała być spadochronem. Nikt jej o tym nie powiedział. Dzień dobry!
+Groźny ryk miał być przed upadkiem, ale wyszło mi „ojej”. Już jest: grr. Cześć!
+[laduje_lubi]
+Chciałam cię nastraszyć z góry, ale tak się cieszę, że groźna mina spadła pierwsza.
+To ty! Dobrze, że nikt nie widzi, jak dzika bestia tuli się do twojej nogawki!
+Przez całe niebo niosłam ci szyszkę. Tęskniłam, więc możesz jej dotknąć. Raz.
+[laduje_zly]
+Grr! To nie było na powitanie, to było na ciebie! Auć, moja pupa.
+Dziś groźna mina jest prawdziwa! Nie chichocz, mówię poważnie! Fuk!
+[za_ikonka]
+Ninja znika za ikonką! Udawaj, że nie widzisz kity, i szukaj!
+Schowam się na pulpicie. Jak mnie znajdziesz, to się przestrasz, proszę!
+[pyta_kolega]
+Ty już się mnie nie boisz. Zaprosimy na ekran kogoś nowego do straszenia?
+Ninja pracują w parach, gdzieś tak słyszałam. Zaprosimy drugiego zwierzaka?
+[czyta_start]
+Cii! Skradam się do tamtego słowa. Przeczytam je z zaskoczenia!
+Stój, słowo! Nie ruszaj się, będę cię czytać!
+[czyta_wie]
+„{slowo}”! Poddało się po pierwszej literce!
+{slowo}! Przeczytałam groźnym głosem. Słychać było, prawda?
+Mam je! {slowo}! Chowam pod kitę, do reszty zdobyczy.
+[czyta_nie_wie]
+{slowo}… Brzmi jak okrzyk bojowy. Będę tak wołać z jodły!
+{slowo}? Dziwne. Nastraszę je łapkami, to samo się wytłumaczy!
+Hmm, {slowo}. Może tak się mówi na szyszkę w innych górach?
+[na_tak]
+Juhu! Groźna mina odwołana, jest uśmiech!
+Hurra! Zrobiłam kitą ósemkę! No, prawie ósemkę!
+Zwycięstwo pandki! Wszyscy mogą przestać się bać!
+[na_nie]
+Dobrze! Dzielna ze mnie panda, nawet nie fuknęłam.
+Przyjęte po mistrzowsku. Ninja ani mrugnęła.
+Nie szkodzi! Zawinę się w kitę i pochichoczę sama do siebie.

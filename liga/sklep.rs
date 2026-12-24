@@ -7,35 +7,48 @@ use serde_json::{Value, json};
 const NASZE: &str = "70756c70-6574-4000-8000-";
 
 pub struct Zestawy {
-    /// Nazwy stylów, np. „AP”, do pokazania w dymku.
-    pub style: Vec<String>,
     lista: Vec<Value>,
+}
+/// Na ARAM-ie zaczyna się z taką ilością złota; na innych mapach początek wygląda inaczej.
+const NA_START: i32 = 1400;
+/// Półki jednego zestawu: droga po kolei, a pod nią to, na co można coś z niej wymienić.
+pub fn polki(b: &Baza, id: &str, mapa: u32, z: &rady::Zestaw) -> Vec<(&'static str, Vec<u32>)> {
+    let start = if mapa == super::OTCHLAN { rady::na_start(b, id, mapa, z.rzeczy[0], NA_START) } else { vec![] };
+    let (najpierw, potem) = z.rzeczy.split_at(3);
+    let mut v = vec![("Na start", start), ("Najpierw", najpierw.to_vec()), ("Potem", potem.to_vec()), ("Inne buty", rady::inne_buty(b, id, mapa, &z.rzeczy))];
+    let mut okazje = rady::na_okazje(b, id, mapa, z.styl, &z.rzeczy);
+    // Dobre na każdego stoją wyżej niż rzeczy na szczególne okazje.
+    okazje.sort_by_key(|o| o.0 != "zamiast");
+    v.extend(okazje.into_iter().map(|(powod, v)| {
+        let nazwa = match powod {
+            "zamiast" => "Też dobre, na wymianę",
+            "leczenie" => "Gdy dużo się leczą",
+            "magia" => "Gdy mają dużo magii",
+            "fizyczne" => "Gdy mają dużo siły ataku",
+            _ => "Gdy mają tanki",
+        };
+        (nazwa, v)
+    }));
+    v.retain(|p| !p.1.is_empty());
+    v
 }
 impl Zestawy {
     pub fn nowe(b: &Baza, nr: u32, mapa: u32) -> Option<Self> {
         let (id, p) = b.postacie.iter().find(|p| p.1.nr == nr)?;
         let rzeczy = |v: &[u32]| v.iter().map(|i| json!({"id": i.to_string(), "count": 1})).collect::<Vec<_>>();
         let blok = |nazwa: &str, v: &[u32]| json!({"type": nazwa, "hideIfSummonerSpell": "", "showIfSummonerSpell": "", "items": rzeczy(v)});
-        let zestawy = rady::zestawy(b, id, mapa);
-        let dopisek = |z: &rady::Zestaw| z.inaczej.map_or(String::new(), |i| format!(" ({})", b.rzeczy[&i].nazwa));
-        let lista = zestawy.iter().enumerate().map(|(i, z)| {
-            let mut bloki = vec![blok("Po kolei", &z.rzeczy)];
-            bloki.extend(rady::na_okazje(b, id, mapa, z.styl, &z.rzeczy).iter().map(|(powod, v)| {
-                let nazwa = match *powod {
-                    "leczenie" => "Gdy dużo się leczą",
-                    "magia" => "Gdy mają dużo magii",
-                    "fizyczne" => "Gdy mają dużo siły ataku",
-                    _ => "Gdy mają tanki",
-                };
-                blok(nazwa, v)
-            }));
+        let lista = rady::zestawy(b, id, mapa).iter().enumerate().map(|(i, z)| {
+            let bloki: Vec<_> = polki(b, id, mapa, z).iter().map(|(nazwa, v)| blok(nazwa, v)).collect();
+            // Ta sama nazwa co w dymku, żeby było wiadomo, która to lista.
+            let (nazwa, _) = rady::nazwa(z.styl, z.inna(b));
+            let dopisek = z.inna(b).map_or(String::new(), |i| format!(", {i}"));
             // Numer postaci w środku, bo po zmianie postaci to już inny zestaw.
             json!({
-                "uid": format!("{NASZE}{nr:08}{mapa:03}{i}"), "title": format!("PulPet: {} {}{}", z.styl, p.nazwa, dopisek(z)), "type": "custom", "map": "any", "mode": "any", "sortrank": 0,
+                "uid": format!("{NASZE}{nr:08}{mapa:03}{i}"), "title": format!("PulPet: {nazwa}{dopisek} ({})", p.nazwa), "type": "custom", "map": "any", "mode": "any", "sortrank": 0,
                 "startedFrom": "blank", "associatedChampions": [nr], "associatedMaps": [mapa], "blocks": bloki, "preferredItemSlots": [],
             })
         }).collect::<Vec<_>>();
-        (!lista.is_empty()).then(|| Zestawy { style: zestawy.iter().map(|z| format!("{}{}", z.styl, dopisek(z))).collect(), lista })
+        (!lista.is_empty()).then_some(Zestawy { lista })
     }
     /// Czy wszystkie są już w tym, co ma program ligi, i to z tymi samymi rzeczami: po nowej wersji gry rady bywają inne.
     pub fn sa_w(&self, zapisane: &Value) -> bool {

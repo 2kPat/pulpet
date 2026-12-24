@@ -40,10 +40,6 @@ Z tego, co zostało, zbudujemy następny mecz. Dobrego drewna się nie wyrzuca.
 W protokole piszę: projekt dobry, zawiodła pogoda.
 Siadaj na pieńku. Pomilczymy po fachowemu, a potem weźmiemy miarkę.
 
-[karta]
-Jako {postac} biorę „{karta}”. Solidna rzecz, nie będzie się chwiać.
-{postac} i „{karta}”? Wchodzi na wcisk, bez jednego gwoździa.
-
 [przedmiot]
 {postac}? Z hurtowni biorę „{przedmiot}”. Reszta to wykończeniówka.
 Postukałem, powąchałem, nadgryzłem. Jako {postac} biorę „{przedmiot}”.

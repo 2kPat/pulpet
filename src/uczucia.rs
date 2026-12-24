@@ -172,7 +172,7 @@ impl Silnik {
         self.czastki.push(Czastka { znak, x: (g.0 + 70.0 * bok).clamp(-50.0, 290.0), y: (g.1 - 42.0).max(-40.0), vx: 2.5 * bok, vy: -5.0, zycie: 1.0 });
         if !sekcja.is_empty() && !self.ust.cisza && fastrand::f32() < szansa * ch.gadula {
             let t = self.ogolne(sekcja, "");
-            self.dymek.take_if(|d| !d.wazny);
+            self.dymek.take_if(|d| !d.wazny && !d.czeka());
             self.mow(t);
         }
         true
@@ -284,7 +284,7 @@ impl Silnik {
         if q.do_przytulania <= 0.0 && poziom >= PRZYJACIEL && (3.0..25.0).contains(&stoi) && !we.lewy {
             q.do_przytulania = los(720.0, 1500.0) / ch.pieszczoch.clamp(0.6, 1.6);
             // Drobiazg to jego własna mała zabawka albo smakołyk.
-            let drobiazg = self.g.zabawki.iter().map(|z| z.0).find(|r| !r.duza() && *r != Rzecz::Laser).unwrap_or(self.g.jedzenie[0]);
+            let drobiazg = self.g.zabawki.iter().map(|z| z.0).find(|r| !r.duza() && *r != Rzecz::Laser).unwrap_or(self.je()[0]);
             self.w_pysku = (fastrand::f32() < 0.6).then_some(drobiazg);
             return self.zacznij(Stan::Idzie { cel: self.kursor, bieg: false, po: Po::Przytul }, 14.0);
         }

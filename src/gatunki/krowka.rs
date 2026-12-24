@@ -205,6 +205,9 @@ impl Postac for Zwierzak {
             obwodka_oczu(p, self.oczy(), z);
         }
     }
+    fn miejsce_na_brwi(&self) -> bool {
+        false
+    }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         if self.czarna {
             jasne_powieki(p, self.oczy(), z);

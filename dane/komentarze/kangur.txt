@@ -121,8 +121,12 @@ Siedemdziesiąt na godzinę też wyciągnę. Króciutko, za to bez prawa jazdy.
 Bajek słuchałem w torbie, przez futro. Najlepsze miejsce na sali!
 [film_straszny]
 Podskoczyłem pod sam sufit. Zejdę, jak będą napisy.
+Uciekaj w podskokach! Kto przed potworem biega? Amatorzy!
+Serce skacze mi wyżej niż ja, a to przecież mój sport!
 [film_smieszny]
 Śmiech to trening brzucha! Jeszcze dwie serie, nie przestajemy.
+Ha, ha! Przewróciłem się! Ogon mnie nie podparł, bo też się śmiał!
+Zmiana! Niech ktoś pośmieje się za mnie, bo nie mam już tchu!
 [film_nauka]
 Rozgrzewka dla głowy! Potem dziesięć podskoków, żeby się ułożyło.
 [film_podroze]
@@ -140,6 +144,14 @@ Nareszcie ktoś gra w tempie siedemdziesiąt na godzinę!
 Rozciąganie po treningu. Uszy luźno, ogon luźno, oddychamy.
 Kołysze jak w torbie, gdy mama skakała powolutku.
 Przy tym nawet ja nie skaczę. No, może odrobinkę, na palcach.
+[piosenka_smutna]
+Dzisiaj bez skakania. Ta piosenka jest za ciężka na skoki.
+Chodź do kieszeni. Smutnych piosenek słucha się tam najlepiej.
+
 [piosenka_swieta]
 U nas w Australii przy tych piosenkach jest trzydzieści stopni i plaża!
 Zamiast sań proponuję kangura. Paczka pod pachę i hop!
+[film_smutny]
+Rzuć mi chusteczkę, złapię! O nie, przez łzy nic nie widzę.
+Głowy do góry, drużyno! Robimy kółeczko i się przytulamy.
+Chlip. Chcę do torby. Do maminej, tam nie było smutnych filmów.

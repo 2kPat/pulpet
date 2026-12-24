@@ -121,8 +121,12 @@ Szybkie, ale na zakrętach zygzakiem nie ma ze mną szans!
 W bajkach króliki noszą kamizelki. Mnie wystarczy własne futerko.
 [film_straszny]
 Tupię, żeby ich ostrzec! Tup! Tup! Czemu nikt mnie nie słyszy?!
+Po co oni tam idą?! Trzeba kicać w drugą stronę! Zawsze w drugą stronę!
+Zmierzyłem: stąd do norki są cztery hopy. Po ciemku wystarczą dwa!
 [film_smieszny]
 Podskok z obrotem! Tak właśnie wygląda królik, który się śmieje.
+Śmieję się całym noskiem! Raz-raz-raz, nie nadążam!
+Łapki mi się trzęsą ze śmiechu! A zwykle trzęsą się ze strachu!
 [film_nauka]
 Uszy stoją na baczność. Mądre rzeczy wpadają do nich same.
 [film_podroze]
@@ -140,6 +144,14 @@ Uszy latają mi na boki jak dwie skakanki!
 Kładę uszy na plecach i płynę przez wysoką trawę.
 Mięciutka jak futerko pod moją bródką.
 Nosek mi zwolnił. A to się prawie nigdy nie zdarza.
+[piosenka_smutna]
+Uszka same mi opadły. O, zobacz, oba.
+Kicałbym, ale nóżki mówią „nie przy tej piosence”.
+
 [piosenka_swieta]
 Dzwonki! Zostawię reniferom marchewkę. Pół. No dobrze, natkę.
 Zimą wszyscy siedzą blisko siebie, jak u nas w norce. Lubię to.
+[film_smutny]
+Nosek mi chodzi, ale to już nie węszenie. Masz chusteczkę?
+Oklapły mi uszy. Wytrę nimi oczy, są długie, starczy i dla ciebie.
+Przytul się, od tego mam futerko. Zaraz na pewno wyjdzie im słońce.

@@ -121,8 +121,12 @@ Ktoś zatrąbił! Odpowiedziałem grzecznie, bo tak wypada.
 Gdyby zrobiło się smutno, masz tu moje ucho. Zastępuje cztery chusteczki.
 [film_straszny]
 Schowałem się za krzesłem. Zupełnie mnie nie widać, prawda?
+Zasłoniłem uszami siebie, ciebie i pół ekranu. Teraz film jest całkiem miły.
+To duch czy prześcieradło? Dmuchnę trąbką, to się okaże.
 [film_smieszny]
 Śmieję się trąbą, więc trochę wieje, a trochę pryska.
+Tru-cha-cha! Mój śmiech musi przejść całą trąbę, dlatego kończę po wszystkich!
+Ten żart zapamiętam na całe życie. Będę się śmiał jeszcze jako dziadek!
 [film_nauka]
 Nie rób notatek. Siedzi obok ciebie słoń.
 [film_podroze]
@@ -140,6 +144,14 @@ Uszy klaszczą same! Klap, klap, i jeszcze raz, klap!
 Bujam trąbką jak wahadłem. W lewo… w prawo… i oczka się kleją.
 Przy takich piosenkach słonie obejmują się trąbami. Masz jakąś wolną?
 Nucę tak nisko, że słyszy mnie tylko podłoga. I ciocia za rzeką.
+[piosenka_smutna]
+Będę ją pamiętać. Słonie pamiętają, zwłaszcza smutne.
+Trąba w dół, uszy w dół. Chusteczkę poproszę. Dużą.
+
 [piosenka_swieta]
 Dzwonki prowadzą, a ja robię za trąbkę! Całą orkiestrę mamy z głowy.
 Pamiętam prezent sprzed roku: banan z kokardą. Powtórzymy?
+[film_smutny]
+Płaczę trąbą, więc to jest cały prysznic. Masz chusteczkę? Albo wiadro?
+Będę pamiętał tę scenę zawsze. Możemy zaraz obejrzeć coś z bananem?
+Obejmę cię trąbką, dobrze? Razem smuci się trochę mniej, sprawdzałem.

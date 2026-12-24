@@ -53,8 +53,9 @@ fn na_glowie(p: &mut Plotno, k: &Zwierzak, z: &Poza, f: impl FnOnce(&mut Plotno)
     let oddech = rytm(z.czas, 2.4, 1.3, z.sen, 0.0);
     let kiw = ((z.krok - 0.12) * TAU * 2.0).sin() * 1.6 * z.ruch;
     p.grupa(|p| {
-        p.przesun(gx + z.glowa.0, gy + z.glowa.1 + kiw - podskok(z) + oddech * 0.7);
-        p.obroc((z.czas * 1.1).sin() * 1.2 + z.patrz.0 * 2.0 + 5.0 * z.sen + z.glowa.2, 0.0, 40.0);
+        let u = crate::usposobienie::glowa(z);
+        p.przesun(gx + z.glowa.0 + u.0, gy + z.glowa.1 + u.1 + kiw - podskok(z) + oddech * 0.7);
+        p.obroc((z.czas * 1.1).sin() * 1.2 + z.patrz.0 * 2.0 + 5.0 * z.sen + z.glowa.2 + u.2, 0.0, 40.0);
         p.przesun(k.uklad_glowy(z).dx, 0.0);
         f(p);
     });
@@ -131,6 +132,9 @@ impl Postac for Zwierzak {
             }
             obwodka_oczu(p, self.oczy(), z);
         }
+    }
+    fn miejsce_na_brwi(&self) -> bool {
+        false
     }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         if self.znak == Znak::Ksiezyc {

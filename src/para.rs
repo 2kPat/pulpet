@@ -40,14 +40,14 @@ fn grupa(r: Rzecz) -> u8 {
     }
 }
 /// Czy to zje: swoje jedzenie i to, co bardzo podobne. Bambus, eukaliptus czy ostra papryczka są tylko dla znawców.
-pub fn jada(g: &Gatunek, r: Rzecz) -> bool {
-    let (x, id) = (grupa(r), g.id);
-    g.jedzenie.contains(&r) || x > 0 && g.jedzenie.iter().any(|j| grupa(*j) == x) || r == Rzecz::Ser && ["pies", "szop"].contains(&id) || r == Rzecz::Babeczka && ["misio", "malpka", "szop", "mysz", "kucyk"].contains(&id)
+fn jada(z: &Silnik, r: Rzecz) -> bool {
+    let (x, id, je) = (grupa(r), z.g.id, z.je());
+    je.contains(&r) || x > 0 && je.iter().any(|j| grupa(*j) == x) || r == Rzecz::Ser && ["pies", "szop"].contains(&id) || r == Rzecz::Babeczka && ["misio", "malpka", "szop", "mysz", "kucyk"].contains(&id)
 }
 
 impl Silnik {
-    /// Ma teraz czas dla drugiego zwierzaka.
-    fn wolny(&self) -> bool {
+    /// Ma teraz czas dla drugiego zwierzaka albo na pytanie do człowieka.
+    pub fn wolny(&self) -> bool {
         self.rzecz.is_none() && self.wolny_przy_zabawce()
     }
     /// To samo, ale obok może leżeć odłożona zabawka.
@@ -288,13 +288,16 @@ impl Para {
         (a.partner, b.partner) = (oczy(b), oczy(a));
         // Stoją blisko, więc i poza sceną mówią po kolei: kto zaczął później (np. powitanie), poczeka, aż zniknie dymek drugiego.
         let blisko = stoja_blisko(a, b);
+        let zostaje = |d: &Dymek| d.czeka() || d.karta.is_some();
         if blisko
             && let (Some(p), Some(q)) = (&a.dymek, &b.dymek)
             && p.wiek.min(q.wiek) < 0.3
             && !p.slowa()
             && !q.slowa()
+            && !(zostaje(p) && zostaje(q))
         {
-            let z = if p.wiek < q.wiek { &mut *a } else { &mut *b };
+            // Pytanie, lista i obrazki zostają na wierzchu: w kolejce zostałby z nich sam tekst.
+            let z = if !zostaje(p) && (zostaje(q) || p.wiek < q.wiek) { &mut *a } else { &mut *b };
             if let Some(d) = z.dymek.take()
                 && (d.wazny || z.kolejka.is_empty())
             {
@@ -344,7 +347,7 @@ impl Para {
                 z.wyjdz_z_domku();
                 z.daj_spokoj();
                 z.rzecz = None;
-                z.dymek.take_if(|d| !d.wazny);
+                z.dymek.take_if(|d| !d.wazny && !d.czeka());
             }
         }
         if self.kroki.is_empty() {
@@ -690,7 +693,7 @@ impl Para {
     }
     /// `k` częstowany przez `od`: je i dziękuje albo grzecznie odmawia, a wtedy zjada to częstujący.
     fn je_albo_nie(&self, z: &mut [&mut Silnik; 2], k: usize, r: Rzecz, od: usize) -> Vec<Krok> {
-        if jada(z[k].g, r) {
+        if jada(z[k], r) {
             let t = z[k].kwestia("dziekuje");
             vec![Krok::Je(k, r, od), Krok::Mowi(k, t, [Gest::Siedzi; 2]), Krok::Gesty([Gest::Cieszy; 2], 1.0), Krok::Lubi(0.05)]
         } else {
@@ -713,7 +716,7 @@ impl Para {
             4.0,
             if sztuczki { 1.8 * energia } else { 0.0 },
             if sztuczki { 1.0 + (w == Wiez::Rywale) as u8 as f32 } else { 0.0 },
-            if sztuczki && zima { 1.4 } else { 0.0 },
+            if zima && z[k].ust.zabawy_na_sniegu { 1.4 } else { 0.0 },
             if r > -0.15 { 1.3 } else { 0.3 },
             if w == Wiez::Rywale { 1.6 } else { 0.0 },
             if r > 0.25 { 1.3 } else { 0.0 },
@@ -784,9 +787,9 @@ impl Para {
                 g[k] = Gest::Smutny;
                 s.push(mowi(z, k, "glodny", g));
                 if r > 0.0 || fastrand::bool() {
-                    let jedzenie = z[o].g.jedzenie;
+                    let jedzenie = z[o].je();
                     // Częściej trafia w gust, niż pudłuje.
-                    let dobre = jedzenie.iter().copied().find(|j| jada(z[k].g, *j)).filter(|_| fastrand::f32() < 0.7);
+                    let dobre = jedzenie.iter().copied().find(|j| jada(z[k], *j)).filter(|_| fastrand::f32() < 0.7);
                     let co = dobre.unwrap_or(jedzenie[fastrand::usize(..jedzenie.len())]);
                     s.extend([Krok::Wyciaga(o, co), mowi(z, o, "czestuje", siedza)]);
                     s.extend(self.je_albo_nie(z, k, co, o));

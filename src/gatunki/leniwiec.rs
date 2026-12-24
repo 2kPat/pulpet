@@ -144,6 +144,9 @@ impl Postac for Zwierzak {
             p.elipsa(-24.0, -33.0, 3.0, 3.0, 0xFFDB7E);
         }
     }
+    fn kolor_powieki(&self) -> Option<u32> {
+        Some(self.smugi.unwrap_or(self.kosmyki))
+    }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         super::panda::jasne_powieki(p, self.oczy(), z);
         if z.radosc <= 0.5 && z.sen <= 0.5 && z.mrug <= 0.7 {

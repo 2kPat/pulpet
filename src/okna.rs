@@ -1,6 +1,6 @@
 //! Zwierzak na ekranie: przezroczyste okna zawsze na wierzchu, menu, ikona w zasobniku i pętla czasu.
 use crate::{
-    aktualizacje, dymek, gatunki, media,
+    aktualizacje, dymek, media,
     opad::Opad,
     pokrywa::{self, Rodzaj, Warstwa},
     plotno::*,
@@ -10,7 +10,7 @@ use crate::{
     silnik::{MARG, Prostokat, Silnik, Swiat, Wejscie},
     szkielet::{OS, Poza, naklejka_przycisk, rysuj},
     teksty::Worki,
-    ustawienia::{self, OPADY, Przypomnienie, ROZMIARY, Ustawienia},
+    ustawienia::{self, Przypomnienie, Ustawienia},
 };
 use crate::silnik::{para::{self, Para}, zabawy};
 use serde::{Deserialize, Serialize};
@@ -26,9 +26,8 @@ use windows::{
         Foundation::*,
         Graphics::Gdi::*,
         System::{
-            Com::{COINIT_APARTMENTTHREADED, CoInitializeEx},
+            Com::{COINIT_APARTMENTTHREADED, CoIncrementMTAUsage, CoInitializeEx},
             LibraryLoader::GetModuleHandleW,
-            Shutdown::LockWorkStation,
             SystemInformation::GetLocalTime,
         },
         UI::{
@@ -55,6 +54,11 @@ struct Pamiec {
     /// Koniec odliczania (sekundy UTC) i na ile minut było nastawione.
     minutniki: Vec<(u64, u32)>,
     ruszone_ikony: Vec<(Vec<u8>, i32, i32)>,
+    ruszone: Vec<crate::pulpit::Ruszona>,
+    /// Ile razy przestawił ikony, odkąd ktoś posprzątał albo pozwolił je zostawić.
+    psoty: u8,
+    /// Do kiedy (sekundy UTC) nie zadawać danego pytania.
+    nie_pytaj: std::collections::BTreeMap<String, u64>,
     swieta_dnia: u16,
     domek_zwiniety: bool,
     /// Ostatnio uruchomiona wersja; po aktualizacji zwierzak się nią pochwali.
@@ -66,10 +70,23 @@ struct Pamiec {
     relacje: std::collections::BTreeMap<String, f32>,
     /// Serduszka dla każdego gatunku; czyta je też okno ustawień.
     przyjazn: std::collections::BTreeMap<String, zabawy::Przyjazn>,
+    /// Złość obu zwierzaków przy ostatnim zapisie i kiedy to było.
+    gniew: (f32, f32),
+    kiedy: u64,
+    /// Gatunki, które już się przedstawiły.
+    poznane: std::collections::BTreeSet<String>,
     /// Lewy górny róg przybornika do rysowania.
     przybornik: Option<P>,
     /// Ile razy ktoś sam odłożył narzędzie; dopóki się nie nauczy, podpowiedź idzie za kursorem.
     odlozone: u8,
+}
+impl Pamiec {
+    /// Po nocy obaj zapominają o kłótni, a krótko po niej jeszcze się dąsają.
+    fn zlosc(&self) -> (f32, f32) {
+        let swieza = teraz().saturating_sub(self.kiedy) < 6 * 3600;
+        let ile = |g: f32| if swieza && g > 0.0 { g.max(0.5) } else { 0.0 };
+        (ile(self.gniew.0), ile(self.gniew.1))
+    }
 }
 
 fn teraz() -> u64 {
@@ -89,6 +106,10 @@ pub struct Okienko {
     widoczne: bool,
 }
 impl Okienko {
+    /// Przycisk „Tak” albo „Nie” pod kursorem, gdy to dymek z pytaniem.
+    fn guzik(&self, k: P, dpi: f32) -> Option<bool> {
+        dymek::guzik((self.w as f32, self.wys as f32), dpi, (k.0 - self.x as f32, k.1 - self.y as f32))
+    }
     pub fn nowe(klasa: PCWSTR, tytul: PCWSTR) -> windows::core::Result<Self> {
         unsafe {
             let styl = WS_EX_LAYERED | WS_EX_TOPMOST | WS_EX_TOOLWINDOW | WS_EX_NOACTIVATE;
@@ -212,7 +233,7 @@ impl Drop for Okienko {
 #[path = "../liga/widz.rs"]
 mod widz;
 #[cfg(all(test, feature = "liga"))]
-pub use widz::{lista_zakupow, o_kartach, pytany as pytany_do_testu};
+pub use widz::{karta_listy, karta_rady, lista_zakupow, o_kartach, pytany as pytany_do_testu};
 #[cfg(not(feature = "liga"))]
 impl App {
     fn w_meczu(&self) -> bool {
@@ -232,6 +253,14 @@ impl App {
 #[path = "przybornik.rs"]
 mod przybornik;
 use przybornik::{Kartka, PLIK_RYSUNKOW, Przybornik};
+#[path = "menu.rs"]
+mod menu;
+#[path = "pytania.rs"]
+mod pytania;
+#[path = "pomoc_komputera.rs"]
+mod pomoc_komputera;
+#[path = "gra.rs"]
+mod gra;
 
 /// Okienko z zebranym śniegiem; `id` wskazuje warstwę w silniku.
 struct Pokrywa {
@@ -250,6 +279,8 @@ enum Chwyt {
     Zwierzak { start: P, kiedy: Instant },
     Domek { start: P, domek: P, ruszony: bool },
     Rzecz,
+    /// Odpowiedź liczy się przy puszczeniu na tym samym przycisku, więc można się jeszcze rozmyślić.
+    Pytanie { nr: u32, guzik: Option<bool> },
 }
 
 /// Jeden zwierzak na ekranie i jego okienka.
@@ -267,8 +298,8 @@ struct Zwierz {
     kreda: f32,
     /// Rysunek pokazany nad zwierzakiem, bo ten siedzi w środku.
     nad: Option<u32>,
-    /// Numer dymka i ile słów przyśpiewki już wybrzmiało.
-    dym_nr: (u32, Option<usize>),
+    /// Numer dymka, ile słów przyśpiewki już wybrzmiało i nad którym przyciskiem pytania stoi kursor.
+    dym_nr: (u32, Option<usize>, Option<bool>),
     dym_obraz: Option<Pixmap>,
     /// Ogonek w ułamku szerokości dymka i o ile wyżej niż nad głową dymek stoi.
     dym_uklad: P,
@@ -280,6 +311,10 @@ struct Zwierz {
     na_wylot: bool,
     /// Ktoś trzyma narzędzie z przybornika.
     pod_narzedziem: bool,
+    /// Nad głową wisi menu, więc dymek czeka.
+    pod_menu: bool,
+    /// Zwierzak siedzi za ikoną pulpitu.
+    w_glebi: bool,
 }
 impl Zwierz {
     fn nowy(mut z: Silnik, klasa: PCWSTR, dpi: f32) -> windows::core::Result<Self> {
@@ -294,7 +329,7 @@ impl Zwierz {
             kartki: vec![],
             kreda: dpi,
             nad: None,
-            dym_nr: (0, None),
+            dym_nr: (0, None, None),
             czubek: (None, 0.0),
             dym_obraz: None,
             dym_uklad: (0.5, 0.0),
@@ -302,10 +337,11 @@ impl Zwierz {
             dpi,
             na_wylot: false,
             pod_narzedziem: false,
+            pod_menu: false,
+            w_glebi: false,
             z,
         })
     }
-    #[cfg(feature = "liga")]
     fn na_wylot(&mut self) {
         self.na_wylot = true;
         for o in [&self.dom, &self.rz, &self.dym] {
@@ -315,7 +351,7 @@ impl Zwierz {
     /// Z narzędziem w ręku rysuje się, ściera i uderza także po zwierzaku: widać go nad płachtą, ale mysz przez niego przelatuje.
     fn pod_narzedziem(&mut self, tak: bool) {
         if std::mem::replace(&mut self.pod_narzedziem, tak) != tak {
-            self.zw.na_wylot(tak);
+            self.zw.na_wylot(tak || self.w_glebi);
             for o in [&self.dym].into_iter().chain(self.ob.as_ref()).chain(self.kartki.iter().map(|k| &k.o)) {
                 o.na_wylot(tak || self.na_wylot);
             }
@@ -360,11 +396,17 @@ impl Zwierz {
             }
             _ => self.rz.ukryj(),
         }
-        if self.z.w_domku() {
+        let krycie = self.z.krycie();
+        if self.z.w_domku() || krycie == 0.0 {
             self.zw.ukryj();
         } else {
-            let pm = self.z.klatka();
-            self.zw.pokaz(&pm, self.z.x - (OS + MARG[0]) * s, self.z.y - (ZIEMIA + MARG[1]) * s, 1.0);
+            let (pm, s) = (self.z.klatka(), s * self.z.glebia());
+            self.zw.pokaz(&pm, self.z.x - (OS + MARG[0]) * s, self.z.y - (ZIEMIA + MARG[1]) * s, krycie);
+        }
+        // Schowany za ikoną oddaje kliknięcia pulpitowi, a sam zauważa je w silniku.
+        let w_glebi = self.z.w_glebi();
+        if std::mem::replace(&mut self.w_glebi, w_glebi) != w_glebi {
+            self.zw.na_wylot(w_glebi || self.pod_narzedziem);
         }
         self.krok_dymka(obok);
     }
@@ -427,7 +469,10 @@ impl Zwierz {
 
     /// Czubek głowy, a gdy śpi w domku: dachu.
     fn glowa(&mut self) -> P {
-        let s = self.z.s;
+        if let Some(p) = self.z.glos_z_glebi() {
+            return p;
+        }
+        let s = self.z.s * self.z.glebia();
         let kto = Some((self.z.g.id, self.z.ust.odmiana(), self.z.ust.stroj));
         if self.czubek.0 != kto {
             self.czubek = (kto, self.z.czubek());
@@ -437,23 +482,30 @@ impl Zwierz {
     }
     fn krok_dymka(&mut self, obok: Option<P>) {
         let glowa = self.glowa();
-        let Some(d) = &self.z.dymek else {
+        let Some(d) = self.z.dymek.as_ref().filter(|_| !self.pod_menu) else {
             self.dym_obraz = None;
             return self.dym.ukryj();
         };
         // Ogonek celuje w czubek głowy; dymek mieści się w całości na ekranie zwierzaka.
         // Najbliższy, bo w chowanego zwierzak siedzi za krawędzią ekranu.
         let e = self.z.miejsce_dymka();
-        let nr = (d.nr, self.z.wybrzmialo());
+        let nr = (d.nr, d.litery.or_else(|| self.z.wybrzmialo()), self.dym.guzik(kursor(), self.dpi).filter(|_| d.pyta));
         if self.dym_nr != nr || self.dym_obraz.is_none() {
             self.dym_nr = nr;
-            let rysuj = if d.slowa() { dymek::rysuj_slowa } else { dymek::rysuj };
-            let proba = rysuj(&d.tekst, self.dpi, 0.5, nr.1);
+            let rysuj = |ogonek: f32| match &d.karta {
+                Some(k) => dymek::rysuj_karte(k, self.dpi, ogonek),
+                None if d.pyta => dymek::rysuj_pytanie(&d.tekst, self.dpi, ogonek, nr.2, d.pewnosc),
+                None if !d.lista.is_empty() => dymek::lista::rysuj_liste(&d.tekst, &d.lista, self.dpi, ogonek),
+                None if d.litery.is_some() => dymek::rysuj_litery(&d.tekst, self.dpi, ogonek, nr.1.unwrap_or(0)),
+                None if d.slowa() => dymek::rysuj_slowa(&d.tekst, self.dpi, ogonek, nr.1),
+                None => dymek::rysuj(&d.tekst, self.dpi, ogonek, nr.1),
+            };
+            let proba = rysuj(0.5);
             let w = proba.width() as f32;
             let (x, dol) = dymek::miejsce((w, proba.height() as f32), glowa, obok, &e, self.dpi);
             let ogonek = (glowa.0 - x) / w;
             self.dym_uklad = (ogonek, glowa.1 - dol);
-            self.dym_obraz = Some(if (ogonek - 0.5).abs() < 0.02 { proba } else { rysuj(&d.tekst, self.dpi, ogonek, nr.1) });
+            self.dym_obraz = Some(if (ogonek - 0.5).abs() < 0.02 { proba } else { rysuj(ogonek) });
         }
         let pm = self.dym_obraz.as_ref().unwrap();
         let (w, h) = (pm.width() as f32, pm.height() as f32);
@@ -477,6 +529,12 @@ struct App {
     podpowiedz_kuli: bool,
     czas_pokryw: f32,
     pulpit: Pulpit,
+    pytania: pytania::Pytania,
+    /// Trwa „Przewietrz komputer”.
+    pomoc: Option<pomoc_komputera::Pomoc>,
+    gry: gra::Gry,
+    /// Numer ostatniego pomiaru komputera i ile razy pod rząd był ciężki.
+    sapie: (u32, u32),
     pamiec: Pamiec,
     ostatnio: Instant,
     co2s: f32,
@@ -484,6 +542,8 @@ struct App {
     pelny_ekran: bool,
     chwyt: Option<Chwyt>,
     przybornik: Option<Przybornik>,
+    /// Karteczka pod prawym przyciskiem.
+    menu: Option<menu::Karteczka>,
     /// Przy jakiej wersji kresek oba zwierzaki ostatnio o nich wiedziały.
     wersja_kresek: (u32, Option<u32>),
     /// Chwyt dotyczy drugiego zwierzaka.
@@ -504,6 +564,9 @@ struct App {
     /// Lista zakupów, która wisi nad zwierzakiem w poczekalni ligi, i numer jej dymka.
     #[cfg(feature = "liga")]
     lista: Option<(crate::liga::Lista, u32)>,
+    /// Okno gry i lista wskazana w niej kliknięciem.
+    #[cfg(feature = "liga")]
+    wybrana_lista: (isize, usize),
 }
 
 thread_local! {
@@ -518,6 +581,8 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
     unsafe {
         let _ = SetProcessDpiAwarenessContext(DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2);
         let _ = CoInitializeEx(None, COINIT_APARTMENTTHREADED);
+        // Wątki w tle czytają tekst i słuchają dźwięku; bez tego Windows zwalnia te moduły po końcu każdego wątku.
+        let _ = CoIncrementMTAUsage();
         // Dwa szybkie kliknięcia w program to nadal jeden zwierzak: drugi start czeka, aż pierwszy będzie na ekranie.
         let _ = std::fs::create_dir_all(ustawienia::folder());
         let start = std::fs::File::create(ustawienia::folder().join("start.blokada")).ok().filter(|f| f.lock().is_ok());
@@ -536,7 +601,6 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
             ust.ukryty = false;
             let _ = ust.zapisz();
         }
-        let pierwszy_raz = !ustawienia::folder().join(PLIK_STANU).exists();
         let mut pamiec: Pamiec = ustawienia::wczytaj(PLIK_STANU);
         let ekrany = ekrany();
         let glowny = ekrany.iter().copied().find(|e| e.zawiera((1.0, 1.0))).unwrap_or(ekrany[0]);
@@ -548,10 +612,17 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
         z.zwin_domek(pamiec.domek_zwiniety);
         z.zabawy.przyjazn = std::mem::take(&mut pamiec.przyjazn);
         if stary.is_none() {
-            z.powiedz("powitanie");
-            if pierwszy_raz {
-                z.mow("Kliknij mnie prawym przyciskiem, a pokażę, co umiem.");
+            // Miejsce lądowania zależy od tego, czy przy domku stoi bałwan i choinka.
+            (z.zima, z.zabawy.dzien) = (z.ust.sniezy() && crate::panel::zima(), zabawy::dzis());
+            if z.ust.cisza || zajety(stan_ekranu()) {
+                // W ciszy i nad grą wchodzi po cichu, a przedstawi się następnym razem.
+                z.gniew = pamiec.zlosc().0;
+            } else {
+                z.nowy_dom = pamiec.poznane.is_empty();
+                z.spadnij(0.3, !pamiec.poznane.insert(z.g.id.into()), pamiec.zlosc().0);
             }
+        } else {
+            z.gniew = pamiec.gniew.0;
         }
         let mut app = App {
             p: Zwierz::nowy(z, klasa(), dpi)?,
@@ -563,7 +634,11 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
             czas_budowli: 0.0,
             podpowiedz_kuli: false,
             czas_pokryw: 0.0,
-            pulpit: Pulpit::nowy(std::mem::take(&mut pamiec.ruszone_ikony)),
+            pulpit: Pulpit::nowy(std::mem::take(&mut pamiec.ruszone), std::mem::take(&mut pamiec.ruszone_ikony), pamiec.psoty),
+            pytania: Default::default(),
+            pomoc: None,
+            gry: Default::default(),
+            sapie: (0, 0),
             pamiec,
             ostatnio: Instant::now(),
             co2s: 0.0,
@@ -571,6 +646,7 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
             pelny_ekran: false,
             chwyt: None,
             przybornik: None,
+            menu: None,
             wersja_kresek: Default::default(),
             chwyt_drugiego: false,
             ostatni_ruch: (0.0, 0.0),
@@ -585,6 +661,8 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
             widz: None,
             #[cfg(feature = "liga")]
             lista: None,
+            #[cfg(feature = "liga")]
+            wybrana_lista: (0, 0),
         };
         app.dopasuj_drugiego(stary.is_none(), None);
         app.ustaw_ikone(NIM_ADD);
@@ -598,6 +676,7 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
         }
         aktualizacje::pilnuj();
         media::pilnuj();
+        crate::komputer::pilnuj();
         #[cfg(feature = "liga")]
         crate::liga::pilnuj();
         SetTimer(Some(glowne), 1, 15, None);
@@ -612,6 +691,13 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
     Ok(())
 }
 
+fn stan_ekranu() -> QUERY_USER_NOTIFICATION_STATE {
+    unsafe { SHQueryUserNotificationState() }.unwrap_or_default()
+}
+/// Gra, film albo prezentacja na cały ekran.
+fn zajety(s: QUERY_USER_NOTIFICATION_STATE) -> bool {
+    [QUNS_RUNNING_D3D_FULL_SCREEN, QUNS_PRESENTATION_MODE, QUNS_BUSY].contains(&s)
+}
 pub fn ekrany() -> Vec<Prostokat> {
     unsafe extern "system" fn dodaj(m: HMONITOR, _: HDC, _: *mut RECT, l: LPARAM) -> windows::core::BOOL {
         unsafe {
@@ -682,12 +768,24 @@ impl App {
             let _ = GetLastInputInfo(&mut li);
             windows::Win32::System::SystemInformation::GetTickCount().wrapping_sub(li.dwTime) as f32 / 1000.0
         } };
-        let lewy = polecenia::mysz().map_or_else(|| unsafe { GetAsyncKeyState(if GetSystemMetrics(SM_SWAPBUTTON) != 0 { VK_RBUTTON } else { VK_LBUTTON }.0 as i32) } < 0, |m| m.1);
+        // Szybkie kliknięcie mieści się między klatkami, dlatego menu pyta też o to, co było od poprzedniej.
+        let (lewy, klik, prawy, stukniety) = polecenia::mysz().map_or_else(|| {
+            let p = menu::przyciski();
+            (p[0] < 0, p != [0; 3], p[1] != 0, p[0] & 1 != 0)
+        }, |m| (m.1, m.1, false, false));
+        self.pulpit.mysz(lewy, stukniety);
         let we = Wejscie { dt, kursor: kursor(), lewy, bezczynny, ekrany: self.ekrany.clone() };
         self.krok_chwytu(&we);
         self.krok_przybornika(dt);
+        self.krok_menu(dt, we.kursor, klik, prawy);
+        // Od razu na dysk, bo po zaniku prądu nie byłoby czego odkładać.
+        if ![Some(&self.p), self.drugi.as_ref()].into_iter().flatten().any(|p| p.z.ciagnie_ikone()) && self.pulpit.rozlicz() {
+            self.zapisz_pamiec();
+        }
         #[cfg(feature = "liga")]
         self.krok_ligi(dt, self.co2s == 0.0);
+        self.krok_kibica(dt);
+        self.krok_pomocy();
         // Schowany albo w trybie ciszy niczego nie szuka, chyba że ktoś go poprosił.
         let (u, pelny) = (self.p.z.ust.clone(), self.pelny_ekran);
         let moze = !u.cisza && !u.ukryty && !pelny;
@@ -848,12 +946,14 @@ impl App {
             maja_byc.push((Warstwa::nowa(-1 - i as isize, Rodzaj::Dol, e.x0, e.x1, e.y1, self.p.dpi), RECT::default()));
         }
         // Pięć okien z wierzchu wystarczy; głębszych i tak nie widać.
-        for o in okna.into_iter().filter(|o| o.r.x1 - o.r.x0 > 300.0).take(5) {
+        for (i, o) in okna.iter().enumerate().filter(|(_, o)| o.r.x1 - o.r.x0 > 300.0).take(5) {
             let mut ramka = RECT::default();
             let _ = unsafe { GetWindowRect(HWND(o.id as *mut c_void), &mut ramka) };
             let przy_gorze = self.ekrany.iter().any(|e| o.r.y0 < e.y0 + 16.0 * self.p.dpi && o.r.y0 > e.y0 - 40.0 && o.r.x0 < e.x1 && o.r.x1 > e.x0);
             let (rodzaj, zapas) = if o.powiekszone || przy_gorze { (Rodzaj::Nawis, 0.0) } else { (Rodzaj::Okno, 5.0 * self.p.dpi) };
-            maja_byc.push((Warstwa::nowa(o.id, rodzaj, o.r.x0 + zapas, o.r.x1 - zapas, o.r.y0 + if rodzaj == Rodzaj::Okno { 1.0 } else { 0.0 }, self.p.dpi), ramka));
+            let mut w = Warstwa::nowa(o.id, rodzaj, o.r.x0 + zapas, o.r.x1 - zapas, o.r.y0 + if rodzaj == Rodzaj::Okno { 1.0 } else { 0.0 }, self.p.dpi);
+            w.zaslonieta = !self.p.z.widac(&okna, i);
+            maja_byc.push((w, ramka));
         }
         let czysto = self.p.z.czysto();
         for w in &mut self.p.z.pokrywy {
@@ -862,7 +962,7 @@ impl App {
                 Some((n, _)) if w.rodzaj == Rodzaj::Dol && (n.x0, n.x1, n.y) != (w.x0, w.x1, w.y) => w.id = 0,
                 None if w.rodzaj == Rodzaj::Dol => w.id = 0,
                 None => w.zrzuc(),
-                _ => {}
+                Some((n, _)) => w.zaslonieta = n.zaslonieta,
             }
             if !czysto {
                 w.rosnij(minelo * self.p.z.ust.gestosc_opadu());
@@ -900,7 +1000,12 @@ impl App {
     fn napisy(&mut self) {
         let (p, d) = (&mut self.p.z, self.drugi.as_mut().map(|d| &mut d.z));
         // Po aktualizacji najpierw o tym mówi (`pilnuj`), dopiero potem pyta.
-        let slowa = crate::slowa::dla(p.szuka_slow().or(d.as_ref().and_then(|d| d.szuka_slow())).filter(|_| !self.pelny_ekran && self.pamiec.wersja == aktualizacje::WERSJA).map(|(g, rytm)| (g, rytm && media::piosenka())));
+        let wolno = !self.pelny_ekran && self.pamiec.wersja == aktualizacje::WERSJA;
+        let co = p.szuka_slow().or(d.as_ref().and_then(|d| d.szuka_slow()));
+        // Film z YouTube, który dopiero może być piosenką: jeśli baza zna jego słowa, to nią jest.
+        let u = &p.ust;
+        let domysl = media::domysl().filter(|g| wolno && co.is_none() && !p.odprawiony(&g.tytul) && u.slucha && u.napisy && u.slowa && !u.cisza && !u.ukryty);
+        let slowa = crate::slowa::dla_filmu(co.filter(|_| wolno).map(|(g, rytm)| (g, media::z_youtube() || rytm && media::piosenka())), domysl);
         let razem = p.moze_spiewac() && d.as_ref().is_some_and(|d| d.moze_spiewac());
         for (i, z) in [Some(p), d].into_iter().flatten().enumerate() {
             (z.seans.slowa, z.seans.sekunda) = slowa.clone();
@@ -931,8 +1036,12 @@ impl App {
             z.zwin_domek(zwiniety);
             z.zima = self.p.z.zima;
             z.zabawy.przyjazn.clone_from(&self.p.z.zabawy.przyjazn);
-            if wita {
-                z.powiedz("powitanie");
+            z.zabawy.dzien = zabawy::dzis();
+            if wita && !z.ust.cisza && !zajety(stan_ekranu()) {
+                let id = z.g.id.into();
+                z.spadnij(1.4, !self.pamiec.poznane.insert(id), self.pamiec.zlosc().1);
+            } else {
+                z.gniew = self.pamiec.gniew.1;
             }
             self.drugi = Zwierz::nowy(z, w!("ZwierzakDodatek"), dpi).ok();
         }
@@ -950,12 +1059,6 @@ impl App {
         self.pamiec.relacje.insert(k.clone(), self.para.relacja);
         Some(k)
     }
-    /// „Piesek i Kotek: rywale”.
-    fn opis_pary(&self) -> String {
-        let imie = |z: &Silnik| if z.ust.imie.trim().is_empty() { z.g.nazwa.to_string() } else { z.ust.imie.trim().into() };
-        let d = self.drugi.as_ref().map_or(String::new(), |d| imie(&d.z));
-        format!("{} i {d}: {}", imie(&self.p.z), crate::relacje::wiez(self.para.relacja).nazwa())
-    }
     fn drugiego(&self, h: HWND) -> bool {
         self.drugi.as_ref().is_some_and(|d| d.moje(h))
     }
@@ -966,7 +1069,7 @@ impl App {
         }
     }
     fn tempo(&self) -> f32 {
-        if self.przybornik.as_ref().is_some_and(|b| b.rusza_sie()) {
+        if self.menu.is_some() || self.przybornik.as_ref().is_some_and(|b| b.rusza_sie()) {
             return 0.016;
         }
         self.drugi.as_ref().map_or(f32::MAX, |d| d.z.tempo_klatek).min(self.p.z.tempo_klatek)
@@ -1012,6 +1115,8 @@ impl App {
                     self.chwyt = Some(Chwyt::Rysunek { id, start, skad, ruszony: true });
                 }
             }
+            // Pytanie zniknęło pod wciśniętym przyciskiem.
+            Some(Chwyt::Pytanie { nr, .. }) if kto.z.dymek.as_ref().is_none_or(|d| d.nr != nr) => self.chwyt = None,
             // Okienko, z którego zaczął się rzut, mogło w międzyczasie zniknąć razem ze śniegiem.
             Some(Chwyt::Rzecz) if !we.lewy => {
                 self.chwyt = None;
@@ -1048,8 +1153,8 @@ impl App {
         if self.przyjaznie() != self.pamiec.przyjazn {
             self.zapisz_pamiec();
         }
-        let stan = unsafe { SHQueryUserNotificationState() }.unwrap_or_default();
-        let zajety = [QUNS_RUNNING_D3D_FULL_SCREEN, QUNS_PRESENTATION_MODE, QUNS_BUSY].contains(&stan);
+        let stan = stan_ekranu();
+        let zajety = zajety(stan);
         // Program, który w League of Legends sam rusza myszą, wygląda jak oszustwo, więc przy tej grze nigdy jej nie dotyka.
         let liga = unsafe { FindWindowW(w!("RiotWindowClass"), None) }.is_ok();
         self.pulpit.nie_rusza_myszy = liga;
@@ -1060,8 +1165,10 @@ impl App {
             }
         }
         // Płachta do rysowania też zajmuje cały ekran, ale to nie gra. Gra włączona z ołówkiem w ręku musi jednak dostać mysz.
-        self.pelny_ekran = self.w_meczu() || zajety && !self.p.z.ust.na_pelnym_ekranie && (!self.rysuje() || stan != QUNS_BUSY || aktywne_na_calym_ekranie());
+        self.sprawdz_gre(dt, liga);
+        self.pelny_ekran = self.w_meczu() || self.gry.oglada() || zajety && !self.p.z.ust.na_pelnym_ekranie && (!self.rysuje() || stan != QUNS_BUSY || aktywne_na_calym_ekranie());
         if self.pelny_ekran {
+            self.porzuc_pomoc();
             self.p.z.przestan();
             if let Some(d) = &mut self.drugi {
                 d.z.przestan();
@@ -1076,7 +1183,12 @@ impl App {
         for o in self.widz.iter().flat_map(|w| w.okienka()) {
             o.na_wierzch();
         }
+        for o in self.gry.okienka() {
+            o.na_wierzch();
+        }
         self.pilnuj(dt, bezczynny);
+        self.czuwaj(bezczynny);
+        self.krok_pytan(dt, bezczynny);
         self.sprawdz_nowa_wersje();
         if !self.przekazany() && fastrand::u8(..8) == 0 {
             self.zapisz_pamiec();
@@ -1098,7 +1210,7 @@ impl App {
             self.glosno(format!("{t} {}", p.tekst));
         }
         self.pamiec.odhaczone.retain(|k| self.p.z.ust.przypomnienia.iter().any(|p| p.kiedy == *k));
-        if self.p.z.ust.cisza || self.p.z.ust.ukryty || self.pelny_ekran || bezczynny > 180.0 {
+        if self.p.z.ust.cisza || self.p.z.ust.ukryty || self.pelny_ekran || bezczynny > 180.0 || self.p.z.przybywa() {
             return;
         }
         if self.pamiec.wersja != aktualizacje::WERSJA {
@@ -1173,16 +1285,21 @@ impl App {
     }
     fn zapisz_pamiec(&mut self) {
         if let Some(d) = &self.drugi {
-            self.pamiec.drugi = Some(((d.z.x, d.z.y), d.z.domek, d.z.zwiniety));
+            self.pamiec.drugi = Some((d.z.miejsce(), d.z.domek, d.z.zwiniety));
             self.pamiec.worki_drugiego.clone_from(&d.z.worki);
+            self.pamiec.gniew.1 = d.z.gniew;
         }
         self.zapamietaj_pare();
-        self.pamiec.miejsce = Some((self.p.z.x, self.p.z.y));
+        self.pamiec.miejsce = Some(self.p.z.miejsce());
+        (self.pamiec.gniew.0, self.pamiec.kiedy) = (self.p.z.gniew, teraz());
         self.pamiec.domek = Some(self.p.z.domek);
         self.pamiec.domek_zwiniety = self.p.z.zwiniety;
         self.pamiec.worki.clone_from(&self.p.z.worki);
         self.pamiec.przyjazn = self.przyjaznie();
-        self.pamiec.ruszone_ikony.clone_from(&self.pulpit.ruszone);
+        self.pulpit.rozlicz();
+        self.pamiec.ruszone.clone_from(&self.pulpit.ruszone);
+        self.pamiec.ruszone_ikony.clone_from(&self.pulpit.stare);
+        self.pamiec.psoty = self.pulpit.psoty;
         let _ = ustawienia::zapisz(PLIK_STANU, &self.pamiec);
     }
 
@@ -1207,7 +1324,7 @@ impl App {
     fn sprawdz_nowa_wersje(&mut self) {
         let Some(nowy) = czas_exe() else { return };
         let zapisany = nowy.elapsed().is_ok_and(|d| d.as_secs() >= 1);
-        if Some(nowy) != self.exe && zapisany && self.chwyt.is_none() && !self.rysuje() {
+        if Some(nowy) != self.exe && zapisany && self.chwyt.is_none() && !self.rysuje() && self.menu.is_none() && self.pomoc.is_none() {
             self.exe = Some(nowy);
             self.zapisz_pamiec();
             self.przekazany = uruchom_siebie(&["--zwierzak", "--przejmij"]).then(Instant::now);
@@ -1247,6 +1364,7 @@ impl App {
 
     fn wykonaj(&mut self, drugi: bool, p: Polecenie, arg: usize) {
         use Polecenie::*;
+        self.zamknij_menu();
         if !matches!(p, Przeladuj | Zakoncz | IkonyNaMiejsce) {
             self.pokaz_zwierzaka();
         }
@@ -1265,6 +1383,7 @@ impl App {
                 self.p.z.przeladuj(u, self.p.dpi);
                 #[cfg(feature = "liga")]
                 self.oddaj_widza();
+                self.oddaj_kibica();
                 self.co2s = 9.0;
                 if stary != (self.p.z.g.id, self.p.z.ust.odmiana()) {
                     self.ustaw_ikone(NIM_MODIFY);
@@ -1281,7 +1400,7 @@ impl App {
                 kto.z.daj(r, Some(z));
             }
             Nakarm => {
-                let r = kto.z.g.jedzenie[arg.min(kto.z.g.jedzenie.len() - 1)];
+                let r = kto.z.je()[arg.min(kto.z.je().len() - 1)];
                 kto.z.daj(r, None);
             }
             Napoj => kto.z.daj(kto.z.g.picie, None),
@@ -1300,13 +1419,22 @@ impl App {
             }
             PrzesunIkone => {
                 if !kto.z.przeciagnij_ikone(&mut self.pulpit) {
-                    kto.z.mow("Nie widzę żadnej ikony na pulpicie albo Windows sam je układa.");
+                    kto.z.mow("Nie widzę ikony, którą da się przesunąć, nie rozpychając innych.");
                 }
             }
             IkonyNaMiejsce => {
-                let n = self.pulpit.ikony_na_miejsce();
-                kto.z.mow(if n > 0 { "Gotowe, ikony są tam, gdzie były." } else { "Wszystkie ikony są na swoich miejscach." });
+                [Some(&mut self.p), self.drugi.as_mut()].into_iter().flatten().for_each(|p| p.z.zostaw_ikone());
+                // Na pytanie „odłożyć?” cofa tylko to, o co pytał; z menu wszystko, co pamięta.
+                let t = match self.pulpit.ikony_na_miejsce(arg == 0) {
+                    (0, 0) => "Wszystkie ikony są na swoich miejscach.".into(),
+                    (_, 0) => "Gotowe! Ikony są tam, gdzie były.".into(),
+                    (0, zle) => format!("Nie dam rady odłożyć teraz ikon: {zle}. Jeśli zmieniły się monitory, spróbuj po powrocie do starych."),
+                    (n, zle) => format!("Na swoje miejsca wróciło ikon: {n}. Uparło się i zostało: {zle}. Spróbuj jeszcze raz za chwilę."),
+                };
+                self.wez(drugi).z.mow(t);
+                self.zapisz_pamiec();
             }
+            Przewietrz => self.przewietrz(),
             StanKomputera => {
                 let s = pulpit::stan();
                 let b = s.bateria.map_or(String::new(), |(b, prad)| format!(" Bateria: {b}%{}.", if prad { ", ładuje się" } else { "" }));
@@ -1315,10 +1443,13 @@ impl App {
             Minutnik => {
                 self.pamiec.minutniki.push((teraz() + arg as u64 * 60, arg as u32));
                 kto.z.mow(format!("Odliczam {arg} min. Dam znać!"));
+                // Okno pokazuje minutniki z tego pliku.
+                self.zapisz_pamiec();
             }
             StopMinutnika => {
                 self.pamiec.minutniki.retain(|m| m.0 != arg as u64);
                 kto.z.mow("Dobrze, już nie odliczam.");
+                self.zapisz_pamiec();
             }
             Sniezka => kto.z.sniezka(),
             Odsniez => {
@@ -1341,8 +1472,21 @@ impl App {
             Para => self.para.popros(arg),
             Rysuj => self.rysuj_na_pulpicie(),
             Zmaz => self.zmaz_wszystko(),
+            Czytaj => self.poczytaj(true),
+            Slowa => {
+                let Some(znak) = kto.z.seans.gra.as_ref().filter(|_| kto.z.seans.slowa.is_some()).map(crate::slowa::znak) else {
+                    return kto.z.mow("Teraz nie pokazuję słów żadnej piosenki, więc nie mam czego poprawić.");
+                };
+                self.zmien(drugi, |u| {
+                    let ile = u.poprawki_slow.remove(&znak).unwrap_or(0.0) + if arg == 2 { -0.25 } else { 0.25 };
+                    if arg != 0 && ile != 0.0 {
+                        u.poprawki_slow.insert(znak, ile.clamp(-10.0, 10.0));
+                    }
+                });
+            }
             Zakoncz => unsafe {
                 if !self.przekazany() {
+                    self.pulpit.rozlicz_teraz();
                     self.zapisz_pamiec();
                 }
                 let n = NOTIFYICONDATAW { cbSize: size_of::<NOTIFYICONDATAW>() as u32, hWnd: self.p.zw.h, uID: 1, ..Default::default() };
@@ -1394,19 +1538,11 @@ enum Co {
     ToJest(u32, usize),
     Zmaz(u32),
     BezPrzybornika,
-    Zmien(Box<dyn FnOnce(&mut Ustawienia)>),
-    /// Zaprasza drugiego zwierzaka.
-    Drugi(&'static str),
+    Zmien(fn(&mut Ustawienia)),
     Okno,
-    /// Okienko z własnym czasem.
-    Minutnik,
-    Otworz(&'static str),
-    Naklejka,
-    Kosz,
-    Zablokuj,
 }
 struct Menu(HMENU);
-/// Czy menu jest teraz otwarte.
+/// Czy jakieś menu, systemowe albo karteczka, jest teraz otwarte.
 static MENU: AtomicBool = AtomicBool::new(false);
 impl Menu {
     fn nowe() -> Self {
@@ -1420,28 +1556,22 @@ impl Menu {
     fn pod(&self, tekst: &str, m: Menu) {
         let _ = unsafe { AppendMenuW(self.0, MF_POPUP, m.0.0 as usize, &HSTRING::from(tekst)) };
     }
-    /// Nieaktywny wiersz, tylko do czytania.
-    fn napis(&self, tekst: &str) {
-        let _ = unsafe { AppendMenuW(self.0, MF_STRING | MF_GRAYED, 0, &HSTRING::from(tekst)) };
-    }
     fn kreska(&self) {
         let _ = unsafe { AppendMenuW(self.0, MF_SEPARATOR, 0, None) };
     }
 }
-fn duza_litera(s: &str) -> String {
-    let mut c = s.chars();
-    c.next().map_or(String::new(), |p| p.to_uppercase().collect::<String>() + c.as_str())
-}
-
+/// Prawy klik: rysunek i przybornik mają krótkie menu systemowe, a zwierzak własną karteczkę z `menu.rs`.
 fn menu(h: HWND) {
-    let d = z_app(|a| a.drugiego(h)).unwrap_or(false);
     let mut l: Vec<Co> = vec![];
-    let Some(m) = z_app(|a| {
+    let Some((d, Some(m))) = z_app(|a| {
+        let d = a.drugiego(h);
+        a.wez(d).z.poczekaj();
         if a.przybornik.as_ref().is_some_and(|b| b.o.h == h) {
             let m = Menu::nowe();
             m.dodaj(&mut l, "Zmaż wszystkie rysunki", false, Co::P(Polecenie::Zmaz, 0));
             m.dodaj(&mut l, "Schowaj przybornik", false, Co::BezPrzybornika);
-            return m;
+            a.zamknij_menu();
+            return (d, Some(m));
         }
         if let Some(id) = a.wez(d).rysunek_pod(h) {
             let (m, to) = (Menu::nowe(), Menu::nowe());
@@ -1454,206 +1584,31 @@ fn menu(h: HWND) {
             m.dodaj(&mut l, "Zmaż wszystkie rysunki", false, Co::P(Polecenie::Zmaz, 0));
             m.kreska();
             m.dodaj(&mut l, "Rysuj dalej", false, Co::P(Polecenie::Rysuj, 0));
-            return m;
+            a.zamknij_menu();
+            return (d, Some(m));
         }
-        let (g, u) = (a.wez(d).z.g, a.wez(d).z.ust.clone());
-        let m = Menu::nowe();
-        if u.emocje {
-            m.napis(&format!("{}: {}", if u.imie.trim().is_empty() { g.nazwa } else { u.imie.trim() }, a.wez(d).z.humor()));
-            m.kreska();
-        }
-        if a.wez(d).z.zly() {
-            m.dodaj(&mut l, "Jest zły. Przeproś!", false, Co::P(Polecenie::Przepros, 0));
-            m.kreska();
-        }
-        let jedz = Menu::nowe();
-        for (i, r) in g.jedzenie.iter().enumerate() {
-            jedz.dodaj(&mut l, &duza_litera(r.nazwa()), false, Co::P(Polecenie::Nakarm, i));
-        }
-        jedz.dodaj(&mut l, &format!("Picie: {}", g.picie.nazwa()), false, Co::P(Polecenie::Napoj, 0));
-        m.pod("Nakarm i napój", jedz);
-        for (i, (r, _)) in g.zabawki.iter().enumerate() {
-            m.dodaj(&mut l, &format!("Zabawka: {}", r.nazwa()), false, Co::P(Polecenie::Zabawka, i));
-        }
-        m.dodaj(&mut l, "Narysuj coś", false, Co::P(Polecenie::Rysuj, 0));
-        if u.przybornik {
-            m.dodaj(&mut l, "Schowaj przybornik", false, Co::BezPrzybornika);
-        }
-        if a.sa_rysunki() {
-            m.dodaj(&mut l, "Zmaż wszystkie rysunki", false, Co::P(Polecenie::Zmaz, 0));
-        }
-        if a.wez(d).z.zima {
-            m.dodaj(&mut l, "Rzuć śnieżką", false, Co::P(Polecenie::Sniezka, 0));
-            m.dodaj(&mut l, "Ulep bałwana", false, Co::P(Polecenie::Balwan, 0));
-            m.dodaj(&mut l, "Potocz kulę śniegu", false, Co::P(Polecenie::Kula, 0));
-            m.dodaj(&mut l, "Posprzątaj śnieg z ekranu", false, Co::P(Polecenie::Odsniez, 0));
-        }
-        // Zostaje też bez śniegu, żeby dało się go tu włączyć z powrotem.
-        if u.snieg && crate::panel::zima() {
-            m.dodaj(&mut l, "Puść fajerwerki", false, Co::P(Polecenie::Fajerwerki, 0));
-            let pada = Menu::nowe();
-            for (i, (nazwa, _)) in OPADY.iter().enumerate() {
-                pada.dodaj(&mut l, nazwa, u.opad == i, Co::Zmien(Box::new(move |u| u.opad = i)));
-            }
-            m.pod("Ile śniegu pada", pada);
-        }
-        if a.drugi.is_some() {
-            let razem = Menu::nowe();
-            razem.napis(&a.opis_pary());
-            razem.kreska();
-            for (i, nazwa) in para::SCENY.iter().enumerate().filter(|(i, _)| *i != para::SNIEZKI || a.p.z.zima) {
-                razem.dodaj(&mut l, nazwa, false, Co::P(Polecenie::Para, i));
-            }
-            m.pod("We dwójkę", razem);
-        }
-        let zab = Menu::nowe();
-        if a.wez(d).z.zabawa_trwa() {
-            zab.dodaj(&mut l, "Skończ zabawę", false, Co::P(Polecenie::Zabawa, zabawy::KONIEC));
-            zab.kreska();
-        }
-        zab.dodaj(&mut l, "Zabawa w chowanego", false, Co::P(Polecenie::Zabawa, zabawy::CHOWANY));
-        zab.dodaj(&mut l, "Trzy kubki", false, Co::P(Polecenie::Zabawa, zabawy::KUBKI));
-        zab.dodaj(&mut l, "Prezent", false, Co::P(Polecenie::Zabawa, zabawy::PREZENT));
-        zab.dodaj(&mut l, "Pokaż obrazek", false, Co::P(Polecenie::Zabawa, zabawy::OBRAZEK));
-        if a.wez(d).z.choinka() {
-            zab.dodaj(&mut l, "Ubieranie choinki", false, Co::P(Polecenie::Zabawa, zabawy::CHOINKA));
-        }
-        m.pod("Zabawy", zab);
-        let co = a.wez(d).z.seans.co();
-        m.dodaj(&mut l, if co == Some(media::Co::Film) { "Skończ oglądać" } else { "Obejrzyj ze mną film" }, false, Co::P(Polecenie::Film, 0));
-        m.dodaj(&mut l, if co == Some(media::Co::Muzyka) { "Zdejmij słuchawki" } else { "Posłuchaj ze mną muzyki" }, false, Co::P(Polecenie::Muzyka, 0));
-        let s = &a.wez(d).z.seans;
-        if let Some(g) = s.gra.as_ref().filter(|_| s.slowa.is_some()) {
-            let (znak, ile) = (crate::slowa::znak(g), u.poprawki_slow.get(&crate::slowa::znak(g)).copied().unwrap_or(0.0));
-            let sl = Menu::nowe();
-            for (nazwa, o) in [("Trochę się spóźniają", 0.25), ("Bardzo się spóźniają", 1.0), ("Trochę się spieszą", -0.25), ("Bardzo się spieszą", -1.0)] {
-                sl.dodaj(&mut l, nazwa, false, Co::Zmien(Box::new(move |u| { u.poprawki_slow.insert(znak, (ile + o).clamp(-10.0, 10.0)); })));
-            }
-            if ile != 0.0 {
-                sl.dodaj(&mut l, &format!("Cofnij poprawkę ({ile:+} s)").replace('.', ","), false, Co::Zmien(Box::new(move |u| { u.poprawki_slow.remove(&znak); })));
-            }
-            m.pod("Słowa piosenki", sl);
-        }
-        m.dodaj(&mut l, &format!("Sztuczka: {}", a.wez(d).z.postac().sztuczka().0.to_lowercase()), false, Co::P(Polecenie::Sztuczka, 0));
-        m.dodaj(&mut l, &format!("Odruch: {}", a.wez(d).z.postac().odruch().0.to_lowercase()), false, Co::P(Polecenie::Odruch, 0));
-        m.dodaj(&mut l, "Inna sztuczka", false, Co::P(Polecenie::Sztuczka, 1));
-        m.kreska();
-        m.dodaj(&mut l, "Powiedz ciekawostkę", false, Co::P(Polecenie::Ciekawostka, 0));
-        m.dodaj(&mut l, "Opowiedz żart", false, Co::P(Polecenie::Zart, 0));
-        m.dodaj(&mut l, "Chodź tu", false, Co::P(Polecenie::Zawolaj, 0));
-        m.dodaj(&mut l, &format!("Do siebie ({})", a.wez(d).z.postac().domek()), false, Co::P(Polecenie::DoDomku, 0));
-        m.kreska();
-        let ub = Menu::nowe();
-        for (i, (miejsce, rzeczy)) in crate::ubranka::MIEJSCA.iter().enumerate() {
-            // Miejsce z jedną rzeczą nie potrzebuje osobnego podmenu.
-            let pod = (rzeczy.len() > 1).then(Menu::nowe);
-            for (nr, r) in rzeczy.iter().enumerate() {
-                pod.as_ref().unwrap_or(&ub).dodaj(&mut l, r.nazwa, u.stroj.ma(i).is_some_and(|(ma, _)| ma == nr), Co::Zmien(Box::new(move |u| u.stroj.przelacz(i, nr))));
-            }
-            if let Some(pod) = pod {
-                ub.pod(miejsce, pod);
-            }
-        }
-        ub.kreska();
-        ub.dodaj(&mut l, "Zapisz jako naklejkę", false, Co::Naklejka);
-        ub.dodaj(&mut l, "Losowy strój", false, Co::Zmien(Box::new(|u| u.stroj = crate::szkielet::Stroj::losowy())));
-        ub.dodaj(&mut l, "Zdejmij wszystko", false, Co::Zmien(Box::new(|u| u.stroj = Default::default())));
-        m.pod("Ubranka", ub);
-        let gat = Menu::nowe();
-        for g2 in gatunki::gotowe() {
-            gat.dodaj(&mut l, g2.nazwa, g2.id == g.id, Co::Zmien(Box::new(move |u| u.wybierz(g2.id))));
-        }
-        m.pod("Zwierzak", gat);
-        let dr = Menu::nowe();
-        let jest = u.drugi.as_ref().map(|d| d.gatunek.clone());
-        if jest.is_some() {
-            dr.dodaj(&mut l, "Pożegnaj drugiego", false, Co::Zmien(Box::new(|u| u.drugi = None)));
-            dr.kreska();
-        }
-        for g2 in gatunki::gotowe() {
-            dr.dodaj(&mut l, g2.nazwa, jest.as_deref() == Some(g2.id), Co::Drugi(g2.id));
-        }
-        m.pod("Drugi zwierzak", dr);
-        if g.odmiany.len() > 1 {
-            let odm = Menu::nowe();
-            for (i, (nazwa, _)) in g.odmiany.iter().enumerate() {
-                odm.dodaj(&mut l, nazwa, i == u.odmiana(), Co::Zmien(Box::new(move |u| { u.odmiany.insert(g.id.into(), i); })));
-            }
-            m.pod("Odmiana", odm);
-        }
-        let roz = Menu::nowe();
-        for (nazwa, r) in ROZMIARY {
-            roz.dodaj(&mut l, nazwa, u.rozmiar == r, Co::Zmien(Box::new(move |u| u.rozmiar = r)));
-        }
-        m.pod("Rozmiar", roz);
-        let psoty = Menu::nowe();
-        psoty.dodaj(&mut l, "Przeciągnij okno", false, Co::P(Polecenie::PrzesunOkno, 0));
-        psoty.dodaj(&mut l, "Zminimalizuj okno", false, Co::P(Polecenie::ZminimalizujOkno, 0));
-        psoty.dodaj(&mut l, "Przesuń ikonę na pulpicie", false, Co::P(Polecenie::PrzesunIkone, 0));
-        psoty.dodaj(&mut l, "Odłóż ikony na miejsce", false, Co::P(Polecenie::IkonyNaMiejsce, 0));
-        m.pod("Okna i ikony", psoty);
-        let min = Menu::nowe();
-        for ile in [5usize, 10, 25, 50] {
-            min.dodaj(&mut l, &format!("{ile} min"), false, Co::P(Polecenie::Minutnik, ile));
-        }
-        min.dodaj(&mut l, "Własny czas…", false, Co::Minutnik);
-        if !a.pamiec.minutniki.is_empty() {
-            min.kreska();
-        }
-        for &(koniec, ile) in &a.pamiec.minutniki {
-            let zostalo = koniec.saturating_sub(teraz()).div_ceil(60);
-            min.dodaj(&mut l, &format!("Wyłącz {ile} min (zostało {zostalo})"), false, Co::P(Polecenie::StopMinutnika, koniec as usize));
-        }
-        m.pod("Minutnik", min);
-        let pom = Menu::nowe();
-        pom.dodaj(&mut l, "Wytnij fragment ekranu", false, Co::Otworz("ms-screenclip:"));
-        pom.dodaj(&mut l, "Kalkulator", false, Co::Otworz("calc.exe"));
-        pom.dodaj(&mut l, "Folder Pobrane", false, Co::Otworz("shell:Downloads"));
-        pom.dodaj(&mut l, "Jak się ma komputer?", false, Co::P(Polecenie::StanKomputera, 0));
-        pom.dodaj(&mut l, "Opróżnij kosz…", false, Co::Kosz);
-        pom.dodaj(&mut l, "Zablokuj komputer", false, Co::Zablokuj);
-        m.pod("Pomoc przy komputerze", pom);
-        let z = Menu::nowe();
-        type Opcja = fn(&mut Ustawienia) -> &mut bool;
-        let opcje: &[(&str, Opcja)] = &[
-            ("Łapie kursor", |u| &mut u.lapie_kursor),
-            ("Rusza oknami", |u| &mut u.rusza_okna),
-            ("Rusza ikonami", |u| &mut u.rusza_ikony),
-            ("Robi sztuczki sam z siebie", |u| &mut u.sztuczki),
-            ("Wyciąga śmieszne obrazki", |u| &mut u.obrazki),
-            ("Śnieg i zimowe zabawy", |u| &mut u.snieg),
-            ("Śnieg zbiera się na oknach", |u| &mut u.zbiera_snieg),
-            ("Ma humory", |u| &mut u.emocje),
-            ("Mówi ciekawostki", |u| &mut u.ciekawostki),
-            ("Opowiada żarty", |u| &mut u.zarty),
-            ("Ogląda ze mną filmy", |u| &mut u.oglada),
-            ("Słucha ze mną muzyki", |u| &mut u.slucha),
-            ("Napisy przy piosenkach", |u| &mut u.napisy),
-            ("Prawdziwe słowa piosenek", |u| &mut u.slowa),
-            ("Milknie, gdy inny program gra", |u| &mut u.ustepuje),
-            ("Chodzi po całym ekranie", |u| &mut u.caly_ekran),
-            ("Pokazuje się na pełnym ekranie", |u| &mut u.na_pelnym_ekranie),
-            ("Psoci w czasie gry", |u| &mut u.psoci_w_grze),
-            #[cfg(feature = "liga")]
-            ("Ogląda ze mną ligę", |u| &mut u.liga_oglada),
-            #[cfg(feature = "liga")]
-            ("Podpowiada w lidze", |u| &mut u.liga_radzi),
-            ("Pilnuje dysku, baterii i pamięci", |u| &mut u.czuwa),
-        ];
-        for &(nazwa, pole) in opcje {
-            z.dodaj(&mut l, nazwa, *pole(&mut u.clone()), Co::Zmien(Box::new(move |u| { let p = pole(u); *p = !*p; })));
-        }
-        m.pod("Zachowanie", z);
-        m.kreska();
-        m.dodaj(&mut l, "Dźwięki", u.dzwieki, Co::Zmien(Box::new(|u| u.dzwieki = !u.dzwieki)));
-        m.dodaj(&mut l, "Cisza i spokój", u.cisza, Co::Zmien(Box::new(|u| u.cisza = !u.cisza)));
-        m.dodaj(&mut l, "Domek na ekranie", u.domek, Co::Zmien(Box::new(|u| u.domek = !u.domek)));
-        m.dodaj(&mut l, "Schowaj zwierzaka", u.ukryty, Co::Zmien(Box::new(|u| u.ukryty = !u.ukryty)));
+        a.otworz_menu(d, h);
+        (d, None)
+    }) else { return };
+    wybierz(h, d, m, l);
+}
+/// Ikona przy zegarze.
+fn menu_zasobnika(h: HWND) {
+    let mut l: Vec<Co> = vec![];
+    let Some(m) = z_app(|a| {
+        a.zamknij_menu();
+        let (m, u) = (Menu::nowe(), &a.p.z.ust);
+        m.dodaj(&mut l, if u.ukryty { "Pokaż zwierzaka" } else { "Schowaj zwierzaka" }, false, Co::Zmien(|u| u.ukryty = !u.ukryty));
         m.dodaj(&mut l, "Okno zwierzaka…", false, Co::Okno);
+        m.dodaj(&mut l, "Cisza i spokój", u.cisza, Co::Zmien(|u| u.cisza = !u.cisza));
+        m.kreska();
         m.dodaj(&mut l, "Zakończ", false, Co::P(Polecenie::Zakoncz, 0));
-        a.wez(d).z.poczekaj();
         m
     }) else { return };
+    wybierz(h, false, m, l);
+}
+/// Pokazuje systemowe menu przy kursorze i robi to, co ktoś w nim wybrał.
+fn wybierz(h: HWND, d: bool, m: Menu, mut l: Vec<Co>) {
     let (x, y) = kursor();
     // Menu ma własną pętlę komunikatów, dlatego aplikacja nie może być wtedy pożyczona.
     let nr = unsafe {
@@ -1673,26 +1628,8 @@ fn menu(h: HWND) {
         Co::BezPrzybornika => { z_app(|a| a.zmien(false, |u| u.przybornik = false)); }
         Co::Zmaz(id) => { z_app(|a| { let z = &mut a.wez(d).z; z.malowanie.zmaz(Some(id)); z.rysunek_zmazany(); }); }
         Co::Zmien(f) => { z_app(|a| a.zmien(d, f)); }
-        Co::Drugi(id) => { z_app(|a| a.zmien(false, |u| u.zapros(id))); }
         Co::Okno => { uruchom_siebie(&["--okno"]); }
-        Co::Minutnik => { uruchom_siebie(&["--minutnik"]); }
-        Co::Otworz(co) => otworz(co),
-        Co::Naklejka => {
-            z_app(|a| {
-                let t = match crate::pamiatka::zapisz(&a.wez(d).z.ust) {
-                    Ok(_) => "Naklejka gotowa! Wyślij ją komuś miłemu.".into(),
-                    Err(e) => format!("Nie udało się zapisać naklejki: {e}"),
-                };
-                a.wez(d).z.mow(t);
-            });
-        }
-        // Windows sam pyta o potwierdzenie, a my nie czekamy na odpowiedź.
-        Co::Kosz => { std::thread::spawn(|| unsafe { SHEmptyRecycleBinW(None, None, 0) }); }
-        Co::Zablokuj => { let _ = unsafe { LockWorkStation() }; }
     }
-}
-fn otworz(co: &str) {
-    unsafe { ShellExecuteW(None, w!("open"), &HSTRING::from(co), None, None, SW_SHOWNORMAL) };
 }
 
 /// Pasek zadań powstał od nowa (restart Eksploratora, start Windows) i zgubił ikonę.
@@ -1716,18 +1653,21 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
     if matches!(m, WM_LBUTTONDOWN | WM_LBUTTONUP | WM_MOUSEMOVE | WM_RBUTTONUP | WM_SETCURSOR | WM_CAPTURECHANGED) && z_app(|a| a.mysz_przybornika(h, m, wp)).flatten().is_some() {
         return LRESULT((m == WM_SETCURSOR) as isize);
     }
+    if matches!(m, WM_LBUTTONDOWN | WM_LBUTTONUP | WM_RBUTTONUP | WM_SETCURSOR | WM_CAPTURECHANGED | WM_HOTKEY) && z_app(|a| a.mysz_menu(h, m)).flatten().is_some() {
+        return LRESULT((m == WM_SETCURSOR) as isize);
+    }
     match m {
         WM_TIMER => {
             z_app(|a| {
                 let dt = a.ostatnio.elapsed().as_secs_f32();
                 // Schowany albo pod grą na cały ekran nie ma czego animować.
-                let spokoj = a.pelny_ekran || a.p.z.ust.ukryty && a.pokrywy.is_empty() && a.budowle.is_empty() && !a.rysuje();
-                let tempo = a.tempo_widza().unwrap_or(if spokoj { 0.25 } else { a.tempo() });
+                let spokoj = a.pelny_ekran || a.p.z.ust.ukryty && a.pokrywy.is_empty() && a.budowle.is_empty() && !a.rysuje() && a.menu.is_none();
+                let tempo = a.tempo_widza().or(a.gry.tempo()).unwrap_or(if spokoj { 0.25 } else { a.tempo() });
                 if dt >= tempo - 0.004 {
                     a.ostatnio = Instant::now();
                     a.krok(dt);
                     // Gdy nic się nie rusza, procesor też może spać. Tylko przy zmianie, bo ustawienie liczy czas od nowa.
-                    let zegar = if tempo > 0.2 { 250 } else if tempo >= 0.05 && a.w_meczu() { 50 } else { 15 };
+                    let zegar = if tempo > 0.2 { 250 } else if tempo >= 0.05 && (a.w_meczu() || a.gry.oglada()) { 50 } else { 15 };
                     if std::mem::replace(&mut a.zegar, zegar) != zegar {
                         unsafe { SetTimer(Some(h), 1, zegar, None) };
                     }
@@ -1751,7 +1691,7 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
                     uruchom_siebie(&["--okno"]);
                 }
             }
-            WM_RBUTTONUP => menu(h),
+            WM_RBUTTONUP => menu_zasobnika(h),
             _ => {}
         },
         WM_LBUTTONDOWN => {
@@ -1794,6 +1734,10 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
                         a.p.z.chwyc_kule(nr);
                         Some(Chwyt::Rzecz)
                     }
+                } else if h == a.p.dym.h && a.za_wczesny_klik() {
+                    None
+                } else if h == a.p.dym.h && let Some(d) = a.p.z.dymek.as_ref().filter(|d| d.pyta) {
+                    Some(Chwyt::Pytanie { nr: d.nr, guzik: a.p.dym.guzik(k, a.p.dpi) })
                 } else {
                     // Kliknięty dymek znika, a słowa piosenki milkną u obu: co druga linijka nie miałaby sensu.
                     let d = a.chwyt_drugiego;
@@ -1806,7 +1750,7 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
         }
         // Mysz zabrał ktoś inny (UAC, blokada ekranu), więc puszczenie już nie przyjdzie.
         WM_CAPTURECHANGED => {
-            z_app(|a| if matches!(a.chwyt, Some(Chwyt::Domek { .. } | Chwyt::Budowla { .. } | Chwyt::Rysunek { .. })) { a.chwyt = None });
+            z_app(|a| if matches!(a.chwyt, Some(Chwyt::Domek { .. } | Chwyt::Budowla { .. } | Chwyt::Rysunek { .. } | Chwyt::Pytanie { .. })) { a.chwyt = None });
         }
         WM_LBUTTONUP => {
             let k = kursor();
@@ -1816,6 +1760,8 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
                 let kto = a.wez(d);
                 match chwyt {
                     Some(Chwyt::Zwierzak { .. }) if kto.z.trzymany() => kto.z.pusc(),
+                    // Kliknięty w locie spokojnie doleci na ziemię.
+                    Some(Chwyt::Zwierzak { .. }) if kto.z.przybywa() => {}
                     Some(Chwyt::Zwierzak { .. }) => {
                         kto.z.poglaszcz();
                         a.para.poglaskany(d as usize);
@@ -1828,7 +1774,7 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
                             Some(0) => kto.z.zwin_domek(true),
                             Some(_) => {
                                 a.zmien(false, |u| u.domek = false);
-                                a.wez(d).z.mow("Domek schowany. Wróci, gdy klikniesz mnie prawym przyciskiem i zaznaczysz „Domek na ekranie”.");
+                                a.wez(d).z.mow("Domek schowany. Wróci, gdy klikniesz mnie prawym przyciskiem i wybierzesz „Pokaż domek”.");
                             }
                             None if kto.z.klik_choinki(k) => {}
                             // Kliknięty bałwan się rozsypuje, a kliknięty kopczyk zaprasza do lepienia nowego.
@@ -1852,6 +1798,11 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
                     // W nowym miejscu kreska może kogoś zamknąć albo wypuścić.
                     Some(Chwyt::Rysunek { .. }) => kto.z.malowanie.wersja += 1,
                     Some(Chwyt::Budowla { .. }) => {}
+                    Some(Chwyt::Pytanie { nr, guzik }) => {
+                        if a.p.z.dymek.as_ref().is_some_and(|d| d.nr == nr) && a.p.dym.guzik(k, a.p.dpi) == guzik {
+                            a.klik_pytania(k);
+                        }
+                    }
                     None => {}
                 }
             });
@@ -1863,7 +1814,7 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
                 a.ostatni_ruch = k;
                 let wolne = a.chwyt.is_none();
                 let kto = a.wez(a.drugiego(h));
-                if h == kto.zw.h && d < 80.0 && wolne {
+                if h == kto.zw.h && d < 80.0 && wolne && !kto.z.przybywa() {
                     kto.z.glaszcze(d);
                 }
             });
@@ -1871,7 +1822,10 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
         WM_RBUTTONUP => menu(h),
         WM_MOUSEACTIVATE => return LRESULT(MA_NOACTIVATE as isize),
         WM_QUERYENDSESSION => {
-            z_app(|a| a.zapisz_pamiec());
+            z_app(|a| {
+                a.pulpit.rozlicz_teraz();
+                a.zapisz_pamiec();
+            });
             return LRESULT(1);
         }
         m if m == *PASEK_WSTAL => { z_app(|a| if h == a.p.zw.h { a.ustaw_ikone(NIM_ADD) }); }

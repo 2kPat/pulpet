@@ -105,3 +105,46 @@ Arbuz, arbuz, plusk, i znowu cisza.
 Słowa płyną dziś jak rzeka. Dokąd, jeśli można spytać?
 Piszesz już dłuższą chwilę. Posiedzę obok. Opowiesz mi, gdy przyjdzie kropka?
 Może to wiersz, a może przepis na zupę. Jedno i drugie dobrze robi. Co to będzie?
+[spada]
+Spadam. Nic nie szkodzi.
+Aaa. To jest mój krzyk. Aaa.
+[pierwszy_raz]
+Dzień dobry. Jestem {imie}, kapibara. Chętnie pomogę, a jeszcze chętniej posiedzę obok. Nie ma pośpiechu.
+Witam spokojnie. Kapibara, miło mi. Nie znamy się, ale mamy czas. Pomogę i dotrzymam towarzystwa.
+[laduje]
+Wylądowałam. Zauważę to pewnie za chwilę.
+O. Podłoga. Dawno się nie widziałyśmy.
+Dzień dobry. Nie wstawaj. Ja też na razie nie wstanę.
+Mandarynka spadła pierwsza. Ja przyszłam tylko po nią.
+[laduje_lubi]
+Leciałam do ciebie najszybciej, jak umiem. Czyli po prostu nie przeszkadzałam.
+Tęskniłam. Na siedząco, ale bardzo.
+Nie patrzyłam, gdzie spadam. I proszę, jesteś. Samo się ułożyło.
+[laduje_zly]
+Jeszcze się gniewam. Widać? Nie? To uwierz mi na słowo.
+Mój foch leży tu obok i odpoczywa. Proszę go nie budzić.
+[za_ikonka]
+Posiedzę za ikonką. Możesz mnie poszukać. Nigdzie nie ucieknę.
+Idę za ikonkę. Trochę to potrwa, więc możesz już zacząć szukać.
+[pyta_kolega]
+Trochę tu szeroko jak na jedną kapibarę. Zaprosimy drugiego zwierzaka?
+Grzbiet mam dziś pusty, a to wygodne miejsce. Zaprosimy na ekran jakiegoś zwierzaka?
+[czyta_start]
+Tu jest słowo. Usiadłam obok, żeby je poznać.
+O, literki. Podejdę do nich wzrokiem. Powoli.
+[czyta_wie]
+{slowo}. Przeczytałam już dawno, tylko nie chciało mi się mówić.
+{slowo}. Tak. Mówiłam, że się uda. Bardzo cicho mówiłam.
+{slowo}. Ładnie. Literki też lubią siedzieć blisko siebie.
+[czyta_nie_wie]
+{slowo}. Nie wiem, co to. I dobrze mi z tym.
+{slowo}? Namoczę i zobaczymy. Większość rzeczy warto najpierw namoczyć.
+{slowo}… Poczekam, może samo się wytłumaczy. Nie. Nie wytłumaczyło się.
+[na_tak]
+Jak dobrze. Aż ruszyłam uchem. Obydwoma.
+Miło. Zrobiło się ciepło jak w źródle.
+Hura. Mówię to cicho, ale z całego brzucha.
+[na_nie]
+Dobrze. Rzeka i tak płynie.
+Rozumiem. Posiedzimy i też będzie ładnie.
+W porządku. Mandarynka nawet się nie zachwiała.

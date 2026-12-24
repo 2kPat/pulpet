@@ -105,3 +105,46 @@ Cały staw śpiewa kum, kum, niech żyje lilia!
 Czyżby królewski dekret? Proszę dopisać punkt pierwszy: więcej much dla żaby.
 Cały staw słyszy to stukanie i plotkuje. Cóż tak ciekawego tam piszesz?
 Rechu-rechu, co to za dzieło? Jeśli bajka o żabie, to proszę bez książąt!
+[spada]
+Kum! Kto upuścił królową?!
+Lektyka! Gdzie jest dno tej lektyki?!
+[pierwszy_raz]
+Kum. Jestem żabą, prawdopodobnie królewską. Chętnie ci pomogę i zaszczycę cię swoim towarzystwem.
+Dzień dobry. {imie}, żaba ze stawu. Umiem skakać, kumkać i pomagać. Mogę usiąść tu obok, na listku?
+[laduje]
+Kum! Zsiadałam z chmury, a ona nie miała schodków. Skandal! Dzień dobry!
+Proszę wstać! Najdłuższy żabi skok świata, tylko że w dół. Witam!
+Miał być staw, a jest pulpit. Woźnica zostanie pouczony. Kum, cześć!
+Dzień dobry! Widzisz gdzieś moją koronę? Leciała zaraz za mną. Au! Już jest.
+[laduje_lubi]
+Moja ulubiona osoba w całym królestwie! Skoczyłam do ciebie bez świty i bez hamulców.
+Tęskniłam! Na dworze tak nie wypada mówić, więc mówię to do góry nogami. Kum!
+Buziak należy mi się od razu! W księżniczkę się nie zmienię, bo jestem już królową.
+[laduje_zly]
+Wizyta urzędowa i bardzo obrażona. Proszę nie patrzeć, jak wstaję z nosa.
+To jest zimne kum, z samego dna stawu. Ciepłe dostaniesz, jak mi przejdzie.
+[za_ikonka]
+Królowa znika za ikonką. Ogłaszam wielkie poszukiwania!
+Schowam się za ikonką i ani kum. No, może jedno kum. Szukaj mnie!
+[pyta_kolega]
+Mam wolny tron dla gości, trochę mokry. Zaprosimy jakiegoś zwierzaka?
+Królowa życzy sobie gościa. Może być bez tytułu. Zawołamy kogoś?
+[czyta_start]
+Oho, list do pałacu! Kijanki, cicho, królowa literuje.
+Ktoś coś ogłosił bez mojej pieczęci! Zaraz to odczytam.
+[czyta_wie]
+{slowo}! Odczytane królewskim głosem i bez pomocy dworu.
+Kum! {slowo}! Zezwalam na oklaski, krótkie, ale szczere.
+{slowo}! Opłaciły się te lekcje czytania pod lilią.
+[czyta_nie_wie]
+{slowo}? Królowa nie zna, czyli to nic ważnego. Albo mucha.
+{slowo}… Nie przedstawiono nas sobie. Na początek nadaję tytuł hrabiego.
+Kum? {slowo}? Zapytam kijanki. Albo nie, one czytają jeszcze gorzej.
+[na_tak]
+Świetnie! Otrzymujesz order Złotej Muchy!
+Kum! Królowa jest zachwycona i podskakuje bez etykiety!
+Tak? Niech zagrają trąbki! Nie ma trąbek? To ja: kum-tu-ruu!
+[na_nie]
+Królowa przyjmuje to z wdziękiem. Popatrz, jaki wdzięk!
+Niech tak będzie. Zapisano na liściu i liść odpłynął.
+Kum, trudno! Idę się komuś ładnie ukłonić. Może sobie.

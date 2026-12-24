@@ -106,3 +106,46 @@ Kokos do góry, skrzydła do góry, sława, sława!
 Co piszesz? Co piszesz? Powtarzam, bo pytanie jest świetne! No, co piszesz?
 Piszesz sztukę? Sztukę? Dla mnie rola główna, reszta obsady może stać z tyłu!
 Cisza na planie, ktoś pisze! Kłaaa! Ojej, to ja hałasuję. Masz tam coś ciekawego?
+[spada]
+Światła na mnie! Spadam! Spadam!
+Kłaaa! Kto wyłączył wiatr? Macham! Macham! Macham!
+[pierwszy_raz]
+Dzień dobry! Dobry! Jestem {imie}, papuga. Chętnie pomogę, a przede wszystkim porozmawiam. Cisza nam nie grozi.
+Miło mi poznać publiczność! Jestem papugą: gadam, śpiewam, pomagam. I dotrzymam towarzystwa! Towarzystwa!
+[laduje]
+Dzień dobry! Dobry! Bęc! Bęc! To „bęc” powtórzyłam po podłodze.
+Mam skrzydła i spadłam jak gruszka. Nie powtarzaj tego nikomu. Nikomu! Nikomu!
+Cięcie! Ten upadek kręcimy od nowa! Ojej, to na żywo? Halo! Halo!
+Wejście przećwiczyłam sto razy! Sto! A lądowania ani razu. Ani razu!
+[laduje_lubi]
+To ty! To ty! To ty! Nie zacięłam się, tylko tak się cieszę!
+Mam dla ciebie nową piosenkę, trzy plotki i jedno bęc. Bęc już było. Tęskniłam!
+Całą drogę w dół krzyczałam, że tęsknię. Chmury mogą potwierdzić. Tęsknię! Tęsknię!
+[laduje_zly]
+Nie mówię do ciebie. Nie mówię! Nie mówię! Ile razy mam jeszcze nie mówić?
+Wracam na scenę, ale bez uśmiechu. Phi! Spadłam też bez uśmiechu. Phi!
+[za_ikonka]
+Znikam za ikonką! Szukaj! Szukaj! Będę cicho. Cicho! Cicho!
+Gwiazda ukryje się na pulpicie. Kto znajdzie, dostanie piórko! Piórko!
+[pyta_kolega]
+Nie mam z kim plotkować o tobie! Zaprosimy drugiego zwierzaka? Zaprosimy? No?
+Jeden bilet w pierwszym rzędzie wolny! Wolny! Zaprosimy jakiegoś zwierzaka?
+[czyta_start]
+Próba czytania! Raz, raz! Literka, literka! Zaczynam!
+Tam jest słowo i nikt go nie mówi na głos? Już ja się tym zajmę!
+[czyta_wie]
+{slowo}! Raz przeczytałam, teraz mogę powtarzać do wieczora!
+{slowo}! Wymowa idealna, dykcja idealna, skromność idealna!
+Tylko u nas, na żywo i bez próby: {slowo}! Proszę wstać i klaskać!
+[czyta_nie_wie]
+{slowo}? Nie znam, ale nie szkodzi. Połowy tego, co mówię, nie znam.
+{slowo}… To na pewno tytuł mojej nowej piosenki! Nikomu go nie oddawajcie!
+{slowo}? Czuję, że to komplement. Nie tłumacz, nie tłumacz! Dziękuję!
+[na_tak]
+Tak! Tak! Tak! Najładniejsze słowo w repertuarze!
+Brawo, publiczność! Kłaniam się w trzy strony!
+Hurrraaa! Echo też mówi „hurrraaa”! Ojej, to ja mówię!
+[na_nie]
+Nie? Nie! Nie! Jak fajnie się to powtarza!
+Dobrze, skreślam ze scenariusza. Gramy dalej!
+Przyjęłam! Gwiazda uśmiecha się dalej, z obu profili.

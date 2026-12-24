@@ -101,3 +101,46 @@ Raz obrót, raz ukłon, brawa dla blasku!
 Czy to scenariusz? Wchodzę w pierwszej scenie, z lewej, w chmurze brokatu!
 Te klawisze brzmią jak brawa! Zdradź mi tytuł, będę udawał zaskoczenie.
 Piszesz bajkę? Podpowiem zakończenie: wszyscy żyli długo i błyszcząco.
+[spada]
+Gdzie tęcza?! Miała tu być tęcza!
+Uwaga, zaraz będzie wielkie ta-daaam!
+[pierwszy_raz]
+Dzień dobry! {imie}, jednorożec. Tak, prawdziwy. Chętnie pomogę i będę dotrzymywać towarzystwa. Z połyskiem.
+Bardzo mi miło. Jestem jednorożcem, proszę zachować spokój. Umiem pomagać, błyszczeć i ładnie siedzieć obok.
+[laduje]
+Ta-dam! Chwila, grzywa poszła w złą stronę. Jeszcze raz: ta-dam!
+Zjeżdżałem po tęczy i nagle skończył się fioletowy. Cześć!
+Wylądowałem na rogu. Nie na rogu ekranu. Na swoim.
+Brawa poproszę teraz, bo za chwilę zacznie mnie boleć zadek.
+[laduje_lubi]
+Cała tęcza kazała cię pozdrowić! Zielony tęsknił prawie tak mocno jak ja.
+Bez ciebie błyszczałem jak żarówka w zamkniętej lodówce. Po nic!
+Brokat wysypał mi się nad dachami, ale jedną iskierkę mam dla ciebie. Trzymaj!
+[laduje_zly]
+Zauważ, że wylądowałem bez fanfar. To kara. Dla mnie też, niestety.
+Dziś błyszczę tylko w jedną stronę. W tę drugą.
+[za_ikonka]
+Znikam za ikonką jak prawdziwa legenda. Szukaj, aż coś zabłyśnie!
+Ludzie szukają mnie od wieków. Ty masz łatwiej, będę za ikonką!
+[pyta_kolega]
+Gwieździe potrzebny jest ktoś, kto powie „ach”. Zaprosimy drugiego zwierzaka?
+Moja tęcza jest dwuosobowa, a zjeżdżam z niej sam. Zaprosimy drugiego zwierzaka?
+[czyta_start]
+Napis bez brokatu?! Biedactwo. Przeczytam go, to zabłyśnie.
+Literki, proszę się nie pchać! Każda będzie miała swoją chwilę.
+[czyta_wie]
+{slowo}! Dziękuję, dziękuję. Czytam też bajecznie.
+Ta-dam! {slowo}! Literki aż pojaśniały, że to ja je czytam.
+{slowo}! Przeczytane z takim uczuciem, że sam się wzruszyłem.
+[czyta_nie_wie]
+{slowo}? Czy to się zakłada na głowę? Uprzedzam, miejsce zajęte.
+{slowo}… Nie wiem, co to, ale na pewno mniej błyszczy ode mnie.
+{slowo}… Grałem to kiedyś w teatrze. Nie, nie grałem. Nie wiem, co to.
+[na_tak]
+Strzelam brokatem! Zamknij buzię, bo wpadnie!
+Radość! Zaświeciły mi się nawet kopytka!
+Cudownie! Tęczy właśnie przybył ósmy kolor!
+[na_nie]
+Nic nie szkodzi! Schodzę ze sceny tanecznym krokiem.
+Dobrze! Legenda się nie martwi, od tego matowieje grzywa.
+Rozumiem. Róg do góry i świecę dalej!

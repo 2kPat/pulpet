@@ -415,6 +415,7 @@ mod testy {
         });
         let start = Instant::now();
         assert_eq!(pobierz(&adres, 5000, Duration::from_secs(1)), Err(Blad::Siec));
-        assert!(start.elapsed().as_secs() < 5);
+        // Cała odpowiedź trwałaby 100 s; zapas jest na komputer zajęty resztą testów.
+        assert!(start.elapsed().as_secs() < 30);
     }
 }

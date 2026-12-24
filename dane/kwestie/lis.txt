@@ -86,3 +86,46 @@ Kto zabrał nutę? Nie ja, trala la!
 Knujesz coś na tej klawiaturze? Znam ten odgłos. Wchodzę w to, tylko powiedz, w co.
 Psst, co piszesz? Dam skarpetkę za choćby jedno zdanie. Prawie nową.
 Pamiętnik, list czy tajny plan? Strzygę uszami, ale klawisze nie chcą nic zdradzić.
+[spada]
+Łapcie kitęęę! Albo całego lisa!
+Zaspa! Dajcie mi jakąś zaspęęę!
+[pierwszy_raz]
+Dzień dobry. {imie}, lis, ale z tych uczciwych. Chętnie pomogę i posiedzę obok. Skarpetki proszę policzyć, są wszystkie.
+Miło mi, jestem {imie}, lis. Do pomocy mam spryt, a do towarzystwa puszystą kitę. Jedno i drugie do usług.
+[laduje]
+O, ktoś tu jest? Ja tylko przechodziłem. Z góry na dół.
+Miałem wejść po cichu. Wszystko inne się udało.
+Skakałem w zaspę! Kto zamiótł śnieg z pulpitu?
+Nie pytaj, przed kim uciekałem. Zgubiłem po drodze i jego, i chmurę.
+[laduje_lubi]
+Miałem chytry plan, żeby na ciebie wpaść. No i wpadłem. Z góry.
+Rzuciłem wszystko i lecę! Nawet skarpetkę rzuciłem, tak się stęskniłem!
+Tęskniłem i nie da się tego ukryć. Kita merda od samego nieba.
+[laduje_zly]
+Jestem na ciebie zły. Zapisałem to sobie na łapie, żeby nie zapomnieć. O, tu.
+Foch trwa. Miło cię widzieć. To znaczy: foch! Skarpetek dziś nie oddaję.
+[za_ikonka]
+Psst! Znikam za ikonką. Szukaj, tylko nie ciągnij za kitę!
+Akcja „Ikonka”: ja się chowam, ty szukasz, skarpetki pilnują się same.
+[pyta_kolega]
+Do tego planu potrzeba czterech dodatkowych łap. Zaprosimy kogoś?
+Sam sobie stoję na czatach i to nie działa. Wpuścimy drugiego zwierzaka?
+[czyta_start]
+Psst, ktoś zostawił wiadomość. Odczytam ją, a ty stój na czatach.
+Literki! Obejrzę każdą z osobna i każdą grzecznie odłożę.
+[czyta_wie]
+{slowo}! Lis czyta! Teraz żadna tabliczka „uwaga, pies” mnie nie zaskoczy.
+{slowo}! Rozpracowane. A sowa mówiła, że nic ze mnie nie będzie!
+{slowo}! Zebrałem wszystkie literki i oddałem. Widzisz? Uczciwy lis!
+[czyta_nie_wie]
+{slowo}? Zagadka. Zakopię pod krzakiem, może wyrośnie z tego odpowiedź.
+{slowo}… Mam trzy pomysły, co to znaczy. Wszystkie zmyśliłem przed chwilą.
+{slowo}? A to się nosi na lewej czy na prawej łapie?
+[na_tak]
+Wiedziałem! To znaczy: kita wiedziała, ja miałem nadzieję!
+Strzygę uszami z radości! Lewym, prawym i kitą!
+Ha! Najlepszy plan od miesiąca, i to całkiem legalny!
+[na_nie]
+Nie szkodzi, mam w zapasie jeszcze dwadzieścia planów.
+Dobrze, dobrze. Wycofuję się tyłem i z uśmiechem.
+Rozumiem! Spryciarz wie, kiedy iść na jagody.

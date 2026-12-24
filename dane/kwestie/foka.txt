@@ -89,3 +89,46 @@ La la la, płetwy w górę, lato trwa!
 Plum, plum, lecą literki jak kamyki do wody! Czy to pocztówka znad morza?
 Ouu, ale szybko! Czy w tym tekście pływa chociaż jedna rybka?
 Klaszczę do rytmu klawiszy! Powiesz foce, co to za przebój?
+[spada]
+Ouuu! Miał być Bałtyk, a nie nieeebo!
+Z drogi, będzie duży plask!
+[pierwszy_raz]
+Dzień dobry! Jestem {imie}, foka znad Bałtyku. Chętnie pomogę i poleżę obok dla towarzystwa. Leżę zawodowo.
+Klask, klask, miło mi! Jestem foką. Lubię pomagać i dotrzymywać towarzystwa. Trochę przy tym chlapię.
+[laduje]
+Nic mi nie jest, spadłam na brzuszek. Na nic innego się nie da.
+Piękny skok do wody! Szkoda tylko, że woda się spóźnia.
+O, jest tu ktoś! To ja się położę trochę ładniej.
+Ten plask? To sąsiadka. Też foka. Nie, nie znasz.
+[laduje_lubi]
+Ouu, ouu! To po foczemu: lubię cię bardziej niż śledzie. Prawie wszystkie!
+Tęskniłam całym brzuszkiem, a popatrz, ile go jest!
+Ouu, to ty! Przytul mnie szybko, zanim się odturlam!
+[laduje_zly]
+Wcale nie klaszczę na twój widok. Płetwy stukają mi z zimna.
+Mój foch jest jak Bałtyk w lutym. Ale jeden palec możesz zamoczyć.
+[za_ikonka]
+Ślizgam się za ikonkę! Szukaj mnie po mokrych śladach!
+Schowam się za ikonką. Brzuszek jakoś upchnę. Znajdź nas oboje!
+[pyta_kolega]
+Gram w piłkę sama ze sobą i przegrywam. Zaprosimy na ekran drugiego zwierzaka?
+Na mojej plaży zmieści się jeszcze jeden ręcznik. Zaprosimy tu jakiegoś zwierzaka?
+[czyta_start]
+O, literki! Leżą jak muszelki na plaży. Zaraz je pozbieram!
+Czekaj, coś tu napisali. Otrzepuję wąsy i czytam!
+[czyta_wie]
+{slowo}! Proszę o brawa! Albo nie, sama sobie zaklaszczę!
+Ouu, {slowo}! Czytam płynnie, jak to foka!
+{slowo}! Utrzymałam całe słowo na nosie! To znaczy w głowie!
+[czyta_nie_wie]
+{slowo}? Nie znam tej ryby. Smażona czy wędzona?
+{slowo}… Ouu? Zaklaszczę, może to ktoś ważny i się ukłoni.
+Przeczytałam {slowo}, a w głowie mam sam szum morza. Ładny, ale nie pomaga.
+[na_tak]
+Klask, klask, klask! Nie umiem przestać! Klask!
+Ouu, super! Robię beczkę! I drugą, bo mnie poniosło!
+Hurra! Aż mi się wąsy wyprostowały!
+[na_nie]
+Dobrze! Fala przyszła, fala poszła, a foka dalej wesoła.
+Nic nie szkodzi! Obrócę się na drugi bok i już mi wesoło.
+Ouu, jasne! Klask na zgodę i płyniemy dalej!

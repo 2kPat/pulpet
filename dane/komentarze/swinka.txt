@@ -123,8 +123,12 @@ Silnik mruczy nisko, czyli jest zadowolony. U świnek działa to tak samo.
 Bajki lubię najbardziej, bo wolno przy nich siedzieć pod kocem.
 [film_straszny]
 Wyłącz! Nie, zostaw! Nie, wyłącz! Dobrze, popatrzę przez źdźbło.
+Łiii! On otworzył te drzwi! Po co?! Drzwi są od zamykania!
+Mów mi, co się dzieje! Siedzę w tunelu i zatykam sobie uszy. Co? Nie słyszę!
 [film_smieszny]
 Podskoczyłam ze śmiechu, a potem ze strachu, że podskoczyłam.
+Kwik, kwik, kwik! Przepraszam, ciszej śmiać się nie umiem!
+Ze śmiechu dmuchnęłam sianem na pół ekranu. Już zbieram, już zbieram!
 [film_nauka]
 Dowiem się czegoś mądrego i będę się bała dużo dokładniej.
 [film_podroze]
@@ -142,6 +146,14 @@ Serduszko bije mi do rytmu. Ono zawsze tak szybko, więc pasuje!
 Słyszysz ten niski pomruk? To nie bas, to ja.
 Cichutka jak tuptanie po sianku. Nikt się nie skrada, można odetchnąć.
 Przy takiej mogłabym zamknąć oba oczy. No, półtora.
+[piosenka_smutna]
+Łii… Futerko mi oklapło ze smutku.
+Zagrzebuję się w sianku. Wystaje tylko nosek i żal.
+
 [piosenka_swieta]
 Dzwoneczki! Najpierw uciekłam, a teraz czekam na ogórka pod choinką.
 Czy Mikołaj puka, zanim wejdzie? Wolałabym, żeby pukał.
+[film_smutny]
+To nie łzy, to sok z ogórka. Zjadłam go oczami. Masz chusteczkę?
+Łi… Mam chusteczkę z sianka. Trochę kłuje, ale starczy dla nas dwojga.
+Położę ci bródkę na dłoni i będę cichutko mruczeć. Na smutek to pomaga, mnie też.

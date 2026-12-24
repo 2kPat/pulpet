@@ -121,8 +121,12 @@ Spisałam numery rejestracyjne. Tak na wszelki wypadek, jedźcie dalej.
 W norze bajki opowiada ten, kto zszedł z warty. Siadaj bliżej, będzie cieplej.
 [film_straszny]
 Nie boję się! Po prostu stoję blisko wejścia do nory. No dobrze, w wejściu.
+Za tobą! Ej, ty w filmie! Od pięciu minut piszczę, a on nie słucha!
+Kto wchodzi do piwnicy, która nie ma drugiego wyjścia?! Nawet maluchy to wiedzą!
 [film_smieszny]
 Śmieję się jednym okiem. Drugie ma dyżur.
+Pip-hi-hi! Kolonia pyta, co to za alarm. Odpowiadam, że śmiech.
+Schodzę z posterunku, bo ze śmiechu nie mogę ustać słupka!
 [film_nauka]
 Pierwszy temat w naszej szkole to skorpion. Ten tutaj chociaż nie szczypie.
 [film_podroze]
@@ -140,6 +144,14 @@ Tak szybko łapki chodziły mi ostatnio przy kopaniu wejścia numer dziewięć!
 Spokojnie tu. Aż usiadłam, a na służbie nigdy nie siadam.
 Przy takiej melodii cała kolonia zwija się w jeden ciepły kłębek.
 Przejmiesz wartę na jedną piosenkę? Chciałabym zamknąć oczy.
+[piosenka_smutna]
+Schodzę z warty na chwilę. Muszę posłuchać i pochlipać.
+Alarm! Smutna piosenka na horyzoncie! Trzymajmy się razem.
+
 [piosenka_swieta]
 Dzwonki z nieba? Spokojnie, sanie mają przepustkę. Sama wystawiałam.
 Stoję przy choince na warcie. Prezentów nikt nie ruszy. Oprócz mnie.
+[film_smutny]
+To nie łzy, to piasek z Kalahari. Bardzo mokry piasek. Masz chusteczkę?
+U nas na smutek cała kolonia robi jeden kłębek. Chodź, zrobimy mały, dwuosobowy.
+Oczy mam od pilnowania, nie od płakania. Ale taka scena… Przejmij wartę, chlip.

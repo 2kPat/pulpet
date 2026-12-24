@@ -128,10 +128,12 @@ Jaskinia pełna skarbów i zaklęcie na drzwiach? Spróbowałbym łapką.
 
 [film_straszny]
 Coś grzebie w ciemności? Spokojnie, zwykle jestem to ja.
-
+Znam ten hałas. Ktoś przewrócił kosz. Powiedz, że to był kosz. Proszę!
+Sprzedaję bilety do kryjówki pod kocem! Pierwszy kupuję sam. Posuń się!
 [film_smieszny]
 Dobry żart! Dałbym za niego dwa guziki i kapsel.
-
+Śmieję się za darmo, a ja niczego nie robię za darmo! Taki dobry film!
+Uśmiałem się tak, że rozdałem guziki! Kto je ma? Proszę natychmiast oddać!
 [film_nauka]
 Szopy otworzyły jedenaście zamków z trzynastu. Tę naukę też otworzę.
 
@@ -153,6 +155,14 @@ Wzruszyłem się. Zniżka na wszystko, ale tylko do końca piosenki.
 Płuczę łapki powolutku, jedną nutę po drugiej.
 Brzmi jak księżyc nad pustym parkingiem. Moje klimaty.
 
+[piosenka_smutna]
+Myję tę łzę. Czysta łza to porządna łza.
+Znam ten smutek. Tak brzmi pusty śmietnik o świcie.
+
 [piosenka_swieta]
 Bombki, łańcuchy, gwiazdki! Miesiąc, w którym wszystko się świeci!
 Prezenty pakuję sam. Rozpakowuję też sam, czasem cudze.
+[film_smutny]
+Miałem chusteczkę na sprzedaż, ale sam jej potrzebuję. Masz drugą?
+Dobrze, że noszę maskę. Nikt nie widzi, że pod spodem leje się jak z kranu.
+Na smutek najlepsza jest błyskotka. Masz, potrzymaj moją. Potem oddasz. Chyba.

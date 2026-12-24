@@ -3,7 +3,8 @@
 //! To osobny silnik z pustym światem: nie umie ruszyć myszą ani oknem.
 use super::*;
 use crate::{
-    liga::{self, Lista, Teraz, Wiesc, Wybor, karty::Znaczek, rady::Rada, tekst},
+    dymek::{self, Karta, Przedmiot},
+    liga::{self, Lista, Teraz, Wiesc, Wybor, karty::Znaczek, rady::{self, Droga, Pozycja, Rada}, tekst},
     silnik::{Ikona, Okno},
 };
 
@@ -57,6 +58,10 @@ pub(super) struct Widz {
     rada: Option<(String, f32)>,
     /// Kiedy ostatnio padła rada i dla kogo.
     po_radzie: Option<(String, f32)>,
+    /// Dymek z drogami do wyboru: czyj, jego numer i dokąd prowadzi każda karta (lista i cel).
+    wybor: Option<(usize, u32, Vec<(Option<usize>, u32)>)>,
+    /// Która z list na ekranie ładowania jest wybrana, także po zamknięciu dymka.
+    wybrana_lista: usize,
     /// Przedmiot, przy którym powód już padł.
     ostatni_powod: u32,
     /// Mecz się skończył: czy wygraną.
@@ -100,6 +105,10 @@ impl App {
             }
             if let (None, Some(e)) = (&self.widz, ekran) {
                 self.widz = Widz::nowy(&self.p.z, okno, e);
+                // Po powrocie do tej samej gry ramka stoi tam, gdzie ją zostawił gracz.
+                if let Some(w) = self.widz.as_mut().filter(|_| self.wybrana_lista.0 == okno) {
+                    w.wybrana_lista = self.wybrana_lista.1;
+                }
                 self.pelny_ekran = self.widz.is_some();
                 self.p.z.przestan();
                 if let Some(d) = &mut self.drugi {
@@ -133,8 +142,9 @@ impl App {
         let spiewa = self.spiewa_w_meczu();
         // Po aktualizacji najpierw mówi, że będzie pytać o słowa, a dopiero potem pyta.
         let wolno = self.pamiec.wersja == aktualizacje::WERSJA;
+        let film = media::domysl().filter(|g| spiewa && wolno && !self.p.z.odprawiony(&g.tytul));
         let Some(w) = &mut self.widz else { return false };
-        w.muzyka(gra.as_ref().filter(|g| spiewa && g.co == media::Co::Muzyka), rytm, wolno);
+        w.muzyka(gra.as_ref().filter(|g| spiewa && g.co == media::Co::Muzyka), film, rytm, wolno);
         true
     }
     /// Kliknięto zwierzaka w rogu gry.
@@ -146,6 +156,7 @@ impl App {
         if let Some(mut w) = self.widz.take() {
             // Pamięta, co już opowiedział.
             self.p.z.worki = std::mem::take(&mut w.kto[0].z.worki);
+            self.wybrana_lista = (w.okno, w.wybrana_lista);
             self.pelny_ekran = false;
             // Ekran końcowy szybko znika, więc na pulpicie dodaje jeszcze słowo.
             if let Some(wygrana) = w.wynik {
@@ -155,12 +166,13 @@ impl App {
     }
     /// W poczekalni lista wisi nad zwierzakiem, dopóki trwa wybór postaci; kliknięta znika.
     fn lista_na_pulpicie(&mut self, lista: Option<Lista>) {
-        if self.pelny_ekran || lista.as_ref() == self.lista.as_ref().map(|l| &l.0) {
+        // Pytanie i „Przewietrz komputer” mają pierwszeństwo; lista pokaże się zaraz po nich.
+        if self.pelny_ekran || self.pomoc.is_some() || self.p.z.dymek.as_ref().is_some_and(|d| d.czeka()) || lista.as_ref() == self.lista.as_ref().map(|l| &l.0) {
             return;
         }
         let z = &mut self.p.z;
         // Zamknięta kliknięciem nie wraca tylko po to, żeby dopisać zdanie o sklepie.
-        if let (Some(l), Some((stara, nr))) = (&lista, &mut self.lista) && (&l.postac, &l.rzeczy) == (&stara.postac, &stara.rzeczy) && z.dymek.as_ref().is_none_or(|d| d.nr != *nr) {
+        if let (Some(l), Some((stara, nr))) = (&lista, &mut self.lista) && (&l.postac, &l.listy) == (&stara.postac, &stara.listy) && z.dymek.as_ref().is_none_or(|d| d.nr != *nr) {
             stara.clone_from(l);
             return;
         }
@@ -178,7 +190,11 @@ impl App {
         if let Some(l) = lista {
             let t = lista_zakupow(z, &l);
             let t = wstep.map_or(t.clone(), |w| format!("{w}{}", t.find('\n').map_or("", |i| &t[i..])));
+            let karta = karta_listy(&t, &l);
             self.lista = Some((l, z.pokaz_dlugo(t, 90.0)));
+            if let Some(d) = &mut z.dymek {
+                d.karta = karta;
+            }
         }
     }
     /// Przed meczem i po nim odzywa się zwykły zwierzak na pulpicie.
@@ -248,6 +264,8 @@ impl Widz {
             plan: None,
             rada: None,
             po_radzie: None,
+            wybor: None,
+            wybrana_lista: 0,
             ostatni_powod: 0,
             wynik: None,
         })
@@ -297,9 +315,9 @@ impl Widz {
         }
     }
     /// Słowa ustępują każdej odzywce i wracają, gdy zwierzak skończy mówić.
-    fn muzyka(&mut self, gra: Option<&media::Gra>, rytm: Option<media::Rytm>, wolno: bool) {
+    fn muzyka(&mut self, gra: Option<&media::Gra>, film: Option<media::Gra>, rytm: Option<media::Rytm>, wolno: bool) {
         // Rytm miesza się z odgłosami gry, więc o tym, czy to piosenka, decyduje jej źródło.
-        let slowa = crate::slowa::dla(gra.filter(|_| wolno).map(|g| (g, media::piosenka())));
+        let slowa = crate::slowa::dla_filmu(gra.filter(|_| wolno).map(|g| (g, media::z_youtube() || media::piosenka())), film);
         self.spiewa = gra.is_some() && slowa.0.is_some();
         let cicho = self.cicho();
         let razem = self.kto.len() > 1 && self.kto.iter().all(|k| k.z.moze_spiewac());
@@ -346,34 +364,82 @@ impl Widz {
         // Przy kartach dymek z radą i tak wisi, dopóki trwa wybór.
         if self.karty.is_none() {
             self.rada = None;
-            // Na ekranie ładowania nie ma jeszcze czego kupować, ale jest lista na cały mecz.
-            let lista = self.lista.clone().filter(|_| self.laduje);
-            let t = match &lista {
-                Some(l) => lista_zakupow(&mut self.kto[nr].z, l),
-                None => self.odpowiedz(),
+            if self.nastepna(nr) {
+                return true;
+            }
+            // Na ekranie ładowania nie ma jeszcze czego kupować, ale są listy na cały mecz.
+            if let Some(l) = self.lista.clone().filter(|_| self.laduje) {
+                self.o_listach(nr, &l);
+                return true;
+            }
+            let teraz = match liga::teraz() {
+                _ if self.wynik.is_some() => "Mecz się skończył, więc sklep zamknięty.",
+                Teraz::Licze => "Jeszcze liczę. Kliknij mnie za chwilę.",
+                Teraz::Wylaczone => "Podpowiedzi są wyłączone. Włącza się je w moim oknie, na karcie Pomocnik.",
+                Teraz::BezDanych => "Do tego meczu nie mam danych, więc nic nie podpowiem.",
+                Teraz::Pelny => "Plecak pełny! Już nic więcej nie kupuję.",
+                Teraz::Rada(r, drogi) => {
+                    // Krótko i wprost, bez żartów: ktoś pyta w środku gry.
+                    let powod = r.powod.map(|p| self.sekcja(0, p)).unwrap_or_default();
+                    let zdanie = if powod.is_empty() && drogi.len() > 1 { ZMIANA } else { &powod };
+                    self.pokaz_drogi(nr, format!("{} {powod}", pytany(&r)), karta_rady(&r, &drogi, zdanie), &drogi);
+                    return true;
+                }
             };
-            self.mow(nr, t, None);
-            // Do spokojnego przeczytania w środku gry.
+            self.mow(nr, teraz.into(), None);
             if let Some(d) = &mut self.kto[nr].z.dymek {
-                d.zostalo = if lista.is_some() { 20.0 } else { 9.0 };
+                d.zostalo = 9.0;
             }
         }
         true
     }
-    /// Krótko i wprost, bez żartów: ktoś pyta w środku gry.
-    fn odpowiedz(&mut self) -> String {
-        if self.wynik.is_some() {
-            return "Mecz się skończył, więc sklep zamknięty.".into();
+    /// Mówi zdanie zamienione na ikonki; bez obrazków zostaje sam tekst. `cele` = dokąd prowadzi każda karta.
+    fn pokaz_karte(&mut self, nr: usize, t: String, karta: Option<Box<Karta>>, cele: Vec<(Option<usize>, u32)>, sekund: f32) {
+        self.mow(nr, t, None);
+        if let Some(d) = &mut self.kto[nr].z.dymek {
+            self.wybor = karta.as_ref().filter(|k| k.drogi.len() + k.listy.len() > 1).map(|_| (nr, d.nr, cele));
+            // Tyle, żeby spokojnie przeczytać w środku gry.
+            (d.karta, d.zostalo) = (karta, sekund);
         }
-        let r = match liga::teraz() {
-            Teraz::Licze => return "Jeszcze liczę. Kliknij mnie za chwilę.".into(),
-            Teraz::Wylaczone => return "Podpowiedzi są wyłączone. Włącza się je w moim oknie, na karcie Pomocnik.".into(),
-            Teraz::BezDanych => return "Do tego meczu nie mam danych, więc nic nie podpowiem.".into(),
-            Teraz::Pelny => return "Plecak pełny! Już nic więcej nie kupuję.".into(),
-            Teraz::Rada(r) => r,
+    }
+    fn pokaz_drogi(&mut self, nr: usize, t: String, karta: Option<Box<Karta>>, drogi: &[Droga]) {
+        let nazwa = |d: &Droga| match rady::nazwa(d.jaka, d.inna.as_deref()) {
+            (tytul, opis) if d.jaka == "quest?" => format!("{tytul}, {opis}"),
+            (tytul, _) => tytul,
         };
-        let t = pytany(&r);
-        r.powod.map_or(t.clone(), |p| format!("{t} {}", self.sekcja(0, p)))
+        let inne: String = drogi.iter().skip(1).map(|d| format!(" Albo {}: „{}”.", nazwa(d), d.teraz.nazwa)).collect();
+        // Odpowiedź na przeciwników należy do listy z pierwszej karty, także gdy ramka minęła po drodze inną listę.
+        let cele = drogi.iter().map(|d| (d.nr.or(drogi[0].nr), d.cel)).collect();
+        self.pokaz_karte(nr, format!("{}{inne}", t.trim_end()), karta, cele, 9.0);
+    }
+    fn o_listach(&mut self, nr: usize, l: &Lista) {
+        let t = lista_zakupow(&mut self.kto[nr].z, l);
+        let mut karta = karta_listy(&t, l);
+        if let Some(k) = karta.as_mut().filter(|k| !k.listy.is_empty()) {
+            k.stopka = format!("{} {ZMIANA}", k.stopka).trim_start().into();
+            k.wybrana = self.wybrana_lista;
+        }
+        self.pokaz_karte(nr, t, karta, l.listy.iter().enumerate().map(|(i, z)| (Some(i), z.rzeczy[0].nr)).collect(), 20.0);
+    }
+    /// Kliknięcie, gdy wybór jeszcze wisi, przenosi ramkę na następną kartę, i to ona jest odtąd drogą gracza.
+    fn nastepna(&mut self, nr: usize) -> bool {
+        let Some((czyj, dymek, cele)) = self.wybor.take() else { return false };
+        let Some(mut k) = self.kto[nr].z.dymek.as_mut().filter(|d| (czyj, dymek) == (nr, d.nr)).and_then(|d| d.karta.take()) else { return false };
+        k.wybrana = (k.wybrana + 1) % cele.len();
+        liga::wybierz_droge(cele[k.wybrana]);
+        if !k.listy.is_empty() {
+            self.wybrana_lista = k.wybrana;
+        }
+        let (tytul, opis) = k.drogi.iter().map(|d| (&d.tytul, &d.opis)).chain(k.listy.iter().map(|l| (&l.tytul, &l.opis))).nth(k.wybrana).unwrap();
+        // Dwie listy „inaczej” różnią się tylko opisem.
+        k.tekst = if tytul.ends_with("inaczej") { format!("Wybrane: {tytul}, {opis}.") } else { format!("Wybrane: {tytul}.") };
+        let sekund = if k.listy.is_empty() { 9.0 } else { 20.0 };
+        self.pokaz_karte(nr, k.tekst.clone(), Some(k), cele, sekund);
+        if let Some(d) = &mut self.kto[nr].z.dymek {
+            // To ten sam dymek z ramką gdzie indziej, więc nie wchodzi od nowa.
+            d.wiek = 1.0;
+        }
+        true
     }
     fn nowina(&mut self, n: Wiesc) {
         match n {
@@ -416,11 +482,11 @@ impl Widz {
                     }
                 }
             }
-            Wiesc::Przedmiot { postac, rada } => {
+            Wiesc::Przedmiot { postac, rada, drogi } => {
                 if self.wynik.is_some() {
                     // Po meczu nie ma już czego kupować.
                 } else if self.cicho() {
-                    self.o_przedmiocie(postac, &rada);
+                    self.o_przedmiocie(postac, &rada, &drogi);
                 } else {
                     self.rada = Some((postac, 0.0));
                 }
@@ -449,9 +515,11 @@ impl Widz {
     fn cicho(&self) -> bool {
         self.karty.is_none() && self.kto.iter().all(|k| k.z.bez_odzywki())
     }
-    fn o_przedmiocie(&mut self, postac: String, r: &Rada) {
-        let t = self.zdanie_o_przedmiocie(&postac, r);
-        self.mow(0, t, None);
+    fn o_przedmiocie(&mut self, postac: String, r: &Rada, drogi: &[Droga]) {
+        // Powód raz na przedmiot, nie przy każdej jego części.
+        let powod = r.powod.filter(|_| std::mem::replace(&mut self.ostatni_powod, r.nr) != r.nr).map(|p| self.sekcja(0, p)).unwrap_or_default();
+        let t = format!("{} {powod}", self.zdanie_o_przedmiocie(&postac, r));
+        self.pokaz_drogi(0, t, karta_rady(r, drogi, &powod), drogi);
         self.po_radzie = Some((postac, 0.0));
     }
     fn zdanie_o_przedmiocie(&mut self, postac: &str, r: &Rada) -> String {
@@ -460,27 +528,19 @@ impl Widz {
         }
         let sekcja = if r.caly { "przedmiot" } else if r.kup.is_some() { "skladnik" } else { "brakuje" };
         let t = self.sekcja(0, sekcja).replace("{postac}", postac).replace("{przedmiot}", &r.cel).replace("{ile}", &r.brakuje.to_string());
-        let t = t.replace("{skladnik}", r.kup.as_deref().unwrap_or_default());
-        // Powód raz na przedmiot, nie przy każdej jego części.
-        match r.powod.filter(|_| self.ostatni_powod != r.nr) {
-            Some(p) => {
-                self.ostatni_powod = r.nr;
-                format!("{t} {}", self.sekcja(0, p))
-            }
-            None => t,
-        }
+        t.replace("{skladnik}", r.kup.as_deref().unwrap_or_default())
     }
     /// Ładowanie i karty; także wtedy, gdy zwierzak dopiero wrócił do rogu.
     fn chwila(&mut self, laduje: bool, karty: Option<Wybor>, lista: Option<Lista>) {
         if laduje != self.laduje {
             (self.laduje, self.do_ciekawostki) = (laduje, 9.0);
+            // Mecz ruszył, więc listy ustępują pierwszej radzie.
+            for d in self.kto.iter_mut().filter_map(|k| k.z.dymek.as_mut()).filter(|d| d.karta.is_some() && !laduje) {
+                d.zostalo = d.zostalo.min(0.2);
+            }
             if let Some(l) = lista.filter(|_| laduje) {
-                let t = lista_zakupow(&mut self.kto[0].z, &l);
-                self.mow(0, t, None);
-                // Potem przychodzi czas na ciekawostki, a lista wraca po kliknięciu.
-                if let Some(d) = &mut self.kto[0].z.dymek {
-                    d.zostalo = 20.0;
-                }
+                // Potem przychodzi czas na ciekawostki, a listy wracają po kliknięciu.
+                self.o_listach(0, &l);
                 self.lista = Some(l);
             } else if laduje {
                 let t = self.sekcja(0, "ladowanie");
@@ -491,8 +551,9 @@ impl Widz {
             if let Some(w) = &karty {
                 // Rada, której nie dało się doczytać, wraca po wyborze karty.
                 self.rada = self.rada.take().or(self.po_radzie.take().filter(|r| r.1 < 4.0));
-                let t = o_kartach(&mut self.kto[0].z, w);
-                self.mow(0, t, None);
+                // Wisi, dopóki wiszą karty.
+                let k = o_kartach(w);
+                self.pokaz_karte(0, format!("{}: „{}”.", k.tekst, w.karta.0), Some(k), vec![], 60.0);
             } else if let Some(d) = &mut self.kto[0].z.dymek {
                 d.zostalo = d.zostalo.min(0.2);
             }
@@ -522,8 +583,8 @@ impl Widz {
         let cicho = self.cicho();
         if cicho && let Some((postac, czeka)) = self.rada.take() {
             // Liczy się to, co radzi teraz, a po długim czekaniu gracz jest już w walce.
-            if czeka < 40.0 && let Teraz::Rada(r) = liga::teraz() {
-                self.o_przedmiocie(postac, &r);
+            if czeka < 40.0 && let Teraz::Rada(r, drogi) = liga::teraz() {
+                self.o_przedmiocie(postac, &r, &drogi);
             }
         } else if cicho && let Some((t, _)) = self.plan.take_if(|p| p.1 > 6.0) {
             self.mow(0, t, None);
@@ -562,26 +623,70 @@ impl Widz {
         }
     }
 }
+/// Podpowiedź, jak pójść inną drogą.
+const ZMIANA: &str = "Kliknij mnie, żeby zmienić wybór.";
+fn o_sklepie(l: &Lista) -> &'static str {
+    match l.listy.len() {
+        _ if !l.w_sklepie => "",
+        1 => "Jest też w sklepie gry.",
+        _ => "Wszystkie są też w sklepie gry.",
+    }
+}
 pub fn lista_zakupow(z: &mut Silnik, l: &Lista) -> String {
     let mut t = tekst(z, z.g.id, "lista").replace("{postac}", &l.postac);
-    for (i, r) in l.rzeczy.iter().enumerate() {
-        t += &format!("\n{}. {r}", i + 1);
+    if let [jedna] = &l.listy[..] {
+        for (i, r) in jedna.rzeczy.iter().enumerate() {
+            t += &format!("\n{}. {}", i + 1, r.nazwa);
+        }
+    } else {
+        // Samym tekstem całe listy zajęłyby pół ekranu, więc tylko początek każdej.
+        for z in &l.listy {
+            t += &format!("\n{}: {}…", z.tytul, z.rzeczy.iter().take(3).map(|r| r.nazwa.as_str()).collect::<Vec<_>>().join(", "));
+        }
     }
-    if !l.w_sklepie.is_empty() {
-        t += &format!("\nW sklepie gry: {}.", l.w_sklepie.join(", "));
-    }
-    t
+    format!("{t}\n{}", o_sklepie(l)).trim_end().into()
 }
-pub fn o_kartach(z: &mut Silnik, w: &Wybor) -> String {
-    let id = z.g.id;
-    let t = tekst(z, id, "karta").replace("{postac}", &w.postac).replace("{karta}", &w.karta.0);
-    let t = format!("{t} To ta {}.", w.karta.1);
-    let t = match &w.druga {
-        Some(d) => format!("{t} {}", tekst(z, id, "druga").replace("{karta}", &d.0)),
-        None => t,
-    };
-    let oceny: Vec<_> = w.oceny.iter().map(|(gdzie, o)| o.map_or(format!("{gdzie} bez oceny"), |o| format!("{gdzie} {o}"))).collect();
-    format!("{t} Oceny: {}.", oceny.join(", "))
+/// Te same listy z ikonkami; bez obrazków zostaje zwykły tekst.
+pub fn karta_listy(tekst: &str, l: &Lista) -> Option<Box<Karta>> {
+    l.listy[0].rzeczy[0].ikona.as_ref()?.wczytaj()?;
+    // Nazwy są już przy ikonkach, więc z tekstu zostaje wstęp.
+    let mut k = Karta { tekst: tekst.lines().next()?.into(), stopka: o_sklepie(l).into(), ..Default::default() };
+    if let [jedna] = &l.listy[..] {
+        k.wiersze = jedna.rzeczy.iter().enumerate().map(|(i, r)| kafelek(r, format!("{}.", i + 1), String::new())).collect();
+    } else {
+        k.listy = l.listy.iter().map(|z| dymek::Lista { tytul: z.tytul.clone(), opis: z.opis.clone(), ikony: z.rzeczy.iter().filter_map(obrazek).collect() }).collect();
+    }
+    Some(Box::new(k))
+}
+/// Co kupić teraz: drogi do wyboru, a gdy jest tylko jedna, ikonka, nazwa, co daje i ile kosztuje. Pod spodem, co z tego będzie i co można wziąć zamiast.
+pub fn karta_rady(r: &Rada, drogi: &[Droga], powod: &str) -> Option<Box<Karta>> {
+    obrazek(&r.teraz)?;
+    if drogi.len() > 1 && !r.brak_miejsca {
+        let droga = |d: &Droga| {
+            let (tytul, opis) = rady::nazwa(d.jaka, d.inna.as_deref());
+            let cena = if d.teraz.brakuje { format!("brak {}", d.teraz.zloto) } else { d.teraz.zloto.to_string() };
+            dymek::Droga { tytul, opis, teraz: kafelek(&d.teraz, String::new(), cena), potem: d.potem.iter().filter_map(obrazek).collect() }
+        };
+        return Some(Box::new(Karta { tekst: powod.into(), drogi: drogi.iter().map(droga).collect(), ..Default::default() }));
+    }
+    let reszta = |p: &Pozycja, przed: &str| kafelek(p, przed.into(), if p.zloto == 0 { String::new() } else if p.brakuje { format!("+{}", p.zloto) } else { p.zloto.to_string() });
+    let cena = if r.teraz.brakuje { format!("brakuje {}", r.teraz.zloto) } else { r.teraz.zloto.to_string() };
+    let duzy = kafelek(&r.teraz, String::new(), cena);
+    let tekst = if r.brak_miejsca { "Plecak pełny. Najpierw sprzedaję coś małego." } else { powod };
+    let wiersze = [(&r.potem, "potem"), (&r.albo, "albo")].into_iter().filter_map(|(p, przed)| Some(reszta(p.as_ref()?, przed))).collect();
+    Some(Box::new(Karta { tekst: tekst.into(), duzy: Some(duzy), wiersze, ..Default::default() }))
+}
+fn obrazek(p: &Pozycja) -> Option<tiny_skia::Pixmap> {
+    p.ikona.as_ref()?.wczytaj()
+}
+fn kafelek(p: &Pozycja, przed: String, cena: String) -> Przedmiot {
+    Przedmiot { ikona: obrazek(p), przed, nazwa: p.nazwa.clone(), opis: p.daje.clone(), cena }
+}
+/// Karty do wyboru jednym spojrzeniem: ich oceny w tej samej kolejności co w grze, a ta wybrana w ramce.
+pub fn o_kartach(w: &Wybor) -> Box<Karta> {
+    let ktora = if w.karta.1 == "środkowa" { "środkową".into() } else { format!("tę {}", w.karta.1) };
+    let wybrana = w.oceny.iter().position(|o| o.0 == w.karta.0).unwrap_or(0);
+    Box::new(Karta { tekst: format!("Biorę {ktora}"), oceny: w.oceny.clone(), wybrana, ..Default::default() })
 }
 pub fn pytany(r: &Rada) -> String {
     match &r.kup {

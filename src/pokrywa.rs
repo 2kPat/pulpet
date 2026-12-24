@@ -45,12 +45,14 @@ pub struct Warstwa {
     grudki: Vec<Grudka>,
     spada: f32,
     nisko: bool,
+    /// Leży na oknie, którego nie widać: zwierzak tam nie chodzi.
+    pub zaslonieta: bool,
 }
 impl Warstwa {
     pub fn nowa(id: isize, rodzaj: Rodzaj, x0: f32, x1: f32, y: f32, dpi: f32) -> Self {
         let maks = dpi * match rodzaj { Rodzaj::Dol => 26.0, Rodzaj::Okno => 15.0, Rodzaj::Nawis => 9.0 };
         let n = ((x1 - x0) / KOLUMNA).ceil().max(1.0) as usize + 1;
-        Warstwa { id, rodzaj, x0, x1, y, h: vec![0.0; n], maks, dpi, zmiana: false, przybylo: 0.0, ruch: [(0.0, 0.0); 2], nawroty: 0.0, grudki: vec![], spada: 0.0, nisko: false }
+        Warstwa { id, rodzaj, x0, x1, y, h: vec![0.0; n], maks, dpi, zmiana: false, przybylo: 0.0, ruch: [(0.0, 0.0); 2], nawroty: 0.0, grudki: vec![], spada: 0.0, nisko: false, zaslonieta: false }
     }
     /// Docelowa grubość kolumny: łagodne fale, a przy brzegach okna śnieg się zaokrągla.
     fn granica(&self, i: usize) -> f32 {

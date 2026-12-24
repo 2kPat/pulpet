@@ -122,8 +122,12 @@ Jeśli w bajce zabraknie dzielnego tygrysa, to ja mam wolny wieczór.
 [film_straszny]
 Tygrys się nie boi! Ale kolega pyta, czy możesz zapalić lampkę.
 Siedzę pod klapką kartonu, bo stąd po prostu lepiej widać.
+To nie ja piszczę! To podłoga. Podłoga okropnie się boi.
+Zaraz ryknę na tego potwora! Tylko potrzymaj mnie za łapę. Mocniej.
 [film_smieszny]
 Pfrrr! Parsknąłem i tym razem wcale nie na powitanie!
+Ha-ha-grrr! Tygrys śmieje się całym brzuchem i macha łapami!
+Wypadłem ze śmiechu z kartonu! Karton też się śmieje, aż mu klapki latają!
 [film_nauka]
 Zapamiętam to i opowiem w dżungli. Będę profesorem w paski!
 [film_podroze]
@@ -140,6 +144,14 @@ Karton podskakuje! Ja w nim siedzę, więc też podskakuję!
 Ta melodia skrada się na miękkich łapach. Szacunek, koleżanko.
 Spokojnie jak w rzece w upał, kiedy wystaje mi tylko głowa.
 Łowcy też się wzruszają. Proszę nie patrzeć na moje wąsy.
+[piosenka_smutna]
+Ryknę później. Teraz mam ściśnięte gardło.
+Paski mi się zgarbiły. Tak, paski też mogą.
+
 [piosenka_swieta]
 Kuzyni z Syberii nucą to pewnie po brzuch w śniegu. Bez szalików!
 Poluję na pierwszą gwiazdkę! I na karton po prezencie.
+[film_smutny]
+Łowcy nie płaczą! To moje wąsy przeciekają. Podaj chusteczkę, szybko.
+Możesz się wtulić, mam dużo futra. Ja też się wtulę, tak dla towarzystwa.
+Pożyczyłbym im mój karton. W kartonie każdy smutek robi się mniejszy. Chlip.

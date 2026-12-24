@@ -1,23 +1,43 @@
-//! Próba ręczna: czy zwierzak widzi okna i ikony oraz czy ikona wraca dokładnie na swoje miejsce.
+//! Próba ręczna na prawdziwym pulpicie: stawia ikony na zajętych miejscach, tak jak robił to zwierzak, i sprawdza,
+//! czy sprzątanie oddaje CAŁY układ. Nie wypisuje nazw. Zawsze kończy pełnym przywróceniem.
+//! Z argumentem `jedna` przesuwa tylko jedną ikonę na wolne miejsce obok i sprawdza też odpowiedź „Nie”.
 use zwierzak::{pulpit::Pulpit, silnik::Swiat};
 fn main() {
     unsafe {
         let _ = windows::Win32::UI::HiDpi::SetProcessDpiAwarenessContext(windows::Win32::UI::HiDpi::DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2);
         let _ = windows::Win32::System::Com::CoInitializeEx(None, windows::Win32::System::Com::COINIT_APARTMENTTHREADED);
+        // Bez tego widać tylko ikony niezasłonięte przez okna.
+        std::env::set_var("ZWIERZAK_PROBA", "1");
     }
+    let czekaj = || std::thread::sleep(std::time::Duration::from_millis(1100));
+    let miejsca = |p: &mut Pulpit| p.ikony().iter().map(|i| (i.srodek.0 as i32, i.srodek.1 as i32)).collect::<Vec<_>>();
     let mut p = Pulpit::default();
-    for o in p.okna() {
-        println!("okno {:?} powiększone={} aktywne={}", o.r, o.powiekszone, o.aktywne);
+    let start = miejsca(&mut p);
+    println!("ikon: {}", start.len());
+    if std::env::args().nth(1).as_deref() == Some("jedna") {
+        let Some(i) = p.ikony().into_iter().find(|i| i.wolne.1 > 40.0) else { return println!("brak ikony z wolnym miejscem po prawej") };
+        let ile = |a: &[(i32, i32)], b: &[(i32, i32)]| a.iter().zip(b).filter(|(a, b)| a != b).count();
+        p.ustaw_ikone(i.id, (i.srodek.0 + i.wolne.1.min(110.0), i.srodek.1));
+        czekaj();
+        println!("coś doszło: {}, psot: {}, ruszonych: {}", p.rozlicz(), p.psoty, p.ruszone.len());
+        println!("zmieniło miejsce: {}", ile(&start, &miejsca(&mut p)));
+        p.niech_zostanie();
+        println!("„Tak” po wcześniejszym „Nie”: {:?}, zmienione dalej: {}", p.ikony_na_miejsce(false), ile(&start, &miejsca(&mut p)));
+        println!("z menu: {:?}", p.ikony_na_miejsce(true));
+        czekaj();
+        println!("nie na swoim miejscu: {}, na liście zostało: {}", ile(&start, &miejsca(&mut p)), p.ruszone.len());
+        return;
     }
-    let i = p.ikony();
-    println!("widocznych ikon: {}", i.len());
-    let Some(i) = i.last().cloned() else { return };
-    println!("ikona przed: {:?}", i.srodek);
-    p.ustaw_ikone(i.id, (i.srodek.0 + 160.0, i.srodek.1));
-    std::thread::sleep(std::time::Duration::from_millis(400));
-    println!("ruszonych: {}", p.ruszone.len());
-    println!("odłożonych: {}", p.ikony_na_miejsce());
-    std::thread::sleep(std::time::Duration::from_millis(400));
-    let po = p.ikony();
-    println!("wróciła: {}", po.iter().any(|q| q.srodek == i.srodek));
+    let zle = |a: &[(i32, i32)], b: &[(i32, i32)]| a.iter().zip(b).filter(|(a, b)| a != b).count();
+    for (kto, na) in [(0, 1), (start.len() - 1, 2), (3, start.len() / 2)] {
+        let i = p.ikony();
+        let cel = i[na].srodek;
+        p.ustaw_ikone(i[kto].id, cel);
+        czekaj();
+    }
+    let po = miejsca(&mut p);
+    println!("ruszone ręką zwierzaka: 3, a miejsce zmieniło: {}", zle(&start, &po));
+    println!("(wróciło, nie wróciło) = {:?}", p.ikony_na_miejsce(true));
+    czekaj();
+    println!("nie na swoim miejscu po sprzątaniu: {}", zle(&start, &miejsca(&mut p)));
 }

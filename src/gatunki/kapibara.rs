@@ -106,7 +106,7 @@ impl Postac for Zwierzak {
     }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         // Ciężkie powieki: spokój ponad wszystko.
-        if z.radosc <= 0.5 && z.sen <= 0.5 && z.mrug <= 0.7 {
+        if z.radosc <= 0.5 && z.sen <= 0.5 && z.mrug <= 0.7 && z.typ == Default::default() {
             for ((x, y), s) in self.oczy().into_iter().zip([1.0, -1.0]) {
                 p.grupa(|p| {
                     p.skaluj(1.0, 1.0 - z.mrug * 0.8, x, y + 4.0);

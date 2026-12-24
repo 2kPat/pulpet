@@ -87,6 +87,10 @@ impl Postac for Papuga {
     fn wzor_glowy(&self, p: &mut Plotno, _z: &Poza) {
         (self.glowa)(p);
     }
+    fn kolor_powieki(&self) -> Option<u32> {
+        // Falista ma wokół oczu fale, więc z obrazka wychodziłby raz żółty, raz czarny.
+        self.woskowka.map(|_| 0xFFE760)
+    }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         let o = z.pysk.max(z.radosc * 0.75);
         let zal = z.smutek.max(z.zlosc) * (1.0 - o);

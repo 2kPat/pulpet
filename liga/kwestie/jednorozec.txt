@@ -40,10 +40,6 @@ Ogłaszam, że ten mecz był tylko legendą. W legendy mało kto wierzy.
 Masz szczyptę mojego brokatu. Na smutku też się trzyma, sprawdzałem.
 Na smutne zakończenia też się klaszcze. Czasem nawet dłużej.
 
-[karta]
-Jako {postac} biorę „{karta}”. Błyszczy prawie jak ja. Prawie.
-{postac}? Celuję rogiem w „{karta}” i od razu iskrzy.
-
 [przedmiot]
 W roli głównej {postac}, w kopytku „{przedmiot}”. Tak bym to wystawił.
 Jako {postac} biorę „{przedmiot}”. To pasuje do rogu, a innych warunków nie mam.

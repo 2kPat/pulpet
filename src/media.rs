@@ -1,6 +1,7 @@
 //! Co gra w komputerze: film, stream albo piosenka, jaki ma tytuł i gdzie są uderzenia rytmu.
-//! Wszystko dzieje się w pamięci tego komputera: dźwięk nie jest nagrywany, obraz i tytuły filmów nigdzie nie wychodzą.
+//! Wszystko dzieje się w pamięci tego komputera: dźwięk i obraz nie są nagrywane i nigdzie nie wychodzą.
 //! Tytuł i wykonawcę piosenki wysyła do bazy LRCLIB tylko `slowa.rs`, gdy włączone są „Prawdziwe słowa piosenek”.
+//! Z filmów pyta tak wyłącznie o te z YouTube, których tytuł wygląda na piosenkę (`domysl`).
 use std::{
     collections::VecDeque,
     sync::{
@@ -111,6 +112,23 @@ static INNI: Mutex<Option<Instant>> = Mutex::new(None);
 static CISZA: AtomicBool = AtomicBool::new(false);
 /// Czy to na pewno piosenka: tylko wtedy jej tytuł może pójść do bazy słów.
 static TO_PIOSENKA: AtomicBool = AtomicBool::new(false);
+/// To, co gra, jest filmem z YouTube.
+static Z_YOUTUBE: AtomicBool = AtomicBool::new(false);
+/// Film „Ktoś - Coś” z YouTube, o którym jeszcze nie wiadomo, czy to piosenka. Rozstrzyga rytm albo to, że baza zna jej słowa.
+static DOMYSL: Mutex<Option<Gra>> = Mutex::new(None);
+/// Tytuł i kanał, które baza rozpoznała jako piosenkę.
+static ZNANA: Mutex<Option<(String, String)>> = Mutex::new(None);
+pub fn z_youtube() -> bool {
+    Z_YOUTUBE.load(Relaxed)
+}
+pub fn domysl() -> Option<Gra> {
+    DOMYSL.lock().ok()?.clone()
+}
+pub fn to_piosenka(g: &Gra) {
+    if let Ok(mut z) = ZNANA.lock() {
+        *z = Some((g.tytul.clone(), g.wykonawca.clone()));
+    }
+}
 pub fn piosenka() -> bool {
     TO_PIOSENKA.load(Relaxed)
 }
@@ -157,6 +175,11 @@ const NIE_PIOSENKA: [&str; 26] = [
 pub fn slowa(s: &str) -> String {
     let t: String = s.to_lowercase().chars().map(|c| if c.is_alphanumeric() { c } else { ' ' }).collect();
     format!(" {} ", t.split_whitespace().collect::<Vec<_>>().join(" "))
+}
+/// „Zespół - Utwór (making of)” to film o piosence, a nie ona sama.
+pub fn o_piosence(tytul: &str) -> bool {
+    let t = slowa(tytul);
+    ["making of", "behind the scenes", "lesson", "lekcja", "parodia", "parody", "how to play", "jak zagrać", "tabs", "chords", "akordy", "za kulisami", "analiza"].iter().any(|x| t.contains(&format!(" {x} ")))
 }
 /// Serwis z muzyką albo kanał wytwórni. Reszta (własne nagranie, podcast w przeglądarce) musi dopiero pokazać wyraźny rytm, zanim zapytamy o jej słowa.
 fn wydana(program: &str, wykonawca: &str) -> bool {
@@ -301,9 +324,12 @@ impl Rytmista {
 
 /// Wszystkie włączone wyjścia dźwięku. Słuchawki dla graczy mają dwa: na grę i na rozmowy, a muzyka nie zawsze gra na domyślnym.
 fn wyjscia() -> windows::core::Result<Vec<IMMDevice>> {
+    urzadzenia(eRender)
+}
+fn urzadzenia(kierunek: EDataFlow) -> windows::core::Result<Vec<IMMDevice>> {
     unsafe {
         let e: IMMDeviceEnumerator = CoCreateInstance(&MMDeviceEnumerator, None, CLSCTX_ALL)?;
-        let l = e.EnumAudioEndpoints(eRender, DEVICE_STATE_ACTIVE)?;
+        let l = e.EnumAudioEndpoints(kierunek, DEVICE_STATE_ACTIVE)?;
         (0..l.GetCount()?).map(|i| l.Item(i)).collect()
     }
 }
@@ -369,9 +395,9 @@ fn nazwa_programu(pid: u32) -> Option<String> {
     }
 }
 /// Każdy program z otwartym dźwiękiem: numer procesu i sesja.
-fn sesje(mut co: impl FnMut(u32, &IAudioSessionControl2)) -> windows::core::Result<()> {
+fn sesje(kierunek: EDataFlow, mut co: impl FnMut(u32, &IAudioSessionControl2)) -> windows::core::Result<()> {
     unsafe {
-        for d in wyjscia()? {
+        for d in urzadzenia(kierunek)? {
             // Jedno wadliwe wyjście nie zasłania pozostałych.
             let mut kazda = || {
                 let l = d.Activate::<IAudioSessionManager2>(CLSCTX_ALL, None)?.GetSessionEnumerator()?;
@@ -392,18 +418,26 @@ fn sesje(mut co: impl FnMut(u32, &IAudioSessionControl2)) -> windows::core::Resu
 /// Programy, które właśnie wydają dźwięk.
 fn slychac() -> windows::core::Result<Vec<String>> {
     let mut wynik = vec![];
-    sesje(|pid, _| wynik.extend(nazwa_programu(pid)))?;
+    sesje(eRender, |pid, _| wynik.extend(nazwa_programu(pid)))?;
     Ok(wynik)
+}
+/// Procesy, które właśnie grają albo słuchają mikrofonu.
+pub fn uzywa_dzwieku() -> Vec<u32> {
+    let mut wynik = vec![];
+    for kierunek in [eRender, eCapture] {
+        let _ = sesje(kierunek, |pid, _| wynik.push(pid));
+    }
+    wynik
 }
 /// Czy słychać cokolwiek poza nami i dźwiękami Windows (te mają numer 0).
 fn slychac_innych() -> bool {
     let mut tak = false;
-    let _ = sesje(|pid, s| {
+    let _ = sesje(eRender, |pid, s| {
         tak |= pid != 0 && pid != std::process::id() && s.cast::<IAudioMeterInformation>().and_then(|m| unsafe { m.GetPeakValue() }).is_ok_and(|g| g > 0.004);
     });
     tak
 }
-const PRZEGLADARKI: [&str; 7] = ["brave.exe", "chrome.exe", "msedge.exe", "firefox.exe", "opera.exe", "vivaldi.exe", "zen.exe"];
+pub const PRZEGLADARKI: [&str; 7] = ["brave.exe", "chrome.exe", "msedge.exe", "firefox.exe", "opera.exe", "vivaldi.exe", "zen.exe"];
 const ODTWARZACZE: [&str; 7] = ["vlc.exe", "mpv.exe", "mpc-hc64.exe", "mpc-hc.exe", "mpc-be64.exe", "potplayermini64.exe", "kodi.exe"];
 /// Okno z tytułem filmu na pasku, a jak takiego nie ma, najwyższe okno przeglądarki; bez tytułu: Discord albo odtwarzacz.
 fn okno_filmu(tytul: &str) -> isize {
@@ -531,6 +565,64 @@ impl Discord {
 }
 
 // ---------- Wątek ----------
+/// Czy któreś okno pokazuje ten film na YouTube: Windows podaje sam tytuł, bez strony. W pasku okna jest „Tytuł - YouTube - Brave”.
+/// `Some(false)`: widać okno z tym tytułem, ale z innej strony; `None`: nie widać żadnego.
+fn w_oknie_youtube(tytul: &str) -> Option<bool> {
+    unsafe extern "system" fn zbierz(h: HWND, l: LPARAM) -> BOOL {
+        let mut b = [0u16; 512];
+        unsafe {
+            let n = if IsWindowVisible(h).as_bool() { GetWindowTextW(h, &mut b) as usize } else { 0 };
+            if n > 0 {
+                (*(l.0 as *mut Vec<String>)).push(String::from_utf16_lossy(&b[..n]));
+            }
+        }
+        true.into()
+    }
+    let mut okna: Vec<String> = vec![];
+    let _ = unsafe { EnumWindows(Some(zbierz), LPARAM(&mut okna as *mut _ as isize)) };
+    let znane: Vec<bool> = okna.iter().filter_map(|o| to_okno_youtube(o, tytul)).collect();
+    (!znane.is_empty()).then(|| znane.contains(&true))
+}
+/// Pasek musi się zaczynać tytułem (przed nim bywa tylko liczba powiadomień), a zaraz po nim ma być „ - YouTube”.
+fn to_okno_youtube(okno: &str, tytul: &str) -> Option<bool> {
+    let (o, t) = (slowa(okno), slowa(tytul));
+    let (przed, po) = o.split_once(&t).filter(|_| !t.trim().is_empty())?;
+    przed.trim().bytes().all(|b| b.is_ascii_digit()).then(|| okno.contains(" - YouTube") && po.starts_with("youtube "))
+}
+/// Pamięta, że to film z YouTube, także gdy karta jest w tle.
+#[derive(Default)]
+struct YouTube {
+    tytul: String,
+    jest: bool,
+    /// Widać okno, które to potwierdza. Do tego czasu pasek okna może temu zaprzeczyć, bo zmienia się później niż tytuł.
+    pewne: bool,
+    /// Kiedy skończy się ten film: następny, który rusza zaraz po nim, też jest z YouTube.
+    koniec: Option<Instant>,
+}
+impl YouTube {
+    fn krok(&mut self, tytul: &str, zostalo: Option<f32>, teraz: Instant, w_oknie: impl Fn(&str) -> Option<bool>) -> bool {
+        if self.tytul != tytul {
+            let zaraz_po = self.koniec.take().is_some_and(|k| teraz + Duration::from_secs(3) >= k && teraz <= k + Duration::from_secs(12));
+            (self.jest, self.pewne, self.tytul) = (self.jest && zaraz_po, false, tytul.into());
+        }
+        if !self.pewne {
+            match w_oknie(tytul) {
+                Some(jest) => (self.jest, self.pewne) = (jest, jest),
+                None => {}
+            }
+        }
+        // Tuż po końcu zegar bywa już pusty, a następny film jeszcze się nie zgłosił.
+        if let Some(z) = zostalo.filter(|z| (0.0..36000.0).contains(z)) {
+            self.koniec = Some(teraz + Duration::from_secs_f32(z));
+        }
+        self.jest
+    }
+}
+fn przegladarka(program: &str) -> bool {
+    let p = program.to_lowercase();
+    // Firefox podaje zamiast nazwy ciąg znaków, a „msedge” bywa też małym odtwarzaczem Windows.
+    ["brave", "chrome", "msedge", "firefox", "opera", "vivaldi", "zen", "308046b0af4a39cb"].iter().any(|x| p.contains(x)) && !p.contains("youtube")
+}
 fn opis(s: &Sesja) -> windows::core::Result<(String, String, String, String, f32)> {
     let (m, t) = (s.TryGetMediaPropertiesAsync()?.join()?, s.GetTimelineProperties()?);
     Ok((s.SourceAppUserModelId()?.to_string_lossy(), m.Title()?.to_string_lossy(), m.Artist()?.to_string_lossy(), m.AlbumTitle()?.to_string_lossy(), (t.EndTime()?.duration - t.StartTime()?.duration) as f32 / 1e7))
@@ -550,7 +642,7 @@ fn zegar_sesji(s: &Sesja) -> Option<Zegar> {
 /// Pierwsza grająca sesja, której nie pomijamy; ta wskazana przez Windows ma pierwszeństwo.
 /// Spotify zgłasza „gra” także wtedy, gdy gra na telefonie, więc liczy się tylko, kiedy słychać je tutaj.
 /// Co gra, z której sesji i czy to na pewno wydana piosenka.
-fn gra(m: &Menedzer) -> Option<(Werdykt, Gra, (Sesja, bool))> {
+fn gra(m: &Menedzer) -> Option<(Werdykt, Gra, (Sesja, bool, bool))> {
     let mut zegar = None;
     let sesje = m.GetCurrentSession().into_iter().chain(m.GetSessions().into_iter().flatten());
     let gra = sesje.filter(|s| s.GetPlaybackInfo().and_then(|i| i.PlaybackStatus()).is_ok_and(|x| x == Status::Playing)).find_map(|s| {
@@ -564,7 +656,7 @@ fn gra(m: &Menedzer) -> Option<(Werdykt, Gra, (Sesja, bool))> {
         zegar = zegar_sesji(&s);
         let pewna = wydana(&program, &wykonawca);
         let wykonawca = wykonawca.trim_end_matches(" - Topic").to_string();
-        (w != Werdykt::Pomin).then_some((w, Gra { co: if w == Werdykt::Film { Co::Film } else { Co::Muzyka }, tytul, wykonawca, okno: 0 }, (s, pewna)))
+        (w != Werdykt::Pomin).then_some((w, Gra { co: if w == Werdykt::Film { Co::Film } else { Co::Muzyka }, tytul, wykonawca, okno: 0 }, (s, pewna, przegladarka(&program))))
     });
     if let Ok(mut z) = ZEGAR.lock() {
         *z = zegar.filter(|_| gra.is_some());
@@ -600,6 +692,7 @@ pub fn pilnuj() {
         // Który tytuł rozstrzygamy ze słuchu i od kiedy.
         let mut nieznany: Option<(String, Instant, Option<Co>)> = None;
         let mut wynik: Option<Gra> = None;
+        let mut youtube = YouTube::default();
         // Tytuł i wykonawca, od których początku słucha rytmu.
         let mut slyszany = (String::new(), String::new());
         loop {
@@ -613,6 +706,9 @@ pub fn pilnuj() {
             let chce = CHCE.load(Relaxed);
             if chce == 0 {
                 (glosniki, m, sesja, wynik) = (None, None, None, None);
+                if let Ok(mut d) = DOMYSL.lock() {
+                    *d = None;
+                }
                 if let Ok(mut t) = TERAZ.lock() {
                     *t = (None, None);
                 }
@@ -662,6 +758,15 @@ pub fn pilnuj() {
                 m = Menedzer::RequestAsync().and_then(|o| o.join()).ok();
             }
             let (mut nowy, nowa) = m.as_ref().and_then(gra).map_or((None, None), |(w, g, s)| (Some((w, g)), Some(s)));
+            // Spotify, które odezwało się na chwilę, nie kasuje pamięci o filmie w tle.
+            if let Some((_, g)) = &nowy
+                && nowa.as_ref().is_some_and(|n| n.2)
+            {
+                let zostalo = ZEGAR.lock().ok().and_then(|z| *z).map(|z| (z.dlugosc - z.teraz()) / z.tempo.max(0.25));
+                Z_YOUTUBE.store(youtube.krok(&g.tytul, zostalo, kontrola, w_oknie_youtube), Relaxed);
+            } else {
+                Z_YOUTUBE.store(false, Relaxed);
+            }
             // Rytm poprzedniej piosenki nic nie mówi o nagraniu, które gra po niej.
             let od_nowa = nowy.as_ref().is_some_and(|n| n.1.tytul != slyszany.0 || n.1.wykonawca != slyszany.1) && {
                 let g = &nowy.as_ref().unwrap().1;
@@ -671,6 +776,7 @@ pub fn pilnuj() {
                 !pewna
             };
             sesja = nowa.map(|n| n.0).filter(|_| nowy.as_ref().is_some_and(|n| n.1.co == Co::Muzyka));
+            let mut domysl = None;
             if let Some((Werdykt::Rytm, g)) = &mut nowy {
                 if nieznany.as_ref().is_none_or(|n| n.0 != g.tytul) {
                     nieznany = Some((g.tytul.clone(), Instant::now(), None));
@@ -679,11 +785,24 @@ pub fn pilnuj() {
                 if n.2.is_none() && n.1.elapsed().as_secs() >= 9 {
                     n.2 = Some(if glosniki.as_ref().is_some_and(|x| x.r.pewnosc > 0.22) { Co::Muzyka } else { Co::Film });
                 }
+                if n.2 != Some(Co::Muzyka) && ZNANA.lock().is_ok_and(|z| z.as_ref().is_some_and(|z| z.0 == g.tytul && z.1 == g.wykonawca)) {
+                    n.2 = Some(Co::Muzyka);
+                    TO_PIOSENKA.store(true, Relaxed);
+                }
+                // Także gdy rozstrzygnął już rytm: zwierzak przejmuje piosenkę po chwili, a zaczęte szukanie ma się nie urwać.
+                if chce & 2 != 0 && z_youtube() && !o_piosence(&g.tytul) {
+                    domysl = Some(g.clone());
+                }
                 match n.2 {
                     Some(co) => g.co = co,
                     // Jeszcze słucha.
                     None => wynik = None,
                 }
+            }
+            if let Ok(mut d) = DOMYSL.lock()
+                && *d != domysl
+            {
+                *d = domysl;
             }
             let nasluch = nowy.as_ref().is_some_and(|(w, g)| *w == Werdykt::Rytm && nieznany.as_ref().is_some_and(|n| n.2.is_none()) || g.co == Co::Muzyka && chce & 2 != 0);
             let czeka = nowy.as_ref().is_some_and(|(w, _)| *w == Werdykt::Rytm) && nieznany.as_ref().is_some_and(|n| n.2.is_none());
@@ -732,6 +851,33 @@ mod testy {
         for (p, w, t, jest) in [("Spotify.exe", "Zespół", "", true), ("chrome", "Zespół - Topic", "", true), ("chrome", "ZespółVEVO", "", true), ("chrome", "Zespół", "Zespół - Utwór (Official Video)", true), ("zunemusic", "Zespół", "Audio z zebrania", false), ("zunemusic", "", "", false), ("chrome", "Jakiś kanał", "Mój tekst na urodziny", false)] {
             assert_eq!(wydana(p, w) || oficjalna(t), jest, "{p} {w}");
         }
+    }
+    #[test]
+    fn poznaje_film_z_youtube() {
+        for (okno, tytul, jest) in [
+            ("Zespół - Utwór (Official Video) - YouTube - Brave", "Zespół - Utwór (Official Video)", Some(true)),
+            ("(3) Zespół  -  Utwór - YouTube — Mozilla Firefox", "Zespół - Utwór", Some(true)),
+            ("Jak wgrać film na YouTube - Forum - Brave", "Zespół - Utwór", None),
+            // Wyszukiwarka z tym samym tytułem to nie film, a „YouTube” w tytule to nie strona.
+            ("Zespół - Utwór - Szukaj w Google - Chrome", "Zespół - Utwór", Some(false)),
+            ("Zespół - Utwór youtube - Szukaj w Google - Chrome", "Zespół - Utwór", Some(false)),
+            ("Zespół - Utwór - pobierz z YouTube - Chrome", "Zespół - Utwór", Some(false)),
+            ("Zespół - Utwór (Official Audio) - YouTube - Brave", "Audio", None),
+            ("YouTube i ja - Vimeo - Chrome", "YouTube i ja", Some(false)),
+            ("YouTube - Brave", "", None),
+        ] {
+            assert_eq!(to_okno_youtube(okno, tytul), jest, "{okno}");
+        }
+        let (t, mut y) = (Instant::now(), YouTube::default());
+        let po = |s: u64| t + Duration::from_secs(s);
+        assert!(!y.krok("A", Some(200.0), t, |_| None) && y.krok("A", Some(199.0), po(1), |_| Some(true)));
+        // Karta poszła w tło; następny film rusza sam, a potem ktoś włącza coś innego w połowie.
+        assert!(y.krok("A", Some(1.0), po(199), |_| None) && y.krok("A", Some(-1.0), po(201), |_| None) && y.krok("B", Some(180.0), po(205), |_| None));
+        assert!(!y.krok("C", Some(100.0), po(240), |_| None));
+        // Zaraz po filmie z YouTube ktoś otworzył nagranie na innej stronie.
+        assert!(y.krok("D", Some(5.0), po(250), |_| Some(true)) && !y.krok("Ania - urodziny", Some(60.0), po(256), |_| Some(false)));
+        // Pasek okna spóźnił się o sekundę.
+        assert!(y.krok("E", Some(5.0), po(300), |_| Some(true)) && y.krok("Ania - święta", Some(60.0), po(306), |_| None) && !y.krok("Ania - święta", Some(59.0), po(307), |_| Some(false)));
     }
     #[test]
     fn odroznia_piosenke_od_filmu() {

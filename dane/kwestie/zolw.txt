@@ -86,3 +86,46 @@ Fala w przód, fala w tył, a ja płynę!
 Piszesz i piszesz… Cierpliwość godna żółwia. Czy to ciekawe? Mam czas posłuchać.
 Każde wielkie dzieło zaczyna się od jednej litery. A to o czym będzie?
 Gdy ruszałem spytać, co piszesz, było to pierwsze zdanie. Które jest teraz?
+[spada]
+Aaa… Dokończę krzyczeć na dole.
+Pędzę! Pierwszy raz w życiu. Nie polecam.
+[pierwszy_raz]
+Witaj. Nazywam się {imie} i jestem żółwiem. Pomogę ci chętnie, choć powoli. Za to posiedzę długo.
+Dzień dobry. Jestem żółwiem i mam mnóstwo czasu. Chętnie oddam go na pomaganie i wspólne siedzenie.
+[laduje]
+Witaj. Spadłem szybciej, niż myślę. Myśl o lądowaniu właśnie dociera. Au.
+Dziwne. Wychodziłem z domu i spadłem razem z domem. Dzień dobry.
+Najszybszy zjazd w moim życiu! Skorupa cała, humor też. Dzień dobry!
+Nie zauważyłem podłogi, choć zbliżała się od dłuższej chwili. Dzień dobry.
+[laduje_lubi]
+Do ciebie się spieszyłem. Pierwszy raz od stu lat. Skorupa jeszcze dymi.
+Wpadłem do ciebie tylko na chwilę. U żółwia to jakieś trzydzieści lat. Zmieszczę się?
+Tęskniłem całą drogę w dół. I całą drogę w górę, a ta trwała dużo dłużej.
+[laduje_zly]
+Nadal się gniewam. Obraziłem się porządnie, więc i przechodzi porządnie. Do piątku.
+Moja złość została jeszcze na górze. Spada wolniej ode mnie, ale tu dotrze.
+[za_ikonka]
+Chowam się za ikonką. Zacznij szukać za godzinę, to zdążę dojść.
+Będę za ikonką. Kto szuka cierpliwie, ten znajduje żółwia. Szukaj.
+[pyta_kolega]
+Znam ślimaka, ale on dotrze dopiero za rok. Zaprosimy kogoś szybszego?
+We dwoje miło się milczy, a we troje jeszcze milej. Zaprosimy drugiego zwierzaka?
+[czyta_start]
+Słowo. Stoi i nie ucieka. Nareszcie mam szansę.
+Widzę literki. Zacznę od pierwszej, reszta niech się zdrzemnie.
+[czyta_wie]
+{slowo}. Przeczytałem. Proszę bić brawo bez pośpiechu.
+{slowo}! Każdą literkę poznałem osobiście i każdej się ukłoniłem.
+Czytam powoli, ale za to raz, a dobrze: {slowo}!
+[czyta_nie_wie]
+{slowo}? Żyję tyle lat i nikt mi o tym nie wspomniał.
+{slowo}… Głęboka myśl. Tylko nie wiem, o czym. Stawiam na gatunek sałaty.
+Nie wiem, co to {slowo}. Ale pyszczek ładnie się przy tym układa.
+[na_tak]
+Tak? Zatańczę z radości. Zarezerwuj mi całe popołudnie.
+Dobra wiadomość. Zapiszę ją sobie na skorupie, od środka.
+Ogromna radość. Aż wyciągnąłem szyję do samego końca.
+[na_nie]
+Rozumiem. Żółw umie czekać, a nawet zapomnieć, na co.
+Dobrze. Nic się nie stało, i to całkiem spokojnie.
+Niech będzie. Wiatr też czasem zawraca, a ładnie wieje.

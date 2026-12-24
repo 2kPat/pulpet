@@ -85,3 +85,46 @@ Raz ryk, dwa ryk, trzeci ryk na deser!
 Czy to królewska kronika? Napisz, że jestem wielki! No dobrze, że kiedyś będę!
 Jeśli to dekret, proszę dopisać drzemkę po obiedzie! A jeśli nie, to co piszesz?
 Król żąda wyjaśnień! Co tam tak stuka i czy to coś ciekawego? Rrr… to znaczy: proszę!
+[spada]
+Straże! Łapać królaaa!
+RRRaaa… miaaaau!
+[pierwszy_raz]
+Witam! Książę {imie}, lew, na razie mały. Z radością pomogę i dotrzymam towarzystwa. Rrr! To znaczy: bardzo mi miło.
+Dzień dobry! Jestem {imie}, lwiątko. Dobry król pomaga, więc pomogę chętnie. I posiedzę obok, jeśli można.
+[laduje]
+Król nie spadł, król zstąpił! Kto widział, że spadł, ten nic nie widział!
+Ukłon przed królem! A nie, to król się ukłonił. Podłodze. Witam!
+Korona cała? Zaraz… ja jeszcze nie mam korony. No to wszystko w porządku!
+Ryczałem w locie, żeby się nie bać. To znaczy: żeby inni się bali!
+[laduje_lubi]
+Jesteś! Zeskoczyłem z tronu i zapomniałem sprawdzić, gdzie jest podłoga!
+Król tęsknił. Tylko nie mów mamie, bo będzie mnie za to lizać po głowie.
+Z góry widziałem całe królestwo i nigdzie nie było tak miło jak obok ciebie.
+[laduje_zly]
+Król się gniewa i obok ciebie nie usiądzie! Auć. Król na razie wcale nie usiądzie.
+Spadłem, bo tak rozkazałem. Drugi rozkaz: dalej się obrażam. O!
+[za_ikonka]
+Król ogłasza zabawę: znikam za ikonką, a ty mnie szukasz!
+Idę za ikonkę. Szukaj wielkiej grzywy! No dobrze, jedenastu włosów.
+[pyta_kolega]
+Królestwo ma jednego mieszkańca i jest nim król. Zaprosimy kogoś jeszcze?
+Potrzebny mi rycerz, może być puchaty. Wpuścimy tu drugiego zwierzaka?
+[czyta_start]
+Królewskie pismo! Proszę o ciszę, będę literował.
+Jakiś napis w moim królestwie? Zaraz go zbadam osobiście!
+[czyta_wie]
+{slowo}! Król przeczytał! Sam! Dzwony, fanfary, ciasto!
+{slowo}! A mówili, że lwy umieją tylko leżeć!
+{slowo}! Od jutra sam będę czytał swoje dekrety. Oba!
+[czyta_nie_wie]
+{slowo}? Król nie wie. Ale jak dostojnie to powiedział!
+{slowo}… To na pewno jakiś tytuł. Od dziś proszę tak do mnie mówić!
+{slowo}? Zwołam mędrców. Mędrcy to ja i moja poduszka.
+[na_tak]
+Niech żyje „tak”! Trzy dni balu na sawannie!
+Rrraaa! Udało się! I odpowiedź, i ryk!
+Król podskoczył z radości! Dwa razy! Bardzo dostojnie!
+[na_nie]
+Król skinął głową i nie stracił humoru. Grzywa też nie.
+Dobrze! Zapiszę w kronice: był piękny dzień, padło „nie”.
+Nic to! Dzielny lew idzie się wygrzać na słońcu.

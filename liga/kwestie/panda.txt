@@ -32,9 +32,6 @@ Udało się! Idę odpocząć po tym siedzeniu. Było wymagające.
 Przegrana czy wygrana, kolacja jest o tej samej porze.
 Przegrana jest gorzka jak stary liść. Popijemy i przejdzie.
 Punktów mało, za to siedzieliśmy wzorowo.
-[karta]
-Jako {postac} biorę „{karta}”. Powąchałam wszystkie, ta najświeższa.
-{postac}? Mój szósty palec pokazuje „{karta}”.
 [przedmiot]
 Jako {postac} biorę „{przedmiot}”. Na deser, po bambusie.
 {postac}… chrup… myślę… chrup… „{przedmiot}”. Tak, stanowczo.

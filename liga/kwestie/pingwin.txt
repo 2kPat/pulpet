@@ -32,9 +32,6 @@ Wznoszę toast śledziem. Za grę, za nas i za śledzia!
 Przegrywać trzeba umieć. Proszę spojrzeć, jak ładnie się kłaniam.
 Gratulacje dla drugiej strony. A dla nas? Lody.
 Bywa zimno, bywa ślisko. Stańmy bliżej siebie i grajmy dalej.
-[karta]
-Jako {postac} poproszę „{karta}”. Na srebrnej tacy, jeśli można.
-{postac} i „{karta}”? Wybieram bez wahania. Kwestia gustu.
 [przedmiot]
 Do fraka wziąłbym „{przedmiot}”. {postac} chyba przyzna mi rację.
 Jako {postac} zamawiam „{przedmiot}”. Reszty nie trzeba.

@@ -134,11 +134,13 @@ I żyli długo i powoli. Takie zakończenia lubię najbardziej.
 [film_straszny]
 Podskoczyłem ze strachu! Zaraz zobaczysz.
 Zasłaniam oczy łapą. Powinna zdążyć przed końcem.
-
+Uciekłbym, ale znam siebie. Zostaję i zamykam oczy.
+Krzyknąłem ze strachu przy tamtej scenie. Usłyszysz przy następnej.
 [film_smieszny]
 Śmieję się z żartu sprzed kwadransa. Bardzo dobry!
 Od tego śmiechu pobudziły mi się ćmy w futrze.
-
+Zapamiętaj ten żart. Będę się z niego śmiał przez całe lato.
+Uśmiech mam zawsze, ale teraz naprawdę go używam.
 [film_nauka]
 Notuję wszystko. Na razie mam pierwszą literę.
 Ciekawe rzeczy mówią. Rano będę wiedział, jakie.
@@ -162,6 +164,14 @@ Idealna! Trochę za szybka, ale idealna.
 Nareszcie zdążyłem wejść w refrenie.
 Słyszysz? Przy takiej melodii glony rosną równiej.
 
+[piosenka_smutna]
+Łza ruszyła w pierwszej zwrotce. Doleci w ostatniej.
+Smutno… mi… Zanim to powiem… będzie po piosence…
+
 [piosenka_swieta]
 Zacząłem ćwiczyć świąteczne piosenki w lipcu. Prawie zdążyłem.
 Prezent dla ciebie pakuję od wakacji. Została wstążka.
+[film_smutny]
+Popłaczę z tobą. Zacznę dzisiaj, a ty w tym czasie znajdź chusteczkę.
+Nie płacz. A jak trzeba, to płacz powoli, mamy czas na wszystko.
+Bardzo smutne. Nawet ćmy w moim futrze pociągają noskami.

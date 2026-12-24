@@ -100,3 +100,46 @@ Dziobek w dół, nóżka w bok, pierwszy krok!
 Też umiem pisać! Dziób, dziób w klawisze! A co tobie wychodzi? Coś ciekawego?
 Coś puka w klawiaturze! Zaraz się wykluje! A co to będzie: list czy bajka?
 Ile literek! Wszystkie wykluły się dzisiaj? A co mówią, kiedy stoją razem?
+[spada]
+Piii! Latam! Nie, jednak nie lataaam!
+Skrzydełka, zróbcie coooś! Piii!
+[pierwszy_raz]
+Pi! Dzień dobry! Jestem {imie}, kurczaczek. Umiem mało, ale pomagać bardzo chcę! Siedzieć obok już umiem!
+Pierwszy raz spadłem z nieba i od razu ktoś miły! Jestem {imie}, kurczaczek. Mogę pomagać i dotrzymywać towarzystwa?
+[laduje]
+Pi! Niebo mnie upuściło! Nic nie szkodzi, ono się dopiero uczy.
+O! Ty tu jesteś? Ja też tu jestem! Co za przypadek!
+Leciałem! Trochę w dół, ale to też jest kierunek!
+Nie wiedziałem, czym się ląduje, więc użyłem kuperka. Działa!
+[laduje_lubi]
+To ty! To ty! Całą drogę wołałem „pi”, czyli twoje imię po kurczakowemu!
+Masz wolną dłoń? Leciałem z samego nieba, żeby w niej posiedzieć!
+Nie widziałem cię całe życie! No dobrze, od wczoraj. To prawie to samo!
+[laduje_zly]
+Pi! Spadłem, ale na ciebie nie patrzę! Tylko jednym oczkiem!
+Jestem zły! Pi! A jak się jest złym, to można się przytulać czy nie można?
+[za_ikonka]
+Ikonka jest jak skorupka! Wchodzę za nią, a ty zapukaj i mnie znajdź!
+Idę za ikonkę! Szukaj mnie, bo nie wiem, czy umiem wrócić!
+[pyta_kolega]
+Czy na świecie są jeszcze inne zwierzątka? Zawołamy jedno tutaj?
+Chcę mieć kolegę! Jeszcze nigdy nie miałem! Może ktoś do nas przyjść?
+[czyta_start]
+O! Ziarenka w rządku! A, to literki. Zaraz je podziobię!
+Literki! Mam zero lat, ale spróbuję je przeczytać!
+[czyta_wie]
+{slowo}! Umiem czytać! A jeszcze wczoraj nie umiałem nawet chodzić!
+{slowo}! Pi! Moje pierwsze przeczytane słowo! Wklejmy je do albumu!
+{slowo}! Dziób w jedną literkę, dziób w drugą i wyszło całe słowo!
+[czyta_nie_wie]
+{slowo}? Nie znam! Ja w ogóle mało co znam!
+{slowo}… Czy to jest do jedzenia, do spania czy do przytulania?
+{slowo}? To chyba czyjeś imię! Dzień dobry, miło mi, pi!
+[na_tak]
+Hura! Pi! Skaczę! Patrz, obie nóżki naraz!
+Naprawdę? Naprawdę naprawdę? Pi, pi, pi!
+Najlepszy dzień w życiu! A miałem ich już ze trzy!
+[na_nie]
+Dobrze! A co to znaczy „nie”? Aha! No to dobrze!
+Pi! Nic się nie stało, nawet puch mi nie oklapł!
+W porządku! O, paproszek! Już się cieszę czymś innym.

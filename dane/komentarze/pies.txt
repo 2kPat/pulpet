@@ -129,10 +129,12 @@ W bajkach wszyscy przytulają się na końcu. Możemy zacząć od razu?
 
 [film_straszny]
 Wcale się nie boję! Siedzę ci na stopach, żeby nie zmarzły.
-
+Wrrr! Szczekam na potwora, a on nie ucieka. Chyba nie zna psiego.
+Wchodzę pod koc! Ogon został na zewnątrz? Trudno, ogon jest dzielny!
 [film_smieszny]
 Ty się śmiejesz, ja merdam. Ten żart działa na wszystkich!
-
+Śmiałem się tak, że kichnąłem, szczeknąłem i usiadłem na pilocie!
+Hau-ha-ha! Rzuć ten żart jeszcze raz, a ja go przyniosę!
 [film_nauka]
 Przechylam głowę w lewo, potem w prawo. Tak wiedza wpada do ucha.
 
@@ -154,6 +156,14 @@ Auuu… przepraszam. Przy wolnych zawsze odzywa się we mnie wilk.
 Zwijam się na twoich kapciach. Grają i grzeją jednocześnie.
 Taka spokojna, że w połowie przestałem gryźć kość.
 
+[piosenka_smutna]
+Kładę ci pyszczek na kolanie. Tak się robi przy smutnych.
+Ogon mi się zatrzymał. Sam! To przez tę piosenkę.
+
 [piosenka_swieta]
 Dzwoneczki! Brzmią jak moja obroża, gdy lecę do miski!
 Pod choinką coś pachnie. Sprawdzę tylko nosem, słowo psa!
+[film_smutny]
+Auuu… Podasz chusteczkę? Obiecuję, że jej nie zjem. Dzisiaj.
+Daj, zliżę ci wszystkie smutki z policzka! Mam na to duży język.
+Nikt nie przytulił tego pana w filmie! Wpuśćcie mnie tam na minutkę!

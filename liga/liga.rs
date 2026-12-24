@@ -14,7 +14,7 @@ use crate::{
 };
 use dane::Baza;
 use karty::Znaczek;
-use rady::{Rada, Sytuacja};
+use rady::{Droga, QUESTY, Rada, Sytuacja};
 use serde::Deserialize;
 use std::{
     fs,
@@ -53,14 +53,12 @@ pub fn tekst(z: &mut Silnik, id: &str, sekcja: &str) -> String {
     teksty::losuj(&mut z.worki, &format!("liga/{kto}/{sekcja}"), &lista).unwrap_or_default().to_string()
 }
 
-/// Karta, którą zwierzak by wziął, i druga w kolejce; przy każdej, gdzie leży.
+/// Karta, którą zwierzak by wziął, i gdzie leży.
 #[derive(Clone, PartialEq, Debug, Default)]
 pub struct Wybor {
-    pub postac: String,
     pub karta: (String, &'static str),
-    pub druga: Option<(String, &'static str)>,
-    /// Oceny od lewej do prawej; karta bez danych nie ma litery.
-    pub oceny: Vec<(&'static str, Option<char>)>,
+    /// Wszystkie nazwy i oceny od lewej do prawej; karta bez danych nie ma litery.
+    pub oceny: Vec<(String, Option<char>)>,
 }
 /// Ocena karty na tle wszystkich kart tej postaci.
 fn litera(wszystkie: &std::collections::HashMap<u32, f32>, ta: f32) -> char {
@@ -85,7 +83,7 @@ pub enum Wiesc {
     Seria(u32),
     CalaDruzyna,
     Smierc,
-    Przedmiot { postac: String, rada: Rada },
+    Przedmiot { postac: String, rada: Rada, drogi: Vec<Droga> },
     /// Kupił gotowy przedmiot.
     Zakup { przedmiot: String },
     /// Kupił część czegoś innego, niż radził zwierzak; `cel` to nowy kierunek.
@@ -106,15 +104,23 @@ pub enum Teraz {
     /// Nieznana postać, mapa bez danych albo brak internetu.
     BezDanych,
     Pelny,
-    Rada(Rada),
+    /// Rada i drogi do wyboru; pierwsza droga to ta z rady.
+    Rada(Rada, Vec<Droga>),
 }
-/// Przedmioty w kolejności kupowania, gotowe jeszcze przed grą.
+/// Listy zakupów gotowe jeszcze przed grą; pierwsza to typ zwierzaka.
 #[derive(Clone, PartialEq, Debug)]
 pub struct Lista {
     pub postac: String,
-    pub rzeczy: Vec<String>,
-    /// Style zestawów, które naprawdę są już w sklepie gry.
-    pub w_sklepie: Vec<String>,
+    pub listy: Vec<Zakupy>,
+    /// Te same listy naprawdę są już w sklepie gry.
+    pub w_sklepie: bool,
+}
+/// Przedmioty w kolejności kupowania.
+#[derive(Clone, PartialEq, Debug)]
+pub struct Zakupy {
+    pub tytul: String,
+    pub opis: String,
+    pub rzeczy: Vec<rady::Pozycja>,
 }
 /// Chwila meczu. Ładowanie i karty to stan, a nie nowina: zwierzak mógł akurat zniknąć, bo ktoś wyszedł z gry na pulpit.
 pub struct Chwila {
@@ -129,15 +135,21 @@ pub struct Chwila {
     pub lista: Option<Lista>,
     pub wiesci: Vec<Wiesc>,
     teraz: Teraz,
+    /// Droga wskazana kliknięciem: miejsce listy w `rady::zestawy` i cel.
+    wybrana: Option<(Option<usize>, u32)>,
 }
 impl Chwila {
     const fn nowa(okno: isize) -> Self {
-        Chwila { okno, laduje: false, karty: None, litery: vec![], lista: None, wiesci: vec![], teraz: Teraz::Licze }
+        Chwila { okno, laduje: false, karty: None, litery: vec![], lista: None, wiesci: vec![], teraz: Teraz::Licze, wybrana: None }
     }
 }
 static WSPOLNE: Mutex<Chwila> = Mutex::new(Chwila::nowa(0));
 pub fn teraz() -> Teraz {
     WSPOLNE.lock().map(|w| w.teraz.clone()).unwrap_or_default()
+}
+/// Gracz wskazał drogę, klikając zwierzaka.
+pub fn wybierz_droge(droga: (Option<usize>, u32)) {
+    zmien(|w| w.wybrana = Some(droga));
 }
 
 pub fn ustaw(oglada: bool, radzi: bool, sklep: bool) {
@@ -145,7 +157,7 @@ pub fn ustaw(oglada: bool, radzi: bool, sklep: bool) {
 }
 /// Stan meczu i nowiny od ostatniego pytania.
 pub fn nowiny() -> Chwila {
-    WSPOLNE.lock().map_or(Chwila::nowa(0), |mut w| Chwila { okno: w.okno, laduje: w.laduje, karty: w.karty.clone(), litery: w.litery.clone(), lista: w.lista.clone(), wiesci: std::mem::take(&mut w.wiesci), teraz: Teraz::Licze })
+    WSPOLNE.lock().map_or(Chwila::nowa(0), |mut w| Chwila { okno: w.okno, laduje: w.laduje, karty: w.karty.clone(), litery: w.litery.clone(), lista: w.lista.clone(), wiesci: std::mem::take(&mut w.wiesci), ..Chwila::nowa(0) })
 }
 fn zmien(co: impl FnOnce(&mut Chwila)) {
     if let Ok(mut w) = WSPOLNE.lock() {
@@ -277,14 +289,55 @@ pub struct Sedzia {
     po_planie: bool,
     /// Plecak z poprzedniego spojrzenia.
     plecak: Option<Vec<u32>>,
-    /// Trwające zakupy: do czego zwierzak radził dążyć przed nimi, co przybyło i kiedy ostatnio.
-    zakupy: Option<(u32, Vec<u32>, f32)>,
+    /// Trwające zakupy: drogi, które były do wyboru przed nimi, co przybyło i kiedy ostatnio.
+    /// Na końcu to, co kupione dokładnie tak, jak radziła pierwsza karta w chwili zakupu.
+    zakupy: Option<(Vec<Droga>, Vec<u32>, f32, Vec<u32>)>,
     /// Dokąd zmierza gracz, gdy kupuje po swojemu.
     cel: Option<u32>,
+    /// Lista, którą poszedł gracz; bez niej wybiera zwierzak.
+    droga: Option<usize>,
+    /// Cel wskazany przez gracza, a nie wyliczony.
+    wprost: Option<u32>,
+    /// Wybór kliknięciem widać już w dymku, więc rada o nim nic nie mówi.
+    po_cichu: bool,
     /// Przedmioty, które już pochwalił.
     pochwalone: Vec<u32>,
+    /// Numery kart z ostatniego wyboru i questy, które mogły z niego wyjść.
+    oferta: Vec<u32>,
+    questy: rady::Questy,
+    /// Złoto z poprzedniego spojrzenia: po nim widać, czy rzecz jest kupiona, czy podarowana.
+    zloto: f32,
+    sprzedane: Vec<u32>,
 }
 impl Sedzia {
+    /// Karty, które właśnie wiszą do wyboru. Następny wybór zapomina questy z poprzedniego, chyba że gracz już któryś robi.
+    pub fn widac_karty(&mut self, nry: &[u32]) {
+        // Kursor zasłania nazwę karty, więc mniej tych samych kart to wciąż ten sam wybór.
+        if nry.iter().all(|k| self.oferta.contains(k)) {
+            return;
+        }
+        self.oferta = nry.to_vec();
+        for (q, z) in QUESTY.iter().zip(&mut self.questy).filter(|(_, z)| **z != Some(true)) {
+            let jest = q.karty.iter().any(|k| nry.contains(k)).then_some(false);
+            if jest > *z {
+                // Doszła nowa droga, więc rada pada jeszcze raz.
+                self.rada = None;
+            }
+            *z = jest;
+        }
+    }
+    /// Gracz poszedł tą drogą, więc rady idą za nim.
+    fn idz(&mut self, (droga, cel): (Option<usize>, u32)) {
+        self.droga = droga.or(self.droga);
+        (self.cel, self.wprost) = (Some(cel), Some(cel));
+    }
+    /// Droga wskazana kliknięciem, także jeszcze na ekranie ładowania.
+    pub fn wskaz(&mut self, droga: (Option<usize>, u32)) {
+        // Kliknięcie jest późniejsze niż zakupy, o których jeszcze nie zdążył pomyśleć.
+        self.zakupy = None;
+        self.idz(droga);
+        self.po_cichu = self.byl.is_some();
+    }
     /// Trzy pierwsze cele, raz na początku; dane mogą dojść chwilę po starcie.
     fn zaplanuj(&mut self, m: &Mecz, ja: &Gracz, baza: Option<&Baza>, w: &mut Vec<Wiesc>) {
         let Some(b) = baza.filter(|_| !std::mem::replace(&mut self.po_planie, baza.is_some())) else { return };
@@ -345,54 +398,127 @@ impl Sedzia {
     }
     /// Zakupy komentuje raz, gdy gracz skończy klikać w sklepie.
     fn obejrzyj_zakupy(&mut self, m: &Mecz, ja: &Gracz, baza: Option<&Baza>, w: &mut Vec<Wiesc>) {
+        let wydane = std::mem::replace(&mut self.zloto, m.active_player.current_gold) - m.active_player.current_gold;
         let Some(b) = baza else {
             // Kupionego przy wyłączonych radach nie komentuje po ich włączeniu.
             (self.plecak, self.zakupy) = (None, None);
             return;
         };
-        let (t, s) = (m.game_data.game_time, sytuacja(m, ja, None));
+        let (t, mut s) = (m.game_data.game_time, Sytuacja { droga: self.droga, questy: self.questy, ..sytuacja(m, ja, None) });
         let mam = rady::ze_sklepu(b, &s);
         let Some(mut stare) = self.plecak.replace(mam.clone()) else { return };
         let mut nowe = mam.clone();
         nowe.retain(|i| stare.iter().position(|s| s == i).map(|p| stare.swap_remove(p)).is_none());
+        // Gotowa rzecz, która zniknęła za część ceny, jest sprzedana. Cofnięty zakup oddaje całe złoto albo części, a ulepszona siedzi w nowej.
+        self.sprzedane.retain(|i| !nowe.contains(i));
+        let gotowe: Vec<_> = stare.iter().copied().filter(|i| b.rzeczy.get(i).is_some_and(|r| r.gotowa() || r.buty())).filter(|i| !nowe.iter().any(|n| rady::zawiera(b, *n, *i))).collect();
+        // Ta sama chwila mogła zmieścić i zakup, więc jego cena wraca do rachunku.
+        if rady::koszt(b, &nowe, &mut stare.clone()) as f32 - wydane < 0.85 * gotowe.iter().map(|i| b.rzeczy[i].cena as f32).sum::<f32>() {
+            self.sprzedane.extend(gotowe);
+        }
+        s.sprzedane.clone_from(&self.sprzedane);
         // Część, która wróciła po cofnięciu złożonego przedmiotu, to nie zakup.
         nowe.retain(|i| !stare.iter().any(|s| rady::zawiera(b, *s, *i)));
-        if !nowe.is_empty() {
-            let dotad = if let Teraz::Rada(r) = &self.teraz { r.nr } else { 0 };
-            let z = self.zakupy.get_or_insert((dotad, vec![], t));
+        // Część, za którą nie ubyło złota, to prezent za kartę z questem: teraz wiadomo, że gracz ją ma.
+        let cena = |i: &u32| b.rzeczy.get(i).map_or(0, |r| r.cena);
+        let koszt = rady::koszt(b, &nowe, &mut stare) - stare.iter().map(|i| cena(i) * 7 / 10).sum::<i32>();
+        for (nr, q) in QUESTY.iter().enumerate().filter(|(nr, _)| self.questy[*nr] == Some(false)).collect::<Vec<_>>() {
+            if let Some(dar) = q.dar.filter(|d| nowe.contains(d) && wydane < (koszt - cena(d) / 2) as f32) {
+                self.questy[nr] = Some(true);
+                nowe.retain(|i| *i != dar);
+                self.dalej_w_quescie(q, &mam);
+            }
+        }
+        if !nowe.is_empty() && !self.po_cichu {
+            let drogi = if let Teraz::Rada(_, d) = &self.teraz { d.clone() } else { vec![] };
+            let z = self.zakupy.get_or_insert((drogi.clone(), vec![], t, vec![]));
+            z.3.extend(drogi.first().map(|d| d.teraz.nr).filter(|i| nowe.contains(i)));
             z.1.extend(nowe);
             z.2 = t;
         }
-        let Some((dotad, nowe, _)) = self.zakupy.take_if(|z| t - z.2 > 1.5) else { return };
+        let Some((drogi, nowe, _, po_kolei)) = self.zakupy.take_if(|z| t - z.2 > 1.5) else { return };
         // Kupione, więc następna rada nie musi czekać.
         if let Some(r) = &mut self.rada {
             r.1 = f32::MIN;
         }
         // Mikstury i oddane zakupy się nie liczą; z reszty najdroższy.
-        let co = nowe.into_iter().filter(|i| mam.contains(i)).filter_map(|i| Some((i, b.rzeczy.get(&i)?))).filter(|(_, r)| !r.tag("Consumable") && !r.tag("Trinket")).max_by_key(|(_, r)| r.cena);
-        let Some((nr, r)) = co else { return };
-        if r.gotowa() || r.buty() {
-            // Cofnięta sprzedaż oddaje rzecz, o której już mówił.
-            if !self.pochwalone.contains(&nr) {
-                self.pochwalone.push(nr);
-                w.push(Wiesc::Zakup { przedmiot: r.nazwa.clone() });
+        let mut nowe: Vec<_> = nowe.into_iter().filter(|i| mam.contains(i)).filter_map(|i| Some((i, b.rzeczy.get(&i)?))).filter(|(_, r)| !r.tag("Consumable") && !r.tag("Trinket")).collect();
+        nowe.sort_by_key(|(_, r)| -r.cena);
+        let Some(&(nr, r)) = nowe.first() else { return };
+        let (caly, dotad) = (r.gotowa() || r.buty(), drogi.first().map_or(0, |d| d.cel));
+        // Cofnięta sprzedaż oddaje rzecz, o której już mówił.
+        if caly && !self.pochwalone.contains(&nr) {
+            self.pochwalone.push(nr);
+            w.push(Wiesc::Zakup { przedmiot: r.nazwa.clone() });
+        }
+        // Buty są w każdej drodze, więc żadnej nie wskazują. Część drogi wybranej wcześniej niczego nie zmienia.
+        let idzie = nowe.iter().filter(|(i, r)| !r.tag("Boots") && !po_kolei.contains(i)).find_map(|(i, r)| {
+            let zostaje = self.droga.is_some() && rady::zawiera(b, dotad, *i);
+            let gdzie = if zostaje { Some((self.droga, dotad)) } else { rady::wybral(b, &drogi, &mam, *i) };
+            gdzie.map(|g| (g, *r))
+        });
+        // Kto kupił cały przedmiot z pierwszej karty, zostaje przy jej liście, a nie przy tej, do której później pasuje nazwa.
+        if caly && po_kolei.contains(&nr) && self.droga.is_none() && let Some(d) = drogi.first() {
+            self.droga = d.nr;
+        }
+        match idzie {
+            Some(((_, cel), _)) if cel == dotad => {}
+            Some(((droga, cel), czesc)) => {
+                // Dalsza rzecz z tej samej drogi zmienia tylko kolejność.
+                self.idz((droga.filter(|_| droga != drogi[0].nr), cel));
+                if !caly {
+                    w.push(Wiesc::Zmiana { przedmiot: czesc.nazwa.clone(), cel: b.rzeczy[&cel].nazwa.clone() });
+                }
             }
-        } else if !rady::zawiera(b, dotad, nr) && let Some(nowy) = rady::w_strone(b, &s, nr, dotad) {
-            self.cel = Some(nowy.nr);
-            w.push(Wiesc::Zmiana { przedmiot: r.nazwa.clone(), cel: nowy.cel });
+            // Buty nic nie znaczą, a część z którejś karty to za mało, żeby porzucić to, co już zaczęte.
+            None if r.tag("Boots") || po_kolei.contains(&nr) || drogi.iter().any(|d| rady::zawiera(b, d.cel, nr)) => {}
+            None if caly => self.droga = rady::lepsza_lista(b, &s, nr).or(self.droga),
+            None => {
+                if let Some(nowy) = rady::w_strone(b, &s, nr, dotad) {
+                    (self.cel, self.droga) = (Some(nowy.nr), rady::lepsza_lista(b, &s, nowy.nr).or(self.droga));
+                    w.push(Wiesc::Zmiana { przedmiot: r.nazwa.clone(), cel: nowy.cel });
+                }
+            }
+        }
+        // Kto kupuje to, co radziła karta z questem, ten go robi. Nie przy nagrodzie za kilka rzeczy: jedną z nich kupuje się i bez questa, a drugiej gra by wtedy nie sprzedała. Po jednej rzeczy z questa pora na następną.
+        let cel = self.cel.unwrap_or(dotad);
+        let robi = drogi.iter().any(|d| d.jaka == "quest?" && d.cel == cel) && nowe.iter().any(|(i, _)| *i == cel || rady::zawiera(b, cel, *i));
+        for (i, q) in QUESTY.iter().enumerate() {
+            // Dwóch takich rzeczy naraz sklep bez questa nie sprzeda.
+            let dwie = q.nagroda.is_some() && q.rzeczy.iter().filter(|r| mam.contains(r)).count() > 1;
+            if (dwie || robi && q.nagroda.is_none() && q.rzeczy.contains(&cel)) && q.dar.is_none() && self.questy[i].is_some() {
+                self.questy[i] = Some(true);
+            }
+            if self.questy[i] == Some(true) && q.rzeczy.contains(&nr) {
+                self.dalej_w_quescie(q, &mam);
+            }
+        }
+    }
+    fn dalej_w_quescie(&mut self, q: &rady::Quest, mam: &[u32]) {
+        if let Some(brak) = q.rzeczy.iter().find(|i| !mam.contains(i)) {
+            self.idz((None, *brak));
         }
     }
     /// W sklepie mówi od razu i drugi raz dopiero, gdy rada się zmieni. Poza sklepem tylko wtedy, gdy uzbiera się na cały przedmiot.
     fn doradz(&mut self, m: &Mecz, ja: &Gracz, baza: Option<&Baza>, w_sklepie: bool, od_nowa: bool, w: &mut Vec<Wiesc>) {
         let t = m.game_data.game_time;
-        let cel = self.cel.take().or(if let Teraz::Rada(r) = &self.teraz { Some(r.nr) } else { None });
+        let po_cichu = std::mem::take(&mut self.po_cichu);
         let Some(b) = baza else { return };
-        let s = sytuacja(m, ja, cel);
+        let cel = self.cel.take().or(if let Teraz::Rada(r, _) = &self.teraz { Some(r.nr) } else { None });
+        let s = Sytuacja { droga: self.droga, wprost: cel.is_some() && cel == self.wprost, questy: self.questy, sprzedane: self.sprzedane.clone(), ..sytuacja(m, ja, cel) };
         let Some(rada) = rady::przedmiot(b, &s) else {
             self.teraz = if rady::pelny(b, &s) { Teraz::Pelny } else { Teraz::BezDanych };
             return;
         };
-        self.teraz = Teraz::Rada(rada.clone());
+        let drogi = rady::drogi(b, &s, &rada);
+        self.teraz = Teraz::Rada(rada.clone(), drogi.clone());
+        if po_cichu {
+            if rada.caly {
+                self.ogloszony = rada.nr;
+            }
+            self.rada = Some((rada, t));
+            return;
+        }
         // W ARAM-ie żywy nie kupi, więc nie ma o czym mówić.
         let powrot = rada.caly && rada.nr != self.ogloszony && m.game_data.map_number != OTCHLAN;
         let inna = self.rada.as_ref().is_none_or(|(r, kiedy)| (r.nr, &r.kup) != (rada.nr, &rada.kup) && t - kiedy > 6.0);
@@ -403,7 +529,7 @@ impl Sedzia {
                 self.ogloszony = rada.nr;
             }
             self.rada = Some((rada.clone(), t));
-            w.push(Wiesc::Przedmiot { postac: self.postac.clone(), rada });
+            w.push(Wiesc::Przedmiot { postac: self.postac.clone(), rada, drogi });
         }
     }
 }
@@ -416,18 +542,21 @@ fn sytuacja(m: &Mecz, ja: &Gracz, cel: Option<u32>) -> Sytuacja {
         // Siódme miejsce jest na totem albo ciastko dla poro.
         wolne: 6usize.saturating_sub(ja.items.iter().filter(|i| i.slot < 6).count()),
         cel,
+        droga: None,
+        wprost: false,
+        questy: Default::default(),
+        sprzedane: vec![],
         wrogowie: m.all_players.iter().filter(|g| g.team != ja.team).map(Gracz::id).collect(),
     }
 }
 
-/// Najlepsza i druga z kart na ekranie; karta nieznana u tej postaci dostaje średnią z innych.
-pub fn wybierz(b: &Baza, nr: u32, postac: &str, na_ekranie: &[karty::Widoczna]) -> Option<Wybor> {
+/// Najlepsza z kart na ekranie; karta nieznana u tej postaci dostaje średnią z innych.
+pub fn wybierz(b: &Baza, nr: u32, na_ekranie: &[karty::Widoczna]) -> Option<Wybor> {
     let oceny = b.karty.get(&nr)?;
     let ocena = |i: usize| oceny.get(&b.nazwy_kart[i].nr).or_else(|| b.karty_ogolnie.get(&b.nazwy_kart[i].nr)).copied();
-    let mut v: Vec<_> = na_ekranie.iter().filter_map(|(i, gdzie)| Some((ocena(*i)?, (b.nazwy_kart[*i].nazwa.clone(), *gdzie)))).collect();
-    v.sort_by(|a, b| b.0.total_cmp(&a.0));
-    let litery = na_ekranie.iter().map(|(i, gdzie)| (*gdzie, ocena(*i).map(|o| litera(oceny, o)))).collect();
-    Some(Wybor { postac: postac.into(), karta: v.first()?.1.clone(), druga: v.get(1).map(|k| k.1.clone()), oceny: litery })
+    let najlepsza = na_ekranie.iter().filter_map(|(i, gdzie)| Some((ocena(*i)?, i, gdzie))).max_by(|a, b| a.0.total_cmp(&b.0))?;
+    let oceny = na_ekranie.iter().map(|(i, _)| (b.nazwy_kart[*i].nazwa.clone(), ocena(*i).map(|o| litera(oceny, o)))).collect();
+    Some(Wybor { karta: (b.nazwy_kart[*najlepsza.1].nazwa.clone(), najlepsza.2), oceny })
 }
 /// Czy karty zmieniły się tak, że trzeba odezwać się od nowa; `dlugo` to ile sekund odczyt jest taki sam.
 fn inne_karty(widzi: &[karty::Widoczna], teraz: &[karty::Widoczna], dlugo: f32, mowi: &Option<Wybor>, wybor: &Option<Wybor>) -> bool {
@@ -480,8 +609,12 @@ fn mapa_meczu() -> Option<u32> {
 }
 fn lista(b: &Baza, nr: u32, mapa: u32) -> Option<Lista> {
     let (id, p) = b.postacie.iter().find(|p| p.1.nr == nr)?;
-    let rzeczy: Vec<String> = rady::lista(b, id, mapa).iter().map(|i| b.rzeczy[i].nazwa.clone()).collect();
-    (rzeczy.len() > 2).then(|| Lista { postac: p.nazwa.clone(), rzeczy, w_sklepie: vec![] })
+    let zakupy = |(tytul, opis), v: &[u32]| Zakupy { tytul, opis, rzeczy: v.iter().map(|i| rady::pozycja(b, *i, b.rzeczy[i].cena, false)).collect() };
+    let mut listy: Vec<_> = rady::zestawy(b, id, mapa).iter().map(|z| zakupy(rady::nazwa(z.styl, z.inna(b)), &z.rzeczy)).collect();
+    if listy.is_empty() {
+        listy.push(zakupy(Default::default(), &rady::lista(b, id, mapa)));
+    }
+    (listy[0].rzeczy.len() > 2).then(|| Lista { postac: p.nazwa.clone(), listy, w_sklepie: false })
 }
 fn konto() -> Option<Wiesc> {
     #[derive(Deserialize)]
@@ -615,7 +748,7 @@ impl Klient {
         })();
         if gotowe == Some(true) {
             if let Some((l, _)) = &mut self.lista {
-                l.w_sklepie.clone_from(&z.style);
+                l.w_sklepie = true;
                 let l = l.clone();
                 zmien(|w| w.lista = Some(l));
             }
@@ -735,6 +868,11 @@ fn mecz(gra: HWND, mut baza: Option<Baza>, lista: Option<Lista>) {
                 w.laduje = !odpowiada;
                 w.lista.take_if(|_| odpowiada);
             });
+            let mut wybrana = None;
+            zmien(|w| wybrana = w.wybrana.take());
+            if let Some(d) = wybrana {
+                sedzia.wskaz(d);
+            }
             if let Some(m) = odpowiedz.and_then(|b| serde_json::from_slice::<Mecz>(&b).ok()) {
                 for w in sedzia.krok(&m, baza.as_ref().filter(|_| chce & RADZI != 0)) {
                     if chce & OGLADA != 0 || matches!(w, Wiesc::Przedmiot { .. } | Wiesc::Cel { .. }) {
@@ -787,7 +925,7 @@ fn mecz(gra: HWND, mut baza: Option<Baza>, lista: Option<Lista>) {
                 znaczki = karty::znaczki(obraz, &v);
                 teraz = v.into_iter().map(|k| k.0).collect();
             }
-            let wybor = wybierz(b, sedzia.nr_postaci, &sedzia.postac, &teraz);
+            let wybor = wybierz(b, sedzia.nr_postaci, &teraz);
             for (z, o) in znaczki.iter_mut().zip(wybor.iter().flat_map(|w| &w.oceny)) {
                 z.litera = o.1;
             }
@@ -800,6 +938,7 @@ fn mecz(gra: HWND, mut baza: Option<Baza>, lista: Option<Lista>) {
                 }
             } else {
                 brak = None;
+                sedzia.widac_karty(&teraz.iter().map(|k| b.nazwy_kart[k.0].nr).collect::<Vec<_>>());
                 if teraz != odczyt {
                     (od, odczyt) = (Instant::now(), teraz.clone());
                 }

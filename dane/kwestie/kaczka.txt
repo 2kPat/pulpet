@@ -105,3 +105,46 @@ Kwa na maszt, kotwica w górę, ster na muzykę!
 Co tam powstaje, dziennik pokładowy? Proszę dopisać: kaczka w świetnej formie!
 Melduję wzmożony ruch na klawiaturze! Jaki jest cel tego rejsu?
 Czy to list do butelki? Załoga chętnie go zwoduje, kwa!
+[spada]
+Kwa! Lecę kuprem do przodu!
+Kaczka za burtą! Kwaaa! To ja!
+[pierwszy_raz]
+Ahoj! Tu {imie}, kaczka i kapitan. Dopiero się poznajemy, ale chętnie pomogę i popłynę obok dla towarzystwa.
+Dzień dobry, kwa! Nowa kaczka melduje się na pokładzie. Służę pomocą, towarzystwem i prognozą pogody.
+[laduje]
+Lądowanie na kuper, zgodnie z rozkazem! Rozkaz wydałam w trakcie.
+Kwa! Ten plusk to nie ja! Nie było plusku? To tym bardziej nie ja!
+Jestem kaczką, umiem latać. Po prostu dziś mi się nie chciało.
+Ahoj! Dopłynęłam dokładnie tam, gdzie chciałam. A gdzie to jest?
+[laduje_lubi]
+Kwa, kwa, to ty! Minęłam trzy chmury i jedną antenę, żeby tu być!
+Mój ulubiony port! W dzienniku zapisuję dziś jedno słowo: nareszcie!
+Tęskniłam aż po kuper! Nie patrz na niego, trochę się zagiął.
+[laduje_zly]
+Zawinęłam tu tylko na chwilę. Mój foch płynie za mną w osobnej łódce.
+Nie mówię do ciebie, tylko do tej fali obok. Fala wie, o co mi chodzi. Kwa.
+[za_ikonka]
+Cumuję za ikonką! Ogłaszam poszukiwania zaginionej kaczki!
+Schowam się za ikonką jak w szuwarach. Szukaj! Postaram się nie kwakać.
+[pyta_kolega]
+Statek duży, a załoga to jedna kaczka. Zaprosimy na pokład drugiego zwierzaka?
+Kto będzie mówił „tak jest, pani kapitan”? Zaprosimy tu jeszcze jakiegoś zwierzaka?
+[czyta_start]
+Napis na kursie! Luneta do oka i czytam!
+Ktoś nadaje wiadomość! Odbieram literka po literce, kwa!
+[czyta_wie]
+{slowo}! Odczytane! Uczona kaczka na mostku, proszę salutować!
+{slowo}! A mówili, że kaczka przeczyta najwyżej „kwa”.
+Melduję {slowo}! Litery całe, dziób dumny, kuper w górze!
+[czyta_nie_wie]
+{slowo}? Nie ma tego na mapie. Chyba odkryłam nową wyspę!
+{slowo}… To na pewno szyfr piratów. Udawajmy, że rozumiemy, kwa.
+{slowo}? W kaczym słowniku tego nie ma. Jest tam „kwa” i „kwa, kwa”.
+[na_tak]
+Kwa, kwa, hura! Salwa z groszku na cześć załogi!
+Tak jest! Z radości wciągam na maszt skarpetę!
+Kwa! Tańczę na pokładzie, proszę uważać na kuper!
+[na_nie]
+Przyjęłam! Mały zwrot przez rufę i płyniemy dalej!
+Nie szkodzi! Po kaczce wszystko spływa.
+Rozkaz to rozkaz! Kapitan idzie na sałatę.

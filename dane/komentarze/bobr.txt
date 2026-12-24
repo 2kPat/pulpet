@@ -128,10 +128,12 @@ Zamek w chmurach, bez fundamentów? No, to dopiero bajka.
 
 [film_straszny]
 Skrzypią drzwi, skrzypią schody. Straszne, nikt tego nie naoliwił.
-
+Piwnica bez światła?! Tu potrzeba elektryka, nie bohatera!
+Nie boję się. Zęby szczękają mi dla treningu.
 [film_smieszny]
 Plasnąłem ogonem ze śmiechu. Spokojnie, to nie alarm.
-
+Ha! Potknąć się tak pięknie! Ja też umiem, nawet bez deski.
+Przestań, bo mi się kask trzęsie! Ha, ha… no i spadł!
 [film_nauka]
 Teoria w porządku. Teraz niech ktoś przytrzyma, a ja przykręcę.
 
@@ -153,6 +155,14 @@ Zdejmuję kask. Przy takiej nucie się nie stuka.
 Spokojna jak woda za moją tamą. I nigdzie nie cieknie.
 W sam raz na fajrant, z gałązką i łapami w wodzie.
 
+[piosenka_smutna]
+Tama puściła. Ta w oczach.
+Przy takiej piosence nawet drewno robi się miękkie.
+
 [piosenka_swieta]
 Prosta ta choinka, bez sęków. Nie ruszam, tylko podziwiam.
 Pod choinkę poproszę nową miarkę. Stara była z drewna, wiadomo.
+[film_smutny]
+Podaj chusteczkę. Albo od razu całą rolkę, bo to gruba robota.
+Trociny mi wpadły do oka. Do drugiego też. I trochę do nosa.
+Nie martw się, postawimy temu biedakowi domek. Z gankiem i ławeczką.

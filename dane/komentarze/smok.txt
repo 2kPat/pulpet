@@ -128,10 +128,12 @@ Jak wyjdzie rycerz, zasłaniam oczy. Powiedz mi potem, czy się pogodzili.
 
 [film_straszny]
 Ze strachu zapaliłem wszystkie świeczki w pokoju. Proszę bardzo, jest nastrój.
-
+Tak mnie przestraszyli, że czkawka przeszła! Dziękuję, panie potworze! Hik. A nie.
+Zgasiłem iskrę, żeby nas nie zauważył. Teraz jest ciemno i jest gorzej!
 [film_smieszny]
 Nie rozśmieszaj mnie tak blisko zasłon! Hik!
-
+Śmiech poszedł mi nosem, razem z dymem. Spokojnie, to nie pożar, to żart!
+Ha, ha, hik! Śmieję się i czkam na zmianę. Kto mnie teraz zatrzyma?
 [film_nauka]
 Wyjaśnią wreszcie, skąd w gardle bierze się iskra? Bo ja tylko zgaduję.
 
@@ -153,6 +155,14 @@ Płomyk na najmniejszy, jak przy świeczce. Ładnie nam tu.
 Przy takiej kołysance smoki śpią po sto lat. Zaczynam.
 Zwijam się na skarbie i słucham. Guzik też słucha.
 
+[piosenka_smutna]
+Zgasiło mi płomyk. Zapalę go po refrenie.
+Nawet w skarbcu smutno, gdy leci coś takiego.
+
 [piosenka_swieta]
 Bombki, łańcuchy, wszystko się błyszczy! Święta wymyślił chyba jakiś smok.
 Świeczki na choinkę zapalę ja. Albo lepiej weźmy lampki.
+[film_smutny]
+Daj chusteczkę i szybko zabierz rękę. Smarkam iskrami. Hik… chlip.
+Pożyczę ci na pocieszenie mój kapsel. Do końca filmu. No dobrze, do jutra.
+Przytuliłbym tego bohatera. Trochę by się przypalił, ale byłoby mu ciepło.

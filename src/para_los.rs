@@ -195,7 +195,7 @@ impl Zycie {
                 sw.okna.insert(0, Okno { id, r: Prostokat { x0: x, y0: y, x1: x + los(170.0, 1300.0), y1: y + los(130.0, 800.0) }, powiekszone: czy(0.2), aktywne: czy(0.3) });
             }
             45 => _ = sw.okna.pop(),
-            46 => sw.ikony = (0..fastrand::usize(..6)).map(|id| Ikona { id, srodek: punkt(&self.ekrany) }).collect(),
+            46 => sw.ikony = (0..fastrand::usize(..6)).map(|id| Ikona { id, srodek: punkt(&self.ekrany), wolne: (los(0.0, 400.0), los(0.0, 400.0)) }).collect(),
             47 => {
                 self.ekrany = match fastrand::u8(..5) {
                     0 => EKRANY[..1].to_vec(),

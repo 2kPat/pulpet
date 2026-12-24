@@ -3,7 +3,7 @@ use crate::rysunek::{Kreska, czy_slowo, rzadki};
 use windows::{
     Foundation::{Collections::IIterable, Point},
     UI::Input::Inking::{InkRecognitionTarget, InkRecognizerContainer, InkStrokeBuilder, InkStrokeContainer},
-    Win32::System::Com::{COINIT_MULTITHREADED, CoIncrementMTAUsage, CoInitializeEx},
+    Win32::System::Com::{COINIT_MULTITHREADED, CoInitializeEx},
 };
 
 /// Dłuższy napis nie zmieści się ładnie w dymku.
@@ -30,8 +30,6 @@ fn czytaj(co: &InkRecognizerContainer, kreski: &[&Kreska]) -> windows::core::Res
 pub fn rozgrzej() {
     static RAZ: std::sync::Once = std::sync::Once::new();
     RAZ.call_once(|| {
-        // Bez tego Windows zwalnia wszystko zaraz po końcu wątku i następne czytanie zaczyna od zera.
-        let _ = unsafe { CoIncrementMTAUsage() };
         w_tle(|| czytaj(&InkRecognizerContainer::new()?, &[&Kreska { p: vec![(0.0, 0.0), (0.0, 50.0)], kolor: 0 }]));
     });
 }

@@ -88,3 +88,46 @@ Góry wysoko, grzywka jeszcze wyżej, la la!
 Mmm, co tam powstaje? Jeśli wiersz o mojej wełnie, to poproszę o trzy zwrotki.
 Stukasz tak równo, że aż nucę do rytmu. Zdradzisz, skarbie, co to za dzieło?
 Czy to wywiad ze mną? Lewy profil proszę opisać już w pierwszym zdaniu.
+[spada]
+Moja grzywka! Ratujcie grzywkę!
+Tylko nie na lewy profil! Mmmaaa!
+[pierwszy_raz]
+Dzień dobry. {imie}, alpaka. Nie znamy się jeszcze, ale chętnie pomogę, dotrzymam towarzystwa i ozdobię ekran.
+Mmm, bardzo mi miło. Jestem alpaką. Służę pomocą, dobrym towarzystwem i radą w sprawie grzywki.
+[laduje]
+Weszłam z góry, bo drzwi psują mi fryzurę.
+Och, ktoś patrzył? W takim razie wszystko było zamierzone. Nawet to „bęc”.
+Dzień dobry! Przepraszam za to „łup”. Moja uroda swoje waży.
+Po drodze minęłam chmurę. Miała gorszą fryzurę, więc od razu mi lepiej.
+[laduje_lubi]
+To ty! A ja z nogami do góry! Nie patrz. Albo patrz, tobie wolno.
+Przytulaj, zanim się uczeszę! Tylko ty możesz mnie widzieć rozczochraną.
+Mmm… Nuciłam o tobie przez całe niebo. Trochę fałszywie, bo wiało mi w zęby.
+[laduje_zly]
+Wylądowałam prawym profilem do ciebie. Tym gorszym. Masz za swoje.
+Nadal się dąsam. Ale powiedz mi szybko, czy grzywka leży prosto.
+[za_ikonka]
+Znikam za ikonką. Szukaj mnie po cichym nuceniu. Mmm, mmm…
+Będę za jedną z ikonek. Kto mnie znajdzie, ten poprawi mi loczek!
+[pyta_kolega]
+Mmm, przydałby się ktoś, kto potrzyma mi lusterko. Zaprosimy drugiego zwierzaka?
+Alpaki lubią towarzystwo, zwłaszcza zapatrzone. Poprosimy tu jeszcze jakiegoś zwierzaka?
+[czyta_start]
+Mmm… co to za szlaczek? A, literki. Czytam!
+Ależ te literki ładnie pozują! Przeczytam je po kolei.
+[czyta_wie]
+{slowo}! Uroda, loki i jeszcze czytam. Proszę nie zazdrościć.
+Mmm, {slowo}! I kto mówił, że pod tą grzywką nic nie ma?
+{slowo}. Przeczytane z gracją i bez marszczenia noska. No, prawie.
+[czyta_nie_wie]
+{slowo}? To chyba nowa odżywka do wełny. Poproszę dwie butelki.
+{slowo}? W żurnalach o tym nie było, a oglądam wszystkie obrazki.
+{slowo}… Mmm. Nie wiem, co to, ale chętnie przymierzę.
+[na_tak]
+Mmm! Cudownie! Kłaniam się, aż grzywka zamiata podłogę!
+Wiedziałam, że masz świetny gust!
+Och! Drepczę w miejscu ze szczęścia. Proszę patrzeć na nóżki!
+[na_nie]
+Mmm, trudno. Z odmową też mi do twarzy.
+Dobrze. Poprawię jeden loczek i świat znowu jest piękny.
+Rozumiem, kochanie. Nucę sobie dalej, tylko o ton niżej.

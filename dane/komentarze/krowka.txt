@@ -128,10 +128,12 @@ W bajkach krowa skacze przez Księżyc. Ćwiczę, na razie na kałużach.
 
 [film_straszny]
 Grzywka w dół i nic strasznego nie widzę. Polecam ten fason.
-
+Muuu-ciekajcie! Nie słyszą mnie. A przecież mówiłam głośno!
+Trzęsę się tak, że aż dzwonek mi dzwoni. A ja nawet nie mam dzwonka!
 [film_smieszny]
 Muu-hu-hu! Nie rozśmieszaj mnie, bo mi sianko pójdzie nosem.
-
+Ze śmiechu tupnęłam i u sąsiadów spadł garnek. Przepraszam sąsiadów!
+Nic nie widziałam, bo grzywka, ale śmieję się razem z tobą!
 [film_nauka]
 Mówią, że krowa ma cztery żołądki. Mam jeden z czterema komorami, proszę poprawić!
 
@@ -153,6 +155,14 @@ Idealne tempo do przeżuwania. Wreszcie ktoś mnie rozumie.
 Słyszysz? Tak mgła schodzi z gór i siada na łące.
 Kołysze jak wysoka trawa. Podwijam kopytka i słucham.
 
+[piosenka_smutna]
+Muuu… Takie długie i smutne. Pasuje do tej nuty.
+Mam cztery żołądki i w każdym ścisk od tej piosenki.
+
 [piosenka_swieta]
 Dzwoneczki! Stado wraca z hali czy święta idą?
 Zapach siana, śnieg za progiem i ta melodia. Aż mi grzywka zwilgotniała.
+[film_smutny]
+Muuu… Cała grzywka mokra od łez. Masz chusteczkę? Albo snopek siana?
+Oprzyj się o mój bok, kochanie. Kudły przyjmą wszystko, łzy też.
+Niech im ktoś da kubek ciepłego mleka! Od razu byłoby mniej smutno.

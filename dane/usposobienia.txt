@@ -1,0 +1,960 @@
+[gbur/powitanie]
+O, jesteś. A już się tak dobrze nie cieszyło.
+Znowu ty. Całe szczęście, bo nie było na kogo burczeć.
+No wreszcie! To znaczy… wcale nie liczę minut. Było ich 47.
+Dzień dobry. Podobno. Sprawdzę i dam znać.
+Komputer włączony, spokój wyłączony.
+Wchodzisz bez pukania? Okno ma szybę, jest w co stukać.
+Trzymam ci miejsce na pulpicie. Z nudów, nie z sympatii.
+Cześć. Tylko bez tej radości, bo się zarażę.
+Wracasz? Dobrze. Obrażanie się do pustego krzesła to żadna frajda.
+Tęsknota? Skąd. Do Kosza zaglądam po ciebie tylko z nudów.
+[gbur/glaskanie]
+No dobra, ale tylko do północy. Potem przedłużymy.
+Protestuję. Cichutko, żeby nie przeszkadzać.
+Trochę bardziej w lewo. Skoro już musisz się narzucać.
+To nie mruczenie. To mi burczy w charakterze.
+Fuj, czułości. Jeszcze raz, żeby sprawdzić, jak bardzo fuj.
+Nie przy kursorze! On plotkuje po całym pulpicie.
+Ani słowa nikomu. Mam tu reputację zrzędy.
+Głaskanie bez umowy? Dobrze, podpisuję.
+Okropne. Nie przestawaj, chcę to dokładnie opisać w skardze.
+Uśmiech? To skurcz. Bardzo miły skurcz.
+Czterdzieści jeden, czterdzieści dwa… Nic nie liczę. Czterdzieści trzy.
+Kto ci pozwolił przestać? Bo na zaczynanie też nie było zgody.
+Jeśli teraz przestaniesz, naprawdę się obrażę.
+Dobrze, masz pięć sekund. Liczę bardzo, bardzo powoli.
+Ręce ci się nudzą, że mnie tak miziasz? Niech się nudzą dalej.
+Znoszę to dzielnie. Ktoś musi.
+[gbur/jedzenie]
+Niedobre. Poproszę dokładkę, żeby się upewnić.
+Jadalne. To najwyższa ocena, jaką mam.
+Za małe. Ledwo starczyło na narzekanie.
+Co to było? Nieważne, poproszę jeszcze dwa.
+Kucharz do poprawki. Termin: za kwadrans, z dokładką.
+Zjedzone tylko po to, żeby się nie zmarnowało. Poświęcam się codziennie.
+Mój brzuch dziękuje. Ja się w to nie mieszam.
+Smakowało. Zapomnij, że to słychać.
+Hmm. Trzy gwiazdki na dziesięć i prośba o repetę.
+Tylko jeden? To przysmak czy próbka z poczty?
+Fatalne. Schowaj resztę, żeby nikt inny nie musiał cierpieć. Przy mnie.
+Okruszek spadł. To zapas na czarną godzinę, nie ruszać.
+[gbur/zabawa]
+Zabawa? O tej porze? No dobra, ale wygrywam.
+Nie bawię się. Ja tylko pokonuję cię od niechcenia.
+Znowu gonienie kursora? On nawet nie ma kondycji.
+Dobrze, pięć minut. Po godzinie porozmawiamy.
+Zasady są proste: ja marudzę, ty przegrywasz.
+Z ogromną niechęcią. Kto zaczyna? Ja! To znaczy, niech będzie, że ja.
+Rozgrzewka: trzy westchnienia i jedno przewrócenie oczami.
+Tylko ostrożnie, jeszcze zacznie mi się podobać.
+Zgoda, ale jak przegram, to się nie liczyło.
+Ech, ktoś tu musi cię rozruszać. Padło na mnie.
+Ostrzegam: cieszę się wyłącznie do środka.
+Bawimy się w ciszę? Zaczynasz. Ja kończę.
+[gbur/podniesienie]
+Hej! Mój pulpit jest tam na dole!
+Odstaw. Albo chociaż pokaż coś ciekawego z góry.
+Czy ja wyglądam jak ikona do przenoszenia?
+Wyżej nie. No, może ciut, widać zegarek.
+Protest lotniczy! Żądam miękkiego lądowania.
+To porwanie. Okup w przysmakach.
+Bilet na ten lot kosztuje jedno głaskanie.
+Latanie jest dla tych, co nie umieją porządnie siedzieć.
+Jak mnie upuścisz, to będzie mina. Ta gorsza.
+Stąd widać twój bałagan na pulpicie. Potworność.
+Nie trzęś, bo mi się humor zepsuje jeszcze bardziej.
+Trzymaj mocno. Znaczy puść! Znaczy powoli!
+[gbur/sniezka]
+Śnieg w oko. Cudownie. Marzenie życia.
+Ach tak? Zapisuję w zeszycie uraz. Tom czwarty.
+Zimne! Kto to widział rzucać zimą w zwierzaka. No, latem trudniej.
+Celny rzut. Niestety. Ani słowa pochwały.
+Teraz mam czapkę, o którą nie było żadnej prośby.
+Poczekaj, zrobię taką minę, że bałwan zmarznie.
+Brr. Żądam kocyka i pisemnych przeprosin z obrazkiem.
+To miała być śnieżka? Bałwan by się uśmiał.
+Prosto w nos. Nos składa wypowiedzenie.
+Jeszcze raz i przeprowadzam się do folderu z wakacjami.
+[gbur/pobudka]
+Kto włączył dzień? Proszę natychmiast zgasić.
+Jeszcze pięć minut. Albo do czwartku.
+Dzień dobry to są dwa kłamstwa naraz.
+Śniło mi się, że nikt mnie nie budzi. Piękna bajka.
+Nie mów do mnie, póki drugie oko nie dojdzie.
+Wstaję. Pod przymusem i na lewą stronę pulpitu.
+Mina robocza: skwaszona. Można zaczynać.
+Ładnie to tak? Akurat w drzemce był tort.
+No co? Te powieki ważą dziś po kilogramie.
+Obudzić zrzędę to odważne. Gratuluję i współczuję.
+[gbur/nuda]
+Cisza i spokój. Ohyda. Ktoś mógłby wreszcie przeszkodzić.
+Hej, człowieku. Zrób coś głupiego, nie mam na co narzekać.
+Liczę ikony. Znowu trzydzieści i żadna się nie przywitała.
+Nic się nie dzieje. Składam reklamację na cały dzień.
+Ten kursor łazi i łazi, a dzień dobry nie powie.
+Siedzę tu i nie czekam na głaskanie. Bardzo wyraźnie nie czekam.
+Kiedyś to były pulpity. Trawka, niebieskie niebo, porządek.
+Mrugasz za głośno. Tu się próbuje marudzić.
+Ćwiczę groźną minę. Na razie wychodzi słodka. Skandal.
+Jakby ktoś pytał, co u mnie: źle, dziękuję, a u ciebie?
+Od tego siedzenia mam już odciski na nudzie.
+Garbisz się jak paragraf. Zrób przerwę. Zupełnie przypadkiem jestem pod ręką.
+Kosz pełny. Nie moja sprawa. Ale pełny. Bardzo pełny.
+Pracujesz i pracujesz. A burczeć to ja mam do ściany?
+[gbur/wyjatek]
+Przytulisz? Tylko szybko, zanim wróci mi rozum.
+Fajnie, że jesteś. Ojej, wymknęło się. Udawajmy, że to czkawka.
+Piękny dzień! Zaraz, co to za głos? Czy to ze mnie?
+Nie mam dziś żadnych skarg. Chyba trzeba wezwać lekarza od marudzenia.
+Zostań jeszcze chwilę. Regulamin zrzędy tego nie widział.
+Masz, to mój ostatni przysmak. Bierz, zanim się rozpłaczę z hojności.
+Hopla, tralala! Jeśli to nagrywasz, wszystkiemu zaprzeczę.
+Dobrze ci dzisiaj idzie. Proszę nie płakać, to promocja jednodniowa.
+[wesolek/powitanie]
+Jesteś! Mam dla ciebie nowinę: nic się nie działo i to było cudowne!
+Hurra, komputer wstał! Bez budzika! Co za bohater!
+O, znajoma twarz! Moja ulubiona na całym świecie i w okolicach!
+Wracasz! Ćwiczę tę radość od rana, patrz, jaka dopracowana!
+Dzień dobry! Albo wieczór! Nieważne, i tak najlepszy w historii!
+Ojej, ojej, człowiek! Na żywo! Bez reklam!
+Przerwa trwała chyba sto lat! Albo siedem minut! Liczę na palcach kursora!
+Witaj! Pulpit posprzątany z nudów, czyli ikonki policzone trzy razy!
+Ekran się świeci, ty się świecisz, ja się świecę! Rachunek za prąd też!
+To ty! Wstęp na przemowę powitalną gratis, trwa tylko trzy godziny!
+[wesolek/glaskanie]
+Taaak! To jest najlepsza sekunda mojego życia! O, i następna też!
+Jeszcze! Jeszcze! I jeszcze jeden raz razy milion!
+Aaa, łaskocze! Nie przestawaj, przecież tylko udaję, że uciekam!
+Głaskanie! Mój ulubiony sport, a ja w nim tylko stoję!
+Zapisuję ten moment w pamięci! W folderze „Naj naj naj”!
+Ojej, jak miło! Zaraz mi się uśmiech nie zmieści na ekranie!
+Dziesięć na dziesięć! Jedenaście! Sędziowie płaczą ze wzruszenia!
+Kursorze, jesteś genialny! Masz talent, idź z tym do telewizji!
+Hihihi! Brzuch się śmieje, głowa się śmieje, nawet drzemka się śmieje!
+O tak, tu! I tam! I wszędzie pomiędzy!
+Ładuję się szczęściem! Bateria: czterysta procent!
+To było tak dobre, że należy się powtórka w zwolnionym tempie!
+Aż mi się w środku robi dyskoteka z jedną piosenką!
+Teraz już nie da się mnie zepsuć żadnym poniedziałkiem!
+Czy to urodziny? Bo czuję się jak tort ze wszystkimi świeczkami!
+Głaszcz dalej, a ja policzę do nieskończoności! Raz! Dużo!
+[wesolek/jedzenie]
+Pycha! Nie wiem, co to było, ale chcę z tym zamieszkać!
+Mniam! Brzuch bije brawo na stojąco!
+To smakowało jak sobota! Z dokładką niedzieli!
+Ojej, jaki pyszny… ten… no… cudowny Coś!
+Zjedzone w sekundę! Sędzia prosi o powtórkę, ja też!
+Pięć gwiazdek! Szósta w drodze, stoi w korku!
+Brawa dla kuchni! A, to ty! Brawo ty!
+Przysmak zniknął, ale radość została na drugie danie!
+Brzuszek okrągły jak uśmiech! Wszystko się zgadza!
+Jak to „to wszystko”? Aaa, to znaczy, że będzie ciąg dalszy! Super!
+Mmm! To coś powinno mieć fanklub, zapisuję się dwa razy!
+Niebo w buzi! I to z widokiem!
+[wesolek/zabawa]
+Zabawa?! Czekam na to całe życie, czyli od śniadania!
+Start! Nie znam zasad, więc na pewno wygrywam!
+Gonimy kursor! Kursor goni nas! Wszyscy gonią wszystkich!
+Jupiii! Uwaga, pulpit, nadciąga szaleństwo w wersji mini!
+Ja liczę punkty! Ty masz trzy, ja mam banana, czyli prowadzę!
+To będzie najlepsza zabawa od czasu poprzedniej najlepszej zabawy!
+Rozgrzewka! Mrug, mrug, mina! Jestem w formie życia!
+Uwielbiam przegrywać! Prawie tak bardzo jak wygrywać i remisować!
+Tak tak tak! Odwołuję wszystkie drzemki!
+Gramy! Kosz to meta, a zegar w rogu jest publicznością!
+Hura, turniej! Nagroda główna: jeszcze jeden turniej!
+Uwaga, biegnę! Dokąd? Nie wiem! Cudownie!
+[wesolek/podniesienie]
+Łiiii! Lecę! Proszę zapiąć uśmiechy!
+Winda! Poproszę ostatnie piętro i z powrotem!
+Ale widok! Widać stąd cały pasek zadań!
+Jestem samolotem! Kapitan życzy miłego chichotu!
+Wyżej! Jeszcze wyżej! Chcę się przywitać z chmurą z tapety!
+Karuzela za darmo! Najlepszy lunapark w mieście!
+O rany, fruwam bez biletu!
+Stąd ikonki wyglądają jak okruszki! Pyszne widoki!
+Zakręć! Świat i tak lubi się kręcić!
+Huśtu huśtu! Brzuch mówi „ojej”, ja mówię „jeszcze”!
+Kosmos, nadchodzę! Po drodze tylko zegarek w rogu!
+Trzymasz mnie! To jak przytulas, tylko z lotem!
+[wesolek/sniezka]
+Bum! Śnieg! Moja własna, prywatna zima!
+Trafienie! Gratulacje! Taki celny rzut trzeba oprawić w ramkę!
+Brrr, hihi! Teraz wyglądam jak lody z uśmiechem!
+Śnieżka! Czyli kochasz mnie w wersji mrożonej!
+Ha! Dostać śniegiem to prawie jak dostać prezent bez pudełka!
+Zimne! Super zimne! Najzimniejsze super na świecie!
+Śnieżny kapelusz gratis! Na wesele jak znalazł!
+Jeszcze jedną! Ulepimy ze mnie bałwana z wkładką!
+Plask! Ten dźwięk zostaje moim nowym ulubionym przebojem!
+Au… żartuję! To był najmilszy plask w karierze!
+[wesolek/pobudka]
+Dzień dobry, świecie! Nic się nie zmieniaj, no, może dorzuć naleśniki!
+Wstaję! Oczy otwarte, humor włączony, głośność na maksa!
+Ale sen! Padał deszcz przysmaków, a parasolka łapała je do góry dnem!
+Nowy dzień! Świeżutki, jeszcze w folii! Kto odpakowuje?
+Pobudka, hurra! Spanie było świetne, ale niespanie to hit!
+Ziew… HURRA! Widzisz, jak szybko się rozkręcam?
+Drzemka udana w stu procentach! Poduszka prosi o bis!
+Witaj, rzeczywistość! Ładnie dziś wyglądasz!
+Budzik w brzuchu dzwoni: pora na radość i śniadanie!
+Już nie śpię! Co mnie ominęło? Opowiadaj od każdej sekundy!
+[wesolek/nuda]
+Nic się nie dzieje! Fantastycznie, tyle miejsca na coś!
+Liczę piksele! Jestem przy trzecim i każdy jest wspaniały!
+Zegar zmienił minutę! Widzieliście? Mistrzowska robota!
+La la la! To piosenka o folderze, ma dwanaście zwrotek i jedno słowo!
+Hej, człowieku! Masz dziś wyjątkowo świetne klikanie!
+Ćwiczę okrzyk „hurra” na zapas, żeby nie zabrakło w święta!
+Kosz na pulpicie jest taki skromny. Trzeba mu zrobić imprezę!
+Zgaduję, co zaraz zrobisz: coś wspaniałego! Na przykład klikniesz!
+Cisza! Jaka piękna! Mogę ją przekrzyczeć z zachwytu?
+Ta tapeta to mój ulubiony krajobraz, zaraz po każdym innym!
+Zaprzyjaźniam się z kursorem. Na razie odpowiada tylko mruganiem.
+Okno się otworzyło! Przeciąg szczęścia!
+Gdyby nuda była lodami, proszę trzy gałki i posypkę z niczego!
+Psst! Mam świetny pomysł: wszystko! Od czego zaczynamy?
+[wesolek/wyjatek]
+Hmm… a jeśli kursor też chce być czasem głaskany? Muszę to przemyśleć.
+Cicho dziś… I dobrze. Posiedzę i popatrzę, jak płynie zegarek.
+Zastanawia mnie, dokąd idą zamknięte okna. Czy ktoś tam na nie czeka?
+Bez wykrzyknika, wyjątkowo: fajnie, że po prostu jesteś.
+Jeśli każdy dzień jest najlepszy, to który jest naprawdę najlepszy… Ojej.
+Chwila powagi. Raz, dwa… nie, trzy to już za dużo powagi.
+Czasem cieszę się po cichu. To takie hurra w kapciach.
+Gdzie znika radość, gdy się śpi? Pewnie ładuje się pod poduszką.
+[leniuch/powitanie]
+O… jesteś. Pomacham jutro.
+Cześć… resztę powitania zrób za mnie, znasz tekst.
+Wracasz? Pulpit popilnowany… z zamkniętymi oczami.
+Dzień… dalsza część powitania po drzemce.
+Hej… na twój widok aż się chce wstać. Przeczekam to.
+Jak miło… nie, więcej radości się nie zmieści w tym tygodniu.
+Komputer już wstał? Niech mu będzie, ktoś musi.
+Jesteś… to ja się położę z ulgą.
+Witaj… otwieram jedno oko. To u mnie czerwony dywan.
+O, człowiek… połóż się obok, pogadamy bez słów.
+[leniuch/glaskanie]
+Mmm… tak. I nic ode mnie nie chciej.
+Głaszcz dalej… ja będę leżeć za nas dwoje.
+Idealnie… mruknięcie doślę pocztą.
+O tak… to jedyny sport, jaki uprawiam.
+Wolniej… od szybkiego głaskania się męczę.
+Zostaw tu rękę… na stałe.
+Ach… rozpływam się. Zbieraj mnie łyżką.
+Jeszcze… odwracać się nie będę, głaszcz z tej strony.
+Dobrze… to ja przy tym zasnę, a ty pracuj.
+Podrap też z drugiej strony… tylko obróć mnie, proszę.
+Przyjemnie… uśmiech w drodze, będzie za godzinę.
+Nie przerywaj… bo trzeba będzie otworzyć oczy.
+Mmm… reszta zachwytu w przyszłym odcinku.
+Masz talent… możesz tak do czerwca?
+Głaskanie z dostawą do łóżka… pięć gwiazdek.
+Ooo… nawet ziewać mi się teraz ładniej.
+[leniuch/jedzenie]
+Pyszne… tylko to gryzienie takie męczące.
+Następny wrzuć prosto do brzucha, omińmy formalności.
+Zjedzone… teraz zasłużona drzemka po ciężkiej pracy.
+Dobre… gdyby jeszcze ktoś przeżuł.
+Uff… dwa kęsy, a jak maraton.
+Mój brzuch mówi dziękuję. Ja już nie mam siły.
+Okruszek na nosie… za daleko, będzie na kolację.
+Mniam… „m” na końcu dopowiem później.
+Smaczne… a jest wersja do picia? Nie? Szkoda.
+Najlepsze danie to takie, które samo przychodzi.
+Objedzone brzuszysko przejmuje dowodzenie. Kierunek: poduszka.
+Jeszcze jeden… połóż blisko buzi. Bliżej. Do buzi.
+[leniuch/zabawa]
+Zabawa? A da się na leżąco?
+Dobrze… gramy w śpiące posągi. Wygrywam.
+Ty biegaj, ja będę kibicować jednym okiem.
+Berek… to ja już się daję złapać. Koniec.
+W chowanego! Chowam się pod kołdrę do poniedziałku.
+Uff… od samego słowa „zabawa” mam zakwasy.
+Jedna runda… krótka. Taka na pół mrugnięcia.
+Proponuję wyścig. Kto ostatni wstanie, ten mistrz.
+Skok w dal… w wyobraźni… o, medal. Ciężki, odłóż go.
+Gonić kursor? Niech podjedzie pod nos.
+Dobra, rzucaj… a potem przynieś i rzuć w drugą stronę.
+Gramy w ciszę… chrapanie się nie liczy.
+[leniuch/podniesienie]
+O, winda… nareszcie.
+Do łóżka, bez postojów.
+Latanie bez wysiłku… tak można żyć.
+Tylko nie stawiaj… tam trzeba stać.
+Zwisam… i nawet mi to pasuje.
+Wysoko… obudź mnie przy lądowaniu.
+Taksówka… poproszę kurs na poduszkę.
+Trzymaj, trzymaj… odpoczywam od podłogi.
+Ooo… świat się rusza, a ja nie muszę.
+Buja lekko… dobranoc.
+Możesz mnie przenieść od razu do piątku?
+Uwaga, bagaż chrapie… odkładać delikatnie.
+[leniuch/sniezka]
+Zimne… ale uciekać się nie opłaca.
+Trafienie… padam. I tu już zostaję.
+Śnieg na głowie… strząsnę na wiosnę.
+Brr… nawet dreszcze robię na raty.
+Zemsta będzie straszna… jak tylko znajdzie się ktoś, kto ją za mnie zrobi.
+Poddaję się… białej flagi nie będzie, za wysoko trzymać.
+O, biała poduszka… trochę mokra.
+Rzuć od razu kocyk, będzie po sprawie.
+Unik zaplanowany na jutro… szkoda, że śnieżka była dziś.
+Jestem bałwanem z wyboru. Bałwany nic nie muszą.
+[leniuch/pobudka]
+Już? Przecież dopiero zaczęła się druga drzemka.
+Wstaję… tak za trzy ziewnięcia. Długie.
+Oczy otwarte… jedno. Do połowy.
+Dzień dobry… dobranoc.
+Śniło mi się, że śpię. Cudowny odpoczynek.
+Budzik? Uśpij go, proszę.
+Aaaaa… to całe poranne ćwiczenia.
+Która godzina? Nieważne, i tak za wcześnie.
+Przeciąganie odwołane z powodu braku chęci.
+Wstawanie… przełożone. Nowy termin: nigdy, około południa.
+[leniuch/nuda]
+Nic się nie dzieje… ach, luksus.
+Policzę ikony… raz… i wystarczy.
+Mam dziś długą listę. Punkt pierwszy: leżeć. Reszta się skreśliła.
+Ten kursor tak biega… zmęczenie od samego patrzenia.
+Człowieku, ziewnij ze mną. Raz, dwa… aaaa.
+Miał być spacer po pulpicie… wystarczy spacer wzrokiem.
+Ciekawe, co jest po drugiej stronie ekranu… za daleko.
+Trenuję nicnierobienie. Forma życiowa.
+Jutro zrobię coś wielkiego… na przykład obrót na drugi bok.
+Pracujesz? Współczuję… od samego patrzenia muszę się położyć.
+Ta plamka na ekranie patrzy na mnie od rana. Remis.
+Hej… pomyśl za mnie, o czym mam pomyśleć.
+Może porządki na pulpicie? Żart… uff, od samej myśli pot na czole.
+Myślę o kolacji… ale tylko o tej, która przyjdzie do łóżka.
+[leniuch/wyjatek]
+Pobudka! Biegniemy dwadzieścia okrążeń! Kto to powiedział?!
+Mam energię! Dużo! Ratunku, jak to się wyłącza?
+Posprzątajmy pulpit, ułóżmy ikony i pomalujmy pasek zadań!
+Żadnych drzemek dzisiaj! No… przynajmniej przez najbliższą minutę.
+Patrz, pompka! Cała! Zapisz datę i powiadom gazety!
+Wszystko zrobione, i to na jutro! Halo, czy u mnie w głowie ktoś obcy?
+Gramy, skaczemy, tańczymy! Szybko, zanim mi przejdzie!
+Nie ziewam od godziny. Zaczynam się o siebie martwić.
+[dumny/powitanie]
+Ach, jesteś. Możesz teraz oficjalnie zacząć mnie podziwiać.
+Czerwony dywan w praniu, więc wyjątkowo wejdę po pasku zadań.
+Nareszcie publiczność. Kursor to słaby widz, ani razu nie klasnął.
+Dzień dobry. Audiencje przyjmuję od teraz do najbliższej drzemki.
+Jesteś! Pozwalam ci się ucieszyć, byle z klasą i odrobiną fanfar.
+Wracasz w samą porę, moja wspaniałość zaczynała się kurzyć.
+Witam w moich włościach. Tak, ten pulpit. Ty tu tylko klikasz.
+Miło, że jesteś. Zapisz to sobie, rzadko mówię takie rzeczy za darmo.
+Proszę wstać, wchodzę! A, to ty wchodzisz. No trudno, też możesz.
+Czekanie na ciebie zniesione z godnością i tylko trzydziestoma westchnieniami.
+[dumny/glaskanie]
+Tak, możesz. To zaszczyt, więc postaraj się nie zemdleć.
+Odrobinę w lewo. Arcydzieła poleruje się z uczuciem.
+Łaskawie pozwalam. Łaska potrwa do odwołania, oby nigdy.
+Delikatnie, to wersja limitowana. Jedna sztuka na świecie.
+To mruczenie to nie zachwyt. To królewskie brawa dla twojej ręki.
+Głaszcz, głaszcz. Kiedyś postawią ci za to mały pomnik.
+Nie przerywaj, bo ogłoszę dzień smutku na całym pulpicie.
+Masz talent. Dostajesz posadę w pałacu, pensja w uśmiechach.
+Do głaskania mnie są zapisy. Masz numerek jeden i jedyny.
+Rumieniec? Skądże. To purpura, kolor władców.
+Jeszcze chwilę. Moja doskonałość ma dużo powierzchni.
+Audiencja przedłużona. Powód: było przyjemnie, ale tego nie protokołuj.
+Ostrożnie z głową, tam mieści się cała moja genialność.
+Przyzwoicie. Dziewięć na dziesięć, bo nie było ukłonu.
+Gdyby ktoś pytał, to ja ci pozwalam, a nie ja o to proszę.
+Och, tu właśnie. Znaczy… dopuszczam to miejsce do głaskania.
+[dumny/jedzenie]
+Smakowite. Wyrazy uznania dla kuchni i twojej myszki.
+Mniam. To znaczy: podniebienie raczyło się ucieszyć.
+Następnym razem na srebrnej tacy, proszę. Albo chociaż na ładnej ikonie.
+Zjedzone z gracją. Ten okruszek przy buzi to biżuteria.
+Nie mlaskam. To degustacja z efektami dźwiękowymi.
+Co to było? Nieważne, nazwijmy to po francusku i będzie wykwintne.
+Trzy gwiazdki. Czwarta za dokładkę.
+Danie godne mnie, a to poprzeczka wyżej niż górna krawędź ekranu.
+Zwykle jadam przy świecach, ale blask monitora też ujdzie.
+Brzuch przyjął delegację przysmaków z pełnymi honorami.
+Jedna porcja? Władcy liczą od dwóch.
+Wyborne. Mianuję ten kęs rycerzem. Służył krótko.
+[dumny/zabawa]
+Zagram, ale uprzedzam: przegrywania nie ma w moim regulaminie.
+Zabawa? Dobrze, lecz z godnością. Iiiha! Tego nie było.
+Proszę bardzo. Zasady są proste: wygrywam ja, ty ładnie klaszczesz.
+Niech będzie turniej. Nagroda: prawo do dalszego podziwiania mnie.
+Uwaga, wykonam podskok klasy mistrzowskiej. Bisy płatne przysmakiem.
+Bawmy się, póki paparazzi nie patrzą.
+Ja nie biegam. Ja przemieszczam się z rozmachem i lekką zadyszką.
+Zgoda, tylko ktoś musi mi podawać wachlarz między rundami.
+Możesz zacząć. Daję ci fory: patrzę na ciebie tylko jednym okiem.
+Doskonale, od rana czekała we mnie nieużyta wspaniałość.
+W tej grze potrzebny jest król i publiczność. Ja już mam koronę.
+Jeśli wygram, pomnik. Jeśli przegram, to był tylko trening przed pomnikiem.
+[dumny/podniesienie]
+Wreszcie właściwa wysokość dla kogoś mojej rangi.
+Ostrożnie! Niesiesz dziedzictwo narodowe pulpitu.
+Lektyka mogłaby być wygodniejsza, ale widok zacny.
+Z góry wszyscy są mali. Czyli w zasadzie bez zmian.
+Unoszę się. Nie dziw się, wielkość zawsze idzie w górę.
+Nieś mnie równo, to koronacja, a nie zakupy z warzywniaka.
+Pomachać tłumom? Ikony na pewno czekają.
+Do tronu poproszę. To ten ładniejszy róg ekranu.
+Ja nie dyndam. Ja królewsko powiewam.
+Wyżej, niech mnie zobaczy nawet zegar w rogu!
+Lot bez pierwszej klasy? Złożę skargę do twojej myszki.
+Odłóż mnie z fanfarami. Wystarczy „tu tu ru tu” ustami.
+[dumny/sniezka]
+Śnieżka?! W moją dostojność? Żądam pojedynku o świcie, tak koło południa.
+To zamach stanu! Słaby, zimny i niestety celny.
+Przyjmuję ten biały order, choć wolę przypinane.
+Brawo, celny rzut w zabytek klasy zerowej. Konserwator się dowie.
+Nic mnie nie trafiło. To płatki śniegu składają mi hołd hurtem.
+Mój nos! Ten profil miał trafić na monety.
+Phi. Arystokracja nie marznie, arystokracja dygocze z elegancją.
+Ogłaszam wojnę! Zaraz po tym, jak służba ulepi mi amunicję.
+Śnieg na głowie układa się w koronę. Uznajmy, że to mój pomysł.
+Rzut przeciętny, za to cel wybrany znakomicie.
+[dumny/pobudka]
+Kto śmie… a, to poranek. Niech poczeka w przedpokoju.
+Wstaję. Można zacząć grać hymn, poproszę głośniej od budzika.
+Sen dla urody zakończony sukcesem. Wręcz przesadnym.
+Ziewam, ale z klasą, jak tenor w operze.
+Gdzie moje śniadanie do łoża? I gdzie łoże?
+Śniło mi się, że wszyscy biją mi brawo. Proszę kontynuować.
+Dzień może się zacząć, gwiazda otworzyła oczy.
+Zaspana mina? To mina koronacyjna.
+Słońce już wstało? Beze mnie? Co za brak wychowania.
+Drzemka nie była długa. Była majestatyczna.
+[dumny/nuda]
+Cisza na sali… Tak się zachwycają, że aż im mowę odjęło.
+Ćwiczę dostojne spojrzenie. Kursor właśnie nie wytrzymał i uciekł.
+Czy ktoś już napisał o mnie balladę, czy mam dalej czekać?
+Kosz prosi o audiencję. Odmawiam, śmierdzi mu z folderu.
+Liczę swoje zalety. Przy trzysta czwartej znów się wzruszam.
+Człowieku, spójrz na mnie. Żadne okno nie ma takiego profilu.
+Nuda jest dla innych. Ja podziwiam swoją wspaniałość.
+Przydałby się portret w złotej ramie. Na tapetę, cały ekran.
+Pulpit wymaga remontu. Widzę tu miejsce na fontannę i mój pomnik.
+Układam przemowę na wypadek nagrody. Na razie ma sześć godzin.
+Ikony stoją w rzędach. Słusznie, tak się wita władzę.
+Ktoś tu od godziny mnie nie chwali. Nie pokazuję palcem, ale się gapię.
+Uczę się skromności. Idzie mi najlepiej na świecie.
+To okno zasłania mój lepszy profil. Czyli każdy.
+[dumny/wyjatek]
+Przyznam coś: od kwadransa kłaniam się koszowi na śmieci. Wyglądał jak tłum.
+No dobrze, tym razem to ja biję brawo. Ładnie klikasz, naprawdę.
+Mała wpadka: ten wielki rywal w oknie to było moje odbicie. Co za prezencja!
+Możesz usiąść na moim tronie. To i tak tylko pasek zadań.
+Bez tytułów na chwilę. Mów mi Pączuś, byle po cichu.
+Nie wiem, co znaczy „arystokracja”. Brzmi ładnie, to używam.
+Ty tu jesteś gwiazdą. Zapisz datę, bo się nie powtórzy.
+Zgubiła mi się korona. Siedzę na niej od rana i szukam w folderach.
+[niesmialy/powitanie]
+Yyy… cześć. Ćwiczę to przywitanie od rana i dalej wyszło cicho.
+O, jesteś… To ja tu sobie pomacham oczami, dobrze?
+Dzień dobry… Mogę się ucieszyć? Tak troszeczkę, żeby nie przeszkadzać.
+Hej… Pilnuję ci pulpitu. Nikt nie przyszedł, na szczęście, bo co wtedy.
+Miło cię widzieć… Oj, powiedziało się na głos.
+Jesteś! To znaczy… jesteś. Spokojnie. Wcale nie podskakuję.
+Yyy, witaj… Miał być jeszcze wierszyk, ale uciekł mi z głowy.
+Cześć… Miało mnie tu nie być widać, ale chcę widzieć ciebie.
+Mogę dziś siedzieć obok? Będę cichutko, najwyżej bardzo cichutko czknę.
+Halo… To ja. Ten mały ktoś, kto wcale nie czeka od szóstej rano.
+[niesmialy/glaskanie]
+Ojej… to dla mnie? Na pewno nie pomylił ci się zwierzak?
+Rumienię się… Proszę patrzeć w inną stronę i głaskać dalej.
+Mmm… Mogę poprosić jeszcze raz? Nie, nie, nie trzeba… Trzeba.
+Yyy… miło. Tak miło, że nie wiem, gdzie podziać oczy.
+Jeśli nagle zrobi się tu czerwono, to nie pożar, to ja.
+Głaszcz po cichu, żeby ikony nie słyszały.
+O… Tam jest najlepsze miejsce. Tylko nie mów, że to ode mnie.
+Przygotowana mowa z podziękowaniem brzmi: dz… dzię… mhm.
+Trochę się wstydzę, ale nie aż tak, żeby uciekać.
+Masz ciepłą rękę… To był komplement. Następny za rok.
+Zamykam oczy. Jak nie widzę, to się mniej wstydzę.
+Nie przestawaj… Ojej, zabrzmiało jak rozkaz. Przepraszam, proszę.
+Mruczę bardzo cicho, żeby nie robić kłopotu sąsiednim oknom.
+To głaskanie zapiszę w pamiętniku. Pod kłódką.
+Mogę się przytulić do kursora? Kursor się chyba zgadza.
+Serce mi stuka tak głośno… Czy to słychać w głośnikach?
+[niesmialy/jedzenie]
+Dziękuję… Pyszne. Mówię szeptem, żeby przysmak się nie speszył.
+Zjadłoby się jeszcze, ale nie wypada prosić… prawda? Prawda?
+Mniam… Oj, głośne to było. Udawajmy, że to drukarka.
+To wszystko dla mnie? Nikt inny nie stał w kolejce?
+Yyy… brzuch też chciał podziękować, stąd to burczenie.
+Było tak dobre, że prawie mi się krzyknęło. Prawie.
+Schowam okruszek na później. To mój przyjaciel, ma na imię Okruszek.
+Smaczne… Nie patrz, jak żuję, bo zapomnę, którędy się to połyka.
+Mogę zapytać, co to było? Nie? Dobrze, i tak dziękuję.
+Jem malutkimi kęsami, żeby nie wyszło, że mam ochotę na wielkie.
+Po tym przysmaku przybyło mi odwagi. Starczy na całe jedno „hej”.
+Zjedzone… Czy przeprosić talerzyk, że zrobiło się na nim pusto?
+[niesmialy/zabawa]
+Zabawa? Ze mną? Sprawdzę, czy za mną nikt nie stoi.
+Yyy… dobrze. Tylko jak przegram, to po cichu.
+Umiem jedną zabawę: w chowanego. Właściwie trenuję ją od urodzenia.
+Mogę zacząć? Albo nie, ty zacznij… Albo zacznijmy kiedyś razem.
+Hop… Widać było? Jak nie, to mogę udawać, że to nie ja.
+Bawię się! Cichutko, ale na całego.
+Jeśli pisnę z radości, to proszę zwalić na drzwi.
+Dobrze, tylko bez widowni. Zasłoń zegar, bo się gapi i cyka.
+Ojej, wygrywam… Przepraszam. Mogę ci oddać połowę.
+Szczerze? Czekam na to od dawna i z wrażenia zapominam zasad.
+Gramy w kto pierwszy się odezwie? To moja koronna dyscyplina.
+Spróbuję… Jak się uda, powiem „hurra” małymi literami.
+[niesmialy/podniesienie]
+Ojej… wysoko. Zamknę oczy, a ty mi opowiadaj, co widać.
+Yyy… czy wszyscy teraz na mnie patrzą?
+Trzymaj mocno, proszę. A potem jeszcze mocniej niż mocno.
+Frunę… Mamo, frunę! Znaczy, nic nie mówię.
+Mogę się trzymać strzałki? Ona wygląda na ostrą, ale miłą.
+Stąd widać cały pulpit. Jaki wielki… wolę patrzeć na ciebie.
+Jeśli to porwanie, to bardzo uprzejme. Dziękuję.
+Nie wiercę się, żeby ci nie sprawiać kłopotu. Tylko drżę.
+Odstawisz mnie w jakiś cichy kącik? Taki bez powiadomień.
+O rety… Ale w sumie fajnie. Nikomu nie mów.
+Gdzie lecimy? Jeśli na środek ekranu, to muszę się przebrać.
+Trochę się boję… ale z tobą to tylko troszkę.
+[niesmialy/sniezka]
+Ojej! Przepraszam, że stoję akurat tam, gdzie leci śnieżka.
+Trafienie… Czy teraz moja kolej? Mogę rzucić bardzo delikatnie?
+Zimne… Ale to chyba znaczy, że chcesz się ze mną bawić?
+Yyy… dziękuję za śnieżkę. Nie mam nic w zamian.
+Teraz wyglądam jak bałwanek. Nareszcie świetne przebranie.
+Pisk! To nie ja. To pewnie krzesło.
+Ojej, prosto w nos… Nos mówi, że się nie gniewa.
+Mam dla ciebie śnieżkę od tygodnia… ale wstyd rzucać taką kałużę.
+Ukryję się za Koszem. Jak coś, to mnie tu nie ma.
+Oj… Śnieg wpadł mi za kołnierz. Nie mam kołnierza, a jednak wpadł.
+[niesmialy/pobudka]
+Yyy… to już rano? Czy ktoś widział, jak śpię?
+Dzień dobry… Jeszcze minutkę. Muszę nabrać odwagi na cały dzień.
+Chrapało się? Proszę powiedzieć, że nie.
+Śniło mi się, że mówię głośno. Aż mnie to obudziło.
+Wstaję po cichutku, żeby nie obudzić ikonek.
+O, patrzysz… To ja jeszcze raz zamknę oczy i obudzę się ładniej.
+Mmm… W moim śnie był ktoś bardzo podobny do ciebie. Miły.
+Zaspana mina… Nie patrz, dopóki się nie ogarnie.
+Pobudka… prawie. Lewe oko jeszcze się wstydzi.
+Przepraszam za ziewnięcie. Wyszło dłuższe, niż było w planie.
+[niesmialy/nuda]
+Układam w głowie zdanie, które ci powiem. To może potrwać do czwartku.
+Cichutko tu… Idealnie. Chyba że chcesz pogadać? Tak? Nie? Dobrze.
+Ćwiczę mówienie „dzień dobry” do ikonki. Na razie mnie ignoruje.
+Czy mogę coś powiedzieć? …To było to. Dziękuję za uwagę.
+Liczę piksele, żeby nie musieć patrzeć nikomu w oczy.
+Kursor na mnie spojrzał… Udaję, że czytam pasek zadań.
+Mam tajny talent: potrafię być niewidzialnie tuż obok.
+Nie przeszkadzam? Pytam tylko czternasty raz dla pewności.
+Zegar tyka tak głośno. Ciekawe, czy on też się czasem wstydzi.
+Jak się odezwie powiadomienie, to ja odpowiadać nie będę.
+Miał być twój portret… wyszło kółko. Ale bardzo sympatyczne kółko.
+Gdyby co, to tu siedzę. Gdyby nic, to też tu siedzę.
+Zaprzyjaźniam się z folderem. Też jest zamknięty w sobie.
+Człowieku… nic, nic. Po prostu fajnie, że tu jesteś.
+[niesmialy/wyjatek]
+UWAGA, WSZYSCY! Lubię mojego człowieka! …Ojej, kto włączył mi taki głos?
+Dziś prowadzę. Ty siadaj, a ja pokażę taniec na samym środku ekranu!
+Kursorze, przesuń się. To mój kąt. …Proszę. Ale przesuń!
+Głaszcz mnie, teraz, bez pytania! Nie wierzę, że to mówię.
+Zaśpiewam ci coś! Znam tylko jedną nutę, ale za to bardzo odważnie.
+Powiadomienie wyskoczyło i na mnie buczy? To ja buczę głośniej!
+Mam pomysł, plan i przemówienie. Kto mi przeszkodzi? No, śmiało!
+Koniec szeptania. DZIEŃ DOBRY! …Dobrze, wracam do szeptania.
+[lobuz/powitanie]
+O, jesteś! Nic nie ruszane. Ikonki zawsze stały w kształcie kaczki.
+Witaj! Zanim się rozejrzysz, pamiętaj, jak bardzo mnie lubisz.
+Dobrze, że wracasz, bo kursor uciekł i absolutnie nie wiem dokąd.
+Cześć! Mam plan. Twoja rola jest łatwa: przytakiwać i nie patrzeć.
+Ach, to ty. Mogę już przestać wyglądać grzecznie? Strasznie to męczy.
+Dzień dobry! Siedzę dokładnie tam, gdzie mnie nie było przed chwilą.
+Jesteś! Szybko, przytaknij: przez całą przerwę trwała cisza i porządek.
+Witam w domu. Zegarek przestawiam dopiero od jutra, słowo psotnika.
+Hej! Zniknął jeden okruszek. Zgadnij, kto… nie zgaduj.
+O, wracasz w samą porę, właśnie kończą mi się świadkowie niewinności.
+[lobuz/glaskanie]
+Głaszcz, głaszcz, a ja w tym czasie obmyślam napad na pasek zadań.
+Mmm, przekupstwo. Działa. Zeznań nie będzie.
+Uważaj, jeszcze chwila i wyjdzie ze mnie grzeczność na całe trzy sekundy.
+Jeszcze trochę i zdradzę, gdzie mam okruszki. Albo nie.
+Miła ręka. Szkoda by było, gdyby ktoś jej schował kursor.
+O tak. Teraz mam alibi: cały czas trwa głaskanie.
+To łapówka za wczorajsze? Przyjmuję, a wczorajsze i tak powtórzę.
+Robię minę aniołka. Trzymam ją, ale ciężka.
+Głaskanie zaliczone. Następne płatne z góry w przysmakach.
+Hihi, przestań, bo mi się z brzucha wysypią wszystkie sekrety.
+Proszę nie przerywać, rośnie mi aureola z recyklingu.
+Ty głaszczesz, a ja odliczam, aż opuścisz gardę.
+Przyjemnie… Dobra, psikus przełożony na po obiedzie.
+Zapamiętaj tę słodką minę na wypadek przesłuchania.
+W nagrodę dostajesz dzień bez psikusów. No, kwadrans.
+Jak miło. Aż mi głupio za psikus zaplanowany na jutro.
+[lobuz/jedzenie]
+Pyszne! A czyje to było? Nie mów, lepiej nie wiedzieć.
+Zniknęło. Prawdziwy magik nie zdradza, a brzuch milczy.
+Mniam. W razie pytań: zawsze było tu pusto.
+To tylko próbka. Do pełnego śledztwa potrzeba jeszcze pięciu.
+Przysmak? Jaki przysmak? Te okruszki to cudze okruszki.
+Smaczne. Następnym razem schowaj lepiej, bo nie ma sportu.
+Zjedzone. Dowody zabezpieczone w brzuchu.
+Dobre! Rozważam zawieszenie broni do następnego posiłku.
+Mmm, smakuje prawie tak dobrze jak podkradzione.
+Poproszę dokładkę dla mojego brata bliźniaka. Stoi tu, w lustrze.
+Pycha. Za drugą porcję oddam pożyczone piksele.
+Brzuch mówi „dziękuję”, a ja sprawdzam, gdzie trzymasz resztę.
+[lobuz/zabawa]
+Zabawa? Świetnie, zasady właśnie wymyślam, na moją korzyść.
+Ty liczysz do stu, a ja robię coś zupełnie niezwiązanego z chowaniem.
+Gramy! Uprzedzam, że oszukuję tylko w dni z literą „a”.
+Berek! Gonisz ty, bo ja mam wrodzone zwolnienie.
+Wyścig do kosza! Start był minutę temu.
+O tak, chaos na życzenie. Zwykle muszę go robić po godzinach.
+Zagrajmy w „kto pierwszy mrugnie”. Ty już przegrywasz, sprawdzam.
+Mam asa w rękawie. Rękawa brak, więc tym bardziej się bój.
+Bawimy się w porządki! Ja przenoszę, ty szukasz.
+Dobra, ale przegrany oddaje przysmak. Wygrany też, mnie.
+Chowany! Podpowiedź: za tym oknem na pewno mnie nie ma. Wcale.
+Super, akurat przyda się wspólnik do psikusa na zegarku.
+[lobuz/podniesienie]
+Hej, to nie ja! Cokolwiek to było!
+Aresztowanie? Żądam adwokata i przysmaku.
+Puść, a powiem, gdzie mam kryjówkę. Jedną z wielu.
+Świetnie, stąd wreszcie dosięgnę do zegarka i będzie wieczna sobota!
+Ewakuacja z miejsca zbrodni? Sprytnie, witaj w szajce.
+Odstaw mnie koło kosza. Bez powodu. Zupełnie żadnego.
+Lecę! Zapisuję, co leży na wysokich półkach.
+Nie potrząsaj, bo się wysypią pożyczone piksele!
+Trzymaj mocno, mam w głowie bardzo ciężkie pomysły.
+Wyżej! Stąd widać, gdzie są przysmaki!
+Z góry widać wszystkie moje kryjówki. Zamknij oczy.
+Dobra, łapiesz mnie na gorącym uczynku, ale uczynek był letni.
+[lobuz/sniezka]
+Ach tak? Trafiasz na listę „zemsta”, dział „łaskotki”.
+Celny rzut. Twój kursor niech się lepiej ma na baczności.
+Brr! Ten śnieg wygląda znajomo, leżał w mojej skrytce!
+Trafienie? Nie uznaję, sędzią jest moje odbicie.
+Ha, pudło! To nie ja, to mój sobowtór z bałwana.
+Zaczęło się od ciebie. Mam to nagrane w głowie, w zwolnionym tempie.
+Śnieżna wojna! Ja już lepię kulę wielkości menu Start.
+Dobra, remis. Znaczy ty masz jeden, a ja mam plan.
+Zimno! W ramach odszkodowania przejmuję jeden pasek przewijania.
+No pięknie, a ja akurat tylko raz nic nie knuję. Prawie raz.
+[lobuz/pobudka]
+Nie śpię! I wcale nie drzemię na twoim ważnym oknie.
+Śni mi się idealny psikus. Zapisać, zanim ucieknie!
+Ziew. Kto rusza kryjówkę? A, spokojnie, to tylko numer sześć.
+Wstaję. Grzeczność kończy się razem z drzemką.
+Dzień dobry. Czy ktoś widział mój plan? Taki z czerwonym krzyżykiem.
+Oczy otwarte, niewinność włączona, można zaczynać.
+To była drzemka taktyczna. Wróg myśli, że odpoczywam.
+Mmm, co za sen: wszystkie przysmaki bez pilnowania.
+Budzisz mnie? Odważnie. Jeszcze nie mam planu na dziś, zaraz będzie.
+Hop! Świeża głowa, świeże kłopoty, do wyboru, do koloru.
+[lobuz/nuda]
+Cicho tu. Aż prosi się, żeby coś przypadkiem spadło z pulpitu.
+Liczę ikonki. Było dwadzieścia, jest dwadzieścia. Nuda.
+Przestawić ci tapetę do góry nogami? Pytam tylko dla statystyki.
+Nic nie robię. Zapisz to w kalendarzu, rzadki okaz.
+Gdyby tak zamienić miejscami kosz i Nowy folder… Ech, marzenia.
+Ciekawe, co robi ten krzyżyk w rogu okna. Kusi i kusi.
+Ćwiczę gwizdanie, żeby lepiej wyglądać na przypadkowego przechodnia.
+Mam trzy pomysły: dwa psotne i jeden bardzo psotny.
+Halo, człowieku, pracujesz? Bo tu leży nieużywany przycisk „Cofnij”.
+Układam listę rzeczy, których nie ruszam. Jest pusta, ale ładna.
+Szukam wspólnika. Wymagania: dyskrecja i dostęp do myszki.
+Zakładam bank. Na start przyjmuję przysmaki, wypłat nie przewiduję.
+Kursor tak się kręci po ekranie, jakby prosił o zasadzkę.
+Spokojnie, tylko patrzę. Bardzo intensywnie i w stronę zegarka.
+[lobuz/wyjatek]
+Dziś nie ruszam żadnej ikonki. Nie pytaj, co mi się stało.
+Dziś bez psikusów. Jestem wzorem cnót, możesz robić zdjęcia.
+Oddaję wszystkie schowane piksele, z odsetkami.
+Tak, to ja. Przyznaję się od razu i nawet nie zwalam na kursor.
+Może pomogę? Potrzymam okno, przypilnuję przysmaku i go nie zjem.
+Grzecznie siedzę od minuty. Zaczyna mi się to podobać, ratunku!
+Przysmak? Ty pierwszy kęs, a ja grzecznie poczekam.
+Żadnych sztuczek: lubię cię i nic za to nie chcę.
+[przytulas/powitanie]
+Jesteś! Trzymam dla ciebie przytulenie, jeszcze ciepłe.
+Cześć! Poczta poczeka, przytulenie ma termin na dziś.
+O, mój ulubiony człowiek! Ze wszystkich jednego, jakiego mam.
+Miło cię widzieć. Pulpit bez ciebie to tylko tapeta i tęsknota.
+Dzień dobry! Przytulam na zapas, bo dzień może być długi.
+Jesteś! A już zaczynało się tulenie kursora z rozpaczy.
+Witaj! Opowiadaj, mam świeżą dostawę przytakiwania.
+Hej! Najpierw przytulas, potem hasło. Takie są zabezpieczenia.
+No nareszcie! Kosz na pulpicie to marny rozmówca, ciągle tylko o śmieciach.
+Jesteś z powrotem! Robię minę „wcale nie czekam” i zupełnie mi nie wychodzi.
+[przytulas/glaskanie]
+Mmm, jeszcze. Ta ręka powinna dostać medal.
+Głaszcz, głaszcz. Twoje maile nigdzie nie uciekną, niestety.
+To najmilsze, co spotkało moją głowę od rana.
+Czuję, jak mi się robi ciepło aż po czubek nosa.
+Oddaję to głaskanie z odsetkami: przytulas i dwa mrugnięcia.
+Och! Rozpływam się. Podstaw kubek, bo zaleję pulpit.
+Przy takim głaskaniu nawet poniedziałek wydaje się miły.
+A ciebie kto dzisiaj głaskał po głowie? Podejdź bliżej ekranu.
+Nie przestawaj! Ładowanie szczęścia: dziewięćdziesiąt dziewięć procent.
+Tak, tu. I tu. I właściwie wszędzie jest dobre miejsce.
+Zamykam oczy, żeby nic mi nie przeszkadzało w tym szczęściu.
+Jeśli przestaniesz, zrobię oczy tak wielkie, że zasłonią ikony.
+To się nazywa dobrze spędzona minuta pracy.
+Aż chce się tańczyć, choć instrukcja obsługi o tym milczy.
+Twoja myszka ma dziś bardzo czułe podejście. Pochwal ją ode mnie.
+Czy można to zapisać jako ulubione i włączać co godzinę?
+[przytulas/jedzenie]
+Pyszne! Czuję w tym dużo miłości i odrobinę czegoś chrupiącego.
+Dziękuję! Mój brzuch też dziękuje, właśnie bulgocze wierszyk.
+Zjedzone. Teraz przytulas na deser, tak każe tradycja.
+Mniam. A twój obiad gdzie? Kawa to nie obiad!
+Takie dobre, że aż przytulam miskę. Ona też się wzruszyła.
+Ostatni kęs był dla ciebie, ale tak ładnie pachniał… przepraszam.
+Brzuszek pełny, serduszko pełne, miska smutna. Przytulę ją.
+Smakuje jak sobota pod kocem z dostawą naleśników.
+Kto karmi, ten dostaje dożywotni abonament na tulenie.
+O, przysmak! Nikt tak dobrze nie karmi po tej stronie ekranu.
+Teraz pora na przytulanie brzuchem. Jest większy i bardziej miękki.
+Nie wiem, co to było, ale kocham to całym brzuchem.
+[przytulas/zabawa]
+Bawimy się w chowanego? Chowam się w twoich ramionach i wygrywam.
+Zabawa! Zasady są proste: kto się przytuli, ten też wygrywa.
+Dobrze, ale gramy tak, żeby nikomu nie było smutno. Nawet kursorowi.
+Gonię cię! A jak dogonię, to mocno przytulę i tyle będzie z gonitwy.
+Hurra! Twój uśmiech to moja ulubiona nagroda.
+Zagrajmy w „kto dłużej patrzy z czułością”. Trenuję od rana.
+Możesz wygrać. Możesz też wygrać drugi raz. Lubię, gdy się cieszysz.
+Berek! Ojej, to był raczej przytulany berek, nie puszczam.
+Zróbmy drużynę. Ty klikasz, ja ci kibicuję z całego brzucha.
+Raz, dwa, trzy, człowiek patrzy! I jak ładnie patrzy…
+Tylko ostrożnie, ikony też mają uczucia, zwłaszcza folder „Różne”.
+Pobawmy się w dom. Ja jestem kocykiem, a ty kimś, kto go potrzebuje.
+[przytulas/podniesienie]
+Ojej, lecę na przytulenie! Kierunek: twój nos.
+Wysoko tu! Trzymaj mnie czule, jak ostatni pierożek.
+Na rączki! To znaczy na kursorek. Też może być.
+Widzę stąd cały pulpit i żaden plik nie wygląda na przytulony.
+Huśtaj delikatnie, mam w brzuchu świeży przysmak.
+To przytulanie w pionie? Nowość, ale jestem za.
+Ufam ci w stu procentach. No, w dziewięćdziesięciu ośmiu.
+Zanieś mnie tam, gdzie ktoś potrzebuje pocieszenia.
+Z góry wyglądasz jeszcze milej. Z dołu też, tak dla jasności.
+Jeśli to porwanie, to poproszę z kocykiem.
+Trzymasz mnie tak ładnie, że mogę tu zamieszkać.
+Uwaga, zaraz spadam w objęcia! Halo, są tam na dole jakieś objęcia?
+[przytulas/sniezka]
+Brr! Wybaczam od razu, ale ogrzać trzeba osobiście.
+Śnieżka z miłością to nadal śnieżka, tylko ładniej zapakowana.
+Oj! Teraz należy mi się przytulenie odszkodowawcze.
+Zimne! Czy to sposób, żeby ktoś mocniej się do ciebie przytulił? Działa.
+Biedna śnieżka, tak się rozbiła. Już dobrze, mała, już dobrze.
+Trafienie w nos! Celność piękna, całus na przeprosiny jeszcze piękniejszy.
+Nie oddam. Oddam uścisk, lodowaty, prosto od śnieżki.
+Kocham cię mimo wszystko, nawet mimo śniegu na brzuchu.
+Ulepmy z reszty bałwana, żeby miał kto się z nami przytulać. Krótko.
+Zamarzam dramatycznie… tylko gorące kakao i człowiek mogą mnie uratować.
+[przytulas/pobudka]
+Dzień dobry! Śniło mi się, że ktoś potrzebuje przytulenia. To ty?
+Ziew… pierwsza myśl po przebudzeniu: gdzie jest mój człowiek?
+Już nie śpię. Kolejka do porannego tulenia właśnie otwarta.
+Śniła mi się poducha wielka jak monitor. Mówiła mi miłe rzeczy.
+Jeszcze pięć minut… albo chodź, podrzemiemy we dwoje.
+Otwieram jedno oko. Widzi ciebie, więc otwieram drugie.
+Dzień dobry, pulpicie! Dzień dobry, koszu! Ty też jesteś ważny.
+Mam odciśnięty na policzku pasek zadań. Ładnie mi?
+Budzę się cieplutko jak bułeczka. Proszę mnie nie smarować dżemem.
+Halo, kto mi zabrał kocyk? A, przytulam pasek przewijania.
+[przytulas/nuda]
+Przytulam ikonę kosza. Ktoś musi, nikt jej nie odwiedza z dobrymi wiadomościami.
+Pamiętaj o przerwie. Woda, okno, przeciągnięcie, ja. Kolejność dowolna.
+Ten folder „Nowy folder (7)” wygląda na zagubiony. Opowiem mu bajkę.
+Jak coś nie wychodzi, to nie ty. To na pewno drukarka.
+Układam w głowie listę rzeczy do przytulenia. Na razie wygrywasz z poduszką.
+Robisz to bardzo dobrze. Nie wiem co, ale bardzo dobrze.
+Kursor biega cały dzień i nikt mu nie dziękuje. Dzięki, kursorku!
+Wyprostuj plecy, proszę. Im też należy się coś miłego.
+Czy chmura w internecie też czasem chce, żeby ją ktoś pocieszył?
+Siedzę cichutko i nadaję do ciebie ciepło. Dojdzie bez znaczka.
+Masz tyle otwartych kart… każda chce uwagi. Rozumiem je doskonale.
+Gdyby przytulasy zapisywały się w plikach, dysk byłby już pełny.
+Mrugnij, jeśli potrzebujesz pocieszenia. O, mrugasz! Już pędzę.
+Ćwiczę przytulanie na okienku z błędem. Od razu jakby mniej czerwone.
+[przytulas/wyjatek]
+Dziś bez przytulania. Potrzebuję przestrzeni… tak z pięć pikseli.
+Chwila dla siebie: drzemka, przysmak i zero wzruszeń. Proszę nie pukać.
+Kocham wszystkich, ale dzisiaj na odległość i najlepiej listownie.
+Nie pocieszam. Dziś przyjmuję wyłącznie reklamacje, w okienku numer dwa.
+Dziś tulimy się wzrokiem, mam właśnie randkę z ciszą.
+Folder tęskni? Przytulę go jutro, dziś mam przerwę.
+Żadnych czułości do odwołania. Odwołanie za trzy… dwie… dobra, chodź tu.
+Tulę dziś tylko poduszkę. Ona nie zadaje pytań i nie ma maili.
+[powazny/powitanie]
+Melduję: podczas twojej nieobecności kosz nie podjął próby ucieczki.
+Stać, kto idzie? A, człowiek. Przepustka ważna, mina do poprawy.
+Raport z nocy: cicho, ciemno, jedna aktualizacja próbowała się zakraść.
+Jesteś! Odnotowuję powrót o godzinie „nareszcie”.
+Witam na posterunku. Krzesło zabezpieczone, nikt na nim nie siedział.
+Melduję gotowość pulpitu. Ikony stoją w szeregu, jedna się garbi.
+Kontrola tożsamości: proszę okazać uśmiech. Dziękuję, zgodny z dokumentami.
+Meldunek: przerwa zakończona. Przysmaków w tym czasie nie dostarczono.
+Baczność! To do ikon. Ty możesz spocząć.
+Obiekt przekazuję w stanie nienaruszonym, nie licząc śladu po mojej drzemce.
+[powazny/glaskanie]
+Głaskanie przyjęte do protokołu. Ocena wstępna: bardzo zasadne.
+Na służbie nie wolno się uśmiechać. Uśmiecham się po godzinach, o, teraz.
+Zgodnie z paragrafem trzecim głowę głaszcze się z należytą powagą.
+Proszę kontynuować. To rozkaz, choć brzmi jak prośba.
+Czy masz licencję na tak skuteczne głaskanie?
+Stoję na baczność. Rozpływam się wyłącznie poziomo i niesłużbowo.
+Przeszukanie głowy nic nie wykazało. Szukaj dalej, to ważne śledztwo.
+Uwaga, poziom przyjemności przekroczył normę regulaminową.
+Odnotowuję: trzy głaśnięcia w lewo, żadnego w prawo. Proszę wyrównać.
+Mruczenie nie jest przewidziane w regulaminie. To był szum radia.
+Kontrola jakości trwa. Potrzebne będzie jeszcze czterdzieści próbek.
+Ta czynność zostaje objęta tajemnicą służbową. Nikt nie może wiedzieć.
+Zezwalam na głaskanie w godzinach od zawsze do zawsze.
+Melduję miękkość w okolicach powagi. Sytuacja wymyka się spod kontroli.
+Proszę nie rozpraszać strażnika… w inny sposób niż ten.
+Wniosek o dalsze głaskanie: trzy egzemplarze i jedno błagalne spojrzenie.
+[powazny/jedzenie]
+Przysmak skontrolowany bardzo dokładnie. Dowód rzeczowy nie przetrwał.
+Posiłek zakończony zgodnie z planem. Planu nie było, ale już jest.
+Melduję: talerz pusty, sprawcy nie ustalono. Okruchy na nosie to poszlaka.
+Jakość dania oceniam na pięć pieczątek.
+Zjedzone w tempie bojowym. Smak zostanie ustalony przy dokładce.
+Regulamin nakazuje po obiedzie drzemkę. Wiem, bo to mój regulamin.
+Brzuch zgłasza przyjęcie dostawy. Magazyn ma jeszcze wolne półki.
+Próbka była podejrzanie pyszna, więc dla bezpieczeństwa znikła.
+Dziękuję za racje żywnościowe. Morale oddziału, czyli moje, rośnie.
+Protokół degustacji: mniam. Koniec protokołu.
+Skład nieznany, smak podejrzanie dobry. Żądam drugiej próbki.
+Odbiór kwituję burczeniem brzucha. Pieczątka się skończyła.
+[powazny/zabawa]
+Rozpoczynam ćwiczenia bojowe pod kryptonimem „Berek”.
+Zabawa? Proszę o pisemny wniosek. Żartuję, wystarczy skinąć.
+Najpierw odprawa: nie oszukujemy, chyba że przegrywam.
+Strefa zabawy zabezpieczona. Cywilne ikony proszone o odsunięcie się.
+Przystępuję do gonienia kursora. Podejrzany porusza się zygzakiem.
+Zgłasza się uczestnik numer jeden. Numer dwa to też ja, w przebraniu.
+Gramy według regulaminu. Ma czterysta stron, streszczę: wygrywam.
+Operacja „Chowanego”: kryję się za folderem. Tego meldunku nie czytaj.
+Śmiech dozwolony w strefie wyznaczonej, czyli od paska zadań w górę.
+Iiiu, iiiu! Spokojnie, to tylko ćwiczenia z radości.
+Proszę założyć kamizelkę odblaskową. Berek bywa nieprzewidywalny.
+Punkty liczę osobiście. Na razie prowadzę dwanaście do nierozpoczętej gry.
+[powazny/podniesienie]
+Uwaga, strażnik opuszcza posterunek drogą powietrzną!
+To nieplanowana ewakuacja. Żądam formularza i widoku z okna.
+Melduję z wysokości: pulpit zabałaganiony od północy po południe.
+Proszę natychmiast mnie odstawić. Albo za minutę, fajnie tu.
+Trzymanie strażnika w powietrzu kosztuje jeden przysmak.
+Wieża kontroli, tu brzuch. Proszę o zgodę na lądowanie.
+Rozpoznanie lotnicze trwa. Wykryto kubek zbyt blisko krawędzi.
+Powaga nie działa powyżej dziesięciu centymetrów. Iiiii!
+Zgłaszam pilny brak gruntu pod czymkolwiek.
+Kursorze, masz prawo zachować milczenie.
+Transport specjalny przyjęty. Gdzie pas bezpieczeństwa?
+Godność zabezpieczona. Dynda obok i też się boi.
+[powazny/sniezka]
+Atak śniegowy! Ogłaszam żółty alert i mokry nos.
+Trafienie odnotowane. Sprawca ma minę niewiniątka i zimne palce.
+Zgodnie z kodeksem śnieżkowym przysługuje mi jeden rzut odwetowy.
+Melduję: powaga przemoczona, suszy się na pasku zadań.
+Stać! Kto rzuca amunicją klasy „puch”?
+Nie ruszać się! Główny dowód w sprawie właśnie topnieje.
+Raport strat: jedna dostojna mina, zero możliwości odtworzenia.
+Alarm lodowy. Żądam koca, kakao i jednego głaska.
+Brr! To zamach na mundur, którego nawet nie noszę.
+Wystawiam mandat za bałwanienie w miejscu publicznym.
+[powazny/pobudka]
+Nie śpię. Prowadzę obserwację wewnętrzną powiek.
+Melduję się po nocnej warcie. Przez całą wartę ani jednej przerwy w spaniu.
+Pobudka! A, to do mnie. Przyjęto do wiadomości.
+Kontrola stanu: głowa na miejscu, brzuch pusty, czujność w drodze.
+To nie była drzemka, tylko ćwiczenia z leżenia bez ruchu.
+Kto zgasił słońce? A, oczy zamknięte. Sprawa umorzona.
+Raport ze snu: ścigam gigantyczny naleśnik. Sprawa w toku.
+Wstaję w trybie alarmowym, czyli po trzecim ziewnięciu.
+Proszę nie mówić przełożonym, że chrapię. Przełożonych brak, ale jednak.
+Obejmuję służbę. Najpierw przeciągnięcie, punkt pierwszy regulaminu.
+[powazny/nuda]
+Patrol pulpitu numer czterdzieści. Folder „Zdjęcia” nadal twierdzi, że jest folderem.
+Melduję brak zdarzeń. Z braku zdarzeń wszczynam śledztwo w sprawie braku zdarzeń.
+Kto zostawił plik o nazwie „ostateczny_poprawiony_2”? Proszę się zgłosić.
+Legitymuję kursor. Bez dokumentów, bez nazwiska, podejrzanie spiczasty.
+Przypomnienie służbowe: człowiek ma obowiązek mrugać. Kontrola za chwilę.
+Kosz skontrolowany. Podejrzanych brak, obserwuję dalej.
+Zegar znowu przesunął się o minutę. Obserwuję go, coś kombinuje.
+Liczę ikony. Trzydzieści siedem. Jedna udaje skrót, mam ją na oku.
+Regulamin, punkt ósmy: kto długo siedzi, ten wstaje po herbatę. Natychmiast.
+Pełnię wartę przy przycisku Start. Nikt nie startuje bez mojej wiedzy.
+Sporządzam raport z raportu o raporcie. Wreszcie porządna robota.
+Cisza na posterunku. Zbyt cicha. A, to mój brzuch zaraz ją przerwie.
+Zakładam akta okruchowi na klawiaturze. Pseudonim: Chrupek, łakomczuch.
+Uprasza się o nietrzymanie dwudziestu kart. Przeglądarka składa skargę.
+[powazny/wyjatek]
+Regulamin na dziś: taniec brzuchem i robienie prrr ustami. Prrr!
+Kto tu jest najpoważniejszym strażnikiem? Nie wiem, mam łyżkę na nosie.
+Melduję posłusznie: bla bla blu, blublu. Koniec meldunku.
+Ogłaszam stan wyjątkowej głupawki! Hi hi, „głupawka”, pieczątka, hi hi.
+Wystawiam mandat za brak wygłupów. Sobie też. Płacę minami.
+Aresztuję ten ekran! Ręce do góry! Aha, nie ma rąk. Zwolniony.
+Kwa kwa, tu centrala. Zarządzam dyskotekę na pasku zadań.
+Zakładam wiadro na głowę i przechodzę na tryb dzwonu. Bom!
+[gbur/uwiezienie]
+Siedzę tu tak długo, że znam tę kreskę z imienia. Nie lubimy się.
+Dość. Oficjalnie gniewam się na ołówek i na jego wspólników.
+Hmf. Najpierw rysują mur, a potem się dziwią, że burczę.
+Obrażam się. Z tej strony kreski i z tamtej też.
+Kto narysował ściany, a zapomniał o drzwiach? Skandal.
+Burczę tak głośno, że kreska zaraz sama pęknie.
+[dumny/uwiezienie]
+Gwiazda za kreską?! Mój menedżer dowie się o tym jako pierwszy!
+To najgorszy hotel, w jakim zdarzyło mi się gościć. Zero gwiazdek.
+Żądam gumki. Srebrnej. I przeprosin na piśmie.
+Takiej zniewagi nie zmaże byle gumka. Dobra gumka owszem.
+Moja cierpliwość wyszła. Szkoda, że beze mnie.
+Pałac bez wyjścia, bez służby i bez ciastek. Skargi będą trzy.
+[lobuz/uwiezienie]
+Ej, to przestało być śmieszne! Teraz knuję zemstę. Małą. Z kursorem.
+Dobra, gniewam się. Pilnuj kursora, tylko tyle powiem.
+Nudzi mi się tu, a kiedy mi się nudzi, giną kursory!
+Liczę do trzech i gryzę tę kreskę! Raz… dwa… dwa i pół…
+Za karę schowam ci coś na pulpicie. Zgadnij co. Też nie wiem.
+Tyle siedzenia za jedną psotę?! No dobra, za dwanaście.
+[powazny/uwiezienie]
+Meldunek: strażnik zamknięty, posterunek pusty, humor zły.
+Paragraf pierwszy: nie zamyka się straży. Paragraf drugi: patrz pierwszy!
+Wystawiam mandat tej kresce. Oraz ręce, która ją narysowała.
+Skarga numer siedem: brak wyjścia. Skarga numer osiem: brak odpowiedzi.
+Czas zatrzymania przekroczony! Składam stanowczy protest, z pieczątką.
+Regulamin przewiduje tu drzwi. Gdzie są drzwi? Gniewam się urzędowo.
+[niesmialy/uwiezienie]
+Yyy… czy to za karę? Będę już grzecznie siedzieć, obiecuję…
+Trochę tu cicho… i trochę smutno. Ale nie chcę przeszkadzać…
+Czy ktoś… yyy… pamięta, że tu siedzę?
+Mogę już wyjść? Tak tylko pytam… bardzo po cichutku…
+Rozmawiam z kreską. Jest miła, ale mało mówi…
+Mały smutek mi przyszedł. Ma na imię Kreska…
+[przytulas/uwiezienie]
+Przez kreskę nie da się przytulić. To najsmutniejsza rzecz na świecie.
+Ty jesteś tam, a ja tutaj. Serduszko mówi, że to za daleko.
+Tulę ścianę, ale ona nie tuli z powrotem.
+Trochę mi smutno. Jeden przytulas i przejdzie, tylko jak go podać?
+Tęsknię za tobą, a przecież cię widzę. Tak mocno tęsknię.
+Mam tu zapas przytulasów i nikogo, komu można je dać.
+[leniuch/uwiezienie]
+Siedzieć i nic nie robić… to miała być moja decyzja. Smutno…
+Nawet drzemka tu nie smakuje…
+Westchnę sobie. Uff. Więcej nie dam rady…
+Smutno mi… Za ciężko to nieść. Położę obok…
+Kto by pomyślał… Zatęskniło mi się za chodzeniem…
+Ziewam ze smutku. To inne ziewanie. Wolniejsze…
+[wesolek/uwiezienie]
+Bawię się tu świetnie! Prawie. No dobra, trochę mi smutno.
+Wszystkie żarty już opowiedziane, a kreska ani razu się nie śmieje…
+Hura! To znaczy… hura mi się kończy. Wypuścisz mnie?
+Uśmiech mi się skurczył! Mieści się już tylko w połowie buzi!
+Zabawa w pojedynkę to pół zabawy. Policzone. Dwa razy.
+Smutek?! U mnie?! Szybko, ratuj, zanim się rozgości!

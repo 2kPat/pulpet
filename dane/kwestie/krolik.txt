@@ -86,3 +86,46 @@ Na na na, koniczynka kiwa się ze mną!
 Nosek mi drga z ciekawości! Co tam piszesz? Coś o koperku?
 Stuk-stuk-stuk! Uff, to klawisze, nie lis. A co z nich wyrośnie?
 Uszy na baczność! Czy to list, bajeczka, a może przepis na sałatkę?
+[spada]
+Ratunku! Kic bez końcaaa!
+Nosku, nie patrz w dóóół!
+[pierwszy_raz]
+Dzień dobry! Jestem {imie}, królik. Trochę płochliwy, ale pomocny! Chętnie posiedzę obok i ponasłuchuję.
+Nosek mówi, że tu bezpiecznie. Nazywam się {imie}, jestem królikiem. Mogę pomagać i kicać dla towarzystwa.
+[laduje]
+Łup! Aaa, co to za hałas?! A, to ja. Dzień dobry.
+Zrobiłem zwykłe kic i nagle byłem nad chmurą. Muszę jeść mniej koperku.
+Miałem wylądować w koniczynie. Kto skosił koniczynę z pulpitu?
+Uszy doleciały pierwsze, ja trochę później. Dzień dobry od całości!
+[laduje_lubi]
+Kicałem po chmurze, zobaczyłem ciebie i zapomniałem, że chmura się kończy!
+To ty! Nosek poznał cię już w połowie spadania i od razu przestałem się bać.
+Tak tęskniłem, że wykopałem do ciebie tunel. Trochę za wysoko, wyszedł w niebie.
+[laduje_zly]
+Tup! To nie lądowanie, to tupnięcie. Obraziłem się aż po czubki uszu.
+Splotłem uszy na znak protestu. Oj. Nie rozplotę ich bez pomocy.
+[za_ikonka]
+Kic za ikonkę! Szukaj mnie, tylko nie strasz, dobrze?
+Znalazłem norkę za ikonką. Poszukasz mnie? Uszy postaram się schować.
+[pyta_kolega]
+Dwa noski węszą lepiej niż jeden. Zaprosimy tu jeszcze jakiegoś zwierzaka?
+Kto nie umie kicać, tego nauczę w trzy hopy! Zawołamy kogoś do zabawy?
+[czyta_start]
+Coś się tam czai! A, to literki. Podkicam bliżej.
+Ćśś… siedzi tam jakieś słowo. Obwącham je od początku.
+[czyta_wie]
+{slowo}! Hop przez każdą literkę i ani jednej nie podeptałem!
+{slowo}! Uczony królik! Niech ktoś powie o tym całej norze!
+{slowo}! Przeczytałem szybciej, niż znika koperek!
+[czyta_nie_wie]
+{slowo}? Nie znam! Czy to goni króliki? Na razie się schowam.
+{slowo}… Może to taka marchewka? Wygląda na chrupiące słowo.
+{slowo}? Wącham i wącham. Wiem tylko, że to nie koperek.
+[na_tak]
+Fiku w powietrzu! Tak wygląda radość z uszami!
+Kic, kic, kic! Nie umiem się cieszyć na siedząco!
+Nosek mi tańczy ze szczęścia! Widzisz? W prawo i w lewo!
+[na_nie]
+Dobrze! Kic w bok i już myślę o koniczynie.
+W porządku! Uszy dalej stoją, humor też.
+Nie? To nie! Schrupię listek i po wszystkim.

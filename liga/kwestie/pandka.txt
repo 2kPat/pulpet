@@ -32,9 +32,6 @@ Zwycięstwo chowam pod kitę, obok szyszki. Tam jest bezpieczne.
 Byłam za mało groźna. Idę poćwiczyć przed lustrem.
 W każdym filmie o mistrzach jest taki moment. Zaraz będzie trening!
 Straszyłam ich, straszyłam, a oni na to: „ojej, jaka słodka”.
-[karta]
-Jako {postac} chwytam „{karta}” fałszywym kciukiem. Nie puszczę!
-{postac} i „{karta}”? Biorę! Zaraz sama się siebie przestraszę!
 [przedmiot]
 Jako {postac} biorę „{przedmiot}”. Miejsce pod kitą jest, mierzyłam!
 {postac}? Mistrzyni zamyka oczy i wskazuje „{przedmiot}”.

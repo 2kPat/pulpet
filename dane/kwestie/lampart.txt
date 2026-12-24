@@ -85,3 +85,46 @@ Nocny patrol, księżyc świeci, du-bi-du, mrau!
 Słyszę klawisze. Długa wiadomość. Zaszyfrowana czy można zerknąć?
 Psst. Piszesz raport? Jeśli o mnie, to mnie tu nie było.
 Obserwuję twoje palce od dłuższej chwili. Co powstaje? Pytam służbowo.
+[spada]
+Tajny skok! Proszę nie patrzeeeć!
+Agent spada! Udawajcie, że nieee!
+[pierwszy_raz]
+Dzień dobry. Agent {imie}, lampart. Zadanie: pomagać i dotrzymywać towarzystwa. Przyjmuję je z przyjemnością.
+Nazywam się {imie}. Jestem lampartem, cichym i uprzejmym. Mogę pomóc. Mogę też po prostu posiedzieć obok.
+[laduje]
+Nie było żadnego huku. Lamparty lądują bezgłośnie. Zwykle.
+Miałem zejść niezauważony. Co mnie zdradziło? Ten upadek?
+Lądowanie było zaplanowane co do sekundy. Podłoga przyszła za wcześnie.
+Jestem niewidzialny. Zaraz… patrzysz prosto na mnie. To niedobrze. Cześć.
+[laduje_lubi]
+Sprawdziłem wszystkie gałęzie. Na żadnej cię nie było. Skoczyłem więc tutaj.
+Meldunek ściśle tajny: tęskniłem. Przeczytać i natychmiast przytulić.
+Spadłem ci prosto pod nos. Specjalnie. Oficjalnie temu zaprzeczę.
+[laduje_zly]
+Upadku nie było. Rozmowy też nie będzie. Mrugnę najwyżej raz.
+Plan: obrazić się i wylądować z klasą. Pierwsza część poszła lepiej.
+[za_ikonka]
+Schodzę do ukrycia za ikonką. Znajdź mnie. Podpowiedź: mam cętki.
+Od teraz mnie nie ma. Szukaj za ikonkami. Ja tego nie mówiłem.
+[pyta_kolega]
+Patrol we dwójkę widzi więcej. Wzywamy drugiego zwierzaka?
+Szukam kogoś do pilnowania tyłów. Najlepiej z ogonem. Zapraszamy?
+[czyta_start]
+Tajna wiadomość na wprost. Łamię szyfr, litera po literze.
+Cisza. Widzę napis. Podchodzę go od strony pierwszej litery.
+[czyta_wie]
+{slowo}. Szyfr złamany. Zajęło mi to jedno mruknięcie.
+{slowo}. Czytanie: piątka. Lądowanie: jeszcze ćwiczę.
+{slowo}. Agent z wykształceniem. Cętki aż mi pociemniały z dumy.
+[czyta_nie_wie]
+{slowo}. Nic mi to nie mówi. Udajmy, że to tajne.
+{slowo}. Sprawdziłem w aktach. W aktach jest tylko plama po rybce.
+{slowo}. Podejrzane. Poobserwuję z gałęzi, może samo się wygada.
+[na_tak]
+Odebrałem. Radość pełna, wąsy w górze. Proszę tego nie nagrywać.
+Znakomicie. Zrobiłem salto. Trzeba było patrzeć szybciej.
+Hrr-hrr. To mruczenie zwycięstwa. Wyjątkowo nie jest tajne.
+[na_nie]
+Przyjąłem. Bez odbioru i bez żalu.
+Rozumiem. Wracam na gałąź, widoki nadal świetne.
+Jasne. Plan B to drzemka. Lubię plan B.

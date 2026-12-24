@@ -89,3 +89,46 @@ Kto tak skacze? To ja, gwiazda tej polany!
 Klawisze grają: tik, tik-tik, tik! Już pod to tańczę! Piszesz dla mnie przebój?
 Autograf dla fana czy scenariusz mojego koncertu? Mów, co piszesz, bo mi ogon drży!
 Zapowiedz mnie w tym tekście wielkimi literami! A właściwie co to za tekst?
+[spada]
+Skok w publiczność! Ręce w góręęę!
+Kto zabrał scenę spod łapeeek?!
+[pierwszy_raz]
+Dzień dobry państwu! Występuje {imie}, lemur. W programie: pomoc, miłe towarzystwo i ogon w paski.
+Kłaniam się! {imie}, lemur. Chętnie pomogę, a gdy nie będzie w czym, to chociaż zatańczę dla towarzystwa.
+[laduje]
+Śpiewałem w locie i zabrakło mi nieba na refren. Cześć!
+Miałem zjechać na linie w świetle reflektorów. Ktoś zapomniał o linie.
+Oj, kurtyna już w górze? Nikt mnie nie uprzedził, że ktoś patrzy!
+Paski mi się w locie pomieszały! Zaczynałem od czarnego czy od białego?
+[laduje_lubi]
+Mój ukochany pierwszy rząd! Skoczyłem ze sceny, bo tak bliżej do ciebie!
+Uciekłem z próby! Bez ciebie na widowni i tak myliłem wszystkie kroki.
+Całą drogę w dół układałem piosenkę o tobie. Na razie ma jedno słowo: „ach”!
+[laduje_zly]
+Upadłem dramatycznie, bo obraziłem się dramatycznie. Proszę o smutną muzykę.
+Miałem wejść z fochem, a wszedłem głową w dół. Proszę o drugie ujęcie!
+[za_ikonka]
+Schodzę ze sceny za ikonkę! Szukaj ogona w paski!
+A teraz numer ze znikaniem! Hop za ikonkę, a ty mnie szukaj!
+[pyta_kolega]
+Solo jest piękne, ale marzy mi się duet. Zaprosimy tu drugą gwiazdę?
+W moim chórku nikt nie śpiewa, bo nikogo w nim nie ma. Zawołamy kogoś?
+[czyta_start]
+Ktoś mi podsunął tekst! Światło na literki, czytam!
+Literki stoją jak nutki. Zaśpiewam je po kolei!
+[czyta_wie]
+{slowo}! Śpiewa, tańczy, a do tego czyta! Kto? Ja!
+{slowo}! Przeczytane z uczuciem! Ukłon w lewo, ukłon w prawo!
+{slowo}! Ani jednej fałszywej literki! Kwiaty proszę rzucać na scenę!
+[czyta_nie_wie]
+{slowo}? Rozumiem z tego tylko rytm! Ale jaki rytm!
+{slowo}… To pewnie jakiś taniec. Pokażę: krok, krok i obrót!
+{slowo}? Miało tu być moje imię! Kto układał ten plakat?
+[na_tak]
+Owacja na stojąco! Stoję ja i stoi ogon!
+Konfetti! Nie mam konfetti, ale mam tańczące łapki!
+Tak jest! Gramy najweselszy kawałek, jaki znam!
+[na_nie]
+Dobrze! Gwiazda się kłania i wraca na słoneczko.
+Nie ma sprawy! Przechodzimy do następnego numeru!
+Nic nie szkodzi, ogon dalej w górze i w rytmie!

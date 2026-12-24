@@ -177,6 +177,9 @@ impl Postac for Zwierzak {
             p.linia(&os, if self.skora == Skora::Plyty { 3.4 } else { 2.4 }, alfa(self.faldy, 0.4));
         }
     }
+    fn miejsce_na_brwi(&self) -> bool {
+        self.skora != Skora::Wlosy
+    }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         let w = if self.warga { 0.8 } else { 1.0 };
         let x = |dx: f32| 8.0 + dx * w;
@@ -188,7 +191,7 @@ impl Postac for Zwierzak {
             });
         }
         szeroki_usmiech(p, 8.0, 33.5, 13.0 * w, z);
-        if self.warga && z.pysk.max(z.radosc).max(z.smutek).max(z.zlosc) < 0.1 {
+        if self.warga && z.typ == Default::default() && z.pysk.max(z.radosc).max(z.smutek).max(z.zlosc) < 0.1 {
             p.plama(&[(2., 37.5), (8., 38.5), (14., 37.5), (11., 43.), (8., 45.5), (5., 43.)], jasniej(self.pysk, 0.3));
             p.linia(&[(3.0, 38.6), (6.0, 43.6), (8., 45.2), (10.0, 43.6), (13.0, 38.6)], 2.7, CIEMNY);
         }

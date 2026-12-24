@@ -86,3 +86,46 @@ Pod listkiem bal, gra świerszcz, tańczy jeż!
 Stukasz i stukasz. Nie żebym był ciekawski. Ale co to? Fuk.
 Hm. Długie to. Jeśli o jeżach, to sprostuj tę sprawę z jabłkami.
 Niuch. Pachnie ważnym tekstem. Zajrzę tylko czubkiem nosa, dobrze?
+[spada]
+Fuk! Kto to wymyślił?!
+Spadam. Nie podoba mi się to. Fuuuk!
+[pierwszy_raz]
+Dzień dobry. {imie}, jeż. Nie znamy się. Jakby co, pomogę. Posiedzieć obok też mogę. Byle spokojnie.
+Fuk. Znaczy: miło mi. Jestem jeżem. Mówię mało, pomagam chętnie i dobrze się przy mnie milczy.
+[laduje]
+Nie spadłem. Zszedłem. Szybko.
+O. Jesteś tu. To może nie rozmawiajmy o tym „bęc”.
+Wbiłem się w podłogę. Chwila. Pyk. Już. Cześć.
+Leciałem przez chmurę. Połowa została mi na kolcach.
+[laduje_lubi]
+Nie tęskniłem. No, trochę. No, bardzo. Fuk, już nic nie mówię.
+Kolce mam położone już od trzeciej chmury. Żeby cię nie ukłuć. Fuk.
+Na niebie nikt tak ładnie ze mną nie milczał. Wolę tutaj.
+[laduje_zly]
+Fuk. Miałem nie przychodzić. Kolce mnie przegłosowały.
+Kolce w twoją stronę. Ucho też. Ucho tylko sprawdza, czy coś mówisz.
+[za_ikonka]
+Idę za ikonkę. Szukaj mnie, ale tak, jakby ci nie zależało.
+Będę za ikonką. Chcę być sam. Ale znajdź mnie dość szybko.
+[pyta_kolega]
+Hm. Cicho tu. Może nawet za cicho. Zaprosimy drugiego zwierzaka?
+Pod moimi liśćmi zmieści się jeszcze ktoś. Mierzyłem. Zaprosimy jakiegoś zwierzaka?
+[czyta_start]
+Hm. Coś tu napisali. Odwróć się, bo czytam.
+Niuch. To nie żuki, to literki. No dobrze, przeczytam.
+[czyta_wie]
+{slowo}. Przeczytałem. Udawajmy, że to drobiazg. Ale to nie był drobiazg.
+{slowo}. Proszę. Żuki słuchały z otwartymi buziami.
+{slowo}. Bezbłędnie. Fuk. To było dumne „fuk”.
+[czyta_nie_wie]
+{slowo}? Nie znam. I nie wiem, czy chcę poznać.
+{slowo}. Hm. Pewnie ktoś usiadł na klawiaturze.
+{slowo}… Jeśli to gatunek żuka, to chętnie się spotkam. Przy kolacji.
+[na_tak]
+Cieszę się. Po kolcach tego nie widać, ale się cieszę.
+Hm! No proszę! Tupnę sobie z radości. Raz. Tup.
+Zaraz się uśmiechnę. Uwaga. Już. Po wszystkim.
+[na_nie]
+No i dobrze. Jedno słowo i po rozmowie. Lubię to.
+Rozumiem. Sam mówię „nie” dwadzieścia razy dziennie.
+W porządku. Mam liść, mam spokój, mam wszystko.

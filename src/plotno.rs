@@ -83,6 +83,13 @@ impl<'a> Plotno<'a> {
     pub fn skaluj(&mut self, sx: f32, sy: f32, cx: f32, cy: f32) {
         self.t = self.t.pre_translate(cx, cy).pre_scale(sx, sy).pre_translate(-cx, -cy);
     }
+    /// Kolor, który już jest w tym miejscu; `None` poza obrazkiem i tam, gdzie jest przezroczysty.
+    pub fn kolor_w(&self, (x, y): P) -> Option<u32> {
+        let mut q = tiny_skia::Point::from_xy(x, y);
+        self.t.map_point(&mut q);
+        let c = self.pm.pixel(q.x.max(0.0) as u32, q.y.max(0.0) as u32).filter(|c| c.alpha() == 255)?;
+        Some((c.red() as u32) << 16 | (c.green() as u32) << 8 | c.blue() as u32)
+    }
     /// Rysuje `f` przycięte do kształtu.
     pub fn przytnij(&mut self, ksztalt: &Path, f: impl FnOnce(&mut Self)) {
         let stara = self.maska.take();
@@ -160,6 +167,23 @@ fn cieniowanie(f: Farba) -> Shader<'static> {
 
 pub fn elipsa(cx: f32, cy: f32, rx: f32, ry: f32) -> Option<Path> {
     tiny_skia::Rect::from_xywh(cx - rx, cy - ry, rx * 2.0, ry * 2.0).and_then(PathBuilder::from_oval)
+}
+/// Prostokąt z rogami o promieniu `r`, podany środkiem i połową boków.
+pub fn prostokat(cx: f32, cy: f32, rx: f32, ry: f32, r: f32) -> Path {
+    let r = r.min(rx).min(ry);
+    let (k, l, p, g, d) = (r * 0.4477, cx - rx, cx + rx, cy - ry, cy + ry);
+    let mut b = tiny_skia::PathBuilder::new();
+    b.move_to(l + r, g);
+    b.line_to(p - r, g);
+    b.cubic_to(p - k, g, p, g + k, p, g + r);
+    b.line_to(p, d - r);
+    b.cubic_to(p, d - k, p - k, d, p - r, d);
+    b.line_to(l + r, d);
+    b.cubic_to(l + k, d, l, d - k, l, d - r);
+    b.line_to(l, g + r);
+    b.cubic_to(l, g + k, l + k, g, l + r, g);
+    b.close();
+    b.finish().unwrap()
 }
 /// Wielokąt o prostych bokach.
 pub fn wielokat(punkty: &[P]) -> Path {

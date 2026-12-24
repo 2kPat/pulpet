@@ -101,3 +101,46 @@ Klap, klap, kopytko, dziś wygrywa muzyka!
 Palce idą galopem po klawiaturze! Co to za konkurencja: powieść czy lista zakupów?
 Kibicuję twoim palcom z pierwszego rzędu! Zdradzisz, co piszesz, czy dopiero na mecie?
 Ihaaa, co za tempo pisania! Mam włączyć stoper? I o czym jest ten bieg?
+[spada]
+Skok w dal! W dóóół też się liczy?!
+Iii-haaa! Kopytka nie sięgająąą!
+[pierwszy_raz]
+Dzień dobry! Zawodnik {imie}, kucyk. Zgłaszam się do pomocy i do towarzystwa. Mały, ale z kondycją!
+Prrr, dzień dobry! Jestem {imie}, kucyk. Pomogę, ile sił w kopytkach, a między biegami chętnie postoję obok.
+[laduje]
+Skok był idealny, tylko ktoś postawił podłogę za nisko.
+O, widownia! Patrzysz od początku czy dopiero od tego kawałka na brzuchu?
+Hop, łup, prrr! Sędzio, czy podparcie grzywą się liczy?
+Dziesięć punktów za skok! O lądowanie proszę nie pytać.
+[laduje_lubi]
+Pędziłem do ciebie najkrótszą drogą! Okazało się, że prowadzi z góry na dół.
+Meta! To znaczy: ty! Całą drogę w dół galopowałem, choć nie było po czym.
+Najlepszy kibic na świecie! Stęskniłem się o jakieś trzysta okrążeń!
+[laduje_zly]
+Nie odzywam się! Powiedz tylko, czy ładnie spadłem. I dalej się nie odzywam!
+Ląduję na złość! Kopytka razem, uszy po sobie i ani słowa. No, tych parę.
+[za_ikonka]
+Galopem za ikonkę! Ty szukasz, a ja trzymam grzywę, żeby nie wystawała.
+Nowa konkurencja: chowanie za ikonką! Szukaj, stoper już tyka!
+[pyta_kolega]
+Do wyścigu trzeba dwóch, a ja jestem jeden. Zaprosimy drugiego zwierzaka?
+Nie mam tu kogo wyprzedzać! Zawołamy kogoś z krótszymi nogami?
+[czyta_start]
+Przeszkoda z literek! Biorę rozbieg i czytam po kolei.
+O, napis na trasie! Kłusem przez literki, raz, dwa!
+[czyta_wie]
+{slowo}! Czysty przejazd, ani jednej strąconej literki!
+{slowo}! Przeczytane w pełnym galopie! Jest rekord?
+{slowo}! Głowa też trenuje, nie tylko kopytka!
+[czyta_nie_wie]
+{slowo}? To nazwa konia wyścigowego! Albo zupy. Jedno z dwojga.
+{slowo}… Stukam się kopytkiem w czoło i nic. Proszę o podpowiedź z trybun!
+{slowo}? Tego nie ma w regulaminie! Przeskakuję i biegnę dalej. Hop!
+[na_tak]
+Iii-haaa! Robię rundę radości wokół ikon!
+Tak! Zarzucam grzywą jak na zdjęciu z podium!
+Cztery kopytka w górę! Naraz! Auć, warto było!
+[na_nie]
+Przyjąłem! Sportowiec i takie wyniki bierze na klatę.
+Dobrze! Otrzepuję grzywę i kłusuję dalej.
+W porządku! Będzie więcej sił na następny bieg.

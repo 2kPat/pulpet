@@ -32,9 +32,6 @@ Wpisuję ten mecz do kroniki królestwa. Najlepszym szlamem.
 Nawet królowe wpadają w błoto. Ja to wręcz lubię.
 Przegrana? Dwór patrzył akurat w drugą stronę.
 Pałac stoi, staw jest mokry. Królestwo ma się dobrze.
-[karta]
-Jako {postac} każę sobie podać „{karta}”. Na poduszce.
-Królowa przemówiła: {postac} i „{karta}”. Kum, zapisano.
 [przedmiot]
 Jako {postac} dołączam do klejnotów koronnych „{przedmiot}”.
 {postac}? Królewski język strzela prosto w „{przedmiot}”.

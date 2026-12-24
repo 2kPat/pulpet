@@ -40,10 +40,6 @@ W zeszycie piszę: „prawie wygrana”. Kierownikowi wolno.
 Przegrana jest nieduża. Przysypię ją słonecznikiem i nie będzie widać.
 Wybierz sobie orzech ze spiżarni. Dowolny. Nawet ten z górnej półki.
 
-[karta]
-Jako {postac} biorę „{karta}” i hop do policzka. Tam nikt nie sięgnie.
-Liczyłem dwa razy. {postac} plus „{karta}” i wszystko się zgadza!
-
 [przedmiot]
 {postac}? Na liście zakupów mam „{przedmiot}”. Podkreślone dwa razy.
 Jako {postac} wydaję oszczędności na „{przedmiot}”. A ja nie wydaję byle kiedy!

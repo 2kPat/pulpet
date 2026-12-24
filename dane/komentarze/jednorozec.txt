@@ -128,10 +128,12 @@ Bajka? U mnie w domu to są wiadomości lokalne.
 
 [film_straszny]
 Włączyłem róg jako lampkę nocną. To dla ciebie. No dobrze, dla nas.
-
+Nie wierzę w duchy. One we mnie podobno też nie.
+Ten potwór ma lepsze wejścia ode mnie! I to jest tu najstraszniejsze.
 [film_smieszny]
 Parsknąłem brokatem prosto w klawiaturę. Warto było!
-
+Ha, ha, ha! To jest tak dobre, jakbym sam to wymyślił!
+Śmiałem się, aż mi róg zadzwonił. Halo? Kto mówi? Hi, hi!
 [film_nauka]
 Zapytaj ich, kiedy mnie wreszcie odkryją. Mogę podesłać zdjęcie.
 
@@ -153,6 +155,14 @@ Przy takiej nucie lśnię na srebrno. Mój tryb księżycowy.
 Cicho tu jak na polanie, na której nikt mnie jeszcze nie znalazł.
 Jedna łza, jedna iskierka. Legendy też się wzruszają.
 
+[piosenka_smutna]
+Tęcza dzisiaj tylko w odcieniach szarości.
+Łza jednorożca spełnia życzenie. Życzę ci wesołej piosenki po tej.
+
 [piosenka_swieta]
 Na czubku choinki miała być gwiazda? Oto jestem. Zejdę po Nowym Roku.
 Święta! Jedyny miesiąc, w którym wszyscy wierzą w cuda. Czyli we mnie.
+[film_smutny]
+Poproszę chusteczkę. Gładką, bo przy wzorkach gorzej widać moje łzy.
+Kto napisał to zakończenie?! Poproszę inne, z tęczą i babeczką!
+Schowaj się pod moją grzywę. Zmieści się tam cały twój smutek.

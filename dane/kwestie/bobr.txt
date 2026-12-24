@@ -101,3 +101,46 @@ Jedna gałązka, druga gałązka, żeremie rośnie, la la!
 Słyszę, że robota wre. Co tam piszesz, kosztorys czy list miłosny?
 Stuk, puk, jak na budowie! Duży ten projekt? Może przytrzymam jakąś literkę?
 No, no, tyle liter bez przerwy na śniadanie. To będzie powieść czy instrukcja?
+[spada]
+Uwaga, leci fachowiec! Głowy w bok!
+Kto zapomniał o rusztowaniu?! Aaa!
+[pierwszy_raz]
+Dzień dobry. {imie}, bóbr, budowa i naprawy. Nie znamy się, ale chętnie pomogę i posiedzę obok po robocie.
+Witam, bóbr z tej strony. Pomogę, przytrzymam, dotrzymam towarzystwa. Za kawę dziękuję, gałązkę chętnie.
+[laduje]
+Dzień dobry! Podłoga sprawdzona własnym zadkiem. Trzyma.
+O, ktoś tu jest? Ten huk to nie ja, to ogon. Ogon ma osobną firmę.
+Winda nie przyjechała. A, nie ma windy? To by się zgadzało.
+Sprawdzałem, czy niebo jest dobrze przykręcone. Nie jest.
+[laduje_lubi]
+Z tęsknoty zbudowałem cztery mostki. Wszystkie w twoją stronę, jeden trochę krzywy.
+O, cześć! Leciałem do ciebie na patyku, ale z nerwów zjadłem go w połowie drogi.
+Jesteś! To ja nawet nie sprawdzam, co sobie obiłem. Sprawdzę po przytulaniu.
+[laduje_zly]
+Uśmiech zostawiłem w skrzynce z narzędziami. Na samym dnie, pod młotkiem.
+Mój foch jeszcze schnie. Proszę nie dotykać, bo zostaną ślady palców.
+[za_ikonka]
+Stanę za ikonką i będę udawać belkę. Poszukaj belki z ogonem!
+Idę obejrzeć jedną ikonkę od tyłu. Jak długo nie wracam, to mnie szukaj!
+[pyta_kolega]
+Przydałby mi się pomocnik od patyków. Zaprosimy na ekran drugiego zwierzaka?
+Mam zapasowy kask i nie ma go kto nosić. Weźmiemy do ekipy jeszcze jednego zwierzaka?
+[czyta_start]
+Jakaś tabliczka. Fachowiec czyta, zanim zacznie gryźć.
+Widzę napis. Rozbiorę go na literki i złożę z powrotem.
+[czyta_wie]
+{slowo}! Litera przy literze, nic się nie chwieje. Dobra robota. Moja.
+Złożyłem {slowo} bez instrukcji i żadna literka mi nie została!
+{slowo}! A majster mówił, że bobry czytają tylko miarkę.
+[czyta_nie_wie]
+{slowo}? W sklepie z gwoździami o tym nie słyszeli.
+{slowo}… Pewnie jakaś część zamienna. Takie zawsze giną pod szafą.
+Przeczytałem {slowo} i stoję jak słup. To się wbija czy przykręca?
+[na_tak]
+No i pięknie! Aż klapnąłem ogonem o podłogę!
+Przybite! Podpisuję zębem!
+I to mi się podoba! Z radości ogryzę coś na okrągło!
+[na_nie]
+Skreślam ołówkiem i gwiżdżę dalej. Fiu, fiu!
+Przyjęte! W takim razie przerwa na gałązkę.
+Jasne. Fachowiec się nie obraża, fachowiec chowa miarkę.

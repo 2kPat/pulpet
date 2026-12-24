@@ -100,3 +100,46 @@ La la la, psota goni psotę po drzewie!
 Klik, klik, klik! Mogę też? Nacisnę wszystko naraz, stopami! A co piszesz?
 Dopisz tam banana! Na początku, w środku i na końcu! A co to w ogóle będzie?
 Zgaduję: list do babci! Bajka! Przepis na psotę! Ciepło czy zimno?
+[spada]
+Kto puścił lianę?! A, jaaaa!
+U-u-aaa! Banany, uciekajcieee!
+[pierwszy_raz]
+Dzień dobry! Jestem {imie}, małpka! Pomogę czterema łapkami i ogonem, a dla towarzystwa zrobię fikołka!
+Hop! Dzień dobry, {imie}, małpka! Mogę pomagać, rozśmieszać albo grzecznie siedzieć obok. To trzecie jeszcze ćwiczę.
+[laduje]
+Ups! Cześć! Udawajmy, że zjechałam po lianie!
+O, ty tu siedzisz! A ja tu spadłam! Każdy ma swoje zajęcie!
+Potrójne salto! Widać było? Nie? To dobrze, bo wyszło pół!
+Szukałam banana na chmurze. Banana nie było, a potem chmury też nie!
+[laduje_lubi]
+To ty, to ty! Puściłam lianę, bo machałam do ciebie wszystkimi łapkami!
+Ratunku, spadam! Żartowałam, już spadłam! Przytulaj szybko, bo się stęskniłam!
+Miałam dla ciebie sto buziaków! W locie wypadło mi dziewięćdziesiąt, łap resztę!
+[laduje_zly]
+Nie machałam do ciebie w locie! To znaczy machałam, ale ze złości!
+Jestem zła i robię złą minę! Hi, hi. Nie! Zła mina, wracaj na miejsce!
+[za_ikonka]
+Hyc za ikonkę! Szukaj mnie! Wcale nie będę chichotać! Hi, hi… oj!
+Schowam się za ikonką, a ty szukaj! I nie podglądaj przez palce!
+[pyta_kolega]
+We dwójkę psoci się dwa razy szybciej! Zawołamy tu kogoś?
+Nie mam kogo iskać, a łapki się nudzą! Zaprosimy jakiegoś zwierzaka?
+[czyta_start]
+O, literki! Zaraz sprawdzę, która ma ogonek!
+Coś tu napisali i nie ma obrazków! Trudno, przeczytam!
+[czyta_wie]
+{slowo}! Przeczytałam! I ani razu nie stanęłam przy tym na głowie!
+{slowo}! Mądra małpka! Nagroda: banan! Sama go sobie wręczę!
+{slowo}! A teraz od tyłu! Nie, od tyłu to już za trudne.
+[czyta_nie_wie]
+{slowo}? To taka psota? Nie znam! Naucz mnie, naucz mnie!
+{slowo}? Może to owoc? Obierzemy i zobaczymy, co jest w środku!
+{slowo}… Drapię się po głowie łapką, drugą łapką, nogą… Dalej nie wiem!
+[na_tak]
+U-u-a-a! Fikołek w przód, fikołek w tył, fikołek w bok!
+Hurra! Kto ma banana, niech nim macha! Ja macham dwoma!
+Jej! Zaraz pęknę z radości i będą ze mnie trzy małe małpki!
+[na_nie]
+Dobra! Fikołek na zgodę i psocimy dalej!
+Okej! Hop na huśtawkę i już nic nie pamiętam!
+Nie ma sprawy! Kto pierwszy się zaśmieje? Hi, hi, ja!

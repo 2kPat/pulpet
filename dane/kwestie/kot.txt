@@ -88,3 +88,46 @@ Mrrr bum bum, kartonik mały, tron wspaniały!
 Cóż to za pismo? Jeśli dekret o dodatkowym tuńczyku, podpiszę od ręki.
 Dobiega mnie stukanie. Czyżby powstawała kronika mojego panowania?
 Piszesz już długo, a król czeka na głaskanie. Czy to chociaż coś ciekawego?
+[spada]
+Ja nie spadam! Ja raczę schodziiić!
+Cztery łapy w dół! Wąsy prostooo!
+[pierwszy_raz]
+Dzień dobry. {imie}, kot. Chętnie pomogę i dotrzymam towarzystwa. Proszę tylko wskazać plamę słońca.
+Pozwolę się przedstawić: {imie}, kot z dobrego domu. Służę pomocą i towarzystwem, a to u kota rzadkość.
+[laduje]
+Och. Ktoś tu siedzi. W takim razie wcale nie leżę, tylko pozuję.
+Wylądowałem na czterech łapach. To wcześniej, na pupie, to była próba.
+Kto przesunął parapet? Skakałem na parapet.
+Nic się nie stało. Liżę łapkę, czyli wszystko poszło zgodnie z planem.
+[laduje_lubi]
+O, to ty! Spadłem niby przypadkiem, a od początku celowałem w twoje kolana.
+Nie tęskniłem. Po prostu spadałem tak szybko, jak tylko kot potrafi. Mrrr.
+Wybacz wejście przez sufit. Drzwi były daleko, a mnie się spieszyło do głaskania.
+[laduje_zly]
+Proszę nie pytać, czy boli. Proszę zapytać, czy mi przeszło. Nie przeszło.
+Mój upadek proszę przemilczeć. Ja przemilczę całą resztę. Hsss, ale cichutkie.
+[za_ikonka]
+Zajmę miejsce za ikonką. Proszę mnie szukać i głośno się martwić.
+Król znika za ikonką. Dla znalazcy nagroda: jedno mrugnięcie.
+[pyta_kolega]
+Ktoś musi grzać mi poduszkę, kiedy idę do miski. Zaprosimy drugiego zwierzaka?
+Zgodzę się na towarzystwo, byle nie ruszało mojej miski. Zaprosimy kogoś?
+[czyta_start]
+Ktoś tu coś napisał i nie zapytał mnie o zdanie. Zaraz to przejrzę.
+Literki. Trącę łapką każdą po kolei i zobaczymy, co powiedzą.
+[czyta_wie]
+„{slowo}”. Koty umieją czytać od dawna, tylko wolą, żeby im czytano.
+„{slowo}”. Oto dowód mojego wykształcenia. Można klaskać, byle cicho.
+„{slowo}”. Ani jednej pomyłki. Wąsy same podkręciły mi się z dumy.
+[czyta_nie_wie]
+„{slowo}”? Nie znam. A skoro ja nie znam, to nie może być ważne.
+„{slowo}”… Nie brzmi jak szelest saszetki, więc mnie nie dotyczy.
+„{slowo}”? Będę udawał, że wiem. Patrz, jak mądrze mrużę oczy.
+[na_tak]
+Wyborna odpowiedź. Pozwalam się za nią podrapać za uchem.
+Mrrr. Awansujesz na mojego ulubionego człowieka. Na cały dzień.
+Ogon stanął mi na baczność. Tak wygląda kocia radość.
+[na_nie]
+Cóż. I tak miałem w planach leżenie na parapecie.
+Przyjmuję to z godnością. Godności mam cały kufer.
+Trudno. Zrzucę coś małego ze stołu i już mi wesoło.

@@ -18,6 +18,7 @@ enum Ogon {
     /// Cienki, z puchatą kulą na końcu.
     Pompon,
 }
+#[derive(PartialEq)]
 enum Pysk {
     /// Biała strzałka na czole.
     Strzalka,
@@ -29,6 +30,10 @@ enum Pysk {
     Wilczy,
     /// Wąski, gładko ostrzyżony.
     Waski,
+    /// Płaski nos, fałdy na czole i ciężkie fafle z dolnymi ząbkami.
+    Buldog,
+    /// Biała strzałka, miękkie fafle i worki pod oczami.
+    Basset,
 }
 pub struct Zwierzak {
     futro: u32,
@@ -370,8 +375,15 @@ impl Postac for Zwierzak {
     fn wzor_glowy(&self, p: &mut Plotno, _z: &Poza) {
         match self.twarz {
             // Biała strzałka na czole rozlewa się w biały pyszczek.
-            Pysk::Strzalka => p.plama(&[(8., -50.), (15., -26.), (15., -4.), (34., 14.), (40., 34.), (8., 52.), (-24., 34.), (-18., 14.), (1., -4.), (1., -26.)], self.pysk),
+            Pysk::Strzalka | Pysk::Basset => p.plama(&[(8., -50.), (15., -26.), (15., -4.), (34., 14.), (40., 34.), (8., 52.), (-24., 34.), (-18., 14.), (1., -4.), (1., -26.)], self.pysk),
             Pysk::Jasny => p.elipsa(8.0, 33.0, 29.0, 21.0, self.pysk),
+            Pysk::Buldog => {
+                p.plama(&[(8., -52.), (19., -30.), (17., -8.), (38., 6.), (50., 30.), (38., 54.), (8., 60.), (-22., 54.), (-34., 30.), (-22., 6.), (-1., -8.), (-3., -30.)], self.pysk);
+                // Fałdki między brwiami.
+                for (y, w) in [(-27.0, 7.0), (-20.0, 9.5)] {
+                    p.linia(&[(8.0 - w, y - 2.5), (8.0, y + 1.0), (8.0 + w, y - 2.5)], 2.2, alfa(ciemniej(self.futro, 0.45), 0.4));
+                }
+            }
             Pysk::Waski => p.plama(&[(8., 4.), (16., 12.), (25., 28.), (22., 42.), (8., 50.), (-6., 42.), (-9., 28.), (0., 12.)], self.pysk),
             Pysk::Husky => {
                 p.plama(&[(8., 6.), (2., -9.), (-7., -20.), (-20., -23.), (-34., -13.), (-46., 4.), (-66., 14.), (-58., 42.), (-16., 56.), (8., 58.), (32., 56.), (76., 42.), (82., 14.), (62., 4.), (50., -13.), (36., -23.), (23., -20.), (14., -9.)], self.pysk);
@@ -391,9 +403,25 @@ impl Postac for Zwierzak {
             }
         }
     }
+    fn miejsce_na_brwi(&self) -> bool {
+        !self.pudel()
+    }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         if let Some(k) = self.oczy {
             kolor_oczu(p, self.oczy(), z, k);
+        }
+        match self.twarz {
+            Pysk::Buldog => return self.fafle(p, z, 1.16),
+            Pysk::Basset => {
+                // Obwisła skóra pod oczami; przy zamkniętych oczach znika razem z nimi.
+                if z.radosc <= 0.5 && z.sen <= 0.5 {
+                    for (x, y) in self.oczy() {
+                        p.linia(&[(x - 8.5, y + 15.0), (x, y + 19.0), (x + 8.5, y + 15.0)], 2.2, alfa(ciemniej(self.futro, 0.5), 0.45));
+                    }
+                }
+                return self.fafle(p, z, 0.72);
+            }
+            _ => {}
         }
         usmiech(p, 8.0, 21.0, z);
         p.plama(&[(0., 13.5), (8., 11.5), (16., 13.5), (14., 19.5), (8., 23.), (2., 19.5)], CIEMNY);
@@ -422,7 +450,8 @@ impl Postac for Zwierzak {
         let Uszy::Wiszace(dl) = self.uszy else { return };
         let b = self.ucho;
         let maj = (z.czas * 1.7).sin() * 2.0 + (z.krok * std::f32::consts::TAU * 2.0).cos() * 7.0 * z.ruch;
-        for (x, s) in [(-34.0, 1.0), (38.0, -1.0)] {
+        // Długie ucho basseta nie może wejść na oko.
+        for (x, s) in [(-34.0, 1.0), (if dl > 1.5 { 46.0 } else { 38.0 }, -1.0)] {
             p.grupa(|p| {
                 p.przesun(x, -34.0);
                 p.skaluj(s, 1.0, 0.0, 0.0);
@@ -436,6 +465,41 @@ impl Postac for Zwierzak {
 }
 
 impl Zwierzak {
+    /// Fałdy pyska zwisające po obu stronach nosa; `w` = jak ciężkie.
+    fn fafle(&self, p: &mut Plotno, z: &Poza, w: f32) {
+        let buldog = self.twarz == Pysk::Buldog;
+        let k = |dx: f32, s: f32| 8.0 + s * dx * w;
+        let zwis = (z.krok * std::f32::consts::TAU * 2.0).sin() * 1.6 * z.ruch;
+        let (dol, otwarte) = (24.0 + 24.0 * w + zwis, z.pysk.max(z.radosc * 0.75));
+        // Broda i otwarta buzia wystają spod fafli.
+        if buldog {
+            p.elipsa(8.0, 44.0 + 5.0 * otwarte, 17.0, 12.0, ciemniej(self.pysk, 0.1));
+        }
+        if otwarte > 0.05 {
+            let h = 6.0 + 13.0 * otwarte;
+            let buzia = elipsa(8.0, dol - 12.0 + h * 0.5, 9.5, h * 0.5 + 3.0).unwrap();
+            p.wypelnij(&buzia, 0x8C3044);
+            p.przytnij(&buzia, |p| p.elipsa(8.0, dol - 9.0 + h, 7.5, 6.5, 0xFF8E97));
+        }
+        for s in [-1.0, 1.0] {
+            let fafel = [(k(-1.0, s), 19.0), (k(14.0, s), 18.0), (k(25.0, s), 27.0), (k(27.0, s), dol - 9.0), (k(18.0, s), dol), (k(7.0, s), dol - 6.0), (k(0.0, s), dol - 14.0)];
+            p.plama(&fafel, pion(18.0, jasniej(self.pysk, 0.2), dol, ciemniej(self.pysk, 0.07)));
+            p.linia(&fafel[2..], 2.6, alfa(CIEMNY, 0.8));
+            for (dx, y) in [(11.0, 30.0), (17.0, 33.0), (12.0, 36.5)] {
+                p.elipsa(k(dx, s), y, 1.3, 1.3, alfa(ciemniej(self.pysk, 0.6), 0.55));
+            }
+        }
+        if buldog && otwarte < 0.3 {
+            for s in [-1.0, 1.0] {
+                p.plama(&[(k(4.0, s), 43.0 + zwis), (k(6.8, s), 34.0 + zwis), (k(10.2, s), 44.5 + zwis)], 0xFFFFFF);
+                p.linia(&[(k(4.0, s), 42.5 + zwis), (k(6.8, s), 34.5 + zwis), (k(10.2, s), 44.0 + zwis)], 1.8, alfa(CIEMNY, 0.8));
+            }
+        }
+        p.linia(&[(8.0, 20.0), (8.0, dol - 14.0)], 2.4, CIEMNY);
+        let (nx, ny) = if buldog { (11.5, 7.0) } else { (9.0, 6.0) };
+        p.plama(&[(8.0 - nx, 13.0), (8.0, 12.5 - ny * 0.4), (8.0 + nx, 13.0), (8.0 + nx * 0.72, 14.5 + ny * 0.8), (8.0, 15.5 + ny), (8.0 - nx * 0.72, 14.5 + ny * 0.8)], CIEMNY);
+        p.elipsa(5.0, 13.6, 3.2, 1.6, alfa(0xFFFFFF, 0.75));
+    }
     /// Uszy z loczków zwisają falą, na nich siedzi czub.
     fn loki_glowy(&self, p: &mut Plotno, z: &Poza) {
         // Prawe ucho dalej od środka, bo twarz jest przesunięta w prawo.
@@ -630,6 +694,37 @@ pub const ODMIANY: &[super::Odmiana] = &[
             uszy: Uszy::Kudlate,
             ogon: Ogon::Pompon,
             twarz: Pysk::Waski,
+            ..KUNDELEK
+        },
+    ),
+    (
+        "Buldog",
+        &Zwierzak {
+            futro: 0xE3B184,
+            lapki: 0xFFF6EA,
+            brzuch: 0xFFF6EA,
+            pysk: 0xFFF3E4,
+            ucho: 0xC98F62,
+            koniec_ogona: 0xE3B184,
+            uszy: Uszy::Wiszace(0.52),
+            ogon: Ogon::Kikut,
+            twarz: Pysk::Buldog,
+            ..KUNDELEK
+        },
+    ),
+    (
+        "Basset",
+        &Zwierzak {
+            futro: 0xCF8A55,
+            lapki: 0xFFF8EE,
+            brzuch: 0xFFF8EE,
+            pysk: 0xFFF6EA,
+            ucho: 0xA8653C,
+            koniec_ogona: 0xFFF8EE,
+            uszy: Uszy::Wiszace(1.72),
+            ogon: Ogon::Prosty(14.0),
+            twarz: Pysk::Basset,
+            czaprak: Some(0x564850),
             ..KUNDELEK
         },
     ),

@@ -121,8 +121,12 @@ Szukam auta dla siebie. Na razie wygrywa odkryta ciężarówka i trasa bez tunel
 Nucę cichutko do bajki. Żyrafy robią to nocami i mało kto o tym wie.
 [film_straszny]
 Schowałam głowę w chmurę. Kopytka niech patrzą, one są odważne.
+Ojej, nie idź tam! Ja widzę z góry, co jest za rogiem! Czemu nikt mnie nie pyta?
+Przestraszyłam się na razie tylko na górze. Nie mówmy nic kopytkom.
 [film_smieszny]
 Śmiech wyruszył z brzuszka. Będzie na górze przy następnym żarcie.
+Hi, hi! Ze śmiechu stuknęłam różkami w sufit. Dwa razy, bo żart był dobry.
+Chichoczę i faluje mi cała szyja! Jutro będzie mnie bolał śmiech.
 [film_nauka]
 Mam w szyi siedem kręgów, tyle co ty. Dorzucam od siebie, za darmo.
 [film_podroze]
@@ -140,6 +144,14 @@ Cztery długie nogi i taki rytm? Supeł rozplączę po piosence!
 Nuta przepływa obok jak obłok. Odsuwam ucho, żeby jej nie potrącić.
 Rzęsy mi opadły. Szyja jeszcze słucha, piętro po piętrze.
 Przy takim graniu sama układam się w znak zapytania.
+[piosenka_smutna]
+Łza ma u mnie bardzo daleko do ziemi. Kap… czekaj… kap.
+Szyję mam długą, więc i gula w gardle jest długa.
+
 [piosenka_swieta]
 Gwiazdę na choince zawieszę bez krzesła. Grajcie dalej, kochani.
 Słyszę dzwoneczki! Sanie pewnie właśnie mijają moje różki.
+[film_smutny]
+Pada? Nie, to ja płaczę, przepraszam. Masz chusteczkę na długim patyku?
+Objęłabym ich wszystkich szyją. Starczyłoby jej i dla nich, i dla ciebie.
+Ćśś, już dobrze. Zanucę im coś cichutko, może usłyszą po tamtej stronie.

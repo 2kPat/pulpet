@@ -101,3 +101,46 @@ Hu hu, zimno w nosek, ciepło w serduszko!
 Co tam piszesz? Jeśli przepis na naleśniki, miś chętnie sprawdzi. Widelcem.
 Miś usiadł obok, żeby ci było cieplej w palce. Opowiesz, o czym to?
 Długie to pisanie. Będzie na końcu coś ciekawego? Na przykład przytulas?
+[spada]
+Uwaga, leci dużo misia naraz!
+Aaa! Kto ma pod ręką materac?!
+[pierwszy_raz]
+Dzień dobry! Jestem {imie}, miś. Dobrze grzeję i nie podjadam bez pytania. Chętnie się przydam i pobędę z tobą.
+Miło mi, jestem misiem. Mam dwie duże łapy do pomocy i sporo wolnego czasu do wiosny. Mogę tu z tobą pobyć?
+[laduje]
+O, cześć! Nie zauważyłem cię. Brzuszek zasłaniał mi całą drogę w dół.
+Miałem spaść na stos naleśników. Kto zjadł moje lądowisko? A, ja.
+Wylądowałem miękko, bo na sobie. Polecam każdemu mieć pod ręką kawałek misia.
+Dzień dobry! Spadałem razem z kanapką. Kanapka jest już bezpieczna, zjadłem ją.
+[laduje_lubi]
+Tak mi się śpieszyło do ciebie, że zostawiłem na górze niedojedzony miód. Miś! Miód!
+Łup! Udawaj, że to było zgrabne, i przytul mnie, bo stęskniłem się na całą szerokość.
+O, to ty! Od rana ćwiczyłem przytulanie na chmurce. Chodź, miś ma wprawę.
+[laduje_zly]
+Hmpf. Miałem dla ciebie naleśnik na zgodę, ale go zjadłem. Ze złości.
+Nadal się boczę, a boki mam szerokie. O, cześć… to znaczy: nie cześć!
+[za_ikonka]
+Pobawimy się? Zniknę za jedną z ikonek. Tropem jest zapach miodu, szukaj!
+Wciągam brzuch i znikam na pulpicie. Znajdziesz misia? Dam ci jagodę!
+[pyta_kolega]
+Upiekłem w myślach za dużo naleśników na jednego misia. Zaprosimy tu jakiegoś kolegę?
+Chciałbym mieć kogoś do drapania po pleckach. Zaprosimy drugiego zwierzaka na ekran?
+[czyta_start]
+O, literki! Okrągłe jak jagódki. Zaraz skosztuję, znaczy: przeczytam.
+Cicho, miś czyta! Pazurek na pierwszej literce i jedziemy…
+[czyta_wie]
+„{slowo}”! Przeczytane od deski do deski! Dyplom poproszę taki do schrupania.
+Proszę bardzo: {slowo}. Miś umie czytać nie tylko etykiety na słoikach.
+{slowo}! W całej gawrze czytam najlepiej. Mieszkam tam sam, ale to się liczy.
+[czyta_nie_wie]
+„{slowo}”… Czy to się smaruje miodem, czy już jest posmarowane?
+{slowo}? Nie znam. Na pewno coś do jedzenia, bo brzuszek właśnie się odezwał.
+Hm, {slowo}. Wujek mówił coś takiego przez sen całą zimę.
+[na_tak]
+Hurra! Aż mi uszka podskoczyły, a one rzadko trenują!
+Tak?! Chodź tu, przytuli cię cały miś, nie na raty!
+Mru! Oto poza radości: łapy szeroko i brzuch do przodu!
+[na_nie]
+Dobrze. Miś ma grubą skórę, a na niej jeszcze futro.
+Nie to nie. Mruczeć można przy każdej odpowiedzi.
+W porządku! Usiądę tu i będę dalej okrągły.

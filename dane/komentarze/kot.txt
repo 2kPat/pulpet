@@ -128,10 +128,12 @@ Za siedmioma górami mieszkał kot. Reszta to nieistotne szczegóły.
 
 [film_straszny]
 Ogon mam jak szczotka do butelek. Wyłącznie dla fasonu.
-
+Siedzę pod kanapą z ciekawości. Zawsze chciałem ją obejrzeć od spodu.
+Nasyczałem na potwora i zniknął. Że akurat zmienili scenę? Czysty przypadek.
 [film_smieszny]
 Śmiej się, proszę, byle bez trzęsienia kolan. Na kolanach leży król.
-
+Od tego śmiechu wykrzywił mi się wąs. Poproszę małe lusterko.
+Zachichotałem. Proszę to wymazać z kroniki rodu.
 [film_nauka]
 Cenię wiedzę. Zwłaszcza otwartą książkę, na której można się położyć.
 
@@ -153,6 +155,14 @@ Mrrr. Dostroiłem mruczenie do melodii, proszę docenić.
 Ugniatam kocyk do taktu. Lewa, prawa, powolutku.
 W takim tempie plama słońca sunie po dywanie. Idę za nią.
 
+[piosenka_smutna]
+Nie płaczę. Coś mi wpadło do oka. Chyba ta piosenka.
+Możesz mnie teraz pogłaskać. Wyjątkowo. Ze względu na nutę.
+
 [piosenka_swieta]
 Bombki, wstążki, szeleszczący papier. Nareszcie święto na moją cześć.
 Przy tej melodii bombki same proszą się o szturchnięcie.
+[film_smutny]
+To nie łza, to rosa na wąsach. Poproszę chusteczkę, najlepiej jedwabną.
+Położę się na tobie. Kot na kolanach pomaga na każde smutne zakończenie.
+Biedny bohater. Oddałbym mu pół śledzia. No, ogonek od śledzia.

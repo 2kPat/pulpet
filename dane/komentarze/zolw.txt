@@ -121,8 +121,12 @@ Dom na kołach to dobry pomysł. Mój jest na łapach.
 Dawno, dawno temu… Pamiętam. Ładna była wtedy pogoda.
 [film_straszny]
 Końcówkę obejrzę od środka. Skorupy, nie filmu.
+Wołam, że ktoś za nim stoi. Zanim skończę, będą napisy końcowe.
+Radzę mu wejść do skorupy. Nie ma skorupy? To rzeczywiście straszny film.
 [film_smieszny]
 Roześmieję się w czwartek. Dobry żart umie poczekać.
+Ha. To było pierwsze ha. Drugie jest już w drodze.
+Śmieję się do środka skorupy. Słyszysz to echo? Ono też się śmieje.
 [film_nauka]
 Wiedza wchodzi powoli. Nareszcie coś w moim tempie.
 [film_podroze]
@@ -139,6 +143,14 @@ Skorupa podskoczyła mi o milimetr. Szaleństwo.
 Nareszcie ktoś utrzymał porządne tempo.
 Można przy niej iść, żuć i myśleć jednocześnie. Idę.
 Trochę przyspiesza pod koniec, ale wybaczam.
+[piosenka_smutna]
+Chowam głowę do skorupki. Tam jest dobra akustyka na smutki.
+Smutna, ale ładna. Posłucham jej powoli, do samego końca.
+
 [piosenka_swieta]
 Pamiętam święta sprzed stu lat. Śnieg był taki sam, sałata gorsza.
 Wyruszam do choinki już teraz. Na przyszły rok zdążę.
+[film_smutny]
+Poproszę chusteczkę. Dobrze, że skorupa nie przemaka od środka.
+Smutek to też gość. Posiedzi, westchnie i pójdzie. A ja zostanę z tobą.
+Skorupa twarda, a w środku wszystko mi zmiękło. Chodź, popłaczemy bez pośpiechu.

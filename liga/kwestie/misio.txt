@@ -32,9 +32,6 @@ Jaki piękny mecz. Zapamiętam go razem z tym, co wtedy jadłem.
 No nic. Przytulę cię tak, że wyniku nie będzie zza mnie widać.
 Nie smuć się, proszę. Oddam ci ostatnią jagodę. Przedostatnią.
 Przegraną zjemy na pół. Z miodem prawie jej nie czuć.
-[karta]
-Jako {postac} kładę łapę na „{karta}”. Ciężka łapa, już tak zostanie.
-{postac}? Miś pomruczał, pomyślał i wybrał „{karta}”.
 [przedmiot]
 Jako {postac} biorę „{przedmiot}”. I coś na ząb, jeśli mają.
 Ja bym wziął „{przedmiot}”. {postac} poniesie, miś popilnuje.

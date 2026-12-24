@@ -40,10 +40,6 @@ Sztorm był duży, ale kaczki nie toną. A ty pływasz pod moją banderą.
 Kapitan schodzi z pokładu na końcu. Posiedzę tu z tobą.
 Nawet admirałowie wracają czasem wpław. Suszymy pióra, jutro nowy rejs.
 
-[karta]
-Mapy i karty to moja działka. {postac}? Kurs na „{karta}”!
-Jako {postac} biorę „{karta}” na pokład. Bez cła i bez kolejki.
-
 [przedmiot]
 {postac} przy sterze, „{przedmiot}” w ładowni. Tak bym wypłynęła.
 Jako {postac} ładuję w porcie „{przedmiot}”. Suchary zostają na brzegu.

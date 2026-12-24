@@ -111,6 +111,8 @@ struct Film {
     /// Patrzy na nas przez ramię.
     do_nas: bool,
     gada: bool,
+    /// Mówi o smutnym filmie, więc i mina jest smutna.
+    smutno: bool,
     /// Tyle sekund czeka na odpowiedź na swoje pytanie.
     pyta: f32,
     /// Z której strony stoi kubełek: -1 = z lewej.
@@ -188,6 +190,9 @@ pub struct Seans {
     /// Ktoś kliknął dymek ze słowami: do końca tej piosenki ich nie pokazuje.
     /// Tytuł, przy którym ktoś zamknął dymek ze słowami.
     bez_slow: String,
+    /// Leci coś smutnego i za ile sekund sprawdzić to jeszcze raz.
+    smutna: bool,
+    do_oceny: f32,
     /// Ile napisów było przy tej piosence.
     napisow: u8,
 }
@@ -223,18 +228,38 @@ fn ladny_tytul(t: &str) -> String {
     if t.chars().count() > 46 { format!("{}…", t.chars().take(45).collect::<String>().trim_end()) } else { t }
 }
 /// O czym jest film, sądząc po tytule: sekcje w `dane/komentarze`. Pasuje początek wyrazu; spacja na końcu = cały wyraz.
-const TEMATY: [(&str, &[&str]); 10] = [
+const TEMATY: [(&str, &[&str]); 11] = [
     ("film_jedzenie", &["przepis", "gotow", "gotuj", "kuchni", "kuchar", "pizz", "ciast", "tort", "kotlet", "obiad", "burger", "jedzeni", "jem ", "zjad", "smak", "recipe", "cooking", "cook ", "baking", "food", "mukbang", "chef"]),
-    ("film_straszny", &["horror", "straszn", "strach", "duch ", "duchy", "zombie", "creepy", "scary", "ghost", "haunted", "nawiedz", "potwor", "potwór", "backrooms"]),
+    ("film_straszny", &["horror", "straszn", "najstraszn", "strach", "duch ", "duchy", "zombie", "creepy", "scary", "ghost", "haunted", "nawiedz", "potwor", "potwór", "backrooms"]),
     ("film_bajka", &["bajk", "baśń", "basn", "kreskówk", "kreskowk", "animacj", "cartoon", "dla dzieci", "fairy", "animated", "pixar", "disney"]),
     ("film_gry", &["gameplay", "minecraft", "roblox", "fortnite", "let s play", "zagrajmy", "speedrun", "gta ", "cs2 ", "valorant", "league of", "gra ", "gry ", "gram ", "gramy", "gaming", "game ", "games "]),
     ("film_sport", &["mecz", "gol ", "gole ", "piłk", "liga ", "football", "soccer", "nba ", "koszyk", "siatk", "tenis", "skoki narc", "olimp", "trening", "workout", "highlights", "ufc ", "boks", "bieg "]),
     ("film_auta", &["samoch", "auto ", "auta ", "aut ", "motocyk", "drift", "formula 1", "f1 ", "rajd", "wyścig", "silnik", "bmw ", "audi ", "porsche", "ferrari", "car ", "cars ", "tir "]),
     ("film_zwierzeta", &["zwierz", "pies ", "psa ", "psy ", "psów", "piesek", "pieski", "szczenia", "kot ", "kota ", "koty ", "kotów", "kotek", "kotki", "kocia", "koń ", "konie ", "ptak", "animal", "dog ", "dogs ", "puppy", "puppies", "cat ", "cats ", "kitten", "wildlife", "zoo "]),
     ("film_podroze", &["podróż", "podroz", "wakacj", "wyjazd", "zwiedza", "lecę", "travel", "trip ", "tour ", "wycieczk", "vanlife", "w górach", "japoni", "wyspa", "hotel"]),
+    ("film_smutny", &["smutn", "najsmutn", "wzrusz", "melodramat", "łzy", "sad story", "sad movie", "sad scene", "sad ending", "saddest", "heartbreaking", "emotional scene", "emotional movie", "tearjerker"]),
     ("film_nauka", &["jak dział", "dlaczego", "nauk", "kosmos", "fizyk", "chemi", "histori", "matemat", "eksperyment", "planet", "science", "explained", "documentary", "dokument", "how to", "poradnik", "tutorial", "jak zrobić", "space "]),
-    ("film_smieszny", &["śmieszn", "smieszn", "kabaret", "komedi", "stand up", "standup", "funny", "comedy", "fails", "żart", "zart", "prank", "memy", "memes", "try not to laugh"]),
+    ("film_smieszny", &["śmieszn", "najśmieszn", "smieszn", "najsmieszn", "kabaret", "komedi", "stand up", "standup", "funny", "comedy", "fails", "żart", "zart", "prank", "memy", "memes", "try not to laugh"]),
 ];
+/// Znane filmy i seriale według nastroju: sekcje jak w `TEMATY`, po linii na film, a w niej różne zapisy tytułu.
+static FILMY: &str = include_str!("../dane/filmy.txt");
+/// Dopiski, po których odcięciu zostaje sam tytuł filmu.
+const DOPISKI: [&str; 24] = ["cały", "caly", "film", "lektor", "pl", "hd", "netflix", "hbo", "disney", "dubbing", "napisy", "polski", "po", "polsku", "online", "full", "movie", "oficjalny", "zwiastun", "trailer", "official", "cda", "premiera", "odc"];
+/// „Titanic (1997) cały film lektor PL” → „titanic” i 1997.
+fn goly_tytul(t: &str) -> (String, Option<u16>) {
+    let rok = |s: &str| s.parse::<u16>().ok().filter(|r| (1920..2040).contains(r));
+    let t = crate::media::slowa(t);
+    (t.split_whitespace().filter(|s| rok(s).is_none() && !DOPISKI.contains(s)).collect::<Vec<_>>().join(" "), t.split_whitespace().find_map(rok))
+}
+fn temat(tytul: &str) -> Option<&'static str> {
+    let (t, (goly, rok)) = (crate::media::slowa(tytul), goly_tytul(tytul));
+    // „Halloween 2025” to impreza, a nie film z 1978 roku.
+    let ten = |f: &str| !goly.is_empty() && { let f = goly_tytul(f); f.0 == goly && (rok.is_none() || f.1.is_none() || rok == f.1) };
+    let znany = [("smutny", "film_smutny"), ("straszny", "film_straszny"), ("smieszny", "film_smieszny")]
+        .into_iter()
+        .find(|(s, _)| teksty::sekcja(FILMY, s).iter().flat_map(|l| l.split(" | ")).any(|f| t.contains(&crate::media::slowa(f)) || ten(f)));
+    znany.map(|z| z.1).or_else(|| TEMATY.iter().find(|x| zaczyna(tytul, x.1)).map(|x| x.0))
+}
 const SWIETA: [&str; 12] = ["christmas", "xmas", "świąt", "świet", "święt", "kolęd", "koled", "jingle", "santa", "mikołaj", "snowman", "pastorał"];
 fn zaczyna(tytul: &str, wyrazy: &[&str]) -> bool {
     let t = crate::media::slowa(tytul);
@@ -258,6 +283,7 @@ impl Seans {
         (self.proby, self.na_miejscu, self.tytul) = (0, false, String::new());
         (self.tanczy, self.odpoczywa, self.do_napisu, self.tempo, self.styl) = (los(25.0, 45.0), 0.0, 7.0, 1.5, NOWY);
         (self.brak, self.nowe, self.bylo, self.bez_rytmu) = (0.0, 0.0, false, 0.0);
+        (self.smutna, self.do_oceny) = (false, 0.0);
     }
 }
 
@@ -328,7 +354,7 @@ impl Silnik {
             return;
         }
         // „Zostaw” i „Śpij” obowiązują do następnego filmu, a przy piosenkach na całą listę; pauza ich nie odwołuje.
-        if let (Some(p), Some(g)) = (&s.pomin, &s.gra) && (p.co != g.co || p.co == Co::Film && p.tytul != g.tytul) {
+        if let (Some(p), Some(g)) = (&s.pomin, &s.gra) && (p.co != g.co || p.co == Co::Film) && p.tytul != g.tytul {
             s.pomin = None;
         }
         let slychac = s.gra.as_ref().filter(|_| s.pomin.is_none()).map(|g| g.co);
@@ -359,6 +385,9 @@ impl Silnik {
             dojdz(&mut s.tempo, r.tempo, 3.0, dt);
         }
         s.takt += dt * s.tempo;
+        // Pauza niczego nie zmienia: dalej jest przy tej samej piosence.
+        s.do_oceny -= dt;
+        let ocen = s.do_oceny <= 0.0 && s.gra.is_some();
         if let Some(r) = s.rytm {
             let blad = (r.faza - s.takt.fract() + 0.5).rem_euclid(1.0) - 0.5;
             s.takt += blad * (5.0 * dt).min(1.0);
@@ -370,6 +399,10 @@ impl Silnik {
         if s.spiew.is_some_and(|(nr, ..)| self.dymek.as_ref().is_none_or(|d| d.nr != nr)) {
             s.spiew = None;
         }
+        if ocen {
+            self.ocen_piosenke();
+        }
+        let s = &mut self.seans;
 
         // Kubełek znika, gdy zwierzak zajmie się czymś innym.
         if self.stan != Stan::Oglada && let Some(f) = &mut s.film {
@@ -441,6 +474,7 @@ impl Silnik {
             okruch: None,
             do_nas: false,
             gada: false,
+            smutno: false,
             pyta: 0.0,
             strona,
             loty: vec![],
@@ -480,6 +514,9 @@ impl Silnik {
         let (co, brak, reczny) = (self.seans.co, self.seans.brak, self.seans.reczny.is_some());
         let je = self.postac().je_popcorn();
         let os = |x: f32, strona: f32| OS + strona * (x - OS);
+        // Tytuł sprawdza tylko wtedy, gdy zaraz wybierze następny gest.
+        let wybiera = self.seans.film.as_ref().is_some_and(|f| f.etap == Etap::Oglada && f.gest == Gest::Nic && f.do_gestu <= dt);
+        let nastroj = if wybiera { self.nastroj_filmu() } else { None };
         let Some(f) = &mut self.seans.film else { return self.zacznij(Stan::Stoi, 1.0) };
         self.kier = f.strona;
         f.t += dt;
@@ -590,6 +627,10 @@ impl Silnik {
                             0..48 => Gest::Kes,
                             48..62 if f.ostatni != Gest::Rzut => Gest::Rzut,
                             62..71 => Gest::Zerka,
+                            // Na smutnym się nie śmieje, na śmiesznym nie boi, a na strasznym boi się dużo częściej.
+                            71..88 if nastroj == Some("film_smutny") => Gest::Przechyl,
+                            71..88 if nastroj == Some("film_smieszny") => Gest::Smiech,
+                            71.. if nastroj == Some("film_straszny") => Gest::Strach,
                             71..82 => Gest::Smiech,
                             82..88 => Gest::Strach,
                             88.. => Gest::Przechyl,
@@ -647,7 +688,9 @@ impl Silnik {
                         dojdz(&mut self.poza.siega.0, 0.0, 14.0, dt);
                         dojdz(&mut self.poza.siega.1, 0.0, 14.0, dt);
                         dojdz(&mut self.poza.schyla, 0.0, 14.0, dt);
-                        c.radosc = (t > dl - 1.3) as u8 as f32;
+                        let smutno = f.smutno && f.gada;
+                        c.radosc = (t > dl - 1.3 && !smutno) as u8 as f32;
+                        c.smutek = smutno as u8 as f32;
                         c.patrz = (0.0, 0.1);
                         c.pysk = if f.gada && t > 0.5 && t < 2.8 { 0.3 + 0.3 * (t * 19.0).sin() } else { 0.0 };
                         if t >= 0.4 && t - dt < 0.4 && self.seans.od_zerkniecia > 150.0 {
@@ -761,6 +804,10 @@ impl Silnik {
         if let Some(sekcja) = mowi.filter(|_| !self.seans.bez_uwag && self.kolejka.is_empty() && !self.dymek.as_ref().is_some_and(|d| d.wazny)) {
             let t = if sekcja == "film_zerka" { self.o_filmie() } else { self.ogolne(sekcja, "") };
             self.mow(t);
+            let smutno = sekcja == "film_zerka" && self.nastroj_filmu() == Some("film_smutny");
+            if let Some(f) = &mut self.seans.film {
+                f.smutno = smutno;
+            }
         } else if mowi.is_some() && let Some(f) = &mut self.seans.film {
             f.pyta = 0.0;
         }
@@ -773,14 +820,34 @@ impl Silnik {
         lista.retain(|t| !tytul.is_empty() || !t.contains("{tytul}"));
         teksty::losuj(&mut self.worki, &format!("{}/{sekcja}{}", self.g.id, lista.len()), &lista).map(|t| t.replace("{tytul}", &tytul))
     }
+    fn nastroj_filmu(&self) -> Option<&'static str> {
+        self.seans.gra.as_ref().and_then(|g| temat(&g.tytul))
+    }
     /// Uwaga po swojemu: raz o tym, co leci, raz o filmach w ogóle, a czasem taka, jaką powiedziałby każdy.
     fn o_filmie(&mut self) -> String {
-        let tytul = self.seans.gra.as_ref().map_or(String::new(), |g| g.tytul.clone());
-        let temat = TEMATY.iter().find(|t| zaczyna(&tytul, t.1)).map(|t| t.0).filter(|_| fastrand::u8(..4) > 0);
+        let temat = self.nastroj_filmu().filter(|_| fastrand::u8(..4) > 0);
         let swoje = if fastrand::u8(..6) == 0 { None } else { temat.and_then(|t| self.komentarz(t)).or_else(|| self.komentarz("film")) };
         swoje.unwrap_or_else(|| self.ogolne("film_zerka", ""))
     }
+    /// Sprawdza, czy to, co leci, jest smutne. Gdy słowa dojdą później i to zmienią, od razu zmienia też taniec.
+    fn ocen_piosenke(&mut self) {
+        let s = &mut self.seans;
+        s.do_oceny = 1.5;
+        // Podcast o samotności to nie smutna piosenka.
+        let muzyka = s.bez_rytmu <= PODCAST || s.slowa.is_some();
+        let smutna = muzyka && s.gra.as_ref().is_some_and(|g| g.co == Co::Muzyka && slowa::smutna(g, s.slowa.as_ref(), if s.rytm.is_some() { s.tempo } else { 0.0 }));
+        if std::mem::replace(&mut s.smutna, smutna) != smutna && matches!(self.stan, Stan::Tanczy(_)) {
+            self.zatancz();
+        }
+    }
+    /// Słucha smutnej piosenki: nie skacze, nie psoci i nie cieszy się bez powodu.
+    pub(super) fn przy_smutnej(&self) -> bool {
+        self.seans.smutna && self.seans.co == Some(Co::Muzyka) && self.seans.sluchawki > 0.0
+    }
     fn o_piosence(&mut self) -> Option<String> {
+        if self.seans.smutna {
+            return if fastrand::bool() { self.komentarz("piosenka_smutna") } else { Some(self.ogolne("piosenka_smutna", "")) };
+        }
         let s = &self.seans;
         let (rytm, tempo) = (s.rytm.is_some() && fastrand::bool(), s.tempo);
         let sekcja = match () {
@@ -796,8 +863,17 @@ impl Silnik {
     /// Następny krok taneczny, zawsze inny niż poprzedni.
     fn zatancz(&mut self) {
         let wlasny = self.postac().ruch_tanca(0.0, &mut Poza::default()).is_some();
+        let (smutna, wolna) = (self.seans.smutna, self.seans.rytm.is_some() && self.seans.tempo < 1.45);
         let przed = self.seans.styl;
         let styl = loop {
+            if smutna || wolna {
+                // Do smutnej się nie skacze, do wolnej też nie.
+                let n = if smutna { fastrand::u8(8..11) } else { [0, 1, 3, 5][fastrand::usize(..4)] };
+                if n != przed {
+                    break n;
+                }
+                continue;
+            }
             // Zaczyna od własnego tańca gatunku i wraca do niego co drugi, trzeci krok.
             let n = if wlasny && (przed == NOWY || fastrand::f32() < 0.75) { 7 } else { fastrand::u8(..7) };
             if n != przed {
@@ -805,7 +881,7 @@ impl Silnik {
             }
         };
         self.seans.styl = styl;
-        let taktow = if matches!(styl, 5 | 7) { 16.0 } else { 8.0 };
+        let taktow = if matches!(styl, 5 | 7..) { 16.0 } else { 8.0 };
         self.zacznij(Stan::Tanczy(styl), taktow / self.seans.tempo.max(0.8));
     }
     /// Przy muzyce zwykle dalej tańczy; false = teraz robi coś innego.
@@ -888,6 +964,21 @@ impl Silnik {
                 s.glowa = (3.0 * f * m, 2.0 * bum * m, 9.0 * f * m);
                 s.merda = 9.0 * f * m;
             }
+            8..=10 => {
+                // Smutna: siedzi i kołysze się raz na cztery uderzenia, bez podskoków.
+                let f = (b * PI / 4.0).sin();
+                (c.siad, c.smutek) = (1.0, 0.6);
+                u.sy = 1.0 + 0.012 * (b * PI / 4.0).cos() * m;
+                s.merda = 4.0 * f * m;
+                (c.patrz, c.mrug, u.obrot, s.glowa) = match styl {
+                    // Głowa zwieszona, wzrok w podłogę.
+                    8 => ((0.1, 0.9), 0.0, 2.0 * f * m, (2.0 * f * m, 7.0, 5.0 * f * m)),
+                    // Zamyka oczy i przechyla głowę.
+                    9 => ((0.0, 0.3), 1.0, 2.5 * f * m, (2.0 * f * m, 3.0, 9.0 + 4.0 * f * m)),
+                    // Patrzy gdzieś w dal.
+                    _ => ((0.8, -0.6), 0.0, 1.5 * f * m, (1.5 * f * m, -1.0, -5.0 + 3.0 * f * m)),
+                };
+            }
             6 => {
                 // Obraca się z podskokiem co dwa uderzenia.
                 self.kier = if (b / 2.0).rem_euclid(2.0) < 1.0 { 1.0 } else { -1.0 };
@@ -910,7 +1001,7 @@ impl Silnik {
             }
         }
         self.uklad = u;
-        if fastrand::f32() < dt * 0.9 {
+        if fastrand::f32() < dt * if styl >= 8 { 0.35 } else { 0.9 } {
             self.znak(Znak::Nuta, if fastrand::bool() { los(30.0, 55.0) } else { los(185.0, 210.0) }, 55.0);
         }
     }
@@ -942,7 +1033,8 @@ impl Silnik {
                     s.bez_slow.clear();
                 }
                 if !tytul.is_empty() && !drugi {
-                    let t = self.ogolne("muzyka_start", "").replace("{tytul}", &tytul);
+                    self.ocen_piosenke();
+                    let t = self.ogolne(if self.seans.smutna { "muzyka_start_smutna" } else { "muzyka_start" }, "").replace("{tytul}", &tytul);
                     self.mow(t);
                 }
             }
@@ -963,7 +1055,12 @@ impl Silnik {
             return;
         }
         let przed = self.nr_dymka;
-        self.powiedz("spiew");
+        if self.seans.smutna {
+            let t = self.ogolne("spiew_smutny", "");
+            self.mow(t);
+        } else {
+            self.powiedz("spiew");
+        }
         if self.nr_dymka == przed {
             return;
         }
@@ -1009,9 +1106,9 @@ impl Silnik {
         // Po słowach nie odzywa się od razu.
         s.do_napisu = s.do_napisu.max(9.0);
         let nr = SLOWA + i as u32;
-        let d = self.dymek.get_or_insert_with(|| Dymek { tekst: String::new(), zostalo: GASNIE, wiek: 0.0, nr: 0, wazny: false });
+        let d = self.dymek.get_or_insert_with(|| Dymek { tekst: String::new(), zostalo: GASNIE, wiek: 0.0, nr: 0, wazny: false, ..Default::default() });
         if d.nr != nr {
-            (d.nr, d.tekst) = (nr, l[i].tekst.clone());
+            (d.nr, d.tekst, d.karta) = (nr, l[i].tekst.clone(), None);
         }
         d.zostalo = GASNIE;
     }
@@ -1037,6 +1134,10 @@ impl Silnik {
         let (s, u) = (&self.seans, &self.ust);
         let g = s.gra.as_ref().filter(|g| g.co == Co::Muzyka && !g.tytul.is_empty())?;
         (u.napisy && u.slowa && !u.cisza && !u.ukryty && s.co == Some(Co::Muzyka) && !self.byl_nieobecny).then_some((g, s.rytm.is_some()))
+    }
+    /// Ktoś go odprawił, więc nie szuka też słów: przy filmie tylko do niego, przy piosenkach do wszystkich.
+    pub fn odprawiony(&self, tytul: &str) -> bool {
+        self.seans.pomin.as_ref().is_some_and(|p| p.co == Co::Muzyka || p.tytul == tytul)
     }
     /// Gdy jeden nie może śpiewać, drugi bierze wszystkie linijki.
     pub fn moze_spiewac(&self) -> bool {
@@ -1305,7 +1406,7 @@ mod testy {
     fn glaskanie_po_pytaniu_znaczy_tak() {
         let (mut z, mut sw) = (silnik(), Atrapa::default());
         z.seans.gra = gra(Co::Film, "Film");
-        for _ in 0..30 * 60 * 30 {
+        for _ in 0..180 * 60 * 30 {
             przez(&mut z, &mut sw, 1.0 / 30.0, (0.0, 0.0));
             if z.seans.film.as_ref().is_some_and(|f| f.pyta > 0.0 && f.tg > 3.2) {
                 break;
@@ -1364,6 +1465,56 @@ mod testy {
         z.seans.rytm = None;
         przez(&mut z, &mut sw, 8.0, (0.0, 0.0));
         assert!(z.poza.sluchawki == 0.0 && !matches!(z.stan, Stan::Tanczy(_)));
+    }
+    /// Smutna piosenka: smutna mina i żadnego skakania; po niej wesoła znowu go rozrusza.
+    #[test]
+    fn przy_smutnej_nie_skacze() {
+        let linijki = |t: &str| Some(Slowa::new(slowa::czytaj(&(0..9).map(|i| format!("[00:{:02}.00]{t}\n", 10 + 5 * i)).collect::<String>()).unwrap()));
+        let smutne = linijki("Zostaję tu bez ciebie i płaczę samotnie");
+        let wesole = linijki("Tańczymy razem i świeci nam słońce");
+        let g = |wykonawca: &str, tytul: &str| Gra { co: Co::Muzyka, tytul: tytul.into(), wykonawca: wykonawca.into(), okno: 0 };
+        for (gra, slowa, tempo, ma_byc) in [
+            (g("", "Kubek"), &smutne, 2.2, true),
+            (g("", "Kubek"), &wesole, 1.2, false),
+            (g("", "Kubek"), &None, 1.2, false),
+            (g("", "Smutny kubek"), &None, 1.5, true),
+            (g("", "Smutny kubek"), &None, 2.2, false),
+            (g("", "Smutny kubek"), &wesole, 1.5, false),
+            (g("", "You're Not Alone"), &None, 1.5, false),
+            (g("", "Big Girls Don't Cry"), &None, 1.5, false),
+            (g("", "No Kettle, No Cry"), &None, 1.2, false),
+            (g("", "Kubek"), &linijki("Nie płacz i nie żegnaj mnie, będzie dobrze"), 1.2, false),
+            // Wolna, ale o niczym smutnym, i jedno smutne słowo w kółko.
+            (g("", "Kubek"), &linijki("Idziemy drogą przez zielony las"), 1.2, false),
+            (g("", "Kubek"), &linijki("Nikt tu nie płacze, idziemy przez las"), 1.2, false),
+            (g("Rihanna", "Stay"), &None, 0.0, true),
+            (g("Jakiś Kanał", "Rihanna - Stay ft. Mikky Ekko (Official Video)"), &None, 0.0, true),
+            (g("Ktoś inny", "Stay"), &None, 0.0, false),
+            (g("Rihanna", "Umbrella"), &None, 0.0, false),
+            (g("Hey", "Hey - Muka"), &None, 0.0, false),
+        ] {
+            assert_eq!(slowa::smutna(&gra, slowa.as_ref(), tempo), ma_byc, "{gra:?} {tempo}");
+        }
+        for g in crate::gatunki::gotowe() {
+            let (mut z, mut sw) = (silnik(), Atrapa::default());
+            z.g = g;
+            z.seans.gra = gra(Co::Muzyka, "Kubek");
+            z.seans.slowa = smutne.clone();
+            let (mut faza, mut tanczyl, mut smutny, mut skok) = (0.0f32, 0, 0, 0.0f32);
+            for i in 0..110 * 60 {
+                faza = (faza + 1.5 / 60.0).fract();
+                z.seans.rytm = Some(Rytm { tempo: 1.5, faza });
+                przez(&mut z, &mut sw, 1.0 / 60.0, (0.0, 0.0));
+                if i > 20 * 60 && let Stan::Tanczy(n) = z.stan {
+                    tanczyl += 1;
+                    smutny += (n >= 8 && z.poza.smutek > 0.3) as u32;
+                    skok = skok.max(z.uklad.lot);
+                }
+                // W przerwach od tańca też nie robi salt.
+                assert!(i < 20 * 60 || !matches!(z.stan, Stan::Trik(_) | Stan::Zabawa), "{}: {:?}", g.id, z.stan);
+            }
+            assert!(tanczyl > 300 && smutny * 10 > tanczyl * 9 && skok < 1.0, "{}: {smutny} z {tanczyl}, skok {skok}", g.id);
+        }
     }
     #[test]
     fn na_prosbe_tanczy_a_potem_daje_spokoj() {
@@ -1454,13 +1605,26 @@ mod testy {
     }
     #[test]
     fn poznaje_temat_filmu_po_tytule() {
-        let temat = |t: &str| TEMATY.iter().find(|x| zaczyna(t, x.1)).map(|x| x.0);
         for (t, ma_byc) in [
             ("Śmieszne koty i psy 2026", Some("film_zwierzeta")),
             ("Najlepszy KOTLET schabowy, przepis babci", Some("film_jedzenie")),
             ("Dlaczego niebo jest niebieskie?", Some("film_nauka")),
             ("Minecraft, odc. 12: budujemy zamek", Some("film_gry")),
             ("Automat do kawy", None),
+            ("Hachiko: a Dog's Story (2009) Lektor PL", Some("film_smutny")),
+            ("SHREK 2 cały film", Some("film_smieszny")),
+            ("Titanic cały film lektor PL", Some("film_smutny")),
+            ("Titanic: jak zatonął największy statek", None),
+            ("Lśnienie (1980) HD", Some("film_straszny")),
+            ("Kiler", Some("film_smieszny")),
+            ("Najsmutniejsza scena w historii kina", Some("film_smutny")),
+            ("Najśmieszniejsze wpadki", Some("film_smieszny")),
+            ("Mój sad po przymrozkach", None),
+            ("TOP 30 Rock Songs", None),
+            ("Titanic - Netflix", Some("film_smutny")),
+            ("Halloween 2025", None),
+            ("Midsommar - zwiastun", Some("film_straszny")),
+            ("Najbardziej wzruszające chwile", Some("film_smutny")),
             ("", None),
         ] {
             assert_eq!(temat(t), ma_byc, "{t}");

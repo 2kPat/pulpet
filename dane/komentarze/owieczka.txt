@@ -128,10 +128,12 @@ W bajkach bywają wilki. Czy mogę potrzymać cię za rękaw, tak na zapas?
 
 [film_straszny]
 Wsadziłam głowę we własną wełnę. Proszę powiedzieć, kiedy już.
-
+Liczę na głos, żeby się nie bać: jedna owca, druga owca… A ta trzecia to kto?!
+Panie potworze, czy mógłby pan straszyć troszkę ciszej? Mee, bardzo dziękuję.
 [film_smieszny]
 Zaśmiałam się i wyszło „mee”. Nikt nie słyszał, prawda?
-
+Mee-hehe! Przepraszam, że tak głośno. Mee-hehe! I jeszcze raz przepraszam.
+Ze śmiechu rozprostował mi się loczek. Proszę, jaki długi!
 [film_nauka]
 Słucham pilnie. O owcach mówią, że niemądre, a my po prostu nie przerywamy.
 
@@ -153,6 +155,14 @@ Przy tej piosence owce liczą się same. Jedna… druga…
 Taka miękka, jakby ktoś ją zrobił na drutach.
 Przymknę oczka na jedną zwrotkę. Obiecuję, że tylko na jedną.
 
+[piosenka_smutna]
+Beee… To było smutne „be”. Słychać różnicę?
+Mam na sobie cały sweter, a od tej piosenki i tak ciarki.
+
 [piosenka_swieta]
 Dzyń, dzyń! To w piosence czy ja? Chyba obie.
 Komu zimno w święta? Mam na sobie cały zapas swetrów i chętnie się podzielę.
+[film_smutny]
+Ojej, loczki mam już całe mokre, a to dopiero połowa. Znajdzie się chusteczka?
+Proszę się nie martwić. Oprę się o ciebie i będziemy smutni w stadzie, tak jest lżej.
+Zawinęłabym bohatera w wełnę i zabrała na łąkę. Czy wypada im to napisać?

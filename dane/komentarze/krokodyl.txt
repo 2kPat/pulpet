@@ -122,8 +122,12 @@ Oby był w niej miły krokodyl. W bajkach rzadko pytają nas o zdanie.
 [film_straszny]
 Zasłaniam oczy kaczuszce. Kaczuszka zasłania mnie.
 Szczękam zębami. Przy tylu zębach to już koncert.
+I to ma być straszne? Ja mam więcej zębów! Ojej… Kaczuszko, pod brzuszek!
+Ogon schowałem pod siebie, kaczuszkę pod ogon. Można straszyć dalej.
 [film_smieszny]
 Śmieję się całą paszczą, a to jest naprawdę dużo śmiechu!
+Kłapię ze śmiechu i nie mogę przestać! Przytrzymaj mi szczękę!
+Śmiałem się pod wodą. Teraz cała rzeka jest w bąbelkach!
 [film_nauka]
 Moja rodzina pamięta dinozaury, a ja dalej się uczę. Cicho, słucham!
 [film_podroze]
@@ -140,6 +144,14 @@ Robię fale, kaczuszka podskakuje. Mamy układ taneczny!
 Płynę z tą melodią, a ona sama niesie. Ogon ma wolne.
 Grzeje jak kamień w południe. Zostaję tu na brzuszku.
 Widać tylko nos i zachwycone oczy. Reszta słucha pod wodą.
+[piosenka_smutna]
+To nie są krokodyle łzy! To znaczy są, ale prawdziwe.
+Zęby mam ostre, a serce jak kisiel. Chlip.
+
 [piosenka_swieta]
 Dzwoneczek na każdy ząb i mam całą orkiestrę!
 Uśmiech mam świąteczny przez cały rok. Teraz wreszcie pasuje.
+[film_smutny]
+Poproszę długą chusteczkę. Od moich oczu do nosa jest kawał drogi.
+Kaczuszka się wzruszyła. Przytulmy ją we dwoje, to mnie też przejdzie.
+Nie smuć się, pożyczę ci mój uśmiech. Jest szeroki, starczy na dwoje.

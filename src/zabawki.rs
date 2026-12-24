@@ -21,6 +21,12 @@ pub fn mala(p: &mut Plotno, r: Rzecz, czas: f32) {
         Rzecz::Opona => opona(p),
         Rzecz::Balonik => balonik(p, czas),
         Rzecz::GumowaKaczka => kaczuszka(p),
+        r if r.duza() => p.grupa(|p| {
+            p.skaluj(0.25, 0.25, 0.0, 0.0);
+            p.przesun(-120.0, -122.0);
+            duza_tyl(p, r, czas);
+            duza_przod(p, r, czas);
+        }),
         _ => kamyk(p),
     }
 }

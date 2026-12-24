@@ -32,9 +32,6 @@ Wygrana z wyróżnieniem. Praca idzie do druku.
 Przegrana? W nauce mówimy na to: materiał badawczy.
 Na poprawkę zapraszam w dowolnym terminie. Też przylecę.
 Jedno kolokwium to nie cały semestr. Proszę o uśmiech.
-[karta]
-Moja teza: {postac} plus „{karta}”. Czekam na recenzje.
-Jako {postac} wypożyczam „{karta}” i nie oddaję w terminie.
 [przedmiot]
 Jako {postac} cytuję z pamięci: „{przedmiot}”.
 {postac}? Po krótkim namyśle i długim mrugnięciu: „{przedmiot}”.

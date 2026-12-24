@@ -40,10 +40,6 @@ Przegrana jest jak nieudane strzyżenie. Odrośnie i będzie jeszcze ładniej.
 Przegraliśmy, ale z klasą. Nie plunęłam ani razu, a miałam ochotę.
 Oprzyj się o moją wełnę. Pochłania smutki i nie gryzie.
 
-[karta]
-Jako {postac} biorę „{karta}”. Pasuje mi do oczu i do planów.
-{postac} i „{karta}”? Mmm, co za zestaw. Wyszłabym w tym na wybieg.
-
 [przedmiot]
 {postac}? Dobieram „{przedmiot}” pod kolor wełny. Pasuje.
 Jako {postac} biorę „{przedmiot}”. Proszę nie pakować, wychodzę w tym.

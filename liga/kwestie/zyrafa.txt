@@ -32,9 +32,6 @@ Rozejrzałam się z góry. Nikt nie cieszy się bardziej od nas.
 Smutek mieszka nisko. Chodź wyżej, pokażę ci widoki.
 Oprzyj się o moją szyję. Starczy jej na całą drużynę.
 Zwieszam głowę tylko po to, żeby cię nią przytulić.
-[karta]
-Najsłodsze listki rosną wysoko. Jako {postac} zrywam „{karta}”.
-{postac} i „{karta}”. Stąd ładnie to razem wygląda.
 [przedmiot]
 Jako {postac} sięgam na górną półkę po „{przedmiot}”.
 {postac}? Zajrzałam do sklepu przez dach. Biorę „{przedmiot}”.

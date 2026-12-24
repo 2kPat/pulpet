@@ -86,3 +86,46 @@ Tru-tu-tu, słoń pamięta każdą nutkę!
 Stuk, stuk, stuk! Co piszesz? Powiedz mi, a zapamiętam i nie trzeba będzie zapisywać!
 Wyciągam trąbkę, żeby zajrzeć… Opowiadanie o słoniu? Powiedz, że o słoniu!
 Mam wielkie uszy, więc słyszę każdy klawisz. Zdradzisz, co z nich wychodzi?
+[spada]
+Tru-tuuu! Trąbię, czyli mam pierwszeństwo!
+Słoń leci! To się zdarza raz na sto lat!
+[pierwszy_raz]
+Dzień dobry! Jestem {imie}, słoń, ale jeszcze mały. Chętnie w czymś pomogę trąbką i dotrzymam ci towarzystwa.
+Miło mi cię poznać! Jestem słonik. Zapamiętam ten dzień, a w razie czego chętnie coś podam albo przytrzymam.
+[laduje]
+Słoń spadł z nieba? Nie widziałem. Ja jestem czajnikiem. O, tu mam dzióbek.
+Kichnąłem i wywiało mnie z chmurki. Dzień dobry! Apsik! Nadal dzień dobry!
+Machałem uszami najmocniej, jak umiem. Następnym razem wezmę większe.
+Wylądowałem na czterech nogach i jednym nosie. Nos pyta, czy już po wszystkim.
+[laduje_lubi]
+Pamiętałem, gdzie siedzisz, co do centymetra. O hamowaniu zapomniałem. Cześć!
+Zawiązałem na trąbce supełek, żeby nie zapomnieć powiedzieć: tęskniłem! Teraz go odplącz.
+Tru! To ty! Ojej, zatrąbiłem ci prosto w ucho. To z miłości, nie z roztargnienia!
+[laduje_zly]
+Słoń nie zapomina! Focha mam zapisanego w pamięci, zaraz obok bananów.
+Nie odzywam się! Nadąłem policzki i uszy. Jak długo się tak wytrzymuje?
+[za_ikonka]
+Zmieszczę się cały za jedną ikonką! Trąbę najwyżej położę obok. Szukaj!
+Znikam na pulpicie. Kryjówkę zapamiętam, ale ci nie powiem. Znajdź mnie!
+[pyta_kolega]
+Chciałbym mieć kogoś do trzymania trąbką za ogon. Zaprosimy drugiego zwierzaka?
+Zmieści mi się w głowie jeszcze jedno imię, sprawdzałem. Zaprosimy tu kogoś nowego?
+[czyta_start]
+O, literki! Potrzymam je trąbką, żeby się nie ruszały, i czytam.
+Widzę słowo! Trąbka na pierwszą literkę, uszy na bok i czytam.
+[czyta_wie]
+{slowo}! Przeczytałem i od razu pamiętam. Na zawsze! Pytaj za rok!
+{slowo}! Tru-tu-tu! To była fanfara dla mnie, bo umiem czytać!
+Wodziłem trąbką po literkach i wyszło: {slowo}! Trochę je zasmarkałem.
+[czyta_nie_wie]
+{slowo}… Słonie wszystko pamiętają, ale tego nikt mi jeszcze nie powiedział!
+{slowo}? Może to taki banan, tylko kwadratowy?
+{slowo}… Posłuchałem tego jednym uchem, potem drugim. W obu brzmi dziwnie.
+[na_tak]
+Tru-tu-tak! Zatrąbiłem to na całą ulicę!
+Ojej, super! Aż klapnąłem na pupę z wrażenia!
+Hurra! Zapamiętam to „tak” i schowam za lewym uchem!
+[na_nie]
+Dobrze! Już o tym zapomniałem, a to u słonia rzadkość!
+Nic nie szkodzi! Pomacham uszami i polecę dalej. Pieszo.
+Jasne! Trąbka prosta, uszy wesołe, idziemy dalej.

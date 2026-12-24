@@ -32,9 +32,6 @@ Wygrana. Idę to uczcić w gorącym źródle. Wrócę, jak mi się pomarszczą �
 Nexus pękł. Siano całe. Zachowajmy proporcje.
 Woda dalej ciepła, trawa dalej rośnie, a ty dalej w porządku.
 Ten mecz już odpłynął. Pomachajmy mu i zróbmy sobie coś ciepłego.
-[karta]
-Na której karcie najwygodniej się siedzi? „{karta}”. {postac} pewnie potwierdzi.
-Patrzę na karty jak na wodę. Najładniej lśni ta: „{karta}”. Widzisz to, {postac}?
 [przedmiot]
 W moim koszyku leżą arbuz, siano i „{przedmiot}”. Częstuj się, {postac}.
 Gdybym nazywała się {postac}, wzięłabym „{przedmiot}”. A potem kąpiel.

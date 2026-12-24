@@ -32,9 +32,6 @@ Mamy to! Robimy miny zwycięzców! Ojej, moja się zacięła!
 Przegrana to taka wygrana do góry nogami. Powisisz ze mną?
 Oddaję ci pół banana. To u mnie bardzo poważna sprawa.
 Buuu! Dobra, wybuczałam się. Teraz fikołek i gramy dalej!
-[karta]
-Jako {postac} łapię „{karta}”! Jedną łapką! Nie, od razu dwiema!
-Karty! {postac} jeszcze myśli, a mój ogon już trzyma „{karta}”!
 [przedmiot]
 {postac} chce banana, a w sklepie nie ma! To biorę „{przedmiot}”!
 Jako {postac} chcę „{przedmiot}”! Ale błysk! Chcę, chcę, chcę!

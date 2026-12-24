@@ -121,8 +121,12 @@ Zamiast kół polecam brzuch i lekki spadek terenu.
 Porządna bajka ma bal i kogoś we fraku. Jestem do dyspozycji.
 [film_straszny]
 Nie drżę ze strachu. To frak drży, proszę go uspokoić.
+Potwór na kolacji, i to z takimi pazurami! Proszę go wyprosić, ja zasłonię oczy.
+Dżentelmen puszcza innych przodem. Zwłaszcza do tej piwnicy i w tym filmie.
 [film_smieszny]
 Zachichotałem tak, że muszka odpadła. Proszę o dyskrecję.
+Klepię się płetwą po fraku! Jutro będę się tego wstydził, dziś proszę powtórzyć!
+Ze śmiechu przejechałem na brzuchu przez cały salon. Proszę o bis!
 [film_nauka]
 Proszę mówić wolniej, notuję na krze, a kra się topi.
 [film_podroze]
@@ -140,6 +144,14 @@ Parkiet śliski, tempo szalone. Resztę zatańczę na brzuchu!
 Nareszcie coś do przytulania. Kolonia kołysze się tak całą zimę.
 Płynie jak kra w bezwietrzny dzień. Nie popędzajmy jej.
 Bujam się ostrożnie, jakbym miał jajo na stopach. Nawyk po tacie.
+[piosenka_smutna]
+Łza zamarzła mi w połowie. U nas to normalne.
+Stańmy blisko siebie. Pingwiny tak robią, gdy wieje. Albo gra.
+
 [piosenka_swieta]
 Śnieg, dzwonki, elegancja! Śpiewają o moim podwórku.
 Strój świąteczny noszę cały rok. Dodam tylko czerwoną muszkę.
+[film_smutny]
+Dżentelmen ma zawsze dwie chusteczki. Obie już mokre. Czy mogę prosić o trzecią?
+Łzy zamarzają mi na dziobie. Wyglądam jak sopel, ale to ze wzruszenia.
+Służę płetwą do potrzymania. Przetrwamy tę scenę razem i z godnością. Chlip.

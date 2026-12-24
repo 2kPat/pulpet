@@ -232,7 +232,10 @@ impl Silnik {
         self.reakcja = 0.7;
         true
     }
-    /// Za pierwszym razem zdziwienie, potem złość; dwa, trzy razy lepi od nowa, a potem się obraża.
+    /// Najpierw zdziwienie, potem złość, a na końcu obraza i koniec lepienia; im cierpliwszy, tym później.
+    fn zly_od_balwana(&self) -> u8 {
+        if self.ust.emocje { (self.charakter().cierpliwosc() as u8).div_ceil(2) } else { 2 }
+    }
     fn zareaguj_na_zburzenie(&mut self) {
         if self.ust.ukryty {
             return;
@@ -244,18 +247,19 @@ impl Silnik {
         self.wyjdz_z_domku();
         (self.dymek, self.byl_nieobecny) = (None, false);
         self.kier = if self.domek.0 - 160.0 * 1.6 * self.s > self.x { 1.0 } else { -1.0 };
-        self.do_lepienia = self.zburzenia <= 3;
+        let zly_od = self.zly_od_balwana();
+        self.do_lepienia = self.zburzenia <= zly_od + 1;
         let sekcja = match self.zburzenia {
-            1 => {
+            n if n < zly_od => {
                 self.odruch();
                 "balwan_zburzony1"
             }
-            2 => {
+            n if n == zly_od => {
                 self.zacznij(Stan::Zly, 3.0);
                 self.zdenerwuj();
                 "balwan_zburzony2"
             }
-            3 => {
+            n if n == zly_od + 1 => {
                 self.zacznij(Stan::Zly, 4.0);
                 self.zdenerwuj();
                 self.odwet = true;
@@ -316,9 +320,9 @@ impl Silnik {
         self.zacznij(Stan::Idzie { cel: (x, y), bieg: true, po: Po::Odsniez(kier) }, 14.0);
         true
     }
-    /// Czy zwierzak zmieści się nad tym śniegiem.
+    /// Czy zwierzak zmieści się nad tym śniegiem i będzie go tam widać.
     fn siegnie(&self, w: &Warstwa) -> bool {
-        w.rodzaj != Rodzaj::Nawis && w.y > self.ekran_przy(((w.x0 + w.x1) / 2.0, w.y)).y0 + 110.0 * self.s
+        w.rodzaj != Rodzaj::Nawis && !w.zaslonieta && w.y > self.ekran_przy(((w.x0 + w.x1) / 2.0, w.y)).y0 + 110.0 * self.s
     }
     pub(super) fn zacznij_odsniezac(&mut self, kier: f32) {
         let styl = self.styl_odsniezania();
@@ -384,7 +388,7 @@ impl Silnik {
             self.koniec_odsniezania();
         }
     }
-    fn koniec_odsniezania(&mut self) {
+    pub(super) fn koniec_odsniezania(&mut self) {
         self.pryzma = 0.0;
         if self.odsniezanie > 0.0 {
             // Jeszcze coś spada z okien: poczekaj, aż doleci.
@@ -473,6 +477,21 @@ mod testy_zimy {
         }
         z
     }
+    /// Po śniegu na oknie schowanym za innym nie chodzi, a przy pełnym sprzątaniu ten śnieg zlatuje sam.
+    #[test]
+    fn nie_chodzi_po_oknie_ktorego_nie_widac() {
+        for zaslonieta in [false, true] {
+            let (mut z, mut sw) = (zimowy(), Atrapa::default());
+            przez(&mut z, &mut sw, 0.1, (900.0, 500.0));
+            z.pokrywy[1].zaslonieta = zaslonieta;
+            assert_eq!(z.odsniez(false), !zaslonieta);
+            (z.x, z.y) = (600.0, 399.0);
+            let na_oknie = (0..40).any(|_| z.tocz_kule() && matches!(z.stan, Stan::Idzie { cel, .. } if cel.1 < 500.0));
+            assert_eq!(na_oknie, !zaslonieta);
+            assert!(z.odsniez(true));
+            assert_eq!(z.pokrywy[1].spada(), zaslonieta);
+        }
+    }
     #[test]
     fn uzytkownik_lepi_balwana_i_go_rozwala() {
         let (mut z, mut sw) = (zimowy(), Atrapa::default());
@@ -495,25 +514,51 @@ mod testy_zimy {
         assert!(z.budowle.is_empty());
     }
     #[test]
-    fn balwan_trzy_razy_odbudowany_potem_obraza() {
-        let (mut z, mut sw) = (zimowy(), Atrapa::default());
-        z.pokrywy.clear();
-        for raz in 1..=4 {
-            assert!(z.rozwal_balwana(), "raz {raz}");
-            assert!(!z.rozwal_balwana());
-            let mut ulepiony = false;
-            for _ in 0..700 {
-                przez(&mut z, &mut sw, 0.1, (900.0, 100.0));
-                if z.balwan == 1.0 && z.stan != Stan::Lepi {
-                    ulepiony = true;
-                    break;
-                }
-                if raz == 4 && z.foch > 0.0 {
-                    break;
-                }
+    fn klikanie_kopczyka_nie_przerywa_lepienia() {
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        przez(&mut z, &mut sw, 1.0, (100.0, 100.0));
+        z.balwan = 0.0;
+        for _ in 0..80 {
+            if z.balwan < 0.3 {
+                z.ulep_balwana();
             }
-            assert_eq!(ulepiony, raz < 4, "raz {raz}, stan {:?}", z.stan);
+            przez(&mut z, &mut sw, 0.5, (100.0, 100.0));
         }
+        assert!(z.balwan > 0.3, "{}", z.balwan);
+    }
+    #[test]
+    fn balwan_odbudowany_kilka_razy_potem_obraza() {
+        for id in ["kangur", "jez"] {
+            let (mut z, mut sw) = (zimowy(), Atrapa::default());
+            z.pokrywy.clear();
+            z.g = gatunki::znajdz(id).unwrap();
+            z.ust.gatunek = id.into();
+            let ostatni = z.zly_od_balwana() + 2;
+            assert_eq!(ostatni, if id == "jez" { 3 } else { 6 });
+            for raz in 1..=ostatni {
+                assert!(z.rozwal_balwana(), "raz {raz}");
+                assert!(!z.rozwal_balwana());
+                let mut ulepiony = false;
+                for _ in 0..700 {
+                    przez(&mut z, &mut sw, 0.1, (900.0, 100.0));
+                    if z.balwan == 1.0 && z.stan != Stan::Lepi {
+                        ulepiony = true;
+                        break;
+                    }
+                    if raz == ostatni && z.foch > 0.0 {
+                        break;
+                    }
+                }
+                assert_eq!(ulepiony, raz < ostatni, "{id}: raz {raz}, stan {:?}", z.stan);
+            }
+        }
+    }
+    #[test]
+    fn wylaczone_zabawy_koncza_sprzatanie() {
+        let mut z = zimowy();
+        assert!(z.odsniez(true) && z.odsniezanie > 0.0);
+        z.przeladuj(Ustawienia { zabawy_na_sniegu: false, ..z.ust.clone() }, 1.0);
+        assert!(z.odsniezanie == 0.0 && z.stan == Stan::Siedzi && z.zima);
     }
     #[test]
     fn sprzata_az_bedzie_czysto() {

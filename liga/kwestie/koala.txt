@@ -32,9 +32,6 @@ Cały mecz bez drzemki! No… prawie. Wygrana piękna, środek mi opowiesz.
 Przegrana… trzeba się z tym przespać. Ja zacznę, pokażę, jak to się robi.
 Na przegraną pomaga nicnierobienie. Długie. W kocyku. Zrobię ci miejsce.
 Nie martw się… po jednej drzemce nie będę pamiętał, że był jakiś mecz.
-[karta]
-Mam dwa kciuki na jednej łapce i oba wskazują „{karta}”. Widzisz, {postac}?
-{postac}… karty… ziew… „{karta}”. Tę wziąłbym nawet przez sen.
 [przedmiot]
 Śnił mi się sklep, {postac} i „{przedmiot}”. Ja swoim snom wierzę.
 Zanim zasnę… {postac}, złoto, „{przedmiot}”. To moje zdanie na dziś. Chrrr.
