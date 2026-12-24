@@ -33,6 +33,8 @@ parasol: Parasol! Loty wstrzymane do końca deszczu. Stoję pod nim, poroże pra
 spirala: Spirala! Wpadłem w korkociąg! Wieża, proszę zatrzymać ziemię…
 strzalka: Strzałka! Kurs potwierdzony, pełny galop! Dzyń, dzyń, zwolnić pas!
 blyskawica: Błyskawica! Schodzę na ziemię i się kulę! Poroże to nie piorunochron!
+pudelko: Luk bagażowy otwarty! Wskakuję do pudełka jako przesyłka specjalna. Dzyń!
+klatka: Wieża, proszę o inny hangar! W tym są kraty, a moje poroże nagle źle się czuje.
 [rysuje]
 Kreślisz trasę lotu? Kapitan patrzy i nie przeszkadza. Dzyń, cichutko.
 Kredka w ruchu, widoczność dobra, cel nieznany. Czekam na komunikat.
@@ -61,3 +63,7 @@ Sypie się jak śnieg z dachu! Szkoda rysunku, ale widok prawie świąteczny.
 Młotkiem w poroże? Dzwonek wisi niżej! Kapitan cały, godność do przeglądu!
 [sciana]
 Przeszkoda na kursie! Zwiększam wysokość i wchodzę na kreskę, klik, klik.
+
+[napis]
+Znak na pasie startowym! Podaję treść załodze: „{co}”. Kołuję dookoła.
+Tablica przylotów pokazuje „{co}”. Proszę państwa, to chyba o nas! Dzyń!

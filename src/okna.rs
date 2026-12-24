@@ -496,6 +496,8 @@ struct App {
     przekazany: Option<Instant>,
     /// Co ile milisekund budzi się zegar.
     zegar: u32,
+    /// Program nasłuchuje teraz myszy, bo ktoś chyba pisze.
+    nasluch: bool,
     ikona: HICON,
     #[cfg(feature = "liga")]
     widz: Option<widz::Widz>,
@@ -577,6 +579,7 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
             exe: czas_exe(),
             przekazany: None,
             zegar: 15,
+            nasluch: false,
             ikona: HICON::default(),
             #[cfg(feature = "liga")]
             widz: None,
@@ -707,6 +710,17 @@ impl App {
                 }
                 z.krok(&we, &mut self.pulpit);
             }
+        }
+        let ruszona = RUSZONA.swap(false, Relaxed);
+        let mut nasluch = false;
+        for z in [Some(&mut self.p.z), self.drugi.as_mut().map(|d| &mut d.z)].into_iter().flatten() {
+            if ruszona {
+                z.ruszona_mysz();
+            }
+            nasluch |= !pelny && z.podejrzewa_pisanie();
+        }
+        if std::mem::replace(&mut self.nasluch, nasluch) != nasluch {
+            nasluchuj_myszy(self.p.zw.h, nasluch);
         }
         if let Some(d) = self.drugi.as_mut().filter(|_| !pelny) {
             self.para.krok([&mut self.p.z, &mut d.z], dt);
@@ -1094,10 +1108,10 @@ impl App {
             if nowsza {
                 // Od 1.3.0 tytuły piosenek wychodzą do sieci, więc mówi o tym raz i wprost.
                 let slowa = stara_bez_slow && self.p.z.ust.slowa && self.p.z.ust.napisy && self.p.z.ust.slucha;
-                let rysunki = aktualizacje::nowsza("1.6.0", &stara);
-                let t = self.p.z.ogolne(if slowa { "nowe_slowa" } else if rysunki { "nowe_rysunki" } else { "aktualizacja" }, "");
+                let (rysunki, lyzwy) = (aktualizacje::nowsza("1.6.0", &stara), aktualizacje::nowsza("1.7.0", &stara));
+                let t = self.p.z.ogolne(if slowa { "nowe_slowa" } else if rysunki { "nowe_rysunki" } else if lyzwy { "nowe_lyzwy" } else { "aktualizacja" }, "");
                 // Ważna wiadomość czeka na powrót człowieka i nic jej nie zasłoni.
-                return if slowa || rysunki { self.p.z.przypomnij(t) } else { self.p.z.mow(t) };
+                return if slowa || lyzwy { self.p.z.przypomnij(t) } else { self.p.z.mow(t) };
             }
         }
         let u = &self.p.z.ust;
@@ -1684,6 +1698,16 @@ fn otworz(co: &str) {
 /// Pasek zadań powstał od nowa (restart Eksploratora, start Windows) i zgubił ikonę.
 static PASEK_WSTAL: std::sync::LazyLock<u32> = std::sync::LazyLock::new(|| unsafe { RegisterWindowMessageW(w!("TaskbarCreated")) });
 
+/// Mysz dała znak: ruch, przycisk albo kółko.
+static RUSZONA: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(false);
+/// Windows mówi tylko, kiedy ostatnio ktoś użył myszy albo klawiatury, bez rozróżnienia. Gdy to wygląda na pisanie, program przez chwilę
+/// nasłuchuje samej myszy. Klawiatury nie nasłuchuje nigdy.
+fn nasluchuj_myszy(okno: HWND, tak: bool) {
+    use windows::Win32::UI::Input::{RAWINPUTDEVICE, RIDEV_INPUTSINK, RIDEV_REMOVE, RegisterRawInputDevices};
+    let r = RAWINPUTDEVICE { usUsagePage: 1, usUsage: 2, dwFlags: if tak { RIDEV_INPUTSINK } else { RIDEV_REMOVE }, hwndTarget: if tak { okno } else { HWND::default() } };
+    let _ = unsafe { RegisterRawInputDevices(&[r], size_of::<RAWINPUTDEVICE>() as u32) };
+}
+
 unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> LRESULT {
     #[cfg(feature = "liga")]
     if (m == WM_LBUTTONDOWN || m == WM_RBUTTONUP) && z_app(|a| a.klik_widza(h)) == Some(true) {
@@ -1709,6 +1733,11 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
                     }
                 }
             });
+        }
+        WM_INPUT => {
+            RUSZONA.store(true, Relaxed);
+            // Windows sprząta po takim komunikacie dopiero tutaj.
+            return unsafe { DefWindowProcW(h, m, wp, lp) };
         }
         polecenia::WM_MYSZ => polecenia::ustaw_mysz(wp.0, lp.0),
         WM_POLECENIE => {
@@ -1866,5 +1895,38 @@ mod testy {
         let b = nowy_domek(e, Some(a), 1.0);
         assert_eq!((a, b), ((1750.0, 1026.0), (260.0, 1026.0)));
         assert_eq!(nowy_domek(e, None, 1.0), a);
+    }
+    /// Na prawdziwym Windowsie: ruch myszy o zero pikseli widać tylko podczas nasłuchu, a naciśnięcia klawisza nie widać nigdy.
+    #[test]
+    #[ignore]
+    fn slyszy_sama_mysz() {
+        use windows::Win32::UI::Input::KeyboardAndMouse::*;
+        let k = w!("ZwierzakProbaMyszy");
+        let o = unsafe {
+            let modul = GetModuleHandleW(None).unwrap().into();
+            RegisterClassW(&WNDCLASSW { lpfnWndProc: Some(procedura), hInstance: modul, lpszClassName: k, ..Default::default() });
+            CreateWindowExW(Default::default(), k, None, Default::default(), 0, 0, 0, 0, None, None, Some(modul), None).unwrap()
+        };
+        let po = |i: INPUT| unsafe {
+            RUSZONA.store(false, Relaxed);
+            SendInput(&[i], size_of::<INPUT>() as i32);
+            let (t, mut m) = (Instant::now(), MSG::default());
+            while t.elapsed().as_millis() < 200 {
+                while PeekMessageW(&mut m, None, 0, 0, PM_REMOVE).as_bool() {
+                    DispatchMessageW(&m);
+                }
+                std::thread::sleep(std::time::Duration::from_millis(5));
+            }
+            RUSZONA.load(Relaxed)
+        };
+        let mysz = INPUT { r#type: INPUT_MOUSE, Anonymous: INPUT_0 { mi: MOUSEINPUT { dwFlags: MOUSEEVENTF_MOVE, ..Default::default() } } };
+        // Klawisz bez znaczenia: samo puszczenie F24.
+        let klawisz = INPUT { r#type: INPUT_KEYBOARD, Anonymous: INPUT_0 { ki: KEYBDINPUT { wVk: VK_F24, dwFlags: KEYEVENTF_KEYUP, ..Default::default() } } };
+        let bez = po(mysz);
+        nasluchuj_myszy(o, true);
+        let (z, kl) = (po(mysz), po(klawisz));
+        nasluchuj_myszy(o, false);
+        println!("bez nasłuchu {bez}, z nasłuchem {z}, klawisz {kl}, po wyłączeniu {}", po(mysz));
+        assert!(!bez && z);
     }
 }

@@ -33,6 +33,8 @@ parasol: Parasol! Mecz przerwany z powodu deszczu. Chowam się i czekam na gwizd
 spirala: Spirala! Dziesięć okrążeń samym wzrokiem i… ojej, boisko się przechyla.
 strzalka: Strzałka! Kierunek jest, start! Hop, hop, kangury nie mają wstecznego!
 blyskawica: Błyskawica! Unik! Kulę się za ogonem i proszę o przerwę w grze!
+pudelko: Kieszeń dla dużego kangura! Hop do środka i znowu czuję się jak maluch!
+klatka: Sufit w klatce, przy moich skokach? Guz murowany! Gramy na świeżym powietrzu!
 
 [rysuje]
 Kreska wystartowała! Siedzę na trybunach i kibicuję!
@@ -71,3 +73,7 @@ Ej, gong wisi obok ringu, a nie na mojej głowie! Która to runda?
 
 [sciana]
 Płotek na trasie! Zamiast przeskoczyć, wskakuję na niego. Punkty za styl!
+
+[napis]
+„{co}”! Świetne hasło na koszulki! Drużyno, powtarzamy trzy razy!
+Przeskoczyłem cały napis „{co}” i nie strąciłem ani jednej literki!

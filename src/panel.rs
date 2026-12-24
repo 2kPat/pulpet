@@ -1119,7 +1119,7 @@ impl Okno {
         let (u, d) = (&mut self.u, self.dziala);
         let mut co = None;
         grupa(ui, "Gada", true, |ui| {
-            minuty(ui, &mut u.gadanie_min, 4, &[1, 2, 3, 4, 5, 10, 15, 20, 30, 45, 60], "Zagaduje", "Co jakiś czas sam odzywa się w dymku.");
+            minuty(ui, &mut u.gadanie_min, 4, &[1, 2, 3, 4, 5, 10, 15, 20, 30, 45, 60], "Zagaduje", "Co jakiś czas sam odzywa się w dymku. Gdy długo piszesz, spyta o czym. Nie widzi, jakie to klawisze.");
             wiersz(ui, d, &mut co, &mut u.ciekawostki, "Ciekawostki", "Opowiada prawdziwe rzeczy o swoim gatunku.", &[("Powiedz jedną", Ciekawostka, 0)]);
             wiersz(ui, d, &mut co, &mut u.zarty, "Żarty", "Czasem rzuci sucharem.", &[("Opowiedz", Zart, 0)]);
             suwak(ui, &mut u.dzwieki, &mut u.glosnosc, "Dźwięki", "Odzywa się głównie wtedy, gdy się nim zajmujesz.");
@@ -1766,16 +1766,16 @@ impl Postac for Manekin {
 }
 /// Miniatura ubranka: samo ubranko albo to, czym różni się ubrany manekin od gołego.
 fn ubranko(m: usize, i: usize, kolor: usize, px: u32, obwodka: f32) -> Pixmap {
-    // Buty i rękawiczki parami, bo na manekinie noga zasłania drugą sztukę.
-    if m == LAPKI || m == STOPY {
-        let sztuka = if m == LAPKI { rekawiczka } else { kalosz };
-        return obrazek(px, 78.0, obwodka, |p| {
-            sztuka(p, (50.0, 42.0), true);
-            sztuka(p, (18.0, 46.0), false);
-        });
-    }
     let mut stroj = Stroj::default();
     stroj.zaloz(m, i, kolor);
+    // Buty i rękawiczki parami, bo na manekinie noga zasłania drugą sztukę.
+    if m == LAPKI || m == STOPY {
+        let sztuka = if m == LAPKI { Some(But::Rekawiczka) } else { Poza { stroj, ..Default::default() }.but(TYL_B) }.unwrap();
+        return obrazek(px, 78.0, obwodka, |p| {
+            sztuka.rysuj(p, (50.0, 42.0), true);
+            sztuka.rysuj(p, (18.0, 46.0), false);
+        });
+    }
     let wytnij = |skala: f32| {
         let bok = (BOK * skala).ceil() as u32;
         let [golas, mut ubrany] = [Stroj::default(), stroj].map(|stroj| {

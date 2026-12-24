@@ -33,6 +33,8 @@ parasol: Parasol! Woda i tak po mnie spływa, ale rozkaz to rozkaz. Pod pokład!
 spirala: Spirala! Wir na kursie! Ster nie słucha, a kapitan widzi dwa dzioby…
 strzalka: Strzałka! Nareszcie ktoś wyznaczył kurs! Cała naprzód, człap, człap!
 blyskawica: Błyskawica! Sztorm! Zwijam żagle, dziób i całą resztę siebie!
+pudelko: Szalupa gotowa! Kapitan w środku, kuper na dnie, wypływamy! Kwa!
+klatka: Kwa! Cela na moim okręcie? Kapitan tam nie schodzi! Cała wstecz, człap, człap!
 
 [rysuje]
 Czyżby mapa skarbów? Kapitan patrzy z boku i ani kwaknie.
@@ -71,3 +73,7 @@ Kwa! To kuper kapitana, a nie dzwon okrętowy! Proszę nie wybijać godzin!
 
 [sciana]
 Rafa na kursie! Nie opływam, włażę na kreskę, człap, człap, i lustruję wody!
+
+[napis]
+Kwa! Na horyzoncie „{co}”! Wpisuję do dziennika i salutuję skrzydłem.
+Nazwa statku już jest: „{co}”! Teraz brakuje tylko statku.

@@ -33,6 +33,8 @@ parasol: Parasol! Chowam się, żeby nie zmoknąć. Zaraz, przecież ja lubię m
 spirala: Spirala kręci się i kręci… Ojej, czy ktoś wyjął korek z akwarium?
 strzalka: Strzałka! Biegnę, gdzie pokazuje! A skąd ona wie, dokąd chcę?
 blyskawica: Błyskawica! Kulę się! Prąd nie lubi się z wodą, a ja jestem cały z wody!
+pudelko: Suche akwarium! Siedzę w środku i jest mi bosko. A którędy wlewa się wodę?
+klatka: Akwarium w paski? Nie wejdę, bo między kratkami ucieknie mi cała woda!
 
 [rysuje]
 O, kreska! A dokąd ona idzie? Mogę iść z nią?
@@ -71,3 +73,7 @@ Puk? Kto tam? Jestem z galaretki, młotek się odbija! Jeszcze raz?
 
 [sciana]
 Kreska na drodze! A kto mieszka na górze? Wchodzę zapytać!
+
+[napis]
+Bul! Przeczytałem „{co}”! A kto nauczył kredkę mówić?
+„{co}”… A czy te literki jeszcze urosną, czy już są dorosłe?

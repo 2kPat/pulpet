@@ -316,15 +316,14 @@ impl Postac for Zwierzak {
                     self.ogon(p, &Poza { sen: 0.0, smutek: 0.0, zlosc: 0.0, radosc: 0.0, ..z0 });
                 });
                 let kop = (t * 110.0).sin() * 9.0;
-                let but = z.stroj.buty.then_some(But::Kalosz);
                 let nogawka = z.stroj.spodenki.then_some(SPODENKI);
-                lapka(p, self, ((20.0, -30.0), (44.0, -56.0 - kop)), true, nogawka, but);
+                lapka(p, self, ((20.0, -30.0), (44.0, -56.0 - kop)), true, nogawka, z0.but(TYL_D));
                 let kuper = plama(&[(-34., 18.), (-34., -20.), (-20., -48.), (6., -56.), (28., -42.), (36., -10.), (34., 18.)]);
                 p.wypelnij(&kuper, pion(-56.0, jasniej(self.futro(), 0.08), 20.0, ciemniej(self.futro(), 0.14)));
                 if z.stroj.spodenki {
                     p.wypelnij(&kuper, pion(-56.0, jasniej(SPODENKI, 0.1), 20.0, ciemniej(SPODENKI, 0.1)));
                 }
-                lapka(p, self, ((8.0, -22.0), (36.0, -40.0 + kop)), false, nogawka, but);
+                lapka(p, self, ((8.0, -22.0), (36.0, -40.0 + kop)), false, nogawka, z0.but(TYL_B));
             });
         } else {
             // Wyskakuje ze śniegiem na głowie i otrząsa się.

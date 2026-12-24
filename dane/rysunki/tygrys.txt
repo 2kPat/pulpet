@@ -33,6 +33,8 @@ parasol: Parasol! Tygrys deszczu się nie boi. Chowam się dla towarzystwa.
 spirala: Spirala! Goniłem ją oczami, a teraz cały pulpit goni mnie. Ojej… grrr.
 strzalka: Trop! Strzałka pokazuje, gdzie uciekła przygoda! Za nią, biegiem!
 blyskawica: Błyskawica! Niebo na mnie ryknęło! Kulę się, ale bardzo odważnie!
+pudelko: Skoro jest pudełko, musi być w nim tygrys. Tak działa dżungla! Grrr!
+klatka: Grrr! Tygrys nie boi się klatki! Tygrys po prostu… ma coś pilnego po drugiej stronie.
 [rysuje]
 Ćśśś… Przyczaiłem się i patrzę, dokąd biegnie ta dzika kreska.
 Coś się rodzi w tej dżungli ikon! Ogon mi drga z ciekawości.
@@ -61,3 +63,7 @@ Kto tak huknął?! Wcale nie podskoczyłem! To ogon, on tak ma!
 Hej! Młotkiem poluje się na gwoździe, nie na tygrysy! Paski mi odpadną!
 [sciana]
 Kreska chciała mnie zatrzymać! Ha! Stoję na niej jak zdobywca!
+
+[napis]
+Wytropiłem litery! Układają się w „{co}”. Żadna nie zdążyła uciec!
+Ryknę to, żeby cała dżungla słyszała: „{co}”! Grrr, dobrze brzmi!

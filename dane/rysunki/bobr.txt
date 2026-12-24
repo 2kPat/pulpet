@@ -33,6 +33,8 @@ parasol: Parasol! Tymczasowe zadaszenie, przyjmuję. Czekam pod nim, aż położ
 spirala: Spirala! Wiór prosto spod struga. Patrzę i poziomica w głowie mi wariuje.
 strzalka: Strzałka! Objazd w tamtą stronę? Biegnę, klapię ogonem i nie dyskutuję.
 blyskawica: Błyskawica! Kulę się! Kto tu odpowiada za elektrykę?!
+pudelko: Kawalerka bez okien, ale ściany trzymają pion. Biorę, wprowadzam się od razu!
+klatka: Kraty niedrewniane, czyli w razie czego nie przegryzę. Dziękuję, postoję przed wejściem.
 
 [rysuje]
 O, powstaje projekt. Stoję z boku i nie pouczam. No, może odrobinę.
@@ -71,3 +73,7 @@ Ej, to kask, nie gwóźdź! Stukamy w deski, nie w majstra!
 
 [sciana]
 Ścianka na środku drogi? Włażę, przy okazji sprawdzę poziom.
+
+[napis]
+Odbiór napisu „{co}”: literki stoją, nic się nie chwieje. Podbijam!
+Szyld „{co}” zamontowany jak trzeba. Sprawdziłem ogonem, nie odpadnie.

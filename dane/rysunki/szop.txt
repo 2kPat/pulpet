@@ -33,6 +33,8 @@ parasol: Parasol! Miejsce pod spodem wynajmuję. Sobie, za darmo, od zaraz.
 spirala: Spirala! W głowie mi się kręci. Niczego teraz nie podpisuję!
 strzalka: Strzałka! Ktoś zdradził drogę do towaru. Biegnę, zanim się rozniesie!
 blyskawica: Błyskawica! Kto robi zdjęcia z fleszem?! Kulę się, mnie tu nie ma!
+pudelko: Dobre pudełko, solidna kreska. Otwieram magazyn! Stan: jeden szop, nie na sprzedaż.
+klatka: Ja nic nie wziąłem, mam świadków! A tę klatkę sprzedam tanio, byle szybko.
 [rysuje]
 Psst, co tam powstaje? Pytam dla kolegi z branży. Czyli dla siebie.
 Kreska do kreski, robota ręczna. Już czuję, że to będzie drogie.
@@ -61,3 +63,7 @@ Kto to stłukł?! W moim sklepie obowiązuje zasada, że stłuczone to kupione!
 Halo, to głowa do interesów, nie do stukania! Doliczam do rachunku!
 [sciana]
 Płot z kreski? Na płotach się znam. Wskakuję i wypatruję okazji.
+
+[napis]
+Szyld „{co}”? Biorę! Powieszę nad sklepikiem i klienci sami przyjdą.
+Ręcznie pisane „{co}”, jedyny egzemplarz! Kto da więcej? Ja daję jagodę.

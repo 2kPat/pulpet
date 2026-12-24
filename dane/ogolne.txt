@@ -416,6 +416,8 @@ Znam już słowa piosenek! Szukam ich w sieci po tytule i wykonawcy. Wyłączysz
 
 [nowe_rysunki]
 Teraz możesz mi rysować po pulpicie! Kliknij mnie prawym przyciskiem i wybierz „Narysuj coś”.
+[nowe_lyzwy]
+Mam łyżwy i rolki! Są w oknie aplikacji, w ubrankach na stopy. Załóż mi je i patrz, jak jeżdżę!
 [aktualizacja]
 Mam nową wersję! Czuję się o numerek mądrzej.
 Aktualizacja gotowa. Nic nie bolało, dziękuję!
@@ -642,11 +644,35 @@ O tak, dokładnie tak! Proszę zapisać to miejsce!
 Możesz odłożyć mysz dopiero za godzinę. Albo dwie.
 
 [rysunek_znowu]
-Mój {co}! Dobrze, że jeszcze tu jest.
-Wracam na chwilę. Ten {co} za dobrze wyszedł.
+O, znowu {co}! Dobrze, że jeszcze tu stoi.
+Wracam na chwilę. To jest {co} jak malowanie!
 To jeszcze raz! Bo mogę.
 Ktoś tu dla mnie rysował, a ja mam się nie bawić?
 Kreski dalej trzymają. Sprawdzam!
 Najlepsze miejsce na całym ekranie.
 Te kreski chyba za mną tęskniły.
 Nie ma to jak własny kawałek ekranu.
+
+[lyzwy]
+Uwaga, jadę! Hamowanie jeszcze ćwiczę.
+Pulpit śliski jak lód. Idealnie!
+Po co dreptać, skoro można sunąć?
+Patrz na to! Piruet bez trzymanki.
+Proszę o oklaski i ciepłe kakao.
+Szur, szur… Słyszysz? To moje płozy.
+Noty od jury: sześć, sześć i serduszko.
+Jedna łapka, druga łapka i jazda!
+Obiecuję nie porysować ekranu. Prawie.
+Lodowisko otwarte! Wstęp za jedno głaskanie.
+
+[rolki]
+Kółka na łapkach, wiatr w uszach!
+Z drogi, ikony! Nadjeżdżam!
+Kto ostatni przy koszu, ten stawia lody!
+Na rolkach nawet pasek zadań robi się krótki.
+Hamulec? Jest z tyłu. Chyba.
+Sześć kółek i zero planu. Ruszam!
+Cały pulpit to mój skatepark.
+Jeszcze jedno kółeczko i odpoczywam. Słowo!
+Kask by się przydał… Ale fryzura ważniejsza.
+Turlu, turlu! Te kółka same mnie niosą.

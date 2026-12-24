@@ -33,6 +33,8 @@ parasol: Parasol! Chowam się! Nosek suchy, reszta moknie z przyjemnością.
 spirala: Spirala! Kręcę za nią oczkami, potem noskiem, potem… plum, siedzę.
 strzalka: Strzałka! Na pewno do rzeki! Biegnę, proszę z drogi, bo nie umiem hamować!
 blyskawica: Błyskawica! Chowam się cały za własnym uszkiem! Widać mnie jeszcze?
+pudelko: Wcisnąłem się! Pudełko ma cztery rogi, ja nie mam żadnego, a pasujemy idealnie!
+klatka: Klatka w moim rozmiarze? Nie wierzę i nie sprawdzam! Wolę kałużę bez krat.
 
 [rysuje]
 Siedzę cichutko i nawet nie chlapię. Co tam rośnie?
@@ -49,7 +51,7 @@ Chlust i rysunek spłynął! Czyściutko tu teraz, jak po fali.
 [uwieziony]
 O nie, pułapka! W dodatku sucha! Żadnej kałuży, sama kreska!
 Obrysowano mnie prawie na wymiar. Wdech i brzuszek dotyka ścianek!
-Bul? Siedzę w kółku jak arbuz na talerzu. A gdzie wyjście?
+Bul? Siedzę między kreskami jak arbuz w skrzynce. A gdzie wyjście?
 
 [prosi]
 Weź młotek i puk, puk w kreskę! Sam bym się oparł, ale byłaby lawina.
@@ -71,3 +73,7 @@ Hi, hi, ten młotek łaskocze! Patrz, brzuszek będzie falował do wieczora!
 
 [sciana]
 Płotek? Najpierw brzuszek, potem nóżki, uff… I stoję na kresce!
+
+[napis]
+Aaam… Nie, nie zjem! Najpierw przeczytam: „{co}”. Smakowite literki!
+Powiedziałem „{co}” pod wodą i wyszły z tego trzy piękne bąbelki!

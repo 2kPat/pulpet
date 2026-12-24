@@ -33,6 +33,8 @@ parasol: Chodź pod parasol, zmieścimy się razem! Tylko uważaj na rogi i mokr
 spirala: Spirala jak loczek z mojej grzywki! Oj, hala się kręci, łapcie krówkę!
 strzalka: Strzałka pokazuje, gdzie trawa zieleńsza! Muuu, biegnę, aż ziemia dudni!
 blyskawica: Błyskawica nad halą! Kulę się przy płotku, taka duża, a taka strachliwa!
+pudelko: Weszłam do pudełka! Rogi wystają górą, można na nich wieszać czapki. Muuu, przytulnie!
+klatka: Klatka? Muuu, nie! Ja potrzebuję całej hali, a tu nie zmieści się nawet moja grzywka!
 
 [rysuje]
 Odgarniam grzywkę, bo rysujesz coś ładnego! Na razie widzę pół kreski.
@@ -71,3 +73,7 @@ Stuk-stuk młotkiem po rogach? Kochanie, to nie dzwonek! Choć brzmi ładnie.
 
 [sciana]
 Płotek na środku hali! Kopytko, drugie kopytko i stoję na nim jak kozica!
+
+[napis]
+Odgarniam grzywkę i czytam: „{co}”. Muuu, warto było odgarniać!
+Na mojej hali stoi napis „{co}”! Wieczorem przeżuję go sobie jeszcze raz.

@@ -33,6 +33,8 @@ parasol: Parasol! Chowam się. Tylko nie ruszać rogiem… nie ruszać… uff, c
 spirala: Spirala! Róg też mam skręcony, ale od tego kręci mi się cała grzywa.
 strzalka: Strzałka! Tam jest koniec tęczy? Galopuję! Kamera za mną!
 blyskawica: Błyskawica! Kulę się! Mam na czole piorunochron i to jest problem!
+pudelko: Edycja kolekcjonerska! Jednorożec w oryginalnym pudełku, proszę nie odpakowywać.
+klatka: Klatka? Gwiazdy mają garderoby, nie kraty! Mój agent się na to nie zgadza.
 
 [rysuje]
 Och, narodziny dzieła! Wstrzymuję oddech, brokat też.
@@ -47,7 +49,7 @@ Nie poznaję, ale biję brawo na wszelki wypadek. Jaki to ma tytuł?
 Kurtyna! Rysunek zszedł ze sceny, a ja zostaję na bis.
 
 [uwieziony]
-Legenda zamknięta w kręgu! W baśniach robi to zła wróżka. Gdzie jest?
+Legenda w zamknięciu! W baśniach robi to zła wróżka. Gdzie jest?
 O nie, pułapka! Dramat w jednym akcie, w roli głównej: ja!
 Wieży brak, smoka brak, a ja czekam na ratunek. Za to jak oświetlony!
 
@@ -71,3 +73,7 @@ Proszę nie stukać w legendę! Brokat się sypie, a róg dzwoni na „la”!
 
 [sciana]
 Kreska na mojej drodze? To podwyższenie dla gwiazdy! Wchodzę.
+
+[napis]
+„{co}”! Ten napis zasługuje na neon, brokat i czerwony dywan.
+Oświetlam rogiem i widzę „{co}”. Kredka dostaje ode mnie autograf!

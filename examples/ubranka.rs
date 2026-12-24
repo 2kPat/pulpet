@@ -1,6 +1,9 @@
 //! Przymierzalnia: `ubranka rzeczy plik.png [gatunek…]` – każda rzecz w każdym kolorze na każdym gatunku;
 //! `ubranka pozy plik.png gatunek…` – gotowe stroje w siadzie, śnie, słupku i biegu;
-//! `ubranka ruch plik.png gatunek…` – sztuczka i odruch w największym stroju.
+//! `ubranka ruch plik.png gatunek…` – sztuczka i odruch w największym stroju;
+//! `ubranka stopy plik.png gatunek…` – buty we wszystkich pozach, `B=0..2` wybiera kalosze, łyżwy albo rolki;
+//! `ubranka wszystkie plik.png` – każdy gatunek stoi i jedzie (`B` jak wyżej);
+//! `ubranka jazda plik.png gatunek…` – odpychanie, sunięcie, hamowanie, piruet i jaskółka.
 use tiny_skia::*;
 use zwierzak::{gatunki, plotno::*, szkielet::*, ubranka::*};
 fn main() {
@@ -38,6 +41,37 @@ fn main() {
                 }));
             }
         }
+    } else if a[0] == "stopy" {
+        let but: usize = std::env::var("B").map_or(1, |b| b.parse().unwrap());
+        let wszystkie: Vec<&str> = gatunki::gotowe().map(|g| g.id).collect();
+        kol = 8;
+        for (i, k) in kto(&wszystkie).into_iter().enumerate() {
+            let b = Poza { stroj: zestaw(&[(STOPY, but, i % MIEJSCA[STOPY].1[but].kolory.len())]), ..b };
+            o.extend([b, Poza { krok: 0.2, ruch: 1.0, ..b }, Poza { siad: 1.0, ..b }, Poza { sen: 1.0, ..b }, Poza { tyl: 1.0, ..b }, Poza { wisi: 1.0, ..b }, Poza { slupek: 1.0, lapki: (0.3, 0.3), ..b }, Poza { krok: 0.7, ruch: 1.6, chod: 2.0, ..b }].map(|z| (k, z)));
+        }
+    } else if a[0] == "wszystkie" {
+        let but: usize = std::env::var("B").map_or(1, |b| b.parse().unwrap());
+        kol = 14;
+        for (i, g) in gatunki::gotowe().enumerate() {
+            let b = Poza { stroj: zestaw(&[(STOPY, but, i % 4)]), ..b };
+            o.push((g.postac, b));
+            o.push((g.postac, Poza { slupek: 1.0, lapki: (0.5, 0.2), krok: 0.27, jazda: Jazda { ile: 1.0, odpych: 1.0, ..Default::default() }, ..b }));
+        }
+    } else if a[0] == "jazda" {
+        let but: usize = std::env::var("B").map_or(1, |b| b.parse().unwrap());
+        kol = 9;
+        for k in kto(&["pies"]) {
+            let jedzie = Jazda { ile: 1.0, odpych: 1.0, ..Default::default() };
+            let sunie = Jazda { odpych: 0.0, ..jedzie };
+            let b = Poza { stroj: zestaw(&[(STOPY, but, 0)]), slupek: 1.0, lapki: (0.35, 0.35), jazda: jedzie, ..b };
+            for faza in [0.0, 0.15, 0.3, 0.45, 0.65, 0.8] {
+                let f = (faza * std::f32::consts::TAU).sin() * 0.2;
+                o.push((k, Poza { lapki: (0.35 + f, 0.35 - f), krok: faza, ..b }));
+            }
+            o.push((k, Poza { lapki: (0.6, 0.6), jazda: Jazda { hamuje: 1.0, ..sunie }, ..b }));
+            o.push((k, Poza { lapki: (1.0, 1.0), jazda: Jazda { piruet: 1.0, ..sunie }, ..b }));
+            o.push((k, Poza { lapki: (0.8, 0.8), jazda: Jazda { jaskolka: 1.0, ..sunie }, ..b }));
+        }
     } else {
         for k in kto(&["pies", "krolik", "slon", "zolw", "sowa", "krowka"]) {
             let stroje = [
@@ -64,7 +98,12 @@ fn main() {
         let mut tlo = Paint::default();
         tlo.set_color(kolor([0xDCE9DD, 0x2B3A4A, 0xF7F7F7, 0x4F7FB5][(i % kol + i / kol) % 4], 1.0));
         ark.fill_rect(Rect::from_xywh(x as f32, y as f32, bok as f32, bok as f32).unwrap(), &tlo, Transform::identity(), None);
-        ark.draw_pixmap(x as i32, y as i32, obraz(s, |p| rysuj(p, *k, z)).as_ref(), &PixmapPaint::default(), Transform::identity(), None);
+        ark.draw_pixmap(x as i32, y as i32, obraz(s, |p| {
+            // Pochylenie wokół łap dokłada silnik.
+            let kat = pochylenie(z);
+            Uklad { obrot: kat, dx: (ZIEMIA - 145.0) * kat.to_radians().sin(), lot: (ZIEMIA - 145.0) * (kat.to_radians().cos() - 1.0), ..Default::default() }.zastosuj(p);
+            rysuj(p, *k, z)
+        }).as_ref(), &PixmapPaint::default(), Transform::identity(), None);
     }
     ark.save_png(&a[1]).unwrap();
 }

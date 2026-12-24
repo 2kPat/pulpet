@@ -1223,7 +1223,8 @@ mod testy {
                 assert!((l.gdzie().0 - tyl::KUBEK_X).abs() < 20.0);
                 spadlo += 1;
             }
-            let siega = z.poza.siega.1 > 0.5;
+            // Co piąty kęs bierze pyszczkiem, a nie łapką.
+            let siega = z.poza.siega.1 > 0.5 || z.poza.schyla > 0.7;
             kesy += (siega && !w_gorze) as u32;
             // Przy pustym kubku trzepie i czeka na nową porcję, a nie sięga.
             przerwa = if siega || f.pelny < 0.04 || f.etap != Etap::Oglada { 0.0 } else { przerwa + 1.0 / 60.0 };

@@ -14,6 +14,7 @@ pub mod opad;
 pub mod pokrywa;
 pub mod pamiatka;
 pub mod panel;
+pub mod pismo;
 pub mod plotno;
 pub mod polecenia;
 pub mod pulpit;

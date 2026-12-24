@@ -13,6 +13,8 @@ pub enum Uczucie {
     Zaskoczenie,
     /// Kursor długo stoi obok.
     Ciekawosc,
+    /// Ktoś od dłuższej chwili stuka w klawisze.
+    Zagaduje,
     /// Rozjechał się w biegu na śniegu; zaraz potem jest mu wstyd.
     Poslizg,
     Wstyd,
@@ -44,6 +46,8 @@ pub(super) enum Ikonka {
 
 /// Tyle zmian prędkości ręki (px/s, przy zwykłej wielkości) kręci w głowie: ok. 1,5 s mocnego machania.
 const MACHANIE: f32 = 14000.0;
+/// Po tylu sekundach stukania pyta, co powstaje.
+const STUKA: f32 = 14.0;
 /// Z taką prędkością trzeba nim rzucić, żeby się przestraszył.
 const RZUT: f32 = 900.0;
 /// Od tego poziomu przyjaźni sam przychodzi się przytulić.
@@ -68,6 +72,9 @@ pub struct Uczucia {
     od_glasku: f32,
     /// Ile sekund człowiek pisze i nie rusza myszą.
     pisze: f32,
+    /// Ile sekund ostatnio stukał w klawisze bez przerwy i za ile znów wolno o to zapytać.
+    stuka: f32,
+    do_pytania: f32,
     /// Ile sekund do następnego uczucia bez powodu i do przytulania.
     do_samego: f32,
     do_przytulania: f32,
@@ -93,6 +100,8 @@ impl Default for Uczucia {
             glaskane: 0.0,
             od_glasku: 9.0,
             pisze: 0.0,
+            stuka: 0.0,
+            do_pytania: los(20.0, 90.0),
             do_samego: 60.0,
             do_przytulania: 420.0,
             okna: None,
@@ -109,6 +118,23 @@ fn przechyl(kat: f32) -> Uklad {
 }
 
 impl Silnik {
+    /// Ktoś może pisać: warto przez chwilę sprawdzać, czy to nie sama mysz.
+    pub fn podejrzewa_pisanie(&self) -> bool {
+        self.uczucia.stuka > STUKA / 3.0 && self.uczucia.do_pytania <= 0.0 && self.ust.gadanie_min > 0 && !self.grzeczny && !self.ust.cisza && self.czuje()
+    }
+    /// Kółko, kliknięcie albo drgnięcie myszy: to nie było pisanie.
+    pub fn ruszona_mysz(&mut self) {
+        self.uczucia.stuka = 0.0;
+    }
+    /// Gdy jeden właśnie spytał, drugi nie pyta o to samo. Poczęstunek też jest ważniejszy niż pytanie.
+    pub(super) fn nie_pyta_po(&mut self, o: &Silnik) {
+        if self.para || self.czeka_na_pare || matches!(o.stan, Stan::Je(_)) {
+            self.uczucia.do_pytania = self.uczucia.do_pytania.max(15.0);
+        }
+        if o.uczucia.do_pytania > self.uczucia.do_pytania + 200.0 {
+            self.uczucia.do_pytania = o.uczucia.do_pytania + los(60.0, 180.0);
+        }
+    }
     /// Jest w nastroju na inne uczucia niż złość.
     fn czuje(&self) -> bool {
         self.ust.emocje && !self.ust.ukryty && !self.zly() && self.foch <= 0.0
@@ -128,6 +154,8 @@ impl Silnik {
             Ostrozny => (2.4 * strach, i(Ikonka::Kropla), "", 0.0),
             Zaskoczenie => (3.4, i(Ikonka::Wykrzyknik), "nowe_okno", 0.5),
             Ciekawosc => (4.4, i(Ikonka::Pytajnik), "ciekawosc", 0.5),
+            // Mówi tylko ten, komu wolno zagadywać; tekst dochodzi po uczuciu, bo każdy gatunek ma własny.
+            Zagaduje => (4.4, i(Ikonka::Pytajnik), "", 0.0),
             Poslizg => (1.15, i(Ikonka::Wykrzyknik), "", 0.0),
             Wstyd => (3.6, i(Ikonka::Kropla), "wstyd", 0.8),
             Tesknota => (4.8, i(Ikonka::Chmurka), "tesknota", 0.6),
@@ -167,7 +195,7 @@ impl Silnik {
         let szybko = v.0.hypot(v.1);
         let q = &mut self.uczucia;
         let bylo = replace(&mut q.bylo, stan);
-        for x in [&mut q.ostrozny, &mut q.rozespany, &mut q.do_samego, &mut q.do_przytulania] {
+        for x in [&mut q.ostrozny, &mut q.rozespany, &mut q.do_samego, &mut q.do_przytulania, &mut q.do_pytania] {
             *x = (*x - dt).max(0.0);
         }
         q.od_glasku += dt;
@@ -182,6 +210,8 @@ impl Silnik {
             q.walka = q.walka.max(opor);
         }
         q.pisze = if self.kursor_stoi > 5.0 && we.bezczynny < 3.0 { q.pisze + dt } else if self.kursor_stoi < 1.0 { (q.pisze - 4.0 * dt).max(0.0) } else { q.pisze };
+        // Klawiszy nie widzi. Wie tylko, że co chwilę coś się dzieje, a mysz stoi; resztę wyjaśnia `ruszona_mysz`.
+        q.stuka = if self.kursor_stoi > 2.0 && we.bezczynny < 0.7 { (q.stuka + dt).min(STUKA + 1.0) } else { (q.stuka - 1.5 * dt).max(0.0) };
         // Porzucony w połowie drogi podarek nie zostaje w pyszczku.
         if self.w_pysku.is_some() && self.rzecz.is_none() && !matches!(stan, Stan::Idzie { po: Po::Oddaj | Po::Schowaj(_) | Po::Przytul, .. } | Stan::Czuje(Przytula)) {
             self.upusc();
@@ -257,6 +287,13 @@ impl Silnik {
             let drobiazg = self.g.zabawki.iter().map(|z| z.0).find(|r| !r.duza() && *r != Rzecz::Laser).unwrap_or(self.g.jedzenie[0]);
             self.w_pysku = (fastrand::f32() < 0.6).then_some(drobiazg);
             return self.zacznij(Stan::Idzie { cel: self.kursor, bieg: false, po: Po::Przytul }, 14.0);
+        }
+        if q.stuka > STUKA && q.do_pytania <= 0.0 && self.ust.gadanie_min > 0 && !self.grzeczny {
+            (q.stuka, q.do_pytania, q.do_samego) = (0.0, los(720.0, 1500.0) / ch.gadula.clamp(0.6, 1.6), q.do_samego.max(120.0));
+            if self.poczuj(Zagaduje) {
+                self.powiedz("pisze");
+            }
+            return;
         }
         if q.do_samego > 0.0 {
             q.okna = None;
@@ -406,7 +443,7 @@ impl Silnik {
                 }
                 merda = 12.0 * (t * 6.0).sin() * n;
             }
-            Ciekawosc => {
+            Ciekawosc | Zagaduje => {
                 // Nachyla się do kursora i ogląda go raz jednym, raz drugim okiem.
                 self.kier = do_kursora;
                 ukl = przechyl(2.5 * m * self.kier);
@@ -599,7 +636,7 @@ impl Silnik {
             Stan::Spi | Stan::WDomku => "w krainie snów",
             Stan::Czuje(Duma) => "pęka z dumy",
             Stan::Czuje(Zawroty) => "z zawrotami głowy",
-            Stan::Czuje(Zaskoczenie | Ciekawosc) => "bardzo ciekawi się światem",
+            Stan::Czuje(Zaskoczenie | Ciekawosc | Zagaduje) => "bardzo ciekawi się światem",
             Stan::Czuje(Poslizg | Wstyd) => "trochę wstydu",
             Stan::Czuje(Tesknota | Tylem) | Stan::Smutny => "trochę smutno",
             Stan::Czuje(Dosc) => "na razie dość głaskania",
@@ -613,7 +650,7 @@ impl Silnik {
     }
     /// Uczucie bez powodu, do podglądu w `examples/przeglad.rs`; nazwa jak w `Uczucie`, małymi literami.
     pub fn pokaz_uczucie(&mut self, nazwa: &str) -> bool {
-        let u = [Duma, Zawroty, Ostrozny, Zaskoczenie, Ciekawosc, Poslizg, Wstyd, Tesknota, Tylem, Przytula, Rozespanie, Dosc, Jeszcze].into_iter().find(|u| format!("{u:?}").to_lowercase() == nazwa);
+        let u = [Duma, Zawroty, Ostrozny, Zaskoczenie, Ciekawosc, Zagaduje, Poslizg, Wstyd, Tesknota, Tylem, Przytula, Rozespanie, Dosc, Jeszcze].into_iter().find(|u| format!("{u:?}").to_lowercase() == nazwa);
         self.uczucia.cel = self.kursor;
         u.is_some_and(|u| self.poczuj(u))
     }
@@ -753,6 +790,7 @@ mod testy {
                 s.bezczynny = 8.0;
                 s.przy_nim();
             }
+            Zagaduje => (z.uczucia.do_pytania, z.ust.gadanie_min) = (0.0, 5),
             Poslizg | Wstyd => {
                 (z.zima, z.uczucia.do_samego) = (true, 0.0);
                 (z.x, z.y) = (100.0, 900.0);
@@ -784,7 +822,7 @@ mod testy {
     fn gatunek(u: Uczucie) -> &'static str {
         if u == Dosc { "kot" } else { "pies" }
     }
-    const WSZYSTKIE: [Uczucie; 13] = [Duma, Zawroty, Ostrozny, Zaskoczenie, Ciekawosc, Poslizg, Wstyd, Tesknota, Tylem, Przytula, Rozespanie, Dosc, Jeszcze];
+    const WSZYSTKIE: [Uczucie; 14] = [Duma, Zawroty, Ostrozny, Zaskoczenie, Ciekawosc, Zagaduje, Poslizg, Wstyd, Tesknota, Tylem, Przytula, Rozespanie, Dosc, Jeszcze];
 
     #[test]
     fn kazde_uczucie_przychodzi_i_mija() {
@@ -825,10 +863,54 @@ mod testy {
             }
         }
     }
+    /// Pisanie na klawiaturze to ciągłe stukanie; kółko myszy przy czytaniu rusza się raz na chwilę.
+    #[test]
+    fn pyta_o_pisanie_a_nie_o_czytanie() {
+        for (co_ile, pyta) in [(0.25, true), (1.6, false)] {
+            let mut s = Scena::nowa("pies");
+            (s.z.uczucia.do_pytania, s.z.ust.gadanie_min) = (0.0, 5);
+            s.z.do_gadania = 1e6;
+            for i in 0..90 * 60 {
+                s.bezczynny = (i as f32 / 60.0) % co_ile;
+                s.krok();
+            }
+            assert_eq!(s.bylo.contains(&Zagaduje), pyta, "co {co_ile} s: {:?}", s.bylo);
+        }
+    }
+    /// Pisanie sprzed chwili nie liczy się na zapas, sama mysz to nie pisanie, a z dwóch pyta jeden.
+    #[test]
+    fn mysz_to_nie_pisanie() {
+        let mut s = Scena::nowa("pies");
+        (s.z.uczucia.do_pytania, s.z.ust.gadanie_min, s.bezczynny) = (400.0, 5, 0.1);
+        for _ in 0..60 * 60 {
+            s.krok();
+        }
+        assert!(s.z.uczucia.stuka <= STUKA + 1.0 && !s.z.podejrzewa_pisanie());
+        s.z.uczucia.do_pytania = 0.0;
+        // W ciszy i schowany i tak by nie spytał, więc myszy nie słucha.
+        assert!(s.z.podejrzewa_pisanie());
+        (s.z.ust.cisza, s.z.ust.ukryty) = (true, false);
+        assert!(!s.z.podejrzewa_pisanie());
+        (s.z.ust.cisza, s.z.ust.ukryty) = (false, true);
+        assert!(!s.z.podejrzewa_pisanie());
+        s.z.ust.ukryty = false;
+        for i in 0..40 * 60 {
+            if s.z.podejrzewa_pisanie() && i % 20 == 0 {
+                s.z.ruszona_mysz();
+            }
+            s.krok();
+        }
+        assert!(!s.bylo.contains(&Zagaduje));
+        let mut o = Scena::nowa("kot");
+        (s.z.uczucia.do_pytania, o.z.uczucia.do_pytania) = (900.0, 10.0);
+        o.z.nie_pyta_po(&s.z);
+        s.z.nie_pyta_po(&o.z);
+        assert!(s.z.uczucia.do_pytania == 900.0 && o.z.uczucia.do_pytania > 950.0);
+    }
     /// Cisza: nic samo z siebie i ani słowa, ale na rzut dalej reaguje. Gdy nikogo nie ma, też nic.
     #[test]
     fn w_ciszy_i_bez_nikogo_nic_samo_z_siebie() {
-        for u in [Zaskoczenie, Ciekawosc, Poslizg, Tesknota, Przytula] {
+        for u in [Zaskoczenie, Ciekawosc, Zagaduje, Poslizg, Tesknota, Przytula] {
             let mut s = Scena::nowa("pies");
             s.z.ust.cisza = true;
             wywolaj(u, &mut s);

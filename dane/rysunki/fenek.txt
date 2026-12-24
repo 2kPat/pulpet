@@ -33,6 +33,8 @@ parasol: Parasol! Chowam się. Lewe ucho weszło, prawe też… no, prawie.
 spirala: Spirala jak muszla! Przyłożyłem ucho i teraz szumi, i kręci się cały ekran.
 strzalka: Strzałka! Tam jest oaza? Biegnę! Uszy już dobiegły.
 blyskawica: Błyskawica! Zaraz będzie grzmot, a ja mam TAKIE uszy! Kulę się!
+pudelko: Prawdziwe pudło rezonansowe! Siedzę w nim i słyszę własne wąsy. Cudowna akustyka!
+klatka: Wiatr gra na tych kratach strasznie fałszywie. Posłucham z daleka, do środka nie idę!
 
 [rysuje]
 Skrob, skrob… Słyszę, jak rośnie ta kreska. Co to będzie?
@@ -71,3 +73,7 @@ Ajaj, tylko nie w ucho! Dzwoni mi teraz jak cała karawana!
 
 [sciana]
 Kreska? Dla mnie to wydma, tylko chudsza. Wdrapuję się, uszy trzymają pion.
+
+[napis]
+Kredka szurała, ja nasłuchiwałem i wyszło „{co}”. Ładnie brzmi w obu uszach!
+„{co}”… Szepnąłem to do wydmy, a echo poprosiło o bis.

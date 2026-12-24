@@ -2,6 +2,7 @@
 //! a gotowe rysunki mają własne okienka. Moduł jest częścią `okna.rs`.
 use super::*;
 use crate::{
+    pismo,
     plotno::{ciemniej, elipsa, jasniej, wielokat},
     rysunek::{self, KREDKI, Kreska, RZECZY},
 };
@@ -403,7 +404,7 @@ impl Zwierz {
             }
         }
         // Zwierzak w środku siedzi za kreskami domku.
-        let nad = self.z.malowanie.nad_glowa();
+        let nad = self.z.nad_glowa();
         if nad != std::mem::replace(&mut self.nad, nad) {
             match self.kartki.iter().find(|k| Some(k.id) == nad) {
                 Some(k) => k.o.na_wierzch(),
@@ -457,6 +458,9 @@ impl App {
     }
     fn wez_narzedzie(&mut self, n: Option<Narzedzie>) {
         self.oddaj_kreski();
+        if n == Some(Narzedzie::Olowek) {
+            pismo::rozgrzej();
+        }
         let ekrany = self.ekrany.clone();
         let Some(b) = &mut self.przybornik else { return };
         b.wez(n, &ekrany);
@@ -488,12 +492,16 @@ impl App {
             return;
         }
         let mut razem = v.clone();
-        for z in self.silniki() {
-            razem.extend(z.zabierz_ruszone(&v, 26.0 * dpi));
+        let stare: Vec<_> = self.silniki().flat_map(|z| z.zabierz_ruszone(&v, 26.0 * dpi)).collect();
+        razem.extend(stare.iter().flat_map(|r| r.na_ekranie()));
+        // Najpierw to, co da się przeczytać, a dopiero z reszty rysunki.
+        for (kreski, slowo) in pismo::wyjmij_slowa(&mut razem, dpi) {
+            let (a, b) = rysunek::ramka(&kreski);
+            self.blizszy(((a.0 + b.0) / 2.0, b.1)).dodaj_napis(kreski, slowo);
         }
         for (kreski, co) in self.p.z.malowanie.rozpoznaj(&razem, dpi) {
             let (a, b) = rysunek::ramka(&kreski);
-            self.blizszy(((a.0 + b.0) / 2.0, b.1)).dodaj_rysunki(vec![(kreski, co)]);
+            self.blizszy(((a.0 + b.0) / 2.0, b.1)).dodaj_dorysowany(kreski, co, &stare);
         }
         self.uzgodnij_kreski();
         // Najpierw gotowe rysunki, potem znikają kreski z płachty: nic nie mruga.
@@ -515,6 +523,8 @@ impl App {
         if let Some(d) = &mut self.drugi {
             d.z.przeszkody.obce.clone_from(&self.p.z.malowanie.rysunki);
             self.p.z.przeszkody.obce.clone_from(&d.z.malowanie.rysunki);
+            // Z własnej woli wszedł tam tylko właściciel.
+            d.z.przeszkody.obce.iter_mut().chain(&mut self.p.z.przeszkody.obce).for_each(|r| r.swoj = false);
         } else {
             self.p.z.przeszkody.obce.clear();
         }
@@ -761,8 +771,11 @@ impl App {
         }
         let plik = std::fs::OpenOptions::new().create(true).append(true).open(ustawienia::folder().join(PLIK_RYSUNKOW));
         let zapisany = plik.and_then(|mut f| std::io::Write::write_all(&mut f, format!("{l}\n").as_bytes()));
+        self.wez(drugi).z.obejrzyj();
+        // Nazwany domkiem przestaje być więzieniem, ale najpierw odpowiedź.
+        self.uzgodnij_kreski();
         let z = &mut self.wez(drugi).z;
-        z.obejrzyj();
+        z.bez_podziekowan();
         z.mow_teraz(match zapisany {
             Ok(_) => format!("Aha, czyli to „{}”! Następnym razem poznam.", RZECZY[co].1),
             Err(e) => format!("Nie mogę zapisać rysunku: {e}"),

@@ -33,6 +33,8 @@ parasol: Parasol! Zapora przeciwdeszczowa włączona. Siedzę pod nią sucha, pi
 spirala: Spirala jak kółko ładowania. Kręci się, kręci, a ładuje mi się tylko ból głowy…
 strzalka: Strzałka! Kuzynka pokazuje drogę! Pędzę za nią, oby do serowni!
 blyskawica: Błyskawica! Skok napięcia! Kulę się i wyciągam ogonek z gniazdka!
+pudelko: Nowy folder! Wchodzę i zapisuję się w środku jako „myszka, wersja ostateczna”. Pip!
+klatka: Pip! Kraty są, a sera brak? To pułapka! Odmowa dostępu, do klatki nie wchodzę!
 [rysuje]
 Kuzynka sunie po biurku, a na ekranie rosną kreski! Czekam na podgląd.
 Pip, trwa wczytywanie obrazka. Liczę linie i jeszcze nic nie rozumiem.
@@ -44,7 +46,7 @@ Nieznany format! Obwąchałam z czterech stron i nie umiem otworzyć.
 Rysunek usunięty. Sprawdziłam w koszu, tam też go nie ma. Pip.
 [uwieziony]
 Pip! Odcięto mi dostęp do reszty pulpitu! Kto tu jest administratorem?
-Kółko bez ani jednej szparki! Nawet mysz się nie wciśnie, a to już coś!
+Ściany bez ani jednej szparki! Nawet mysz się nie wciśnie, a to już coś!
 Utknęłam w pętli! Klasyczny błąd, ktoś zapomniał dopisać wyjście.
 [prosi]
 Zgłoszenie pilne: proszę młotkiem w kreskę! Status: mysz czeka. Pip.
@@ -61,3 +63,7 @@ Bum! Usuwanie w wersji siłowej. Obwąchałam okruszki, sera nie ma.
 Pip! Mysz się klika, a nie wbija! Proszę przeczytać instrukcję!
 [sciana]
 Zapora na trasie? Wspinam się po kresce jak po kablu. Pip, zdobyta!
+
+[napis]
+Skanuję pulpit… Wykryto „{co}”. Wirusów brak, okruszków niestety też. Pip!
+Zapisuję „{co}” w norce, w trzech kopiach. Jedna na wypadek kota.

@@ -33,6 +33,8 @@ parasol: Parasol! Ja deszcz uwielbiam, ale korona rdzewieje. Chowam się.
 spirala: Spirala! Kręgi na wodzie, kręgi w głowie… Zatrzymajcie królestwo!
 strzalka: Strzałka! Orszak rusza tam! Królowa na przedzie, hop, hop, hop!
 blyskawica: Błyskawica bez zapowiedzi! Kum! Kulę się, ale z godnością!
+pudelko: Kareta! No dobrze, pudełko. Królowa wsiada, proszę zaprzęgać ślimaki. Kum!
+klatka: Klatka dla Jej Wysokości? Kum! Odmawiam! Korona zaczepiłaby mi się o kraty.
 [rysuje]
 Coś powstaje nad moim stawem! Kum, przyglądam się zza liścia.
 Zamówienia nie składałam, ale ciekawość korony rośnie z każdą kreską.
@@ -43,9 +45,9 @@ Rada stawu obradowała i nie zgadła. Proszę o wyjaśnienie na piśmie. Kum?
 [zmazane]
 Rysunek zniknął szybciej niż mucha! Kum! Ogłaszam żałobę do obiadu.
 [uwieziony]
-Królową zamknięto w kółku! Kum, gdzie moja straż i gdzie mój liść?!
+Królową zamknięto! Kum, gdzie moja straż i gdzie mój liść?!
 Fosa dookoła mnie, tylko ktoś zapomniał nalać wody! Skandal!
-Moje królestwo zmalało do jednego kółka. Kum… poddanych zero.
+Moje królestwo zmalało do jednego rysunku. Kum… poddanych zero.
 [prosi]
 Nakazuję użyć młotka! Kum, to znaczy uprzejmie proszę. Bardzo uprzejmie.
 Kto zmaże ten mur gumką, otrzyma pół stawu i tytuł do kompletu!
@@ -61,3 +63,7 @@ Kto burzy moje królestwo młotkiem?! Kum! Pozwolenia nie podpisywałam!
 Proszę nie pukać w majestat! Guza nie ma, ale korona się przekrzywiła!
 [sciana]
 Szlaban? Dla królowej? Hop na kreskę, stąd lepiej widać poddanych!
+
+[napis]
+Ogłaszam wszem i wobec: „{co}”! Kum! Dwór może bić brawo.
+„{co}” na królewskim pulpicie? Kum! Za takie pismo nadaję Order Lilii.

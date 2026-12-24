@@ -33,6 +33,8 @@ parasol: Pod parasol! Wiem, mieszkam w wodzie, ale kaczuszka nie lubi, gdy kapie
 spirala: Od tej spirali widzę podwójnie! Bul… to ja mam teraz sto dwadzieścia zębów?
 strzalka: Strzałka mówi: tędy! Pewnie do rzeki! Przebieram nóżkami, aż ogon nie nadąża!
 blyskawica: Błyskawica! Szczękam zębami, a mam czym! Kulę się z kaczuszką pod brzuchem.
+pudelko: Siedzę w pudełku i czekam, aż ktoś zajrzy. Wtedy zrobię kłap! I przytulę.
+klatka: Ja się tej klatki nie boję! To kaczuszka się boi, więc oboje zostajemy tutaj.
 
 [rysuje]
 Leżę jak kłoda i podglądam jednym okiem, co tam rysujesz. Nie zdradź mnie!
@@ -71,3 +73,7 @@ Puk, puk w łuski? Nikogo nie ma w domu! Hihi, przestań z tym młotkiem, łasko
 
 [sciana]
 Ktoś postawił tamę z kreski! Wciągam na nią brzuszek, ogon dojdzie później.
+
+[napis]
+Umiem czytać! Proszę bardzo: „{co}”! Kaczuszka jest ze mnie dumna.
+„{co}”! Powiedziałem to groźnie, przez zęby, a i tak wyszło milutko.

@@ -33,6 +33,8 @@ parasol: Parasol. Plecy mam zadaszone od urodzenia, a on zadba o głowę.
 spirala: Spirala. Droga do wnętrza siebie. Strasznie się od niej kręci w głowie.
 strzalka: Strzałka mówi: tam. Biegnę! Ekran się nie zaciął, to jest bieg.
 blyskawica: Błyskawica! Głowa, łapy, ogon, wszystko do środka. Przeczekam do wiosny.
+pudelko: Puste pudełko. Wszedłem i już nie jest puste. Tak niewiele trzeba do szczęścia.
+klatka: Do klatki nie wejdę. Właśnie uciekam co sił. Tak, to już trwa, przyjrzyj się.
 [rysuje]
 Kreska rodzi kreskę. Patrzę i nie pytam, odpowiedź przyjdzie sama.
 Ktoś rysuje. Ładnie jest nie wiedzieć, co z tego wyrośnie.
@@ -43,7 +45,7 @@ Rozważę to do piątku. Chyba że powiesz mi od razu, co to jest.
 [zmazane]
 Rysunek zmazany. Był krótko, a ja zdążyłem go polubić. Rzadki wyczyn.
 [uwieziony]
-Kółko wokół żółwia. Szczerze mówiąc, i tak nie zdążyłem nigdzie wyjść.
+Kreska wokół żółwia. Szczerze mówiąc, i tak nie zdążyłem nigdzie wyjść.
 Pułapka. Zauważyłem ją po godzinie, panikować zacznę około piątku.
 Skorupa w skorupie. Jestem zamknięty podwójnie, a czuję się pojedynczo.
 [prosi]
@@ -61,3 +63,7 @@ Młotek ma mocne argumenty, ale nie ma racji. Żal mi tego rysunku.
 Puk. Dobra skorupa, sto lat gwarancji. Proszę nie sprawdzać jej dwa razy.
 [sciana]
 Kreska na drodze. Nie omijam, wchodzę. Szczyt przede mną, czasu dość.
+
+[napis]
+Przeczytałem: „{co}”. Zrozumiem do wiosny, nie ma pośpiechu.
+Ktoś zostawił tu „{co}”. Obejdę to dookoła i we wtorek powiem, co myślę.

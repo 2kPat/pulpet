@@ -33,6 +33,8 @@ parasol: Parasol! Pod spodem sucho, ciemno i można spokojnie knuć. Potrójny z
 spirala: Ta spirala kręci lepiej niż ja, a ja kręcę zawodowo. Oj, las mi wiruje…
 strzalka: Strzałka! Tajny znak od wspólnika. Pędzę tam, gdzie pokazuje!
 blyskawica: Błyskawica! Chowam się pod kitę. Tym razem naprawdę nic nie zbroiłem!
+pudelko: Skrytka idealna: z wierzchu pudełko, w środku ja. Skarpetki dowiozę po zmroku.
+klatka: Pusta klatka? Cha, cha, stary numer. Takie pułapki to ja sam wymyślam. Nie wchodzę.
 [rysuje]
 Kreślisz mapę skarbu? Siedzę cicho, tylko nos sam mi się wychyla.
 Kreska tu, kreska tam… To plan włamania do spiżarni? Patrzę dalej.
@@ -45,10 +47,10 @@ Rysunek zniknął bez śladu! Proszę tak na mnie nie patrzeć, też jestem zdzi
 [uwieziony]
 Obława! Kreska z każdej strony i ani jednego tylnego wyjścia!
 Lis w potrzasku! Kto zdradził mój plan? Podejrzewam ołówek.
-Sprytne kółko. Sam bym takiego nie wymyślił i to boli najbardziej.
+Sprytna pułapka. Sam bym takiej nie wymyślił i to boli najbardziej.
 [prosi]
 Psst! Przemyć tu młotek i jeden celny stuk. Płacę lewą skarpetką.
-Negocjujmy: gumka robi w kółku dziurkę, a ja zapominam o okupie.
+Negocjujmy: gumka robi w kresce dziurkę, a ja zapominam o okupie.
 [wolny]
 Wolność! Za ten ratunek należy ci się jagoda i jedna tajemnica.
 Kita cała, lis cały, wolność odzyskana. Dzięki, to była piękna robota!
@@ -61,3 +63,7 @@ Dowody rozbite w drobny mak. Zamiatam kitą i nic nie widzieliśmy.
 Ej! Stukasz w lisa, a nie w sejf! W środku naprawdę nie ma skarpetek!
 [sciana]
 Płotek z kreski? Przy kurnikach bywały wyższe. Hop na górę!
+
+[napis]
+Szyfr złamany! To znaczy „{co}”. Cha, cha, przede mną nic się nie ukryje.
+Ładny ten napis „{co}”. Wyniosę go nocą, litera po literze, nikt nie zauważy.

@@ -33,6 +33,8 @@ parasol: Parasolka! Uszka suche. Reszta misia wystaje, ale reszta poczeka.
 spirala: Myślałem, że to drożdżówka, a to spirala. Głowa wiruje, brzuszek się domaga.
 strzalka: Strzałka! Na pewno do lodówki. Miś biegnie, proszę przytrzymać szklanki!
 blyskawica: Błyskawica! Miś chowa nosek w łapki. Resztę misia proszę przykryć kocem.
+pudelko: Pudełko! Miś wszedł, brzuszek się zmieścił, szczęście też. Proszę nie zaklejać.
+klatka: Miś dziękuje, ale do klatki nie wejdzie. Nawet gdyby stał tam miodek. Chyba… Nie, nie.
 [rysuje]
 Siadam obok i patrzę. Oby wyszło z tego coś do jedzenia.
 Kreska, jeszcze kreska… Miś nie pogania, miś ma czas i okruszki.
@@ -43,12 +45,12 @@ Drapię się po uszku i myślę. Nie znam tego, ale chętnie się zaprzyjaźnię
 [zmazane]
 Rysunek zmazany? Szkoda, już wybrałem na nim miejsce na drzemkę.
 [uwieziony]
-O nie. Miś jest w kółku, a w kółku nie ma ani jednej spiżarni.
+O nie. Miś jest w zamknięciu, a tu nie ma ani jednej spiżarni.
 Dookoła kreska. Sprawdziłem brzuszkiem, nigdzie się nie przeciśnie.
 Zamknięty miś! To się dobrze nie skończy, za godzinę jest podwieczorek.
 [prosi]
 Poproszę młotkiem, puk, w tę kreskę. Miś wciągnie brzuszek, ile się da.
-Czy gumka mogłaby zjeść kawałek kółka? Ja próbowałem, bez miodu nie idzie.
+Czy gumka mogłaby zjeść kawałek kreski? Ja próbowałem, bez miodu nie idzie.
 [wolny]
 Wolny miś! Chodź, przytulę cię w podziękowaniu. Szeroko i długo.
 Dziękuję! Teraz brzuszek idzie pierwszy, a ja za nim. Do lodówki.
@@ -61,3 +63,7 @@ Ojej, po rysunku. Miś zdjąłby czapkę, ale ma tylko uszka.
 Stukasz młotkiem w misia? Brzuszek tylko faluje. Nie jestem schabowym!
 [sciana]
 Kreska na drodze. Miś nie obchodzi, miś wchodzi. Uff… i już na górze.
+
+[napis]
+Miś przeczytał „{co}”. Literki jak z rosołu, od razu zrobiło się głodno.
+Stoi tu napis „{co}” i nikt go jeszcze nie przytulił. Miś już idzie.

@@ -101,14 +101,19 @@ impl Cialo {
     pub fn rysuj(&self, p: &mut Plotno, k: &dyn Postac, z: &Poza) {
         let z = &Poza { slupek: 0.0, ruch: 0.0, ..*z };
         let (rekaw, nogawka) = (z.stroj.rekaw(), z.stroj.spodenki.then_some(SPODENKI));
-        let (kalosz, rekawiczka) = (z.stroj.buty.then_some(But::Kalosz), z.stroj.rekawiczki.then_some(But::Rekawiczka));
+        let rekawiczka = z.stroj.rekawiczki.then_some(But::Rekawiczka);
+        let [tyl_b, tyl_d] = [0, 1].map(|i| {
+            let (a, b) = self.tyl[i];
+            ((a.0, a.1 - podskok(z)), (b.0, b.1 + wymach(z, i).1))
+        });
         p.grupa(|p| {
-            p.przesun(self.ogon.0, self.ogon.1);
+            p.przesun(self.ogon.0, self.ogon.1 - podskok(z));
             k.ogon(p, z);
         });
-        lapka(p, k, self.tyl[1], true, nogawka, kalosz);
+        lapka(p, k, tyl_d, true, nogawka, z.but(TYL_D));
         lapka(p, k, self.przod[1], true, rekaw, rekawiczka);
         p.grupa(|p| {
+            p.przesun(0.0, -podskok(z));
             p.skaluj(1.0, 1.0 + (z.czas * 2.4).sin() * 0.012, 108.0, 206.0);
             let (t, f) = (&self.tulow, k.futro());
             let ksztalt = plama(t);
@@ -123,7 +128,7 @@ impl Cialo {
             });
             k.na_tulowiu(p, z);
         });
-        lapka(p, k, self.tyl[0], false, nogawka, kalosz);
+        lapka(p, k, tyl_b, false, nogawka, z.but(TYL_B));
         lapka(p, k, self.przod[0], false, rekaw, rekawiczka);
         p.grupa(|p| {
             let g = srodek_glowy(k, z);

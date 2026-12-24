@@ -33,6 +33,8 @@ parasol: Parasolka! Wełna okropnie długo schnie, więc schowam się pod spód.
 spirala: Ta spirala zwija się jak mój loczek! Im dłużej patrzę, tym bardziej mi… mee…
 strzalka: Strzałka! Stado idzie tam? To ja też, żeby nie zostać z tyłu! Dzyń!
 blyskawica: Błyskawica! Chowam głowę w wełnę. Czy możesz potrzymać mnie za kopytko?
+pudelko: Czy to pudełeczko jest wolne? Dziękuję! Usiadłam i od razu jest wyścielone wełenką.
+klatka: Ojej, klateczka… Pięknie dziękuję, ale nie wejdę. Loczki zaplączą się w kraty. Mee!
 [rysuje]
 Nie przeszkadzam, tylko patrzę zza loczka. Jaka równa ta kreska!
 Czy to będzie łączka? A może płotek? Poczekam cichutko.
@@ -45,7 +47,7 @@ Ojej, rysunek zniknął. Nawet nie zdążyłam się pożegnać.
 [uwieziony]
 Ojej, zagroda bez furtki. Przepraszam, czy to na długo?
 Mee… Kreska dookoła, a moje stado po drugiej stronie. Stado, czyli ty.
-Obeszłam kółko trzy razy, bardzo grzecznie. Wyjście się nie odezwało.
+Obeszłam wszystko trzy razy, bardzo grzecznie. Wyjście się nie odezwało.
 [prosi]
 Przepraszam za kłopot… Czy młotek mógłby puknąć w tę kreskę? Leciutko.
 Gdyby gumka miała wolną chwilkę, to ja tu sobie cichutko stoję. Dzyń.
@@ -61,3 +63,7 @@ Mee! Jaki huk! Schowałam się we własnej wełnie. Czy już po wszystkim?
 Przepraszam, ale nie jestem gwoździkiem! Młotek i tak ugrzązł w loczkach.
 [sciana]
 Płotek z kreseczki! Kto liczy owce do snu, proszę: jedna. Hop na górę!
+
+[napis]
+Czy dobrze widzę? „{co}”? Jak ślicznie! Dzyń, dzwonek też tak uważa.
+Stanęłam cichutko przy napisie „{co}”. Czy mogę być kropką na końcu?

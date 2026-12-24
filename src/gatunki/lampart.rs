@@ -208,8 +208,9 @@ impl Postac for Zwierzak {
             let zwis = |f: f32| (z.czas * 2.2 + f).sin() * 4.0 * w;
             let s = z.siad * (1.0 - w);
             let tyl = (lerp_p(lerp_p((78., 184.), (86., 190.), s), (76., 172.), w), lerp_p(lerp_p((77., 204.), (97., 205.), s), (74. + zwis(0.0), 205.), w));
+            let tyl = (tyl.0, (tyl.1.0, tyl.1.1 + wymach(z, TYL_B).1));
             let przod = (lerp_p(lerp_p((124., 180.), (122., 172.), s), (124., 172.), w), lerp_p(lerp_p((123., 204.), (127., 205.), s), (125. + zwis(1.4), 208.), w));
-            lapka(p, self, tyl, false, z.stroj.spodenki.then_some(SPODENKI), z.stroj.buty.then_some(But::Kalosz));
+            lapka(p, self, tyl, false, z.stroj.spodenki.then_some(SPODENKI), z.but(TYL_B));
             lapka(p, self, przod, false, z.stroj.rekaw(), z.stroj.rekawiczki.then_some(But::Rekawiczka));
         });
         true

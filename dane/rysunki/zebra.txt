@@ -33,6 +33,8 @@ parasol: Parasol! Grzywa na deszczu traci fason, więc stoję równiutko pod spo
 spirala: Spirala! Pasek bez końca! Patrzę i kręci mi się od grzywy po ogon.
 strzalka: Strzałka! Kierunek mody ustalony, pędzę, zanim się zmieni!
 blyskawica: Błyskawica! Zygzak do prostych pasków? Zgroza! Kulę się w kratkę!
+pudelko: Wchodzę do pudełka! Opakowanie gładkie, zawartość w paski. Jestem prezentem!
+klatka: Te kraty to same paski, lecz do tej rodziny się nie przyznaję. Nie wchodzę!
 [rysuje]
 Szkic nowej kolekcji? Zerkam przez ramię i wstrzymuję oddech.
 Ładnie prowadzona linia. Co to będzie? Oby coś w paski!
@@ -45,15 +47,15 @@ Rysunek zmazany! Minimalizm poszedł dziś odrobinę za daleko.
 [uwieziony]
 Ten pasek jest za długi i idzie dookoła mnie! Kto to tak skroił?
 Iii! Zapięli mnie w obręcz! Ładna linia, tylko nie mogę jej zdjąć!
-Zebra w kółku. Wyglądam jak znak drogowy i nikt nie może przejść!
+Zebra w ramce. Wyglądam jak znak drogowy i nikt nie może przejść!
 [prosi]
 Potrzebne poprawki krawieckie! Młotkiem w lewy szew i będzie luźniej.
-Odprujesz gumką kawałek tego kółka? Dam ci za to autograf w paski!
+Odprujesz gumką kawałek tej kreski? Dam ci za to autograf w paski!
 [wolny]
 Nareszcie luźniejszy krój! Dziękuję, w galopie mi najbardziej do twarzy!
 Iii-ha! Pasy znów otwarte dla ruchu! Masz gust i dobre serce.
 [sam_wyszedl]
-Kółko wyszło z mody, zanim ktoś przyszedł. Przestąpiłam górą, z gracją.
+Zamknięcie wyszło z mody, zanim ktoś przyszedł. Przestąpiłam górą, z gracją.
 [zepsute]
 Łup! Styl zburzony, dosłownie. A tak ładnie pasował do pulpitu!
 Rysunek w strzępach! Krytycy powiedzą, że to sztuka. Ja, że bałagan.
@@ -61,3 +63,7 @@ Rysunek w strzępach! Krytycy powiedzą, że to sztuka. Ja, że bałagan.
 Od stukania są moje kopytka! Proszę nie wbijać mi pasków głębiej!
 [sciana]
 Na mojej drodze leży pasek! Wchodzę na niego dumnie, jak na dywan.
+
+[napis]
+„{co}”, napisane kredką. Krój swobodny, bardzo modny w tym sezonie!
+Rysuję kopytkiem kreskę pod „{co}”. Teraz ten napis też ma swój pasek!

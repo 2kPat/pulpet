@@ -33,6 +33,8 @@ parasol: Parasol jak wielki liść łopianu! Chowam najpierw uszy, bo mokną pie
 spirala: Obiegłem oczkami całą spiralę i teraz łąka się kręci! Łapki, stójcie prosto!
 strzalka: Strzałka pokazuje drogę ucieczki? Nie pytam, przed czym, już kicam!
 blyskawica: Błyskawica! Kładę uszy, kulę się i znikam w trawie. Gdzie tu jest trawa?!
+pudelko: Norka z rogami! Kic do środka, dwa kółeczka i flop ze szczęścia!
+klatka: Ojej, kratki! Uszy mówią: w tył zwrot! Kic, kic, wolę łąkę bez płotka.
 
 [rysuje]
 Coś się rusza po ekranie! A, to ty rysujesz. Uff. Nosek i tak pilnuje.
@@ -47,7 +49,7 @@ Obkicałem to trzy razy i dalej nie wiem. Powiesz mi na uszko?
 Hyc i rysunek zniknął! Uciekł do norki czy to ja mam się chować?
 
 [uwieziony]
-Jestem w pułapce! Norka ma trzy wyjścia, a to kółko ani jednego! Liczyłem!
+Jestem w pułapce! Norka ma trzy wyjścia, a te kreski ani jednego! Liczyłem!
 O nie, nie, nie! Gdzie kicnę, tam kreska! Tup! Ogłaszam alarm!
 Zamknięte! Kopałem łapkami podkop, ale ekran jest strasznie twardy!
 
@@ -71,3 +73,7 @@ Ej, po czółku się głaszcze, a nie stuka młotkiem! Tupać tu wolno tylko mni
 
 [sciana]
 Płotek na ścieżce? Hyc na samą górę! Skakanie mam w łapkach od urodzenia!
+
+[napis]
+Obwąchałem każdą literkę: „{co}”! Teren bezpieczny, można tu kicać.
+Ojej, „{co}”! Takie duże literki, że schowam się za pierwszą.

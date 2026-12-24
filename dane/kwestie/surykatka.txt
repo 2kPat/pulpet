@@ -84,3 +84,8 @@ Hop z norki, hop do norki, tup, tup!
 Cała kolonia staje słupka, la la la!
 Melduję: słońce grzeje, brzuszek gra, hej, hej!
 Pik, pik, pik, posterunek tańczy do wieczora!
+
+[pisze]
+Melduję serię stuknięć z klawiatury! Proszę podać cel: raport czy wiersz?
+Nasłuch trwa od dłuższej chwili. Szyfr czy coś ciekawego? Strażniczka musi wiedzieć!
+Stoję na baczność i zerkam na ekran. To tajne? Jak tajne, to powiedz szeptem.

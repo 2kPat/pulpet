@@ -33,6 +33,8 @@ parasol: Parasol. Wielki liść z rączką. Wchodzę pod spód i proszę nie puk
 spirala: Spirala. Zwija się lepiej ode mnie. Kręci mi się w głowie. Z zazdrości.
 strzalka: Strzałka. Nikt mi nie będzie mówił, gdzie iść. Biegnę tam, bo sam chcę.
 blyskawica: Błyskawica! Pstryk, kulka! Wołaj mnie, jak niebo się uspokoi!
+pudelko: Pudełko. Cztery ściany, zero gości. Fuk. To chyba jest szczęście.
+klatka: Klatka. Nie. Zaczepię się kolcami o kraty i będzie gadanie. Fuk.
 
 [rysuje]
 Hm. Coś tu powstaje. Siedzę obok. Zupełnym przypadkiem.
@@ -47,7 +49,7 @@ Niuch, niuch. Pachnie kreską. Więcej nie wywąchałem, pomóż.
 Zmazane. Hm. Porządek jest. Rysunku trochę szkoda. Trochę bardzo.
 
 [uwieziony]
-Kółko dookoła jeża. Cicho, pusto, miło… Zaraz. A którędy do liści?
+Kreski dookoła jeża. Cicho, pusto, miło… Zaraz. A którędy do liści?
 O nie. Pułapka. Fuk. Lubię być sam, ale wolę sam o tym decydować.
 Obwąchałem całą kreskę. Drzwi brak. Dzwonka też. To akurat dobrze.
 
@@ -71,3 +73,7 @@ Fuk! Młotkiem w jeża? Mnie nic nie jest. Za to młotek ma dziurki.
 
 [sciana]
 Kreska w poprzek drogi. Sapię i włażę. Omijać nie będę, mam swoją dumę.
+
+[napis]
+„{co}”. Hm. Przeczytałem dwa razy. Nie rozgłaszaj, że mi się podoba.
+Fuk. Ktoś tu napisał „{co}”. Obejdę bokiem, żeby nie porysować kolcami.

@@ -20,7 +20,7 @@ fn unoszenie(z: &Poza) -> f32 {
 
 /// Tułów unosi się nad nogą, na której ptak akurat stoi.
 pub fn podskok(z: &Poza) -> f32 {
-    (z.krok * TAU).cos().abs() * 3.0 * z.ruch
+    (z.krok * TAU).cos().abs() * 3.0 * z.ruch + na_plozach(z)
 }
 
 pub fn glowa_w(z: &Poza) -> P {
@@ -217,13 +217,12 @@ fn noga(p: &mut Plotno, k: &dyn Postac, a: P, b: P, dalsza: bool, z: &Poza) {
 
 /// Stopy leżą przed brzuszkiem: w siadzie i we śnie wystają spod niego.
 fn stopa(p: &mut Plotno, k: &dyn Postac, b: P, dalsza: bool, z: &Poza) {
-    if z.stroj.buty {
-        p.grupa(|p| {
+    if let Some(but) = z.but(if dalsza { TYL_D } else { TYL_B }) {
+        return p.grupa(|p| {
             p.obroc(56.0 * z.leci, b.0, b.1);
             p.skaluj(0.92, 0.88, b.0, b.1 + 7.0);
-            kalosz(p, b, dalsza);
+            but.rysuj(p, b, dalsza);
         });
-        return;
     }
     let c = cien(k.lapki(), dalsza);
     p.grupa(|p| {

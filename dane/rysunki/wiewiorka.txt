@@ -33,6 +33,8 @@ parasol: Parasol! Też taki mam, z ogona! Ten większy! Chowam się, chowam!
 spirala: Spirala! Kółko, kółko, kółko, jak wokół pnia! Ojej, las mi wiruje!
 strzalka: Tam! Strzałka pokazuje tam! Tam są orzechy! Biegnę, biegnę!
 blyskawica: Błyskawica! Czuk! Kita na głowę, kulka, nie ma mnie, nie ma mnie!
+pudelko: Pudełko! Puste! Czyli na orzechy! Albo na mnie! Siedzę, siedzę, mieszczę się!
+klatka: Nie, nie, nie, nie! Kraty! Kita mi się zaklinuje! Pa, klatko, pędzę na drzewo!
 [rysuje]
 Co to będzie? Co to będzie?! Szybciej, bo pęknę jak łupinka!
 Kreska! Druga! Biegnę wzrokiem za każdą! Orzech? Jeszcze nie wiem!
@@ -43,7 +45,7 @@ Zaglądam z lewej! Z prawej! Od spodu! Dalej nic! Podpowiedz, podpowiedz!
 [zmazane]
 Gdzie rysunek?! Zakopałam go? Nie ja? Nie pamiętam! Rysuj nowy!
 [uwieziony]
-Biegnę, kreska! Zawracam, kreska! Skręcam, kreska! Ratunku, kółko!
+Biegnę, kreska! Zawracam, kreska! Skręcam, kreska! Ratunku, same kreski!
 Zamknięte! Zamknięte! Orzechy tam, ja tutaj! Kto to tak wymyślił?!
 Siedzę jak orzech w łupinie! Teraz wiem, co one czują! Straszne!
 [prosi]
@@ -61,3 +63,7 @@ Rozsypało się na wszystkie strony! Zbieram, zbieram, zakopię kawałki!
 Czuk-czuk! Nie jestem orzechem! Widzisz kitę?! Orzechy nie mają kity!
 [sciana]
 Kreska w poprzek! Hop na kreskę! Świetna gałąź! Biegnę po niej dalej!
+
+[napis]
+Literka, hop, literka, hop! „{co}”! Przeczytałam! Jeszcze raz, jeszcze raz!
+„{co}”! Zakopię ten napis na zimę! Nie da się? To poskaczę obok!
