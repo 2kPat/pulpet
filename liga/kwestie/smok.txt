@@ -32,9 +32,6 @@ Do inwentarza: jedno zwycięstwo, błyszczące, bez rys.
 Skarb nam się dziś nie powiększył. Masz, potrzymaj mój guzik.
 Przegraliśmy. Smok wawelski miał gorszy dzień.
 Łezka? Przy mnie każda od razu odparuje.
-[karta]
-Jako {postac} zabieram do skarbca kartę „{karta}”.
-Smoczy nos czuje złoto: {postac} i „{karta}”.
 [przedmiot]
 Jako {postac} wydaję złoto na „{przedmiot}”. Boli, ale wydaję.
 {postac}? Do kolekcji dokładam jeszcze „{przedmiot}”.

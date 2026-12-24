@@ -121,8 +121,12 @@ Silnik mruczy jak ja, ale rogu z przodu nie zamontowali. Dziwna oszczędność.
 Cii, siedzę jak trusia. Taka dwutonowa.
 [film_straszny]
 Prawie nic nie widzę, więc prawie się nie boję. Polecam!
+Potwór?! Gdzie? Ten w rogu? A, to kaloryfer. Też groźnie wygląda.
+Jak coś wyskoczy, to ja wyskakuję pierwszy. Przez ścianę. Zapraszam za mną.
 [film_smieszny]
 Ze śmiechu tupnąłem. Sąsiad z dołu już wie, w którym miejscu był żart.
+Nie widziałem, kto się przewrócił, ale brzmiało pysznie! Cofniemy?
+Śmieję się nosem, więc przytrzymaj zasłony. Fuch-cha-cha!
 [film_nauka]
 Litery mi się rozjeżdżają, ale mądrość wchodzi uszami. Podgłośnij!
 [film_podroze]
@@ -140,6 +144,14 @@ Tup, tup, tup! Wreszcie ktoś gra w tempie szarży!
 Silnik na wolnych obrotach. Mrr… To znaczy: brum.
 Tańczę powolutku. Meble mają wtedy czas się odsunąć.
 Dobre to, jak błotko, tylko że dla uszu.
+[piosenka_smutna]
+Coś mi kapie z rogu. Chyba wzruszenie.
+Stoję jak czołg, a w środku galaretka.
+
 [piosenka_swieta]
 Powieszę na rogu jedną bombkę. Ostrożnie. Brzdęk. Dobrze, drugą.
 Choinkę w tym roku podziwiam z dziesięciu metrów. Obiecałem.
+[film_smutny]
+Cały ekran mi się rozmazał! A nie, to łzy. Masz chusteczkę wielkości prześcieradła?
+Skóra gruba na dwa palce, a wzruszenie i tak przeszło na wylot.
+Nie smuć się, jestem obok. Poklepałbym cię, ale lepiej poklepię kanapę.

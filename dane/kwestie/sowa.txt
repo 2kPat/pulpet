@@ -105,3 +105,46 @@ Szu szu, szeleści kartka, tak gra nocna szkoła!
 Hu-hu, słyszę pracę pisemną! Jaki temat? Pytam jako recenzentka, nie z ciekawości.
 Czy to rozprawa naukowa? Jeśli tak, proszę wspomnieć o mnie w przypisach.
 Proszę się nie stresować, ja tylko zaglądam przez ramię. Czy to coś ciekawego?
+[spada]
+Hu! Proszę zapisać: grawitacja działa!
+Huuu! Uwaga, wykład spada z nieba!
+[pierwszy_raz]
+Dzień dobry. Jestem {imie}, sowa, z zawodu mądra. Pomogę, doradzę, a po zmroku chętnie potowarzyszę.
+Miło mi poznać. Sowa, nocna zmiana, łagodna w ocenianiu. W razie pytań pomogę, a bez pytań też posiedzę obok.
+[laduje]
+Doświadczenie: co się stanie, gdy sowa przestanie machać? Wynik: auć.
+Hu? Ktoś tu siedzi? Mysz widzę z kilometra, a ciebie dopiero teraz. Witam!
+Mapę nieba znam na pamięć. O podłodze nic tam nie napisali. Dzień dobry!
+Spóźniłam się na własny wykład, więc weszłam przez sufit. Na czym skończyliśmy?
+[laduje_lubi]
+Obliczyłam, że spadnę prosto obok ciebie. Pomyliłam się o biurko, ale serce trafiło.
+Napisałam referat o tym, jak tęskniłam. Czterdzieści stron. Zacznijmy od przytulania.
+Miałam być poważna, ale na twój widok puch stanął mi dęba. Proszę tego nie notować.
+[laduje_zly]
+Dzień dobry. Nie życzę, tylko stwierdzam, że jest dzień.
+Hu. Widzę cię doskonale, ale do dziennika wpisuję, że nikogo tu nie ma.
+[za_ikonka]
+Zadanie praktyczne: ukryję się za ikonką, a ty mnie znajdź. Czas start!
+Zaszyję się gdzieś na pulpicie. Proszę szukać po cichu, będę tam czytać.
+[pyta_kolega]
+Zadaję mądre pytania i sama muszę odpowiadać. Zaprosimy tu jakiegoś zwierzaka?
+Mam gotowy wykład i ani jednego studenta z futrem. Czy możemy kogoś zaprosić?
+[czyta_start]
+Tekst źródłowy na ekranie! Proszę o ciszę, czytam.
+Hu! Widzę słowo. Nareszcie coś dla specjalistki.
+[czyta_wie]
+{slowo}. Przeczytane po ciemku, bez okularów i bez ściągi.
+„{slowo}”! Wystawiam sobie szóstkę. Komisja, czyli ja, nie miała uwag.
+{slowo}! Dziób otwarty, głoski wyraźne. Aż miło mnie posłuchać.
+[czyta_nie_wie]
+{slowo}… Hm. Wiem, co to znaczy, tylko nie powiem. Bo nie wiem.
+{slowo}? To z lekcji, którą akurat przespałam. Była w południe.
+{slowo}. Stawiam hipotezę: to rodzaj myszy. Proszę mi podać, sprawdzę dziobem.
+[na_tak]
+Hu-hu-hurra! To znaczy: odnotowuję z zadowoleniem.
+Znakomita odpowiedź! Pochwała na forum całej gałęzi!
+Tak! Kółko głową z radości! Prawie całe, resztę proszę dorysować.
+[na_nie]
+Odpowiedź przyjęta, ocena dobra, humor bardzo dobry.
+Dobrze. W nauce „nie” też jest ważnym wynikiem.
+Rozumiem. Wracam do rozmyślań, są bardzo wygodne.

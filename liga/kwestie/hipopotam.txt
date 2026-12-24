@@ -40,10 +40,6 @@ Przegrana schodzi w ciepłej wodzie. W mojej balii jest miejsce, chodź!
 Też czasem ląduję nosem w błocie. I wiesz co? Potem jest nawet fajnie.
 Mam arbuza i oddam ci sam środek. A środka nie oddaję nikomu!
 
-[karta]
-Aaam! Jako {postac} biorę „{karta}” w paszczę i nie puszczam!
-{postac}? Mój bąbelek sam popłynął prosto na „{karta}”! Biorę!
-
 [przedmiot]
 Jako {postac} biorę „{przedmiot}”. I jedno mydełko do tego, hi, hi!
 Utknąłem w drzwiach sklepu! Ale jako {postac} i tak sięgam po „{przedmiot}”!

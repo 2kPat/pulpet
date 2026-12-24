@@ -5,6 +5,7 @@
 use crate::{
     aktualizacje::{self, WERSJA},
     charakter::charakter,
+    usposobienie::Typ,
     autostart,
     gatunki::{self, Gatunek},
     plotno::*,
@@ -144,6 +145,14 @@ pub fn pokaz_otwarte() -> bool {
 
 fn nazwa(u: &Ustawienia) -> String {
     if u.imie.trim().is_empty() { wybrany(u).nazwa.into() } else { u.imie.trim().into() }
+}
+/// Zdanie dalej w środku innego: z małej litery.
+fn male(s: &str) -> String {
+    let mut z = s.chars();
+    z.next().into_iter().flat_map(char::to_lowercase).chain(z).collect()
+}
+fn typ(u: &Ustawienia, g: &Gatunek, nr: usize) -> Typ {
+    if u.emocje { charakter(g.id, g.odmiany[nr].0).typ } else { Typ::Zwykly }
 }
 fn postac(u: &Ustawienia, g: &'static Gatunek) -> &'static dyn Postac {
     g.odmiany[odmiana(u, g)].1
@@ -630,7 +639,8 @@ impl Okno {
             ui.painter().hline(miejsce.left()..=miejsce.left() + (szer_30 * rozm / 30.0).max(40.0), miejsce.bottom() - 2.0, Stroke::new(2.0, kolor));
         }
 
-        let zycie = charakter(g.id, g.odmiany[odmiana(&self.u, g)].0).opis;
+        let ch = charakter(g.id, g.odmiany[odmiana(&self.u, g)].0);
+        let zycie = if self.u.emocje { format!("{}: {}", ch.typ.nazwa(), male(ch.opis)) } else { ch.opis.into() };
         let (opis, kolor) = if p.has_focus() {
             ("Enter zapisuje imię".into(), CICHY)
         } else if p.hovered() {
@@ -638,9 +648,9 @@ impl Okno {
         } else if let Some(o) = self.opis_pary() {
             (o, CICHY)
         } else if self.u.imie.is_empty() {
-            (zycie.to_owned(), CICHY)
+            (zycie, CICHY)
         } else {
-            (format!("{}, {}", g.nazwa, zycie.to_lowercase()), CICHY)
+            (format!("{}. {zycie}", g.nazwa), CICHY)
         };
         let opis = napis(ui, &opis, 14.5, false, kolor, miejsce.width());
         let (r, _) = ui.allocate_exact_size(vec2(miejsce.width(), opis.size().y.max(20.0)), Sense::hover());
@@ -684,7 +694,7 @@ impl Okno {
         let kaf = vec2((szer - 4.0 * 8.0) / 5.0, 68.0);
         ui.horizontal(|ui| {
             ui.spacing_mut().item_spacing.x = 8.0;
-            self.wybor(ui, "Nakarm", kaf, g.jedzenie.iter().copied(), Polecenie::Nakarm);
+            self.wybor(ui, "Nakarm", kaf, g.je(odmiana(&self.u, g)).iter().copied(), Polecenie::Nakarm);
             self.wybor(ui, "Napój", kaf, [g.picie].into_iter(), Polecenie::Napoj);
             self.wybor(ui, "Zabawka", kaf, g.zabawki.iter().map(|z| z.0), Polecenie::Zabawka);
             let ppp = ui.pixels_per_point();
@@ -779,7 +789,7 @@ impl Okno {
             let na = plotno_na(pole.center().x, pole.bottom() - 5.0, bok);
             ui.painter().rect_filled(pole, ROG + 2.0, KAFEL);
             let w = miniatura(ui, Id::unique(("odmiana", g.id, nr)), pole, nazwa, 0.0, nr == teraz, Role::RadioButton, |ui, nad, skok| {
-                let tex = self.maly_zwierzak(&ctx, ("odmiana", nr), g.id, *k, Stroj::default(), (nad, nr == teraz), px);
+                let tex = self.maly_zwierzak(&ctx, ("odmiana", nr), g.id, *k, (Stroj::default(), typ(&self.u, g, nr)), (nad, nr == teraz), px);
                 postaw(ui, &tex, na, skok);
             });
             if w.hovered() || w.has_focus() {
@@ -952,6 +962,7 @@ impl Okno {
         if self.duzy.is_none() || klucz != self.duzy_klucz || ((aktywne || self.poza.sen < 1.0) && t - self.duzy_kiedy > 0.031) {
             self.ozyw(&ctx, cel, t, aktywne);
             self.poza.stroj = stroj;
+            self.poza.typ = typ(&self.u, g, odmiana(&self.u, g));
             self.duzy_klucz = klucz;
             let pm = obrazek(px as u32, BOK, 2.6 * ppp, |p| rysuj(p, k, &self.poza));
             match &mut self.duzy {
@@ -1056,7 +1067,7 @@ impl Okno {
                     let na = plotno_na(pole.center().x, pole.bottom() - 2.0, bok);
                     let (nr, k) = (odmiana(&self.u, g), postac(&self.u, g));
                     let r = miniatura(ui, Id::unique(("gatunek", g.id)), pole, g.nazwa, PODPIS, g.id == teraz, Role::RadioButton, |ui, nad, skok| {
-                        let tex = self.maly_zwierzak(&ctx, ("gatunek", g.id), nr, k, self.u.stroj(g.id), (nad, g.id == teraz), px);
+                        let tex = self.maly_zwierzak(&ctx, ("gatunek", g.id), nr, k, (self.u.stroj(g.id), typ(&self.u, g, nr)), (nad, g.id == teraz), px);
                         postaw(ui, &tex, na, skok);
                     });
                     if r.gained_focus() {
@@ -1103,12 +1114,12 @@ impl Okno {
     }
 
     /// Najechany się cieszy, wybrany oddycha i macha ogonem, reszta stoi, żeby nie obciążać procesora.
-    fn maly_zwierzak(&mut self, ctx: &egui::Context, klucz: impl Hash, wariant: impl Hash, k: &dyn Postac, stroj: Stroj, (nad, wybrany): (bool, bool), px: u32) -> TextureHandle {
+    fn maly_zwierzak(&mut self, ctx: &egui::Context, klucz: impl Hash, wariant: impl Hash, k: &dyn Postac, (stroj, typ): (Stroj, Typ), (nad, wybrany): (bool, bool), px: u32) -> TextureHandle {
         let zywy = !self.bez_ruchu && (nad || (wybrany && ctx.input(|i| i.focused || i.pointer.has_pointer())));
         let t = ctx.time();
         let klatka = if zywy { (t * 30.0) as u64 } else { 0 };
-        let z = Poza { czas: if zywy { t as f32 } else { 0.4 }, patrz: (-0.2, 0.1), radosc: (zywy && nad) as u8 as f32, stroj, ..Default::default() };
-        self.tekstura(ctx, klucz, (wariant, stroj, klatka, nad), px, || obrazek(px, BOK, 1.8 * ctx.pixels_per_point(), |p| rysuj(p, k, &z)))
+        let z = Poza { czas: if zywy { t as f32 } else { 0.4 }, patrz: (-0.2, 0.1), radosc: (zywy && nad) as u8 as f32, stroj, typ, ..Default::default() };
+        self.tekstura(ctx, klucz, (wariant, stroj, typ, klatka, nad), px, || obrazek(px, BOK, 1.8 * ctx.pixels_per_point(), |p| rysuj(p, k, &z)))
     }
 
     fn karta_zachowanie(&mut self, ui: &mut Ui) {
@@ -1122,25 +1133,35 @@ impl Okno {
             minuty(ui, &mut u.gadanie_min, 4, &[1, 2, 3, 4, 5, 10, 15, 20, 30, 45, 60], "Zagaduje", "Co jakiś czas sam odzywa się w dymku. Gdy długo piszesz, spyta o czym. Nie widzi, jakie to klawisze.");
             wiersz(ui, d, &mut co, &mut u.ciekawostki, "Ciekawostki", "Opowiada prawdziwe rzeczy o swoim gatunku.", &[("Powiedz jedną", Ciekawostka, 0)]);
             wiersz(ui, d, &mut co, &mut u.zarty, "Żarty", "Czasem rzuci sucharem.", &[("Opowiedz", Zart, 0)]);
+            wiersz(ui, d, &mut co, &mut u.pytania, "Pytania", "Czasem coś proponuje: zabawę, przerwę, porządek po sobie. Odpowiadasz w dymku „Tak” albo „Nie”.", &[]);
+            wiersz(ui, d, &mut co, &mut u.czyta, "Czyta słowa z ekranu", "Czasem zauważa słowo przy kursorze i pyta, co znaczy. Robi to na tym komputerze, niczego nie zapisuje ani nie wysyła.", &[("Zapytaj o jedno", Czytaj, 0)]);
             suwak(ui, &mut u.dzwieki, &mut u.glosnosc, "Dźwięki", "Odzywa się głównie wtedy, gdy się nim zajmujesz.");
             ui.add_enabled_ui(u.dzwieki, |ui| wiersz(ui, d, &mut co, &mut u.ustepuje, "Milknie, gdy coś gra", "Nie wydaje dźwięków, gdy słychać film, muzykę albo rozmowę w innym programie.", &[]));
         });
         grupa(ui, "Bawi się", false, |ui| {
             wiersz(ui, d, &mut co, &mut u.sztuczki, "Sztuczki", &popis, &[("Pokaż popis", Sztuczka, 0), ("Pokaż odruch", Odruch, 0), ("Pokaż inną", Sztuczka, 1)]);
             wiersz(ui, d, &mut co, &mut u.obrazki, "Śmieszne obrazki", "Czasem wyciąga coś zza krawędzi ekranu i mówi, co o tym myśli.", &[("Pokaż jeden", Zabawa, crate::silnik::zabawy::OBRAZEK)]);
-            let zimowe: &[_] = if u.sniezy() && zima() { &[("Rzuć śnieżką", Sniezka, 0), ("Ulep bałwana", Balwan, 0), ("Potocz kulę", Kula, 0), ("Posprzątaj śnieg", Odsniez, 0)] } else { &[] };
-            wiersz(ui, d, &mut co, &mut u.snieg, "Śnieg i zimowe zabawy", "Od grudnia do lutego pada śnieg, a obok domku stoi bałwan.", zimowe);
+            let zimowe: &[_] = &[("Puść fajerwerki", Fajerwerki, 0), ("Rzuć śnieżką", Sniezka, 0), ("Ulep bałwana", Balwan, 0), ("Potocz kulę", Kula, 0), ("Posprzątaj śnieg", Odsniez, 0)];
+            // Fajerwerki nie potrzebują śniegu.
+            let zimowe = &zimowe[..if !u.snieg || !zima() { 0 } else if u.sniezy() { 5 } else { 1 }];
+            wiersz(ui, d, &mut co, &mut u.snieg, "Śnieg", "Od grudnia do lutego pada śnieg, a obok domku stoi bałwan.", zimowe);
             if u.snieg {
                 ile_sniegu(ui, &mut u.opad);
             }
+            ui.add_enabled_ui(u.sniezy(), |ui| wiersz(ui, d, &mut co, &mut u.zabawy_na_sniegu, "Zabawy na śniegu", "Sam z siebie lepi bałwana, toczy kule, łapie płatki i odśnieża.", &[]));
             ui.add_enabled_ui(u.sniezy(), |ui| wiersz(ui, d, &mut co, &mut u.zbiera_snieg, "Śnieg się zbiera", "Leży na dole ekranu i na oknach. Potrząśnij oknem, a spadnie; kliknij śnieg i przytrzymaj, a rzucisz śnieżką.", &[]));
-            wiersz(ui, d, &mut co, &mut u.emocje, "Humory", "Cieszy się, wstydzi, dziwi, tęskni i złości. Zły humor poprawia głask, jedzenie i zabawa.", &[]);
+            wiersz(ui, d, &mut co, &mut u.emocje, "Humory", "Każda rasa ma swój charakter: minę, chód i odzywki. Cieszy się, tęskni i złości, a zły humor poprawia głask, jedzenie i zabawa.", &[]);
         });
         grupa(ui, "Razem", false, |ui| {
-            wiersz(ui, d, &mut co, &mut u.oglada, "Filmy", "Gdy oglądasz YouTube, film albo stream na Discordzie, siada przed ekranem z popcornem. W Discordzie sprawdza tylko, czy obraz się rusza; niczego nie zapisuje.", &[("Obejrzyj ze mną", Film, 0)]);
-            wiersz(ui, d, &mut co, &mut u.slucha, "Muzyka", "Gdy leci piosenka, zakłada słuchawki i tańczy w jej rytm. Dźwięk nie jest nagrywany i nie wychodzi z komputera.", &[("Posłuchaj ze mną", Muzyka, 0)]);
+            wiersz(ui, d, &mut co, &mut u.oglada, "Filmy", "Gdy oglądasz YouTube, film albo stream na Discordzie, siada przed ekranem z popcornem. W Discordzie sprawdza tylko, czy obraz się rusza; niczego nie zapisuje. Drugie kliknięcie przycisku kończy.", &[("Obejrzyj ze mną", Film, 0)]);
+            #[cfg(feature = "liga")]
+            let gry = "Siada w rogu gry na cały ekran, ogląda i czasem coś powie. Kliknięcia przechodzą do gry. Na słabszym komputerze może zabrać trochę płynności. Liga ma własny przełącznik.";
+            #[cfg(not(feature = "liga"))]
+            let gry = "Siada w rogu gry na cały ekran, ogląda i czasem coś powie. Kliknięcia przechodzą do gry. Na słabszym komputerze może zabrać trochę płynności.";
+            wiersz(ui, d, &mut co, &mut u.oglada_gry, "Gry", gry, &[]);
+            wiersz(ui, d, &mut co, &mut u.slucha, "Muzyka", "Gdy leci piosenka, zakłada słuchawki i tańczy w jej rytm. Dźwięk nie jest nagrywany i nie wychodzi z komputera. Drugie kliknięcie przycisku kończy.", &[("Posłuchaj ze mną", Muzyka, 0)]);
             wiersz(ui, d, &mut co, &mut u.napisy, "Napisy przy piosenkach", "Pokazuje tytuł i słowa albo własne przyśpiewki w dymku, bez głosu.", &[]);
-            ui.add_enabled_ui(u.napisy, |ui| wiersz(ui, d, &mut co, &mut u.slowa, "Prawdziwe słowa piosenek", "Szuka tekstu w internetowej bazie LRCLIB. Wysyła do niej tytuł i wykonawcę.", &[]));
+            ui.add_enabled_ui(u.napisy, |ui| wiersz(ui, d, &mut co, &mut u.slowa, "Prawdziwe słowa piosenek", "Szuka tekstu w internetowej bazie LRCLIB. Wysyła do niej tytuł i wykonawcę, także z YouTube, gdy tytuł filmu wygląda na piosenkę. Gdy słowa idą nie w porę, popraw je w trakcie piosenki, nawet kilka razy.", &[("Spóźniają się", Slowa, 1), ("Spieszą się", Slowa, 2), ("Cofnij poprawkę", Slowa, 0)]));
         });
         grupa(ui, "Psoci", false, |ui| {
             wiersz(ui, d, &mut co, &mut u.lapie_kursor, "Łapie kursor", "Potrafi złapać strzałkę myszy i chwilę jej nie oddać.", &[]);
@@ -1213,7 +1234,7 @@ impl Okno {
             minuty(ui, &mut u.woda_min, 60, &[15, 30, 45, 60, 90, 120, 180], "Woda", "Przypomni, żeby się napić.");
             minuty(ui, &mut u.oczy_min, 20, &[10, 15, 20, 30, 45, 60], "Oczy", "Zasada 20-20-20: co 20 minut przez 20 sekund popatrz w dal.");
             minuty(ui, &mut u.ruch_min, 45, &[20, 30, 45, 60, 90, 120], "Ruch", "Przypomni, żeby wstać i się przeciągnąć.");
-            wiersz(ui, self.dziala, &mut co, &mut u.czuwa, "Komputer", "Ostrzeże, gdy kończy się miejsce na dysku, bateria albo pamięć.", &[("Jak się ma?", Polecenie::StanKomputera, 0)]);
+            wiersz(ui, self.dziala, &mut co, &mut u.czuwa, "Komputer", "Ostrzeże, gdy kończy się miejsce na dysku, bateria albo pamięć. Zapyta, czy pomóc, gdy komputer długo ciężko pracuje.", &[("Przewietrz", Polecenie::Przewietrz, 0), ("Jak się ma?", Polecenie::StanKomputera, 0)]);
         });
         #[cfg(feature = "liga")]
         self.liga(ui);
@@ -1240,6 +1261,15 @@ impl Okno {
                 });
             });
             ui.add_space(8.0);
+            for &(koniec, ile) in &self.stan.minutniki {
+                let Some(zostalo) = koniec.checked_sub(teraz()) else { continue };
+                let (rect, _) = ui.allocate_exact_size(vec2(ui.available_width(), 34.0), Sense::hover());
+                let n = napis(ui, &format!("{ile} min, zostało {}", zostalo.div_ceil(60)), 15.0, false, TUSZ, f32::INFINITY);
+                ui.painter().galley(rect.left_center() - vec2(0.0, n.size().y / 2.0), n, TUSZ);
+                if odnosnik(&mut ui.new_child(UiBuilder::new().id_salt(koniec).max_rect(rect)), rect.right_center(), "Wyłącz").clicked() {
+                    co = Some((Polecenie::StopMinutnika, koniec as usize));
+                }
+            }
         });
         grupa(ui, "Pod ręką", false, |ui| {
             ui.add_space(4.0);
@@ -1263,6 +1293,10 @@ impl Okno {
             self.kaz(t, r);
             if let ((Polecenie::Minutnik, ile), true) = (r, self.dziala) {
                 self.powiedz(t, format!("Odlicza {ile} min"));
+            }
+            // Znika od razu, zanim zwierzak zapisze swój plik.
+            if let (Polecenie::StopMinutnika, koniec) = r {
+                self.stan.minutniki.retain(|m| m.0 != koniec as u64);
             }
         }
     }
@@ -1861,7 +1895,7 @@ fn wlasny_czas(ui: &mut Ui, tekst: &mut String) -> Option<usize> {
     Some(ile)
 }
 
-/// Małe okienko „Własny czas” z menu zwierzaka.
+/// Małe okienko „Własny czas” pod `--minutnik`.
 struct Minutnik {
     ile: String,
     ustawione: bool,
@@ -1965,7 +1999,7 @@ fn opis_czasu(kiedy: u64, teraz: u64, dzis: u64) -> String {
 pub(crate) fn zima() -> bool {
     matches!(unsafe { windows::Win32::System::SystemInformation::GetLocalTime() }.wMonth, 12 | 1 | 2)
 }
-fn ruch_wylaczony() -> bool {
+pub(crate) fn ruch_wylaczony() -> bool {
     use windows::Win32::UI::WindowsAndMessaging::{SPI_GETCLIENTAREAANIMATION, SystemParametersInfoW};
     let mut wl = windows::core::BOOL(1);
     let ok = unsafe { SystemParametersInfoW(SPI_GETCLIENTAREAANIMATION, 0, Some(&raw mut wl as _), Default::default()) };

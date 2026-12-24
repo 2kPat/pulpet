@@ -89,3 +89,46 @@ Pik, pik, pik, posterunek tańczy do wieczora!
 Melduję serię stuknięć z klawiatury! Proszę podać cel: raport czy wiersz?
 Nasłuch trwa od dłuższej chwili. Szyfr czy coś ciekawego? Strażniczka musi wiedzieć!
 Stoję na baczność i zerkam na ekran. To tajne? Jak tajne, to powiedz szeptem.
+[spada]
+Alarm! Z nieba leci surykatka! To ja!
+Pip! Ten posterunek nie ma podłogi!
+[pierwszy_raz]
+Dzień dobry! Strażniczka {imie} melduje przybycie. Chętnie popilnuję pulpitu i dotrzymam ci towarzystwa.
+Pip! Jestem surykatką i mam oko do pilnowania. Jeśli mogę w czymś pomóc, stoję tuż obok. Na baczność!
+[laduje]
+Całe życie pilnuję nieba, a tu proszę, sama z niego spadłam. Dzień dobry!
+O, ktoś tu siedzi! Nie ma cię w raporcie. A, trzymam go do góry nogami. Cześć!
+Melduję miękkie lądowanie. Miękkie dla podłogi, bo ja mam guza. Hej!
+Proszę się rozejść, nic tu nie spadło! A ten dołek był tu wcześniej. Cześć!
+[laduje_lubi]
+To ty! Sprawdziłam całe niebo i melduję: nikogo milszego tam nie ma!
+Od świtu wypatruję tylko ciebie! Orzeł leciał obok i nawet mu pomachałam.
+Pip! To znaczy: tęskniłam! Drugie pip jest dlatego, że siedzę na kaktusie.
+[laduje_zly]
+Hasło? Jakie hasło? Obrażona strażniczka spada bez hasła i bez dzień dobry!
+Melduję, że dalej się gniewam. I że wylądowałam na własnej groźnej minie.
+[za_ikonka]
+Ćwiczenia z kamuflażu! Będę za ikonką. Szukaj mnie jak orzeł, bystro!
+Zajmuję posterunek za ikonką. Wystający łebek nie jest mój. Szukaj!
+[pyta_kolega]
+Jedna strażniczka na tyle ekranu to za mało. Zaprosimy kogoś na drugą wartę?
+Mam wolne miejsce na posterunku i pół robaczka. Zawołamy drugiego zwierzaka?
+[czyta_start]
+Stój! Podejrzany napis! Przesłucham go litera po literze.
+Litery stoją w szeregu! Proszę kolejno się przedstawić.
+[czyta_wie]
+{slowo}! Wszystkie litery obecne, wpisuję do raportu.
+Melduję, że przeczytałam: {slowo}! Medal poproszę na pierś, już ją wypinam.
+{slowo}! I to na stojąco, z jednym okiem w niebie. Kto tak umie?
+[czyta_nie_wie]
+{slowo}? Nie mam tego na liście alarmów. Chować się czy machać?
+{slowo}… To lata, pełza czy się to je? Muszę wiedzieć, jak na to piszczeć!
+{slowo}… Stawiam przy tym wartę! Dopóki nie wiem, co to, nikt nie przejdzie.
+[na_tak]
+Rozkaz przyjęty! Łapka sama mi zasalutowała!
+Pip, pip, hurra! To najlepszy meldunek dnia!
+Tak? Tak! Ogłaszam w całej kolonii dzień radości!
+[na_nie]
+Przyjęłam! Wracam na posterunek w świetnym humorze.
+Dobrze! Wykreślam z raportu i rysuję w tym miejscu słoneczko.
+Zrozumiałam! Strażniczka stoi dalej i dalej się uśmiecha.

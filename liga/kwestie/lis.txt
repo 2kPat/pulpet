@@ -32,9 +32,6 @@ Mamy zwycięstwo! Chowam je do kolekcji, obok lewych skarpetek.
 Tym razem to nas przechytrzyli. Szanuję. Robię notatki.
 Przegrana? Podmienię tabliczki, nikt nie zauważy.
 Zwycięstwa nie ma, ale wyniosłem im skarpetkę. Lewą.
-[karta]
-Psst… Inne karty są tylko dla zmyłki. Jako {postac} zwijam „{karta}”.
-Gra {postac}? Mój chytry plan zaczyna się tak: „{karta}”.
 [przedmiot]
 Jako {postac} wymykam się ze sklepu, a pod kitą mam „{przedmiot}”.
 {postac}? Obszedłem sklep od tyłu i wybrałem „{przedmiot}”.

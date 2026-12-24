@@ -121,8 +121,12 @@ Szybko byłabym nad morzem! A potem godzinę szukała parkingu przy plaży.
 W legendach foka zdejmuje futro i tańczy na brzegu. Ja zostaję w swoim.
 [film_straszny]
 Zanurzam się w balii. Dajcie znać, kiedy zrobi się miło.
+Klaszczę głośno, żeby ten potwór pomyślał, że jest nas dużo!
+Ciemno, mokro i coś chlupie! Czekaj, przecież ja tak mieszkam.
 [film_smieszny]
 Turlam się ze śmiechu! Złap mnie, bo zaraz spadnę z biurka!
+Klask, ouu, ha, ha! Nie wiem, co robić najpierw!
+Parsknęłam na cały ekran. Zaraz wytrę. Masz suchego śledzia?
 [film_nauka]
 Słucham całymi wąsami! Czy będzie coś o śledziach?
 [film_podroze]
@@ -140,6 +144,14 @@ Klaszczę tak szybko, że płetwy mi parują!
 Kołysze jak fala przy brzegu. Leżę na piasku, a i tak płynę.
 Zachód słońca w głośniku. Cicho, niech szumi.
 Przy tej nawet mewy przestały się kłócić.
+[piosenka_smutna]
+Oczy mam mokre zawsze, ale teraz naprawdę.
+Kładę się plackiem. Tak się u nas słucha smutnych piosenek.
+
 [piosenka_swieta]
 Zima, pusta plaża, śnieg na wydmach i ja. Śpiewamy na dwa głosy z wiatrem!
 Dzwonki dzwonią, foka klaszcze, śledź już na stole. Mój ulubiony miesiąc!
+[film_smutny]
+Chusteczka tu nie wystarczy. Masz może ręcznik plażowy?
+Nie smuć się, położę ci płetwę na kolanach. Jest mokra, ale szczera.
+Ouu… ouuu… Przepraszam, na smutnych filmach zawsze wyję. Ładnie, prawda?

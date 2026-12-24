@@ -149,6 +149,9 @@ impl Postac for Zwierzak {
         p.elipsa(8.0, 33.0, 27.0, 18.0, KREM);
         policzki(p, z);
     }
+    fn miejsce_na_brwi(&self) -> bool {
+        !self.brwi
+    }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         usmiech(p, 8.0, 20.0, z);
         let n = (z.czas * 10.0).sin() * (z.czas * 0.9).sin().max(0.0) * 0.8 * (1.0 - z.sen);

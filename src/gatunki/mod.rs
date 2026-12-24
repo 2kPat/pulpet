@@ -31,6 +31,12 @@ pub struct Gatunek {
     /// shortcut: zaślepka rysunku to krótki plik; usunąć, gdy wszystkie gatunki będą narysowane.
     rysunek: bool,
 }
+impl Gatunek {
+    /// Co lubi ta odmiana. Z naszych dinozaurów mięso je tylko T-rex, reszta naprawdę skubała rośliny.
+    pub fn je(&self, odmiana: usize) -> &'static [Rzecz] {
+        if self.odmiany.get(odmiana).is_some_and(|o| o.0 == "T-rex") { &[Rzecz::Mieso, Rzecz::Kosc, Rzecz::Jajko] } else { self.jedzenie }
+    }
+}
 
 macro_rules! gatunki {
     ($($id:ident $nazwa:literal $tempo:literal $wielkosc:literal [$($jedzenie:ident),*] $picie:ident [$($zabawka:expr),*];)*) => {

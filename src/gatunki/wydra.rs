@@ -82,13 +82,15 @@ impl Postac for Zwierzak {
             });
         }
     }
-    fn wzor_glowy(&self, p: &mut Plotno, _z: &Poza) {
+    fn wzor_glowy(&self, p: &mut Plotno, z: &Poza) {
         match self.gdzie {
             Jasne::Policzki => {
                 // Jasne policzki i broda schodzą w szyję.
                 p.plama(&[(8., 4.), (26., 8.), (48., 6.), (62., 20.), (50., 60.), (8., 66.), (-36., 60.), (-62., 20.), (-34., 6.), (-10., 8.)], self.jasne);
-                p.elipsa(-14.0, -13.0, 5.5, 3.6, alfa(self.jasne, 0.75));
-                p.elipsa(30.0, -13.0, 5.5, 3.6, alfa(self.jasne, 0.75));
+                if !crate::usposobienie::brwi(z) {
+                    p.elipsa(-14.0, -13.0, 5.5, 3.6, alfa(self.jasne, 0.75));
+                    p.elipsa(30.0, -13.0, 5.5, 3.6, alfa(self.jasne, 0.75));
+                }
             }
             // Trzy warstwy, żeby ciemne futro nie prześwitywało na wygładzonej krawędzi.
             Jasne::Glowa => (0..3).for_each(|_| p.elipsa(0.0, 0.0, 70.0, 60.0, promien((-14.0, -26.0), 92.0, jasniej(self.jasne, 0.4), ciemniej(self.jasne, 0.1)))),

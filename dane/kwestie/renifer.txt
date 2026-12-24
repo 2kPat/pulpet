@@ -90,3 +90,46 @@ Chrup, chrup, sianko trzyma równy rytm!
 Tu kapitan. Słyszę stukanie na pokładzie! To dziennik lotu czy coś ciekawszego?
 Klik, klik, klik… Myślałem, że to moje kopyta, a to ty! Co tam powstaje?
 Czy to list do Mikołaja? Znam adres, mogę podrzucić po drodze!
+[spada]
+Tu kapitan! Zapomniałem, jak się lata!
+Dzyń, dzyń! Z drogi! Ląduję bez sań!
+[pierwszy_raz]
+Witam na pokładzie! Tu {imie}, renifer. Chętnie pomogę i dotrzymam towarzystwa, w lipcu też. Zapraszam w podróż!
+Dzień dobry, jestem reniferem z dalekiej północy. Poza grudniem mam dużo wolnego, więc pomogę i posiedzę obok.
+[laduje]
+Lądowanie bez podwozia, bez pasa i bez sensu. Dzień dobry państwu!
+O, cześć! Wieża nie mówiła, że ktoś siedzi na pasie. Wieża w ogóle nic nie mówiła.
+Szukam komina! Nie ma? To co ja robię na tym pulpicie?
+Poroże utknęło mi w chmurze i trochę powisiałem. Nikt nie patrzył? Uff.
+[laduje_lubi]
+Miałem lecieć do Laponii, ale kopyta same skręciły do ciebie. Znowu.
+Nos świecił mi całą drogę, bo leciałem do ciebie. Potem zgasł i bęc. Cześć!
+Tęskniłem jak za pierwszym śniegiem! Uwaga, przytulam. Poroże proszę omijać z lewej.
+[laduje_zly]
+Lądowanie awaryjne, nie towarzyskie. Nie machaj, ja nie odmacham. No, raz.
+Dziś lecisz klasą obrażoną: bez sianka, bez kocyka i bez widoku na poroże.
+[za_ikonka]
+Znikam z radaru za jedną z ikonek. Wieża, proszę mnie szukać!
+Ląduję po cichu na pulpicie. Mapę do kryjówki dam ci, jak mnie znajdziesz!
+[pyta_kolega]
+W saniach są dwa miejsca, a siedzi tylko mój dzwonek. Zabierzemy drugiego zwierzaka?
+Szukam drugiego pilota, może być niedoświadczony. Zaprosimy tu jeszcze kogoś?
+[czyta_start]
+Uwaga, na godzinie pierwszej jakieś słowo! Podchodzę do czytania.
+Litery na horyzoncie! Załoga, cisza, kapitan sylabizuje.
+[czyta_wie]
+Potwierdzam odczyt: {slowo}! Bez mgły i bez pomocy elfów.
+{slowo}! Czytam już tak dobrze, że poradzę sobie z listami do Mikołaja.
+{slowo}. Doleciałem do ostatniej literki i nic się nie wygięło!
+[czyta_nie_wie]
+{slowo}… Wieża, co to jest? Wieża też nie wie. Może to nowy rodzaj śniegu?
+{slowo}? Dzieci jeszcze o to w listach nie prosiły. Albo nie doczytałem.
+{slowo}. Brzmi jak imię dziewiątego renifera. Witamy w zaprzęgu!
+[na_tak]
+Zgoda na start! Dzyń! Wszystkie kopyta w górę!
+Juhu! Radość przekroczyła dozwoloną prędkość!
+Wspaniale! Nawet poroże się uśmiecha, tylko tego nie widać!
+[na_nie]
+Zrozumiałem. Zmieniam kurs, humor zostaje na wysokości!
+Przyjąłem! Lecimy dalej, pogoda ładna.
+W porządku. Na północy mamy na to specjalne słowo: okej.

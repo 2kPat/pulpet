@@ -105,3 +105,46 @@ Nóżka odrośnie, piosenka zostanie, bul bul!
 Co piszesz? A dlaczego? A czy literki umieją pływać?
 Tyle klikania! A czy to bajka? A jest w niej aksolotl? A ma imię?
 Twoje palce biegają jak krewetki! Dokąd one tak pędzą, do kropki?
+[spada]
+Bul! Czemu woda dziś taka rzadka?!
+Płynę w dół! Bardzo w dół! Buuul!
+[pierwszy_raz]
+Dzień dobry, jestem {imie}, mały aksolotl! Chętnie pomogę i dotrzymam towarzystwa. A w czym się pomaga?
+Bul, miło mi! Jestem aksolotl, uśmiech na czterech łapkach. Mogę pomagać, pytać i być obok. Mogę?
+[laduje]
+O, ktoś tu jest! Ja wcale nie spadłem. To podłoga przypłynęła do mnie.
+Dzień dobry! A niebo zawsze ma taką dziurę czy tylko dzisiaj?
+Cześć! Celowałem w akwarium, a to jest… biurko? Czy biurko też pływa?
+Plask! A to zawsze jest takie twarde, kiedy kończy się niebo?
+[laduje_lubi]
+To ty! Spadałem i robiło mi się coraz cieplej. To z tęsknoty czy z prędkości?
+Nie mrugałem całą drogę, żeby cię nie przegapić! No dobrze, ja nigdy nie mrugam.
+O, jesteś! Puściłem po drodze sto bąbelków i każdy pytał o ciebie.
+[laduje_zly]
+Bul. Jeszcze się gniewam. Ten uśmiech nie jest do ciebie, on tak ma na stałe.
+Chciałem wylądować obrażony, a rozjechały mi się łapki. Czy to się liczy jako foch?
+[za_ikonka]
+Chowam się za ikonką! Szukaj różowych skrzelek. A skąd wiesz, że są moje?
+Zaraz zniknę za jedną ikonką. Poszukasz mnie? A teraz? A teraz?
+[pyta_kolega]
+Zaprosimy tu jeszcze jednego zwierzaka? Nie musi mieć skrzelek! Nauczę go bulgotać, dobrze?
+Mam tyle pytań, że starczy dla dwojga! Zaprosimy na ekran drugiego zwierzaka?
+[czyta_start]
+Ojej, literki bez wody! Jak one oddychają? Zaraz je wybulgoczę!
+Widzę słowo! Takie suche! Czytam, po jednym bąbelku na literkę!
+[czyta_wie]
+{slowo}! Sam przeczytałem! Nigdy nie dorosnę, a czytam jak duży!
+Bul, {slowo}! Wszystkie literki się zgadzają. Kto mi je włożył do główki?
+Wyszło mi {slowo}! Jestem mądry! Czy od tego się dorasta? Oby nie!
+[czyta_nie_wie]
+{slowo}? Czy to się je, czy to pływa, czy trzeba to przeprosić?
+Przeczytałem {slowo} i w główce nic nie pyknęło. Może to imię jakiejś krewetki?
+{slowo}… Bul? Brzmi jak ktoś, kto mieszka pod kamieniem i jest nieśmiały.
+[na_tak]
+Tak? Naprawdę tak? Aż mi skrzelka zatańczyły!
+Hura! Bul, bul, hura! Powiesz to jeszcze raz?
+Macham z radości wszystkimi łapkami naraz! Ojej, przewracam się!
+[na_nie]
+Dobrze! A wiesz, że „nie” pod wodą to „bul”? Od razu weselej!
+Bul, rozumiem! Idę popatrzeć na bąbelek. Ma dziś ładny kształt.
+Nie? Ojej, a ja i tak się uśmiecham! Widzisz, jak to działa?

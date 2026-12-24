@@ -32,9 +32,6 @@ Wygrana! Taniec radości zaczynam zaraz. Pierwszy krok w czwartek.
 Przegrana jeszcze do mnie nie dotarła. Korzystajmy, póki idzie.
 Powiś ze mną chwilę. Smutki same wypadną z kieszeni.
 Jeden mecz to jeden listek. A drzewo mamy całe.
-[karta]
-Wyciągam pazur po „{karta}”. {postac} na pewno będzie tam przede mną.
-„{karta}”. Wybierałem od zeszłego meczu, {postac}, więc nie na chybcika.
 [przedmiot]
 Na pazurze powiesiłbym „{przedmiot}”. {postac} ma pewnie plecak.
 Do sklepu idę dwa dni, ale po „{przedmiot}” warto. {postac} ma bliżej.

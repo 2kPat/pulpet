@@ -40,10 +40,6 @@ Bałtyk też bywa zimny, a wszyscy do niego wracają. My też wrócimy.
 Klaszczę mimo wszystko. Płetwy nie patrzą na wynik.
 Masz rybkę na osłodę. Wiem, że jest słona. I tak działa.
 
-[karta]
-{postac}? Kładę się brzuszkiem na „{karta}”. Zaklepane!
-Jako {postac} biorę „{karta}” i kręcę nią na nosku! Poproszę o brawa!
-
 [przedmiot]
 Jako {postac} biorę „{przedmiot}”. Cieszę się jak z wiadra szprotek!
 „{przedmiot}”! Klaszczę, jeszcze zanim {postac} dojdzie do kasy!

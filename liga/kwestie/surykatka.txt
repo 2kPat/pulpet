@@ -32,9 +32,6 @@ Meldunek dnia: wygrana! Odczytam go trzy razy.
 Raport: przegrana. W załączniku jedno przytulenie.
 Wracamy do nory w komplecie. Reszta to szczegóły.
 Jutro też wzejdzie słońce. Sprawdzam to codziennie.
-[karta]
-Melduję wybór: {postac}, karta „{karta}”. Pip, potwierdzam.
-Rozejrzałam się na wszystkie strony. Jako {postac} biorę „{karta}”.
 [przedmiot]
 Jako {postac} pobieram z magazynu „{przedmiot}”. Kwituję łapką.
 {postac} na warcie? Ja zabieram „{przedmiot}”.

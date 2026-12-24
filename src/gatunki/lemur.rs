@@ -181,6 +181,9 @@ impl Postac for Zwierzak {
         }
         p.elipsa(8.0 + z.patrz.0 * 2.0, if czarna { 24.0 } else { 14.0 } + z.patrz.1 * 1.5, if czarna { 15.5 } else { 9.0 }, if czarna { 13.0 } else { 9.0 }, self.pysk);
     }
+    fn kolor_powieki(&self) -> Option<u32> {
+        Some(CZERN)
+    }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         kot::oczy(p, self.oczy(), z, [self.tecza; 2], 0xFFF3DC, if self.twarz == CZERN { 0xFFF3DC } else { CIEMNY });
         usmiech(p, 8.0, 21.0, z);

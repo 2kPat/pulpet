@@ -92,3 +92,46 @@ Au au auuu, księżyc zna już ten refren!
 Piszesz! Super! Nie wiem co, ale już mi się podoba! Jest tam słowo „spacer”?!
 Hau! Te klawisze tak wesoło stukają! To list do wszystkich psów świata?!
 Siad! Siedzę i patrzę, jak piszesz! Długo już siedzę! Coś ciekawego?! Powiedz, powiedz!
+[spada]
+Hau! Ziemio, lecę! Łap mnie!
+Aport! Tylko że to ja lecę!
+[pierwszy_raz]
+Hau, dzień dobry! Jestem {imie}, pies. Umiem pomagać, pilnować i siedzieć obok. Siedzenie wychodzi mi najlepiej!
+Miło mi, podaję łapę! Jestem psem do towarzystwa i do pomocy. Do pilnowania kanapek też się zgłaszam.
+[laduje]
+Goniłem ptaka i nagle skończyło się niebo! O, cześć! Gdzie on jest?
+Hau! Zrobiłem siad z dużej wysokości! Liczy się podwójnie?
+Kto mnie rzucił? Bo ja chętnie jeszcze raz!
+Nic nie widziałem, nic nie słyszałem, nic nie stłukłem. Dzień dobry! Merd, merd!
+[laduje_lubi]
+Zobaczyłem cię z góry i skoczyłem. O tym, że jest wysoko, pomyślałem w połowie!
+Tęskniłem całe wieki! Ile mnie nie było? Pięć minut? Całe pięć?!
+To ty! To ty! Celowałem prosto pod rękę, od razu do drapania!
+[laduje_zly]
+Przyniosłem focha w pyszczku! Nie oddam! No, chyba że rzucisz go daleko!
+Siadam bokiem i wzdycham. Słychać, jak wzdycham? To jeszcze raz: fffuuu!
+[za_ikonka]
+Dziś ty aportujesz mnie! Hop za ikonkę! Szukaj! Dobry człowiek!
+Zakopię się gdzieś na pulpicie. Znajdziesz mnie? Podpowiem ci ogonem!
+[pyta_kolega]
+Mam jeden sznurek, a on ma dwa końce! Zaprosimy drugiego zwierzaka do ciągnięcia?
+Nie mam kogo obwąchać na dzień dobry! Zaprosimy tu jeszcze jednego zwierzaka?
+[czyta_start]
+Hau! Wywęszyłem jakieś słowo! Zaraz je przyniosę!
+Cicho, cicho! Czytam! Siedzę grzecznie i czytam!
+[czyta_wie]
+{slowo}! Przeczytałem! Kto jest mądrym psem? No kto?
+Aport zrobiony! Pobiegłem po słowo i przynoszę: {slowo}!
+{slowo}! Przeczytałem i ani razu nie szczeknąłem! No, raz. Hau!
+[czyta_nie_wie]
+{slowo}? Nigdy tego nie wąchałem! Czy da się to gonić?
+{slowo}… Przekrzywiłem głowę w obie strony i dalej nic. Może to kot?
+{slowo}! To chyba komenda. Na wszelki wypadek siadam, leżę i podaję łapę!
+[na_tak]
+TAK?! Kółko wokół krzesła! I drugie! I w tamtą stronę!
+Hurra, hurra, hau! Ogon przełączył się na turbo!
+Najlepsza odpowiedź świata! Daj, poliżę ją!
+[na_nie]
+Dobra! I tak jest super! Wszystko jest super!
+Okej! Merdam dalej, nic się nie stało!
+Nie? To też ładne słowo! Prawie jak „nieś”!

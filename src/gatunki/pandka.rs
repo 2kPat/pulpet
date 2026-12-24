@@ -78,6 +78,9 @@ impl Postac for Zwierzak {
             });
         }
     }
+    fn miejsce_na_brwi(&self) -> bool {
+        false
+    }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         if self.szer_lzy > 1.0 {
             jasne_powieki(p, self.oczy(), z);

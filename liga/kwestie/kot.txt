@@ -32,9 +32,6 @@ Mruczę. Tak, z dumy. Proszę nie robić z tego sensacji.
 Nexus w kawałkach. Z wazonem było podobnie. Też nikt nie wie, jak to się stało.
 „Przegrana”? Nie znam tego słowa. Znam za to słowo „kolacja”.
 Usiądę ci na kolanach. To nie litość, po prostu tam jest ciepło.
-[karta]
-Kładę się na „{karta}”. {postac} może rozważyć inne, ale ja już tu leżę.
-Inne karty zrzucam na podłogę. {postac} i ja mamy ten sam gust: „{karta}”.
 [przedmiot]
 Wybieram „{przedmiot}”. To lśni, brzęczy i da się strącić ze stołu. {postac} zrozumie.
 Kazałbym sobie podać „{przedmiot}”. {postac} płaci, ja aprobuję.

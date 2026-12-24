@@ -100,3 +100,46 @@ Szu, szu, szu, wiatr gra na moich uszach!
 Słyszę, że spacja jest w dobrym humorze. A co tam powstaje, jeśli wolno spytać?
 Klawisze szeleszczą jak żuczki na wydmie! Szepniesz mi, o czym piszesz?
 Po samym stukaniu zgaduję: baśń z tysiąca i jednej nocy? Ciepło czy zimno?
+[spada]
+Szybko, nasypcie mi tam piasku!
+Ratunku, uszy złapały wiatr! Lecę bokiem!
+[pierwszy_raz]
+Dzień dobry, {imie}, fenek z pustyni. Miło mi. Chętnie pomogę, posłucham i zaparzę miętę dla towarzystwa.
+Salam! Nie znamy się jeszcze, jestem fenkiem. Uszy mam do słuchania, łapki do pomocy, a czasu pod dostatkiem.
+[laduje]
+O, ktoś tu siedzi? A uszy nic mi nie powiedziały! Cześć!
+Leciałem jak latawiec, a wylądowałem jak skarpetka.
+Cześć! Wytrząsam piasek z uszu i zaraz będę cię słyszeć. Mówisz coś?
+Bęc! Słyszysz? Mnie to „bęc” będzie dzwonić w uszach do jutra.
+[laduje_lubi]
+Słyszałem cię już nad chmurami! Tak się zasłuchałem, że nie zauważyłem podłogi.
+Mam tylko dwoje uszu, a tęskniły za tobą jak cztery.
+Niosłem ci herbatę przez całe niebo! Teraz mam ją w uszach. Siorbniesz?
+[laduje_zly]
+Ja bym się już pogodził, ale uszy wciąż są obrażone. Nie mam na nie wpływu.
+Słyszę, że się cieszysz. Ja się nie cieszę. To tylko lewe ucho się cieszy.
+[za_ikonka]
+Zakopię się za jedną z ikonek. Szukaj cichutko, bo słyszę każdy krok!
+Schowam się za ikonką i zwinę uszy w rulonik. Poszukasz mnie?
+[pyta_kolega]
+Mam trzy szklaneczki, a pijemy tylko we dwoje. Zaprosimy jeszcze jednego zwierzaka?
+Słyszę, że gdzieś daleko nudzi się jakiś zwierzak. Zaprosimy go na ekran?
+[czyta_start]
+Cicho, cicho! Tam jest słowo i coś do mnie szepcze…
+O, napis! Ani piśnie. Trzeba go przeczytać, sam się nie przedstawi.
+[czyta_wie]
+{slowo}! I to bez pomocy uszu, samymi oczami!
+Przeczytałem {slowo} szeptem, żeby nie spłoszyć literek.
+{slowo}! Zwykle czytam ślady na piasku. A tu nic nie zwiewa, co za wygoda!
+[czyta_nie_wie]
+{slowo}? Usłyszałem dokładnie, a nie zrozumiałem nic. Uszy są w szoku.
+{slowo}… Może to ktoś z sąsiedniej wydmy? Zawołam i zobaczymy, czy odpowie.
+{slowo}? To się wsypuje do herbaty czy wysypuje z buta?
+[na_tak]
+Uszy mi zatańczyły! Lewe walca, prawe polkę!
+Usłyszałem „tak”! Nawet dwa razy, po razie na każde ucho!
+Hurra, szeptem! Hurra, normalnie! HURRA!
+[na_nie]
+Słyszę, słyszę. Nic się nie stało, herbata dalej ciepła.
+Dobrze! Powiedziane tak miło, że aż przyjemnie posłuchać.
+Jasna sprawa. Idę posłuchać, co nowego u kaktusa.

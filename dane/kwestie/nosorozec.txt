@@ -101,3 +101,46 @@ Rogiem w lewo, rogiem w prawo, uwaga, lampa!
 Co za tupot! Zupełnie jak ja, tylko palcami. Dokąd tak pędzą te litery?
 Mrużę oczy, mrużę… i nadal nie widzę, co piszesz. Przeczytasz mi na głos?
 Też bym coś napisał, ale jedną nogą zajmuję całą klawiaturę. A u ciebie co powstaje?
+[spada]
+Uwaga na dole! Nie mam hamulców!
+Aaa! Leci coś szarego! To chyba ja!
+[pierwszy_raz]
+Dzień dobry! Jestem {imie}, nosorożec. Słabo widzę, za to chętnie pomogę i potowarzyszę. Kłaniam się! W dobrą stronę?
+Miło mi poznać! Nosorożec, dwie tony dobrych chęci. Mogę pomóc, posiedzieć obok i obiecuję uważać na meble.
+[laduje]
+Łup! To był grzmot, nie ja. Dzień dobry, szafo! Ojej, to nie szafa, to ty?
+O, cześć! Prawie cię nie zauważyłem. Właściwie nadal nie zauważam. Gdzie jesteś?
+Długo leciałem? Bo myślałem, że już dawno stoję. Dzień dobry!
+Wylądowałem na rogu i chwilę kręciłem się jak bączek. Siedzisz po lewej czy po prawej?
+[laduje_lubi]
+Niuch, to ty! Chciałem podejść delikatnie, a wyszło prosto z nieba. Tęskniłem!
+Wyściskałem już krzesło i monitor. Teraz to na pewno ty! Nie ruszaj się!
+Tup! Dwie tony tęsknoty spadły z nieba. Podłoga pęka, a ja pękam ze szczęścia!
+[laduje_zly]
+Fuch. Nie zauważyłem cię. I tym razem to nie wina oczu!
+Nadal się gniewam! Tup! Proszę mnie tylko obrócić w twoją stronę.
+[za_ikonka]
+Wjeżdżam za ikonkę. Jak coś trzaśnie, to znaczy, że trafiłem. Szukaj!
+Szukaj szarego głazu za ikonką. Głazy zwykle nie sapią, ale ten tak.
+[pyta_kolega]
+Przydałby się ktoś, kto zawoła do mnie „ściana!”. Zaprosimy drugiego zwierzaka?
+Tupanie w duecie brzmi dwa razy lepiej! Zaprosimy tu jeszcze jednego zwierzaka?
+[czyta_start]
+Widzę literki! Albo mrówki. Podejdę bliżej i przeczytam.
+Tu coś jest napisane! Mrużę oczy, celuję rogiem i czytam.
+[czyta_wie]
+{slowo}! Przeczytałem z nosem przy szybie, ale przeczytałem!
+{slowo}! I kto tu potrzebuje okularów? No dobrze, ja. Ale przeczytałem!
+{slowo}! Trafiłem w każdą literkę i nic się nie stłukło!
+[czyta_nie_wie]
+{slowo}? Brzmi jak coś, na co wczoraj wpadłem w przedpokoju.
+Przeczytałem: {slowo}. Jeśli to ktoś, kogo potrąciłem, bardzo przepraszam.
+{slowo}… To może być marka ciężarówki. Dużej i szarej. Już ją lubię!
+[na_tak]
+Tak?! Tup, tup, hurra! Proszę przytrzymać wazony!
+Super! Przybiję ci piątkę! Albo ścianie, zobaczymy.
+Brum! Silnik aż zagwizdał z radości!
+[na_nie]
+Dobra! Zawracam. To mi zajmie jakieś pół pulpitu.
+W porządku! Odbiło się od pancerza, nic nie boli.
+Jasne, rozumiem! Postoję sobie i poudaję szafę.

@@ -66,6 +66,9 @@ impl Postac for Zwierzak {
             obwodka_oczu(p, self.oczy(), z);
         }
     }
+    fn kolor_powieki(&self) -> Option<u32> {
+        Some(self.latka)
+    }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         match self.oczy {
             Some(k) => super::pies::kolor_oczu(p, self.oczy(), z, k),

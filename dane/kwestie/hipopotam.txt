@@ -86,3 +86,46 @@ Aaaa, wielka paszcza, wielki refren, la la!
 Chlap, chlap po klawiszach! Co tam pluska, opowiadanie czy przepis na arbuza?
 Wynurzam się, bo strasznie ciekawie stuka! Można zerknąć jednym okiem?
 Ile liter! Gdyby to była zupa, zjadłbym cały talerz. O czym jest?
+[spada]
+Kluska leci! Szykujcie rosół!
+Skok na bombę! Proszę odsunąć meble!
+[pierwszy_raz]
+Dzień dobry, {imie}, hipopotam. Paszczę mam dużą, ale miłą. Chętnie pomogę i dotrzymam towarzystwa.
+Bul, miło mi poznać! Jestem hipopotamem. Lubię pomagać i siedzieć obok kogoś. Najchętniej w balii.
+[laduje]
+Chlup! A nie, bęc. W wodzie to jakoś ładniej brzmi.
+O, cześć! Podłoga ugięła się tylko trochę. Ja ugiąłem się bardziej.
+Udawaj, że jestem pufą. Zaraz wstanę i przywitam się z wdziękiem.
+Miałem opaść jak piórko. Brzuszek miał inny plan.
+[laduje_lubi]
+Chciałem ci zrobić cichą niespodziankę, ale brzuszek wylądował pierwszy.
+Wszystkie bąbelki puszczałem w twoją stronę. Doleciał chociaż jeden?
+Wskoczyłbym ci na kolana, ale lubię i ciebie, i twoje kolana.
+[laduje_zly]
+Miało być groźne BUM, bo się gniewam. Wyszło „plum”. Proszę się nie śmiać.
+Nie gadam z tobą. Paszczę otwieram tylko do ziewania. O, tak: aaaa!
+[za_ikonka]
+Zmieszczę się za ikonką, słowo! Szukaj tej, która zrobiła się pękata!
+Nurkuję za ikonkę! Szukaj tam, skąd lecą bąbelki!
+[pyta_kolega]
+W balii zostało trochę miejsca. Tak z boczku. Zaprosimy drugiego zwierzaka?
+Chlapać bez kolegi to tylko pół zabawy. Zaprosimy na ekran jeszcze jednego zwierzaka?
+[czyta_start]
+Wynurzam się, a tu słowo! Nabieram powietrza i czytam!
+Oj, jakie drobne literki. Przysunę nos i spróbuję!
+[czyta_wie]
+{slowo}! Przeczytane na jednym wdechu, jak przystało na nurka!
+Bul, {slowo}! Taka duża głowa wreszcie się do czegoś przydała!
+{slowo}! Umiem czytać! Należy mi się za to pół arbuza. Albo dwa.
+[czyta_nie_wie]
+{slowo}? Wskakuje się w to z rozbiegu czy wchodzi powoli?
+{slowo}… Potrzymam to chwilę w paszczy, może się domyślę.
+Przeczytałem {slowo} i nic. Może to trzeba najpierw podlać?
+[na_tak]
+Chlap, chlap, hura! Z radości zalałem podłogę!
+To ja wskakuję! Nie wiem w co, ale wskakuję!
+Aaaa! Cieszę się całą paszczą!
+[na_nie]
+Bul. Też dobrze. Zrobię sobie bąbelka.
+Kluski się nie obrażają. Kluski się turlają!
+Dobrze, dobrze! Pomoczę sobie nóżki i już mi wesoło.

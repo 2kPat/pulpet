@@ -121,8 +121,12 @@ Czekam na scenę w myjni. Bez myjni to nie jest porządna jazda.
 Siedzę cichutko jak kluska w rosole. I co dalej, i co dalej?
 [film_straszny]
 Zanurzam się! Zastukaj w balię, gdy będzie po wszystkim.
+Nadymam się, żeby wyglądać groźnie. Na razie wyglądam okrągło.
+Zasłoń mnie! Wiem, że mnie jest więcej, ale spróbuj!
 [film_smieszny]
 Śmieję się pod wodą, stąd tyle bąbelków. Tak, tylko stąd.
+Ha, ha! Śmieje się brzuszek, a cała reszta podskakuje razem z nim!
+Dość, bo mi bąbelki idą nosem! Hi, hi, pyk! No i poszły!
 [film_nauka]
 Ciekawe, czy powiedzą, że jestem kuzynem wieloryba. Czekam cierpliwie.
 [film_podroze]
@@ -140,6 +144,14 @@ Odbijam się od dna i wio! Tak tańczą prawdziwe hipcie!
 Dryfuję sobie. Nie budź mnie, nawet jeśli odpłynę pod biurko.
 Ta muzyka jest jak ciepła woda po same uszka.
 Jeden bąbelek na zwrotkę. Powolutku, żeby się nie stłukł.
+[piosenka_smutna]
+Zanurzam się po oczy. Wzruszenia nie widać, bąbelki widać.
+Mam grubą skórę, a ta piosenka i tak przeszła.
+
 [piosenka_swieta]
 Pod choinkę proszę większą balię. Kokardę zawiążę na brzuszku.
 Dzyń, dzyń, bul, bul! Dzwonki i ja, gramy na dwa głosy.
+[film_smutny]
+Popłaczmy razem do balii. Będzie z tego chociaż porządna kąpiel.
+Przytul się, jestem miękki ze wszystkich stron.
+Wydmuchałem nos i chusteczka poleciała za szafę. Masz drugą?

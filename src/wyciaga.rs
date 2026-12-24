@@ -314,10 +314,10 @@ impl Silnik {
         let swoje: Vec<_> = teksty::sekcja(self.g.komentarze, "obrazki").into_iter().filter_map(|l| l.split_once(':')).filter(|(i, _)| i.trim() == id).map(|(_, t)| t.trim()).collect();
         let t = fastrand::choice(swoje).map_or_else(|| self.ogolne("obrazek", ""), String::from);
         self.kolejka.retain(|k| k.1);
-        self.dymek.take_if(|d| !d.wazny);
+        self.dymek.take_if(|d| !d.wazny && !d.czeka());
         self.mow(t);
         // Gdy wisi przypomnienie, komentarz czeka w kolejce jak zwykłe gadanie.
-        if let Some(d) = self.dymek.as_mut().filter(|d| !d.wazny) {
+        if let Some(d) = self.dymek.as_mut().filter(|d| !d.wazny && !d.czeka()) {
             d.zostalo = d.zostalo.max(6.0);
             g.nr_dymka = d.nr;
         }
@@ -376,7 +376,7 @@ impl Silnik {
             }
             Etap::Ciagnie => {
                 let (droga, zamach, sila) = szarpie(t);
-                let pysk = miejsce_pyska(self.postac(), &Poza::default()).0 - OS;
+                let pysk = miejsce_pyska(self.postac(), &Poza { typ: self.poza.typ, ..Default::default() }).0 - OS;
                 self.x = lerp(g.od, stoi - n * pysk * s, droga);
                 self.uklad = Uklad { obrot: n * (7.0 * zamach - 13.0 * sila), sx: 1.0 + 0.08 * sila - 0.05 * zamach, sy: 1.0 - 0.07 * sila - 0.03 * zamach, ..Default::default() };
                 (c.pysk, c.patrz, c.mrug) = (0.45, (0.7, 0.0), 0.7 * sila);

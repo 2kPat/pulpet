@@ -122,8 +122,12 @@ Dopinguję ultradźwiękami. Nikt nie słyszy, ale to ogłuszający doping!
 W bajkach myszy mówią i noszą kubraczki. Dla mnie to film dokumentalny.
 [film_straszny]
 Chowam ogonek, wąsiki też. Oglądam przez dziurkę w kartonie.
+Proszę przewinąć do miejsca, w którym ktoś włącza światło. Pip!
+Schowałam się w twoim rękawie. Powiedz rękawowi, kiedy będzie po wszystkim.
 [film_smieszny]
 Śmieję się tak piskliwie, że słyszą mnie tylko nietoperze.
+Pi-hi-hi! Zapisuję ten żart jako „żart, wersja ostateczna, naprawdę ostatnia”.
+Śmiałam się, aż serek wypadł mi z policzka. Zaraz, on był tam od wtorku?
 [film_nauka]
 Zapisuję w pamięci. Mam jej mało, za to jest bardzo szybka.
 [film_podroze]
@@ -141,6 +145,14 @@ Podkręcam obroty! Wentylator w kołowrotku już szumi!
 Przechodzę w tryb oszczędzania energii. Bardzo tu miło.
 Przy takiej melodii nawet ser dojrzewa ładniej.
 Wąsiki opadają do rytmu. Transfer spokoju zakończony.
+[piosenka_smutna]
+Cichutko pisnę i już będzie dobrze. Pii…
+Mała mysz, mały smutek. Ale mieści się tylko ledwo-ledwo.
+
 [piosenka_swieta]
 Lampki, dzwonki, okruszki piernika. Moja ulubiona aktualizacja roku!
 Mikołaj wchodzi kominem, ja szparą pod drzwiami. Fachowcy się szanują.
+[film_smutny]
+Pip… Podasz mi chusteczkę? Wystarczy rożek, reszta będzie na kołderkę.
+Oczka mi przeciekają. Proszę odsunąć klawiaturę, bo zrobię zwarcie.
+Nie smuć się, siedzę tuż obok. Mała jestem, ale pocieszam w pełnym rozmiarze.

@@ -153,6 +153,9 @@ impl Postac for Zwierzak {
             p.elipsa(x, 32.0, 27.0, 19.0, self.krem);
         }
     }
+    fn kolor_powieki(&self) -> Option<u32> {
+        self.grzywa.is_none().then_some(self.futro)
+    }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         if let Some(k) = self.oczy {
             super::kot::oczy(p, self.oczy(), z, [k; 2], CIEMNY, CIEMNY);

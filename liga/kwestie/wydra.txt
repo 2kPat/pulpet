@@ -32,9 +32,6 @@ Mistrzostwo! Wszyscy do wody, kto w ubraniu, ten też!
 Przegraliśmy, ale zjeżdżalnia jest czynna. Idziesz?
 Tamci wygrali mecz, ale to ja mam ciebie w drużynie.
 Kamyk mówi, że było blisko. Kamyk zna się na sporcie.
-[karta]
-Jako {postac} wyławiam „{karta}”! Śliska, ale moja!
-{postac} plus „{karta}” to mój skład marzeń!
 [przedmiot]
 Jako {postac} chowam pod pachę „{przedmiot}”. Obok kamyka.
 {postac} wchodzi na boisko, a ja podaję „{przedmiot}”!

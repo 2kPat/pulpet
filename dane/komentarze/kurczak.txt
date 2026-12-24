@@ -121,8 +121,12 @@ Kółka kręcą się same! A ja muszę przebierać nóżkami po kolei.
 Dawno, dawno temu? Czyli przedwczoraj, zanim się wyklułem?
 [film_straszny]
 Wchodzę ci pod rękaw. Tam jest jak w jajku i nic nie straszy.
+Chcę z powrotem do jajka! Kto ma klej do skorupki?!
+Zamknąłem oczka, a straszne dalej gra! Gdzie się to ścisza?
 [film_smieszny]
 Pi-pi-pi! Coś mi skacze w brzuszku! Czy tak wygląda śmiech?
+Śmieję się tak, że zgubiłem piórko! Moje jedyne!
+A dlaczego to jest śmieszne? Nieważne! Ha, ha, pi!
 [film_nauka]
 Zapamiętałem wszystko! Proszę powtórzyć od początku.
 [film_podroze]
@@ -140,6 +144,14 @@ Hop, hop! Zgubiłem rytm! Hop! Jest, siedział pod łapką!
 Brzmi jak mama, kiedy mówiła do mnie przez skorupkę.
 Cichutko ćwierkam, bo mi dobrze. Słyszysz? To do pary z muzyką.
 Oczka mi się zamykają, a piosenka trzyma mnie pod skrzydłem.
+[piosenka_smutna]
+Pi… Najmniejsze pi, jakie mam. Bo smutno.
+Chcę pod skrzydło. Czyjekolwiek. Byle do końca tej piosenki.
+
 [piosenka_swieta]
 Święta! A gdzie jajka? Nie te? To są jeszcze jakieś inne?
 Śnieg to taki puch, który zgubił swojego kurczaczka?
+[film_smutny]
+Pi… Coś mi kapie z oczek na puch. Dasz chusteczkę? Taką malutką.
+Czemu im smutno? Dajmy im ziarenko! Mnie ziarenko zawsze pomaga.
+Przyłóż mnie do policzka. Jestem ciepły i od tego smutek się topi.

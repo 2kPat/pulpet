@@ -121,8 +121,12 @@ Szybkie, błyszczące i nie pływa. Kapitan zostaje przy własnym kuprze.
 W bajkach kaczątko wyrasta na łabędzia. A co jest złego w kaczce?
 [film_straszny]
 Jedno oko zamykam, drugie zostaje na wachcie. Boję się więc w połowie.
+Potwór na horyzoncie! Cała wstecz, kwa! Czemu kanapa nie płynie?!
+Gęsia skórka? U kaczki?! To musi być naprawdę straszny film!
 [film_smieszny]
 Kwa, kwa, kwa! U nas tak brzmi śmiech. I alarm. I dzień dobry.
+Śmieję się, aż mi kuper podskakuje! Trzymajcie kuper!
+Kwa, ha, ha! Przez ten śmiech zgubiłam kurs i miskę!
 [film_nauka]
 Zapisuję w dzienniku pokładowym. O echu kwakania też coś powiedzą?
 [film_podroze]
@@ -140,6 +144,14 @@ Sztorm w głośnikach! Załoga tańczy, trzymać się relingu!
 Dryfuję z głową pod skrzydłem. Obudź mnie przy szuwarach.
 Spokojna jak staw o świcie, zanim ktoś kwaknie.
 Fala w lewo, fala w prawo… nawet groszek w misce się kołysze.
+[piosenka_smutna]
+Zwykle spływa po mnie jak po kaczce. Ta nie spłynęła.
+Kwa… Ciche kwa. Takie na smutno.
+
 [piosenka_swieta]
 Staw zamarzł, a nóżki nie marzną. Tańczymy na lodzie!
 Zimą przylatują do nas kaczki z północy. Zagrajmy im to na powitanie!
+[film_smutny]
+Chusteczka na pokład! Kapitan ma mokry dziób!
+Kwaaa… Wpłynęliśmy w smutną część. Trzymaj mnie za skrzydło.
+Dziób do góry, załogo! Po każdym sztormie ktoś znajduje groszek.

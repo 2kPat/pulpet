@@ -101,3 +101,46 @@ Tup w lewo, tup w prawo, rawr na środku!
 Za moich czasów ryło się w skale, a ty tak szybko! O czym to będzie?
 Rawr! Piszesz o dinozaurach? Jeśli nie, to czy znajdzie się miejsce na jednego?
 Te klawisze tupią jak stado triceratopsów! Dokąd biegnie ta historia?
+[spada]
+Uwaga, meteoryt! To znaczy ja!
+Rawrrr! Nie mam skrzydeł, mam rączki!
+[pierwszy_raz]
+Rawr, czyli dzień dobry. {imie}, dinozaur. Chętnie pomogę i dotrzymam towarzystwa. Nie gryzę, słowo dinozaura.
+Dzień dobry! Jestem dinozaurem, ale małym i miłym. Pomogę, w czym dosięgnę, i chętnie posiedzę obok.
+[laduje]
+Bum! Ups. Ostatnim razem po czymś takim wyginęliśmy. Wszyscy cali?
+Czułem, że coś spada z nieba! Rozglądam się, rozglądam, a to ja.
+O, człowiek! Nie spodziewałem się. Spodziewałem się paproci.
+Podparłem się rączkami. Nic to nie dało, ale ładnie wyglądało.
+[laduje_lubi]
+Machałem do ciebie całą drogę! Nie było widać? To przez te krótkie rączki.
+Tak się cieszę, że aż mi płyty na plecach klaszczą! Klap, klap!
+RAWR! To było „tęskniłem”, tylko z rozpędu wyszło za głośno.
+[laduje_zly]
+Mój foch jest wielki jak diplodok. A ja pod nim taki malutki. Pomachasz mi?
+Gniewam się od jury i zamierzam do samej kredy. Chyba że będzie sałata.
+[za_ikonka]
+Rawr! Idę za ikonkę udawać paproć. Znajdź paproć, która się śmieje!
+Wcisnę się za ikonkę. Ogon pewnie zostanie na środku. Poszukaj reszty!
+[pyta_kolega]
+Ostatniego kolegę widziałem w jurze. Zaprosimy na ekran jakiegoś nowego zwierzaka?
+Rawr! A gdyby tupały tu dwa zwierzaki zamiast jednego? Zaprosimy kogoś?
+[czyta_start]
+O, znaczki na skale! To znaczy na ekranie. Zaraz odczytam.
+Co tu wyryli? Nosek bliżej, oczka węziej i czytam!
+[czyta_wie]
+{slowo}! Rawr! Mózg mam jak orzeszek, ale jaki sprytny!
+{slowo}! Za moich czasów nie było szkoły, więc to czysty talent.
+Przeczytałem {slowo} i nic przy tym nie wyginęło! Świetny dzień.
+[czyta_nie_wie]
+{slowo}? W jurze tego nie było. Były paprocie, błoto i wujek.
+{slowo}… Czy to spada z nieba? Nie? To już to lubię.
+Przeczytałem {slowo} i dalej nic. Kiedyś wystarczyło znać „rawr”.
+[na_tak]
+RAWR, RAWR, hura! Aż mi paproć wypadła z pyszczka!
+Tupię z radości! Trzymaj kubek!
+Hura! Przybij piątkę! Niżej. Jeszcze niżej. O, tu!
+[na_nie]
+Dobra! Jako dinozaur przeżyłem już gorsze rzeczy.
+Rawr, nie ma sprawy. Idę poskubać paproć.
+W porządku! Odpowiedź przyjęta i odciśnięta w błocie.

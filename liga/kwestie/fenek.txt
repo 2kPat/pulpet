@@ -40,10 +40,6 @@ Pierwsza herbata bywa gorzka, druga jest słodsza. Z meczami tak samo.
 Ten smutek waży więcej niż ja. Ale swoją połowę chętnie poniosę.
 Przyłóż ucho. Słyszysz? To następny mecz. Brzmi dużo lepiej.
 
-[karta]
-Jako {postac} biorę „{karta}”. Szeleści najładniej z całej talii.
-Przyłożyłem ucho do kart. {postac} i „{karta}” grają na jedną nutę.
-
 [przedmiot]
 {postac}? Oba uszy wskazują mi „{przedmiot}”. A rzadko są zgodne.
 Na targu lubię się targować. Ale jako {postac} biorę „{przedmiot}” od ręki.

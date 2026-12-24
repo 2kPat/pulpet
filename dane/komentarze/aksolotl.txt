@@ -121,8 +121,12 @@ Czy „brum” to po naszemu „bul”, tylko na kółkach?
 Nigdy nie dorosnę, więc bajki mam na zawsze. Zazdrościsz?
 [film_straszny]
 Boję się, a nie mam czym zamknąć oczu! Zasłonisz mi je?
+Czemu on tam idzie?! A czemu sam?! A czemu ja dalej patrzę?!
+Gdyby to coś mnie zjadło, zachowaj jedną łapkę. Reszta odrośnie!
 [film_smieszny]
 Nie poznasz, czy się śmieję, bo zawsze tak wyglądam. Podpowiem: tak!
+Hihihi, bąbelki poszły mi skrzelami! Też tak masz, że śmiech łaskocze w szyję?
+Jeszcze raz to miejsce! A czemu to śmieszne? Nie mów, bo przestanie!
 [film_nauka]
 Ciekawe, czy powiedzą, skąd moja łapka wie, że ma być łapką.
 [film_podroze]
@@ -140,6 +144,14 @@ A można tańczyć i pytać naraz? Można? A szybciej?
 Wszystko faluje. Nawet plastikowa roślinka się wzruszyła.
 Unoszę się i nie wiem, czy to woda, czy melodia.
 Tak brzmi dno, kiedy wszyscy śpią z otwartymi oczami.
+[piosenka_smutna]
+Płaczę pod wodą, więc nikt nie zauważy. Bul… bul…
+Nóżka mi odrośnie. Serduszko po tej piosence trochę dłużej.
+
 [piosenka_swieta]
 Śnieg to pokruszona woda, prawda? Zaśpiewajmy, to się sklei!
 Choinka to roślinka z kolorowymi bąbelkami! Kto je tam tak równo wydmuchał?
+[film_smutny]
+Czy ja płaczę? W wodzie tego nie widać. Podasz mi chusteczkę? Najlepiej nieprzemakalną!
+Jemu jest smutno, a mój pyszczek dalej się uśmiecha. Przepraszam, panie z filmu!
+Przytulmy się do ekranu. Może on to poczuje po drugiej stronie?

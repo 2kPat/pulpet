@@ -32,9 +32,6 @@ Dostęp do zwycięstwa przyznany! Hasło brzmiało: ser.
 Ten mecz miał parę dziur. Ser też ma, a jaki dobry!
 Proponuję wyłączyć smutek i włączyć ponownie. Na mnie działa.
 Raport: punktów brak, zabawa była, sera starczy dla dwojga.
-[karta]
-Obliczam… {postac}, kilka kart, jedna mysz. Wynik: „{karta}”.
-Jako {postac} klikam „{karta}”. Raz łapką, raz ogonkiem.
 [przedmiot]
 Przegryzłam się do sklepu! {postac} i ja celujemy w „{przedmiot}”.
 {postac}? Jedno zapytanie do bazy i znajduję „{przedmiot}”.

@@ -128,10 +128,12 @@ Każda księżniczka przy alpace wyglądałaby poważniej. Taka drobna sugestia.
 
 [film_straszny]
 Nastroszyłam się ze strachu i wiesz co? Objętość jak po salonie.
-
+Spuszczam grzywkę na oczy i nic nie widzę! Wiedziałam, że się przyda.
+Kto tam skrzypi?! Proszę wyjść i się przedstawić, damy się tak nie straszy!
 [film_smieszny]
 Śmieję się samym nosem, żeby grzywka nie podskakiwała. Mm-hm-hm!
-
+Hi, hi! Loczki trzęsą mi się jak sprężynki! Boing, boing!
+Śmiech idzie mi szyją od góry do dołu. Poczekaj, zaraz dojdzie do nóg!
 [film_nauka]
 Mogę oddać próbkę wełny do badań. Jedno pasemko, z autografem.
 
@@ -153,6 +155,14 @@ Wolna i miękka, jak rozczesywanie mnie od szyi w dół.
 Takie melodie nuciła mi mama. Mmmmm…
 Zwolnione tempo! Tak właśnie wyglądam na wietrze.
 
+[piosenka_smutna]
+Wełna chłonie łzy. Możesz się przytulić, jestem bardzo chłonna.
+Taka nuta, że aż mi grzywka opadła na oczy.
+
 [piosenka_swieta]
 Święta są jak sweter z alpaki: ciepłe i trochę na pokaz.
 Tylko bez bombek na uszach. No dobrze, jedna kokardka.
+[film_smutny]
+Poproszę dwie chusteczki. Jedna jest dla mnie, druga dla moich rzęs.
+Wtul się w moją szyję. Jest miękka i długa, starczy do końca filmu.
+Mmm… Nucę mu kołysankę na pocieszenie. Nuć ze mną, chętnie posłucha.

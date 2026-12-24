@@ -40,10 +40,6 @@ A przegrana ma bąbelki? Nie? To dmuchnę jej kilka. Bul, bul. I już milsza.
 Chodź do zameczku na dnie. Tam jeszcze nikt nigdy nie przegrał.
 A czy przegrana zniknie, jeśli nikt na nią nie patrzy? Popatrz na mnie!
 
-[karta]
-Jako {postac} biorę „{karta}”. A dlaczego? Bo skrzelka mi przytaknęły!
-Kart jest mniej niż moich paluszków! {postac}? Wszystkie wskazują „{karta}”.
-
 [przedmiot]
 Jako {postac} biorę „{przedmiot}”. A bąbelki też tu sprzedają?
 {postac}? Przyklejam się do szyby sklepu, a za szybą „{przedmiot}”!

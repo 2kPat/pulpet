@@ -10,6 +10,7 @@ use crate::{
     teksty::{self, OGOLNE, Worki, ZARTY},
     charakter::{Charakter, charakter},
     ustawienia::Ustawienia,
+    usposobienie::Typ,
 };
 #[path = "zima.rs"]
 mod zima;
@@ -21,12 +22,18 @@ pub mod para;
 pub mod seans;
 #[path = "wyciaga.rs"]
 mod wyciaga;
+#[path = "skrytki.rs"]
+mod skrytki;
 #[path = "maluje.rs"]
 pub mod maluje;
 #[path = "przeszkody.rs"]
 pub mod przeszkody;
 #[path = "jazda.rs"]
 mod jazda;
+#[path = "niebo.rs"]
+mod niebo;
+#[path = "literuje.rs"]
+mod literuje;
 use std::f32::consts::{PI, TAU};
 use tiny_skia::{Pixmap, PixmapPaint, Transform};
 
@@ -60,15 +67,41 @@ pub struct Okno {
 pub struct Ikona {
     pub id: usize,
     pub srodek: P,
+    /// Ile wolnego miejsca ma po lewej i po prawej, zanim trafi na inną ikonę.
+    pub wolne: (f32, f32),
+}
+/// Ikona pulpitu, za którą da się schować: miejsce jej obrazka na ekranie i jego nieprzezroczystość piksel po pikselu.
+#[derive(Clone, Debug)]
+pub struct Skrytka {
+    pub r: Prostokat,
+    /// Pusta, gdy kształtu nie znamy.
+    pub maska: Vec<u8>,
 }
 /// Wszystko, co zwierzak może zrobić z komputerem.
 pub trait Swiat {
+    /// Od wierzchu do spodu.
     fn okna(&mut self) -> Vec<Okno>;
     fn ustaw_okno(&mut self, id: isize, x: f32, y: f32);
     fn minimalizuj(&mut self, id: isize);
     fn ikony(&mut self) -> Vec<Ikona>;
     fn ustaw_ikone(&mut self, id: usize, srodek: P);
+    /// Poprzestawiał już tyle, że pora posprzątać.
+    fn dosc_ikon(&self) -> bool {
+        false
+    }
     fn ustaw_kursor(&mut self, p: P);
+    /// Wszystkie ikony pulpitu, także te pod oknami. Czyta w tle: `None` znaczy „zapytaj za chwilę”.
+    fn skrytki(&mut self, _z_obrazkami: bool) -> Option<Vec<Skrytka>> {
+        Some(vec![])
+    }
+    /// Czy w tym punkcie widać pulpit, a nie jakieś okno. `None`: leży tam coś naszego, więc nie wiadomo.
+    fn widac_pulpit(&mut self, _: P) -> Option<bool> {
+        Some(true)
+    }
+    /// Lewy przycisk został właśnie wciśnięty, także poza zwierzakiem.
+    fn klik(&mut self) -> bool {
+        false
+    }
 }
 /// Co widać w tej chwili.
 pub struct Wejscie {
@@ -129,6 +162,8 @@ enum Po {
 enum Stan {
     Stoi,
     Siedzi,
+    /// Literuje słowo z ekranu.
+    Czyta,
     Spi,
     Idzie { cel: P, bieg: bool, po: Po },
     Trik(Trik),
@@ -137,6 +172,8 @@ enum Stan {
     Laser,
     Trzymany,
     Laduje,
+    /// Start programu: za ile sekund, gdzie wyląduje i gdzie jest góra ekranu; szczegóły w `niebo`.
+    ZNieba { za: f32, cel: P, gora: f32 },
     TrzymaKursor { v: P, ostatni: P, opor: f32 },
     Ciagnie { co: Ciagane, kier: f32, droga: f32, razem: f32, pcha: bool },
     Wciska { id: isize, zrobione: bool },
@@ -243,14 +280,33 @@ impl NaEkranie {
     }
 }
 
+#[derive(Default)]
 pub struct Dymek {
     pub tekst: String,
     pub zostalo: f32,
     pub wiek: f32,
     pub nr: u32,
     /// Przypomnienie: czeka, aż ktoś wróci do komputera, i nic go nie zagaduje.
-    wazny: bool,
+    pub wazny: bool,
+    /// Przedmioty z obrazkami, pokazane zamiast samego tekstu.
+    pub karta: Option<Box<crate::dymek::Karta>>,
+    /// Pod pytaniem są przyciski „Tak” i „Nie”.
+    pub pyta: bool,
+    /// Zamiast „Tak” i „Nie” są „Zostaw” i „Zamknij”.
+    pub pewnosc: bool,
+    /// Co właśnie sprawdza przy komputerze i co z tego wyszło.
+    pub lista: Vec<crate::dymek::lista::Wiersz>,
+    /// Literowane słowo: tyle liter już widać.
+    pub litery: Option<usize>,
 }
+impl Dymek {
+    /// Ktoś ma to przeczytać albo kliknąć, więc zwierzak nie ucieka i nie zagaduje.
+    pub fn czeka(&self) -> bool {
+        self.pyta || !self.lista.is_empty()
+    }
+}
+/// Tyle sekund wisi pytanie, zanim zwierzak machnie łapką.
+const CZAS_NA_ODPOWIEDZ: f32 = 25.0;
 
 pub struct Silnik {
     pub g: &'static Gatunek,
@@ -293,8 +349,12 @@ pub struct Silnik {
     /// Ile razy ostatnio oberwał; z czasem zapomina.
     trafienia: f32,
     /// 1 = bardzo zły, 0 = w dobrym humorze.
-    gniew: f32,
+    pub gniew: f32,
     po_strachu: f32,
+    /// Kwestia, którą powie zaraz po wylądowaniu.
+    powitanie: Option<&'static str>,
+    /// Pierwsze uruchomienie w życiu: po powitaniu podpowie, jak otworzyć menu.
+    pub nowy_dom: bool,
     w_locie: bool,
     po_sniegu: f32,
     /// Po ilu sekundach narysować następną klatkę.
@@ -329,8 +389,12 @@ pub struct Silnik {
     do_gadania: f32,
     od_uwagi: f32,
     foch: f32,
+    /// Ile jeszcze sekund zachowuje się na opak.
+    na_opak: f32,
     po_kursorze: f32,
     po_oknie: f32,
+    po_ikonie: f32,
+    czytane: literuje::Czytane,
     byl_nieobecny: bool,
     /// Dźwięki, które słychać przy tym, co robi.
     pub sluch: sluch::Sluch,
@@ -366,6 +430,8 @@ const CZAS_SPADKU: f32 = 0.13;
 
 /// Ile pikseli szarpania trzeba, żeby odebrać kursor.
 const MOC_CHWYTU: f32 = 2600.0;
+/// Jak często odzywa się zdaniem swojego usposobienia zamiast zdania gatunku.
+const Z_CHARAKTEREM: f32 = 0.4;
 
 fn los(a: f32, b: f32) -> f32 {
     a + (b - a) * fastrand::f32()
@@ -411,6 +477,8 @@ impl Silnik {
             trafienia: 0.0,
             gniew: 0.0,
             po_strachu: 5.0,
+            powitanie: None,
+            nowy_dom: false,
             w_locie: false,
             po_sniegu: 25.0,
             tempo_klatek: 0.016,
@@ -440,8 +508,11 @@ impl Silnik {
             do_gadania: 45.0,
             od_uwagi: 0.0,
             foch: 0.0,
+            na_opak: 0.0,
             po_kursorze: 40.0,
             po_oknie: 120.0,
+            po_ikonie: los(600.0, 2400.0),
+            czytane: Default::default(),
             byl_nieobecny: false,
             sluch: Default::default(),
             zabawy: Default::default(),
@@ -469,6 +540,7 @@ impl Silnik {
         let przebrany = ust.stroj != self.ust.stroj || ust.odmiana() != self.ust.odmiana();
         let na_czym = |s: &Stroj| s.do_jazdy().then_some(s.jakie[STOPY].0);
         let nowe_buty = na_czym(&ust.stroj).filter(|_| na_czym(&ust.stroj) != na_czym(&self.ust.stroj));
+        let dosc_sniegu = self.ust.zabawy_na_sniegu && !ust.zabawy_na_sniegu;
         self.ust = ust;
         self.g = gatunki::znajdz(&self.ust.gatunek).unwrap_or(self.g);
         self.ustaw_skale(dpi);
@@ -478,6 +550,7 @@ impl Silnik {
             self.w_pysku = None;
             (self.foch, self.gniew, self.trafienia, self.odwet) = (0.0, 0.0, 0.0, false);
             self.od_uwagi = 0.0;
+            self.nowy_w_pulapce();
             self.zacznij(Stan::Trik(Trik::Podskoki), 1.2);
             self.powiedz("powitanie");
         } else if przebrany && !self.w_domku() {
@@ -491,6 +564,10 @@ impl Silnik {
         if !self.ma_domek() && self.w_domku() {
             self.wyjdz_z_domku();
         }
+        // Inne zabawy kończą się za chwilę same, a sprzątanie całego ekranu trwa kilka minut.
+        if dosc_sniegu && std::mem::take(&mut self.odsniezanie) > 0.0 && matches!(self.stan, Stan::Odsnieza { .. } | Stan::Idzie { po: Po::Odsniez(_), .. }) {
+            self.zacznij(Stan::Siedzi, 3.0);
+        }
         if self.ust.cisza || self.ust.ukryty {
             self.odloz_obrazek();
         }
@@ -503,17 +580,30 @@ impl Silnik {
         o[self.ust.odmiana().min(o.len() - 1)].1
     }
     pub fn charakter(&self) -> Charakter {
+        charakter(self.g.id, self.rasa())
+    }
+    /// Bez humorów wszystkie zwierzaki mają zwykłą minę.
+    pub fn usposobienie(&self) -> Typ {
+        if self.ust.emocje { self.charakter().typ } else { Typ::Zwykly }
+    }
+    fn wypowiedz_z_charakterem(&mut self, sekcja: &str) -> Option<&'static str> {
+        let s = format!("{}/{sekcja}", self.usposobienie().id());
+        teksty::losuj(&mut self.worki, &format!("usposobienia/{s}"), &teksty::sekcja(teksty::USPOSOBIENIA, &s))
+    }
+    fn rasa(&self) -> &'static str {
         let o = self.g.odmiany;
-        charakter(self.g.id, o[self.ust.odmiana().min(o.len() - 1)].0)
+        o[self.ust.odmiana().min(o.len() - 1)].0
+    }
+    pub fn je(&self) -> &'static [Rzecz] {
+        self.g.je(self.ust.odmiana())
     }
     /// Kwestia pasująca tylko do tej rasy; false, gdy żadnej nie ma.
     fn powiedz_po_swojemu(&mut self) -> bool {
-        let o = self.g.odmiany;
-        let sekcja = format!("{}/{}", self.g.id, o[self.ust.odmiana().min(o.len() - 1)].0);
+        let sekcja = format!("{}/{}", self.g.id, self.rasa());
         let t = teksty::losuj(&mut self.worki, &format!("rasy/{sekcja}"), &teksty::sekcja(teksty::RASY, &sekcja));
         t.map(|t| self.mow(t)).is_some()
     }
-    fn ma_domek(&self) -> bool {
+    pub fn ma_domek(&self) -> bool {
         self.ust.domek && !self.zwiniety
     }
     /// Zwija albo rozwija sam domek; lokator wychodzi na zewnątrz.
@@ -574,6 +664,10 @@ impl Silnik {
         if self.stan == Stan::Lepi && s != Stan::Lepi {
             self.balwan = 1.0;
         }
+        // Zawołany, zanim spadł, zjawia się od razu na ekranie.
+        if matches!(self.stan, Stan::ZNieba { .. }) && !matches!(s, Stan::ZNieba { .. }) {
+            (self.x, self.y) = self.w_ekranie((self.x, self.y));
+        }
         self.stan = s;
         self.t = 0.0;
         self.dl = dl;
@@ -591,6 +685,7 @@ impl Silnik {
         if matches!(self.stan, Stan::Idzie { .. } | Stan::TrzymaKursor { .. } | Stan::Ciagnie { .. } | Stan::Wciska { .. }) {
             self.zacznij(Stan::Siedzi, 3.0);
         }
+        self.zza_ikony();
         self.zabierz_obrazek();
     }
     fn wyjdz_z_domku(&mut self) {
@@ -617,7 +712,18 @@ impl Silnik {
             self.kolejka.insert(0, (d.tekst, true));
         }
         self.nr_dymka += 1;
-        self.dymek = Some(Dymek { zostalo: sekund, wiek: 0.0, nr: self.nr_dymka, tekst, wazny: true });
+        self.dymek = Some(Dymek { zostalo: sekund, wiek: 0.0, nr: self.nr_dymka, tekst, wazny: true, ..Default::default() });
+        self.nr_dymka
+    }
+    /// Dymek pomocy przy komputerze; zwraca jego numer. Nie przerywa jedzenia ani filmu, a przerwane przypomnienie wraca po nim.
+    pub fn pokaz_dymek(&mut self, d: Dymek) -> u32 {
+        self.wyjdz_z_domku();
+        self.poczekaj();
+        if let Some(d) = self.dymek.take().filter(|d| d.wazny) {
+            self.kolejka.insert(0, (d.tekst, true));
+        }
+        self.nr_dymka += 1;
+        self.dymek = Some(Dymek { nr: self.nr_dymka, ..d });
         self.nr_dymka
     }
     pub fn przypomnij(&mut self, tekst: String) {
@@ -626,7 +732,7 @@ impl Silnik {
     fn mow_tak(&mut self, tekst: String, wazny: bool) {
         let nazwa = if self.ust.imie.trim().is_empty() { self.g.nazwa } else { self.ust.imie.trim() };
         let tekst = tekst.replace("{imie}", nazwa);
-        if self.dymek.as_ref().is_some_and(|d| d.wiek < 1.2 && !d.slowa() || d.wazny) {
+        if self.dymek.as_ref().is_some_and(|d| d.wiek < 1.2 && !d.slowa() || d.wazny || d.czeka()) {
             // Przypomnienia idą przodem i żadne nie przepada; zwykłe gadanie najwyżej trzy naprzód.
             let wazne = self.kolejka.iter().filter(|k| k.1).count();
             if wazny {
@@ -638,14 +744,31 @@ impl Silnik {
             return;
         }
         self.nr_dymka += 1;
-        self.dymek = Some(Dymek { zostalo: 2.6 + tekst.chars().count() as f32 * 0.062, wiek: 0.0, nr: self.nr_dymka, tekst, wazny });
+        self.dymek = Some(Dymek { zostalo: 2.6 + tekst.chars().count() as f32 * 0.062, wiek: 0.0, nr: self.nr_dymka, tekst, wazny, ..Default::default() });
     }
     /// Kwestia gatunku z podanej sekcji.
     pub fn powiedz(&mut self, sekcja: &str) {
-        let lista = teksty::sekcja(self.g.kwestie, sekcja);
-        if let Some(t) = teksty::losuj(&mut self.worki, &format!("{}/{sekcja}", self.g.id), &lista) {
+        let t = self.wypowiedz(sekcja);
+        if !t.is_empty() {
             self.mow(t);
         }
+    }
+    /// Kwestia rasy, a gdy ta nic własnego na ten temat nie ma, całego gatunku.
+    pub fn wypowiedz(&mut self, sekcja: &str) -> &'static str {
+        if fastrand::f32() < Z_CHARAKTEREM && let Some(t) = self.wypowiedz_z_charakterem(sekcja) {
+            return t;
+        }
+        let rasy = format!("{}/{}/{sekcja}", self.g.id, self.rasa());
+        let swoje = teksty::sekcja(teksty::RASY, &rasy);
+        if swoje.is_empty() {
+            return teksty::losuj(&mut self.worki, &format!("{}/{sekcja}", self.g.id), &teksty::sekcja(self.g.kwestie, sekcja)).unwrap_or_default();
+        }
+        teksty::losuj(&mut self.worki, &format!("rasy/{rasy}"), &swoje).unwrap_or_default()
+    }
+    /// Mina po odpowiedzi na pytanie.
+    pub fn odpowiedziano(&mut self, dobrze: bool) {
+        self.od_uwagi = 0.0;
+        if dobrze { self.zacznij(Stan::Trik(Trik::Podskoki), 1.3) } else { self.zacznij(Stan::Siedzi, 4.0) }
     }
     pub fn ogolne(&mut self, sekcja: &str, ile: &str) -> String {
         let lista = teksty::sekcja(OGOLNE, sekcja);
@@ -778,6 +901,10 @@ impl Silnik {
         self.daj(Rzecz::Sniezka, Some(Zabawa::Turla));
     }
     pub fn ulep_balwana(&mut self) {
+        // Ponowne kliknięcie nie zaczyna lepienia od nowa.
+        if matches!(self.stan, Stan::Lepi | Stan::Idzie { po: Po::Balwan, .. }) {
+            return;
+        }
         if self.uwaga(1.0) {
             self.zwiniety = false;
             self.wyjdz_z_domku();
@@ -807,10 +934,9 @@ impl Silnik {
         for _ in 0..14 {
             self.znak(Znak::Snieg, los(90.0, 170.0), los(80.0, 140.0));
         }
-        self.trafienia = (self.trafienia + 1.0).min(6.0);
-        // Uparty ma dość po drugiej śnieżce, łagodny dopiero po czwartej.
-        let upor = self.charakter().upor;
-        let ponad = if self.ust.emocje { self.trafienia.ceil() as i32 - if upor > 1.2 { 2 } else if upor < 0.8 { 4 } else { 3 } } else { -1 };
+        let (upor, cierpliwosc) = (self.charakter().upor, self.charakter().cierpliwosc());
+        self.trafienia = (self.trafienia + 1.0).min(cierpliwosc as f32 + 3.0);
+        let ponad = if self.ust.emocje { self.trafienia.ceil() as i32 - cierpliwosc } else { -1 };
         self.odwet = ponad < 2;
         let sekcja = if ponad < 0 && self.foch <= 0.0 {
             self.odruch();
@@ -830,13 +956,19 @@ impl Silnik {
                 "oberwanie_foch"
             }
         };
-        let t = self.ogolne(sekcja, "");
+        if sekcja != "oberwanie" {
+            // Złość od razu, a nie po wesołych zdaniach z poprzednich śnieżek; przypomnienia zostają.
+            self.kolejka.retain(|k| k.1);
+            self.dymek.take_if(|d| !d.wazny && !d.czeka());
+        }
+        let swoje = if sekcja == "oberwanie" && fastrand::bool() { self.wypowiedz_z_charakterem("sniezka") } else { None };
+        let t = swoje.map(String::from).unwrap_or_else(|| self.ogolne(sekcja, ""));
         self.mow(t);
     }
     /// Idzie do zebranego śniegu i toczy kulę. Zwraca false, gdy śniegu jest za mało.
     pub fn tocz_kule(&mut self) -> bool {
         let s = self.s;
-        let miejsca: Vec<(f32, f32, f32)> = self.pokrywy.iter().filter(|w| w.do_toczenia() && w.x1 - w.x0 > 620.0 * s).map(|w| (w.x0 + 80.0 * s, w.x1 - 80.0 * s, w.y)).collect();
+        let miejsca: Vec<(f32, f32, f32)> = self.pokrywy.iter().filter(|w| !w.zaslonieta && w.do_toczenia() && w.x1 - w.x0 > 620.0 * s).map(|w| (w.x0 + 80.0 * s, w.x1 - 80.0 * s, w.y)).collect();
         let Some(&(x0, x1, y)) = miejsca.iter().min_by(|a, b| {
             let d = |m: &(f32, f32, f32)| odl((self.x, self.y), (self.x.clamp(m.0, m.1), m.2)) * if fastrand::bool() { 1.0 } else { 0.4 };
             d(a).total_cmp(&d(b))
@@ -893,11 +1025,26 @@ impl Silnik {
             self.do_domku();
         }
     }
+    /// Czy okno naprawdę widać: cały pasek tytułu i co najmniej połowa reszty nie leży pod innym oknem.
+    pub fn widac(&self, okna: &[Okno], i: usize) -> bool {
+        let r = okna[i].r;
+        let odkryte = |y: f32| {
+            let punkty = (0..8).map(move |x| (r.x0 + (r.x1 - r.x0) * (x as f32 + 0.5) / 8.0, y)).filter(|p| self.ekrany.iter().any(|e| e.zawiera(*p)));
+            punkty.map(|p| !okna[..i].iter().any(|n| n.r.zawiera(p))).collect::<Vec<_>>()
+        };
+        let pasek = odkryte(r.y0 + 18.0);
+        let reszta: Vec<_> = (1..6).flat_map(|y| odkryte(r.y0 + (r.y1 - r.y0) * y as f32 / 6.0)).collect();
+        !pasek.is_empty() && pasek.iter().all(|o| *o) && reszta.iter().filter(|o| **o).count() * 2 >= reszta.len()
+    }
+    pub(super) fn widoczne_okna(&self, sw: &mut dyn Swiat) -> Vec<Okno> {
+        let okna = sw.okna();
+        (0..okna.len()).filter(|i| self.widac(&okna, *i)).map(|i| okna[i].clone()).collect()
+    }
     pub fn przeciagnij_okno(&mut self, sw: &mut dyn Swiat, samo: bool) -> bool {
         self.po_oknie = los(150.0, 420.0);
         self.psota = samo;
         // Sam z siebie nie rusza okna, w którym ktoś pracuje.
-        let okna: Vec<_> = sw.okna().into_iter().filter(|o| !o.powiekszone && !(samo && o.aktywne)).collect();
+        let okna: Vec<_> = self.widoczne_okna(sw).into_iter().filter(|o| !o.powiekszone && !(samo && o.aktywne)).collect();
         let mozliwe = okna.iter().take(if samo { 4 } else { 1 }).filter_map(|o| {
             let e = self.ekran_przy(((o.r.x0 + o.r.x1) / 2.0, o.r.y0 + 20.0));
             // Ciągnie w stronę, gdzie jest więcej miejsca.
@@ -924,14 +1071,14 @@ impl Silnik {
     }
     /// Gdzie postawić łapki, żeby pyszczek (albo czoło) dotykał krawędzi na danej wysokości.
     fn gdzie_stanac(&self, krawedz: f32, wysokosc: f32, przodem: f32, pcha: bool) -> P {
-        let m = miejsce_pyska(self.postac(), &Poza::default());
+        let m = miejsce_pyska(self.postac(), &Poza { typ: self.poza.typ, ..Default::default() });
         let zasieg = if pcha { 60.0 } else { m.0 - OS + 3.0 };
         (krawedz - przodem * zasieg * self.s, wysokosc + (ZIEMIA - m.1) * self.s)
     }
     pub fn zminimalizuj_okno(&mut self, sw: &mut dyn Swiat, samo: bool) -> bool {
         self.po_oknie = los(200.0, 500.0);
         self.psota = samo;
-        let okna = sw.okna();
+        let okna = self.widoczne_okna(sw);
         // Sam z siebie nie rusza okna, w którym ktoś pracuje.
         let Some(o) = okna.iter().find(|o| !samo || !o.aktywne) else { return false };
         let cel = (o.r.x1 - 150.0 * self.s, o.r.y0 + 95.0 * self.s);
@@ -940,16 +1087,42 @@ impl Silnik {
     }
     pub fn przeciagnij_ikone(&mut self, sw: &mut dyn Swiat) -> bool {
         self.po_oknie = los(150.0, 420.0);
-        let ikony = sw.ikony();
-        let Some(i) = fastrand::choice(&ikony) else { return false };
-        let e = self.ekran_przy(i.srodek);
-        let (lewo, prawo) = (i.srodek.0 - e.x0, e.x1 - i.srodek.0);
-        let kier = if lewo > prawo { -1.0 } else { 1.0 };
-        let pcha = self.woli_pchac() && lewo.min(prawo) > 150.0 * self.s;
-        let krawedz = i.srodek.0 + if pcha { -kier } else { kier } * 30.0;
-        let cel = self.gdzie_stanac(krawedz, i.srodek.1, if pcha { kier } else { -kier }, pcha);
-        self.zacznij(Stan::Idzie { cel, bieg: false, po: Po::Ciagnij(Ciagane::Ikona(i.id, i.srodek), kier * los(90.0, 260.0), pcha) }, 25.0);
+        // Zajętych miejsc nie tyka: Windows zepchnąłby stamtąd inne ikony.
+        let drogi: Vec<_> = sw
+            .ikony()
+            .into_iter()
+            .flat_map(|i| {
+                let e = self.ekran_przy(i.srodek);
+                let (lewo, prawo) = (i.srodek.0 - e.x0, e.x1 - i.srodek.0);
+                [(-1.0, i.wolne.0.min(lewo - 60.0)), (1.0, i.wolne.1.min(prawo - 60.0))].map(|(kier, ile)| (i.id, i.srodek, lewo.min(prawo), kier, ile))
+            })
+            .filter(|d| d.4 >= 110.0)
+            .collect();
+        let Some((id, srodek, brzeg, kier, wolne)) = fastrand::choice(drogi) else { return false };
+        let pcha = self.woli_pchac() && brzeg > 150.0 * self.s;
+        let krawedz = srodek.0 + if pcha { -kier } else { kier } * 30.0;
+        let cel = self.gdzie_stanac(krawedz, srodek.1, if pcha { kier } else { -kier }, pcha);
+        self.zacznij(Stan::Idzie { cel, bieg: false, po: Po::Ciagnij(Ciagane::Ikona(id, srodek), kier * los(110.0, 260.0).min(wolne), pcha) }, 25.0);
         true
+    }
+    pub fn ciagnie_ikone(&self) -> bool {
+        matches!(self.stan, Stan::Ciagnie { co: Ciagane::Ikona(..), .. })
+    }
+    /// Puszcza ikonę, którą właśnie ciągnie.
+    pub fn zostaw_ikone(&mut self) {
+        if self.ciagnie_ikone() {
+            self.zacznij(Stan::Siedzi, 2.0);
+        }
+    }
+    /// Pyta o coś; w dymku są przyciski „Tak” i „Nie”. Zwraca numer dymka.
+    pub fn zapytaj(&mut self, tekst: String) -> u32 {
+        self.wyjdz_z_domku();
+        self.zacznij(Stan::Siedzi, CZAS_NA_ODPOWIEDZ);
+        self.mow(tekst);
+        if let Some(d) = &mut self.dymek {
+            (d.zostalo, d.pyta) = (CZAS_NA_ODPOWIEDZ, true);
+        }
+        self.nr_dymka
     }
 
     // ---------- Mysz na zwierzaku ----------
@@ -1031,7 +1204,8 @@ impl Silnik {
     /// Odłączony monitor: wraca na najbliższy widoczny ekran.
     pub fn wroc_na_ekran(&mut self) {
         let p = self.w_ekranie((self.x, self.y));
-        if self.stan != Stan::Trzymany && odl(p, (self.x, self.y)) > 260.0 * self.s {
+        // Kto dopiero spada z nieba, jest poza ekranem celowo.
+        if !matches!(self.stan, Stan::Trzymany | Stan::ZNieba { .. }) && odl(p, (self.x, self.y)) > 260.0 * self.s {
             (self.x, self.y) = p;
         }
     }
@@ -1073,6 +1247,7 @@ impl Silnik {
     pub fn krok(&mut self, we: &Wejscie, sw: &mut dyn Swiat) {
         let dt = we.dt.min(0.1);
         if self.ekrany != we.ekrany {
+            self.zza_ikony();
             self.zabierz_obrazek();
             self.ekrany.clone_from(&we.ekrany);
         }
@@ -1083,12 +1258,22 @@ impl Silnik {
         }
         self.kursor = we.kursor;
         self.t += dt;
+        self.na_opak = (self.na_opak - dt).max(0.0);
+        let typ = self.usposobienie();
+        let typ = if self.na_opak > 0.0 { typ.na_opak() } else { typ };
+        // Stara mina najpierw znika, dopiero potem pojawia się nowa.
+        let zmiana = typ != self.poza.typ;
+        self.poza.typ_znika = (self.poza.typ_znika + if zmiana { dt } else { -dt } / 0.25).clamp(0.0, 1.0);
+        if zmiana && self.poza.typ_znika >= 1.0 {
+            self.poza.typ = typ;
+        }
         self.tyknij(dt);
         self.glaskanie = (self.glaskanie - 90.0 * dt).max(0.0);
         self.po_kursorze -= dt;
         self.po_sniegu -= dt;
         self.po_strachu -= dt;
         self.po_oknie -= dt;
+        self.po_ikonie -= dt;
 
         dojdz(&mut self.zwiniecie, self.zwiniety as u8 as f32, 13.0, dt);
         self.krok_dymka(dt, we.bezczynny);
@@ -1110,6 +1295,9 @@ impl Silnik {
             && matches!(self.stan, Stan::Stoi | Stan::Siedzi | Stan::Idzie { po: Po::Nic, .. })
         {
             self.odruch();
+        }
+        if self.przybywa() && !matches!(self.stan, Stan::ZNieba { .. } | Stan::Trzymany | Stan::Laduje) {
+            self.przywitaj();
         }
         let przed = (self.x, self.y);
         let c = self.krok_stanu(dt, we, sw);
@@ -1146,6 +1334,7 @@ impl Silnik {
             Stan::Stoi | Stan::Siedzi | Stan::Smutny | Stan::Ignoruje => 0.033,
             Stan::Oglada | Stan::Tanczy(_) => self.tempo_seansu(),
             Stan::Zabawa if self.pokazuje_obrazek() => 0.033,
+            Stan::Zabawa => self.tempo_skrytki().unwrap_or(0.016),
             _ => 0.016,
         };
         if self.malowanie.rysunki.iter().any(|r| r.rozpad.is_some() || r.znika) {
@@ -1326,7 +1515,12 @@ impl Silnik {
         if self.do_gadania <= 0.0 {
             self.do_gadania = self.ust.gadanie_min.max(1) as f32 * 60.0 * los(0.7, 1.3) / ch.gadula;
             if self.ust.gadanie_min > 0 && self.foch <= 0.0 && self.bez_odzywki() {
+                let na_opak = fastrand::f32() < 0.06;
                 match (self.ust.ciekawostki, self.ust.zarty) {
+                    _ if (na_opak || fastrand::f32() < 0.22) && let Some(t) = self.wypowiedz_z_charakterem(if na_opak { "wyjatek" } else { "nuda" }) => {
+                        self.mow(t);
+                        self.na_opak = if na_opak { 9.0 } else { 0.0 };
+                    }
                     _ if fastrand::f32() < 0.25 && self.powiedz_po_swojemu() => {}
                     (true, true) if fastrand::f32() < 0.4 => self.zart(),
                     (true, _) => self.ciekawostka(),
@@ -1350,8 +1544,8 @@ impl Silnik {
         if self.wroc_do_pulapki() {
             return;
         }
-        if self.odsniezanie > 0.0 && self.odsniez(true) {
-            return;
+        if self.odsniezanie > 0.0 {
+            return self.koniec_odsniezania();
         }
         // Ktoś rysuje: siedzi i patrzy na kredkę.
         if self.malowanie.kartka {
@@ -1360,6 +1554,10 @@ impl Silnik {
         if self.nastepny_rysunek() || self.dalej_tanczy() {
             return;
         }
+        // Zadane pytanie czeka na odpowiedź, a przyciski nie mogą uciekać spod kursora.
+        if self.dymek.as_ref().is_some_and(Dymek::czeka) {
+            return self.zacznij(Stan::Siedzi, 2.0);
+        }
         // Czekając na drugiego siedzi dalej, a nie siada od nowa: inaczej radość nigdy by nie minęła.
         if self.czeka_na_pare && self.bez_odzywki() && self.stan == Stan::Siedzi {
             self.dl = self.t + 1.0;
@@ -1367,6 +1565,15 @@ impl Silnik {
         }
         if !self.bez_odzywki() || self.czeka_na_pare {
             return self.zacznij(Stan::Siedzi, 1.0);
+        }
+        // Między jednym kołysaniem a drugim przy smutnej piosence siedzi albo powoli gdzieś idzie.
+        if self.przy_smutnej() && !self.zly() {
+            return if fastrand::u8(..10) < 7 {
+                self.zacznij(Stan::Siedzi, los(4.0, 8.0))
+            } else {
+                let cel = self.losowy_cel();
+                self.zacznij(Stan::Idzie { cel, bieg: false, po: Po::Nic }, 14.0)
+            };
         }
         let ch = self.charakter();
         let k = fastrand::f32();
@@ -1387,7 +1594,10 @@ impl Silnik {
             let zrobil = match fastrand::u8(..10) {
                 0..=4 if self.ust.rusza_okna => self.przeciagnij_okno(sw, true),
                 5 if self.ust.rusza_okna => self.zminimalizuj_okno(sw, true),
-                6..=9 if self.ust.rusza_ikony => self.przeciagnij_ikone(sw),
+                6..=9 if self.ust.rusza_ikony && self.po_ikonie <= 0.0 && !sw.dosc_ikon() => {
+                    self.po_ikonie = los(1800.0, 5400.0);
+                    self.przeciagnij_ikone(sw)
+                }
                 _ => false,
             };
             self.po_oknie /= ch.psota;
@@ -1395,7 +1605,7 @@ impl Silnik {
                 return self.powiedz("okno");
             }
         }
-        if self.zima && self.ust.sztuczki && !self.zly() && self.po_sniegu <= 0.0 && k > 0.4 {
+        if self.zima && self.ust.zabawy_na_sniegu && !self.zly() && self.po_sniegu <= 0.0 && k > 0.4 {
             return self.zimowa_zabawa(kursor_zywy);
         }
         // Udziały zajęć zależą od charakteru: energiczny więcej biega i psoci, śpioch częściej drzemie.
@@ -1428,6 +1638,7 @@ impl Silnik {
                 c.siad = (self.stan == Stan::Siedzi) as u8 as f32;
                 c.radosc = if self.stan == Stan::Siedzi && self.poza.radosc > 0.4 && self.t < 2.4 { 1.0 } else { 0.0 };
                 c.zlosc = if self.zly() && c.radosc == 0.0 { 0.8 } else { 0.0 };
+                c.smutek = if self.przy_smutnej() && c.radosc == 0.0 { 0.5 } else { 0.0 };
                 if koniec {
                     if self.rzecz.as_ref().is_some_and(|r| r.w_rece) {
                         self.rzuc();
@@ -1437,6 +1648,7 @@ impl Silnik {
                 }
             }
             Stan::Para(g) => self.krok_pary(g, dt, &mut c),
+            Stan::ZNieba { za, cel, gora } => self.krok_nieba(dt, za, cel, gora, &mut c),
             Stan::Spi => {
                 c.sen = 1.0;
                 if self.t > 1.0 && fastrand::f32() < dt * 0.7 {
@@ -1468,10 +1680,10 @@ impl Silnik {
                     return c;
                 }
                 let d = odl((self.x, self.y), cel);
-                let predkosc = if self.w_locie { 260.0 } else if bieg { 300.0 } else { 88.0 } * self.g.tempo * (self.s / 0.625).clamp(0.7, 1.6);
+                let predkosc = if self.w_locie { 260.0 } else if bieg { 300.0 } else { 88.0 * self.poza.typ.chod().tempo } * self.g.tempo * (self.s / 0.625).clamp(0.7, 1.6);
                 // Im szybciej biegnie, tym wcześniej hamuje, więc nie przelatuje celu i nie musi zawracać.
                 let (predkosc, hamulec) = if self.jedzie() {
-                    let spacer = !bieg && matches!(po, Po::Nic | Po::Domek) && self.ust.sztuczki && self.foch <= 0.0 && !self.zly();
+                    let spacer = !bieg && matches!(po, Po::Nic | Po::Domek) && self.ust.sztuczki && self.foch <= 0.0 && !self.zly() && !self.przy_smutnej();
                     (self.jazda(predkosc, bieg, d, spacer, dt, &mut c), jazda::HAMULEC)
                 } else {
                     (predkosc, 4.5)
@@ -1653,7 +1865,9 @@ impl Silnik {
                 self.v = (self.v.0 * tarcie, self.v.1 * tarcie);
                 // Najpierw krótki spadek, potem spłaszczenie i sprężynowanie.
                 let po = (self.t - CZAS_SPADKU).max(0.0);
-                let k = 0.24 * (-po * 7.0).exp() * (po * 22.0).sin();
+                // Po upadku z nieba plaska się mocniej.
+                let sila = if self.przybywa() && !self.postac().lata() { 0.55 } else { 0.24 };
+                let k = sila * (-po * 7.0).exp() * (po * 22.0).sin();
                 self.uklad = Uklad { lot: SPADEK * (1.0 - (self.t / CZAS_SPADKU).powi(2)).max(0.0), sx: 1.0 + k, sy: 1.0 - k, ..Default::default() };
                 let p = self.w_ekranie((self.x, self.y));
                 (self.x, self.y) = (lerp(self.x, p.0, 0.3), lerp(self.y, p.1, 0.3));
@@ -1747,7 +1961,14 @@ impl Silnik {
                     }
                 }
                 self.stan = Stan::Ciagnie { co, kier, droga, razem, pcha };
-                if droga >= razem || we.lewy || koniec {
+                // Dwa razy na sekundę patrzy, czy nic tego nie zakryło.
+                let zakryte = (self.t * 2.0) as i32 != ((self.t - dt) * 2.0) as i32
+                    && match co {
+                        Ciagane::Okno(id, _) => !self.widoczne_okna(sw).iter().any(|o| o.id == id),
+                        // Nie przez `ikony()`: ono numeruje je od nowa.
+                        Ciagane::Ikona(_, (x, y)) => sw.okna().iter().any(|o| o.r.zawiera((x + kier * droga, y))),
+                    };
+                if droga >= razem || we.lewy || koniec || zakryte {
                     self.zacznij(Stan::Siedzi, 3.0);
                     self.poza.radosc = 1.0;
                 }
@@ -1757,8 +1978,8 @@ impl Silnik {
                 self.uklad = Uklad { lot: 26.0 * (k * PI).sin(), sy: 1.0 - 0.14 * (k * TAU).sin().min(0.0).abs(), ..Default::default() };
                 c.radosc = 1.0;
                 if k > 0.6 && !zrobione {
-                    // Zanim doszedł, ktoś mógł zacząć w tym oknie pracować.
-                    if !self.psota || !sw.okna().iter().any(|o| o.id == id && o.aktywne) {
+                    // Zanim doszedł, ktoś mógł zacząć w tym oknie pracować albo czymś je zasłonić.
+                    if self.widoczne_okna(sw).iter().any(|o| o.id == id && !(self.psota && o.aktywne)) {
                         sw.minimalizuj(id);
                     }
                     self.stan = Stan::Wciska { id, zrobione: true };
@@ -1902,6 +2123,7 @@ impl Silnik {
                     self.nastepne(we, sw);
                 }
             }
+            Stan::Czyta => self.krok_czytania(dt, &mut c),
             Stan::Smutny => {
                 (c.siad, c.smutek, c.patrz) = (1.0, 1.0, (0.0, 0.8));
                 if koniec {
@@ -2052,9 +2274,9 @@ impl Silnik {
                 }
             }
             Po::Ciagnij(co, droga, pcha) => {
-                // Ktoś mógł je przestawić, zanim tu doszedł.
+                // Ktoś mógł je przestawić albo zasłonić, zanim tu doszedł.
                 let stoi = match co {
-                    Ciagane::Okno(id, p) => sw.okna().iter().any(|o| o.id == id && !o.powiekszone && odl((o.r.x0, o.r.y0), p) < 3.0),
+                    Ciagane::Okno(id, p) => self.widoczne_okna(sw).iter().any(|o| o.id == id && !o.powiekszone && odl((o.r.x0, o.r.y0), p) < 3.0),
                     Ciagane::Ikona(id, p) => sw.ikony().iter().any(|i| i.id == id && odl(i.srodek, p) < 3.0),
                 };
                 if !stoi {
@@ -2198,8 +2420,8 @@ impl Silnik {
     /// Klatka zwierzaka; punkt (OS, ZIEMIA) płótna leży na (x, y) ekranu.
     pub fn klatka(&self) -> Pixmap {
         let (k, z) = (self.postac(), &self.poza);
-        let u = self.uklad_klatki();
-        let pm = obraz_z(self.s, MARG, |p| {
+        let (u, s) = (self.uklad_klatki(), self.s * self.glebia());
+        let pm = obraz_z(s, MARG, |p| {
             let miejsce = if let Stan::Miejsce(r) = self.stan { Some(r) } else { None };
             if let Some(r) = miejsce {
                 rzeczy::duza_tyl(p, r, self.t);
@@ -2234,16 +2456,17 @@ impl Silnik {
             }
         });
         let mut wynik = Pixmap::new(pm.width(), pm.height()).unwrap();
-        self.rysuj_slad(&mut Plotno::nowe(&mut wynik, Transform::from_row(self.s, 0.0, 0.0, self.s, MARG[0] * self.s, MARG[1] * self.s)));
-        if self.stan != Stan::Trzymany {
-            let c = 1.0 / (1.0 + u.lot.max(0.0) / 60.0);
+        self.rysuj_slad(&mut Plotno::nowe(&mut wynik, Transform::from_row(s, 0.0, 0.0, s, MARG[0] * s, MARG[1] * s)));
+        if !matches!(self.stan, Stan::Trzymany | Stan::ZNieba { .. }) {
+            // Skacząc w głąb ekranu, odrywa się od swojego cienia.
+            let c = (6.0 * self.glebia() - 5.0).max(0.0) / (1.0 + u.lot.max(0.0) / 60.0);
             let x = OS + k.cien_x(z) * u.sx.signum();
-            Plotno::nowe(&mut wynik, Transform::from_row(self.s, 0.0, 0.0, self.s, MARG[0] * self.s, MARG[1] * self.s)).elipsa(x, 211.0, 60.0 * c * u.sx.abs().min(1.0).max(0.6), 7.0 * c, alfa(0x14261D, 0.16 * c));
+            Plotno::nowe(&mut wynik, Transform::from_row(s, 0.0, 0.0, s, MARG[0] * s, MARG[1] * s)).elipsa(x, 211.0, 60.0 * c * u.sx.abs().min(1.0).max(0.6), 7.0 * c, alfa(0x14261D, 0.16 * c));
         }
         self.cienie_zabawy(&mut wynik);
         let k = self.cien_kubelka();
         if k > 0.0 {
-            Plotno::nowe(&mut wynik, Transform::from_row(self.s, 0.0, 0.0, self.s, MARG[0] * self.s, MARG[1] * self.s)).elipsa(self.os_kubelka(), 210.0, 24.0 * k, 5.0 * k, alfa(0x14261D, 0.16 * k));
+            Plotno::nowe(&mut wynik, Transform::from_row(s, 0.0, 0.0, s, MARG[0] * s, MARG[1] * s)).elipsa(self.os_kubelka(), 210.0, 24.0 * k, 5.0 * k, alfa(0x14261D, 0.16 * k));
         }
         wynik.draw_pixmap(0, 0, pm.as_ref(), &PixmapPaint::default(), Transform::identity(), None);
         self.zaslon(&mut wynik);
@@ -2412,11 +2635,15 @@ mod testy {
         okno_x: f32,
         /// O tyle człowiek przestawił okno.
         przestawione: f32,
+        /// Okna leżące nad tamtym.
+        pub(super) nad: Vec<Okno>,
     }
     impl Swiat for Atrapa {
         fn okna(&mut self) -> Vec<Okno> {
             let d = self.przestawione;
-            vec![Okno { id: 7, r: Prostokat { x0: 900.0 + d, y0: 300.0, x1: 1500.0 + d, y1: 700.0 }, powiekszone: false, aktywne: false }]
+            let mut okna = self.nad.clone();
+            okna.push(Okno { id: 7, r: Prostokat { x0: 900.0 + d, y0: 300.0, x1: 1500.0 + d, y1: 700.0 }, powiekszone: false, aktywne: false });
+            okna
         }
         fn ustaw_okno(&mut self, _: isize, x: f32, _: f32) {
             self.okno_x = x;
@@ -2587,10 +2814,121 @@ mod testy {
     #[test]
     fn nie_cofa_okna_ruszonego_w_drodze() {
         let (mut z, mut sw) = (silnik(), Atrapa::default());
+        przez(&mut z, &mut sw, 0.1, (100.0, 100.0));
         assert!(z.przeciagnij_okno(&mut sw, false));
         sw.przestawione = 40.0;
         przez(&mut z, &mut sw, 28.0, (100.0, 100.0));
         assert_eq!(sw.okno_x, 0.0, "ruszył cudze okno");
+    }
+    /// Okna schowanego za innym nie rusza, choćby zakryło je coś dopiero w drodze albo w połowie ciągnięcia.
+    #[test]
+    fn nie_rusza_okna_ktorego_nie_widac() {
+        let nad = |x0: f32, x1: f32, powiekszone| Okno { id: 9, r: Prostokat { x0, y0: 0.0, x1, y1: 1032.0 }, powiekszone, aktywne: true };
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        przez(&mut z, &mut sw, 0.1, (100.0, 100.0));
+        // Całe zakryte, zakryty kawałek paska, powiększone okno na drugim monitorze, okno tuż obok.
+        for (okno, widac) in [(nad(0.0, 1920.0, true), false), (nad(1300.0, 1900.0, false), false), (nad(-1920.0, 0.0, true), true), (nad(200.0, 900.0, false), true)] {
+            sw.nad = vec![okno];
+            assert_eq!(z.widoczne_okna(&mut sw).iter().any(|o| o.id == 7), widac, "{:?}", sw.nad);
+        }
+        // Większe okno pod spodem niczego nie zasłania.
+        sw.nad.clear();
+        let okna = [sw.okna().remove(0), nad(0.0, 1920.0, true)];
+        assert!(z.widac(&okna, 0) && !z.widac(&[okna[1].clone(), okna[0].clone()], 1));
+        sw.nad = vec![nad(0.0, 1920.0, true)];
+        for samo in [true, false] {
+            assert!(!z.przeciagnij_okno(&mut sw, samo));
+        }
+        assert!(!z.zminimalizuj_okno(&mut sw, true));
+        // Zakryte w drodze.
+        for zwija in [false, true] {
+            sw.nad.clear();
+            assert!(if zwija { z.zminimalizuj_okno(&mut sw, true) } else { z.przeciagnij_okno(&mut sw, true) });
+            sw.nad = vec![nad(0.0, 1920.0, true)];
+            przez(&mut z, &mut sw, 28.0, (100.0, 100.0));
+            assert!(sw.okno_x == 0.0 && sw.zminimalizowane.is_empty(), "ruszył zakryte okno");
+        }
+        // Zakryte w połowie ciągnięcia.
+        sw.nad.clear();
+        assert!(z.przeciagnij_okno(&mut sw, true));
+        for _ in 0..1500 {
+            przez(&mut z, &mut sw, 1.0 / 60.0, (100.0, 100.0));
+            if matches!(z.stan, Stan::Ciagnie { droga, .. } if droga > 20.0) {
+                break;
+            }
+        }
+        assert!(matches!(z.stan, Stan::Ciagnie { .. }));
+        sw.nad = vec![nad(0.0, 1920.0, true)];
+        przez(&mut z, &mut sw, 0.6, (100.0, 100.0));
+        assert!(!matches!(z.stan, Stan::Ciagnie { .. }), "dalej ciągnie zakryte okno");
+        // Ikonę też puszcza, gdy zakryje ją okno.
+        for (okno, ciagnie) in [(None, true), (Some(nad(0.0, 1920.0, true)), false)] {
+            z.zacznij(Stan::Ciagnie { co: Ciagane::Ikona(0, (400.0, 500.0)), kier: 1.0, droga: 0.0, razem: 260.0, pcha: false }, 25.0);
+            sw.nad = okno.into_iter().collect();
+            przez(&mut z, &mut sw, 0.6, (100.0, 100.0));
+            assert_eq!(matches!(z.stan, Stan::Ciagnie { .. }), ciagnie);
+        }
+    }
+    #[test]
+    fn pytanie_czeka_na_odpowiedz_i_nie_ucieka() {
+        for id in ["pies", "papuga", "kot"] {
+            let (mut z, mut sw) = (silnik(), Atrapa::default());
+            z.g = gatunki::znajdz(id).unwrap();
+            assert!(z.wolny());
+            let nr = z.zapytaj("Gramy?".into());
+            let miejsce = (z.x, z.y);
+            for i in 0..23 {
+                przez(&mut z, &mut sw, 1.0, (100.0, 100.0));
+                // Inne odzywki czekają w kolejce, a nie zasłaniają przycisków.
+                z.mow("Inne");
+                assert!(z.dymek.as_ref().is_some_and(|d| d.nr == nr && d.pyta) && odl(miejsce, (z.x, z.y)) < 3.0, "{id}: {i} s");
+            }
+            przez(&mut z, &mut sw, 4.0, (100.0, 100.0));
+            assert!(z.dymek.as_ref().is_some_and(|d| d.tekst == "Inne" && !d.pyta), "{id}");
+        }
+    }
+    #[test]
+    fn usposobienie_slychac_i_widac() {
+        for t in Typ::WSZYSTKIE {
+            for s in ["powitanie", "glaskanie", "jedzenie", "zabawa", "podniesienie", "sniezka", "pobudka", "nuda", "wyjatek"] {
+                assert!(teksty::sekcja(teksty::USPOSOBIENIA, &format!("{}/{s}", t.id())).len() >= 8, "{t:?} {s}");
+            }
+            assert!(teksty::sekcja(teksty::USPOSOBIENIA, &format!("{}/uwiezienie", t.id())).len() >= 6, "{t:?}");
+            assert_ne!(t.na_opak(), t);
+        }
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        (z.g, z.ust.gatunek) = (gatunki::znajdz("jez").unwrap(), "jez".into());
+        przez(&mut z, &mut sw, 0.7, (100.0, 100.0));
+        assert_eq!((z.poza.typ, z.poza.typ_znika), (Typ::Gbur, 0.0));
+        let gburowate = teksty::sekcja(teksty::USPOSOBIENIA, "gbur/glaskanie");
+        let ile = (0..400).filter(|_| gburowate.contains(&z.wypowiedz("glaskanie"))).count();
+        assert!((90..240).contains(&ile), "{ile}");
+        // Kwestie bez wersji z charakterem zostają gatunkowe.
+        assert!(teksty::sekcja(z.g.kwestie, "sen").contains(&z.wypowiedz("sen")));
+        z.na_opak = 1.0;
+        // Mina zmienia się dopiero, gdy stara zniknie, więc głowa nie skacze.
+        przez(&mut z, &mut sw, 0.1, (100.0, 100.0));
+        assert!(z.poza.typ == Typ::Gbur && z.poza.typ_znika > 0.0);
+        przez(&mut z, &mut sw, 0.5, (100.0, 100.0));
+        assert_eq!(z.poza.typ, Typ::Przytulas);
+        z.ust.emocje = false;
+        przez(&mut z, &mut sw, 1.0, (100.0, 100.0));
+        assert_eq!(z.poza.typ, Typ::Zwykly);
+        assert!(!gburowate.contains(&z.wypowiedz("glaskanie")));
+    }
+    #[test]
+    fn trex_je_mieso_a_reszta_dinozaurow_rosliny() {
+        let mut z = silnik();
+        z.g = gatunki::znajdz("dino").unwrap();
+        z.ust.gatunek = "dino".into();
+        for (i, (nazwa, _)) in z.g.odmiany.iter().enumerate() {
+            z.ust.odmiany.insert("dino".into(), i);
+            let mieso = *nazwa == "T-rex";
+            assert_eq!(z.je().contains(&Rzecz::Mieso), mieso, "{nazwa}");
+            assert_eq!(z.je().contains(&Rzecz::Paproc), !mieso, "{nazwa}");
+            z.ust.emocje = false;
+            assert_eq!(teksty::sekcja(z.g.kwestie, "jedzenie").contains(&z.wypowiedz("jedzenie")), !mieso, "{nazwa}");
+        }
     }
     /// Lekki ruch ręki nie wystarcza, mocne szarpanie po chwili tak.
     #[test]

@@ -4,16 +4,20 @@ Mały zwierzak, który mieszka na ekranie komputera z Windows. Chodzi po pulpici
 
 ![49 zwierzaków w jednym stylu](zrzuty/zwierzaki.png)
 
-- **49 gatunków i 215 odmian:** od pieska (także pudla) i kota po aksolotla, pandę czerwoną i jednorożca. Każdy ma własny domek, ulubione jedzenie, picie, zabawki, sztuczkę, odruch i charakter.
+- **49 gatunków i 217 odmian:** od pieska (także pudla, buldoga i basseta) i kota po aksolotla, pandę czerwoną i jednorożca. Każdy ma własny domek, ulubione jedzenie, picie, zabawki, sztuczkę i odruch.
+- **Charaktery:** każda odmiana ma własny. Jest osiem typów: gbur, wesołek, leniuch, dumny, nieśmiały, łobuz, przytulas i strażnik. Widać je po minie i chodzie, a słychać w odzywkach. Buldog złości się po dwóch śnieżkach, labrador dopiero po dziewięciu.
+- **Wejście z nieba:** po włączeniu spada znad monitora, ląduje obok domku i się wita, zależnie od tego, jak bardzo cię lubi.
+- **Chowany na pulpicie:** potrafi schować się za ikoną i czekać, aż go znajdziesz. Wystaje mu ucho albo ogon.
 - **Zabawy:** chowany, trzy kubki, prezenty, piłka, laser, śnieżki, lepienie bałwana i walka o kursor.
-- **Rysowanie po pulpicie:** przybornik z ołówkiem, gumką i młotkiem stoi na ekranie, a kreski powstają wprost na pulpicie. Zwierzak podchodzi, zgaduje, co to jest (zna 36 rzeczy), i bawi się tym: wchodzi do domku, wskakuje na półkę, kładzie się w łóżku. Gdy napiszesz mu słowo, przeczyta je (pismo rozpoznaje Windows na twoim komputerze, nic nie wychodzi do sieci). Gdy zgadnie źle, powiesz mu prawym przyciskiem na rysunku: **To jest…**. Przez kreski nie przejdzie, może na nie tylko wskoczyć, a obrysowany dookoła albo zamknięty w klatce siedzi w pułapce, dopóki jej nie rozbijesz młotkiem albo nie przetrzesz gumką (po dłuższej chwili sam wyskakuje górą). Włączenie: prawy przycisk na zwierzaku → **Narysuj coś** albo okno zwierzaka → **Zabawy** → **Rysowanie**.
-- **Dwa zwierzaki naraz:** drugiego zaprosisz przyciskiem **Zaproś drugiego** w oknie zwierzaka (nad domkiem) albo w menu pod prawym przyciskiem myszy: **Drugi zwierzak**. Zagadują się i odpowiadają sobie, a każda para gatunków ma własne rozmowy. Bawią się w berka, siłują na niby, zimą rzucają w siebie śnieżkami, a słowa piosenki śpiewają na zmianę, linijka jeden, linijka drugi. Gdy nakarmisz tylko jednego, drugi podejdzie i zwykle dostanie kęs: zje, jeśli to lubi, a jeśli nie, grzecznie odmówi. Jedne pary lubią się od początku, inne to rywale, którzy wolą się droczyć, ale wspólne zabawy i poczęstunki powoli to zmieniają. Możesz też wybrać im zabawę: **We dwójkę** w menu albo w karcie **Zabawy**.
+- **Rysowanie po pulpicie:** przybornik z ołówkiem, gumką i młotkiem stoi na ekranie, a kreski powstają wprost na pulpicie. Zwierzak podchodzi, zgaduje, co to jest (zna 36 rzeczy), i bawi się tym: wchodzi do domku, wskakuje na półkę, kładzie się w łóżku. Gdy napiszesz mu słowo, przeczyta je (pismo rozpoznaje Windows na twoim komputerze, nic nie wychodzi do sieci). Gdy zgadnie źle, powiesz mu prawym przyciskiem na rysunku: **To jest…**. Przez kreski nie przejdzie, może na nie tylko wskoczyć, a obrysowany dookoła albo zamknięty w klatce siedzi w pułapce, dopóki jej nie rozbijesz młotkiem albo nie przetrzesz gumką (długo zamknięty zezłości się albo posmutnieje, zależnie od charakteru, a w końcu sam wyskakuje górą). Włączenie: prawy przycisk na zwierzaku → **Narysuj coś** albo okno zwierzaka → **Zabawy** → **Rysowanie**.
+- **Dwa zwierzaki naraz:** drugiego zaprosisz przyciskiem **Zaproś drugiego** w oknie zwierzaka (nad domkiem). Czasem sam zapyta, czy zaprosić kolegę. Zagadują się i odpowiadają sobie, a każda para gatunków ma własne rozmowy. Bawią się w berka, siłują na niby, zimą rzucają w siebie śnieżkami, a słowa piosenki śpiewają na zmianę, linijka jeden, linijka drugi. Gdy nakarmisz tylko jednego, drugi podejdzie i zwykle dostanie kęs: zje, jeśli to lubi, a jeśli nie, grzecznie odmówi. Jedne pary lubią się od początku, inne to rywale, którzy wolą się droczyć, ale wspólne zabawy i poczęstunki powoli to zmieniają. Możesz też wybrać im zabawę: **We dwójkę** w menu albo w karcie **Zabawy**.
 - **Film i muzyka razem:** gdy leci YouTube, film albo stream na Discordzie, siada przodem do ekranu, obok spada kubełek, wpada do niego popcorn, a on co chwilę sięga po niego łapką (słoń trąbą, żaba językiem). Gdy kubełek jest pusty, trzepie nim do góry dnem w nadziei na ostatnie ziarenko. Czasem ogląda się przez ramię i pyta, czy film się podoba; głaskanie znaczy „tak”. Gdy gra piosenka, zakłada słuchawki i tańczy w jej rytmie, każdy gatunek po swojemu, a w dymku pokazuje tytuł i prawdziwe słowa piosenki, równo z muzyką. Gdy ich nie znajdzie, śpiewa własne przyśpiewki.
 - **Obrazki zza ekranu:** co jakiś czas wyciąga zza brzegu monitora śmieszne zdjęcie albo gif (jest ich 100) i mówi, co o nim myśli. Przy dwóch monitorach zawsze z zewnętrznej strony. Każdy gatunek ma własne zdanie o każdym obrazku, o filmach i o piosenkach.
 - **Humory:** za dużo śnieżek, zburzony bałwan albo brak uwagi go złości. Zły tupie, nie tańczy, a kursor oddaje dopiero po porządnym szarpaniu. Humor wraca po głaskaniu, czymś dobrym do jedzenia, zabawie albo przeprosinach. Bywa też dumny, zawstydzony, zdziwiony, ciekawski, stęskniony albo zaspany, zależnie od tego, co się dzieje.
-- **League of Legends:** w czasie meczu siada z popcornem w rogu gry i kibicuje. Gdy go klikniesz, mówi, jaki przedmiot by teraz kupił, a przy wyborze kart w ARAM: Mayhem, którą by wziął, gdzie leży i jakie oceny (S, A, B, C) mają wszystkie trzy dla twojej postaci. Trzeba go najpierw włączyć, opis [niżej](#league-of-legends).
+- **League of Legends:** w czasie meczu siada z popcornem w rogu gry i kibicuje. Gdy go klikniesz, pokazuje do trzech dróg zakupów obok siebie, z ikonką, nazwą i ceną przedmiotu, a przy wyborze kart w ARAM: Mayhem oceny (S, A, B, C) wszystkich trzech dla twojej postaci. Trzeba go najpierw włączyć, opis [niżej](#league-of-legends).
 - **Ubranka:** 29 rzeczy w kilku kolorach. W łyżwach i rolkach naprawdę jeździ, zamiast chodzić. Każdy zwierzak pamięta swój strój, a gotowy strój zapiszesz jako naklejkę PNG.
-- **Pomoc:** minutnik z dowolnym czasem, przypomnienia o wodzie, oczach i ruchu, stan komputera.
+- **Pomoc:** minutnik z dowolnym czasem, przypomnienia o wodzie, oczach i ruchu, stan komputera. **Przewietrz komputer** sprawdza, co go spowalnia, i proponuje, co z tym zrobić. O każdą rzecz najpierw pyta.
+- **Inne gry:** może usiąść w rogu dowolnej gry na cały ekran i popatrzeć. Domyślnie wyłączone, bo na słabszym komputerze kosztuje trochę płynności.
 - **Spokój:** jedna opcja wycisza wszystko, zwierzak sam milknie, gdy gra albo mówi inny program, śnieg pada mało, średnio, dużo albo wcale, a na czas filmu albo gry na pełnym ekranie zwierzak sam znika (da się to przełączyć).
 
 ![Kot przy narysowanym domku, na półce i w pułapce rozbitej młotkiem](zrzuty/rysowanie.gif)
@@ -23,6 +27,10 @@ Mały zwierzak, który mieszka na ekranie komputera z Windows. Chodzi po pulpici
 ![Dwa zwierzaki naraz: berek, poczęstunek, przytulanie i rozmowa](zrzuty/dwa-zwierzaki.gif)
 
 ![Zwierzaki wyciągają obrazki zza brzegu ekranu](zrzuty/obrazki.gif)
+
+![Osiem charakterów: miny i chód](zrzuty/charaktery.gif)
+
+![Buldog gbur i basset leniuch](zrzuty/buldog-i-basset.png)
 
 ![Ubranka](zrzuty/ubranka.png)
 
@@ -58,8 +66,8 @@ Włączenie: okno zwierzaka → **Pomocnik** → **Liga** → **Ogląda ze mną 
 
 - **Lista przed grą:** po wyborze postaci pokazuje przedmioty w kolejności kupowania, a na ekranie ładowania jeszcze raz.
 - **Listy w sklepie gry:** po włączeniu dopisuje zestawy „PulPet”, np. AP i On-Hit, z podpowiedziami na tanki, magię i leczenie. Domyślnie wyłączone, bo program ligi zapisuje je na twoim koncie. Innych zestawów nie rusza, a swoje z poprzedniej postaci zastępuje.
-- **Przedmiot teraz:** kliknij zwierzaka w lewym dolnym rogu gry. Odpowie, co by kupił i ile złota brakuje. Sam odzywa się na początku meczu i po śmierci. Patrzy też, co kupujesz: gdy idziesz w coś innego, zmienia plan.
-- **Karty w ARAM: Mayhem:** gdy pojawi się wybór, mówi, którą kartę by wziął, i rysuje na każdej ocenę S, A, B albo C dla twojej postaci. Litery wyłączysz osobno: **Litery na kartach**. Nazwy czyta z obrazu gry, więc Windows musi mieć zainstalowany język, w którym masz grę.
+- **Przedmiot teraz:** kliknij zwierzaka w lewym dolnym rogu gry. Pokaże do trzech kierunków, np. AP i On-Hit, a w każdym przedmiot, na który cię stać. Kolejne kliknięcie zmienia kierunek. Gdy wzięta karta ma zadanie na konkretny przedmiot, dochodzi osobna droga. Sam odzywa się na początku meczu i po śmierci. Patrzy też, co kupujesz: gdy idziesz w coś innego, zmienia plan.
+- **Karty w ARAM: Mayhem:** gdy pojawi się wybór, pokazuje trzy kafelki z ocenami S, A, B albo C dla twojej postaci, a najlepszy ma złotą ramkę. Te same litery rysuje na kartach. Litery wyłączysz osobno: **Litery na kartach**. Nazwy czyta z obrazu gry, więc Windows musi mieć zainstalowany język, w którym masz grę.
 - **Nazwy** przedmiotów i kart są w języku gry, np. po polsku albo po angielsku.
 - **To tylko opinia zwierzaka.** Liczy ją z wyników meczów ARAM ([aramhex-data](https://github.com/czgreat/aramhex-data), CC BY-NC 4.0), więc w zwykłej grze i na Arenie rady są słabsze.
 - **Piosenki:** gdy leci muzyka, zakłada słuchawki i pokazuje jej słowa, a rady mają pierwszeństwo.
@@ -71,7 +79,9 @@ PulPet isn't endorsed by Riot Games and doesn't reflect the views or opinions of
 
 ## Co program robi na komputerze
 
-- Dla zabawy łapie kursor, przesuwa albo zwija okna i przestawia ikony na pulpicie. Każdą psotę można wyłączyć: okno zwierzaka → **Zachowanie** → **Psoci**. Ikony wracają na miejsce przyciskiem **Odłóż na miejsce**.
+- Dla zabawy łapie kursor, przesuwa albo zwija okna i przestawia ikony na pulpicie. Każdą psotę można wyłączyć: okno zwierzaka → **Zachowanie** → **Psoci**. Ikon rusza najwyżej dwie, a potem pyta, czy je odłożyć. Wracają też przyciskiem **Odłóż na miejsce** w tym samym miejscu okna.
+- **Czyta słowa z ekranu** (domyślnie wyłączone): co kilkanaście minut patrzy na mały kawałek ekranu przy kursorze i pyta, co znaczy jedno słowo. Czyta je sam Windows na tym komputerze, obraz od razu znika. Gdy obok jest hasło albo logowanie, nie czyta nic.
+- **Przewietrz komputer** patrzy, które programy obciążają procesor, pamięć, kartę i dysk. Program zamyka tylko po dwóch potwierdzeniach, tak jak krzyżykiem. Plików nie kasuje, a w sprawie dysku i startu Windows otwiera tylko ustawienia systemu.
 - Żeby poznać film i piosenkę, pyta Windows o tytuł tego, co właśnie gra, i sprawdza, który program wydaje dźwięk. Tempo piosenki liczy z głośności dźwięku na głośnikach, a stream na Discordzie poznaje po tym, że w jego oknie coś się rusza (obraz zmniejszony do 32×18 punktów). Mikrofonu nie używa, dźwięku ani obrazu nie nagrywa, nie zapisuje i nie wysyła. Wyłączenie: okno zwierzaka → **Zachowanie** → **Razem**.
 - Ustawienia i pamięć zwierzaka zostają w folderze `PulPet-dane` obok programu.
 - Po włączeniu dodatku do League of Legends pyta grę na tym samym komputerze o przebieg meczu, a otwarty program ligi o poziom, rangę, postać wybraną przed meczem i mapę (kluczem, który program ligi zostawia na czas działania w pliku `lockfile`). W programie ligi zapisuje tylko zestawy przedmiotów „PulPet”, i to dopiero gdy włączysz **Listy w sklepie gry**. W trakcie wyboru kart patrzy na pas obrazu gry z ich nazwami. Nic z tego nie zapisuje ani nie wysyła.
@@ -89,9 +99,9 @@ Włącza i wyłącza go przełącznik **Uruchamiaj z Windowsem** w oknie zwierza
 
 ## Jak usunąć
 
-1. Jeśli zwierzak przestawiał ikony: prawy przycisk na nim → **Okna i ikony** → **Odłóż ikony na miejsce**.
+1. Jeśli zwierzak przestawiał ikony: okno zwierzaka → **Zachowanie** → **Psoci** → **Odłóż na miejsce**.
 2. Wyłącz **Uruchamiaj z Windowsem**.
-3. Prawy przycisk na zwierzaku → **Zakończ** i zamknij okno ustawień.
+3. Prawy przycisk na ikonie zwierzaka przy zegarze → **Zakończ** i zamknij okno ustawień.
 4. Usuń `PulPet.exe` i folder `PulPet-dane`.
 
 Program nie zostawia niczego więcej.

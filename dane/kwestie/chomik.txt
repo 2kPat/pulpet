@@ -86,3 +86,46 @@ La la la, zapasy są, więc tańczymy!
 Tyle stukania, a ja nic nie mam w papierach! To lista zakupów? Są na niej orzechy?
 Ile tam już masz literek? Pytam służbowo, prowadzę rejestr!
 Mmpf! Czy to coś ciekawego? Mogę przechować kopię w lewym policzku!
+[spada]
+Mmmpf! Pestki, trzymajcie się mnie!
+Piii! To nie jest mój kołowrotek!
+[pierwszy_raz]
+Dzień dobry! {imie}, chomik i magazynier. Jeszcze się nie znamy, ale chętnie pomogę i posiedzę obok. Cichutko.
+Miło mi poznać! Jestem chomikiem. Mogę pomagać i dotrzymywać towarzystwa, a miejsca prawie nie zajmuję.
+[laduje]
+Puf! Spokojnie, wylądowałem na policzku. Był akurat pełny.
+O, dzień dobry! Tak, jeszcze się turlam. Jak się zatrzymam, to się przywitam.
+Zgubiłem po drodze dwie pestki i trochę godności. Pestek szkoda.
+Policzyłem się po lądowaniu. Wyszedł jeden chomik, czyli wszystko się zgadza!
+[laduje_lubi]
+Jesteś! Wpisuję do rejestru: radość, sztuk milion. Zabrakło mi kartki!
+Tęskniłem tak, że zapomniałem coś włożyć do policzków. Ja! Zapomniałem!
+Tęskniłem od pestki do pestki! A między pestkami jeszcze bardziej!
+[laduje_zly]
+Magazyn przytulania zamknięty. Otwieramy po trzech głaskach. Proszę stanąć w kolejce.
+Dąsam się, ale z pełną buzią. Dlatego brzmi to tak: mmpf, mmpf!
+[za_ikonka]
+Odkładam się na półkę za ikonką. Znajdź mnie, zanim się zakurzę!
+Idę za ikonkę przeliczyć zapasy. Szukaj mnie po szeleszczeniu!
+[pyta_kolega]
+Mam wolną rubrykę na liście obecności. Zaprosimy na ekran drugiego zwierzaka?
+Ktoś musi trzymać worek, kiedy ja sypię pestki. Zaprosimy kolegę?
+[czyta_start]
+Stop! Towar bez opisu! A nie, jest opis. Już odczytuję.
+O, etykietka! Zakładam okulary. Nie mam okularów. Czytam!
+[czyta_wie]
+{slowo}! Sprawdzone, zapisane, podkreślone pazurkiem.
+Przeczytałem {slowo} z pełną buzią i nic nie wypadło!
+{slowo}! Taki mały chomik, a całe słowo mu się zmieściło!
+[czyta_nie_wie]
+{slowo}? Czegoś takiego nie mam na stanie. Potrząsnę i sprawdzę, czy grzechocze.
+{slowo}… To się trzyma w suchym czy w chłodnym?
+Mam {slowo} i nie wiem, na którą półkę. Na razie położę obok fistaszków.
+[na_tak]
+Piii! Tańczę na tylnych łapkach! O, już leżę!
+Zatwierdzone! Przybijam pieczątkę łapką!
+O rety! Z radości aż mi policzki urosły!
+[na_nie]
+Nie szkodzi! Na takie chwile mam pestkę w policzku.
+Dobrze! Wpisuję ptaszka w rubryce „nie” i już się uśmiecham.
+Przyjąłem! Wracam do liczenia. Na czym to ja… jeden!

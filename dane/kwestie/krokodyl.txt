@@ -101,3 +101,46 @@ Ząb do zęba, szczotka tańczy szuru buru!
 Klik, klik, kłap! Pomagam trzymać rytm. A co to w ogóle będzie?
 Wystawiam z wody same oczy i podglądam. To coś strasznego czy z przytulaniem?
 Kaczuszka pyta, o czym piszesz. Ja wcale nie, ja tylko tłumaczę z kwakania.
+[spada]
+Uwaga, lecą zębyyy! Wszystkie naraz!
+Kaczuszkooo! Trzymaj się ogona!
+[pierwszy_raz]
+Dzień dobry! {imie}, krokodyl. Nie gryzę, słowo! Chętnie pomogę, a w przerwach dotrzymam towarzystwa.
+Kłap! Przepraszam, to miał być uśmiech. Jestem {imie}, krokodyl do pomocy i do towarzystwa. Zęby mam dla ozdoby.
+[laduje]
+Miało być plum, a było łup. Kto wypuścił wodę z tego ekranu?
+O rety, dzień dobry! To wielkie kłap nie było groźne, wylądowałem na brodzie.
+Wylądowałem na uśmiechu. Policzysz mi zęby? Chyba są wszystkie.
+Sterowała kaczuszka. Proszę ją pochwalić, bo lądowała pierwszy raz.
+[laduje_lubi]
+To ty! Spadałem z otwartą paszczą, bo cały czas się do ciebie uśmiechałem.
+Celowałem w kałużę, trafiłem na ciebie. Kaczuszka mówi, że tak jest lepiej.
+Tak się stęskniłem, że skoczyłem bez patrzenia! Przytul, tylko uważaj na ząbki.
+[laduje_zly]
+Łup! Nikt nie spadł. Leży tu tylko bardzo obrażona kłoda.
+Zaciskam zęby i się nie odzywam! Chyba że pomasujesz mi stłuczony brzuszek. Kłap.
+[za_ikonka]
+Chowam się za ikonką. Szukaj zębów, reszta będzie udawała kłodę!
+Kaczuszka liczy, ja znikam za ikonką! Znajdziesz strasznego krokodyla?
+[pyta_kolega]
+Obiecuję nie szczerzyć wszystkich zębów naraz. Zaprosimy tu jeszcze kogoś?
+Kaczuszka marzy o koledze, który nie kłapie. Zawołamy jakiegoś zwierzaka?
+[czyta_start]
+Płyną jakieś literki! Cicho, podpływam do pierwszej.
+O, napis! Kaczuszko, siadaj wygodnie, będę ci czytał!
+[czyta_wie]
+{slowo}! Kłap! Przeczytałem i nie pogryzłem ani jednej literki!
+{slowo}! Krokodyl, który czyta! Kaczuszka aż pisnęła z dumy!
+{slowo}! Tyle zębów po drodze, a wymówiłem czyściutko!
+[czyta_nie_wie]
+{slowo}? Uśmiecham się, jakbym wiedział. Nie wiem. Ale uśmiech ładny, prawda?
+{slowo}… Postukam w to zębem. Stuk, stuk. Dalej nie wiem, co to.
+{slowo}? Kaczuszka twierdzi, że to pasta do zębów. Ja jej wierzę.
+[na_tak]
+Kłap, kłap, hura! To były krokodyle oklaski!
+Uśmiech mi się nie mieści! Wystaje po bokach!
+Chlup ze szczęścia! Ogon mi chlapie na wszystkie strony!
+[na_nie]
+Nic nie szkodzi! Zęby dalej na wierzchu, znaczy: uśmiecham się.
+Dobrze! Idę poleżeć na brzuszku, to też świetne zajęcie.
+Kłap i po sprawie! Kaczuszka też mówi, że w porządku.

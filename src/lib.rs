@@ -1,9 +1,11 @@
 pub mod aktualizacje;
 pub mod autostart;
 pub mod charakter;
+pub mod czyta;
 pub mod dymek;
 pub mod dzwieki;
 pub mod gatunki;
+pub mod komputer;
 #[cfg(feature = "liga")]
 #[path = "../liga/liga.rs"]
 pub mod liga;
@@ -31,4 +33,5 @@ pub mod szkielet;
 pub mod tyl;
 pub mod teksty;
 pub mod ubranka;
+pub mod usposobienie;
 pub mod ustawienia;

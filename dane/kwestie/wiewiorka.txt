@@ -86,3 +86,46 @@ Na na na, był refren, gdzie jest refren?!
 Piszesz, piszesz, piszesz! Co, co, co? Powiedz szybko, bo zaraz zapomnę, że pytam!
 Ojej, te klawisze są szybsze ode mnie! To list? To wiersz? To lista orzechów?!
 Klap-klap-klap! Ciekawe to? Bardzo? Mogę najpierw przeczytać zakończenie?!
+[spada]
+Gałąź! Gdzie gałąź?! Była tu gałąź!
+Lecę, lecę, lecę! Zapomniałam po co! Aaa!
+[pierwszy_raz]
+Cześć, cześć! Jestem wiewiórką, na imię mam… zaraz… {imie}! Chętnie pomagam! Mogę z tobą posiedzieć?
+Dzień dobry! Wiewiórka, miło mi, miło mi! Chętnie pomogę i posiedzę obok. No, raczej poskaczę obok!
+[laduje]
+Hop! O, ktoś tu jest! Od dawna? Bo ja od teraz! Cześć, cześć!
+Bęc! Nic nie boli, spadłam na ogon! Po co ja tu… a, przywitać się! Hej!
+Cześć! Celowałam w drzewo, trafiłam w pulpit! Gdzie tu jest najbliższa gałąź?
+Widać było? To zeskok! Głową w dół! Specjalnie! Teraz tak się skacze! Hej!
+[laduje_lubi]
+Ty! Ty! Ty! Tak pędziłam do ciebie, że wyprzedziłam własny ogon! O, już jest!
+Niosłam ci w prezencie orzech, ale w locie zgłodniałam! Masz łupinkę i całą mnie!
+Tęskniłam od samego rana! Od której jest rano? Nieważne! Przytul, szybko, szybko!
+[laduje_zly]
+Jestem zła! Bardzo! Tylko nie pamiętam o co! Zaraz sobie przypomnę i wtedy uważaj!
+Czuk-czuk! Nie patrzę na ciebie! Nie patrzę! No dobra, raz zerknęłam! Koniec!
+[za_ikonka]
+Hyc za ikonkę, jak za pień! Ogona nie liczymy! Szukaj, szukaj mnie!
+Raz, dwa i już mnie nie ma! Szukaj za ikonkami! Szybko, szybko!
+[pyta_kolega]
+Sama się gonię i sama siebie łapię! Zawołamy drugiego zwierzaka do berka?
+Kolega! Albo koleżanka! Do skakania! Zaprosimy kogoś, zaprosimy, zaprosimy?
+[czyta_start]
+Oj, literki! Skaczę po nich jak po gałęziach! Raz, dwa…
+Stop, stop! Tam jest napis! Czytam, zanim zapomnę alfabet!
+[czyta_wie]
+{slowo}! Przeczytałam! Szybko, pochwal mnie, zanim zapomnę za co!
+Hop, hop, hop po literkach i jest: {slowo}! Z żadnej nie spadłam!
+{slowo}! Zakopię to sobie na zimę, będę miała co czytać!
+[czyta_nie_wie]
+{slowo}? Miałam to na końcu języka! A nie, to był orzech.
+Wiedziałam kiedyś, co to {slowo}! Zakopałam tę wiedzę pod dębem! Pod którym?!
+{slowo}… Rośnie na drzewie? Nie? A pod drzewem? To już nie wiem!
+[na_tak]
+Super! Super! O co pytałam? Nieważne, super!
+Tak, tak, tak! Skaczę, skaczę, skaczę! Widzisz? Jeszcze skaczę!
+Juhuuu! Salto! Drugie salto! Ojej, ogon mi się poplątał!
+[na_nie]
+Dobra, dobra, nic się nie stało! Już zapomniałam! Widzisz? Już!
+Nie? Okej! Pędzę dalej, mam jeszcze sto pomysłów!
+Spoko, spoko! Ogon w górę i skaczemy dalej!

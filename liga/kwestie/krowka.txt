@@ -32,9 +32,6 @@ Wygrana! Będę ją przeżuwać do wieczora, a potem jeszcze raz.
 Chodź, wtul się w kudły. Zmieściła się tam już niejedna przegrana.
 Przegrana? Kochanie, ja spod grzywki widziałam samo piękne granie.
 Po burzy trawa na hali jest najzieleńsza. Poczekamy i zobaczysz.
-[karta]
-Rogiem wskazuję „{karta}”. Ostrożnie, {postac}, żeby nie podziurawić.
-{postac}, kochanie, ja bym wzięła „{karta}”. Długo to przeżuwałam.
 [przedmiot]
 Na jarmarku wzięłabym „{przedmiot}”. {postac} idzie, a ja popilnuję owiec.
 Na lewy róg wianek, na prawy „{przedmiot}”. {postac}, ładnie mi?

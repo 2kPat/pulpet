@@ -32,9 +32,6 @@ Wygrana! Biegam w kółko i pierwszy raz nikt mnie nie goni!
 Przegrana i nic nas nie zjadło? U królików to się nazywa wygrana!
 Wykopałem dołek na tę przegraną. Głęboki. Chodź, przyklepiemy łapkami.
 Zostawiłem ci listek koperku. Tym razem cały, nie pół.
-[karta]
-Obwąchałem wszystkie karty, {postac}. Najbezpieczniej pachnie ta: „{karta}”!
-Łapię „{karta}” w ząbki i kic do norki! {postac}, biegniesz ze mną?
 [przedmiot]
 Na zapas biorę koperek i „{przedmiot}”. {postac} może wziąć bez koperku.
 Z czymś takim jak „{przedmiot}” bałbym się o połowę mniej. {postac} pewnie też!

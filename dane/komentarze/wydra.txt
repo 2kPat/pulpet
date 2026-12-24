@@ -128,10 +128,12 @@ W dobrej bajce ktoś musi wpaść do wody. Czekam!
 
 [film_straszny]
 Daj łapkę. Nie, żebym się bała. Drużyna trzyma się razem!
-
+Bierz łapkę, kamyk i do wody! Potwory na pewno nie umieją pływać!
+Zasłaniam oko kamykiem! Drugim trochę widzę, bo mam tylko jeden kamyk.
 [film_smieszny]
 Śmieję się tak, że kamyk spadł mi z brzucha!
-
+Turlam się ze śmiechu! Trzy pełne obroty, nowy rekord!
+Klepię się po brzuchu jak w bęben! Poproszę dogrywkę tego żartu!
 [film_nauka]
 Ucz się, ucz! Ja już umiem otwierać małże kamieniem.
 
@@ -153,6 +155,14 @@ Kładę się na plecach i niech mnie ta nuta niesie.
 Kołysze jak spokojna zatoka. Złap mnie za łapkę, bo zaraz zasnę.
 Przy takiej melodii nawet rzeka by zwolniła.
 
+[piosenka_smutna]
+Daj łapkę. Wydry się trzymają, żeby nie odpłynąć w smutek.
+Kamyczek też słucha. Ma mokro z jednej strony. To ja.
+
 [piosenka_swieta]
 Dzwonki grają, śnieg leży, brzeg zamienił się w zjeżdżalnię!
 Pod choinkę poproszę kamyk. Taki jak mój, tylko drugi!
+[film_smutny]
+Woda mi leci z oczu, a ja nawet nie pływałam! Masz chusteczkę?
+Ja trzymam za łapkę ciebie, a ty mnie. Żaden smutek nas nie zniesie.
+Ktoś powinien wziąć ich za łapki i zrobić z nimi fikołka. Od razu by pomogło!

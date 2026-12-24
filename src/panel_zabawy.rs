@@ -4,12 +4,14 @@ use crate::silnik::para::{SCENY, SNIEZKI};
 use crate::silnik::zabawy::{self, CHOINKA, CHOWANY, KUBKI, OBRAZEK, PREZENT, Przyjazn};
 use std::collections::BTreeMap;
 
-/// Z pliku stanu zwierzaka okno czyta tylko przyjaźń i nigdy go nie zapisuje.
+/// Z pliku stanu zwierzaka okno czyta tylko przyjaźń i minutniki i nigdy go nie zapisuje.
 #[derive(Default, serde::Deserialize)]
 #[serde(default)]
 pub struct Stan {
     pub przyjazn: BTreeMap<String, Przyjazn>,
     pub relacje: BTreeMap<String, f32>,
+    /// Koniec odliczania (sekundy UTC) i na ile minut było nastawione.
+    pub minutniki: Vec<(u64, u32)>,
 }
 
 impl Okno {
@@ -58,7 +60,7 @@ impl Okno {
         let (t, ppp, lg, szer) = (ctx.time(), ctx.pixels_per_point(), ui.cursor().min, ui.available_width());
         let g = wybrany(&self.u);
         let mut lista = vec![
-            (CHOWANY, "Chowany", "Kliknij to, co wystaje zza okna albo krawędzi ekranu."),
+            (CHOWANY, "Chowany", "Kliknij to, co wystaje zza okna, krawędzi ekranu albo ikony."),
             (KUBKI, "Trzy kubki", "Zgadnij, gdzie jest smakołyk. Z każdą rundą szybciej."),
             (PREZENT, "Prezent", "Przyniesie paczkę. Kliknij ją i zobacz, co jest w środku."),
             (OBRAZEK, "Śmieszny obrazek", "Wyciągnie go zza ekranu. Kliknij obrazek, a zniknie."),
@@ -72,6 +74,7 @@ impl Okno {
         let bok = ((kom.y * 0.94).min(kom.x * 0.9) / 4.0).round() * 4.0;
         let px = (bok * ppp).round() as u32;
         let mut wybrana = None;
+        let nr_odmiany = odmiana(&self.u, g);
         {
             for (i, (nr, nazwa, opis)) in lista.iter().enumerate() {
                 let pole = Rect::from_min_size(lg + vec2((i % kol) as f32 * (kom.x + ODSTEP), (i / kol) as f32 * (kom.y + PODPIS)), kom);
@@ -81,10 +84,10 @@ impl Okno {
                     if *nr == CHOWANY {
                         return self.zza_okna(ui, pole, nad);
                     }
-                    let tex = self.tekstura(&ctx, ("zabawa", *nr), g.id, px, || {
+                    let tex = self.tekstura(&ctx, ("zabawa", *nr), (g.id, nr_odmiany), px, || {
                         obrazek(px, 170.0, 1.8 * ppp, |p| {
                             p.przesun(85.0, 158.0);
-                            zabawy::obrazek(p, *nr, g.jedzenie[0]);
+                            zabawy::obrazek(p, *nr, g.je(nr_odmiany)[0]);
                         })
                     });
                     postaw(ui, &tex, Rect::from_center_size(pole.center(), Vec2::splat(bok)), skok);
@@ -153,7 +156,7 @@ impl Okno {
         let (ctx, ppp) = (ui.ctx().clone(), ui.pixels_per_point());
         let (g, k) = (wybrany(&self.u), postac(&self.u, wybrany(&self.u)));
         let bok = (pole.height() * 1.25 / 4.0).round() * 4.0;
-        let tex = self.maly_zwierzak(&ctx, "chowany", (g.id, odmiana(&self.u, g)), k, self.u.stroj, (nad, false), (bok * ppp).round() as u32);
+        let tex = self.maly_zwierzak(&ctx, "chowany", (g.id, odmiana(&self.u, g)), k, (self.u.stroj, typ(&self.u, g, odmiana(&self.u, g))), (nad, false), (bok * ppp).round() as u32);
         let krawedz = pole.top() + (pole.height() * 0.62).round();
         let wychylony = ctx.animate_bool(Id::unique("wychylony"), nad);
         // Na płótnie 240: oczy ok. 105, podłoga 210.

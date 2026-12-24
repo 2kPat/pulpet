@@ -76,7 +76,7 @@ impl Malowanie {
         }
     }
     pub fn wymaz(&mut self, a: P, b: P, r: f32) -> bool {
-        self.rysunki.iter_mut().filter(|q| q.stoi() && q.obrot == 0.0).fold(false, |z, q| q.wymaz(a, b, r) | z)
+        self.rysunki.iter_mut().filter(|q| q.stoi()).fold(false, |z, q| q.wymaz(a, b, r) | z)
     }
     fn ruszone(&mut self, nowe: &[Kreska], luz: f32) -> Vec<Rysunek> {
         let (a, b) = rysunek::ramka(nowe);
@@ -234,8 +234,8 @@ impl Silnik {
         }
     }
     /// Komentarz ma sens tylko teraz, więc zastępuje zwykłe gadanie, ale nie przypomnienie.
-    fn powiedz_zaraz(&mut self, t: String) {
-        self.dymek.take_if(|d| !d.wazny);
+    pub(super) fn powiedz_zaraz(&mut self, t: String) {
+        self.dymek.take_if(|d| !d.wazny && !d.czeka());
         self.mow(t);
     }
 
@@ -287,7 +287,7 @@ impl Silnik {
             }
             Some(Robi::Zjada) => {
                 // Pyszczek na wysokości środka rysunku, tuż przy jego brzegu.
-                let m = miejsce_pyska(self.postac(), &Poza::default());
+                let m = miejsce_pyska(self.postac(), &Poza { typ: self.poza.typ, ..Default::default() });
                 self.obok(r, (m.0 + 22.0 - OS) * s, r.y + (ZIEMIA - m.1 - 8.0) * s).0
             }
             Some(Robi::Chowa) => (r.x + 0.3 * r.pol.0, dol),
@@ -395,9 +395,11 @@ impl Silnik {
         self.malowanie.wersja += self.malowanie.gra.is_some() as u32;
         if let Some(g) = self.malowanie.gra.take()
             && let Some(r) = self.malowanie.rysunki.iter_mut().find(|r| r.id == g.id)
-            && matches!(g.robi, Some(Robi::Jedzie | Robi::Wskakuje | Robi::Wspina | Robi::Spi))
         {
-            (r.y, r.obrot) = (g.y0, 0.0);
+            if matches!(g.robi, Some(Robi::Jedzie | Robi::Wskakuje | Robi::Wspina | Robi::Spi)) {
+                (r.y, r.obrot) = (g.y0, 0.0);
+            }
+            r.utrwal_obrot();
         }
     }
 
@@ -660,7 +662,6 @@ impl Silnik {
                 c.radosc = 0.7;
                 if g.v.abs() < 45.0 * s || t > 3.2 {
                     if g.etap >= 5 {
-                        r.obrot = r.obrot.rem_euclid(360.0);
                         return None;
                     }
                     dalej(g, g.od);

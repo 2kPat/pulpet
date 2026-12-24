@@ -129,6 +129,51 @@ fn linijki(lrc: &str) -> Option<Surowe> {
     let pelne = l.iter().filter(|x| !x.1.is_empty()).count();
     (pelne > 3 && pelne > obce).then_some(l)
 }
+/// Początki słów, po których poznać smutną i wesołą piosenkę; spacja na końcu = całe słowo.
+const SMUTNE: &str = include_str!("../dane/smutne.txt");
+/// Znane smutne piosenki, wierszami „wykonawca: tytuł, tytuł”.
+const ZNANE: &str = include_str!("../dane/smutne_piosenki.txt");
+/// Czy piosenka brzmi smutno: najpierw znane i tytuł, potem słowa. `tempo` w uderzeniach na sekundę, 0 = nie wiadomo.
+/// shortcut: liczy słowa po polsku i angielsku; gdy piosenki nie ma w bazie słów, zostają tytuł i spis znanych.
+pub fn smutna(g: &Gra, slowa: Option<&Slowa>, tempo: f32) -> bool {
+    // „don't” to jedno słowo.
+    let wyrazy = |t: &str| proste(&t.replace(['\'', '’'], "")).split(|c: char| !c.is_alphanumeric()).filter(|s| !s.is_empty()).map(String::from).collect::<Vec<_>>();
+    let same = |t: &str| format!(" {} ", wyrazy(t).join(" "));
+    let (tytul, calosc) = (same(&g.tytul), same(&format!("{} {}", g.wykonawca, g.tytul)));
+    let znana = ZNANE.lines().filter_map(|l| l.split_once(": ")).any(|(w, t)| {
+        // Tytuł bywa też nazwą wykonawcy albo zwykłym słowem, więc liczy się dopiero to, co zostaje bez wykonawcy.
+        calosc.contains(&format!(" {w} ")) && t.split(", ").any(|t| tytul.replacen(&format!(" {w} "), " ", 1).contains(&format!(" {t} ")))
+    });
+    if znana {
+        return true;
+    }
+    let mut listy = SMUTNE.lines().map(|l| l.split(',').collect::<Vec<_>>());
+    let (smutne, wesole, w_tytule, pociesza) = (listy.next().unwrap(), listy.next().unwrap(), listy.next().unwrap(), listy.next().unwrap());
+    let trafia = |s: &str, lista: &[&str]| lista.iter().any(|p| p.strip_suffix(' ').map_or(s.starts_with(p), |p| s == p));
+    // „Nie płacz” i „no cry” pocieszają, a nie smucą.
+    let smuci = |v: &[String], lista: &[&str]| -> Vec<String> {
+        (0..v.len()).filter(|i| trafia(&v[*i], lista) && !(*i > 0 && ["nie", "no", "not", "dont", "never", "nigdy", "wont", "bez"].contains(&v[i - 1].as_str()))).map(|i| v[i].clone()).collect()
+    };
+    let szybka = tempo >= 1.9;
+    let w_tytule = !szybka && !pociesza.iter().any(|p| tytul.contains(&format!(" {p} "))) && !smuci(&wyrazy(&g.tytul), &w_tytule).is_empty();
+    let Some(l) = slowa else { return w_tytule };
+    let (mut s, mut w, mut razem) = (vec![], 0, 0);
+    for x in l.iter() {
+        let v = wyrazy(&x.tekst);
+        s.extend(smuci(&v, &smutne));
+        w += v.iter().filter(|q| trafia(q, &wesole)).count();
+        razem += v.len();
+    }
+    let przewaga = s.len() as f32 - w as f32;
+    s.sort();
+    s.dedup();
+    // Jedno smutne słowo powtarzane w refrenie to za mało.
+    if s.len() < 2 {
+        return w_tytule && przewaga >= 0.0;
+    }
+    // Do smutnych słów też się tańczy, więc przy szybkiej muszą być bardzo wyraźne, a po smutnym tytule wystarczy, że przeważają.
+    przewaga * 100.0 > razem as f32 * if szybka { 2.0 } else if w_tytule { 0.0 } else { 0.6 }
+}
 fn sylaby(t: &str) -> usize {
     let (p, mut byla) = (proste(t), false);
     let s = p.chars().filter(|c| !std::mem::replace(&mut byla, "aeiouy".contains(*c)) && byla).count();
@@ -276,17 +321,54 @@ fn ten_tytul(a: &str, b: &str) -> bool {
     !x.is_empty() && (sklejone(&a, &b) || x.intersection(&y).count() * 8 >= (x.len() + y.len()) * 3 && !x.symmetric_difference(&y).any(liczba))
 }
 
-/// Kogo i o co pytać: najwyżej dwa domysły (wykonawca, tytuł), lepszy pierwszy.
-fn domysly(tytul: &str, wykonawca: &str) -> Vec<(String, String)> {
-    let kto = czlony(wykonawca).into_iter().next().unwrap_or_default();
-    let c = czlony(tytul);
-    let kanal = |t: &String| (!kto.is_empty()).then(|| (kto.clone(), t.clone()));
+/// Z tytułu filmu: „Utwór live at…”, „Utwór in the Live Lounge”, „Utwór cover by…”, „Utwór slowed”, „Utwór live”.
+/// W odtwarzaczach muzyki takie słowa bywają częścią tytułu.
+fn bez_dopisku_filmu(t: &str) -> String {
+    let s: Vec<(&str, String)> = t.split_whitespace().map(|x| (x, wyrazy(x).trim().to_string())).collect();
+    let w = |i: usize| s.get(i).map_or("", |x| x.1.as_str());
+    let ile = (1..s.len()).find(|&i| w(i) == "live" && matches!(w(i + 1), "at" | "from" | "on" | "in") && !w(i + 2).is_empty() || matches!((w(i), w(i + 1), w(i + 2)), ("live" | "cover", "", _) | ("in", "the", "live") | ("cover", "by", _) | ("sped" | "speed", "up", _) | ("slowed" | "nightcore", _, _)));
+    s[..ile.unwrap_or(s.len())].iter().map(|x| x.0).collect::<Vec<_>>().join(" ")
+}
+/// Kto śpiewa to naprawdę: „(Zespół cover)”, „[cover Zespół]”; „cover by Kasia” mówi tylko, kto śpiewa teraz.
+fn czyj_cover(tytul: &str) -> Option<String> {
+    tytul.split(['(', '[']).skip(1).filter_map(|x| x.split([')', ']']).next()).find_map(|x| {
+        let v: Vec<&str> = x.split_whitespace().collect();
+        let cover = |x: &&str| wyrazy(x).trim() == "cover";
+        let reszta = if v.last().is_some_and(cover) { &v[..v.len() - 1] } else if v.first().is_some_and(cover) { &v[1..] } else { return None };
+        let zwykle = ["by", "of", "live", "acoustic", "official", "piano", "guitar", "vocal", "my", "full", "band", "rock", "metal", "violin", "drum", "drums", "ukulele", "female", "male", "song", "version"];
+        let zwykle = |x: &str| zwykle.contains(&x) || DOPISKI.contains(&x) || WERSJE.contains(&x);
+        (!reszta.is_empty() && !zwykle(wyrazy(reszta[0]).trim())).then(|| reszta.join(" "))
+    })
+}
+/// Kogo i o co pytać: najwyżej dwa domysły (wykonawca, tytuł), a przy filmie z uciętym tytułem trzy; lepszy pierwszy.
+fn domysly(tytul: &str, wykonawca: &str, film: bool) -> Vec<(String, String)> {
+    let (kto, cale) = (czlony(wykonawca).into_iter().next().unwrap_or_default(), czlony(tytul));
+    if !film {
+        return pary(&cale, &kto);
+    }
+    let krotkie: Vec<String> = cale.iter().map(|x| bez_dopisku_filmu(x)).collect();
+    // „Utwór (Zespół cover)” i „Utwór - Zespół cover” na kanale kogoś, kto to śpiewa.
+    let mut d = match (krotkie.as_slice(), czyj_cover(tytul)) {
+        ([co], Some(czyj)) => std::iter::once((czyj, co.clone())).chain(pary(&krotkie, &kto)).collect(),
+        ([co, czyj], _) if wyrazy(&cale[1]).ends_with(" cover ") && !ten_wykonawca(co, &kto) => vec![(czyj.clone(), co.clone()), (co.clone(), czyj.clone())],
+        _ => pary(&krotkie, &kto),
+    };
+    // „Long Live” i „Run for Cover” to całe tytuły, więc przed uciętym pyta o taki, jaki jest.
+    if krotkie != cale && let Some(c) = pary(&cale, &kto).into_iter().next() {
+        let sam_koniec = cale.iter().zip(&krotkie).any(|(a, b)| a != b && [" live ", " cover "].iter().any(|x| wyrazy(a).ends_with(x)));
+        d.insert(if sam_koniec { 0 } else { d.len().min(1) }, c);
+        d.truncate(3);
+    }
+    d
+}
+fn pary(c: &[String], kto: &str) -> Vec<(String, String)> {
+    let kanal = |t: &String| (!kto.is_empty()).then(|| (kto.to_string(), t.clone()));
     match (c.first(), c.get(1)) {
         (Some(a), Some(b)) => {
-            if ten_wykonawca(a, &kto) {
+            if ten_wykonawca(a, kto) {
                 return vec![(a.clone(), b.clone())];
             }
-            if ten_wykonawca(b, &kto) {
+            if ten_wykonawca(b, kto) {
                 return vec![(b.clone(), a.clone())];
             }
             // Spotify: „Utwór - Remastered 2011”, „Utwór - 2019 Mix”, „Utwór - Live at…”.
@@ -314,23 +396,41 @@ struct Wpis {
 }
 /// O tyle sekund wolno się różnić nagraniom. Teledysk ze wstępem jest dłuższy i słowa rozjechałyby się z muzyką.
 const ROZNICA: f32 = 2.0;
-/// Słowa tej piosenki, uzgodnione z nagrań o zbliżonej długości.
-fn wybierz(wpisy: &[Wpis], (kto, co): &(String, String), k: &Klucz) -> Option<Vec<Linijka>> {
+/// Film z YouTube miewa wstęp albo jest coverem. Gdy nie ma słów do tej długości, lepsze takie niż żadne; przesunięcie poprawia się w oknie.
+/// shortcut: przesunięcia nie zgaduje; potrzebne byłoby dopasowanie do głosu.
+const ROZNICA_FILMU: f32 = 30.0;
+/// Na żywo i w coverze śpiewa się te same słowa w podobnym tempie, a w zwolnionym nagraniu już nie.
+const TE_SAME_SLOWA: [&str; 9] = ["live", "żywo", "koncert", "concert", "acoustic", "akustycznie", "cover", "demo", "unplugged"];
+/// Słowa tej piosenki, uzgodnione z nagrań o zbliżonej długości. `luzno`: także z innego nagrania niż to, które gra.
+fn wybierz(wpisy: &[Wpis], (kto, co): &(String, String), k: &Klucz, luzno: bool) -> Option<Vec<Linijka>> {
     let o_ile = |w: &Wpis| w.duration.map_or(f32::MAX, |d| (d - k.dlugosc).abs());
+    let liczace = |mut w: BTreeSet<&'static str>| {
+        w.retain(|x| !luzno || !TE_SAME_SLOWA.contains(x));
+        w
+    };
+    let moja_wersja = liczace(&wersje(&k.tytul) - &wersje(kto));
+    if luzno && !moja_wersja.is_empty() {
+        return None;
+    }
     let pasuje = |w: &Wpis| {
         let (Some(t), Some(a)) = (&w.track_name, &w.artist_name) else { return false };
         let c = czlony(t);
         let tytul = |x: &str| c.first().is_some_and(|p| ten_tytul(x, p)) || ten_tytul(x, &c.join(" "));
         // Bywa też odwrotnie: „Utwór - Zespół”.
         // Słowo z nazwy zespołu („Mix”, „Live”) nie mówi nic o wersji.
-        o_ile(w) <= ROZNICA && wersje(t) == &wersje(&k.tytul) - &wersje(kto) && (ten_wykonawca(kto, a) && tytul(co) || ten_wykonawca(co, a) && tytul(kto))
+        o_ile(w) <= if luzno { ROZNICA_FILMU } else { ROZNICA } && liczace(wersje(t)) == moja_wersja && (ten_wykonawca(kto, a) && tytul(co) || ten_wykonawca(co, a) && tytul(kto))
     };
     let mut dobre: Vec<_> = wpisy.iter().filter(|w| pasuje(w)).collect();
     // „Kora” to najpierw Kora, a dopiero potem „Inni niż Kora”.
     let obcy = |w: &Wpis| !w.artist_name.as_ref().is_some_and(|a| proste(a).starts_with(&proste(kto)));
     dobre.sort_by(|a, b| obcy(a).cmp(&obcy(b)).then(o_ile(a).total_cmp(&o_ile(b))));
     // Słowa po końcu nagrania znaczą, że to jednak inne nagranie.
-    let mut wersje: Vec<_> = dobre.into_iter().filter_map(|w| Some((o_ile(w), linijki(w.synced_lyrics.as_deref()?)?))).filter(|w| w.1.iter().rfind(|x| !x.1.is_empty()).is_some_and(|x| x.0 < k.dlugosc + 1.0)).collect();
+    let mut wersje: Vec<_> = dobre.into_iter().filter_map(|w| Some((w.duration? - k.dlugosc, linijki(w.synced_lyrics.as_deref()?)?))).filter(|w| w.1.iter().rfind(|x| !x.1.is_empty()).is_some_and(|x| x.0 < k.dlugosc + 1.0)).collect();
+    // Czasy uzgadnia się tylko między nagraniami tej samej długości.
+    if luzno && let Some(d) = wersje.first().map(|w| w.0) {
+        wersje.retain(|w| (w.0 - d).abs() <= ROZNICA);
+    }
+    wersje.iter_mut().for_each(|w| w.0 = w.0.abs());
     // Prowadzi tekst, z którym zgadza się najwięcej innych: pojedyncze tłumaczenie przegrywa z oryginałem.
     let teksty: Vec<BTreeSet<String>> = wersje.iter().map(|w| w.1.iter().filter(|x| !x.1.is_empty()).map(|x| proste(&x.1)).collect()).collect();
     let zgodne = |i: usize| teksty.iter().filter(|t| t.intersection(&teksty[i]).count() * 2 >= teksty[i].len().max(t.len())).count();
@@ -344,10 +444,11 @@ fn zakoduj(s: &str) -> String {
 }
 /// Pyta po kolei, aż trafi. `None` = w połowie zmieniła się piosenka albo ktoś wyłączył szukanie.
 fn szukaj(k: &Klucz, pobierz: impl Fn(&str) -> Result<Vec<u8>, Blad>, aktualne: impl Fn() -> bool) -> Option<Result<Option<Vec<Linijka>>, Blad>> {
-    let domysly = domysly(&k.tytul, &k.wykonawca);
+    let domysly = domysly(&k.tytul, &k.wykonawca, k.film);
     let mut pytania: Vec<_> = domysly.iter().map(|d| (d, format!("artist_name={}&track_name={}", zakoduj(&d.0), zakoduj(&d.1)))).collect();
     // Na koniec bez zgadywania, co jest tytułem.
     pytania.extend(domysly.first().map(|d| (d, format!("q={}", zakoduj(&format!("{} {}", d.0, d.1))))));
+    let mut podobne = None;
     for (d, p) in pytania {
         if !aktualne() {
             return None;
@@ -355,15 +456,20 @@ fn szukaj(k: &Klucz, pobierz: impl Fn(&str) -> Result<Vec<u8>, Blad>, aktualne: 
         match pobierz(&format!("https://lrclib.net/api/search?{p}")) {
             // Niezrozumiała odpowiedź to też brak słów.
             Ok(b) => {
-                if let Some(l) = wybierz(&serde_json::from_slice::<Vec<Wpis>>(&b).unwrap_or_default(), d, k) {
+                let wpisy: Vec<Wpis> = serde_json::from_slice(&b).unwrap_or_default();
+                if let Some(l) = wybierz(&wpisy, d, k, false) {
                     return Some(Ok(Some(l)));
+                }
+                if k.film && podobne.is_none() && !media::o_piosence(&k.tytul) {
+                    podobne = wybierz(&wpisy, d, k, true);
                 }
             }
             Err(Blad::Kod(404)) => {}
-            Err(e) => return Some(Err(e)),
+            // Znalezione już słowa są lepsze niż czekanie, aż sieć wróci.
+            Err(e) => return Some(if podobne.is_some() { Ok(podobne) } else { Err(e) }),
         }
     }
-    Some(Ok(None))
+    Some(Ok(podobne))
 }
 
 // ---------- Kiedy pytać ----------
@@ -372,11 +478,13 @@ struct Klucz {
     tytul: String,
     wykonawca: String,
     dlugosc: f32,
+    /// Z YouTube: długość filmu to nie zawsze długość piosenki.
+    film: bool,
 }
 impl Klucz {
     /// Przeglądarka poprawia długość o ułamki sekundy; to wciąż ta sama piosenka.
     fn ten(&self, k: &Klucz) -> bool {
-        self.tytul == k.tytul && self.wykonawca == k.wykonawca && (self.dlugosc - k.dlugosc).abs() < 1.5
+        self.film == k.film && self.tytul == k.tytul && self.wykonawca == k.wykonawca && (self.dlugosc - k.dlugosc).abs() < 1.5
     }
 }
 /// Tyle musi grać, zanim o nią zapytamy: przeskakiwanie po liście niczego nie wysyła.
@@ -406,7 +514,9 @@ impl Stan {
             Some((t, od)) if t.ten(&k) => *od,
             _ => self.teraz.insert((k.clone(), teraz)).1,
         };
-        if let Some(p) = self.pamiec.iter().find(|p| p.0.ten(&k)) {
+        // Karta wróciła z tła i dopiero teraz widać, że to YouTube: znalezione słowa zostają.
+        let bez_filmu = Klucz { film: false, ..k.clone() };
+        if let Some(p) = self.pamiec.iter().find(|p| p.0.ten(&k) || p.1.is_some() && p.0.ten(&bez_filmu)) {
             return (p.1.clone(), None);
         }
         if !pytaj || self.pyta || teraz.duration_since(od) < GRA || self.nie_przed.is_some_and(|t| teraz < t) {
@@ -432,13 +542,21 @@ impl Stan {
     }
 }
 
+/// To samo, a gdy nic nie gra na pewno, pyta o `film`, który dopiero może być piosenką: jeśli baza zna jego słowa, to nią jest.
+pub fn dla_filmu(co: Option<(&Gra, bool)>, film: Option<Gra>) -> (Option<Slowa>, Option<f32>) {
+    let Some(g) = film.filter(|_| co.is_none()) else { return dla(co) };
+    if dla(Some((&g, true))).0.is_some() {
+        media::to_piosenka(&g);
+    }
+    (None, None)
+}
 /// Słowa tej piosenki i sekunda, w której teraz jest. `None` = niczego nie szukamy; `bool` = wolno już zapytać.
 /// Wywoływane co klatkę; w sieci pyta osobny wątek, najwyżej raz na piosenkę.
 pub fn dla(co: Option<(&Gra, bool)>) -> (Option<Slowa>, Option<f32>) {
     let zegar = media::zegar();
     // Reklama jest krótsza, a składanka i audycja dłuższa niż piosenka. Bez długości nie da się sprawdzić trafienia.
     let co = co.zip(zegar).filter(|(_, z)| (60.0..600.0).contains(&z.dlugosc));
-    let co = co.map(|((g, pytaj), z)| (Klucz { tytul: g.tytul.clone(), wykonawca: g.wykonawca.clone(), dlugosc: z.dlugosc }, pytaj));
+    let co = co.map(|((g, pytaj), z)| (Klucz { tytul: g.tytul.clone(), wykonawca: g.wykonawca.clone(), dlugosc: z.dlugosc, film: media::z_youtube() }, pytaj));
     let Ok(mut s) = STAN.lock() else { return (None, None) };
     let (wynik, pytanie) = s.krok(co, Instant::now());
     drop(s);
@@ -531,8 +649,8 @@ mod testy {
             if let Some(l) = czytaj(&t) {
                 (0..200).for_each(|i| assert!(chwila(&l, i as f32).is_none_or(|c| c.0 < l.len())));
             }
-            let d = domysly(&t, &t.chars().rev().collect::<String>());
-            assert!(d.len() <= 2);
+            let d = domysly(&t, &t.chars().rev().collect::<String>(), t.len() % 2 == 0);
+            assert!(d.len() <= 3);
             d.iter().for_each(|d| drop((zakoduj(&d.0), ten_tytul(&d.0, &d.1), ten_wykonawca(&d.0, &d.1))));
         }
     }
@@ -561,12 +679,36 @@ mod testy {
             ("A-ha - Utwór", "a-ha", "A-ha", "Utwór"),
             ("(Intro)", "Zespół", "Zespół", "Intro"),
             ("ZESPÓŁ - UTWÓR - TELEDYSK", "x", "ZESPÓŁ", "UTWÓR"),
+            ("The World We Live In", "Zespół", "Zespół", "The World We Live In"),
+            ("Utwór (Cover Version)", "Zespół", "Zespół", "Utwór"),
         ] {
-            assert_eq!(domysly(tytul, kanal).first(), Some(&(kto.to_string(), co.to_string())), "{tytul} / {kanal}");
+            assert_eq!(domysly(tytul, kanal, false).first(), Some(&(kto.to_string(), co.to_string())), "{tytul} / {kanal}");
+        }
+        for (tytul, kanal, kto, co) in [
+            ("Zespół - Utwór in the Live Lounge", "RadioVEVO", "Zespół", "Utwór"),
+            ("Zespół - Utwór live at Stodoła 2019", "Klub", "Zespół", "Utwór"),
+            ("Zespół - Utwór | cover by Kasia", "Kasia", "Zespół", "Utwór"),
+            ("Utwór (Zespół cover)", "Kasia", "Zespół", "Utwór"),
+            ("Utwór [Cover Zespół]", "Kasia", "Zespół", "Utwór"),
+            ("Utwór (acoustic cover)", "Kasia", "Kasia", "Utwór"),
+            ("Live in Peace", "Zespół", "Zespół", "Live in Peace"),
+            ("Zespół - Live in Peace", "Zespół", "Zespół", "Live in Peace"),
+            ("Zespół - Long Live", "ZespółVEVO", "Zespół", "Long Live"),
+            ("Zespół - Run for Cover", "Zespół", "Zespół", "Run for Cover"),
+            ("Zespół - Run for Cover", "Wytwórnia", "Zespół", "Run for Cover"),
+            ("Zespół - The World We Live In", "Wytwórnia", "Zespół", "The World We Live In"),
+            ("Utwór (Violin Cover)", "Kasia", "Kasia", "Utwór"),
+            ("Zespół - Utwór slowed + reverb", "ktoś", "Zespół", "Utwór"),
+        ] {
+            assert_eq!(domysly(tytul, kanal, true).first(), Some(&(kto.to_string(), co.to_string())), "{tytul} / {kanal}");
+        }
+        for (tytul, kanal) in [("Zespół - Utwór live", "Klub"), ("Zespół - Utwór live", "Zespół"), ("Utwór - Zespół cover", "Kasia"), ("Zespół - Utwór cover", "Kasia")] {
+            let d = domysly(tytul, kanal, true);
+            assert!(d.len() <= 3 && d.contains(&("Zespół".to_string(), "Utwór".to_string())), "{tytul}: {d:?}");
         }
         // Bez wykonawcy albo tytułu nie ma o co pytać.
         for (tytul, kanal) in [("Utwór", ""), ("", "Zespół"), ("[]", "()"), ("♪", "♪")] {
-            assert!(domysly(tytul, kanal).is_empty(), "{tytul} / {kanal}");
+            assert!(domysly(tytul, kanal, false).is_empty(), "{tytul} / {kanal}");
         }
     }
 
@@ -574,7 +716,7 @@ mod testy {
         serde_json::json!({ "id": 1, "trackName": co, "artistName": kto, "duration": dlugosc, "instrumental": false, "plainLyrics": null, "syncedLyrics": format!("[00:01.00] {pierwsza}\n{ZMYSLONE}") })
     }
     fn klucz(tytul: &str, wykonawca: &str, dlugosc: f32) -> Klucz {
-        Klucz { tytul: tytul.into(), wykonawca: wykonawca.into(), dlugosc }
+        Klucz { tytul: tytul.into(), wykonawca: wykonawca.into(), dlugosc, film: false }
     }
     #[test]
     fn trudne_dopasowania() {
@@ -592,7 +734,7 @@ mod testy {
             ("Ballada o wielkim kubku cz 1", "Czajniki", vec![w("Czajniki", "Ballada o wielkim kubku cz 2", 50.0, a.clone())], None),
         ] {
             let k = klucz(tytul, kto, 50.0);
-            let l = domysly(tytul, kto).iter().find_map(|d| wybierz(&serde_json::from_value::<Vec<Wpis>>(serde_json::Value::Array(baza.clone())).unwrap(), d, &k));
+            let l = domysly(tytul, kto, false).iter().find_map(|d| wybierz(&serde_json::from_value::<Vec<Wpis>>(serde_json::Value::Array(baza.clone())).unwrap(), d, &k, false));
             assert_eq!(l.as_ref().map(|l| l[0].tekst.as_str()), ma_byc, "{tytul}");
         }
         // Obcego pisma nie pokażemy, ale jego tłumaczenia tym bardziej.
@@ -631,6 +773,27 @@ mod testy {
         let (_, p) = pytaj("Kapela & Spółka - Nieznane (Official Video)", "Kanał", 200.0);
         assert_eq!(p.len(), 3);
         assert_eq!(p[0], "https://lrclib.net/api/search?artist_name=Kapela%20%26%20Sp%C3%B3%C5%82ka&track_name=Nieznane");
+    }
+    #[test]
+    fn film_moze_miec_inna_dlugosc() {
+        let baza = serde_json::json!([
+            wpis("Zespół", "Utwór", 200.0, "płyta"),
+            wpis("Zespół", "Utwór", 226.0, "bliżej"),
+            wpis("Zespół", "Utwór (Slowed)", 230.0, "zwolnione"),
+            wpis("Ktoś inny", "Utwór", 230.0, "inny wykonawca"),
+        ]);
+        let pytaj = |t: &str, w: &str, dlugosc, film| pytaj(&Klucz { film, ..klucz(t, w, dlugosc) }, &baza).0;
+        assert_eq!(pytaj("Zespół - Utwór (Official Video)", "Zespół", 230.0, true).as_deref(), Some("bliżej"));
+        assert_eq!(pytaj("Zespół - Utwór (Official Video)", "Zespół", 230.0, false), None);
+        assert_eq!(pytaj("Utwór (Zespół cover)", "Kasia", 190.0, true).as_deref(), Some("płyta"));
+        assert_eq!(pytaj("Zespół - Utwór in the Live Lounge", "Radio", 210.0, true).as_deref(), Some("płyta"));
+        // Zwolnione potrzebuje słów ze zwolnionego, a za krótkie nagranie to inna wersja.
+        assert_eq!(pytaj("Zespół - Utwór slowed", "Ktoś", 215.0, true), None);
+        assert_eq!(pytaj("Zespół - Utwór slowed", "Ktoś", 230.5, true).as_deref(), Some("zwolnione"));
+        assert_eq!(pytaj("Zespół - Utwór", "Zespół", 150.0, true), None);
+        assert_eq!(pytaj("Zespół - Utwór live", "Zespół", 215.0, true).as_deref(), Some("bliżej"));
+        assert_eq!(pytaj("Zespół - Utwór (making of)", "Zespół", 215.0, true), None);
+        assert_eq!(pytaj("Zespół - Zwiastun gry", "Gry", 200.0, true), None);
     }
     /// Pięć osób stukało z różnym refleksem, a jedna wersja jest z płyty, na której śpiew zaczyna się wcześniej.
     #[test]
@@ -747,12 +910,20 @@ mod testy {
             ("Never Gonna Give You Up", "Rick Astley", 213.6),
             ("Uptown Funk (feat. Bruno Mars)", "Mark Ronson", 269.7),
             ("sanah - Szampan", "sanah", 200.0),
+            ("Olivia Dean - Love Me Not in the Live Lounge", "BBCRadio1VEVO", 197.8),
+            ("Duvet - bôa (lyrics)", "cassie", 203.0),
+            ("bôa - Duvet slowed + reverb", "ktoś", 240.0),
+            ("Lana Del Rey - Brooklyn Baby (Official Audio)", "Lana Del Rey", 352.0),
+            ("Zombie (The Cranberries cover)", "Kasia śpiewa", 300.0),
+            ("Queen - Bohemian Rhapsody (Official Video Remastered)", "Queen Official", 360.0),
             // Te mają nie trafić: zła długość i coś, czego nie ma.
+            ("Gothic Remake - Nowe wieści", "Gry", 200.0),
+            ("Mecz Polska - Holandia, skrót", "Sport", 400.0),
             ("Bohemian Rhapsody", "Queen", 480.0),
             ("Qwxz Zmyślony Utwór Testowy", "Nieistniejący Zespół Qwxz", 200.0),
         ] {
             let ile = std::cell::Cell::new(0);
-            let w = szukaj(&klucz(tytul, kanal, dlugosc), |a| { ile.set(ile.get() + 1); std::thread::sleep(Duration::from_millis(300)); z_bazy(a) }, || true).unwrap();
+            let w = szukaj(&Klucz { film: tytul != "Bohemian Rhapsody", ..klucz(tytul, kanal, dlugosc) }, |a| { ile.set(ile.get() + 1); std::thread::sleep(Duration::from_millis(300)); z_bazy(a) }, || true).unwrap();
             let opis = match &w {
                 Ok(Some(l)) => format!("trafiono, linijek {}, od {:.1} s do {:.1} s", l.len(), l[0].od, l[l.len() - 1].od),
                 Ok(None) => "nie trafiono".into(),

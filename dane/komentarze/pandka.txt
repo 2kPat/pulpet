@@ -134,11 +134,13 @@ Owinę nas kitą. Kto pierwszy zaśnie, oddaje szyszkę.
 [film_straszny]
 Niech to oni boją się mnie! Już wstaję na dwie łapki!
 Wchodzę na najwyższą półkę. Zawołaj, gdy będzie po wszystkim.
-
+Ten potwór też podnosi łapki! Podpatrzył u mnie! Już się go nie boję. Prawie.
+Straszymy go razem: ty robisz „uuu”, ja robię minę. Na trzy!
 [film_smieszny]
 Zaćwierkałam ze śmiechu. Tak, pandki to potrafią.
 Próbowałam zachować groźną minę. Wytrzymałam trzy sekundy.
-
+Hi hi! Przestańcie, bo już nikt nigdy się mnie nie przestraszy!
+Śmieję się do góry nogami, bo schodziłam z drzewa. Śmiech wpada mi do nosa!
 [film_nauka]
 A wspomnieli, że to panda czerwona była pierwsza? Pytam z ciekawości.
 Słucham, słucham! Najmądrzejsze zdania chowam pod kitę, do szyszek.
@@ -162,6 +164,14 @@ Zwijam się w kłębek, kita na nosek. Nie ściszaj.
 Tak szumią jodły, gdy nad górami robi się ciemno.
 Od tej melodii groźna mina sama mi się rozpuszcza.
 
+[piosenka_smutna]
+Przytulam własny ogon. Pożyczyć ci końcówkę?
+Taka smutna, że zapomniałam stanąć na dwóch łapkach.
+
 [piosenka_swieta]
 Posadź mnie na choince! Ruda, puchata, w paski, czego chcieć więcej?
 Najładniejsza szyszka z choinki jest już u mnie. Nie szukajcie.
+[film_smutny]
+Podniosłam łapki, żeby zasłonić łzy, a widać je jeszcze lepiej. Podasz chusteczkę?
+Chlip. Ja wytrę nos w kitę, a ty wybierz sobie dowolny pierścień.
+Dam ci szyszkę na pocieszenie. Tak, tę najlepszą. Widzisz, jak mi smutno?

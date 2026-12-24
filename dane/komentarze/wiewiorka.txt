@@ -121,8 +121,12 @@ Szybkie! Ale pionowo po pniu nie pojedzie! A ja tak!
 Zaczarowany las? Zwykły też jest niezły, mieszkam w nim!
 [film_straszny]
 Ogon mi się nastroszył i nie chce wrócić! Nie gaś światła!
+Na drzewo! Wszyscy na drzewo! Czemu oni nigdy nie uciekają na drzewo?!
+Zasłoniłam oczy ogonem! Ale ogon ma dziury! Wszystko widzę! Ratunku!
 [film_smieszny]
 Spadłam z gałęzi ze śmiechu! Już jestem! Co było dalej?!
+Hi, hi, hi! Cofnij! Jeszcze raz! Hi, hi! I jeszcze raz! Hi!
+Ze śmiechu wypadł mi z buzi żołądź! Turla się! Łap go, łap go!
 [film_nauka]
 Ooo, mądre! Zapamiętam na zawsze! O czym to było?
 [film_podroze]
@@ -140,6 +144,14 @@ Można jeszcze szybciej? Na tym kawałku odpoczywam!
 Wolniutka! Między jedną nutą a drugą zdążę zakopać orzech!
 Kołysze jak brzoza na wietrze. Widzisz? Nawet nie skaczę!
 Ćśś, zasnął mi czubek ogona. Reszta jeszcze biega.
+[piosenka_smutna]
+Oddam tej piosence orzeszka. Wygląda, że potrzebuje.
+Siedzę nieruchomo! Widzisz, jak mi smutno? NIERUCHOMO!
+
 [piosenka_swieta]
 Święta! Ktoś przyniósł mi drzewo prosto do pokoju!
 Dzwonki, bombki, orzechy w złotku! Te ostatnie biorę, biorę!
+[film_smutny]
+Od łez zmókł mi cały ogon! Masz chusteczkę? Albo dwie? Albo wielki liść?
+Siedzę bez ruchu już całą minutę! Tak mi smutno! Przytul, przytul, przytul!
+Dam im orzech! Najlepszy! Mnie po orzechu zawsze jest lepiej! Tobie też dam!

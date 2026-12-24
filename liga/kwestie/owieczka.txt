@@ -32,9 +32,6 @@ To nasze zwycięstwo? Mogę je potrzymać? Jakie mięciutkie.
 Ktoś musiał wygrać. Ładnie z naszej strony, że ustąpiliśmy.
 Przegraliśmy razem, więc na głowę wypada tylko pół smutku.
 Nie szkodzi. Policzysz ze mną owce? Jest jedna, szybko pójdzie.
-[karta]
-Jeśli wolno… jako {postac} poproszę „{karta}”. Dziękuję!
-{postac}? Nieśmiało trącam noskiem „{karta}”.
 [przedmiot]
 Dzień dobry, {postac} i ja poprosimy „{przedmiot}”. Miłego dnia!
 Jako {postac} wybrałabym „{przedmiot}”. Ale nie chcę się wtrącać.

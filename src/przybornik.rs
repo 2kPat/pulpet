@@ -9,7 +9,7 @@ use crate::{
 
 /// Grubość kredki i promień gumki w punktach.
 const KREDKA: f32 = 7.0;
-const GUMKA: f32 = 18.0;
+const GUMKA: f32 = 14.0;
 /// Po tylu sekundach bez nowej kreski zwierzak ogląda, co powstało.
 const PRZERWA: f32 = 1.5;
 /// Po tylu sekundach bez myszy narzędzie samo wraca do pudełka, żeby nie blokować komputera.
@@ -20,7 +20,7 @@ const ODLOZ: &str = "Prawy przycisk lub Esc: odłóż";
 const PUDELKO: (P, P) = ((12.0, 94.0), (228.0, 164.0));
 
 #[derive(Clone, Copy, PartialEq, Debug)]
-enum Narzedzie {
+pub(super) enum Narzedzie {
     Olowek,
     Gumka,
     Mlotek,
@@ -287,25 +287,8 @@ impl Plachta {
     }
 }
 
-/// Prostokąt z rogami o promieniu `r`, podany środkiem i połową boków.
-fn prostokat(cx: f32, cy: f32, rx: f32, ry: f32, r: f32) -> tiny_skia::Path {
-    let r = r.min(rx).min(ry);
-    let (k, l, p, g, d) = (r * 0.4477, cx - rx, cx + rx, cy - ry, cy + ry);
-    let mut b = tiny_skia::PathBuilder::new();
-    b.move_to(l + r, g);
-    b.line_to(p - r, g);
-    b.cubic_to(p - k, g, p, g + k, p, g + r);
-    b.line_to(p, d - r);
-    b.cubic_to(p, d - k, p - k, d, p - r, d);
-    b.line_to(l + r, d);
-    b.cubic_to(l + k, d, l, d - k, l, d - r);
-    b.line_to(l, g + r);
-    b.cubic_to(l, g + k, l + k, g, l + r, g);
-    b.close();
-    b.finish().unwrap()
-}
 /// Narzędzie pionowo, czubkiem w (0, 0), około 24×58.
-fn rysuj_narzedzie(p: &mut Plotno, n: Narzedzie, k: u32) {
+pub(super) fn rysuj_narzedzie(p: &mut Plotno, n: Narzedzie, k: u32) {
     match n {
         Narzedzie::Olowek => {
             p.wypelnij(&wielokat(&[(0.0, 0.0), (6.6, 14.0), (-6.6, 14.0)]), 0xF6D9A8);
@@ -457,6 +440,13 @@ impl App {
         self.wez_narzedzie(Some(Narzedzie::Olowek));
     }
     fn wez_narzedzie(&mut self, n: Option<Narzedzie>) {
+        // Esc w połowie ścierania: płachta zaraz zniknie, a to, co starte, trzeba jeszcze policzyć.
+        if let Some(b) = &mut self.przybornik
+            && b.wybrane == Some(Narzedzie::Gumka)
+            && b.plachta.as_mut().is_some_and(|p| std::mem::take(&mut p.trwa))
+        {
+            self.starte();
+        }
         self.oddaj_kreski();
         if n == Some(Narzedzie::Olowek) {
             pismo::rozgrzej();
@@ -499,7 +489,9 @@ impl App {
             let (a, b) = rysunek::ramka(&kreski);
             self.blizszy(((a.0 + b.0) / 2.0, b.1)).dodaj_napis(kreski, slowo);
         }
-        for (kreski, co) in self.p.z.malowanie.rozpoznaj(&razem, dpi) {
+        let mut gotowe = self.p.z.malowanie.rozpoznaj(&razem, dpi);
+        rysunek::oddaj_resztki(&mut gotowe, &razem, &stare.iter().flat_map(|r| r.na_ekranie()).collect::<Vec<_>>());
+        for (kreski, co) in gotowe {
             let (a, b) = rysunek::ramka(&kreski);
             self.blizszy(((a.0 + b.0) / 2.0, b.1)).dodaj_dorysowany(kreski, co, &stare);
         }
@@ -534,7 +526,10 @@ impl App {
     }
     pub(super) fn krok_przybornika(&mut self, dt: f32) {
         if !self.p.z.ust.przybornik || self.pelny_ekran {
-            self.oddaj_kreski();
+            // Gra na cały ekran w połowie rysowania: narzędzie najpierw wraca do pudełka.
+            if self.rysuje() {
+                self.wez_narzedzie(None);
+            }
             self.przybornik = None;
         } else if self.przybornik.is_none() {
             self.przybornik = Przybornik::nowy(self.miejsce_przybornika(), self.p.dpi, &self.ekrany);
@@ -712,9 +707,6 @@ impl App {
         }
         Some(())
     }
-    pub(super) fn sa_rysunki(&mut self) -> bool {
-        self.silniki().any(|z| !z.malowanie.rysunki.is_empty())
-    }
     pub(super) fn zmaz_wszystko(&mut self) {
         for z in self.silniki().filter(|z| !z.malowanie.rysunki.is_empty()) {
             let uwieziony = z.w_pulapce();
@@ -727,7 +719,8 @@ impl App {
     }
     fn zetrzyj(&mut self, a: P, b: P, dpi: f32) {
         for z in self.silniki() {
-            z.malowanie.wymaz(a, b, GUMKA * dpi);
+            // Kreska ma swoją grubość: znika wszystko, co wchodzi w kółko, a nie dopiero jej środek.
+            z.malowanie.wymaz(a, b, (GUMKA + KREDKA / 2.0) * dpi);
         }
     }
     fn starte(&mut self) {

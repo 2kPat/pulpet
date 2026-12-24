@@ -86,3 +86,46 @@ Muu-hu-hu, mleczna droga, mleczny refren!
 Muuu, co tam piszesz? Zaglądam ci przez ramię, ale widzę tylko swoją grzywkę.
 Stuk, stuk, zupełnie jak moje kopytka na mostku! To list do bacy?
 Długo już tak piszesz, kochanie. Czy w tej historii występuje jakaś krówka?
+[spada]
+Muuu! Krowy nie rosną tak wysokooo!
+Nic nie widzęęę! Grzywka mi wieje!
+[pierwszy_raz]
+Dzień dobry! {imie}, krówka z gór. Chętnie pomogę, a jak nie ma w czym, to postoję obok i dotrzymam towarzystwa.
+Muuu, witam pięknie! Jestem {imie}, kudłata krówka. Do pomocy mam cztery kopytka, a do towarzystwa dużo czasu.
+[laduje]
+Łup! Ojej, przepraszam! Przez tę grzywkę myślałam, że jeszcze lecę.
+Niebo się skończyło, a ja nie zauważyłam. Ktoś mógł mi odgarnąć grzywkę!
+Pasłam się na chmurze. Smaczna, tylko w środku pusta. Dzień dobry!
+Łup, łup, łup, łup! Cztery kopytka, cztery lądowania. Muuu, cześć!
+[laduje_lubi]
+To ty, kochanie! Wypatrzyłam cię jednym okiem spod grzywki i od razu skoczyłam!
+Zobaczyłam cię z hali i pobiegłam prosto! Hala skończyła się wcześniej niż ja.
+Muuu, nareszcie! Od rana przeżuwam jedną myśl: kiedy cię zobaczę.
+[laduje_zly]
+Łup i nic nie mówię. Robię groźną minę, szkoda, że pod grzywką nie widać.
+Obraziłam się i tupnęłam. A że stałam na chmurze, to chmura pękła. Muu.
+[za_ikonka]
+Idę za ikonkę! Szukaj mnie, kochanie. Wystające rogi się nie liczą!
+Wcisnę się za ikonkę, tylko wciągnę kudły. Poszukasz krówki?
+[pyta_kolega]
+Na hali zawsze raźniej we dwoje. Zaprosimy tu drugiego zwierzaka, kochanie?
+Trawy starczy, miejsca przy boku też. Zawołamy kogoś do nas?
+[czyta_start]
+Coś mi miga za grzywką. Literki? Odgarnę i przeczytam!
+O, napis! Stoję, żuję i czytam po jednej literce.
+[czyta_wie]
+{slowo}! Przeczytałam przez grzywkę! Kto jeszcze tak potrafi?
+{slowo}! Mądra krówka, co? W głowie mam nie tylko siano!
+{slowo}! Powolutku, literka za literką, i doszłam do samego końca!
+[czyta_nie_wie]
+{slowo}? Muszę to porządnie przeżuć. Na razie smakuje jak tektura.
+{slowo}? Tak chyba nazywa się krowa z sąsiedniej doliny.
+{slowo}… Nie wiem, kochanie. Zapytam w stadzie, ale tam też tylko żują.
+[na_tak]
+Muuu-rra! Aż mi grzywka podskoczyła!
+Cieszę się całą sobą, a jest tego pół tony!
+Och, jak miło! Kopytka same mi tupią!
+[na_nie]
+Nic się nie stało, kochanie. Poskubię trawkę i będzie dobrze.
+Dobrze! Krowa ma dużo czasu i mocne nerwy.
+Nie to nie! Ogonem machnę i idę paść się dalej.

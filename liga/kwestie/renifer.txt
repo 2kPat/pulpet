@@ -32,9 +32,6 @@ Wygrana! Melduję o tym Laponii, niech też podzwonią!
 Lądowanie awaryjne. Wszyscy cali, sianko też. Czyli udane.
 Dziś było pod wiatr. Wracamy saniami, powoli, pod kocem.
 Za przegrany mecz nie trafia się na listę niegrzecznych. Sprawdziłem.
-[karta]
-Jako {postac} obieram kurs na „{karta}”. Bez międzylądowań.
-{postac}, tu wieża. Ja biorę „{karta}”. Odbiór!
 [przedmiot]
 Jako {postac} biorę na pokład „{przedmiot}”. Waga w normie.
 {postac} leci ze mną? To do sań pakuję „{przedmiot}”.

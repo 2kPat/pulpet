@@ -123,8 +123,12 @@ Silnik silnikiem, a ile orzechów wchodzi do bagażnika?
 Za siedmioma górami, za siedmioma lasami… i nikt nie zabrał prowiantu?
 [film_straszny]
 Straszne to są puste półki w styczniu. Reszta mnie nie rusza. Prawie.
+Nie ma mnie tu. To tylko kłębek trocin, który się trzęsie.
+Włóż mi palec do policzka, tam jest bezpiecznie! Więcej ciebie nie wejdzie.
 [film_smieszny]
 Nie rozśmieszaj mnie z pełną buzią, bo pestki polecą na ekran!
+Piii, hi, hi! Ciszej, bo pobudzimy wszystkie orzechy!
+Śmieję się tylko lewym policzkiem, bo prawy jest zajęty.
 [film_nauka]
 Słucham uważnie. Wiedzę też odkładam, w lewym policzku mam jeszcze miejsce.
 [film_podroze]
@@ -142,6 +146,14 @@ Pestek się do tego nie da liczyć. Pomyliłem się już przy siódmej!
 Idealna do układania ziarenek w równe rządki.
 Zwalniam kółko… jeszcze trochę… i stoi. Ładnie.
 Miękka jak świeże trociny. Tylko się zagrzebać i słuchać.
+[piosenka_smutna]
+Chowam tę piosenkę do policzka, na gorszy dzień. Chlip.
+Zwalniam kółko. Przy takiej nucie się nie biega.
+
 [piosenka_swieta]
 Święta, czyli wielka dostawa orzechów! Otwieram drugi magazyn.
 Pod choinką zostawiam gościom całą pestkę. Taki już jestem hojny.
+[film_smutny]
+Masz chusteczkę? Moja jest w policzku, pod orzechami.
+Trzymaj pestkę na pocieszenie. Trochę mokra, bo płakałem.
+Niech go ktoś przytuli! Ja bym chciał, ale sięgam tylko do kostki.

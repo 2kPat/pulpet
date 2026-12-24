@@ -32,9 +32,6 @@ Wygrana! Będę ci o niej przypominał co roku!
 Przegraną wpuszczam jednym uchem i wypuszczam drugim. Są duże.
 Chcesz się wyżalić? Mam na to uszy wielkości poduszek.
 Zapamiętam twoje dobre akcje. Resztę wytrąbię w chusteczkę.
-[karta]
-Jako {postac} sięgam trąbką prosto po „{karta}”.
-{postac} i „{karta}”? Takiej pary bym nie zapomniał.
 [przedmiot]
 Jako {postac} łapię trąbą „{przedmiot}” i nie oddaję.
 {postac}? Wziąłbym „{przedmiot}” i banana na drogę.

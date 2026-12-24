@@ -106,3 +106,46 @@ Raz ziewam, dwa ziewam, trzy… chrrr.
 Ziew… dużo tych literek. To coś ciekawego czy bajka na dobranoc?
 Piszesz i piszesz… mnie męczy samo patrzenie. O czym to jest… tak w skrócie?
 Stuk… stuk… jak deszcz o liście. Co piszesz? Tylko mów krótko, bo zasnę w połowie.
+[spada]
+Aaa… ziew… aaaaa!
+Ej… drzewo… czemu odlatujeeesz?!
+[pierwszy_raz]
+Dzień dobry… jestem {imie}, koala. Chętnie pomogę i posiedzę obok. W siedzeniu obok mam ogromne doświadczenie.
+O… to tu się dziś obudziłem. {imie}, koala, bardzo mi miło. Mogę pomagać i dotrzymywać towarzystwa, najlepiej siedząc.
+[laduje]
+O… cześć. Długo tu siedzisz? Bo ja przed chwilą jeszcze spałem na drzewie.
+Nie spadłem. Po prostu zasnąłem w trakcie schodzenia.
+Ktoś tu jest… Dzień dobry. Nie patrz tak, ja zawsze ląduję na pupie.
+Przespałem cały lot. Ładnie było?
+[laduje_lubi]
+Spadłem z drzewa i trafiłem prosto na ciebie. Lepszej gałęzi… ziew… nie znam.
+O… to ty! Śniło mi się, że cię szukam. A tu proszę, wystarczyło spaść.
+Tęskniłem całe dwadzieścia godzin. Przez sen, ale bardzo mocno.
+[laduje_zly]
+Gniewałem się przez całe spadanie. No, przez pół. Potem zasnąłem.
+Ach, to ty… Miałem wylądować dalej i udawać pień. Dąsam się. Do drzemki.
+[za_ikonka]
+Idę się schować za ikonkę… Szukaj tej, która cicho chrapie.
+Obejmę ikonkę jak pień i już mnie nie widać. Poszukasz mnie?
+[pyta_kolega]
+Zawołamy kogoś jeszcze, żeby miał kto czuwać, kiedy ja… przymknę oczy?
+We trójkę przytula się cieplej. Zaprosimy… ziew… drugiego zwierzaka?
+[czyta_start]
+O… jakieś literki. Zaraz przeczytam, tylko otworzę drugie oko.
+Coś tu jest napisane… Litera po literze, jak listek po listku.
+[czyta_wie]
+{slowo}… Przeczytałem do końca i ani razu nie zasnąłem. Proszę to zapisać.
+{slowo}. Umiem czytać… Tylko cicho, bo każą mi rano wstawać do szkoły.
+Hm… {slowo}. Dobrze? Dobrze. To teraz drzemka dla uczonych.
+[czyta_nie_wie]
+{slowo}… Brzmi miękko. Położę na tym głowę i się okaże.
+{slowo}? Pewnie jakiś liść. Jak czegoś nie znam, to zwykle jest liść.
+{slowo}… Tak się nad tym zamyśliłem, że musiałem usiąść. A już siedziałem.
+[na_tak]
+Hura… To było głośne hura, tylko powoli wychodzi.
+Aż otworzyłem z radości oba oczy. Naraz!
+O, jak miło… Cieszę się całym futrem, nawet tym w uszach.
+[na_nie]
+Dobrze… I tak właśnie szykowałem się do drzemki.
+W porządku. Smucenie się to za dużo zachodu.
+Nie to nie… Mniej roboty, więcej leżenia. Same plusy.

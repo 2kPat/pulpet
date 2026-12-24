@@ -1,6 +1,6 @@
 //! Wspólny szkielet wszystkich zwierzaków: ta sama głowa, oczy, łapki, pozy i ubranka.
 //! Gatunek dokłada tylko kolory, uszy, ogon, pyszczek i wzór futra (cecha `Postac`).
-use crate::{plotno::*, ubranka};
+use crate::{plotno::*, ubranka, usposobienie::{self, Typ}};
 use std::f32::consts::{PI, TAU};
 
 /// Co zwierzak akurat robi. Wszystkie pola płynnie przechodzą między wartościami.
@@ -64,6 +64,9 @@ pub struct Poza {
     pub merda: f32,
     pub stroj: Stroj,
     pub jazda: Jazda,
+    pub typ: Typ,
+    /// O ile słabiej widać usposobienie, 0..1: tędy jedna mina przechodzi w drugą.
+    pub typ_znika: f32,
 }
 /// Jazda na łyżwach albo rolkach. Zwierzak stoi wtedy słupka, bo buty są tylko na tylnych łapkach.
 #[derive(Clone, Copy, Default, Debug)]
@@ -209,7 +212,7 @@ pub fn podskok(z: &Poza) -> f32 {
     } else {
         2.5 + 2.5 * ((z.krok - LOT_GALOPU) * TAU).cos()
     };
-    lerp((z.krok * TAU).cos().abs() * 3.0, sus, if z.kica { z.chod.min(1.0) } else { (z.chod - 1.0).clamp(0.0, 1.0) }) * z.ruch + na_plozach(z)
+    lerp((z.krok * TAU).cos().abs() * 3.0 * usposobienie::podskok(z), sus, if z.kica { z.chod.min(1.0) } else { (z.chod - 1.0).clamp(0.0, 1.0) }) * z.ruch + na_plozach(z)
 }
 /// Kołysanie całego ciała w susach, w stopniach: przód w górę przy wybiciu, w dół przy lądowaniu.
 /// W jeździe pochyla się do przodu, a hamując, odchyla do tyłu.
@@ -217,7 +220,7 @@ pub fn pochylenie(z: &Poza) -> f32 {
     let (sila, lot) = if z.kica { (3.6 * z.chod.min(1.0), LOT_KICANIA) } else { (2.6 * (z.chod - 1.0).clamp(0.0, 1.0), LOT_GALOPU) };
     let j = &z.jazda;
     let jazda = 10.0 * j.ile * (1.0 - j.piruet) + 1.5 * j.odpych * (z.krok * 2.0 * TAU).cos();
-    sila * z.ruch * ((z.krok - lot) * TAU).sin() + lerp(lerp(jazda, -13.0, j.hamuje), 36.0, j.jaskolka)
+    sila * z.ruch * ((z.krok - lot) * TAU).sin() + lerp(lerp(jazda, -13.0, j.hamuje), 36.0, j.jaskolka) + usposobienie::kolysanie(z)
 }
 
 /// Jak silnik układa całego zwierzaka: obrót, podskok, zgniatanie, odbicie w lustrze.
@@ -293,6 +296,18 @@ pub const ZASIEG: f32 = 13.0;
 
 pub trait Postac: Sync {
     fn futro(&self) -> u32;
+    /// Połowa szerokości i wysokości powieki; większa tylko przy większych oczach.
+    fn powieka(&self) -> P {
+        (12.0, 14.5)
+    }
+    /// Kolor powiek, gdy tło oka jest zbyt nierówne, żeby go odczytać z obrazka.
+    fn kolor_powieki(&self) -> Option<u32> {
+        None
+    }
+    /// Czy brwi usposobienia mają tu miejsce: grzywka je tnie, a własne plamki nad oczami udają drugą parę.
+    fn miejsce_na_brwi(&self) -> bool {
+        true
+    }
     fn lapki(&self) -> u32 {
         self.futro()
     }
@@ -462,8 +477,9 @@ pub fn srodek_glowy(k: &dyn Postac, z: &Poza) -> P {
     }
 }
 pub fn miejsce_pyska(k: &dyn Postac, z: &Poza) -> P {
+    let (z, u) = (&usposobienie::dopasuj(z), usposobienie::glowa(z));
     let (g, d) = (srodek_glowy(k, z), k.przesun_pysk(z));
-    (g.0 + 8.0 + z.patrz.0 * 4.0 + d.0, g.1 + 26.0 + z.patrz.1 * 3.0 + d.1 - na_plozach(z))
+    (g.0 + u.0 + 8.0 + z.patrz.0 * 4.0 + d.0, g.1 + u.1 + 26.0 + z.patrz.1 * 3.0 + d.1 - na_plozach(z))
 }
 
 const TULOW_STOI: [P; 9] =
@@ -592,8 +608,9 @@ pub(crate) fn glowa_na_miejscu(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
     p.grupa(|p| {
         // Głowa dogania tułów z małym opóźnieniem (follow-through).
         let kiw = ((z.krok - 0.12) * TAU * 2.0).sin() * 1.6 * z.ruch;
-        p.przesun(gx + z.glowa.0, gy + z.glowa.1 + kiw - podskok + oddech * 0.7);
-        p.obroc((z.czas * 1.1).sin() * 1.2 + z.patrz.0 * 2.0 + 5.0 * z.sen + z.glowa.2 - 22.0 * z.jazda.jaskolka, 0.0, 40.0);
+        let u = usposobienie::glowa(z);
+        p.przesun(gx + z.glowa.0 + u.0, gy + z.glowa.1 + u.1 + kiw - podskok + oddech * 0.7);
+        p.obroc((z.czas * 1.1).sin() * 1.2 + z.patrz.0 * 2.0 + 5.0 * z.sen + z.glowa.2 + u.2 - 22.0 * z.jazda.jaskolka, 0.0, 40.0);
         if z.stroj.kurtka {
             p.grupa(|p| {
                 p.skaluj(k.szer_kolnierza(z), 1.0, -34.0, 0.0);
@@ -627,7 +644,7 @@ pub(crate) fn glowa_na_miejscu(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
 
 pub(crate) fn glowa(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
     // Pod łapkami oczy są zamknięte.
-    let z = &Poza { mrug: z.mrug.max(z.zakrywa), ..*z };
+    let z = &usposobienie::dopasuj(&Poza { mrug: z.mrug.max(z.zakrywa), ..*z });
     let f = k.futro();
     k.uszy_tyl(p, z);
     ubranka::ubierz(p, z, ubranka::SZYJA);
@@ -648,6 +665,7 @@ pub(crate) fn glowa(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
             }
         }
     });
+    let powieki = usposobienie::kolor_powiek(p, k, z);
     p.grupa(|p| {
         p.przesun(dx, dy);
         let oczy = k.oczy();
@@ -659,6 +677,7 @@ pub(crate) fn glowa(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
             ubranka::na_oczach(p, oczy, z);
         }
         p.grupa(|p| k.pyszczek(p, z));
+        usposobienie::na_oczach(p, k, z, powieki);
         // Powieki, rzęsy i kolor oczu z `pyszczek` wracają pod szkła, a nos, róg i dziób zostają na wierzchu.
         if z.stroj.okulary {
             for (x, y) in oczy {
@@ -711,6 +730,9 @@ pub fn usmiech(p: &mut Plotno, x: f32, y: f32, z: &Poza) {
     }
     if z.smutek.max(z.zlosc) > 0.5 && z.pysk < 0.2 {
         p.linia(&[(x - 7.5, y + 7.5), (x, y + 3.0), (x + 7.5, y + 7.5)], 3.0, CIEMNY);
+        return;
+    }
+    if usposobienie::usta(p, x, y, 8.5, z) {
         return;
     }
     let o = z.pysk.max(z.radosc * 0.75);

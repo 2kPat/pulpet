@@ -122,8 +122,12 @@ Czekam, aż w bajce pojawi się las. Wtedy zaczyna się fabuła.
 [film_straszny]
 Nie boję się. Wszedłem wyżej wyłącznie dla widoku.
 Sierść stoi mi dęba. To nowy krój munduru.
+Znam dziesięć dróg ucieczki z tego pokoju. Szukam jedenastej.
+Ktoś się tam skrada bardzo głośno. To dobrze. Cichych boję się bardziej.
 [film_smieszny]
 Drgnął mi kącik pyska. Proszę nie wpisywać tego do raportu.
+Zaśmiałem się i zdradziłem kryjówkę. Było warto.
+Zatkałem pysk ogonem. Teraz chichocze ogon.
 [film_nauka]
 Dopisuję do akt. Wiedza to jedyna zdobycz, której nie trzeba wciągać na drzewo.
 [film_podroze]
@@ -140,6 +144,14 @@ Skaczę z konara na konar. To nie taniec. To trening.
 Księżyc, konar i ta melodia. Misja zawieszona.
 Cicha jak mój krok. Ktoś tu zna się na rzeczy.
 Zwisają mi cztery łapy i ogon. Lepszej recenzji nie wystawiam.
+[piosenka_smutna]
+Policzyłem cętki dwa razy i dalej mi smutno.
+Najszybciej biegnę, najwolniej się wzruszam. Ale właśnie dobiegłem.
+
 [piosenka_swieta]
 Choinka to drzewo. Drzewa to moja sprawa. Będę na czubku.
 Dzwonki psują skradanie. W święta robię wyjątek.
+[film_smutny]
+Nie patrz na mnie. Albo patrz i podaj chusteczkę. Dyskretnie.
+Agent nie płacze. Agent podlewa cętki.
+Siadam bliżej. Nie pytaj czemu. Przy takim filmie siada się bliżej.

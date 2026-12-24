@@ -278,6 +278,9 @@ impl Postac for Zwierzak {
             _ => {}
         }
     }
+    fn miejsce_na_brwi(&self) -> bool {
+        false
+    }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         konski_pysk(p, z, self.pysk);
     }

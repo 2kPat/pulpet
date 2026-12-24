@@ -89,3 +89,46 @@ Liście szumią, chmura płynie, a ja mam czas...
 Ale pędzisz po tych klawiszach! Co piszesz? Odpowiedz powoli, nadążę w piątek.
 Ja przez ten czas nacisnąłbym jedną literę. A ty co tam masz, całą książkę?
 Chciałem spytać, co piszesz, już przy pierwszym zdaniu. Właśnie zdążyłem.
+[spada]
+Zaraz krzyknę… A, już podłoga.
+Za szybkooo! Kto mnie tak popędzaaa?!
+[pierwszy_raz]
+Dzień dobry. {imie}, leniwiec. Chętnie pomogę i dotrzymam towarzystwa. Z pomocą już ruszam, dotrę niebawem.
+Miło poznać! Jestem {imie}, leniwiec. Towarzystwa dotrzymam od zaraz, a pomogę, gdy tylko odczepię pazury.
+[laduje]
+O, cześć! Zaraz cię zauważę… Już! Cześć!
+Spadanie to jedyna rzecz, którą robię szybko. Podobało się?
+Gałąź została na górze. Powiedzcie jej, że wrócę w przyszłym miesiącu.
+Wylądowałem? To świetnie. Przestraszę się po kolacji.
+[laduje_lubi]
+Puściłem gałąź, żeby szybciej być u ciebie. Pierwszy raz w życiu puściłem!
+Przytulam! Łapy już ruszyły, nie odchodź przez jakiś kwadrans.
+Tęskniłem tak bardzo, że aż się pospieszyłem. Glony do teraz nie wierzą.
+[laduje_zly]
+Miałem na znak protestu spaść daleko od ciebie. Nie zdążyłem skręcić.
+Jeszcze się gniewam. Zacząłem później, to i skończę później. Cześć. Fe.
+[za_ikonka]
+Chowam się za ikonką. Licz powoli do tysiąca i szukaj!
+Idę za ikonkę. Poszukaj mnie, bo sam wyjdę dopiero w maju.
+[pyta_kolega]
+Chciałem spytać już w zeszłym roku: zaprosimy tu drugiego zwierzaka?
+Zawołamy tu kogoś do towarzystwa? Takiego szybkiego, do podawania listków?
+[czyta_start]
+Literki! Stoją i nie uciekają. Takie lubię najbardziej.
+Przeczytam ten napis. Zrób sobie herbatę, to potrwa.
+[czyta_wie]
+{slowo}! Skończyłem! Najszybciej przeczytana książka w moim życiu!
+{slowo}! Przeczytałem jeszcze przed zachodem słońca. Co za forma!
+{slowo}! I to do góry nogami! To znaczy: ja, nie literki.
+[czyta_nie_wie]
+{slowo}? Nie wiem. Pomyślę i wrócę z odpowiedzią na wiosnę.
+{slowo}… Obrócę się, może do góry nogami ma sens. Nie, nie ma.
+{slowo}? Zanim doszedłem do końca, zapomniałem, jak się zaczynało.
+[na_tak]
+Hura! Pazury już się cieszą, reszta zaraz dołączy!
+Uśmiecham się jeszcze szerzej. Nie wiedziałem, że się da!
+Cudownie! Aż mi listek wypadł z pyszczka!
+[na_nie]
+Dobrze. I tak nigdzie mi się nie spieszyło.
+W porządku! Powiszę sobie, to i tak moje hobby.
+Nie ma sprawy. Nie ma też pośpiechu. Sam spokój.

@@ -40,10 +40,6 @@ Po meczu przybijam piątkę tak samo mocno. To zasada numer jeden.
 Dziś krótszy sus, jutro dłuższy. Byle do przodu, tak mam zbudowane nogi.
 Odprawy nie będzie. Będą kanapki. Z sianem, ale z serca.
 
-[karta]
-Skład na dziś: {postac} w ataku, „{karta}” na skrzydle!
-Jako {postac} biorę „{karta}” w jedną łapkę! Drugą przybijam piątkę!
-
 [przedmiot]
 {postac}? Do sportowej torby pakuję ręcznik, wodę i „{przedmiot}”.
 Hop do sklepu i z powrotem! Jako {postac} przynoszę „{przedmiot}”.

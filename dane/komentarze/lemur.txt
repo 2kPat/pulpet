@@ -134,11 +134,13 @@ Szukają króla? Mam odpowiedni ogon do peleryny.
 [film_straszny]
 Zapalcie słońce! Lemury nie występują po ciemku.
 Kto złapie mnie za łapkę, dostanie autograf. Byle szybko!
-
+Nie podoba mi się ta muzyka! Dajcie coś z bębenkiem, szybko!
+Krzyknąłem, ale czysto i do rytmu. To się liczy jako śpiew.
 [film_smieszny]
 Śmieję się i mruczę naraz. Wyszedł z tego niezły utwór.
 Dobry żart! Kupuję go do swojego programu.
-
+Ha, ha, bis, bis! Jeszcze raz to samo, tylko do taktu!
+Rozśmieszyli mnie tak, że ogon pomylił rytm! Pierwszy raz w karierze!
 [film_nauka]
 Dodajcie wykład o paskach. Mogę być pomocą naukową.
 Tyle wiedzy bez podkładu? Zanucę to, szybciej zapamiętasz.
@@ -162,6 +164,14 @@ Siadam przodem do słońca, łapki na boki. Muzyka w sam raz na jogę.
 Światła w dół, ogony w górę i kołyszemy się razem.
 Przy takiej balladzie całe stado zwija się w jedną kulę.
 
+[piosenka_smutna]
+Owijam się ogonem jak kocykiem. Tak się słucha smutnych.
+Oczy mam okrągłe z natury, a mokre od tej piosenki.
+
 [piosenka_swieta]
 Owinę ogon wokół choinki. Najładniejszy łańcuch w paski!
 Święta po madagaskarsku: słońce, bębenek i ja w roli gwiazdki.
+[film_smutny]
+Nawet mój ogon zwisa ze smutku. Poproszę chusteczkę, byle w paski.
+Za smutna ta melodia. Złap mnie za łapkę, zanucę ci weselszą.
+Wzruszyłem się na wszystkich trzynastu paskach. Chodź, zwiniemy się w kulkę.

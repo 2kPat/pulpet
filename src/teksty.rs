@@ -7,6 +7,7 @@ pub static ZARTY: &str = include_str!("../dane/zarty.txt");
 pub static OGOLNE: &str = include_str!("../dane/ogolne.txt");
 /// Kwestie jednej rasy, sekcje `[gatunek/Odmiana]`.
 pub static RASY: &str = include_str!("../dane/rasy.txt");
+pub static USPOSOBIENIA: &str = include_str!("../dane/usposobienia.txt");
 
 /// Linie z sekcji `[nazwa]`; dla pustej nazwy wszystkie linie pliku.
 pub fn sekcja(tekst: &'static str, nazwa: &str) -> Vec<&'static str> {

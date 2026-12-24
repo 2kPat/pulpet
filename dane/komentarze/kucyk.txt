@@ -129,10 +129,12 @@ Królewicz zawsze bierze dużego konia, a potem nie mieści się w bramie zamku.
 
 [film_straszny]
 Nie spłoszyłem się! Ćwiczyłem akurat szybki odskok w bok.
-
+Kto zgasił światło na torze?! Proszę włączyć, ja tu galopuję!
+Duży koń by stąd uciekł. Ja też, tylko mam krótsze nogi!
 [film_smieszny]
 Iha, iha, iha! Nie udaję konia, ja się naprawdę tak śmieję.
-
+Tak się śmieję, że poplątały mi się nogi! Wszystkie cztery!
+Złoty medal za ten żart! Srebrny dla mnie, bo parsknąłem najgłośniej!
 [film_nauka]
 Notuję kopytkiem. Na razie mam cztery ładne kółka.
 
@@ -154,6 +156,14 @@ Stęp, luźne wodze, głęboki oddech. Tak się schodzi z toru.
 Muzyka na rozciąganie. Grzywa opada mi sama.
 Wolno też umiem. Nie lubię, ale umiem.
 
+[piosenka_smutna]
+Grzywa opadła, kopytka stoją. To jedna z tych piosenek.
+Oprę ci łeb na ramieniu. Udawaj, że masz ramię przy ekranie.
+
 [piosenka_swieta]
 Dzwonki u sań! Zaprzęgajcie, kuc pociągnie z przodu.
 Pod choinkę poproszę siodło w rozmiarze S i marchewkę w rozmiarze XL.
+[film_smutny]
+Nie płaczę! To grzywka łaskocze mnie w oczy. Masz chusteczkę?
+Dam im swój medal na pocieszenie. I marchewkę. Połowę marchewki.
+Złap się mojej szyi. Kucyk zawsze wie, kiedy trzeba postać blisko.

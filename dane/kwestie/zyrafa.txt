@@ -101,3 +101,46 @@ Mniam, mniam, akacja gra zielone solo!
 Zerkam z góry, ale stąd literki są malutkie. Opowiesz mi, co piszesz?
 Pytanie ruszyło z brzuszka i już dojeżdża… O! Czy piszesz coś ciekawego?
 Czy to będzie długie? Lubię długie rzeczy! Powieść, list, szyja…
+[spada]
+Nogi już na dole, a ja jeszcze lecęęę!
+Chmurko, trzymaj mnie za różki! Ojej!
+[pierwszy_raz]
+Dzień dobry z wysoka. Jestem żyrafą, mam na imię {imie}. Chętnie ci pomogę i po cichu posiedzę obok.
+Dzień dobry! Długa szyja, łaty i cztery chude nogi, to ja, żyrafa. Mogę pomagać, słuchać i być blisko.
+[laduje]
+Ojej, przepraszam! Nie widziałam cię. Patrzyłam przed siebie, a ty siedzisz niżej.
+Cześć! Mam cztery nogi i każda wylądowała gdzie indziej. Już je zbieram.
+Zaplątałam się w chmurę i spadłyśmy obie. Ona już uciekła. Dzień dobry!
+Dzień dobry! W locie zjadłam listek. Mam nadzieję, że to nie był kawałek tapety.
+[laduje_lubi]
+Stęskniłam się! Serce wyskoczyło do ciebie pierwsze, a ja musiałam za nim.
+To ty, to ty! Schylam się po buziaka. Nie wstawaj, to chwilę potrwa.
+Z góry wszystko jest malutkie, a ciebie i tak znalazłam od razu. No, za trzecim razem.
+[laduje_zly]
+Jeszcze się gniewam, ale tylko do połowy szyi. Wyżej już mi przeszło.
+Patrzę ponad tobą. Ojej, jaka ładna ściana. Bardzo mnie interesuje ta ściana.
+[za_ikonka]
+Schowam się za ikonką. Cała! No, prawie. Udawaj, że długo szukasz.
+Kucam za ikonką, a z takimi nogami to niełatwe. Poszukasz mnie?
+[pyta_kolega]
+Mam taką długą szyję i nikogo, kto by po niej zjeżdżał. Zawołamy kogoś?
+Tu na górze przydałoby się towarzystwo. Zaprosimy jeszcze jednego zwierzaka?
+[czyta_start]
+Ojej, jakieś literki na dole. Schylam się do pierwszej…
+Listek? Nie, to napis. Chwileczkę, poczytam z bliska.
+[czyta_wie]
+Przeczytałam: {slowo}. Proszę powiedzieć o tym chmurom, będą dumne.
+{slowo}! To było takie mądre, że chyba urosły mi różki.
+{slowo}! Taka wysoka, a trafiła w każdą malutką literkę! To o mnie.
+[czyta_nie_wie]
+{slowo}? Nic takiego nie rośnie na akacji. Sprawdzałam po sam czubek.
+{slowo}… Zapisałabym to na chmurce, tylko nie wiem, czy to coś miłego.
+Popytam ptaki, co to {slowo}. Siadają mi na głowie i o wszystkim plotkują.
+[na_tak]
+Hurra! Mówię to cichutko, bo jestem nieśmiała. Ale hurra!
+Naprawdę? Z radości stanęłam na palcach i mam chmurę w uchu!
+Ojej, jak cudownie! Cieszę się od kopytek aż po różki!
+[na_nie]
+Nie szkodzi! Z góry widać, że to nic wielkiego.
+W porządku. Kiwam głową, że rozumiem. To chwilę potrwa.
+Dobrze, to poskubię sobie listek. Też będzie miło.

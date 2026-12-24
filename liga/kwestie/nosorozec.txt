@@ -32,9 +32,6 @@ Zwycięstwo! Tak tupałem, że sąsiedzi z dołu też już wiedzą!
 Ściana okazała się twardsza. Ukłony dla ściany. Cofamy i jeszcze raz.
 Przegrana? Z mojej odległości wygląda zupełnie jak wygrana.
 Skóra gruba, a też mi przykro. Posiedźmy chwilę, potem tupniemy.
-[karta]
-Jako {postac} biorę „{karta}”! O ile to nie plama na szybie.
-{postac}? Pokazuję rogiem: „{karta}”. Przepraszam za dziurkę.
 [przedmiot]
 Jako {postac} wjeżdżam do sklepu po „{przedmiot}”. Drzwi odkupię.
 Mrużę oczy… Gra {postac}, a na półce widzę „{przedmiot}”? Biorę!

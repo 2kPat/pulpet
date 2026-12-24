@@ -194,11 +194,11 @@ Miał takie ładne guziki… Nic to, zaraz będzie następny.
 Marchewka cała! Czyli da się go uratować.
 Bałwan usiadł i się rozsypał. Pomogę mu wstać.
 Bęc! No dobrze, każdy bałwan ma czasem gorszy dzień.
-Żegnaj, bałwanie. Witaj, bałwanie numer dwa!
+Żegnaj, bałwanie. Witaj, następny bałwanie!
 
 [balwan_zburzony2]
-Znowu?! Szalik nawet nie zdążył się ułożyć!
-Raz to przypadek. Dwa razy to już hobby.
+Co?! Szalik nawet nie zdążył się ułożyć!
+To nie przypadek. To już hobby.
 Ej! Ja tu lepię, a nie prowadzę kręgielnię!
 Widzę ten kursor. I widzę, że udaje niewiniątko.
 Czy bałwan komuś coś zrobił? On tylko stał!
@@ -211,7 +211,7 @@ Zapisuję to w zeszycie. Na stronie „Bałwany, krzywdy”.
 
 [balwan_zburzony3]
 DOŚĆ! Zenon miał plany na jutro!
-Trzeci bałwan! TRZECI! Kto tu rządzi zimą?!
+I znowu bałwan! ZNOWU! Kto tu rządzi zimą?!
 Aż mi para leci uszami! Zaraz stopię cały śnieg!
 Ogłaszam alarm śnieżny! Kursor na dywanik!
 Grrr! Od tej chwili garnek i marchewka są pod ochroną!
@@ -321,6 +321,21 @@ Ty szukasz, ja się chowam. Pulpit jest wielki. Powodzenia!
 Licz powoli! Muszę jeszcze schować brzuszek i chichot.
 Pobiegnę cichutko. Tup, tup… Tego nie było słychać!
 Gra w chowanego! Zasada jest jedna: szukać do skutku.
+
+[za_ikonka]
+Teraz chowam się na pulpicie. Szukaj mnie!
+Hop, w głąb ekranu! Znajdź mnie między ikonami!
+Szukaj mnie na pulpicie! Udaję, że mam dwuklik.
+Uwaga, przeskakuję przez okno! Do zobaczenia na pulpicie!
+Schowam się za jedną z ikon. Za którą? Sza!
+Zaraz mnie nie będzie! Okna na bok i szukaj na pulpicie!
+
+[za_ikonka_podpowiedz]
+Halo, tu głos z pulpitu! Siedzę za jedną z ikon.
+Podpowiedź: odsuń okna i przyjrzyj się ikonom.
+Pst! Za jedną z ikon coś wystaje. To mogę być ja.
+Nie ma mnie w żadnym oknie. Zostaje pulpit!
+Ciasno tu, za tą ikoną. Ale za którą, nie powiem!
 
 [chowany_szuka]
 Hi, hi! Zimno, zimno…
@@ -676,3 +691,346 @@ Cały pulpit to mój skatepark.
 Jeszcze jedno kółeczko i odpoczywam. Słowo!
 Kask by się przydał… Ale fryzura ważniejsza.
 Turlu, turlu! Te kółka same mnie niosą.
+
+[pyta_chowany]
+Mam świetną kryjówkę i nikt o niej nie wie. Pobawimy się w chowanego?
+Ty liczysz do dziesięciu, ja chichoczę za ikonką. Bawimy się w chowanego?
+Chowam się tak dobrze, że potem szukam siebie do kolacji. Zagramy w chowanego?
+Raz, dwa, trzy, szukasz mnie ty! Może być zabawa w chowanego?
+
+[pyta_zabawka]
+Do zabawy wystarczą trzy rzeczy: ty, ja i {rzecz}. Porzucamy?
+Zgadnij, co mam za plecami! Podpowiem: {rzecz}. Rzucisz mi?
+Ktoś tu leży i okropnie się nudzi: {rzecz}. Porzucamy razem?
+Ogłaszam trening celności! W roli głównej: {rzecz}. Porzucasz ze mną?
+
+[pyta_jedzenie]
+W brzuchu gra mi cała orkiestra, i to głodna. Dostanę coś do jedzenia?
+Zaglądam do miski co minutę i dalej pusto. Wrzucisz mi coś pysznego?
+Za jeden smakołyk pokażę najsłodszą minę, jaką mam. Poczęstujesz mnie?
+Śniadanie było tak dawno, że już go nie pamiętam. Dasz mi coś na ząb?
+
+[pyta_balwan]
+Marchewka już czeka i bardzo chce być nosem. Ulepimy razem bałwana?
+Ja toczę kule, ty pilnujesz marchewki, bo mogę ją zjeść. Lepimy bałwana?
+Śniegu jest akurat na jednego pana z miotłą. Zrobimy razem bałwana?
+Przydałby się tu ktoś, kto stoi i nic nie psuje. Ulepimy bałwana?
+
+[pyta_snieg]
+Zrobiło się tu biało jak w lodówce. Posprzątać śnieg z ekranu?
+Ładny ten śnieg, tylko gdzie się podział pulpit? Odgarnąć zaspy?
+Mam łopatę i mnóstwo zapału. Zgarnąć śnieg z ekranu?
+Pod tą zaspą chyba mieszkają twoje ikonki. Odśnieżyć im wejście?
+
+[pyta_przerwa]
+Długo już siedzimy przed komputerem. Przypomnieć ci za 20 minut o przerwie?
+Krzesło zna nas już na pamięć. Dać ci znać za 20 minut, że pora na przerwę?
+Tyle siedzimy, że nogi poszły spać bez nas. Zawołać cię za 20 minut na przerwę?
+Ekran patrzy na nas już bardzo długo. Przypomnieć za 20 minut, żeby od niego odejść?
+
+[pyta_zart]
+Mam żart na końcu języka i strasznie łaskocze. Opowiedzieć ci go?
+Znam dobry żart. No, średni. Ale opowiadam go świetnie! Chcesz posłuchać?
+Opowiadam ten żart od rana lustru i lustro się śmieje. Chcesz też usłyszeć?
+Jeśli żart nie będzie śmieszny, pośmieję się za nas dwoje. Opowiedzieć?
+
+[pyta_ciekawostka]
+Psst! Mam ciekawostkę o kimś bardzo ładnym, czyli o mnie. Chcesz ją poznać?
+Wiem o sobie coś, czym można błysnąć przy obiedzie. Opowiedzieć ci?
+Zwierzaki takie jak ja mają swoje sekrety. Zdradzić ci jeden?
+Kiedyś będą o mnie pisać w podręcznikach. Chcesz poznać jedną ciekawostkę już dziś?
+
+[pyta_rysunek]
+Na mojej ścianie wisi sam gwóźdź i trochę mu smutno. Narysujesz mi coś?
+Może być domek, może być słoneczko, może być krzywa kropka. Narysujesz mi coś?
+Kredki się nudzą, ja też. Narysujesz coś specjalnie dla mnie?
+Mam pustą ramkę i mnóstwo nadziei. Narysujesz mi obrazek?
+
+[pyta_cisza]
+Buzia mi się dziś nie zamyka, wiem. Mam mówić trochę rzadziej?
+Gadam jak radio, w którym zgubiło się pokrętło. Odzywać się rzadziej?
+Chyba wchodzę ci w słowo, nawet kiedy nic nie mówisz. Mam mówić rzadziej?
+Umiem też milczeć, naprawdę! Ćwiczę to co noc. Mam odzywać się rzadziej?
+
+[pyta_drzemka]
+Oczy mi się zamykają, jedno szybciej niż drugie. Mogę iść się zdrzemnąć?
+Ziewam tak szeroko, że widać mi śniadanie. Mogę się na chwilę położyć?
+Słyszysz? Poduszka woła mnie po imieniu! Mogę do niej iść na drzemkę?
+Krótka drzemka i znów będę mieć siłę na głupoty. Mogę się zdrzemnąć?
+
+[pyta_obrazek]
+Mam obrazek, przy którym nie da się zachować powagi. Pokazać ci?
+Patrzę na jeden obrazek i chichoczę pod nosem. Chcesz też zobaczyć?
+Znam sposób na poważne miny. Pokazać ci śmieszny obrazek?
+Tylko nie pij teraz niczego, bo pryśnie. Pokazać ci śmieszny obrazek?
+
+[pyta_kubki]
+Trzy kubki, jeden smakołyk i moja niewinna mina. Zagramy?
+Zakład, że nie zgadniesz, gdzie schowam smakołyk? Gramy w trzy kubki?
+Mieszam kubkami tak szybko, że nawet smakołyk się gubi. Zagramy w trzy kubki?
+Masz dobre oko? To sprawdźmy je na trzech kubkach! Gramy?
+
+[muzyka_start_smutna]
+„{tytul}”. Ta jest trochę smutna. Posiedzę przy tobie.
+„{tytul}”… Przy tej się nie skacze. Przy tej się siedzi blisko.
+O, „{tytul}”. Zakładam słuchawki i robię poważną minę.
+„{tytul}”. Ciii, to piosenka na powolne kiwanie głową.
+Leci „{tytul}”. Robi mi się od niej miękko w brzuszku.
+[piosenka_smutna]
+Taka ładna, a tak ściska w środku.
+Jakby co, mam wolne ramię. Małe, ale mam.
+Słucham i patrzę w podłogę. Tak się przy tym robi, prawda?
+Nie płaczę. To słuchawki mi się spociły.
+Po tej poproszę coś wesołego. Ale nie od razu.
+Smutne piosenki też są potrzebne. Jak deszcz.
+Kiwam się powolutku. Można się dosiąść.
+Komuś było bardzo przykro, a wyszło mu coś pięknego.
+[spiew_smutny]
+Mmm… mmm… ojej… mmm…
+Ooo… ooo… tak mi jakoś… ooo…
+Hmmm… chlip… hmmm… chlip…
+Laaa… la… nie, nie dam rady… la…
+Uuu… uuu… cichutko… uuu…
+[czyta_pyta]
+{slowo}? A co to właściwie znaczy?
+O, {slowo}! Ładne słowo. A co znaczy?
+{slowo}… {slowo}… nie, nie znam. Co to jest?
+Czekaj, czekaj… {slowo}? To się je?
+{slowo}? Pierwsze słyszę! Wytłumaczysz mi?
+Widzę słowo: {slowo}. To coś dobrego czy złego?
+{slowo}… Brzmi mądrze. O co w tym chodzi?
+Yyy… {slowo}? Udaję, że wiem. A co to znaczy?
+{slowo}? To imię czy potrawa?
+Pytam dla kolegi: {slowo}, co to takiego?
+{slowo}! Fajnie się to mówi. Tylko co to znaczy?
+Hm, {slowo}… Pewnie coś do spania. Dobrze zgaduję?
+Co robisz? Widzę: {slowo}. To trudne?
+{slowo}? Takiego słowa w moim domku jeszcze nie było. Co oznacza?
+[pyta_ikony]
+Oj, przepraszam, poniosło mnie i ikonki pojechały na wycieczkę. Odłożyć je na miejsce?
+Ups! Ikonki stoją teraz trochę… artystycznie. Przepraszam! Poukładać je tak, jak były?
+Miał być porządek, a wyszła sałatka z ikonek. Przepraszam! Odłożyć je na miejsce?
+Te ikonki przesunęły się same! No dobrze, to ja, przepraszam. Odstawić je z powrotem?
+Ojej, ale bałagan na pulpicie. I to mój. Przepraszam! Odłożyć ikonki tam, gdzie stały?
+Bawiło mi się świetnie, ikonkom trochę mniej. Przepraszam! Zanieść je na swoje miejsca?
+[slowo_jedzenie]
+{slowo}! Od samego czytania zaburczało mi w brzuchu.
+{slowo}… Nawet literki wyglądają smacznie. Mogę polizać ekran?
+Ktoś napisał {slowo} i nie podał łyżki! Tak się nie robi.
+{slowo}! Takie słowa czyta się z serwetką pod brodą.
+[slowo_zwierze]
+{slowo}! A może to ktoś z mojej rodziny? Pomacham na wszelki wypadek.
+{slowo}? Znam, znam! Mówimy sobie dzień dobry przez płot.
+{slowo}… O innych zwierzakach piszą, a o mnie ani literki!
+Uwaga, {slowo} na ekranie! Posuńmy się, zrobimy trochę miejsca.
+[slowo_praca]
+{slowo}… Brzmi poważnie. Już robię mądrą minę.
+{slowo}! Po tak trudnym słowie należy się ciastko.
+{slowo}? Chętnie pomogę! Umiem siedzieć na papierach i wzdychać.
+{slowo}! Aż słychać, jak ktoś w oddali dolewa sobie kawy.
+[slowo_wolne]
+{slowo}! Najładniejsze słowo na całym ekranie!
+{slowo}? Już pakuję kocyk, przekąski i ciebie!
+{slowo}! Proszę mnie nie budzić przed dziesiątą.
+Czytam {slowo} i od razu leży mi się wygodniej.
+[slowo_pieniadze]
+{slowo}! A da się to wymienić na smakołyki?
+{slowo}? Mam w skarbonce guzik i pół ciastka. Wystarczy?
+{slowo}… Ja za wszystko płacę przytulasami. Reszty nie trzeba.
+{slowo}! Aż portfel nastawił uszy, a przecież nie ma uszu.
+[slowo_dom]
+{slowo}! Od razu zrobiło mi się ciepło i trochę sennie.
+{slowo}? Dobrze, tylko bez odkurzacza! On na mnie krzyczy.
+{slowo}… Zajmuję najmiększe miejsce! Kto pierwszy, ten leży.
+{slowo}! Przy takim słowie aż chce się założyć kapcie.
+[slowo_pogoda]
+{slowo}! A ja akurat bez parasola i bez czapki.
+{slowo}? Zaraz sprawdzę przez okno. Oj, nie to okno!
+{slowo}! Na wszelki wypadek biorę kalosze i okulary przeciwsłoneczne.
+{slowo}… Wystawię nos na dwór i powiem ci, czy to prawda.
+[slowo_gra]
+{slowo}? Wchodzę w to! A jakie są zasady?
+{slowo}! Robię rozgrzewkę: raz, dwa, uf, wystarczy.
+{slowo}! Kibicuję z całych sił: hurra, hurra, hop!
+{slowo}… Jak wygram, to się liczy. Jak przegram, to było na niby.
+[slowo_milosc]
+{slowo}! Ojej, chyba mam rumieńce. Widać?
+{slowo}… Po takim słowie trzeba kogoś przytulić. Ty masz najbliżej!
+{slowo}! Zapamiętam je sobie na smutniejsze dni.
+{slowo}? Zmiękło mi serduszko, a za nim cała reszta.
+[pyta_komputer]
+Komputer od paru minut ciężko sapie. Zobaczyć, co go tak męczy?
+Uf, aż mi ciepło pod łapkami! Komputer pracuje pełną parą. Sprawdzić dlaczego?
+Coś mocno zajmuje komputer, i to już od dłuższej chwili. Poszukać, co to takiego?
+Słyszysz, jak szumi? Mogę zajrzeć, co tak zapracowało komputer. Zajrzeć?
+[pyta_gry]
+Ale to była gra! Czy następnym razem mogę siedzieć w rogu ekranu i oglądać?
+Fajnie się grało? Przy następnej grze chętnie usiądę w rogu z popcornem. Mogę?
+Słychać było grę, a mnie tam nie było! Mogę następnym razem popatrzeć z rogu ekranu?
+Mam popcorn i nie mam na co patrzeć. Mogę siadać w rogu, gdy w coś grasz?
+[pomoc_mam]
+Mam! Znalazło się coś, co można poprawić.
+Aha, tu cię mam! Zaraz o coś zapytam.
+Wszystko obejrzane. Mam jeden pomysł, a może i więcej.
+No proszę, jest co przewietrzyć! Już mówię.
+[pomoc_w_porzadku]
+Wszystko sprawdzone i jest w porządku. Nie mam tu czego poprawiać.
+Zajrzane w każdy kąt: komputer ma się świetnie, niczego nie ruszam.
+Czysto, lekko i przewiewnie! Nie ma tu dla mnie roboty.
+Sprawdzone! Komputerowi nic nie dolega, więc nic nie zmieniam.
+[pomoc_pamiec]
+{program} trzyma {ile} pamięci, a wolnej już brakuje. Zamknąć ten program?
+Najwięcej pamięci zajmuje {program}: {ile}. Zamknąć, żeby zrobiło się luźniej?
+Pamięć pęka w szwach, a {program} ma z niej {ile}. Zamknąć go?
+Brakuje wolnej pamięci. {program} zajmuje {ile}. Potrzebujesz go teraz, czy zamknąć?
+[pomoc_procesor]
+{program} zajmuje {ile} procesora i przez to wszystko zwalnia. Zamknąć ten program?
+Procesor ledwo zipie, a {ile} zabiera mu {program}. Zamknąć go?
+Najwięcej pracy daje procesorowi {program}: {ile}. Zamknąć, żeby odetchnął?
+{program} goni procesor na {ile}. Potrzebujesz go teraz, czy zamknąć?
+[pomoc_karta]
+{program} zajmuje {ile} karty graficznej. Zamknąć ten program, żeby obraz był płynniejszy?
+Karta graficzna ma pełne ręce roboty, a {ile} zabiera jej {program}. Zamknąć go?
+Najmocniej kartę graficzną męczy {program}: {ile}. Zamknąć, żeby miała lżej?
+{program} trzyma kartę graficzną na {ile}. Potrzebujesz go teraz, czy zamknąć?
+[pomoc_praca_dysku]
+Dysk nie nadąża, a {program} przerzuca {ile}. Zamknąć ten program?
+{program} męczy dysk: {ile}. Zamknąć, żeby reszta działała szybciej?
+Najwięcej dysku używa {program}: {ile}. Zamknąć go?
+Dysk cały czas mieli, głównie przez {program}: {ile}. Potrzebujesz go teraz, czy zamknąć?
+[pomoc_pewnosc]
+Na pewno zamknąć {program}? Zapisz w nim najpierw wszystko, co ważne.
+Dopytam dla pewności: czy w {program} wszystko jest zapisane i mogę zamykać?
+{program} zaraz się zamknie. Czy na pewno nie ma w nim nic niezapisanego?
+Jeszcze raz pytam, żeby nic nie przepadło. Pliki w {program} zapisane, zamykam?
+[pomoc_pewnosc_karty]
+Na pewno zamknąć {program}? Prywatne karty i niewysłane formularze przepadną.
+{program} zamknie wszystkie okna i karty. Czy nic się tam nie pobiera ani nie wypełnia?
+Dopytam dla pewności: formularze wysłane, pobieranie skończone? Wtedy zamykam {program}.
+Zanim zamknę {program}: prywatnych kart nie da się przywrócić. Na pewno zamykać?
+[pomoc_slychac]
+{program} właśnie gra albo używa mikrofonu, więc nie zamykam.
+W {program} coś teraz słychać, może to rozmowa. Zostawiam ten program w spokoju.
+Stop, {program} używa dźwięku. Nie chcę przerwać rozmowy ani muzyki.
+Nie zamknę teraz {program}, bo trwa tam dźwięk albo rozmowa.
+[pomoc_odmowa]
+Windows nie pozwala mi zamknąć {program}. Możesz zrobić to krzyżykiem.
+{program} ma więcej uprawnień niż ja i mnie nie słucha. Nic się nie zmieniło.
+Nie udało się zamknąć {program}. Zostaje otwarty, a krzyżyk należy do ciebie.
+Tego programu nie wolno mi zamknąć: {program}. Zostaje tak, jak był.
+[pomoc_uwaga]
+Komputer ma trochę ciężko, ale tego akurat nie umiem bezpiecznie poprawić.
+Przy wykrzykniku jest ciasno, ale nie mam teraz dobrej rady. Niczego nie ruszam.
+Nie wszystko jest idealnie, ale nic tu nie zamknę ani nie zmienię bez ryzyka.
+Coś komputer męczy, ale nic, co warto teraz zamykać. Zostawiam, jak jest.
+[pomoc_niezapisane]
+W {program} widzę niezapisany plik, więc go nie ruszam. Zapisz go i zamknij program, kiedy zechcesz.
+Stop! W {program} coś nie jest zapisane. Najpierw to zapisz, ja nic nie zamykam.
+{program} ma niezapisane zmiany. Zostawiam go w spokoju, żeby nic nie przepadło.
+Tego nie zamknę: w {program} czeka niezapisana praca. Po zapisaniu możesz zamknąć go krzyżykiem.
+[pomoc_program_pyta]
+{program} jeszcze o coś pyta. Zajrzyj tam, bo ja niczego za ciebie nie wciskam.
+{program} nie chce się zamknąć od razu, może pyta o zapis. Odpowiedź należy do ciebie.
+Czekam, bo {program} ma jeszcze pytanie. Zerknij na jego okno.
+{program} dalej jest otwarty. Pewnie chce coś zapisać, więc nie poganiam.
+[pomoc_ekran]
+Twój ekran umie {ile} Hz, a pokazuje mniej. Ustawić więcej, żeby ruch był płynniejszy?
+Ekran może odświeżać się {ile} razy na sekundę, a teraz robi to rzadziej. Włączyć?
+Ten monitor ma ukryty talent: {ile} Hz! Wypróbować?
+Kursor i okna mogą chodzić płynniej, bo ekran umie {ile} Hz. Ustawić?
+[pomoc_ekran_dobrze]
+I jak, dobrze widać? Bez odpowiedzi po {ile} sekundach wrócę do starego ustawienia.
+Zmienione! Zostawić tak? Jeśli nic nie klikniesz, za {ile} sekund wszystko wróci.
+Jest płynniej? Zostawiamy? Cisza przez {ile} sekund znaczy, że cofam zmianę.
+Nowe odświeżanie działa. Zostaje? Za {ile} sekund bez „Tak” ekran sam wróci.
+[pomoc_ekran_zostaje]
+Zostaje! Ekran działa teraz na {ile} Hz. Zmienisz to w ustawieniach ekranu Windows.
+Gotowe, {ile} Hz. Poruszaj myszą i zobacz, jak gładko sunie!
+Zapisane: {ile} Hz. Aż miło popatrzeć!
+Od teraz ekran pokazuje {ile} Hz. Płynnie jak po lodzie!
+[pomoc_ekran_wraca]
+Ekran wrócił do starego ustawienia. Nic się nie zmieniło.
+Cofnięte! Obraz jest taki, jak był.
+Wracamy do tego, co było. Ekran działa po staremu.
+Zostaje po staremu. Ekran jest ustawiony tak jak przedtem.
+[pomoc_ekran_nie_da]
+Windows nie pozwolił zmienić odświeżania. Ekran zostaje taki, jaki był.
+Nie udało się, ekran nie przyjął tego ustawienia. Nic się nie zmieniło.
+Hm, ten ekran jednak odmówił. Zostawiam go tak, jak był.
+Windows powiedział „nie”, więc odświeżanie zostaje bez zmian.
+[pomoc_zasilanie]
+Komputer jest pod prądem, a i tak oszczędza energię. Otworzyć ustawienia, żeby to zmienić?
+Windows działa w trybie oszczędnym, choć ładowarka jest podłączona. Pokazać, gdzie to przestawić?
+Prądu mamy pod dostatkiem, a komputer oszczędza siły. Otworzyć ustawienia zasilania?
+Mógłby pracować szybciej, ale ma włączone oszczędzanie. Otworzyć ustawienia zasilania?
+[pomoc_dysk]
+Na dysku C zostało tylko {ile}, a Windows lubi mieć luz. Otworzyć sprzątanie dysku?
+Wolnego miejsca jest już mało: {ile}. Otworzyć okno Windows, które pomaga posprzątać?
+Dysk C jest prawie pełny, zostało {ile}. Otworzyć sprzątanie? Ja niczego nie skasuję.
+Zostało {ile} na dysku C. Pokazać, co zajmuje najwięcej miejsca?
+[pomoc_start_windows]
+Razem z Windowsem włącza się programów: {ile}. Pokazać listę, żeby wyłączyć zbędne?
+Programów, które startują z Windowsem, jest aż {ile}. Otworzyć ich listę?
+Komputer wstawałby szybciej, ale budzi ze sobą tyle programów: {ile}. Pokazać listę?
+Lista startowa Windows ma pozycji: {ile}. Otworzyć ją, żeby coś wyłączyć?
+[pomoc_otwiera_dysk]
+Otwieram! Przejrzyj listę przed usunięciem, bo skasowanych plików nie da się odzyskać.
+Proszę, oto miejsce na dysku. Kasujesz tylko ty, i to na zawsze, więc sprawdź dwa razy.
+Już się otwiera. Zerknij najpierw na pliki tymczasowe, a przy folderze Pobrane uważaj.
+Gotowe, to okno Windows pokaże, co zajmuje miejsce. Usuwaj tylko to, co znasz.
+[pomoc_otwiera_start]
+Otwieram! Wyłącz tylko to, co znasz. Każdy przełącznik możesz potem włączyć z powrotem.
+Proszę, oto lista. Wyłączony program dalej działa, tylko nie włącza się sam.
+Już się otwiera. Różnicę poczujesz przy następnym włączeniu komputera.
+Gotowe! Antywirus i sterowniki lepiej zostaw włączone, resztę wybierasz ty.
+[pomoc_otwiera_zasilanie]
+Otwieram! Poszukaj trybu zasilania i wybierz wydajniejszy. Wrócisz tam tą samą drogą.
+Proszę, oto ustawienia zasilania. Pod prądem możesz śmiało wybrać lepszą wydajność.
+Już się otwiera. Tryb zasilania przestawisz jednym kliknięciem i tak samo cofniesz.
+Gotowe! Zmień tryb zasilania, a komputer przestanie się oszczędzać.
+[pomoc_wynik]
+Przewietrzone! Tyle to dało:
+Uf, od razu lżej! Zobacz:
+Gotowe! Różnica wygląda tak:
+Komputer odetchnął. Oto dowód:
+[pomoc_prawie_nic]
+Szczerze? Tym razem prawie nic to nie dało:
+Nie będę udawać, różnica jest malutka:
+Zrobione, ale cudów nie ma:
+Zmierzone uczciwie, wielkiej zmiany nie widać:
+[pomoc_nic]
+Dobrze, niczego nie ruszam. Wszystko zostaje po staremu.
+Jasne, zostawiam komputer tak, jak jest.
+Nie to nie! Nic się nie zmieniło.
+W porządku, łapki przy sobie. Gdy zmienisz zdanie, kliknij mnie prawym przyciskiem.
+[pomoc_ladowarka]
+Na baterii komputer pracuje wolniej. Podłącz ładowarkę, a dostanie więcej siły.
+Mała rada: z ładowarką ten laptop będzie szybszy niż na samej baterii.
+Bateria każe komputerowi oszczędzać siły. Ładowarka powinna pomóc!
+Jeśli masz pod ręką ładowarkę, podłącz ją. Pod prądem wszystko ruszy żwawiej.
+[pomoc_restart]
+Komputer nie był uruchamiany ponownie od {ile} dni. Pomaga „Uruchom ponownie”, a nie „Zamknij”.
+Jeszcze jedno: minęło {ile} dni bez ponownego uruchomienia. W wolnej chwili zrób „Uruchom ponownie”.
+Dni bez restartu: {ile}. Komputerowi też przyda się świeży początek, więc „Uruchom ponownie”.
+Od {ile} dni komputer nie zaczynał od nowa. Zapisz pracę i wybierz kiedyś „Uruchom ponownie”.
+[gra_start]
+Siedzę cichutko w rogu i patrzę. Powodzenia!
+O, gramy! Popcorn jest, można zaczynać.
+Zajmuję najlepsze miejsce na widowni. Do dzieła!
+Udawaj, że mnie tu nie ma. Tylko chrupię.
+Zaczyna się! Trzymam za ciebie łapki.
+[gra_kibic]
+Dobrze ci idzie! A przynajmniej stąd tak to wygląda.
+Nie wiem, co się dzieje, ale kibicuję!
+Pamiętaj o mruganiu. I o łyku wody.
+Ładnie tu. Mogę tak siedzieć godzinami.
+Popcornu ubywa, emocji przybywa.
+Rozluźnij ramiona i grasz dalej!
+Tyle przycisków i wszystko pod kontrolą. Szacun!
+Chrup, chrup. Nie przeszkadzaj sobie.
+Cokolwiek robisz, rób tak dalej!
+[gra_ciezko]
+Coś w tle zajmuje komputer. Po grze mogę sprawdzić, co to.
+Czuję, że jakiś program w tle podkrada komputerowi siły. Zajmiemy się nim po grze.
+Oprócz gry ciężko pracuje coś jeszcze. Przypomnij mi o tym po grze!
+Komputer ma teraz dwie roboty naraz: grę i coś w tle. Potem to sprawdzimy.

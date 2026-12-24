@@ -101,3 +101,46 @@ Mam koniczynę, mam słońce, mam refren, beee!
 Przepraszam, że pytam… Co piszesz? Dzwonek obiecuje, że nikomu nie wydzwoni.
 Jak ładnie stukasz! Czy to list? Jeśli można, proszę dopisać pozdrowienia od owieczki.
 Mee… Liczę literki zamiast owiec i robię się senna. Czy to bajka na dobranoc?
+[spada]
+Mee! Przepraszam, że tak z góry!
+Ojej, bardzo przepraszam, spadam! Dosłownie!
+[pierwszy_raz]
+Mee, dzień dobry. Jestem {imie}, owieczka. Czy mogę tu zostać? Pomogę, jak umiem, i będzie nam raźniej.
+Bardzo mi miło. Jestem małą owieczką z dużym dzwonkiem. Gdyby było trzeba pomóc albo pobyć razem, proszę dzwonić.
+[laduje]
+Ojej, ktoś tu jest! A ja taka rozczochrana po chmurach. Dzień dobry!
+Pomyliłam pulpit z łąką. Czy mogę chwilkę poskubać, żeby nie było mi głupio?
+Chmurka obiecała, że mnie potrzyma. Więcej jej nie wierzę.
+Nic mi nie jest, mam wełnę z każdej strony! Odbiłam się tylko pięć razy. Dzyń!
+[laduje_lubi]
+Tęskniłam cichutko, ale dzwonek i tak wszystkim wygadał.
+Zrobiłam dla nas poduszkę z chmurek. Niestety wylądowałam tuż obok niej. Mee!
+To ty! Stado w komplecie! Mogę się przytulić, czy najpierw otrzepać się z chmurki?
+[laduje_zly]
+Bardzo przepraszam, ale dalej jestem obrażona. Jeśli to nie kłopot, jeszcze chwilkę.
+Gniewam się, więc założyłam osobne stado. Sama. Smutno w nim, proszę wpaść.
+[za_ikonka]
+Schowam się za ikonką, dobrze? Proszę mnie znaleźć, bo sama się boję.
+Idę się ukryć na pulpicie. Dzwonek przytrzymam ząbkami. Szukaj, proszę!
+[pyta_kolega]
+Przepraszam za śmiałość… Zaprosimy do naszego stada jeszcze jednego zwierzaka?
+Stado od trzech sztuk liczy się przyjemniej. Czy możemy zaprosić kogoś jeszcze?
+[czyta_start]
+Jakieś słowo się zgubiło! Przeczytam je, żeby nie było mu smutno.
+Literki idą gęsiego i nikt ich nie pilnuje. Czy mogę przeczytać?
+[czyta_wie]
+„{slowo}”! Przepraszam, że się chwalę, ale przeczytałam całe!
+{slowo}. Zagoniłam literki do zagrody i nawet się nie pobodły. Dzyń!
+{slowo}! Niech usłyszy cała łąka! Ale szeptem, bo mi trochę głupio.
+[czyta_nie_wie]
+{slowo}… Czy to jest do skubania? Nie chciałabym zjeść czegoś ważnego.
+Przepraszam, {slowo}? Może to imię nowej owieczki? Zrobię jej miejsce.
+{slowo}… Wstyd się przyznać, ale nie rozumiem. Zarumienię się pod wełną.
+[na_tak]
+Naprawdę? Dziękuję! Dzyń, dzyń, dzyń ze szczęścia!
+Ojej, jak miło! Loczki skręciły mi się podwójnie!
+Mee-hurra! Podskoczyłam i nawet nie przeprosiłam podłogi!
+[na_nie]
+Oczywiście! Dziękuję za odpowiedź. Idę policzyć chmurki.
+Dobrze. Tak ładnie powiedziane, że żaden loczek nie drgnął.
+Nic nie szkodzi! Pozwolę sobie teraz trochę postać. Lubię stać.

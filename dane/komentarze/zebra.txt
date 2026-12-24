@@ -121,8 +121,12 @@ Nieważne, jak szybko jadą. Ważne, czy stają przed zebrą.
 Tyle kolorów, że aż mi się paski rumienią. Oglądamy do końca!
 [film_straszny]
 Zbladłam ze strachu. Co drugi pasek, jak widać.
+W ciemności widać mnie tylko do połowy. To kto złapie białe paski?! Iii!
+Straszniejszy od potwora jest tylko jego sweter. Nie, jednak potwór! Iii!
 [film_smieszny]
 Od śmiechu pofalowały mi się paski. Kto to teraz wyprasuje?
+Iha-ha-ha! Rżę jak koń! Nikomu nie mów, że to powiedziałam!
+Ze śmiechu usiadłam na własnej grzywie. Nie pytaj jak. Też nie wiem!
 [film_nauka]
 Nauka od lat bada, po co mi paski. Mogli zapytać. Bo twarzowe!
 [film_podroze]
@@ -140,6 +144,14 @@ Stuk, stuk, obrót i poza! Wybieg jest mój!
 Zebry odpoczywają z głową na grzbiecie sąsiadki. Użyczysz ramienia?
 Wolniutko… Nawet moje paski przestały się ścigać.
 Do takiej piosenki zakłada się coś miękkiego. Mam sierść, wystarczy.
+[piosenka_smutna]
+Dziś czarnych pasków jakby więcej niż białych.
+Popatrz, stoję bokiem. Nie chcę, żeby było widać chlipanie.
+
 [piosenka_swieta]
 Na święta dokładam jeden czerwony pasek. Ze wstążki.
 Dzwoneczek do grzywy i stylizacja zimowa gotowa!
+[film_smutny]
+Łzy płyną mi slalomem między paskami. Poproszę chusteczkę, może być gładka.
+Oprzyj się o mnie. Białe paski są od pocieszania, czarne od słuchania.
+Kto uszył takie smutne zakończenie? Ja bym je przerobiła na wesołe. Chlip.

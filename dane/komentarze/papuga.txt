@@ -121,8 +121,12 @@ Biip! Biip! Klakson mam opanowany, teraz ćwiczę alarm.
 W bajkach papuga siedzi zwykle na ramieniu. Poproszę ramię, wczuję się.
 [film_straszny]
 Nie boję się! Nie boję się! Powtarzam, aż sama w to uwierzę.
+On krzyknął „aaa!”, to ja też „aaa!”. Dobry tekst, łatwo zapamiętać.
+Schowałam głowę pod skrzydło. Opowiadaj, ale tylko ładne momenty! Ładne!
 [film_smieszny]
 Kea zarażają śmiechem całe stado. Ten film chyba też tak umie!
+Cha cha! Cha cha! Umiem już śmiać się jak ty. Posłuchaj: cha cha!
+Ten żart wchodzi do repertuaru! Rano obudzę nim wszystkich! Wszystkich!
 [film_nauka]
 Żako Alex liczył do sześciu. Słucham pilnie, chcę dobić do siedmiu.
 [film_podroze]
@@ -140,6 +144,14 @@ Piórka już fruwają, a skrzydłami jeszcze nie ruszyłam!
 Cichutko zgrzytam dziobkiem. U papug to najwyższa forma zachwytu.
 Bujam się na jednej nodze. Druga już śpi w piórkach.
 Ostatnią nutę powtórzę szeptem… nutę… utę… tę…
+[piosenka_smutna]
+Powtórzę po niej: chlip. I jeszcze raz: chlip.
+Kolory mam wesołe, ale pod piórkami jest mi szaro.
+
 [piosenka_swieta]
 W tej piosence dzwonią dzwonki! Nareszcie ktoś pisze pode mnie.
 Zielona choinka, czerwone bombki… przecież to opis moich piór!
+[film_smutny]
+Buu! Buu! Powtarzam po bohaterce. No dobrze, to już ja. Chusteczkę poproszę.
+Tak mi smutno, że nawet nie gadam. Widzisz? Nie gadam. Wcale nie gadam.
+Nie płacz, nie płacz! Zaśpiewam coś wesołego, jak tylko dziób przestanie mi drżeć.

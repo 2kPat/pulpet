@@ -32,9 +32,6 @@ Zwycięstwo! Parskam na ekran i dziś nie przepraszam!
 Drugie miejsce na dwa możliwe. Srebro to srebro!
 Dzielę jabłko na pół. Tobie większa połówka, mnie ogonek.
 Tor był ciężki, a my dobiegliśmy. Kto dobiegł, temu należy się siano.
-[karta]
-Taktyka na ten bieg: {postac} i „{karta}”. Rozrysowałem kopytkiem na piasku.
-Na mojej derce wyszyłbym „{karta}”. {postac}, biegniemy w jednych barwach!
 [przedmiot]
 Mały jestem, ale „{przedmiot}” bym uciągnął. {postac} też da radę!
 {postac} zjeżdża do boksu po sprzęt! Ja podałbym „{przedmiot}” i marchewkę.

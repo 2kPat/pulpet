@@ -121,12 +121,6 @@ Do szczęścia brakuje {ile} złota. To szczęście nazywa się „{przedmiot}�
 Liczę monety po cichu: brakuje {ile}. A potem „{przedmiot}”!
 Na półce widzę już „{przedmiot}”. Do uzbierania zostało {ile} złota.
 
-[druga]
-A gdyby tej zabrakło, biorę „{karta}”.
-Na drugim miejscu u mnie: „{karta}”.
-W kolejce zaraz za nią mam „{karta}”.
-Krótko się waham, bo lubię też „{karta}”.
-
 [cel]
 {postac}! Marzy mi się taki zestaw: {przedmioty}.
 Plan z mojego rogu: {postac}, a w plecaku {przedmioty}.
@@ -157,6 +151,12 @@ Po drugiej stronie stoją same mury.
 Twarde orzechy, więc biorę dziadka do orzechów.
 Zwykłe ciosy ledwo ich łaskoczą.
 
+[quest]
+Quest z karty sam się nie zrobi.
+To jest akurat do questa z karty.
+Karta z questem czeka na ten przedmiot.
+Bez tego quest z karty nie ruszy dalej.
+
 [pentakill]
 PENTAKILL! Cała piątka! Muszę na chwilę usiąść.
 Pięcioro naraz?! Będę o tym opowiadać do końca świata!
@@ -183,7 +183,7 @@ Taki mecz opowiada się potem innym zwierzakom.
 Wszystko dziś siedzi: ruchy, ciosy i ja w rogu.
 Bilans jak malowany! Wieszam go sobie na ścianie.
 [lista]
-{postac}! Mam już gotową listę zakupów:
-{postac} w grze, więc piszę listę do sklepu:
-Zanim ruszymy, {postac}, oto moja lista:
-{postac}? To biorę po kolei:
+{postac}! Zakupy mam już zaplanowane:
+{postac} w grze, więc plan zakupów gotowy:
+Zanim ruszymy, {postac}, oto plan na sklep:
+{postac}? To w sklepie robię tak:

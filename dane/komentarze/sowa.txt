@@ -121,8 +121,12 @@ Silnik słychać na całą okolicę. Moje skrzydła mają tryb cichy.
 W bajkach sowa nosi okulary i daje rady. Okularów nie mam, rady owszem.
 [film_straszny]
 Skrzypi strych, coś syczy w ciemności? Spokojnie, to kuzynka płomykówka.
+Duchów nie ma, podręcznik, strona czternasta. Proszę mi ją przeczytać jeszcze raz.
+Nie odwróciłam się ze strachu. Po prostu ściana za nami jest dziś bardzo ciekawa.
 [film_smieszny]
 Ten żart wymaga przypisu. Hu hu! Już rozumiem, przypis zbędny.
+Hu, hu, hu! Proszę o powagę! Hu, hu! To uwaga do mnie, wpisuję do dzienniczka.
+Wyjaśnię, dlaczego to śmieszne: bo spadł. Hu hu! Koniec wykładu.
 [film_nauka]
 Zgadza się, zgadza się, a tu drobna nieścisłość. Wyślę im notatkę z gałęzi.
 [film_podroze]
@@ -140,6 +144,14 @@ Tego rytmu nie da się analizować na siedząco. Hu-hu, hop!
 Tak gra noc, kiedy wszyscy śpią. Znam ten koncert z pierwszego rzędu.
 Miękka jak brzeg mojego skrzydła. Prawie bez szelestu.
 Zamykam górną powiekę… to znaczy dolną. Do snu zamykamy dolną.
+[piosenka_smutna]
+Huu… huu… Takie nocne pohukiwanie. Pasuje do tej nuty.
+Mądra głowa wie, że to tylko piosenka. A oczy swoje.
+
 [piosenka_swieta]
 Zimowa noc, śnieg i gwiazdy. Ktoś opisał moje godziny pracy.
 Pod choinkę proszę pluszową mysz. Ćwiczenia terenowe same się nie zrobią.
+[film_smutny]
+Łzy są słone. To nauka. A że kapią mi na notatki, to już wzruszenie.
+Czy mogę prosić o chusteczkę? W celach… a zresztą, po prostu mi smutno.
+Proszę wejść pod moje skrzydło. Na smutne sceny nauka nie zna nic lepszego.

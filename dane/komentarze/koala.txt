@@ -134,11 +134,13 @@ Zasnę w połowie, więc niech się dobrze skończy.
 [film_straszny]
 Żeby się bać, trzeba otworzyć oba oczy. Nie ma mowy.
 Ściskam gałąź trochę mocniej. Po prostu… ją lubię.
-
+Schowałem się pod liściem. Daj znać, gdy to straszne pójdzie spać…
+Przez ten film zupełnie odechciało mi się spać. I to jest dopiero straszne.
 [film_smieszny]
 Obudziłem się specjalnie, żeby się uśmiechnąć. Warto było.
 Śmieję się przez nos. Mam duży, więc słychać.
-
+Hi… hi… ziew… hi. Śmiech zaplątał mi się w ziewnięcie.
+Śmiałem się tak, że aż puściłem gałąź. Jedną łapką, bez przesady.
 [film_nauka]
 Mózg mam mały i gładki. Proszę mówić powoli.
 Ciekawe… Prześpię się z tą wiedzą. Dwadzieścia godzin.
@@ -162,6 +164,14 @@ O, to moje tempo. I moja pora. I moja gałąź…
 Przy takiej melodii żuje się najwolniej. Cudownie.
 Nie kończcie jej… jestem w połowie ziewnięcia.
 
+[piosenka_smutna]
+Przytulam gałąź mocniej niż zwykle. Ona rozumie.
+Smutek najlepiej przespać. Zacznę po refrenie.
+
 [piosenka_swieta]
 U nas w Australii święta wypadają latem. Drzemię wtedy w cieniu.
 Mikołaj przychodzi, gdy śpię? To ma bardzo dużo czasu.
+[film_smutny]
+Masz chusteczkę? Przy takim nosie wezmę od razu dwie.
+Płaczę jednym okiem. Drugie śpi i nic jeszcze nie wie… Nie mówmy mu.
+Chodź, przytul się do mnie jak do eukaliptusa. Zaraz będzie lżej.

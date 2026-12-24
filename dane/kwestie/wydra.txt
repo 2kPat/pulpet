@@ -105,3 +105,46 @@ Bulgu bulgu, szybki nurt, jeszcze szybsza nuta!
 Ale tempo na klawiszach! To trening czy piszesz coś ciekawego? Kibicuję!
 Powiedz drużynie, co tam piszesz! Obstawiam hymn o rybach. Zgadłam?
 Przerwa na pytanie z trybun: o czym piszesz? Trybuny to ja. Plusk!
+[spada]
+Skok do wody! Zaraz… a gdzie jest woda?!
+Na główkę! Nie, na brzuszek! Nie, bęęęc!
+[pierwszy_raz]
+Dzień dobry! Jestem wydrą i szukam drużyny. Pomogę, pokibicuję, dotrzymam towarzystwa. Jest wolne miejsce?
+Cześć, tu {imie}, wydra! Umiem pływać, turlać kamyk i pomagać. A z tobą będzie mi weselej niż w pojedynkę.
+[laduje]
+Wstrzymałam oddech do nurkowania, a tu sucho! Mogę już wypuścić? Uff, cześć!
+Hej! Z góry twój pulpit wyglądał jak basen. Z bliska raczej nie.
+Plask! To był plusk, tylko na sucho. Dzień dobry, drużyno!
+Udajmy, że tak miało być! Plusk bez wody też się liczy. Cześć!
+[laduje_lubi]
+Niosłam ci mój najlepszy kamyk! Doleciał pierwszy i mam po nim guza. Trzymaj!
+Tęskniłam jak kałuża za deszczem! Daj łapkę, to już nigdzie nie odpłynę.
+To ty! Tak mi się spieszyło, że zjechałam z chmury bez zjeżdżalni!
+[laduje_zly]
+Mam dla ciebie żółtą kartkę! Tylko na nią upadłam i trochę się pogniotła.
+Obrażona wydra wraca na boisko. Ale z bardzo poważną miną!
+[za_ikonka]
+Nurkuję za ikonkę! Wstrzymuję oddech, więc szukaj szybko!
+Gramy! Ja znikam za którąś ikonką, a ty szukasz. Gwizdek i start!
+[pyta_kolega]
+Do gry w kamyk przydałby się ktoś trzeci. Zaprosimy drugiego zwierzaka?
+Na zjeżdżalni zrobiło się za luźno! Zawołamy jeszcze jednego zwierzaka?
+[czyta_start]
+O, literki płyną gęsiego! Wyławiam po jednej. Chlup!
+Nowa dyscyplina: czytanie na czas! Do startu, gotowi…
+[czyta_wie]
+{slowo}! Dopłynęłam od pierwszej literki do ostatniej i nawet nie sapię!
+Meta! {slowo}! Złoty medal w czytaniu stylem dowolnym!
+{slowo}! Tak się czyta w naszej drużynie! Kto zrobi falę na trybunach?
+[czyta_nie_wie]
+{slowo}? Pływa czy tonie? Wrzućmy do wody i się dowiemy!
+{slowo}… Pytam kamyk. Kamyk też nie wie, a on wie bardzo dużo.
+Czy {slowo} to nowa pozycja na boisku? Bo ja wolę zostać w ataku.
+[na_tak]
+Gooool! Robię rundę honorową na brzuchu!
+Jest! Cała drużyna skacze! Cała, czyli ty i ja!
+Juhu! Kamyk dostaje buziaka, a ty następnego!
+[na_nie]
+Nie? Luzik! Spływa po mnie jak woda po futrze.
+Jasna sprawa! W tej drużynie każdy może gwizdnąć.
+Okej! Fikołek, otrzepuję futro i wracam do gry.

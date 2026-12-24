@@ -123,8 +123,12 @@ Każda porządna bajka potrzebuje króla. Jakby co, jestem wolny we wtorki.
 [film_straszny]
 Wcale się nie boję! Grzywa stanęła mi dęba, bo tu jest przeciąg.
 Dekret: na czas filmu król siedzi pod kocem. Z odwagi!
+Król nie ucieka. Król przenosi stolicę za twoje plecy.
+Stój, straszydło, w imieniu króla! Nie słyszy mnie, prawda? To dobrze.
 [film_smieszny]
 Król śmieje się dostojnie. Dopiero potem spada z tronu.
+Ha, ha, rrraaa! Ze śmiechu wyszedł mi najlepszy ryk w życiu!
+Rozkazuję przestać, bo brzuch mnie boli ze śmiechu! Albo nie, jeszcze!
 [film_nauka]
 Uczę się, bo król musi być mądry. Trudniejsze słowa niech zapisze dwór.
 [film_podroze]
@@ -141,6 +145,14 @@ Otwieram bal! Kto nie tańczy, ten podpisuje za mnie dekrety.
 Do tego mogę leżeć pod akacją aż do wieczora. Dzisiejszego albo jutrzejszego.
 Walc dla króla, któremu nie chce się wstać z tronu. Idealny!
 Mruczeć jak kotek nie umiem, ale pomrukuję z uczuciem. Rrrm…
+[piosenka_smutna]
+Król też może się wzruszyć. Zarządzam chusteczkę.
+Mały ryk, bardzo cichy: rau… To przez tę nutę.
+
 [piosenka_swieta]
 Przywiążę dzwoneczek do pędzelka i będę ogłaszał święta z obu końców!
 Śnieg w piosence, akacja za oknem. Lwie święta też mogą być białe!
+[film_smutny]
+Królowie nie płaczą. Ta chusteczka jest dla mojego pędzelka.
+Król rozkazuje, żeby w tym filmie wszyscy się zaraz przytulili! My też!
+Połóż głowę na mojej grzywie. Jest mała, ale na jedną łzę wystarczy.

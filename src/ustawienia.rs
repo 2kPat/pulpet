@@ -29,6 +29,8 @@ pub struct Ustawienia {
     pub na_pelnym_ekranie: bool,
     /// Psoci też wtedy, gdy na ekranie jest gra albo film.
     pub psoci_w_grze: bool,
+    /// Siada w rogu gry na cały ekran i ogląda. Włącza się dopiero, gdy ktoś się na to zgodzi.
+    pub oglada_gry: bool,
     /// Ogląda mecz League of Legends z rogu ekranu i mówi, co sam by kupił i wybrał.
     #[cfg(feature = "liga")]
     pub liga_oglada: bool,
@@ -48,6 +50,8 @@ pub struct Ustawienia {
     pub przybornik: bool,
     /// Zimą: płatki na ekranie, bałwan przy domku i zabawy na śniegu.
     pub snieg: bool,
+    /// Sam bawi się na śniegu: lepi, toczy kule, rzuca, odśnieża. Śnieżka od właściciela działa zawsze.
+    pub zabawy_na_sniegu: bool,
     /// Ile śniegu pada: numer z `OPADY`.
     pub opad: usize,
     /// Zwierzak wydaje dźwięki; głośność 0..100.
@@ -65,6 +69,10 @@ pub struct Ustawienia {
     pub zbiera_snieg: bool,
     /// Zaczepia, obraża się i smuci, gdy długo nikt się nim nie zajmuje.
     pub emocje: bool,
+    /// Pyta czasem o coś, na co odpowiada się „Tak” albo „Nie”.
+    pub pytania: bool,
+    /// Czasem pyta, co znaczy słowo z ekranu. Domyślnie wyłączone, bo zagląda w to, co ktoś ma na ekranie.
+    pub czyta: bool,
     /// Sam robi sztuczki.
     pub sztuczki: bool,
     /// Wyciąga zza krawędzi ekranu śmieszne obrazki.
@@ -138,6 +146,7 @@ impl Default for Ustawienia {
             caly_ekran: true,
             na_pelnym_ekranie: false,
             psoci_w_grze: false,
+            oglada_gry: false,
             #[cfg(feature = "liga")]
             // Czyta obraz gry i dane konta z programu ligi, więc każdy włącza to sam.
             liga_oglada: false,
@@ -161,7 +170,10 @@ impl Default for Ustawienia {
             cisza: false,
             ukryty: false,
             zbiera_snieg: true,
+            zabawy_na_sniegu: true,
             emocje: true,
+            pytania: true,
+            czyta: false,
             sztuczki: true,
             obrazki: true,
             woda_min: 0,

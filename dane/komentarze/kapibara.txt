@@ -121,8 +121,12 @@ Szybko jadą. Rzeka też dowozi na miejsce, tylko ciszej.
 Dobra bajka jest jak ciepła woda. Nie pytam, dokąd płynie.
 [film_straszny]
 Usiądź za mną. Jestem szeroka.
+Coś wyskoczyło. Mandarynka na głowie mi drgnęła.
+Ten potwór tak krzyczy, bo jest niewyspany. Niech się położy.
 [film_smieszny]
 Śmieję się. W środku. Bardzo głośno.
+Ha. Przepraszam, poniosło mnie.
+Zaśmieję się za chwilę. Już idzie. O. Ha, ha.
 [film_nauka]
 Wiedza wsiąka we mnie powoli, jak deszcz w łąkę.
 [film_podroze]
@@ -140,6 +144,14 @@ Woda w źródle już podskakuje. Ja się jeszcze zastanawiam.
 Wreszcie ktoś śpiewa w tempie rzeki.
 Ta nuta płynie i niczego nie wymija.
 Para, półmrok, melodia. Zostanę do jutra.
+[piosenka_smutna]
+Smutna? Usiądźmy obok siebie i niech sobie poleci.
+Siedzę spokojnie. W środku też siedzę, tylko trochę smutniej.
+
 [piosenka_swieta]
 Śnieg na głowie, ciepła woda pod brodą. Tak spędzam święta.
 Dzwoneczki też mogą dzwonić powoli. Poczekam.
+[film_smutny]
+Tu jest mój bok. Można się w niego wypłakać, szybko schnie.
+Smutny kawałek. Weźmy jedną chusteczkę, ty z lewej, ja z prawej.
+Jemu się jeszcze ułoży. Zwykle trzeba posiedzieć i poczekać.

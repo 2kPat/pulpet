@@ -330,9 +330,15 @@ impl Postac for Zwierzak {
             }
         }
     }
+    fn powieka(&self) -> P {
+        (14.6, 17.2)
+    }
     fn oczy(&self) -> [P; 2] {
         let y = 6.5 - 17.0 * self.zadarta;
         [(-16.0, y), (32.0, y)]
+    }
+    fn kolor_powieki(&self) -> Option<u32> {
+        (self.wzor == Wzor::Harfa).then_some(self.kolor_wzoru)
     }
     fn pyszczek(&self, p: &mut Plotno, z: &Poza) {
         let harfa = self.wzor == Wzor::Harfa;
@@ -348,7 +354,7 @@ impl Postac for Zwierzak {
             }
         }
         // Kropki nad oczami, z których rosną „brwi” z wąsików.
-        for (x, y) in self.oczy() {
+        for (x, y) in self.oczy().into_iter().filter(|_| !crate::usposobienie::brwi(z)) {
             for dx in [-3.0, 3.5] {
                 p.elipsa(x + dx, y - 22.0 + dx * dx * 0.1, 1.7, 1.7, alfa(if harfa { 0xFFFFFF } else { CIEMNY }, 0.6));
             }

@@ -90,3 +90,46 @@ Hop do sufitu, hop do refrenu!
 Ależ tempo! Palce biegną sprintem! Komentator nie nadąża: co to za tekst?
 Trener pyta: to jeszcze rozgrzewka czy już finał? I o czym piszesz?
 Klik, klik, hop! Spacja skacze prawie jak ja! Zdradzisz temat w trzech słowach?
+[spada]
+Hop! Hop? Gdzie jest podłoga do hopa?!
+Trenerze, tego nie ćwiczyliśmyyy!
+[pierwszy_raz]
+Dzień dobry, {imie}, kangur. Dopiero się poznajemy, ale już chętnie pomogę, dotrzymam kroku i towarzystwa.
+Hop, miło mi! Jestem kangurem. Mogę pomagać, kibicować i być obok. Obiecuję czasem usiąść.
+[laduje]
+Podskoczyłem wczoraj. Dopiero teraz spadłem.
+Cześć! Widzisz ten ślad na podłodze? To mój rekord, proszę go nie wycierać.
+Zapomniałem ugiąć kolana. Zapomniałem też, że mam kolana. Cześć!
+Lądowanie ćwiczyłem na poduszkach. Nikt nie mówił, że poduszek nie będzie.
+[laduje_lubi]
+Chciałem ci wskoczyć prosto w ramiona, ale źle wymierzyłem. Powtórka?
+Skaczę z radości! Nawet po takim upadku! Widzisz, jak podryguję?
+Drużyna w komplecie! Ty, ja i nowy guz na moim ogonie.
+[laduje_zly]
+Przyniosłem piłkę, ale ci nie podam! No, raz podam. Niecelnie.
+Dogrywka focha! Zostało jakieś pięć minut, potem możemy się ściskać.
+[za_ikonka]
+Hop za ikonkę! Szukaj mnie, a ja spróbuję nie podskakiwać.
+Chowam się za ikonką. Zrób trzy przysiady i ruszaj na poszukiwania!
+[pyta_kolega]
+Nie mam z kim przybijać piątek, kiedy masz zajęte ręce. Zaprosimy drugiego zwierzaka?
+Drużyna szuka zawodnika, wolne jedno miejsce! Zaprosimy na ekran jakiegoś zwierzaka?
+[czyta_start]
+Stop! Na boisku leży słowo! Zaraz przeskoczę po literkach!
+Rozgrzewam oczy! Lewe, prawe, oba naraz! Czytam!
+[czyta_wie]
+{slowo}! Meta! Wygrałem z alfabetem!
+{slowo}! Wszystkie literki wzięte jednym susem!
+I mamy {slowo}! Przybij piątkę, sam sobie nie umiem!
+[czyta_nie_wie]
+{slowo}? Nie znam takiego sportu. Gdzie się zapisać?
+{slowo}… Kopie się to, rzuca czy się przed tym ucieka?
+Pierwsze słyszę: {slowo}! Zapytam mamę, ona ma w torbie wszystko.
+[na_tak]
+Zaraz wybiję głową dziurę w suficie! Hop!
+Hop! Hop! Hop! Niech mnie ktoś zatrzyma!
+Piątka! Druga piątka! I jeszcze jedna dla ogona!
+[na_nie]
+Jasne! Gramy dalej, bez gwizdka.
+Nie ma sprawy! Dwa podskoki i humor jak nowy.
+Przyjmuję! Dobry zawodnik nie kłóci się z sędzią.

@@ -32,9 +32,6 @@ Wygrana! Czyli teraz spacer?! Idę po smycz!
 Przegrana? A co to? Bo ja się świetnie bawiłem!
 Kładę ci głowę na kolanach i nie zdejmę, aż się uśmiechniesz.
 Nie umiem być smutny, gdy tu siedzisz! Próbowałem! Nie wychodzi!
-[karta]
-Jako {postac} biorę „{karta}”! Albo wszystkie! Nie, „{karta}”!
-{postac}? Wywąchałem „{karta}”! Nos mówi, że to ta!
 [przedmiot]
 Jako {postac} biegnę po „{przedmiot}”! Już niosę! Już niosę!
 {postac} w sklepie, a ja szczekam na półkę: „{przedmiot}”! Hau!

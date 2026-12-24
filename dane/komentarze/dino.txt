@@ -121,8 +121,12 @@ Koła! Nareszcie ktoś docenił mój okrągły kamień!
 Dawno temu? Ale jak dawno? W jurze czy w kredzie?
 [film_straszny]
 Zasłoniłbym oczy, ale rączki nie sięgają! Widzę wszystko! Ratunku!
+To ma być potwór? Moja ciocia miała większe zęby i piekła placki z paproci.
+Jak on wyskoczy, to ja też! Prosto na twoje kolana!
 [film_smieszny]
 Śmieję się i cały dom drży. To jeszcze śmiech czy już trzęsienie ziemi?
+Ha, ha, rawr! Klepnąłbym się w kolano, ale mam za daleko.
+Z tego śmialiśmy się już w triasie. I dalej działa!
 [film_nauka]
 Sprawdzam, czy dobrze o nas opowiadają. W końcu tam byłem!
 [film_podroze]
@@ -139,6 +143,14 @@ Ogon też tańczy! Proszę odsunąć kubek i lampę!
 Spokojnie jak popołudnie w jurze, kiedy wszyscy trawili.
 Przy takiej melodii mógłbym powoli skamienieć ze szczęścia.
 Kołysze mnie jak paproć na ciepłym wietrze. Rawr, szeptem.
+[piosenka_smutna]
+Wielkie zwierzę, wielka łza. Uwaga, może chlapnąć.
+Ostatni raz tak mi było smutno, gdy leciał ten kamień.
+
 [piosenka_swieta]
 Choinka pachnie domem! Iglaki to było nasze drugie danie.
 Dzwoneczki na kolcach ogona! Odwracam się i mamy koncert.
+[film_smutny]
+Podaj mi chusteczkę pod sam nos, bo rączki nie sięgają.
+Chodź, przytulę cię! To znaczy ty przytul, a ja się nadstawię.
+Rawr… chlip. Ostatnio tak płakałem, gdy skończyły się paprocie.

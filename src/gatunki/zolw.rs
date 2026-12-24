@@ -77,6 +77,9 @@ pub fn szeroki_usmiech(p: &mut Plotno, x: f32, y: f32, w: f32, z: &Poza) {
         p.linia(&[(x - w * 0.6, y + 6.0), (x, y + 1.0), (x + w * 0.6, y + 6.0)], 3.0, CIEMNY);
         return;
     }
+    if crate::usposobienie::usta(p, x, y, w * 0.62, z) {
+        return;
+    }
     let o = z.pysk.max(z.radosc * 0.75);
     if o > 0.05 {
         let h = 5.0 + 11.0 * o;

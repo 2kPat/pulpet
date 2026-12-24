@@ -32,9 +32,6 @@ Zwycięstwo! Ty za grę, ja za komentarz. Nagroda po połowie!
 Dramat, ale jak zagrany! Krytycy się nie znają.
 O tym meczu nikomu nie powtórzę. Ja! Nie powtórzę!
 Kto napisał takie zakończenie? Skreślam! Gramy drugą wersję!
-[karta]
-Ogłaszam: {postac} i „{karta}”! Ogłaszam jeszcze raz: „{karta}”!
-Jako {postac} obsadzam „{karta}” w głównej roli!
 [przedmiot]
 Rekwizyt dla artystki! Jako {postac} biorę „{przedmiot}”!
 {postac} bez nowej kreacji? Skandal! Wybieram „{przedmiot}”!

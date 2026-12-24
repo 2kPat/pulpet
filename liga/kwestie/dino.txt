@@ -40,10 +40,6 @@ To nie koniec świata. Wiem, bo koniec świata już widziałem.
 Zasypiemy ten mecz piaskiem. Za parę epok będzie bezcenny.
 Masz paproć. Po ostatniej katastrofie też od niej zacząłem.
 
-[karta]
-Jako {postac} biorę „{karta}”. Czuję to w każdym kolcu na ogonie.
-{postac}? Pokazuję „{karta}”. To tam, gdzie rączka prawie sięga.
-
 [przedmiot]
 W jurze nie było sklepów! Jako {postac} od razu biorę „{przedmiot}”.
 Namalowałem na ścianie jaskini: {postac} i „{przedmiot}”. Ładna z nich para.

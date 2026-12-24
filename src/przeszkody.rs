@@ -128,6 +128,8 @@ pub(super) struct Pulapka {
     razem: f32,
     odbicia: u32,
     od_prosby: f32,
+    /// Siedzi już tak długo, że jest mu źle: jedni się złoszczą, inni smutnieją.
+    dosc: bool,
 }
 /// Wskakiwanie na kreskę i zeskakiwanie po drugiej stronie.
 pub(super) struct Przeskok {
@@ -285,7 +287,7 @@ impl Silnik {
                 (p.k, p.krata, p.szpara) = (k, krata, szpara);
             }
             Some((k, krata, szpara)) => {
-                self.przeszkody.pulapka = Some(Pulapka { k, krata, szpara, etap: 0, t: 0.0, razem: 0.0, odbicia: 0, od_prosby: 0.0 });
+                self.przeszkody.pulapka = Some(Pulapka { k, krata, szpara, etap: 0, t: 0.0, razem: 0.0, odbicia: 0, od_prosby: 0.0, dosc: false });
                 self.zostaw_kursor();
                 self.zacznij(Stan::Pulapka, f32::MAX);
                 self.powiedz_o_rysunku("uwieziony");
@@ -312,11 +314,23 @@ impl Silnik {
         if self.ust.ukryty {
             return self.zacznij(Stan::Siedzi, 1.0);
         }
+        // Zły cieszy się tylko w połowie: resztę złości trzeba wygłaskać albo wykarmić.
+        if self.zly() {
+            self.zacznij(Stan::Siedzi, 2.5);
+            self.dymek.take_if(|d| !d.wazny && !d.czeka());
+            return self.udobruchaj(0.5);
+        }
         self.zacznij(Stan::Trik(Trik::Podskoki), 1.5);
         self.poza.radosc = 1.0;
-        self.dymek.take_if(|d| !d.wazny);
+        self.dymek.take_if(|d| !d.wazny && !d.czeka());
         self.przeszkody.za_chwile = Some((0.5, "wolny"));
         self.serca();
+    }
+    /// Inny gatunek w tym samym kółku dopiero zaczyna mieć dość.
+    pub(super) fn nowy_w_pulapce(&mut self) {
+        if let Some(p) = &mut self.przeszkody.pulapka {
+            (p.dosc, p.razem) = (false, 0.0);
+        }
     }
     /// Po głaskaniu albo jedzeniu dalej siedzi w kółku.
     pub(super) fn wroc_do_pulapki(&mut self) -> bool {
@@ -355,7 +369,21 @@ impl Silnik {
         const STOI: P = (0.0, 0.0);
         let (t, s) = (p.t, self.s);
         let dalej = |p: &mut Pulapka, etap: u8| (p.etap, p.t) = (etap, 0.0);
-        c.smutek = 0.35;
+        if !p.dosc && self.ust.emocje && !self.malowanie.w_reku && p.etap != 0 && p.razem > 14.0 + 4.0 * self.charakter().cierpliwosc() as f32 {
+            (p.dosc, p.od_prosby) = (true, 0.0);
+            if self.usposobienie().zlosci_sie() {
+                self.zdenerwuj();
+            }
+            if let Some(t) = self.wypowiedz_z_charakterem("uwiezienie") {
+                self.powiedz_zaraz(t.into());
+            }
+            dalej(p, 3);
+            return STOI;
+        }
+        let zly = self.zly();
+        // Udobruchany złośnik nie wpada w smutek, tylko dalej grzecznie czeka.
+        let smutny = p.dosc && self.ust.emocje && !self.usposobienie().zlosci_sie();
+        (c.smutek, c.zlosc) = if zly { (0.0, 0.8) } else { (if smutny { 0.7 } else { 0.35 }, 0.0) };
         // Dokąd może dojść, żeby nie wejść brzuchem w kreskę.
         let y = self.y - 45.0 * s;
         let zasieg = |n: f32| {
@@ -395,7 +423,7 @@ impl Silnik {
                 self.v = (0.0, 0.0);
                 let u = gorka(t, 0.1, 0.42);
                 self.uklad = Uklad { dx: self.kier * (18.0 * u - 6.0 * gorka(t, 0.0, 0.16)), sx: 1.0 - 0.1 * gorka(t, 0.2, 0.36), sy: 1.0 + 0.07 * gorka(t, 0.2, 0.36), obrot: self.kier * 5.0 * u, ..Default::default() };
-                c.zlosc = 0.4 * (p.odbicia % 3 == 2) as u8 as f32;
+                c.zlosc = c.zlosc.max(0.4 * (p.odbicia % 3 == 2) as u8 as f32);
                 if p.od_prosby.is_finite() && t > 0.24 && t - 0.24 < 0.05 && self.czastki.iter().all(|k| k.znak != Znak::Gwiazdka) {
                     self.znak(Znak::Gwiazdka, OS + 80.0 * self.kier, 70.0);
                     self.sluch.przy_okazji("tup");
@@ -409,14 +437,26 @@ impl Silnik {
             }
             // Siada i patrzy na właściciela wielkimi oczami.
             _ => {
-                (c.siad, c.smutek) = (1.0, 0.75 * plynnie(t, 0.3, 1.0));
+                if p.razem > DOSC_CZEKANIA && !self.malowanie.kartka && self.dymek.is_none() {
+                    self.wychodzi_gora(p);
+                    return STOI;
+                }
+                if zly && t < 1.8 {
+                    // Tupie ze złości, a dopiero potem siada z nadętą miną.
+                    let f = (t * 11.0).sin().max(0.0);
+                    self.uklad = Uklad { lot: 7.0 * f, sy: 1.0 - 0.05 * (1.0 - f), sx: 1.0 + 0.04 * (1.0 - f), ..Default::default() };
+                    c.zlosc = 1.0;
+                    return STOI;
+                }
+                c.siad = 1.0;
+                if !zly {
+                    c.smutek = if smutny { 1.0 } else { 0.75 * plynnie(t, 0.3, 1.0) };
+                }
                 if t > 1.0 && p.od_prosby > 13.0 && self.dymek.is_none() && !self.malowanie.w_reku {
                     p.od_prosby = 0.0;
                     self.powiedz_o_rysunku("prosi");
                 }
-                if p.razem > DOSC_CZEKANIA && !self.malowanie.kartka && self.dymek.is_none() {
-                    self.wychodzi_gora(p);
-                } else if t > if ciasno { 9.0 } else { 6.5 } {
+                if t > if ciasno { 9.0 } else { 6.5 } {
                     dalej(p, if ciasno { 3 } else { 1 });
                 }
                 STOI
@@ -544,7 +584,7 @@ impl Silnik {
         let Some(mut p) = self.przeszkody.przeskok.take() else { return false };
         p.t += dt;
         self.v = (0.0, 0.0);
-        c.radosc = 0.5;
+        c.radosc = if self.zly() { 0.0 } else { 0.5 };
         let (a, b) = (p.droga[p.etap], p.droga[p.etap + 1]);
         // Na wierzchu łapie równowagę, zanim zeskoczy.
         let postoj = if p.etap == p.szczyt { 0.4 } else { 0.0 };
@@ -665,8 +705,8 @@ mod testy {
     fn nie_staje_z_glowa_w_polce() {
         let (mut usiadl, mut zle, mut razem) = (0, 0, 0);
         for ziarno in 0..12 {
-            fastrand::seed(ziarno);
             let (mut z, mut sw) = nowy(400.0, 1030.0);
+            fastrand::seed(ziarno);
             z.dodaj_rysunki(vec![(kreska(&[(700.0, 975.0), (1200.0, 965.0)]), None)]);
             z.malowanie.rysunki[0].swoj = true;
             z.kreski_zmienione();
@@ -789,13 +829,67 @@ mod testy {
         z.poglaszcz();
         przez(&mut z, &mut sw, 6.0, (100.0, 100.0));
         assert!(z.w_pulapce());
-        // Młotek go uwalnia.
+        // Młotek go uwalnia; w dobrym humorze od razu skacze z radości.
+        z.gniew = 0.0;
         let id = z.malowanie.rysunki[0].id;
         z.malowanie.rozbij(id, (900.0, 830.0));
         z.kreski_zmienione();
         assert!(!z.w_pulapce() && z.stan == Stan::Trik(Trik::Podskoki));
         przez(&mut z, &mut sw, 1.5, (100.0, 100.0));
         assert!(z.malowanie.rysunki.is_empty());
+    }
+    /// Długo zamknięty: buldog złości się prędko, golden smutnieje, a labrador trzyma się najdłużej.
+    #[test]
+    fn dlugo_zamkniety_zlosci_sie_albo_smutnieje() {
+        let mut kiedy = vec![];
+        for (rasa, zly) in [("Buldog", true), ("Golden", false), ("Labrador", false)] {
+            let (mut z, mut sw) = nowy(900.0, 700.0);
+            z.ust.gatunek = "pies".into();
+            z.g = gatunki::znajdz("pies").unwrap();
+            let nr = z.g.odmiany.iter().position(|o| o.0.starts_with(rasa)).unwrap();
+            z.ust.odmiany.insert("pies".into(), nr);
+            dodaj(&mut z, kolko((900.0, 640.0), 190.0, 0.05));
+            let mut t = 0.0;
+            while !z.przeszkody.pulapka.as_ref().unwrap().dosc {
+                przez(&mut z, &mut sw, 0.25, (100.0, 100.0));
+                t += 0.25;
+            }
+            przez(&mut z, &mut sw, 1.0, (100.0, 100.0));
+            assert!(z.zly() == zly && z.dymek.is_some(), "{rasa}");
+            assert!(if zly { z.poza.zlosc > 0.5 && z.poza.smutek < 0.4 } else { z.poza.smutek > 0.6 && z.poza.zlosc < 0.2 }, "{rasa}: {} {}", z.poza.zlosc, z.poza.smutek);
+            // Uwolniony zły tylko trochę mięknie, a smutny od razu się cieszy.
+            z.malowanie.zmaz(None);
+            z.kreski_zmienione();
+            assert!(!z.w_pulapce() && z.zly() == zly && (z.stan == Stan::Trik(Trik::Podskoki)) != zly, "{rasa}");
+            kiedy.push(t);
+        }
+        assert!(kiedy[0] < 25.0 && kiedy[0] < kiedy[1] && kiedy[1] < kiedy[2] && kiedy[2] < DOSC_CZEKANIA, "{kiedy:?}");
+        // Złośnik wychodzi górą także z dużego kółka, a udobruchany nie robi się smutny.
+        let (mut z, mut sw) = nowy(900.0, 700.0);
+        z.ust.gatunek = "pies".into();
+        z.g = gatunki::znajdz("pies").unwrap();
+        z.ust.odmiany.insert("pies".into(), z.g.odmiany.iter().position(|o| o.0.starts_with("Buldog")).unwrap());
+        dodaj(&mut z, kolko((900.0, 640.0), 260.0, 0.05));
+        przez(&mut z, &mut sw, 30.0, (100.0, 100.0));
+        assert!(z.zly());
+        z.udobruchaj(1.0);
+        for _ in 0..600 {
+            przez(&mut z, &mut sw, 1.0 / 60.0, (100.0, 100.0));
+            assert!(z.poza.smutek < 0.8, "smutek {}", z.poza.smutek);
+        }
+        z.zdenerwuj();
+        let mut t = 40.0;
+        while z.w_pulapce() {
+            przez(&mut z, &mut sw, 0.25, (100.0, 100.0));
+            t += 0.25;
+            assert!(t < 130.0, "nie wychodzi");
+        }
+        // Bez humorów po staremu.
+        let (mut z, mut sw) = nowy(900.0, 700.0);
+        z.ust.emocje = false;
+        dodaj(&mut z, kolko((900.0, 640.0), 190.0, 0.05));
+        przez(&mut z, &mut sw, 60.0, (100.0, 100.0));
+        assert!(z.przeszkody.pulapka.as_ref().is_some_and(|p| !p.dosc) && !z.zly());
     }
     #[test]
     fn sam_wychodzi_gora_i_nie_wraca_do_pulapki() {
@@ -997,8 +1091,8 @@ mod testy {
         }).collect();
         assert!(wzory.len() > 200);
         for ziarno in 0..24 {
-            fastrand::seed(ziarno);
             let (mut z, mut sw) = nowy(900.0, 900.0);
+            fastrand::seed(ziarno);
             let s0 = z.s;
             let (mut stan, mut trwa, mut dalo_rade) = (z.stan, 0.0, 0);
             for i in 0..60 * 60 * 12 {
@@ -1053,8 +1147,8 @@ mod testy {
     fn widzi_kreski_drugiego_i_siada_na_nich() {
         let mut usiadl = false;
         for ziarno in 0..12 {
-            fastrand::seed(ziarno);
             let (mut z, mut sw) = nowy(600.0, 1000.0);
+            fastrand::seed(ziarno);
             z.przeszkody.obce = vec![Rysunek::nowy(1, kreska(&[(900.0, 800.0), (900.0, 1040.0)]), None)];
             z.zacznij(Stan::Idzie { cel: (1300.0, 1000.0), bieg: false, po: Po::Nic }, 60.0);
             let mut max_x = 0f32;

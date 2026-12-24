@@ -32,9 +32,6 @@ Zwycięstwo. Będę się z niego cieszył do lata.
 Kto dziś wygrał? Za sto lat opowiem, że my.
 Przegrana to też droga. Tylko odcinek pod górkę.
 Przegrana przemija. Mniszek też, więc zjedzmy go dziś.
-[karta]
-{postac} szuka siebie. Ja znalazłem „{karta}”.
-Karty leżą, ja patrzę, czas płynie. Jako {postac} biorę „{karta}”.
 [przedmiot]
 Jako {postac} biorę „{przedmiot}”. Dom już mam na plecach.
 Sklep pyta, {postac} milczy. Ja odpowiadam: „{przedmiot}”.

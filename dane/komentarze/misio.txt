@@ -134,11 +134,13 @@ Znam jedną bajkę: był sobie miś i zjadł. Koniec.
 [film_straszny]
 Wcale się nie boję. Wszedłem pod kocyk po okruszki.
 Zaraz ryknę na ten film i się uspokoi.
-
+Schowaj się za mną! Tylko że ja chciałem schować się za tobą. Kręcimy się w kółko.
+Zjadłem ze strachu cały popcorn. I kubełek. Długo jeszcze będą tak skrzypieć drzwiami?
 [film_smieszny]
 Śmieję się basem, aż drżą słoiki na półce.
 Trzymaj miskę, bo brzuszek mi skacze!
-
+Cha, cha! Zgłodniałem od tego śmiechu. Od poważnych filmów zresztą też.
+Śmiałem się tak, że zgubiłem w futrze ciastko. Nie szkodzi, będzie na później.
 [film_nauka]
 Mądre. A jak to się ma do miodu?
 Gromadzę wiedzę jak tłuszczyk na zimę. Do wiosny wszystko spalę.
@@ -162,6 +164,14 @@ W takim tempie łapałbym po dwa łososie naraz.
 Kołyszę się jak kra na spokojnej wodzie.
 Ta piosenka jest jak miód: ciągnie się i dobrze.
 
+[piosenka_smutna]
+Chodź na misia. Smutnych piosenek słucha się w objęciach.
+Miód też czasem jest gorzki. Pierwszy raz to widzę.
+
 [piosenka_swieta]
 Dwanaście potraw i jeden miś. Dam radę.
 Święta! Ubierzcie choinkę w pierniki, a ja przypilnuję. Z bliska.
+[film_smutny]
+Chlip… Masz chusteczkę? Dla misia najlepiej wielkości kołdry.
+Chodź pod łapę, tu jest ciepło. Jak skończy się smutne, to mnie szturchnij.
+Bohater płacze, ja płaczę, a popcorn zrobił się słony. Choć tyle dobrego.

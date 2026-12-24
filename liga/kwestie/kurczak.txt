@@ -32,9 +32,6 @@ Pi! To tak wygląda wygrana? Poproszę jeszcze jedną na jutro!
 Przegrana? Czyli teraz się przytulamy? Dobrze, już biegnę!
 Jutro będzie nowy dzień! Wczoraj też tak mówili i naprawdę był!
 Skorupkę rozbijałem cały dzień i też myślałem, że się nie uda.
-[karta]
-{postac}! Ja chcę tę! „{karta}”! A co ona robi?
-Dziobnąłem „{karta}” i dobrze stuka! {postac}, posłuchaj!
 [przedmiot]
 Kiedy będę duży jak {postac}, będę nosić „{przedmiot}”! Czyli jutro!
 Oddałbym za „{przedmiot}” wszystkie ziarenka! {postac}, ile to jest wszystkie?
