@@ -33,6 +33,8 @@ parasol: Lubię deszcz. Pod parasolem lubię go jeszcze bardziej, tak ładnie st
 spirala: Spirala. Woda też tak krąży, zanim się uspokoi. Usiądę, bo krążę razem z nią.
 strzalka: Strzałka wie, dokąd iść, więc jej zaufam. Biegnę. Jak na mnie, to biegnę.
 blyskawica: Błyskawica. Kulę się cicho i liczę do grzmotu. Każda burza kiedyś się wypada.
+pudelko: Cztery ściany i ja w środku. Niczego tu nie brakuje. No, może mandarynki.
+klatka: Ładna klatka, popatrzę na nią z daleka. Rzeka omija kraty i ja też ominę.
 
 [rysuje]
 Twoja ręka rysuje, moje oczy odpoczywają. Dobrze nam razem idzie.
@@ -49,7 +51,7 @@ Był rysunek i odpłynął. Ekran znowu jest gładki jak woda o świcie.
 [uwieziony]
 Kreska dookoła. Można powiedzieć: pułapka. Ja powiem: basen, tylko bez wody.
 O nie, nie da się wyjść. Dobrze, że i tak nigdzie się nie wybierałam.
-Zamknięta w kółku. Arbuz też siedzi w skórce i nie narzeka.
+Zamknięta z każdej strony. Arbuz też siedzi w skórce i nie narzeka.
 
 [prosi]
 Posiedziałam, pomyślałam. Młotek leży w przyborniku i chyba też się nudzi.
@@ -71,3 +73,7 @@ To był młotek? Myślałam, że ptaszek siada mi na głowie. Poproszę lżej.
 
 [sciana]
 Kreska stoi na drodze. Nie spieram się z nią, po prostu na nią wejdę.
+
+[napis]
+Ktoś zostawił tu „{co}”. Przeczytałam powoli, literka po literce. Miło było.
+„{co}”. Usiądę przy tym napisie i popatrzymy razem na zachód słońca.

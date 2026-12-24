@@ -33,6 +33,8 @@ parasol: Zanim wejdę pod parasol, przestanie padać. Trudno, schowam się na na
 spirala: Od tej spirali kręci mi się w głowie. Nic szybszego mi się w życiu nie przydarzyło.
 strzalka: Strzałka mówi, żebym biegł. Biegnę! Daj znać, gdyby po drodze zmieniła zdanie.
 blyskawica: Błyskawica to moje zupełne przeciwieństwo! Kulę się, połowa mnie już skulona!
+pudelko: Wchodzę do pudełka. Lewa noga dziś, prawa jutro. Cieszę się już na zapas!
+klatka: Do klatki nie wejdę! Właśnie przed nią uciekam. Zajrzyj jutro, będę już centymetr dalej.
 
 [rysuje]
 Rysujesz tak szybko! Ja dopiero oglądam pierwszą kreskę. Bardzo udana.
@@ -48,7 +50,7 @@ Rysunek zniknął? A ja dopiero szykowałem zachwyt! Zostawię go na następny.
 
 [uwieziony]
 O nie, pułapka! Zauważyłem ją dopiero teraz. Długo już tu stoi?
-Jestem zamknięty! Chociaż w moim tempie obejście tego kółka zajmie cały rok.
+Jestem zamknięty! Chociaż w moim tempie obejście tych kresek zajmie cały rok.
 Widziałem, jak ta kreska mnie okrąża. Chciałem uskoczyć. Może w maju.
 
 [prosi]
@@ -71,3 +73,7 @@ Stuknięcie młotkiem przyjąłem. „Ej!” powiem, gdy dotrze do głowy. O… 
 
 [sciana]
 O, kreska! Ani drgnie, od razu ją polubiłem. Wejdę na nią, mam cały dzień.
+
+[napis]
+Przeczytałem „{co}” w całości! Zajęło mi to tylko jedno popołudnie.
+Zaczynam czytać… „{co}”… i skończone. Na ten tydzień wystarczy mi lektury.

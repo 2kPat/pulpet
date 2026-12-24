@@ -63,6 +63,21 @@ pub struct Poza {
     /// O ile stopni ogon odchyla się w rytm muzyki.
     pub merda: f32,
     pub stroj: Stroj,
+    pub jazda: Jazda,
+}
+/// Jazda na łyżwach albo rolkach. Zwierzak stoi wtedy słupka, bo buty są tylko na tylnych łapkach.
+#[derive(Clone, Copy, Default, Debug)]
+pub struct Jazda {
+    /// Jak bardzo jedzie, 0..1; tak samo reszta poza kółkami.
+    pub ile: f32,
+    /// Odpycha się raz bliższą, raz dalszą nogą, w rytmie `Poza::krok`; 0 = tylko sunie.
+    pub odpych: f32,
+    pub hamuje: f32,
+    pub piruet: f32,
+    /// Na jednej nodze, z drugą wyciągniętą do tyłu.
+    pub jaskolka: f32,
+    /// Obrót kółek w stopniach.
+    pub kolka: f32,
 }
 
 /// Wahanie w czasie, które płynnie zmienia tempo z `a` na `b`, gdy `w` rośnie od 0 do 1.
@@ -120,6 +135,11 @@ pub fn dlugosc_kroku(k: &dyn Postac, ruch: f32, chod: f32) -> f32 {
 /// Przesunięcie stopy od zwykłego miejsca: krok albo dyndanie w powietrzu.
 /// Na ziemi stopa cofa się równo z nią, w powietrzu łukiem wraca do przodu.
 pub fn wymach(z: &Poza, lapa: usize) -> P {
+    let zwis = ((z.czas * 7.0 + FAZY[0][lapa] * TAU).sin() * 4.0 * z.wisi, 5.0 * z.wisi);
+    if lapa <= TYL_D && z.stroj.do_jazdy() {
+        let (x, y) = w_jezdzie(z, lapa).0;
+        return (x + zwis.0, y + zwis.1);
+    }
     if lapa == PRZOD_B && z.chwyt.0 > 0.0 {
         // Bliższa przednia opiera się o coś, więc ani nie idzie, ani nie dynda.
         let stopa = lerp_p((123., 204.), lerp_p((116., 170.), (47., 100.), z.lapki.0), z.slupek);
@@ -131,7 +151,6 @@ pub fn wymach(z: &Poza, lapa: usize) -> P {
     let d = podparcie(z.chod, z.kica);
     // 0 = stopa właśnie dotyka ziemi, `d` = odrywa się.
     let f = (z.krok + faza - 0.5 + d / 2.0).rem_euclid(1.0);
-    let zwis = ((z.czas * 7.0 + FAZY[0][lapa] * TAU).sin() * 4.0 * z.wisi, 5.0 * z.wisi);
     if f < d {
         return (ZASIEG * z.ruch * (1.0 - 2.0 * f / d) + zwis.0, zwis.1);
     }
@@ -139,6 +158,46 @@ pub fn wymach(z: &Poza, lapa: usize) -> P {
     // Tuż po oderwaniu jeszcze chwilę ucieka do tyłu, a przed postawieniem już się cofa.
     let x = 2.0 * u * u * (3.0 - 2.0 * u) - 1.0 - 1.5 * u * (1.0 - u) * (1.0 - 2.0 * u);
     (ZASIEG * z.ruch * x + zwis.0, zwis.1 - if z.kica { 10.0 } else { 7.0 } * z.ruch * (u * PI).sin())
+}
+/// Płoza i kółka mają tyle wysokości, o tyle wyżej jest więc stopa.
+const PLOZA: f32 = 7.0;
+/// O ile wyżej jest całe ciało, gdy stoi na płozach; w jeździe dodatkowo prostuje nogi i ugina je przy odepchnięciu.
+pub(crate) fn na_plozach(z: &Poza) -> f32 {
+    if !z.stroj.do_jazdy() {
+        return 0.0;
+    }
+    let j = &z.jazda;
+    (PLOZA + j.ile * (7.0 - 5.0 * j.hamuje + 2.0 * j.odpych * (z.krok * 2.0 * TAU).sin())) * (1.0 - z.siad) * (1.0 - z.sen)
+}
+/// Przesunięcie stopy w łyżwie albo rolce i jej obrót (dodatni = palce w dół).
+fn w_jezdzie(z: &Poza, lapa: usize) -> (P, f32) {
+    use crate::ptak::od;
+    let (j, blizsza) = (&z.jazda, lapa == TYL_B);
+    let f = (z.krok + if blizsza { 0.0 } else { 0.5 }).rem_euclid(1.0);
+    // Odepchnięcie do tyłu, powrót w powietrzu i długie sunięcie.
+    let (x, y, kat) = if f < 0.3 {
+        let u = od(f, 0.0, 0.3);
+        (lerp(6.0, -32.0, u), -2.0 * u, 20.0 * u * u)
+    } else {
+        let u = od(f, 0.3, 0.62);
+        (lerp(-32.0, 6.0, u), -2.0 * (1.0 - u) - 11.0 * (u * PI).sin(), 20.0 * (1.0 - u) + 14.0 * (u * PI).sin())
+    };
+    let o = j.odpych.max(z.ruch.min(1.0));
+    let (x, y, kat) = (x * o, y * o, kat * o);
+    let ku = |(x, y, kat): (f32, f32, f32), cel: (f32, f32, f32), t: f32| (lerp(x, cel.0, t), lerp(y, cel.1, t), lerp(kat, cel.2, t));
+    let hamulec = match (z.stroj.jakie[ubranka::STOPY].0 == ubranka::ROLKI, blizsza) {
+        // Rolki hamuje piętą wysuniętej nogi, na łyżwach staje bokiem, obiema płozami naraz.
+        (true, true) => (17.0, -3.0, -20.0),
+        (true, false) => (-3.0, 0.0, 0.0),
+        (false, _) => (11.0, 0.0, 0.0),
+    };
+    let (x, y, kat) = ku((x, y, kat), hamulec, j.hamuje);
+    let (x, y, kat) = ku((x, y, kat), if blizsza { (17.0, -14.0, 24.0) } else { (-16.0, 0.0, 0.0) }, j.piruet);
+    let (x, y, kat) = ku((x, y, kat), if blizsza { (-44.0, -6.0, 62.0) } else { (-20.0, 0.0, 0.0) }, j.jaskolka);
+    // Pochyla się całe ciało, a płoza ma dalej leżeć płasko na ziemi.
+    let (nachylenie, na_ziemi) = (pochylenie(z), if blizsza { 1.0 - j.jaskolka } else { 1.0 });
+    let pod_noga = if blizsza { 97.0 } else { 131.0 } + x - OS;
+    ((x, y - PLOZA - pod_noga * nachylenie.to_radians().tan() * na_ziemi), kat - nachylenie * na_ziemi)
 }
 /// Wysokość tułowia w kroku: w chodzie dwa małe wahnięcia na cykl, najniżej przy stawianiu łap; w galopie i kicaniu jeden sus.
 pub fn podskok(z: &Poza) -> f32 {
@@ -150,12 +209,15 @@ pub fn podskok(z: &Poza) -> f32 {
     } else {
         2.5 + 2.5 * ((z.krok - LOT_GALOPU) * TAU).cos()
     };
-    lerp((z.krok * TAU).cos().abs() * 3.0, sus, if z.kica { z.chod.min(1.0) } else { (z.chod - 1.0).clamp(0.0, 1.0) }) * z.ruch
+    lerp((z.krok * TAU).cos().abs() * 3.0, sus, if z.kica { z.chod.min(1.0) } else { (z.chod - 1.0).clamp(0.0, 1.0) }) * z.ruch + na_plozach(z)
 }
 /// Kołysanie całego ciała w susach, w stopniach: przód w górę przy wybiciu, w dół przy lądowaniu.
+/// W jeździe pochyla się do przodu, a hamując, odchyla do tyłu.
 pub fn pochylenie(z: &Poza) -> f32 {
     let (sila, lot) = if z.kica { (3.6 * z.chod.min(1.0), LOT_KICANIA) } else { (2.6 * (z.chod - 1.0).clamp(0.0, 1.0), LOT_GALOPU) };
-    sila * z.ruch * ((z.krok - lot) * TAU).sin()
+    let j = &z.jazda;
+    let jazda = 10.0 * j.ile * (1.0 - j.piruet) + 1.5 * j.odpych * (z.krok * 2.0 * TAU).cos();
+    sila * z.ruch * ((z.krok - lot) * TAU).sin() + lerp(lerp(jazda, -13.0, j.hamuje), 36.0, j.jaskolka)
 }
 
 /// Jak silnik układa całego zwierzaka: obrót, podskok, zgniatanie, odbicie w lustrze.
@@ -219,6 +281,10 @@ pub struct Stroj {
 impl Stroj {
     pub const PELNY: Stroj =
         Stroj { czapka: true, okulary: true, kurtka: true, spodenki: true, rekawiczki: true, buty: true, szyja: false, plecy: false, jakie: [(0, 0); 8] };
+    /// Ma na łapkach łyżwy albo rolki.
+    pub fn do_jazdy(&self) -> bool {
+        self.buty && matches!(self.jakie[ubranka::STOPY].0, ubranka::LYZWY | ubranka::ROLKI)
+    }
 }
 
 pub const CIEMNY: u32 = 0x3A2430;
@@ -397,7 +463,7 @@ pub fn srodek_glowy(k: &dyn Postac, z: &Poza) -> P {
 }
 pub fn miejsce_pyska(k: &dyn Postac, z: &Poza) -> P {
     let (g, d) = (srodek_glowy(k, z), k.przesun_pysk(z));
-    (g.0 + 8.0 + z.patrz.0 * 4.0 + d.0, g.1 + 26.0 + z.patrz.1 * 3.0 + d.1)
+    (g.0 + 8.0 + z.patrz.0 * 4.0 + d.0, g.1 + 26.0 + z.patrz.1 * 3.0 + d.1 - na_plozach(z))
 }
 
 const TULOW_STOI: [P; 9] =
@@ -457,7 +523,7 @@ fn cialo(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
     let na_oko = |q: (P, P), o: P| (lerp_p(q.0, (q.0.0, q.0.1 - 8.0), z.zakrywa), lerp_p(q.1, (g.0 + o.0, g.1 + o.1 + 1.0), z.zakrywa));
     let (przod_d, przod_b) = (na_oko(przod_d, oczy[1]), na_oko(przod_b, oczy[0]));
     let przednia = |p: &mut Plotno, l: (P, P), dalsza: bool| lapka(p, k, l, dalsza, rekaw, z.stroj.rekawiczki.then_some(But::Rekawiczka));
-    lapka(p, k, tyl_d, true, nogawka, z.stroj.buty.then_some(But::Kalosz));
+    lapka(p, k, tyl_d, true, nogawka, z.but(TYL_D));
     if !na_oczach && !swoja_d {
         przednia(p, przod_d, true);
     }
@@ -506,7 +572,7 @@ fn cialo(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
         ubranka::na_plecach(p, k, z);
     });
 
-    lapka(p, k, tyl_b, false, nogawka, z.stroj.buty.then_some(But::Kalosz));
+    lapka(p, k, tyl_b, false, nogawka, z.but(TYL_B));
     if !na_oczach && !swoja_b {
         przednia(p, przod_b, false);
     }
@@ -527,7 +593,7 @@ pub(crate) fn glowa_na_miejscu(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
         // Głowa dogania tułów z małym opóźnieniem (follow-through).
         let kiw = ((z.krok - 0.12) * TAU * 2.0).sin() * 1.6 * z.ruch;
         p.przesun(gx + z.glowa.0, gy + z.glowa.1 + kiw - podskok + oddech * 0.7);
-        p.obroc((z.czas * 1.1).sin() * 1.2 + z.patrz.0 * 2.0 + 5.0 * z.sen + z.glowa.2, 0.0, 40.0);
+        p.obroc((z.czas * 1.1).sin() * 1.2 + z.patrz.0 * 2.0 + 5.0 * z.sen + z.glowa.2 - 22.0 * z.jazda.jaskolka, 0.0, 40.0);
         if z.stroj.kurtka {
             p.grupa(|p| {
                 p.skaluj(k.szer_kolnierza(z), 1.0, -34.0, 0.0);
@@ -671,6 +737,32 @@ pub fn okragla(p: &mut Plotno, x: f32, y: f32, o: f32) {
 pub(crate) enum But {
     Kalosz,
     Rekawiczka,
+    /// Łyżwa albo rolka: kolor, obrót stopy i obrót kółek, w stopniach.
+    DoJazdy { rolka: bool, kolor: u32, kat: f32, kolka: f32 },
+}
+impl Poza {
+    /// Co ma na tylnej łapce.
+    pub(crate) fn but(&self, lapa: usize) -> Option<But> {
+        let s = &self.stroj;
+        if !s.do_jazdy() {
+            return s.buty.then_some(But::Kalosz);
+        }
+        Some(But::DoJazdy { rolka: s.jakie[ubranka::STOPY].0 == ubranka::ROLKI, kolor: s.rzecz(ubranka::STOPY).1, kat: w_jezdzie(self, lapa).1, kolka: self.jazda.kolka })
+    }
+}
+impl But {
+    /// `b` = stopa; łyżwa i rolka stoją na niej o `PLOZA` wyżej, więc sięgają głębiej pod nią.
+    pub(crate) fn rysuj(self, p: &mut Plotno, b: P, dalsza: bool) {
+        match self {
+            But::Kalosz => kalosz(p, b, dalsza),
+            But::Rekawiczka => rekawiczka(p, b, dalsza),
+            But::DoJazdy { rolka, kolor, kat, kolka } => p.grupa(|p| {
+                p.przesun(b.0, b.1);
+                p.obroc(kat, 4.0, 15.0);
+                ubranka::do_jazdy(p, if dalsza { ciemniej(kolor, 0.22) } else { kolor }, rolka.then_some(kolka), dalsza);
+            }),
+        }
+    }
 }
 
 pub(crate) fn lapka(p: &mut Plotno, k: &dyn Postac, (a, b): (P, P), dalsza: bool, material: Option<u32>, but: Option<But>) {
@@ -681,10 +773,12 @@ pub(crate) fn lapka(p: &mut Plotno, k: &dyn Postac, (a, b): (P, P), dalsza: bool
     let w_gore = ((a.1 - b.1) / 30.0).clamp(0.0, 1.0);
     let kat = -(b.0 - a.0).atan2(b.1 - a.1).to_degrees() * w_gore;
     let t = |p: &mut Plotno| p.obroc(kat, b.0, b.1);
-    p.grupa(|p| {
-        t(p);
-        p.elipsa(b.0 + 3.0 * (1.0 - w_gore), b.1 - 1.0, 13.0, lerp(8.0, 11.0, w_gore), f);
-    });
+    if !matches!(but, Some(But::DoJazdy { .. })) {
+        p.grupa(|p| {
+            t(p);
+            p.elipsa(b.0 + 3.0 * (1.0 - w_gore), b.1 - 1.0, 13.0, lerp(8.0, 11.0, w_gore), f);
+        });
+    }
     if but.is_none() && w_gore < 0.5 {
         for d in [5.0, 10.0] {
             p.linia(&[(b.0 + d, b.1 + 1.0), (b.0 + d + 0.5, b.1 + 4.5)], 1.8, alfa(ciemniej(f, 0.7), 0.5));
@@ -697,13 +791,13 @@ pub(crate) fn lapka(p: &mut Plotno, k: &dyn Postac, (a, b): (P, P), dalsza: bool
         let (nx, ny) = kierunek(a, b);
         p.linia(&[(c.0 - ny * 9.0 + nx * 9.0, c.1 + nx * 9.0 + ny * 9.0), (c.0 + ny * 9.0 + nx * 9.0, c.1 - nx * 9.0 + ny * 9.0)], 6.0, cien(jasniej(m, 0.45)));
     }
-    match but {
-        Some(But::Kalosz) => kalosz(p, b, dalsza),
-        Some(But::Rekawiczka) => p.grupa(|p| {
-            t(p);
-            rekawiczka(p, b, dalsza)
-        }),
-        None => {}
+    if let Some(but) = but {
+        p.grupa(|p| {
+            if let But::Rekawiczka = but {
+                t(p);
+            }
+            but.rysuj(p, b, dalsza);
+        });
     }
 }
 

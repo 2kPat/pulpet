@@ -33,6 +33,8 @@ parasol: Parasol! Siadam pod spodem i robię deszcz buzią: kap, kap, plum!
 spirala: Kręciołek! Wchodzę w spiralę fikołkiem i wychodzę… eee… gdzie jest podłoga?
 strzalka: Strzałka! Ktoś mówi, że tam! Lecę na czterech, piąty jest ogon!
 blyskawica: Błyskawica! Iii! Ręce na uszy, stopy na oczy, ogon na całą resztę!
+pudelko: Pudełko! Siedzę w środku! Zgadnij, co to za prezent? Małpka! Hi hi, niespodzianka!
+klatka: U-u-a-a, klatka? Pobujam się na kratach, ale tylko z tej strony! Do środka nie wejdę!
 [rysuje]
 Co rysujesz? Co rysujesz? Nie mów! Albo mów! Nie, poczekam! Już?
 Patrzę do góry nogami, bo tak rysunek szybciej wychodzi. Co to będzie?
@@ -43,9 +45,9 @@ Drapię się po głowie ręką i nogą naraz, a dalej nie wiem. Zdradzisz?
 [zmazane]
 Ej, gdzie rysunek? Dopiero co miałam zrobić na nim fikołka!
 [uwieziony]
-Halo! Kto zamknął małpkę w kółku? Tu nie ma nawet liany!
+Halo! Kto zamknął małpkę? Tu nie ma nawet liany!
 Klatka! U-u-a-a! Robię miny za darmo, ale tylko do obiadu!
-Obmacałam całe kółko. Rękami, nogami, ogonem. Drzwi brak!
+Obmacałam wszystkie kreski. Rękami, nogami, ogonem. Drzwi brak!
 [prosi]
 Młotek! Weź młotek! Łup w kreskę, a ja będę krzyczeć „jeszcze raz”!
 Wytrzyj gumką dziurę! Taką na małpkę! No dobrze, na małpkę z bananem!
@@ -61,3 +63,7 @@ Bach! Zrobiły się puzzle! Układam: to tu, to tam, a to do buzi!
 Puk, puk! Kto tam? Małpka! Młotkiem stuka się w orzechy, nie w głowę!
 [sciana]
 Kreska na drodze? To przecież drabinka! Raz, dwa i siedzę na szczycie!
+
+[napis]
+Wiszę głową w dół i widzę „{co}”! Hi hi, tak też się da!
+Huśtawka z liter! „{co}”! Bujam się na pierwszej, a zeskakuję z ostatniej!

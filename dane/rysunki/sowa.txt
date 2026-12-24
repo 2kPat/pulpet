@@ -33,6 +33,8 @@ parasol: Parasol! Moknąć można w teorii. W praktyce stoję pod spodem.
 spirala: Spirala. Śledzę ją wzrokiem, potem całą głową i… sala wiruje. Huuu.
 strzalka: Strzałka, czyli wektor! Kierunek jest, zwrot jest, więc pędzę!
 blyskawica: Błyskawica! Liczę sekundy do grzmotu. Skulona pod ławką, ale liczę!
+pudelko: Pudełko! Stawiam hipotezę, że się zmieszczę. Hu-hu, dowód siedzi w środku.
+klatka: Klatkę omówimy wyłącznie w teorii. Zajęć praktycznych w środku nie przewiduję.
 [rysuje]
 Ktoś rysuje na tablicy! Cisza na sali, patrzę i notuję.
 Linia, łuk, kolejna linia… Dowód się rozwija. Czekam na tezę.
@@ -43,15 +45,15 @@ Profesor też czasem nie wie. Nie powtarzać studentom! Co to właściwie jest?
 [zmazane]
 Tablica wytarta. Dobrze, że zdążyłam przerysować do zeszytu.
 [uwieziony]
-Hu! Okrąg opisany na sowie. Zadanie ciekawe, tylko gdzie jest wyjście?
+Hu! Figura opisana na sowie. Zadanie ciekawe, tylko gdzie jest wyjście?
 Zamknięto mnie w zbiorze jednoelementowym! Element protestuje. Hu-hu!
 Zbadałam cały obwód trzykrotnie. Drzwi brak, panika umiarkowana.
 [prosi]
 Proszę o pomoc naukową, konkretnie o młotek. Kreska obleje ten egzamin.
-Kto zetrze gumką kawałek okręgu, dostaje szóstkę na koniec semestru!
+Kto zetrze gumką kawałek obwodu, dostaje szóstkę na koniec semestru!
 [wolny]
 Dowód zakończony, sowa na wolności! Dziękuję, ocena celująca!
-Hu-hu! Sowa poza okręgiem, wykład wznowiony. Serdeczne podziękowania!
+Hu-hu! Sowa na wolności, wykład wznowiony. Serdeczne podziękowania!
 [sam_wyszedl]
 Czekanie się dłużyło, aż przypomniałam sobie o skrzydłach. Wyszłam górą!
 [zepsute]
@@ -61,3 +63,7 @@ Eksponat w kawałkach! Kto używa młotka w muzeum? Proszę się zgłosić!
 Hu! Głowa pełna wiedzy to nie gwóźdź! Skargę złożę w dziekanacie!
 [sciana]
 Na trasie kreska. Wchodzę na nią, bo z podwyższenia lepiej się wykłada.
+
+[napis]
+Czytam na głos, cała klasa powtarza: „{co}”. Hu-hu, piątka za czytelność!
+„{co}”… Zapisuję w katalogu, dział: źródła kredkowe, bardzo cenne.

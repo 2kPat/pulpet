@@ -33,6 +33,8 @@ parasol: Parasol! Wydra i schować się przed wodą? Koleżanki mi nie uwierzą!
 spirala: Spirala jak wir w rzece! Kręci mną, kręci… Stop, boisko pływa!
 strzalka: Strzałka! Trasa wyścigu wyznaczona! Trzy, dwa, jeden, lecę!
 blyskawica: Błyskawica! Wszyscy z wody! Sędzia przerywa mecz, a ja się kulę!
+pudelko: Wskok do pudełka z rozbiegu! Lądowanie czyste, sędziowie dają dziesiątkę!
+klatka: Gwizdek! W klatce nie ma gdzie się ślizgać, więc ten mecz oddaję walkowerem.
 [rysuje]
 Na ekranie trwa akcja! Kreska prowadzi, a ja kibicuję!
 Rysuj, rysuj! Zgaduję w myślach i na razie przegrywam!
@@ -43,9 +45,9 @@ Opłynęłam to dookoła i pudło! Co tu jest narysowane? Gram na czas!
 [zmazane]
 Fala zmyła rysunek! Czysta plaża, nowa runda, rysujemy dalej!
 [uwieziony]
-Aut! Aut dookoła! Całe boisko to teraz jedno małe kółko i ja!
+Aut! Aut dookoła! Całe boisko to teraz parę kroków i ja!
 Zamknęli basen, a zawodniczka została w środku! Halo, ratownicy!
-Utknęłam! W tym kółku nie mieści się nawet pół fikołka, sprawdziłam!
+Utknęłam! Tu nie mieści się nawet pół fikołka, sprawdziłam!
 [prosi]
 Poproszę młotek! Jeden celny strzał w kreskę i mamy gola!
 Zetrzyj kawałek gumką, a zrobię ci zjeżdżalnię. Umowa? Łapka!
@@ -61,3 +63,7 @@ Chlup, łup i nie ma! Szkoda, właśnie robiłam z niego bramkę.
 Ej, główki to tylko z piłką! Nic nie boli, ale żądam rzutu wolnego!
 [sciana]
 Płotek na trasie! Wskakuję na kreskę i łapię równowagę jak na desce!
+
+[napis]
+Drużyno, nowy okrzyk! Raz, dwa, trzy: „{co}”! Jeszcze głośniej, plusk!
+Ślizgam się wzdłuż liter i na mecie wychodzi „{co}”! Punkt dla kredki!

@@ -33,6 +33,8 @@ parasol: Wielki grzyb? Nie, parasol! Staję pod nim i czekam, aż świat wyschni
 spirala: Ta spirala to rondo bez zjazdu! Kręcę się i kręcę… Gdzie ja mam przód?
 strzalka: Strzałka! Nareszcie ktoś mi powiedział, w którą stronę! Szaaarża!
 blyskawica: Błyskawica! Dwie tony strachu kulą się za doniczką. Nie widać mnie, prawda?
+pudelko: Zaparkowałem w pudełku! Równo, między liniami i bez stłuczki! Pierwszy raz w życiu!
+klatka: Do klatki nie wjeżdżam! Kichnę w środku i po kratach, a potem znowu muszę przepraszać.
 [rysuje]
 Widzę smugę. O, druga smuga! Zawołaj, jak będzie większe.
 Stoję i nie tupię, żeby ci kreska nie podskoczyła. Co to będzie?
@@ -61,3 +63,7 @@ Rysunek się potłukł? Znam ten dźwięk, zwykle zaraz po nim przepraszam.
 Ktoś puka młotkiem w pancerz? Otwarte! Nie boli, ale dzwoni mi w rogu!
 [sciana]
 Kreska! Tym razem ją widzę! Nie taranuję, grzecznie wchodzę na wierzch.
+
+[napis]
+Podchodzę bliżej, jeszcze bliżej… „{co}”! Ups, przepraszam, rozmazuję nosem!
+Chrum! Znak drogowy „{co}”? Takiego nie znam, więc na wszelki wypadek hamuję!

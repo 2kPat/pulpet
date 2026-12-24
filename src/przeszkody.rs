@@ -3,7 +3,7 @@
 use super::{zabawy::plynnie, *};
 use crate::{
     ptak::gorka,
-    rysunek::{Robi, Rysunek},
+    rysunek::{RZECZY, Robi, Rysunek},
 };
 
 /// Po tylu sekundach w pułapce sam wychodzi górą.
@@ -13,6 +13,8 @@ const NAJWIEKSZA: f32 = 0.3;
 /// Ciało zwierzaka, przez które nie może przejść kreska: połowa szerokości oraz od i do jakiej wysokości nad łapkami.
 const POL: f32 = 28.0;
 const WYS: P = (4.0, 160.0);
+/// O tyle pól z każdej strony wolno nie domknąć kreski: w szparę węższą od zwierzaka i tak nie wejdzie.
+const SZPARA: usize = 2;
 
 /// Kratka na cały ekran: gdzie są kreski, a gdzie da się dojść od zwierzaka.
 struct Kratka {
@@ -25,7 +27,64 @@ struct Kratka {
 const WOLNE: u8 = 0;
 const SCIANA: u8 = 1;
 const WNETRZE: u8 = 2;
+const ZEWNATRZ: u8 = 3;
 impl Kratka {
+    /// Pola o tej wartości w odległości do `r` pól od pola `n`, liczonej w obu kierunkach naraz.
+    fn obok(&self, n: usize, r: usize, co: u8) -> bool {
+        let (i, j) = (n % self.w, n / self.w);
+        (j.saturating_sub(r)..=(j + r).min(self.h - 1)).any(|j| (i.saturating_sub(r)..=(i + r).min(self.w - 1)).any(|i| self.pole[j * self.w + i] == co))
+    }
+    /// Te same kreski, tylko grubsze o `r` pól: domykają szparę, przez którą i tak by się nie przecisnął.
+    fn grubsza(&self, r: usize) -> Self {
+        let pole = (0..self.pole.len()).map(|n| if self.obok(n, r, SCIANA) { SCIANA } else { WOLNE }).collect();
+        Kratka { pole, ..*self }
+    }
+    /// Przenosi wnętrze znalezione przy grubszych kreskach, z powrotem aż do samych kresek.
+    fn wez_wnetrze(&mut self, g: &Kratka, r: usize) {
+        self.pole = (0..self.pole.len()).map(|n| if self.pole[n] == WOLNE && g.obok(n, r, WNETRZE) { WNETRZE } else { self.pole[n] }).collect();
+    }
+    /// Klatka z prętami: liczy się tylko obrys, więc wnętrzem jest wszystko, do czego nie da się dojść spoza ramki `a`–`b`.
+    /// Rysowana bez podłogi dostaje ją z `dno`.
+    fn obrys(&mut self, a: P, b: P, dno: bool) -> Option<(P, P)> {
+        const LUZ: f32 = 3.0;
+        let na = |v: f32, od: f32, ile: usize| (((v - od) / self.bok) as isize).clamp(0, ile as isize - 1) as usize;
+        let l = LUZ * self.bok;
+        let (i0, i1) = (na(a.0 - l, self.od.0, self.w), na(b.0 + l, self.od.0, self.w));
+        let (j0, j1) = (na(a.1 - l, self.od.1, self.h), na(b.1 + l, self.od.1, self.h));
+        if dno {
+            let j = na(b.1, self.od.1, self.h);
+            (na(a.0, self.od.0, self.w)..=na(b.0, self.od.0, self.w)).for_each(|i| self.pole[j * self.w + i] = SCIANA);
+        }
+        // Bok wystający poza ekran jest zamknięty krawędzią ekranu.
+        let kraj = (self.od.0 + self.w as f32 * self.bok, self.od.1 + self.h as f32 * self.bok);
+        let boki = (a.0 - l > self.od.0, b.0 + l < kraj.0, a.1 - l > self.od.1, b.1 + l < kraj.1);
+        let poziome = (i0..=i1).flat_map(|i| [(boki.2, (i, j0)), (boki.3, (i, j1))]);
+        let mut stos: Vec<usize> = poziome.chain((j0..=j1).flat_map(|j| [(boki.0, (i0, j)), (boki.1, (i1, j))])).filter(|b| b.0).map(|(_, (i, j))| j * self.w + i).collect();
+        while let Some(n) = stos.pop() {
+            if self.pole[n] != WOLNE {
+                continue;
+            }
+            self.pole[n] = ZEWNATRZ;
+            let (i, j) = (n % self.w, n / self.w);
+            stos.extend([(i > i0, n.wrapping_sub(1)), (i < i1, n + 1), (j > j0, n.wrapping_sub(self.w)), (j < j1, n + self.w)].into_iter().filter(|k| k.0).map(|k| k.1));
+        }
+        let (mut ile, mut p, mut k) = (0, (usize::MAX, usize::MAX), (0, 0));
+        let nowe: Vec<(usize, u8)> = (j0..=j1).flat_map(|j| (i0..=i1).map(move |i| (i, j))).map(|(i, j)| {
+            let n = j * self.w + i;
+            if self.pole[n] == ZEWNATRZ {
+                return (n, WOLNE);
+            }
+            if self.pole[n] == SCIANA && self.obok(n, 3, ZEWNATRZ) {
+                return (n, SCIANA);
+            }
+            ile += 1;
+            (p, k) = ((p.0.min(i), p.1.min(j)), (k.0.max(i), k.1.max(j)));
+            (n, WNETRZE)
+        }).collect();
+        nowe.into_iter().for_each(|(n, co)| self.pole[n] = co);
+        let q = |q: (usize, usize)| (self.od.0 + q.0 as f32 * self.bok, self.od.1 + q.1 as f32 * self.bok);
+        (ile > 0 && ile <= (self.pole.len() as f32 * NAJWIEKSZA) as usize).then(|| (q(p), q((k.0 + 1, k.1 + 1))))
+    }
     fn nr(&self, p: P) -> Option<usize> {
         let (i, j) = ((p.0 - self.od.0) / self.bok, (p.1 - self.od.1) / self.bok);
         (i >= 0.0 && j >= 0.0 && (i as usize) < self.w && (j as usize) < self.h).then(|| j as usize * self.w + i as usize)
@@ -60,6 +119,10 @@ impl Kratka {
 
 pub(super) struct Pulapka {
     k: Kratka,
+    /// Klatka, której pręty są przed nim.
+    krata: Option<u32>,
+    /// O ile pól trzeba było pogrubić kreski, żeby się zamknęły.
+    szpara: usize,
     etap: u8,
     t: f32,
     razem: f32,
@@ -144,10 +207,14 @@ impl Silnik {
     }
 
     // ---------- Pułapka ----------
-    fn zamkniety(&self) -> Option<Kratka> {
+    pub(super) fn krata(&self) -> Option<u32> {
+        self.przeszkody.pulapka.as_ref()?.krata
+    }
+    /// Gdy kreski zamykają go z każdej strony: gdzie jest wnętrze, która klatka ma pręty przed nim i jak duże szpary trzeba było pominąć.
+    fn zamkniety(&self) -> Option<(Kratka, Option<u32>, usize)> {
         let (e, s, (x, y)) = (self.ekran_przy((self.x, self.y)), self.s, (self.x, self.y));
-        // We własnym domku i w aucie jest z własnej woli.
-        let u_siebie = |r: &Rysunek| matches!(r.robi(), Some(Robi::Wchodzi | Robi::Jedzie)) && self.w_srodku(r);
+        // We własnym domku i w aucie jest z własnej woli. Kwadrat narysowany wokół niego to więzienie, nawet gdy trochę przypomina domek.
+        let u_siebie = |r: &Rysunek| r.u_siebie() && self.w_srodku(r);
         if self.stojace().next().is_none() || self.stojace().any(u_siebie) {
             return None;
         }
@@ -173,10 +240,28 @@ impl Silnik {
                 }
             }
         }
-        let start = [(0.0, -60.0), (0.0, -90.0), (-22.0, -60.0), (22.0, -60.0), (0.0, -35.0)].iter().map(|d| (x + d.0 * s, y + d.1 * s)).find(|p| k.co(*p) == WOLNE)?;
-        let (a, b) = k.zalej(start)?;
         // Kółko na samym brzuchu albo okulary na nosie to jeszcze nie pułapka.
-        (a.0 < x - 26.0 * s && b.0 > x + 26.0 * s && a.1 < y - 105.0 * s && b.1 > y - 25.0 * s).then_some(k)
+        let miesci = |(a, b): (P, P)| a.0 < x - 26.0 * s && b.0 > x + 26.0 * s && a.1 < y - 105.0 * s && b.1 > y - 45.0 * s;
+        // Kto już siedzi w środku, wyjdzie przez każdą dziurę zrobioną gumką, nawet tak małą, jaką wolno zostawić przy rysowaniu.
+        let po_gumce = || self.stojace().any(|r| r.zmiana > 0 && self.w_srodku(r));
+        let najwyzej = self.przeszkody.pulapka.as_ref().map_or_else(|| if po_gumce() { 0 } else { SZPARA }, |p| p.szpara);
+        for r in [0, SZPARA].into_iter().filter(|r| *r <= najwyzej) {
+            let mut g = k.grubsza(r);
+            let start = [(0.0, -60.0), (0.0, -90.0), (-22.0, -60.0), (22.0, -60.0), (0.0, -35.0)].iter().map(|d| (x + d.0 * s, y + d.1 * s)).find(|p| g.co(*p) == WOLNE);
+            // Przy grubszych kreskach wnętrze jest węższe, niż naprawdę.
+            let l = r as f32 * bok;
+            if let Some((a, b)) = start.and_then(|p| g.zalej(p)) && miesci(((a.0 - l, a.1 - l), (b.0 + l, b.1 + l))) {
+                k.wez_wnetrze(&g, r);
+                return Some((k, None, r));
+            }
+        }
+        // Między prętami klatki wolnego miejsca jest za mało, ale z zewnątrz i tak nie ma do niego dojścia.
+        self.stojace().filter(|r| r.zmiana == 0 && self.w_srodku(r)).find_map(|r| {
+            let mut g = k.grubsza(0);
+            let ramka = g.obrys((r.x - r.pol.0, r.y - r.pol.1), (r.x + r.pol.0, r.y + r.pol.1), r.co.is_some_and(|c| RZECZY[c].0 == "klatka"))?;
+            let swoj = self.malowanie.rysunki.iter().any(|m| std::ptr::eq(m, r));
+            (miesci(ramka) && g.co((x, y - 60.0 * s)) == WNETRZE).then_some((g, swoj.then_some(r.id), najwyzej))
+        })
     }
     /// Wywoływane, gdy przybyło kresek, ubyło ich albo zmieniły miejsce.
     pub fn kreski_zmienione(&mut self) {
@@ -195,9 +280,12 @@ impl Silnik {
             self.zacznij(Stan::Laduje, 0.8);
         }
         match self.zamkniety() {
-            Some(k) if byl => self.przeszkody.pulapka.as_mut().unwrap().k = k,
-            Some(k) => {
-                self.przeszkody.pulapka = Some(Pulapka { k, etap: 0, t: 0.0, razem: 0.0, odbicia: 0, od_prosby: 0.0 });
+            Some((k, krata, szpara)) if byl => {
+                let p = self.przeszkody.pulapka.as_mut().unwrap();
+                (p.k, p.krata, p.szpara) = (k, krata, szpara);
+            }
+            Some((k, krata, szpara)) => {
+                self.przeszkody.pulapka = Some(Pulapka { k, krata, szpara, etap: 0, t: 0.0, razem: 0.0, odbicia: 0, od_prosby: 0.0 });
                 self.zostaw_kursor();
                 self.zacznij(Stan::Pulapka, f32::MAX);
                 self.powiedz_o_rysunku("uwieziony");
@@ -214,6 +302,10 @@ impl Silnik {
         if wyjety && !self.w_pulapce() {
             self.uwolniony();
         }
+    }
+    /// Zaraz ma do powiedzenia coś ważniejszego niż podziękowanie.
+    pub fn bez_podziekowan(&mut self) {
+        self.przeszkody.za_chwile = None;
     }
     fn uwolniony(&mut self) {
         self.przeszkody.pulapka = None;
@@ -541,7 +633,7 @@ mod testy {
         ] {
             let (mut z, mut sw) = nowy(z_x, 1000.0);
             z.dodaj_rysunki(vec![(sciana.clone(), None)]);
-            z.malowanie.rysunki[0].ogladany = true;
+            z.malowanie.rysunki[0].swoj = true;
             z.zacznij(Stan::Idzie { cel, bieg: false, po: Po::Domek }, 60.0);
             z.domek = (cel.0, cel.1 - 4.0);
             let (mut poprzednio, mut na_kresce, mut skokow) = ((z.x, z.y), false, 0);
@@ -576,7 +668,7 @@ mod testy {
             fastrand::seed(ziarno);
             let (mut z, mut sw) = nowy(400.0, 1030.0);
             z.dodaj_rysunki(vec![(kreska(&[(700.0, 975.0), (1200.0, 965.0)]), None)]);
-            z.malowanie.rysunki[0].ogladany = true;
+            z.malowanie.rysunki[0].swoj = true;
             z.kreski_zmienione();
             z.zacznij(Stan::Idzie { cel: (950.0, 1030.0), bieg: false, po: Po::Nic }, 30.0);
             for _ in 0..45 * 60 {
@@ -636,7 +728,7 @@ mod testy {
         assert!(z.w_pulapce() && odl((z.x, z.y - 60.0), (900.0, 640.0)) < 200.0, "{:?} {:?}", z.stan, (z.x, z.y));
         let (mut z, mut sw) = nowy(600.0, 700.0);
         dodaj(&mut z, kreska(&[(900.0, 500.0), (905.0, 760.0)]));
-        z.malowanie.rysunki[0].ogladany = true;
+        z.malowanie.rysunki[0].swoj = true;
         z.daj(Rzecz::Laser, Some(Zabawa::Kropka));
         let mut najwyzej = 0f32;
         for _ in 0..5 * 60 {
@@ -727,9 +819,142 @@ mod testy {
             assert!(!z.w_pulapce());
         }
         let (mut z, _) = nowy(900.0, 700.0);
-        z.dodaj_rysunki(vec![(kolko((900.0, 640.0), 190.0, 0.0), Some(0))]);
+        z.dodaj_rysunki(vec![(kreska(&[(750.0, 560.0), (900.0, 440.0), (1050.0, 560.0), (1050.0, 780.0), (750.0, 780.0), (750.0, 560.0)]), Some(0))]);
         z.kreski_zmienione();
         assert!(!z.w_pulapce(), "domek narysowany wokół niego to dom");
+    }
+    #[test]
+    fn kwadrat_krata_i_niedomkniety_rog_to_wiezienie() {
+        // Kwadrat wzięty za domek, z rogiem niedomkniętym na 45 pikseli.
+        let rogi = [(760.0, 500.0), (1040.0, 505.0), (1045.0, 760.0), (755.0, 755.0), (758.0, 545.0)];
+        let (mut z, mut sw) = nowy(900.0, 720.0);
+        z.dodaj_rysunki(vec![(kreska(&rogi), Some(0))]);
+        z.kreski_zmienione();
+        assert!(z.w_pulapce() && z.nad_glowa().is_none());
+        przez(&mut z, &mut sw, 40.0, (100.0, 100.0));
+        assert!(z.w_pulapce() && z.x > 760.0 && z.x < 1045.0 && z.y < 765.0, "{:?}", (z.x, z.y));
+        // Kliknięcie rysunku nie wypuszcza, a „to jest domek” tak.
+        let id = z.malowanie.rysunki[0].id;
+        z.klik_rysunku(id);
+        assert!(z.w_pulapce());
+        z.malowanie.naucz(id, 0);
+        z.kreski_zmienione();
+        assert!(!z.w_pulapce());
+        // Pręty przechodzą przez niego, więc są przed nim, a chodzi tylko wewnątrz obrysu.
+        let (mut z, mut sw) = nowy(900.0, 720.0);
+        let mut k = kreska(&[(760.0, 500.0), (1040.0, 505.0), (1045.0, 760.0), (755.0, 755.0), (760.0, 500.0)]);
+        k.extend((1..7).flat_map(|i| kreska(&[(760.0 + 40.0 * i as f32, 500.0), (757.0 + 40.0 * i as f32, 758.0)])));
+        dodaj(&mut z, k);
+        assert!(z.w_pulapce() && z.nad_glowa() == Some(z.malowanie.rysunki[0].id));
+        przez(&mut z, &mut sw, 40.0, (100.0, 100.0));
+        assert!(z.w_pulapce() && z.x > 760.0 && z.x < 1045.0 && z.y < 765.0, "{:?}", (z.x, z.y));
+        z.malowanie.rozbij(z.malowanie.rysunki[0].id, (900.0, 755.0));
+        z.kreski_zmienione();
+        assert!(!z.w_pulapce() && z.nad_glowa().is_none());
+    }
+    /// Dziura po gumce zostaje dziurą, ozdobione pudełko zostaje jego, a wrzucony tam ręką jest więźniem.
+    #[test]
+    fn wolny_po_gumce_i_u_siebie_po_ozdobieniu() {
+        let kw = [(760.0, 500.0), (1040.0, 505.0), (1045.0, 760.0), (755.0, 755.0), (760.0, 500.0)];
+        let pudelko = RZECZY.iter().position(|r| r.0 == "pudelko");
+        let (mut z, mut sw) = nowy(900.0, 720.0);
+        z.dodaj_rysunki(vec![(kreska(&kw), pudelko)]);
+        z.kreski_zmienione();
+        assert!(z.w_pulapce() && z.malowanie.wymaz((757.0, 620.0), (757.0, 620.0), 18.0));
+        z.po_gumce();
+        z.kreski_zmienione();
+        assert!(!z.w_pulapce());
+        dodaj(&mut z, kreska(&[(100.0, 200.0), (180.0, 200.0)]));
+        assert!(!z.w_pulapce(), "kreska daleko obok zamknęła go z powrotem");
+
+        let (mut z, _) = nowy(900.0, 720.0);
+        z.dodaj_rysunki(vec![(kreska(&kw), pudelko)]);
+        z.malowanie.rysunki[0].swoj = true;
+        z.kreski_zmienione();
+        assert!(!z.w_pulapce());
+        let serce = kreska(&[(850.0, 600.0), (900.0, 640.0), (950.0, 600.0)]);
+        let stare = z.zabierz_ruszone(&serce, 26.0);
+        assert_eq!(stare.len(), 1);
+        z.dodaj_dorysowany(kreska(&kw).into_iter().chain(serce).collect(), RZECZY.iter().position(|r| r.0 == "tort"), &stare);
+        z.kreski_zmienione();
+        assert!(!z.w_pulapce() && z.malowanie.rysunki[0].co == pudelko);
+        z.chwyc();
+        let mut we = wejscie((900.0, 580.0), true);
+        for i in 0..150 {
+            we.lewy = i < 60;
+            z.krok(&we, &mut sw);
+        }
+        assert!(z.w_pulapce(), "{:?} {:?}", z.stan, (z.x, z.y));
+    }
+    /// Był w pudełku i wyszedł: nałożone na niego jest już więzieniem. Tak samo zamurowany otwarty kształt.
+    #[test]
+    fn dawna_wizyta_nie_chroni_przed_wiezieniem() {
+        let kw = [(760.0, 500.0), (1040.0, 505.0), (1045.0, 760.0), (755.0, 755.0), (760.0, 500.0)];
+        let pudelko = RZECZY.iter().position(|r| r.0 == "pudelko");
+        for wyszedl in [false, true] {
+            let (mut z, mut sw) = nowy(900.0, 720.0);
+            z.dodaj_rysunki(vec![(kreska(&kw), pudelko)]);
+            z.malowanie.rysunki[0].swoj = true;
+            z.zacznij(Stan::Siedzi, 30.0);
+            let r = &z.malowanie.rysunki[0];
+            let (id, tu) = (r.id, (r.x, r.y));
+            if wyszedl {
+                z.przesun_rysunek(id, (tu.0 + 600.0, tu.1));
+            }
+            przez(&mut z, &mut sw, 0.1, (100.0, 100.0));
+            z.przesun_rysunek(id, tu);
+            z.kreski_zmienione();
+            assert_eq!(z.w_pulapce(), wyszedl);
+        }
+        let (mut z, _) = nowy(900.0, 720.0);
+        z.dodaj_rysunki(vec![(kreska(&kw[..4]), None)]);
+        z.malowanie.rysunki[0].swoj = true;
+        let sciana = kreska(&kw[3..]);
+        let stare = z.zabierz_ruszone(&sciana, 26.0);
+        assert_eq!(stare.len(), 1);
+        z.dodaj_dorysowany(kreska(&kw[..4]).into_iter().chain(sciana).collect(), pudelko, &stare);
+        z.kreski_zmienione();
+        assert!(z.w_pulapce());
+    }
+    /// Klatka wystająca poza ekran nie ma tam dziury.
+    #[test]
+    fn klatka_za_krawedzia_ekranu_wiezi() {
+        let (mut z, _) = nowy(90.0, 720.0);
+        let mut k = kreska(&[(-60.0, 500.0), (220.0, 505.0), (225.0, 760.0), (-65.0, 755.0), (-60.0, 500.0)]);
+        k.extend((1..7).flat_map(|i| kreska(&[(-60.0 + 40.0 * i as f32, 500.0), (-63.0 + 40.0 * i as f32, 758.0)])));
+        z.dodaj_rysunki(vec![(k, RZECZY.iter().position(|r| r.0 == "klatka"))]);
+        z.kreski_zmienione();
+        assert!(z.w_pulapce());
+    }
+    /// Kształty z pliku narysowane wokół niego, w trzech wielkościach: `KSZTALTY=plik cargo test proba_wiezienia -- --ignored --nocapture`.
+    #[test]
+    #[ignore]
+    fn proba_wiezienia() {
+        let mut v = std::collections::BTreeMap::<(String, bool), u32>::new();
+        let (mut z, _) = nowy(900.0, 700.0);
+        for (nr, l) in std::fs::read_to_string(std::env::var("KSZTALTY").unwrap()).unwrap().lines().enumerate() {
+            let (n, r) = l.split_once(' ').unwrap();
+            let k: Vec<Vec<P>> = r.split('|').map(|k| k.split_whitespace().map(|q| { let (x, y) = q.split_once(',').unwrap(); (x.parse().unwrap(), y.parse().unwrap()) }).collect()).collect();
+            let kr: Vec<Kreska> = k.iter().flat_map(|k| kreska(k)).collect();
+            let (a, b) = crate::rysunek::ramka(&kr);
+            for bok in [190.0, 260.0, 400.0] {
+                let m = bok / (b.0 - a.0).min(b.1 - a.1);
+                let gdzie = |p: &P| (900.0 + (p.0 - (a.0 + b.0) / 2.0) * m, 640.0 + (p.1 - (a.1 + b.1) / 2.0) * m);
+                let kr: Vec<Kreska> = k.iter().flat_map(|k| kreska(&k.iter().map(gdzie).collect::<Vec<_>>())).collect();
+                let w = std::mem::take(&mut z.malowanie);
+                z = nowy(900.0, 700.0).0;
+                z.malowanie = w;
+                z.malowanie.rysunki.clear();
+                let v2 = z.malowanie.rozpoznaj(&kr, 1.0);
+                z.dodaj_rysunki(v2);
+                z.kreski_zmienione();
+                *v.entry((n.to_string(), z.w_pulapce())).or_default() += 1;
+                if z.w_pulapce() == (n == "domek") {
+                    println!("  {} {n} bok {bok}: pułapka {}, {:?}", nr + 1, z.w_pulapce(), z.malowanie.rysunki.iter().map(|r| r.co.map(|c| crate::rysunek::RZECZY[c].0)).collect::<Vec<_>>());
+                }
+            }
+        }
+        println!("{v:?}");
     }
     #[test]
     fn wyjety_reka_i_wypuszczony_gumka() {

@@ -33,6 +33,8 @@ parasol: Parasol, natychmiast! Jedna kropla na futrze i cały dzień mycia od no
 spirala: Od tej spirali zakręciło mi się pod koroną. Dwór proszony o podtrzymanie króla.
 strzalka: Strzałka wydaje królowi rozkazy? Biegnę tam złożyć skargę osobiście.
 blyskawica: Błyskawica! Kulę się dostojnie. Proszę wyłączyć pogodę i podać kocyk.
+pudelko: Pudełko! Żaden tron się do niego nie umywa. Ogłaszam je stolicą królestwa.
+klatka: Kraty? Dla króla? To jakaś pomyłka w protokole. Klatkę proszę odesłać.
 
 [rysuje]
 Ta kreska umyka tak kusząco, że łapka mi drży. Rysuj dalej, dwór patrzy.
@@ -71,3 +73,7 @@ Młotkiem w koronę?! Nie bolało, ale fryzura ucierpiała. Napiszę zażalenie.
 
 [sciana]
 Mur na królewskiej drodze? Wejdę na niego. Koty i tak chodzą tylko górą.
+
+[napis]
+„{co}”. Król przeczytał, król skinął głową. Można wywiesić w pałacu.
+Kto śmiał napisać „{co}” bez mojej pieczęci? No dobrze, przybijam łapkę.

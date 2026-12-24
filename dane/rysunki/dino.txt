@@ -33,6 +33,8 @@ parasol: Parasol! Czy to działa też na meteoryty? Chowam się, na wszelki wypa
 spirala: Spirala! Znałem takiego jednego, amonit. Od niego też kręciło mi się w głowie.
 strzalka: Strzałka! Szkoda, że 66 milionów lat temu nikt nam takiej nie dał. Biegnę!
 blyskawica: Błyskawica! Kulę się! Poprzednio też zaczęło się od światełka na niebie!
+pudelko: Skorupka! Trochę kwadratowa, ale przytulna. Zaraz wykluję się jeszcze raz!
+klatka: Dinozaur za kratami? Był o tym film i płot nie wytrzymał. Lepiej nie próbujmy!
 
 [rysuje]
 Malowidło na skale! Siadam i patrzę, jak powstaje prehistoria.
@@ -71,3 +73,7 @@ Stuk, stuk? Tu nie ma skamieliny, tu jestem ja! Jeszcze ciepły! Rawr!
 
 [sciana]
 Nowe pasmo górskie na trasie! Tup, tup pod górę i stoję na kresce!
+
+[napis]
+Malowidło naskalne! Odczytuję: „{co}”. Naukowcy będą to badać latami!
+Rawr! „{co}”! Tak ładnych śladów nie zostawił nawet mój wujek w błocie.

@@ -96,3 +96,8 @@ La la la, kabelek drży, basy działają!
 Pip i pip, ogonek macha jak batuta!
 Kopiuj, wklej, kopiuj, wklej, refren gra, pip!
 Tup tup cichutko, kot śpi, impreza trwa!
+
+[pisze]
+Klawiatura pracuje, a myszka się nudzi! Co piszesz beze mnie? Pip!
+Szukam odpowiedzi na pytanie „co piszesz?”. Zero wyników. Podpowiesz?
+Tyle znaków! To hasło do lodówki? Jeśli tak, pisz wolniej, bo notuję.

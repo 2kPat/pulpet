@@ -33,6 +33,8 @@ parasol: Parasol! Zmieściło się jedno ucho. Drugie niech moknie dzielnie.
 spirala: Spirala zwinięta jak moja trąbka do snu. Uch, kręci mi się w głowie…
 strzalka: Strzałka mówi, że tam! Biegnę, tup-tup-tup, ziemio, trzymaj się!
 blyskawica: Błyskawica! Zakrywam oczy uszami i udaję bardzo mały kamień.
+pudelko: Pudełeczko! Siedzę w środku, a uszy robią za pokrywkę. Nikt słonia nie znajdzie!
+klatka: Te kraty coś mi się nie podobają. Mama mówiła: nie wchodź! A ja wszystko pamiętam.
 [rysuje]
 Coś tam powstaje! Wyciągam szyję, trąbę i całą ciekawość.
 Pierwsza kreska już w pamięci, druga też. Ciekawe, co z tego będzie?
@@ -43,7 +45,7 @@ Dotykam trąbą tu, dotykam tam i nie wiem. To się je czy się w tym śpi?
 [zmazane]
 Rysunek zniknął! Nic nie szkodzi, ja go i tak będę pamiętał.
 [uwieziony]
-O nie, kółko dookoła słonia! Trąbka nie ma się gdzie rozprostować!
+O nie, kreska dookoła słonia! Trąbka nie ma się gdzie rozprostować!
 Tru-tu… utknąłem! Ktoś pomylił mnie z bananem i zapakował na później?
 Chodzę w kółko i pamiętam każdy krok. Przy żadnym nie było wyjścia!
 [prosi]
@@ -61,3 +63,7 @@ Ojej, same okruszki kredki! Pozbieram trąbką, byle nie kichnąć… psik!
 Puk, puk? To nie drzwi, to moja głowa! I nie kokos, od razu mówię!
 [sciana]
 Kreska na drodze słonia? Noga w górę, hop i już na niej stoję!
+
+[napis]
+Wodzę trąbką po literkach i wychodzi „{co}”. Umiem czytać! Tru-tu-tu!
+Napisane jest „{co}”. Zapamiętałem! Możesz zetrzeć i zapytać mnie za rok.

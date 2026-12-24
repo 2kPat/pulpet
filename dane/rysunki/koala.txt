@@ -33,6 +33,8 @@ parasol: Pod parasolem ciemno, sucho i cicho… Udajmy, że pada do poniedziałk
 spirala: Spirala… kręci się… kręci… i głowa mi opada. To kołysanka dla oczu.
 strzalka: Mam biec za strzałką? Dobrze… biegnę… tak wygląda mój bieg, proszę się nie śmiać.
 blyskawica: Błyskawica! Skuliłem się w kłębek… a skoro już leżę, to może zostanę…
+pudelko: Pudełko… ściany same mnie podpierają… nie muszę nawet siedzieć. Genialne… zzz.
+klatka: Klatka… musiałbym wstać, wejść i jeszcze się bać. Za dużo zachodu… odpuszczam.
 
 [rysuje]
 Rysuj, rysuj… Kreska szura tak miło, że oczy mi się kleją.
@@ -49,7 +51,7 @@ Rysunek zniknął… czyli chyba mi się śnił. Śpię więc dalej, może wróc
 [uwieziony]
 O nie… jestem w pułapce. Zaraz zacznę panikować… tylko się zdrzemnę.
 Żeby stąd uciec, trzeba by najpierw wstać… Sytuacja bez wyjścia. Dosłownie.
-Zamknięty w kółku… i nawet gałęzi tu nikt nie dorysował. Skandal… ziew.
+Zamknięty w kreskach… i nawet gałęzi tu nikt nie dorysował. Skandal… ziew.
 
 [prosi]
 Może młotkiem… raz a dobrze? Tylko stukaj cicho, bo tu się śpi.
@@ -71,3 +73,7 @@ Stuk w głowę? Ten budzik nie działa… Proszę spróbować w przyszłym roku.
 
 [sciana]
 Kreska na drodze… obejść za daleko. Wdrapię się, choć to żaden eukaliptus.
+
+[napis]
+„{co}”… przeczytałem całe. Na dziś koniec lektury.
+Czytałem… ziewnąłem… doczytałem: „{co}”. Warto było otworzyć oko.

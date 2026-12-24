@@ -49,7 +49,7 @@ pub fn z_ziarnem(z: &Poza) -> bool {
 
 pub fn rysuj(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
     // Od tyłu nie widać min, a stroje i uszy liczą się jak przy zwykłym siadzie.
-    let z = &Poza { siad: 1.0, sen: 0.0, slupek: 0.0, ruch: 0.0, wisi: 0.0, leci: 0.0, zakrywa: 0.0, odruch: 0.0, trik: 0.0, ..*z };
+    let z = &Poza { siad: 1.0, sen: 0.0, slupek: 0.0, ruch: 0.0, wisi: 0.0, leci: 0.0, zakrywa: 0.0, odruch: 0.0, trik: 0.0, jazda: Default::default(), ..*z };
     let oddech = (z.czas * 2.4).sin();
     let f = k.futro();
     let ogon = |p: &mut Plotno| p.grupa(|p| {
@@ -292,9 +292,9 @@ fn stopy(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
         p.grupa(|p| {
             p.przesun(x, 205.0);
             p.skaluj(s, 1.0, 0.0, 0.0);
-            if z.stroj.buty {
+            if let Some(but) = z.but(TYL_B) {
                 p.skaluj(0.9, 0.8, 0.0, 7.0);
-                kalosz(p, (-4.0, 0.0), false);
+                but.rysuj(p, (-4.0, wymach(z, TYL_B).1), false);
             } else if let Some(c) = k.tyl_kopytko() {
                 p.elipsa(0.0, 0.5, 15.0, 8.0, c);
                 p.linia(&[(-8.0, -3.0), (0.0, -5.0), (8.0, -3.0)], 7.0, k.lapki());

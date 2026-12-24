@@ -277,6 +277,8 @@ impl Para {
 
     pub fn krok(&mut self, z: [&mut Silnik; 2], dt: f32) {
         let [a, b] = z;
+        a.nie_pyta_po(b);
+        b.nie_pyta_po(a);
         // Patrzą sobie w oczy, a nie na łapki.
         let oczy = |z: &Silnik| Some((z.x, z.y - 105.0 * z.s));
         (a.partner, b.partner) = (oczy(b), oczy(a));

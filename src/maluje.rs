@@ -8,6 +8,9 @@ use crate::{
 /// Więcej rysunków naraz tylko by przeszkadzało; najstarszy znika.
 const NAJWIECEJ: usize = 8;
 
+/// Na takie słowo odpowiada tym samym.
+const POWITANIA: [&str; 10] = ["hej", "hejka", "cześć", "czesc", "siema", "siemka", "witaj", "elo", "hi", "hello"];
+
 pub struct Malowanie {
     pub rysunki: Vec<Rysunek>,
     /// Ktoś właśnie rysuje: siedzi i patrzy na ołówek.
@@ -48,7 +51,9 @@ impl Malowanie {
     /// „To jest…”: od teraz pozna taki rysunek sam. Zwraca wiersz do zapamiętania na dysku.
     pub fn naucz(&mut self, id: u32, co: usize) -> Option<String> {
         let r = self.rysunki.iter_mut().find(|r| r.id == id)?;
-        (r.co, r.ogladany) = (Some(co), false);
+        (r.co, r.ogladany, r.napis, r.nazwany) = (Some(co), false, None, true);
+        // Nazwany domkiem przestaje być więzieniem.
+        self.wersja += 1;
         if let Some(w) = &mut self.wzorce {
             w.dodaj(co, &r.kreski);
         }
@@ -73,18 +78,13 @@ impl Malowanie {
     pub fn wymaz(&mut self, a: P, b: P, r: f32) -> bool {
         self.rysunki.iter_mut().filter(|q| q.stoi() && q.obrot == 0.0).fold(false, |z, q| q.wymaz(a, b, r) | z)
     }
-    fn ruszone(&mut self, nowe: &[Kreska], luz: f32) -> Vec<Kreska> {
+    fn ruszone(&mut self, nowe: &[Kreska], luz: f32) -> Vec<Rysunek> {
         let (a, b) = rysunek::ramka(nowe);
-        let mut v = vec![];
         let blisko = |r: &Rysunek, p: P| (p.0 - r.x).abs() < r.pol.0 + luz && (p.1 - r.y).abs() < r.pol.1 + luz;
-        self.rysunki.retain(|r| {
+        let v: Vec<Rysunek> = self.rysunki.extract_if(.., |r| {
             let w_srodku = |a: P, b: P| (r.x - r.pol.0 <= a.0 && r.x + r.pol.0 >= b.0 && r.y - r.pol.1 <= a.1 && r.y + r.pol.1 >= b.1) || (r.x - r.pol.0 >= a.0 && r.x + r.pol.0 <= b.0 && r.y - r.pol.1 >= a.1 && r.y + r.pol.1 <= b.1);
-            let dotyka = r.stoi() && r.gryzy.is_empty() && r.obrot == 0.0 && (w_srodku(a, b) || nowe.iter().any(|k| k.p.iter().any(|p| blisko(r, *p) && r.odleglosc(*p) < luz)));
-            if dotyka {
-                v.extend(r.na_ekranie());
-            }
-            !dotyka
-        });
+            r.stoi() && r.gryzy.is_empty() && r.obrot == 0.0 && (w_srodku(a, b) || nowe.iter().any(|k| k.p.iter().any(|p| blisko(r, *p) && r.odleglosc(*p) < luz)))
+        }).collect();
         self.wersja += !v.is_empty() as u32;
         v
     }
@@ -92,8 +92,7 @@ impl Malowanie {
         self.wersja += 1;
         self.rysunki.iter_mut().filter(|r| id.is_none_or(|i| r.id == i)).for_each(|r| r.znika = true);
     }
-    /// Auto ma być narysowane nad zwierzakiem, bo ten siedzi w środku. W domku wygląda przez drzwi, więc kreski są za nim.
-    pub fn nad_glowa(&self) -> Option<u32> {
+    pub(super) fn auto_nad_glowa(&self) -> Option<u32> {
         self.gra.as_ref().filter(|g| g.robi == Some(Robi::Jedzie) && g.etap < 2).map(|g| g.id)
     }
 }
@@ -117,6 +116,10 @@ struct Gra {
 }
 
 impl Silnik {
+    /// Auto i kraty klatki mają być narysowane nad zwierzakiem, bo ten siedzi w środku. W domku wygląda przez drzwi, więc kreski są za nim.
+    pub fn nad_glowa(&self) -> Option<u32> {
+        self.krata().or_else(|| self.malowanie.auto_nad_glowa())
+    }
     // ---------- Nowe rysunki ----------
     pub fn zacznij_rysowac(&mut self) {
         self.zostaw_kursor();
@@ -142,26 +145,47 @@ impl Silnik {
             let mut r = self.malowanie.rysunki.remove(nr);
             r.przelicz();
             r.zmiana_sprawdzona = r.zmiana;
-            r.co = rysunek::zgadnij(self.malowanie.wzorce(), &r.kreski).0;
+            // Z nadgryzionego gumką słowa nie robi się rysunek.
+            r.co = if r.napis.take().is_some() { None } else { rysunek::zgadnij(self.malowanie.wzorce(), &r.kreski).0 };
+            r.nazwany = false;
             self.malowanie.rysunki.insert(nr, r);
         }
         zniknal
     }
     /// Zabiera rysunki, do których ktoś właśnie coś dorysował: rozpoznawane są od nowa jako całość.
-    pub fn zabierz_ruszone(&mut self, nowe: &[Kreska], luz: f32) -> Vec<Kreska> {
+    pub fn zabierz_ruszone(&mut self, nowe: &[Kreska], luz: f32) -> Vec<Rysunek> {
         let v = self.malowanie.ruszone(nowe, luz);
         if self.malowanie.gra.as_ref().is_some_and(|g| self.rysunek(g.id).is_none()) {
             self.zacznij(Stan::Siedzi, 1.0);
         }
         v
     }
+    pub fn dodaj_napis(&mut self, kreski: Vec<Kreska>, slowo: String) {
+        self.dodaj(vec![Rysunek { napis: Some(slowo), ..Rysunek::nowy(0, kreski, None) }]);
+    }
+    /// Rysunek z dorysowanym serduszkiem albo drzwiami jest dalej tym, czym był: `stare` to rysunki, które weszły w jego skład.
+    pub fn dodaj_dorysowany(&mut self, kreski: Vec<Kreska>, co: Option<usize>, stare: &[Rysunek]) {
+        let mut r = Rysunek::nowy(0, kreski, co);
+        let ten_sam = |s: &&Rysunek| s.pol.0 > 0.6 * r.pol.0 && s.pol.1 > 0.6 * r.pol.1 && (s.x - r.x).abs() < r.pol.0 && (s.y - r.y).abs() < r.pol.1;
+        if let Some(s) = stare.iter().find(ten_sam) {
+            // Domek z pudełka może powstać, więzienie z klatki też, ale nie tort, bo ktoś mu ozdobił mieszkanie.
+            let zostaje = s.nazwany || s.swoj && !r.robi().is_some_and(|x| x == Robi::Wchodzi) && co.is_none_or(|c| RZECZY[c].0 != "klatka");
+            (r.co, r.nazwany, r.swoj) = (if zostaje { s.co } else { co }, s.nazwany, s.swoj && s.u_siebie());
+            // Dziura po gumce też zostaje.
+            (r.zmiana, r.zmiana_sprawdzona) = (s.zmiana, s.zmiana_sprawdzona);
+        }
+        self.dodaj(vec![r]);
+    }
     pub fn dodaj_rysunki(&mut self, nowe: Vec<(Vec<Kreska>, Option<usize>)>) {
+        self.dodaj(nowe.into_iter().map(|(kreski, co)| Rysunek::nowy(0, kreski, co)).collect());
+    }
+    fn dodaj(&mut self, nowe: Vec<Rysunek>) {
         let m = &mut self.malowanie;
         m.kartka = false;
         m.wersja += 1;
-        for (kreski, co) in nowe {
+        for r in nowe {
             m.nr += 1;
-            m.rysunki.push(Rysunek::nowy(m.nr, kreski, co));
+            m.rysunki.push(Rysunek { id: m.nr, ..r });
             m.kolejka.push(m.nr);
         }
         let nadmiar = m.rysunki.len().saturating_sub(NAJWIECEJ);
@@ -170,6 +194,9 @@ impl Silnik {
     }
     /// Kliknięty rysunek: chodź tu i pobaw się nim.
     pub fn klik_rysunku(&mut self, id: u32) {
+        if self.w_pulapce() {
+            return self.powiedz_o_rysunku("prosi");
+        }
         self.malowanie.kolejka.insert(0, id);
         self.obejrzyj();
     }
@@ -264,7 +291,8 @@ impl Silnik {
                 self.obok(r, (m.0 + 22.0 - OS) * s, r.y + (ZIEMIA - m.1 - 8.0) * s).0
             }
             Some(Robi::Chowa) => (r.x + 0.3 * r.pol.0, dol),
-            _ => self.obok(r, 64.0 * s, dol).0,
+            // Słowa nie wolno zasłonić ani kawałkiem ogona.
+            _ => self.obok(r, if r.napis.is_some() { 92.0 } else { 64.0 } * s, dol).0,
         }
     }
     /// Miejsca, na których staje, na ekranie: jedno na półce i chmurce, po kolei coraz wyższe na schodach.
@@ -293,7 +321,7 @@ impl Silnik {
 
     pub(super) fn przy_rysunku(&mut self, id: u32) {
         let Some(r) = self.rysunek(id) else { return self.zacznij(Stan::Stoi, 1.0) };
-        let (robi, co, y0, pierwszy) = (r.robi(), r.co, r.y, !r.ogladany);
+        let (robi, co, y0, pierwszy, napis) = (r.robi(), r.co, r.y, !r.ogladany, r.napis.clone());
         let (bok, stroma) = (r.x - self.x, r.pol.1 > r.pol.0);
         let mut g = Gra { id, robi, etap: 0, t: 0.0, od: (self.x, self.y), droga: vec![], y0, v: 0.0, skala: 1.0, promien: 0.0 };
         match robi {
@@ -330,13 +358,16 @@ impl Silnik {
             _ => {}
         }
         let t = match co {
-            None => None,
+            None => napis.clone().and_then(|n| {
+                let t = teksty::losuj(&mut self.worki, &format!("{}/rysunki/napis", self.g.id), &teksty::sekcja(self.g.rysunki, "napis"))?;
+                Some(t.replace("{co}", &n))
+            }),
             // Stroma kreska to nie półka, tylko płot.
             Some(c) if RZECZY[c].0 == "podest" && stroma => None,
             Some(c) if pierwszy => teksty::sekcja(self.g.rysunki, "rysunek").into_iter().filter_map(|l| l.split_once(':')).find(|l| l.0 == RZECZY[c].0).map(|l| l.1.trim().to_string()),
             Some(c) => Some(self.ogolne("rysunek_znowu", "").replace("{co}", RZECZY[c].1)),
         };
-        self.malowanie.rysunki.iter_mut().filter(|r| r.id == id).for_each(|r| (r.ogladany, r.zywy) = (true, 4.0));
+        self.malowanie.rysunki.iter_mut().filter(|r| r.id == id).for_each(|r| (r.ogladany, r.zywy, r.swoj) = (true, 4.0, true));
         self.malowanie.za = los(70.0, 200.0);
         if bok.abs() > 12.0 * self.s {
             self.kier = bok.signum();
@@ -345,6 +376,7 @@ impl Silnik {
         self.v = (0.0, 0.0);
         self.malowanie.gra = Some(g);
         match t {
+            _ if napis.is_some_and(|n| POWITANIA.contains(&n.to_lowercase().trim_matches(|c: char| !c.is_alphanumeric()))) => self.powiedz("powitanie"),
             Some(t) => self.powiedz_zaraz(t),
             None => self.powiedz_o_rysunku(if co.is_some() { "sciana" } else { "nie_wiem" }),
         }
@@ -371,9 +403,13 @@ impl Silnik {
 
     // ---------- Krok czasu ----------
     pub(super) fn krok_rysunkow(&mut self, dt: f32) {
+        let (x, y) = (self.x, self.y - 50.0 * self.s);
         let m = &mut self.malowanie;
         m.za -= dt;
+        let gra = m.gra.as_ref().map(|g| g.id);
         for r in &mut m.rysunki {
+            // Wyszedł, więc następnym razem w środku nie musi już być z własnej woli.
+            r.swoj &= gra == Some(r.id) || (x - r.x).abs() < r.pol.0 && (y - r.y).abs() < r.pol.1;
             r.wiek += dt;
             r.zywy = (r.zywy - dt).max(0.0);
             if r.znika {
@@ -827,7 +863,7 @@ mod testy {
         z.ustaw_skale(1.0);
         assert!(z.s < s0 * 0.9);
         z.chwyc();
-        assert!(z.malowanie.nad_glowa().is_none());
+        assert!(z.nad_glowa().is_none());
         przez(&mut z, &mut sw, 1.5, (900.0, 500.0));
         assert!((z.s - s0).abs() < 0.001, "{} {s0}", z.s);
     }

@@ -33,6 +33,8 @@ parasol: Parasol! Czyli pada, a my i tak idziemy na spacer! Czekam pod spodem!
 spirala: Spirala! Ktoś narysował, jak gonię ogon! Pokój mi wiruje! Jeszcze raz!
 strzalka: Strzałka! Tam jest coś super! Biegnę! Nie wiem po co, ale biegnę!
 blyskawica: Błyskawica! Po niej zawsze robi się BUM! Kulę się pod kocem, chodź też!
+pudelko: Hau! Siedzę w pudełku! Zostaję tu na zawsze! Albo do kolacji! Najlepsze pudełko świata!
+klatka: Klatka?! Hau, nie! Dobry pies mieszka na kanapie! Kanapę też umiesz narysować, prawda?!
 [rysuje]
 Twoja ręka się rusza! Rzucisz coś? Nie? Rysujesz? Też super, patrzę!
 Siedzę, patrzę, ogon zamiata podłogę! Czy to będzie coś dla mnie?!
@@ -44,7 +46,7 @@ Obwąchałem cały rysunek. Pachnie tobą, więcej nie ustaliłem. Co to?
 Rysunek uciekł! Szukam! Pod kocem nie ma! Narysuj następny, hau!
 [uwieziony]
 Hau! Kreska tu, kreska tam! Nie mogę do ciebie dobiec! Dramat!
-Biegam w kółko i ciągle jest kółko! Fajne! Ale gdzie jest wyjście?
+Biegam w kółko i ciągle jest kreska! Fajna! Ale gdzie jest wyjście?
 Jestem zamknięty! To przez tamten kapeć? Przepraszam za kapeć!
 [prosi]
 Młotek leży w przyborniku! Aport! Teraz ty aportujesz, a ja kibicuję!
@@ -61,3 +63,7 @@ Hau! Ale huk! Szczekam na młotek, żeby wiedział, kto tu pilnuje!
 Ej! Młotkiem w psa? Pomyłka, mnie się drapie, a nie wbija! O, tutaj!
 [sciana]
 Kreska na drodze! Obwąchać? Obejść? Nie, hop na nią! Hurra!
+
+[napis]
+Hau, napis! „{co}”! Najlepszy, jaki dziś widziałem! Mogę go zanieść do budy?!
+Czytam na głos: „{co}”! I co, dobry pies?! Należy się smaczek za czytanie?!

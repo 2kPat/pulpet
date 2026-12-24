@@ -33,6 +33,8 @@ parasol: Klasyczny parasol szpiega. Chowam się pod nim, bo cętki mogą się ro
 spirala: Spirala. Próba hipnozy. Jestem odporny. Tylko czemu cała gałąź wiruje?
 strzalka: Strzałka. Ktoś z naszych zostawił mi trop. Biegnę, osłaniaj mnie.
 blyskawica: Błyskawica! Wykryto mnie z powietrza! Pozycja skulona, nie oddychać!
+pudelko: Pudełko. Kryjówka doskonała. Wchodzę. Gdyby ktoś pytał: to zwykła paczka w cętki.
+klatka: Pusta klatka, otwarte drzwiczki. Zasadzka dla amatorów. Nie wchodzę. Obserwuję z daleka.
 
 [rysuje]
 Obserwuję twoją rękę. Kreska po kresce. Nie zdradzaj planu, sam go odkryję.
@@ -71,3 +73,7 @@ Młotkiem w agenta? Niczego ze mnie nie wydobędziesz. No, może jedno „ej”.
 
 [sciana]
 Blokada drogi. Narysowana. Wchodzę na nią i przejmuję kontrolę nad okolicą.
+
+[napis]
+Przejąłem wiadomość. Treść: „{co}”. Zapamiętałem. Pulpitu nie zjem, za duży.
+Napis w terenie: „{co}”. Hasło czy odzew? Wolę nie pytać głośno.

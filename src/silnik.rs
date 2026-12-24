@@ -6,6 +6,7 @@ use crate::{
     pokrywa::{self, Rodzaj, Warstwa},
     snieg,
     szkielet::*,
+    ubranka::{ROLKI, STOPY},
     teksty::{self, OGOLNE, Worki, ZARTY},
     charakter::{Charakter, charakter},
     ustawienia::Ustawienia,
@@ -24,6 +25,8 @@ mod wyciaga;
 pub mod maluje;
 #[path = "przeszkody.rs"]
 pub mod przeszkody;
+#[path = "jazda.rs"]
+mod jazda;
 use std::f32::consts::{PI, TAU};
 use tiny_skia::{Pixmap, PixmapPaint, Transform};
 
@@ -319,6 +322,7 @@ pub struct Silnik {
     kursor: P,
     v_kursora: P,
     kursor_stoi: f32,
+    na_butach: jazda::NaButach,
     glaskanie: f32,
     chwyt: P,
     do_mrugniecia: f32,
@@ -429,6 +433,7 @@ impl Silnik {
             kursor: miejsce,
             v_kursora: (0.0, 0.0),
             kursor_stoi: 0.0,
+            na_butach: Default::default(),
             glaskanie: 0.0,
             chwyt: (0.0, 0.0),
             do_mrugniecia: 2.0,
@@ -462,6 +467,8 @@ impl Silnik {
     pub fn przeladuj(&mut self, ust: Ustawienia, dpi: f32) {
         let inny = ust.gatunek != self.ust.gatunek;
         let przebrany = ust.stroj != self.ust.stroj || ust.odmiana() != self.ust.odmiana();
+        let na_czym = |s: &Stroj| s.do_jazdy().then_some(s.jakie[STOPY].0);
+        let nowe_buty = na_czym(&ust.stroj).filter(|_| na_czym(&ust.stroj) != na_czym(&self.ust.stroj));
         self.ust = ust;
         self.g = gatunki::znajdz(&self.ust.gatunek).unwrap_or(self.g);
         self.ustaw_skale(dpi);
@@ -475,6 +482,11 @@ impl Silnik {
             self.powiedz("powitanie");
         } else if przebrany && !self.w_domku() {
             self.zacznij(Stan::Trik(Trik::Kreciolek), 0.9);
+            if let Some(b) = nowe_buty {
+                let t = self.ogolne(if b == ROLKI { "rolki" } else { "lyzwy" }, "");
+                self.mow(t);
+                self.na_butach.nowe = true;
+            }
         }
         if !self.ma_domek() && self.w_domku() {
             self.wyjdz_z_domku();
@@ -557,6 +569,7 @@ impl Silnik {
             self.przerwij_rysunek();
         }
         self.przeszkody.przeskok = None;
+        self.przerwij_figure();
         // Przerwane lepienie nie zostawia połowy bałwana.
         if self.stan == Stan::Lepi && s != Stan::Lepi {
             self.balwan = 1.0;
@@ -567,7 +580,11 @@ impl Silnik {
         self.uklad = Uklad::default();
         self.poza.trik = 0.0;
         self.poza.odruch = 0.0;
-        self.w_locie = self.postac().lata() && matches!(s, Stan::Idzie { cel, bieg, .. } if bieg || odl((self.x, self.y), cel) > 230.0 * self.s);
+        self.w_locie = self.postac().lata() && matches!(s, Stan::Idzie { cel, bieg, .. } if {
+            // W łyżwach i na rolkach woli jechać, więc leci tylko naprawdę daleko.
+            let buty = self.ust.stroj.do_jazdy();
+            bieg && !buty || odl((self.x, self.y), cel) > if buty { 600.0 } else { 230.0 } * self.s
+        });
     }
     /// Zostawia w spokoju okna, ikony i kursor.
     pub fn przestan(&mut self) {
@@ -941,6 +958,8 @@ impl Silnik {
         self.od_uwagi = 0.0;
         self.chwyt = (0.0, 0.0);
         self.przeszkody.wyjety = self.przeszkody.pulapka.take().is_some();
+        // Wrzucony ręką nie wchodzi z własnej woli.
+        self.malowanie.rysunki.iter_mut().for_each(|r| r.swoj = false);
         self.zacznij(Stan::Trzymany, f32::MAX);
         self.powiedz("podniesienie");
     }
@@ -1081,6 +1100,7 @@ impl Silnik {
         self.krok_seansu(dt, sw);
         self.krok_rysunkow(dt);
         self.krok_przeszkod(dt);
+        self.krok_sladu(dt);
         // Kursor nagle śmignął tuż obok: odruch jak u prawdziwego zwierzaka.
         if self.po_strachu <= 0.0
             && !self.ust.cisza
@@ -1432,7 +1452,11 @@ impl Silnik {
                         Some(p) => cel = self.miejsce_przy_rzeczy(p),
                         None => self.t = f32::MAX,
                     },
-                    Po::Kursor => cel = (self.kursor.0 - self.kier * 34.0 * self.s, self.kursor.1 + 76.0 * self.s),
+                    Po::Kursor => {
+                        // Jadąc, stoi słupka, więc pyszczek ma wyżej i bliżej osi.
+                        let (dx, dy) = if self.jedzie() { (18.0, 104.0) } else { (34.0, 76.0) };
+                        cel = (self.kursor.0 - self.kier * dx * self.s, self.kursor.1 + dy * self.s);
+                    }
                     Po::Domek => cel = (self.domek.0, self.domek.1 + 4.0),
                     Po::Przytul => cel = self.przy_kursorze(),
                     _ => {}
@@ -1440,12 +1464,19 @@ impl Silnik {
                 let cel = if po == Po::Domek { cel } else { self.w_ekranie(cel) };
                 if self.przeskakuje(cel, po, dt, &mut c) {
                     self.dl += dt;
+                    self.przerwij_figure();
                     return c;
                 }
                 let d = odl((self.x, self.y), cel);
                 let predkosc = if self.w_locie { 260.0 } else if bieg { 300.0 } else { 88.0 } * self.g.tempo * (self.s / 0.625).clamp(0.7, 1.6);
                 // Im szybciej biegnie, tym wcześniej hamuje, więc nie przelatuje celu i nie musi zawracać.
-                let k = (d / (28.0 * self.s).max(predkosc / 4.5)).min(1.0) * predkosc / d.max(0.01);
+                let (predkosc, hamulec) = if self.jedzie() {
+                    let spacer = !bieg && matches!(po, Po::Nic | Po::Domek) && self.ust.sztuczki && self.foch <= 0.0 && !self.zly();
+                    (self.jazda(predkosc, bieg, d, spacer, dt, &mut c), jazda::HAMULEC)
+                } else {
+                    (predkosc, 4.5)
+                };
+                let k = (d / (28.0 * self.s).max(predkosc / hamulec)).min(1.0) * predkosc / d.max(0.01);
                 cel_v = ((cel.0 - self.x) * k, (cel.1 - self.y) * k);
                 c.patrz = (0.5, 0.0);
                 c.radosc = if matches!(po, Po::Rzecz | Po::Oddaj | Po::Schowaj(_)) { 0.45 } else { 0.0 };
@@ -1492,7 +1523,13 @@ impl Silnik {
                             self.znak(Znak::Gwiazdka, x, 60.0);
                         }
                     }
-                    self.zacznij(Stan::Siedzi, 2.0);
+                    if std::mem::take(&mut self.na_butach.nowe) && t == Trik::Kreciolek && !self.para && !self.czeka_na_pare && !self.ust.cisza && !self.ust.ukryty {
+                        // Nowe łyżwy albo rolki trzeba od razu wypróbować.
+                        let cel = self.losowy_cel();
+                        self.zacznij(Stan::Idzie { cel, bieg: false, po: Po::Nic }, 14.0);
+                    } else {
+                        self.zacznij(Stan::Siedzi, 2.0);
+                    }
                 }
             }
             Stan::Je(r) => {
@@ -1572,6 +1609,11 @@ impl Silnik {
                 }
             }
             Stan::Laser => {
+                // Patrzy na kropkę, a nie tam, gdzie akurat jedzie: inaczej kręciłby się przy niej w kółko.
+                let bok = self.kursor.0 - self.x;
+                if bok.abs() > 12.0 * self.s {
+                    self.kier = bok.signum();
+                }
                 let cel = self.w_ekranie((self.kursor.0 - self.kier * 30.0 * self.s, self.kursor.1 + 40.0 * self.s));
                 let d = odl((self.x, self.y), cel);
                 let k = (d / (40.0 * self.s)).min(1.0) * 380.0 * self.g.tempo / d.max(0.01);
@@ -1889,25 +1931,34 @@ impl Silnik {
         }
 
         if !matches!(self.stan, Stan::Trzymany | Stan::WDomku | Stan::Ciagnie { .. } | Stan::TrzymaKursor { .. }) {
+            // Zatrzymany w pół drogi też dojeżdża, zamiast nagle zacząć dreptać.
+            let dojezdza = self.ust.stroj.do_jazdy() && self.poza.jazda.ile > 0.2 && matches!(self.stan, Stan::Stoi | Stan::Siedzi);
+            let jedzie = self.jedzie() || dojezdza;
             if self.stan != Stan::Laduje {
-                dojdz(&mut self.v.0, cel_v.0, 9.0, dt);
-                dojdz(&mut self.v.1, cel_v.1, 9.0, dt);
+                // Na łyżwach i rolkach rozpędza się łagodnie, a hamuje jak zawsze.
+                let tempo = if jedzie && self.v.0.hypot(self.v.1) < cel_v.0.hypot(cel_v.1) { 3.6 } else { 9.0 };
+                dojdz(&mut self.v.0, cel_v.0, tempo, dt);
+                dojdz(&mut self.v.1, cel_v.1, tempo, dt);
             }
             self.x += self.v.0 * dt;
             self.y += self.v.1 * dt;
             let predkosc = self.v.0.hypot(self.v.1);
             if self.stan != Stan::Laduje && predkosc > 6.0 {
-                // 1,3 to zwykły chód, a od 1,6 bieg, niezależnie od wielkości zwierzaka na ekranie.
-                let v = predkosc / (68.0 * self.g.tempo.max(0.5) * (self.s / 0.625).clamp(0.7, 1.6));
-                c.ruch = c.ruch.max(v.clamp(0.35, 1.6));
-                // Ciężcy i powolni w biegu tylko wydłużają krok.
-                let galop = if self.postac().chod() == Chod::Wlasny { 0.0 } else if self.g.tempo < 0.8 { 0.4 } else { 1.0 };
-                c.chod = 1.0 + galop * ((v - 1.8) / 1.4).clamp(0.0, 1.0);
                 // Do miski poprawia się przodem do niej, więc czasem tyłem.
                 // W parze do jedzenia pod łapkami też się cofa, zamiast stawać tyłem do drugiego.
                 let je = matches!(self.stan, Stan::Je(_)) || self.para && matches!(self.stan, Stan::Idzie { po: Po::Rzecz, .. });
-                self.przebieraj(if je { self.v.0 * self.kier } else { predkosc } * dt);
-                if self.v.0.abs() > 14.0 && !je {
+                if jedzie && c.slupek == 0.0 {
+                    self.sunie(predkosc, dt, &mut c);
+                } else {
+                    // 1,3 to zwykły chód, a od 1,6 bieg, niezależnie od wielkości zwierzaka na ekranie.
+                    let v = predkosc / (68.0 * self.g.tempo.max(0.5) * (self.s / 0.625).clamp(0.7, 1.6));
+                    c.ruch = c.ruch.max(v.clamp(0.35, 1.6));
+                    // Ciężcy i powolni w biegu tylko wydłużają krok.
+                    let galop = if self.postac().chod() == Chod::Wlasny { 0.0 } else if self.g.tempo < 0.8 { 0.4 } else { 1.0 };
+                    c.chod = 1.0 + galop * ((v - 1.8) / 1.4).clamp(0.0, 1.0);
+                    self.przebieraj(if je { self.v.0 * self.kier } else { predkosc } * dt);
+                }
+                if self.v.0.abs() > 14.0 && !je && self.stan != Stan::Laser {
                     self.kier = self.v.0.signum();
                 }
             }
@@ -2100,6 +2151,10 @@ impl Silnik {
         dojdz(&mut z.zlosc, c.zlosc, 9.0, dt);
         dojdz(&mut z.pysk, c.pysk.max(0.0), 22.0, dt);
         dojdz(&mut z.wisi, c.wisi, 14.0, dt);
+        let (j, cel) = (&mut z.jazda, c.jazda);
+        for (q, cel, tempo) in [(&mut j.ile, cel.ile, 9.0), (&mut j.odpych, cel.odpych, 5.0), (&mut j.hamuje, cel.hamuje, 9.0), (&mut j.piruet, cel.piruet, 10.0), (&mut j.jaskolka, cel.jaskolka, 7.0)] {
+            dojdz(q, cel, tempo, dt);
+        }
         dojdz(&mut z.patrz.0, c.patrz.0, 8.0, dt);
         dojdz(&mut z.patrz.1, c.patrz.1, 8.0, dt);
         self.do_mrugniecia -= dt;
@@ -2124,15 +2179,19 @@ impl Silnik {
         let (mut u, r) = (self.uklad, &self.reszta);
         (u.dx, u.lot, u.obrot, u.sx, u.sy) = (u.dx + r.dx, u.lot + r.lot, u.obrot + r.obrot, u.sx + r.sx, u.sy + r.sy);
         // Kołysanie w biegu wokół łap na ziemi, a nie wokół środka ciała.
-        let kat = pochylenie(z) * self.przod.signum();
+        // W połowie zwrotu stoi prosto, żeby nie przeskoczył z jednego boku na drugi.
+        let kat = pochylenie(z) * (self.przod * PI / 2.0).sin();
         u.obrot += kat;
         u.dx += (ZIEMIA - 145.0) * kat.to_radians().sin();
+        // Jaskółka pochyla go tak mocno, że bez tego łyżwa wisiałaby nad ziemią.
+        u.lot -= (ZIEMIA - 145.0) * (1.0 - kat.to_radians().cos()) * z.jazda.ile;
         u.lot += z.leci * (44.0 + 5.0 * (z.czas * 25.0).sin());
         // Obrót jest w układzie ekranu, a odbicie liczy się wcześniej, stąd znak.
         u.obrot *= self.przod.signum();
         // W połowie obrotu lekko przysiada i nigdy nie robi się płaski jak kartka.
         let bok = ((self.przod.abs() * PI / 2.0).sin() * self.zwrot()).max(0.42);
-        u.sx *= self.przod.signum() * bok;
+        // Hamując, ustawia się trochę bokiem do kierunku jazdy.
+        u.sx *= self.przod.signum() * bok * (1.0 - 0.28 * z.jazda.hamuje);
         u.sy *= 1.0 - 0.1 * (1.0 - bok);
         u
     }
@@ -2175,6 +2234,7 @@ impl Silnik {
             }
         });
         let mut wynik = Pixmap::new(pm.width(), pm.height()).unwrap();
+        self.rysuj_slad(&mut Plotno::nowe(&mut wynik, Transform::from_row(self.s, 0.0, 0.0, self.s, MARG[0] * self.s, MARG[1] * self.s)));
         if self.stan != Stan::Trzymany {
             let c = 1.0 / (1.0 + u.lot.max(0.0) / 60.0);
             let x = OS + k.cien_x(z) * u.sx.signum();
@@ -2240,6 +2300,7 @@ fn r_xy(r: &Option<NaEkranie>) -> Option<P> {
 struct Cele {
     zakrywa: f32,
     slupek: f32,
+    jazda: Jazda,
     lapki: P,
     chwyt: (f32, P),
     mrug: f32,
@@ -2696,6 +2757,14 @@ mod testy {
                 z.uklad = Uklad { dx: 17.0 * s, lot: 17.0, obrot: 5.5 * s, ..Default::default() };
                 z.poza = Poza { sluchawki: 1.0, glowa: (3.0 * s, 0.0, 9.0 * s), merda: 22.0 * s, slupek: (s + 1.0) / 2.0, lapki: (1.0, 1.0), ..b };
                 sprawdz(&z, format!("taniec {s} przod={przod} strój={}", stroj.czapka));
+            }
+            // Na łyżwach i rolkach stoi wyżej i mocno się pochyla, a w podskoku jeszcze leci.
+            let jedzie = Jazda { ile: 1.0, odpych: 1.0, ..Default::default() };
+            for (jazda, lot) in [(jedzie, 0.0), (jedzie, 34.0), (Jazda { hamuje: 1.0, ..jedzie }, 0.0), (Jazda { piruet: 1.0, ..jedzie }, 0.0), (Jazda { jaskolka: 1.0, ..jedzie }, 0.0)] {
+                z.uklad = Uklad { lot, ..Default::default() };
+                z.poza = Poza { krok: 0.3, slupek: 1.0, lapki: (0.8, 0.8), jazda, ..b };
+                z.poza.stroj.zaloz(STOPY, crate::ubranka::LYZWY as usize, 0);
+                sprawdz(&z, format!("jazda {jazda:?} lot={lot} przod={przod} strój={}", stroj.czapka));
             }
             for i in 0..if nr == 0 { 32 } else { 8 } {
                 let mut q = Poza { sluchawki: 1.0, ..b };

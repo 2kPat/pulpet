@@ -33,6 +33,8 @@ parasol: Gramy deszczową piosenkę! Ogon pod parasol, ja pod parasol i nucimy!
 spirala: Tyle piruetów na tej spirali, że mam już dwadzieścia sześć pasków! Oj, siadam.
 strzalka: Strzałka pokazuje, gdzie się dziś tańczy! Biegnę, publiczność już tupie!
 blyskawica: Kto zamawiał efekty specjalne?! Błyskawica! Owijam się ogonem i nie wychodzę!
+pudelko: Loża dla jednej gwiazdy! Siedzę w pudełku, a ogon tańczy na zewnątrz. Brawo ja!
+klatka: Paski to ja noszę na ogonie, a nie dookoła siebie! Do klatki nie wchodzę, la, la, la!
 
 [rysuje]
 Kreska w górę, kreska w dół, a ja kiwam się do rytmu! Co to za utwór?
@@ -48,7 +50,7 @@ Scenografia zniknęła w jednej chwili! Oklaski i czekamy na drugi rysunek!
 
 [uwieziony]
 O nie, jestem w pułapce! Za kreską czekają trzy tysiące fanów!
-Kółko taneczne, a w środku tylko ja! I nikt nie wie, którędy na zewnątrz!
+Parkiet ogrodzony, a w środku tylko ja! I nikt nie wie, którędy na zewnątrz!
 Dramat w trzech aktach! Akt pierwszy: lemur, kreska i brak wyjścia!
 
 [prosi]
@@ -71,3 +73,7 @@ Ej, to nie gong, to moja głowa! Chociaż młotek trafił w czyste C, przyznaję
 
 [sciana]
 Kreska? Nie, podwyższenie dla solisty! Wskakuję i kłaniam się w obie strony!
+
+[napis]
+Mam słowa do nowej piosenki: „{co}”! La, la, la! Refren już umiem na pamięć!
+Neon nad moją sceną! Świeci na nim „{co}”! Światła, ogon, klask!

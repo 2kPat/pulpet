@@ -24,7 +24,7 @@ pub const SZYJA: usize = 2;
 pub const TULOW: usize = 3;
 /// Układ płótna, na tułowiu; ptaki dostają tu pozę słupka.
 pub const PLECY: usize = 4;
-/// Spodenki, rękawiczki i kalosze rysuje sam szkielet.
+/// Spodenki, rękawiczki i buty rysuje sam szkielet.
 pub const NOGI: usize = 5;
 pub const LAPKI: usize = 6;
 pub const STOPY: usize = 7;
@@ -33,6 +33,9 @@ const NAUSZNIKI: usize = 2;
 const HELM: u8 = 7;
 const SLONECZNE: u8 = 3;
 pub const PELERYNA: u8 = 2;
+/// Buty, na których zwierzak jeździ, zamiast chodzić.
+pub const LYZWY: u8 = 1;
+pub const ROLKI: u8 = 2;
 
 /// Numery rzeczy i kolorów są w zapisanych ustawieniach, więc nowe dopisuj na końcu.
 pub static MIEJSCA: [(&str, &[Ubranko]); 8] = [
@@ -72,7 +75,11 @@ pub static MIEJSCA: [(&str, &[Ubranko]); 8] = [
     ]),
     ("Nogi", &[u("Spodenki", &[SPODENKI], |_, _, _| ())]),
     ("Łapki", &[u("Rękawiczki", &[0x3FB68B], |_, _, _| ())]),
-    ("Stopy", &[u("Kalosze", &[0xFFC93C], |_, _, _| ())]),
+    ("Stopy", &[
+        u("Kalosze", &[0xFFC93C], |_, _, _| ()),
+        u("Łyżwy", &[0xFFFAF2, 0x7CC4EC, 0xF58FB0, 0xE8505B], |_, _, _| ()),
+        u("Rolki", &[0xF2607D, 0x3FA7E0, 0x5DB07A, 0x9A78CF], |_, _, _| ()),
+    ]),
 ];
 
 impl Stroj {
@@ -111,7 +118,7 @@ impl Stroj {
         if (0..MIEJSCA.len()).filter(|&m| s.ma(m).is_some()).count() < 3 { Stroj::losowy() } else { s }
     }
     /// Numer spoza listy (plik z nowszej wersji) to po prostu pierwsza rzecz.
-    fn rzecz(&self, m: usize) -> (&'static Ubranko, u32) {
+    pub(crate) fn rzecz(&self, m: usize) -> (&'static Ubranko, u32) {
         let (r, k) = self.jakie[m];
         let u = MIEJSCA[m].1.get(r as usize).unwrap_or(&MIEJSCA[m].1[0]);
         (u, *u.kolory.get(k as usize).unwrap_or(&u.kolory[0]))
@@ -127,6 +134,36 @@ impl Stroj {
     pub fn w_helmie(&self) -> bool {
         self.czapka && self.jakie[GLOWA].0 == HELM
     }
+}
+
+/// But do kostki na płozie albo na kółkach (`kolka` = ich obrót); (0,0) = stopa, ziemia jest na y = 15.
+pub(crate) fn do_jazdy(p: &mut Plotno, k: u32, kolka: Option<f32>, dalsza: bool) {
+    let cien = |c: u32| if dalsza { ciemniej(c, 0.22) } else { c };
+    if let Some(obrot) = kolka {
+        p.linia(&[(-8.0, 9.0), (4.0, 10.5), (16.0, 9.0)], 4.5, cien(0x5B5470));
+        for x in [-8.5, 4.0, 16.5] {
+            p.elipsa(x, 10.4, 4.7, 4.7, cien(0x3A3448));
+            p.elipsa(x, 10.4, 2.9, 2.9, cien(0xFFE39A));
+            let (s, c) = obrot.to_radians().sin_cos();
+            p.linia(&[(x - 2.6 * c, 10.4 - 2.6 * s), (x + 2.6 * c, 10.4 + 2.6 * s)], 1.6, cien(0xC97A2B));
+        }
+    } else {
+        for x in [-5.0, 11.0] {
+            p.linia(&[(x, 7.0), (x, 12.0)], 4.0, cien(0x7F90A3));
+        }
+        p.linia(&[(-11.0, 12.8), (4.0, 13.1), (17.0, 12.8), (22.5, 8.8)], 3.8, cien(0x8FA1B4));
+        p.linia(&[(-10.0, 12.2), (4.0, 12.4), (16.0, 12.2)], 1.5, cien(0xF2F8FF));
+    }
+    p.linia(&[(0.0, -7.0), (0.0, -4.5)], 21.0, k);
+    p.elipsa(5.0, -0.5, 15.5, 8.6, k);
+    p.linia(&[(-8.0, 6.6), (17.5, 6.6)], 3.6, ciemniej(k, 0.5));
+    // Sznurówki na podbiciu i puchaty mankiet.
+    for i in 0..3 {
+        let (x, y) = (5.0 + i as f32 * 2.6, -8.5 + i as f32 * 3.4);
+        p.linia(&[(x - 2.5, y + 1.2), (x + 3.2, y - 1.0)], 1.7, ciemniej(k, 0.42));
+    }
+    p.linia(&[(-8.0, -15.0), (8.5, -15.0)], 6.0, if kolka.is_some() { jasniej(k, 0.55) } else { cien(0xFFFFFF) });
+    p.linia(&[(-8.0, -12.4), (8.5, -12.4)], 1.4, alfa(ciemniej(k, 0.55), 0.35));
 }
 
 /// Rysuje to, co zwierzak ma w danym miejscu, w układzie współrzędnych tego miejsca.

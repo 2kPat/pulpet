@@ -33,6 +33,8 @@ parasol: Grzywa ułożona na zawody, a tu deszcz! Szybko pod parasol, ratować f
 spirala: Za dużo okrążeń na tej spirali! Tor się kręci, a ja stoję! Chyba stoję!
 strzalka: Strzałka na trasie! Skręcam, gdzie każe, i przyspieszam! Meta musi być blisko!
 blyskawica: Błyskawica! Zawody przerwane, kulę się! Niech wygra, i tak jest szybsza.
+pudelko: Skok do pudełka i czyste lądowanie! Zero strąceń, dziesięć punktów, ihaaa!
+klatka: Prrr, hamuję! Startuję tylko na torach bez krat. Tę klatkę omijam szerokim łukiem!
 
 [rysuje]
 Kreska rusza ze startu! Prowadzi równo, wchodzi w zakręt… Co to będzie?
@@ -71,3 +73,7 @@ Ej, kuje się kopyta, i to od spodu! Młotek dostaje żółtą kartkę!
 
 [sciana]
 Przeszkoda na trasie! Najazd, wskok i stoję na kresce! Bez zrzutki!
+
+[napis]
+Ktoś wywiesił transparent „{co}”! Biorę go na rundę honorową. Patataj!
+Komentator krzyczy: „{co}”! Trybuny wstają, a ja kłaniam się grzywą!

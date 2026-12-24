@@ -33,6 +33,8 @@ parasol: Parasol to skrzydło na patyku! Chowam się i nic nie kapie mi na puch!
 spirala: Patrzę na spiralę i patrzę, i… oj. Nóżki poszły w lewo, a ja w prawo!
 strzalka: Strzałka coś pokazuje! Biegnę zobaczyć co! Tup, tup, tup! A gdzie jest „tam”?
 blyskawica: Pi! Błyskawica! Niebo pękło jak skorupka! Kulę się, jestem bardzo malutki!
+pudelko: Kanciaste jajko! A, to pudełko! Wskakuję i zaraz wykluję się drugi raz! Pi!
+klatka: Pi! To jajko jest całe w kratkę! Nie wchodzę, dopiero co wyszedłem z poprzedniego!
 
 [rysuje]
 O! Kreseczka! I rośnie! Czy ona się dopiero wykluwa?
@@ -48,7 +50,7 @@ Pi! Rysunek był i nie ma! Dokąd idą rysunki, gdy już ich nie ma?
 
 [uwieziony]
 Pi! Znowu jestem w jajku?! Przecież już się wyklułem!
-O nie, jestem w środku kółka! Pi, a gdzie się otwiera kółko?
+O nie, jestem w środku rysunku! Pi, a gdzie on się otwiera?
 Utknąłem! Stukam dziobkiem, a ta skorupka ani myśli pęknąć! Pi, ratunku!
 
 [prosi]
@@ -71,3 +73,7 @@ Stuk? Proszę! A, to nie pukanie, tylko młotek! Ej, ja już jestem wykluty!
 
 [sciana]
 Kreska stoi i mnie nie puszcza! Hop, hop na górę! Dzień dobry, kresko!
+
+[napis]
+Moje pierwsze czytanie w życiu: „{co}”! Pi! Mam zero lat i już umiem!
+Dziobię literkę po literce: „{co}”! Pi! Chyba najadłem się czytaniem!

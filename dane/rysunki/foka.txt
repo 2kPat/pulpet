@@ -33,6 +33,8 @@ parasol: Parasol! Szuuu pod spód! Cień, chłód i nikt mi nie sypie piaskiem w
 spirala: Spirala jak wir! Kręci mną… Ouu, gdzie mam brzuszek, a gdzie plecy?
 strzalka: Strzałka! Do morza w tamtą stronę? Szuuu, brzuszkiem po pulpicie!
 blyskawica: Błyskawica! Burza nad plażą! Zakrywam oczy płetwami i udaję kamień!
+pudelko: Plask i jestem w środku! Brzuszek wypełnił wszystkie rogi, nic się nie marnuje!
+klatka: Ouu, klatka! Brzuszek utknie w drzwiach i co wtedy? Zostaję na plaży!
 
 [rysuje]
 Tak się rysuje patykiem po mokrym piasku! Co tam powstaje?
@@ -71,3 +73,7 @@ Boing! Młotek odbił się od brzuszka! Warstwa ochronna działa, klask!
 
 [sciana]
 Kreska jak falochron! Wciągam brzuszek na górę, uff, i mam widok na morze!
+
+[napis]
+Klask, klask! „{co}”! Zupełnie jak napis na piasku, tylko fala go nie zmyje!
+Przesylabizowałam „{co}” od początku do końca! Należy mi się rybka za czytanie.

@@ -33,6 +33,8 @@ parasol: Parasol! Dżentelmen zawsze ma miejsce dla drugiej osoby. Zapraszam pod
 spirala: Przy tej spirali walc to spacerek. Muszka mi się kręci… Kto przesuwa salę balową?
 strzalka: Strzałka! Państwo wybaczą, spieszę się. Drepczę najszybciej, jak wypada!
 blyskawica: Błyskawica! Proszę natychmiast zgasić niebo! Kulę się we fraku po sam dziób!
+pudelko: Prywatna loża w kształcie pudełka! Wchodzę, poprawiam muszkę i czekam na operę.
+klatka: Najmocniej przepraszam, ale kraty nie pasują mi do fraka. Postoję na zewnątrz.
 [rysuje]
 Obserwuję z zachwytem, płetwy za plecami, jak na wernisażu.
 Cóż to powstaje? Nie pytam, dżentelmen czeka na odsłonięcie obrazu.
@@ -45,7 +47,7 @@ Rysunek zdjęto z wystawy? Nie zdążyłem wpisać się do księgi gości.
 [uwieziony]
 Proszę państwa, ktoś otoczył mnie kreską. Na balu to nie uchodzi.
 Szukam drzwi, portiera i dzwonka. Jest sama kreska. Osobliwy hotel.
-Kółko gustowne, przyznaję, lecz wyjścia nie przewidziano. Ekhm!
+Wnętrze gustowne, przyznaję, lecz wyjścia nie przewidziano. Ekhm!
 [prosi]
 Czy młotek mógłby poprosić tę kreskę do tańca? Raz, a stanowczo.
 Drobna przysługa: gumką, o tu, na wysokości muszki. Będę zobowiązany.
@@ -61,3 +63,7 @@ Cóż za hałas w galerii! Ten młotek najwyraźniej nie dostał zaproszenia.
 Wypraszam sobie! Do dżentelmena się puka, owszem, ale do drzwi!
 [sciana]
 Próg na środku salonu? Unoszę poły fraka i wstępuję na kreskę.
+
+[napis]
+„{co}”. Cóż za kaligrafia! Każę to sobie wyhaftować na muszce.
+Odczytuję uroczyście: „{co}”. Szanowni państwo, oklaski dla kredki!

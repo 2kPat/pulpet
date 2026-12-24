@@ -33,6 +33,8 @@ parasol: Parasol! Osłona przed deszczem i orłem w jednym. Zajmuję pozycję.
 spirala: Spirala! Patroluję ją wzrokiem i… melduję, że pustynia się kręci.
 strzalka: Rozkaz w formie strzałki! Kierunek przyjęty, biegnę, bez odbioru!
 blyskawica: Błyskawica! Alarm najwyższego stopnia! Kulę się i zakrywam uszy!
+pudelko: Zajmuję pudełko! Kryjówka doskonała, wystaje tylko peryskop, czyli ja.
+klatka: Pip! Wykryto kraty! Wejście jest, wyjścia brak. Strażniczka zarządza: w tył zwrot!
 [rysuje]
 Ruch na ekranie! Przybywa kresek, prowadzę obserwację z ukrycia.
 Stoję słupka i patrzę. Ktoś tam coś buduje, cel budowy nieznany.
@@ -61,3 +63,7 @@ Kto wydał rozkaz burzenia?! Odłamki zabezpieczam, młotek pod nadzór!
 Atak na strażniczkę! Nic mi nie jest, ale proszę natychmiast wydać hełm!
 [sciana]
 Zapora z kreski na trasie patrolu! Wchodzę, sprawdzam niebo, czysto!
+
+[napis]
+Przechwycono wiadomość! Treść: „{co}”. Nadawca: kredka. Pip, bez odbioru!
+Hasło dnia brzmi „{co}”. Bez niego nikogo nie wpuszczam na pulpit!

@@ -33,6 +33,8 @@ parasol: Parasol! Z góry nic mnie nie zobaczy i nic nie nakapie. Mieszkam tu.
 spirala: Spirala kręci się i kręci… Łi, w głowie mi wiruje i nóżki się plączą!
 strzalka: Strzałka każe biec! To ewakuacja? Nie pytam, biegnę! Łiii!
 blyskawica: Błyskawica! Łi! Zwijam się w kuleczkę, to nie świnka, to kłębek wełny!
+pudelko: Łiii, pudełko! Cztery ścianki i ani jednego jastrzębia! Wchodzę i się nie boję.
+klatka: Łi! Kraty! Popatrzę na nie odważnie… z drugiego końca ekranu… zza twoich pleców.
 [rysuje]
 Ojej, kreska pełznie po ekranie! Czy ona jest miła? Patrzę zza rogu.
 Niech to będzie coś małego i spokojnego… Albo ogórek. Zerkam jednym okiem!
@@ -44,7 +46,7 @@ Czy to gryzie? Czy to się gryzie? Od tego zależy, co teraz zrobię!
 Rysunek zniknął! Też tak umiem, gdy ktoś za głośno kichnie.
 [uwieziony]
 Łiii! Kreska z przodu, kreska z tyłu! Kto tak ogrodził świnkę?!
-Zamknęło się! Jestem w kółku! Chociaż… jastrząb też tu nie wejdzie. Hm.
+Zamknęło się! Jestem w środku! Chociaż… jastrząb też tu nie wejdzie. Hm.
 Utknęłam, a sianko zostało tam! Łi! To jest w tym najgorsze!
 [prosi]
 Łiii, czy jest tu młotek? Tylko stuknij cichutko, bo się przestraszę!
@@ -61,3 +63,7 @@ Biedny rysunek, nikomu nic nie zrobił! Młotku, sio do skrzynki!
 Łiii! Puka się do drzwi, nie do świnki! Nie boli, ale się obraziłam!
 [sciana]
 Kreska zagradza drogę! Wdrapuję się, łi, nie patrz… Udało się, stoję!
+
+[napis]
+Podchodzę cichutko, czytam: „{co}”. Uff, nie gryzie! Łiii!
+Przeczytałam „{co}” całkiem sama i nawet nie pisnęłam! No, raz. Łi.

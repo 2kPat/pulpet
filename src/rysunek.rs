@@ -32,7 +32,7 @@ pub enum Robi {
 }
 use Robi::*;
 /// Id z `dane/rysunki.txt`, nazwa w menu „To jest…” i zachowanie.
-pub static RZECZY: [(&str, &str, Robi); 34] = [
+pub static RZECZY: [(&str, &str, Robi); 36] = [
     ("domek", "domek", Wchodzi),
     ("namiot", "namiot", Wchodzi),
     ("podest", "półka", Wskakuje),
@@ -67,6 +67,8 @@ pub static RZECZY: [(&str, &str, Robi); 34] = [
     ("spirala", "spirala", Kreci),
     ("strzalka", "strzałka", Biegnie),
     ("blyskawica", "błyskawica", Boi),
+    ("pudelko", "pudełko", Wchodzi),
+    ("klatka", "klatka", Boi),
 ];
 
 /// Kredki do wyboru.
@@ -225,6 +227,47 @@ fn grupy(kreski: &[Kreska], luz: f32) -> Vec<Vec<usize>> {
     nr.dedup();
     nr.iter().map(|n| (0..kreski.len()).filter(|i| gr[*i] == *n).collect()).collect()
 }
+/// Kreski ułożone jak pismo: kawałki podobnej wysokości jeden za drugim, razem z kropkami i ogonkami. `przerwa` to najdalszy odstęp
+/// między nimi jako część wysokości.
+pub fn rzadki(kreski: &[Kreska], dpi: f32, przerwa: f32) -> Vec<Vec<usize>> {
+    let litery = grupy(kreski, 4.0 * dpi);
+    let ramki: Vec<_> = litery.iter().map(|g| g.iter().map(|i| ramka(std::slice::from_ref(&kreski[*i]))).reduce(|(a, b), (c, d)| ((a.0.min(c.0), a.1.min(c.1)), (b.0.max(d.0), b.1.max(d.1)))).unwrap()).collect();
+    let mut gr: Vec<usize> = (0..litery.len()).collect();
+    for i in 0..litery.len() {
+        for j in 0..i {
+            let wys = |n: usize| ramki[n].1.1 - ramki[n].0.1;
+            let (m, d) = if wys(i) < wys(j) { (i, j) } else { (j, i) };
+            let ((ma, mb), (da, db), h) = (ramki[m], ramki[d], wys(d));
+            let odstep = (ma.0 - db.0).max(da.0 - mb.0);
+            let obok = mb.1.min(db.1) - ma.1.max(da.1) > 0.5 * wys(m) && h < 2.2 * wys(m) && odstep < przerwa * h;
+            let (x, y) = ((ma.0 + mb.0) / 2.0, (ma.1 + mb.1) / 2.0);
+            let kropka = wys(m) < 0.5 * h && mb.0 - ma.0 < 0.9 * h && x > da.0 - 0.3 * h && x < db.0 + 0.3 * h && y > da.1 - 0.5 * h && y < db.1 + 0.5 * h;
+            if gr[i] != gr[j] && (obok || kropka) {
+                let (z, na) = (gr[i], gr[j]);
+                gr.iter_mut().filter(|g| **g == z).for_each(|g| *g = na);
+            }
+        }
+    }
+    let mut nr = gr.clone();
+    nr.sort();
+    nr.dedup();
+    nr.iter().filter_map(|n| {
+        let czesci: Vec<usize> = (0..litery.len()).filter(|i| gr[*i] == *n).collect();
+        let v: Vec<usize> = czesci.iter().flat_map(|i| litery[*i].clone()).collect();
+        // Litery stoją obok siebie, a nie jedna w drugiej: pręty klatki czytają się jak „111”.
+        let w_innej = |m: usize| czesci.iter().any(|d| {
+            let ((ma, mb), (da, db)) = (ramki[m], ramki[*d]);
+            let (x, y, ile) = ((ma.0 + mb.0) / 2.0, (ma.1 + mb.1) / 2.0, (mb.1 - ma.1) / (db.1 - da.1).max(1.0));
+            m != *d && ile > 0.7 && ile < 1.25 && y > da.1 && y < db.1 && (x - da.0) / (db.0 - da.0).max(1.0) > 0.25 && (db.0 - x) / (db.0 - da.0).max(1.0) > 0.25
+        });
+        (!czesci.iter().any(|m| w_innej(*m))).then_some(v)
+    }).collect()
+}
+/// Czy to, co Windows odczytał z kresek, jest słowem. Z rysunków wychodzą mu najwyżej dwa znaki, więc krótsze tylko z listy.
+pub fn czy_slowo(t: &str) -> bool {
+    let (litery, znaki) = (t.chars().filter(|c| c.is_alphanumeric()).count(), t.chars().filter(|c| !c.is_whitespace()).count());
+    litery >= 3 && litery * 10 >= znaki * 7 || ["ok", "gg", "no", "hi", "xd", "yo", "ja", "ty", "my"].contains(&t.trim().to_lowercase().as_str())
+}
 /// Gotowe rysunki z tego, co powstało na kartce: osobno domek, osobno słońce nad nim.
 pub fn podziel(w: &Wzorce, kreski: &[Kreska], dpi: f32) -> Vec<(Vec<Kreska>, Option<usize>)> {
     // Przypadkowe kliknięcie obok to nie rysunek.
@@ -303,6 +346,12 @@ pub struct Rysunek {
     /// Połowa szerokości i wysokości.
     pub pol: P,
     pub co: Option<usize>,
+    /// Odczytane słowo, gdy to pismo, a nie rysunek.
+    pub napis: Option<String>,
+    /// Ktoś sam powiedział, co to jest.
+    pub nazwany: bool,
+    /// Zwierzak wszedł tu sam, więc jest u siebie, a nie w więzieniu.
+    pub swoj: bool,
     pub obrot: f32,
     /// Gaśnie przy znikaniu.
     pub krycie: f32,
@@ -320,6 +369,8 @@ pub struct Rysunek {
     pub zmiana: u32,
     pub zmiana_sprawdzona: u32,
 }
+/// Taka część wysokości rysunku to najniższy dach.
+const DACH: f32 = 0.14;
 /// Ile sekund lecą kawałki rozbitego rysunku i jak daleko.
 pub const ROZPAD: f32 = 0.9;
 const ROZRZUT: f32 = 190.0;
@@ -328,7 +379,7 @@ impl Rysunek {
         let (a, b) = ramka(&kreski);
         let (x, y) = ((a.0 + b.0) / 2.0, (a.1 + b.1) / 2.0);
         kreski.iter_mut().flat_map(|k| &mut k.p).for_each(|p| *p = (p.0 - x, p.1 - y));
-        Rysunek { id, kreski, x, y, pol: ((b.0 - a.0) / 2.0, (b.1 - a.1) / 2.0), co, obrot: 0.0, krycie: 1.0, znika: false, gryzy: vec![], zywy: 4.0, wiek: 0.0, ogladany: false, rozpad: None, zmiana: 0, zmiana_sprawdzona: 0 }
+        Rysunek { id, kreski, x, y, pol: ((b.0 - a.0) / 2.0, (b.1 - a.1) / 2.0), co, napis: None, nazwany: false, swoj: false, obrot: 0.0, krycie: 1.0, znika: false, gryzy: vec![], zywy: 4.0, wiek: 0.0, ogladany: false, rozpad: None, zmiana: 0, zmiana_sprawdzona: 0 }
     }
     /// Rysunek, na którym da się stanąć i przez który nie da się przejść.
     pub fn stoi(&self) -> bool {
@@ -405,7 +456,18 @@ impl Rysunek {
         v
     }
     pub fn robi(&self) -> Option<Robi> {
-        self.co.map(|c| RZECZY[c].2)
+        if self.napis.is_some() { Some(Podziwia) } else { self.co.map(|c| RZECZY[c].2) }
+    }
+    /// Zwierzak w środku jest u siebie, a nie w więzieniu: sam tu wszedł, ktoś powiedział, że to domek, albo widać dach.
+    pub fn u_siebie(&self) -> bool {
+        matches!(self.robi(), Some(Wchodzi | Jedzie)) && (self.swoj || self.nazwany || self.ma_dach() && self.co.is_some_and(|c| RZECZY[c].0 != "pudelko"))
+    }
+    /// Środek góry wystaje ponad oba boki: domek i auto, a nie pudełko ani klatka.
+    fn ma_dach(&self) -> bool {
+        let (w, h) = self.pol;
+        let y = |a: f32, b: f32| self.wierzch(a * w, b * w);
+        let (Some(l), Some(p), Some(s)) = (y(-0.96, -0.8), y(0.8, 0.96), y(-0.5, 0.5)) else { return false };
+        (l + p) / 2.0 - s > DACH * 2.0 * h
     }
     /// Najwyższy punkt kresek między `a` i `b` (względem środka); na tym da się stanąć.
     pub fn wierzch(&self, a: f32, b: f32) -> Option<f32> {
@@ -573,6 +635,37 @@ mod testy {
             }
         }
         println!("dobrze {dobrze}/{ile}, w trójce {wtrojce}/{ile}, obcych odrzuconych {obce}/{obcych}");
+    }
+    /// Co mówi na zwykłe kształty: `KSZTALTY=plik cargo test proba_ksztaltow -- --ignored --nocapture`.
+    #[test]
+    #[ignore]
+    fn proba_ksztaltow() {
+        let (w, mut v) = (Wzorce::wczytaj(&WBUDOWANE), std::collections::BTreeMap::<(String, &str), u32>::new());
+        for (n, k) in probki(&std::fs::read_to_string(std::env::var("KSZTALTY").unwrap()).unwrap()) {
+            let dach = if Rysunek::nowy(1, k.clone(), None).ma_dach() { " z dachem" } else { "" };
+            *v.entry((n + dach, zgadnij(&w, &k).0.map_or("nie wiem", |c| RZECZY[c].0))).or_default() += 1;
+        }
+        v.iter().for_each(|(k, n)| println!("  {} -> {} x{n}", k.0, k.1));
+    }
+    #[test]
+    fn slowo_to_nie_dom_z_oknem() {
+        let l = |x: f32, p: &[P]| kr(&p.iter().map(|p| (x + p.0, p.1)).collect::<Vec<_>>());
+        // „HI” z kropką i dom z drzwiami obok.
+        let k = [l(0.0, &[(0.0, 0.0), (0.0, 60.0)]), l(0.0, &[(0.0, 30.0), (35.0, 30.0)]), l(35.0, &[(0.0, 0.0), (0.0, 60.0)]), l(60.0, &[(0.0, 0.0), (2.0, 60.0)]), l(60.0, &[(0.0, -20.0), (3.0, -18.0)]),
+            l(400.0, &[(0.0, 0.0), (0.0, 200.0), (200.0, 200.0), (200.0, 0.0), (0.0, 0.0)]), l(400.0, &[(80.0, 200.0), (80.0, 120.0), (120.0, 120.0), (120.0, 200.0)])];
+        let v = rzadki(&k, 1.0, 0.8);
+        assert_eq!(v.into_iter().map(|mut g| { g.sort(); g }).collect::<Vec<_>>(), [vec![0, 1, 2, 3, 4], vec![5, 6]]);
+        assert!(czy_slowo("HEJ") && czy_slowo("ok") && czy_slowo("Żaba 2") && !czy_slowo("8-8") && !czy_slowo("/.'") && !czy_slowo("As"));
+    }
+    #[test]
+    fn kwadrat_to_nie_dom() {
+        let r = |k: &[P], co: &str| Rysunek::nowy(1, vec![kr(k)], RZECZY.iter().position(|r| r.0 == co));
+        // Krzywy kwadrat z górą wyższą z jednej strony i dom z niskim dachem.
+        let (kw, dom) = ([(0.0, 20.0), (200.0, 0.0), (198.0, 200.0), (4.0, 196.0), (0.0, 20.0)], [(0.0, 50.0), (100.0, 0.0), (200.0, 50.0), (200.0, 200.0), (0.0, 200.0), (0.0, 50.0)]);
+        assert!(!r(&kw, "domek").u_siebie() && r(&dom, "domek").u_siebie() && !r(&dom, "pudelko").u_siebie());
+        assert!(Rysunek { swoj: true, ..r(&kw, "pudelko") }.u_siebie() && Rysunek { nazwany: true, ..r(&kw, "domek") }.u_siebie());
+        let w = Wzorce::wczytaj(&WBUDOWANE);
+        assert_eq!(zgadnij(&w, &[kr(&kw)]).0.map(|c| RZECZY[c].0), Some("pudelko"));
     }
     #[test]
     fn dzieli_kartke_na_osobne_rysunki() {

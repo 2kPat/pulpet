@@ -33,6 +33,8 @@ parasol: Parasol! Zwykle w deszcz przykrywam się kitą, a tu taki luksus.
 spirala: Spirala! Ktoś zwinął pierścienie z mojej kity. Oj, kręci mi się w główce…
 strzalka: Strzałka! Szlak oznakowany, wyprawa rusza! Biegnę, aż kita furkocze!
 blyskawica: Błyskawica! Dobrze, wygrywasz, jesteś groźniejsza! Zwijam się w kłębek!
+pudelko: Zasadzka! Siedzę w pudełku i nikt mnie nie widzi. Kita wystaje? To dla zmyłki!
+klatka: Klatka? Łapki w górę, nie podchodzę! Ja się nie boję, ja się tylko groźnie cofam.
 [rysuje]
 Zerkam zza kity. Rysuj, rysuj, groźna bestia nie przeszkadza.
 Kreska, zakręt, kreska… Oby to był mój portret. Koniecznie groźny!
@@ -45,7 +47,7 @@ Zmazane! I do kogo mam teraz robić groźne miny?
 [uwieziony]
 Groźna bestia w klatce! To nawet rozsądne, ale bardzo mi się nie podoba!
 Podniosłam łapki, zrobiłam minę, a kreska ani drgnęła. Jestem w niewoli!
-Siedzę w kółku jak w dodatkowym pierścieniu. Tych na kicie mi wystarczy!
+Siedzę w kreskach jak w dodatkowych paskach. Tych na kicie mi wystarczy!
 [prosi]
 Rozkazuję użyć młotka! Grrr! To znaczy… czy mogę ładnie poprosić?
 Zetrzesz gumką kawałek kreski? Najpierw przejdzie kita, a reszta za nią.
@@ -61,3 +63,7 @@ Ten młotek jest straszniejszy ode mnie. Poproszę go o parę lekcji.
 Drżyj, młotku! Nic nie bolało, ale kita jest oburzona do ostatniego włoska!
 [sciana]
 Kreska? Dla mnie to gałąź! Wchodzę, kita łapie równowagę, mina gotowa.
+
+[napis]
+Grrr! „{co}”! Mówię to najgroźniejszym głosem. I jak, są ciarki? Ani jednej?
+Obwąchałam „{co}” z każdej strony. Nie gryzie. Ja też nie, ale cicho sza!

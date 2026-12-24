@@ -33,6 +33,8 @@ parasol: Parasol! Pada czy nie pada, jest wymówka, żeby pod nim posiedzieć.
 spirala: Spirala… Ona się kręci, a męczę się ja. W głowie też mi się turla.
 strzalka: Strzałka! Skoro trzeba, to biegnę. Za każdy metr należy mi się drugi obiad!
 blyskawica: Błyskawica! Zwijam się w kulę ogonkiem na zewnątrz. Obudź mnie po burzy!
+pudelko: Łóżko z poręczami dookoła. Ktoś nazwał to pudełkiem, a ja nazywam to planem na dziś.
+klatka: Klatka? Musiałabym wstać, żeby wejść. Trochę się boję, a trochę mi się nie chce.
 [rysuje]
 Ty rysujesz, ja leżę i podziwiam. Dobry podział pracy.
 Długa ta kreska. Zmęczyłam się od samego patrzenia. Co z niej będzie?
@@ -43,12 +45,12 @@ Usiąść na tym, schrupać czy przytulić? Innych pytań nie mam.
 [zmazane]
 Zmazane? A ja się specjalnie podniosłam, żeby popatrzeć z bliska.
 [uwieziony]
-Zamknięto mnie w kółku. Dobra wiadomość: i tak nigdzie nie szłam.
+Zamknięto mnie. Dobra wiadomość: i tak nigdzie nie szłam.
 Kreska dookoła, a bambus po tamtej stronie. To już jest poważna sprawa.
 Zawsze chciałam mieć własny pokój. Ale z drzwiami. I z kuchnią.
 [prosi]
 Stukniesz młotkiem w kreskę? Pomogę ci, leżąc bardzo cichutko.
-Możesz zetrzeć kółko gumką. Bez pośpiechu. No, byle przed obiadem.
+Możesz zetrzeć kreskę gumką. Bez pośpiechu. No, byle przed obiadem.
 [wolny]
 Wolność! Wyturlałam się i od razu odpoczywam po tych przeżyciach.
 Dziękuję! Za taki ratunek dam ci łodyżkę bambusa. Prawie całą.
@@ -61,3 +63,7 @@ Rozsypał się i leży. Rozumiem ten rysunek jak nikt inny.
 Ej, kto tu wali młotkiem w pandę? Chociaż… jeszcze raz w plecki i będzie masaż.
 [sciana]
 Kreska na drodze? Obchodzić za daleko. Wejdę na nią i od razu usiądę.
+
+[napis]
+Mmm… „{co}”. Czytało się bez wstawania, więc daję pięć bambusów na pięć.
+Oparłam się o napis „{co}”. Miękki nie jest, ale plecy trzyma. Chrup.

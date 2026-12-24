@@ -33,6 +33,8 @@ parasol: Parasol! Chowam się na raty. Kopytka już suche, różki jeszcze mokn�
 spirala: Spirala! Zakręciło mi się w głowie, a stąd daleko do ziemi… Ojej!
 strzalka: Strzałka pokazuje tam! Ja to miejsce już widzę. Nogi, gonimy!
 blyskawica: Błyskawica! A ja tu najwyższa! Składam się do samej ziemi, szybciutko!
+pudelko: Zmieściłam się w pudełku! Nogi w środku, brzuszek w środku, a szyja robi za antenę.
+klatka: Och, nie, dziękuję! W tej klatce sufit zaczyna się tuż nad moimi kolanami.
 [rysuje]
 Zaglądam ci przez ramię, z góry. Śliczna kreska! Co to będzie?
 Jeszcze nie wiem, co powstaje, ale mam najlepsze miejsce na widowni.
@@ -44,7 +46,7 @@ Pytam chmury, też nie wiedzą. A z góry widać wszystko! Co to jest?
 Rysunek zniknął! Szukam z góry i nigdzie go nie widać. Narysujemy nowy?
 [uwieziony]
 Ojej, zamknięta! To znaczy nogi są zamknięte, głowa jest na wolności.
-Kółko wokół kopytek! Szukam furtki, ale z góry widać, że jej nie ma.
+Kreska wokół kopytek! Szukam furtki, ale z góry widać, że jej nie ma.
 Ktoś mnie ogrodził jak młode drzewko w parku! Podlewać też będą?
 [prosi]
 Młotek leży w przyborniku, widzę go stąd. Stukniesz w kreskę przy kopytku?
@@ -61,3 +63,7 @@ Młotek zrobił łup, a uszy usłyszały po chwili. Szkoda ślicznego rysunku!
 Stuk w kopytko? Głowa dowie się jutro i dopiero wtedy się oburzę!
 [sciana]
 Kreska na drodze? Jedna noga, druga, trzecia… czwarta! Stoję na niej cała!
+
+[napis]
+Nawet z mojej wysokości widać wyraźnie: „{co}”. Śliczne!
+Schylam się, schylam… jest! „{co}”. Warto było zjechać głową na parter.

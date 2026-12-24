@@ -33,6 +33,8 @@ parasol: Parasol to baldachim! Chowam się, bo mokra grzywa odbiera mi powagę.
 spirala: Całe królestwo wiruje od tej spirali! Stać, to rozkaz! Czemu nikt nie słucha?
 strzalka: Strzałka pokazuje niezdobyte ziemie! Naprzód, wojsko! Czyli ja!
 blyskawica: Błyskawica! Ryczy głośniej ode mnie! Król zwija się w kulkę pod własnym ogonem!
+pudelko: Skrzynia na największy skarb królestwa! Wchodzę do środka, bo ten skarb to ja! Rrr!
+klatka: Klatka?! Król tam nie wchodzi! Wcale się nie boję, grzywa sama mi tak stanęła!
 
 [rysuje]
 Nadworna pracownia działa! Król patrzy i nawet nie podpowiada. Prawie!
@@ -48,7 +50,7 @@ Kto zmazał królewskie dzieło? Ogłaszam śledztwo! A potem rysujemy nowe!
 
 [uwieziony]
 Zdrada! Król w lochu! A loch nawet nie ma okienka!
-O nie, jestem w pułapce! Całe królestwo skurczyło się do jednego kółka!
+O nie, jestem w pułapce! Całe królestwo skurczyło się do paru kresek!
 Otoczyła mnie wroga kreska! Nie poddam się! No, najwyżej do kolacji!
 
 [prosi]
@@ -71,3 +73,7 @@ Ej! Króla koronuje się koroną, a nie młotkiem! Trochę powagi, rrr!
 
 [sciana]
 Mur na mojej drodze? Wchodzę na szczyt i ogłaszam go wieżą królewską!
+
+[napis]
+Ogłaszam całemu królestwu: „{co}”! Fanfary! Tra-ta-ta!
+Od dziś „{co}” to hasło do mojego zamku! Straże, zapamiętać! Straże to też ja!

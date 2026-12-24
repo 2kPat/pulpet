@@ -156,9 +156,10 @@ impl Zwierzak {
                 });
                 crate::ubranka::na_plecach(p, self, z);
             });
-            if z.stroj.buty {
-                kalosz(p, tyl_d, true);
-                kalosz(p, tyl, false);
+            for (stopa, nr) in [(tyl_d, TYL_D), (tyl, TYL_B)] {
+                if let Some(but) = z.but(nr) {
+                    but.rysuj(p, stopa, nr == TYL_D);
+                }
             }
         } else if !z.stroj.spodenki && !z.stroj.buty {
             // Sama kurtka: biodro zasłania nogę szkieletu.

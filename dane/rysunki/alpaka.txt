@@ -33,6 +33,8 @@ parasol: Parasol! Chowam się, grzywka pierwsza. Po deszczu wyglądałabym jak m
 spirala: Spirala! Jaki skręt, jak świeży loczek! Patrzę i kręci mi się w szyi.
 strzalka: Strzałka pokazuje, gdzie wybieg! Biegnę, a przed publicznością zwolnię.
 blyskawica: Błyskawica! Kulę się! Jedna taka i mam trwałą do Wielkanocy!
+pudelko: Mmm… prywatna loża! Moszczę się w pudełku jak kaszmirowy szal w prezencie.
+klatka: Pionowe paski wyszczuplają, ale dziękuję. W tej klatce nie zmieści się moja grzywka!
 
 [rysuje]
 Mmm… Portret? Jeśli mój, to proszę nie żałować miejsca na grzywkę.
@@ -71,3 +73,7 @@ Młotkiem we fryzurę?! Nic nie poczułam przez wełnę, ale ta grzywka!
 
 [sciana]
 Kreska w poprzek wybiegu? Wchodzę na nią. Z góry i tak wyglądam lepiej.
+
+[napis]
+Mmm… „{co}”. Ta kredka ma styl, prawie taki jak moja grzywka.
+„{co}” na pulpicie! Stanę obok, skarbie, to napis będzie wyglądał drożej.

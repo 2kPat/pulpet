@@ -33,6 +33,8 @@ parasol: Parasol! Fryzura uratowana! Chowam się i śpiewam w deszczu, la la!
 spirala: Kręci się! Kręci się! Spirala czy papuga? Widownia mi wiruje…
 strzalka: Strzałka! Wejście na scenę tam! Biegnę! Nie zaczynajcie beze mnie!
 blyskawica: Błyskawica! Tylu fotografów naraz?! Nie, burza! Głowa pod skrzydło!
+pudelko: Uwaga, wielka sztuczka! Papuga wchodzi do pudełka i… nadal tu jest! Brawa! Brawa!
+klatka: Mam w kontrakcie: zero krat i miska słonecznika! Do klatki nie wchodzę! Nie! Nie! Kłaaa!
 [rysuje]
 Robisz mi plakat? Plakat! Plakat! Patrzę, ale udaję, że nie patrzę.
 Nic nie mówię! Nic nie mówię! Komentuję tylko szeptem. Szeptem!
@@ -61,3 +63,7 @@ Kto rozbija dekoracje przed premierą?! Krytyk z młotkiem, no tak!
 Młotkiem w artystkę?! Reklamacja! Piórka całe, tylko duma wgnieciona!
 [sciana]
 Kreska na środku sceny? Znakomicie, podwyższenie dla mnie! Wchodzę!
+
+[napis]
+Powtarzam za napisem: „{co}”! Mogę tak do wieczora, tylko poproszę o brawa!
+Plakat! Plakat! A na nim „{co}”! Pięknie! Tylko gdzie moje zdjęcie?

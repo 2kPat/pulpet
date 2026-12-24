@@ -33,6 +33,8 @@ parasol: Parasol! Chowam się pod spód, bo smok po deszczu to już tylko para.
 spirala: Spirala! Tak kiedyś goniłem własny ogon. Hik… cała jama mi wiruje.
 strzalka: Strzałka z mapy skarbów! Biegnę, zanim zobaczą ją rycerze!
 blyskawica: Błyskawica! Kto tu zieje mocniej ode mnie?! Kulę się, to nie ja zacząłem!
+pudelko: Pudełko na skarby! Sprawdzam, czego w nim brakuje… Mnie! Wchodzę i kolekcja pełna.
+klatka: Kraty? To na pewno pomysł rycerzy! Hik… Popatrzę na tę klatkę z bezpiecznej jamy.
 [rysuje]
 Mapa skarbu? Plan zamku? Rysuj, rysuj, smok cierpliwie dymi.
 Skrob, skrob po ekranie… Ciekawe, czy to będzie coś do skarbca.
@@ -61,3 +63,7 @@ Rysunek w drobny mak! Okruchy biorę do skarbca, może kiedyś skleję.
 Ej! Łuska to nie kowadło! Od stukania lecą mi iskry z nosa, hik!
 [sciana]
 Kreska w poprzek? Wdrapuję się pazurami i już stoję na murach zamku.
+
+[napis]
+Tajemne runy! Odczytałem: „{co}”. Skarbiec się nie otworzył, próbuję dalej.
+Wpisuję do skarbca: jeden napis „{co}”, stan idealny, lekko kredkowy.
