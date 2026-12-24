@@ -1,0 +1,610 @@
+//! Rysunki użytkownika: kreski kredką, zgadywanie, co przedstawiają, i ich wygląd na ekranie. Nie zna Windows ani zwierzaka.
+use crate::plotno::*;
+use std::sync::LazyLock;
+use tiny_skia::{LineCap, LineJoin, Paint, Path, PathBuilder, Pixmap, Shader, Stroke, Transform};
+
+/// Co zwierzak robi z rysunkiem.
+#[derive(Clone, Copy, PartialEq, Debug)]
+pub enum Robi {
+    Wchodzi,
+    /// Siada w środku i odjeżdża razem z rysunkiem.
+    Jedzie,
+    /// Wskakuje na wierzch i siada.
+    Wskakuje,
+    /// Wchodzi po stopniach na samą górę.
+    Wspina,
+    /// Kładzie się na wierzchu i zasypia.
+    Spi,
+    Zjada,
+    Toczy,
+    Odlatuje,
+    /// Siada pod rysunkiem.
+    Chowa,
+    Biegnie,
+    /// Staje obok i przeżywa.
+    Cieszy,
+    Podziwia,
+    Kocha,
+    Tanczy,
+    Ziewa,
+    Kreci,
+    Boi,
+}
+use Robi::*;
+/// Id z `dane/rysunki.txt`, nazwa w menu „To jest…” i zachowanie.
+pub static RZECZY: [(&str, &str, Robi); 34] = [
+    ("domek", "domek", Wchodzi),
+    ("namiot", "namiot", Wchodzi),
+    ("podest", "półka", Wskakuje),
+    ("schody", "schody", Wspina),
+    ("lozko", "łóżko", Spi),
+    ("krzeslo", "krzesło", Wskakuje),
+    ("chmura", "chmurka", Wskakuje),
+    ("jablko", "jabłko", Zjada),
+    ("marchewka", "marchewka", Zjada),
+    ("ryba", "ryba", Zjada),
+    ("kosc", "kość", Zjada),
+    ("lody", "lody", Zjada),
+    ("tort", "tort", Zjada),
+    ("grzyb", "grzyb", Zjada),
+    ("pilka", "piłka", Toczy),
+    ("balon", "balon", Odlatuje),
+    ("slonce", "słońce", Podziwia),
+    ("ksiezyc", "księżyc", Ziewa),
+    ("serce", "serce", Kocha),
+    ("gwiazda", "gwiazda", Podziwia),
+    ("kwiatek", "kwiatek", Podziwia),
+    ("drzewo", "drzewo", Chowa),
+    ("choinka", "choinka", Tanczy),
+    ("balwan", "bałwan", Cieszy),
+    ("buzka", "buźka", Cieszy),
+    ("ludzik", "ludzik", Cieszy),
+    ("kotek", "kotek", Cieszy),
+    ("prezent", "prezent", Cieszy),
+    ("auto", "auto", Jedzie),
+    ("duch", "duch", Boi),
+    ("parasol", "parasol", Chowa),
+    ("spirala", "spirala", Kreci),
+    ("strzalka", "strzałka", Biegnie),
+    ("blyskawica", "błyskawica", Boi),
+];
+
+/// Kredki do wyboru.
+pub const KREDKI: [u32; 6] = [0x33363D, 0xE5484D, 0xF29B2E, 0x3E9B4F, 0x2F7DD1, 0x9152C7];
+
+#[derive(Clone, Debug, PartialEq)]
+pub struct Kreska {
+    pub p: Vec<P>,
+    pub kolor: u32,
+}
+
+// ---------- Zgadywanie ----------
+/// Tyle punktów zostaje z całego rysunku.
+const N: usize = 48;
+/// Punkt chmury: położenie i kierunek kreski jako cosinus i sinus.
+type Q = (f32, f32, f32, f32);
+type Chmura = [Q; N];
+
+fn dlugosc(p: &[P]) -> f32 {
+    p.windows(2).map(|w| odl(w[0], w[1])).sum()
+}
+fn odl(a: P, b: P) -> f32 {
+    (a.0 - b.0).hypot(a.1 - b.1)
+}
+/// Co tyle samo drogi, razem z kierunkiem; kropka daje jeden punkt.
+fn rowno(p: &[P], co: f32, mut dodaj: impl FnMut(P, f32)) {
+    let kat = |a: P, b: P| (b.1 - a.1).atan2(b.0 - a.0);
+    let mut zostalo = co / 2.0;
+    if dlugosc(p) < co / 2.0 {
+        return dodaj(p[0], 0.0);
+    }
+    for w in p.windows(2) {
+        let d = odl(w[0], w[1]);
+        let mut t = zostalo;
+        while t <= d {
+            dodaj(lerp_p(w[0], w[1], t / d), kat(w[0], w[1]));
+            t += co;
+        }
+        zostalo = t - d;
+    }
+}
+fn chmura<'a>(kreski: impl Iterator<Item = &'a [P]> + Clone) -> Option<Chmura> {
+    let razem: f32 = kreski.clone().map(dlugosc).sum();
+    if razem < 1.0 {
+        return None;
+    }
+    let mut v: Vec<Q> = vec![];
+    // Krótkie kreski (oczy, guziki) też się liczą, więc każda daje choć jeden punkt.
+    for k in kreski {
+        rowno(k, razem / N as f32, |p, kat| v.push((p.0, p.1, kat.cos(), kat.sin())));
+    }
+    let n = v.len();
+    let mut c: Chmura = std::array::from_fn(|i| v[i * n / N]);
+    let (x0, x1) = c.iter().fold((f32::MAX, f32::MIN), |a, q| (a.0.min(q.0), a.1.max(q.0)));
+    let (y0, y1) = c.iter().fold((f32::MAX, f32::MIN), |a, q| (a.0.min(q.1), a.1.max(q.1)));
+    let bok = (x1 - x0).max(y1 - y0).max(1.0);
+    // Środek ramki, a nie środek ciężkości: ten drugi ucieka przy zamalowanym fragmencie.
+    let s = ((x0 + x1) / 2.0, (y0 + y1) / 2.0);
+    for q in &mut c {
+        (q.0, q.1) = ((q.0 - s.0) / bok, (q.1 - s.1) / bok);
+    }
+    Some(c)
+}
+/// Jak daleko punktom `a` do najbliższych w `b` i na odwrót; kierunek liczy się trochę mniej niż miejsce.
+fn roznica(a: &Chmura, b: &Chmura) -> f32 {
+    let d = |p: &Q, q: &Q| {
+        // Sinus kąta między kreskami; zwrot się nie liczy, bo nie wiadomo, z której strony ktoś zaczął.
+        let k = p.3 * q.2 - p.2 * q.3;
+        (p.0 - q.0).powi(2) + (p.1 - q.1).powi(2) + 0.05 * k * k
+    };
+    let strona = |a: &Chmura, b: &Chmura| a.iter().map(|p| b.iter().map(|q| d(p, q)).fold(f32::MAX, f32::min).sqrt()).sum::<f32>();
+    (strona(a, b) + strona(b, a)) / (2 * N) as f32
+}
+
+/// Wiersz pliku: `nazwa x,y x,y … | x,y …`.
+fn wczytaj_wiersz(l: &str) -> Option<(usize, Vec<Vec<P>>)> {
+    let (n, r) = l.trim().split_once(char::is_whitespace)?;
+    let nr = RZECZY.iter().position(|r| r.0 == n)?;
+    let kreski: Option<Vec<Vec<P>>> = r.split('|').map(|k| k.split_whitespace().map(|q| q.split_once(',').and_then(|(x, y)| Some((x.parse().ok().filter(|v: &f32| v.is_finite())?, y.parse().ok().filter(|v: &f32| v.is_finite())?)))).collect::<Option<Vec<P>>>().filter(|k| !k.is_empty())).collect();
+    Some((nr, kreski?))
+}
+pub fn zapisz_wiersz(nr: usize, kreski: &[Kreska]) -> String {
+    let k: Vec<String> = kreski.iter().map(|k| k.p.iter().map(|p| format!("{:.0},{:.0}", p.0, p.1)).collect::<Vec<_>>().join(" ")).collect();
+    format!("{} {}", RZECZY[nr].0, k.join(" | "))
+}
+pub struct Wzorce(Vec<(usize, Chmura)>);
+impl Wzorce {
+    pub fn wczytaj(tekst: &str) -> Self {
+        let mut w = Wzorce(vec![]);
+        for (nr, k) in tekst.lines().filter_map(wczytaj_wiersz) {
+            w.dopisz(nr, k.iter().map(|k| k.as_slice()));
+        }
+        w
+    }
+    pub fn dodaj(&mut self, nr: usize, kreski: &[Kreska]) {
+        self.dopisz(nr, kreski.iter().map(|k| k.p.as_slice()));
+    }
+    /// Także przechylony w obie strony, bo mało kto rysuje prosto.
+    fn dopisz<'a>(&mut self, nr: usize, kreski: impl Iterator<Item = &'a [P]>) {
+        let kreski: Vec<&[P]> = kreski.collect();
+        for kat in [-10f32, 0.0, 10.0] {
+            let (sn, cs) = kat.to_radians().sin_cos();
+            let k: Vec<Vec<P>> = kreski.iter().map(|k| k.iter().map(|p| (p.0 * cs - p.1 * sn, p.0 * sn + p.1 * cs)).collect()).collect();
+            self.0.extend(chmura(k.iter().map(|k| k.as_slice())).map(|c| (nr, c)));
+        }
+    }
+    /// Najlepsze trafienie dla każdej rzeczy, od najbliższego.
+    fn ranking(&self, c: &Chmura) -> Vec<(usize, f32)> {
+        let mut naj = [f32::MAX; RZECZY.len()];
+        for (n, w) in &self.0 {
+            naj[*n] = naj[*n].min(roznica(c, w));
+        }
+        let mut v: Vec<_> = naj.into_iter().enumerate().filter(|n| n.1 < f32::MAX).collect();
+        v.sort_by(|a, b| a.1.total_cmp(&b.1));
+        v
+    }
+}
+/// Rysunki z programu; to, czego użytkownik nauczył sam, dochodzi w `Silnik`.
+pub static WBUDOWANE: LazyLock<&str> = LazyLock::new(|| include_str!("../dane/rysunki.txt"));
+/// Dalej niż tyle od każdego wzorca to już „nie wiem”.
+const PROG: f32 = 0.108;
+
+/// Co to jest i jak daleko do wzorca; `None`, gdy nic nie pasuje.
+pub fn zgadnij(w: &Wzorce, kreski: &[Kreska]) -> (Option<usize>, f32) {
+    // Prosta kreska w dowolnym kierunku to coś, na co się wskakuje, a nie strzałka bez grotu.
+    if let [k] = kreski
+        && odl(k.p[0], *k.p.last().unwrap()) > 0.93 * dlugosc(&k.p)
+    {
+        return (RZECZY.iter().position(|r| r.0 == "podest"), 0.0);
+    }
+    let Some(c) = chmura(kreski.iter().map(|k| k.p.as_slice())) else { return (None, 1.0) };
+    match w.ranking(&c).first() {
+        Some(&(n, d)) => ((d < PROG).then_some(n), d),
+        None => (None, 1.0),
+    }
+}
+
+/// Dzieli kreski na osobne rysunki: razem trzyma to, co się styka, prawie styka albo leży jedno w drugim.
+fn grupy(kreski: &[Kreska], luz: f32) -> Vec<Vec<usize>> {
+    let ramki: Vec<_> = kreski.iter().map(|k| ramka(std::slice::from_ref(k))).collect();
+    let mut gr: Vec<usize> = (0..kreski.len()).collect();
+    for i in 0..kreski.len() {
+        for j in 0..i {
+            let (a, b) = (ramki[i], ramki[j]);
+            let w_srodku = |a: (P, P), b: (P, P)| a.0.0 >= b.0.0 && a.0.1 >= b.0.1 && a.1.0 <= b.1.0 && a.1.1 <= b.1.1;
+            let daleko = a.0.0 - b.1.0 > luz || b.0.0 - a.1.0 > luz || a.0.1 - b.1.1 > luz || b.0.1 - a.1.1 > luz;
+            let blisko = || kreski[i].p.iter().step_by(2).any(|p| kreski[j].p.iter().any(|q| odl(*p, *q) < luz));
+            if gr[i] != gr[j] && !daleko && (w_srodku(a, b) || w_srodku(b, a) || blisko()) {
+                let (z, na) = (gr[i], gr[j]);
+                gr.iter_mut().filter(|g| **g == z).for_each(|g| *g = na);
+            }
+        }
+    }
+    let mut nr: Vec<usize> = gr.clone();
+    nr.sort();
+    nr.dedup();
+    nr.iter().map(|n| (0..kreski.len()).filter(|i| gr[*i] == *n).collect()).collect()
+}
+/// Gotowe rysunki z tego, co powstało na kartce: osobno domek, osobno słońce nad nim.
+pub fn podziel(w: &Wzorce, kreski: &[Kreska], dpi: f32) -> Vec<(Vec<Kreska>, Option<usize>)> {
+    // Przypadkowe kliknięcie obok to nie rysunek.
+    let znaczace = |v: &[Kreska]| {
+        let (a, b) = ramka(v);
+        (b.0 - a.0).max(b.1 - a.1) > 26.0 * dpi
+    };
+    let wybierz = |ii: &[usize]| ii.iter().map(|i| kreski[*i].clone()).collect::<Vec<_>>();
+    let czesci: Vec<_> = grupy(kreski, 26.0 * dpi).iter().map(|g| wybierz(g)).filter(|v| znaczace(v)).map(|v| (zgadnij(w, &v), v)).collect();
+    if czesci.len() > 1 {
+        // Buźka bez obrysu albo promienie dalej od słońca: całość mówi więcej niż kawałki.
+        let (co, d) = zgadnij(w, kreski);
+        let srednio = czesci.iter().map(|c| c.0.1).sum::<f32>() / czesci.len() as f32;
+        if co.is_some() && d < srednio * 0.8 {
+            return vec![(kreski.to_vec(), co)];
+        }
+    }
+    czesci.into_iter().map(|((co, _), v)| (v, co)).collect()
+}
+pub fn ramka(kreski: &[Kreska]) -> (P, P) {
+    kreski.iter().flat_map(|k| &k.p).fold(((f32::MAX, f32::MAX), (f32::MIN, f32::MIN)), |(a, b), p| ((a.0.min(p.0), a.1.min(p.1)), (b.0.max(p.0), b.1.max(p.1))))
+}
+
+// ---------- Wygląd ----------
+/// Punkt z myszy dochodzi do kreski dopiero, gdy coś wnosi.
+pub fn dopisz(k: &mut Vec<P>, p: P, dpi: f32) -> bool {
+    let nowy = k.last().is_none_or(|o| odl(*o, p) >= 2.5 * dpi);
+    if nowy {
+        k.push(p);
+    }
+    nowy
+}
+/// Gładka linia przez środki odcinków: drżenie ręki znika, kształt zostaje.
+fn gladka(p: &[P]) -> Option<Path> {
+    let mut b = PathBuilder::new();
+    let (a, z) = (*p.first()?, *p.last()?);
+    b.move_to(a.0, a.1);
+    for w in p.windows(2).skip(1) {
+        let s = lerp_p(w[0], w[1], 0.5);
+        b.quad_to(w[0].0, w[0].1, s.0, s.1);
+    }
+    // Kropka to linia zerowej długości z okrągłymi końcami.
+    b.line_to(z.0 + 0.01, z.1);
+    b.finish()
+}
+/// Kredka: biała obwódka jak u zwierzaka, kolor i jaśniejsze, przerywane smugi wosku.
+pub fn kredka<'a>(pm: &mut Pixmap, kreski: impl Iterator<Item = (&'a [P], u32)>, t: Transform, grub: f32, wariant: u32) {
+    let gotowe: Vec<(Path, u32)> = kreski
+        .filter_map(|(k, kolor)| {
+            // Każdy wariant faluje trochę inaczej: pokazywane po kolei dają żywą kreskę.
+            let w = wariant as f32;
+            let a = if wariant == 0 { 0.0 } else { 0.13 * grub };
+            let p: Vec<P> = k.iter().enumerate().map(|(i, p)| (p.0 + a * (i as f32 * 0.83 + w * 2.1).sin(), p.1 + a * (i as f32 * 0.71 + w * 3.7).cos())).collect();
+            Some((gladka(&p)?, kolor))
+        })
+        .collect();
+    let mut linia = |s: &Path, grub: f32, k: u32| {
+        let paint = Paint { shader: Shader::SolidColor(kolor(k, 1.0)), anti_alias: true, ..Default::default() };
+        pm.stroke_path(s, &paint, &Stroke { width: grub, line_cap: LineCap::Round, line_join: LineJoin::Round, ..Default::default() }, t, None);
+    };
+    for (s, _) in &gotowe {
+        linia(s, grub * 1.62, 0xFFFFFF);
+    }
+    for (s, k) in &gotowe {
+        linia(s, grub, *k);
+    }
+}
+
+#[derive(Clone)]
+pub struct Rysunek {
+    pub id: u32,
+    /// Punkty względem środka, w pikselach.
+    pub kreski: Vec<Kreska>,
+    pub x: f32,
+    pub y: f32,
+    /// Połowa szerokości i wysokości.
+    pub pol: P,
+    pub co: Option<usize>,
+    pub obrot: f32,
+    /// Gaśnie przy znikaniu.
+    pub krycie: f32,
+    pub znika: bool,
+    /// Wygryzione kółka: środek i promień względem środka rysunku.
+    pub gryzy: Vec<(P, f32)>,
+    /// Ile sekund jeszcze faluje.
+    pub zywy: f32,
+    pub wiek: f32,
+    /// Zwierzak już się nim bawił.
+    pub ogladany: bool,
+    /// Rozbity młotkiem: miejsce uderzenia względem środka i sekundy od niego.
+    pub rozpad: Option<(P, f32)>,
+    /// Rośnie, gdy gumka coś zmieni; po tym okno wie, że trzeba narysować od nowa.
+    pub zmiana: u32,
+    pub zmiana_sprawdzona: u32,
+}
+/// Ile sekund lecą kawałki rozbitego rysunku i jak daleko.
+pub const ROZPAD: f32 = 0.9;
+const ROZRZUT: f32 = 190.0;
+impl Rysunek {
+    pub fn nowy(id: u32, mut kreski: Vec<Kreska>, co: Option<usize>) -> Self {
+        let (a, b) = ramka(&kreski);
+        let (x, y) = ((a.0 + b.0) / 2.0, (a.1 + b.1) / 2.0);
+        kreski.iter_mut().flat_map(|k| &mut k.p).for_each(|p| *p = (p.0 - x, p.1 - y));
+        Rysunek { id, kreski, x, y, pol: ((b.0 - a.0) / 2.0, (b.1 - a.1) / 2.0), co, obrot: 0.0, krycie: 1.0, znika: false, gryzy: vec![], zywy: 4.0, wiek: 0.0, ogladany: false, rozpad: None, zmiana: 0, zmiana_sprawdzona: 0 }
+    }
+    /// Rysunek, na którym da się stanąć i przez który nie da się przejść.
+    pub fn stoi(&self) -> bool {
+        !self.znika && self.rozpad.is_none() && !self.kreski.is_empty()
+    }
+    /// Kreski w pikselach ekranu.
+    pub fn na_ekranie(&self) -> Vec<Kreska> {
+        let mut v = if self.gryzy.is_empty() { self.kreski.clone() } else { self.kreski.iter().flat_map(|k| self.niezjedzone(k)).collect() };
+        v.iter_mut().flat_map(|k| &mut k.p).for_each(|p| *p = (p.0 + self.x, p.1 + self.y));
+        v
+    }
+    pub fn odleglosc(&self, p: P) -> f32 {
+        let (q, mut d) = ((p.0 - self.x, p.1 - self.y), f32::MAX);
+        for k in &self.kreski {
+            rowno(&k.p, 4.0, |p, _| d = d.min(odl(p, q)));
+        }
+        d
+    }
+    /// Gumka przejechała od `a` do `b`; true, gdy coś starła.
+    pub fn wymaz(&mut self, a: P, b: P, r: f32) -> bool {
+        let (a, b) = ((a.0 - self.x, a.1 - self.y), (b.0 - self.x, b.1 - self.y));
+        let l = odl(a, b).max(0.01).powi(2);
+        let starty = |p: P| {
+            let k = (((p.0 - a.0) * (b.0 - a.0) + (p.1 - a.1) * (b.1 - a.1)) / l).clamp(0.0, 1.0);
+            odl(p, lerp_p(a, b, k)) < r
+        };
+        if a.0.min(b.0) - r > self.pol.0 || a.0.max(b.0) + r < -self.pol.0 || a.1.min(b.1) - r > self.pol.1 || a.1.max(b.1) + r < -self.pol.1 {
+            return false;
+        }
+        let mut zmienione = false;
+        self.kreski = std::mem::take(&mut self.kreski).into_iter().flat_map(|k| {
+            let mut v = vec![vec![]];
+            let mut dotknieta = k.p.iter().any(|p| starty(*p));
+            rowno(&k.p, 3.0, |p, _| if starty(p) { dotknieta = true; v.push(vec![]) } else { v.last_mut().unwrap().push(p) });
+            if !dotknieta {
+                return vec![k];
+            }
+            zmienione = true;
+            // Z okruszków nic już nie widać poza kropkami.
+            v.into_iter().filter(|p| dlugosc(p) > 7.0).map(|p| Kreska { p, kolor: k.kolor }).collect()
+        }).collect();
+        self.zmiana += zmienione as u32;
+        zmienione
+    }
+    /// Po gumce środek i rozmiar są inne.
+    pub fn przelicz(&mut self) {
+        if self.kreski.is_empty() {
+            return;
+        }
+        let (a, b) = ramka(&self.kreski);
+        let s = ((a.0 + b.0) / 2.0, (a.1 + b.1) / 2.0);
+        self.kreski.iter_mut().flat_map(|k| &mut k.p).for_each(|p| *p = (p.0 - s.0, p.1 - s.1));
+        (self.x, self.y, self.pol) = (self.x + s.0, self.y + s.1, ((b.0 - a.0) / 2.0, (b.1 - a.1) / 2.0));
+        self.zmiana += 1;
+    }
+    /// Kawałki kresek w chwili `t` po uderzeniu w `ud`: odskakują od młotka, kręcą się i spadają.
+    fn kawalki(&self, ud: P, t: f32) -> Vec<Kreska> {
+        let mut v = vec![];
+        for k in &self.kreski {
+            let mut p = vec![];
+            rowno(&k.p, 3.0, |q, _| p.push(q));
+            for c in p.chunks(12).filter(|c| c.len() > 1) {
+                // Los zależy tylko od numeru kawałka, więc w każdej klatce leci tak samo.
+                let los = |n: u32| (((v.len() as u32 + 1) * 7919 + n * 104729) % 1000) as f32 / 1000.0;
+                let s = c[c.len() / 2];
+                let l = odl(s, ud).max(1.0);
+                let sila = (40.0 + 130.0 * los(1)) * (1.0 + 60.0 / l).min(1.8);
+                let d = ((s.0 - ud.0) / l * sila * t, (s.1 - ud.1) / l * sila * t - 130.0 * los(2) * t + 330.0 * t * t);
+                let (sn, cs) = ((los(3) - 0.5) * 11.0 * t).sin_cos();
+                let obroc = |q: &P| (s.0 + d.0 + (q.0 - s.0) * cs - (q.1 - s.1) * sn, s.1 + d.1 + (q.0 - s.0) * sn + (q.1 - s.1) * cs);
+                v.push(Kreska { p: c.iter().map(obroc).collect(), kolor: k.kolor });
+            }
+        }
+        v
+    }
+    pub fn robi(&self) -> Option<Robi> {
+        self.co.map(|c| RZECZY[c].2)
+    }
+    /// Najwyższy punkt kresek między `a` i `b` (względem środka); na tym da się stanąć.
+    pub fn wierzch(&self, a: f32, b: f32) -> Option<f32> {
+        let mut y = f32::MAX;
+        for k in &self.kreski {
+            rowno(&k.p, 3.0, |p, _| if p.0 >= a && p.0 <= b { y = y.min(p.1) });
+        }
+        (y < f32::MAX).then_some(y)
+    }
+    /// Najwyższy punkt kresek między `a` i `b`, względem środka.
+    pub fn szczyt(&self, a: f32, b: f32) -> Option<P> {
+        let mut w: Option<P> = None;
+        for k in &self.kreski {
+            rowno(&k.p, 3.0, |p, _| if p.0 >= a && p.0 <= b && w.is_none_or(|w| p.1 < w.1) { w = Some(p) });
+        }
+        w
+    }
+    /// Kreski dotykające ciała na drodze z `od` w kierunku `k`: po ilu pikselach pierwszy raz i kiedy już żadna. Ciało to pas o połowie
+    /// szerokości `pol`, od `wys.0` do `wys.1` nad łapkami. To, co dotyka go od tyłu, nie przeszkadza w odejściu.
+    pub fn zamiata(&self, od: P, k: P, dal: f32, pol: f32, wys: P) -> Option<P> {
+        let o = (od.0 - self.x, od.1 - self.y);
+        let kon = (o.0 + k.0 * dal, o.1 + k.1 * dal);
+        if o.0.min(kon.0) - pol > self.pol.0 || o.0.max(kon.0) + pol < -self.pol.0 || o.1.min(kon.1) - wys.1 > self.pol.1 || o.1.max(kon.1) - wys.0 < -self.pol.1 {
+            return None;
+        }
+        // Kiedy współrzędna punktu, która teraz wynosi `q`, mieści się między `a` i `b`.
+        let kiedy = |q: f32, k: f32, a: f32, b: f32| match k.abs() < 1e-4 {
+            true if q >= a && q <= b => (f32::MIN, f32::MAX),
+            true => (f32::MAX, f32::MIN),
+            _ => (((q - a) / k).min((q - b) / k), ((q - a) / k).max((q - b) / k)),
+        };
+        let mut w: Option<P> = None;
+        for kr in &self.kreski {
+            rowno(&kr.p, 4.0, |p, _| {
+                let q = (p.0 - o.0, p.1 - o.1);
+                let (x, y) = (kiedy(q.0, k.0, -pol, pol), kiedy(q.1, k.1, -wys.1, -wys.0));
+                let (a, b) = (x.0.max(y.0), x.1.min(y.1));
+                let przed = q.0 * k.0 + (q.1 + (wys.0 + wys.1) / 2.0) * k.1 > 0.0;
+                if a <= b && b > 0.0 && a <= dal && (a > 0.5 || przed) {
+                    w = Some(w.map_or((a.max(0.0), b), |w| (w.0.min(a.max(0.0)), w.1.max(b))));
+                }
+            });
+        }
+        w
+    }
+    /// W ilu pikselach od `od` w kierunku `k` leżą przecięcia z kreskami, nie dalej niż `dal`.
+    #[cfg(test)]
+    pub fn przeciecia(&self, od: P, k: P, dal: f32, mut jest: impl FnMut(f32)) {
+        let o = (od.0 - self.x, od.1 - self.y);
+        let kon = (o.0 + k.0 * dal, o.1 + k.1 * dal);
+        if o.0.min(kon.0) > self.pol.0 + 2.0 || o.0.max(kon.0) < -self.pol.0 - 2.0 || o.1.min(kon.1) > self.pol.1 + 2.0 || o.1.max(kon.1) < -self.pol.1 - 2.0 {
+            return;
+        }
+        for kr in &self.kreski {
+            for w in kr.p.windows(2) {
+                let e = (w[1].0 - w[0].0, w[1].1 - w[0].1);
+                let m = k.0 * e.1 - k.1 * e.0;
+                if m.abs() < 1e-6 {
+                    continue;
+                }
+                let q = (w[0].0 - o.0, w[0].1 - o.1);
+                let (t, u) = ((q.0 * e.1 - q.1 * e.0) / m, (q.0 * k.1 - q.1 * k.0) / m);
+                if (0.0..=dal).contains(&t) && (0.0..=1.0).contains(&u) {
+                    jest(t);
+                }
+            }
+        }
+    }
+    /// W którą stronę pokazuje strzałka: grot jest szerszy niż trzonek.
+    pub fn strona_strzalki(&self) -> P {
+        let poziomo = self.pol.0 >= self.pol.1;
+        let os = |p: P| if poziomo { p } else { (p.1, p.0) };
+        let pol = os(self.pol).0.max(1.0);
+        let mut szer = [(f32::MAX, f32::MIN); 2];
+        for k in &self.kreski {
+            rowno(&k.p, 3.0, |p, _| {
+                let (u, v) = os(p);
+                if u.abs() > pol * 0.35 {
+                    let s = &mut szer[(u > 0.0) as usize];
+                    *s = (s.0.min(v), s.1.max(v));
+                }
+            });
+        }
+        let z = if szer[1].1 - szer[1].0 >= szer[0].1 - szer[0].0 { 1.0 } else { -1.0 };
+        if poziomo { (z, 0.0) } else { (0.0, z) }
+    }
+    /// Który z trzech kształtów falującej kreski widać; 0 = już nie faluje.
+    pub fn wariant(&self) -> u32 {
+        if self.zywy > 0.0 { 1 + (self.wiek * 6.0) as u32 % 3 } else { 0 }
+    }
+    /// Klatka i jej lewy górny róg na ekranie.
+    pub fn klatka(&self, grub: f32) -> (Pixmap, P) {
+        let m = grub * 1.5 + 3.0;
+        let r = if self.obrot == 0.0 { self.pol } else { let d = self.pol.0.hypot(self.pol.1); (d, d) };
+        let m = if self.rozpad.is_some() { m + ROZRZUT } else { m };
+        let (w, h) = ((r.0 + m).ceil(), (r.1 + m).ceil());
+        let mut pm = Pixmap::new(w as u32 * 2, h as u32 * 2).unwrap();
+        let wariant = self.wariant();
+        let t = Transform::from_translate(w, h).pre_rotate(self.obrot);
+        if let Some((ud, czas)) = self.rozpad {
+            kredka(&mut pm, self.kawalki(ud, czas).iter().map(|k| (k.p.as_slice(), k.kolor)), t, grub, 0);
+        } else if self.gryzy.is_empty() {
+            kredka(&mut pm, self.kreski.iter().map(|k| (k.p.as_slice(), k.kolor)), t, grub, wariant);
+        } else {
+            let kawalki: Vec<_> = self.kreski.iter().flat_map(|k| self.niezjedzone(k)).collect();
+            kredka(&mut pm, kawalki.iter().map(|k| (k.p.as_slice(), k.kolor)), t, grub, wariant);
+        }
+        (pm, (self.x - w, self.y - h))
+    }
+    fn niezjedzone(&self, k: &Kreska) -> Vec<Kreska> {
+        let mut v = vec![vec![]];
+        rowno(&k.p, 3.0, |p, _| {
+            if self.gryzy.iter().any(|g| odl(p, g.0) < g.1) {
+                v.push(vec![]);
+            } else {
+                v.last_mut().unwrap().push(p);
+            }
+        });
+        v.into_iter().filter(|p| p.len() > 1).map(|p| Kreska { p, kolor: k.kolor }).collect()
+    }
+}
+
+#[cfg(test)]
+mod testy {
+    use super::*;
+    fn kr(p: &[P]) -> Kreska {
+        Kreska { p: p.to_vec(), kolor: 0 }
+    }
+    fn probki(tekst: &str) -> Vec<(String, Vec<Kreska>)> {
+        tekst.lines().filter_map(|l| {
+            let (n, r) = l.trim().split_once(' ')?;
+            let k = r.split('|').map(|k| Kreska { p: k.split_whitespace().map(|q| { let (x, y) = q.split_once(',').unwrap(); (x.parse::<f32>().unwrap() * 2.2, y.parse::<f32>().unwrap() * 2.2) }).collect(), kolor: 0 }).collect();
+            Some((n.to_string(), k))
+        }).collect()
+    }
+    #[test]
+    fn kazda_rzecz_ma_wzorce() {
+        let w = Wzorce::wczytaj(&WBUDOWANE);
+        assert_eq!(WBUDOWANE.lines().filter(|l| !l.trim().is_empty() && !l.starts_with('#')).count() * 3, w.0.len(), "nieczytelny wiersz");
+        for (i, r) in RZECZY.iter().enumerate() {
+            assert!(w.0.iter().filter(|x| x.0 == i).count() >= 12, "{}", r.0);
+        }
+    }
+    /// Zestaw próbny powstał niezależnie od wzorców: `PROBA=plik cargo test proba_rysunkow -- --ignored --nocapture`.
+    #[test]
+    #[ignore]
+    fn proba_rysunkow() {
+        let w = Wzorce::wczytaj(&WBUDOWANE);
+        let (mut dobrze, mut wtrojce, mut ile, mut obce, mut obcych) = (0, 0, 0, 0, 0);
+        for (n, k) in probki(&std::fs::read_to_string(std::env::var("PROBA").unwrap()).unwrap()) {
+            let r = w.ranking(&chmura(k.iter().map(|k| k.p.as_slice())).unwrap());
+            let trzy: Vec<_> = r.iter().take(3).map(|x| format!("{} {:.3}", RZECZY[x.0].0, x.1)).collect();
+            let co = zgadnij(&w, &k).0.map(|c| RZECZY[c].0);
+            if n == "cos" {
+                obcych += 1;
+                obce += (co.is_none()) as u32;
+                println!("  obce: {trzy:?}");
+                continue;
+            }
+            ile += 1;
+            dobrze += (co == Some(n.as_str())) as u32;
+            wtrojce += r.iter().take(3).any(|x| RZECZY[x.0].0 == n) as u32;
+            if co != Some(n.as_str()) {
+                println!("  {n}: {trzy:?}");
+            }
+        }
+        println!("dobrze {dobrze}/{ile}, w trójce {wtrojce}/{ile}, obcych odrzuconych {obce}/{obcych}");
+    }
+    #[test]
+    fn dzieli_kartke_na_osobne_rysunki() {
+        let w = Wzorce::wczytaj("");
+        let dom = kr(&[(0.0, 100.0), (0.0, 200.0), (100.0, 200.0), (100.0, 100.0), (0.0, 100.0)]);
+        let dach = kr(&[(-5.0, 98.0), (50.0, 40.0), (105.0, 98.0)]);
+        let okno = kr(&[(40.0, 130.0), (60.0, 130.0), (60.0, 150.0), (40.0, 130.0)]);
+        let slonce = kr(&[(300.0, 20.0), (340.0, 60.0), (300.0, 80.0), (300.0, 20.0)]);
+        let klik = kr(&[(600.0, 600.0)]);
+        let v = podziel(&w, &[dom, slonce, dach, okno, klik], 1.0);
+        assert_eq!(v.iter().map(|r| r.0.len()).collect::<Vec<_>>(), [3, 1]);
+    }
+    #[test]
+    fn strzalka_i_wierzch() {
+        let s = |k: &[Kreska]| Rysunek::nowy(1, k.to_vec(), None).strona_strzalki();
+        assert_eq!(s(&[kr(&[(0.0, 50.0), (200.0, 50.0)]), kr(&[(170.0, 20.0), (200.0, 50.0), (170.0, 80.0)])]), (1.0, 0.0));
+        assert_eq!(s(&[kr(&[(200.0, 50.0), (0.0, 52.0)]), kr(&[(30.0, 20.0), (0.0, 50.0), (30.0, 80.0)])]), (-1.0, 0.0));
+        assert_eq!(s(&[kr(&[(50.0, 200.0), (50.0, 0.0), (20.0, 30.0)]), kr(&[(50.0, 0.0), (80.0, 30.0)])]), (0.0, -1.0));
+        // Krzesło: oparcie z lewej, siedzisko niżej.
+        let k = Rysunek::nowy(1, vec![kr(&[(0.0, 0.0), (0.0, 100.0)]), kr(&[(0.0, 60.0), (60.0, 60.0), (60.0, 100.0)])], None);
+        assert_eq!((k.wierzch(-30.0, -25.0).unwrap().round(), k.wierzch(0.0, 20.0).unwrap().round()), (-49.0, 10.0));
+        assert!(k.wierzch(500.0, 600.0).is_none());
+    }
+    #[test]
+    fn ugryziony_ma_dziure() {
+        let mut r = Rysunek::nowy(1, vec![kr(&[(0.0, 0.0), (300.0, 0.0)])], None);
+        let pelny = |r: &Rysunek| r.klatka(7.0).0.pixels().iter().filter(|p| p.alpha() > 0).count();
+        let przed = pelny(&r);
+        r.gryzy.push(((0.0, 0.0), 40.0));
+        assert!(pelny(&r) < przed * 4 / 5);
+        assert_eq!(r.niezjedzone(&r.kreski[0]).len(), 2);
+        r.gryzy.push(((0.0, 0.0), 400.0));
+        assert_eq!(pelny(&r), 0);
+    }
+}

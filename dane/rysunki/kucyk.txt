@@ -1,0 +1,73 @@
+[rysunek]
+domek: Boks numer jeden, i to z widokiem! Wbiegam do domku i pozdrawiam kibiców z okna!
+namiot: Namiot, czyli obóz treningowy! Pobudka o piątej, jabłko o szóstej!
+podest: Podium! Wskok na pierwsze miejsce i siadam. Kto wręcza medale?
+schody: Schody to najlepszy trening na łydki! Kopytko, kopytko, szczyt! Stoper stop!
+lozko: Nawet mistrz musi się regenerować. Łóżko, grzywa na bok i… ihaaa… chrrr.
+krzeslo: Zwykle to na mnie ktoś siada. Dziś ja siadam na krześle i jestem jeźdźcem!
+chmura: Odbicie, lot, lądowanie na chmurze! Sędziowie, proszę o notę za miękkość.
+jablko: Punkt odżywczy na trasie! Jabłko łapię w biegu, pestki dla publiczności!
+marchewka: Marchewka, paliwo mistrzów! Zjadam ją w trzech chrupnięciach, licz na głos!
+ryba: Ryba? Pływanie to nie moja dyscyplina. Schrupię same kreski na rozgrzewkę.
+kosc: Kość to puchar z psich zawodów! Zjadam tylko kredkę, startuję poza konkursem.
+lody: Lody w diecie sportowca? Zjadam same kreski, więc trener nie musi wiedzieć.
+tort: Tort dla zwycięzcy! Kremu kucyk nie ruszy, ale kreski znikają w galopie!
+grzyb: Grzyb na torze przeszkód! Nie przeskoczyłem, to zjadam. Smakuje zwykłą kredką.
+pilka: Piłka przy kopytku! Zwód, podanie i toczy się prosto do bramki!
+balon: Główka! Balon leci nad trybuny, nad stadion… Najwyższy strzał w karierze!
+slonce: Słońce na torze! Rozciąganie na ciepło: najpierw grzywa, potem zad.
+ksiezyc: Księżyc zapalił światło nad metą, czyli koniec treningu. Ihaaa-aach… dobranoc.
+serce: Serce cenię wyżej niż złoty medal. Parskam, bo się wzruszyłem.
+gwiazda: Gwiazdo, poproszę pięć centymetrów w kłębie. No dobrze, chociaż dwa.
+kwiatek: Kwiatek zamiast medalu? Biorę! Wdech, wydech, a kichnięcie poza konkursem!
+drzewo: Drzewo na półmetku! Siadam w cieniu, to przepisowa przerwa techniczna.
+choinka: Program dowolny przy choince: piruet, pasaż, potrząsanie grzywą! Kto da dziesiątkę?
+balwan: Bałwan stanął na bramce! Hop, hop, hop, jaka radość! Nawet nie próbuje bronić!
+buzka: Buźka jak z podium! Uśmiech mam identyczny, ćwiczyłem go do zdjęć z pucharem!
+ludzik: To ty, mój kibic numer jeden! Patataj na powitanie i autograf kopytkiem!
+kotek: Cześć, kotku! Szukam dżokeja wagi piórkowej. Masz czas w sobotę?
+prezent: Jeśli w tym prezencie są nowe podkowy, zarżę na cały ekran! Mogę zajrzeć?
+auto: Ile to auto ma koni? Jednego, i to małego! Kucyk mechaniczny rusza, brum!
+duch: Duch na torze! Daję w kopyta! To był mój najlepszy start w sezonie!
+parasol: Grzywa ułożona na zawody, a tu deszcz! Szybko pod parasol, ratować fryzurę!
+spirala: Za dużo okrążeń na tej spirali! Tor się kręci, a ja stoję! Chyba stoję!
+strzalka: Strzałka na trasie! Skręcam, gdzie każe, i przyspieszam! Meta musi być blisko!
+blyskawica: Błyskawica! Zawody przerwane, kulę się! Niech wygra, i tak jest szybsza.
+
+[rysuje]
+Kreska rusza ze startu! Prowadzi równo, wchodzi w zakręt… Co to będzie?
+Stoję przy barierce i dopinguję twoją rękę! Dawaj, dawaj!
+
+[nie_wiem]
+To mapa parkuru? Jeśli tak, to gdzie jest start? Jeśli nie, to co to?
+Sędziowie nie wiedzą, co to za rysunek. Zarządzam analizę powtórek!
+Obiegłem to dookoła i nic! Stawiam na jabłko, bo zawsze stawiam na jabłko.
+
+[zmazane]
+Tor wyczyszczony, rysunek zszedł z trasy! Kiedy następny bieg?
+
+[uwieziony]
+Zamknięty tor bez wyjazdu! Jestem w pułapce, a stoper leci!
+O nie! Boks bez drzwi! Nawet nie mam gdzie wziąć rozbiegu!
+Okrążenie numer sto! Dookoła sama kreska, a mety ani śladu!
+
+[prosi]
+Sędzio, proszę o czas! I o młotek, bo ktoś mi zamurował linię startu!
+Zetrzyj gumką jedną przeszkodę, a zadedykuję ci następny rekord!
+
+[wolny]
+Bramka startowa otwarta! Patataj! Dziękuję, ten galop jest dla ciebie!
+Wolny jak wiatr w grzywie! Dziękuję, wchodzisz na podium razem ze mną!
+
+[sam_wyszedl]
+Czekanie to nie moja dyscyplina. Skok wzwyż i wyszedłem górą! Rekord życiowy!
+
+[zepsute]
+Trach! Rzut młotem zaliczony, rysunek odpada z zawodów!
+Przeszkoda zburzona, same drążki na ziemi! Liczę punkty karne, ale szeptem.
+
+[mlotek]
+Ej, kuje się kopyta, i to od spodu! Młotek dostaje żółtą kartkę!
+
+[sciana]
+Przeszkoda na trasie! Najazd, wskok i stoję na kresce! Bez zrzutki!

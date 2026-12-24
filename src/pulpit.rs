@@ -54,7 +54,7 @@ impl Pidl {
 fn hwnd(id: isize) -> HWND {
     HWND(id as *mut c_void)
 }
-fn klasa(h: HWND) -> String {
+pub fn klasa(h: HWND) -> String {
     let mut b = [0u16; 64];
     let n = unsafe { GetClassNameW(h, &mut b) };
     String::from_utf16_lossy(&b[..n.max(0) as usize])

@@ -1,0 +1,63 @@
+[rysunek]
+domek: Jaki śliczny domek! Czy można? Wytarłam kopytka i wyglądam przez okienko.
+namiot: Namiot! Zmieści się całe nasze stado, czyli ty i ja. Zapraszam do środka.
+podest: Kładeczka! Wskoczyłam, dzyń! Mogę tu chwilę posiedzieć? Nie będę brykać.
+schody: Schody jak ścieżka na halę. Wchodzę, a dzwonek liczy za mnie stopnie.
+lozko: Łóżeczko! Dziękuję. Liczę: jedna owca w pościeli… i już śpię. Mee…
+krzeslo: Krzesełko dla mnie? Naprawdę? Siadam na brzeżku, żeby nie pognieść.
+chmura: Chmurka! Ciociu, to ty? Położę się obok, będzie nam miękko.
+jablko: Jabłuszko! Połowę zostawię dla ciebie. Ojej… Przepraszam, niechcący zjadłam.
+marchewka: Marcheweczka! Pięknie dziękuję. Chrupię cichutko, żeby nikogo nie obudzić.
+ryba: Rybko, przepraszam! Owieczki nie jedzą rybek. Skubnę tylko kreseczki, dobrze?
+kosc: Kosteczka? To nie dla owieczki, ale nie chcę robić przykrości. Zjem samą kredkę.
+lody: Lody! Zimne jak szron na trawie. Czy wypada lizać w towarzystwie? Mee!
+tort: Tort! Zaśpiewam „sto lat”, ukłonię się i dopiero wtedy poproszę o kawałek.
+grzyb: Grzybek! Mama mówiła, żeby nieznanych nie ruszać. Ale narysowany chyba można?
+pilka: Piłeczka! Zaganiam ją do zagrody, a ona ucieka. Zupełnie jak małe jagnię.
+balon: Balonik! Dotknęłam i odfrunął. Pozdrów prababcię, ona też tak latała!
+slonce: Słoneczko! Suszę loczki, jeden po drugim. Czy tobie też jest cieplutko?
+ksiezyc: Księżyc pasie gwiazdki na niebie. Mee… ziewam, przepraszam, już zasłaniam buzię.
+serce: Serduszko! Czy to na pewno dla mnie? Wzruszyły mi się wszystkie loczki.
+gwiazda: Gwiazdka! Moje życzenie: niech nikt ze stada się nie zgubi. Ty też nie.
+kwiatek: Kwiatuszek! Tylko powącham, słowo owieczki. Zjem najwyżej wzrokiem.
+drzewo: Dzień dobry, panie drzewo. Czy mogę posiedzieć w pana cieniu? Dziękuję, dzyń.
+choinka: Choineczka! Dzwonek gra, kopytka tańczą, a loczki udają śnieg. Mee!
+balwan: Bałwanek! Taki okrąglutki, myślałam, że kuzyn. Skaczę z radości, dzyń, dzyń!
+buzka: Jaka miła buzia! Odpowiadam takim samym uśmiechem. Czy wyszedł dość ładnie?
+ludzik: Dzień dobry! Ojej, to przecież ty! Ukłonię się i tobie, i rysunkowi.
+kotek: Dzień dobry, kotku. Nie przeszkadzam? Ja też noszę dzwoneczek, posłuchaj.
+prezent: Prezent! Nie ruszam, tylko patrzę. Czy mogłabym rozwiązać chociaż kokardkę?
+auto: Autko! Jadę powolutku i wszystkim ustępuję. Zamiast klaksonu robię dzyń.
+duch: Mee! Duch! Przepraszam, że uciekam, to nic osobistego!
+parasol: Parasolka! Wełna okropnie długo schnie, więc schowam się pod spód. Dziękuję!
+spirala: Ta spirala zwija się jak mój loczek! Im dłużej patrzę, tym bardziej mi… mee…
+strzalka: Strzałka! Stado idzie tam? To ja też, żeby nie zostać z tyłu! Dzyń!
+blyskawica: Błyskawica! Chowam głowę w wełnę. Czy możesz potrzymać mnie za kopytko?
+[rysuje]
+Nie przeszkadzam, tylko patrzę zza loczka. Jaka równa ta kreska!
+Czy to będzie łączka? A może płotek? Poczekam cichutko.
+[nie_wiem]
+Przepraszam bardzo, nie poznaję. Czy powinnam się temu ukłonić?
+Bardzo ładne! A czy można zapytać, co to właściwie jest? Mee?
+Może to owca zaraz po strzyżeniu? Proszę się nie gniewać, tylko zgaduję.
+[zmazane]
+Ojej, rysunek zniknął. Nawet nie zdążyłam się pożegnać.
+[uwieziony]
+Ojej, zagroda bez furtki. Przepraszam, czy to na długo?
+Mee… Kreska dookoła, a moje stado po drugiej stronie. Stado, czyli ty.
+Obeszłam kółko trzy razy, bardzo grzecznie. Wyjście się nie odezwało.
+[prosi]
+Przepraszam za kłopot… Czy młotek mógłby puknąć w tę kreskę? Leciutko.
+Gdyby gumka miała wolną chwilkę, to ja tu sobie cichutko stoję. Dzyń.
+[wolny]
+Dziękuję, dziękuję, dziękuję! Raz od loczków, raz od dzwonka i raz ode mnie.
+Furtka się znalazła! Już biegnę do stada, czyli prosto do ciebie. Dzyń!
+[sam_wyszedl]
+Przepraszam, nie chciałam się narzucać, więc po cichu wyszłam górą.
+[zepsute]
+Ojej, rozsypało się. Czy mam pozbierać kreseczki do koszyka?
+Mee! Jaki huk! Schowałam się we własnej wełnie. Czy już po wszystkim?
+[mlotek]
+Przepraszam, ale nie jestem gwoździkiem! Młotek i tak ugrzązł w loczkach.
+[sciana]
+Płotek z kreseczki! Kto liczy owce do snu, proszę: jedna. Hop na górę!

@@ -1,0 +1,73 @@
+[rysunek]
+domek: Domek… na pewno jest w nim gdzie spać. Wejdę sprawdzić, na jakieś dwanaście godzin.
+namiot: Namiot… czyli sypialnia na wynos. Wszedłem i wyglądam. Jednym okiem.
+podest: O, półka… jak gałąź, tylko prosta. Wskoczyłem. Wystarczy sportu na ten miesiąc.
+schody: Nie lubię schodów… ale wszedłem na sam szczyt. Proszę to zapisać w kronice.
+lozko: Łóżko… nareszcie ktoś narysował coś z myślą o mnie. Dobranoc, do… poniedziałku… zzz.
+krzeslo: Krzesło… to taki pieniek z oparciem. Siadam, bo stanie jest przereklamowane.
+chmura: Leżę na chmurce… miękka jak drzemka. Proszę dziś nie odkurzać nieba.
+jablko: Jabłko? Nie rośnie na eukaliptusie, więc zjem same kreski. Za to powolutku…
+marchewka: Marchewka… jaki dziwny listek. Skubnę kredkę, tylko nie mów mojej gałęzi.
+ryba: Ryba to nie liść… choć ogon ma trochę listkowy. Zjem ołówek i wracam ziewać.
+kosc: Prawdziwą kość żułbym rok… Na szczęście narysowana schodzi jak opłatek.
+lody: Brr, lody… Liżę same kreski, bo od zimna mógłbym się jeszcze obudzić.
+tort: Tort i ani piętra z eukaliptusa? Trudno… zjem rysunek, świeczki zdmuchnę jutro.
+grzyb: Grzybek spod drzewa… czyli sąsiad z parteru. Nadgryzam tylko kredkę, bez obaw.
+pilka: Pchnąłem piłkę i się toczy… Nie będę jej gonił, mam swoją godność i senność.
+balon: Stuknąłem balon i odleciał… bez żadnego wspinania. Zazdroszczę mu tej wygody.
+slonce: Słoneczko… przygrzej mi brzuszek, a dalej już sobie poradzę. Z zaśnięciem.
+ksiezyc: Księżyc… no to aaach… oficjalnie pora spać. Nieoficjalnie trwa od rana.
+serce: Serduszko… chyba się rozkleiłem. Przytulę je mocno, jak swój pień.
+gwiazda: Gwiazdko… życzę sobie, żeby doba miała trzydzieści godzin. Na spanie.
+kwiatek: Wącham kwiatek… ładny. Nie jest eukaliptusem, ale widać, że się stara.
+drzewo: Drzewo! Siadam pod nim, bo przed wspinaczką muszę się najpierw zdrzemnąć.
+choinka: Przy choince nawet ja zatańczę… Bujam się w lewo… w prawo będzie po świętach.
+balwan: Bałwan… cały dzień stoi i nikt go nie budzi. Z wrażenia aż podskoczyłem… oj, kolana.
+buzka: Buźka się uśmiecha… ja też, już od jakiegoś czasu. Tylko pod futrem nie widać.
+ludzik: Ludzik… to ty, prawda? Poznałem po tym, że nie śpisz. Cześć…
+kotek: Kotek… podobno śpisz tylko szesnaście godzin. Witaj, początkujący kolego.
+prezent: Prezent… oby poduszka. Rozwiązałbym wstążkę, ale akurat ziewam.
+auto: Auto… brum… brum… Dobrze, że narysowane, bo zasypiam za kierownicą.
+duch: Duch?! Uciekłem tak szybko, że połowa mnie jeszcze śpi na miejscu.
+parasol: Pod parasolem ciemno, sucho i cicho… Udajmy, że pada do poniedziałku.
+spirala: Spirala… kręci się… kręci… i głowa mi opada. To kołysanka dla oczu.
+strzalka: Mam biec za strzałką? Dobrze… biegnę… tak wygląda mój bieg, proszę się nie śmiać.
+blyskawica: Błyskawica! Skuliłem się w kłębek… a skoro już leżę, to może zostanę…
+
+[rysuje]
+Rysuj, rysuj… Kreska szura tak miło, że oczy mi się kleją.
+Coś tam powstaje… nie zdradzaj mi… doczekam do końca… chyba.
+
+[nie_wiem]
+Hmm… eukaliptus? Nie? To skończyły mi się pomysły na ten tydzień.
+Patrzę na to jednym okiem i nie wiem. Drugim też nie wiem. Co to?
+Czy to poduszka? Powiedz, że poduszka… Bardzo liczę na poduszkę.
+
+[zmazane]
+Rysunek zniknął… czyli chyba mi się śnił. Śpię więc dalej, może wróci.
+
+[uwieziony]
+O nie… jestem w pułapce. Zaraz zacznę panikować… tylko się zdrzemnę.
+Żeby stąd uciec, trzeba by najpierw wstać… Sytuacja bez wyjścia. Dosłownie.
+Zamknięty w kółku… i nawet gałęzi tu nikt nie dorysował. Skandal… ziew.
+
+[prosi]
+Może młotkiem… raz a dobrze? Tylko stukaj cicho, bo tu się śpi.
+Gumka wystarczy… delikatnie, jak po uszku. Ja poczekam na leżąco.
+
+[wolny]
+Wolność… dziękuję. Uczczę ją dwudziestogodzinnym odpoczynkiem.
+O, można wyjść… Przytuliłbym cię, ale musisz podejść bliżej. Dziękuję.
+
+[sam_wyszedl]
+Czekałem tak długo, że aż się wyspałem… i wyszedłem górą. Sam się sobie dziwię.
+
+[zepsute]
+Łup! I po rysunku… Czy młotki nie mają jakiejś ciszy nocnej? Dziennej też?
+Rozbity… A był taki cichy i nikomu nie świecił w oczy. Dobry sąsiad.
+
+[mlotek]
+Stuk w głowę? Ten budzik nie działa… Proszę spróbować w przyszłym roku.
+
+[sciana]
+Kreska na drodze… obejść za daleko. Wdrapię się, choć to żaden eukaliptus.

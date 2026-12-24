@@ -1,0 +1,63 @@
+[rysunek]
+domek: Cóż za rezydencja! Zwiedzam domek od środka i kłaniam się z okna.
+namiot: Namiot? Na biwak we fraku? Niech będzie, ale śpiwór poproszę wyprasowany.
+podest: Elegancka półka lodowa. Hop! Proszę wybaczyć podskok, już siedzę godnie.
+schody: Schody jak w operze! Stopnie wysokie, nóżki krótkie, lecz wszedłem z klasą.
+lozko: Łóżko? Zwykle śpię na stojąco, lecz dla tej poduszki zrobię wyjątek. Dobranoc.
+krzeslo: Krzesło! Pozwolą państwo, że usiądę. Poły fraka na boki i gotowe.
+chmura: Chmura! Babcia mówiła, że pingwin tu nie trafi. Leżę i piszę do niej list.
+jablko: Jabłko? W mojej spiżarni nie bywa. Z grzeczności skosztuję samych kresek.
+marchewka: Marchewka? Widuję je tylko na twarzach bałwanów. Degustuję sam kontur.
+ryba: Ryba! Śledź w sosie kredkowym! Muszka poprawiona, można podawać.
+kosc: Kość? Kelner, to zamówienie psa! No dobrze, przekąszę sam szkic.
+lody: Lody! Nareszcie coś w temperaturze pokojowej. Mojego pokoju.
+tort: Tort! Najpierw wygłoszę mowę… albo zjem, bo krem nie lubi długich mów.
+grzyb: Grzyb! W towarzystwie kapelusz się zdejmuje, więc pozwolę sobie go zjeść.
+pilka: Piłka! Największy kamyk, jaki widziałem. Toczę go dla ciebie, proszę przyjąć.
+balon: Balon! Musnąłem go płetwą, a on wzbił się w górę. Przyznaję, zazdroszczę.
+slonce: Słońce! Rozpinam frak o jeden guzik. Tylko na chwilę, proszę nie patrzeć.
+ksiezyc: Księżyc! Jaka taktowna lampa. Ziewam w płetwę i życzę dobrej nocy.
+serce: Serce! Proszę o chusteczkę. Nie płaczę, to tylko topnieje kra.
+gwiazda: Gwiazda! Życzenia dżentelmen nie zdradza. Powiem tylko, że pływa i jest śledziem.
+kwiatek: Kwiatek! Cudowna woń. Wpiąłbym go do klapy, gdyby frak nie był wrośnięty.
+drzewo: Drzewo! U nas ich nie ma, więc się przedstawiłem. Pozwoliło usiąść w cieniu.
+choinka: Choinka! Nareszcie bal! Płetwa w bok, obrót, ukłon i jeszcze raz!
+balwan: Bałwan! Rodak! Podskakuję z radości, choć frak tego nie pochwala.
+buzka: Cóż za urocza buźka! Odwzajemniam uśmiech, na ile pozwala dziób.
+ludzik: Twój portret! Wierny jak spod pędzla nadwornego malarza. Moje uszanowanie!
+kotek: Szanowny kocie, bardzo mi miło. Uprzedzam tylko, że śledzie są policzone.
+prezent: Prezent? Dla mnie? Nie wypada rozrywać papieru… A może tylko jeden róg?
+auto: Limuzyna! Wsiadam do auta, frak też się zmieścił. Do opery proszę, brum!
+duch: Duch! I to bez zaproszenia! Wycofuję się ślizgiem, z całym szacunkiem!
+parasol: Parasol! Dżentelmen zawsze ma miejsce dla drugiej osoby. Zapraszam pod spód.
+spirala: Przy tej spirali walc to spacerek. Muszka mi się kręci… Kto przesuwa salę balową?
+strzalka: Strzałka! Państwo wybaczą, spieszę się. Drepczę najszybciej, jak wypada!
+blyskawica: Błyskawica! Proszę natychmiast zgasić niebo! Kulę się we fraku po sam dziób!
+[rysuje]
+Obserwuję z zachwytem, płetwy za plecami, jak na wernisażu.
+Cóż to powstaje? Nie pytam, dżentelmen czeka na odsłonięcie obrazu.
+[nie_wiem]
+Ekhm. Dzieło wybitne, lecz przyznaję: nie wiem, co przedstawia.
+Czy to śledź w kąpieli? Nie? Proszę o podpowiedź, byle dyskretnie.
+Przechylam głowę jak znawca. Znawca nic nie rozumie. Co to jest?
+[zmazane]
+Rysunek zdjęto z wystawy? Nie zdążyłem wpisać się do księgi gości.
+[uwieziony]
+Proszę państwa, ktoś otoczył mnie kreską. Na balu to nie uchodzi.
+Szukam drzwi, portiera i dzwonka. Jest sama kreska. Osobliwy hotel.
+Kółko gustowne, przyznaję, lecz wyjścia nie przewidziano. Ekhm!
+[prosi]
+Czy młotek mógłby poprosić tę kreskę do tańca? Raz, a stanowczo.
+Drobna przysługa: gumką, o tu, na wysokości muszki. Będę zobowiązany.
+[wolny]
+Moja najgłębsza wdzięczność! Przyjmij kamyk, najładniejszy z kolekcji.
+Znów na salonach! Kłaniam się w podzięce tak nisko, że muszka dotyka lodu.
+[sam_wyszedl]
+Nie doczekawszy się lokaja, pozwoliłem sobie wyjść górą. W pełnym fraku.
+[zepsute]
+Obraz potłuczony! Wezwę kustosza, miotłę i mrożoną herbatę na nerwy.
+Cóż za hałas w galerii! Ten młotek najwyraźniej nie dostał zaproszenia.
+[mlotek]
+Wypraszam sobie! Do dżentelmena się puka, owszem, ale do drzwi!
+[sciana]
+Próg na środku salonu? Unoszę poły fraka i wstępuję na kreskę.

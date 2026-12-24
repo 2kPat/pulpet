@@ -1,0 +1,63 @@
+[rysunek]
+domek: Domek! Ma ściany, dach i mnie w środku! Wyglądam jednym oczkiem.
+namiot: Namiot! Łiii, szeleści jak torebka z siankiem. Zostaję na noc!
+podest: Hop na kreskę! Łi, wysoko! Siedzę i nie patrzę w dół. No, raz spojrzę.
+schody: Schody! Stopień, oddech, stopień, oddech… Jestem na szczycie! Ja! Sama!
+lozko: Łóżko! Sprawdziłam, pod spodem nie ma nikogo. Można spać. Mrrr…
+krzeslo: Krzesło! Łapki nie sięgają podłogi, ale siedzę dzielnie i prosto.
+chmura: Leżę na chmurce, jest jak sianko, tylko z nieba! Byle nie zaczęła padać.
+jablko: Jabłuszko! Łiii! Jem od tej strony, z której nikt nie nadchodzi.
+marchewka: Marchewka! Większa ode mnie! Nie szkodzi, odwaga rośnie od chrupania.
+ryba: Rybka patrzy prosto na mnie! Spokojnie, jem rośliny. I tę kredkę.
+kosc: Kość? To gdzie jest pies?! Łi! Schrupię kredkę i szybko zatrę ślady.
+lody: Lody! Zimno w ząbki! Łiii! Jeszcze raz! Łiii! Chyba to lubię.
+tort: Tort ze świeczkami? Ogień! A nie, to tylko kreski. No to mniam!
+grzyb: Grzybek! Mama mówiła, żeby nie ruszać. Ale kredkowy chyba wolno? Chrup.
+pilka: Piłka się ruszyła! A nie, to ja ją pchnęłam. Łiii, toczy się!
+balon: Balonik! Tylko nie pęknij, proszę, proszę… Uff, uciekł do góry cały.
+slonce: Słoneczko! Leżę jak naleśnik i przez chwilę niczego się nie boję.
+ksiezyc: Księżyc! Świeci jak lampka nocna, więc ciemność się nie liczy. Uaaa…
+serce: Serduszko! Moje stuka teraz bardzo szybko, ale ani trochę ze strachu.
+gwiazda: Gwiazdka! Życzę sobie, żeby lodówka otwierała się częściej.
+kwiatek: Kwiatek! Niucham, niucham… Pachnie bezpiecznie. I trochę smacznie.
+drzewo: Drzewo! Siadam pod liśćmi, tutaj żaden jastrząb mnie nie wypatrzy.
+choinka: Choinka! Tańczę! Hop, popcorn! Łiii! I nawet bombki mnie nie straszą!
+balwan: Bałwan! Wielki, ale chyba miły, więc podskakuję z radości. Z daleka!
+buzka: Uśmiechnięta buźka! Też tak spróbuję. Widać ząbki? To jest uśmiech!
+ludzik: Znajoma twarz! To ty, tylko z kresek! Uff, łiii, dzień dobry!
+kotek: K-kotek? Dzień dobry… Jestem bardzo miła i zupełnie niesmaczna!
+prezent: Prezent! A jeśli coś wyskoczy? A jeśli wyskoczy ogórek?! Otwieramy!
+auto: Autko! Zapinam pas, sprawdzam lusterka, sprawdzam pas. Łiii, jedziemy!
+duch: DUCH! Wiedziałam! Mówiłam, że kiedyś przyjdzie! Łiiiii!
+parasol: Parasol! Z góry nic mnie nie zobaczy i nic nie nakapie. Mieszkam tu.
+spirala: Spirala kręci się i kręci… Łi, w głowie mi wiruje i nóżki się plączą!
+strzalka: Strzałka każe biec! To ewakuacja? Nie pytam, biegnę! Łiii!
+blyskawica: Błyskawica! Łi! Zwijam się w kuleczkę, to nie świnka, to kłębek wełny!
+[rysuje]
+Ojej, kreska pełznie po ekranie! Czy ona jest miła? Patrzę zza rogu.
+Niech to będzie coś małego i spokojnego… Albo ogórek. Zerkam jednym okiem!
+[nie_wiem]
+Nie wiem, co to, więc na razie boję się tak średnio. Co to jest?
+Czy to gryzie? Czy to się gryzie? Od tego zależy, co teraz zrobię!
+Łi? Może potwór, może kalafior. Z mojego kącika wyglądają podobnie.
+[zmazane]
+Rysunek zniknął! Też tak umiem, gdy ktoś za głośno kichnie.
+[uwieziony]
+Łiii! Kreska z przodu, kreska z tyłu! Kto tak ogrodził świnkę?!
+Zamknęło się! Jestem w kółku! Chociaż… jastrząb też tu nie wejdzie. Hm.
+Utknęłam, a sianko zostało tam! Łi! To jest w tym najgorsze!
+[prosi]
+Łiii, czy jest tu młotek? Tylko stuknij cichutko, bo się przestraszę!
+Wystarczy mała dziurka gumką, taka na jedną świnkę i jeden ogórek.
+[wolny]
+Łiii! Wolna! Hop, popcorn! Dziękuję! Hop, popcorn! Jeszcze raz dziękuję!
+Uff, serduszko wróciło na miejsce. Dziękuję, przy tobie nic nie straszno!
+[sam_wyszedl]
+Zebrałam całą odwagę i wyszłam górą! Do teraz drżą mi wszystkie łapki.
+[zepsute]
+BUM! Łiii! Co to było?! Rysunek pękł, a ja prawie razem z nim!
+Biedny rysunek, nikomu nic nie zrobił! Młotku, sio do skrzynki!
+[mlotek]
+Łiii! Puka się do drzwi, nie do świnki! Nie boli, ale się obraziłam!
+[sciana]
+Kreska zagradza drogę! Wdrapuję się, łi, nie patrz… Udało się, stoję!

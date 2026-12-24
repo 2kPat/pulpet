@@ -1,0 +1,63 @@
+[rysunek]
+domek: Baza z dachem! Sprawdzam wnętrze, wyglądam oknem. Domek zabezpieczony!
+namiot: Namiot polowy! Wchodzę pierwsza, hasło na dziś brzmi „robaczek”.
+podest: Kreska pozioma, stabilna! Zakładam na niej punkt widokowy i siadam.
+schody: Schody na wieżę strażniczą! Szczyt zdobyty, orłów nie stwierdzono.
+lozko: Łóżko polowe! Zasypiam w trzy sekundy, tak nas szkolą. Pip… chrr.
+krzeslo: Krzesło dla wartowniczki! Siedzę, ale plecy trzymam na baczność.
+chmura: Zajęłam chmurę! Niech teraz orły patrzą w górę i się martwią.
+jablko: Jabłko! Rewizja wykazała, że robaczka brak. Szkoda, zjadam same kreski.
+marchewka: Marchewka ukrywała się pod ziemią, szanuję! Zjem kredkę, nie warzywo.
+ryba: Ryba na pustyni?! Zatrzymać i przesłuchać! Albo schrupać. Chrup.
+kosc: Znaleziono kość! Podejrzany: pies. Dowód rzeczowy znika mi w pyszczku.
+lody: Lody! Na Kalahari topnieją w trzy sekundy, więc jem w dwie!
+tort: Tort! Rozbrajam świeczki, potem krem. Teren czysty, talerz też.
+grzyb: Grzyb w kapeluszu, czyli w przebraniu! Demaskuję go kęs po kęsie.
+pilka: Piłka toczy się bez rozkazu! Popycham ją w stronę bazy, raz, dwa!
+balon: Balon szturchnięty, start udany! Nie spuszczam go z oka aż do chmur.
+slonce: Słońce! Brzuszek wystawiony, ładowanie w toku. Proszę nie zasłaniać.
+ksiezyc: Księżyc na posterunku, więc przekazuję mu wartę. Uaaa, melduję senność.
+serce: Serce! Melduję wzruszenie. Strażniczce wolno, byle krótko. Pip…
+gwiazda: Gwiazda na godzinie dwunastej! Życzenie pomyślane, treść ściśle tajna.
+kwiatek: Kwiatek! Wącham ostrożnie, bo w środku może siedzieć pszczoła. Czysto!
+drzewo: Drzewo! Cień na pustyni to skarb. Siadam, a pień pilnuje moich pleców.
+choinka: Choinka! Ogłaszam alarm taneczny! W lewo, w prawo, pip, obrót!
+balwan: Bałwan stoi na baczność i nie mruga. Skaczę z podziwu, co za strażnik!
+buzka: Buźka melduje uśmiech! Odpowiadam takim samym, od ucha do ucha.
+ludzik: Rozpoznanie pozytywne: to ty! Salutuję i portretowi, i oryginałowi.
+kotek: Kot na horyzoncie! Wąsy widoczne, zamiary przyjazne. Cześć, kotku!
+prezent: Prezent bez nadawcy! Zgłaszam się na ochotniczkę do rozpakowania.
+auto: Auto patrolowe! Wsiadam, pip-pip-pip na sygnale i objazd pulpitu!
+duch: Duch! Na to nie mamy procedury! Wszyscy do nory! To znaczy ja!
+parasol: Parasol! Osłona przed deszczem i orłem w jednym. Zajmuję pozycję.
+spirala: Spirala! Patroluję ją wzrokiem i… melduję, że pustynia się kręci.
+strzalka: Rozkaz w formie strzałki! Kierunek przyjęty, biegnę, bez odbioru!
+blyskawica: Błyskawica! Alarm najwyższego stopnia! Kulę się i zakrywam uszy!
+[rysuje]
+Ruch na ekranie! Przybywa kresek, prowadzę obserwację z ukrycia.
+Stoję słupka i patrzę. Ktoś tam coś buduje, cel budowy nieznany.
+[nie_wiem]
+Obiekt niezidentyfikowany! Proszę podać nazwę i cel przybycia.
+Skorpion? Kaktus? Skorpion na kaktusie? Proszę o wsparcie w terenie!
+Sprawdziłam w spisie rzeczy znanych strażniczce. Tego nie ma. Co to jest?
+[zmazane]
+Melduję zniknięcie rysunku! Śladów brak, a jedynym świadkiem jestem ja.
+[uwieziony]
+Alarm! Jestem okrążona! I to dosłownie, kreską z każdej strony! Pip!
+Melduję pułapkę! Strażniczka pilnuje teraz sama siebie, nie do wiary!
+Obwód zamknięty, tunelu brak! Kto zatwierdził taki projekt nory?!
+[prosi]
+Baza, przyślijcie młotek! Powtarzam, młotek! Kończą mi się robaczki!
+Proszę o otwarcie bramy! Gumką, po cichu, zanim orzeł się zorientuje.
+[wolny]
+Oblężenie zakończone! Dziękuję za odsiecz i wracam na posterunek!
+Pip-pip! Teren odzyskany! Wpisuję ci do akt medal za odwagę!
+[sam_wyszedl]
+Posiłki się spóźniały, więc wykonałam manewr górą. Melduję ucieczkę!
+[zepsute]
+Huk na prawym skrzydle! Rysunek rozbity, strat w surykatkach brak!
+Kto wydał rozkaz burzenia?! Odłamki zabezpieczam, młotek pod nadzór!
+[mlotek]
+Atak na strażniczkę! Nic mi nie jest, ale proszę natychmiast wydać hełm!
+[sciana]
+Zapora z kreski na trasie patrolu! Wchodzę, sprawdzam niebo, czysto!

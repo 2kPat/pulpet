@@ -1,0 +1,73 @@
+[rysunek]
+domek: Domek! Wchodzę na odbiór. Wyglądam z okna: widok zgodny z projektem.
+namiot: Namiot, czyli dom dla tych, co się spieszą. No, na jedną noc wytrzyma.
+podest: Podest! Skoczyłem, usiadłem, nie ugiął się. Mogę podbić papiery.
+schody: Schody! Stopnie równe, nic nie skrzypi. Tylko na górze brakuje poręczy.
+lozko: Łóżko! Fajrant przyszedł sam. Kładę się i proszę nie wiercić za ścianą.
+krzeslo: Krzesło! Cztery nogi i żadna nieobgryziona. Siadam, zanim to się zmieni.
+chmura: Chmura! Kto stawia takie rzeczy bez fundamentów? Leżę i podziwiam odwagę.
+jablko: Jabłko! Podgryzam dookoła, jak pień. Odsunąć się, zaraz poleci!
+marchewka: Marchewka! Najpierw ją zastrugam, potem zjem wióry. Zero odpadów.
+ryba: Ryba? Wszyscy myślą, że bobry jedzą ryby. My jemy korę! Zgryzę same kreski.
+kosc: Kość! To zamówienie dla psa, pomylono adres. Zgryzę sam obrys, dla porządku.
+lody: Lody, a gdzie patyczek? Najlepszą część pominięto! Trudno, zgryzam rysunek.
+tort: Tort! Warstwy równe, zaprawa słodka. Rozbieram go kreska po kresce.
+grzyb: Grzyb na budowie?! Niedopuszczalne! Usuwam zębami, do ostatniej kreski.
+pilka: Piłka! Ani jednej prostej ściany, kto to podpisał? Pcham, niech się toczy!
+balon: Balon! Szturchnąłem, czy dobrze zamocowany. Nie był.
+slonce: Słońce! Najlepsza suszarnia do desek. Kładę się, też trochę przeschnę.
+ksiezyc: Księżyc! Oświetlenie na nocną zmianę. Ziewam, ale tylko służbowo.
+serce: Serce… Tego nie było w kosztorysie. Zaraz, to tylko trocina w oku.
+gwiazda: Gwiazda! Życzę sobie prostych desek i suchej piwnicy. Więcej nie trzeba.
+kwiatek: Kwiatek! Wącham. No, teraz to jest wykończenie pod klucz.
+drzewo: Drzewo! Siedzę w cieniu i trzymam zęby przy sobie. Wiele mnie to kosztuje.
+choinka: Choinka! Tańczę, klap ogonem! Nie nadgryzę, słowo bobra. Do Trzech Króli.
+balwan: Bałwan! Kula na kuli i ani jednego gwoździa! Aż podskakuję z podziwu!
+buzka: Buźka zadowolona, czyli odbiór bez uwag. Szczerzę się tak samo, na pomarańczowo.
+ludzik: Dzień bobry, to przecież ty! Portret podobny, tylko kasku brakuje.
+kotek: Dzień bobry, kotku! Szukamy kogoś od myszy, na pół etatu. Zainteresowany?
+prezent: Prezent! Karton solidny, zawartość nieznana. Mam czym otworzyć, dajcie znak!
+auto: Auto! Siadam za kółkiem i jadę po materiał. Brum! Kto zamawiał patyki?
+duch: Duch na budowie! Uciekam! Przechodzi przez ściany, które sam stawiałem!
+parasol: Parasol! Tymczasowe zadaszenie, przyjmuję. Czekam pod nim, aż położą papę.
+spirala: Spirala! Wiór prosto spod struga. Patrzę i poziomica w głowie mi wariuje.
+strzalka: Strzałka! Objazd w tamtą stronę? Biegnę, klapię ogonem i nie dyskutuję.
+blyskawica: Błyskawica! Kulę się! Kto tu odpowiada za elektrykę?!
+
+[rysuje]
+O, powstaje projekt. Stoję z boku i nie pouczam. No, może odrobinę.
+Kreska pewna, ręka fachowa. Co to będzie, most czy stodoła?
+
+[nie_wiem]
+Oglądam ten plan z każdej strony i nic. Gdzie tu jest góra?
+Robota solidna, tylko co to jest? Muszę coś wpisać w papiery.
+Pół mostu, pół czajnika? Takiego zlecenia jeszcze nie miałem.
+
+[zmazane]
+Wytarte do czysta! Plac posprzątany, można stawiać nowy rysunek.
+
+[uwieziony]
+Zamurowali mnie! Ściana równa, szczelna, tylko o drzwiach zapomnieli.
+O nie, pułapka! Takiej solidnej sam bym nie postawił. No, postawiłbym.
+Obszedłem dookoła: zero drzwi, zero okien. Kto to odbierał?
+
+[prosi]
+Młotek w dłoń i puk w tę ścianę! Ja pokieruję robotą od środka.
+Gumka też ujdzie. Byle przed fajrantem, bo tama czeka.
+
+[wolny]
+Przebite! Czysta robota! Dziękuję, wystawię najlepsze referencje.
+Wolny bóbr! Klap, klap ogonem! Stawiam gałązkę całej ekipie.
+
+[sam_wyszedl]
+Ekipa nie dojechała, więc wyszedłem górą. Bez drabiny, nie polecam.
+
+[zepsute]
+Kto zlecił rozbiórkę?! Ten rysunek był w dobrym stanie technicznym!
+Rozbite na drobno. Gruz segregujemy: kreski proste tu, krzywe tam.
+
+[mlotek]
+Ej, to kask, nie gwóźdź! Stukamy w deski, nie w majstra!
+
+[sciana]
+Ścianka na środku drogi? Włażę, przy okazji sprawdzę poziom.

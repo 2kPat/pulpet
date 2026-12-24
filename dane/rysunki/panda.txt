@@ -1,0 +1,63 @@
+[rysunek]
+domek: Domek! Wturlałam się do środka. Z okna popatrzę, jak inni pracują.
+namiot: Namiot… Biwak to drzemka na świeżym powietrzu, tylko z dachem. Popieram.
+podest: Kreska do siedzenia. Wskoczyłam na nią i to był mój sport na ten tydzień.
+schody: Schody? Kto to wymyślił… Stopień, przerwa, stopień, przerwa. Uff, szczyt!
+lozko: Łóżko! Najpiękniejszy rysunek w historii sztuki. Dobranoc.
+krzeslo: Krzesło! Nareszcie ktoś rozumie moje potrzeby. Siadam i nie wstaję.
+chmura: Chmura! Ona płynie, a ja tylko leżę. Idealny środek transportu.
+jablko: Jabłuszko! Samo się przyturlało, żebym nie musiała wstawać. Co za takt.
+marchewka: Marchewka, czyli bambus, który rósł w złą stronę. Chrupie przyzwoicie.
+ryba: Rybka? Nie znam się na rybach. Za to kreski chrupią jak młode pędy.
+kosc: Kość? Twarda i bez listków. Zjem kredkę, bo już się przy niej rozsiadłam.
+lody: Lody! Deser, którego nie trzeba gryźć. Ktoś pomyślał o zmęczonych.
+tort: Tort bambusowy? Nie? Trudno, poświęcę się. Proszę tylko podsunąć bliżej.
+grzyb: Grzybek! Siedzi, nic nie robi i ma kapelusz. Podziwiam go gryz po gryzie.
+pilka: Piłka! Popchnęłam ją pupą. Tocz się, kochana, ja tu poczekam.
+balon: Balonik! Pac łapką i poleciał. Nawet on ma dziś więcej energii niż ja.
+slonce: Słońce! Białe łatki się opalają, czarne się grzeją. Ja tylko pilnuję.
+ksiezyc: Księżyc! Uaaach… Czyli wszystkie dzisiejsze drzemki były tylko próbą.
+serce: Serduszko… Mmm. Ciepło jak po trzecim śniadaniu, tylko trochę wyżej.
+gwiazda: Gwiazdka! Życzę sobie, żeby bambus przychodził sam. I pukał cicho.
+kwiatek: Kwiatek! Wącham na siedząco, polecam. Z łodyżką bambusa byłby bukiet.
+drzewo: Drzewo! Cień już rozłożony, wystarczy usiąść. Wspinaczka innym razem.
+choinka: Choinka! Tańczę na siedząco, same łapki. Przy refrenie może wstanę.
+balwan: Bałwan! Okrągły i nigdzie się nie spieszy. Aż podskoczyłam! Raz.
+buzka: Buźka! Uśmiecham się tak samo. To jedyne ćwiczenie, które robię codziennie.
+ludzik: To ty! Cześć! Narysuj się jeszcze na leżąco, będzie nam się lepiej gadało.
+kotek: Dzień dobry, kotku. Szesnaście godzin snu na dobę? Szanuję, kolego po fachu.
+prezent: Prezent! Rozpakuję po drzemce. Chyba że szeleści… Bambus zawsze szeleści!
+auto: Auto! Jeździ się na siedząco? Od razu tak mówcie! Brum, mmm.
+duch: Duch! Uciekam turlaniem, bo tak najszybciej! Proszę zrobić miejsce!
+parasol: Parasol! Pada czy nie pada, jest wymówka, żeby pod nim posiedzieć.
+spirala: Spirala… Ona się kręci, a męczę się ja. W głowie też mi się turla.
+strzalka: Strzałka! Skoro trzeba, to biegnę. Za każdy metr należy mi się drugi obiad!
+blyskawica: Błyskawica! Zwijam się w kulę ogonkiem na zewnątrz. Obudź mnie po burzy!
+[rysuje]
+Ty rysujesz, ja leżę i podziwiam. Dobry podział pracy.
+Długa ta kreska. Zmęczyłam się od samego patrzenia. Co z niej będzie?
+[nie_wiem]
+Dla mnie to bambus. Wszystko jest bambusem, jeśli dobrze zmrużyć oczy.
+Myślałam nad tym całą przerwę. Dwie przerwy. Poddaję się, co to?
+Usiąść na tym, schrupać czy przytulić? Innych pytań nie mam.
+[zmazane]
+Zmazane? A ja się specjalnie podniosłam, żeby popatrzeć z bliska.
+[uwieziony]
+Zamknięto mnie w kółku. Dobra wiadomość: i tak nigdzie nie szłam.
+Kreska dookoła, a bambus po tamtej stronie. To już jest poważna sprawa.
+Zawsze chciałam mieć własny pokój. Ale z drzwiami. I z kuchnią.
+[prosi]
+Stukniesz młotkiem w kreskę? Pomogę ci, leżąc bardzo cichutko.
+Możesz zetrzeć kółko gumką. Bez pośpiechu. No, byle przed obiadem.
+[wolny]
+Wolność! Wyturlałam się i od razu odpoczywam po tych przeżyciach.
+Dziękuję! Za taki ratunek dam ci łodyżkę bambusa. Prawie całą.
+[sam_wyszedl]
+Zrobiło się nudno, więc przelazłam górą. Sportu wystarczy mi na cały tydzień.
+[zepsute]
+Trzask! Myślałam, że ktoś łamie bambus. Szkoda, to tylko rysunek.
+Rozsypał się i leży. Rozumiem ten rysunek jak nikt inny.
+[mlotek]
+Ej, kto tu wali młotkiem w pandę? Chociaż… jeszcze raz w plecki i będzie masaż.
+[sciana]
+Kreska na drodze? Obchodzić za daleko. Wejdę na nią i od razu usiądę.

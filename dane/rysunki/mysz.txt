@@ -1,0 +1,63 @@
+[rysunek]
+domek: Domek w otwartym dostępie! Wchodzę, loguję się i wyglądam okienkiem. Pip!
+namiot: Namiot! Norka w wersji przenośnej. Zasięg słaby, za to klimat świetny.
+podest: Dla ciebie to kreska, dla mnie balkon. Hop na górę i siedzę!
+schody: Schody jak wykres wzrostu! Wbiegam na sam szczyt, wyniki rekordowe. Pip!
+lozko: Łóżko na sto myszek, a kładę się tylko ja. Tryb uśpienia, pip…
+krzeslo: Krzesło! Nogi nie sięgają mi do podłogi. Ani do brzegu siedzenia. Ale siedzę!
+chmura: Nareszcie prawdziwa chmura! Wskakuję i zapisuję się w niej na zawsze.
+jablko: Jabłko większe ode mnie! Pobieram je w kawałkach, pip, chrup, pip.
+marchewka: Marchewka! Twardy dysk pełen witamin. Zgryzam sektor po sektorze.
+ryba: Ryba? To menu dla kota! Obgryzę kreski, zanim kot się zaloguje.
+kosc: Kość! Przesyłka dla psa, pomyłka w adresie. Podgryzam sam rysunek, pip.
+lody: Lody! Z zimna zawiesiły mi się ząbki. Restart i liżę dalej!
+tort: Tort! Warstwa pierwsza, druga, trzecia. A gdzie warstwa sera? Pip?
+grzyb: Grzyb! Domek z jadalnym dachem. Zaczynam od dachu, pip-chrup.
+pilka: Piłka! Toczę ją całą sobą. Kołowrotek, tylko biegnie się na zewnątrz!
+balon: Balon! Jeden klik noskiem i odleciał. Cofnij! Gdzie tu jest „cofnij”?
+slonce: Słońce! Ładuję się cała, od uszek po kabelek. Proszę nie odłączać.
+ksiezyc: Księżyc! Cały z sera i nikt go nie pilnuje? Ziew… jutro się włamię.
+serce: Serce! Pip… Przepełnienie pamięci. Mam więcej uczuć niż miejsca.
+gwiazda: Gwiazdka! Zamiast hasła wpisuję życzenie: dużo sera. Zatwierdź!
+kwiatek: Kwiatek! Stoję pod nim jak pod anteną i odbieram zapach na pięć kresek.
+drzewo: Drzewo katalogów! A nie, zwykłe. Rozsiadam się w cieniu i skubię korzonek.
+choinka: Choinka! Wszystkie lampki na jednym kabelku! Tańczę i niczego nie gryzę!
+balwan: Bałwan! Trzy kule i zero ochrony marchewki. Skaczę ze szczęścia, pip-pip!
+buzka: Buźka! Znam ją z klawiatury: dwukropek i nawias. Robię taką samą!
+ludzik: Wykryto znajomą twarz! To ty, tylko w mniejszej rozdzielczości. Pip, cześć!
+kotek: Pip?! Kot! Uff, narysowany. Dzień dobry, proszę nie wychodzić z obrazka.
+prezent: Prezent, czyli spakowany plik! Rozpakować teraz? Tak, tak i jeszcze raz tak!
+auto: Auto! Wchodzę rurą wydechową, bo mogę. Brum, pip, prędkość światłowodu!
+duch: Duch w systemie! Nie ma mnie, nie było mnie, zwiewam do norki!
+parasol: Parasol! Zapora przeciwdeszczowa włączona. Siedzę pod nią sucha, pip.
+spirala: Spirala jak kółko ładowania. Kręci się, kręci, a ładuje mi się tylko ból głowy…
+strzalka: Strzałka! Kuzynka pokazuje drogę! Pędzę za nią, oby do serowni!
+blyskawica: Błyskawica! Skok napięcia! Kulę się i wyciągam ogonek z gniazdka!
+[rysuje]
+Kuzynka sunie po biurku, a na ekranie rosną kreski! Czekam na podgląd.
+Pip, trwa wczytywanie obrazka. Liczę linie i jeszcze nic nie rozumiem.
+[nie_wiem]
+Błąd 404: nie znaleziono nazwy rysunku. Podpowiesz? Pip?
+Analizuję piksele… Wynik: ser. Zawsze wychodzi mi ser. A naprawdę?
+Nieznany format! Obwąchałam z czterech stron i nie umiem otworzyć.
+[zmazane]
+Rysunek usunięty. Sprawdziłam w koszu, tam też go nie ma. Pip.
+[uwieziony]
+Pip! Odcięto mi dostęp do reszty pulpitu! Kto tu jest administratorem?
+Kółko bez ani jednej szparki! Nawet mysz się nie wciśnie, a to już coś!
+Utknęłam w pętli! Klasyczny błąd, ktoś zapomniał dopisać wyjście.
+[prosi]
+Zgłoszenie pilne: proszę młotkiem w kreskę! Status: mysz czeka. Pip.
+Gumka usuwa zabezpieczenia szybciej niż moje ząbki. Uruchomisz ją?
+[wolny]
+Pip! Blokada zdjęta, dziękuję! Od dziś masz dostęp do mojego sera!
+Wolna! Kręcę kółko z radości. Ale takie, z którego da się wyjść!
+[sam_wyszedl]
+Przekroczono limit czekania. Znalazłam lukę u góry i już mnie tam nie ma.
+[zepsute]
+Trzask! Rysunek rozpadł się na piksele, a kopii zapasowej brak. Pip.
+Bum! Usuwanie w wersji siłowej. Obwąchałam okruszki, sera nie ma.
+[mlotek]
+Pip! Mysz się klika, a nie wbija! Proszę przeczytać instrukcję!
+[sciana]
+Zapora na trasie? Wspinam się po kresce jak po kablu. Pip, zdobyta!

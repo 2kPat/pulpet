@@ -1,0 +1,73 @@
+[rysunek]
+domek: Wchodzę do domku na brzuszku. W oknie widać głównie zęby, ale to tylko uśmiech!
+namiot: Biwak nad rzeką! Ja do namiotu, kaczuszka do śpiworka, ogon zostaje na dworze.
+podest: Kładka! Hop i siedzę. Kłoda na półce, nikt się nie połapie.
+schody: Schody na takich krótkich nóżkach? Stopień, ogon, stopień, ogon… Szczyt! Kłap!
+lozko: Łóżeczko! Zęby umyte? Umyte. Kaczuszka jest? Jest. No to… chrrr.
+krzeslo: Krzesło! Siadam prosto, jak u dentysty. Proszę się nie spieszyć, zębów jest dużo!
+chmura: Ta chmurka to kawałek rzeki, który nauczył się latać! Leżę i robię bul, bul.
+jablko: Kłap w jabłko! Owoców nie jadam, ale kredka ładnie poleruje kły.
+marchewka: Marchewka? Strasznym krokodylom nie wypada! Zjem tylko kreski i cicho sza.
+ryba: Rybka! Kłap od ogonka, kłap od głowy, a łuska utknęła w zębie numer trzydzieści.
+kosc: Nareszcie kość, czyli zajęcie dla wszystkich zębów naraz! Chrup, kłap, chrup!
+lody: Języka nie wystawię, bo przyrósł, więc lody gryzę. Same kreski, a i tak brr!
+tort: Z tortu zjadam tylko kredkę. Po kremie szczotkowałbym zęby do czwartku!
+grzyb: Krokodyl na grzybach, to dopiero widok! Kłap, i po kreskach. Koszyka nie trzeba.
+pilka: Piłka! Pcham ją samym noskiem, bo z moim uśmiechem łatwo o dziurę.
+balon: Tylko musnąłem balonik, a on frr do góry! Przecież schowałem zęby!
+slonce: Słońce! Rozkładam się jak ręcznik, paszcza szeroko, łuski na gorąco. Aaa…
+ksiezyc: Księżyc ma kształt mojego uśmiechu! Kłaaaap… przepraszam, to było ziewnięcie.
+serce: Serduszko?! Dla strasznego krokodyla? Te łzy są najprawdziwsze na świecie!
+gwiazda: Gwiazdko, poproszę szczoteczkę wielkości miotły! A dla kaczuszki koleżankę!
+kwiatek: Wącham kwiatuszek z zamkniętą paszczą, żeby się biedak nie przestraszył.
+drzewo: Drzewo, cień i ja pod spodem. Z daleka wyglądam jak gałąź, która spadła.
+choinka: Choinka! Ogon w prawo, kaczuszka w lewo, tańczymy! Kto wiesza szczoteczkę na czubku?
+balwan: Jestem zimnokrwisty, a bałwanek zimny cały! Skaczę z radości, witaj, kuzynie!
+buzka: Ta buźka robi to, co umiem najlepiej! Patrz, uśmiech taki sam, tylko zębów więcej.
+ludzik: Cześć, to ty na obrazku! Ja macham łapką, a kaczuszka kuperkiem.
+kotek: Kici, kici, narysowany kotku! Nie bój się, na drzwiach mam napis „miły”.
+prezent: Prezent! Potrząsam i słucham. Piszczy? Może w środku siedzi druga kaczuszka!
+auto: Brum, brum! Krokodyl w aucie! Ogon wystaje, więc robi za kierunkowskaz.
+duch: Duch! Aaa! Kaczuszko, trzymaj mnie! Przecież to ja miałem tu być straszny!
+parasol: Pod parasol! Wiem, mieszkam w wodzie, ale kaczuszka nie lubi, gdy kapie z góry.
+spirala: Od tej spirali widzę podwójnie! Bul… to ja mam teraz sto dwadzieścia zębów?
+strzalka: Strzałka mówi: tędy! Pewnie do rzeki! Przebieram nóżkami, aż ogon nie nadąża!
+blyskawica: Błyskawica! Szczękam zębami, a mam czym! Kulę się z kaczuszką pod brzuchem.
+
+[rysuje]
+Leżę jak kłoda i podglądam jednym okiem, co tam rysujesz. Nie zdradź mnie!
+Kaczuszka obstawia statek. Ja trzymam paszczę na kłódkę i czekam.
+
+[nie_wiem]
+Hmm, czy to ja z profilu? Nie widzę zębów, więc chyba nie. Podpowiesz?
+Kłap na próbę… Nie smakuje jak nic znajomego. Co to jest, przyznaj się!
+Naradziłem się z kaczuszką. Ona mówi „kwa”, ja mówię „nie wiem”. To co to?
+
+[zmazane]
+Chlup i rysunku nie ma! To nie ja go zjadłem, sprawdź między zębami!
+
+[uwieziony]
+O nie, pułapka! Taka zatoczka bez wody, i to z kaczuszką po drugiej stronie!
+Wszędzie kreska! Próbowałem ją ugryźć, ale ołówek ślizga się po zębach!
+Straszny krokodyl w zagrodzie! Powieś tabliczkę: karmić i przytulać!
+
+[prosi]
+Masz młotek? Stuknij w kreskę! Ja zamknę oczy i wszystkie zęby!
+Zetrzesz gumką małe wyjście? Takie na nosek, reszta się jakoś przeciśnie!
+
+[wolny]
+Kłap, kłap, hura! Wolny krokodyl! Dziękuję, masz tu mój największy uśmiech!
+Wypływam na szerokie wody! Dziękuję ja i dziękuje kaczuszka, kwa!
+
+[sam_wyszedl]
+Cierpliwość skończyła mi się jak pasta do zębów. Wdrapałem się i wyszedłem górą!
+
+[zepsute]
+Trach! Rysunek w kawałkach! To nie moje zęby, mam świadka, gumowego!
+Ojej, rozpadł się! Pozbieram kreski do paszczy, żadna nie zginie. Obiecuję!
+
+[mlotek]
+Puk, puk w łuski? Nikogo nie ma w domu! Hihi, przestań z tym młotkiem, łaskocze!
+
+[sciana]
+Ktoś postawił tamę z kreski! Wciągam na nią brzuszek, ogon dojdzie później.

@@ -1,0 +1,73 @@
+[rysunek]
+domek: Domek to taka norka na wierzchu! Kic do środka, wystawię same uszy.
+namiot: Norka, którą można zwinąć! Wchodzę do namiotu i słucham, co szeleści w krzakach.
+podest: Hyc na półeczkę! Siadam na warcie, stąd widać całą łąkę.
+schody: Kic, kic, kic po schodach! Na górze staję słupka, bo wypada się rozejrzeć.
+lozko: Łóżeczko! Flop na boczek! Jedno ucho śpi, drugie ma dyżur.
+krzeslo: Siadam grzecznie na krzesełku, ale tylne łapki trzymam gotowe do skoku.
+chmura: Chmurka z samego puchu! Leżę i czuję się jak w ogonku olbrzyma.
+jablko: Chrup, chrup, jabłuszko! Tylko pesteczki omijam, tak mnie uczyła mama.
+marchewka: Marcheweczka! Narysowana, więc wolno ją jeść nawet w zwykły wtorek! Chrup!
+ryba: Ryba? Ja jestem od zieleniny! Skubnę kreski i udam, że to pływający koperek.
+kosc: Kość? To nie rośnie na łące! Skubnę kreskę na próbę. Uff, zwykły ołówek.
+lody: Od lodów marzną siekacze! Skubię tylko kreski, chrupią prawie jak sianko.
+tort: Tort! Z koperkiem? Nie? To schrupię tylko kreski, świeczek trochę się boję.
+grzyb: Grzybek! Mama mówi: nie znasz, nie jedz. Kredkę znam, więc chrup!
+pilka: Trącam piłkę noskiem i kic za nią! Chwila… a może to ona goni mnie?
+balon: Dotknąłem balonika, a on hop do nieba! Nawet ja tak wysoko nie skaczę!
+slonce: Słoneczko! Rozkładam się jak placek, tylko uszy zostawiam w pionie.
+ksiezyc: Na księżycu podobno mieszka królik! Cześć, kuzynie! Aaach… i dobranoc.
+serce: Serduszko! Miękną mi uszy, łapki i cała reszta. Nawet nosek przestał pilnować!
+gwiazda: Gwiazdko, poproszę łąkę bez końca i koperek po same uszy!
+kwiatek: Niuch, niuch, kwiatuszek! Nie zjem go. Nie zjem. Ale jak on pachnie!
+drzewo: Pod drzewem jest cień, a między korzeniami miejsce na norkę! Siadam i planuję.
+choinka: Kic w lewo, kic w prawo, kółeczko! Choinko, twoje igły da się chrupać?
+balwan: Skaczę z obrotem, bo jest bałwanek! I ma marchewkę zamiast nosa, szczęściarz!
+buzka: Ta buźka jest wesoła, więc nic nam nie grozi! Pokazuję siekacze, to mój uśmiech.
+ludzik: Ludzik ma twoją minę, więc się nie boję! Trącam go noskiem na dzień dobry.
+kotek: Kotek! Uszy krótkie, ale wąsy porządne. Cześć! Nie gonisz królików, prawda?
+prezent: Prezent! W środku sianko? Listki? Nosek mi zaraz odleci z ciekawości!
+auto: Brum, kic, brum! Jadę autem i daję pierwszeństwo każdemu ślimakowi.
+duch: Tup! Tup! Tup! Duch na horyzoncie! Wszyscy do nory, ja pierwszy!
+parasol: Parasol jak wielki liść łopianu! Chowam najpierw uszy, bo mokną pierwsze.
+spirala: Obiegłem oczkami całą spiralę i teraz łąka się kręci! Łapki, stójcie prosto!
+strzalka: Strzałka pokazuje drogę ucieczki? Nie pytam, przed czym, już kicam!
+blyskawica: Błyskawica! Kładę uszy, kulę się i znikam w trawie. Gdzie tu jest trawa?!
+
+[rysuje]
+Coś się rusza po ekranie! A, to ty rysujesz. Uff. Nosek i tak pilnuje.
+Rysuj, rysuj, ja tu cichutko posiedzę! Uszy mi się wydłużają z ciekawości!
+
+[nie_wiem]
+Niuch, niuch… Nie pachnie jak nic z łąki. To jest groźne czy do chrupania?
+Czy to sałata? Proszę, niech to będzie sałata! Albo chociaż kapusta!
+Obkicałem to trzy razy i dalej nie wiem. Powiesz mi na uszko?
+
+[zmazane]
+Hyc i rysunek zniknął! Uciekł do norki czy to ja mam się chować?
+
+[uwieziony]
+Jestem w pułapce! Norka ma trzy wyjścia, a to kółko ani jednego! Liczyłem!
+O nie, nie, nie! Gdzie kicnę, tam kreska! Tup! Ogłaszam alarm!
+Zamknięte! Kopałem łapkami podkop, ale ekran jest strasznie twardy!
+
+[prosi]
+Młotek! Raz-dwa i po płocie, prawda? Ja się odwrócę i policzę do marchewki!
+Wystarczy dziurka od gumki, taka na królika! Nosek już przy niej czeka!
+
+[wolny]
+Hop, hop, wolność! Skok z obrotem specjalnie dla ciebie! Dziękuję!
+Znowu czuję wiatr w uszach! Dziękuję, oddam ci pół marchewki! To większe pół!
+
+[sam_wyszedl]
+Nosek nie wytrzymał czekania. Jeden wielki hyc i wyszedłem górą!
+
+[zepsute]
+Trzask! Aż podskoczyłem! Rysunek w okruszkach, a ja już prawie w krzakach!
+Ojej, rozbity! Kto posprząta tyle kreseczek? Mogę je schrupać?
+
+[mlotek]
+Ej, po czółku się głaszcze, a nie stuka młotkiem! Tupać tu wolno tylko mnie!
+
+[sciana]
+Płotek na ścieżce? Hyc na samą górę! Skakanie mam w łapkach od urodzenia!

@@ -24,6 +24,8 @@ pub struct Gatunek {
     pub kwestie: &'static str,
     /// Co mówi o konkretnych obrazkach: linie `id: tekst` w sekcji `[obrazki]`.
     pub komentarze: &'static str,
+    /// Co mówi o rysunkach użytkownika.
+    pub rysunki: &'static str,
     /// Rozmowy z innymi gatunkami i kwestie na wspólne sceny.
     pub pary: &'static str,
     /// shortcut: zaślepka rysunku to krótki plik; usunąć, gdy wszystkie gatunki będą narysowane.
@@ -46,6 +48,7 @@ macro_rules! gatunki {
             ciekawostki: include_str!(concat!("../../dane/ciekawostki/", stringify!($id), ".txt")),
             kwestie: include_str!(concat!("../../dane/kwestie/", stringify!($id), ".txt")),
             komentarze: include_str!(concat!("../../dane/komentarze/", stringify!($id), ".txt")),
+            rysunki: include_str!(concat!("../../dane/rysunki/", stringify!($id), ".txt")),
             pary: include_str!(concat!("../../dane/pary/", stringify!($id), ".txt")),
             rysunek: include_str!(concat!(stringify!($id), ".rs")).len() > 1100,
         }),*];

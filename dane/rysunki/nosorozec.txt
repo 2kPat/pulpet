@@ -1,0 +1,63 @@
+[rysunek]
+domek: Domek! Tym razem trafiłem w drzwi. Wyglądam oknem, ściany całe, hura!
+namiot: Namiot, nie krzak! Wchodzę powolutku, żeby nie wyjść z drugiej strony.
+podest: Krawężnik w powietrzu? Hop, parkuję! Trzyma dwie tony, solidna kreska.
+schody: Schody! Tup, tup, łup, tup! Na górze czekają oklaski. Albo ściana.
+lozko: Łóżko! Miękkie, czyli to nie ściana. Gaszę silnik i śpię. Chrrr!
+krzeslo: Krzesło! Najpierw się z nim przywitałem, potem usiadłem. Głupio wyszło.
+chmura: Chmura! Pierwszy raz w coś wbiegłem i nic się nie stłukło. Poleżę sobie.
+jablko: Jabłko! Chyba że to czyjaś głowa. Niuch… jabłko! Chrum, chrup!
+marchewka: Marchewka ma kształt rogu! Przepraszam, kuzynko, ale jestem głodny.
+ryba: Ryba? Ja jestem z tych od sianka. Ale kreski wciągnę z rozpędu!
+kosc: Kość? Byłem pewien, że to gałązka. Trudno, już gryzę, hamulców brak.
+lody: Lody! Wjechałem w nie nosem i mam śmietankowy róg. Chłodnica działa!
+tort: Tort! Świeczki wziąłem za latarnie i skręciłem prosto w krem. Chrum, sto lat!
+grzyb: Grzyb! Albo bardzo mały stołek. Zjadam, więc na wszelki wypadek nie siadaj.
+pilka: Piłka! Trącam ją rogiem, ale czule. Poszła! A ja za nią, z drogi!
+balon: Balon! Róg na bok, szturcham samą wargą… Poleciał cały i zdrowy! Uff!
+slonce: Słońce! Takie wielkie, że nawet ja je widzę! Nagrzewam pancerz.
+ksiezyc: Księżyc czy latarnia na parkingu? Uaaach… Tak czy tak, parkuję do rana.
+serce: Serce! Przeszło przez pancerz i nawet nie zapukało. Zaraz się rozkleję.
+gwiazda: Gwiazda! Pomyślałem życzenie: szersze drzwi. Wszędzie. Dla dobra drzwi.
+kwiatek: Kwiatek! Zahamowałem na czas, niuch! Pachnie ślicznie i jest cały, sukces!
+drzewo: Drzewo! Sprawdziłem czołem, twarde. Teraz odpoczywam w jego cieniu.
+choinka: Choinka! Tańczę, ale dwa metry dalej. Bombki i ja mamy trudną przeszłość.
+balwan: Bałwan! Skaczę z radości, a on się trzęsie. Spokojnie, kolego, to tylko ja!
+buzka: Buźka! Z bliska widzę: uśmiech! Uwaga, ja też szczerzę się całym przodem!
+ludzik: Wieszak? Nie, to ty! Żaden wieszak nie wygląda tak miło. Dzień dobry!
+kotek: Kot! Narysowany, czyli na niego nie nadepnę. Miło poznać, jestem ten duży.
+prezent: Prezent! Rozpakowałbym rogiem, raz a dobrze. Oby w środku nie było szkła.
+auto: Auto! Nareszcie ktoś mojego rozmiaru! Brum! Hamulec? Jaki hamulec?
+duch: Duch! Myślałem, że firanka! Firanka na mnie patrzy! Wsteczny! Wsteczny!
+parasol: Wielki grzyb? Nie, parasol! Staję pod nim i czekam, aż świat wyschnie.
+spirala: Ta spirala to rondo bez zjazdu! Kręcę się i kręcę… Gdzie ja mam przód?
+strzalka: Strzałka! Nareszcie ktoś mi powiedział, w którą stronę! Szaaarża!
+blyskawica: Błyskawica! Dwie tony strachu kulą się za doniczką. Nie widać mnie, prawda?
+[rysuje]
+Widzę smugę. O, druga smuga! Zawołaj, jak będzie większe.
+Stoję i nie tupię, żeby ci kreska nie podskoczyła. Co to będzie?
+[nie_wiem]
+Mrużę oczy, podchodzę, cofam się. Nadal plama. Ładna plama! A co to?
+Czy to krzesło? Zawsze zgaduję krzesło, kiedyś w końcu trafię.
+Niuch… Kredka. Tyle powie nos, a oczy nawet nie próbują. Podpowiesz?
+[zmazane]
+Rysunek zmazany? A dopiero co nauczyłem się go omijać!
+[uwieziony]
+Kreska z przodu, z tyłu i z boków. I kto tu teraz źle parkuje?
+Szukałem wyjścia. Trafiłem w kreskę. Potem w tę samą kreskę, tylko tyłem.
+Ktoś postawił garaż i zapomniał o bramie! Nosorożec został w środku!
+[prosi]
+Młotkiem, proszę! Ja bym staranował, ale tu nie ma miejsca na rozbieg.
+Gumka też będzie dobra! Tylko nie zetrzyj mi rogu, bardzo go lubię.
+[wolny]
+Brama otwarta! Dziękuję! Runda honorowa, proszę schować wazony!
+Znów mam rozbieg! Uściskałbym cię, ale wolę cię w całości.
+[sam_wyszedl]
+Zniecierpliwiłem się i wyszedłem górą. Dwie tony, a jak piórko! Łup.
+[zepsute]
+Łup! Tym razem to nie ja! Proszę zapisać datę i godzinę!
+Rysunek się potłukł? Znam ten dźwięk, zwykle zaraz po nim przepraszam.
+[mlotek]
+Ktoś puka młotkiem w pancerz? Otwarte! Nie boli, ale dzwoni mi w rogu!
+[sciana]
+Kreska! Tym razem ją widzę! Nie taranuję, grzecznie wchodzę na wierzch.

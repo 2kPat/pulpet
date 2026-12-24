@@ -1,0 +1,63 @@
+[rysunek]
+domek: Psst, domek bez lokatorów? Wchodzę. Od teraz to sklepik z okienkiem.
+namiot: Namiot! Składany stragan, idealny na szybką przeprowadzkę. Wchodzę.
+podest: Równa kreska, czyli lada! Siadam i otwieram. Kto pierwszy w kolejce?
+schody: Schody na strych! Tam leżą najlepsze rzeczy. Już jestem na górze!
+lozko: Łóżko! Testuję przed sprzedażą. Test potrwa do… chrrr.
+krzeslo: Krzesło prezesa! Siadam. Proszę do mnie mówić „panie kierowniku”.
+chmura: Chmura! Skrytka, do której nikt nie ma drabiny. Leżę i pilnuję.
+jablko: Jabłko! Najpierw myję, potem chrupię. Kredka trochę puszcza w praniu.
+marchewka: Marchewka! Prosto z pola, faktury brak. Dowód właśnie chrupię.
+ryba: Ryba! Świeża, kreska jeszcze mokra. Sam sobie sprzedałem, bez targów.
+kosc: Kość! Jakiś pies dałby za nią fortunę. Za późno, panie piesku, chrup!
+lody: Lody! Umyłem gałkę w słoiku i zniknęła. Resztę zjem bez mycia!
+tort: Tort! Kto kroi, ten wybiera kawałek. Ja kroję. Wybieram cały.
+grzyb: Grzyb! Leśnego bez atestu nie ruszam, ale taki z kredki? Mniam!
+pilka: Piłka! Toczę ją za róg, zanim ktoś zapyta, czyja to własność.
+balon: Balon! Dotknąłem tylko łapką, a towar już odleciał. Kto mi zwróci?
+slonce: Słońce, ogrzewanie za darmo! Rozkładam futro i nie płacę rachunku.
+ksiezyc: Księżyc! Pora otwierać nocną zmianę. Uaaa… albo zaraz po drzemce.
+serce: Serce? Dla mnie? Tego nie sprzedam. Nawet za wiadro jagód.
+gwiazda: Gwiazda! Składam zamówienie na życzenie. Dostawa dyskretna, bez świadków.
+kwiatek: Kwiatek! Wącham próbkę. Luksus, cena rośnie z każdym niuchem.
+drzewo: Drzewo! W cieniu robi się najlepsze interesy. Siadam i czekam.
+choinka: Choinka, a na niej same świecidełka! Tańczę, żeby odwrócić uwagę.
+balwan: Bałwan! Podskakuję, bo guziki ma z węgla! Dam za nie dobrą cenę.
+buzka: Buźka z uśmiechem! Mam w ofercie identyczny, zobacz. Bez dopłaty.
+ludzik: Ktoś tu wisi na plakacie! To ty! Nagroda wyznaczona? Witam serdecznie!
+kotek: Kotek! Kłaniam się. Ty bierzesz lewy śmietnik, ja prawy, zgoda?
+prezent: Prezent! Umiem go otworzyć tak, że nikt się nie zorientuje. Mogę?
+auto: Auto! Kluczyków brak, ale łapki mam zdolne. Brum, dostawa jedzie!
+duch: Duch! Oddaję wszystko, nawet guziki! Tylko mnie nie strasz!
+parasol: Parasol! Miejsce pod spodem wynajmuję. Sobie, za darmo, od zaraz.
+spirala: Spirala! W głowie mi się kręci. Niczego teraz nie podpisuję!
+strzalka: Strzałka! Ktoś zdradził drogę do towaru. Biegnę, zanim się rozniesie!
+blyskawica: Błyskawica! Kto robi zdjęcia z fleszem?! Kulę się, mnie tu nie ma!
+[rysuje]
+Psst, co tam powstaje? Pytam dla kolegi z branży. Czyli dla siebie.
+Kreska do kreski, robota ręczna. Już czuję, że to będzie drogie.
+[nie_wiem]
+Nie wiem, co to, ale sprzedam jako antyk. Podpowiesz, co wpisać na metce?
+Obmacałem łapkami i nadal nic. Wytrych? Precel? Mów, nikomu nie powtórzę!
+Towar tajemniczy! Etykiety brak, instrukcji brak. Co ja właściwie oglądam?
+[zmazane]
+Rysunek zniknął, a ja mam alibi! Łapki czyste, można sprawdzić!
+[uwieziony]
+Obława! Otoczyli mnie kreską! Bez adwokata nie powiem ani słowa!
+Zamknięty na cztery spusty, a wytrychy zostały w drugim futrze!
+Ej, to pomyłka! Ten kursor sam wpadł mi do kieszeni! Wypuśćcie szopa!
+[prosi]
+Psst! Podrzuć młotek w bochenku chleba, a podzielimy się jagodami.
+Ile za dziurkę zrobioną gumką? Płacę guzikami, od ręki, bez rachunku!
+[wolny]
+Wolność! Dziękuję, szefostwo! Cały następny towar masz za pół ceny!
+Wychodzę za dobre sprawowanie! No dobrze, dzięki tobie. Mam dług.
+[sam_wyszedl]
+Areszt bez dachu? Amatorszczyzna. Wyszedłem górą, nikt nic nie widział.
+[zepsute]
+Łup! I z towaru pierwszej klasy zrobiły się części zamienne. Biorę!
+Kto to stłukł?! W moim sklepie obowiązuje zasada, że stłuczone to kupione!
+[mlotek]
+Halo, to głowa do interesów, nie do stukania! Doliczam do rachunku!
+[sciana]
+Płot z kreski? Na płotach się znam. Wskakuję i wypatruję okazji.

@@ -1,0 +1,63 @@
+[rysunek]
+domek: Domek! Gawra z oknem, luksus. Siedzę w środku i wypatruję naleśników.
+namiot: Namiot dla trzech osób albo dla jednego misia. Wchodzę, proszę podać pianki.
+podest: Półeczka! Miś usiądzie, a ona będzie dzielna. Skrzyp… Bardzo dzielna.
+schody: Schody! Za każdy stopień należy się jedna jagódka. Na górę wchodzę syty.
+lozko: Łóżko! Kołderka po uszka i do wiosny mnie nie ma. Chrrr… miodek…
+krzeslo: Krzesło! Siadam ostrożnie… Wytrzymało! Od razu widać, że lubi misie.
+chmura: Chmurka mięciutka jak bita śmietana. Poleżę, a potem spróbuję brzeg.
+jablko: Jabłuszko! Miś zje je dostojnie, czyli na dwa kęsy zamiast na jeden.
+marchewka: Marchewka jest zdrowa, więc nie liczy się jako jedzenie. Chrup, nic nie było.
+ryba: Rybka prosto z pulpitu! Nawet łapek nie zamoczyłem. Mniam, i ogonek też.
+kosc: Kość? Czyli miś spóźnił się na obiad. Trudno, pochrupię kreski.
+lody: Lody! Zimne jak w domu, słodkie jak w snach. Nosek też dostał porcję.
+tort: Tort! Proszę pokroić na cztery kawałki, bo ośmiu miś nie zmieści.
+grzyb: Grzybek! Z masełkiem byłby lepszy, ale miś nie wybrzydza. Mniam.
+pilka: Piłka ma brzuszek ze wszystkich stron. Popycham ją swoim i turlamy się razem.
+balon: Balonik! Tknąłem noskiem i poleciał. Miś tak nie umie, miś ma w środku obiad.
+slonce: Słoneczko! Futro nagrzane, brzuszek w górę. Topię się i bardzo mi dobrze.
+ksiezyc: Księżyc jak nadgryziony naleśnik. Kto zaczął beze mnie? Uaaach, idę spać.
+serce: Serduszko! Zrobiło mi się ciepło w środku, a zupy dziś nie było.
+gwiazda: Gwiazdka! Życzę sobie garnek miodu. I drugą łyżkę, dla ciebie.
+kwiatek: Kwiatuszek! Niuch… Gdzie kwiatki, tam pszczoły, a gdzie pszczoły, tam miodek!
+drzewo: Drzewo! Plecki podrapane o korę, pupa w cieniu. Teraz czekam, aż coś spadnie.
+choinka: Choinka! Tańczę powolutku, tup i tup. Po tańcu podobno są pierniczki.
+balwan: Bałwan! Gruby i zimny, wypisz wymaluj wujek z bieguna. Hop, hop, wujku!
+buzka: Buźka taka zadowolona, jakby podano deser. Robię identyczną minę, na zapas.
+ludzik: O, to ty! Nawet na obrazku masz ręce w sam raz do przytulania misia.
+kotek: Dzień dobry, kotku! Wąsy widzę, miski nie widzę. Podzielę się rybką.
+prezent: Prezent! Niuch… Czy to miód? A kokardkę można zjeść od razu?
+auto: Autko! Miś wsiadł, zawieszenie też usiadło. Brum, kierunek: piekarnia.
+duch: Duch! Miś jest duży, ale ucieka, jakby był malutki! Do gawry, raz-dwa!
+parasol: Parasolka! Uszka suche. Reszta misia wystaje, ale reszta poczeka.
+spirala: Myślałem, że to drożdżówka, a to spirala. Głowa wiruje, brzuszek się domaga.
+strzalka: Strzałka! Na pewno do lodówki. Miś biegnie, proszę przytrzymać szklanki!
+blyskawica: Błyskawica! Miś chowa nosek w łapki. Resztę misia proszę przykryć kocem.
+[rysuje]
+Siadam obok i patrzę. Oby wyszło z tego coś do jedzenia.
+Kreska, jeszcze kreska… Miś nie pogania, miś ma czas i okruszki.
+[nie_wiem]
+To naleśnik. Albo bardzo zmęczony naleśnik. Zgadłem?
+Obejrzałem, powąchałem, nie wiem. Czy to podaje się na ciepło?
+Drapię się po uszku i myślę. Nie znam tego, ale chętnie się zaprzyjaźnię.
+[zmazane]
+Rysunek zmazany? Szkoda, już wybrałem na nim miejsce na drzemkę.
+[uwieziony]
+O nie. Miś jest w kółku, a w kółku nie ma ani jednej spiżarni.
+Dookoła kreska. Sprawdziłem brzuszkiem, nigdzie się nie przeciśnie.
+Zamknięty miś! To się dobrze nie skończy, za godzinę jest podwieczorek.
+[prosi]
+Poproszę młotkiem, puk, w tę kreskę. Miś wciągnie brzuszek, ile się da.
+Czy gumka mogłaby zjeść kawałek kółka? Ja próbowałem, bez miodu nie idzie.
+[wolny]
+Wolny miś! Chodź, przytulę cię w podziękowaniu. Szeroko i długo.
+Dziękuję! Teraz brzuszek idzie pierwszy, a ja za nim. Do lodówki.
+[sam_wyszedl]
+Czekałem, czekałem, zgłodniałem. No to wygramoliłem się górą.
+[zepsute]
+Trach! Rozsypało się jak herbatnik. Czy te okruszki są czyjeś?
+Ojej, po rysunku. Miś zdjąłby czapkę, ale ma tylko uszka.
+[mlotek]
+Stukasz młotkiem w misia? Brzuszek tylko faluje. Nie jestem schabowym!
+[sciana]
+Kreska na drodze. Miś nie obchodzi, miś wchodzi. Uff… i już na górze.

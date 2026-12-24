@@ -276,7 +276,7 @@ impl Widz {
                     (l.co, l.gotowa) = (n, false);
                 }
                 None => if let Some(o) = Okienko::nowe(w!("ZwierzakDodatek"), w!("Litera")).ok().filter(|_| n.litera.is_some()) {
-                    o.na_wylot();
+                    o.na_wylot(true);
                     // Wchodzą po kolei, od lewej.
                     self.litery.push(Naklejka { co: n, o, wiek: -0.07 * kolej, gotowa: false });
                 }

@@ -1,0 +1,63 @@
+[rysunek]
+domek: Domek! Szatnia dla całej drużyny! Wchodzę i macham z okienka!
+namiot: Namiot! Obóz sportowy rozpoczęty! Pierwszy trening: leżenie w środku.
+podest: Trampolina z jednej kreski! Siedzę na niej i czekam, aż ktoś naleje wody!
+schody: Schody na zjeżdżalnię! Jestem na górze! A gdzie ta śliska część?
+lozko: Łóżko! Na plecki, łapki na brzuch, sędzia gwiżdże koniec… chrr.
+krzeslo: Krzesło trenerki! Siadam i wołam: więcej fikołków, drużyno!
+chmura: Chmura to woda, tylko puchata! Leżę na pleckach i dryfuję po niebie!
+jablko: Jabłko! Wolę coś z łuskami, więc połykam tylko kreski. Dwa punkty!
+marchewka: Marchewka jak pałeczka w sztafecie! Przejmuję i chrupię samą kredkę!
+ryba: RYBA! Najlepszy rysunek świata! Na plecy, na brzuszek i chaps!
+kosc: Kość? Ości znam, kości nie bardzo. Zgryzam kredkę i jest remis!
+lody: Lody! Zjeżdżalnia dla języka! Ślizg, ślizg i nie ma gałki!
+tort: Tort dla mistrzyni! Kroimy na całą drużynę, czyli na mnie! Chaps!
+grzyb: Grzyb! W rzece takie nie rosną, więc zaliczam jako kredkę. Chrup!
+pilka: Piłka! Wreszcie coś większego od mojego kamyka! Podanie, strzał, turlu!
+balon: Balon! Odbiłam noskiem i poszedł w aut! Taki aut do góry!
+slonce: Słońce po treningu! Futro schnie, brzuszek się grzeje, sama radość.
+ksiezyc: Księżyc! To on robi przypływy, dzięki, kolego! Uaaa… koniec meczu.
+serce: Serduszko! Daj łapkę, potrzymamy się i żadna fala nas nie rozdzieli.
+gwiazda: Gwiazda! Życzenie: zjeżdżalnia z pulpitu prosto do rzeki! Plusk!
+kwiatek: Kwiatek! Pachnie łąką nad rzeką. Nurkuję noskiem po drugi wdech!
+drzewo: Drzewo! Cień akurat na przerwę między połowami. Meczu i ryb!
+choinka: Choinka! Taniec zwycięstwa dookoła! Kto zgubi krok, robi fikołka!
+balwan: Bałwan! Zamrożona woda w trzech kulach! Genialne! Hop, hop, hura!
+buzka: Buźka podaje uśmiech! Odbieram i odgrywam taki sam prosto do ciebie!
+ludzik: To ty na karcie zawodniczej! Piąteczka, drużyna w komplecie!
+kotek: Kotek! Cześć! Chcesz się nauczyć pływać? Nie? A wąsy masz idealne!
+prezent: Prezent! Płaski kamyk? Okrągły kamyk? Rozpakujmy, gwizdek już był!
+auto: Autko! Gaz, zakręt, poślizg kontrolowany! Wziuuu, pierwsze miejsce!
+duch: Duch! On nie jest z naszej drużyny! Nura pod wodę, już!
+parasol: Parasol! Wydra i schować się przed wodą? Koleżanki mi nie uwierzą!
+spirala: Spirala jak wir w rzece! Kręci mną, kręci… Stop, boisko pływa!
+strzalka: Strzałka! Trasa wyścigu wyznaczona! Trzy, dwa, jeden, lecę!
+blyskawica: Błyskawica! Wszyscy z wody! Sędzia przerywa mecz, a ja się kulę!
+[rysuje]
+Na ekranie trwa akcja! Kreska prowadzi, a ja kibicuję!
+Rysuj, rysuj! Zgaduję w myślach i na razie przegrywam!
+[nie_wiem]
+Zero punktów, nie zgadłam! Proszę o podpowiedź i dogrywkę!
+Wodorost? Zakręcona zjeżdżalnia? Zupa z wodorostów? Mów, co to!
+Opłynęłam to dookoła i pudło! Co tu jest narysowane? Gram na czas!
+[zmazane]
+Fala zmyła rysunek! Czysta plaża, nowa runda, rysujemy dalej!
+[uwieziony]
+Aut! Aut dookoła! Całe boisko to teraz jedno małe kółko i ja!
+Zamknęli basen, a zawodniczka została w środku! Halo, ratownicy!
+Utknęłam! W tym kółku nie mieści się nawet pół fikołka, sprawdziłam!
+[prosi]
+Poproszę młotek! Jeden celny strzał w kreskę i mamy gola!
+Zetrzyj kawałek gumką, a zrobię ci zjeżdżalnię. Umowa? Łapka!
+[wolny]
+Goool! Wydra na wolności! Dzięki, to było podanie sezonu!
+Znowu płynę, dokąd chcę! Dziękuję, w nagrodę potrzymasz mój kamyk!
+[sam_wyszedl]
+Dogrywka się dłużyła, więc prześlizgnęłam się górą. Plusk i po meczu!
+[zepsute]
+Łup! Rysunek rozsypał się jak muszelki na brzegu. Zbieramy najładniejsze?
+Chlup, łup i nie ma! Szkoda, właśnie robiłam z niego bramkę.
+[mlotek]
+Ej, główki to tylko z piłką! Nic nie boli, ale żądam rzutu wolnego!
+[sciana]
+Płotek na trasie! Wskakuję na kreskę i łapię równowagę jak na desce!

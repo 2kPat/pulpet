@@ -1,0 +1,63 @@
+[rysunek]
+domek: Domek! Jama z oknem i kominem. Mój dym wreszcie ma którędy wychodzić.
+namiot: Namiot! Wchodzę z zamkniętą paszczą, bo płótno nie lubi iskier.
+podest: Półka skalna, cienka jak kreska! Siedzę na niej i strzegę okolicy.
+schody: Schody na wieżę! Na górze zwykle czeka królewna. Jestem! I… pusto.
+lozko: Łóżko! Żadnych kapsli pod plecami, co za luksus. Hik… dobranoc.
+krzeslo: Tron! No dobrze, krzesło. Ale siedzę jak smok pierwszej kategorii.
+chmura: Chmura! Wylądowałem na niej brzuchem. Mówmy wszystkim, że przyleciałem.
+jablko: Jabłko! Chuchnę raz i będzie pieczone. Ups, węgielek. Też zjem.
+marchewka: Marchewka! Pomarańczowa, z ostrym czubkiem, prawie jak płomyk. Chrup!
+ryba: Ryba! Wędzę ją własnym noskiem i proszę, kolacja z dymkiem.
+kosc: Kość! Połowę schrupię, a drugą połowę wpiszę do skarbca. Oj, już zjadłem.
+lody: Lody! Byle zdążyć przed własnym oddechem… Za późno, piję lody.
+tort: Tort! Wszystkie świeczki zapaliłem jednym „hik”. Teraz kroję, czyli gryzę.
+grzyb: Grzyb! Kapelusz podsmażony, nóżka chrupiąca. Szefem kuchni jestem ja.
+pilka: Piłka! Toczę ją do skarbca jak największą perłę świata.
+balon: Balon! Pac pazurkiem, leciutko. On odleciał, a ja nadal na ziemi. Pff!
+slonce: Słońce! Największa złota moneta na niebie. Wygrzewam się i wyceniam.
+ksiezyc: Księżyc! Srebrna moneta, trochę nadgryziona. Uaaa… aż poszedł dymek.
+serce: Serce… Numer inwentarzowy: jeden. Przesuwam dla niego całą resztę skarbu.
+gwiazda: Gwiazda! Życzę sobie pierwszej kategorii w maju. I babeczki na dziś.
+kwiatek: Kwiatek! Wącham tylko na wdechu. Wydech zrobię bezpiecznie za rogiem.
+drzewo: Drzewo! Odpoczywam pod nim z zamkniętą paszczą. Taką mamy umowę.
+choinka: Choinka i tyle błyskotek! Tańczę dookoła, a iskry trzymam w brzuchu.
+balwan: Bałwan! Podskakuję z daleka, bo przy mnie towarzystwo szybko topnieje.
+buzka: Buźka z uśmiechem! Patrz, robię taką samą. Kły dokładam gratis.
+ludzik: To ty! Portret od dziś wisi w skarbcu, zaraz nad guzikami. Kłaniam się!
+kotek: Kotek! Witam w jamie. Grzejnik to ja, proszę się rozgościć.
+prezent: Prezent! Potrząsam… brzęczy? Powiedz, że brzęczy! Mogę rozpakować?
+auto: Auto! Rura dymi, silnik warczy. A nie, to cały czas ja. Wrrrum!
+duch: Duch! Aaa! Rycerza da się osmalić, a tego nawet nie ma za co złapać!
+parasol: Parasol! Chowam się pod spód, bo smok po deszczu to już tylko para.
+spirala: Spirala! Tak kiedyś goniłem własny ogon. Hik… cała jama mi wiruje.
+strzalka: Strzałka z mapy skarbów! Biegnę, zanim zobaczą ją rycerze!
+blyskawica: Błyskawica! Kto tu zieje mocniej ode mnie?! Kulę się, to nie ja zacząłem!
+[rysuje]
+Mapa skarbu? Plan zamku? Rysuj, rysuj, smok cierpliwie dymi.
+Skrob, skrob po ekranie… Ciekawe, czy to będzie coś do skarbca.
+[nie_wiem]
+Rzeczoznawca skarbca jest w kropce. Co to? Klejnot, kapsel, a może pulpet?
+To zagadka, tak? Smoki kochają zagadki, ale poproszę pierwszą literę.
+Wygląda jak rycerz po zderzeniu z drzwiami. Zgadłem? Nie? To co to jest?
+[zmazane]
+Hej, ten rysunek był już wpisany do skarbca! Wykreślam z żalem i dymem.
+[uwieziony]
+Mur dookoła smoka! Rycerze w końcu wymyślili coś mądrego. Hik!
+Wpadłem w zasadzkę, a cały skarb został po drugiej stronie kreski!
+Siedzę w wieży bez okien. Zwykle to królewny mają takie kłopoty!
+[prosi]
+Za jeden stuk młotkiem płacę kapslem. Dobrze, dwoma. Smok negocjuje!
+Ogniem nie chcę, bo szkoda ekranu. Masz może gumkę do ścierania murów?
+[wolny]
+Wolność! Fanfara z ognia! Hik! No trudno, fanfara z dymu. Dziękuję!
+Smok ocalony! Masz honorowe miejsce przy moim skarbie, zaraz obok kapsli.
+[sam_wyszedl]
+Odsiecz nie przyjechała, więc przeleciałem górą. No dobrze, przelazłem.
+[zepsute]
+Łubudu! Prosiłem o remont jamy, a nie o rozbiórkę całej okolicy!
+Rysunek w drobny mak! Okruchy biorę do skarbca, może kiedyś skleję.
+[mlotek]
+Ej! Łuska to nie kowadło! Od stukania lecą mi iskry z nosa, hik!
+[sciana]
+Kreska w poprzek? Wdrapuję się pazurami i już stoję na murach zamku.

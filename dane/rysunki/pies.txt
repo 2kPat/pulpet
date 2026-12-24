@@ -1,0 +1,63 @@
+[rysunek]
+domek: Buda! Wielka buda! Nie, domek! Jestem w środku, widać mnie w oknie?! Hau!
+namiot: Namiot! Biwak! Ty, ja i kiełbaska! Pilnuję wejścia od środka!
+podest: Hop na kładkę! Siad! Siedzę! Sam sobie kazałem i sam posłuchałem!
+schody: Schody! Kto pierwszy na górze? Ja! Ścigałem się sam, ale emocje były!
+lozko: Łóżko! I nikt nie mówi „zejdź”! Kładę się, póki można. Chrrr…
+krzeslo: Krzesło! Siadam przy stole jak człowiek! Co dziś jemy? Hau!
+chmura: Chmura! Cała z psiej sierści, jak nasz dywan! Leżę i merdam na wysokości!
+jablko: Jabłko! Chciałem je aportować, ale samo się zjadło. Rzucisz drugie?
+marchewka: Marchewka! Patyk, który można zjeść! Świat jest wspaniały! Chrup!
+ryba: Ryba! Zwykle się w takich tarzam, ale tę zjem. Mniam, kredkowa!
+kosc: Kość! KOŚĆ! Skąd wiesz, o czym śnię?! Chrup, najlepszy rysunek świata!
+lody: Lody! Liz! Już nie ma! A były? Były! Jeszcze raz, jeszcze raz!
+tort: Tort! Świętujemy, że dziś jest dziś? Super powód! Mniam, hau, sto lat!
+grzyb: Grzyb! W lesie nie ruszam, dobry pies pyta. Ale kreski to nie las, mniam!
+pilka: PIŁKA! Narysowana! Nie trzeba nawet rzucać, już ją gonię! Hau, hau!
+balon: Balon! Piłka, która spada do góry! Hop! Hop! Nie dosięgnę! Ale fajnie!
+slonce: Słońce! Wywalam brzuszek i jedną łapę w górę, niech też się opali!
+ksiezyc: Księżyc! Auuu! Przepraszam, musiałem, rodzinna tradycja. A teraz ziew…
+serce: Serce! Moje też takie jest, tylko skacze! Lubię cię! Już mówiłem? Lubię cię!
+gwiazda: Gwiazda! Życzę sobie ciebie! Zaraz, przecież już cię mam! To poproszę patyk!
+kwiatek: Kwiatek! Niuch! Był tu trzmiel, potem kot, a potem ty! Pięknie pachnie!
+drzewo: Drzewo! Obwąchane, zapamiętane. Siedzę w cieniu i zachowuję się elegancko!
+choinka: Choinka! Patyk z ozdobami! Tańczę i wcale nie strącam ogonem bombek!
+balwan: Bałwan! Ma patyki! Dwa! Hop, hop, nie ruszam, tylko skaczę! A może jeden?
+buzka: Buźka się do mnie śmieje! Język na wierzch, uszy w górę, teraz śmiejemy się razem!
+ludzik: To ty! I tu też ty! Dwa razy ty! Najszczęśliwszy dzień w moim życiu!
+kotek: Kot! Hau… to znaczy dzień dobry! Obiecałem być miły. Powąchamy się na zgodę?
+prezent: Prezent! Mogę poszarpać papier? Mogę? Mogę? W środku coś piszczy, wiem to!
+auto: Auto! Jedziemy! Głowa za okno, język na wiatr! Byle nie do weterynarza!
+duch: Duch! Hau! Obronię cię! Tylko zza kanapy! Bardzo daleko zza kanapy!
+parasol: Parasol! Czyli pada, a my i tak idziemy na spacer! Czekam pod spodem!
+spirala: Spirala! Ktoś narysował, jak gonię ogon! Pokój mi wiruje! Jeszcze raz!
+strzalka: Strzałka! Tam jest coś super! Biegnę! Nie wiem po co, ale biegnę!
+blyskawica: Błyskawica! Po niej zawsze robi się BUM! Kulę się pod kocem, chodź też!
+[rysuje]
+Twoja ręka się rusza! Rzucisz coś? Nie? Rysujesz? Też super, patrzę!
+Siedzę, patrzę, ogon zamiata podłogę! Czy to będzie coś dla mnie?!
+[nie_wiem]
+Hau! Nie mam pojęcia, co to, i już to kocham! Powiesz mi? Powiesz?
+Przekrzywiam głowę w lewo. W prawo. Hau? Czy to się rzuca?
+Obwąchałem cały rysunek. Pachnie tobą, więcej nie ustaliłem. Co to?
+[zmazane]
+Rysunek uciekł! Szukam! Pod kocem nie ma! Narysuj następny, hau!
+[uwieziony]
+Hau! Kreska tu, kreska tam! Nie mogę do ciebie dobiec! Dramat!
+Biegam w kółko i ciągle jest kółko! Fajne! Ale gdzie jest wyjście?
+Jestem zamknięty! To przez tamten kapeć? Przepraszam za kapeć!
+[prosi]
+Młotek leży w przyborniku! Aport! Teraz ty aportujesz, a ja kibicuję!
+Siad zrobiony, łapa podana, oczy wielkie. Zetrzesz tę kreskę? Proszę!
+[wolny]
+Wolny! Minęła minuta, a stęskniłem się za tobą jak za cały rok!
+Dziękuję, dziękuję, hau! Teraz liżę cię po ręce aż do kolacji!
+[sam_wyszedl]
+Nie wytrzymałem i hop górą! Bo ty tu, a ja tam, to przecież bez sensu!
+[zepsute]
+Bum! Rysunek się rozleciał! Który kawałek mam aportować? Wszystkie?!
+Hau! Ale huk! Szczekam na młotek, żeby wiedział, kto tu pilnuje!
+[mlotek]
+Ej! Młotkiem w psa? Pomyłka, mnie się drapie, a nie wbija! O, tutaj!
+[sciana]
+Kreska na drodze! Obwąchać? Obejść? Nie, hop na nią! Hurra!

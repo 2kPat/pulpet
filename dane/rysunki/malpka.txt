@@ -1,0 +1,63 @@
+[rysunek]
+domek: Domek! Hop do środka! A kuku z okna! Zgadnij, którędy wyjdę. Kominem!
+namiot: Namiot! Wchodzę i opowiadam straszną historię o pustej kiści bananów.
+podest: Deska w powietrzu! Hyc! Siedzę i dyndam nogami, a ogon dynda osobno.
+schody: Schody! Po dwa stopnie, po trzy, tyłem! Jestem na górze, co dalej?
+lozko: Łóżko! Najpierw sto podskoków, a potem spa… chrrr…
+krzeslo: Krzesło! Siedzę grzecznie jak na obrazku. Bo to jest obrazek! Hi hi!
+chmura: Chmura! Trampolina z waty! Dość skakania, leżę. No dobrze, jeszcze jeden skok!
+jablko: Jabłko! To taki okrągły banan, tylko nie da się go rozpiąć. Hap, hap!
+marchewka: Marchewka, czyli banan, który za długo siedział w ziemi. Chrup i po nim!
+ryba: Ryba! Ryb nie jadam, ale kredkowe kreski łaskoczą w język. Hi hi, jeszcze!
+kosc: Kość! Twardsza niż orzech, a kamień gdzieś mi się zgubił. Zjem sam obrazek!
+lody: Lody! Liżę od dołu, bo tak śmieszniej. Kap, kap na pulpit, nie patrz!
+tort: Tort! Kto ma urodziny? Ja! A jak nie ja, to i tak dmucham świeczki i jem!
+grzyb: Grzyb! Kapelusz na głowę, nóżka do buzi. Albo odwrotnie? Mniam, odwrotnie!
+pilka: Piłka! Turlam ją stopą, kopię ręką, a ogon stoi na bramce!
+balon: Balon! Pstryk i fruuu! Wracaj, miałam się pohuśtać na sznurku!
+slonce: Słońce! Rozkładam się na gałęzi jak ręcznik. Za minutę obróć mnie na plecy!
+ksiezyc: Ktoś powiesił banana na niebie! A, księżyc. To przez niego tak ziewam?
+serce: Serce! Dla mnie? Ogon sam mi się zwija w drugie, żeby było do pary!
+gwiazda: Gwiazda! Życzę sobie banana. I huśtawkę. A trzecie życzenie chowam na jutro!
+kwiatek: Kwiatek! Wącham, wącham… a psik! Mam płatek na nosie, ładnie mi?
+drzewo: Drzewo! Nie wspinam się, nie wspinam… Siedzę w cieniu! Widzisz? Całe pół minuty!
+choinka: Choinka! Tańczę dookoła i szukam gałązki, na której zostanę bombką!
+balwan: Bałwan! Hop, hop! Ale czemu ma na nosie marchewkę, a nie banana?
+buzka: Buźka robi minę, ja robię minę! Kto pierwszy się zaśmieje? Hi hi, ja!
+ludzik: To ty! Cześć, człowieku z kresek! Nadstaw głowę, sprawdzę, czy masz kreskowe pchły!
+kotek: Kot! Cześć, wąsaczu! Pociągnę cię za ogon… Zaraz, a gdzie ty masz ogon?
+prezent: Prezent! Czym to się otwiera? Zębami? Nogami? Wszystkim naraz?
+auto: Auto! Brum, pip, pip! Kieruję ogonem, a rękami macham do pieszych!
+duch: Duch! Uuu! Czekaj, to ja zrobiłam „uuu” czy on? Zmykam na lianę!
+parasol: Parasol! Siadam pod spodem i robię deszcz buzią: kap, kap, plum!
+spirala: Kręciołek! Wchodzę w spiralę fikołkiem i wychodzę… eee… gdzie jest podłoga?
+strzalka: Strzałka! Ktoś mówi, że tam! Lecę na czterech, piąty jest ogon!
+blyskawica: Błyskawica! Iii! Ręce na uszy, stopy na oczy, ogon na całą resztę!
+[rysuje]
+Co rysujesz? Co rysujesz? Nie mów! Albo mów! Nie, poczekam! Już?
+Patrzę do góry nogami, bo tak rysunek szybciej wychodzi. Co to będzie?
+[nie_wiem]
+Banan! Nie? Dwa banany? Banan w kapeluszu? Poddaję się, mów!
+U-u-a! Wygląda jak ja po zjeździe z żyrandola. Kto to jest?
+Drapię się po głowie ręką i nogą naraz, a dalej nie wiem. Zdradzisz?
+[zmazane]
+Ej, gdzie rysunek? Dopiero co miałam zrobić na nim fikołka!
+[uwieziony]
+Halo! Kto zamknął małpkę w kółku? Tu nie ma nawet liany!
+Klatka! U-u-a-a! Robię miny za darmo, ale tylko do obiadu!
+Obmacałam całe kółko. Rękami, nogami, ogonem. Drzwi brak!
+[prosi]
+Młotek! Weź młotek! Łup w kreskę, a ja będę krzyczeć „jeszcze raz”!
+Wytrzyj gumką dziurę! Taką na małpkę! No dobrze, na małpkę z bananem!
+[wolny]
+Jestem na wolności! Fikołek, drugi fikołek i całus w nos dla ciebie!
+Uratowana! Dziękuję! Dostaniesz pół banana. To większe pół!
+[sam_wyszedl]
+Nudy! Wyszłam górą! Kto robi klatkę dla małpki bez sufitu? Hi hi!
+[zepsute]
+Łup! Ale się rozprysło! Teraz ja! Daj młotek! Daj, daj!
+Bach! Zrobiły się puzzle! Układam: to tu, to tam, a to do buzi!
+[mlotek]
+Puk, puk! Kto tam? Małpka! Młotkiem stuka się w orzechy, nie w głowę!
+[sciana]
+Kreska na drodze? To przecież drabinka! Raz, dwa i siedzę na szczycie!

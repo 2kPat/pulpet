@@ -1,0 +1,63 @@
+[rysunek]
+domek: Domek, czyli dziupla z dachem. Wchodzę i prowadzę wykład z okna.
+namiot: Namiot. Obóz naukowy uważam za otwarty, nocne obserwacje prowadzę ja.
+podest: Pozioma kreska, nośność dostateczna. Siadam na niej jak na katedrze.
+schody: Schody! Stopień pierwszy, drugi… doktorski. Dotarłam na sam szczyt.
+lozko: Łóżko. Teorię snu znam, przejdę od razu do części praktycznej. Chrr…
+krzeslo: Krzesło z oparciem! Nareszcie uczelnia zadbała o kadrę. Siadam.
+chmura: Chmura kłębiasta, po łacinie cumulus. Badam jej miękkość całą sobą.
+jablko: Jabłko! Newton na nie patrzył, ja sprawdzam smak. Kredka, lekko słodka.
+marchewka: Marchewka podobno służy oczom. Moim nie trzeba, zjadam samą kredkę.
+ryba: Ryba! Zgłaszam się na sowę rybacką. Praktyki zaczynam od ogona.
+kosc: Kość. Zwykle oddaję je w wypluwce, ale ta jest z kredki, więc zjem całą.
+lody: Lody! Doświadczenie: co zniknie szybciej, gałka czy moja powaga?
+tort: Tort! Omówię go warstwami: biszkopt, krem, biszkopt, pusty talerz.
+grzyb: Grzyb! Nieznanych nie jemy, to ważne. Ten jest z kredki, więc zaliczony.
+pilka: Piłka, czyli kula. Popycham ją i proszę notować: toczy się!
+balon: Balon! Szturcham skrzydłem, a on się wznosi. Ćwiczenia z wyporu zaliczone.
+slonce: Słońce! Zwykle przesypiam ten rozdział, a to błąd. Jak tu ciepło.
+ksiezyc: Księżyc, mój kolega z nocnej zmiany! Uaaa… przepraszam, to z szacunku.
+serce: Serce! Hu… zgubiłam notatki i całą profesorską powagę.
+gwiazda: Gwiazda! Moje życzenie: pełna sala i nikt nie pyta, kiedy przerwa.
+kwiatek: Kwiatek! Wącham w celach botanicznych. I jeszcze raz, dla pewności.
+drzewo: Drzewo! Moja macierzysta uczelnia. Siadam w cieniu, zapraszam na dyżur.
+choinka: Choinka! Ogłaszam przerwę świąteczną i taniec. Obecność obowiązkowa.
+balwan: Bałwan! Trzy kule, jedna marchewka, średnia ocen pięć zero. Hop, hop!
+buzka: Uśmiechnięta buźka! Powtarzam jej minę. Jak na dziób, wynik wybitny.
+ludzik: Toż to ty na tablicy! Witam, miejsce w pierwszym rzędzie czeka.
+kotek: Kot! Uszy, wąsy, zero notatek. Witam kolegę z nocnych zajęć.
+prezent: Prezent. Hipoteza: w środku książka. Proszę o zgodę na rozpakowanie!
+auto: Auto! Teorię jazdy mam w małym pazurze. Praktyka: brrrum, huuu!
+duch: Duch! Nauka ich nie uznaje, ale na wszelki wypadek odlatuję!
+parasol: Parasol! Moknąć można w teorii. W praktyce stoję pod spodem.
+spirala: Spirala. Śledzę ją wzrokiem, potem całą głową i… sala wiruje. Huuu.
+strzalka: Strzałka, czyli wektor! Kierunek jest, zwrot jest, więc pędzę!
+blyskawica: Błyskawica! Liczę sekundy do grzmotu. Skulona pod ławką, ale liczę!
+[rysuje]
+Ktoś rysuje na tablicy! Cisza na sali, patrzę i notuję.
+Linia, łuk, kolejna linia… Dowód się rozwija. Czekam na tezę.
+[nie_wiem]
+Rysunek ambitny. Przejrzałam cały atlas i proszę o podpis pod ilustracją.
+Czyżby pantofelek pod mikroskopem? Albo zwykły kalosz? Proszę o podpowiedź.
+Profesor też czasem nie wie. Nie powtarzać studentom! Co to właściwie jest?
+[zmazane]
+Tablica wytarta. Dobrze, że zdążyłam przerysować do zeszytu.
+[uwieziony]
+Hu! Okrąg opisany na sowie. Zadanie ciekawe, tylko gdzie jest wyjście?
+Zamknięto mnie w zbiorze jednoelementowym! Element protestuje. Hu-hu!
+Zbadałam cały obwód trzykrotnie. Drzwi brak, panika umiarkowana.
+[prosi]
+Proszę o pomoc naukową, konkretnie o młotek. Kreska obleje ten egzamin.
+Kto zetrze gumką kawałek okręgu, dostaje szóstkę na koniec semestru!
+[wolny]
+Dowód zakończony, sowa na wolności! Dziękuję, ocena celująca!
+Hu-hu! Sowa poza okręgiem, wykład wznowiony. Serdeczne podziękowania!
+[sam_wyszedl]
+Czekanie się dłużyło, aż przypomniałam sobie o skrzydłach. Wyszłam górą!
+[zepsute]
+Łup! Proszę państwa, tak wygląda rozkład rysunku na czynniki pierwsze.
+Eksponat w kawałkach! Kto używa młotka w muzeum? Proszę się zgłosić!
+[mlotek]
+Hu! Głowa pełna wiedzy to nie gwóźdź! Skargę złożę w dziekanacie!
+[sciana]
+Na trasie kreska. Wchodzę na nią, bo z podwyższenia lepiej się wykłada.

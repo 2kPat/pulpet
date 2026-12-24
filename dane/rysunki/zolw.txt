@@ -1,0 +1,63 @@
+[rysunek]
+domek: Drugi domek. Wchodzę do niego w swoim, więc mieszkam teraz podwójnie.
+namiot: Namiot. Dom, który wędruje, tak jak mój. Wchodzę, będę przed wieczorem.
+podest: Zwykła kreska. Siadam na niej i już jest miejscem na świecie.
+schody: Schody. Stopień po stopniu i oto szczyt. Zacząłem, gdy byłem młody.
+lozko: Łóżko. Kładę się bez pośpiechu, sen i tak na mnie poczeka.
+krzeslo: Krzesło. Żółw na krześle wygląda niemądrze. Mądrość to zniesie.
+chmura: Chmura. Ona płynie, ja leżę. Nareszcie ktoś idzie za mnie.
+jablko: Jabłko. Czekałem, aż spadnie z drzewa. Narysować je było szybciej. Mniam.
+marchewka: Marchewka. Rosła po ciemku, a wyszła słodka. To daje do myślenia. Chrup.
+ryba: Ryba. Jestem żółwiem lądowym, zjem więc tylko jej zarys. Smakuje ciszą.
+kosc: Kość. Moje noszę na wierzchu, a tę zostawmy psom. Przeżuję samą kredkę.
+lody: Lody i żółw to wyścig, w którym nie mam szans. Liżę to, co zostało.
+tort: Tort. Minął rok, a ja wciąż przeżuwam poprzedni kawałek. Mniam.
+grzyb: Grzyb. Wyrósł w jedną noc, narwaniec. Zjadam go za to bardzo powoli.
+pilka: Piłka. Pchnąłem ją lekko, a już jest dalej niż ja przez cały rok.
+balon: Balon. Dotknąłem, a on odleciał. Pewnych rzeczy nie trzeba gonić.
+slonce: Słońce. Grzeje mi pancerz od góry, a myśli od środka.
+ksiezyc: Księżyc. Jedyny, który wędruje w moim tempie. Lubię go. Uaaa…
+serce: Serce. Pod najtwardszą skorupą też jedno bije. Dziękuję.
+gwiazda: Gwiazda. Jej światło szło tu tysiąc lat. Życzę jej, żeby odpoczęła.
+kwiatek: Kwiatek. Wącham go, a nie skubię. Oto moja największa cnota.
+drzewo: Drzewo. Stoi w miejscu i rośnie. Mój mistrz. Siadam w jego cieniu.
+choinka: Choinka. Tańczę dookoła. Kto dobrze popatrzy, zauważy ruch.
+balwan: Bałwan. Podskoczyłem z radości! Na całe pół centymetra. Kto by pomyślał.
+buzka: Buźka się uśmiecha. Ja też zaczynam. Kąciki dotrą za minutę.
+ludzik: Ludzik. Przyglądam się i widzę ciebie. Witaj, w kreskach też ci do twarzy.
+kotek: Witaj, kotku. Ty masz dziewięć żyć, a ja jedno, za to długie.
+prezent: Prezent. Póki zamknięty, jest w nim wszystko. Chociaż… rozpakujmy.
+auto: Auto. Siedzę za kółkiem i mijam samego siebie sprzed tygodnia. Brum.
+duch: Duch! Wycofuję się do skorupy. Proszę przyjść za sto lat!
+parasol: Parasol. Plecy mam zadaszone od urodzenia, a on zadba o głowę.
+spirala: Spirala. Droga do wnętrza siebie. Strasznie się od niej kręci w głowie.
+strzalka: Strzałka mówi: tam. Biegnę! Ekran się nie zaciął, to jest bieg.
+blyskawica: Błyskawica! Głowa, łapy, ogon, wszystko do środka. Przeczekam do wiosny.
+[rysuje]
+Kreska rodzi kreskę. Patrzę i nie pytam, odpowiedź przyjdzie sama.
+Ktoś rysuje. Ładnie jest nie wiedzieć, co z tego wyrośnie.
+[nie_wiem]
+Patrzę długo i nie wiem. To dobry początek każdej filozofii. Co to?
+Może to liść. Może wszechświat. Może liść wszechświata. Podpowiesz?
+Rozważę to do piątku. Chyba że powiesz mi od razu, co to jest.
+[zmazane]
+Rysunek zmazany. Był krótko, a ja zdążyłem go polubić. Rzadki wyczyn.
+[uwieziony]
+Kółko wokół żółwia. Szczerze mówiąc, i tak nie zdążyłem nigdzie wyjść.
+Pułapka. Zauważyłem ją po godzinie, panikować zacznę około piątku.
+Skorupa w skorupie. Jestem zamknięty podwójnie, a czuję się pojedynczo.
+[prosi]
+Młotek otworzyłby tę kreskę szybciej niż filozofia. Próbowałem filozofii.
+Masz gumkę i wolną chwilę? Ja mam tylko chwile, za to bardzo dużo.
+[wolny]
+Droga otwarta. Dziękuję. Ruszam natychmiast, czyli po namyśle.
+Wolność smakuje jak pierwszy mniszek na wiosnę. Kłaniam ci się, powoli.
+[sam_wyszedl]
+Nikt nie przyszedł, więc przeszedłem górą. Po drodze trochę urosłem.
+[zepsute]
+Rysuje się długo, burzy szybko. Jestem po stronie rysowania.
+Młotek ma mocne argumenty, ale nie ma racji. Żal mi tego rysunku.
+[mlotek]
+Puk. Dobra skorupa, sto lat gwarancji. Proszę nie sprawdzać jej dwa razy.
+[sciana]
+Kreska na drodze. Nie omijam, wchodzę. Szczyt przede mną, czasu dość.

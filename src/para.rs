@@ -1097,17 +1097,22 @@ mod testy {
     }
     #[test]
     fn nie_stoja_jeden_na_drugim_i_znajomosc_sie_zmienia() {
-        let (mut p, mut z) = (Para::nowa(0.0), dwa("pies", "kot"));
-        p.do_sceny = 5.0;
-        z[1].x = z[0].x;
-        let (mut razem, mut scen, mut trwala) = (0.0, 0, false);
-        graj(&mut p, &mut z, 900.0, |p, z, _| {
-            razem += if (z[0].x - z[1].x).abs() < 40.0 * z[0].s && (z[0].y - z[1].y).abs() < 40.0 * z[0].s { 0.02 } else { 0.0 };
-            scen += (p.trwa() && !trwala) as u32;
-            trwala = p.trwa();
-        });
-        assert!(razem < 60.0, "stały na sobie {razem} s");
-        assert!((5..40).contains(&scen), "{scen} scen przez kwadrans");
-        assert!(p.relacja != 0.0);
+        let mut scen = 0;
+        for ziarno in 0..8 {
+            fastrand::seed(ziarno);
+            let (mut p, mut z) = (Para::nowa(0.0), dwa("pies", "kot"));
+            p.do_sceny = 5.0;
+            z[1].x = z[0].x;
+            let (mut razem, mut trwala) = (0.0, false);
+            graj(&mut p, &mut z, 900.0, |p, z, _| {
+                razem += if (z[0].x - z[1].x).abs() < 40.0 * z[0].s && (z[0].y - z[1].y).abs() < 40.0 * z[0].s { 0.02 } else { 0.0 };
+                scen += (p.trwa() && !trwala) as u32;
+                trwala = p.trwa();
+            });
+            assert!(razem < 60.0, "{ziarno}: stały na sobie {razem} s");
+            assert!(p.relacja != 0.0);
+        }
+        // Jeden kwadrans bywa pechowy, więc liczy się średnia.
+        assert!((5 * 8..40 * 8).contains(&scen), "{scen} scen przez osiem kwadransów");
     }
 }

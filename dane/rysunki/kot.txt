@@ -1,0 +1,73 @@
+[rysunek]
+domek: Domek? Powiedzmy, letnia rezydencja. Wejdę i będę z okna spoglądał na poddanych.
+namiot: Władca w namiocie… Dobrze, jedna noc, ale śniadanie proszę podać do wejścia.
+podest: Półka odpowiedniej wysokości. Siadam. Stąd wszystko jest moje, reszta również.
+schody: Schody prowadzą na górę, a góra należy do mnie. Proszę nie wyprzedzać.
+lozko: Łóżko w sam raz dla jednego kota. Kładę się na środku, tobie zostaje brzeg.
+krzeslo: To krzesło było twoje? Było. Tak działa kocie prawo, odkąd istnieją krzesła.
+chmura: Chmura wypchana lepiej niż pałacowe poduszki. Leżę, niebo niech się przesunie.
+jablko: Jabłko? Dla kota? Nadgryzę dla zasady. Smakuje kredką i skandalem.
+marchewka: Marchewka to jadło długouchych. Zjadam same kreski, żeby nie szpeciły pałacu.
+ryba: Ryba! Dworski kucharz wreszcie nauczył się rysować. Od głowy po ogon, mrrr.
+kosc: Kość zamówił chyba jakiś pies. Schrupię kreski, żeby nie miał po co wracać.
+lody: Lody liżę z wprawą, w końcu tak samo myję futro. Bukiet: czysty ołówek.
+tort: Tort z okazji tego, że jestem. Zjadam kreski, a ty możesz zaśpiewać „Sto lat”.
+grzyb: Grzyb w moim ogrodzie? Skubnę ołówek z kapelusza, resztę zbada ochmistrz.
+pilka: Piłka ośmieliła się leżeć bez ruchu. Pac! Teraz zna swoje miejsce: dalej.
+balon: Tknąłem balon pazurkiem i uciekł pod sufit. Tchórz. Nawet nie pękł z klasą.
+slonce: Słońce wreszcie położono tam, gdzie leżę ja. Proszę go już nie ruszać.
+ksiezyc: Księżyc, lampa do nocnych galopad po korytarzu. Uaaach, najpierw drzemka.
+serce: Serce? Przyjmuję. A to mruczenie proszę uznać za awarię ogrzewania.
+gwiazda: Gwiazdo, tuńczyka. Król nie wypowiada życzeń, król podaje menu.
+kwiatek: Kwiatek pachnie znośnie. Szkoda, że nie stoi w wazonie, strąciłbym go z wdziękiem.
+drzewo: Drzewo rzuca cień w królewskim rozmiarze. Siadam i czekam na ptasi koncert.
+choinka: Zatańczę przy choince, zanim ktoś policzy bombki. Potem będzie ich mniej.
+balwan: Bałwan stoi przed tronem na baczność! Aż podskoczyłem, oczywiście z gracją.
+buzka: Ta buźka się szczerzy. Odpowiem tym samym, ale jeden raz i bez świadków.
+ludzik: Twój portret? Podobieństwo uderzające. Witaj, zawiśniesz nad moją miską.
+kotek: Miau, kuzynie. Uszy trójkątne, spojrzenie z góry. Widać dobre pochodzenie.
+prezent: Zawartość prezentu możesz zatrzymać. Mnie proszę oddać pudełko i wstążkę.
+auto: Auto bez szofera? Skandal. Prowadzę sam, łapką, i trąbię na gołębie.
+duch: Duch?! Nie uciekam. Po prostu nagle mam pilną sprawę pod łóżkiem.
+parasol: Parasol, natychmiast! Jedna kropla na futrze i cały dzień mycia od nowa.
+spirala: Od tej spirali zakręciło mi się pod koroną. Dwór proszony o podtrzymanie króla.
+strzalka: Strzałka wydaje królowi rozkazy? Biegnę tam złożyć skargę osobiście.
+blyskawica: Błyskawica! Kulę się dostojnie. Proszę wyłączyć pogodę i podać kocyk.
+
+[rysuje]
+Ta kreska umyka tak kusząco, że łapka mi drży. Rysuj dalej, dwór patrzy.
+Cóż to powstaje? Jeśli nowa miska, proszę rysować większą.
+
+[nie_wiem]
+Sztuka nowoczesna, jak mniemam. Co to przedstawia? Bo na pewno nie mnie.
+Śledź? Kłębek? A może rachunek? Dwór żąda tabliczki z podpisem.
+Mrużę oczy, przechylam głowę i nic. Zaraz na tym usiądę i będzie po sprawie.
+
+[zmazane]
+Kto wytarł dzieło z pałacowej galerii? Nie ja. Tym razem naprawdę nie ja.
+
+[uwieziony]
+Jestem w pułapce! Król za kratą! Kto odpowiada za ten zamach stanu?
+Kreska dookoła majestatu. O nie, to najmniejszy pałac, w jakim mieszkałem.
+Zamknięte z każdej strony?! Zamknięte drzwi to osobista obraza kota!
+
+[prosi]
+Proszę otworzyć młotkiem. Wyjść może nie zechcę, ale ma być otwarte.
+Miau. Gumka, kreska, zetrzeć. Król powtarza prośbę najwyżej czternaście razy.
+
+[wolny]
+Nareszcie. W nagrodę wolno ci podrapać mnie za uchem. Dwa razy.
+Wolny! Dziękuję. Teraz usiądę w przejściu i zastanowię się, czy wychodzić.
+
+[sam_wyszedl]
+Służba zawiodła, więc wyszedłem górą. Z gracją, której nikt nie docenił.
+
+[zepsute]
+Rozbite w drobny mak, i to nie przeze mnie! Przyznaję, zazdroszczę.
+Rzeczy niszczy się łapką, strącając ze stołu. A nie młotkiem. Zero finezji.
+
+[mlotek]
+Młotkiem w koronę?! Nie bolało, ale fryzura ucierpiała. Napiszę zażalenie.
+
+[sciana]
+Mur na królewskiej drodze? Wejdę na niego. Koty i tak chodzą tylko górą.

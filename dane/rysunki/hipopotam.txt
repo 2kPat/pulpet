@@ -1,0 +1,73 @@
+[rysunek]
+domek: Domek! Wcisnąłem się, hura! Wyglądam oknem, bo w drzwiach utknął brzuszek.
+namiot: Namiot! Wchodzę na wdechu. Jak kichnę, będę go nosił jak pelerynę!
+podest: Podest! Hop i siedzę! Ktoś słyszał trzask? Mnie też się zdawało.
+schody: Schody! Człap, człap, człap… uff! A gdzie zjeżdżalnia do wody?
+lozko: Łóżko! Kładę się jak kluska na talerzu. Sprężyny, bądźcie dzielne! Chrrr…
+krzeslo: Krzesełko! Siadam jedną połową. Druga poczeka na swoje.
+chmura: Chmurka! To kałuża, która jeszcze nie spadła! Leżę i czekam na chlup.
+jablko: Jabłko! Aaaam! Gdzieś tu było… O, jest, za zębem!
+marchewka: Marchewka! W mojej paszczy wygląda jak wykałaczka. Chrup i już!
+ryba: Rybko, my się znamy z rzeki! Połknę sam kontur, a ty zmykaj do wody.
+kosc: Kość! Ja taki duży urosłem na samej trawce. No, jedna kreska na próbę. Aaam!
+lody: Lody! Chłodna kąpiel dla języka! Kreski zlizane, brzuszek pokapany.
+tort: Tort! Dmucham nosem w świeczki, pfff! Krem na niby, a broda i tak umazana.
+grzyb: Grzybek! Hipcie wolą trawkę, ale kreski wchodzą gładko. Aaam!
+pilka: Piłka! Okrąglutka jak ja! Pcham noskiem i już nie wiem, kto się toczy!
+balon: Balonik! Trąciłem go noskiem i poleciał. Pa, największy bąbelku świata!
+slonce: Słońce! Suszę brzuszek. Ojej, wyschnięty hipcio? Tylko pięć minut!
+ksiezyc: Księżyc! Aaaaaa! Takie ziewnięcie, że prawie go połknąłem!
+serce: Serduszko! Roztapiam się… Uwaga, będzie ze mnie kałuża szczęścia.
+gwiazda: Gwiazdko, proszę o balię wielką jak jezioro! Albo od razu o jezioro.
+kwiatek: Kwiatek! Wącham leciutko, bo jak się zaciągnę, to zniknie razem z płatkami.
+drzewo: Drzewo! Siadam w cieniu. Brzuszek się nie zmieścił, więc się opala.
+choinka: Choinka! Kręcę piruet na palcach! Bombki, trzymajcie się gałązek!
+balwan: Bałwan! Ma brzuszek na brzuszku! Podskakuję, aż dudni! Kolego kluseczko!
+buzka: Śmiejąca się buźka! Patrz, ja też! Aaaa! Widać już wszystkie zęby?
+ludzik: To ty! Chlup, cześć! Uwaga na kreski, będę przytulał na mokro!
+kotek: Cześć, kotku! Wiem, nie lubisz wody. Stanę dalej, żeby nie chlapnąć.
+prezent: Prezent! Oby wanna, oby wanna! Rozpakować zębami czy brzuszkiem?
+auto: Auto! Ja wsiadłem, a opony usiadły. Brum, prosto na myjnię!
+duch: Duch! Aaaa! Nurkuję! Gdzie jest woda, kiedy hipcio jej potrzebuje?!
+parasol: Parasol! Chowam się! Nosek suchy, reszta moknie z przyjemnością.
+spirala: Spirala! Kręcę za nią oczkami, potem noskiem, potem… plum, siedzę.
+strzalka: Strzałka! Na pewno do rzeki! Biegnę, proszę z drogi, bo nie umiem hamować!
+blyskawica: Błyskawica! Chowam się cały za własnym uszkiem! Widać mnie jeszcze?
+
+[rysuje]
+Siedzę cichutko i nawet nie chlapię. Co tam rośnie?
+Kreska, kreska, plum, kreska! Czy będzie w tym woda?
+
+[nie_wiem]
+Nie wiem, co to jest, ale chętnie w to wskoczę. Można?
+Arbuz na wrotkach? Bul? Ciepło? Zimno? Mokro?
+Otworzyłem paszczę ze zdziwienia. Zamknę, jak powiesz, co to.
+
+[zmazane]
+Chlust i rysunek spłynął! Czyściutko tu teraz, jak po fali.
+
+[uwieziony]
+O nie, pułapka! W dodatku sucha! Żadnej kałuży, sama kreska!
+Obrysowano mnie prawie na wymiar. Wdech i brzuszek dotyka ścianek!
+Bul? Siedzę w kółku jak arbuz na talerzu. A gdzie wyjście?
+
+[prosi]
+Weź młotek i puk, puk w kreskę! Sam bym się oparł, ale byłaby lawina.
+Gumka, młotek, cokolwiek mokrego! Balia tam na mnie czeka!
+
+[wolny]
+Chlup na wolność! Dziękuję! Za ratunek puszczam największego bąbelka!
+Hurra, brzuszek znowu ma luz! Dziękuję, idę to uczcić w kałuży!
+
+[sam_wyszedl]
+Czekałem całe dwa ziewnięcia, a potem przelałem się górą. Jak woda z wanny!
+
+[zepsute]
+Trach i po rysunku! Słowo hipcia, tym razem na niczym nie siadałem!
+Kreska tu, kreska tam! Rysunek rozprysnął się jak kałuża po moim skoku!
+
+[mlotek]
+Hi, hi, ten młotek łaskocze! Patrz, brzuszek będzie falował do wieczora!
+
+[sciana]
+Płotek? Najpierw brzuszek, potem nóżki, uff… I stoję na kresce!

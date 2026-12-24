@@ -414,6 +414,8 @@ Przybij łapkę! Awans na najlepszego człowieka.
 [nowe_slowa]
 Znam już słowa piosenek! Szukam ich w sieci po tytule i wykonawcy. Wyłączysz to w karcie Zachowanie.
 
+[nowe_rysunki]
+Teraz możesz mi rysować po pulpicie! Kliknij mnie prawym przyciskiem i wybierz „Narysuj coś”.
 [aktualizacja]
 Mam nową wersję! Czuję się o numerek mądrzej.
 Aktualizacja gotowa. Nic nie bolało, dziękuję!
@@ -638,3 +640,13 @@ Drugą stronę też poproszę! I pierwszą od nowa!
 Głaskanie to mój ulubiony sport. Gramy dalej?
 O tak, dokładnie tak! Proszę zapisać to miejsce!
 Możesz odłożyć mysz dopiero za godzinę. Albo dwie.
+
+[rysunek_znowu]
+Mój {co}! Dobrze, że jeszcze tu jest.
+Wracam na chwilę. Ten {co} za dobrze wyszedł.
+To jeszcze raz! Bo mogę.
+Ktoś tu dla mnie rysował, a ja mam się nie bawić?
+Kreski dalej trzymają. Sprawdzam!
+Najlepsze miejsce na całym ekranie.
+Te kreski chyba za mną tęskniły.
+Nie ma to jak własny kawałek ekranu.

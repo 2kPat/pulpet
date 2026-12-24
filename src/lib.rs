@@ -23,6 +23,7 @@ pub mod slowa;
 pub mod smakolyki;
 pub mod zabawki;
 pub mod relacje;
+pub mod rysunek;
 pub mod rzeczy;
 pub mod snieg;
 pub mod szkielet;

@@ -1,0 +1,63 @@
+[rysunek]
+domek: Dziupla z drzwiami! Domek! Wchodzę, wyglądam, macham! Są tu orzechy?
+namiot: Namiot! Biwak! Szyszki na kolację, szyszki na śniadanie! Wchodzę, wchodzę!
+podest: Gałąź! Prosta jak kreska! Bo to kreska! Hop i siedzę! Całą sekundę!
+schody: Schodki! Hop-hop-hop-hop! Już na górze! Można jeszcze raz?!
+lozko: Łóżko! Nie mam czasu na spanie, nie mam cza… zzz…
+krzeslo: Krzesło! Siadam! Wiercę się! Siedzę! Wiercę się! Wygodne, wygodne!
+chmura: Chmurka! Puchata jak moja kita! Leżę! Widzisz?! Naprawdę leżę!
+jablko: Jabłko! W środku są pestki! Pestki! Chrup-chrup, zaraz do nich dojdę!
+marchewka: Marchewka! Ktoś ją zakopał i pamiętał gdzie?! Jak?! Zdradź sposób! Chrup!
+ryba: Ryba? Nie rośnie na drzewie, nie jem! Kredkę schrupię! Szybko, szybko!
+kosc: Kość! Wiewiórki takie podgryzają, serio, serio! To na ząbki! Chrup!
+lody: Lody! Orzechowe?! Powiedz, że orzechowe! Zimne, zimne, zimne, mniam!
+tort: Tort! Jedno piętro zjem, drugie zakopię, o trzecim zapomnę!
+grzyb: Grzybek! Suszę takie na gałęzi! Nie, nie, ten zjem od razu! Chrup!
+pilka: Wielki okrągły orzech! Nie pęka! A, to piłka! Toczę, toczę, toczę!
+balon: Balonik! Tylko go tknęłam! Leci wyżej niż sosna! Wracaj, wracaj!
+slonce: Słoneczko! Stop, przerwa, wygrzewam kitę! Dobra, teraz drugi bok!
+ksiezyc: Nadgryziony orzech na niebie! A, księżyc! Uaaa, spać, spać…
+serce: Serduszko! Moje też tak robi, puk-puk-puk-puk! Tego nie zakopię, nigdy!
+gwiazda: Gwiazdka! Życzenie! Orzech! Nie, dwa! Nie, cały las! Już, pomyślane!
+kwiatek: Kwiatek! Niuch-niuch-niuch! Ładny! Mam pyłek na nosie! Apsik!
+drzewo: Drzewo! Drzewo! Siadam w cieniu! Zaraz wejdę, zejdę i znowu usiądę!
+choinka: Choinka! Kto powiesił na świerku świecące orzechy?! Tańczę, tańczę!
+balwan: Bałwan! Skaczę! Skaczę wyżej! Czy ja coś pod nim zakopałam?! Skaczę!
+buzka: Buźka! Uśmiech! Też tak umiem, patrz, patrz! Nawet z orzechem w buzi!
+ludzik: To ty! Ty z kresek! Cześć, cześć! A gdzie masz orzeszki dla mnie?
+kotek: Kot! Na drzewo! A, narysowany! Cześć, kotku, cześć! Tylko mnie nie goń!
+prezent: Prezent! Grzechocze?! Orzechy! Na pewno orzechy! Otwórzmy, otwórzmy!
+auto: Auto! Szybsze ode mnie? Phi! No dobra, jadę! Brum-brum-brum!
+duch: Duch! Duch-duch-duch! Uciekam na najwyższą gałąź! Ziuuu!
+parasol: Parasol! Też taki mam, z ogona! Ten większy! Chowam się, chowam!
+spirala: Spirala! Kółko, kółko, kółko, jak wokół pnia! Ojej, las mi wiruje!
+strzalka: Tam! Strzałka pokazuje tam! Tam są orzechy! Biegnę, biegnę!
+blyskawica: Błyskawica! Czuk! Kita na głowę, kulka, nie ma mnie, nie ma mnie!
+[rysuje]
+Co to będzie? Co to będzie?! Szybciej, bo pęknę jak łupinka!
+Kreska! Druga! Biegnę wzrokiem za każdą! Orzech? Jeszcze nie wiem!
+[nie_wiem]
+Nie poznaję! Znałam i zapomniałam? Czy nie znałam? Co to, co to?!
+Gniazdo po wichurze? Szyszka na wakacjach? Powiedz, bo nie usiedzę!
+Zaglądam z lewej! Z prawej! Od spodu! Dalej nic! Podpowiedz, podpowiedz!
+[zmazane]
+Gdzie rysunek?! Zakopałam go? Nie ja? Nie pamiętam! Rysuj nowy!
+[uwieziony]
+Biegnę, kreska! Zawracam, kreska! Skręcam, kreska! Ratunku, kółko!
+Zamknięte! Zamknięte! Orzechy tam, ja tutaj! Kto to tak wymyślił?!
+Siedzę jak orzech w łupinie! Teraz wiem, co one czują! Straszne!
+[prosi]
+Młotek! Młotkiem jak w orzecha! Stuk i wyskakuję! Szybko, szybko!
+Gumka, gumka, kto ma gumkę?! Dam orzeszka! Jak go znajdę! Dam dwa!
+[wolny]
+Wolna, wolna, wolna! Dziękuję, dziękuję, już lecę szukać orzechów!
+Hop! Skok! Obrót! Wypuszczona! Masz u mnie orzecha! Gdzieś go mam!
+[sam_wyszedl]
+Czekałam całe cztery sekundy! Wieczność! Wyskoczyłam górą! Ziuuu!
+[zepsute]
+Trzask! Pękło! Był w środku orzech?! Nie było?! To po co łupać?!
+Rozsypało się na wszystkie strony! Zbieram, zbieram, zakopię kawałki!
+[mlotek]
+Czuk-czuk! Nie jestem orzechem! Widzisz kitę?! Orzechy nie mają kity!
+[sciana]
+Kreska w poprzek! Hop na kreskę! Świetna gałąź! Biegnę po niej dalej!

@@ -1,0 +1,63 @@
+[rysunek]
+domek: Hangar z firankami! Kołuję do domku i melduję przez okno: wszystko gra.
+namiot: Namiot! Jak w Laponii, brakuje tylko ogniska i wujka z opowieściami. Wchodzę!
+podest: Pas startowy! Wskakuję, siadam na końcu i czekam na zgodę wieży.
+schody: Schody pasażerskie podstawione! Wchodzę na samą górę, klik, klik, klik.
+lozko: Łóżko! Kapitan ma obowiązkowy odpoczynek. Światła zgaszone, chrrr…
+krzeslo: Krzesło, czyli fotel pilota! Oparcie w pionie, kapitan siedzi.
+chmura: Chmura! Lądowanie miękkie, turbulencji brak. Leżę i pozdrawiam ziemię.
+jablko: Jabłko! Najpierw je kapitan, potem załoga. Załogi brak, więc całe dla mnie.
+marchewka: Marchewka jak z wigilijnego parapetu! Chrup, jesteś na liście grzecznych.
+ryba: Ryba spod lodu? Zamawiałem mech! No nic, na pokładzie je się, co podano: kreski.
+kosc: Kość? Zgubiony bagaż psa. Kontrola wykazała samą kredkę, więc zjadam.
+lody: Lody! W Laponii jemy je, żeby się ogrzać. Jeszcze gałka i zdejmuję szalik!
+tort: Tort! Sanie będą przeciążone, więc biorę to na siebie. Dosłownie, mniam!
+grzyb: Grzyb! Na północy za takiego oddaje się miejsce przy oknie. Chrup, było warto!
+pilka: Piłka na pasie startowym! Spycham ją nosem, toczy się prosto, dzyń, gol!
+balon: Balon! Trąciłem go i wzleciał bez rozbiegu. Kto go tego uczył?!
+slonce: Słońce! Po nocy polarnej witam je jak gwiazdę filmową. Grzeję poroże.
+ksiezyc: Księżyc! Mijamy się co roku w grudniu, zawsze w biegu. Uaaach, dobry wieczór.
+serce: Serce! Nos mi się zaświecił i wcale tym nie steruję.
+gwiazda: Gwiazda! Zwykle według nich nawiguję, a dziś pomyślę życzenie. Lot z tobą!
+kwiatek: Kwiatek! U nas lato trwa krótko, więc wącham od razu na cały rok.
+drzewo: Drzewo! Odpoczywam w cieniu. Gałęzie i poroże ustalają, kto jest kim.
+choinka: Choinka! Moja branża! Dzwonek, kopytka i tańczymy, nawet jeśli jest lipiec!
+balwan: Bałwan! Kontroler lotów z miotłą! Skaczę na powitanie, dzyń, dzyń!
+buzka: Buźka! Skoro załoga się uśmiecha, kapitan też. Szeroko, aż po poroże!
+ludzik: Zdjęcie do paszportu? Zgadza się, to ty! Witam na pokładzie, dzyń!
+kotek: Kot na pokładzie! Witam serdecznie. Dzwonek wisi wysoko i tam zostaje.
+prezent: Prezent! Zwykle tylko je rozwożę. Choć raz chciałbym zajrzeć do środka!
+auto: Auto! Takie sanie, które ciągną się same. A ja co mam robić? Siedzieć? Brum!
+duch: Duch! Pasażer bez biletu i bez nóg! Ewakuacja, kopyta w ruch!
+parasol: Parasol! Loty wstrzymane do końca deszczu. Stoję pod nim, poroże prawie suche.
+spirala: Spirala! Wpadłem w korkociąg! Wieża, proszę zatrzymać ziemię…
+strzalka: Strzałka! Kurs potwierdzony, pełny galop! Dzyń, dzyń, zwolnić pas!
+blyskawica: Błyskawica! Schodzę na ziemię i się kulę! Poroże to nie piorunochron!
+[rysuje]
+Kreślisz trasę lotu? Kapitan patrzy i nie przeszkadza. Dzyń, cichutko.
+Kredka w ruchu, widoczność dobra, cel nieznany. Czekam na komunikat.
+[nie_wiem]
+Wieża, tu kapitan. Mam coś na radarze i nie mam pojęcia co. Pomocy?
+Czy to sanie po bardzo twardym lądowaniu? Pytam, bo znam temat.
+Przejrzałem wszystkie mapy Laponii i nic podobnego. Co to za ląd?
+[zmazane]
+Rysunek zniknął z radaru. Minuta ciszy i jeden smutny dzyń.
+[uwieziony]
+Wieża, utknąłem! Kreska na wszystkich kursach, brak zgody na wylot!
+Zamknięto lotnisko, a w środku stoję ja. Pasażerowie się niecierpliwią!
+Kreska dookoła jak zaspa. Poroże zahacza, kopyta klikają, drogi brak.
+[prosi]
+Proszę o odblokowanie pasa młotkiem. Wystarczy jedno porządne puk. Dzyń!
+Masz gumkę? Odśnież mi nią kawałek kreski, tak na szerokość poroża.
+[wolny]
+Pas wolny! Dziękuję obsłudze naziemnej, następny lot masz gratis!
+Dzyń, dzyń, jestem wolny! Nos świeci mi z wdzięczności jak latarnia!
+[sam_wyszedl]
+Zgoda nie nadeszła, więc wystartowałem pionowo i wyszedłem górą.
+[zepsute]
+Rysunek się rozbił! Komisja lotnicza ustaliła przyczynę: młotek.
+Sypie się jak śnieg z dachu! Szkoda rysunku, ale widok prawie świąteczny.
+[mlotek]
+Młotkiem w poroże? Dzwonek wisi niżej! Kapitan cały, godność do przeglądu!
+[sciana]
+Przeszkoda na kursie! Zwiększam wysokość i wchodzę na kreskę, klik, klik.
