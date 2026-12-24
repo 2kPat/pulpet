@@ -254,6 +254,10 @@ fn zetkniecie(z: &[&mut Silnik; 2], siad: f32, sen: f32) -> f32 {
     let [a, b] = [0, 1].map(|i| z[i].przod_wierszami(siad, sen));
     a.iter().zip(&b).map(|(p, q)| p + q).fold(0.0, f32::max)
 }
+fn stoja_blisko(a: &Silnik, b: &Silnik) -> bool {
+    odl((a.x, a.y), (b.x, b.y)) < 340.0 * a.s * BOK / (a.ust.rozmiar as f32 * a.g.wielkosc)
+}
+
 impl Para {
     pub fn nowa(relacja: f32) -> Self {
         Para { relacja, kroki: VecDeque::new(), t: 0.0, do_sceny: 6.0, na_prosbe: None, czekaja: 0.0, ciasno: 0.0, jadl: [(None, 999.0); 2], zazdrosny: None, po_zazdrosci: 0.0, cel: (0.0, 0.0), zetkniecie: 0.0 }
@@ -283,7 +287,7 @@ impl Para {
         let oczy = |z: &Silnik| Some((z.x, z.y - 105.0 * z.s));
         (a.partner, b.partner) = (oczy(b), oczy(a));
         // Stoją blisko, więc i poza sceną mówią po kolei: kto zaczął później (np. powitanie), poczeka, aż zniknie dymek drugiego.
-        let blisko = odl((a.x, a.y), (b.x, b.y)) < 340.0 * a.s * BOK / (a.ust.rozmiar as f32 * a.g.wielkosc);
+        let blisko = stoja_blisko(a, b);
         if blisko
             && let (Some(p), Some(q)) = (&a.dymek, &b.dymek)
             && p.wiek.min(q.wiek) < 0.3
@@ -887,20 +891,26 @@ mod testy {
     }
     #[test]
     fn blisko_siebie_witaja_sie_po_kolei() {
-        let (mut p, mut z) = (Para::nowa(0.5), dwa("pies", "kot"));
-        z[1].x = z[0].x + 120.0;
-        let mut slowa = vec![];
-        for (z, t) in z.iter_mut().zip(["Hau!", "Miau!"]) {
-            z.dymek = None;
-            z.mow(t);
+        // W ziarnach 1, 104 i 376 drugi odchodzi, zanim zdąży odpowiedzieć: z daleka może już mówić razem z pierwszym.
+        for n in (0..20).chain([104, 376]) {
+            fastrand::seed(n);
+            let (mut p, mut z) = (Para::nowa(0.5), dwa("pies", "kot"));
+            z[1].x = z[0].x + 120.0;
+            let mut slowa = vec![];
+            for (z, t) in z.iter_mut().zip(["Hau!", "Miau!"]) {
+                z.dymek = None;
+                z.mow(t);
+            }
+            let mut blisko = true;
+            graj(&mut p, &mut z, 8.0, |_, z, _| {
+                blisko &= stoja_blisko(&z[0], &z[1]);
+                let widac: Vec<_> = z.iter().filter_map(|z| z.dymek.as_ref()).map(|d| d.tekst.clone()).collect();
+                assert!(widac.len() < 2 || !blisko, "ziarno {n}: {widac:?}");
+                slowa.extend(widac);
+            });
+            slowa.dedup();
+            assert_eq!(slowa[..2], ["Hau!", "Miau!"], "ziarno {n}");
         }
-        graj(&mut p, &mut z, 8.0, |_, z, _| {
-            let widac: Vec<_> = z.iter().filter_map(|z| z.dymek.as_ref()).map(|d| d.tekst.clone()).collect();
-            assert!(widac.len() < 2, "{widac:?}");
-            slowa.extend(widac);
-        });
-        slowa.dedup();
-        assert_eq!(slowa[..2], ["Hau!", "Miau!"]);
     }
     #[test]
     fn glaskanie_i_podnoszenie_przerywaja_scene() {
