@@ -820,6 +820,11 @@ Miał być porządek, a wyszła sałatka z ikonek. Przepraszam! Odłożyć je na
 Te ikonki przesunęły się same! No dobrze, to ja, przepraszam. Odstawić je z powrotem?
 Ojej, ale bałagan na pulpicie. I to mój. Przepraszam! Odłożyć ikonki tam, gdzie stały?
 Bawiło mi się świetnie, ikonkom trochę mniej. Przepraszam! Zanieść je na swoje miejsca?
+[pyta_zapamietac]
+Dobrze, niech zostaną. A mam zapamiętać, że pulpit ma od teraz tak wyglądać?
+Jasne, nie ruszam! Zapamiętać to jako nowy porządek na pulpicie?
+Czyli nawet ładnie wyszło! Mam zapamiętać, że tak ma być?
+Okej, zostawiam! Tylko powiedz: mam zapamiętać cały pulpit tak, jak teraz stoi?
 [slowo_jedzenie]
 {slowo}! Od samego czytania zaburczało mi w brzuchu.
 {slowo}… Nawet literki wyglądają smacznie. Mogę polizać ekran?

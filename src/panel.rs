@@ -1226,7 +1226,7 @@ impl Okno {
         grupa(ui, t("Psoci"), false, |ui| {
             wiersz(ui, d, &mut co, &mut u.lapie_kursor, t("Łapie kursor"), t("Potrafi złapać strzałkę myszy i chwilę jej nie oddać."), &[]);
             wiersz(ui, d, &mut co, &mut u.rusza_okna, t("Rusza oknami"), t("Czasem przeciągnie albo zwinie otwarte okno."), &[(t("Przeciągnij"), PrzesunOkno, 0), (t("Zminimalizuj"), ZminimalizujOkno, 0)]);
-            wiersz(ui, d, &mut co, &mut u.rusza_ikony, t("Rusza ikonami"), t("Przestawia ikony na pulpicie. Zawsze da się je odłożyć."), &[(t("Przesuń jedną"), PrzesunIkone, 0), (t("Odłóż na miejsce"), IkonyNaMiejsce, 0)]);
+            wiersz(ui, d, &mut co, &mut u.rusza_ikony, t("Rusza ikonami"), t("Przestawia ikony na pulpicie. Pamięta, gdzie stały, i odkłada wszystkie jednym kliknięciem, także przestawione przez Windows. Twoje zmiany zapamiętuje sam, a po dużych porządkach kliknij „Zapamiętaj układ”."), &[(t("Przesuń jedną"), PrzesunIkone, 0), (t("Odłóż na miejsce"), IkonyNaMiejsce, 0), (t("Zapamiętaj układ"), ZapamietajIkony, 0)]);
             ui.add_enabled_ui(u.lapie_kursor || u.rusza_okna || u.rusza_ikony, |ui| wiersz(ui, d, &mut co, &mut u.rozrabia, t("Psoci częściej"), t("Tak jak w trybie „Rozrabiaka”."), &[]));
             wiersz(ui, d, &mut co, &mut u.psoci_w_grze, t("Psoci też w czasie gry"), t("Gdy wyłączone, przy grze i filmie na pełnym ekranie nie wyciąga obrazków, nie łapie kursora i nie rusza oknami. W League of Legends myszy nie dotyka nigdy."), &[]);
         });

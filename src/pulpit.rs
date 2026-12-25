@@ -3,7 +3,7 @@ use crate::{
     plotno::P,
     silnik::{Ikona, Okno, Prostokat, Skrytka, Swiat},
 };
-use std::{collections::HashMap, ffi::c_void, thread::JoinHandle, time::Instant};
+use std::{collections::HashMap, ffi::c_void, sync::atomic::{AtomicBool, Ordering::Relaxed}, thread::JoinHandle, time::{Duration, Instant}};
 use windows::{
     Win32::{
         Foundation::{HWND, LPARAM, POINT, RECT, SIZE},
@@ -40,6 +40,14 @@ pub struct Pulpit {
     pub ruszone: Vec<Ruszona>,
     /// To samo z wersji do 1.7: identyfikator powłoki i pierwotne miejsce.
     pub stare: Vec<(Vec<u8>, i32, i32)>,
+    /// Gdzie mają stać ikony, dla każdego zestawu monitorów osobno. Dopisuje to, co ktoś przełożył ręką, a nie zwierzak ani Windows.
+    pub zapamietane: Vec<([i32; 4], Uklad)>,
+    /// Pulpit przy ostatnim spojrzeniu: co od tamtej pory zmieniło miejsce, to ktoś przełożył.
+    widziane: Option<Uklad>,
+    /// Monitory i Eksplorator, przy których `widziane` coś znaczy; po ich zmianie Windows sam przestawia ikony.
+    klucz: ([i32; 4], isize),
+    spojrzy: Option<Instant>,
+    patrzy: Option<JoinHandle<Option<Uklad>>>,
     /// Cały pulpit tuż przed ruszeniem ikony i kiedy zwierzak ostatnio ją przesunął.
     przed: Option<(Uklad, Instant)>,
     /// Ile razy coś przestawił od ostatniego sprzątania.
@@ -57,16 +65,16 @@ pub struct Pulpit {
     pasek: Option<(Instant, JoinHandle<Vec<Prostokat>>)>,
 }
 
-type Miejsce = (i32, i32);
+pub type Miejsce = (i32, i32);
 /// Nazwa ikony i gdzie stoi.
-type Uklad = Vec<(String, Miejsce)>;
+pub type Uklad = Vec<(String, Miejsce)>;
 
 #[derive(Clone, PartialEq, Debug, serde::Serialize, serde::Deserialize)]
 pub struct Ruszona {
     kto: String,
     bylo: Miejsce,
     jest: Miejsce,
-    /// Ktoś powiedział, że może tak zostać: zwierzak już o nią nie pyta, ale na prośbę dalej ją odłoży.
+    /// Ktoś nie chciał jej odkładać: zwierzak już o nią nie pyta, ale na prośbę dalej ją odłoży.
     #[serde(default)]
     zostaje: bool,
     /// Przy jakich monitorach to było; przy innych te same liczby znaczą inne miejsce.
@@ -82,8 +90,8 @@ fn dopisz_ruszone(ruszone: &mut Vec<Ruszona>, przed: &Uklad, po: &Uklad, ekran: 
         cos = true;
         match ruszone.iter_mut().find(|r| r.kto == *kto) {
             Some(r) => {
-                // W międzyczasie ktoś przełożył ją sam albo zgodził się, żeby została, i tam jest teraz jej miejsce.
-                if r.jest != *bylo || r.zostaje || r.ekran != ekran {
+                // W międzyczasie ktoś przełożył ją sam i tam jest teraz jej miejsce.
+                if r.jest != *bylo || r.ekran != ekran {
                     r.bylo = *bylo;
                 }
                 (r.jest, r.zostaje, r.ekran) = (*jest, false, ekran);
@@ -107,10 +115,13 @@ fn docelowy(ruszone: &[Ruszona], teraz: &Uklad) -> Uklad {
     }
     let wraca: Vec<_> = (0..cel.len()).filter(|i| cel[*i].1 != teraz[*i].1).collect();
     for r in wraca {
-        while let Some(zajmuje) = (0..cel.len()).find(|i| cel[*i].1 == cel[r].1 && cel[*i].1 == teraz[*i].1) {
+        // Ikony leżące teraz jedna na drugiej nie mają się na co zamienić, dlatego obie pętle mają koniec.
+        for _ in 0..cel.len() {
+            let Some(zajmuje) = (0..cel.len()).find(|i| cel[*i].1 == cel[r].1 && cel[*i].1 == teraz[*i].1) else { break };
             // Wolne po powracającej, a jeśli wraca tam ktoś inny, to po nim, i tak do skutku.
             let mut wolne = teraz[r].1;
-            while let Some(n) = (0..cel.len()).find(|i| *i != zajmuje && cel[*i].1 == wolne) {
+            for _ in 0..cel.len() {
+                let Some(n) = (0..cel.len()).find(|i| *i != zajmuje && cel[*i].1 == wolne) else { break };
                 if teraz[n].1 == wolne {
                     break;
                 }
@@ -234,16 +245,23 @@ impl Swiat for Pulpit {
         self.psoty >= DOSC_PSOT
     }
     fn ustaw_ikone(&mut self, id: usize, (x, y): P) {
-        let (Some(w), Some(p)) = (&self.widok, self.ikony.get(id)) else { return };
+        let (Some(w), Some(_)) = (&self.widok, self.ikony.get(id)) else { return };
         unsafe {
             // Bez zapisanych miejsc nie dałoby się posprzątać.
             match &mut self.przed {
                 Some(p) => p.1 = Instant::now(),
                 None => {
                     let Ok(u) = uklad(w) else { return };
-                    self.przed = Some((u.into_iter().map(|(kto, _, m)| (kto, m)).collect(), Instant::now()));
+                    let u: Uklad = u.into_iter().map(|(kto, _, m)| (kto, m)).collect();
+                    self.przed = Some((u.clone(), Instant::now()));
+                    // Ostatnia chwila, żeby odróżnić cudze zmiany od własnych. Odczyt w toku mógłby trafić w połowę ciągnięcia.
+                    self.patrzy = None;
+                    if self.widziane.is_some() && !EKRAN_DRGNAL.load(Relaxed) && self.klucz == klucz_pulpitu() {
+                        self.naucz(u);
+                    }
                 }
             }
+            let (Some(w), Some(p)) = (&self.widok, self.ikony.get(id)) else { return };
             let (ox, oy) = poczatek_pulpitu();
             let cel = POINT { x: x as i32 - ox - IKONA, y: y as i32 - oy - IKONA };
             let _ = w.SelectAndPositionItems(1, &(p.0 as *const ITEMIDLIST), Some(&cel), SVSI_POSITIONITEM.0 as u32);
@@ -482,8 +500,8 @@ impl Pulpit {
     pub fn mysz(&mut self, lewy: bool, stukniety: bool) {
         self.klik = !std::mem::replace(&mut self.lewy, lewy) && (lewy || stukniety);
     }
-    pub fn nowy(ruszone: Vec<Ruszona>, stare: Vec<(Vec<u8>, i32, i32)>, psoty: u8) -> Self {
-        Pulpit { psoty, ruszone, stare, ..Default::default() }
+    pub fn nowy(ruszone: Vec<Ruszona>, stare: Vec<(Vec<u8>, i32, i32)>, zapamietane: Vec<([i32; 4], Uklad)>, psoty: u8) -> Self {
+        Pulpit { psoty, ruszone, stare, zapamietane, ..Default::default() }
     }
     /// Zwierzak puścił ikonę: zapamiętuje wszystko, co przez to zmieniło miejsce. `true` = coś doszło i trzeba to zapisać.
     pub fn rozlicz(&mut self) -> bool {
@@ -516,10 +534,86 @@ impl Pulpit {
         let ekran = monitory();
         self.ruszone.iter().any(|r| !r.zostaje && r.ekran == ekran && teraz.iter().any(|t| t.0 == r.kto && t.2 == r.jest))
     }
-    /// „Nie, niech tak zostanie”.
-    pub fn niech_zostanie(&mut self) {
+    /// „Nie, nie odkładaj”: o te już nie pyta, ale dawne miejsca dalej pamięta.
+    pub fn nie_pytaj(&mut self) {
         self.psoty = 0;
         self.ruszone.iter_mut().for_each(|r| r.zostaje = true);
+    }
+    /// Co dwie minuty zagląda w tle na pulpit i zapamiętuje, co ktoś poprzekładał. `true` = jest co zapisać.
+    /// W czasie gry (`zajety`) pulpitu nie czyta, ale dalej uważa na zmiany ekranu.
+    pub fn pilnuj_ukladu(&mut self, zajety: bool) -> bool {
+        let klucz = klucz_pulpitu();
+        if EKRAN_DRGNAL.swap(false, Relaxed) || klucz != self.klucz {
+            self.klucz = klucz;
+            self.ekran_sie_zmienil();
+        }
+        if zajety {
+            self.patrzy = None;
+        }
+        if zajety || self.przed.is_some() {
+            return false;
+        }
+        if let Some(p) = self.patrzy.take_if(|p| p.is_finished()) {
+            return p.join().ok().flatten().is_some_and(|u| self.naucz(u));
+        }
+        if self.patrzy.is_none() && self.spojrzy.is_none_or(|s| s <= Instant::now()) {
+            self.spojrzy = Some(Instant::now() + CO_ILE_PATRZY);
+            self.patrzy = Some(std::thread::spawn(czytaj_uklad));
+        }
+        false
+    }
+    /// Windows po zmianie ekranu sam przestawia ikony i potrzebuje na to chwili. Tego, co wtedy zrobi, nikt nie przełożył ręką.
+    fn ekran_sie_zmienil(&mut self) {
+        (self.widziane, self.patrzy, self.spojrzy) = (None, None, Some(Instant::now() + Duration::from_secs(30)));
+    }
+    /// Ostatnie spojrzenie przed zamknięciem, bo po starcie nie będzie już z czym porównać.
+    pub fn spojrz_teraz(&mut self) {
+        if !EKRAN_DRGNAL.load(Relaxed) && self.widziane.is_some() && self.klucz == klucz_pulpitu() && let Some(u) = self.ulozenie().filter(|_| !self.windows_uklada()) {
+            self.naucz(u);
+        }
+    }
+    /// Porównuje pulpit z ostatnim spojrzeniem i dopisuje cudze zmiany. `true` = coś doszło.
+    fn naucz(&mut self, teraz: Uklad) -> bool {
+        let ekran = self.klucz.0;
+        let widziane = self.widziane.replace(teraz.clone());
+        let Some((_, z)) = self.zapamietane.iter_mut().find(|z| z.0 == ekran) else {
+            // Pierwszy raz przy tych monitorach: tak jak stoi, tylko bez tego, co zwierzak zdążył poprzestawiać.
+            let moje: Vec<_> = self.ruszone.iter().filter(|r| r.ekran == ekran).cloned().collect();
+            self.zapamietane.push((ekran, docelowy(&moje, &teraz)));
+            return true;
+        };
+        let przed = z.clone();
+        let moja = |kto: &str, m: Miejsce| self.ruszone.iter().find(|r| r.kto == kto && r.jest == m && r.ekran == ekran);
+        let przelozone: Vec<_> = teraz.iter().filter(|t| moja(&t.0, t.1).is_none() && widziane.iter().flatten().any(|w| w.0 == t.0 && w.1 != t.1)).cloned().collect();
+        // Tyle naraz przestawia raczej Windows (skalowanie, rozmiar ikon, inny ekran) niż człowiek; taki porządek zapisuje przycisk.
+        if przelozone.len() > 3 && przelozone.len() * 2 > teraz.len() {
+            return false;
+        }
+        let dawne: Vec<_> = przelozone.iter().filter_map(|(kto, m)| z.iter_mut().find(|z| z.0 == *kto).map(|z| (*m, std::mem::replace(&mut z.1, *m)))).collect();
+        // Gdy ktoś położył swoją w dziurze po innej, tamta dostaje w zamian miejsce, które się przez to zwolniło.
+        for i in 0..z.len() {
+            let (kto, m) = &z[i];
+            if przelozone.iter().any(|p| p.0 == *kto) || !przelozone.iter().any(|p| p.1 == *m) || teraz.contains(&z[i]) || !teraz.iter().any(|t| t.0 == *kto) {
+                continue;
+            }
+            let wolne = dawne.iter().filter(|d| d.0 == *m).chain(&dawne).map(|d| d.1).find(|w| !z.iter().any(|z| z.1 == *w));
+            if let Some(w) = wolne {
+                z[i].1 = w;
+            }
+        }
+        for (kto, m) in &teraz {
+            let m = moja(kto, *m).map_or(*m, |r| r.bylo);
+            // Nowa ikona nie zabiera miejsca tej, która ma tam wrócić; przy odkładaniu trafi obok.
+            if !z.iter().any(|z| z.0 == *kto || z.1 == m && teraz.iter().any(|t| t.0 == z.0)) {
+                z.push((kto.clone(), m));
+            }
+        }
+        // Przełożone ręką nie są już niczyją psotą.
+        self.ruszone.retain(|r| r.ekran != ekran || !przelozone.iter().any(|p| p.0 == r.kto));
+        // Skasowana ikona trzyma swoje miejsce tylko, dopóki nie stanie tam inna.
+        let zajete: Vec<_> = z.iter().filter(|z| teraz.iter().any(|t| t.0 == z.0)).map(|z| z.1).collect();
+        z.retain(|z| teraz.iter().any(|t| t.0 == z.0) || !zajete.contains(&z.1));
+        *z != przed
     }
     fn wczytaj_ikony(&mut self) -> windows::core::Result<Vec<Ikona>> {
         unsafe {
@@ -536,8 +630,8 @@ impl Pulpit {
                 (self.widok, self.przed) = (None, None);
                 return Ok(vec![]);
             };
-            // S_OK = autorozmieszczanie włączone, Windows i tak cofnąłby ikonę.
-            if w.GetAutoArrange().is_ok() && (Interface::vtable(&w).GetAutoArrange)(Interface::as_raw(&w)).0 == 0 {
+            // Windows i tak cofnąłby ikonę.
+            if self.windows_uklada() {
                 return Ok(vec![]);
             }
             let (ox, oy) = poczatek_pulpitu();
@@ -566,8 +660,25 @@ impl Pulpit {
     /// Odkłada ikony tam, gdzie były; bez `wszystkie` pomija te, które ktoś pozwolił zostawić.
     /// Zwraca, ile ich wróciło i ile się nie udało, a ta druga liczba obejmuje też ruszone przy innych monitorach.
     pub fn ikony_na_miejsce(&mut self, wszystkie: bool) -> (usize, usize) {
+        let ile = self.odloz_swoje(wszystkie);
+        (self.patrzy, self.widziane) = (None, self.ulozenie());
+        ile
+    }
+    /// Zapis całego układu wie więcej niż pamięć samej psoty: na dawnym miejscu mogło już stanąć coś położonego ręką.
+    fn wedlug_zapisu(&mut self, ekran: [i32; 4]) {
+        let Some((_, zapis)) = self.zapamietane.iter().find(|z| z.0 == ekran) else { return };
+        for r in self.ruszone.iter_mut().filter(|r| r.ekran == ekran) {
+            r.bylo = zapis.iter().find(|z| z.0 == r.kto).map_or(r.bylo, |z| z.1);
+        }
+    }
+    fn odloz_swoje(&mut self, wszystkie: bool) -> (usize, usize) {
         self.rozlicz_teraz();
         self.psoty = 0;
+        // „Tak” cofa same psoty, więc to, co ktoś przed chwilą przełożył ręką, ma zostać. „Odłóż ikony” cofa i to.
+        if !wszystkie {
+            self.spojrz_teraz();
+        }
+        self.wedlug_zapisu(monitory());
         let _ = self.wczytaj_ikony();
         // Po restarcie Eksploratora pierwsze wywołanie tylko zrywa stare połączenie.
         if self.widok.is_none() {
@@ -589,18 +700,7 @@ impl Pulpit {
         let inny_ekran = reszta.iter().filter(|r| r.ekran != ekran && (wszystkie || !r.zostaje)).count();
         let cel = docelowy(&moje, &teraz.iter().map(|(kto, _, m)| (kto.clone(), *m)).collect());
         let ile = teraz.iter().filter(|(kto, _, m)| cel.iter().any(|c| c.0 == *kto && c.1 != *m)).count();
-        let mut zle = ile;
-        // Dwie ikony na zamienionych miejscach spychają się nawzajem, więc jedno przejście nie wystarcza.
-        for _ in 0..8 {
-            let Ok(teraz) = uklad(w) else { break };
-            let do_ruszenia: Vec<_> = teraz.iter().filter_map(|(kto, p, m)| cel.iter().find(|c| c.0 == *kto && !blisko(c.1, *m)).map(|c| (p.0 as *const ITEMIDLIST, POINT { x: c.1.0, y: c.1.1 }))).collect();
-            zle = do_ruszenia.len();
-            if zle == 0 {
-                break;
-            }
-            let (p, m): (Vec<_>, Vec<_>) = do_ruszenia.into_iter().unzip();
-            let _ = unsafe { w.SelectAndPositionItems(p.len() as u32, p.as_ptr(), Some(m.as_ptr()), SVSI_POSITIONITEM.0 as u32) };
-        }
+        let zle = ustaw(w, &cel, ile);
         // Uparte zostają na liście, żeby dało się spróbować jeszcze raz. Przełożone ręką z niej wypadają.
         self.ruszone = reszta;
         if zle > 0 && let Ok(koniec) = uklad(w) {
@@ -614,6 +714,120 @@ impl Pulpit {
         }
         (ile - zle.min(ile), zle + inny_ekran)
     }
+    /// Zapamiętuje, gdzie stoi każda ikona; zwraca ich liczbę, 0 = pulpit nie odpowiada.
+    pub fn zapamietaj_ulozenie(&mut self) -> usize {
+        self.rozlicz_teraz();
+        let Some(teraz) = self.ulozenie() else { return 0 };
+        let ekran = monitory();
+        self.odlozone(ekran);
+        self.zapamietane.retain(|z| z.0 != ekran);
+        (self.patrzy, self.widziane) = (None, Some(teraz.clone()));
+        let ile = teraz.len();
+        self.zapamietane.push((ekran, teraz));
+        ile
+    }
+    /// Odkłada wszystko, także to, co przestawił Windows: ile ikon wróciło i ile się nie udało.
+    pub fn odloz_wszystko(&mut self) -> (usize, usize) {
+        self.rozlicz_teraz();
+        let ekran = monitory();
+        if self.ulozenie().is_none() || !self.zapamietane.iter().any(|z| z.0 == ekran) {
+            return self.ikony_na_miejsce(true);
+        }
+        // Psoty sprzed czasów, gdy pamiętał cały układ, trafiają do niego dopiero tutaj.
+        if let (false, Some(Ok(teraz)), Some(z)) = (self.stare.is_empty(), self.widok.as_ref().map(uklad), self.zapamietane.iter_mut().find(|z| z.0 == ekran)) {
+            for (b, x, y) in self.stare.drain(..).rev() {
+                if let Some(z) = teraz.iter().find(|t| t.1.bajty() == b).and_then(|t| z.1.iter_mut().find(|z| z.0 == t.0)) {
+                    z.1 = (x, y);
+                }
+            }
+        }
+        self.uloz_jak_zapamietane().unwrap_or_default()
+    }
+    /// Ustawia cały pulpit jak zapamiętany. `None` = przy tych monitorach nic nie zapamiętano.
+    fn uloz_jak_zapamietane(&mut self) -> Option<(usize, usize)> {
+        self.rozlicz_teraz();
+        let ekran = monitory();
+        let zapamietane = self.zapamietane.iter().find(|z| z.0 == ekran)?.1.clone();
+        let Some(teraz) = self.ulozenie() else { return Some((0, zapamietane.len())) };
+        let cel = jak_zapamietane(&zapamietane, &teraz);
+        let ile = cel.iter().zip(&teraz).filter(|(c, t)| !blisko(c.1, t.1)).count();
+        let zle = ustaw(self.widok.as_ref()?, &cel, ile);
+        if zle == 0 {
+            self.odlozone(ekran);
+        }
+        (self.patrzy, self.widziane) = (None, self.ulozenie());
+        Some((ile - zle.min(ile), zle))
+    }
+    pub fn windows_uklada(&self) -> bool {
+        self.widok.as_ref().is_some_and(autorozmieszczanie)
+    }
+    fn ulozenie(&mut self) -> Option<Uklad> {
+        // Po restarcie Eksploratora pierwsze wywołanie tylko zrywa stare połączenie.
+        for _ in 0..2 {
+            let _ = self.wczytaj_ikony();
+            if let Some(Ok(u)) = self.widok.as_ref().map(uklad) {
+                return Some(u.into_iter().map(|(kto, _, m)| (kto, m)).collect()).filter(|u: &Uklad| !u.is_empty());
+            }
+        }
+        None
+    }
+    /// Przy tych monitorach nie ma już czego odkładać. Dawne wpisy nie znają monitora, a pulpit właśnie dostał nowy porządek.
+    fn odlozone(&mut self, ekran: [i32; 4]) {
+        self.psoty = 0;
+        self.stare.clear();
+        self.ruszone.retain(|r| r.ekran != ekran);
+    }
+}
+/// Windows sam układa ikony i cofa każdą zmianę.
+fn autorozmieszczanie(w: &IFolderView) -> bool {
+    // S_OK = włączone, S_FALSE = wyłączone, a oba uchodzą za powodzenie.
+    unsafe { (Interface::vtable(w).GetAutoArrange)(Interface::as_raw(w)) }.0 == 0
+}
+/// Windows zgłosił zmianę ekranu albo pobudkę. Monitor potrafi zniknąć i wrócić, zanim ktokolwiek spojrzy.
+pub static EKRAN_DRGNAL: AtomicBool = AtomicBool::new(false);
+const CO_ILE_PATRZY: Duration = Duration::from_secs(120);
+fn klucz_pulpitu() -> ([i32; 4], isize) {
+    (monitory(), unsafe { GetShellWindow() }.0 as isize)
+}
+/// Do osobnego wątku, bo Eksplorator potrafi odpowiadać długo.
+fn czytaj_uklad() -> Option<Uklad> {
+    unsafe {
+        let _ = CoInitializeEx(None, COINIT_APARTMENTTHREADED);
+    }
+    let mut p = Pulpit::default();
+    let u = p.ulozenie().filter(|_| !p.windows_uklada());
+    drop(p);
+    unsafe { CoUninitialize() };
+    u
+}
+/// Zapamiętane ikony na swoje miejsca, a nowe tam, gdzie są, chyba że stoją komuś w drodze.
+fn jak_zapamietane(zapamietane: &Uklad, teraz: &Uklad) -> Uklad {
+    // Dwie zapamiętane w jednym miejscu: zostaje ta, która już tam stoi, inaczej zamieniałyby się przy każdym kliknięciu.
+    let stoi = |m: Miejsce| teraz.iter().any(|t| t.1 == m && zapamietane.contains(t));
+    let ruszone: Vec<_> = teraz
+        .iter()
+        .filter_map(|(kto, m)| zapamietane.iter().find(|z| z.0 == *kto && z.1 != *m && !stoi(z.1)).map(|z| Ruszona { kto: kto.clone(), bylo: z.1, jest: *m, zostaje: false, ekran: [0; 4] }))
+        .collect();
+    docelowy(&ruszone, teraz)
+}
+/// Ustawia ikony według `cel`; zwraca, ile się nie udało (`ile`, gdy pulpit nie odpowiada).
+fn ustaw(w: &IFolderView, cel: &Uklad, ile: usize) -> usize {
+    let mut zle = ile;
+    if autorozmieszczanie(w) {
+        return zle;
+    }
+    // Dwie ikony na zamienionych miejscach spychają się nawzajem, więc jedno przejście nie wystarcza.
+    for _ in 0..8 {
+        let Ok(teraz) = uklad(w) else { break };
+        let do_ruszenia: Vec<_> = teraz.iter().filter_map(|(kto, p, m)| cel.iter().find(|c| c.0 == *kto && !blisko(c.1, *m)).map(|c| (p.0 as *const ITEMIDLIST, POINT { x: c.1.0, y: c.1.1 }))).collect();
+        zle = do_ruszenia.len();
+        if zle == 0 {
+            break;
+        }
+        let (p, m): (Vec<_>, Vec<_>) = do_ruszenia.into_iter().unzip();
+        let _ = unsafe { w.SelectAndPositionItems(p.len() as u32, p.as_ptr(), Some(m.as_ptr()), SVSI_POSITIONITEM.0 as u32) };
+    }
+    zle
 }
 /// Ikona ustawiona kiedyś bez siatki stanie teraz o kilka pikseli dalej.
 fn blisko(a: Miejsce, b: Miejsce) -> bool {
@@ -676,6 +890,76 @@ mod testy {
         assert!(docelowy(&ruszone, &u).contains(&("c".into(), (7, 7))));
     }
     #[test]
+    fn uklada_caly_pulpit_jak_zapamietany() {
+        let u = |v: &[(&str, Miejsce)]| -> Uklad { v.iter().map(|(k, m)| (k.to_string(), *m)).collect() };
+        let zapamietane = u(&[("a", (0, 0)), ("b", (0, 1)), ("c", (0, 2)), ("usunieta", (0, 3))]);
+        // Zamienione, zepchnięta dalej i nowa ikona na cudzym miejscu.
+        let teraz = u(&[("b", (0, 0)), ("a", (0, 1)), ("nowa", (0, 2)), ("c", (5, 5)), ("inna", (7, 7))]);
+        let cel = jak_zapamietane(&zapamietane, &teraz);
+        assert_eq!(cel, u(&[("b", (0, 1)), ("a", (0, 0)), ("nowa", (5, 5)), ("c", (0, 2)), ("inna", (7, 7))]));
+        assert_eq!(jak_zapamietane(&zapamietane, &cel), cel);
+        // Dwie zapamiętane w jednym miejscu nie zamieniają się przy każdym kliknięciu.
+        let (dwie, stoja) = (u(&[("a", (1, 1)), ("b", (1, 1))]), u(&[("a", (1, 1)), ("b", (2, 2))]));
+        assert_eq!(jak_zapamietane(&dwie, &stoja), stoja);
+        // Leżące jedna na drugiej też się kończą, a ta z zapisu wraca.
+        let cel = jak_zapamietane(&u(&[("c", (3, 3))]), &u(&[("h", (3, 3)), ("d", (3, 3)), ("c", (7, 7))]));
+        assert!(cel.contains(&("c".into(), (3, 3))), "{cel:?}");
+        fastrand::seed(7);
+        for _ in 0..20_000 {
+            let losowy = |ile: usize| -> Uklad { (0..ile).map(|i| (i.to_string(), (fastrand::i32(0..5), 0))).collect() };
+            let (z, t) = (losowy(5), losowy(7));
+            assert_eq!(jak_zapamietane(&z, &t).len(), t.len());
+        }
+    }
+    #[test]
+    fn uczy_sie_tylko_cudzych_zmian() {
+        let u = |v: &[(&str, Miejsce)]| -> Uklad { v.iter().map(|(k, m)| (k.to_string(), *m)).collect() };
+        let e = [0; 4];
+        let mut p = Pulpit { ruszone: vec![Ruszona { kto: "a".into(), bylo: (0, 0), jest: (9, 9), zostaje: false, ekran: e }], ..Default::default() };
+        let gdzie = |p: &Pulpit, k: &str| p.zapamietane[0].1.iter().find(|z| z.0 == k).map(|z| z.1);
+        // Pierwszy raz: cały pulpit, a ikona ruszona przez zwierzaka tam, gdzie stała.
+        assert!(p.naucz(u(&[("a", (9, 9)), ("b", (0, 1)), ("c", (0, 2))])));
+        assert_eq!((gdzie(&p, "a"), gdzie(&p, "b")), (Some((0, 0)), Some((0, 1))));
+        assert!(!p.naucz(u(&[("a", (9, 9)), ("b", (0, 1)), ("c", (0, 2))])));
+        // Zwierzak ciągnie „b”, a ktoś przekłada „c” i dokłada nową.
+        p.ruszone.push(Ruszona { kto: "b".into(), bylo: (0, 1), jest: (8, 8), zostaje: false, ekran: e });
+        assert!(p.naucz(u(&[("a", (9, 9)), ("b", (8, 8)), ("c", (3, 3)), ("d", (4, 4))])));
+        assert_eq!(["a", "b", "c", "d"].map(|k| gdzie(&p, k)), [Some((0, 0)), Some((0, 1)), Some((3, 3)), Some((4, 4))]);
+        // Zmieniły się monitory i Windows rozrzucił wszystko: niczego z tego nie uznaje za ludzkie.
+        p.ekran_sie_zmienil();
+        assert!(!p.naucz(u(&[("a", (7, 1)), ("b", (7, 2)), ("c", (7, 3)), ("d", (7, 4))])));
+        assert_eq!(gdzie(&p, "c"), Some((3, 3)));
+        // Ktoś sam przełożył ikonę, którą wcześniej ruszył zwierzak.
+        assert!(p.naucz(u(&[("a", (5, 5)), ("b", (7, 2)), ("c", (7, 3)), ("d", (7, 4))])));
+        assert_eq!(gdzie(&p, "a"), Some((5, 5)));
+        // „Nie, nie odkładaj” niczego w zapisie nie zmienia, a skasowana ikona oddaje swoje miejsce następnej.
+        assert!(p.ruszone.iter().all(|r| r.kto != "a"), "przełożona ręką nie jest już psotą");
+        p.nie_pytaj();
+        assert!(!p.naucz(u(&[("a", (5, 5)), ("b", (7, 2)), ("c", (7, 3)), ("d", (7, 4))])));
+        assert_eq!((gdzie(&p, "a"), gdzie(&p, "b")), (Some((5, 5)), Some((0, 1))));
+        assert!(p.naucz(u(&[("a", (5, 5)), ("b", (6, 6)), ("c", (7, 3)), ("d", (7, 4))])));
+        assert!(p.naucz(u(&[("a", (5, 5)), ("b", (6, 6)), ("c", (7, 3)), ("e", (4, 4))])));
+        assert_eq!((gdzie(&p, "d"), gdzie(&p, "e")), (None, Some((4, 4))));
+        // „c” ma w zapisie (3, 3); nowy plik, który tam spadł, nie zabiera jej miejsca.
+        assert!(!p.naucz(u(&[("a", (5, 5)), ("b", (6, 6)), ("c", (7, 3)), ("e", (4, 4)), ("nowa", (3, 3))])));
+        assert!(jak_zapamietane(&p.zapamietane[0].1, p.widziane.as_ref().unwrap()).contains(&("c".into(), (3, 3))));
+        // Zwierzak wynosi „a”, a ktoś kładzie „b” na jej miejscu: „b” zostaje, „a” wraca tam, gdzie stała „b”.
+        let mut q = Pulpit::default();
+        q.naucz(u(&[("a", (0, 0)), ("b", (1, 1)), ("c", (2, 2))]));
+        q.ruszone.push(Ruszona { kto: "a".into(), bylo: (0, 0), jest: (9, 9), zostaje: false, ekran: e });
+        assert!(q.naucz(u(&[("a", (9, 9)), ("b", (0, 0)), ("c", (2, 2))])));
+        assert_eq!(jak_zapamietane(&q.zapamietane[0].1, q.widziane.as_ref().unwrap()), u(&[("a", (1, 1)), ("b", (0, 0)), ("c", (2, 2))]));
+        // „Tak” odkłada ją dokładnie tam, gdzie „Odłóż ikony”.
+        q.wedlug_zapisu(e);
+        assert_eq!(docelowy(&q.ruszone, q.widziane.as_ref().unwrap()), u(&[("a", (1, 1)), ("b", (0, 0)), ("c", (2, 2))]));
+        // Zwykła zamiana ręką zostaje zamianą.
+        assert!(q.naucz(u(&[("a", (9, 9)), ("b", (2, 2)), ("c", (0, 0))])));
+        assert_eq!((gdzie(&q, "a"), gdzie(&q, "b"), gdzie(&q, "c")), (Some((1, 1)), Some((2, 2)), Some((0, 0))));
+        // Ponad połowa naraz to raczej Windows niż ręka.
+        assert!(!p.naucz(u(&[("a", (15, 5)), ("b", (16, 6)), ("c", (17, 3)), ("e", (14, 4)), ("nowa", (13, 3))])));
+        assert_eq!(gdzie(&p, "a"), Some((5, 5)));
+    }
+    #[test]
     fn zgoda_zostaje_i_dwie_nie_wracaja_w_jedno_miejsce() {
         let mut u: Uklad = vec![("a".into(), (0, 0)), ("b".into(), (0, 1))];
         let mut ruszone = vec![];
@@ -690,11 +974,11 @@ mod testy {
         rusz(&mut u, &mut ruszone, "n", (6, 6));
         let cel = docelowy(&ruszone, &u);
         assert!(cel.contains(&("a".into(), (0, 0))) && cel.contains(&("n".into(), (6, 6))), "{cel:?}");
-        // „Nie”: od teraz (5, 5) jest miejscem „a” i tam wróci po następnej psocie.
+        // „Nie”: na razie zostaje, ale jej miejscem jest dalej (0, 0), a po następnej psocie zwierzak znowu zapyta.
         ruszone.iter_mut().for_each(|r| r.zostaje = true);
         rusz(&mut u, &mut ruszone, "a", (9, 9));
         let a = ruszone.iter().find(|r| r.kto == "a").unwrap();
-        assert!(a.bylo == (5, 5) && !a.zostaje, "{a:?}");
+        assert!(a.bylo == (0, 0) && !a.zostaje, "{a:?}");
     }
 }
 

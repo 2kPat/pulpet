@@ -56,6 +56,8 @@ struct Pamiec {
     minutniki: Vec<(u64, u32)>,
     ruszone_ikony: Vec<(Vec<u8>, i32, i32)>,
     ruszone: Vec<crate::pulpit::Ruszona>,
+    /// Gdzie mają stać ikony pulpitu, osobno dla każdego zestawu monitorów.
+    ulozenia: Vec<([i32; 4], crate::pulpit::Uklad)>,
     /// Ile razy przestawił ikony, odkąd ktoś posprzątał albo pozwolił je zostawić.
     psoty: u8,
     /// Do kiedy (sekundy UTC) nie zadawać danego pytania.
@@ -641,7 +643,7 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
             czas_budowli: 0.0,
             podpowiedz_kuli: false,
             czas_pokryw: 0.0,
-            pulpit: Pulpit::nowy(std::mem::take(&mut pamiec.ruszone), std::mem::take(&mut pamiec.ruszone_ikony), pamiec.psoty),
+            pulpit: Pulpit::nowy(std::mem::take(&mut pamiec.ruszone), std::mem::take(&mut pamiec.ruszone_ikony), std::mem::take(&mut pamiec.ulozenia), pamiec.psoty),
             pytania: Default::default(),
             pomoc: None,
             gry: Default::default(),
@@ -1232,6 +1234,9 @@ impl App {
         if self.przyjaznie() != self.pamiec.przyjazn {
             self.zapisz_pamiec();
         }
+        if self.pulpit.pilnuj_ukladu(self.pelny_ekran) {
+            self.zapisz_pamiec();
+        }
         let stan = stan_ekranu();
         let zajety = zajety(stan);
         // Program, który w League of Legends sam rusza myszą, wygląda jak oszustwo, więc przy tej grze nigdy jej nie dotyka.
@@ -1380,6 +1385,7 @@ impl App {
         self.pulpit.rozlicz();
         self.pamiec.ruszone.clone_from(&self.pulpit.ruszone);
         self.pamiec.ruszone_ikony.clone_from(&self.pulpit.stare);
+        self.pamiec.ulozenia.clone_from(&self.pulpit.zapamietane);
         self.pamiec.psoty = self.pulpit.psoty;
         let _ = ustawienia::zapisz(PLIK_STANU, &self.pamiec);
     }
@@ -1446,7 +1452,7 @@ impl App {
     fn wykonaj(&mut self, drugi: bool, p: Polecenie, arg: usize) {
         use Polecenie::*;
         self.zamknij_menu();
-        if !matches!(p, Przeladuj | Zakoncz | IkonyNaMiejsce) {
+        if !matches!(p, Przeladuj | Zakoncz | IkonyNaMiejsce | ZapamietajIkony) {
             self.pokaz_zwierzaka();
         }
         // Zebrany śnieg należy do pierwszego.
@@ -1506,12 +1512,22 @@ impl App {
             }
             IkonyNaMiejsce => {
                 [Some(&mut self.p), self.drugi.as_mut()].into_iter().flatten().for_each(|p| p.z.zostaw_ikone());
-                // Na pytanie „odłożyć?” cofa tylko to, o co pytał; z menu wszystko, co pamięta.
-                let co = match self.pulpit.ikony_na_miejsce(arg == 0) {
+                // Na pytanie „odłożyć?” cofa tylko to, o co pytał; z menu cały pulpit.
+                let co = match if arg == 0 { self.pulpit.odloz_wszystko() } else { self.pulpit.ikony_na_miejsce(false) } {
                     (0, 0) => t("Wszystkie ikony są na swoich miejscach.").into(),
                     (_, 0) => t("Gotowe! Ikony są tam, gdzie były.").into(),
+                    _ if self.pulpit.windows_uklada() => t("Windows sam układa teraz ikony. Żeby stały po Twojemu, kliknij prawym na pulpicie, wybierz „Widok” i wyłącz autorozmieszczanie.").into(),
                     (0, zle) => tf("Nie dam rady odłożyć teraz ikon: {1}. Jeśli zmieniły się monitory, spróbuj po powrocie do starych.", &[&zle]),
                     (n, zle) => tf("Na swoje miejsca wróciło ikon: {1}. Uparło się i zostało: {2}. Spróbuj jeszcze raz za chwilę.", &[&n, &zle]),
+                };
+                self.wez(drugi).z.mow(co);
+                self.zapisz_pamiec();
+            }
+            ZapamietajIkony => {
+                [Some(&mut self.p), self.drugi.as_mut()].into_iter().flatten().for_each(|p| p.z.zostaw_ikone());
+                let co = match self.pulpit.zapamietaj_ulozenie() {
+                    0 => t("Nie widzę teraz pulpitu. Spróbuj jeszcze raz za chwilę.").into(),
+                    n => tf("Zapamiętane! Ikon: {1}. Gdy się rozjadą, kliknij mnie prawym i wybierz „Odłóż ikony”.", &[&n]),
                 };
                 self.wez(drugi).z.mow(co);
                 self.zapisz_pamiec();
@@ -1573,6 +1589,7 @@ impl App {
             Zakoncz => unsafe {
                 if !self.przekazany() {
                     self.pulpit.rozlicz_teraz();
+                    self.pulpit.spojrz_teraz();
                     self.zapisz_pamiec();
                 }
                 let n = NOTIFYICONDATAW { cbSize: size_of::<NOTIFYICONDATAW>() as u32, hWnd: self.p.zw.h, uID: 1, ..Default::default() };
@@ -1912,6 +1929,12 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
         }
         WM_RBUTTONUP => menu(h),
         WM_MOUSEACTIVATE => return LRESULT(MA_NOACTIVATE as isize),
+        WM_DISPLAYCHANGE | WM_POWERBROADCAST => {
+            if m == WM_DISPLAYCHANGE || [PBT_APMRESUMEAUTOMATIC, PBT_APMRESUMESUSPEND].contains(&(wp.0 as u32)) {
+                crate::pulpit::EKRAN_DRGNAL.store(true, Relaxed);
+            }
+            return unsafe { DefWindowProcW(h, m, wp, lp) };
+        }
         WM_QUERYENDSESSION => {
             z_app(|a| {
                 a.pulpit.rozlicz_teraz();

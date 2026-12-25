@@ -25,7 +25,7 @@ fn main() -> windows::core::Result<()> {
         let stary: Vec<(Vec<u8>, i32, i32)> = serde_json::from_str(&std::fs::read_to_string(&plik).unwrap()).unwrap();
         println!("inne niż w pliku: {}", stary.iter().filter(|s| !uklad.contains(s)).count());
         if co == "oddaj" {
-            println!("(wróciło, nie wróciło) = {:?}", zwierzak::pulpit::Pulpit::nowy(vec![], stary, 0).ikony_na_miejsce(true));
+            println!("(wróciło, nie wróciło) = {:?}", zwierzak::pulpit::Pulpit::nowy(vec![], stary, vec![], 0).ikony_na_miejsce(true));
         }
     }
     Ok(())

@@ -5,6 +5,8 @@ use crate::{pulpit::DOSC_PSOT, relacje, rzeczy::Zabawa};
 #[derive(Clone, Copy, PartialEq, Debug)]
 enum Pyta {
     Ikony,
+    /// Zaraz po „Nie” o ikonach: czy to od teraz ich miejsca.
+    Zapamietac,
     Kolega,
     Chowany,
     /// Numer zabawki z listy gatunku.
@@ -33,6 +35,7 @@ impl Pyta {
     fn opis(self) -> (&'static str, u64) {
         match self {
             Ikony => ("pyta_ikony", 0),
+            Zapamietac => ("pyta_zapamietac", 0),
             Kolega => ("pyta_kolega", 7),
             Chowany => ("pyta_chowany", 2),
             Zabawka(_) => ("pyta_zabawka", 2),
@@ -231,8 +234,13 @@ impl App {
                 self.pamiec.nie_pytaj.insert(sekcja.into(), teraz() + dni * 86400);
             }
             if co == Ikony {
-                // To teraz ich miejsca, choć menu dalej umie wszystko odłożyć.
-                self.pulpit.niech_zostanie();
+                // Samo „Nie” to jeszcze nie zgoda na nowe miejsca, więc o nią pyta osobno. Bez odpowiedzi pamięta po staremu.
+                self.pulpit.nie_pytaj();
+                self.zadaj(Zapamietac);
+                return self.zapisz_pamiec();
+            }
+            if co == Zapamietac {
+                return z.mow(t("Dobrze, pamiętam po staremu. Gdy zmienisz zdanie, kliknij mnie prawym i wybierz „Odłóż ikony”."));
             }
             // „Nie, nie mów rzadziej” to dla niego dobra wiadomość.
             z.powiedz(if co == Cisza { "na_tak" } else { "na_nie" });
@@ -241,6 +249,7 @@ impl App {
         use Polecenie as Po;
         let (polecenie, arg) = match co {
             Ikony => (Po::IkonyNaMiejsce, 1),
+            Zapamietac => (Po::ZapamietajIkony, 0),
             Kolega => {
                 z.powiedz("na_tak");
                 let kto = relacje::towarzysz(z.g.id);

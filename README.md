@@ -89,7 +89,7 @@ PulPet isn't endorsed by Riot Games and doesn't reflect the views or opinions of
 
 ## Co program robi na komputerze
 
-- Dla zabawy łapie kursor, przesuwa albo zwija okna i przestawia ikony na pulpicie. Wszystkie naraz wyłącza tryb **Spokojny**, a pojedyncze: okno zwierzaka → **Zachowanie** → **Psoci**. Ikon rusza najwyżej dwie, a potem pyta, czy je odłożyć. Wracają też przyciskiem **Odłóż na miejsce** w tym samym miejscu okna.
+- Dla zabawy łapie kursor, przesuwa albo zwija okna i przestawia ikony na pulpicie. Wszystkie naraz wyłącza tryb **Spokojny**, a pojedyncze: okno zwierzaka → **Zachowanie** → **Psoci**. Ikon rusza najwyżej dwie, a potem pyta, czy je odłożyć. Sam pamięta, gdzie co stało, więc wszystkie wracają po kliknięciu: prawy przycisk na zwierzaku → **Odłóż ikony**, także te, które przestawił Windows. To, co przełożysz ręką, zapamiętuje w ciągu 2 minut, a po dużych porządkach kliknij **Zapamiętaj układ** w dziale **Psoci**. Układ zostaje tylko na twoim komputerze.
 - **Czyta słowa z ekranu** (domyślnie wyłączone): co kilkanaście minut patrzy na mały kawałek ekranu przy kursorze i pyta, co znaczy jedno słowo. Czyta je sam Windows na tym komputerze, obraz od razu znika. Gdy obok jest hasło albo logowanie, nie czyta nic.
 - **Przewietrz komputer** patrzy, które programy obciążają procesor, pamięć, kartę i dysk. Program zamyka tylko po dwóch potwierdzeniach, tak jak krzyżykiem. Plików nie kasuje, a w sprawie dysku i startu Windows otwiera tylko ustawienia systemu.
 - Żeby poznać film i piosenkę, pyta Windows o tytuł tego, co właśnie gra, i sprawdza, który program wydaje dźwięk. Tempo piosenki liczy z głośności dźwięku na głośnikach, a stream na Discordzie poznaje po tym, że w jego oknie coś się rusza (obraz zmniejszony do 32×18 punktów). Mikrofonu nie używa, dźwięku ani obrazu nie nagrywa, nie zapisuje i nie wysyła. Wyłączenie: okno zwierzaka → **Zachowanie** → **Razem**.
@@ -109,7 +109,7 @@ Włącza i wyłącza go przełącznik **Uruchamiaj z Windowsem** w oknie zwierza
 
 ## Jak usunąć
 
-1. Jeśli zwierzak przestawiał ikony: okno zwierzaka → **Zachowanie** → **Psoci** → **Odłóż na miejsce**.
+1. Jeśli zwierzak przestawiał ikony: prawy przycisk na zwierzaku → **Odłóż ikony**.
 2. Wyłącz **Uruchamiaj z Windowsem**.
 3. Prawy przycisk na ikonie zwierzaka przy zegarze → **Zakończ** i zamknij okno ustawień.
 4. Usuń `PulPet.exe` i folder `PulPet-dane`.
@@ -138,7 +138,7 @@ PulPet is a small desktop pet for Windows 11 (64-bit). It walks around your scre
 
 **SmartScreen:** the program is not code-signed, so Windows may warn you. Choose *More info → Run anyway* only if you got the file from this page and trust it. You can compare its SHA-256 with `PulPet.exe.sha256`.
 
-**Mischief:** for fun, the pet grabs the cursor, moves windows and moves desktop icons (two at most, then it offers to put them back). If you don't want that, pick **Calm** at the top of **Behavior**, or turn off single pranks under **Mischief**.
+**Mischief:** for fun, the pet grabs the cursor, moves windows and moves desktop icons (two at most, then it offers to put them back). It remembers your desktop layout, so right-click the pet → **Put icons back** restores every icon, even the ones Windows moved. The layout stays on your computer. If you don't want that, pick **Calm** at the top of **Behavior**, or turn off single pranks under **Mischief**.
 
 **What it sends:** to show lyrics while a song plays, it sends the title and artist to LRCLIB (lrclib.net). Turn that off in **Behavior** → **Together** → **Real song lyrics**. Once a day it checks GitHub for a new version and updates itself. Turn that off in **Behavior** → **App** → **Update automatically**. With the League of Legends add-on turned on (it is off by default), it also downloads item and card lists. No telemetry.
 
