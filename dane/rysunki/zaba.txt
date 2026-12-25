@@ -54,8 +54,6 @@ Kto zmaże ten mur gumką, otrzyma pół stawu i tytuł do kompletu!
 [wolny]
 Królowa wolna! Dziękuję i odznaczam cię Orderem Złotej Muchy!
 Kum, kum, hurra! Granice otwarte! Korona jest ci dozgonnie wdzięczna.
-[sam_wyszedl]
-Królowe nie czekają. Skoczyłam górą, to w końcu moja specjalność. Kum!
 [zepsute]
 Kto burzy moje królestwo młotkiem?! Kum! Pozwolenia nie podpisywałam!
 Łup! Zabytek w gruzach! Ogłaszam zbiórkę muszek na odbudowę.

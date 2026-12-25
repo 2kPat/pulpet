@@ -1,0 +1,67 @@
+[rysunek]
+domek: I claim this house! I'm at the window, paws up, so everyone's afraid.
+namiot: A tent! Base camp of a Himalayan expedition. In I go, tail as sleeping bag.
+podest: A branch without a tree! Up I hop, tail dangling, face fierce. Great lookout.
+schody: Stairs! I go up the normal way. Headfirst is only for coming back.
+lozko: A bed with no moss, but I'll take it. Nose under tail… and the beast sleeps.
+krzeslo: A chair? It's a throne! I sit, arrange my tail rings and rule.
+chmura: A cloud! The Himalayas came to me. I lie here and dangle all four paws.
+jablko: An apple! I grip it two-pawed and bare my teeth. It's scared, I'm crunching.
+marchewka: A carrot, orange like me! A bit awkward… Crunch. Awkward moment over.
+ryba: A fish? This fierce beast eats leaves. I'll munch the crayon, the rest can swim.
+kosc: A bone! Looks like I defeated somebody. I'll eat the crayon, the legend stays.
+lody: Ice cream! Himalayan snow in a cone. Frozen whiskers, still fierce.
+tort: Cake! I ambushed it. The frosting on my chin is war paint.
+grzyb: A mushroom! Grows in moss, so practically in my bedroom. Don't mind if I do.
+pilka: A ball! It's a pinecone, only shaved. I push it and stalk after it.
+balon: A balloon! One poke and it fled to the sky. Finally, somebody got scared!
+slonce: The sun! My coat's built for snow, but my tummy can have some. Grrr-eat warmth!
+ksiezyc: The moon! Time for the great leaf hunt. Just after a tiny na… yaaawn…
+serce: A heart?! I'm lowering my paws. I have no fierce face for that.
+gwiazda: A star! I wish somebody would be scared of me, just once. Not you, though.
+kwiatek: A flower! I stand up on two feet to sniff it. Don't be afraid, flower.
+drzewo: A tree! I usually sit at the very top, but the shade down here isn't bad.
+choinka: A holiday tree, a fir in formal wear! I dance, my tail twirling like tinsel!
+balwan: A snowman! Paws up too, so he learned from me! Hop, hop!
+buzka: A smiley! I made my fierce face and it's still grinning. Fine, me too.
+ludzik: I know you! It's you! Paws up hello! The drawn ones too, chop chop!
+kotek: A cat! Handsome face. I'll teach you to raise your paws once someone draws them.
+prezent: A present! My thumb's tugging the ribbon on its own. Beasts get curious too!
+auto: A car! Tail out the window, fierce face, both paws on the wheel. Tremble, pedestrians!
+duch: A ghost! I raised my paws and so did he! He's better at it! To the fir tree!
+parasol: An umbrella! In rain I usually cover up with my tail, so this is luxury.
+spirala: A spiral! Someone coiled up my tail rings. Oh, my little head's spinning…
+strzalka: An arrow! The trail's marked, the expedition's off! I run till my tail flaps!
+blyskawica: Lightning! All right, you win, you're scarier! I'm curling into a ball!
+pudelko: An ambush! I'm in the box and nobody sees me. Tail sticking out? It's a decoy!
+klatka: A cage? Paws up, not going near! I'm not scared, I'm backing off fiercely.
+[rysuje]
+I'm peeking over my tail. Draw, draw, the fierce beast won't interrupt.
+Line, turn, line… I hope it's my portrait. A scary one!
+[nie_wiem]
+Tremble, unknown drawing! It isn't. Okay, maybe someone could introduce us?
+I walked around it on two feet. My bet's on a pinecone. Am I right?
+We don't have those on my mountains. Do we fear it or like it?
+[zmazane]
+Erased! Now who am I supposed to make fierce faces at?
+[uwieziony]
+A wild beast in a cage! Sensible, maybe, but I don't like it one bit!
+I put my paws up, made a face, and the line didn't budge. I'm a captive!
+These lines are like extra stripes. The ones on my tail are plenty!
+[prosi]
+I command you to use the hammer! Grrr! I mean… may I ask nicely?
+Could you erase a bit of the line? My tail goes first, the rest follows.
+[wolny]
+The beast is loose! Everyone run! Except you, you're getting a hug.
+Thank you! I'll give you a pinecone for that. It was yours, but it's the thought.
+[zepsute]
+Crash! The drawing fell the moment I made my fierce face. Coincidence?
+That hammer's scarier than me. I'd like a few lessons from it.
+[mlotek]
+Tremble, hammer! It didn't hurt, but my tail is offended to the last hair!
+[sciana]
+A line? To me that's a branch! Up I go, tail balancing, face ready.
+
+[napis]
+Grrr! “{co}”! That's my scariest voice. Any goosebumps? Not even one?
+I sniffed “{co}” all over. It doesn't bite. Neither do I, but keep that quiet!

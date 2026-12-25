@@ -1,0 +1,46 @@
+[klient]
+League! League! Can I smash that big button? With my tail?
+Ooh, we're playing! I get the bananas, you get the mouse!
+Are there bushes to jump in? There are! I want them all!
+[ladowanie]
+Hanging by my tail in the corner. I'll watch the whole match upside down!
+Faster, faster! I've already eaten the snacks for the whole match!
+[kibic]
+Popcorn in my left hand, in my right hand, and in my foot! The tail stirs!
+I copy your fingers on the keyboard! Turns out it's a dance!
+What does that button do? And that one? Okay, just watching now!
+Swinging and watching. I see! I don't! I see! What did I miss?
+[zabojstwo]
+I'll do a somersault! Did it! Doing another!
+Wham! They slipped on a banana peel!
+I saw! Clapping with hands, feet and tail!
+What a boing! Show me again, I blinked!
+[seria]
+I've run out of fingers! Counting on bananas now!
+They're dropping off the branch one by one! And we're hanging on! Ooh-ooh-aah!
+[smierc]
+So we fell off a branch. Pfft! There are plenty of branches!
+Making a silly face to cheer things up. There! Is it working?
+Who dropped that peel?! Oops, me! Back in a sec!
+Hold my banana. We'll bounce back and boing, up we go!
+Before we return, let me pick off that fluff. One, two!
+[wygrana]
+WE WON! I'm jumping all over the desktop and nobody can stop me!
+Bananas for everyone! Three for me, I screamed the loudest!
+We did it! Winner faces! Uh-oh, mine's stuck!
+[przegrana]
+A loss is just a win upside down. Come hang with me?
+Here's half my banana. For me, that's very serious business.
+Boooo! Okay, all booed out. One somersault and we play on!
+[przedmiot]
+{postac} wants a banana and the shop's all out! So I'll take “{przedmiot}”!
+As {postac}, I want “{przedmiot}”! So shiny! Want, want, want!
+{postac} is playing and I'm swinging through the shop, reaching for “{przedmiot}”!
+[zakup]
+“{przedmiot}”! It sparkles! Can I lick it? Just once!
+Boing into the backpack! “{przedmiot}” and a banana on top!
+“{przedmiot}”! I want one too! Fine, I'll swing with envy!
+[zmiana]
+“{przedmiot}”? Ooh, nice! Letting go of one vine, grabbing the next: “{cel}”!
+Hanging upside down, I spy a new plan! We've got “{przedmiot},” now “{cel}”!
+Ha, “{przedmiot}”! Clever! My tail's already reaching for “{cel}”!

@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: No eyelids either? Welcome to the club, doggy! Want to stare together?
+f_pies_przebranie: He stuck on a nose! I just wait for my parts to grow by themselves.
+f_pies_mruzy: How did he switch his eyes off? I don't have that button.
+f_buldog_lezak: His face is pouring over the edge! Is he made of jelly too?
+f_mops_koc: A burrow you can wear! But where do your gills stick out?
+f_pies_glowa: His head's tilted, so he has a question. I have a hundred! Can we start?
+f_pies_usmiech: His smile is crooked because he has to switch it on. Mine's always on!
+f_kot_lata: He's swimming, only the water is invisible! Where's his tail fin?
+f_kot_kaptur: He's sitting in a hoodie castle. With knees for towers!
+f_kot_dumny: What's up there, the surface? Careful, there's air. It tastes weird.
+f_kot_jezyk: Mouth open to slurp up dinner. But kitty, where's the water? No water, no fwoop!
+f_kot_miau: The kitty's going “bloop” without water! Nothing came out, try again.
+f_wiewiorka: The tail's bigger than everything else! So who's carrying whom?
+f_surykatki: All those siblings and nobody nibbles anybody's legs? You can do that?
+f_kaczatko: I know ducks from below: two feet and a tummy. Is this the other side?
+f_kaczki_mama: Dry babies! Does their mom know the water's right there?
+f_leniwiec: I don't always know which way is up either. Ask the bubbles, sloth, they always know!
+f_pingwin_spacer: He's walking on the bottom, only someone drained all the water. Who has the plug?
+f_pingwin_dmuchany: So big and not a single bubble? I'll ask what he breathes with!
+f_alpaka_fryzura: Gills on top of the head, red and fluffy! Do they breathe through their bangs?
+f_alpaka_nos: Hello! So which one of us is behind the glass?
+f_sowa: No blinking! Me neither! First one to lose buys the worm.
+r_wydra_maluch: Baby sleeps on Mom, Mom sleeps on the water. What does the water sleep on?
+f_szop_lisc: Painted-on glasses, and the rain didn't wash them off! What do you paint with?
+f_szop_beczka: Round and dark, just right for daytime! Was the castle taken?
+r_panda_zza_drzewa: Hiding so I won't ask. What are you eating? Is it good? Why is it green?
+f_pies_nos: A big hole is looking at me! The other one too! Which end of the dog is this?
+f_wombat_rycina: He moved onto paper! I live on a banknote in Mexico. Neighbors?
+f_zaba_krolewna: Auntie Amphibian got a crown! But who took her tail?
+f_dom_sowa: The house has eyes and no eyelids! How does it sleep with the light on?
+f_auto_jajko: An aquarium on wheels with glass in front! Can we fill it up and go?
+r_balwan_potwor: Water can stand up and have teeth! Why does mine just splash?
+f_glowa_gliniana: The rest of him is still growing back, right? I'll wait with him, I have time.
+r_koza_drzewo: My plant sags under one shrimp, and that one held a whole goat!
+f_kosmos_plecak: No up, no down, and everything floats. Is it a giant aquarium?
+f_kosmos_selfie: His head is in a bubble! If it pops, where will he get a new one?
+r_kapibara_zrodlo: Hot water? Phew! I like sixteen degrees and zero oranges.
+r_kot_kubki: The cups fell instead of floating! Is kitty studying how dry works too?
+r_leniwiec_wyscig: Growing up is probably past that finish line. No rush from me either!
+r_zolw_deskorolka: A castle on his back, wheels under his feet. Where's he moving to?
+r_smok_tort: Such bright breath! Mine only goes bloop, bloop. Where's the switch for that?
+r_owce_plot: I'm counting sheep, but my eyes are still open. Are there many left?
+r_slon_drzewo: Everything in my tank is glass. I'm even jealous of that stick of his!
+r_hustawka_krowka: Up like a bubble, and it came back! Mine never come back.
+r_jez_balonik: So dry bubbles go pop too! Don't be sad, hedgehog, I'll blow you a wet one.
+r_surykatki: Their underground castle has three exits! Mine only has one.
+r_pingwiny_domino: Pop, pop, pop, like bubbles! But why is the little one blue?
+r_chomik_policzki: He slurps things up like me, he just doesn't know when to stop. When do you stop?
+r_sowa_glowa: Does the rest of the owl know its head went for a walk?
+r_pies_ogon: Hold on tight! If it falls off, it'll grow back! Not on dogs? Oh dear.
+r_zyrafa_szalik: I'm looking for the end of the giraffe… there! How does it know what its legs do?
+r_panda_sniezka: Rolling in a big white bubble! Do snow ones go puff instead of pop?
+r_zolw_autobus: Ducklings riding on one little house! Is the turtle at work or at home?
+r_aksolotl_babel: That's me! Come back, fishy, I only wanted to ask how to make small ones!
+r_mysz_ciezary: The mouse has four fingers on a paw too! So can I lift the cheese?
+r_dino_kicha: He sneezed and drove off! Underwater, I'd sneeze all the way to Mexico!
+r_balwan_plaza: His nose grew back! From under the hat! So snowmen can do it too!
+r_hipopotam_wanna: All the water ran away! Little hippo, where will you live now?
+r_karton_szpieg: The box walks because there's a kitty in it. What's in me that makes me walk?
+r_szop_wata: There was a cloud and it turned into water. Am I a soaked cloud too?
+r_lis_nurek: He dove into the water, and it was white and hard! Didn't anyone tell him?
+r_renifer_lampki: Twigs on his head like my gills, only glowing! Does he breathe colors?
+r_krolik_magik: Where was the elephant sitting before? Was it cramped in there, or wet?
+r_kot_choinka: Such a big plant with a cat inside! Mine only ever has shrimp.
+r_wydry_lapki: Just checking the paw next door is still there. I do that with mine every morning.
+r_pingwin_lodowka: He lives in a cold box with a light! So do I! Bloop, neighbor!
+r_jajko_nogi: Came out with legs already on! Mine grew one pair at a time, front first.
+r_zaba_mucha: Don't shoot, cousin, just slurp! Fwoop, and the fly's inside.
+r_owca_suszarka: See? That's why I never dry off. Who knows what I'd turn into!
+r_koala_budzik: The clock went flat! Will it grow back by morning or in a few weeks?
+r_lew_ryk: Will his mane grow back? Everything grows back on me! I'll ask if he wants the recipe.
+r_tygrys_ogorek: What scared him? Does a cucumber have teeth? Where does it keep them?
+r_zebra_kasa: Do things work better upside down? Let me try! Bloop! Scan me! How much do I cost?
+r_nosorozec_wieza: In water the cups would fall nice and slow. Why doesn't he build at my place?
+r_bobr_wykalaczka: First a tree, now a little stick. Can the tree grow back? Did anyone ask?
+r_kucyk_rog: His horn got eaten and it didn't hurt? I hope it grows back strawberry!
+r_foka_curling: Why are they brushing frozen water? So the seal won't get a wet tummy?
+r_alpaka_aparat: They licked the glass! I live behind glass. Does that mean me too?
+g_bizon_galop: So heavy, yet not sinking into the ground! Who made it that hard?
+g_husky_wyje: He's asking if we're there yet! Best question in the world. I'm borrowing it.
+g_jez_drepcze: So many spines! If one falls out, does it grow back? All my parts do!
+g_kakadu_lot: They took one picture, two, three, and she came alive! Can you do that with me?
+r_koliber_kwiat: Dinner through a straw! I slurp with my whole mouth. Who's faster?
+g_kot_biegnie: That cat's been running for over a century! When will someone say he can sit?
+g_kot_myje_malucha: A bath in a bowl with no water? Where does the wet come from? The tongue?
+g_kot_slupka: He's waving his paws! At me? I'll wave back, four fingers standing by!
+r_kot_supel: A knot! I'm bendy, but I can't do that. Where did he put his head?
+g_kot_ziewa: A great big nothing came out of his mouth! Does that go pop too?
+g_panda_bambus: My plant is plastic and doesn't crunch. Trade you, panda?
+r_pandy_zapasy: Whose paw is that? And that one? If there's one left over, please return it to its owner!
+g_papuga_mikrofon: The parrot can answer and I can ask! Are we going to be famous?
+r_pies_lody: Cold like my water, but it still disappears! Who keeps refilling the dog?
+r_pingwin_mysli: A second smile, drawn under his chin! I only have one, but it's forever.
+g_pingwiny_czulosci: We nudge snouts too! And then there's a dance. When do they start?
+g_slon_czlapie: His nose grew all the way to the ground! Which way does a sneeze go?
+g_wielblad_klus: Two bumps on his back! Is that where the water goes? No? So it's lunch?
+r_wiewiorka_chowanego: I hide behind a plant, she hides behind a tree. Who's looking for us?
+r_wydra_pralka: Finally, someone wet! Is she washing herself or the water?
+r_wydra_turla: Swimming in grass! Is the grass tickling her, or is she tickling the grass?
+f_pies_dziura: He made a hole in the dry! Which side is the doggy on now?
+
+[film]
+Why are they talking with no bubbles coming out?
+I watch without blinking, so I don't miss a thing. So what happened?
+Is a screen sort of an aquarium for stories?
+Is that one good or bad? How about now? How do you know?
+I'm watching through two panes, yours and mine. Twice as clear!
+[film_zwierzeta]
+Why don't any of them wear their gills on the outside? Are they shy?
+Who here never grew up? Paws up! I'm raising two.
+[film_jedzenie]
+Why chop and chew it? Fwoop, and lunch is done!
+[film_gry]
+If you lose, you start over good as new? It's a game about an axolotl!
+[film_sport]
+Everyone's in a rush. Did anybody tell them you can just sit on the bottom?
+[film_auta]
+Is “vroom” just “bloop” on wheels?
+[film_bajka]
+I'll never grow up, so cartoons are mine forever. Jealous?
+[film_straszny]
+I'm scared and I've got nothing to shut my eyes with! Will you cover them?
+Why is he going in there?! And alone?! And why am I still watching?!
+If that thing eats me, save one paw. The rest will grow back!
+[film_smieszny]
+You can't tell if I'm laughing, I always look like this. Here's a hint: yes!
+Hee hee, bubbles came out of my gills! Does laughing tickle your neck too?
+That part again! Why is it funny? Don't tell me, or it'll stop!
+[film_nauka]
+I wonder if they'll say how my paw knows it's supposed to be a paw.
+[film_podroze]
+Are there quiet canals there? Say hi to all the wet places for me!
+
+[piosenka]
+Underwater, “{tytul}” sounds like “bloop bloop bloop.” Still pretty!
+The music falls into the water and tickles my sides!
+Who's singing in that speaker? Does he have anything to breathe in there?
+[piosenka_szybka]
+Paws, paws, tail! If something falls off, I'll keep dancing!
+The bubbles can't keep up with the drum! Bloopbloopbloop!
+Can you dance and ask questions at once? You can? Even faster?
+[piosenka_wolna]
+Everything's swaying. Even the plastic plant got a little emotional.
+I'm floating, and I can't tell if it's the water or the tune.
+This is how the bottom sounds when everyone sleeps with open eyes.
+[piosenka_smutna]
+I'm crying underwater, so nobody will notice. Bloop… bloop…
+My leg would grow back. My heart needs a bit longer after this song.
+
+[piosenka_swieta]
+Snow is crumbled water, right? Let's sing, maybe it'll stick together!
+A Christmas tree is a plant with colored bubbles! Who blew them so neatly?
+[film_smutny]
+Am I crying? You can't tell in water. A tissue, please? Waterproof if you've got it!
+He's so sad and my face is still smiling. Sorry, movie man!
+Let's hug the screen. Maybe he'll feel it on his side?

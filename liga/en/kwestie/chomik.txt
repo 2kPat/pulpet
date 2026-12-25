@@ -1,0 +1,56 @@
+[klient]
+League's open? Then I'll open my left cheek, the one with the game snacks.
+I've got seeds for three matches. Four, if I crunch slowly.
+We're playing? Stopping the wheel, I can't run and watch at once.
+
+[ladowanie]
+Taking my seat in the corner. I only need room for two nuts.
+Loading? Time to move a nut from my left cheek to my right.
+
+[kibic]
+One popcorn in the mouth, three in the cheek. I'm thinking of the second half.
+The minions march along carrying nothing. So many free hands going to waste!
+Mid-match inventory: one human, one popcorn. All present.
+I'm shifting popcorn to the pantry. Let's pretend you didn't see.
+
+[zabojstwo]
+Got them! Adding to stock: quantity, one.
+Squeak! I was so amazed, a seed popped right out!
+Ooh, gold! Quick, into the cheek!
+I've been saving a nut since fall for this!
+
+[seria]
+Another! And another! I'm running out of lines in my notebook!
+Mmph, mmph, mmph! That was “hooray,” just with my mouth full!
+
+[smierc]
+Let's curl into a ball for a few seconds. It helps.
+I fall off my wheel too. And hop right back on!
+Have a seed to cheer up. Fresh from the cheek.
+A small shortage. The books will balance by the end of the match.
+I checked the storeroom: we have a full shelf of courage.
+
+[wygrana]
+A win! It's bigger than me, but it'll go in my cheek. It must.
+Victory added to stock! Best delivery this month.
+Onto the wheel! Joy like this needs running off. Till morning!
+
+[przegrana]
+I've written it down as “almost a win.” Managers can do that.
+It's only a small loss. I'll heap sunflower seeds on it and it won't show.
+Pick a nut from my pantry. Any nut. Even from the top shelf.
+
+[przedmiot]
+{postac}? My shopping list says “{przedmiot}.” Underlined twice.
+As {postac} I'd spend the savings on “{przedmiot}.” And I don't spend lightly!
+I've cleared my best shelf. {postac}? “{przedmiot}” goes right there.
+
+[zakup]
+“{przedmiot}”! Making room in my cheek! Mmph… almost fit!
+In today's delivery: “{przedmiot}”! Signed for with my paw.
+Squeak! “{przedmiot}”! Now that's what I call shopping!
+
+[zmiana]
+Cross out, write in! “{przedmiot}” is on the shelf, “{cel}” is on the shopping list.
+“{przedmiot}”? Quality goods, and I should know! Now seed by seed toward “{cel}.”
+Storeroom manager approves “{przedmiot}”! Next order: “{cel}.”

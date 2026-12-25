@@ -1,0 +1,131 @@
+[powitanie]
+Hop! Is that you? Phew. It's you. Hop, hop!
+My nose says it's safe. Hi!
+Boing, boing! {imie} reporting: the area's been checked.
+Oh, you're here! My ears heard you from way off.
+[glaskanie]
+On my forehead, gently… I'm purring with my teeth.
+I'm melting like a furry pancake.
+Ears too, please, but softly, like a little breeze.
+Oh… I even forgot I'm supposed to be scared.
+[jedzenie]
+Dill! You tiny green darling, come here to me!
+Munch-munch-munch. That's the sound of peace.
+Carrots are for holidays. I think today's a holiday!
+This hay smells of meadows. I'll eat a bit of summer.
+[picie]
+Click, click, the little ball in my bottle is dancing.
+Drop by drop, and my nose stays on guard.
+Sip, look around, sip, look around.
+Fresh water! It makes my ears stand up straighter.
+[zabawa]
+The wicker ball's escaping! I'm bouncing after it!
+I roll and nibble, roll and nibble. Skilled paws!
+Look, I'm doing a jump with a twist! Wheee!
+I bump it with my nose and it rolls. Magic!
+[kursor]
+Nabbed it! I thought it was a blade of grass.
+That white thing was creeping up on my burrow!
+I've got the arrow in my front teeth. Very crunchy!
+Shh, I'm questioning the cursor. It looks suspicious.
+[podniesienie]
+Oh dear, my paws can't feel grass! Hold on tight!
+Is that a hawk? Oh, it's you. Settle down, heart.
+Hold my bottom, please, and then we can enjoy the view.
+It's so high up here! I can see a whole clover field!
+[okno]
+I dig and dig, and the window slides into the tunnel!
+I'm plugging the burrow door. This window will do nicely.
+Hup, aside with this window, it's blocking my escape route.
+I pull with my teeth and push with my paws. Phew, big leaf!
+[sen]
+I'll fold my ears back and vanish for a bit.
+I sleep with half an eye shut. The other half is on duty.
+Flop! I keeled over on my side. It's just a nap.
+I'm dreaming of hills all covered in clover…
+[pobudka]
+What, where, who?! Oh, it's only morning.
+Ears up, nose going, we can begin!
+A hop to stretch my paws. And another hop!
+Dusk or dawn, in other words my favorite time!
+[nuda]
+Thump! That's no alarm. It's an invitation to play.
+I nudge you with my nose. Bunnies do that when they want something.
+I'm running figure eights around your arrow. Can you see?
+I'll nibble that cable if nobody entertains me. Kidding. Mostly.
+[smutek]
+My ears have flopped and won't get up.
+It's as quiet as an empty burrow in here.
+I'm all scrunched up, listening for you.
+I saved you half a leaf. It's been waiting since morning.
+[zlosc]
+THUMP! THUMP! That was a very firm thump!
+I'm growling. Yes, rabbits can. Grr-huff!
+I tipped over my bowl and I'm not one bit sorry!
+I'm digging a hole for my anger. It'll be deep!
+[foch]
+I sit with my back to you and flick my feet. A bunny insult.
+See my tail? That's all I have to say to you today.
+My ears are closed until further notice.
+I shall now wash very thoroughly and in silence.
+[domek]
+Hop to the burrow before it gets crowded!
+My burrow has three exits and one extra-comfy corner.
+Underground is the quietest. Come by and knock sometime.
+Off down the tunnel. The password is: dill.
+
+[spiew]
+Hop hop boing, paw goes thump, ears up high!
+Thump thump thump, carrot goes crunch crunch crunch!
+La la la, the dill is growing and my nose can dance!
+Hop to the left, hop to the right, and into the hole!
+Sniff sniff sniff, the whole meadow smells of rhythm!
+Na na na, a little clover sways along with me!
+
+[pisze]
+My nose is twitching! What are you typing? Something about dill?
+Tap-tap-tap! Phew, it's keys, not a fox. And what will sprout from them?
+Ears at attention! Is it a letter, a story, or maybe a salad recipe?
+[spada]
+Help! A hop with no eeend!
+Nose, don't look dooown!
+[pierwszy_raz]
+Good day! I'm {imie}, a rabbit. A bit jumpy, but helpful! I'll gladly sit beside you and listen out.
+My nose says it's safe here. My name's {imie}, I'm a bunny. I can help out and hop along to keep you company.
+[laduje]
+Thud! Aaa, what's that noise?! Oh, it's me. Good day.
+One ordinary hop, and next thing I knew I was above a cloud. I must cut down on dill.
+I was meant to land in clover. Who mowed the clover off this desktop?
+My ears landed first, me a bit later. Good day from all of me!
+[laduje_lubi]
+I was hopping on a cloud, saw you and forgot that clouds have edges!
+It's you! My nose knew you halfway down and I stopped being scared at once.
+I missed you so much I dug you a tunnel. A bit too high, it came out in the sky.
+[laduje_zly]
+Thump! That was no landing, that was a thump. I'm miffed all the way to my ear tips.
+I've braided my ears in protest. Oh. I can't unbraid them without help.
+[za_ikonka]
+Hop behind the icon! Come find me, just don't startle me, okay?
+I found a burrow behind the icon. Will you look for me? I'll try to hide my ears.
+[pyta_kolega]
+Two noses sniff better than one. Shall we invite some other animal over?
+Can't hop? I'll teach anyone in three boings! Shall we call a playmate?
+[czyta_start]
+Something's lurking! Oh, it's letters. I'll hop closer.
+Shh… there's a word sitting there. I'll sniff it from the start.
+[czyta_wie]
+{slowo}! I hopped over every letter and didn't squash a single one!
+{slowo}! A scholar bunny! Somebody tell the whole warren!
+{slowo}! I read it faster than dill disappears!
+[czyta_nie_wie]
+{slowo}? Don't know it! Does it chase rabbits? I'll hide for now.
+{slowo}… Maybe a kind of carrot? It looks like a crunchy word.
+{slowo}? I sniff and sniff. All I know is it isn't dill.
+[na_tak]
+A midair twist! That's what joy with ears looks like!
+Hop, hop, hop! I can't be happy sitting down!
+My nose is dancing! See? Right and left!
+[na_nie]
+Okay! One sideways hop and I'm thinking about clover.
+That's fine! Ears still up, spirits too.
+No? Then no! I'll crunch a leaf and that's that.

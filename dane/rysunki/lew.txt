@@ -61,9 +61,6 @@ Rozkazuję gumce zetrzeć tę kreskę! Nie słucha… To może ty jej powiesz?
 Król wraca na tron! Dziękuję! Ogłaszam dzisiaj Święto Odzyskanej Wolności!
 Rrraa, wolny! Dostajesz order, uścisk łapy i najlepsze miejsce przy grzywie!
 
-[sam_wyszedl]
-Król nie czeka, król wychodzi górą! Trochę się zaklinowałem, ale dostojnie!
-
 [zepsute]
 Zamach na zabytek! Ten rysunek był na liście skarbów królestwa!
 Bum i gruzy! Trzeba wszystko odbudować. Kto w tym królestwie ma klocki?

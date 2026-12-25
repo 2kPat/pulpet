@@ -359,7 +359,8 @@ impl Silnik {
             w.kop(przed, 34.0 * s);
             w.kop(self.x, za);
         }
-        let brzeg = if kier > 0.0 { przed > w.x1 - 6.0 } else { przed < w.x0 + 6.0 };
+        // Okno może wystawać poza ekran, a on nie.
+        let brzeg = if kier > 0.0 { przed > w.x1 - 6.0 } else { przed < w.x0 + 6.0 } || !self.ekrany.iter().any(|e| przed >= e.x0 && przed < e.x1);
         if brzeg {
             w.kop(przed, 90.0 * s);
         }

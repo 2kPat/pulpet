@@ -54,8 +54,6 @@ Zmaż kreskę gumką, a zadedykuję ci piosenkę. Albo ciszę, do wyboru!
 [wolny]
 Wolna! Wolna! Drugi akt gramy bez krat! Dziękuję ekipie ratunkowej!
 Brawo ty! Brawo ja! Gwiazda wolna, publiczność szlocha ze wzruszenia!
-[sam_wyszedl]
-Skoro nikt nie otwiera, gwiazda wychodzi górą! I to bez dublerki!
 [zepsute]
 Trach! Trach! Ładny dźwięk, włączę go do repertuaru. Trach!
 Kto rozbija dekoracje przed premierą?! Krytyk z młotkiem, no tak!

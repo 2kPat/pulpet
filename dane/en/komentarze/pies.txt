@@ -1,0 +1,169 @@
+[obrazki]
+f_pies_oczy: I know that face! Someone just said the word “bath.”
+f_pies_przebranie: What's he need a second nose for? I can barely keep up with one!
+f_pies_mruzy: Shh, he's sniffing! With dogs, closed eyes mean maximum concentration.
+f_buldog_lezak: My buddy's waiting for someone to throw the ball. Looks like it's been a while.
+f_mops_koc: That blanket's still warm from the dryer, I can smell it from here! Scoot over, pug!
+f_pies_glowa: Walk? Did somebody say “walk”? Now my head's tilting too!
+f_pies_usmiech: I grin just like that when a sandwich is sitting near the edge of the table.
+f_kot_lata: The cat's allowed to fly, but I'm not allowed on the couch? Where's the justice!
+f_kot_kaptur: The cat got the lap. So where am I supposed to put my head?!
+f_kot_dumny: I've been wagging at this lady for a whole minute and she won't even lower her nose.
+f_kot_jezyk: A yawn! Well, now I have to… aaaoow. Yours are catching too, you know.
+f_kot_miau: Yelling for dinner! Try a paw on the knee, pal, it works way better!
+f_wiewiorka: Squirrel! Where? There! Squirrel! Sorry, I can't help it.
+f_surykatki: So many new friends! By the time I've sniffed everyone hello, it'll be bedtime.
+f_kaczatko: It does the duck paddle and I do the doggy paddle. I wonder whose came first!
+f_kaczki_mama: The whole gang's out walking and nobody's pulling on a leash! How does she do it?
+f_leniwiec: That's exactly how I see the world, lying on my back waiting for a belly rub.
+f_pingwin_spacer: Out for a walk alone, no leash, no human? Who throws the sticks?
+f_pingwin_dmuchany: He's holding a gorgeous striped stick and won't throw it! How could anyone?
+f_alpaka_fryzura: A poodle! No, an alpaca. Same barber though, I'd bet a bone on it.
+f_alpaka_nos: Nose to nose! Finally, somebody who knows how to say a proper hello.
+f_sowa: I wag, I sit, I offer my paw, and nothing. This lady doesn't know any commands!
+r_wydra_maluch: She gives her baby rides on her belly? My belly only accepts scratches!
+f_szop_lisc: The one in the mask! He dug through our trash, I know that smell!
+f_szop_beczka: Nice doghouse, raccoon! And where do you keep your bone, if I may ask?
+r_panda_zza_drzewa: When I eat grass, everyone asks if I'm sick. But she's allowed?
+f_pies_nos: Now that's how you take a photo! Important part in the middle, rest of dog in back.
+f_wombat_rycina: Short, round, fluffy. Filing it as a dog, I'll sniff out the details later!
+f_zaba_krolewna: I licked that frog hello. Tastes like a garden gnome.
+f_dom_sowa: That house guards itself! So what's the dog supposed to do?
+f_auto_jajko: Door's in front! I'm hopping in, head out the window, ears in the wind, let's go!
+r_balwan_potwor: Grrr! Hang on… his teeth are sticks? Sticks! I like him already!
+f_glowa_gliniana: A great big nose like that and not one sniff. What a waste of talent!
+r_koza_drzewo: I bark at squirrels from under the tree. Nobody trained me for goats!
+f_kosmos_plecak: Hello up there! Your leash came off! Heel! Heel!
+f_kosmos_selfie: Belka and Strelka flew to space too, and nobody took a selfie of them!
+f_pies_dziura: They threw his ball through the wall and the door was too far. I get it!
+g_bizon_galop: What a huge, shaggy puppy! Who threw his ball, and how far?!
+g_husky_wyje: He's right! They promised the park and turned toward the vet! Aroooo!
+g_jez_drepcze: I sniffed a hedgehog up close once. Now I sniff from far away, with respect.
+g_kakadu_lot: I chased a bird like that across the whole park once. It won on altitude.
+r_koliber_kwiat: He flaps his wings faster than I wag my tail? I demand a rematch!
+g_kot_biegnie: Cat on the run! No idea why, no idea where, but I'm already after it!
+g_kot_myje_malucha: My mom licked me like that. Now I lick you, and it all makes sense.
+g_kot_slupka: Up on two legs and nobody gave him a treat? Scandalous!
+r_kot_supel: Which end is the front? I wanted to say hi, but it's paws everywhere!
+g_kot_ziewa: I only open my mouth that wide for a ball. Well, and for a sausage.
+g_panda_bambus: Such a fine stick, and she's eating it instead of bringing it back!
+r_pandy_zapasy: Wrestling on the grass! I'll do a play bow and join as number three!
+g_papuga_mikrofon: I understood three words: “parrot,” “good” and “cookie.” That'll do!
+r_pies_lody: Will he leave some at the bottom? I'm staring at him very hard. He won't.
+r_pingwin_mysli: Nose up, head left, head right. Somebody somewhere is having a cookout!
+g_pingwiny_czulosci: They're scratching each other's necks! I have a neck too. Just saying.
+g_slon_czlapie: He's taking himself for a walk, holding his own leash! Oh wait, that's his nose.
+g_wielblad_klus: Running with his head in the clouds, not sniffing the path! All that news, missed!
+r_wiewiorka_chowanego: I go around the tree on the left, she bolts right. We've practiced this for years!
+r_wydra_pralka: Now hop out and shake off all over someone's pants. That's how the pros do it!
+r_wydra_turla: I know that roll! Something in that grass must stink so good!
+r_kapibara_zrodlo: Little orange balls are falling from the sky and she doesn't catch a single one!
+r_kot_kubki: I saw everything! The cat knocked off three, and they'll still all look at me.
+r_leniwiec_wyscig: He stopped because something smells nice? I get it, I do that at every tree.
+r_zolw_deskorolka: My bulldog pal rides like that too! Turtle, is your crew taking dogs?
+r_smok_tort: Burnt? My bowl has never heard of that word. Bring on the cake!
+r_owce_plot: The black one's sneaking off sideways! My sheepdog grandpa would've turned her back ages ago.
+r_slon_drzewo: I can smell him! I'm staying quiet, it's their game. Very quiet… woof! Oops.
+r_hustawka_krowka: There it goes! I'll catch it, I've got… oh, it has a dandelion. Oh well.
+r_jez_balonik: Bang! I'm under the table. Tell the little hedgehog to stop blowing those up!
+r_surykatki: The little one was late? I'll wag double for her, so she won't feel silly!
+r_pingwiny_domino: Somebody threw a snowball and nobody fetched it! They all lay down!
+r_chomik_policzki: I can barely fit two tennis balls, and he's got a whole beach ball in there! Teach me, master!
+r_sowa_glowa: She does a full circle with just her head! To spin like that, I have to chase my tail.
+r_pies_ogon: He got it! He really got it! So all my training wasn't for nothing!
+r_zyrafa_szalik: The longest tug rope in the world! Giraffe, hold your end, grrr!
+r_panda_sniezka: I'd chase a snowball like that! But how do you fetch it with a panda inside?
+r_zolw_autobus: At last, a vehicle I can catch up with! Wait for the little one, woof!
+r_aksolotl_babel: Bubble! I love bubbles! One chomp and the little fish goes home.
+r_mysz_ciezary: I'm cheering her on with all I've got, and sitting under the cheese, just in case.
+r_dino_kicha: Nose in the flower, achoo, and nose right back in the same flower. I totally get it!
+r_balwan_plaza: A snowman with a secret stash! I bury mine in the yard, he keeps his under a hat.
+r_hipopotam_wanna: He jumped in the bath himself? On purpose? Nobody carried him?!
+r_karton_szpieg: Buddy, turn around! That box has a tail! That box has your bone!
+r_szop_wata: And that's why I never wash my food. Straight down the hatch, nothing disappears!
+r_lis_nurek: My cousin the fox digs with his head instead of his paws! Must be a really good bone.
+r_renifer_lampki: A glowing nose! Mine's just wet and cold, but it doesn't need batteries.
+r_krolik_magik: A wand is a stick, right? Then throw it, quick, before a second elephant pops out!
+r_kot_choinka: There's a cat in the tree, and everybody's eyeing me, because I'm standing next to it.
+r_wydry_lapki: I can hold paws too! Here, take it. We can stay like this till morning.
+r_pingwin_lodowka: All those years I sat by the fridge, and nobody said someone lived in there!
+r_jajko_nogi: It rolls and it has legs? Best ball in the world, it brings itself back!
+r_zaba_mucha: Same here! I snap left, I snap right, and the fly sits on my nose.
+r_owca_suszarka: So soft! I'll just turn around three times on top of her and lie down, okay?
+r_koala_budzik: It's ringing! So it's day! So it's walk time! Koala, get up, don't you get it?!
+r_lew_ryk: The smallest dog on our block barks the loudest too. Same rule!
+r_tygrys_ogorek: The tiger's scared of a cucumber, I'm scared of the vacuum. We could start a club!
+r_zebra_kasa: She lay there belly up and nobody rubbed it? Poor service at this store!
+r_nosorozec_wieza: A butterfly! I'd have chased it, and that tower would've fallen way sooner.
+r_bobr_wykalaczka: He had the biggest stick in the world! And what did he do with it?! What?!
+r_kucyk_rog: Ice cream's dripping down his nose and he's not licking? Pony, use your tongue!
+r_foka_curling: She's sliding and nobody's chasing her? I'll run alongside, barking all the way!
+r_alpaka_aparat: A soggy lick from bottom to top! That's my move, how does she know it?
+
+[film]
+Did you drop some popcorn? Don't bother looking, it's all cleaned up!
+If somebody rings a doorbell in the movie, I'll get it!
+I'm putting my head on your knee. Don't pause the movie, just scratch.
+Is there a dog in this one? I'll ask again in five minutes.
+My tail's thumping the floor because I'm so invested!
+
+[film_zwierzeta]
+They run on four legs and don't smell like anything! Something's wrong with this screen.
+I barked hello to them. Now I'm waiting for them to bark back.
+
+[film_jedzenie]
+I'm drooling on your taskbar. When's the taste test?
+I'm giving that dish the same look I give your sandwich.
+
+[film_gry]
+So where's the “fetch” button? That's the only one I'd press!
+
+[film_sport]
+Why do they keep giving the ball away? Grab it and run under the table!
+
+[film_auta]
+I'm sticking my head out the window. This window, right here. My ears are almost flapping!
+
+[film_bajka]
+In cartoons everybody hugs at the end. Can we start right away?
+
+[film_straszny]
+I'm not scared at all! I'm sitting on your feet so they won't get cold.
+Grrr! I barked at the monster and it didn't run. It must not speak Dog.
+I'm going under the blanket! Tail's still out there? That's okay, it's a brave tail!
+[film_smieszny]
+You laugh, I wag. That joke works on everybody!
+I laughed so hard I sneezed, barked and sat on the remote!
+Woof-ha-ha! Toss that joke again and I'll fetch it!
+[film_nauka]
+I tilt my head left, then right. That's how the knowledge pours into my ear.
+
+[film_podroze]
+So many new posts to sniff over there! When do we leave?
+
+[piosenka]
+“{tytul}” sounds like something worth running around the park to!
+I'd sing along, but the neighbors have heard enough of my “arooo.”
+Was there a doorbell in that song? No? Then why am I at the door already?
+
+[piosenka_szybka]
+My tail's whacking the table leg right on the beat!
+I'm chasing the chorus in circles, about to catch it by the tail!
+Faster! With music like this, sticks throw themselves!
+
+[piosenka_wolna]
+Arooo… sorry. Slow songs always bring out the wolf in me.
+I'm curling up on your slippers. Now they've got heat and surround sound.
+So peaceful that I stopped chewing my bone halfway through.
+
+[piosenka_smutna]
+I'm laying my muzzle on your knee. That's what you do for the sad songs.
+My tail stopped. All by itself! It's this song's fault.
+
+[piosenka_swieta]
+Jingle bells! Just like my collar when I race to my bowl!
+Something under the tree smells good. Just checking with my nose, puppy's honor!
+[film_smutny]
+Arooo… Pass me a tissue? I promise not to eat it. Today.
+Here, let me lick all the sad off your cheek! I've got a big tongue for it.
+Nobody hugged that poor man in the movie! Let me in there for just a minute!

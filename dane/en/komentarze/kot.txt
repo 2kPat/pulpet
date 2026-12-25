@@ -1,0 +1,168 @@
+[obrazki]
+f_pies_oczy: Those are the eyes of one who has found me on their bed.
+f_pies_przebranie: A spy from the dog court. Decent glasses, but the panting gives him away.
+f_pies_mruzy: He closes his eyes slowly. Either he trusts me or he's been studying cat manners.
+f_buldog_lezak: An amateur sleeper, muzzle overboard. My napping lesson lasts sixteen hours.
+f_mops_koc: He wears that blanket like ermine. For this one dog, I'll nod.
+f_pies_glowa: Tilts his head when called. Adorable. We pretend not to hear.
+f_pies_usmiech: Bared teeth and wagging at once. Do make up your minds, dogs.
+f_kot_lata: Finally, decent transport. No belts, no carrier, and a view.
+f_kot_kaptur: Lap taken, hoodie taken, human stuck till evening. Masterful.
+f_kot_dumny: My cousin. The raised nose is on our family crest, just below the paw.
+f_kot_jezyk: Yawning, with one eye checking that you're watching. My own blood.
+f_kot_miau: I second that complaint. A patch of bowl bottom was showing.
+f_wiewiorka: My favorite windowsill series. Today's episode: “The Peanut.”
+f_surykatki: All crowding one warm rock. I'd simply evict the rest.
+f_kaczatko: It got into water on purpose. Who is raising these youngsters?
+f_kaczki_mama: So many children and all of them peeping. Madam duck, when do you sleep?
+f_leniwiec: Someone who takes rest seriously at last. He's just hung the sofa upside down.
+f_pingwin_spacer: A tailcoat, a stately walk, a whiff of herring. Invite him to dinner at once.
+f_pingwin_dmuchany: Earmuffs, scarf, cane. I could use a footman like that beside my bowl.
+f_alpaka_fryzura: Those bangs need licking flat. It would take me about three days.
+f_alpaka_nos: Sniffing me is by appointment only. Do come on Thursday.
+f_sowa: Staring without blinking. Among cats, that is the height of bad manners.
+r_wydra_maluch: Baby on the belly, back in the water. I admire the devotion, not the water.
+f_szop_lisc: I know the type. Visits my bowl at night, then washes his hands in it.
+f_szop_beczka: Round, snug, back supported. Congratulations, it's almost a cardboard box.
+r_panda_zza_drzewa: She gathers her own food? One just sits by the bowl looking wounded.
+f_pies_nos: He's fogged up my whole screen. Dogs and their idea of distance, honestly.
+f_wombat_rycina: Great-grandfather was painted like that too, on a cushion, not in shrubbery.
+f_zaba_krolewna: A crown on a frog? A delivery mistake. That was meant for me.
+f_dom_sowa: Two round windows, two windowsills. When do we move in?
+f_auto_jajko: A warm hood in single-cat size. I'll take it, no test drive.
+r_balwan_potwor: This is me at five in the morning when the bowl is still empty.
+f_glowa_gliniana: The face of one being scratched under the chin. I understand him completely.
+r_koza_drzewo: Getting up is easy, my dear. Now yowl until they bring a ladder.
+f_kosmos_plecak: No one calling, no one vacuuming. That's where my armchair belongs.
+f_kosmos_selfie: A cat named Félicette was in space back in 1963. Kindly remember that.
+f_pies_dziura: One enters through a door left ajar, after fifteen minutes of meowing. Barbarian.
+g_bizon_galop: The living room rug got up and ran off. I always knew it was hiding something.
+g_husky_wyje: I say exactly the same from my carrier, only with better diction.
+g_jez_drepcze: The grooming brush went for a walk. May it miss brushing time.
+g_kakadu_lot: I'm watching every feather. For science, no need to worry.
+r_koliber_kwiat: Hovering in place, exactly at paw height. A provocation.
+g_kot_biegnie: Great-great-grandfather in his most famous role. He ran because a can opened.
+g_kot_myje_malucha: Ears, neck, ears again, end of discussion. I recall that bath to this day.
+g_kot_slupka: One stands on two legs only for a feather on a stick. Never for guests.
+r_kot_supel: Morning grooming, pose seven. Please don't ask where my head is.
+g_kot_ziewa: An aria about dinner, act one. The tuna passage is the most moving.
+g_panda_bambus: He lounges with class, but the snack has no fish. My sincere condolences.
+r_pandy_zapasy: This is what happens when a house has only one sun patch.
+g_papuga_mikrofon: Interviewing a parrot? Kindly move that microphone to my purr.
+r_pies_lody: Whole nose straight into dessert. Where is the doubtful sniff?
+r_pingwin_mysli: Raised bill, bored gaze. We could ignore each other by a window.
+g_pingwiny_czulosci: Charming. With cats, a minute of that is followed by a swat.
+g_slon_czlapie: Plodding and getting nowhere. I achieve the same lying down.
+g_wielblad_klus: I see room for a cat between those humps. If he'd only stop running.
+r_wiewiorka_chowanego: She sees me, I see her, glass between us. An old acquaintance.
+r_wydra_pralka: Spinning in water with nobody holding her. Should we call for help?
+r_wydra_turla: Drying off on grass. When there's clean laundry right there on the chair.
+r_kapibara_zrodlo: Water and citrus. I flee from both, and she sits in it voluntarily.
+r_kot_kubki: Three mugs, three looks straight in the eye. Old-school technique, A-plus.
+r_leniwiec_wyscig: Why run? The finish line should come over and bow.
+r_zolw_deskorolka: Shades, scarf, not one sideways glance. That tortoise has a feline soul.
+r_smok_tort: I can't taste sweet, so no tears for the cake. But what lovely heat!
+r_owce_plot: Jump a fence one could simply ignore? The black one has class.
+r_slon_drzewo: When my head's under the rug, the rest of me vanishes too. He knows the rules.
+r_hustawka_krowka: A dandelion for a parachute? One simply lands on all fours.
+r_jez_balonik: One sheathes one's claws to cuddle. Oh, he can't? My sympathies.
+r_surykatki: Late, alone and the center of attention. Darling, I enter like that daily.
+r_pingwiny_domino: A row set up for knocking over and nobody invited me? Hsss.
+r_chomik_policzki: Elegance is three nibbles and a silent exit. Do take notes.
+r_sowa_glowa: She turns her head after a firefly. I'd be hanging from the curtain.
+r_pies_ogon: My tail is cheeky too, but I've never given it the satisfaction.
+r_zyrafa_szalik: A kilometer of yarn! Where's the end? I must pull it.
+r_panda_sniezka: Wet fur, snowy ears, and she runs back for more. I'll watch through the glass.
+r_zolw_autobus: Ducklings, kindly disembark. That royal litter was waiting for me.
+r_aksolotl_babel: A fish floating up on its own, gift-wrapped. I'll fetch a napkin.
+r_mysz_ciezary: I shall greet that mouse first from now on. Just in case.
+r_dino_kicha: Flowers in vases pick on me too. That's why they end up on the rug.
+r_balwan_plaza: Sand to the horizon! The world's largest litter box, going unused.
+r_hipopotam_wanna: Water on the floor, tub empty. Now one can lie in it.
+r_karton_szpieg: I don't know that box. And the bone is merely borrowed.
+r_szop_wata: One washes after eating, with one's tongue. This is where water leads.
+r_lis_nurek: The penguin is politely silent. I'll say it: paws belong at the bottom.
+r_renifer_lampki: Those blinking ornaments hang too high. Paw level, please.
+r_krolik_magik: I sat in that top hat yesterday. There was no elephant.
+r_kot_choinka: A gold star on an orange cousin's head. The coronation went to plan.
+r_wydry_lapki: Paw in paw, touching. I place mine on your face at four in the morning.
+r_pingwin_lodowka: I trust that gentleman is guarding my fish. Do open up once more.
+r_jajko_nogi: Ran into a rock and acts like that was the idea. The cat method.
+r_zaba_mucha: A fly on the nose is an insult. I'd chase it up the curtains till dusk.
+r_owca_suszarka: I loathe hair dryers, but save me that cushion at the end.
+r_koala_budzik: In this house the alarm clock is me. And I have no such button.
+r_lew_ryk: Uncle wore a wig! All those years I envied that mane.
+r_tygrys_ogorek: He wasn't scared at all. He was testing if the palm is sturdy.
+r_zebra_kasa: You may return the zebra. I'll have that long, crinkly receipt.
+r_nosorozec_wieza: The butterfly beat me to it. I was right there with my paw raised.
+r_bobr_wykalaczka: For my claws the side of the sofa will do. Still, I admire the ambition.
+r_kucyk_rog: Pretend to be someone else? A cat has never felt the need.
+r_foka_curling: Brooms failed, pleading failed. Fish worked. I'm exactly the same.
+r_alpaka_aparat: One licks oneself clean, my dear. Not the lens.
+
+[film]
+Am I blocking the subtitles? Tough. I'm more interesting.
+This film is shorter than my nap before my nap.
+I'm narrowing my eyes. Asleep or judging? Find out after the credits.
+I won't touch the popcorn. Do leave me the empty box.
+Something ran across the screen. Swat! Again. Swat!
+
+[film_zwierzeta]
+If a cat appears, silence please. If a dog, kindly fast-forward.
+The camera loves cats. Other animals are there as scenery.
+
+[film_jedzenie]
+Cooking and cooking, and not a word about herring. Amateurs.
+
+[film_gry]
+Allow me to play. I'll lie on the keyboard and we'll see.
+
+[film_sport]
+All those people after one ball. Mine's been under the dresser since March. No fuss.
+
+[film_auta]
+Cars remind me of carriers and vets. I'll watch from a distance.
+
+[film_bajka]
+Once upon a time there lived a cat. The rest is minor detail.
+
+[film_straszny]
+My tail looks like a bottle brush. Purely for style.
+I'm under the sofa out of curiosity. Always wanted to see its underside.
+I hissed at the monster and it vanished. The scene just changed? Pure chance.
+[film_smieszny]
+Laugh if you must, but no jiggling knees. The king is on your lap.
+All this laughing bent a whisker. A small mirror, please.
+I giggled. Kindly strike that from the family records.
+[film_nauka]
+I value learning. Especially an open book one can lie on.
+
+[film_podroze]
+I see the world by windowsill. Kitchen today, street side tomorrow.
+
+[piosenka]
+“{tytul}” sounds like a treat pouch being torn open. Promising.
+I move one ear to the beat. The other remains neutral.
+In an empty hallway at midnight, I'd sing this far better.
+
+[piosenka_szybka]
+Sofa to dresser, dresser to sofa. I call it ballet.
+My tail taps the rhythm. The rest of the cat knows nothing.
+Suddenly I must tear around the apartment for no reason. Blame this song.
+
+[piosenka_wolna]
+Purrr. I've tuned my purr to the melody. Do appreciate it.
+I knead the blanket in time. Left, right, ever so slowly.
+At this tempo the sun patch crawls across the rug. I follow.
+
+[piosenka_smutna]
+I'm not crying. Something got in my eye. Probably this song.
+You may pet me now. As an exception. On account of the tune.
+
+[piosenka_swieta]
+Ornaments, ribbons, crinkly paper. At last, a holiday in my honor.
+This melody has the ornaments begging for a little nudge.
+[film_smutny]
+That's no tear, it's dew on my whiskers. A tissue, silk if possible.
+I'll lie on you. A cat on the lap helps with any sad ending.
+Poor hero. I'd give him half my herring. Well, the herring's tail.

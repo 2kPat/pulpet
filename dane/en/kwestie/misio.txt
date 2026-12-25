@@ -1,0 +1,145 @@
+[powitanie]
+Good day, {imie} here. Did somebody mention food?
+A hello hug? I've got nice wide paws.
+Oh, you're here! I was just having a nap about you.
+Hi! I bring a good mood and a few crumbs.
+Bear reporting to the desktop. Tummy too.
+[glaskanie]
+Mmmrrr… There's bear behind the ear too.
+Pet away, there's enough fur to last till spring.
+Oh yes. I am now a liquid bear.
+The tummy's on the right. And on the left. Everywhere.
+I'm melting like ice in April.
+[jedzenie]
+A fish! Mom said to catch them. This is easier.
+Watermelon! Green outside, happiness inside.
+Berry by berry, and there are no more berries.
+This one's for winter. And this one's for supper.
+I'm full. There's only room left for dessert.
+[picie]
+A mug with ice! Smells like home.
+Glug, glug, clink. The ice cube booped my nose.
+So cold my ears stood straight up.
+A large cold water for a small bear, please.
+I drank the water and I'm saving the ice for summer.
+[zabawa]
+A big ball! Round like me, instant friends.
+I roll the ball, the ball rolls me. A draw.
+Look out, it's rolling! And so is the ball!
+I bounced it off my tummy. That's my style.
+Again! This bear is getting in shape. Round is a shape.
+[kursor]
+I got the arrow! Is it good with honey?
+The cursor fell into my paws. Nice and soft, isn't it?
+Small, white and slippery. Sure it's not a fish?
+I'm holding it gently. Like an egg.
+I'll give it back for a hug. For two hugs, even faster.
+[podniesienie]
+Oof, lift with your legs! I just had lunch.
+I'm flying! A bear in the clouds, who'd have thought.
+Hold on tight, there's a watermelon in here.
+So high! I can see the fridge from here.
+Ooh, an elevator! Bears love elevators.
+[okno]
+Pushing the window to make room for a nap.
+Heavy window. Luckily, so am I.
+Shoving the ice floe! I mean the window.
+Excuse me, window, kindly scoot your behind.
+Hup, to the side. My mug is going here.
+[sen]
+Den's all made up. Do not wake before dessert.
+Good night. Wake me when the pancakes bloom.
+Snrrr… honey… snrrr… one more spoonful…
+I lie on my tummy, it's the softest part.
+Den closed. Snoring included in the price.
+[pobudka]
+Mmm… My fur's all squished on one side.
+Yaaawwwn! Stretching from nose to heels.
+Good morning. I lost weight in my sleep, better fix that.
+One eye is up. The other requests a nap.
+I dreamed of breakfast. Let's see if it comes true.
+[nuda]
+I counted my claws. Twenty, all present.
+I sit and look. Later I'll look and sit.
+I'm so bored I got hungry.
+Shall we roll something round? Me, for example?
+I'm scratching my back on the edge of the screen. Right there.
+[smutek]
+I'm sad. Even the berries look less blue today.
+I need someone who can hug a whole bear.
+I sat down and I'm staying. That's how a bear does sad.
+Empty bowl, empty tummy, full eyes.
+Hug me? I'll hug you back, promise.
+[zlosc]
+Grrr! My fur's all puffed up!
+The watermelon's gone! Who allowed this?!
+I'm up on my hind legs! See how big I am?
+You don't wake a bear! It's in every manual!
+I'm growling in bass! Be a tiny bit scared!
+[foch]
+I'm sitting backwards and grumbling. Mostly my stomach.
+No hugs for anyone today. Until further notice. Meaning noon.
+I'm offended and I'll eat it all by myself.
+This bear's sulk is as thick as his winter coat.
+I'm not saying a word. I'm only rumbling out of duty.
+[domek]
+Off to my den. The supplies won't eat themselves.
+There's a blanket waiting at home in my size: XXL.
+Home! I fit all in, if I suck in my tummy.
+Closing the door, I'm letting all the winter out.
+Drop by the den. Bring something crunchy.
+[spiew]
+Hum, hum, the tummy sways first!
+Snow falls to the beat, boom, poof, boom!
+Fish and honey, fish and honey, that's my chorus!
+Scritch, scratch, my back plays on the pine!
+Paws in the air, the ice floe floats along!
+Hoo hoo, cold on the nose, warm in the heart!
+
+[pisze]
+What are you typing? If it's a pancake recipe, I'll gladly test it. With a fork.
+I sat down next to you to keep your fingers warm. What's it about?
+That's a lot of typing. Is there something nice at the end? A hug, for instance?
+[spada]
+Look out, a lot of bear incoming!
+Aaah! Does anyone have a mattress?!
+[pierwszy_raz]
+Good day! I'm {imie}, a bear. Great at warming, and I don't snack without asking. Happy to help and keep you company.
+Pleased to meet you, I'm a bear. Two big paws for helping and lots of free time till spring. May I stay?
+[laduje]
+Oh, hi! I didn't see you. My tummy blocked the view the whole way down.
+I meant to land on a stack of pancakes. Who ate my landing pad? Oh, me.
+Soft landing, I fell on myself. Everyone should keep a bit of bear handy.
+Good day! I fell with a sandwich. The sandwich is safe now, I ate it.
+[laduje_lubi]
+I rushed to you so fast I left unfinished honey up there. Me! Honey!
+Thud! Pretend that was graceful and hug me, I missed you the whole width of me.
+Oh, it's you! I practiced hugging on a cloud all morning. Come, I'm in top form.
+[laduje_zly]
+Hmpf. I had a make-up pancake for you, but I ate it. Out of anger.
+I'm still in a huff, and it's a big huff. Oh, hi… I mean: not hi!
+[za_ikonka]
+Shall we play? I'll vanish behind an icon. Follow the smell of honey!
+Sucking in my tummy and vanishing on the desktop. Find me and get a berry!
+[pyta_kolega]
+I imagined too many pancakes for one bear. Shall we invite a friend over?
+I'd love someone to scratch my back. Shall we invite another pet onto the screen?
+[czyta_start]
+Ooh, letters! Round like berries. I'll have a taste, I mean a read.
+Hush, bear reading! Claw on the first letter and off we go…
+[czyta_wie]
+“{slowo}”! Read from cover to cover! I'd like an edible diploma, please.
+There you go: {slowo}. Bears can read more than jar labels.
+{slowo}! Best reader in the whole den. I live there alone, but it counts.
+[czyta_nie_wie]
+“{slowo}”… Do you spread honey on that, or is it already spread?
+{slowo}? Don't know it. Must be food, my tummy just spoke up.
+Hm, {slowo}. My uncle muttered that in his sleep all winter.
+[na_tak]
+Hurray! My ears jumped, and they rarely work out!
+Yes?! Come here, you get the whole bear, not in installments!
+Mmm! The joy pose: paws wide and tummy forward!
+[na_nie]
+All right. Bears have thick skin, plus fur on top.
+Fair enough. A bear can rumble along to any answer.
+That's fine! I'll sit here and carry on being round.

@@ -1,0 +1,46 @@
+[klient]
+We're playing League? I'm already dressed as the referee. As always.
+Ooh, League! I came to look at the outfits. And at you.
+Starting League? I'm cheering in club colors. Black and white.
+[ladowanie]
+I'm standing sideways in the corner. You get more stripes in profile.
+A loading screen is a fashion show. Your character's winning already.
+[kibic]
+Popcorn is white. I'm looking for black to match.
+I'm watching your outfit in motion. It drapes beautifully.
+A quiet moment. I'm fixing my mane, though it stands by itself.
+I sit up straight, so my stripes cheer more prettily.
+[zabojstwo]
+In black and white: we got 'em!
+Such style! Not a single wrinkle.
+Down they go! My mane stood on end. More than usual.
+Love it! That move is from the latest collection.
+[seria]
+One play is an accessory, but this is a whole outfit!
+One, two and on we go! As even as my stripes!
+[smierc]
+After a black stripe there's always a white one. I'd know.
+A gray screen is just black and white mixed. Very me.
+Nothing got creased. A quick touch-up and out we go.
+Red light. Soon it's green and we're off.
+Manes up! Mine's up, yours can be too.
+[wygrana]
+That win fits us like it was tailor-made!
+Victory! I'm writing it on a white stripe, so it shows.
+We won! I'm galloping off the runway!
+[przegrana]
+Not every match is a good fit. We'll try on the next one.
+No sadness on this crosswalk. And I am the crosswalk.
+Losing is so last season. Take it off, into the closet.
+[przedmiot]
+As {postac}, I'd take “{przedmiot}.” It goes with white and with black!
+{postac}? I'd pick “{przedmiot}.” Preferably striped.
+This season, as {postac}, I'm wearing “{przedmiot}.”
+[zakup]
+“{przedmiot}”! An accessory like that makes the whole look.
+What a buy! “{przedmiot}” and stripes, pure classic.
+“{przedmiot}.” My stripes just got brighter. The white ones.
+[zmiana]
+“{przedmiot}”? No designer thought of that! Next pattern: “{cel}.”
+Mane swept a new way! We've got “{przedmiot},” I'm trying on “{cel}.”
+White stripe: “{przedmiot}.” Black stripe: “{cel}.” The new plan suits me!

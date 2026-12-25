@@ -1,0 +1,76 @@
+[rysunek]
+domek: Stall number one, with a view! I'll trot inside and wave to my fans from the window!
+namiot: A tent, meaning training camp! Wake-up at five, apple at six!
+podest: A podium! I hop onto first place and sit down. Who's handing out medals?
+schody: Stairs are the best calf workout! Hoof, hoof, summit! Stop the clock!
+lozko: Even a champion needs recovery. Bed, mane to one side and… neigh… zzz.
+krzeslo: Usually somebody sits on me. Today I sit on a chair and I'm the rider!
+chmura: Takeoff, flight, landing on a cloud! Judges, a score for softness, please.
+jablko: A refreshment station! I grab the apple at a run, the core goes to the fans!
+marchewka: A carrot, fuel of champions! Gone in three crunches, count out loud!
+ryba: A fish? Swimming isn't my event. I'll crunch just the lines as a warm-up.
+kosc: A bone is a trophy from a dog show! I'll just eat the crayon, unofficially.
+lody: Ice cream on an athlete's diet? It's just lines, so Coach doesn't need to know.
+tort: A cake for the winner! A pony won't touch the icing, but the lines vanish fast!
+grzyb: A mushroom on the obstacle course! Couldn't jump it, so I eat it. Crayon flavor.
+pilka: Ball at my hoof! A fake, a pass, and it rolls straight into the net!
+balon: Header! The balloon sails over the stands, over the stadium… My highest shot ever!
+slonce: Sunshine on the track! Warm stretching: mane first, then rump.
+ksiezyc: The moon switched on the finish light, so training's over. Neigh-aaawn… night.
+serce: I rank a heart above a gold medal. I'm snorting because I'm touched.
+gwiazda: Dear star, five more centimeters at the withers, please. Fine, two at least.
+kwiatek: A flower instead of a medal? I'll take it! Inhale, exhale, sneeze off the record!
+drzewo: A tree at the halfway mark! Sitting in the shade, it's a regulation break.
+choinka: Freestyle routine by the Christmas tree: pirouette, passage, mane shake! A ten?
+balwan: A snowman in goal! Hop, hop, hop, what fun! He isn't even trying to block!
+buzka: A podium face! I have the same smile, I practiced it for trophy photos!
+ludzik: That's you, my number one fan! A clip-clop hello and a hoof autograph!
+kotek: Hi, kitty! I'm looking for a featherweight jockey. Free on Saturday?
+prezent: If there are new horseshoes in there, I'll whinny the whole screen down! May I peek?
+auto: How much horsepower has that car got? One, and a small one! Pony power, vroom!
+duch: A ghost on the track! I'm out of here! That was my best start all season!
+parasol: Mane all styled for the show, and now rain! Under the umbrella, save the hairdo!
+spirala: Too many laps on this spiral! The track's spinning and I'm standing still! I think!
+strzalka: An arrow on the course! I turn where it says and speed up! Finish must be close!
+blyskawica: Lightning! Competition suspended, I'm ducking! Let it win, it's faster anyway.
+pudelko: Jump into the box, clean landing! Nothing knocked down, ten points, neigh!
+klatka: Whoa, brakes! I only compete on tracks without bars. Giving that cage a wide berth!
+
+[rysuje]
+A line leaves the starting gate! Running smoothly, into the turn… What'll it be?
+I'm at the rail, cheering on your hand! Go, go, go!
+
+[nie_wiem]
+Is that a course map? If so, where's the start? If not, what is it?
+The judges can't tell what this drawing is. I'm calling for a replay review!
+I ran all around it, nothing! I'm guessing apple, because I always guess apple.
+
+[zmazane]
+Track cleared, the drawing's off the course! When's the next race?
+
+[uwieziony]
+A closed track with no exit! I'm trapped and the clock is running!
+Oh no! A stall with no door! There's not even room for a run-up!
+Lap one hundred! Nothing but line all around, and no finish in sight!
+
+[prosi]
+Referee, time out! And a hammer, somebody bricked up my starting line!
+Erase one fence and I'll dedicate my next record to you!
+
+[wolny]
+The starting gate's open! Clip-clop! Thank you, this gallop's for you!
+Free as wind in a mane! Thanks, you're coming up on the podium with me!
+
+[zepsute]
+Crash! Hammer throw completed, the drawing's out of the competition!
+Fence demolished, rails all over the ground! Counting faults, but quietly.
+
+[mlotek]
+Hey, hammers are for horseshoes, and from below! Yellow card for that one!
+
+[sciana]
+An obstacle on course! Approach, leap, and I'm up on the line! Nothing down!
+
+[napis]
+Somebody hung a banner: “{co}”! It's coming on my victory lap. Clip-clop!
+The announcer yells “{co}”! The crowd rises and I take a bow, mane first!

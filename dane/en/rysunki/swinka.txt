@@ -1,0 +1,67 @@
+[rysunek]
+domek: A house! It has walls, a roof and me inside! I'm peeking out with one eye.
+namiot: A tent! Wheek, it rustles like a bag of hay. I'm staying the night!
+podest: Hop onto the line! Wheek, so high! I sit and don't look down. Okay, once.
+schody: Stairs! Step, breath, step, breath… I'm at the top! Me! All by myself!
+lozko: A bed! I checked, there's nobody under it. Safe to sleep. Purrr…
+krzeslo: A chair! My paws don't reach the floor, but I sit bravely and straight.
+chmura: I'm lying on a cloud, it's like hay from the sky! Just don't start raining.
+jablko: A little apple! Wheek! I eat from the side nobody's coming from.
+marchewka: A carrot! Bigger than me! No matter, courage grows with every crunch.
+ryba: The fish is looking right at me! Relax, I eat plants. And this crayon.
+kosc: A bone? Then where's the dog?! Wheek! I'll munch the crayon and cover my tracks.
+lody: Ice cream! Cold on the teeth! Wheek! Again! Wheek! I think I like it.
+tort: A cake with candles? Fire! Oh, it's only lines. Then yum!
+grzyb: A mushroom! Mom said not to touch them. But a crayon one's okay, right? Munch.
+pilka: The ball moved! Oh, I pushed it. Wheek, it's rolling!
+balon: A balloon! Just don't pop, please, please… Phew, it escaped upward in one piece.
+slonce: The sun! I lie flat as a pancake and for a moment I fear nothing.
+ksiezyc: The moon! It glows like a night light, so the dark doesn't count. Yaaawn…
+serce: A heart! Mine's beating very fast right now, and not one bit from fear.
+gwiazda: A star! I wish the fridge would open more often.
+kwiatek: A flower! Sniff, sniff… Smells safe. And a bit tasty.
+drzewo: A tree! I sit under the leaves, no hawk can spot me here.
+choinka: A Christmas tree! I dance! Hop, popcorn! Wheek! Even the ornaments don't scare me!
+balwan: A snowman! Big but probably nice, so I hop for joy. From a distance!
+buzka: A smiley face! I'll try that too. Are my teeth showing? That's a smile!
+ludzik: A familiar face! It's you, just made of lines! Phew, wheek, good morning!
+kotek: K-kitty? Good morning… I'm very nice and not tasty at all!
+prezent: A present! What if something jumps out? What if a cucumber does?! Open it!
+auto: A car! Seat belt, mirrors, seat belt again. Wheek, we're off!
+duch: GHOST! I knew it! I said one would come someday! Wheeeek!
+parasol: An umbrella! Nothing sees me from above, nothing drips on me. I live here.
+spirala: The spiral goes round and round… Wheek, my head spins and my feet tangle!
+strzalka: The arrow says run! Is this an evacuation? No questions, I'm running! Wheek!
+blyskawica: Lightning! Wheek! I curl into a ball, no guinea pig here, only yarn!
+pudelko: Wheek, a box! Four walls and not a single hawk! In I go, unafraid.
+klatka: Wheek! Bars! I'll face them bravely… from across the screen… behind your back.
+[rysuje]
+Oh my, a line is creeping across the screen! Is it friendly? I'm peeking around the corner.
+Let it be something small and calm… Or a cucumber. One eye on it!
+[nie_wiem]
+I don't know what it is, so for now I'm medium scared. What is it?
+Does it bite? Can it be bitten? What I do next depends on that!
+Wheek? Maybe a monster, maybe a cauliflower. From my corner they look alike.
+[zmazane]
+The drawing vanished! I can do that too, when somebody sneezes too loudly.
+[uwieziony]
+Wheek! A line in front, a line behind! Who fenced in a guinea pig?!
+It's closed! I'm inside! Although… a hawk can't get in either. Hm.
+I'm stuck and the hay is over there! Wheek! That's the worst part!
+[prosi]
+Wheek, is there a hammer around? Just tap softly, or I'll get scared!
+A little hole with an eraser will do, big enough for one guinea pig and one cucumber.
+[wolny]
+Wheek! Free! Hop, popcorn! Thank you! Hop, popcorn! Thank you again!
+Phew, my heart's back where it belongs. Thanks, nothing's scary with you!
+[zepsute]
+BOOM! Wheek! What was that?! The drawing cracked and I nearly did too!
+Poor drawing, it never hurt anyone! Hammer, shoo, back in the toolbox!
+[mlotek]
+Wheek! You knock on doors, not guinea pigs! It didn't hurt, but I'm offended!
+[sciana]
+A line's blocking the way! I climb up, wheek, don't look… Done, I'm standing!
+
+[napis]
+I creep up and read: “{co}.” Phew, it doesn't bite! Wheek!
+I read “{co}” all by myself and didn't even squeak! Well, once. Wheek.

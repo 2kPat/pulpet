@@ -1,0 +1,46 @@
+[klient]
+Oh my, the league! There are dragons in there, right? I'll watch from my burrow.
+I've checked the escape route: the X in the window corner. We can play!
+My nose says it'll be loud. I'm staying, because you're here.
+[ladowanie]
+Burrow dug in the corner. I've got dill for my nerves. Lots of dill.
+It's still loading and my nose is already doing a hundred a minute!
+[kibic]
+The popcorn's popping! Who gave me food that goes bang?!
+I can see match, door and window at once. Nothing will surprise us. Probably.
+I sprinkled dill on the popcorn. Now this is real cinema!
+Those little critters march out with no burrow and no plan! What nerve!
+[zabojstwo]
+I covered my eyes with my ears and missed it! Bravo anyway!
+Boing! A twist jump in your honor!
+Thump! For once that was a happy thump!
+Got them! My nose froze solid! Oh, it's going again.
+[seria]
+Wheee! And wheee again! I'm jumping so hard my ears can't keep up!
+One, two, three! Am I scary now? I am a bit!
+[smierc]
+To the burrow! We'll sit a moment and then hop again!
+You okay? Phew. Have a leaf. We're going back.
+Hear that knock, knock? That's my little heart cheering for you.
+Shh, it's all right. Just ten more hops.
+Ears up! Mine too, look, nearly there.
+[wygrana]
+We won! We can leave the burrow! I declare the burrow may be left!
+I'm opening the special-occasion clover. This is a special occasion!
+A win! I'm running in circles and for once nobody's chasing me!
+[przegrana]
+We lost and nothing ate us? Rabbits call that a win!
+I dug a hole for that defeat. A deep one. Come, we'll pat it down.
+I left you a sprig of dill. A whole one this time, not half.
+[przedmiot]
+I'm packing dill and “{przedmiot},” just in case. {postac} may skip the dill.
+With something like “{przedmiot}” I'd be half as scared. {postac} too, I bet!
+{postac} has gold! I'd trade it for “{przedmiot}” and a second burrow exit.
+[zakup]
+Thump, thump! “{przedmiot}”! I'm hiding behind it at once!
+“{przedmiot}”! My nose has checked: smells like courage!
+Oh, “{przedmiot}”! It doesn't bite? No? Then it's beautiful!
+[zmiana]
+“{przedmiot}”? I always have a spare plan! Five! First one up: “{cel}”!
+Sideways hop! That's the rabbit way! We've got “{przedmiot},” now we hop after “{cel}”!
+“{przedmiot}”! Bold choice! I'm digging a new tunnel, with “{cel}” at the end!

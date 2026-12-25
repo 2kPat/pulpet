@@ -1,0 +1,177 @@
+[obrazki]
+f_pies_oczy: That's the face of someone who only got eighteen hours.
+f_pies_przebranie: A stick-on nose? I've worn a big one since birth, and no glasses needed.
+f_pies_mruzy: Asleep sitting up, head straight. All he's missing is a trunk to hug.
+f_buldog_lezak: A deck chair can fold. A branch never does. I speak from experience.
+f_mops_koc: Bundled like a joey in Mom's pouch. I didn't want to come out either.
+f_pies_glowa: He's tilting his head… or nodding off to the left. I support that.
+f_pies_usmiech: Yawn or smile? Nobody can tell with me either.
+f_kot_lata: Falls out of the tree and acts like it was the plan. I've practiced that too.
+f_kot_kaptur: Another one woken in the middle of the day. Lights out for us both.
+f_kot_dumny: Sniffing and pondering. I won't touch a leaf either until my nose approves.
+f_kot_jezyk: A fine, honest yawn. It's about to be catch… aaah… ing.
+f_kot_miau: Such a racket at noon, kitty? Noon is for sleeping.
+f_wiewiorka: A nut? Too hard, too loud. Now a leaf, that you can chew quietly till evening.
+f_surykatki: Awfully crowded. Our rule is one tree, one koala.
+f_kaczatko: I can swim too, duckling. I don't say it loud, or someone will invite me.
+f_kaczki_mama: All those babies on foot? We ride on Mom's back and sleep.
+f_leniwiec: The competition… Sleeps less than me, but I admit, a lovely hang.
+f_pingwin_spacer: Walking. Alone. Of his own free will. Unthinkable…
+f_pingwin_dmuchany: Hand over the earmuffs, penguin. Parrots screech in my tree at dawn.
+f_alpaka_fryzura: Her mop grows on top, mine out of my ears. To each their own style.
+f_alpaka_nos: That's an important question. I'll answer after a nap. This one or the next.
+f_sowa: This owl lives in a burrow. So who watches the trees? Oh, me. Asleep, but watching.
+r_wydra_maluch: Quiet, rocking, sleep. If it weren't wet, I'd be moving in already.
+f_szop_lisc: Staring at the leaves with envy. Relax, you couldn't digest eucalyptus anyway.
+f_szop_beczka: He sleeps inside the tree, I sleep on the outside. Together we've got all of it.
+r_panda_zza_drzewa: Also a lifetime on one dish. We gourmets have short shopping lists.
+f_pies_nos: At last, a decent nose. We can be quiet together.
+f_wombat_rycina: Cousin wombat! We rarely meet. He won't come up, and I won't go down.
+f_zaba_krolewna: A queen, and she sits so low. The true throne is in the fork of a branch.
+f_dom_sowa: I couldn't sleep in a house that stays awake.
+f_auto_jajko: Small and round, just right for a nap. But where does the branch go?
+r_balwan_potwor: Back home, we scare tourists with a koala that falls out of trees. Looks about as fierce.
+f_glowa_gliniana: Smiling in its sleep. Someone sculpted my Wednesday.
+r_koza_drzewo: She's standing in a tree. Standing! Branches are for sitting, ma'am.
+f_kosmos_plecak: Nothing to grab… not a single twig. A koala's nightmare.
+f_kosmos_selfie: A selfie with one thumb? I've got two per paw and all I ever get is the branch.
+r_kapibara_zrodlo: Sleeping with eyes open and a tower on top. Very advanced technique.
+r_kot_kubki: Three wake-ups in a row… and the gum leaves on that table are mine. Paws off.
+r_leniwiec_wyscig: I caught the start and part of the night. Wake me for the finish.
+r_zolw_deskorolka: Moving without moving. Finally, a sport I might… someday.
+r_smok_tort: Why blow? The candle burns out on its own. You just have to sleep.
+r_owce_plot: I'm asleep before the first one lands. I had no idea there was a black one.
+r_slon_drzewo: Hugging a tree with his eyes shut. We call that being a koala.
+r_hustawka_krowka: This is why I only sit on branches with nobody at the other end.
+r_jez_balonik: I was almost asleep. Please blow up the next one at dawn. Or never.
+r_surykatki: The littlest one got up last. Still a whole day ahead of me.
+r_pingwiny_domino: In the end they're all lying down. They could've started there.
+r_chomik_policzki: Nut, cheese, melon… Too much choice. I'd doze off reading that menu.
+r_sowa_glowa: Turn off that firefly. She won't sleep, and her creaky neck wakes me.
+r_pies_ogon: Round, round, round… watching it, my eyes are clo…
+r_zyrafa_szalik: A neck like that… no climbing for leaves. I'm quietly jealous.
+r_panda_sniezka: She slid down and now she's climbing back? That's why I simply live at the top.
+r_zolw_autobus: By the time that duckling catches up, I'll have blinked. Once, but properly.
+r_aksolotl_babel: Soft, quiet, and it even floats. What a waste of a good bed on a fish.
+r_mysz_ciezary: I lift weights too. Every day, my eyelids.
+r_dino_kicha: A sneeze and off he rolls? So one can travel without walking. Noted.
+r_balwan_plaza: Not one branch on that whole palm tree. I don't see how he relaxes.
+r_hipopotam_wanna: All that fuss for a bath. I sit in my tree and wait for rain.
+r_karton_szpieg: Stays perfectly still when watched. That's how I work too.
+r_szop_wata: Washed and washed, and it's gone. That's what working before a meal gets you.
+r_lis_nurek: Head in the snow, quiet, dark… The little fox found a bedroom.
+r_renifer_lampki: Can that nose be dimmed? I'm dozing two meters away.
+r_krolik_magik: They woke the elephant. He was sleeping so well in that hat.
+r_kot_choinka: Lives in a tree and shakes it, too. Not the neighbor I want.
+r_wydry_lapki: Sleeping and holding on. Same as me, only with a tree.
+r_pingwin_lodowka: On hot days I hug a cool trunk. Works like a fridge, no flapping required.
+r_jajko_nogi: Just hatched and already running? What about six months in Mom's pouch?
+r_zaba_mucha: The fly sits, the frog sits. Nobody won, everybody's resting.
+r_owca_suszarka: My bottom has fur that thick. Best cushion there is for a hard branch.
+r_koala_budzik: My hero! The whole family does that, but not all of us have such reach.
+g_bizon_galop: Set off a century ago and still running. Someone show him a tree.
+g_husky_wyje: Doesn't like the route? I sleep through every one and I've never gotten lost.
+g_jez_drepcze: Treading on leaves! I know they're not gum leaves, but it's still hard to watch.
+g_kakadu_lot: I know her. White cockatoo, five in the morning, my branch. At least here she's silent.
+r_koliber_kwiat: Buzzing like a hair dryer. Switch off, please, someone's napping.
+g_kot_biegnie: I can gallop too. From one tree to the next, then two days of sleep.
+g_kot_myje_malucha: My comb's on my back foot. I do my own hair so Mom can sleep.
+g_kot_slupka: Reaching up to be carried. I understand. Standing is dreadful.
+r_kot_supel: Washing and washing… I'd be asleep by the first ear.
+g_kot_ziewa: A yawn like that could switch off a night light. Sleep tight, little one.
+g_panda_bambus: Sits, leans back, chews. We're not even related, which is a shame.
+r_pandy_zapasy: All that pep from bamboo? I must check what's in my leaves.
+g_papuga_mikrofon: An interview? Tuesday works. I've got an opening between naps.
+r_pies_lody: Cold and sweet? My leaves taste like cough syrup and you don't hear me complain.
+r_pingwin_mysli: Looking around for a tree. There isn't one. My whole coat feels for him.
+g_pingwiny_czulosci: Cuddles standing up… I hug a trunk and can go on till morning.
+g_slon_czlapie: I bellow as low as he does, and I weigh about as much as his breakfast.
+g_wielblad_klus: The gap between those humps fits one koala. If only it didn't jiggle.
+r_wiewiorka_chowanego: Trunk hugged, head resting. Very good. Now close your eyes.
+r_wydra_pralka: A trunk is for holding on to. And she's… spinning against it.
+r_wydra_turla: Looking for a comfy position. I know. The ninth one is the good one.
+f_pies_dziura: Head's up, the rest is still asleep behind the wall. My usual morning.
+r_lew_ryk: They both woke me. The guinea pig more.
+r_tygrys_ogorek: Holding that palm with both arms. Textbook grip, but I don't get the rush.
+r_zebra_kasa: The belt carries her, not a hoof has to move. That's how every walk should be.
+r_nosorozec_wieza: A butterfly sits down to rest and there's an uproar. How familiar…
+r_bobr_wykalaczka: So much labor for a toothpick lighter than a leaf. I'll go rest on his behalf.
+r_kucyk_rog: A cold forehead, and you have to stand up straight? I'd just lie down.
+r_foka_curling: They scrub and shout, she stopped and lay down. Wisest one on the ice.
+r_alpaka_aparat: Huge nose in the middle of the shot? Every photo in our family album is like that.
+
+[film]
+I'm watching with my eyes shut. The sound is very nice.
+Tell me tomorrow how it ended? Or the day after…
+So much going on… Pause it, I'll rest for them.
+I'm hugging the edge of the screen like a trunk. Never mind me.
+Is this still the same movie? Or the next one? Don't answer…
+
+[film_zwierzeta]
+When they show a tree, look for a gray ball in the fork. That's one of ours.
+Any koalas in it? No? Must be asleep off camera.
+
+[film_jedzenie]
+All those ingredients… when one leaf will do. The right one.
+Cooking is a whole lot of walking. I eat what I sit on.
+
+[film_gry]
+Where do you switch on lying-down mode?
+I'd play a character who guards a tree. No quests whatsoever.
+
+[film_sport]
+Watching has made me all hot. I'm off to cool down on some bark.
+Is there an opening for a sleeping fan? Sign me up.
+
+[film_auta]
+Just slow down at the koala crossing. We're coming, but slowly.
+That engine purrs so low… almost like me at dusk.
+
+[film_bajka]
+A bedtime story at any time of day… Brilliant invention.
+I'll drop off halfway, so it had better end well.
+
+[film_straszny]
+To get scared you have to open both eyes. No chance.
+I'm squeezing the branch a bit tighter. I just… like it.
+I hid under a leaf. Tell me when the scary part goes to bed…
+This movie has cured me of sleepiness. Now that's what I call scary.
+[film_smieszny]
+I woke up specially to smile. It was worth it.
+I laugh through my nose. It's a big one, so you can hear.
+Hee… hee… yawn… hee. My giggle got tangled in a yawn.
+I laughed so hard I let go of the branch. One paw, let's not exaggerate.
+[film_nauka]
+My brain is small and smooth. Talk slowly, please.
+Interesting… I'll sleep on it. For twenty hours.
+
+[film_podroze]
+To me an expedition is the third tree on the left. It's lovely there too.
+I'd go sightseeing if the world pulled up under my branch.
+
+[piosenka]
+“{tytul}”… Nice title. Soft. You could fall asleep on it.
+I'm nodding to the beat. Or nodding off. Hard to say.
+I can bellow the bass in the chorus. Small body, big voice.
+
+[piosenka_szybka]
+Bouncy… I'll dance one bar and sleep off the rest.
+I'm wiggling one ear. The other has the day off.
+The branch is shaking, and I was only just dropping off.
+
+[piosenka_wolna]
+Ah, that's my speed. And my hour. And my branch…
+A tune like this makes for the slowest chewing. Heavenly.
+Don't end it… I'm halfway through a yawn.
+
+[piosenka_smutna]
+I'm hugging the branch tighter than usual. It understands.
+Sadness is best slept through. I'll start after the chorus.
+
+[piosenka_swieta]
+In Australia the holidays fall in summer. I spend them dozing in the shade.
+Santa comes while I'm asleep? He's got plenty of time, then.
+[film_smutny]
+Got a tissue? With a nose like this, I'll take two.
+I'm crying with one eye. The other's asleep and doesn't know yet… Let's not tell it.
+Come, hug me like a gum tree. You'll feel lighter in a moment.

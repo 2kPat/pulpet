@@ -7,13 +7,14 @@ use crate::{
     charakter::charakter,
     usposobienie::Typ,
     autostart,
+    jezyk::{self, t, tf},
     gatunki::{self, Gatunek},
     plotno::*,
     polecenia::{self, Polecenie},
     rzeczy::{self, Rzecz},
     szkielet::*,
     ubranka::*,
-    ustawienia::{self, OPADY, Przypomnienie, ROZMIARY, Ustawienia},
+    ustawienia::{self, Tryb, OPADY, Przypomnienie, ROZMIARY, Ustawienia},
 };
 use eframe::egui::{
     self, Align, Align2, Color32, CursorIcon, FontData, FontDefinitions, FontFamily, FontId, Frame, Galley, Id, Layout, Pos2, Rect,
@@ -80,7 +81,7 @@ const STOPA: f32 = 212.0 / BOK;
 pub fn uruchom() {
     if let Err(e) = eframe::run_native("PulPet", opcje(), Box::new(|cc| Ok(Box::new(Okno::nowe(cc, Lacze::PRAWDZIWE))))) {
         use windows::Win32::UI::WindowsAndMessaging::{MB_ICONERROR, MessageBoxW};
-        let tekst = windows::core::HSTRING::from(format!("Nie udało się otworzyć okna: {e}"));
+        let tekst = windows::core::HSTRING::from(tf("Nie udało się otworzyć okna: {1}", &[&e]));
         unsafe { MessageBoxW(None, &tekst, windows::core::w!("PulPet"), MB_ICONERROR) };
     }
 }
@@ -144,7 +145,7 @@ pub fn pokaz_otwarte() -> bool {
 }
 
 fn nazwa(u: &Ustawienia) -> String {
-    if u.imie.trim().is_empty() { wybrany(u).nazwa.into() } else { u.imie.trim().into() }
+    if u.imie.trim().is_empty() { t(wybrany(u).nazwa).into() } else { u.imie.trim().into() }
 }
 /// Zdanie dalej w środku innego: z małej litery.
 fn male(s: &str) -> String {
@@ -239,6 +240,7 @@ impl Okno {
             }
         }
         let u = Ustawienia::wczytaj();
+        jezyk::ustaw(&u.jezyk);
         let exe = std::env::current_exe().unwrap_or_default();
         Okno {
             karta: arg("--karta", 1).map_or(0, |k| (k as usize).min(KARTY.len() - 1)),
@@ -306,6 +308,7 @@ impl eframe::App for Okno {
         let czas = czas_pliku(&plik_ustawien());
         if czas != self.plik_czas && self.u == self.zapisane && let Some(u) = Ustawienia::sprobuj() {
             self.plik_czas = czas;
+            jezyk::ustaw(&u.jezyk);
             self.pokaz(u, self.ktory);
         }
         self.odswiez_przyjazn();
@@ -335,7 +338,7 @@ impl eframe::App for Okno {
                         if !self.dziala {
                             let (r, _) = ui.allocate_exact_size(vec2(ui.available_width(), 40.0), Sense::hover());
                             ui.painter().rect_filled(r, ROG, JASNY_ZOLTY);
-                            let tekst = "Zabawy i przyciski zadziałają, gdy wypuścisz zwierzaka na ekran.";
+                            let tekst = jezyk::t("Zabawy i przyciski zadziałają, gdy wypuścisz zwierzaka na ekran.");
                             ui.painter().text(r.left_center() + vec2(14.0, 0.0), Align2::LEFT_CENTER, tekst, czcionka(14.5, false), TUSZ);
                             ui.add_space(12.0);
                         }
@@ -374,7 +377,7 @@ impl Okno {
         self.u.imie = self.u.imie.trim().to_owned();
         self.zapisane = self.u.clone();
         if let Err(e) = self.calosc().zapisz() {
-            self.powiedz(t, format!("Nie udało się zapisać: {e}"));
+            self.powiedz(t, tf("Nie udało się zapisać: {1}", &[&e]));
         }
         self.plik_czas = czas_pliku(&plik_ustawien());
         self.dziala = (self.lacze.wyslij)(false, Polecenie::Przeladuj, 0);
@@ -427,7 +430,7 @@ impl Okno {
                 self.wypuszczono = Some(Instant::now());
                 self.ucieszy_sie(t);
             }
-            Err(e) => self.powiedz(t, format!("Nie udało się uruchomić: {e}")),
+            Err(e) => self.powiedz(t, tf("Nie udało się uruchomić: {1}", &[&e])),
         }
     }
 
@@ -518,14 +521,14 @@ impl Okno {
         let d = c.dla_drugiego()?;
         let k = crate::silnik::para::Para::klucz(&c.gatunek, &d.gatunek);
         let r = self.stan.relacje.get(&k).copied().unwrap_or_else(|| crate::relacje::poczatkowa(&c.gatunek, &d.gatunek));
-        Some(format!("{} i {} to {}", nazwa(&c), nazwa(&d), crate::relacje::wiez(r).nazwa()))
+        Some(tf("{1} i {2} to {3}", &[&nazwa(&c), &nazwa(&d), &t(crate::relacje::wiez(r).nazwa())]))
     }
     /// Nad domkiem: drugi zwierzak do zaproszenia albo przełącznik między nimi.
     fn kto(&mut self, ui: &mut Ui, scena: Rect, t: f64) {
         let lewy = scena.min + vec2(16.0, 12.0);
         if self.u.drugi.is_none() {
             let r = Rect::from_min_size(lewy, vec2(152.0, 36.0));
-            if ui.scope_builder(UiBuilder::new().max_rect(r), |ui| guzik_szer(ui, "Zaproś drugiego", false, r.width(), r.height())).inner.on_hover_text("Dwa zwierzaki naraz: rozmawiają, bawią się i dzielą jedzeniem").clicked() {
+            if ui.scope_builder(UiBuilder::new().max_rect(r), |ui| guzik_szer(ui, jezyk::t("Zaproś drugiego"), false, r.width(), r.height())).inner.on_hover_text(jezyk::t("Dwa zwierzaki naraz: rozmawiają, bawią się i dzielą jedzeniem")).clicked() {
                 self.przelacz(t, true, |u| u.zapros(crate::relacje::towarzysz(&u.gatunek)));
             }
             return;
@@ -618,7 +621,8 @@ impl Okno {
         let g = wybrany(&self.u);
         // Długie imię maleje, aż zmieści się w całości.
         let (miejsce, _) = ui.allocate_exact_size(vec2(ui.available_width(), 46.0), Sense::hover());
-        let pokazane = if self.u.imie.is_empty() { g.nazwa } else { &self.u.imie };
+        let gatunek = t(g.nazwa);
+        let pokazane = if self.u.imie.is_empty() { gatunek } else { &self.u.imie };
         let szer_30 = ui.painter().layout_no_wrap(pokazane.to_owned(), pismo(30.0), TUSZ).size().x;
         let rozm = (30.0 * (miejsce.width() - 6.0) / szer_30).clamp(14.0, 30.0).floor();
         let pole = egui::TextEdit::singleline(&mut self.u.imie)
@@ -630,9 +634,9 @@ impl Okno {
             .align(Align2::LEFT_CENTER)
             .min_size(miejsce.size())
             .desired_width(miejsce.width());
-        let p = ui.put(miejsce, pole).accessible_name("Imię zwierzaka");
+        let p = ui.put(miejsce, pole).accessible_name(t("Imię zwierzaka"));
         if self.u.imie.is_empty() {
-            ui.painter().text(miejsce.left_center(), Align2::LEFT_CENTER, g.nazwa, pismo(rozm), if p.has_focus() { LINIA } else { TUSZ });
+            ui.painter().text(miejsce.left_center(), Align2::LEFT_CENTER, gatunek, pismo(rozm), if p.has_focus() { LINIA } else { TUSZ });
         }
         if p.has_focus() || p.hovered() {
             let kolor = if p.has_focus() { TUSZ } else { LINIA };
@@ -640,17 +644,17 @@ impl Okno {
         }
 
         let ch = charakter(g.id, g.odmiany[odmiana(&self.u, g)].0);
-        let zycie = if self.u.emocje { format!("{}: {}", ch.typ.nazwa(), male(ch.opis)) } else { ch.opis.into() };
+        let zycie = if self.u.emocje { format!("{}: {}", t(ch.typ.nazwa()), male(t(ch.opis))) } else { t(ch.opis).into() };
         let (opis, kolor) = if p.has_focus() {
-            ("Enter zapisuje imię".into(), CICHY)
+            (t("Enter zapisuje imię").into(), CICHY)
         } else if p.hovered() {
-            ("Kliknij, żeby nadać imię".into(), TUSZ)
+            (t("Kliknij, żeby nadać imię").into(), TUSZ)
         } else if let Some(o) = self.opis_pary() {
             (o, CICHY)
         } else if self.u.imie.is_empty() {
             (zycie, CICHY)
         } else {
-            (format!("{}. {zycie}", g.nazwa), CICHY)
+            (format!("{gatunek}. {zycie}"), CICHY)
         };
         let opis = napis(ui, &opis, 14.5, false, kolor, miejsce.width());
         let (r, _) = ui.allocate_exact_size(vec2(miejsce.width(), opis.size().y.max(20.0)), Sense::hover());
@@ -660,17 +664,17 @@ impl Okno {
         self.serduszka(ui, if para { r.left_top() } else { r.left_center() - vec2(0.0, 7.5) }, 15.0);
         if para {
             // Pod „to rywale” serduszka wyglądałyby na ich wspólne. Obok nie ma miejsca przez przycisk.
-            let n = napis(ui, "przyjaźń z tobą", 13.0, false, CICHY, f32::INFINITY);
+            let n = napis(ui, t("przyjaźń z tobą"), 13.0, false, CICHY, f32::INFINITY);
             ui.painter().galley(r.left_top() + vec2(0.0, 17.0), n, CICHY);
         }
         if self.ktory {
             let tu = r.with_min_x(r.right() - 142.0);
-            if ui.scope_builder(UiBuilder::new().max_rect(tu), |ui| guzik_szer(ui, "Pożegnaj", false, tu.width(), tu.height())).inner.clicked() {
+            if ui.scope_builder(UiBuilder::new().max_rect(tu), |ui| guzik_szer(ui, t("Pożegnaj"), false, tu.width(), tu.height())).inner.clicked() {
                 self.przelacz(ui.ctx().time(), false, |u| u.drugi = None);
             }
         } else if self.dziala {
             let tu = r.with_min_x(r.right() - 142.0);
-            if ui.scope_builder(UiBuilder::new().max_rect(tu), |ui| guzik_szer(ui, "Zabierz z ekranu", false, tu.width(), tu.height())).inner.clicked() {
+            if ui.scope_builder(UiBuilder::new().max_rect(tu), |ui| guzik_szer(ui, t("Zabierz z ekranu"), false, tu.width(), tu.height())).inner.clicked() {
                 (self.lacze.wyslij)(false, Polecenie::Zakoncz, 0);
                 self.dziala = false;
             }
@@ -683,7 +687,7 @@ impl Okno {
         let szer = ui.available_width();
         if !self.dziala {
             let czeka = self.wypuszczono.is_some();
-            let napis = if czeka { "Już biegnie…" } else { "Wypuść na ekran" };
+            let napis = if czeka { jezyk::t("Już biegnie…") } else { jezyk::t("Wypuść na ekran") };
             let w_gore = egui::emath::TSTransform::from_translation(vec2(0.0, -10.0 * skok((t - self.zacheta_od) as f32).0));
             let r = ui.with_visual_transform(w_gore, |ui| ui.add_enabled_ui(!czeka, |ui| guzik_szer(ui, napis, true, szer, 50.0)).inner);
             if r.inner.clicked() {
@@ -694,9 +698,9 @@ impl Okno {
         let kaf = vec2((szer - 4.0 * 8.0) / 5.0, 68.0);
         ui.horizontal(|ui| {
             ui.spacing_mut().item_spacing.x = 8.0;
-            self.wybor(ui, "Nakarm", kaf, g.je(odmiana(&self.u, g)).iter().copied(), Polecenie::Nakarm);
-            self.wybor(ui, "Napój", kaf, [g.picie].into_iter(), Polecenie::Napoj);
-            self.wybor(ui, "Zabawka", kaf, g.zabawki.iter().map(|z| z.0), Polecenie::Zabawka);
+            self.wybor(ui, jezyk::t("Nakarm"), kaf, g.je(odmiana(&self.u, g)).iter().copied(), Polecenie::Nakarm);
+            self.wybor(ui, jezyk::t("Napój"), kaf, [g.picie].into_iter(), Polecenie::Napoj);
+            self.wybor(ui, jezyk::t("Zabawka"), kaf, g.zabawki.iter().map(|z| z.0), Polecenie::Zabawka);
             let ppp = ui.pixels_per_point();
             let px = (36.0 * ppp).round() as u32;
             let gwiazda = self.tekstura(ui.ctx(), "gwiazda", 0, px, || obrazek(px, 60.0, 1.5 * ppp, |p| {
@@ -707,7 +711,7 @@ impl Okno {
                 p.obrysuj(&wielokat(&punkty), 5.0, 0xFFC22E);
                 p.wypelnij(&wielokat(&punkty), 0xFFC22E);
             }));
-            if kafel(ui, &gwiazda, "Sztuczka", kaf).on_hover_text(postac(&self.u, g).sztuczka().0).clicked() {
+            if kafel(ui, &gwiazda, jezyk::t("Sztuczka"), kaf).on_hover_text(jezyk::t(postac(&self.u, g).sztuczka().0)).clicked() {
                 self.kaz(t, (Polecenie::Sztuczka, 0));
             }
             let dymek = self.tekstura(ui.ctx(), "dymek", 0, px, || obrazek(px, 60.0, 1.5 * ppp, |p| {
@@ -717,7 +721,7 @@ impl Okno {
                     p.elipsa(x, 27.0, 3.4, 3.4, 0xFFFFFF);
                 }
             }));
-            if kafel(ui, &dymek, "Zagadaj", kaf).on_hover_text("Powie żart albo ciekawostkę").clicked() {
+            if kafel(ui, &dymek, jezyk::t("Zagadaj"), kaf).on_hover_text(jezyk::t("Powie żart albo ciekawostkę")).clicked() {
                 self.kaz(t, (if fastrand::bool() { Polecenie::Zart } else { Polecenie::Ciekawostka }, 0));
             }
         });
@@ -738,9 +742,9 @@ impl Okno {
         if kilka {
             egui::Popup::menu(&r).gap(6.0).show(|ui| {
                 for (i, rzecz) in rzeczy.iter().enumerate() {
-                    let n = napis(ui, &duza_litera(rzecz.nazwa()), 15.5, false, TUSZ, f32::INFINITY);
+                    let n = napis(ui, &duza_litera(jezyk::t(rzecz.nazwa())), 15.5, false, TUSZ, f32::INFINITY);
                     let (rect, w) = ui.allocate_exact_size(vec2(210.0, 52.0), Sense::click());
-                    w.widget_info(|| WidgetInfo::labeled(Role::MenuItem, true, rzecz.nazwa()));
+                    w.widget_info(|| WidgetInfo::labeled(Role::MenuItem, true, jezyk::t(rzecz.nazwa())));
                     if w.hovered() || w.has_focus() {
                         ui.painter().rect_filled(rect, ROG, TLO);
                     }
@@ -757,7 +761,7 @@ impl Okno {
             if r.clicked() {
                 wybrana = Some((0, Rect::from_center_size(r.rect.center(), Vec2::splat(44.0))));
             }
-            r.on_hover_text(duza_litera(rzeczy[0].nazwa()));
+            r.on_hover_text(duza_litera(jezyk::t(rzeczy[0].nazwa())));
         }
         if let Some((i, skad)) = wybrana {
             self.kaz(t, (p, i));
@@ -777,7 +781,7 @@ impl Okno {
         }
         let (ctx, ppp) = (ui.ctx().clone(), ui.pixels_per_point());
         let teraz = odmiana(&self.u, g);
-        let naglowek = tytul(ui, "Rasa i kolor");
+        let naglowek = tytul(ui, t("Rasa i kolor"));
         let mut pokazana = teraz;
         let kol = if ui.available_width() > PRAWA { 8 } else { 5 };
         let kom = vec2((ui.available_width() - (kol - 1) as f32 * ODSTEP) / kol as f32, if kol == 8 { 48.0 } else { 58.0 });
@@ -788,7 +792,7 @@ impl Okno {
             let pole = Rect::from_min_size(lg + vec2((nr % kol) as f32, (nr / kol) as f32) * (kom + Vec2::splat(ODSTEP)), kom);
             let na = plotno_na(pole.center().x, pole.bottom() - 5.0, bok);
             ui.painter().rect_filled(pole, ROG + 2.0, KAFEL);
-            let w = miniatura(ui, Id::unique(("odmiana", g.id, nr)), pole, nazwa, 0.0, nr == teraz, Role::RadioButton, |ui, nad, skok| {
+            let w = miniatura(ui, Id::unique(("odmiana", g.id, nr)), pole, t(nazwa), 0.0, nr == teraz, Role::RadioButton, |ui, nad, skok| {
                 let tex = self.maly_zwierzak(&ctx, ("odmiana", nr), g.id, *k, (Stroj::default(), typ(&self.u, g, nr)), (nad, nr == teraz), px);
                 postaw(ui, &tex, na, skok);
             });
@@ -799,7 +803,7 @@ impl Okno {
                 self.wybierz(&ctx, g, nr, na);
             }
         }
-        let nazwa = uciety(ui, g.odmiany[pokazana].0, 14.5, false, naglowek.width());
+        let nazwa = uciety(ui, t(g.odmiany[pokazana].0), 14.5, false, naglowek.width());
         ui.painter().galley(naglowek.right_center() - vec2(nazwa.size().x, nazwa.size().y / 2.0), nazwa, TUSZ);
         ui.allocate_space(vec2(1.0, g.odmiany.len().div_ceil(kol) as f32 * (kom.y + ODSTEP) - ODSTEP));
     }
@@ -808,7 +812,8 @@ impl Okno {
     fn szafa(&mut self, ui: &mut Ui, t: f64) {
         const ODSTEP: f32 = 6.0;
         let (ctx, ppp) = (ui.ctx().clone(), ui.pixels_per_point());
-        let naglowek = tytul(ui, "Ubranka");
+        let poziom = crate::silnik::zabawy::najlepszy(&self.stan.przyjazn);
+        let naglowek = tytul(ui, jezyk::t("Ubranka"));
         let kolumny = if ui.available_width() > PRAWA { 9 } else { 7 };
         let kom = Vec2::splat(((ui.available_width() - ODSTEP * (kolumny - 1) as f32) / kolumny as f32).floor());
         let px = ((kom.x - 6.0) * ppp).round() as u32;
@@ -822,11 +827,21 @@ impl Okno {
                 ui.painter().rect_filled(pole, ROG + 2.0, KAFEL);
                 let kolor = self.u.stroj.ma(m).filter(|(r, _)| *r == i).map(|(_, k)| k);
                 let na = Rect::from_center_size(pole.center(), Vec2::splat(kom.x - 6.0));
-                let r = miniatura(ui, Id::unique(("ubranko", m, i)), pole, rzecz.nazwa, 0.0, kolor.is_some(), Role::CheckBox, |ui, _, skok| {
+                // Co już ma na sobie, zawsze da się zdjąć.
+                let zamkniete = rzecz.od > poziom && kolor.is_none();
+                let r = miniatura(ui, Id::unique(("ubranko", m, i)), pole, jezyk::t(rzecz.nazwa), 0.0, kolor.is_some(), Role::CheckBox, |ui, _, skok| {
                     let tex = self.tekstura(&ctx, ("ubranko", m, i), kolor, px, || ubranko(m, i, kolor.unwrap_or(0), px, 1.6 * ppp));
-                    postaw(ui, &tex, na, (skok.0 * 0.4, skok.1, skok.2));
+                    if zamkniete {
+                        // Nagroda, która jeszcze czeka: blada, z serduszkiem i poziomem w rogu.
+                        ui.painter().image(tex.id(), na, Rect::from_min_max(Pos2::ZERO, pos2(1.0, 1.0)), BIALY.gamma_multiply(0.38));
+                        self.serce_z_poziomem(ui, pole.right_bottom() - Vec2::splat(kom.x * 0.44 - 8.0), rzecz.od);
+                    } else {
+                        postaw(ui, &tex, na, (skok.0 * 0.4, skok.1, skok.2));
+                    }
                 });
-                if r.clicked() {
+                if r.clicked() && zamkniete {
+                    self.powiedz(t, tf("{1}: to nagroda za {2}. poziom przyjaźni. Głaszcz mnie, karm i baw się ze mną!", &[&jezyk::t(rzecz.nazwa), &rzecz.od]));
+                } else if r.clicked() {
                     self.u.stroj.przelacz(m, i);
                     self.zdjeta = kolor.map(|_| (m, i));
                     self.ostatnie = (m, i);
@@ -849,19 +864,19 @@ impl Okno {
         ui.horizontal(|ui| {
             ui.spacing_mut().item_spacing.x = 8.0;
             let szer = (ui.available_width() - 16.0) / 3.0;
-            if guzik_szer(ui, "Losuj strój", false, szer, 38.0).clicked() {
-                self.u.stroj = Stroj::losowy();
+            if guzik_szer(ui, jezyk::t("Losuj strój"), false, szer, 38.0).clicked() {
+                self.u.stroj = Stroj::losowy(poziom);
                 self.ucieszy_sie(t);
             }
             ui.add_enabled_ui(self.u.stroj != Stroj::default(), |ui| {
-                if guzik_szer(ui, "Zdejmij", false, szer, 38.0).clicked() {
+                if guzik_szer(ui, jezyk::t("Zdejmij"), false, szer, 38.0).clicked() {
                     self.u.stroj = Stroj::default();
                 }
             });
-            if guzik_szer(ui, "Zrób naklejkę", false, szer, 38.0).on_hover_text("Zapisze zwierzaka jako obrazek z przezroczystym tłem").clicked() {
+            if guzik_szer(ui, jezyk::t("Zrób naklejkę"), false, szer, 38.0).on_hover_text(jezyk::t("Zapisze zwierzaka jako obrazek z przezroczystym tłem")).clicked() {
                 let co = match crate::pamiatka::zapisz(&self.u) {
-                    Ok(_) => "Naklejka gotowa, folder z nią już się otwiera.".into(),
-                    Err(e) => format!("Nie udało się zapisać naklejki: {e}"),
+                    Ok(_) => jezyk::t("Naklejka gotowa, folder z nią już się otwiera.").into(),
+                    Err(e) => tf("Nie udało się zapisać naklejki: {1}", &[&e]),
                 };
                 self.powiedz(t, co);
             }
@@ -875,7 +890,10 @@ impl Okno {
         let na_sobie = |m: usize| stroj.ma(m).filter(|(i, _)| MIEJSCA[m].1[*i].kolory.len() > 1).map(|(i, k)| (m, i, k));
         let (om, oi) = nad.unwrap_or(self.ostatnie);
         if nad.is_some() && na_sobie(om).is_none_or(|x| x.1 != oi) {
-            let nazwa = uciety(ui, MIEJSCA[om].1[oi].nazwa, 14.5, false, r.width());
+            let rzecz = &MIEJSCA[om].1[oi];
+            let zamknieta = rzecz.od > crate::silnik::zabawy::najlepszy(&self.stan.przyjazn);
+            let nazwa = if zamknieta { tf("{1}, od {2}. poziomu", &[&t(rzecz.nazwa), &rzecz.od]) } else { t(rzecz.nazwa).into() };
+            let nazwa = uciety(ui, &nazwa, 14.5, false, r.width());
             ui.painter().galley(r.right_center() - vec2(nazwa.size().x, nazwa.size().y / 2.0), nazwa, TUSZ);
             return;
         }
@@ -885,7 +903,7 @@ impl Okno {
         for (n, barwa) in rzecz.kolory.iter().enumerate() {
             let kw = Rect::from_center_size(pos2(x + 15.0 + n as f32 * 26.0, r.center().y), Vec2::splat(26.0));
             let r = ui.interact(kw, Id::unique(("kolor", m, i, n)), Sense::click()).on_hover_cursor(CursorIcon::PointingHand);
-            r.widget_info(|| WidgetInfo::selected(Role::RadioButton, true, n == teraz, format!("{}, kolor {}", rzecz.nazwa, n + 1)));
+            r.widget_info(|| WidgetInfo::selected(Role::RadioButton, true, n == teraz, tf("{1}, kolor {2}", &[&t(rzecz.nazwa), &(n + 1)])));
             let [_, cr, cg, cb] = barwa.to_be_bytes();
             ui.painter().circle(kw.center(), 8.5, Color32::from_rgb(cr, cg, cb), Stroke::new(1.0, LINIA));
             if n == teraz || r.hovered() || r.has_focus() {
@@ -895,7 +913,7 @@ impl Okno {
                 self.u.stroj.zaloz(m, i, n);
             }
         }
-        let nazwa = uciety(ui, rzecz.nazwa, 14.5, false, x - r.left() - 8.0);
+        let nazwa = uciety(ui, t(rzecz.nazwa), 14.5, false, x - r.left() - 8.0);
         ui.painter().galley(pos2(x - 8.0 - nazwa.size().x, r.center().y - nazwa.size().y / 2.0), nazwa, TUSZ);
     }
 
@@ -904,10 +922,10 @@ impl Okno {
         ui.horizontal(|ui| {
             ui.spacing_mut().item_spacing.x = 6.0;
             let (r, _) = ui.allocate_exact_size(vec2(82.0, 40.0), Sense::hover());
-            ui.painter().text(r.left_center(), Align2::LEFT_CENTER, "Rozmiar", czcionka(15.5, true), TUSZ);
+            ui.painter().text(r.left_center(), Align2::LEFT_CENTER, t("Rozmiar"), czcionka(15.5, true), TUSZ);
             let szer = (ui.available_width() - 12.0) / 3.0;
             for (nazwa, ile) in ROZMIARY {
-                if segment(ui, nazwa, self.u.rozmiar == ile, szer).clicked() {
+                if segment(ui, t(nazwa), self.u.rozmiar == ile, szer).clicked() {
                     self.u.rozmiar = ile;
                 }
             }
@@ -918,7 +936,7 @@ impl Okno {
         let c = ui.ctx().clone();
         let mut x = r.left();
         for (i, nazwa) in KARTY.iter().enumerate() {
-            let teraz = i == self.karta;
+            let (nazwa, teraz) = (t(nazwa), i == self.karta);
             let g = napis(ui, nazwa, 21.0, true, TUSZ, f32::INFINITY);
             let pole = Rect::from_min_max(pos2(x, r.top()), pos2(x + g.size().x, r.bottom()));
             x += g.size().x + 34.0;
@@ -950,7 +968,7 @@ impl Okno {
         let ramka = Rect::from_center_size(cel.center() + vec2(0.0, bok * 0.08), vec2(bok * 0.62, bok * 0.7));
 
         let r = ui.interact(ramka, Id::unique("duzy"), Sense::click()).on_hover_cursor(CursorIcon::PointingHand);
-        r.widget_info(|| WidgetInfo::labeled(Role::Button, true, format!("Pogłaszcz: {}", g.nazwa)));
+        r.widget_info(|| WidgetInfo::labeled(Role::Button, true, tf("Pogłaszcz: {1}", &[&jezyk::t(g.nazwa)])));
         obwodka(ui, &r, ramka);
         if r.clicked() {
             self.ucieszy_sie(t);
@@ -1061,12 +1079,12 @@ impl Okno {
                     }
                     if !ui.is_rect_visible(pole.expand(PODPIS)) {
                         // Poza widokiem zostaje samo miejsce, dostępne z klawiatury.
-                        ui.interact(pole, Id::unique(("gatunek", g.id)), Sense::click()).widget_info(|| WidgetInfo::selected(Role::RadioButton, true, g.id == teraz, g.nazwa));
+                        ui.interact(pole, Id::unique(("gatunek", g.id)), Sense::click()).widget_info(|| WidgetInfo::selected(Role::RadioButton, true, g.id == teraz, jezyk::t(g.nazwa)));
                         continue;
                     }
                     let na = plotno_na(pole.center().x, pole.bottom() - 2.0, bok);
                     let (nr, k) = (odmiana(&self.u, g), postac(&self.u, g));
-                    let r = miniatura(ui, Id::unique(("gatunek", g.id)), pole, g.nazwa, PODPIS, g.id == teraz, Role::RadioButton, |ui, nad, skok| {
+                    let r = miniatura(ui, Id::unique(("gatunek", g.id)), pole, jezyk::t(g.nazwa), PODPIS, g.id == teraz, Role::RadioButton, |ui, nad, skok| {
                         let tex = self.maly_zwierzak(&ctx, ("gatunek", g.id), nr, k, (self.u.stroj(g.id), typ(&self.u, g, nr)), (nad, g.id == teraz), px);
                         postaw(ui, &tex, na, skok);
                     });
@@ -1091,7 +1109,7 @@ impl Okno {
     fn filtr(&mut self, ui: &mut Ui, r: Rect) -> f32 {
         let (mut x, mut y) = (r.left(), r.top() + 4.0);
         for i in std::iter::once(None).chain((0..GRUPY.len()).map(Some)) {
-            let nazwa = i.map_or("Wszystkie", |i| GRUPY[i].0);
+            let nazwa = i.map_or(t("Wszystkie"), |i| t(GRUPY[i].0));
             let teraz = i == self.grupa;
             let szer = napis(ui, nazwa, 15.0, true, TUSZ, f32::INFINITY).size().x;
             if x + szer > r.right() {
@@ -1122,61 +1140,105 @@ impl Okno {
         self.tekstura(ctx, klucz, (wariant, stroj, typ, klatka, nad), px, || obrazek(px, BOK, 1.8 * ctx.pixels_per_point(), |p| rysuj(p, k, &z)))
     }
 
+    /// Trzy tryby jednym kliknięciem; szczegóły są niżej.
+    fn tryby(&mut self, ui: &mut Ui) {
+        let (ctx, teraz) = (ui.ctx().clone(), self.u.tryb());
+        let g = wybrany(&self.u);
+        let nr = odmiana(&self.u, g);
+        let szer = ((ui.available_width() - 24.0) / 3.0).floor();
+        let lista = Tryb::WSZYSTKIE.map(|r| match r {
+            Tryb::Spokojny => (r, t("Spokojny"), t("Nie rusza myszki, okien ani ikon i rzadko się odzywa."), Typ::Leniuch),
+            Tryb::Normalny => (r, t("Normalny"), t("Zagaduje co parę minut i czasem coś spsoci."), Typ::Wesolek),
+            Tryb::Rozrabiaka => (r, t("Rozrabiaka"), t("Psoci dużo częściej i gada co chwilę."), Typ::Lobuz),
+        });
+        let opisy = lista.map(|(_, _, o, _)| napis(ui, o, 14.0, false, TUSZ, szer - 28.0));
+        const BOK_Z: f32 = 104.0;
+        let wys = BOK_Z + 36.0 + opisy.iter().map(|o| o.size().y).fold(0.0, f32::max) + 14.0;
+        let lg = ui.cursor().min;
+        for (i, ((r, nazwa, _, typ), opis)) in lista.into_iter().zip(opisy).enumerate() {
+            let karta = Rect::from_min_size(lg + vec2(i as f32 * (szer + 12.0), 0.0), vec2(szer, wys));
+            ui.painter().rect_filled(karta, ROG + 2.0, BIALY);
+            let odp = miniatura(ui, Id::unique(("tryb", i)), karta, nazwa, 0.0, teraz == Some(r), Role::RadioButton, |ui, nad, skok| {
+                let tex = self.maly_zwierzak(&ctx, ("tryb", i), (g.id, nr), postac(&self.u, g), (self.u.stroj, typ), (nad, false), (BOK_Z * ctx.pixels_per_point()).round() as u32);
+                postaw(ui, &tex, Rect::from_min_size(pos2(karta.center().x - BOK_Z / 2.0, karta.top() + 2.0), Vec2::splat(BOK_Z)), skok);
+            });
+            ui.painter().text(pos2(karta.left() + 14.0, karta.top() + BOK_Z + 18.0), Align2::LEFT_CENTER, nazwa, czcionka(16.5, true), TUSZ);
+            ui.painter().galley(pos2(karta.left() + 14.0, karta.top() + BOK_Z + 34.0), opis, TUSZ);
+            if odp.clicked() {
+                r.ustaw(&mut self.u);
+            }
+        }
+        ui.allocate_space(vec2(1.0, wys));
+        ui.add_space(4.0);
+        let (r, _) = ui.allocate_exact_size(vec2(ui.available_width(), 30.0), Sense::hover());
+        let uwaga = if teraz.is_some() { t("Szczegóły zmienisz niżej.") } else { t("Teraz masz własne ustawienia. Wybór trybu je zmieni.") };
+        ui.painter().galley(r.left_center() - vec2(0.0, 9.0), napis(ui, uwaga, 14.0, false, CICHY, r.width() - 190.0), CICHY);
+        if self.dziala && odnosnik(ui, r.right_center(), t("Oprowadź mnie od nowa")).clicked() {
+            if self.u.cisza || self.u.ukryty {
+                self.powiedz(ctx.time(), t("Mam teraz siedzieć cicho. Wyłącz ciszę albo pokaż mnie na ekranie, a chętnie oprowadzę!").into());
+                return;
+            }
+            self.kaz(ctx.time(), (Polecenie::Oprowadz, 0));
+        }
+    }
     fn karta_zachowanie(&mut self, ui: &mut Ui) {
         use Polecenie::*;
+        grupa(ui, t("Tryb"), true, |ui| self.tryby(ui));
         let k = postac(&self.u, wybrany(&self.u));
-        let popis = format!("Popisuje się sam z siebie, najchętniej: {}.", k.sztuczka().0.to_lowercase());
-        let domek = format!("Stoi na ekranie ({}). Bez niego śpi, gdzie popadnie.", k.domek());
+        let popis = tf("Popisuje się sam z siebie, najchętniej: {1}.", &[&t(k.sztuczka().0).to_lowercase()]);
+        let domek = tf("Stoi na ekranie ({1}). Bez niego śpi, gdzie popadnie.", &[&t(k.domek())]);
         let (u, d) = (&mut self.u, self.dziala);
         let mut co = None;
-        grupa(ui, "Gada", true, |ui| {
-            minuty(ui, &mut u.gadanie_min, 4, &[1, 2, 3, 4, 5, 10, 15, 20, 30, 45, 60], "Zagaduje", "Co jakiś czas sam odzywa się w dymku. Gdy długo piszesz, spyta o czym. Nie widzi, jakie to klawisze.");
-            wiersz(ui, d, &mut co, &mut u.ciekawostki, "Ciekawostki", "Opowiada prawdziwe rzeczy o swoim gatunku.", &[("Powiedz jedną", Ciekawostka, 0)]);
-            wiersz(ui, d, &mut co, &mut u.zarty, "Żarty", "Czasem rzuci sucharem.", &[("Opowiedz", Zart, 0)]);
-            wiersz(ui, d, &mut co, &mut u.pytania, "Pytania", "Czasem coś proponuje: zabawę, przerwę, porządek po sobie. Odpowiadasz w dymku „Tak” albo „Nie”.", &[]);
-            wiersz(ui, d, &mut co, &mut u.czyta, "Czyta słowa z ekranu", "Czasem zauważa słowo przy kursorze i pyta, co znaczy. Robi to na tym komputerze, niczego nie zapisuje ani nie wysyła.", &[("Zapytaj o jedno", Czytaj, 0)]);
-            suwak(ui, &mut u.dzwieki, &mut u.glosnosc, "Dźwięki", "Odzywa się głównie wtedy, gdy się nim zajmujesz.");
-            ui.add_enabled_ui(u.dzwieki, |ui| wiersz(ui, d, &mut co, &mut u.ustepuje, "Milknie, gdy coś gra", "Nie wydaje dźwięków, gdy słychać film, muzykę albo rozmowę w innym programie.", &[]));
+        grupa(ui, t("Gada"), false, |ui| {
+            minuty(ui, &mut u.gadanie_min, 4, &[1, 2, 3, 4, 5, 10, 15, 20, 30, 45, 60], t("Zagaduje"), t("Co jakiś czas sam odzywa się w dymku. Gdy długo piszesz, spyta o czym. Nie widzi, jakie to klawisze."));
+            wiersz(ui, d, &mut co, &mut u.ciekawostki, t("Ciekawostki"), t("Opowiada prawdziwe rzeczy o swoim gatunku."), &[(t("Powiedz jedną"), Ciekawostka, 0)]);
+            wiersz(ui, d, &mut co, &mut u.zarty, t("Żarty"), t("Czasem rzuci sucharem."), &[(t("Opowiedz"), Zart, 0)]);
+            wiersz(ui, d, &mut co, &mut u.pytania, t("Pytania"), t("Czasem coś proponuje: zabawę, przerwę, porządek po sobie. Odpowiadasz w dymku „Tak” albo „Nie”."), &[]);
+            wiersz(ui, d, &mut co, &mut u.czyta, t("Czyta słowa z ekranu"), t("Czasem zauważa słowo przy kursorze i pyta, co znaczy. Robi to na tym komputerze, niczego nie zapisuje ani nie wysyła."), &[(t("Zapytaj o jedno"), Czytaj, 0)]);
+            suwak(ui, &mut u.dzwieki, &mut u.glosnosc, t("Dźwięki"), t("Odzywa się głównie wtedy, gdy się nim zajmujesz."));
+            ui.add_enabled_ui(u.dzwieki, |ui| wiersz(ui, d, &mut co, &mut u.ustepuje, t("Milknie, gdy coś gra"), t("Nie wydaje dźwięków, gdy słychać film, muzykę albo rozmowę w innym programie."), &[]));
         });
-        grupa(ui, "Bawi się", false, |ui| {
-            wiersz(ui, d, &mut co, &mut u.sztuczki, "Sztuczki", &popis, &[("Pokaż popis", Sztuczka, 0), ("Pokaż odruch", Odruch, 0), ("Pokaż inną", Sztuczka, 1)]);
-            wiersz(ui, d, &mut co, &mut u.obrazki, "Śmieszne obrazki", "Czasem wyciąga coś zza krawędzi ekranu i mówi, co o tym myśli.", &[("Pokaż jeden", Zabawa, crate::silnik::zabawy::OBRAZEK)]);
-            let zimowe: &[_] = &[("Puść fajerwerki", Fajerwerki, 0), ("Rzuć śnieżką", Sniezka, 0), ("Ulep bałwana", Balwan, 0), ("Potocz kulę", Kula, 0), ("Posprzątaj śnieg", Odsniez, 0)];
+        grupa(ui, t("Bawi się"), false, |ui| {
+            wiersz(ui, d, &mut co, &mut u.sztuczki, t("Sztuczki"), &popis, &[(t("Pokaż popis"), Sztuczka, 0), (t("Pokaż odruch"), Odruch, 0), (t("Pokaż inną"), Sztuczka, 1)]);
+            wiersz(ui, d, &mut co, &mut u.obrazki, t("Śmieszne obrazki"), t("Czasem wyciąga coś zza krawędzi ekranu i mówi, co o tym myśli."), &[(t("Pokaż jeden"), Zabawa, crate::silnik::zabawy::OBRAZEK)]);
+            let zimowe: &[_] = &[(t("Puść fajerwerki"), Fajerwerki, 0), (t("Rzuć śnieżką"), Sniezka, 0), (t("Ulep bałwana"), Balwan, 0), (t("Potocz kulę"), Kula, 0), (t("Posprzątaj śnieg"), Odsniez, 0)];
             // Fajerwerki nie potrzebują śniegu.
             let zimowe = &zimowe[..if !u.snieg || !zima() { 0 } else if u.sniezy() { 5 } else { 1 }];
-            wiersz(ui, d, &mut co, &mut u.snieg, "Śnieg", "Od grudnia do lutego pada śnieg, a obok domku stoi bałwan.", zimowe);
+            wiersz(ui, d, &mut co, &mut u.snieg, t("Śnieg"), t("Od grudnia do lutego pada śnieg, a obok domku stoi bałwan."), zimowe);
             if u.snieg {
                 ile_sniegu(ui, &mut u.opad);
             }
-            ui.add_enabled_ui(u.sniezy(), |ui| wiersz(ui, d, &mut co, &mut u.zabawy_na_sniegu, "Zabawy na śniegu", "Sam z siebie lepi bałwana, toczy kule, łapie płatki i odśnieża.", &[]));
-            ui.add_enabled_ui(u.sniezy(), |ui| wiersz(ui, d, &mut co, &mut u.zbiera_snieg, "Śnieg się zbiera", "Leży na dole ekranu i na oknach. Potrząśnij oknem, a spadnie; kliknij śnieg i przytrzymaj, a rzucisz śnieżką.", &[]));
-            wiersz(ui, d, &mut co, &mut u.emocje, "Humory", "Każda rasa ma swój charakter: minę, chód i odzywki. Cieszy się, tęskni i złości, a zły humor poprawia głask, jedzenie i zabawa.", &[]);
+            ui.add_enabled_ui(u.sniezy(), |ui| wiersz(ui, d, &mut co, &mut u.zabawy_na_sniegu, t("Zabawy na śniegu"), t("Sam z siebie lepi bałwana, toczy kule, łapie płatki i odśnieża."), &[]));
+            ui.add_enabled_ui(u.sniezy(), |ui| wiersz(ui, d, &mut co, &mut u.zbiera_snieg, t("Śnieg się zbiera"), t("Leży na dole ekranu i na oknach. Potrząśnij oknem, a spadnie; kliknij śnieg i przytrzymaj, a rzucisz śnieżką."), &[]));
+            wiersz(ui, d, &mut co, &mut u.emocje, t("Humory"), t("Każda rasa ma swój charakter: minę, chód i odzywki. Cieszy się, tęskni i złości, a zły humor poprawia głask, jedzenie i zabawa."), &[]);
         });
-        grupa(ui, "Razem", false, |ui| {
-            wiersz(ui, d, &mut co, &mut u.oglada, "Filmy", "Gdy oglądasz YouTube, film albo stream na Discordzie, siada przed ekranem z popcornem. W Discordzie sprawdza tylko, czy obraz się rusza; niczego nie zapisuje. Drugie kliknięcie przycisku kończy.", &[("Obejrzyj ze mną", Film, 0)]);
+        grupa(ui, t("Razem"), false, |ui| {
+            wiersz(ui, d, &mut co, &mut u.oglada, t("Filmy"), t("Gdy oglądasz YouTube, film albo stream na Discordzie, siada przed ekranem z popcornem. W Discordzie sprawdza tylko, czy obraz się rusza; niczego nie zapisuje. Drugie kliknięcie przycisku kończy."), &[(t("Obejrzyj ze mną"), Film, 0)]);
             #[cfg(feature = "liga")]
-            let gry = "Siada w rogu gry na cały ekran, ogląda i czasem coś powie. Kliknięcia przechodzą do gry. Na słabszym komputerze może zabrać trochę płynności. Liga ma własny przełącznik.";
+            let gry = t("Siada w rogu gry na cały ekran, ogląda i czasem coś powie. Kliknięcia przechodzą do gry. Na słabszym komputerze może zabrać trochę płynności. Liga ma własny przełącznik.");
             #[cfg(not(feature = "liga"))]
-            let gry = "Siada w rogu gry na cały ekran, ogląda i czasem coś powie. Kliknięcia przechodzą do gry. Na słabszym komputerze może zabrać trochę płynności.";
-            wiersz(ui, d, &mut co, &mut u.oglada_gry, "Gry", gry, &[]);
-            wiersz(ui, d, &mut co, &mut u.slucha, "Muzyka", "Gdy leci piosenka, zakłada słuchawki i tańczy w jej rytm. Dźwięk nie jest nagrywany i nie wychodzi z komputera. Drugie kliknięcie przycisku kończy.", &[("Posłuchaj ze mną", Muzyka, 0)]);
-            wiersz(ui, d, &mut co, &mut u.napisy, "Napisy przy piosenkach", "Pokazuje tytuł i słowa albo własne przyśpiewki w dymku, bez głosu.", &[]);
-            ui.add_enabled_ui(u.napisy, |ui| wiersz(ui, d, &mut co, &mut u.slowa, "Prawdziwe słowa piosenek", "Szuka tekstu w internetowej bazie LRCLIB. Wysyła do niej tytuł i wykonawcę, także z YouTube, gdy tytuł filmu wygląda na piosenkę. Gdy słowa idą nie w porę, popraw je w trakcie piosenki, nawet kilka razy.", &[("Spóźniają się", Slowa, 1), ("Spieszą się", Slowa, 2), ("Cofnij poprawkę", Slowa, 0)]));
+            let gry = t("Siada w rogu gry na cały ekran, ogląda i czasem coś powie. Kliknięcia przechodzą do gry. Na słabszym komputerze może zabrać trochę płynności.");
+            wiersz(ui, d, &mut co, &mut u.oglada_gry, t("Gry"), gry, &[]);
+            wiersz(ui, d, &mut co, &mut u.slucha, t("Muzyka"), t("Gdy leci piosenka, zakłada słuchawki i tańczy w jej rytm. Dźwięk nie jest nagrywany i nie wychodzi z komputera. Drugie kliknięcie przycisku kończy."), &[(t("Posłuchaj ze mną"), Muzyka, 0)]);
+            wiersz(ui, d, &mut co, &mut u.napisy, t("Napisy przy piosenkach"), t("Pokazuje tytuł i słowa albo własne przyśpiewki w dymku, bez głosu."), &[]);
+            ui.add_enabled_ui(u.napisy, |ui| wiersz(ui, d, &mut co, &mut u.slowa, t("Prawdziwe słowa piosenek"), t("Szuka tekstu w internetowej bazie LRCLIB. Wysyła do niej tytuł i wykonawcę, także z YouTube, gdy tytuł filmu wygląda na piosenkę. Gdy słowa idą nie w porę, popraw je w trakcie piosenki, nawet kilka razy."), &[(t("Spóźniają się"), Slowa, 1), (t("Spieszą się"), Slowa, 2), (t("Cofnij poprawkę"), Slowa, 0)]));
         });
-        grupa(ui, "Psoci", false, |ui| {
-            wiersz(ui, d, &mut co, &mut u.lapie_kursor, "Łapie kursor", "Potrafi złapać strzałkę myszy i chwilę jej nie oddać.", &[]);
-            wiersz(ui, d, &mut co, &mut u.rusza_okna, "Rusza oknami", "Czasem przeciągnie albo zwinie otwarte okno.", &[("Przeciągnij", PrzesunOkno, 0), ("Zminimalizuj", ZminimalizujOkno, 0)]);
-            wiersz(ui, d, &mut co, &mut u.rusza_ikony, "Rusza ikonami", "Przestawia ikony na pulpicie. Zawsze da się je odłożyć.", &[("Przesuń jedną", PrzesunIkone, 0), ("Odłóż na miejsce", IkonyNaMiejsce, 0)]);
-            wiersz(ui, d, &mut co, &mut u.psoci_w_grze, "Psoci też w czasie gry", "Gdy wyłączone, przy grze i filmie na pełnym ekranie nie wyciąga obrazków, nie łapie kursora i nie rusza oknami. W League of Legends myszy nie dotyka nigdy.", &[]);
+        grupa(ui, t("Psoci"), false, |ui| {
+            wiersz(ui, d, &mut co, &mut u.lapie_kursor, t("Łapie kursor"), t("Potrafi złapać strzałkę myszy i chwilę jej nie oddać."), &[]);
+            wiersz(ui, d, &mut co, &mut u.rusza_okna, t("Rusza oknami"), t("Czasem przeciągnie albo zwinie otwarte okno."), &[(t("Przeciągnij"), PrzesunOkno, 0), (t("Zminimalizuj"), ZminimalizujOkno, 0)]);
+            wiersz(ui, d, &mut co, &mut u.rusza_ikony, t("Rusza ikonami"), t("Przestawia ikony na pulpicie. Zawsze da się je odłożyć."), &[(t("Przesuń jedną"), PrzesunIkone, 0), (t("Odłóż na miejsce"), IkonyNaMiejsce, 0)]);
+            ui.add_enabled_ui(u.lapie_kursor || u.rusza_okna || u.rusza_ikony, |ui| wiersz(ui, d, &mut co, &mut u.rozrabia, t("Psoci częściej"), t("Tak jak w trybie „Rozrabiaka”."), &[]));
+            wiersz(ui, d, &mut co, &mut u.psoci_w_grze, t("Psoci też w czasie gry"), t("Gdy wyłączone, przy grze i filmie na pełnym ekranie nie wyciąga obrazków, nie łapie kursora i nie rusza oknami. W League of Legends myszy nie dotyka nigdy."), &[]);
         });
-        grupa(ui, "Mieszka", false, |ui| {
-            wiersz(ui, d, &mut co, &mut u.ukryty, "Schowany", "Znika z ekranu, a jego domek zostaje.", &[]);
-            wiersz(ui, d, &mut co, &mut u.cisza, "Cisza i spokój", "Siedzi albo śpi, nie zagaduje i nie psoci.", &[]);
-            wiersz(ui, d, &mut co, &mut u.domek, "Domek na ekranie", &domek, &[("Idź do siebie", DoDomku, 0), ("Idź spać", Spij, 0)]);
-            wiersz(ui, d, &mut co, &mut u.caly_ekran, "Chodzi po całym ekranie", "Wyłącz, a zostanie przy dolnej krawędzi.", &[("Zawołaj", Zawolaj, 0)]);
-            wiersz(ui, d, &mut co, &mut u.na_pelnym_ekranie, "Pokazuj na pełnym ekranie", "Gdy wyłączone, znika na czas filmu albo gry i sam wraca.", &[]);
+        grupa(ui, t("Mieszka"), false, |ui| {
+            wiersz(ui, d, &mut co, &mut u.ukryty, t("Schowany"), t("Znika z ekranu, a jego domek zostaje."), &[]);
+            wiersz(ui, d, &mut co, &mut u.cisza, t("Cisza i spokój"), t("Siedzi albo śpi, nie zagaduje i nie psoci."), &[]);
+            wiersz(ui, d, &mut co, &mut u.domek, t("Domek na ekranie"), &domek, &[(t("Idź do siebie"), DoDomku, 0), (t("Idź spać"), Spij, 0)]);
+            wiersz(ui, d, &mut co, &mut u.caly_ekran, t("Chodzi po całym ekranie"), t("Wyłącz, a zostanie przy dolnej krawędzi."), &[(t("Zawołaj"), Zawolaj, 0)]);
+            wiersz(ui, d, &mut co, &mut u.na_pelnym_ekranie, t("Pokazuj na pełnym ekranie"), t("Gdy wyłączone, znika na czas filmu albo gry i sam wraca."), &[]);
         });
-        grupa(ui, "Program", false, |ui| {
+        grupa(ui, t("Program"), false, |ui| {
+            self.wybor_jezyka(ui);
             self.start_z_windowsem(ui);
             if aktualizacje::dostepne() {
                 self.aktualizacje(ui);
@@ -1187,12 +1249,28 @@ impl Okno {
         }
     }
 
+    /// Pusty wybór to język Windows. Nazwy języków stoją we własnym języku, żeby każdy trafił na swój.
+    fn wybor_jezyka(&mut self, ui: &mut Ui) {
+        ui.horizontal(|ui| {
+            ui.spacing_mut().item_spacing.x = 6.0;
+            let (r, _) = ui.allocate_exact_size(vec2(ui.available_width() - 3.0 * (104.0 + 6.0), 44.0), Sense::hover());
+            ui.painter().text(r.left_center() + vec2(60.0, 0.0), Align2::LEFT_CENTER, t("Język"), czcionka(16.0, false), TUSZ);
+            for (kod, nazwa) in [("", t("Systemowy")), ("pl", "Polski"), ("en", "English")] {
+                if segment(ui, nazwa, self.u.jezyk == kod, 104.0).clicked() {
+                    self.u.jezyk = kod.into();
+                    jezyk::ustaw(kod);
+                }
+            }
+        });
+        ui.add_space(8.0);
+    }
+
     fn start_z_windowsem(&mut self, ui: &mut Ui) {
         let mut wl = self.autostart == Some(true);
-        let opis = if self.autostart.is_some() { "Zwierzak sam wyjdzie na ekran po włączeniu komputera." } else { "Otwórz program dwuklikiem z folderu, żeby to włączyć." };
-        if ui.add_enabled_ui(self.autostart.is_some(), |ui| przelacznik(ui, &mut wl, "Uruchamiaj z Windowsem", opis, ui.available_width())).inner {
+        let opis = if self.autostart.is_some() { t("Zwierzak sam wyjdzie na ekran po włączeniu komputera.") } else { t("Otwórz program dwuklikiem z folderu, żeby to włączyć.") };
+        if ui.add_enabled_ui(self.autostart.is_some(), |ui| przelacznik(ui, &mut wl, t("Uruchamiaj z Windowsem"), opis, ui.available_width())).inner {
             if let Err(e) = autostart::ustaw(wl) {
-                self.powiedz(ui.ctx().time(), format!("Windows nie pozwolił tego zmienić: {}", e.message()));
+                self.powiedz(ui.ctx().time(), tf("Windows nie pozwolił tego zmienić: {1}", &[&e.message()]));
             }
             self.autostart = Some(autostart::wlaczony());
         }
@@ -1201,22 +1279,22 @@ impl Okno {
 
     fn aktualizacje(&mut self, ui: &mut Ui) {
         let (wiesc, trwa) = self.aktualizacja.lock().unwrap().clone();
-        let opis = if wiesc.is_empty() { format!("Teraz jest wersja {WERSJA}. Nowe pobiera z GitHuba, najwyżej raz dziennie.") } else { wiesc };
+        let opis = if wiesc.is_empty() { tf("Teraz jest wersja {1}. Nowe pobiera z GitHuba, najwyżej raz dziennie.", &[&WERSJA]) } else { wiesc };
         ui.horizontal(|ui| {
             ui.spacing_mut().item_spacing.x = 10.0;
-            let guzik_szer = napis(ui, "Sprawdź teraz", 15.0, false, TUSZ, f32::INFINITY).size().x + 38.0;
-            przelacznik(ui, &mut self.u.aktualizacje, "Aktualizuj automatycznie", &opis, ui.available_width() - guzik_szer);
-            if ui.add_enabled_ui(!trwa, |ui| guzik(ui, "Sprawdź teraz", false)).inner.clicked() {
+            let guzik_szer = napis(ui, t("Sprawdź teraz"), 15.0, false, TUSZ, f32::INFINITY).size().x + 38.0;
+            przelacznik(ui, &mut self.u.aktualizacje, t("Aktualizuj automatycznie"), &opis, ui.available_width() - guzik_szer);
+            if ui.add_enabled_ui(!trwa, |ui| guzik(ui, t("Sprawdź teraz"), false)).inner.clicked() {
                 let (stan, ctx) = (self.aktualizacja.clone(), ui.ctx().clone());
                 let mow = move |co: String, trwa| {
                     *stan.lock().unwrap() = (co, trwa);
                     ctx.request_repaint();
                 };
-                mow("Sprawdzam, czy jest nowa wersja…".into(), true);
+                mow(t("Sprawdzam, czy jest nowa wersja…").into(), true);
                 std::thread::spawn(move || {
                     let wynik = match aktualizacje::sprawdz(|co| mow(co, true)) {
-                        Ok(None) => format!("To najnowsza wersja: {WERSJA}."),
-                        Ok(Some(w)) => format!("Wersja {w} już jest. Za chwilę wszystko samo się przełączy."),
+                        Ok(None) => tf("To najnowsza wersja: {1}.", &[&WERSJA]),
+                        Ok(Some(w)) => tf("Wersja {1} już jest. Za chwilę wszystko samo się przełączy.", &[&w]),
                         Err(e) => e,
                     };
                     mow(wynik, false);
@@ -1229,17 +1307,17 @@ impl Okno {
     fn karta_pomocnik(&mut self, ui: &mut Ui) {
         let t = ui.ctx().time();
         let mut co = None;
-        grupa(ui, "Pilnuje", true, |ui| {
+        grupa(ui, jezyk::t("Pilnuje"), true, |ui| {
             let u = &mut self.u;
-            minuty(ui, &mut u.woda_min, 60, &[15, 30, 45, 60, 90, 120, 180], "Woda", "Przypomni, żeby się napić.");
-            minuty(ui, &mut u.oczy_min, 20, &[10, 15, 20, 30, 45, 60], "Oczy", "Zasada 20-20-20: co 20 minut przez 20 sekund popatrz w dal.");
-            minuty(ui, &mut u.ruch_min, 45, &[20, 30, 45, 60, 90, 120], "Ruch", "Przypomni, żeby wstać i się przeciągnąć.");
-            wiersz(ui, self.dziala, &mut co, &mut u.czuwa, "Komputer", "Ostrzeże, gdy kończy się miejsce na dysku, bateria albo pamięć. Zapyta, czy pomóc, gdy komputer długo ciężko pracuje.", &[("Przewietrz", Polecenie::Przewietrz, 0), ("Jak się ma?", Polecenie::StanKomputera, 0)]);
+            minuty(ui, &mut u.woda_min, 60, &[15, 30, 45, 60, 90, 120, 180], jezyk::t("Woda"), jezyk::t("Przypomni, żeby się napić."));
+            minuty(ui, &mut u.oczy_min, 20, &[10, 15, 20, 30, 45, 60], jezyk::t("Oczy"), jezyk::t("Zasada 20-20-20: co 20 minut przez 20 sekund popatrz w dal."));
+            minuty(ui, &mut u.ruch_min, 45, &[20, 30, 45, 60, 90, 120], jezyk::t("Ruch"), jezyk::t("Przypomni, żeby wstać i się przeciągnąć."));
+            wiersz(ui, self.dziala, &mut co, &mut u.czuwa, jezyk::t("Komputer"), jezyk::t("Ostrzeże, gdy kończy się miejsce na dysku, bateria albo pamięć. Zapyta, czy pomóc, gdy komputer długo ciężko pracuje."), &[(jezyk::t("Przewietrz"), Polecenie::Przewietrz, 0), (jezyk::t("Jak się ma?"), Polecenie::StanKomputera, 0)]);
         });
         #[cfg(feature = "liga")]
         self.liga(ui);
-        grupa(ui, "Zapamięta", false, |ui| self.wlasne_przypomnienia(ui, t));
-        grupa(ui, "Odliczy", false, |ui| {
+        grupa(ui, jezyk::t("Zapamięta"), false, |ui| self.wlasne_przypomnienia(ui, t));
+        grupa(ui, jezyk::t("Odliczy"), false, |ui| {
             ui.add_space(4.0);
             ui.add_enabled_ui(self.dziala, |ui| {
                 ui.horizontal(|ui| {
@@ -1256,7 +1334,7 @@ impl Okno {
                     if let Some(ile) = wlasny_czas(ui, &mut self.odlicz) {
                         co = Some((Polecenie::Minutnik, ile));
                     } else if !self.odlicz.is_empty() && za_ile(false, &self.odlicz, 0).is_none() {
-                        ui.label(egui::RichText::new("Wpisz od 1 do 1440 minut").size(14.0));
+                        ui.label(egui::RichText::new(jezyk::t("Wpisz od 1 do 1440 minut")).size(14.0));
                     }
                 });
             });
@@ -1264,27 +1342,27 @@ impl Okno {
             for &(koniec, ile) in &self.stan.minutniki {
                 let Some(zostalo) = koniec.checked_sub(teraz()) else { continue };
                 let (rect, _) = ui.allocate_exact_size(vec2(ui.available_width(), 34.0), Sense::hover());
-                let n = napis(ui, &format!("{ile} min, zostało {}", zostalo.div_ceil(60)), 15.0, false, TUSZ, f32::INFINITY);
+                let n = napis(ui, &tf("{1} min, zostało {2}", &[&ile, &zostalo.div_ceil(60)]), 15.0, false, TUSZ, f32::INFINITY);
                 ui.painter().galley(rect.left_center() - vec2(0.0, n.size().y / 2.0), n, TUSZ);
-                if odnosnik(&mut ui.new_child(UiBuilder::new().id_salt(koniec).max_rect(rect)), rect.right_center(), "Wyłącz").clicked() {
+                if odnosnik(&mut ui.new_child(UiBuilder::new().id_salt(koniec).max_rect(rect)), rect.right_center(), jezyk::t("Wyłącz")).clicked() {
                     co = Some((Polecenie::StopMinutnika, koniec as usize));
                 }
             }
         });
-        grupa(ui, "Pod ręką", false, |ui| {
+        grupa(ui, jezyk::t("Pod ręką"), false, |ui| {
             ui.add_space(4.0);
             ui.horizontal_wrapped(|ui| {
                 ui.spacing_mut().item_spacing = Vec2::splat(10.0);
-                for (nazwa, program, co) in [("Wytnij fragment ekranu", "explorer", "ms-screenclip:"), ("Kalkulator", "calc", ""), ("Folder Pobrane", "explorer", "shell:Downloads")] {
+                for (nazwa, program, co) in [(jezyk::t("Wytnij fragment ekranu"), "explorer", "ms-screenclip:"), (jezyk::t("Kalkulator"), "calc", ""), (jezyk::t("Folder Pobrane"), "explorer", "shell:Downloads")] {
                     if guzik(ui, nazwa, false).clicked() && let Err(e) = Command::new(program).args((!co.is_empty()).then_some(co)).spawn() {
-                        self.powiedz(t, format!("Nie udało się otworzyć: {e}"));
+                        self.powiedz(t, tf("Nie udało się otworzyć: {1}", &[&e]));
                     }
                 }
-                if guzik(ui, "Opróżnij kosz…", false).clicked() {
+                if guzik(ui, jezyk::t("Opróżnij kosz…"), false).clicked() {
                     // Windows sam pyta o potwierdzenie, a okno nie czeka na odpowiedź.
                     std::thread::spawn(|| unsafe { windows::Win32::UI::Shell::SHEmptyRecycleBinW(None, None, 0) });
                 }
-                if guzik(ui, "Zablokuj komputer", false).clicked() {
+                if guzik(ui, jezyk::t("Zablokuj komputer"), false).clicked() {
                     let _ = unsafe { windows::Win32::System::Shutdown::LockWorkStation() };
                 }
             });
@@ -1292,7 +1370,7 @@ impl Okno {
         if let Some(r) = co {
             self.kaz(t, r);
             if let ((Polecenie::Minutnik, ile), true) = (r, self.dziala) {
-                self.powiedz(t, format!("Odlicza {ile} min"));
+                self.powiedz(t, tf("Odlicza {1} min", &[&ile]));
             }
             // Znika od razu, zanim zwierzak zapisze swój plik.
             if let (Polecenie::StopMinutnika, koniec) = r {
@@ -1304,14 +1382,14 @@ impl Okno {
     #[cfg(feature = "liga")]
     fn liga(&mut self, ui: &mut Ui) {
         let (u, d) = (&mut self.u, self.dziala);
-        grupa(ui, "Liga", false, |ui| {
-            wiersz(ui, d, &mut None, &mut u.liga_oglada, "Ogląda ze mną ligę", "W czasie meczu League of Legends siada z popcornem w lewym dolnym rogu gry i kibicuje. Zna też poziom i rangę z otwartego programu ligi; te dane nie opuszczają komputera. Gra musi być w trybie Borderless.", &[]);
-            ui.add_enabled_ui(u.liga_oglada, |ui| wiersz(ui, d, &mut None, &mut u.liga_radzi, "Mówi, co by kupił i wybrał", "Przed grą pokazuje listę przedmiotów na Twoją postać, a kliknięty w grze mówi, jaki teraz. Patrzy, co kupujesz, i dopasowuje do tego plan. Odzywa się też po śmierci i przy wyborze kart w ARAM: Mayhem. Nazwy kart czyta z obrazu gry i niczego nie zapisuje.", &[]));
-            ui.add_enabled_ui(u.liga_oglada && u.liga_radzi, |ui| wiersz(ui, d, &mut None, &mut u.liga_sklep, "Listy w sklepie gry", "Po wyborze postaci dopisuje do sklepu zestawy „PulPet”, np. AP i On-Hit. Program ligi zapisuje je na Twoim koncie obok innych zestawów, a tych zwierzak nie rusza.", &[]));
-            ui.add_enabled_ui(u.liga_oglada && u.liga_radzi, |ui| wiersz(ui, d, &mut None, &mut u.liga_litery, "Litery na kartach", "Na każdej karcie rysuje ocenę S, A, B albo C dla Twojej postaci. Riot zabrania pokazywać procenty wygranych kart, a o literach nie pisze. Jeśli wolisz nie ryzykować, wyłącz je.", &[]));
-            ui.add_enabled_ui(u.liga_oglada, |ui| wiersz(ui, d, &mut None, &mut u.liga_spiewa, "Śpiewa w czasie gry", "Gdy leci piosenka, zakłada słuchawki i pokazuje jej słowa, ale rady mają pierwszeństwo. Potrzebuje włączonych słów piosenek na karcie Zachowanie.", &[]));
-            let dane = crate::liga::dane::latka().map_or("Dane pobiorą się przy pierwszym meczu".into(), |l| format!("Dane z gier ARAM, łatka {l}"));
-            drobne(ui, &format!("{dane}. Źródło: github.com/czgreat/aramhex-data (CC BY-NC 4.0). PulPet nie jest produktem Riot Games i Riot go nie sprawdzał ani nie poleca."));
+        grupa(ui, t("Liga"), false, |ui| {
+            wiersz(ui, d, &mut None, &mut u.liga_oglada, t("Ogląda ze mną ligę"), t("W czasie meczu League of Legends siada z popcornem w lewym dolnym rogu gry i kibicuje. Zna też poziom i rangę z otwartego programu ligi; te dane nie opuszczają komputera. Gra musi być w trybie Borderless."), &[]);
+            ui.add_enabled_ui(u.liga_oglada, |ui| wiersz(ui, d, &mut None, &mut u.liga_radzi, t("Mówi, co by kupił i wybrał"), t("Przed grą pokazuje listę przedmiotów na Twoją postać, a kliknięty w grze mówi, jaki teraz. Patrzy, co kupujesz, i dopasowuje do tego plan. Odzywa się też po śmierci i przy wyborze kart w ARAM: Mayhem. Nazwy kart czyta z obrazu gry i niczego nie zapisuje."), &[]));
+            ui.add_enabled_ui(u.liga_oglada && u.liga_radzi, |ui| wiersz(ui, d, &mut None, &mut u.liga_sklep, t("Listy w sklepie gry"), t("Po wyborze postaci dopisuje do sklepu zestawy „PulPet”, np. AP i On-Hit. Program ligi zapisuje je na Twoim koncie obok innych zestawów, a tych zwierzak nie rusza."), &[]));
+            ui.add_enabled_ui(u.liga_oglada && u.liga_radzi, |ui| wiersz(ui, d, &mut None, &mut u.liga_litery, t("Litery na kartach"), t("Na każdej karcie rysuje ocenę S, A, B albo C dla Twojej postaci. Riot zabrania pokazywać procenty wygranych kart, a o literach nie pisze. Jeśli wolisz nie ryzykować, wyłącz je."), &[]));
+            ui.add_enabled_ui(u.liga_oglada, |ui| wiersz(ui, d, &mut None, &mut u.liga_spiewa, t("Śpiewa w czasie gry"), t("Gdy leci piosenka, zakłada słuchawki i pokazuje jej słowa, ale rady mają pierwszeństwo. Potrzebuje włączonych słów piosenek na karcie Zachowanie."), &[]));
+            let dane = crate::liga::dane::latka().map_or(t("Dane pobiorą się przy pierwszym meczu").into(), |l| tf("Dane z gier ARAM, łatka {1}", &[&l]));
+            drobne(ui, &tf("{1}. Źródło: github.com/czgreat/aramhex-data (CC BY-NC 4.0). PulPet nie jest produktem Riot Games i Riot go nie sprawdzał ani nie poleca.", &[&dane]));
         });
     }
 
@@ -1321,26 +1399,26 @@ impl Okno {
         let mut dodaj = false;
         let ktore = self.nowe_o_godzinie as usize;
         let za = za_ile(self.nowe_o_godzinie, &self.nowe_kiedy[ktore], sekunda_dnia());
-        let tekst = pole(ui, "tekst", &mut self.nowe_tekst, "O czym? Np. wyjąć pranie", szer, 120, "O czym przypomnieć");
+        let tekst = pole(ui, "tekst", &mut self.nowe_tekst, jezyk::t("O czym? Np. wyjąć pranie"), szer, 120, jezyk::t("O czym przypomnieć"));
         ui.add_space(10.0);
         ui.horizontal(|ui| {
             ui.spacing_mut().item_spacing.x = 0.0;
-            for (i, n) in ["Za ile minut", "O godzinie"].iter().enumerate() {
+            for (i, n) in [jezyk::t("Za ile minut"), jezyk::t("O godzinie")].iter().enumerate() {
                 if segment(ui, n, i == ktore, 122.0).clicked() {
                     self.nowe_o_godzinie = i == 1;
                 }
                 ui.add_space(6.0);
             }
             ui.add_space(6.0);
-            let kiedy = pole(ui, ("kiedy", ktore), &mut self.nowe_kiedy[ktore], ["15", "14:30"][ktore], 84.0, 5, ["Za ile minut", "O której godzinie"][ktore]);
+            let kiedy = pole(ui, ("kiedy", ktore), &mut self.nowe_kiedy[ktore], ["15", "14:30"][ktore], 84.0, 5, [jezyk::t("Za ile minut"), jezyk::t("O której godzinie")][ktore]);
             ui.add_space(10.0);
             ui.add_enabled_ui(za.is_some() && !self.nowe_tekst.trim().is_empty(), |ui| {
                 let enter = (tekst.lost_focus() || kiedy.lost_focus()) && ui.input(|i| i.key_pressed(egui::Key::Enter));
-                dodaj = guzik(ui, "Zapamiętaj", true).clicked() || (enter && ui.is_enabled());
+                dodaj = guzik(ui, jezyk::t("Zapamiętaj"), true).clicked() || (enter && ui.is_enabled());
             });
             if za.is_none() && !self.nowe_kiedy[ktore].is_empty() {
                 ui.add_space(14.0);
-                ui.label(egui::RichText::new(["Wpisz od 1 do 1440 minut", "Wpisz godzinę, np. 14:30"][ktore]).size(14.0));
+                ui.label(egui::RichText::new([jezyk::t("Wpisz od 1 do 1440 minut"), jezyk::t("Wpisz godzinę, np. 14:30")][ktore]).size(14.0));
             }
         });
         if let (true, Some(za)) = (dodaj, za) {
@@ -1369,7 +1447,7 @@ impl Okno {
             let x = rect.left() + wciecie;
             ui.painter().galley(pos2(rect.left(), rect.center().y - kiedy.size().y / 2.0), kiedy, TUSZ);
             ui.painter().galley(pos2(x, rect.center().y - co.size().y / 2.0), co, TUSZ);
-            if odnosnik(&mut ui.new_child(UiBuilder::new().id_salt(p.kiedy).max_rect(rect)), rect.right_center(), "Usuń").clicked() {
+            if odnosnik(&mut ui.new_child(UiBuilder::new().id_salt(p.kiedy).max_rect(rect)), rect.right_center(), jezyk::t("Usuń")).clicked() {
                 usun = Some(p.kiedy);
             }
         }
@@ -1684,9 +1762,9 @@ fn suwak(ui: &mut Ui, wl: &mut bool, v: &mut u32, nazwa: &str, opis: &str) {
             (w.bg_fill, w.fg_stroke, w.corner_radius, w.expansion) = (LINIA, Stroke::new(3.0, TUSZ), CornerRadius::same(3), 0.0);
         }
         let r = ui.add(Slider::new(v, 5..=100).step_by(5.0).show_value(false).handle_shape(style::HandleShape::Circle));
-        r.widget_info(|| WidgetInfo::slider(ui.is_enabled(), *v as f64, "Głośność"));
+        r.widget_info(|| WidgetInfo::slider(ui.is_enabled(), *v as f64, t("Głośność")));
         obwodka(ui, &r, r.rect);
-        r.on_hover_cursor(CursorIcon::PointingHand).on_hover_text("Głośność");
+        r.on_hover_cursor(CursorIcon::PointingHand).on_hover_text(t("Głośność"));
         let ile = RichText::new(format!("{v}%")).font(czcionka(15.5, true)).color(TUSZ);
         ui.with_layout(Layout::right_to_left(Align::Center), |ui| ui.label(ile));
     });
@@ -1697,7 +1775,7 @@ fn suwak(ui: &mut Ui, wl: &mut bool, v: &mut u32, nazwa: &str, opis: &str) {
 fn ile_sniegu(ui: &mut Ui, opad: &mut usize) {
     ui.horizontal(|ui| {
         ui.add_space(60.0);
-        ui.label(egui::RichText::new("Ile pada").size(15.0));
+        ui.label(egui::RichText::new(t("Ile pada")).size(15.0));
     });
     ui.add_space(4.0);
     ui.horizontal(|ui| {
@@ -1705,7 +1783,7 @@ fn ile_sniegu(ui: &mut Ui, opad: &mut usize) {
         ui.add_space(60.0);
         let szer = ((ui.available_width() - 18.0) / 4.0).min(110.0);
         for (i, (nazwa, _)) in OPADY.iter().enumerate() {
-            if segment(ui, nazwa, *opad == i, szer).clicked() {
+            if segment(ui, t(nazwa), *opad == i, szer).clicked() {
                 *opad = i;
             }
         }
@@ -1721,7 +1799,7 @@ fn krokowo(ui: &mut Ui, v: &mut u32, kroki: &[u32], nazwa: &str) {
         let mut guzik_kroku = |ui: &mut Ui, na: Option<u32>, plus: bool| {
             let nowa = ui.add_enabled_ui(na.is_some(), |ui| {
                 let (rect, r) = ui.allocate_exact_size(Vec2::splat(40.0), Sense::click());
-                r.widget_info(|| WidgetInfo::labeled(Role::Button, ui.is_enabled(), format!("{nazwa}: {}", if plus { "rzadziej" } else { "częściej" })));
+                r.widget_info(|| WidgetInfo::labeled(Role::Button, ui.is_enabled(), format!("{nazwa}: {}", if plus { t("rzadziej") } else { t("częściej") })));
                 let r = r.on_hover_cursor(CursorIcon::PointingHand);
                 let s = klawisz(ui, &r, rect, false);
                 ui.painter().rect_filled(Rect::from_center_size(s, vec2(14.0, 2.5)), 1.0, TUSZ);
@@ -1737,7 +1815,7 @@ fn krokowo(ui: &mut Ui, v: &mut u32, kroki: &[u32], nazwa: &str) {
         guzik_kroku(ui, mniej, false);
         let (rect, _) = ui.allocate_exact_size(vec2(96.0, 40.0), Sense::hover());
         guzik_kroku(ui, wiecej, true);
-        let opis = if *v == 0 { "wcale".into() } else { format!("co {v} min") };
+        let opis = if *v == 0 { t("wcale").into() } else { tf("co {1} min", &[v]) };
         ui.painter().text(rect.center(), Align2::CENTER_CENTER, opis, czcionka(15.5, true), TUSZ);
     });
 }
@@ -1881,15 +1959,15 @@ fn sekunda_dnia() -> u64 {
 }
 /// Pole na minuty i przycisk; Enter też zaczyna odliczanie.
 fn wlasny_czas(ui: &mut Ui, tekst: &mut String) -> Option<usize> {
-    let r = pole(ui, "odlicz", tekst, "Ile?", 76.0, 5, "Ile minut odliczyć");
+    let r = pole(ui, "odlicz", tekst, t("Ile?"), 76.0, 5, t("Ile minut odliczyć"));
     ui.label(egui::RichText::new("min").size(15.0));
     let ile = za_ile(false, tekst, 0).map(|s| s as usize / 60);
     let enter = r.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter));
-    let klik = ui.add_enabled_ui(ile.is_some(), |ui| guzik(ui, "Odlicz", true).clicked()).inner;
+    let klik = ui.add_enabled_ui(ile.is_some(), |ui| guzik(ui, t("Odlicz"), true).clicked()).inner;
     if enter && ile.is_none() {
         r.request_focus();
     }
-    r.on_hover_text("Od 1 do 1440 minut");
+    r.on_hover_text(t("Od 1 do 1440 minut"));
     let ile = ile.filter(|_| klik || enter)?;
     tekst.clear();
     Some(ile)
@@ -1905,8 +1983,9 @@ struct Minutnik {
 pub fn uruchom_minutnik() {
     let (_, (x, y)) = na_srodku(obszar_roboczy());
     let u = Ustawienia::wczytaj();
+    jezyk::ustaw(&u.jezyk);
     let viewport = egui::ViewportBuilder::default()
-        .with_title("Minutnik")
+        .with_title(t("Minutnik"))
         .with_inner_size([316.0, 128.0])
         .with_resizable(false)
         .with_maximize_button(false)
@@ -1954,7 +2033,7 @@ impl eframe::App for Minutnik {
         }
         Frame::NONE.fill(TLO).inner_margin(20.0).show(ui, |ui| {
             let zly_wpis = !self.ile.is_empty() && za_ile(false, &self.ile, 0).is_none();
-            let napis = if self.nie_ma { "Najpierw wypuść zwierzaka" } else if zly_wpis { "Wpisz od 1 do 1440 minut" } else { "Za ile minut dać znać?" };
+            let napis = if self.nie_ma { t("Najpierw wypuść zwierzaka") } else if zly_wpis { t("Wpisz od 1 do 1440 minut") } else { t("Za ile minut dać znać?") };
             ui.label(egui::RichText::new(napis).font(czcionka(17.0, true)));
             ui.add_space(12.0);
             ui.horizontal(|ui| {
@@ -1986,13 +2065,13 @@ fn za_ile(o_godzinie: bool, tekst: &str, dzis: u64) -> Option<u64> {
     Some(if cel > dzis { cel - dzis } else { cel + 86400 - dzis })
 }
 fn opis_czasu(kiedy: u64, teraz: u64, dzis: u64) -> String {
-    let Some(za) = kiedy.checked_sub(teraz) else { return "minęło".into() };
+    let Some(za) = kiedy.checked_sub(teraz) else { return t("minęło").into() };
     let s = dzis + za;
     let godz = format!("{:02}:{:02}", s % 86400 / 3600, s % 3600 / 60);
     match s / 86400 {
         0 => godz,
-        1 => format!("jutro {godz}"),
-        n => format!("za {n} dni, {godz}"),
+        1 => tf("jutro {1}", &[&godz]),
+        n => tf("za {1} dni, {2}", &[&n, &godz]),
     }
 }
 
@@ -2060,6 +2139,43 @@ mod testy {
     use super::*;
 
     #[test]
+    fn wszystko_z_okna_jest_w_slowniku() {
+        let linie: Vec<_> = include_str!("../dane/en/napisy.txt").lines().map(|l| l.split_once('\t').unwrap()).collect();
+        let slownik: HashMap<_, _> = linie.iter().copied().collect();
+        assert_eq!(slownik.len(), linie.len(), "powtórzony wpis");
+        let mut napisy: Vec<&str> = KARTY.to_vec();
+        napisy.extend(GRUPY.map(|g| g.0).into_iter().chain(OPADY.map(|o| o.0)).chain(ROZMIARY.map(|r| r.0)).chain(crate::silnik::para::SCENY));
+        napisy.extend(MIEJSCA.iter().flat_map(|m| m.1.iter().map(|r| r.nazwa)));
+        napisy.extend(Typ::WSZYSTKIE.map(Typ::nazwa));
+        napisy.extend([-1.0, 0.0, 0.4, 1.0].map(|r| crate::relacje::wiez(r).nazwa()));
+        for g in gatunki::WSZYSTKIE {
+            napisy.extend([g.nazwa, g.picie.nazwa(), charakter(g.id, "").opis]);
+            napisy.extend(g.zabawki.iter().map(|z| z.0.nazwa()));
+            for (nr, (nazwa, k)) in g.odmiany.iter().enumerate() {
+                napisy.extend([*nazwa, charakter(g.id, nazwa).opis, k.sztuczka().0, k.domek()]);
+                napisy.extend(g.je(nr).iter().map(|r| r.nazwa()));
+            }
+        }
+        // Każde t("…") i tf("…") w plikach okna.
+        for plik in [include_str!("panel.rs"), include_str!("panel_zabawy.rs"), include_str!("aktualizacje.rs")] {
+            let kod = plik.split("#[cfg(test)]\nmod testy").next().unwrap();
+            let ile = napisy.len();
+            for (i, _) in kod.match_indices("t(\"").chain(kod.match_indices("tf(\"")) {
+                if !kod[..i].ends_with(|z: char| z.is_alphanumeric() || z == '_') {
+                    napisy.push(kod[i..].split('"').nth(1).unwrap());
+                }
+            }
+            assert!(napisy.len() > ile + 5);
+        }
+        let mut brak: Vec<_> = napisy.into_iter().filter(|n| !slownik.contains_key(n)).collect();
+        (brak.sort(), brak.dedup());
+        assert!(brak.is_empty(), "bez tłumaczenia: {brak:#?}");
+        for (pl, en) in linie {
+            let wstawki = |s: &str| (1..=9).filter(|i| s.contains(&format!("{{{i}}}"))).collect::<Vec<_>>();
+            assert!(!en.is_empty() && wstawki(pl) == wstawki(en), "{pl}");
+        }
+    }
+    #[test]
     fn okno_miesci_sie_nad_paskiem_zadan() {
         // Full HD przy 100%, 125% i 150%, na końcu pasek zadań na górze.
         for o in [[0.0, 0.0, 1920.0, 1032.0], [0.0, 0.0, 1536.0, 816.0], [0.0, 0.0, 1280.0, 672.0], [0.0, 48.0, 1920.0, 1080.0]] {
@@ -2081,6 +2197,8 @@ mod testy {
         assert_eq!(opis_czasu(1000 + 9000, 1000, poludnie), "14:30");
         assert_eq!(opis_czasu(1000 + 19 * 3600, 1000, poludnie), "jutro 07:00");
         assert_eq!(opis_czasu(999, 1000, poludnie), "minęło");
+        jezyk::ustaw("en");
+        assert_eq!(opis_czasu(1000 + 19 * 3600, 1000, poludnie), "tomorrow 07:00");
     }
 
     #[test]

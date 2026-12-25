@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Don't bark at that tree… I live here. | Woof! A talking tree! Best tree in the world! Throw a stick!
+pies: You brought me a ball… what do I do with it? | Throw it! Or look at it! Or hug it! Long as it's with me!
+kot: Purr a bit more… it's lovely to nod off to. | Purring costs extra. I'll take that warm branch. Scoot.
+kot: You knocked my cup off… I didn't even get to be surprised. | Be surprised later. For now, kindly admire the flight path.
+krolik: Why are you thumping? Did something happen? | Not yet! But when it does, I'll have done my thumping!
+krolik: Your ears never stop moving. Don't they get tired? | They're sensors! Your fluffy ones seem to nap along with you.
+panda: Let's lie down… and think about what to do next. | Next we rest after all that thinking. You've worked so hard.
+panda: Lend me your paw… it'll be my new branch. | Take it. Extra soft edition, leaf included.
+zolw: Have you been chasing me since morning? I hadn't noticed… | Me neither. I thought you were chasing me.
+zolw: Let's go for a walk… tomorrow, say. | Tomorrow is soon. I'm not sure I can get ready in time.
+pingwin: Chilly… may I snuggle up to you like a tree trunk? | By all means. Mind the lapels, my tailcoat's just been pressed.
+pingwin: On your feet all day… don't your legs hurt? | Lying down creases the tailcoat. No such risk for you, I see.
+chomik: You run in a wheel and end up here. I lie down, also here. | But I've got a score! Eight thousand laps! You've got zero!
+chomik: Got room in your cheek for my leaf? | Eucalyptus?! Hazardous cargo! Separate shelf, and gloves!
+lis: My cup has vanished. I noticed after three days… | Psst! I rob you slowly so you won't overexert yourself.
+lis: Tell me your plan… it's lovely to doze off to. | First we creep in very quietly… Hello? Partner? Not again.
+jez: I hug anything that holds still. You're holding still… | Huff. Bad idea. This stump has needles on every side.
+jez: Something pricked me… did you throw a spine? | Huff. Hedgehogs don't throw. You leaned on me. Yesterday.
+wiewiorka: You've run over me four times. Am I on your route? | You're a shortcut! No, a tunnel! No, a bus stop! Hi!
+wiewiorka: I've got two thumbs. Shall I hold your nut? | Two?! On one paw?! Hand one over! No, hold it, hold it!
+sowa: Professor, it's about sleeping in the daytime… | Application accepted. I teach the practical class myself.
+sowa: My brain is small. A big one uses too much power. | A bold thesis. Will you defend it? …Asleep. Defended.
+papuga: Shh… I'm napping. | Napping! Napping! Napping! Oops. Not napping anymore?
+papuga: Sing me something… no verse… and no chorus. | Pure silence? Tough number! …The end! Applause! Applause!
+zaba: May I skip the bowing, Your Majesty? I'd fall off. | Ribbit! A subject sitting higher than the queen? A tree plot!
+zaba: It's raining… I'm licking drops right off the trunk. | We sip ours from a leaf. Rain is the finest waiter at court.
+kaczka: You're rocking and I'm rocking. Which of us is sailing? | Me! You've been moored in port since birth! Quack!
+kaczka: I can swim… just don't tell anyone, or they'll make me. | Quack! That secret sinks to the bottom. And it's deep here.
+swinka: What are you scared of this time? | Wheek! The quiet! And you make such an awful lot of it!
+swinka: Hide behind me… I'm not going to move anyway. | Wheek! Best hideout ever! Fluffy, and it yawns too!
+koala: This is my tree… yours is over there. | I know… but there is far. Pretend you don't see me.
+koala: Cousin… are you asleep? | Yes… thanks for asking. You sleep too.
+szop: Why wash that leaf? It rained yesterday… | Rain comes with no guarantee. My work gets a stamp.
+szop: I fell asleep on your stall… what's my price today? | Psst! You're selling as a pillow. There's a line, so no snoring!
+wydra: You're always training… when do you rest? | Between the match and overtime! And you, between naps!
+wydra: Nice slide… where's the elevator back up? | I'm the elevator! Hop on, this team leaves no sleepyhead behind!
+aksolotl: You never close your eyes… that must be awful. | No eyelids! Do you have eyes? I haven't seen them yet!
+aksolotl: Ask me a question for tomorrow. No time left today… | Why? Will you have time tomorrow? Or after? There, three!
+krowka: You've been chewing for fifteen minutes… solid work. | Mooo, and you've had one leaf since dawn! I'm learning from a master.
+krowka: I could move into your bangs… | Move in! The rent is this: you brush them out of my eyes.
+kapibara: What have you been doing? | Nothing. Pull up a seat, it goes better with two.
+kapibara: I yawned… that was for you. | I yawned back. The nicest conversation I've had all week.
+slon: Did you hear that low bellow? That's me calling from a tree… | Toot! That was you?! I already replied, thinking it was Uncle!
+slon: I forgot what I was going to say… | “Good night”! This time yesterday it was “good night” too!
+hipopotam: Your tummy looks comfy… may I? | Hop on! It rocks by itself when I laugh! Splosh-splosh!
+hipopotam: A bath? I don't get wet without a reason… | Dry?! Since when?! Poor thing! Hang on, I'll fetch a tub!
+tygrys: Wake me when things get scary… | Grrr! They did! You slept right through the scariest bit!
+tygrys: It's dark and quiet in this box… I'll take it. | Fine, but as my prisoner! …The prisoner's snoring. Odd prisoner.
+lew: Your Majesty… a humble subject requests quiet. | Silence in the kingdom! Or I'll roar! Rrrr! …Did that help?
+lew: I can roar too. Listen… hrrraaa. | Rrr… So small, and such a bass?! Half my realm for one lesson!
+lampart: This branch is taken… I've been warming it since Wednesday. | I know. I'm observing. On Thursday your ear twitched.
+lampart: Agent, make sure nothing happens… | Nothing is happening. All going according to plan.
+zebra: Your stripes make my head spin… I'll be out in a second. | Fashion as a sleep aid? That's new. Shall I tuck you in it?
+zebra: Ash gray is a nice color too… isn't it? | It's black and white having finally made up. Very chic!
+zyrafa: Are you a tree? May I come up? | Please do! First rest stop at the knees, next at the third patch.
+zyrafa: You're blocking my sun… don't move, it's perfect. | Okay! I've always wanted to be someone's umbrella.
+nosorozec: The tree just shook. Time to get up? | No, that was me parking! Sorry! Sleep on!
+nosorozec: You've got armor. I've got a built-in cushion on my bottom… | A rear bumper? Clever! Mine's only up front!
+malpka: Where I come from, branches are for sitting. And you? | Everything but sitting! Snap! Oh dear, was that yours?
+malpka: Were you taking pictures of me asleep? | A hundred! You look the same in all of them! So much for my movie!
+krokodyl: Pretending to be a log? I'll climb up on you… | Snap! I mean: rustle. Logs don't snap. Come right up.
+krokodyl: Eucalyptus freshens your breath. Have a sniff… | Give me the whole sack! One leaf won't cover all these teeth!
+pandka: Why the raised paws? Exercises? | It was meant to be scary! Tremble! …Or at least blink!
+pandka: There's a pine cone on my branch. No pines grow here… | That's my stash! No one looks where nothing ever happens.
+leniwiec: You passed me on the branch today… | Forgive me, I got carried away! Next time I'll signal.
+leniwiec: Which of us sleeps longer? | You! I only sleep ten hours. After that I just look like it.
+alpaka: My ears puff up like that on their own. I do nothing… | Mmm! Volume like that with no dryer? I need to sit down.
+alpaka: You're humming… hum on until I drop off. | Mmm… mmm… Already? Others at least last till the chorus.
+kangur: My mom's pouch opened at the bottom… | The bottom?! And you stayed in? Training from day one!
+kangur: Hop for both of us… I'll be the fans. | A hop for me, a hop for you! And we're Australian champions!
+lemur: Giving a concert? I'll listen… lying down. | Box seats! At last, a fan who listens with the whole body!
+lemur: Play something at my speed… | One… … …two. Oh dear, I dozed off at my own concert!
+surykatka: You stand guard, I lie down. A fair split. | I report that it is not. But sleep, I'll watch for two.
+surykatka: Was there an alarm? I was asleep… | Three! At the second one I logged you as part of the scenery.
+renifer: Where I'm from, December is summer. Snow is just a story… | December without snow?! Buckle up, I'll show you!
+renifer: Must those hooves click so? I'm trying to sleep… | Click, click! The in-flight lullaby. Good night from the crew!
+foka: You lie on a beach, I lie in a tree. We both lie so well… | Clap! Finally a sport where we both get medals!
+foka: You're clapping… but I didn't do anything. | Ooh! And so beautifully! One more nothing, please!
+misio: They call me a “koala bear.” That's a mistake… | No matter. I saved you a helping just in case.
+misio: You may hug me… just don't pull me off the tree. | Too late. I'm hugging you tree and all. Nice apartment.
+fenek: Such huge ears… what's the news? | Literally? A fridge, a fly and your lunch from yesterday.
+fenek: Whisper, please. | I am whispering. You're the one yawning like a sandstorm.
+smok: Don't breathe on my eucalyptus… that's my whole kitchen. | Around you I only breathe inward. Hic. Mostly.
+smok: Make me some tea? The kettle takes forever… | Fwooo! Done! The cup got cooked too. I'll buy you another.
+dino: Koalas have been up trees for twenty million years… | Rawr! Youngsters! Barely arrived and every branch is taken.
+dino: Wake me when something changes… | I said that once too. I get up: mammals and the Internet.
+jednorozec: Am I dreaming you… or are you really there? | Both. A star plays two stages at once.
+jednorozec: Could you dim a little? I'm trying to sleep… | I can't dim. I can shine in a whisper.
+kucyk: You won a race? Against who? | You! Didn't you notice? You had the lane by the branch!
+kucyk: I'm short too. That's why I live up high… | Genius! Tonight I'm sleeping on top of the wardrobe like a big horse!
+owieczka: I don't count sheep. I'm asleep before the first one… | Oh, so that's why we've never met! Hello, I'm the first.
+owieczka: Sit under my tree. There's shade… | Thank you. May I breathe, or would that disturb your sleep?
+bobr: That's my tree… don't look at it like that. | Relax, just measuring. Force of habit. Nice girth.
+bobr: Tap, tap, tap… what are you building? | A soundproof wall. For you. Just a bit more tapping.
+kurczak: I was once the size of a jelly bean… | Peep! And I was an egg! So I was bigger than you! Hooray!
+kurczak: I took a nap and you grew? | Peep! By a whole Tuesday! Sleep on and you'll see a rooster!
+mysz: You walk so softly. I like you… | Pip. I switched on silent mode just for you.
+mysz: The screen went dark… is it broken? | No, it decided nobody was moving. It was looking at you.
+
+[glodny]
+I'd have a leaf… if it came over by itself.
+Something rumbled… it's my tummy. And I was sleeping so well.
+I'm a bit hungry… about one leaf's worth. Well, two.
+
+[czestuje]
+Help yourself… I'm still chewing the last bite.
+I'll share. Just come closer, I can't reach from here.
+Dig in… the one on the left looks best. I checked with one eye.
+
+[dziekuje]
+I ate it… and didn't have to climb down. I'm touched.
+Thanks… I do like that one. I'll be digesting till evening.
+Mmm… delivery right to my branch. You're spoiling me.
+
+[odmawia]
+Thank you… it's only eucalyptus for me. I'm dull, I know.
+No, no… too much flavor at once. I'll stick with leaves.
+That's kind of you… but my menu is one line long.
+
+[co_traci]
+Don't want it? I won't insist, it's tiring. Shame, though…
+You don't know what you're missing… smells like a forest after rain.
+I'll chew very slowly. There's time to change your mind…
+
+[do_zabawy]
+Let's play… while I still remember I'm awake.
+I'm playing with you… I've just started. Can you tell?
+A burst of energy! It'll last half a minute, make the most of it…
+
+[goni]
+I'm after you… don't look back, it makes me shy.
+Slow down a little… I'm yawning on the run.
+
+[ucieka]
+I'm escaping! Heading: nearest tree… hee, hee.
+You won't get me… I've already got hold of something.
+
+[walka]
+Wrestling? All right… I grab and hold on. I can do this till tomorrow.
+Watch out, hug attack. Two thumbs per paw!
+First one to fall asleep loses… oh dear, this'll be hard.
+
+[wygrana]
+I won… wake me for the medal ceremony.
+I'm still right where I was. That must be a victory.
+
+[przegrana]
+I lost… but at least now I can sit down.
+Good fight. Rematch… in the spring, say.
+
+[zazdrosc]
+I'd take some petting too… you don't even have to wake me.
+Hm… there's petting over there. Over here, just a breeze.
+I'm watching all that petting… with one eye. But for ages.
+
+[lubi]
+Around you… even staying awake is nice.
+Hugging you is nearly like hugging a tree. That's high praise…
+For you I open the other eye too. I rarely do that.
+
+[nie_lubi]
+You fidget… and I'm the one who gets tired.
+Noise has its place… on some other continent.
+I'll shut my eyes. Not from sleepiness this time… from manners.
+
+[spi_razem]
+Scoot over… this is our shared branch now.
+At last, something we're a great team at… zzz…

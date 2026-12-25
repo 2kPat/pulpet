@@ -1,0 +1,76 @@
+[rysunek]
+domek: As of today this house is a castle! In I go to wave to my people from the window! Rrr!
+namiot: A royal expedition tent! Inside sleeps the king, and at the door stands… also the king.
+podest: A platform just right for a ruler! Hop! I sit and reign, applause, please!
+schody: These stairs lead to the throne! Stately, slowly… oops, paw! Nobody saw!
+lozko: A royal bed! Decree: quiet hours are in force from… rrr… zzz…
+krzeslo: That's no chair, it's a travel throne! I sit and accept petitions!
+chmura: I claim this cloud in the name of the king, that's me! And promptly lie down on it!
+jablko: An apple? Savanna rulers eat meat! I'll eat the lines, but only to be polite!
+marchewka: Who served the king a carrot?! Though… the crayon crunches quite regally!
+ryba: A fish for the royal table! Lion's share for me, the rest for… oh, there's no rest!
+kosc: A bone straight from the treasury! Crunch, crunch! Treasury empty, but tummy full!
+lody: Ice cream's dripping on the royal paws! I save the realm and lick the lines!
+tort: The coronation cake! I eat the lines and hand the icing to the people! Long live me!
+grzyb: This mushroom's hat is bigger than my crown! I eat the crayon and we're even!
+pilka: Ball, I command you to roll! It rolls! See? It obeys the king!
+balon: Balloon, halt, that's an ord… Gone. It must have gotten a higher order, from way up above!
+slonce: The sun has a mane around its face too! We bask together, king to king!
+ksiezyc: I bow to you, moon, king of the night shift! Aaa… that was a roar! A quiet one!
+serce: A heart?! Kings don't cry, my mane got sweaty. Come here, hug!
+gwiazda: Dear star, I want a roar they hear in the kitchen! And a mane down to my chin!
+kwiatek: Flower, I appoint you State Flower! Keep smelling, a-choo, that's an order!
+drzewo: A true lion lies under a tree and ponders. I'm pondering… cutlets!
+choinka: I declare the Christmas tree ball open! Paw, tail, spin, the king asks for a dance!
+balwan: Snowman, I dub you a Knight of the Snow! Hop, hop, hooray!
+buzka: Here's how you do that face: a grin ear to ear, baby teeth showing!
+ludzik: A portrait of my favorite person in the realm! Welcome, you hang in the throne room!
+kotek: Cousin cat, welcome to court! Will you teach me to purr without the croak?
+prezent: A present for the king! A scepter? A crown? Or yarn? Let it be yarn!
+auto: A royal coach with four wheels and one roar! Off we go! Vroom-rrr!
+duch: A ghost in the castle! Guards! Oh, the guard is me… Then I'm off!
+parasol: An umbrella is a canopy! I take cover, a wet mane costs me my dignity.
+spirala: The whole kingdom's spinning from this spiral! Halt, that's an order! Anyone?
+strzalka: The arrow points to unconquered lands! Forward, army! Meaning me!
+blyskawica: Lightning! It roars louder than me! The king curls into a ball under his own tail!
+pudelko: A chest for the realm's greatest treasure! I climb in, since that treasure is me! Rrr!
+klatka: A cage?! The king is not going in! Not scared at all, my mane just stood up by itself!
+
+[rysuje]
+The court studio is at work! The king watches and doesn't even give hints. Almost!
+Will it be me? Draw the mane big, please! Even bigger!
+
+[nie_wiem]
+The royal council is debating what this is. Unanimous: no idea!
+A dragon? A castle? A dragon in a castle? Tell the king, he won't tell a soul!
+Rrr! Drawing, identify yourself! Silence. Then will you tell me who it is?
+
+[zmazane]
+Who erased the royal masterpiece? I order an inquiry! And then we draw a new one!
+
+[uwieziony]
+Treason! The king's in the dungeon! And the dungeon doesn't even have a window!
+Oh no, I'm trapped! My whole kingdom has shrunk to a few lines!
+An enemy line has surrounded me! I won't surrender! Well, not before supper!
+
+[prosi]
+Whoever smashes this wall with a hammer gets half the realm and a whole sandwich!
+I order the eraser to erase this line! It won't listen… Maybe you could tell it?
+
+[wolny]
+The king returns to his throne! Thank you! I declare today Freedom Regained Day!
+Rrraa, free! You get a medal, a paw shake, and the best spot by the mane!
+
+[zepsute]
+An attack on a monument! That drawing was on the list of royal treasures!
+Boom and rubble! It all needs rebuilding. Who in this kingdom has blocks?
+
+[mlotek]
+Hey! You crown a king with a crown, not a hammer! A little respect, rrr!
+
+[sciana]
+A wall in my way? I climb to the top and declare it the royal tower!
+
+[napis]
+I proclaim to the whole kingdom: “{co}”! Fanfare! Ta-da-daa!
+From today “{co}” is my castle password! Guards, memorize it! I'm the guards too!

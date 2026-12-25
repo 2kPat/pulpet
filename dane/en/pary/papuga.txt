@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Ding, ding! Someone's at the door! At the door! | Woof! Nobody there! I'll check again! Ring it again!
+pies: Woof! Woof! I'm learning to bark. How did I do? | You have a dachshund accent. But I got it: you want a bone.
+kot: Cup on the edge! On the edge! I'm building suspense! | Thank you. Without an announcer it'd be mere tidying.
+kot: I went “ding, ding” and you came running! No supper! None! | I did not come running. I was passing. Quickly.
+krolik: Let me whisper something. That ear's so big, all of act one will fit! | Just don't shout! The other ear's on fox watch.
+krolik: You're thumping in time! Thump, thump! What talent! | That was an alarm! But nice that someone danced to it.
+panda: An acrobat on a giant ball! I'll announce you! Announce! | Announce an intermission. I just fell off and it's comfy here.
+panda: You munched bamboo through my entire aria! Entire! Entire! | Not true. I saved a bit for the encore.
+zolw: I sang for you on Monday! Did you like it? Like it? | Still listening. I've only reached the chorus.
+zolw: I say everything twice! Everything twice! | Very wise. The first time, I'm still getting my head out.
+pingwin: A tailcoat for my opera! Finally, someone dressed up! | Dear lady, I sleep in it. But the bow tie is for you.
+pingwin: It's snowing! Snow! They never staged this in the tropics! | Step under my flipper. Stars never wait in line to get warm.
+chomik: I shell my seeds onstage. Where do you stash yours? | Mmpf. In the dressing room. Left cheek, second door.
+chomik: Your wheel squeaks! Lovely! Don't stop, it's a duet! | I was going to oil it today. Fine, noting: postponed.
+lis: Gossip! The fox swiped a sock! A sock! The left one! | Hush! You get the right one if you stop repeating it.
+lis: We're staging “The Fox and the Grapes”! Want the lead? | I'll take it. Not touching the grapes, they're sure to be sour.
+jez: Fabulous hairdo! What makes it stand up? What? Tell me! | Fright. Huff. You scream, up it goes.
+jez: You curled into a ball at my concert! Is that an ovation? | A lying ovation. I only covered my ears a little.
+wiewiorka: I remember where you buried that nut! The flowerpot! Flowerpot! | Someone remembers! But why does everyone know now?!
+wiewiorka: Hopping window to window! Is it a dance, or did you lose something? | Lost! But since you started singing I search in time!
+sowa: They say you're wise. Say something wise and I'll repeat it! | Repeat after me: first I listen, then I speak. Hoo.
+sowa: Wake up! Morning concert! Where's my applause? | I'm asleep, colleague. Please send a recording after dark.
+papuga: Hello, hello! Who's speaking? | Hello, hello! Who's speaking? Don't copy me, I was first!
+papuga: Preen my head feathers? I can't reach up there. | Sure, honey! And you give me a mohawk for opening night.
+zaba: Your Majesty! Who has the bigger voice here? Me! Me! | Ribbit. I have a court to shout for me. You shout yourself.
+zaba: In stories a kiss turns a frog into a princess. And a parrot? | Into the royal trumpet. From tomorrow you announce me.
+kaczka: Quack, quack! I speak duck! I just asked where the harbor is. | You asked where the peas are. That's even more important.
+kaczka: I told everyone it's your birthday! The whole pond's coming! | Quack?! My birthday's in May! Oh well, galley's open!
+swinka: I need someone to play a tree! No moving! No moving! | Wheek! A tree?! What if someone shows up with a saw?!
+swinka: I'm rustling like a bag of peppers! Swish, swish! Who's coming? | Wheek, me! Where are the peppers? That was a tasty rustle!
+koala: I've been talking to you all day! Were you listening? | I was. I dozed off… somewhere around… “good morning.”
+koala: Eucalyptus is good for the throat! Can I have a leaf? | Sure… a green one. I've no energy for any other kind.
+szop: Lovely mask! Are you in an opera or a crime drama? | Depends who's asking. And whether they want a receipt.
+szop: My bell is gone! My bell! Who's seen it? Who? | Not me. That jingle from my armpit is hiccups.
+wydra: Who's clapping in the water? My audience? | That's me, tapping a shell on my tummy! But I can follow your beat!
+wydra: Let's jam! I'm the bell, you're the pebble! Clack! Solo! | Oops, it fell in. Now the river's taking the solo!
+aksolotl: I'm singing and you're smiling! You like it? Like it? | Dunno, I always look like this. And what is singing?
+aksolotl: You've got feathers on your head! Are you a parrot too? | Those are gills! Can you breathe through your hairdo?
+krowka: Knock, knock! Anybody home behind those bangs? | Mooo, yes! Nobody's knocked in ages. What color are you?
+krowka: Bangs in the way? I'll tell you what there is to see! | Mooo, do tell! Since you came, my meadow has radio.
+kapibara: May I sit on your head? They can hear me better from there! | Sit. Everyone does. You're the third today.
+kapibara: I talk and talk and you listen! Nobody's ever lasted this long! | I like your burbling. The river never stops either.
+slon: I repeat things so I don't forget! And you? And you? | I never forget! You said your first “hello” at 9:04!
+slon: You trumpet, I ring. Who plays the drums? | Me again! I just have to come closer. Boom, boom!
+hipopotam: What a mouth! Is there an echo in there? Hello! Hello! | Aaaa… Is it answering? All I hear from in there is watermelon!
+hipopotam: I'm sitting on your back! Bird on a hippo, a classic! | Have a seat! Just take a breath, I'm heading to the bottom!
+tygrys: Grrr! Grrr! Who got scared? Own up! | Not me! The box got scared. I just happened to be in it.
+tygrys: I see a tail in that box! A tail! Announcing: tail! | Quiet! It's a vine! You don't shout about vines in the jungle!
+lew: Who's louder here, the king or me? Squawk! Me! | Rrr… meow. The king is saving his voice for the coronation.
+lew: Breaking news! The king is tangled in yarn! In yarn! | I appoint you Royal Keeper of Silence. Effective at once!
+lampart: There's an agent up the tree! There! Sitting there! | You've just blown my third hideout. This week.
+lampart: Sneaking quietly? I'll do the sound effects: thud, thud! | Mission aborted. The witness has feathers and a bell.
+zebra: Introducing: you! In black and in white! In white and in black! | Any order will do, darling. The effect is the same.
+zebra: I'll play your stripes like piano keys! La la! | Play. And tell me at last which there are more of.
+zyrafa: Hello up there! Can you hear me in the back row? | I can! Act one arrived just a moment ago.
+zyrafa: You swallowed a carrot and I can watch it travel! Going! Going! | Hush, it still has two stops to go.
+nosorozec: Is that horn a microphone? One, two! Testing! | Is that you talking or my horn? It's been pretty quiet so far.
+nosorozec: You drove into my backstage! It's all flattened! All! | Sorry! I thought it was the audience entrance.
+malpka: Monkey and parrot! All we need is a pirate! A pirate! | I'll be the pirate! And the ship! You're the treasure, you sparkle!
+malpka: And now, ladies and gentlemen, a somersault on the swing! | What somersault?! Oh fine, since you announced it, I'm jumping!
+krokodyl: I sing to you from a high perch. Not fear, acoustics! | Snap! Not a threat, applause. My arms are too short.
+krokodyl: Can you cry on cue? You've got a part in my drama! | As long as it's not a tree. I always get cast as a log.
+pandka: Red, fluffy and striped! Who sewed your costume? | Mom. Watch out, paws up! It's a bow. No, a scare. Both.
+pandka: Yell “boo” with me! We'll scare the back row! | Boo! Who ran? The cursor? I'm writing down half the house!
+leniwiec: I told you a joke! Why aren't you laughing? | I'm laughing. It'll show around Thursday.
+leniwiec: You're hanging upside down! Is it my repertoire? | No. It's just that your high notes are low from here.
+alpaka: Two stars and only one spotlight! One! | Mmm, we'll share. I'll take the light, you take the sound.
+alpaka: I hear alpacas spit! Just asking! Just asking! | Only at bad reviews. Yours was charming, mmm.
+kangur: Jumping! Jumping! Jumping! I've lost count! | A hundred and twelve! You talk, I hop, it's a broadcast!
+kangur: You jump, I yell “hop”! Hop! Hop! Hop! | Slow down, grandstand! My legs can't keep up with your beak!
+lemur: One, two, testing! Who sings first today? Me! Me! | Sing! My tail will get all the applause anyway!
+lemur: My microphone died! Died! Can you lend me a banana? | Take it, but return it before the chorus. It's also my supper.
+surykatka: I'm narrating your patrol! Quiet! Quiet! Still quiet! | Peep! It was quiet. Now I have to report noise.
+surykatka: You're standing at attention! In my honor? Mine? | In case of eagles. But feel free to assume it's for you.
+renifer: Ding, ding! Who rang just then, you or me? | Me for takeoff, you for a concert. Passengers are confused!
+renifer: Take me on a rooftop tour! A world tour! | All aboard. Beaks closed during takeoff and landing.
+foka: You're clapping! At last, a real audience! | Clap, clap! That was for a fish. But sing on, sing on!
+foka: I'm a star! A star! Do you hear me, seal pup? | In our sea, stars lie quietly on the bottom. Want to try?
+misio: I hear bears dance at balls! Will you dance? Will you? | I can sway. It just happens when I carry a watermelon.
+misio: All white! All! Did somebody run out of paint? | I'm black under the fur. Very elegant, only nobody sees.
+fenek: What ears! At last, a listener in my size! | I hear you beautifully. Since yesterday. From across town.
+fenek: For your ears I'll whisper! Squawk! Am I whispering well? | I've rolled up one ear. The other one forgives you.
+smok: Fire, smoke, flash! Who ordered special effects? | Hic! Not effects, hiccups. Move your feathers.
+smok: My bell is in your hoard! Give it back! Give it! | Item four hundred and three. You may visit on Sundays.
+dino: I saw your show at the museum! You never moved! Bravo! | That was Grandpa. He wasn't acting, he stayed that way.
+dino: Hum me a hit from millions of years ago! Go on, hum! | Rawr, la la, rawr… The ending was a bit too loud.
+jednorozec: I've got rainbow feathers, you've got a rainbow mane! Who copied? | There's only one rainbow, sweetie. You take colors, I take glitter.
+jednorozec: Off the stage! I always exit last! Last! | I can even vanish. They'll still ask whether I existed.
+kucyk: And they're off! The pony leads! The pony leads! | Because I'm running alone! But keep talking, I smell a medal!
+kucyk: Small in height, but holds that head like a star! A star! | What small? Ask the dandelions, they look up to me!
+owieczka: Let's play a bell duet! I'll be loud, and you? | And I'll apologize to the audience in between, if I may.
+owieczka: People count you to fall asleep, not me! Why? Why? | Nobody would sleep with you around. That was a compliment, baa.
+bobr: Tap, tap with your tail! I need a drummer! A drummer! | I play wood and water. Advance payable in apples.
+bobr: Timber! Timber! Am I shouting it right? | Very well. Only I've just started chewing.
+kurczak: Cock-a-doodle-doo! You'll sing like that when you're big! | Really? Cock-a-doodle… noodle! Close?
+kurczak: Repeat after me: “the parrot is a star”! | “The parrot is a star!” Peep! Can you peck a star?
+mysz: I've learned to click! Click, click! Which one's the mouse? | Pip! No impersonating. I have the credentials.
+mysz: Give me the cheese password! I won't repeat it! Won't! | You just repeated that twice. Access denied.
+
+[glodny]
+My tummy's rumbling a solo. Rumbling! Do you hear that solo?
+An artiste doesn't sing hungry. Got anything crunchy?
+Empty beak! Empty! I'm telling the whole house, but looking at you.
+
+[czestuje]
+Here, half for you! Half! A star knows how to be generous.
+I peeled you the best bit. Served straight from the beak!
+Dig in! Nobody in my troupe performs on an empty stomach.
+
+[dziekuje]
+Yummy! Yummy! Thank you, thank you! I bow right down to the perch.
+Mmm! Better than flowers on opening night.
+Thank you! I'll write a song about you. Got the chorus: crunch, crunch.
+
+[odmawia]
+No, thank you. It isn't on my dressing room wish list.
+Thank you, but no. Shall I repeat? Thank you, but no.
+How nice of you, but my beak only performs in seeds and fruit.
+
+[co_traci]
+You don't want any? You don't?! That dish had five stars!
+Too bad, too bad! Then I'll play both roles in this dinner.
+You don't know what you're missing! You don't! Cue my aria about it!
+
+[do_zabawy]
+Scene one: a great big game! Camera… action!
+We're playing! Playing! I repeat so there's no doubt!
+Casting a new comedy! The other lead is yours!
+
+[goni]
+Gotcha! Gotcha! Audience, who saw that turn?
+A chase with live music! Ding, ding, getting close!
+
+[ucieka]
+You can't catch a star! Can't! Oh, nearly!
+Vanishing into the wings! La la la, farewell!
+
+[walka]
+A feather duel! No stunt doubles!
+Wrestling dress rehearsal! On three we all fall nicely!
+It's a pretend fight! Pretend! I repeat, my hair is freshly done!
+
+[wygrana]
+And the winner is… the parrot! The parrot! Who'd have guessed? Me!
+I take a victor's bow. Flowers at the foot of the perch, please.
+
+[przegrana]
+I'm down! But what a beautiful fall! Replay in slow motion!
+I lost, but dramatically. The critics will be thrilled.
+
+[zazdrosc]
+Hello! Spotlight over here! There are two heads to scratch!
+What about me? Me? Me? I can do this all evening.
+Who changed the cast? Petting was in my contract!
+
+[lubi]
+It's good talking with you. Quiet is good too, I tried it once.
+I'm saving you a front-row seat. For good, for good!
+Of all my words, I say your name the prettiest.
+
+[nie_lubi]
+I've heard nicer voices. Mostly my own.
+You can be an extra, just not in my light.
+I'm about to tell everyone how you snore. In detail!
+
+[spi_razem]
+Come closer. I'll play you a lullaby of pure beak grinding.
+I'll lie down by you. Quieter… quieter… all right, it's me talking.

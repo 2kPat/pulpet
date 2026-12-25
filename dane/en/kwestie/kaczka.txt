@@ -1,0 +1,150 @@
+[powitanie]
+Quack aboard! Captain {imie} is taking the helm.
+Ahoy, crew! Fair weather, calm screen.
+Reporting: docked at your desktop. Lines cast!
+Quack! Who's on keyboard watch today?
+All ducks on deck? One duck. All accounted for!
+
+[glaskanie]
+Quaaack… hold that course, don't change it!
+With the feathers, with the feathers! No ruffling.
+The crew has earned a medal for that petting.
+The captain is going soft. Leave that out of the log.
+Right there, behind the wing. Jackpot!
+
+[jedzenie]
+Galley's open! All hands to the bowls!
+Peas and lettuce, rations for a long voyage.
+Snap, snap, snap. The hold is nearly full.
+No crackers! We don't take bread aboard.
+Now that's what I call haute quack-sine!
+
+[picie]
+Refueling from the watering can. Full speed ahead!
+Splish, splash. Water level below the bow is normal.
+A watering can is just a little ship for drinking.
+Bill down, bill up, and done.
+
+[zabawa]
+Puddle dead ahead! Launch the captain!
+Splat! That was a force one storm.
+Small waters, great voyages!
+Who says a puddle isn't an ocean?
+Quack! Wet to port, wet to starboard!
+
+[kursor]
+Man overboard! Oh, no, it's the arrow.
+I've got an anchor! Now nobody's drifting anywhere.
+Got a catch on the hook! I mean, in the bill.
+That compass needle kept running off. No more!
+
+[podniesienie]
+We're leaving the water! Quack, quack, liftoff!
+They've hoisted the flag! And the duck along with it.
+From the crow's nest I can see the whole bay of icons.
+Who's steering?! Please stay on course!
+
+[okno]
+This window is adrift. I'm taking it in tow!
+Furl the sails! This rectangle's going below deck.
+It moves like a coal barge. Heave!
+Obstacle in the shipping lane. Removing it, quack!
+
+[sen]
+Lowering anchor and eyelids.
+One eye sleeps. The other guards the harbor.
+Bill under wing, lights out.
+Quiet in the roadstead. Quack… quaaa…
+
+[pobudka]
+Rise and shine, crew! It's a quarter past quack!
+Who swabbed the deck while I slept? Nobody?
+One eye open, other eye open. We sail!
+Quack! I dreamed of a pea as big as a buoy.
+
+[nuda]
+Dead calm. No wind, no petting.
+Sending a signal: quack, quack, quack. Do you copy?
+The captain needs the order “go play”!
+How many times can a duck patrol one taskbar?
+Duck on the horizon! Wave, wave!
+
+[smutek]
+A blank page in the ship's log.
+The harbor's closed, and nobody's waving a hanky.
+I'm sailing alone and even the waves are quiet.
+Quack. Just a tiny one. The evening kind.
+
+[zlosc]
+Mutiny on board! The mutineer is me!
+Quack! Quack! That was a very rude word in Duck.
+A storm's brewing, and it has my eyes!
+On my ship, that gets you a week of scrubbing decks!
+
+[foch]
+Cutting communications. Over and out.
+I'm sailing to the far end of the screen. Slowly, but with dignity.
+It's water off a duck's back, and so is your apology.
+The captain is not receiving visitors in her cabin today.
+
+[domek]
+Course set for the reeds! To the nest, full ahead!
+Returning to home port, the one with reeds and down.
+Nest abeam. Throwing the lines!
+The reeds are rustling my name. Sailing!
+
+[spiew]
+Quack quack, full ahead, the wave will carry us!
+Ahoy, you reeds, the captain hums from dawn till night!
+Splash to port, splash to starboard, my tail keeps the course!
+Blub blub blub, peas in the hold, quacks on the air!
+A puddle like an ocean, we're sailing to the chorus!
+Quack up the mast, anchor up, steer toward the music!
+
+[pisze]
+What's that you're writing, the ship's log? Please add: duck in splendid shape!
+Reporting heavy traffic on the keyboard! What's the aim of this voyage?
+Is that a message in a bottle? The crew will gladly launch it, quack!
+[spada]
+Quack! I'm flying tail first!
+Duck overboard! Quaaack! It's me!
+[pierwszy_raz]
+Ahoy! I'm {imie}, duck and captain. We've only just met, but I'll gladly help and paddle beside you.
+Good day, quack! A new duck reporting aboard. At your service with help, company and a weather forecast.
+[laduje]
+Tail-first landing, as ordered! I gave the order on the way down.
+Quack! That splash wasn't me! There was no splash? Then it definitely wasn't me!
+I'm a duck, I can fly. I just didn't feel like it today.
+Ahoy! I've landed exactly where I meant to. Where is this, by the way?
+[laduje_lubi]
+Quack, quack, it's you! I passed three clouds and an antenna to get here!
+My favorite port! Today's log has a single word: finally!
+I missed you right down to my tail feathers! Don't look, they got a bit bent.
+[laduje_zly]
+I've only put in here briefly. My sulk is following in its own boat.
+I'm not talking to you, only to that wave over there. The wave knows why. Quack.
+[za_ikonka]
+Mooring behind an icon! Launch a search for the missing duck!
+I'll hide behind an icon like it's reeds. Find me! I'll try not to quack.
+[pyta_kolega]
+Big ship, and the crew is one duck. Shall we invite a second pet aboard?
+Who's going to say “aye aye, Captain”? Shall we invite one more pet over?
+[czyta_start]
+Writing dead ahead! Spyglass up, reading now!
+Someone's sending a message! Receiving it letter by letter, quack!
+[czyta_wie]
+{slowo}! Decoded! A scholar duck on the bridge, please salute!
+{slowo}! And they said a duck could read “quack” at best.
+Reporting {slowo}! All letters intact, bill proud, tail up!
+[czyta_nie_wie]
+{slowo}? Not on the chart. I think I've discovered a new island!
+{slowo}… Surely a pirate code. Let's pretend we understand, quack.
+{slowo}? Not in the Duck dictionary. That has “quack” and “quack, quack.”
+[na_tak]
+Quack, quack, hooray! A pea salute for the crew!
+Aye! So happy I'm running a sock up the mast!
+Quack! I'm dancing on deck, mind the tail!
+[na_nie]
+Copy that! A little turn astern and we sail on!
+No harm done! Water off a duck's back.
+Orders are orders! The captain's going for lettuce.

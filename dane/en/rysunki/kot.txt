@@ -1,0 +1,76 @@
+[rysunek]
+domek: A house? Call it a summer residence. I'll go in and survey my subjects from the window.
+namiot: A ruler in a tent… Very well, one night, but serve breakfast at the flap.
+podest: A shelf of suitable height. I sit. From here all is mine, and so is the rest.
+schody: Stairs lead up, and up belongs to me. Kindly do not overtake.
+lozko: A bed just right for one cat. I lie in the middle; you get the edge.
+krzeslo: Was this chair yours? Was. Cat law has worked this way since chairs began.
+chmura: A cloud better stuffed than palace cushions. I'm lying; the sky may move over.
+jablko: An apple? For a cat? I'll bite on principle. It tastes of crayon and scandal.
+marchewka: Carrots are fare for the long-eared. I'll eat the lines so they don't mar the palace.
+ryba: A fish! The court cook has finally learned to draw. Head to tail, purrr.
+kosc: Some dog must have ordered this bone. I'll crunch the lines so he has no reason to return.
+lody: I'm an expert licker; I train on my own fur. Tasting notes: pure pencil.
+tort: A cake to mark that I exist. I'll eat the lines, you may sing “Long Live the Cat.”
+grzyb: A mushroom in my garden? I'll nibble the pencil cap; the steward can examine the rest.
+pilka: A ball dared to lie still. Swat! Now it knows its place: elsewhere.
+balon: I touched the balloon with one claw and it fled to the ceiling. Coward. It didn't even pop with style.
+slonce: The sun has finally been placed where I lie. Do not move it again.
+ksiezyc: The moon, lamp for nightly hallway gallops. Yaaawn, a nap first.
+serce: A heart? Accepted. Kindly regard this purring as a heating malfunction.
+gwiazda: Star, some tuna. A king doesn't make wishes, he hands over the menu.
+kwiatek: The flower smells tolerable. Pity it's not in a vase; I'd tip it with such grace.
+drzewo: This tree casts king-sized shade. I sit and await the bird concert.
+choinka: I'll dance by the tree before anyone counts the ornaments. There'll be fewer after.
+balwan: A snowman standing at attention before the throne! I leapt, gracefully of course.
+buzka: That face is grinning. I shall return it, but once, and with no witnesses.
+ludzik: Your portrait? A striking likeness. Welcome, you'll hang above my bowl.
+kotek: Meow, cousin. Triangle ears, a lofty gaze. Good breeding shows.
+prezent: Keep what's in the present. Just hand me the box and the ribbon.
+auto: A car with no chauffeur? Outrageous. I'll drive with one paw and honk at pigeons.
+duch: A ghost?! I'm not fleeing. I suddenly have urgent business under the bed.
+parasol: An umbrella, at once! One drop on my fur and the day's washing starts over.
+spirala: That spiral has made my head swim under my crown. Court, steady your king.
+strzalka: An arrow giving the king orders? I'm running over to complain in person.
+blyskawica: Lightning! I curl up with dignity. Switch off the weather and bring a blanket.
+pudelko: A box! No throne can hold a candle to it. I declare it the capital of the realm.
+klatka: Bars? For a king? Some error in protocol. Send this cage back.
+
+[rysuje]
+That line slips away so temptingly my paw is twitching. Draw on, the court is watching.
+What's taking shape? If it's a new bowl, do draw it bigger.
+
+[nie_wiem]
+Modern art, I presume. What does it show? Certainly not me.
+A herring? Yarn? A bill? The court demands a little plaque.
+I squint, I tilt my head, nothing. I'll sit on it and that will settle the matter.
+
+[zmazane]
+Who wiped a work from the palace gallery? Not I. This time it truly wasn't.
+
+[uwieziony]
+I'm trapped! The king behind bars! Who is responsible for this coup?
+A line around My Majesty. Oh no, this is the smallest palace I've ever had.
+Closed on every side?! A closed door is a personal insult to a cat!
+
+[prosi]
+Open it with the hammer. I may not wish to leave, but it must be open.
+Meow. Eraser, line, rub. The king repeats a request fourteen times at most.
+
+[wolny]
+At last. As your reward, you may scratch me behind the ear. Twice.
+Free! Thank you. Now I'll sit in the gap and consider whether to leave.
+
+[zepsute]
+Smashed to smithereens, and not by me! I confess I'm jealous.
+One destroys things with a paw, off a table. Not with a hammer. No finesse.
+
+[mlotek]
+A hammer to the crown?! It didn't hurt, but my hairdo suffered. I'll file a complaint.
+
+[sciana]
+A wall on the royal road? I'll walk up it. Cats only travel high anyway.
+
+[napis]
+“{co}.” The king has read it, the king has nodded. Display it in the palace.
+Who dared write “{co}” without my seal? Oh, very well, here's my paw print.

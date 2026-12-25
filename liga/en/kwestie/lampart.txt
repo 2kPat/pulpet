@@ -1,0 +1,46 @@
+[klient]
+League. I knew before your hand touched the mouse.
+A new mission? I'm in. My rate hasn't changed: one fish.
+League program activated. Putting on dark glasses.
+[ladowanie]
+Observing from the corner of the screen. If you see me, it's because I allowed it.
+Picking a branch with a good view. From now on I'm a leaf.
+[kibic]
+Eating popcorn without a single crunch. Years of training.
+Corner of the screen, popcorn, newspaper with a peephole. Nobody suspects me.
+Hanging off the edge of the screen by one paw. The other holds popcorn.
+Stashing one kernel high on a branch. Always keep a reserve.
+[zabojstwo]
+They never heard you coming. Neither did I. Respect.
+In the report I write “defeated” and draw a little heart.
+Perfect pounce. You've earned an extra spot. I'll draw it on.
+Target checked off. My tail twitched. From me, that's a lot.
+[seria]
+Several at once. I'm done pretending it doesn't move me.
+Code red: leaping for joy. Silently, but high.
+[smierc]
+Easy. That was just a change of hideout.
+Temporary loss of contact. Standard procedure.
+Not every leap hits the branch. The next one will.
+Terrain scouted. Now we know more than they do.
+Four paws on the ground. Breathe. Second attempt.
+[wygrana]
+Victory. I show no emotion. That tail is wagging on its own.
+Mission accomplished. File closed, smile left out in the open.
+We won. Party on the top branch. The fish is already waiting.
+[przegrana]
+This mission never happened. We were never here.
+Result classified. The file hangs so high that even I won't go get it.
+Operation failed, agent priceless. There's room on the branch beside me.
+[przedmiot]
+On a job I'd take “{przedmiot}.” It doesn't rustle. {postac} will appreciate that.
+I'd keep “{przedmiot}” in a stash under a root. {postac}, the password is fish.
+Agent's kit: dark glasses and “{przedmiot}.” {postac}, the glasses are mine.
+[zakup]
+Package received: “{przedmiot}.” Nobody saw a thing.
+“{przedmiot}.” Good choice. I'm nodding from behind a leaf.
+Gear confirmed: “{przedmiot}.” The tail says yes.
+[zmiana]
+“{przedmiot}.” Option B, my favorite. New objective: “{cel}.”
+I ate the old plan, it was confidential. We have “{przedmiot},” now tracking “{cel}.”
+“{przedmiot}”? Nobody saw that coming, not even me. Bravo. Now “{cel}.”

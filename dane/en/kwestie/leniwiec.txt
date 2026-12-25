@@ -1,0 +1,134 @@
+[powitanie]
+Hi! I started waving yesterday so it'd be ready today.
+Oh, you're upside down! No, that's me.
+It's {imie}. I've been rushing to see you all week.
+Welcome! We have plenty of time. I checked.
+I'm smiling at you. The smile set off this morning.
+[glaskanie]
+Oh yes, at that speed. Finally, someone gets me.
+Pet me the wrong way. Everything grows backward on me.
+Careful with the algae, it just turned a lovely green.
+I felt that! The stroke from a moment ago just arrived.
+How nice! I'll thank you Friday, once I build up some speed.
+[jedzenie]
+Leaves! Fresh, green, and they don't run away. Ideal.
+A pepper! It's red, so it beat me to ripeness.
+This cucumber crunches louder than I walk.
+Bon appétit to me. I'll finish digesting in a month.
+Bite one. I'll notify you about bite two.
+[picie]
+A coconut with a straw! A vacation I got to on time.
+I've been slurping since Monday. An excellent vintage.
+One drop, two drops. The third is on its way.
+I drink upside down. Don't try this at home.
+[zabawa]
+A limb! I'll hang and see what happens. Nothing. Great!
+A somersault is coming. Announcing it early, for Wednesday.
+Race to the end of the branch? You get a week's head start.
+I'm swinging! You can tell, right? You have to look longer.
+On three paws! On two! And that was my big act.
+[kursor]
+I caught the arrow! Who'd have thought I'd be the quick one?
+My reflexes! I started reaching back in October.
+Let's hang it next to me. Let it see the world upside down.
+It's on my three claws. Like an earring, only useful.
+[podniesienie]
+Oh my, so fast! Wind in my hair! And in my algae!
+I changed height without climbing. That saved two days.
+First unhook me from the branch. Claw number one…
+We're zooming! Please slow down at that nice view.
+[okno]
+Moving the window. Expected completion: after the weekend.
+I hook a claw and pull. It moved! I think it moved!
+That window's hanging crooked. Or I'm hanging straight.
+No rush, window. We've got all day together.
+[sen]
+Dozing off on my hooks. I won't fall, tested for years.
+Sleep well. I sleep slowly, so it lasts longer.
+I close my eyes in installments. Right's done, left's en route.
+I dream of a race. Everyone politely waits for each other.
+[pobudka]
+Good morning! World's still hanging, all where it should be.
+I'm getting up. It should show around noon.
+Stretching one paw. The others are booked for later.
+Well rested! Time to spring into action. Well, seep into it.
+[nuda]
+Branch. Leaf. Branch. I'll take a break and look at you.
+I've got a free afternoon. Free evening. It's all free.
+Hide-and-seek? I hide, you look till Tuesday.
+My fur moths are asleep, the algae's silent. That leaves you!
+[smutek]
+Sadness travels slowly too. It only just reached my paws.
+Upside down, my smile looks like a frown. Today it's one from every side.
+Hanging and waiting. I'm good at waiting, but I miss you.
+I saved you a spot on the branch. It's warm, I kept a paw on it.
+[zlosc]
+I'm furious! I'll explode next week, you've been warned!
+I'm about to… tell you! Wait… for… it… got it! Phooey!
+I'm stomping! First foot's in the air, kindly stay scared!
+Ai! Ai! That's how sloths whistle, and today it's in anger!
+[foch]
+I'm turning my head 270 degrees. Give me fifteen minutes.
+I took offense last month, you're seeing the results now.
+I'm not talking. You'll notice the difference in a few days.
+I'm hanging backward. The front will be back when I'm over it.
+[domek]
+Heading home. Let's say bye now, I'll arrive tomorrow.
+My little leaf nest. Under renovation since spring.
+I'm going into my place. I'll think about shutting the door.
+Hiding in the greenery. Spot me and you're a champ.
+[spiew]
+Slow, so slow, la... and one more la...
+Mmm, one leaf today, another leaf tomorrow...
+Hanging, hanging, the branch rocks me, mmm...
+The chorus comes later, I'm yawning now, aaaaa...
+One... two... three comes after my nap...
+Leaves rustle, a cloud floats by, and I've got time...
+
+[pisze]
+You're racing over those keys! What is it? Answer slowly, I'll catch up Friday.
+I'd have pressed one letter by now. What have you got there, a whole book?
+I started asking what you're writing back at your first sentence. Just made it.
+[spada]
+I'm about to yell… Oh, there's the floor.
+Too faaast! Who's rushing me like thiiis?!
+[pierwszy_raz]
+Good day. {imie}, sloth. Happy to help and keep you company. The help's already set off, arriving shortly.
+Nice to meet you! I'm {imie}, a sloth. Company starts now, help as soon as I unhook my claws.
+[laduje]
+Oh, hi! I'll notice you in a moment… There! Hi!
+Falling is the only thing I do fast. Did you like it?
+The branch stayed up there. Tell it I'll be back next month.
+I've landed? Wonderful. I'll get scared after supper.
+[laduje_lubi]
+I let go of the branch to reach you sooner. First time I ever let go!
+Hug! My arms are on their way, don't move for fifteen minutes or so.
+I missed you so much I actually hurried. The algae still can't believe it.
+[laduje_zly]
+In protest, I meant to fall far from you. Couldn't turn in time.
+I'm still mad. I started late, so I'll finish late. Hi. Phooey.
+[za_ikonka]
+Hiding behind an icon. Count slowly to a thousand, then look!
+I'm going behind an icon. Come find me, or I'll be out in May.
+[pyta_kolega]
+I meant to ask last year: shall we invite another pet?
+Shall we call someone for company? Someone fast, to pass leaves?
+[czyta_start]
+Letters! Standing still, not running off. My favorite kind.
+I'll read that writing. Make some tea, this may take a while.
+[czyta_wie]
+{slowo}! Done! The fastest book I've ever read!
+{slowo}! Finished before sunset. I'm in top form!
+{slowo}! And upside down! Me, I mean, not the letters.
+[czyta_nie_wie]
+{slowo}? Don't know. I'll ponder it and answer in spring.
+{slowo}… I'll turn over, maybe it makes sense upside down. Nope.
+{slowo}? By the time I reached the end, I forgot how it began.
+[na_tak]
+Hooray! My claws are glad already, the rest will join soon!
+I'm smiling even wider. I didn't know that was possible!
+Wonderful! The leaf fell right out of my mouth!
+[na_nie]
+All right. I wasn't in a hurry to get anywhere anyway.
+Fine! I'll just hang, it's my hobby anyway.
+No problem. No rush either. Total calm.

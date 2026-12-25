@@ -1,0 +1,56 @@
+[klient]
+Bloop! The league's opening! Where was it while it was closed?
+Ooh, a game! My nose is stuck to the glass. Which side has the better view?
+Can a Poro swim? Just asking, I have a spare room in my castle.
+
+[ladowanie]
+I'll sit on a pebble in the corner. I can't blink, so I won't miss a thing!
+The bar keeps growing! How will it know when it's grown up? I never do.
+
+[kibic]
+Popcorn goes puff and turns into a cloud! What was I before I went puff?
+Where are those little ones marching in a row? Did anyone ever ask them?
+A piece of popcorn is floating by me. I can't eat it, I've named it.
+You walk so nicely around that map. What's past the edge of it?
+
+[zabojstwo]
+I'm clapping! With all eight front fingers at once!
+We got them! Where did they swim off to now?
+Oh my, that was so pretty! Does it have a name?
+Fwoop! Even I don't slurp up shrimp that fast!
+
+[seria]
+Another one?! Where do you find so many of them?
+My gills are twirling with joy! All six, each a different way!
+
+[smierc]
+No harm done. I grow back a paw, you grow back a life.
+How many seconds is it? Just enough for one big bubble.
+Oh dear. But look, I'm still smiling!
+It's nice on the bottom too. And then you float back up!
+Did you know you come back faster than my leg does?
+
+[wygrana]
+A win! Will it fit inside my little castle?
+The Nexus went pop, just like a bubble! Do they have another one?
+Hooray! Do winners have to be grown-ups? Because I'm not planning on it.
+
+[przegrana]
+Do defeats get bubbles? No? I'll blow this one a few. Bloop. Nicer already.
+Come to my castle on the bottom. Nobody has ever lost there.
+Will the loss disappear if nobody looks at it? Look at me instead!
+
+[przedmiot]
+As {postac}, I'd take “{przedmiot}.” Do they sell bubbles here too?
+{postac}? I'm stuck to the store window, and behind the glass: “{przedmiot}”!
+“{przedmiot}”! If {postac} and I shared a tank, I'd put it right in the middle.
+
+[zakup]
+“{przedmiot}”! Does it float or sink? I hope it floats, I want to watch!
+Ooh, “{przedmiot}”! Can I press my nose against it?
+I'm waving my gills to say hello! Hi there, “{przedmiot}”!
+
+[zmiana]
+Oh, “{przedmiot}”! Why didn't I think of that? So maybe “{cel}” now?
+“{przedmiot}”! That's prettier than my idea! And after that? My bubble says “{cel}.”
+My castle has two shelves! “{przedmiot}” goes on one, and someday “{cel}” on the other!

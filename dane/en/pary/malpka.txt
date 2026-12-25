@@ -1,0 +1,169 @@
+[rozmowy]
+pies: I'm throwing a banana! Fetch! | Woof! I brought half! The other was too close to my mouth!
+pies: I groomed your whole tail! Found a stick in it! | That's mine! Lost it Tuesday! You're the best in the world!
+kot: Catch me, fuzzy king! I'm on the wardrobe! | A king doesn't chase. He sits below and has all day.
+kot: I'm knocking the mug off! Watch how it's done! | Amateur. Where's the long stare before the push?
+krolik: Lend me your ears! I'll be a rabbit! | No! I won't hear you coming! And you're always coming!
+krolik: I'm pulling you out of the hat! Ta-da! …Where are you? | Behind you. Every decent burrow has a second exit.
+panda: I'm rolling you! One, two, three! Why won't you go? | I've had breakfast. Try before breakfast. So, never.
+panda: I swapped my banana for bamboo! Got it! Now what? | Now you crunch. Till evening. Welcome to the trade.
+zolw: Knock, knock! Anybody in this shell? | Just me. Patience left when it heard the knocking.
+zolw: I'm standing on a turtle! I'm on top of the world! | They say the whole world once stood on a turtle. It didn't jump either.
+pingwin: I walk like you! Stomp, stomp, hands at my sides! | An uncanny likeness. Kindly return my bow tie.
+pingwin: I threw a peel on the ice! Careful, slippery! | Madam, on ice it's the peel that slips on me.
+chomik: Macaques have cheek pouches too! | Competition?! How much fits? A few nuts? Phew, amateurs.
+chomik: I'm spinning your wheel! Wheee! | Stop! Speed limit! The seeds are getting carsick!
+lis: Where's my banana peel? Did you take it? | I returned it to the floor. Your next step will be exciting.
+lis: Let's prank together! You scheme, I scream! | Psst! That's exactly why I usually work alone.
+jez: I'll groom you! Ow! Ow! Ow! | Huff. Three “ows.” Average. The cat managed five.
+jez: You're like a fruit, but where do you peel? | Huff. Nowhere. Back to your bananas.
+wiewiorka: Race you up the tree! Ready? | Ready! Went! Back! Got a cone! And you're still here?!
+wiewiorka: I'll crack your nut with a stone! Whack! | A stone?! Genius! All my life I used teeth! Gimme! Hey!
+sowa: Hoo-hoo! Guess who! An owl! | Accent correct, plumage insufficient. Take your seat.
+sowa: Wake up! It's high noon! | That's midnight for me. Demerit: noisy after dark.
+papuga: I can imitate anyone! With faces! | And I do voices! And I do voices! We're a full cast!
+papuga: Let's ring that bell and run! | Ding! We run! Wait, that's my house! Mine!
+zaba: Ribbit, ribbit! I'm a queen too! | Impostor! …Though your ribbit is flawless. Stay for dinner.
+zaba: I'm jumping on the lily pad! Hop! Oops, throne flipped! | Ribbit! A palace coup! Again, but I sit up front!
+kaczka: A banana peel is a boat! We're sailing! | Bow, stern, leaks on the side. Approved! Quack!
+kaczka: Captain, someone splashed out the whole puddle! Not me! | Your tail's wet, sailor. Scrub the deck till sunset!
+swinka: Boo! I'm jumping out of the tunnel! | Wheek! Wheek! Next time, send a letter first!
+swinka: You pop like popcorn! I want to do that! | Wheek! Hop! That's joy! Around you it's half joy, half fright!
+koala: Make a face! Any face! | This is a face… it's called “please don't wake me.”
+koala: I'm being you! Yawning! Aaa… oh no, it's pulling me in… | Join the club… the next branch is free.
+szop: I'll sell you a peel! Hardly used! | A banana minus banana? Learning from the best, I see. Sold!
+szop: Let's hunt treasure! Me up top, you below! | Deal. Fair split: half for me, the rest in my jar.
+wydra: I crack nuts with a stone! What do you crack? | Shells! On my tummy! Let's form a stone club! High five!
+wydra: Let's turn this window into a slide! | On our bellies! Together! Last to the taskbar is seaweed!
+aksolotl: I'll show you a hundred faces! Now your turn! | Sure! This is my face! It's my only one! Nice?
+aksolotl: Why? And why? I'm being you! | And why? Ooh! Now I'm being you being me!
+krowka: Moooo! I speak your language! What did I say? | You invited the whole valley to lunch. They're coming, dear!
+krowka: I lost popcorn in your fur! Give it back? | Moo, search away! It's somewhere near a comb from July.
+kapibara: I'm sitting on your head! Can I? | You've been there since breakfast. It suits you.
+kapibara: Teach me to sit still! Right! Now! | Lesson one just ran off. No matter, it'll come back.
+slon: Your trunk's a swing! All aboard! | Toot! Tickets cost one banana. I recall you owe me three!
+slon: My tail is a fifth hand! Jealous? | My trunk is a hand, a nose and a shower! Sploosh! You're wet!
+hipopotam: How many balls fit in your mouth? | Aaaa! Throw, let's count! One… Oh, that was a melon. Yum!
+hipopotam: I'm jumping on your tummy! Trampoline! | Boing! Straight into the tub! Ten bubbles out of ten!
+tygrys: I poked a hole in your box! Peekaboo! | Grrr! That was a secret base! …Add a door while you're at it.
+tygrys: Now I'm the tiger and I'm chasing you! Grrr! | Hey, that's my grrr! Aaa! She's really chasing! Great!
+lew: I made you a banana-peel crown! | Yellow! Golden! Smells like dessert! My people will swoon!
+lew: I'm roaring with you! Ooh-ooh-ROAR! | Hey! Yours was better! I'm the king here, give it back!
+lampart: Look out! Spots on a branch! Everyone can see them! | Mission blown. This monkey has a whole alarm call for me.
+lampart: I took your branch! It's a swing now! | Base captured. Note for file: enemy has more fun.
+zebra: Playing hopscotch on your stripes! Hop, hop! | Darling, it's a collection, not a sidewalk! …Winning, at least?
+zebra: I'll paint one of your stripes yellow! | Yellow?! Scandal! …Turn me to the light. Hmm. Till tomorrow.
+zyrafa: I'm sliding down your neck! Wheee! | Lovely! Mind the bend by the tail, I've never seen it.
+zyrafa: Nobody saw me being naughty! | I did. You can see everything from here. I loved it!
+nosorozec: I hung a banana on your horn! | Where? I see it! Charge! It's fleeing! Why does it keep fleeing?!
+nosorozec: I'm riding you! Left! I said left! | Is left where the wall is? …Where the wall used to be?
+malpka: Hi, sis! Who's grooming who? | I'll do you! You do me! At once! Oh, a tail knot!
+malpka: You get a grape and I get cucumber?! | Scandal! Throw the cucumbers! Together! Ooh-ooh-aah!
+krokodyl: I'm sitting on a log! Ooh, it has eyes! And a smile! | Snap! The log is ticklish too! Get off or I'll give myself away!
+krokodyl: I counted your teeth! One's wobbly! | Snap! None of them wobble! …Which one? Ducky, a mirror!
+pandka: I can be scary too! Wooaah! | Too loud! You scare with a face. Watch, learn and tremble.
+pandka: I'll tie a bow on your tail! | Fierce pandas don't wear bows! …Got a red one?
+leniwiec: I'll groom you! A moth! Algae! A whole garden! | No weeding, please! I planted that in spring!
+leniwiec: Hanging like you! Who lasts longer? …I'm bored! | Four seconds! One whole second more than yesterday! Bravo!
+alpaka: I'll groom your bangs! Ooh, a mouse arrow! | Mmm, leave it. That's a clip from the new collection.
+alpaka: I hear you can spit three meters! Show me! | Ladies don't do it on request. Put the target over there.
+kangur: Let's box! I've got four hands and a tail! | Four?! Referee! …Fine, you're on my team from now on!
+kangur: I jump higher than you! Off the swing! | Extra equipment! Disqualified! …Can I borrow it for a set?
+lemur: People think you're a monkey! Like me! | I beg your pardon! I'm a lemur! …We do share the parties!
+lemur: You sing and I'll drum on my tummy! | The band Tail and Banana! We play till sunrise!
+surykatka: Alarm! Kidding! Alarm! Kidding again! | Report: one monkey, two jokes, zero eagles. Sign here.
+surykatka: Standing at attention! How much longer? | Half a second's gone. Moving you to the reserves.
+renifer: I hit your bell with a snowball! Ding! | Top of the naughty list. With a special mention for aim.
+renifer: Can I drive the sleigh? I won't press anything! | Fine, but careful… Why are we flying backwards?!
+foka: Somersault! Headstand! Clap! | Clap, clap! Arf! How nice to sit in the audience for once!
+foka: Banana on my nose! Look, just like your ball! | Arf! Lovely! But you've no whiskers for balance!
+misio: I'm climbing on your back! Giddy-up! | All right. But there's only one route: to the bowl.
+misio: I'll drum on your tummy! Boom, boom! | Mmm… Nice. Gently, though, there's a melon in there.
+fenek: Hello! I'm talking right into your ear! Hellooo! | Ow. I heard you back when you took the breath.
+fenek: I've got your sock! Guess which hand! | Back left one. I can hear it crinkle.
+smok: Sneeze! Let's make roast banana! | Hic! Fwoosh! Served! Charcoal outside, yummy inside.
+smok: I took a button from your hoard! Hee hee! | Number three hundred and six! My favorite! …What's the swap?
+dino: What tiny little arms! High five! | Rawr! You're on! Just come closer. Closer still.
+dino: I'm sliding down your tail! Wheee! | Rawr! Start today and it'll be a new era at the bottom!
+jednorozec: Alley-oop, a ring on your horn! Got it! What do I win? | My admiration. Top prize, I rarely part with it.
+jednorozec: I spilled your glitter! All over the desktop! | At last, someone tidied up properly.
+kucyk: A medal for you! I made it from a banana! | Neigh! Number seventeen, and the first that smells!
+kucyk: I'll braid your tail! One, two, done! | Less drag! I'll be a second faster! Keep braiding!
+owieczka: I'm hiding in your wool! Don't tell! | I won't. Only, sorry, your tail shows and someone's giggling.
+owieczka: I'll teach you mischief! Say something rude! | Oh my… “No.” Without “thank you.” I'm so sorry!
+bobr: Build me a swing all the way to the Moon! | Without a permit, only up to the wardrobe. But sturdy!
+bobr: I plugged the hole in your dam with a banana! | Unusual material… but it holds. Adding it to the code.
+kurczak: Stand on your head like me! | Peep! The world tipped over! Who's going to pick it up?
+kurczak: Repeat after me: ooh-ooh-aah! | Peep-peep-aah! I speak monkey! Zero years old, two languages!
+mysz: Click, click! I kidnapped your cousin on a cord! | Pip! Put it down, it's on the clock! It gets a break at lunch!
+mysz: I'm guessing your password! Banana! Banana1! Banana2! | Pip! Stop! You're worryingly close!
+
+[glodny]
+Hungry! Hungry! Soon I'll start nibbling the swing!
+A banana! My kingdom for a banana! Or half my kingdom for half a banana!
+My tummy went ooh-ooh-aah! Hear that? That was all tummy, not me!
+
+[czestuje]
+Catch! Throwing! Oops. Pick it up, it's still good!
+Half for you, half for me, crumbs for the floor!
+Here! I'm sharing! Quick, before I change my mind, hee hee!
+
+[dziekuje]
+Thanks! A joy flip! And another! And a third for the tummy!
+Yum, yum! For that I'll groom your whole back!
+Chomp! It's in my tummy! Was I supposed to go slowly? Oops!
+
+[odmawia]
+Yuck-oops! I mean: thank you, but my mouth says no!
+No, thanks! But can I wear it on my head?
+And where do you peel it? Nowhere? Not for me!
+
+[co_traci]
+No?! Then I'll eat double and make a double happy face!
+You don't know what you're missing! I do! Yummy, yummy, yummy!
+Last chance! One, two… chomp! There goes the chance!
+
+[do_zabawy]
+I'm starting! And no tag-backs! Okay, fine, tag-backs!
+Let's go wild! Over windows, over icons, over the ceiling!
+First one to run out of breath pushes the swing! Go!
+
+[goni]
+Got you! Almost! Now! Almost again!
+Run faster, or I'll catch you and tickle!
+
+[ucieka]
+Hee hee hee! I'm here! Now here! Now not here!
+You can't catch me! Four hands and they're all running off!
+
+[walka]
+Ooh-ooh-aah! Tickle battle! Whoever laughs loses!
+Wrestling! I start from above, falling from there is funnier!
+Defend yourself! I've got a banana peel and I'm not afraid to slip!
+
+[wygrana]
+I won! Victory lap on one hand!
+Victory! Boom, boom on my belly! Who wants a rematch?
+
+[przegrana]
+I lost! But my face was funnier!
+Bonk! I give up! My tail's still fighting, but I'll tell it in a second!
+
+[zazdrosc]
+Hey! I've got a head too! I even stand on it! Hello!
+Here's my ear! And my other ear! And my tummy! Which way is that hand going?
+Squeezing under that hand! There! For the record, I was always here!
+
+[lubi]
+Pranks are twice as good with you! I tested it!
+I'd give you my banana! It's bitten, but it's from the heart!
+You're in my club! The password is two flips and “ooh-ooh-aah”!
+
+[nie_lubi]
+I tried copying you and bored myself!
+Bleh! Tongue out! I'll put it back soon, but for now, look!
+Your jokes are so old, they've grown beards. Longer than my tail!
+
+[spi_razem]
+Lying down next to you! I don't wriggle! The tail wriggles!
+Night night! You asleep? Me too! Now? Still! Night night, then!

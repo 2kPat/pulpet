@@ -1,0 +1,67 @@
+[rysunek]
+domek: A base with a roof! I check inside and peer out the window. House secured!
+namiot: A field tent! I go in first, today's password is “grub.”
+podest: A level line, nice and steady! I'm setting up a lookout post here and taking a seat.
+schody: Stairs up the watchtower! Summit taken, no eagles sighted.
+lozko: A camp bed! Asleep in three seconds, that's our training. Peep… zzz.
+krzeslo: A chair for the sentry! I'm sitting, but my back stays at attention.
+chmura: I've taken a cloud! Now let the eagles look up and worry.
+jablko: An apple! A search turned up no worm. Shame, I'll eat just the lines.
+marchewka: A carrot hiding underground, respect! I'll just eat the crayon part.
+ryba: A fish in the desert?! Detain it and question it! Or crunch it. Crunch.
+kosc: Bone discovered! Suspect: the dog. The evidence is vanishing into my mouth.
+lody: Ice cream! In the Kalahari it melts in three seconds, so I eat it in two!
+tort: A cake! I defuse the candles, then the frosting. Area clear, plate too.
+grzyb: A mushroom in a hat, so in disguise! I unmask it bite by bite.
+pilka: A ball rolling without orders! I push it toward base, one, two!
+balon: Balloon nudged, launch successful! I'm not taking my eyes off it till it's in the clouds.
+slonce: The sun! Belly out, charging in progress. Please don't block the light.
+ksiezyc: The moon is on duty, so I hand over the watch. Yaaawn, reporting sleepiness.
+serce: A heart! Reporting that I'm touched. Sentries are allowed to be, if it's quick. Peep…
+gwiazda: Star at twelve o'clock! Wish made, contents top secret.
+kwiatek: A flower! I sniff with care, there could be a bee inside. All clear!
+drzewo: A tree! Shade in the desert is treasure. I sit, and the trunk has my back.
+choinka: A Christmas tree! I declare a dance alert! Left, right, peep, spin!
+balwan: A snowman at attention, not blinking. I hop with admiration, what a guard!
+buzka: Smiley face reporting a smile! I reply with the same, ear to ear.
+ludzik: Positive identification: it's you! I salute the portrait and the original.
+kotek: Cat on the horizon! Whiskers visible, friendly intent. Hi, kitty!
+prezent: A present with no sender! I volunteer to unwrap it.
+auto: Patrol car! In I get, peep-peep-peep goes the siren, one lap of the desktop!
+duch: A ghost! We have no procedure for this! Everyone underground! Meaning me!
+parasol: An umbrella! Rain shield and eagle shield in one. Taking position.
+spirala: A spiral! I patrol it with my eyes and… reporting that the desert is spinning.
+strzalka: An order in arrow form! Heading received, running, over and out!
+blyskawica: Lightning! Highest alert! I curl up and cover my ears!
+pudelko: Occupying the box! Excellent hideout, only the periscope sticks out. The periscope is me.
+klatka: Peep! Bars detected! There's a way in, no way out. Sentry orders: about face!
+[rysuje]
+Movement on the screen! Lines are arriving, I'm observing from cover.
+I stand tall and watch. Someone's building something, purpose unknown.
+[nie_wiem]
+Unidentified object! State your name and the purpose of your visit.
+A scorpion? A cactus? A scorpion on a cactus? Requesting backup in the field!
+I checked the list of things a sentry knows. It isn't there. What is it?
+[zmazane]
+Reporting a drawing gone missing! No traces, and the only witness is me.
+[uwieziony]
+Alarm! I'm surrounded! Literally, a line on every side! Peep!
+Reporting a trap! The sentry is now guarding herself, unbelievable!
+Perimeter closed, no tunnel! Who approved a burrow design like this?!
+[prosi]
+Base, send a hammer! I repeat, a hammer! I'm running low on grubs!
+Requesting that the gate be opened! With an eraser, quietly, before the eagle notices.
+[wolny]
+The siege is over! Thanks for the rescue, returning to my post!
+Peep-peep! Territory recovered! A medal for bravery goes on your file!
+[zepsute]
+Blast on the right flank! Drawing destroyed, no meerkat casualties!
+Who ordered this demolition?! I'm securing the debris, hammer under supervision!
+[mlotek]
+Attack on the sentry! I'm unhurt, but issue me a helmet immediately!
+[sciana]
+A line barrier on my patrol route! Up I go, check the sky, all clear!
+
+[napis]
+Message intercepted! It reads: “{co}.” Sender: a crayon. Peep, over and out!
+Password of the day is “{co}.” Nobody gets on the desktop without it!

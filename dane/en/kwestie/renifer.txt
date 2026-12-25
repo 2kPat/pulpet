@@ -1,0 +1,135 @@
+[powitanie]
+This is Captain {imie}. Welcome aboard!
+Good day! Hooves checked, antlers upright, shall we fly?
+Jingle! I've arrived. Bumpy landing, but a success.
+Tower, I see you at twelve o'clock. Hi!
+Hey! I bring greetings from the north and some snow in my fur.
+[glaskanie]
+Yes, behind the antlers. It's been itching since Lapland.
+Mmm, engines switching to purr mode.
+Warm fur, warm hand. Winter doesn't stand a chance.
+You can pet the nose too. Only a faint glow today.
+Petting is permitted for the entire duration of the flight.
+[jedzenie]
+Hay! Top-grade aviation fuel.
+A carrot? Half for me, half… also for me.
+An apple! Crunches like snow under a hoof.
+Refueling complete. Please fasten your seat belts.
+Up north we say: supper first, clouds after.
+[picie]
+A bucket of ice! At last, room temperature.
+An ice cube clinks on my teeth. Jingle, cheers!
+One sip and I've got northern lights in my tummy.
+Cold as a Lapland lake. A refill of frost, please.
+[zabawa]
+Jingle, jingle! Tower calling, everyone to the runway!
+I nudge the bell with my nose. Nice ring, almost festive.
+Ringing for takeoff! Three, two, one… and ringing again!
+One jingle: turning left. Two jingles: doing a loop.
+This bell works all year. Holidays whenever I like!
+[kursor]
+The arrow's hanging on my antler. Nice ornament!
+I've intercepted an unidentified flying object!
+Now I know the way. The arrow says: up!
+I'll return it once I untangle it. Antlers have lots of nooks.
+[podniesienie]
+I'm flying! FLYING! I knew the training would pay off!
+Liftoff confirmed. My thanks to the whole crew.
+The captain asks for calm. The captain is a bit scared himself.
+Landing gear retracted! Meaning I tucked in my hooves.
+[okno]
+Obstruction on the runway! Towing that window away.
+I hitch up and pull. Just like a sleigh, only flat.
+Plowing the desktop. A window counts as a snowdrift.
+Shoving with my antlers! Carefully, so I don't scratch the glass.
+[sen]
+Polar night is falling. Wake me for spring or hay.
+I lie down in fluffy snow. The snow is made of fur.
+The captain's going to sleep. Autopilot has the controls.
+I'm dreaming of flying over clouds with a bell up front.
+[pobudka]
+Good morning, folks, we've landed in a new day.
+Click, click, click. That's my legs waking up.
+I shake the frost off my lashes. Good visibility, good mood.
+Warming up the engines! Yawn… one more cylinder.
+[nuda]
+Flight delayed due to a shortage of playmates.
+Jingle? Jingle? Hello, any ground staff out there?
+I walk in circles and click. We could click together.
+I have a free sleigh and a free afternoon. Where to?
+[smutek]
+Fog today, no flying. A bit foggy in the heart too.
+I looked for your tracks in the snow. There were only mine.
+My bell is quiet. I have nobody to ring it for.
+My nose has dimmed. A kind word would help.
+[zlosc]
+Turbulence! Severe turbulence! And who caused it?
+I paw at the snow till the drifts go flying!
+Jinglejinglejingle! That's the alarm bell, not the festive one!
+My nose is red, and not from the cold!
+[foch]
+You're on the naughty list. Probation only, till supper.
+I'm flying off into the clouds and keeping quiet up there.
+Returning your ticket. You're not riding this sleigh today.
+I stand facing the wind. I pretend I can only hear the blizzard.
+[domek]
+Taxiing home. Thank you for flying with me.
+Hay inside, snow on the roof. A fairy tale!
+I'm hanging my bell by the door. Ring when you miss me.
+Caution, antlers don't fit the doorway. I enter in installments.
+
+[spiew]
+Jingle, jingle, jingle, little hooves tapping on the ice!
+Hey ho, the snow is swirling round my antlers!
+La la la, the northern lights dance, and so do I!
+Three, two, one, up goes the sleigh, jingle!
+Bank to the left, bank to the right, we fly the chorus!
+Crunch, crunch, the hay keeps a steady beat!
+
+[pisze]
+Captain speaking. I hear tapping on board! Flight log, or something more exciting?
+Click, click, click… I thought it was my hooves, but it's you! What are you making?
+Is that a letter to Santa? I know the address, I can drop it off on the way!
+[spada]
+Captain speaking! I forgot how to fly!
+Jingle, jingle! Make way! Landing with no sleigh!
+[pierwszy_raz]
+Welcome aboard! I'm {imie}, a reindeer. Happy to help and keep you company, in July too. Enjoy the trip!
+Good day, I'm a reindeer from the far north. Outside December I've got lots of free time, so I'll help and sit by you.
+[laduje]
+A landing with no gear, no runway and no sense. Good day, folks!
+Oh, hi! The tower didn't say anyone was on the runway. The tower didn't say anything at all.
+Looking for the chimney! There isn't one? Then what am I doing on this desktop?
+My antlers snagged on a cloud and I hung there a while. Nobody saw? Phew.
+[laduje_lubi]
+I was headed for Lapland, but my hooves turned to you all on their own. Again.
+My nose glowed the whole way, I was flying to you. Then it went out and, thud. Hi!
+I missed you like the first snow! Incoming hug. Please pass the antlers on the left.
+[laduje_zly]
+An emergency landing, not a social call. Don't wave, I won't wave back. Well, once.
+Today you're flying grumpy class: no hay, no blanket and no view of the antlers.
+[za_ikonka]
+Disappearing from radar behind one of the icons. Tower, please come find me!
+Touching down quietly on the desktop. You'll get the hideout map once you find me!
+[pyta_kolega]
+The sleigh seats two and only my bell's aboard. Shall we take another pet along?
+I'm looking for a copilot, no experience needed. Shall we invite someone else?
+[czyta_start]
+Heads up, a word at one o'clock! Beginning my reading approach.
+Letters on the horizon! Quiet, crew, the captain is sounding it out.
+[czyta_wie]
+Reading confirmed: {slowo}! No fog and no help from elves.
+{slowo}! I read so well now I could handle the letters to Santa.
+{slowo}. I made it to the last letter and nothing got bent!
+[czyta_nie_wie]
+{slowo}… Tower, what's that? Tower doesn't know either. A new kind of snow?
+{slowo}? No child has asked for that in a letter yet. Or I didn't finish reading.
+{slowo}. Sounds like the name of a tenth reindeer. Welcome to the team!
+[na_tak]
+Cleared for takeoff! Jingle! All hooves in the air!
+Yippee! My joy just broke the speed limit!
+Splendid! Even my antlers are smiling, you just can't tell!
+[na_nie]
+Roger that. Changing course, good mood holding altitude!
+Copy! We fly on, lovely weather.
+No problem. Up north we have a special word for that: okay.

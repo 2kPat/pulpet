@@ -6,7 +6,7 @@ use crate::{
     rysunek::{RZECZY, Robi, Rysunek},
 };
 
-/// Po tylu sekundach w pułapce sam wychodzi górą.
+/// Po tylu sekundach w pułapce przysypia.
 const DOSC_CZEKANIA: f32 = 75.0;
 /// Wnętrze większe niż ta część ekranu to już nie pułapka, tylko podział pulpitu.
 const NAJWIEKSZA: f32 = 0.3;
@@ -140,14 +140,14 @@ pub(super) struct Przeskok {
     szczyt: usize,
     /// Zostaje na kresce i siada.
     siada: bool,
-    /// Co mówi po wylądowaniu po drugiej stronie.
-    potem: Option<&'static str>,
 }
 /// Siedzi na kresce: miejsce i oba zejścia.
 type NaGorze = (P, [P; 2]);
 
 #[derive(Default)]
 pub struct Przeszkody {
+    /// Skąd skoczył ostatnio i który to już skok z tego samego miejsca w jednej drodze.
+    pub(super) skoki: (u8, P),
     /// Rysunki, które narysowano przy drugim zwierzaku.
     pub obce: Vec<Rysunek>,
     pub(super) pulapka: Option<Pulapka>,
@@ -197,6 +197,10 @@ impl Silnik {
             if w_srodku(przed) && !w_srodku((self.x, self.y)) {
                 (self.x, self.y) = przed;
                 self.v = (0.0, 0.0);
+                // Szedł do rysunku, w którym siedzi: zamiast dreptać przy kresce, wraca do czekania.
+                if matches!(self.stan, Stan::Idzie { .. }) {
+                    self.zacznij(Stan::Pulapka, f32::MAX);
+                }
             }
         } else if self.przeszkody.sus <= 0.0 && !self.w_locie && matches!(self.stan, Stan::Laser | Stan::Zabawa | Stan::TrzymaKursor { .. } | Stan::Toczy { .. }) {
             let v = ((self.x - przed.0) / dt.max(0.001), (self.y - przed.1) / dt.max(0.001));
@@ -335,16 +339,25 @@ impl Silnik {
     /// Po głaskaniu albo jedzeniu dalej siedzi w kółku.
     pub(super) fn wroc_do_pulapki(&mut self) -> bool {
         let Some(p) = &self.przeszkody.pulapka else { return false };
-        if p.k.co((self.x, self.y - 60.0 * self.s)) != WNETRZE {
+        // Kreska może przechodzić akurat przez ten punkt, dlatego wypuszcza go dopiero pełne sprawdzenie.
+        if p.k.co((self.x, self.y - 60.0 * self.s)) != WNETRZE && self.zamkniety().is_none() {
             self.przeszkody.pulapka = None;
             return false;
+        }
+        // Obudzony głaskaniem albo jedzeniem posiedzi, zanim znów przyśnie.
+        if let Some(p) = self.przeszkody.pulapka.as_mut().filter(|p| p.etap == 4) {
+            (p.etap, p.t, p.razem) = (3, 0.0, 0.0);
         }
         self.zacznij(Stan::Pulapka, f32::MAX);
         true
     }
+    /// Siedzi zamknięty w rysunku o takiej ramce.
+    pub(super) fn jedzie_z(&self, (a, b): (P, P)) -> bool {
+        self.w_pulapce() && self.x > a.0 && self.x < b.0 && self.y - 50.0 * self.s > a.1 && self.y - 50.0 * self.s < b.1
+    }
     /// Rysunek, w którym siedzi, ktoś przesuwa razem z nim.
-    pub(super) fn wez_ze_soba(&mut self, (a, b): (P, P), d: P) {
-        let w_srodku = self.x > a.0 && self.x < b.0 && self.y - 50.0 * self.s > a.1 && self.y - 50.0 * self.s < b.1;
+    pub(super) fn wez_ze_soba(&mut self, ramka: (P, P), d: P) {
+        let w_srodku = self.jedzie_z(ramka);
         if let Some(p) = self.przeszkody.pulapka.as_mut().filter(|_| w_srodku) {
             p.k.od = (p.k.od.0 + d.0, p.k.od.1 + d.1);
             (self.x, self.y) = (self.x + d.0, self.y + d.1);
@@ -359,13 +372,13 @@ impl Silnik {
         p.t += dt;
         p.razem += dt;
         p.od_prosby += dt;
-        let v = self.siedzi_w_pulapce(&mut p, c);
+        let v = self.siedzi_w_pulapce(&mut p, dt, c);
         if self.stan == Stan::Pulapka {
             self.przeszkody.pulapka = Some(p);
         }
         v
     }
-    fn siedzi_w_pulapce(&mut self, p: &mut Pulapka, c: &mut Cele) -> P {
+    fn siedzi_w_pulapce(&mut self, p: &mut Pulapka, dt: f32, c: &mut Cele) -> P {
         const STOI: P = (0.0, 0.0);
         let (t, s) = (p.t, self.s);
         let dalej = |p: &mut Pulapka, etap: u8| (p.etap, p.t) = (etap, 0.0);
@@ -435,10 +448,24 @@ impl Silnik {
                 }
                 STOI
             }
+            4 => {
+                (c.sen, c.smutek, c.zlosc) = (1.0, 0.0, 0.0);
+                if t > 1.0 && fastrand::f32() < dt * 0.7 {
+                    self.znak(Znak::Zet, OS + 68.0 * self.kier, 118.0);
+                }
+                // Budzi się tylko wtedy, gdy ktoś rusza myszą.
+                if t > 60.0 && self.kursor_stoi < 5.0 {
+                    p.razem = 0.0;
+                    dalej(p, if ciasno { 3 } else { 1 });
+                }
+                STOI
+            }
             // Siada i patrzy na właściciela wielkimi oczami.
             _ => {
-                if p.razem > DOSC_CZEKANIA && !self.malowanie.kartka && self.dymek.is_none() {
-                    self.wychodzi_gora(p);
+                // Sam nie wychodzi, tylko w końcu przysypia.
+                if p.razem > DOSC_CZEKANIA && !self.malowanie.w_reku && self.dymek.is_none() {
+                    p.razem = 0.0;
+                    dalej(p, 4);
                     return STOI;
                 }
                 if zly && t < 1.8 {
@@ -463,40 +490,24 @@ impl Silnik {
             }
         }
     }
-    /// Znudzony wspina się na kreskę i zeskakuje na zewnątrz.
-    fn wychodzi_gora(&mut self, p: &Pulapka) {
-        let (s, y) = (self.s, self.y - 45.0 * self.s);
-        let na_zewnatrz = |n: f32| {
-            let mut x = self.x;
-            while p.k.nr((x, y)).is_some() && p.k.co((x, y)) != WOLNE {
-                x += n * p.k.bok;
-            }
-            (x + n * 48.0 * s, self.y)
-        };
-        let miesci = |q: &P| odl(self.w_ekranie(*q), *q) < 2.0;
-        let mut strony = [na_zewnatrz(-1.0), na_zewnatrz(1.0)];
-        strony.sort_by(|a, b| (a.0 - self.x).abs().total_cmp(&(b.0 - self.x).abs()));
-        // Kółko od krawędzi do krawędzi: zostaje wyjście prosto w górę.
-        let gora = self.szczyt(self.x - 30.0 * s, self.x + 30.0 * s, None).unwrap_or((self.x, self.y));
-        let za = strony.into_iter().find(miesci).unwrap_or((self.x, gora.1 - 30.0 * s));
-        let szczyt = self.szczyt(self.x.min(za.0) - 8.0, self.x.max(za.0) + 8.0, None).unwrap_or(gora);
-        self.zacznij(Stan::Idzie { cel: self.w_ekranie(za), bieg: false, po: Po::Nic }, 20.0);
-        self.przeszkody.przeskok = Some(Przeskok { potem: Some("sam_wyszedl"), ..self.skok_przez(&[szczyt], za, false) });
+    /// Zasnął z nudów, więc nie trzeba go rysować tak często.
+    pub(super) fn drzemie_w_pulapce(&self) -> bool {
+        self.przeszkody.pulapka.as_ref().is_some_and(|p| p.etap == 4)
     }
 
     // ---------- Kreska na drodze ----------
-    /// Najwyższy punkt kresek w pasie od `a` do `b`; `id` ogranicza do jednego rysunku.
-    fn szczyt(&self, a: f32, b: f32, id: Option<u32>) -> Option<P> {
-        self.stojace().filter(|r| id.is_none_or(|i| r.id == i)).filter_map(|r| r.szczyt(a - r.x, b - r.x).map(|p| (p.0 + r.x, p.1 + r.y))).min_by(|a, b| a.1.total_cmp(&b.1))
+    #[cfg(test)]
+    pub(super) fn gdzie_skacze(&self) -> String {
+        self.przeszkody.przeskok.as_ref().map_or(String::new(), |p| format!("etap {} t{:.2} siada {} szczyt {} droga {:?}", p.etap, p.t, p.siada, p.szczyt, p.droga))
     }
     fn skok_przez(&self, wierzch: &[P], za: P, siada: bool) -> Przeskok {
-        let (mut droga, pierwszy) = (vec![(self.x, self.y)], wierzch[0]);
+        let (mut droga, pierwszy) = (vec![(self.x, self.y)], self.w_ekranie(wierzch[0]));
         // Na wysoką kreskę wspina się kilkoma susami, trzymając się jej.
         let n = ((self.y - pierwszy.1) / (170.0 * self.s)).floor().max(0.0) as i32;
         droga.extend((1..=n).map(|i| (pierwszy.0, lerp(self.y, pierwszy.1, i as f32 / (n + 1) as f32))));
         droga.extend(wierzch.iter().map(|p| self.w_ekranie(*p)));
         droga.push(self.w_ekranie(za));
-        Przeskok { szczyt: droga.len() - 2, droga, etap: 0, t: 0.0, siada, potem: None }
+        Przeskok { szczyt: droga.len() - 2, droga, etap: 0, t: 0.0, siada }
     }
     /// Pierwsze i ostatnie zetknięcie z rysunkiem, który stoi na drodze do celu.
     fn na_drodze(&self, cel: P, po: Po) -> Option<(f32, f32, &Rysunek)> {
@@ -506,15 +517,15 @@ impl Silnik {
         }
         let (s, k) = (self.s, ((cel.0 - self.x) / d, (cel.1 - self.y) / d));
         let widzi = 8.0 * s + 0.13 * self.v.0.hypot(self.v.1);
-        // Do tego rysunku idzie, a z domku i z auta wychodzi przez drzwi.
-        let omija = |r: &Rysunek| {
-            let swoj = self.malowanie.rysunki.iter().any(|m| std::ptr::eq(m, r));
-            po == Po::Rysunek(r.id) && swoj || matches!(r.robi(), Some(Robi::Wchodzi | Robi::Jedzie | Robi::Chowa)) && self.w_srodku(r)
-        };
-        self.stojace().filter(|r| !omija(r)).filter_map(|r| {
+        self.stojace().filter(|r| !self.omija(r, po)).filter_map(|r| {
             let (a, b) = r.zamiata((self.x, self.y), k, d, POL * s, (WYS.0 * s, WYS.1 * s))?;
             (a <= widzi).then_some((a, b, r))
         }).min_by(|a, b| a.0.total_cmp(&b.0))
+    }
+    /// Do tego rysunku idzie, a z domku i z auta wychodzi przez drzwi.
+    fn omija(&self, r: &Rysunek, po: Po) -> bool {
+        let swoj = self.malowanie.rysunki.iter().any(|m| std::ptr::eq(m, r));
+        po == Po::Rysunek(r.id) && swoj || matches!(r.robi(), Some(Robi::Wchodzi | Robi::Jedzie | Robi::Chowa)) && self.w_srodku(r)
     }
     fn w_srodku(&self, r: &Rysunek) -> bool {
         (self.x - r.x).abs() < r.pol.0 && (self.y - 50.0 * self.s - r.y).abs() < r.pol.1
@@ -541,7 +552,8 @@ impl Silnik {
             {
                 // Zeskakuje z kreski po tej stronie, po której ma cel.
                 let na = if odl(zejscia[0], cel) < odl(zejscia[1], cel) { zejscia[0] } else { zejscia[1] };
-                self.przeszkody.przeskok = Some(Przeskok { droga: vec![tu, na], etap: 0, t: 0.0, szczyt: usize::MAX, siada: false, potem: None });
+                self.przeszkody.przeskok = Some(Przeskok { droga: vec![tu, na], etap: 0, t: 0.0, szczyt: usize::MAX, siada: false });
+                self.przeszkody.skoki = (0, tu);
             } else if self.w_locie && !self.w_pulapce() {
                 // Ptak przelatuje górą.
                 return false;
@@ -567,9 +579,26 @@ impl Silnik {
                     wierzch(p.0 - m, q.0 + m).into_iter().collect()
                 };
                 let gora = if gora.is_empty() { vec![p] } else { gora };
-                let za = gdzie(b + 12.0 * s);
+                let koniec = b + 12.0 * s;
+                // Kto skacze drugi raz z tego samego miejsca, trafił między kreski, które odsyłają go do siebie: dłuższy sus wynosi go stamtąd, ale nie przez następną kreskę.
+                let ile = if odl(self.przeszkody.skoki.1, (self.x, self.y)) < 110.0 * s {
+                    // Przez płotek skacze co kawałek, ale każdy skok zbliża go do celu, więc to nie kręcenie się w miejscu.
+                    self.przeszkody.skoki.0 + (odl(self.przeszkody.skoki.1, cel) < d + 30.0 * s) as u8
+                } else {
+                    0
+                };
+                let za = gdzie(koniec);
+                let najdalej = (d - koniec).clamp(0.0, 238.0 * s);
+                let wolne = self.stojace().filter_map(|r| r.zamiata(za, k, najdalej, POL * s, (WYS.0 * s, WYS.1 * s))).map(|p| p.0 - 16.0 * s).fold(najdalej, f32::min).max(0.0);
+                let za = if ile == 0 { za } else { gdzie(koniec + wolne) };
+                if ile >= 6 {
+                    // Nie ma jak przejść, więc odpuszcza, zamiast skakać w kółko.
+                    self.v = (0.0, 0.0);
+                    self.zacznij(Stan::Siedzi, los(4.0, 7.0));
+                    return true;
+                }
                 // Cel leży na kresce albo za nią kończy się ekran: zostaje na górze, chyba że coś ważnego musi się udać.
-                let (poza, zostaje) = (odl(self.w_ekranie(za), za) > 3.0, b + 12.0 * s > d);
+                let (poza, zostaje) = (odl(self.w_ekranie(za), za) > 3.0, koniec > d);
                 let spacer = po == Po::Nic;
                 if poza && spacer && self.para {
                     self.v = (0.0, 0.0);
@@ -578,7 +607,9 @@ impl Silnik {
                 }
                 let za = if !spacer && (poza || zostaje) { cel } else if poza { (self.x, self.y) } else { za };
                 let siada = spacer && !self.para && (poza || zostaje || fastrand::f32() < 0.6);
-                self.przeszkody.przeskok = Some(self.skok_przez(&gora, za, siada));
+                let skok = self.skok_przez(&gora, za, siada);
+                self.przeszkody.skoki = (ile, (self.x, self.y));
+                self.przeszkody.przeskok = Some(skok);
             }
         }
         let Some(mut p) = self.przeszkody.przeskok.take() else { return false };
@@ -593,7 +624,7 @@ impl Silnik {
             (self.x, self.y) = a;
             self.uklad = Uklad { sy: 1.0 - 0.13 * u, sx: 1.0 + 0.1 * u, ..Default::default() };
         } else {
-            let dl = (0.26 + 0.0011 * odl(a, b) / self.s).min(0.6);
+            let dl = (0.26 + 0.0011 * odl(a, b) / self.s).min(1.1);
             if self.skok(a, b, p.t - postoj, dl) {
                 (p.etap, p.t) = (p.etap + 1, 0.0);
                 self.sluch.przy_okazji("skok");
@@ -611,8 +642,6 @@ impl Silnik {
         }
         if p.etap + 1 < p.droga.len() {
             self.przeszkody.przeskok = Some(p);
-        } else if let Some(co) = p.potem {
-            self.powiedz_o_rysunku(co);
         }
         true
     }
@@ -699,6 +728,76 @@ mod testy {
     }
     fn dotyka(z: &Silnik) -> bool {
         z.wolne_miejsce((z.x, z.y)).is_none()
+    }
+    /// Nad każdą kreską przelatuje górą, także gdy następna stoi tuż za poprzednią, i nie ląduje w zamkniętym kółku.
+    #[test]
+    fn nie_przelatuje_przez_nastepna_kreske() {
+        for odstep in [90.0, 130.0, 150.0, 200.0, 260.0, 400.0] {
+            let (mut z, mut sw) = nowy(500.0, 1000.0);
+            let xs = [800.0, 1050.0, 1050.0 + odstep];
+            for x in xs {
+                z.dodaj_rysunki(vec![(kreska(&[(x, 880.0), (x + 2.0, 1010.0)]), None)]);
+            }
+            z.malowanie.rysunki.iter_mut().for_each(|r| r.swoj = true);
+            z.zacznij(Stan::Idzie { cel: (1750.0, 1000.0), bieg: true, po: Po::Schowaj(0) }, 60.0);
+            for _ in 0..40 * 60 {
+                let przed = z.x;
+                przez(&mut z, &mut sw, 1.0 / 60.0, (100.0, 100.0));
+                // Wspina się po samej kresce, więc wolno mu być na niej nisko, o ile prowadzi go tam droga.
+                let po_niej = |x: f32| z.przeszkody.przeskok.as_ref().is_some_and(|p| p.droga.iter().any(|q| (q.0 - x).abs() < 6.0));
+                assert!(xs.iter().all(|x| !(przed < *x && z.x >= *x) || z.y < 895.0 || po_niej(*x)), "odstęp {odstep}: przez kreskę na {:?}", (z.x, z.y));
+                if !matches!(z.stan, Stan::Idzie { .. }) {
+                    break;
+                }
+            }
+            assert!(z.x > 1700.0, "odstęp {odstep}: został na {}", z.x);
+        }
+        for srodek in (1150..1400).step_by(25).map(|x| x as f32) {
+            let (mut z, mut sw) = nowy(500.0, 1000.0);
+            for x in [800.0, 1000.0] {
+                z.dodaj_rysunki(vec![(kreska(&[(x, 900.0), (x + 2.0, 1010.0)]), None)]);
+            }
+            z.dodaj_rysunki(vec![(kolko((srodek, 960.0), 110.0, 0.0), None)]);
+            z.malowanie.rysunki.iter_mut().for_each(|r| r.swoj = true);
+            z.zacznij(Stan::Idzie { cel: (1750.0, 1000.0), bieg: true, po: Po::Schowaj(0) }, 60.0);
+            for _ in 0..40 * 60 {
+                przez(&mut z, &mut sw, 1.0 / 60.0, (100.0, 100.0));
+                assert!(z.przeszkody.przeskok.is_some() || odl((z.x, z.y - 40.0), (srodek, 960.0)) > 70.0, "wylądował w kółku na {srodek}: {:?}", (z.x, z.y));
+            }
+        }
+    }
+    /// Gęsty płotek przeskakuje do końca, zamiast zrezygnować w połowie.
+    #[test]
+    fn przechodzi_przez_gesty_plotek() {
+        for (ile, co) in [(8, 30.0), (8, 45.0), (12, 45.0), (12, 60.0), (4, 90.0)] {
+            let (mut z, mut sw) = nowy(500.0, 1000.0);
+            for i in 0..ile {
+                let x = 800.0 + co * i as f32;
+                z.dodaj_rysunki(vec![(kreska(&[(x, 900.0), (x + 2.0, 1010.0)]), None)]);
+            }
+            z.malowanie.rysunki.iter_mut().for_each(|r| r.swoj = true);
+            z.zacznij(Stan::Idzie { cel: (1800.0, 1000.0), bieg: true, po: Po::Schowaj(0) }, 60.0);
+            let mut t = 0;
+            while matches!(z.stan, Stan::Idzie { .. }) && t < 40 * 60 {
+                przez(&mut z, &mut sw, 1.0 / 60.0, (100.0, 100.0));
+                t += 1;
+            }
+            assert!(z.x > 1750.0, "{ile} kresek co {co}: stanął na {} po {} s", z.x, t / 60);
+        }
+    }
+    /// Kreska wystająca ponad ekran nie wyciąga go za jego górną krawędź.
+    #[test]
+    fn nie_wspina_sie_ponad_ekran() {
+        let (mut z, mut sw) = nowy(700.0, 400.0);
+        z.dodaj_rysunki(vec![(kreska(&[(900.0, -300.0), (902.0, 450.0)]), None)]);
+        z.malowanie.rysunki.iter_mut().for_each(|r| r.swoj = true);
+        z.zacznij(Stan::Idzie { cel: (1300.0, 400.0), bieg: true, po: Po::Schowaj(0) }, 60.0);
+        let mut najwyzej = z.y;
+        for _ in 0..20 * 60 {
+            przez(&mut z, &mut sw, 1.0 / 60.0, (100.0, 100.0));
+            najwyzej = najwyzej.min(z.y);
+        }
+        assert!(najwyzej > -40.0 && z.x > 950.0, "najwyżej {najwyzej}, stoi {:?}", (z.x, z.y));
     }
     /// Półka na wysokości głowy: ani w spacerze, ani na postoju kreska nie przechodzi mu przez głowę.
     #[test]
@@ -864,7 +963,7 @@ mod testy {
             kiedy.push(t);
         }
         assert!(kiedy[0] < 25.0 && kiedy[0] < kiedy[1] && kiedy[1] < kiedy[2] && kiedy[2] < DOSC_CZEKANIA, "{kiedy:?}");
-        // Złośnik wychodzi górą także z dużego kółka, a udobruchany nie robi się smutny.
+        // Udobruchany złośnik nie robi się smutny.
         let (mut z, mut sw) = nowy(900.0, 700.0);
         z.ust.gatunek = "pies".into();
         z.g = gatunki::znajdz("pies").unwrap();
@@ -877,13 +976,6 @@ mod testy {
             przez(&mut z, &mut sw, 1.0 / 60.0, (100.0, 100.0));
             assert!(z.poza.smutek < 0.8, "smutek {}", z.poza.smutek);
         }
-        z.zdenerwuj();
-        let mut t = 40.0;
-        while z.w_pulapce() {
-            przez(&mut z, &mut sw, 0.25, (100.0, 100.0));
-            t += 0.25;
-            assert!(t < 130.0, "nie wychodzi");
-        }
         // Bez humorów po staremu.
         let (mut z, mut sw) = nowy(900.0, 700.0);
         z.ust.emocje = false;
@@ -892,18 +984,57 @@ mod testy {
         assert!(z.przeszkody.pulapka.as_ref().is_some_and(|p| !p.dosc) && !z.zly());
     }
     #[test]
-    fn sam_wychodzi_gora_i_nie_wraca_do_pulapki() {
-        let (mut z, mut sw) = nowy(900.0, 1030.0);
-        // Łuk do dołu ekranu też zamyka.
-        dodaj(&mut z, kreska(&[(740.0, 1038.0), (750.0, 820.0), (900.0, 760.0), (1050.0, 820.0), (1060.0, 1038.0)]));
-        assert!(z.w_pulapce());
-        for _ in 0..130 * 60 {
-            przez(&mut z, &mut sw, 1.0 / 60.0, (100.0, 100.0));
-            if !z.w_pulapce() && z.przeszkody.przeskok.is_none() {
-                break;
+    fn rysunek_z_nim_w_srodku_nie_wywozi_go_za_ekran() {
+        for cel in [(5000.0, 640.0), (900.0, 3000.0), (900.0, -900.0), (-900.0, 640.0)] {
+            let (mut z, mut sw) = nowy(900.0, 700.0);
+            z.ekrany.truncate(1);
+            dodaj(&mut z, kolko((900.0, 640.0), 190.0, 0.05));
+            let (id, od) = (z.malowanie.rysunki[0].id, (z.malowanie.rysunki[0].x, z.malowanie.rysunki[0].y));
+            for i in 1..=20 {
+                let k = i as f32 / 20.0;
+                z.przesun_rysunek(id, (lerp(od.0, cel.0, k), lerp(od.1, cel.1, k)));
+                z.krok(&Wejscie { ekrany: z.ekrany.clone(), ..wejscie((100.0, 100.0), true) }, &mut sw);
             }
+            z.kreski_zmienione();
+            assert!(odl(z.w_ekranie((z.x, z.y)), (z.x, z.y)) < 6.0 && z.w_pulapce(), "{cel:?}: {:?} {:?}", z.stan, (z.x, z.y));
         }
-        assert!(!z.w_pulapce() && (z.x < 750.0 || z.x > 1050.0 || z.y < 860.0), "{:?} {:?}", z.stan, (z.x, z.y));
+    }
+    #[test]
+    fn nie_wchodzi_do_rysunku_za_ekranem() {
+        for (x, wchodzi) in [(900.0, true), (2050.0, false)] {
+            let (mut z, _) = nowy(700.0, 800.0);
+            z.dodaj_rysunki(vec![(kreska(&[(750.0, 560.0), (900.0, 440.0), (1050.0, 560.0), (1050.0, 780.0), (750.0, 780.0), (750.0, 560.0)]), Some(0))]);
+            let (id, y) = (z.malowanie.rysunki[0].id, z.malowanie.rysunki[0].y);
+            z.przesun_rysunek(id, (x, y));
+            z.przy_rysunku(id);
+            assert_eq!(z.stan == Stan::Rysunek, wchodzi, "{x}: {:?}", z.stan);
+        }
+    }
+    #[test]
+    fn sam_nie_wychodzi_tylko_przysypia() {
+        for (nr, gatunek) in ["pies", "papuga", "kot", "zaba"].iter().enumerate() {
+            fastrand::seed(nr as u64);
+            let (mut z, mut sw) = nowy(900.0, 1030.0);
+            z.ust.gatunek = gatunek.to_string();
+            z.g = gatunki::znajdz(gatunek).unwrap();
+            // Łuk do dołu ekranu też zamyka.
+            dodaj(&mut z, kreska(&[(740.0, 1038.0), (750.0, 820.0), (900.0, 760.0), (1050.0, 820.0), (1060.0, 1038.0)]));
+            assert!(z.w_pulapce());
+            let mut drzemal = 0;
+            for i in 0..600 * 20 {
+                // Myszka wędruje, czasem zatrzymuje się obok kółka, a co dwie minuty ktoś go głaszcze albo karmi.
+                let k = if i / 200 % 3 == 0 { (1200.0, 900.0) } else { (900.0 + 700.0 * (i as f32 * 0.01).sin(), 500.0) };
+                match i % 2400 {
+                    1000 => z.glaszcze(70.0),
+                    2200 => z.daj(z.g.jedzenie[0], None),
+                    _ => {}
+                }
+                przez(&mut z, &mut sw, 1.0 / 20.0, k);
+                drzemal += z.drzemie_w_pulapce() as u32;
+                assert!(z.w_pulapce() && z.x > 730.0 && z.x < 1070.0 && z.y > 780.0, "{gatunek}, po {} s: {:?} {:?}", i / 20, z.stan, (z.x, z.y));
+            }
+            assert!(drzemal > 200, "{gatunek} {drzemal}");
+        }
     }
     #[test]
     fn male_kolko_domek_i_kreska_przez_ekran_to_nie_pulapka() {
@@ -1130,7 +1261,9 @@ mod testy {
                     z.kreski_zmienione();
                 }
                 przez(&mut z, &mut sw, 1.0 / 60.0, (100.0, 100.0));
-                assert!(z.x > -2000.0 && z.x < 1990.0 && z.y > -400.0 && z.y < 1200.0, "ziarno {ziarno}: uciekł na {:?} w {:?}", (z.x, z.y), z.stan);
+                // W chowanego siedzi za krawędzią ekranu, a przez jedną klatkę 400 jednostek w głąb.
+                let za = if z.stan == Stan::Zabawa { 400.0 * z.s } else { 80.0 };
+                assert!(z.x > -1920.0 - za && z.x < 1920.0 + za && z.y > -400.0 && z.y < 1120.0 + za, "ziarno {ziarno}: uciekł na {:?} w {:?}", (z.x, z.y), z.stan);
                 trwa = if z.stan == stan { trwa + 1.0 / 60.0 } else { 0.0 };
                 stan = z.stan;
                 assert!(trwa < 200.0, "ziarno {ziarno}: utknął w {stan:?}");

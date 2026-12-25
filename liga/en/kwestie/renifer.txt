@@ -1,0 +1,46 @@
+[klient]
+Captain speaking. League on radar, buckle up!
+Today we're flying to League. Flight time: one match. Or five.
+Preflight check: hooves, bell, your mug. All working!
+[ladowanie]
+Taxiing to the corner of the screen. I'll broadcast from there as control tower.
+A short stop on the tarmac. Ground crew is de-icing my antlers.
+[kibic]
+Popcorn is like snow, only warm. Weird. I'll have more.
+The flight is proceeding calmly. Popcorn is served on board.
+Great view from the control tower. Best view is of you.
+I'm clicking my legs to your mouse. Hear the duet?
+[zabojstwo]
+Direct hit! The whole crew is stamping hooves!
+Jingle! One just vanished from radar!
+A textbook maneuver. Entering it in the flight log.
+My nose lit up with pride! See it? You see it!
+[seria]
+Jingle, jingle, jingle! The radar's emptying, the sky is ours!
+The captain left his seat! So did the autopilot! Who's flying?!
+[smierc]
+Tower here, I see you. You're cleared to take off again.
+A stopover. We refuel and up we go!
+Slight turbulence. The captain is calm.
+I'll light my nose so you can see the way back.
+The blizzard will pass. Up north it always does.
+[wygrana]
+Victory on board! A round of applause for the pilot. That's you!
+We won! I declare a holiday. The calendar is not my concern.
+A win! I'm reporting it to Lapland, let them jingle too!
+[przegrana]
+Emergency landing. Everyone's fine, the hay too. So, a success.
+It was all headwind today. We ride home slowly, under a blanket.
+A lost match doesn't get you on the naughty list. I checked.
+[przedmiot]
+As {postac}, I'd load “{przedmiot}” on board. Weight within limits.
+{postac} is flying with me? Then I'm packing “{przedmiot}” in the sleigh.
+A letter to Santa, signed: {postac}. “{przedmiot},” please.
+[zakup]
+Jingle! “{przedmiot}” is in the sleigh! A dream cargo.
+“{przedmiot}”! What a present, and without even writing to Santa!
+Tower here: “{przedmiot}” received. My nose glows in approval.
+[zmiana]
+Course correction! We have “{przedmiot},” next stop: “{cel}.”
+“{przedmiot}”? Lovely maneuver! The tower is already locating “{cel}.”
+New flight plan: “{przedmiot}” behind us, “{cel}” ahead. Jingle!

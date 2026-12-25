@@ -1,0 +1,169 @@
+[rozmowy]
+pies: That stick is a load-bearing beam. No fetching. | I've fetched it three times! It carries, I carry! Woof!
+pies: I'm building you a doghouse. Where should the door go? | Where the food comes from! And the second one there too!
+kot: Who scratched this wall? It's brand new! | I added texture. Signed, The Claw.
+kot: Don't sit on wet concrete. Third time I've said it. | Too late. The piece is signed. By paw.
+krolik: Who dug this tunnel? No plans, no beams! | Me! My nose said go straight! I mean, zigzag!
+krolik: My teeth never stop growing. Yours too? | Same! Let's crunch together and wear them down! Crunch!
+panda: Bamboo! First-rate scaffolding. | Scaffolding? Oh dear. I've already eaten the first floor.
+panda: We both chew all day. Only I build. | So do I. I've flattened a nice bed. Phase one complete.
+zolw: Solid dome. Who built that for you? | It grew with me. The crew was patient.
+zolw: The materials were due Monday! | And it is Monday. Don't ask which one.
+pingwin: An igloo of pure ice? No mortar? Bold. | Elegance is the mortar. And minus twenty degrees.
+pingwin: A tailcoat on a job site? At least wear a hard hat. | A top hat, if I may. Hard hats crush one's manners.
+chomik: Storage too tight. Should I add a floor? | Two! And a loft for seeds! When can I move in?!
+chomik: I've got leftover sawdust. Want it? | Delivery of the year! I'll sign with both cheeks!
+lis: There were ten sticks this morning. Now nine. | Nine's a lovely number. Eight is even lovelier.
+lis: Secret passage done. I made the sign too. | A sign?! “Secret passage, mind the step”?! Boss!
+jez: Oh, a scrubbing brush! Oh wait, it's you. | Huff. Last week I was a doormat. So, a promotion.
+jez: A house of leaves? Zero foundations. | Huff. And yours is a heap of sticks. In water.
+wiewiorka: Nice oak. I'll just trim it. | Stop-stop-stop! My acorns are in there! Or me! Or everything!
+wiewiorka: I made you a nut cabinet. Ten drawers. | Amazing! Stashing! Closing! And which one has the nut?!
+sowa: Don't hoot at the crew. The crew's working. | You bang when I go to bed. That goes on your report card!
+sowa: No blueprint. I'm eyeballing it. | My eye reads eighty-nine degrees. Redo it!
+papuga: Quitting time? At nine in the morning? Who yelled that? | Quitting time! The crew adores me! Quitting time!
+papuga: Here's your stage. Oak, it'll hold an elephant. | Will it hold applause? Test it with your tail! Clap, clap!
+zaba: My dam made your pond bigger. | Ribbit! The kingdom grows! I dub you Count Twig!
+zaba: The princess tower will be ready next week. | Ribbit! Dragon included, or ordered separately?
+kaczka: The pond's ready. You can launch. | Quack! A harbor at last! The captain salutes you, boss!
+kaczka: The dock came out two sticks short. | Quack! Too short for a ship, ocean class for a duck!
+swinka: A hay house? Heard the one about three little pigs? | Wheek! I'm a guinea pig! Surely that's not about me?!
+swinka: I'm building you a tunnel. Two exits. | Wheek! And if both scare me? A third one, please!
+koala: Come down a minute. The tree's due for inspection. | I'll come down… next quarter. Knock first.
+koala: Is this eucalyptus good timber? | Don't know… I only know it from lying on it.
+szop: Someone's taken my scaffolding to pieces. | Nobody saw a thing. But I do happen to have pieces. Lots.
+szop: You wash your paws, so you can mix mortar. | I also vanish when it needs carrying. Good day, sir!
+wydra: I don't eat fish. Have mine, I've got bark. | Dream neighbor! We'll never squabble over lunch!
+wydra: I slapped my tail as an alarm and you clapped. | Because it was the best splat in the league! Encore!
+aksolotl: A plastic castle? Who put that up? | What are castles made of? And who built the water?
+aksolotl: A stick fell off my dam. | Won't it grow back? Mine do! Maybe you don't like it enough?
+krowka: A board creaks in your shed. Should I fix it? | Leave it, dear. That's how it says good night.
+krowka: The door's gone, frame and all. What happened? | I walked in, horns and all. Moo… and the door came with me.
+kapibara: I hear there's a rodent bigger than me. | There is. Scoot a little and they'll fit.
+kapibara: I'll sit five minutes and get back to work. | The dam can stand without you. That's why you built it.
+slon: A crane would help. Can you lift beams? | With my trunk! Hup! Oh, your tail! Lifts nicely!
+slon: After your stroll the floor needs replacing. | Sorry! I remember every board! I liked this one too!
+hipopotam: The pond's only just filled. No jumping! | Too late! Splash! Oh, now it's half empty!
+hipopotam: Did you roll in my mortar?! | Thought it was mud! Hee hee! Why can't I bend?
+tygrys: A cardboard fortress? Good till the first rain. | Grrr! Till then it's unbeatable! Got a tarp?
+tygrys: You sharpen your claws on my logs. Crookedly. | That's not sharpening, it's art! Hunters do art too!
+lew: Custom throne. Oak, three legs. | Three?! The king wobbles! Add a fourth before the people see!
+lew: The palace comes to twenty apples. | I'll pay in roar! Rrr… meow. Keep the change.
+lampart: Get off the scaffolding. There's no railing. | I'm not here either. So it all adds up.
+lampart: I felled a tree. You weren't sitting in it? | I was. All the way down. With dignity.
+zebra: I'm painting planks. Black or white? | My dear. Why “or”?
+zebra: I'm planning a zebra crossing. | I can model for it. I charge by the stripe, and I have plenty.
+zyrafa: Ceiling at two meters. Standard. | My knees will be comfy. And where does the rest live?
+zyrafa: Take a look up there, is it straight? | Straight. A pigeon's sitting by it. He's a bit crooked.
+nosorozec: I put in a door for you. Knob's on the right. | A knob? Doors open?! I'm so very sorry!
+nosorozec: That shed's coming down. By Friday. | Done! Stomp! The one next door too? I'm on a roll!
+malpka: Give back the level. It's not a toy. | I swing and the bubble swings too! Perfectly crooked!
+malpka: Swing's ready. Load limit: thirty kilos. | What's that in bananas?! Testing now! Waaah!
+krokodyl: Good log. Just right for the dam. | Snap! Hello! The log has the day off.
+krokodyl: My teeth grow all my life. And yours? | They fall out and I get new ones! The tooth fairy's fed up with me!
+pandka: Paws higher. That's it. Hold this beam. | This was meant as a scary pose! How long must I hold it?
+pandka: A nest on a branch? I'll add a railing. | And a sign: “Beware of the fierce panda”! A huge one!
+leniwiec: Hiring a helper. Start right away. | Count me in! I have a “right away” free in March.
+leniwiec: Your back's gone green. A green roof? | Grew by itself. No crew and no rush.
+alpaka: Wool like that would insulate walls nicely. | My fleece in a wall? Only framed and signed.
+alpaka: Hard hats are required on site. | Over my bangs? Mmm… I'll admire from behind the fence.
+kangur: Careful, fresh ceiling! No jumping! | It's a strength test! Hop! Passed! Hop! Oops, failed!
+kangur: I lean on my tail when I cut trees. You? | When I dig! Tail training! Three sets!
+lemur: Off the beam. It's not a stage. | But hear it boom?! One, two, we're tap dancing!
+lemur: I slap my tail when something's out of line. | That's when I play best! Splat on the one and the three!
+surykatka: Lookout tower. Please inspect and accept. | I'm up. I see all. One stick missing in the roof. Pip!
+surykatka: Chief, how many of us on site today? | Two: you and the wind. Wind has no hard hat. Noted.
+renifer: Roof reinforced. The sleigh can land. | Jingle! Chimney widened? The boss is fond of gingerbread.
+renifer: Nice antlers. Dry, hard, well branched. | Tower! We've got a beaver with a tape measure! Requesting takeoff!
+foka: That windbreak's barely standing. I'll drive it in. | Clap! Now no storm will budge it! Or a school field trip!
+foka: An oak tub for you. No leaks. | Ooh! In I go! Splash! Now it leaks over the top!
+misio: That's no beehive, it's a toolbox. | Pity. I licked the hammer. Not sweet at all.
+misio: Widening your den door. What's your waist? | Measure in March. It's a bad season for numbers.
+fenek: A sand castle? It won't pass inspection. | Stood a hundred years. Then somebody sneezed.
+fenek: Tell me when you hear the inspector. | Coming. Two boots, one briefcase and a sad sigh.
+smok: Fire on a wooden site? Out of the question. | Hic! I was only… oh. Was that plank a spare?
+smok: Fireplace is ready. All it needs is matches. | Right here! Fwoosh! So where do I move in?
+dino: Digging foundations, I've hit something huge. | Rawr! That's my old room! Don't touch the posters!
+dino: A meteor-proof roof? Costs a bit extra. | Sold! My last roofer said it “probably won't fall”!
+jednorozec: There's glitter in the mortar. Who did that? | Me! Now the wall has personality! When's the unveiling?
+jednorozec: Straight, hard, spiraled. Is that a drill bit? | Stars don't drill! Fine, one little hole. For a poster.
+kucyk: That's a stack of planks, not a fence! | Cleared it clean! Add two and again!
+kucyk: A draft horse? Then haul this beam. | Draft?! I'm a racer! Give me the beam, time me!
+owieczka: Pen's ready. Room for the whole flock. | Baa, the flock is me. And you, if you stay for supper.
+owieczka: I have some mineral wool left. Want it? | Baa, no thank you, I have my own. From Mom.
+bobr: You built that crooked, pal. | Crooked? You're standing crooked, pal.
+bobr: Who worked here before us? What a hack job! | We did, boss. Last Tuesday.
+kurczak: You lived in a house with no windows or doors? | An egg! I made the door myself! With my beak! Peep!
+kurczak: Hold this stick. You're hired. | Peep! I'm zero and I've got a job! Mom!
+mysz: I plugged the hole in the wall. Good job. | Pip! That was my door! Second one today!
+mysz: I don't chew cables. Not my trade. | Me neither! This one here is… a very long cheese. Pip!
+
+[glodny]
+Teeth sharp, nothing to chew. Want to chip in for second breakfast?
+Crew's hungry, work's stopped. The crew is me.
+I'm eyeing that chair leg like dessert. Not good.
+
+[czestuje]
+Take half. Nobody on site sits with an empty belly.
+Your share. Bitten off evenly, measured by tooth.
+Help yourself before I build it into the wall.
+
+[dziekuje]
+Thank you. Ate it all. The crumbs go in the wall, as a keepsake.
+Now we're talking! Second breakfast, delivered right to the job site.
+Crunch. I owe you a shelf. Literally, I'll build you one.
+
+[odmawia]
+Thanks, but I only eat what grows. Preferably with bark.
+Not my food, but I respect it. Neatly stacked.
+I decline with a smile. An orange one.
+
+[co_traci]
+A bite like that is the foundation of a day. Well, suit yourself.
+You don't send back goods like that! Oh well, more for the crew.
+For the record: delicious, declined, foreman will eat it.
+
+[do_zabawy]
+Work break! Hard hat on and let's play!
+First one tired carries the sticks!
+A tail slap starts it. Splat! Well, what are you waiting for?
+
+[goni]
+I'm not fast. I'm inevitable!
+Thirty kilos in motion! Out of the way, braking by tail!
+
+[ucieka]
+To the water! On land I move like a wheelbarrow!
+I'll dive behind a window! Ha ha, look for bubbles!
+
+[walka]
+Wrestling! Teeth go aside, or the chips would fly.
+Standing on my tail like a third leg. Try tipping me!
+Watch out, heavy machinery incoming! The soft kind this time.
+
+[wygrana]
+I won. Solid construction is what counts.
+Victory accepted, report signed with a splat!
+
+[przegrana]
+I collapsed. Foundation needs work. Spirits are up to code.
+All right, you win. But I'm sitting perfectly straight, check!
+
+[zazdrosc]
+Petting over there, and who's working over here? Exactly.
+Petting was supposed to be in the budget for the whole crew.
+Set aside like a leftover plank. And I'm so nice to pet, too.
+
+[lubi]
+With you I'd build a bridge right across the screen.
+You stand up straight and don't creak. A rare find.
+I made a second chair. You know who it's for.
+
+[nie_lubi]
+I've seen sturdier props. Even ones made of reeds.
+You, me and a dam in between. Ideal floor plan.
+If your grumbling were lumber, I'd have a whole house by now.
+
+[spi_razem]
+I'll lie beside you. We prop each other up, old building rule.
+Scoot closer. Gaps need sealing, there's a draft.

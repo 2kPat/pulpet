@@ -1,0 +1,169 @@
+[rozmowy]
+pies: You've been circling me for an hour. What do you seek? | You! Found you! I'll keep looking, it's so much fun!
+pies: You gave me a ball. I'll throw it back on Sunday. | I'll wait! Is it Sunday yet? How about now? Now?
+kot: We both watch the cursor. I see the passing of time. | I see something that insulted me.
+kot: You sleep on my shell. Am I still a tortoise? | You're a cold one. Do better.
+krolik: You know the one about the hare and the tortoise? I won. | Yes, a hare! A rabbit wouldn't nap. Hop, rematch?
+krolik: Race you to the snowman. He'll wait, so will I. | Been there, back! Been there, back! Have you started?
+zolw: We agreed to meet in spring. | I remember. Which one?
+zolw: It has been a hundred years. | Has it? I haven't finished saying goodbye yet.
+panda: Black and white. The truth lies somewhere between. | My tummy's in between. I fully agree.
+panda: No point running. The world is round anyway. | Like me! Roll, roll… Oh, it's you again.
+pingwin: You wear a tailcoat, I wear a house. Who dressed better? | You, sir. In case of rain I'd need an umbrella.
+pingwin: You gave me a pebble. Day three of pondering it. | It was a present, dear sir. Not a riddle.
+chomik: You run in a wheel and return to yourself. A wise road. | Wise? Record-breaking! That's nine kilometers to myself!
+chomik: Your cheeks are full. But are you full within? | Mmpf! I've got one more drawer in there.
+lis: Truth can't be hidden forever. | What truth? It was lying here when I arrived.
+lis: You steal socks. It doesn't hurt me, I go barefoot. | Which is why doing business with you is so dull.
+jez: You have spikes, I have a shell. Why these walls? | So nobody asks questions like that.
+jez: Together we'd make a castle. Me the walls, you the turrets. | Huff. A locked castle. Good night.
+wiewiorka: Stop. Listen to the silence. | I listened! Nice! What next? Hello? What next?
+wiewiorka: Before I finish this sentence you'll have run all round… | Done! Twice! Not finished yet?! That's three!
+sowa: I know that I know nothing. | Then kindly sit in the front row. We start from scratch.
+sowa: My thoughts ripen for years. | I checked my notes. Same one for a century: “lettuce.”
+papuga: Speech is silver, silence is golden. | Golden! Golden! Golden! Am I rich yet?
+papuga: Say something of your own. Don't repeat. | Fine. Something of your own! Don't repeat! Applause?
+zaba: How many croaks fit into eternity? | Ribbit. That many. The rest of eternity is applause.
+zaba: You have a leaf, I have a shell. Let's drift with no goal. | The court always has a goal. Today it's the next leaf.
+kaczka: We float side by side. That is already a voyage. | That's only the harbor, sailor! Anchors up!
+kaczka: I went under. Your feet paddle very fast down there. | Shh! On deck a captain must look calm!
+swinka: A shell shields me from the world. What shields you? | Wheek! A squeal, a tunnel and very fast legs!
+swinka: Sit behind me when you're afraid. I won't run off. | Whee… Next to you even my fear walks slower.
+koala: Those who don't hurry go farther. | And those who sleep… are already there.
+koala: We kept a beautiful silence this afternoon. | We were silent? I… was asleep. But I slept beautifully.
+szop: You're peeking under my shell. What for? | Closets. If it's a house, it has closets.
+szop: A dandelion leaf lay here. I was meditating on it. | Too long. The leaf has found a new owner.
+wydra: Water teaches calm. | Seriously? It taught me flips! Watch! Splash!
+wydra: Your pebble is older than the two of us. | I know! And it still flies great! Catch!
+aksolotl: You never grow up. I forgot what it's like to be small. | Come, I'll remind you! First we blow bubbles!
+aksolotl: What lies on the other side of the glass? | You! And from your side it's me! So who's inside?
+krowka: You chew your grass twice. Your thoughts as well? | Moo, sure. They're sweeter the second time.
+krowka: One dandelion left, two of us. A dilemma. | You take the leaves, I'll take the flower. Dilemma over.
+kapibara: We sit and nothing happens. Have you noticed? | I have. Let's not spoil it.
+kapibara: The snow falls slowly. At last someone gets me. | It makes even more sense from a hot bath.
+slon: Slow step, thick skin, good memory. Family? | I'll remember that we are! You're my smallest uncle!
+slon: Do you remember what I told you a year ago? | I do! “Good morning.” You finished on Wednesday!
+hipopotam: My puddle was quiet. Then you came. | Splosh! Now it has waves! You're welcome!
+hipopotam: After your bath the puddle ceased to exist. | It exists! Just on the wall! And on you!
+tygrys: You leap before you think. | And you think before… Hello? Are you asleep? Or giving up?
+tygrys: Your box stood empty. I moved in on Tuesday. | That was you snoring?! I slept with a lamp on for three nights!
+lew: Your great-grandfather started with a quiet roar too. | Really?! And tell me… did his come out “meow” too?
+lew: Crowns fall off. Shells stay. | Then I'll glue my crown to my mane! Got glue, wise one?
+lampart: I see you on that branch. Since spring. | Unmasked by a tortoise. Let's leave that off the record.
+lampart: You seek a shadow, and there's one right beneath you. | I checked. Taken. You're sitting in it.
+zebra: Is a stripe black, or a break in the white? | A serious question at last! Sit, I've got all night!
+zebra: I'm just using your crosswalk. Please wait. | I've been standing here since Tuesday. A whole bus is honking at me.
+zyrafa: I have eight neck vertebrae, you have only seven. | Eight?! Where on earth do you keep them, dear?
+zyrafa: From above you see farther, from below you see finer. | Then you read me the flowers, and I'll read you the clouds.
+nosorozec: You rush. But do you know where to? | No! That's why I rush, to see it up close!
+nosorozec: That's the third time you've tripped on me. | That was you? I thought it was a new rock every time!
+malpka: You've been copying how I stand all morning. | Ooh, it's the hardest role of my life! How much longer?
+malpka: Why is there a banana on my shell? | 'Cause the table finally came to me! Hold still!
+krokodyl: Our ancestors knew dinosaurs. | Mine advised: “smile and they'll go away.” And they did!
+krokodyl: You lie like a log. I lie like a stone. | And duckie floats like a duckie. Lovely view we make!
+pandka: You raise your paws. Surrendering to fate? | I'm threatening fate! See? It's backing off!
+pandka: This pine cone will be a tree someday. Let's wait. | Okay. I'll hold it, you wake me.
+leniwiec: Greetings, friend. You didn't hurry. | Thank you. I was afraid I'd be early.
+leniwiec: A race? | Gladly. Last one wins.
+alpaka: Beauty fades. A shell remains. | Mmm, pity. I'd prefer it the other way around.
+alpaka: I've been looking at you for a whole hour. | Only an hour? Let me fix my bangs and we'll start over.
+kangur: You leap, yet the earth calls you back. | It calls, I come! Hop! Then it misses me again! Hop!
+kangur: One step of mine is a hundred of your hops. | Perfect duo! You run the stopwatch, I do the reps!
+lemur: You sit facing the sun. Like a sage. | Charging up! Tonight this sage shakes a tail to the drums!
+lemur: I started dancing yesterday. I'll finish tomorrow. | World's longest remix! DJ Tortoise to the stage!
+surykatka: You stand at attention, watching me. Waiting for something? | For you to move! My report has a blank box!
+surykatka: You guard everyone. Who guards you? | Peep… No one's ever asked. Sit beside me a while?
+renifer: I flew once in my life. Someone picked me up. | That counts! A stamp in your logbook, captain!
+renifer: I set off for the holidays in September. Will I make it? | Jingle! Hop on the sleigh, I'm flying your way anyway.
+foka: Waves go out and come back. Like everything. | Like my ball! Oh, here it comes! Clap, clap!
+foka: You clap because I blinked? | That was the best trick today! Bravo! Encore!
+misio: You sleep the winter through. I value that wisdom. | It's not wisdom, just a big supper. The rest just happens.
+misio: You ate my dandelion, then asked if you could. | I got the order wrong. But what a dandelion! Hug?
+fenek: Can one hear silence? | One can. Yours creaks a bit, somewhere under the shell.
+fenek: Your burrow has fifteen exits. Mine has one. | And you never forget which to use. I'm jealous.
+smok: Fire goes out. Stone endures. | Hic! Look, fire too… No, not anymore. You were right.
+smok: Your treasure is buttons. Mine is time. | Time? Hic! Is it shiny?
+dino: My family remembers dinosaurs. You were nice. | Rawr… It's nice that someone remembers. Stay a while.
+dino: Nothing has changed in millions of years. | Nothing?! What about the wheel! And lettuce! And popcorn!
+jednorozec: You don't exist, and yet we're talking. | Philosophy stunned, audience thrilled. Glitter?
+jednorozec: All things pass. Your glitter too. | Glitter? Never, darling. Have a peek under your shell.
+kucyk: You chase gold. Mine grows in the meadow. Dandelions. | Gold in a meadow?! What place do I have to finish?!
+kucyk: The philosopher Zeno says you'll never catch me. | Oh yeah? Then Zeno can line up at the start too!
+owieczka: Your bell chimes softly. I hear a question in it. | Baa… may I walk with you? Your pace is just right.
+owieczka: A flock is merrier, a shell is quieter. | Then I'll be your flock. A very quiet one.
+bobr: You stopped a river. A philosopher would call it pride. | And the client called it a pond with a deck.
+bobr: My house built itself. | Itself?! Was it inspected? Ventilation? Well, well…
+kurczak: Which came first, the chicken or the egg? | Peep! The egg! I was inside, I know!
+kurczak: You're zero years old and I'm a hundred. | Peep! Take my zero! Put it on the end and you're a thousand!
+mysz: My house has no doors or locks. | Zero security?! Pip! I'm setting up a password for you.
+mysz: You click very fast. Do you know why? | No, but I've got a shortcut: Ctrl, Alt, Cheese.
+
+[glodny]
+Hunger got here first. Odd. Usually everyone's waiting for me.
+An empty bowl speaks too. Mine says: lettuce.
+I got hungry on Monday. I'm just now reaching the bowl.
+
+[czestuje]
+I saved you a bite. When you share, the flavor lasts twice as long.
+Help yourself. Joy is like a cucumber: best in slices.
+Half is yours. No rush. The food isn't going anywhere.
+
+[dziekuje]
+Kindness took the short road, from you to me. Thank you.
+I ate slowly. Kindness must be chewed thoroughly.
+This is just what I've been waiting for. Possibly since May.
+
+[odmawia]
+Thank you, no. A wise tortoise knows his leaf.
+I decline calmly. It's good food, just not mine.
+I have weighed this offer deeply. I'll stay with dandelion.
+
+[co_traci]
+You don't want it? One day you'll see the error of your ways. Maybe before winter.
+Pity. One searches a lifetime for such flavors, and mine is long.
+Very well, I'll eat in silence. Silence never says no.
+
+[do_zabawy]
+Shall we play? We'll start now and finish after lunch.
+Let's play. The winner brings a little blanket.
+Play teaches wisdom. Come, I'll give you a slow lesson.
+
+[goni]
+I'm chasing you. You can't tell? That's my secret.
+Look out, I'm speeding up! You'll feel it by evening at the latest!
+
+[ucieka]
+I'm fleeing! What speed! The grass is… standing quite still!
+Hee… hee… Can't catch me. Oh, you've got my shell already.
+
+[walka]
+Play wrestling? I'll stand here, and you try to move me.
+My martial art is called Stone. I've practiced it for a century.
+I strike like lightning! The kind still warming up in its cloud.
+
+[wygrana]
+I won because I didn't get around to moving. There's a lesson there.
+Victory is a moment. Mine will last about three days.
+
+[przegrana]
+I lost slowly. It gave me time to enjoy the view.
+Losing teaches something too. I'll say what, once I've thought it over.
+
+[zazdrosc]
+The petting missed me by half a shell. I'll await the next one.
+I don't get jealous. My neck is only stretched out like this just in case.
+The hand went the other way. Even hands lose their way.
+
+[lubi]
+With you, even eternity would be too short.
+I came out of my shell for you. Not literally, but sincerely.
+I know many kinds of silence. The one we share is the loveliest.
+
+[nie_lubi]
+I'm not fond of you. But I have time to reconsider.
+I'm pulling my head in. The talk may continue without me.
+Your company teaches patience. It's a crash course.
+
+[spi_razem]
+I'll lie beside you. By the time I doze off, you'll have slept enough.
+Lean on my shell. That's what a home is for.

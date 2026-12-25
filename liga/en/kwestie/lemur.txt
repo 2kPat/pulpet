@@ -1,0 +1,46 @@
+[klient]
+League's open! Mic check! I mean banana check!
+The league? Does Mom know? Around here Mom decides these things!
+Ladies and gentlemen, on stage tonight: my human and a computer mouse!
+[ladowanie]
+I'm taking a spot by the stage! Best view, and the quickest way up!
+A loading bar! Pretty, but just one. I've got thirteen!
+[kibic]
+You play the keyboard, I play the popcorn bucket! That's a duet!
+A slow moment, so it's ballad time! I'll sway my tail instead of a lighter.
+The monitor warms my belly like the sun! Best seat in the house!
+I'm making popcorn maracas! Chicka, chicka! Half is already on the floor!
+[zabojstwo]
+What a spin! I'm adding it to the choreography!
+Bravo! My tail drummed a roll on the floor all by itself!
+Beaten to the beat! One, two, and bow!
+That number stays in the show for good!
+[seria]
+DJ, louder! My tail's so happy it tied itself into a pretzel!
+The floor's clearing out and we're still dancing! What a night!
+[smierc]
+Just a rest in the song. Here comes the chorus!
+Tail up! No tail? Then chin up and back on stage!
+Wrong step? A dancer turns it into a new routine!
+Mom says: shake it off and dance. You listen to Mom!
+The record skipped! Click, and on we play!
+[wygrana]
+We won! I'm diving into the crowd! The crowd is you! Catch!
+Victory! Take a bow together! You with your head, me with my tail!
+Dandelion confetti! I toss it and eat it right away! What a win!
+[przegrana]
+A loss. I'll play something sad… Oh, I can't. Out came a samba!
+The house is quiet, but I'm clapping! With my back feet too!
+Mom would say: lovely, dear, now eat. Bananas are on me!
+[przedmiot]
+Costume for act two: “{przedmiot}”! {postac}, the dressing room's open!
+A banana in one paw, “{przedmiot}” in the other! {postac}, what an entrance!
+Starring {postac}! Prop: “{przedmiot}”! Props chosen by: me!
+[zakup]
+“{przedmiot}”! The crowd goes wild! My tail is clapping!
+“{przedmiot}”! I tap and listen! Chicka, boom! What a sound!
+Mom, look! “{przedmiot}”! Mom says it's very nice!
+[zmiana]
+Change of tune! “{przedmiot}” in the verse, “{cel}” in the chorus!
+“{przedmiot}”! Now that's a solo! Tuning my tail, and we'll play for “{cel}”!
+New hit parade! Number one: “{przedmiot}”! Number two: “{cel}”! Mom's humming already!

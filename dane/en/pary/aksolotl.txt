@@ -1,0 +1,169 @@
+[rozmowy]
+pies: You wag your tail, I wave my paw! Who'll stop first? | Never me! Woof! This'll be a very long friendship!
+pies: Did you lose a bone? Will it grow back? | I buried it! Maybe if I water it? You're a genius!
+kot: Why are you staring at my aquarium like that? | Admiring the decor. The paw dip is purely research.
+kot: You're purring! Do you have bubbles inside? | That's a motor. Kindly don't ask who installed it.
+krolik: I don't know how to be scared! How's it done? | Freeze, thump, scram. My nose counts to three.
+krolik: My castle has one door. What about your burrow? | Seven exits. We're talking through the eighth.
+panda: Baby pandas are pink like me! Why did you stop? | I dozed off pink and woke up in patches.
+panda: Why do you eat all day? | I eat all night too, but nobody asks then.
+zolw: You're a hundred, and I'm still little! | No hurry. Growing up is mostly carrying a house around.
+zolw: So where are you headed? | To you. I forgot why on the way, but this is nice.
+pingwin: You fly underwater! Why not in the air? | Far too crowded up there, good sir. Nothing but gulls.
+pingwin: I like cool water! Sixteen degrees! You? | Sixteen? That's soup. Mine with ice, please.
+chomik: Your cheeks are like bubbles! Will they pop? | Mmpf! No poking! That's high-density storage!
+chomik: Saving it for later? When is later? | Right after now! And that's when everyone visits me!
+lis: Why do you walk on tiptoe? | So nobody asks questions. It didn't work.
+lis: My plastic plant is gone! Did it walk off? | Borrowed it. I need something to vanish behind.
+jez: If one of your spines falls out, will it grow back? | It will. Huff. So we have that in common. Tell no one.
+jez: Smile! I can do it all the time! | I am smiling. The spines are in the way.
+wiewiorka: Are you one or four? I see you everywhere! | One! There! No, here! Have you seen my pine cone?!
+wiewiorka: I lost a paw once and it came back on its own! | On its own?! Then I'll wait for my acorns! …I can't!
+sowa: How do you know all this? | From books. And books came from questions like yours.
+sowa: I have no eyelids! Want a blinking contest? | I have three per eye. I know the result. Hoo.
+papuga: Can you say “bloop”? | Bloop! Bloop! A whole role in one word! I'll take it! I'll take it!
+papuga: Why do you say everything twice? | Once for you, and once for me! For me!
+zaba: You were little and grew up! Did it hurt? | Ribbit. The worst part was losing the tail. Hang on to yours.
+zaba: We're both amphibians! Who's in charge? | Me on shore, you on the bottom. A two-story kingdom.
+kaczka: I've seen you from below! You have funny feet! | Quack! Never view the captain from below! That's the engine room!
+kaczka: Why does water roll off you, but not me? | Because I'm a ship, and you're a submarine!
+swinka: Why are you hiding? You can see me from every side! | Wheek! Nowhere to hide?! Come use my tunnel!
+swinka: What are you most afraid of? | Your next question! Wheek! …So, what is it?
+koala: Sleeping? How about now? Are you now? | I was. Now I'm counting your “nows”… zzz.
+koala: Will you show me how to close my eyes? | Watch… first one… zzz.
+szop: You're washing berries in my water? Do they taste of me? | A hint of smile. Most places charge extra.
+szop: My glass sparkles in the sun! Pretty, right? | Very pretty. Does the tenant come with it?
+wydra: Where are you rushing? The water won't run off! | It will! That's called a river! Chase it with me!
+wydra: Your pebble landed on my castle! Is it a present? | Throw of the century! So yes! Can I have it back after the game?
+aksolotl: Have you grown up yet? Because I haven't! | Me neither! Let's not grow up together!
+aksolotl: Do you like me, or is that just your face? | Both! And you? Oh, you're smiling too!
+krowka: Can you see me through all that hair? | Moo, I see something pink. Good day, little flower!
+krowka: Grass is green. So why is milk white? | Because I stir it inside for a very long time. Moo.
+kapibara: What are you up to? | Sitting in water. So are you. Let's call it a meeting.
+kapibara: So many animals sitting on you! Are you a bus stop? | Yes. Only nobody wants to leave.
+slon: You have a tube on your nose! Is it a snorkel? | Yes! Toot-bloop! Nobody ever asked! I'll remember that!
+slon: I forgot who I was yesterday! | An axolotl! The day before, too! Ask me any time!
+hipopotam: It got dark! Where do you end? | Bloop! Never checked! Swim around me and report back!
+hipopotam: I jump in the water too! Why no big wave for me? | Train up, small fry! Breakfast, second breakfast, splash!
+tygrys: “Grrr”? What does “grrr” mean? | It means I'm scary! …Why are you still smiling?
+tygrys: There's no water in that box! What do you breathe? | Courage! And the hole I chewed in the side.
+lew: I have a crown of gills! Am I a king too? | Rrr… Very well. You rule the glass. Right to the rim!
+lew: In Mexico I'm on a banknote! And you? | A banknote?! Rrr… I've only made it onto a mug.
+lampart: Why are you hanging on a branch? Did someone wash you? | Observing. And you glow pink. Dreadful camouflage.
+lampart: Are your spots dry bubbles? Will they pop? | Do not touch. Each one has a code name.
+zebra: Why stripes and not bubbles? | Spots are the leopard's thing. Two patterns at once? Clutter.
+zebra: I look through a bubble and your stripes wobble! | New spring collection. No bubbling during the show.
+zyrafa: What's all the way up top? I only know the bottom! | Clouds! What's on the bottom? I've never peeked.
+zyrafa: How do you drink? With a very long straw? | I do the splits, like I dropped an earring. Don't look.
+nosorozec: Do you pop bubbles with that spike? | I pop everything. Even when I really don't want to.
+nosorozec: Hello! I'm here! In the glass! | Good day, glass! You speak very wisely.
+malpka: I counted your hands! Five, with the tail! | Correct! Four for mischief, the fifth holds my alibi!
+malpka: Why are you making my face? | It's fun! Only my cheeks ache. How do you hold it?
+krokodyl: You've got a permanent smile too! | Finally, someone who gets it! Snap! It's joy, not lunch.
+krokodyl: Pretending to be a log? What do logs do all day? | Lie and smile. Snap. You'd be a natural at it.
+pandka: You climb down headfirst! Is the bottom down there? | The ground is! But right now it's my ceiling!
+pandka: Why are you red and not pink? | I ripened, like a berry. You hang there a bit longer.
+leniwiec: I've been waving at you since morning! See? | I see. I'll wave back once word reaches my arm.
+leniwiec: You're growing algae! Are you an aquarium? | A bit. I'm waiting for the fish to find the door.
+alpaka: There's a cloud on your head! Does it rain? | Mmm, never. This cloud has its own stylist.
+alpaka: You hum “mmm,” I go “bloop”! We've got a song! | Mmm-bloop. You at the back, me up front, hair flowing.
+kangur: You hop and hop! What do you need down for? | Down is there to bounce off, little one!
+kangur: I jump too! But underwater it comes out slow! | Team, look! A live slow-motion replay!
+lemur: Your tail has stripes! Do they play music? | They play bass! Wave your gills for the high notes!
+lemur: I'm dancing underwater! Can you tell it's fast? | I can tell it's romantic! Slow dance, everybody!
+surykatka: I'm guarding my glass! What do you guard it from? | Eagles! In a glass? Hm. Spoons.
+surykatka: What's in the tunnel when you're not there? | Silence and one “peep.” I leave it just in case.
+renifer: A bell! Who's there? Is it for me? | Jingle! For you! A package of bubbles. Please sign with a wave.
+renifer: Can snowflakes swim? | Only for a moment. Then they turn into the pool.
+foka: Your nose is sticking out! What's up there? | Gulls, wind and waffles! Clap! I'll bring you the smell!
+foka: Fwoop, and the shrimp's gone! How do you eat? | Hop, gone too! Someone with spare time invented chewing.
+misio: You're white and I'm pink! Together we're ice cream! | Ice cream? Where? Oh, us. Shame. Still nice.
+misio: All of me fits in your paw! | I made room. Kept it empty since morning.
+fenek: Your ears are huge and I don't have any! Where are mine? | I think I'm wearing them. Always two sizes too big.
+fenek: No water in the desert? So what do you swim in? | Sand. Fair warning, it's terrible for bubbles.
+smok: You hiccup fire, I hiccup bubbles! Let's do it together! | Hic! Bloop! Foam fireworks! Not even fairy tales had that!
+smok: My castle needs a dragon! Will you move in? | Underwater? Hic! At last, no more singed curtains!
+dino: What's it like being so big? | High up and hungry. And it's a day's walk to my feet.
+dino: You went extinct? Does that grow back? | As you see! Rawr! Took a while, but all of me did!
+jednorozec: Everyone thinks I'm made up! | Join the club. The membership cards are glittery.
+jednorozec: Where does the rainbow end? | No idea. It starts with me. The rest isn't my department.
+kucyk: How much horsepower do you have? | One! A small one, but the real thing!
+kucyk: I'm racing around the glass! Who's winning? | You! Second is you! Third too! You've filled the podium!
+owieczka: Are you a bubble made of wool? | Baa, I don't think so. But if I pop, sorry.
+owieczka: My flock is me and a plastic plant! | Come, both of you. The plant can stand by me.
+bobr: You're putting a wall in the water? Won't it mind? | It'll mind and turn into a pond. That's the idea, kid.
+bobr: You're slapping the water with your tail! Who's it for? | It's an alarm, kid. But sure, applause for you.
+kurczak: You only have two legs? Where's the other pair? | These are wings! They're not fully unpacked yet!
+kurczak: You sat in that egg so long! Weren't you bored? | Peep! I was growing! Huge job, don't try it!
+mysz: Strangers on the internet wave at me! Why? | Pip! You've got more pictures there than cats. Respect.
+mysz: Is the electricity in cables wet? | No. Let's keep it that way. You: glass. Me: cables.
+
+[glodny]
+Bloop… there's a nothing floating in my tummy. Got something for it?
+I'm hungry! How does the hunger know it's me?
+My face is smiling, but my tummy isn't. Will you help?
+
+[czestuje]
+Here! I'm splitting it. Is half a lot or a little?
+This half is yours! It was smiling at you.
+Take it! Food runs out more cheerfully when you eat together.
+
+[dziekuje]
+Fwoop! Thank you! It vanished so fast I surprised myself!
+Why are you treating me? Why is it so good? Don't tell me! Thanks!
+Thank you! I'm waving every finger at you, and I have eighteen!
+
+[odmawia]
+No, thank you! That one can't be slurped, and I can't chew.
+Thanks, but no. Will it be hurt?
+Bloop, no thank you. I'll float nearby while you eat!
+
+[co_traci]
+You don't want any? Are you sure? How about now? Now?
+You don't know what you're missing! I do! It's one yum and one “fwoop”!
+Aw, that's a shame. It tried so hard to be tasty.
+
+[do_zabawy]
+Want to play? Who starts? Can I?
+Got free paws? I've got four! Come and play!
+Three, two, bloop! That means: go!
+
+[goni]
+I'm swimming, I'm swimming! Why is it so far over there?
+Faster, paws! All four at once!
+
+[ucieka]
+Hee hee, I'm running away! Where does one run to?
+Bloop, bloop! I'm slippery and happy!
+
+[walka]
+Wrestling! Careful, I'm made of jelly, hard to grab!
+I'm being scary now! How can you tell?
+Bloop! I attack with a smile! Defend yourself!
+
+[wygrana]
+Did I win? What do you do with a win? Slurp it?
+Hooray! Jelly on top! Bloop, bloop, bloop!
+
+[przegrana]
+I lost! That's fine, my good mood grows back too.
+Oh my, I'm at the bottom! Wait, that's my house!
+
+[zazdrosc]
+What about me? When's my turn? Is it my turn now?
+I'm smiling, but my gills are a little jealous.
+Will those warm little clouds float over here too?
+
+[lubi]
+If I had just one bubble, it'd be yours. All of it!
+I like you! Can you tell? I smile all the time, you see.
+I'll never grow up. With you, that's no loss at all!
+
+[nie_lubi]
+My plastic plant has more to say than this.
+I don't like you today! I'll ask about tomorrow.
+Bloop. That was a rude “bloop,” just so there's no doubt.
+
+[spi_razem]
+I'll sleep beside you with my eyes open. I'll guard your dreams!
+Bloop… there's room here. Can dreams be shared?

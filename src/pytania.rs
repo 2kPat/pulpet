@@ -24,6 +24,8 @@ enum Pyta {
     Komputer,
     /// Czy siadać przy grach na cały ekran.
     Gry,
+    /// Ostatni krok oprowadzania: czy otworzyć okno, w którym się go zmienia i ubiera.
+    Okno,
 }
 use Pyta::*;
 impl Pyta {
@@ -47,6 +49,7 @@ impl Pyta {
             Kubki => ("pyta_kubki", 2),
             Komputer => ("pyta_komputer", 3),
             Gry => ("pyta_gry", 60),
+            Okno => ("pokaz_okno", 0),
         }
     }
 }
@@ -100,6 +103,12 @@ impl App {
         if u.cisza || u.ukryty || self.pelny_ekran || z.grzeczny || bezczynny > 60.0 || q.teraz.is_some() || self.pomoc.is_some() || self.drugi.as_ref().is_some_and(|d| d.z.dymek.is_some()) || self.przekazany() || self.rysuje() || MENU.load(Relaxed) || !z.wolny() {
             return;
         }
+        if self.p.z.oprowadza() {
+            if self.p.z.pokaz_okno() {
+                self.zadaj(Okno);
+            }
+            return;
+        }
         (self.pytania.za, self.pytania.do_czytania) = (self.pytania.za - dt, self.pytania.do_czytania - dt);
         if u.czyta && self.pytania.do_czytania <= 0.0 && crate::czyta::umie() {
             return self.poczytaj(false);
@@ -141,7 +150,7 @@ impl App {
         let z = &mut self.p.z;
         let tekst = match co {
             Kolega => z.wypowiedz(sekcja).into(),
-            Zabawka(i) => z.ogolne(sekcja, "").replace("{rzecz}", z.g.zabawki[i].0.nazwa()),
+            Zabawka(i) => z.ogolne(sekcja, "").replace("{rzecz}", &crate::jezyk::z_przedimkiem(z.g.zabawki[i].0.nazwa())),
             _ => z.ogolne(sekcja, ""),
         };
         if !tekst.is_empty() {
@@ -152,7 +161,7 @@ impl App {
     pub(super) fn poczytaj(&mut self, poproszony: bool) {
         self.pytania.do_czytania = 60.0 * (12 + fastrand::u32(..18)) as f32;
         if poproszony && !crate::czyta::umie() {
-            return self.p.z.mow("Nie umiem czytać na tym komputerze. W Windows brakuje rozpoznawania tekstu dla twojego języka.");
+            return self.p.z.mow(t("Nie umiem czytać na tym komputerze. W Windows brakuje rozpoznawania tekstu dla twojego języka."));
         }
         // Własnych dymków i dymków kolegi nie czyta.
         let nasze: Vec<_> = [Some(&self.p), self.drugi.as_ref()].into_iter().flatten().flat_map(|p| [&p.dym, &p.zw, &p.dom, &p.rz]).filter(|o| o.widoczne).map(|o| [o.x, o.y, o.x + o.w, o.y + o.wys]).collect();
@@ -189,7 +198,7 @@ impl App {
         let z = &mut self.p.z;
         match slowo {
             Some((s, gdzie)) if poproszony || z.wolny() => z.przeczytaj(s, gdzie),
-            None if poproszony => z.mow("Nie widzę obok siebie żadnego łatwego słowa. Postaw mnie przy jakimś tekście."),
+            None if poproszony => z.mow(t("Nie widzę obok siebie żadnego łatwego słowa. Postaw mnie przy jakimś tekście.")),
             // Tu nic nie ma: spróbuje niedługo, może w innym miejscu.
             _ => self.pytania.do_czytania = 90.0,
         }
@@ -208,6 +217,14 @@ impl App {
     fn odpowiedz(&mut self, co: Pyta, tak: bool) {
         let (sekcja, dni) = co.opis();
         let z = &mut self.p.z;
+        if co == Okno {
+            let t = z.ogolne("pokaz_koniec", "");
+            z.mow(t);
+            if tak {
+                uruchom_siebie(&["--okno"]);
+            }
+            return;
+        }
         z.odpowiedziano(tak || co == Cisza);
         if !tak {
             if dni > 0 {
@@ -232,11 +249,11 @@ impl App {
             Komputer => return self.przewietrz(),
             Gry => {
                 self.zmien(false, |u| u.oglada_gry = true);
-                return self.p.z.mow("Super! Przy następnej grze siadam w rogu. Wyłączysz to w oknie, w „Zachowaniu”.");
+                return self.p.z.mow(t("Super! Przy następnej grze siadam w rogu. Wyłączysz to w oknie, w „Zachowaniu”."));
             }
             Cisza => {
                 self.zmien(false, |u| u.gadanie_min = 10);
-                return self.p.z.mow("Dobrze, od teraz będzie tu trochę ciszej. Zmienisz to w oknie, w „Zachowaniu”.");
+                return self.p.z.mow(t("Dobrze, od teraz będzie tu trochę ciszej. Zmienisz to w oknie, w „Zachowaniu”."));
             }
             Chowany => (Po::Zabawa, zabawy::CHOWANY),
             Kubki => (Po::Zabawa, zabawy::KUBKI),
@@ -250,6 +267,7 @@ impl App {
             Ciekawostka => (Po::Ciekawostka, 0),
             Rysunek => (Po::Rysuj, 0),
             Drzemka => (Po::Spij, 0),
+            Okno => return,
         };
         if matches!(co, Zabawka(_) | Jedzenie | Balwan | Snieg | Rysunek | Drzemka) {
             z.powiedz("na_tak");

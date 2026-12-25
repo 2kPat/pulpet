@@ -1,0 +1,169 @@
+[obrazki]
+f_pies_oczy: He saw my lap time. Yes, doggy, the stopwatch works.
+f_pies_przebranie: Glasses, a serious nose… Good day, Judge! How did my last round look?
+f_pies_mruzy: He's picturing the finish, an old athlete's trick. I always picture an apple.
+f_buldog_lezak: Recovery is key. But what was he training for? Lounging?
+f_mops_koc: A post-race blanket, very proper. I just missed the part with the race.
+f_pies_glowa: Head left, so we turn left? Waiting for the signal, mane at the ready!
+f_pies_usmiech: Smaller than me, with a winner's-podium smile. Taking notes!
+f_kot_lata: Lovely takeoff! The only question is where the judges marked the landing.
+f_kot_kaptur: A fan in a heated seat, and not one cheer. Kitty, just one “clip-clop”!
+f_kot_dumny: She's waiting for her medal. Chin down, kitty, or the ribbon won't go over!
+f_kot_jezyk: Tongue hanging out and she hasn't run a single meter. Fitness needs work.
+f_kot_miau: I neigh just like that at six a.m. It works, the oats arrive right away.
+f_wiewiorka: An energy bar before the start. I go for the bigger one, the apple kind.
+f_surykatki: A full grandstand! Finally someone came to watch me trot.
+f_kaczatko: No four legs, and it glides without a ripple. Give me a head start in water?
+f_kaczki_mama: Rookies on the starting line and the coach has her back turned. Who's timing?
+f_leniwiec: I could never hang on like that with hooves. Good thing shows have no bar event!
+f_pingwin_spacer: Wet sand, heavy going. And he walks as steady as a professor.
+f_pingwin_dmuchany: So big, and frozen at the start. Referee, was there a signal?
+f_alpaka_fryzura: With bangs like that you can't see the fence. You jump from memory, trust me.
+f_alpaka_nos: Almost a horse face! If not for the curls, I'd sign her up for the team.
+f_sowa: My coach looks like that when I skip the warm-up. Running, running already!
+r_wydra_maluch: Backstroke with a passenger on the belly! Nobody in my stable can do that.
+f_szop_lisc: A masked character is watching me train. A spy from the competition!
+f_szop_beczka: Hiding in his stall, pretending he didn't hear the whistle. I see you!
+r_panda_zza_drzewa: There's a snack bar behind the tree?! Why wasn't it marked on the course?
+f_pies_nos: Photo finish! That nose crossed the line way ahead of the rest of the dog.
+f_wombat_rycina: The painter waited for the wombat to run. He settled for a lying-down portrait.
+f_zaba_krolewna: She got a crown for jumping! I get carrots. No, I won't trade.
+f_dom_sowa: The judging panel got its own building. And it's already frowning.
+f_auto_jajko: Don't laugh because it's small! I've got one horsepower and I do fine.
+r_balwan_potwor: An extra obstacle on the course, with teeth! I'll jump higher than usual.
+f_glowa_gliniana: Listening to the anthem with eyes closed. I usually eat the bouquet meanwhile.
+r_koza_drzewo: A high jump with a snack on the crossbar. Why didn't I think of that?
+f_kosmos_plecak: There's a saddle on his back and no rider. So who's riding whom up here?
+f_kosmos_selfie: Helmet fastened, visor spotless. An example to every rider!
+f_pies_dziura: A paper fence, cleared headfirst. I'll allow it, though the style is debatable.
+r_kapibara_zrodlo: A warm bath and fruit is the reward after training. But where was the training?
+r_kot_kubki: Three knockdowns in one round, and proud of it! For us that's twelve faults.
+r_leniwiec_wyscig: Even a snail passed him, and he's still in it. That spirit deserves a carrot.
+r_zolw_deskorolka: Wheels in a footrace? I object! And I'm ordering a set of four.
+r_smok_tort: Went too hard on the first try. Technique first, then power, coach says.
+r_owce_plot: The black one walked around the fence. For horses that's a run-out, with faults!
+r_slon_drzewo: Behind a tree like that, you really couldn't see me. Compact has its perks!
+r_hustawka_krowka: Perfect launch, dandelion landing. Gold for the chick, an assist for the cow.
+r_jez_balonik: First attempt failed, he's inflating a second. That's how athletes are made!
+r_surykatki: Late start, paws up anyway. We littlest ones always finish with style!
+r_pingwiny_domino: The smallest one on top! See? Height has nothing to do with the podium.
+r_chomik_policzki: We eat light before a race! Watermelon, maybe, but a beach ball is dinner.
+r_sowa_glowa: A full circle and the feet never moved. She'd score a ten in dressage.
+r_pies_ogon: He won a chase against himself and doesn't know where to collect the prize.
+r_zyrafa_szalik: A neck like that is three lengths' head start! Good thing it's not racing.
+r_panda_sniezka: My hooves slip on snow, and she's turned slipping into a whole technique!
+r_zolw_autobus: The late one is getting the best workout of all four. Sprint, little one, sprint!
+r_aksolotl_babel: Trapped a rival in a bubble. Clever, but surely against the rules.
+r_mysz_ciezary: So small, lifting two cheeses! We short ones keep our weight where it counts.
+r_dino_kicha: Fastest reversing I've ever seen! It takes me three commands to do that.
+r_balwan_plaza: A carrot on show and a spare! Mr. Snowman, let's be best friends.
+r_hipopotam_wanna: After shows they wash me with a hose. Nobody ever mentioned a tub!
+r_karton_szpieg: Stops, runs, stops again. And they tell horses that fences don't move!
+r_szop_wata: My sugar vanishes before it reaches water. More practice needed, raccoon!
+r_lis_nurek: He doesn't balk at the fence, he stays in it. Coaches don't love that.
+r_renifer_lampki: All that blinking and he just stands there! I'd spook at the first bulb.
+r_krolik_magik: Wait, who's giving kids rides at the show now, the elephant? That's MY job!
+r_kot_choinka: Climbed to the top and won a star. Fair rules, but I can't climb with hooves.
+r_wydry_lapki: Holding on even in their sleep. A carriage pair goes like that, side by side.
+r_pingwin_lodowka: My stall has a door too, but straw inside, not frost. No swapping!
+r_jajko_nogi: Hits a rock, fixes its helmet, runs on. A future cross-country champion!
+r_zaba_mucha: Missed! And the rival sits on her nose celebrating. I demand a jump-off!
+r_owca_suszarka: After my bath they braid my mane. Braiding this one would take till spring!
+r_koala_budzik: Canceled morning training with one swat. Gold-medal reflexes, zero interest.
+g_bizon_galop: Super heavyweight, and galloping! Please keep him off my track.
+g_husky_wyje: I get driven to shows too, in a trailer. I neigh exactly the same things!
+g_jez_drepcze: Short legs, fast pace, no breaks. I know that style, it's mine.
+g_kakadu_lot: They photographed galloping horses the same way. Turns out we fly a little too!
+r_koliber_kwiat: Refueling in midair, no stops! And I'm not even allowed to nibble on a ride.
+g_kot_biegnie: From a walk straight into a gallop, where's the trot? Judge docks a point!
+g_kot_myje_malucha: The whole team groomed in one stall. Small bowl, great discipline.
+g_kot_slupka: Rears up better than many a stallion! All that's missing is a mane.
+r_kot_supel: Stretching before the start is vital. Let's hope he untangles by the whistle!
+g_kot_ziewa: He roared and the visiting team asked to reschedule. He was just yawning!
+g_panda_bambus: Month twelve of the pre-race breakfast. When is she ever going to start?
+r_pandy_zapasy: Freestyle wrestling, very free style. The one with the black paw is ahead.
+g_papuga_mikrofon: Post-race interview! Say: coach, team, carrot. Works every time.
+r_pies_lody: Bowl almost empty and still speeding up. That's my finish with oats!
+r_pingwin_mysli: He's looking for the finish line. Buddy, you have to start first!
+g_pingwiny_czulosci: Horses nibble each other's necks too. In other words: you're on my team.
+g_slon_czlapie: Several tons and still only walking. I've lapped him three times.
+g_wielblad_klus: A built-in saddle between the humps! Think how much time he saves before a start…
+r_wiewiorka_chowanego: Peeking out before the signal. False start, squirrel, I saw it all!
+r_wydra_pralka: A bath right after training! It takes an apple to talk me into that.
+r_wydra_turla: Rolling around after a bath is the national sport of horses. Welcome to the squad!
+r_lew_ryk: One roar and the mane flew off! I braid mine before a start, highly recommended.
+r_tygrys_ogorek: A leap up a palm with no run-up! A rustling bag launches me the same way.
+r_zebra_kasa: Don't give in, cousin! On a belt you run, you don't ride to the register.
+r_nosorozec_wieza: The teapot stood, the judge saw it, the record counts! The butterfly came after the whistle.
+r_bobr_wykalaczka: Sawdust! Best stall bedding there is. Keep the toothpick, I'll take the pile.
+r_kucyk_rog: I was young and wanted to be taller! With the cone I had ten more centimeters.
+r_foka_curling: Bull's-eye for a fish! My coach does the same trick with carrots.
+r_alpaka_aparat: Overtook the mountains on the home stretch and won by a tongue.
+
+[film]
+Get comfy, I'll stand. That's how horses relax.
+How long is this movie? Starting the stopwatch, I like to know.
+Three laps around the chair at the end credits, deal?
+Some mane is blocking my view! Oh, it's mine.
+This movie has a good pace. The director must have trotted once.
+
+[film_zwierzeta]
+If there are horses, my money's on the smallest. Always.
+Which of them could jump a chair? I could. Want to see?
+
+[film_jedzenie]
+I'd add a carrot to every recipe. Two to dessert.
+
+[film_gry]
+Is there a jumping mode? I'll tap hints: once means jump, twice means also jump.
+
+[film_sport]
+Finally, a show for me! I'm warming up along with them.
+Coach said watch and take notes. Note: I want a medal.
+
+[film_auta]
+A hundred horses under the hood? And not one looking out the window?
+
+[film_bajka]
+The prince always picks a big horse, then doesn't fit through the castle gate.
+
+[film_straszny]
+I did not spook! I was just practicing a quick sidestep.
+Who turned off the track lights?! Switch them on, I'm galloping here!
+A big horse would bolt. So would I, just with shorter legs!
+[film_smieszny]
+Neigh, neigh, neigh! That's not a horse impression, that's how I laugh.
+I'm laughing so hard my legs got tangled! All four!
+Gold medal for that joke! Silver for me, I snorted the loudest!
+[film_nauka]
+Taking notes by hoof. So far I have four lovely circles.
+
+[film_podroze]
+Great terrain for a ride! You take the map, I'll take the apples.
+
+[piosenka]
+“{tytul}” sounds like the anthem for my medal ceremony.
+A steady beat, like a trot on packed dirt. One, two, one, two!
+Turn it up, I'm doing a victory lap!
+
+[piosenka_szybka]
+Gallop! At last, a tempo where I don't need the brakes.
+Hooves breaking records, neighbors clapping. I think it's clapping.
+With a chorus like that I could clear the keyboard!
+
+[piosenka_wolna]
+Walk, loose reins, deep breath. That's how you cool down.
+Stretching music. My mane is drooping all by itself.
+I can do slow. I don't like it, but I can.
+
+[piosenka_smutna]
+Mane down, hooves still. It's one of those songs.
+I'll rest my head on your shoulder. Pretend it's right by the screen.
+
+[piosenka_swieta]
+Sleigh bells! Harness up, the pony will pull in front.
+Under the tree, I'd like a size S saddle and a size XL carrot.
+[film_smutny]
+I'm not crying! My forelock is tickling my eyes. Got a tissue?
+I'll give them my medal to cheer them up. And a carrot. Half a carrot.
+Hang on to my neck. A pony knows when to stand close.

@@ -9,9 +9,19 @@ pub struct Ubranko {
     pub kolory: &'static [u32],
     /// Układ współrzędnych zależy od miejsca, opis przy `GLOWA` i następnych.
     rysuj: fn(&mut Plotno, &Poza, u32),
+    /// Od którego poziomu przyjaźni jest w szafie; 0 = od początku.
+    pub od: u32,
 }
 const fn u(nazwa: &'static str, kolory: &'static [u32], rysuj: fn(&mut Plotno, &Poza, u32)) -> Ubranko {
-    Ubranko { nazwa, kolory, rysuj }
+    Ubranko { nazwa, kolory, rysuj, od: 0 }
+}
+/// Nagroda za przyjaźń.
+const fn n(od: u32, nazwa: &'static str, kolory: &'static [u32], rysuj: fn(&mut Plotno, &Poza, u32)) -> Ubranko {
+    Ubranko { nazwa, kolory, rysuj, od }
+}
+/// Co dostaje się na tym poziomie.
+pub fn nagroda(poziom: u32) -> Option<&'static Ubranko> {
+    MIEJSCA.iter().flat_map(|m| m.1).find(|r| r.od == poziom && poziom > 0)
 }
 
 /// Układ głowy, na samym wierzchu.
@@ -33,6 +43,7 @@ const NAUSZNIKI: usize = 2;
 const HELM: u8 = 7;
 const SLONECZNE: u8 = 3;
 pub const PELERYNA: u8 = 2;
+pub const GWIEZDNA: u8 = 3;
 /// Buty, na których zwierzak jeździ, zamiast chodzić.
 pub const LYZWY: u8 = 1;
 pub const ROLKI: u8 = 2;
@@ -50,6 +61,9 @@ pub static MIEJSCA: [(&str, &[Ubranko]); 8] = [
         u("Hełm kosmonauty", &[0xF2994A, 0x4FA3D9], helm),
         u("Kokarda", &[0xF2607D, 0x4FA3D9, 0xFFC93C, 0x9A78CF], kokarda),
         u("Czapka żabka", &[0x7CC45E], zabka),
+        n(2, "Imprezowa czapeczka", &[0xF2607D, 0x3FA7E0, 0x5DB07A, 0x9A78CF], imprezowa),
+        n(4, "Opaska z serduszkami", &[0xF2476B, 0xFFC93C, 0x9A5BD0], serduszka),
+        n(10, "Aureola", &[0xFFD24D], aureola),
     ]),
     ("Oczy", &[
         u("Okrągłe okulary", &[0x6B3FA0], |_, _, _| ()),
@@ -61,6 +75,7 @@ pub static MIEJSCA: [(&str, &[Ubranko]); 8] = [
         u("Szalik", &[0xE8505B, 0x3FA37C, 0x4B93D8, 0xF2A93B], szalik),
         u("Muszka", &[0x3D6FC2, 0xE8505B, 0x8A5BC4], muszka),
         u("Dzwoneczek", &[0xE8505B, 0x4B93D8, 0x3FA37C], obroza),
+        n(6, "Medal przyjaźni", &[0x3D66C9, 0xE23D4E, 0x3FA37C], medal),
     ]),
     ("Tułów", &[
         u("Kurtka", &[KURTKA], |_, _, _| ()),
@@ -72,6 +87,7 @@ pub static MIEJSCA: [(&str, &[Ubranko]); 8] = [
         u("Plecaczek", &[0xF0786B, 0x5C9FE0, 0x68B57A], plecaczek),
         u("Skrzydełka", &[0xCDEBFA, 0xFAD1E3], skrzydelka),
         u("Peleryna", &[0xE23D4E, 0x3D66C9, 0x7A4FB8], peleryna),
+        n(8, "Gwiezdna peleryna", &[0x2B2F6B, 0x5A2A6E], gwiezdna),
     ]),
     ("Nogi", &[u("Spodenki", &[SPODENKI], |_, _, _| ())]),
     ("Łapki", &[u("Rękawiczki", &[0x3FB68B], |_, _, _| ())]),
@@ -106,16 +122,17 @@ impl Stroj {
             self.zaloz(m, rzecz, 0);
         }
     }
-    pub fn losowy() -> Stroj {
+    /// Losuje z tego, co jest w szafie na danym poziomie przyjaźni.
+    pub fn losowy(poziom: u32) -> Stroj {
         let mut s = Stroj::default();
         for (m, szansa) in [0.9, 0.45, 0.6, 0.6, 0.45, 0.3, 0.3, 0.4].into_iter().enumerate() {
             if fastrand::f32() < szansa {
-                let r = fastrand::usize(..MIEJSCA[m].1.len());
+                let Some(r) = fastrand::choice((0..MIEJSCA[m].1.len()).filter(|r| MIEJSCA[m].1[*r].od <= poziom).collect::<Vec<_>>()) else { continue };
                 s.zaloz(m, r, fastrand::usize(..MIEJSCA[m].1[r].kolory.len()));
             }
         }
         // Jedna czapka to jeszcze nie strój.
-        if (0..MIEJSCA.len()).filter(|&m| s.ma(m).is_some()).count() < 3 { Stroj::losowy() } else { s }
+        if (0..MIEJSCA.len()).filter(|&m| s.ma(m).is_some()).count() < 3 { Stroj::losowy(poziom) } else { s }
     }
     /// Numer spoza listy (plik z nowszej wersji) to po prostu pierwsza rzecz.
     pub(crate) fn rzecz(&self, m: usize) -> (&'static Ubranko, u32) {
@@ -244,7 +261,7 @@ pub fn z_tylu(p: &mut Plotno, z: &Poza) {
     let Some((rzecz, _)) = z.stroj.ma(PLECY) else { return };
     let kol = z.stroj.rzecz(PLECY).1;
     match rzecz as u8 {
-        PELERYNA => {
+        PELERYNA | GWIEZDNA => {
             let f = |i: f32| (z.czas * 1.6 + i).sin() * 1.6;
             let s = plama(&[(82., 130.), (110., 136.), (138., 130.), (158., 172.), (166. + f(0.0), 207.), (138., 203. + f(1.0)), (110., 208. + f(2.0)), (82., 203. + f(3.0)), (54. + f(4.0), 207.), (62., 172.)]);
             p.wypelnij(&s, pion(130.0, jasniej(kol, 0.1), 208.0, ciemniej(kol, 0.12)));
@@ -257,6 +274,9 @@ pub fn z_tylu(p: &mut Plotno, z: &Poza) {
             p.grupa(|p| {
                 p.przesun(110.0, 170.0);
                 p.wypelnij(&gwiazda(15.0, 0.48), 0xFFD24D);
+                if rzecz as u8 == GWIEZDNA {
+                    gwiazdki(p, z, 1.5);
+                }
             });
         }
         0 => p.grupa(|p| {
@@ -309,7 +329,7 @@ pub fn na_plecach(p: &mut Plotno, k: &dyn Postac, z: &Poza) {
 }
 /// Sznurek i klamra peleryny na piersi, pod brodą; `c` = środek szyi.
 pub fn zapiecie(p: &mut Plotno, z: &Poza, c: P, szer: f32) {
-    if z.stroj.ma(PLECY).is_none_or(|(rzecz, _)| rzecz != PELERYNA as usize) {
+    if z.stroj.ma(PLECY).is_none_or(|(rzecz, _)| !matches!(rzecz as u8, PELERYNA | GWIEZDNA)) {
         return;
     }
     let k = z.stroj.rzecz(PLECY).1;
@@ -537,6 +557,45 @@ fn zabka(p: &mut Plotno, z: &Poza, k: u32) {
     }
 }
 
+fn imprezowa(p: &mut Plotno, z: &Poza, k: u32) {
+    p.obroc(-9.0, 0.0, -30.0);
+    let s = plama(&[(-25., -33.), (-13., -53.), (-3., -72.), (0., -75.), (3., -72.), (13., -53.), (25., -33.), (0., -27.5)]);
+    p.wypelnij(&s, pion(-76.0, jasniej(k, 0.25), -30.0, ciemniej(k, 0.06)));
+    p.przytnij(&s, |p| {
+        for y in [-34.0, -51.0, -67.0] {
+            p.linia(&[(-34., y + 9.0), (34., y - 9.0)], 6.0, 0xFFF6E8);
+        }
+    });
+    p.linia(&[(-25., -33.), (0., -27.5), (25., -33.)], 3.0, alfa(ciemniej(k, 0.45), 0.45));
+    let maj = (z.czas * 3.1).sin() * 0.8 + (z.krok * TAU).sin() * 2.5 * z.ruch;
+    puch(p, (maj, -75.0), 7.5, 0xFFD24D);
+}
+fn serduszka(p: &mut Plotno, z: &Poza, k: u32) {
+    p.linia(&[(-46., -18.), (-28., -38.), (0., -45.), (28., -38.), (46., -18.)], 6.5, ciemniej(k, 0.18));
+    p.linia(&[(-27., -39.), (0., -45.8), (27., -39.)], 2.0, alfa(0xFFFFFF, 0.5));
+    for s in [-1.0, 1.0] {
+        p.grupa(|p| {
+            p.przesun(s * 19.0, -41.0);
+            // Sprężynki kiwają się każda po swojemu i odchylają od podskoku.
+            p.skaluj(0.92, 0.92, 0.0, 0.0);
+            p.obroc(s * 9.0 + (z.czas * 2.7 + s).sin() * 5.0 + (z.krok * TAU + s).sin() * 12.0 * z.ruch, 0.0, 0.0);
+            let sprezyna: Vec<P> = (0..=12).map(|i| ((i as f32 * PI / 2.0).sin() * 2.6, -i as f32 * 1.7)).collect();
+            p.linia(&sprezyna, 2.6, 0x8C93A6);
+            p.obroc(s * 6.0, 0.0, -28.0);
+            serce(p, 0.0, -30.0, 10.0, k);
+            p.elipsa(-4.0, -33.0, 2.6, 2.0, alfa(0xFFFFFF, 0.75));
+        });
+    }
+}
+fn aureola(p: &mut Plotno, z: &Poza, k: u32) {
+    p.obroc(-7.0, 0.0, -40.0);
+    p.przesun(0.0, (z.czas * 2.0).sin() * 1.6 - 66.0);
+    let kolo = elipsa(0.0, 0.0, 29.0, 8.5).unwrap();
+    p.obrysuj(&kolo, 12.0, alfa(jasniej(k, 0.4), 0.3));
+    p.obrysuj(&kolo, 6.4, pion(-9.0, ciemniej(k, 0.1), 9.0, k));
+    p.obrysuj(&elipsa(0.0, -0.8, 29.0, 8.5).unwrap(), 2.0, alfa(0xFFFFFF, 0.8));
+}
+
 // ---------- Oczy ----------
 /// Mostek i zausznik wspólne dla wszystkich nowych okularów, potem oprawka przy każdym oku.
 pub fn na_oczach(p: &mut Plotno, [l, r]: [P; 2], z: &Poza) {
@@ -637,6 +696,22 @@ fn obroza(p: &mut Plotno, z: &Poza, k: u32) {
     dzwoneczek(p, 6.0, 59.5, 8.5);
 }
 
+fn medal(p: &mut Plotno, z: &Poza, k: u32) {
+    let wstazka = [(-41., 32.), (-22., 44.), (4., 50.), (28., 44.), (44., 32.)];
+    p.linia(&wstazka, 9.0, ciemniej(k, 0.2));
+    p.linia(&wstazka.map(|(x, y)| (x, y - 0.8)), 6.5, k);
+    p.linia(&wstazka.map(|(x, y)| (x, y - 0.8)), 2.0, 0xFFF6E8);
+    p.obroc((z.czas * 1.9).sin() * 2.5 * (1.0 - z.sen) + (z.krok * TAU + 0.6).sin() * 11.0 * z.ruch + 82.0 * z.sen, 5.0, 49.0);
+    p.linia(&[(5., 50.), (5., 56.)], 7.0, ciemniej(k, 0.2));
+    p.elipsa(5.0, 64.0, 11.5, 11.5, 0xC98516);
+    p.elipsa(5.0, 63.4, 10.0, 10.0, promien((1.0, 59.0), 16.0, 0xFFE58A, 0xF0A92E));
+    p.grupa(|p| {
+        p.obroc(-82.0 * z.sen, 5.0, 63.4);
+        serce(p, 5.0, 63.8, 5.6, 0xE23D4E);
+    });
+    p.elipsa(0.8, 58.4, 2.2, 1.5, alfa(0xFFFFFF, 0.85));
+}
+
 // ---------- Tułów ----------
 /// Materiał od brzegu `x0` w stronę głowy; brzeg jest lekko wygięty jak na brzuszku.
 fn material(p: &mut Plotno, x0: f32, k: u32) {
@@ -730,6 +805,12 @@ fn skrzydelka(p: &mut Plotno, z: &Poza, k: u32) {
     }
 }
 fn peleryna(p: &mut Plotno, z: &Poza, k: u32) {
+    pelerynka(p, z, k, false);
+}
+fn gwiezdna(p: &mut Plotno, z: &Poza, k: u32) {
+    pelerynka(p, z, k, true);
+}
+fn pelerynka(p: &mut Plotno, z: &Poza, k: u32, drobne: bool) {
     let fala = |i: f32| (rytm(z.czas, 1.8, 10.0, z.ruch.min(1.0), -i) * lerp(2.0, 4.5, z.ruch.min(1.0))) * (1.0 - z.sen);
     let bieg = z.ruch.min(1.6) * (1.0 - z.siad.max(z.sen).max(z.slupek));
     // Brzeg od karku po grzbiecie do luźnego końca i z powrotem bokiem; ostatni kształt to bieg.
@@ -762,15 +843,39 @@ fn peleryna(p: &mut Plotno, z: &Poza, k: u32) {
     });
     // Gwiazda bohatera na środku.
     let g = lerp_p(lerp_p(brzeg[2], brzeg[7], 0.42), brzeg[4], 0.18);
+    if drobne {
+        p.przytnij(&s, |p| p.grupa(|p| {
+            p.przesun(g.0, g.1);
+            gwiazdki(p, z, 1.0);
+        }));
+    }
     p.przesun(g.0, g.1);
     p.obroc(-14.0, 0.0, 0.0);
     p.wypelnij(&gwiazda(11.0, 0.48), 0xFFD24D);
+}
+/// Drobne gwiazdki wokół dużej; po kolei mrugają.
+fn gwiazdki(p: &mut Plotno, z: &Poza, skala: f32) {
+    for (i, (x, y, r)) in [(-17.0, -9.0, 3.6), (15.0, -14.0, 4.2), (17.0, 9.0, 3.2), (-12.0, 15.0, 4.0), (3.0, 20.0, 2.8), (-3.0, -20.0, 3.0)].into_iter().enumerate() {
+        p.grupa(|p| {
+            p.przesun(x * skala, y * skala);
+            p.obroc(i as f32 * 25.0, 0.0, 0.0);
+            p.wypelnij(&gwiazda(r * skala, 0.45), alfa(0xFFF1B8, 0.7 + 0.3 * (z.czas * 2.2 + i as f32 * 1.7).sin()));
+        });
+    }
 }
 
 #[cfg(test)]
 mod testy {
     use super::*;
 
+    #[test]
+    fn nagrody_co_dwa_poziomy() {
+        let od: Vec<_> = (1..=10).filter(|n| nagroda(*n).is_some()).collect();
+        assert_eq!(od, [2, 4, 6, 8, 10]);
+        assert!(nagroda(0).is_none());
+        let ma = |poziom| (0..400).any(|_| { let s = Stroj::losowy(poziom); (0..8).any(|m| s.ma(m).is_some_and(|(r, _)| MIEJSCA[m].1[r].od > 0)) });
+        assert!(!ma(1) && ma(2));
+    }
     #[test]
     fn stary_zapis_i_wybor() {
         let stary: Stroj = serde_json::from_str(r#"{"czapka":true,"okulary":false,"kurtka":true,"spodenki":false,"rekawiczki":false,"buty":true}"#).unwrap();

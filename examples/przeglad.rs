@@ -1,5 +1,5 @@
 //! Arkusze do oceny ruchu i ubranek, prosto z silnika, bez ruszania pulpitu.
-//!   przeglad ubranka plik.png <id> [poza]        – 27 ubranek (rzędy po 9, kolejno jak w `MIEJSCA`); poza: stoi siad sen slupek bieg wisi zly
+//!   przeglad ubranka plik.png <id> [poza]        – 34 ubranka (rzędy po 9, kolejno jak w `MIEJSCA`); poza: stoi siad sen slupek bieg wisi zly
 //!   przeglad tyl plik.png <id>                    – od tyłu z popcornem i w słuchawkach
 //!   przeglad odmiany plik.png <id>                – każda odmiana z przodu, od tyłu i przy kubełku
 //!   przeglad taniec plik.png <id>                 – własny taniec, klatka co 1/3 uderzenia
@@ -43,7 +43,7 @@ fn ubrania(plik: &str, id: &str, poza: &str) {
         _ => b,
     };
     let bok = 192u32;
-    let mut ark = Pixmap::new(bok * 9, bok * 3).unwrap();
+    let mut ark = Pixmap::new(bok * 9, bok * 4).unwrap();
     ark.fill(kolor(0xD6E7F3, 1.0));
     let rzeczy = MIEJSCA.iter().enumerate().flat_map(|(m, (_, r))| (0..r.len()).map(move |i| (m, i)));
     for (n, (m, i)) in rzeczy.enumerate() {

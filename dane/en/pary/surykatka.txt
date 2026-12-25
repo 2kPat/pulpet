@@ -1,0 +1,155 @@
+[rozmowy]
+pies: You bark at the mailman. Under what procedure? | Woof! Bark first, love later! The procedure works!
+pies: Take over the watch. I'm off for a grub. | Woof! Guarding! Guarding! Ooh, a ball! …Guarding what?
+kot: Halt! Who goes there, and what for? | Me. For nothing. A cat needs no reason.
+kot: You've stared at a blank wall for an hour. What's there? | Not telling. And now you'll never stop glancing at it.
+krolik: Splendid posture! Who taught you to stand at attention? | A carrot! It stands straight too, with its ears up top!
+krolik: My burrow has fifteen exits. How about yours? | Three. But one has a blanket in it, so nobody uses that one.
+panda: Report: you've been lying like that since morning. | Untrue. I blinked at ten. Please add that.
+panda: Alarm! Everyone underground! Why aren't you moving? | I've been. In a dream. Very nice burrow.
+zolw: You carry your own shelter on your back?! Brilliant! | In an alarm I'm always in time. It's the only thing I'm on time for.
+zolw: You were last in the evacuation drill. By two days. | But I toured the whole route. I recommend the bend by the dandelion.
+pingwin: You stand straight, in uniform. Secret service? | Diplomacy, dear lady. I stand like this out of courtesy.
+pingwin: Snow buried my burrow. I live in a freezer! | Congratulations! At last you have a decent address.
+chomik: Inspection! What's in your cheeks? | Mmpf… nothing! Personal items! Fourteen personal nuts!
+chomik: You've moved seeds corner to corner all day. Why? | Warehouse relocation! You switch burrows, I switch shelves!
+lis: Your tracks just stop. How do you do that? | I sweep with my tail. Psst, and don't praise me so loud.
+lis: A sock is missing. You're the prime suspect. | Left, gray, hole in the heel? Never heard of it.
+jez: Are those spikes weapons? | Huff. They're personal space. You may measure it. I wouldn't.
+jez: I've got the day shift, you take nights. Deal? | Hm. I'm up then anyway. Huff. But no saluting.
+wiewiorka: Papers! Where are you running? | There! Or there! I forgot! Put down that I ran very fast!
+wiewiorka: Your nut is lying in my entrance number three. | You live in my hiding place?! Check the other rooms!
+sowa: Alarm, bird at twelve o'clock! Oh, just the professor. | “Just”? Hoo! An essay on birds. Two pages. By tomorrow.
+sowa: Who guards better: me by day or you by night? | Seeing as you're asleep at attention, me. Hoo.
+papuga: Who's flying?! Altitude, heading, password! | I'm flying! Me! No password! Stars skip the line!
+papuga: Who announced over the bell that lunch was canceled? | Not me! Not me! But what a reaction from the house!
+zaba: Reporting moisture in the area. Lots of moisture. | That's no moisture, it's the royal court! Wipe your paws!
+zaba: Royal guard at your service! I stand at attention. | Ribbit! A small guard, but so upright! You get your own leaf.
+kaczka: In the desert, water mostly lives in stories. | Quack! A desert sailor? Start by scrubbing the dry deck!
+kaczka: You leave rings on the water. Log them as tracks? | Quack! That's the captain's signature! One on every voyage!
+swinka: You're always listening too? A kindred spirit! | Wheek! You do it just in case, I do it because I'm scared!
+swinka: Area checked. You may leave the tunnel. | Whee… Could you check the area a bit closer to me?
+koala: Wake up! No sleeping on watch! | How nice… that I'm not on watch. Zzz…
+koala: Your day's report: sleep, sleep, leaf, sleep. | That leaf… was uncalled for. It broke my rhythm.
+szop: Dark patches around your eyes. Are you on duty too? | Let's say we work opposite sides of the same fence.
+szop: Search! Why is my saucer in your tree stump? | Secured it. So much theft these days. Don't mention it.
+wydra: I can dig tunnels! Can you? | I can slide in them! Add water and it's slide of the year!
+wydra: My watch ends in an hour. Then I'm free. | Team, start the countdown! Fifty-nine minutes and splash!
+aksolotl: You don't blink. Very suspicious. | No eyelids! And why do you blink? What are you hiding?
+aksolotl: Reporting: the desert has no aquariums. | Why not? You've got the sand! Just add water!
+krowka: Your bangs limit your field of vision. Zero points. | Moo, but what an imagination! You look very tall today!
+krowka: Will you shield me from the wind at my post? | Stand under my bangs, dear. No view, but very toasty.
+kapibara: I watch, I scan and I count threats! | What's the total? Zero? Sit. Zero is best counted sitting.
+kapibara: Five minutes' rest and I'm back on duty. | It's been two hours. I didn't wake you. Nothing happened.
+slon: Tremors, dust, stomping! Who's approaching? | It's me, the elephant! I'm tiptoeing so nobody wakes!
+slon: My burrow entrance is full of sand. Could you blow? | PFFF! Done! Oh dear. Now your whole home is outside.
+hipopotam: Ears closed? Mine against sand, yours against water! | What? Blub? Can't hear you! My ears are shut!
+hipopotam: The post is flooded! Who's responsible? | The wave! Blub! I only showed it where to go!
+tygrys: You're sneaking up from the north. I hear cardboard. | Grrr! That's a camo box! Without it you'd see a tiger!
+tygrys: Lesson one in lying low: the tail stays still. | But it moves by itself! I appoint it independent scout!
+lew: A meerkat and a lion? Apparently it works in stories. | It works! But no bugs for me! That's my first decree!
+lew: Guard reporting: the kingdom sleeps, the bowl is empty. | Empty?! State of emergency! Wake the cook! Rrr… meow!
+lampart: There's a tail dangling from a branch. Yours? | Psst. It's a vine. Please write down: a spotted vine.
+lampart: I've spotted you four times today! | And the fifth? I've sat behind you since breakfast. Hi.
+zebra: Striped target dead ahead! Fence or road barrier? | A permanent collection, darling. Lower the binoculars.
+zebra: I need a barrier by my burrow. Will you stand there? | Barriers have slanted stripes. Some respect for the cut!
+zyrafa: I stand on tiptoe, you just stand. I'm jealous. | Let's swap. I'd love to see an ant up close, just once.
+zyrafa: Report from up top, please! | Oh… a cloud like a bunny. Another like a shoe. All calm.
+nosorozec: There was an alarm, and you're running the wrong way! | I only noticed at the third burrow! Sorry, burrows!
+nosorozec: Halt! Give the password! | Thud! …Oh dear. Can “thud” be a password?
+malpka: I'll take you on watch. Your task: don't move a muscle. | Ooh-ah-ah! I'm still! It's just my faces moving!
+malpka: Someone is saluting me with a banana. | Reporting! Banana one eaten! Banana two is in hiding!
+krokodyl: Logs don't float with rubber ducks. Gotcha! | Snap! The duck is here officially! It's guarding me!
+krokodyl: Stay back! I've got fifteen entrances and three floors! | I only wanted to ask if I brushed my teeth properly!
+pandka: Fixing your fierce pose: paws higher, tail stiff. | Like so? Fuff! Got a version that actually scares anyone?
+pandka: Hello, branch post! What do you see from up there? | You! So tiny! Finally someone smaller than me!
+leniwiec: I've watched you three days. You moved one branch. | Two. I was young and reckless then.
+leniwiec: The alarm was this morning. Only now you look up? | I'm looking up to ask… if it was really… meant for me.
+alpaka: Long neck, view from above. You'd make a fine sentry! | Mmm, I can stand and gaze afar. As long as there's a camera there.
+alpaka: A well-aimed spit! At whom? | The mirror. It showed my bad side. Pff.
+kangur: You stand on your tail like a tripod! Me too! | Tripod team, assemble! You watch, I'll jump!
+kangur: In an alarm I'd hide in your pouch. | Only the girls get pouches! I've got a back. Piggyback?
+lemur: Noise last night. The suspect has a ringed tail. | That's no noise, it's dress rehearsal! Encore at dawn!
+lemur: No dancing at the lookout post! | Me? It's your paw tapping along! Everybody saw!
+renifer: Flying object! Eagle? No… a sleigh? | Jingle! Captain Reindeer requests permission to land!
+renifer: You jingle with every step. The enemy will hear! | Jingle! Good! Kids wait all year to hear that!
+foka: You're clapping! Is that applause for my watch? | Clap, clap! For your posture! I can only stand still for a second!
+foka: A mysterious trail runs across the whole beach. | Ooh, that's my tummy! I autograph the entire coast!
+misio: Big, shaggy and growling. A threat? | Just the tummy. It's threatening to eat supper.
+misio: Who cleaned out the grubs from the storeroom? | Don't know. They were delicious, though. So I hear.
+fenek: You're from the desert too? How's your sand? | Sounds fine. Yours crunches half a tone higher.
+fenek: You watch at night, I watch by day. Shall we split it? | Deal. You guard the sun, I'll guard the quiet and the tea.
+smok: Stranger from the sky! Oh, you. Bless you for that sneeze. | Hic! That was fire-breathing! Report it as mighty!
+smok: I counted your hoard. One bottle cap is missing. | Impossible! Which one?! Recounting! See you Friday!
+dino: A footprint the size of a tub! Who came through here?! | Me! Yesterday, or in the Jurassic. I stick to old paths.
+dino: The sky is clear. You have a sentry's word. | Rawr! First time in 66 million years I'll sleep soundly.
+jednorozec: You're not on my list of animals. Do you exist? | Add me in gold pen. At the top, before letter A.
+jednorozec: Glitter at the lookout post! Everyone will see us! | Darling, I'm counting on it.
+kucyk: Mounted scout! Only a bit short. | Brrr! Not short, just hard to spot! Great for scouting!
+kucyk: You've circled the post seven times. What did you see? | Me! In the lead! Seven times!
+owieczka: Friend or foe? | Baa… may I be a friend? I'd like that very much.
+owieczka: You're jingling across the desktop. Is it an alarm? | Baa, sorry. It's just joy. I can't mute it.
+bobr: Here's my burrow. Fifteen entrances and all working! | Fifteen entrances, and how many building permits? My, my.
+bobr: Will you check that my burrow ceiling will hold? | Knock, knock. My, my… Who dug you something this solid?
+kurczak: Attention, recruit! How many years of service? | Peep! Zero! Years old, zero too! But I volunteer!
+kurczak: Why have you followed my every step all morning? | Peep! You're the first one I saw today! Mom?
+mysz: Intruder at entrance number eleven! | Pip! Testing security. The password “grub” is too weak.
+mysz: I saw you by the cheese. Five times! | Four were me. The fifth was a page refresh.
+surykatka: Reporting for the changing of the guard! | Me too! So who's on watch now? Peep! PEEP!
+surykatka: One meerkat isn't enough for a pile. | Two is a pile. Scoot over, sis. Cuddle watch.
+
+[glodny]
+Reporting an empty tummy. Alarm code: grub.
+Rations are gone. There's still discipline, but it doesn't crunch.
+Hard to stand at attention when your tummy says “at ease.”
+[czestuje]
+Splitting my ration. Nobody in this unit goes hungry.
+Checked, safe, tasty. Eat up, I'll watch the sky.
+That's an order: dig in! The nicest order of the day.
+[dziekuje]
+Delivery received! Thanks on behalf of the whole mob!
+Crunch! You get a commendation on file. With a stamp!
+Sentry fed! From now on I'll guard your bowl too.
+[odmawia]
+No, thank you. Meerkat regulations don't cover that menu.
+Object viewed, sniffed, returned. Thanks, I don't eat those.
+Not for me, thanks. But I salute the gesture!
+[co_traci]
+Noted: treat declined. Reason unknown, loss enormous.
+Pity! You can hear a crunch like that all over the Kalahari.
+Fine, I'll secure this portion myself. In my tummy.
+[do_zabawy]
+Field exercise in game form! The whole mob is rooting for us!
+Playing by order! Three, two, peep!
+I only play off duty. Duty ended a second ago!
+[goni]
+Object fleeing east! Giving chase!
+Stop in the name of the burrow! Or don't, this is more fun!
+[ucieka]
+Tactical retreat! Hee hee, very tactical!
+Turn, hop into the tunnel, turn again! I'll report from the finish!
+[walka]
+Training wrestling! Regulations permit giggling.
+Fur on end, tail up! I'm pretending to be huge. Let's begin!
+Maneuvers begin! First one flat on their back cleans the tunnel.
+[wygrana]
+Territory taken! I offer my paw, as per regulations.
+I won! Under a kilogram, and so much strategy!
+[przegrana]
+Reporting a defeat. Spirits high, tummy sore from laughing.
+I lost on every front. Requesting a rematch and a grub.
+[zazdrosc]
+Report: petting over there, none here. Even up the ranks!
+I'm on tiptoe, waving, squealing. Is anyone getting this signal?
+Reporting a gap in petting. Right here, behind the ear.
+[lubi]
+On watch I look at the sky. Off watch, I'd rather look at you.
+You know the password to all my entrances. Even the seventh.
+In today's report I filed you under “good news.”
+[nie_lubi]
+I've got my eye on you. Both eyes. And a list.
+I've assigned you your own burrow entrance. From outside.
+I note your every offense. I'm running out of notebook.
+[spi_razem]
+We sleep in a pile, back to back. No surprises that way.
+Watch over. I'll lie by you. You keep me warm, I'll snore.

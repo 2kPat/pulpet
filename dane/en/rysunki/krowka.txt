@@ -1,0 +1,76 @@
+[rysunek]
+domek: A house like a shepherd's hut! I duck my horns, step in and moo at you through the window.
+namiot: A tent on the hill! I squeezed all of me in, the roof just hangs a bit off my horns.
+podest: Moo-hop onto the ledge! I'm sitting, hooves dangling, and the plank is holding bravely.
+schody: Stairs, almost like a summit trail! Clop, clop, clop and I'm viewing the valley.
+lozko: A little bed! My bangs make the curtain, and I'll finish chewing in my sleep. Chew… chew…
+krzeslo: I know that stool, it's always there at milking! I'll sit and get served for once.
+chmura: A cloud as shaggy as me! We lie there and you can't tell where one ends.
+jablko: An apple, and no ladder needed! Crunch now, and I'll chew it again tonight.
+marchewka: I slurp up a carrot greens first, that's where most of the meadow is. Mooo, yum!
+ryba: A fish from the stream! I only go there for water, so I'll just chew the lines.
+kosc: Bones are for the sheepdog, love. I'll mumble the crayon so it won't go to waste.
+lody: My cousin must've given the milk for this ice cream! I lick the lines, all in the family.
+tort: Cake! I'd prefer one of hay, but I'll chew the lines, twice, out of respect.
+grzyb: A mushroom on my hill! I only nibble the little lines, the real ones are the shepherd's.
+pilka: I nose the ball along and boing, boing, down the valley it goes! Who'll catch it there?
+balon: Oh my, a balloon! I barely touched it with a horn and off it flew! Phew, no pop!
+slonce: Sunshine on the hill! I'm drying my fluff on one side, soon I'll flip to the other.
+ksiezyc: My great-granny jumped the moon, and I… moo-aaah… might try tomorrow.
+serce: A heart! I've melted like butter on a warm bun. Mooo, come here to me!
+gwiazda: I part my bangs and ask the star that we never lose each other in the mist.
+kwiatek: I sniff the flower, and sniff… I'd eat it, but it's too pretty. Let it grow!
+drzewo: Best shade on the whole hill, under this tree! I sit and scratch my back on the trunk.
+choinka: Clop goes a hoof, ding goes an ornament! I dance by the tree while my fluff sweeps needles.
+balwan: A snowman! I'm jumping till the valley shakes! Poor bald thing, I'd lend him my bangs.
+buzka: That face is laughing! I'll part my fluff and you'll see one just like it. There!
+ludzik: That little person is you, I can tell even through my bangs! Mooo, welcome to my hill!
+kotek: Here, kitty, mooo! There's always straw and a saucer of milk in the shed, little one.
+prezent: A present with a bow! My horns can't untie it, but I can sniff it long and fondly.
+auto: A little car! Off to the pasture, horns through the sunroof, bangs in the wind! Moo-toot!
+duch: Oh my, a ghost! I'm hiding behind my bangs! If I can't see it, it can't see me.
+parasol: Come under the umbrella, we'll both fit! Just mind the horns and wet fluff.
+spirala: A spiral like a curl from my bangs! Oh, the hill's spinning, catch that cow!
+strzalka: The arrow shows where the grass is greener! Mooo, I'm running till the ground booms!
+blyskawica: Lightning over the hill! I huddle by the fence, so big and such a scaredy-cow!
+pudelko: I got into the box! My horns stick out the top, hang your hats there. Mooo, cozy!
+klatka: A cage? Mooo, no! I need a whole hillside, this won't even hold my bangs!
+
+[rysuje]
+I'm parting my bangs, since you're drawing something pretty! So far I see half a line.
+Mooo, draw away! I'm standing by the fence, chewing over my guesses.
+
+[nie_wiem]
+Is it my bangs, or can nobody tell what that is? Give me a hint, love!
+Looks like a tuft of moss. Or Uncle from behind. What is it?
+I chewed that drawing over in my head, then again, and nothing! What is it?
+
+[zmazane]
+Moo? The drawing's gone! I'll check under my bangs, it may have got tangled.
+
+[uwieziony]
+Mooo, oh no! A pen with no gate! Who fences like that, love?
+Oh dear, a trap! And the grass across the line is always greener!
+Something's blocking the world on every side… My bangs? No, a line this time!
+
+[prosi]
+Take the hammer, knock the fence about and let the cow come out! Mooo, it even rhymes!
+Erase me a bit of fence. A wide bit, I've got horns and lots of fluff!
+
+[wolny]
+The hill, my hill! Thank you, love! Ding, ding in your honor!
+Turned out to graze! Come, I'll lick your forehead, out of pure gratitude!
+
+[zepsute]
+Oh my, smashed! I've even got pencil splinters in my bangs!
+Boom, no more drawing! The echo's still going around the hills. Mooo, what a shame!
+
+[mlotek]
+Tap-tap a hammer on my horns? Love, that's no bell! Though it does sound nice.
+
+[sciana]
+A fence in the middle of the hill! One hoof, two hoof, and I'm up like a mountain goat!
+
+[napis]
+I part my bangs and read: “{co}.” Mooo, worth the parting!
+There's writing on my hill: “{co}”! I'll chew it over once more tonight.

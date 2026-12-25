@@ -1,0 +1,145 @@
+[powitanie]
+I heard you before the mouse even moved!
+Salam! {imie} and a pair of ears reporting for duty.
+Hi! Just whisper, that's plenty for me.
+I heard your slippers all the way down the hall.
+Make yourself at home while I put the tea on.
+[glaskanie]
+Careful with the ears, that's delicate audio equipment.
+Ooh, behind the left radar. Perfect.
+I'm purring. Fennecs can do that. Look it up.
+Pet me with the grain, please. Go against it and sand falls out.
+I can hear your hand. It sounds happy.
+[jedzenie]
+A bug! It crunched in C sharp.
+An egg! I could hear it wasn't empty.
+Berries in the desert? Must be a mirage. Yum!
+Supper was rustling, so I found it.
+I'll bury the rest. Under the third grain of sand.
+[picie]
+Mint tea! I pour from up high so it foams.
+The first little glass is for the guest, the second for me.
+The bubbling teapot is my favorite song.
+Slurp. Sorry, to me that sounds like a waterfall.
+Mint cools my ears from the inside.
+[zabawa]
+A sock! Finally, an ear warmer.
+I've got one for the left ear. Where's the right one?
+I'll give it back when I find a scarf that size.
+I'm dashing over the dunes! Okay, over the taskbar.
+I buried the sock. It's an archaeological dig now.
+[kursor]
+I've heard that arrow creeping around since morning!
+Got it! It clicks so softly, like a little beetle.
+Cursor under my ear. Safe and slightly tickled.
+Strange insect. No legs, yet it runs.
+I'll put my ear to it. Oh, the Internet's humming!
+[podniesienie]
+Ears to the wind! Takeoff!
+Hey, with ears like these I might fly away!
+I can see an oasis from up here! No, wait, that's your mug.
+I'm light, huh? And half of that is ears.
+Hold me level or my sand will spill.
+[okno]
+I'm digging under this window. It'll sink on its own any second.
+I'm moving this window. It's blocking my sound.
+Scrape, scrape. To me that's a construction site.
+This window creaks in the right corner. Fixing it.
+A little to the side, and we've got a breeze. How nice!
+[sen]
+Folding my ears in half. Good night.
+I'm tucking in under my tail. Till evening!
+Sleep quietly, I can hear your dreams.
+Nodding off. One ear stays on duty.
+Where I'm from, the Sandman is just a neighbor.
+[pobudka]
+Who's stomping?! Oh. A fly.
+Unfolding the ears. Left, right, full signal.
+I'm up! The sun's gone down, so good morning.
+Shaking off the sand and the sleep.
+The silence woke me. It was awfully loud.
+[nuda]
+I'm listening to a cactus grow. It's taking its time.
+So quiet here. I can hear my whiskers.
+Counting grains of sand. I lost track at four.
+I'm turning my ears like dials. Maybe I'll pick up a radio station.
+I'd dig a hole, but I'd hate to ruin your wallpaper.
+[smutek]
+My ears have drooped, and that's a lot of drooping.
+I feel like an oasis without water.
+I can hear a happy song next door. Nobody invited me.
+Say something nice. It can be very quiet.
+I brewed tea for two. Will you come?
+[zlosc]
+Who's clicking so loudly?! My ears are wilting!
+Ears back! This is an official sandstorm!
+One full kilogram of fury! Kindly stand back!
+Yip! Yip! Squeaky, yes, but I mean it!
+I heard what you thought about me. All of it!
+[foch]
+I'm pretending not to hear. With these ears, that takes talent.
+Today the tea is for one.
+I've turned my back on you. The ears turned too.
+You're in my left ear now. That's the far one.
+I'm burying myself. Please don't dig me up.
+[domek]
+Off to the den. Fourth door from the left.
+It's cool and quiet in my den, and it smells like mint.
+Going under the sand. Knock in a whisper, I'll hear.
+Home! The ears will take two trips.
+I'll keep the teapot warm. Drop by later.
+[spiew]
+Ears to the left, ears to the right, swishing sand all through the night!
+Shh, I hear a distant tune, hop, hop, hop, from the seventh dune!
+Hop, hop, hop, I just can't pause, nice warm sand is tickling my paws!
+Blub, blub, blub, the teapot's singing, smell the mint and hear it ringing!
+Stars are winking, dunes are swaying, snap go my ears to the tune I'm playing!
+Whoosh, whoosh, whoosh, the night wind nears and plays a song on my great big ears!
+
+[pisze]
+I hear the space bar's in a good mood. What are we making, if I may ask?
+Those keys rustle like beetles on a dune! Will you whisper what you're writing?
+Judging by the tapping, it's a tale from the Arabian Nights. Am I getting warm?
+[spada]
+Quick, pour some sand down there for me!
+Help, my ears caught the wind! I'm flying sideways!
+[pierwszy_raz]
+Hello, {imie}! I'm a fennec from the desert. I'm happy to help, listen and brew us all some mint tea.
+Salam! We haven't met. I'm a fennec. I've got ears for listening, paws for helping and all the time in the world.
+[laduje]
+Oh, somebody's here? And my ears didn't say a word! Hi!
+I flew like a kite and landed like a sock.
+Hi! Let me shake the sand out of my ears so I can hear you. Were you saying something?
+Thud! Hear that? That “thud” will be ringing in my ears till tomorrow.
+[laduje_lubi]
+I heard you from above the clouds! I was so busy listening, I didn't notice the floor.
+I only have two ears, but they missed you enough for four.
+I carried your tea across the whole sky! Now it's all in my ears. Want a sip?
+[laduje_zly]
+I'd be ready to make up, but my ears are still offended. I can't control them.
+I can hear that you're happy. I'm not. Only my left ear is happy.
+[za_ikonka]
+I'll burrow behind an icon. Try to sneak up on me. I hear every step!
+I'll hide behind an icon and roll up my ears. Will you come find me?
+[pyta_kolega]
+I have three little tea glasses, and there are only two of us. Can we invite another pet?
+I can hear a bored pet somewhere far away. Can we invite it onto the screen?
+[czyta_start]
+Hush, hush! There's a word there, whispering to me…
+Oh, writing! Not a peep out of it. I'll have to read it. It won't introduce itself.
+[czyta_wie]
+{slowo}! And I did it with no help from my ears, just my eyes!
+I read {slowo} in a whisper so I wouldn't startle the letters.
+{slowo}! I usually read tracks in the sand. These don't blow away. So convenient!
+[czyta_nie_wie]
+{slowo}? I heard it perfectly and understood nothing. My ears are in shock.
+{slowo}… Is that somebody from the next dune over? I'll call and see if they answer.
+{slowo}? Is that something you put in tea or shake out of a shoe?
+[na_tak]
+My ears are dancing! The left one's waltzing, the right one's doing a polka!
+I heard a “yes”! Twice, once in each ear!
+Whispered hooray! Regular hooray! HOORAY!
+[na_nie]
+I hear you, I hear you. No harm done, the tea's still warm.
+All right! You said it so nicely, it was a pleasure to hear.
+Fair enough. I'll go listen to what's new with the cactus.

@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: I only smiled at him. I may have shown too many teeth at once.
+f_pies_przebranie: That fake nose covers his smile. An elephant's trunk couldn't cover mine.
+f_pies_mruzy: Both eyes shut at once? Where I'm from, one always stays on duty.
+f_buldog_lezak: A lounger in the sun! I dry off the same way, only tummy on sand.
+f_mops_koc: Rolled up like a pancake! A cold-blooded croc wouldn't say no to that blanket.
+f_pies_glowa: What a great listener! I'll tell him about each of my teeth in turn.
+f_pies_usmiech: Bottom teeth out with his mouth shut! Welcome to the crocodile family!
+f_kot_lata: Dive into the river, kitty! A splash like that gets Ducky her own wave.
+f_kot_kaptur: Toasting on a lap! All I ever get offered is a rock. I wonder why.
+f_kot_dumny: Nose up, eyes narrowed. That's me in a very deep river.
+f_kot_jezyk: What a tongue! I can't show you mine, it's stuck to the bottom of my mouth.
+f_kot_miau: Four fangs and all that yelling? I've got over sixty and I say “good morning.”
+f_wiewiorka: Nibbling crumb by crumb, with feeling. I'd go snap and never know what I ate.
+f_surykatki: The whole family's watching the river. Nothing coming. Just a log. Hi!
+f_kaczatko: A real duckling, swimming by itself! My rubber one needs a nose push.
+f_kaczki_mama: So many ducklings! Mine wants to go play with them. I'll watch from afar.
+f_leniwiec: He hangs like a branch, I lie like a log. Together we'd be a whole tree!
+f_pingwin_spacer: Warm sand is for lying on, pal, not for walking!
+f_pingwin_dmuchany: A candy cane! With my tooth count I'd be brushing till Wednesday after that.
+f_alpaka_fryzura: A mop like that won't stay on scales. I tried it with pondweed.
+f_alpaka_nos: That nose is begging for a kiss! I'll tuck in my teeth as best I can.
+f_sowa: Don't look at me like that, Auntie Owl! I brushed them all, even the back ones.
+r_wydra_maluch: My mom carried me in her mouth, very carefully. A tummy looks nice too!
+f_szop_lisc: Hiding in leaves, just eyes showing. And they say I'm the one who lurks!
+f_szop_beczka: Someone lives in a log! Raccoon, check that it isn't smiling.
+r_panda_zza_drzewa: Munching stalks all day and not a toothbrush in sight. I'm worried for those teeth.
+f_pies_nos: Hello, nose! Mine always sails up first to say hi as well.
+f_wombat_rycina: He got a lovely portrait. I was drawn once, as a log.
+f_zaba_krolewna: The girl from the swamp made princess! I remember her with a tadpole tail.
+f_dom_sowa: It has windows and eyebrows but not one tooth! Does the door at least open?
+f_auto_jajko: Opens at the front, just like me! Hop in, Ducky.
+r_balwan_potwor: Twig teeth, and crooked too. I'll lend him my dentist.
+f_glowa_gliniana: At last, someone else pretending to sleep! I do the same, only in a river.
+r_koza_drzewo: Baby crocs climb branches too, honest! Scoot over a smidge, goat.
+f_kosmos_plecak: Floating and doing nothing. My favorite swimming stroke!
+f_kosmos_selfie: A selfie with no grin? Lift your visor, I'll show you how to do teeth.
+r_kapibara_zrodlo: Cousin Caiman says nothing fazes her. Not him, not the tangerines.
+r_kot_kubki: Three cups and such innocent eyes! My crocodile tears are amateur hour.
+r_leniwiec_wyscig: I'd lie beside him and cheer. I only run one way: to the water.
+r_zolw_deskorolka: A reptile on a skateboard! I tried, but my legs didn't reach the ground.
+r_smok_tort: I rinse my mouth after every cake. He should do it before!
+r_owce_plot: Hopping and they don't even see me! I lie by the fence playing log.
+r_slon_drzewo: Should've lain down and played log. Works for millions of years!
+r_hustawka_krowka: My little bird cousin took off and landed by dandelion. We're bursting with pride!
+r_jez_balonik: You've got spines and a balloon, I've got teeth and a ducky. Gently, hedgehog!
+r_surykatki: She popped up after everyone left. That's why I send my eyes up first.
+r_pingwiny_domino: A neat row and crash! I hope my teeth can't do that.
+r_chomik_policzki: A beach ball? Even with my jaws I'd measure first.
+r_sowa_glowa: If a firefly sat on my tooth, I'd have a flashlight. The owl just stares.
+r_pies_ogon: Holding it in his teeth without squeezing. Bravo! I trained on Ducky.
+r_zyrafa_szalik: I know her from the river! She bows low to drink, and I bow back with a grin.
+r_panda_sniezka: Snow would freeze me stiff, but I'm great at belly-sliding. On mud!
+r_zolw_autobus: Ducklings riding a reptile! Mine rides on my head too, with no ticket.
+r_aksolotl_babel: Blub! My bubbles are tiny and nobody floats off in them. Jealous.
+r_mysz_ciezary: Gritting her teeth and lifting! Mine only grit like that on a toothbrush.
+r_dino_kicha: Great-grandpa said dinosaurs sneezed loudly. He was standing right there!
+r_balwan_plaza: Sand, sun and zero plans. That snowman lives like a crocodile!
+r_hipopotam_wanna: The hippo has a ducky?! Where's mine? Phew, under my paw.
+r_karton_szpieg: He's playing box, I'm playing log. We're opening a theater!
+r_szop_wata: A real tear, not a crocodile one. I know, because one leaked out of me too.
+r_lis_nurek: I just slide off the bank on my tummy. Less daring than a dive, but more splash!
+r_renifer_lampki: I'd hang the lights on my teeth. One bulb each, two strings will do.
+r_krolik_magik: If there was an elephant in there, maybe there's a river? Just dipping my nose.
+r_kot_choinka: Only eyes in the greenery, and silence. That cat knows the swamp method!
+r_wydry_lapki: That's how I hold Ducky at night, so the current won't take her.
+r_pingwin_lodowka: Brr! I'd pop in for that fish and dash back to the sun.
+r_jajko_nogi: Straight from egg to racetrack! When I hatched, I called for Mom first.
+r_zaba_mucha: A fly on your nose and not one snap? Froggy, I admire your nerves.
+r_owca_suszarka: Bath, sand, sun and I'm dry. Fluff really is a full-time job!
+r_koala_budzik: The sun wakes me. You can't swat it, I've tried.
+g_bizon_galop: All that running! Just lie down in the mud. Bison like that too.
+g_husky_wyje: Yak, yak, and singing on top! I've got one snap for any route.
+g_jez_drepcze: Spikes on his back, squishy tummy! Just like me, only pocket-sized.
+g_kakadu_lot: A photo for the family album! Crocs and birds are close relatives, really.
+r_koliber_kwiat: A teeny cousin with a long beak! Quiet, teeth, or you'll scare him.
+g_kot_biegnie: Some crocs can gallop too! Briefly, and when nobody's looking.
+g_kot_myje_malucha: I wash Ducky that way, in a bowl and under the wing. She acts offended too!
+g_kot_slupka: I can stand at attention too! I leap from the water with my tail straight.
+r_kot_supel: Mine's simple: teeth in front, tail at the back and nothing tangles.
+g_kot_ziewa: Don't close it, kitty! That's exactly how crocs cool off in the heat.
+g_panda_bambus: Bite, chew, bite again. A croc doesn't chew at all, straight to gulp!
+r_pandy_zapasy: Rolling on dry land? Barrel rolls work best in a river!
+g_papuga_mikrofon: Interview me too! I'll return the mic in one piece. Probably.
+r_pies_lody: A whole bowl with just a tongue, not one snap! That's magic to me.
+r_pingwin_mysli: I could use a chin strap like that! My jaws might finally close.
+g_pingwiny_czulosci: Crocs in love rub snouts too! It just clacks a bit more.
+g_slon_czlapie: When he heads to the waterhole, even logs make way. Especially me.
+g_wielblad_klus: Water? Straight on and turn right! Just don't step on that log.
+r_wiewiorka_chowanego: A tree just right for a squirrel. It would hide maybe three of my teeth.
+r_wydra_pralka: Scrubbing her back on a trunk! Come to me, scales scratch far better.
+r_wydra_turla: Tummy up, paws up! I'd love that, but my tail flips me.
+f_pies_dziura: Peekaboo! I pop out of water the same way, but then nobody laughs.
+r_lew_ryk: That's why I don't wear hair. Scales can withstand any guinea pig!
+r_tygrys_ogorek: Green, long and lying still? The tiger took that cucumber for me!
+r_zebra_kasa: I'll lie on the belt like a log. Let's see if anyone notices a croc.
+r_nosorozec_wieza: Butterflies sit on my nose and nothing falls. You lie, you don't build!
+r_bobr_wykalaczka: One tree, one toothpick? My teeth would need a forest!
+r_kucyk_rog: Ate his horn and didn't nip his nose? Precision! I'd never pull that off.
+r_foka_curling: On the belly, straight for the fish! My style, seal, only chillier.
+r_alpaka_aparat: A kiss right on the lens! When I swim that close, everyone runs.
+
+[film]
+I'm watching with one eye. The other's minding Ducky.
+Snap! That was excitement. I didn't bite anything, honest!
+The popcorn stays in my teeth till tomorrow. Saved for the second showing.
+Ducky's in the front row, she's small. I'm at the back, I've got a tail.
+I'm lying like a log. When it gets good, the log will holler.
+[film_zwierzeta]
+If they show a river, check the logs. One of them is my uncle.
+Who's got the prettiest teeth in there? Asking out of pure curiosity.
+[film_jedzenie]
+That needs just one snap. Why all the cutlery?
+[film_gry]
+Short arms, tiny buttons. I'll snap when it's time to jump!
+[film_sport]
+I'd sign up for swimming. My tail's as good as four oars!
+[film_auta]
+Nice grille on the front. Almost like my smile!
+[film_bajka]
+I hope there's a nice croc in it. Cartoons rarely ask for our side.
+[film_straszny]
+I'm covering Ducky's eyes. Ducky's covering me.
+My teeth are chattering. With this many, it's a concert.
+That's scary? I've got more teeth! Oh dear… Ducky, under my tummy!
+Tail tucked under me, ducky under the tail. Okay, you may scare us now.
+[film_smieszny]
+I laugh with my whole mouth, and that's a lot of laugh!
+I'm snapping with giggles and can't stop! Hold my jaw!
+I laughed under water. Now the whole river's all bubbles!
+[film_nauka]
+My family remembers dinosaurs and I'm still learning. Shh, listening!
+[film_podroze]
+Is there a river? A lake? A puddle? Anywhere to dip my nose will do.
+[piosenka]
+I'm humming “{tytul}” with my mouth shut. Well, nearly shut.
+Ducky squeaks on the chorus. A bit off, but from the heart!
+My belly rumbles on the low notes. Crocodiles really do sing like that!
+[piosenka_szybka]
+Snap, snap, snap! Best castanets on the whole river!
+Short legs, fast beat. My tail makes up the difference!
+I make waves, Ducky bobs. We've got a dance routine!
+[piosenka_wolna]
+I'm floating on this melody, it carries me. Tail's off duty.
+Warm as a rock at noon. Staying right here on my tummy.
+Only my nose and starry eyes show. The rest listens under water.
+[piosenka_smutna]
+These are not crocodile tears! Well, they are, but genuine.
+Sharp teeth, heart like jelly. Sniff.
+
+[piosenka_swieta]
+A jingle bell on every tooth and I'm a whole orchestra!
+I wear a holiday grin all year. At last it matches.
+[film_smutny]
+A long tissue, please. It's quite a trip from my eyes to my nose.
+Ducky's all choked up. Let's hug her together, it'll help me too.
+Don't be sad, borrow my grin. It's wide, plenty for two.

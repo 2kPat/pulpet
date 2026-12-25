@@ -1,0 +1,177 @@
+[obrazki]
+f_pies_oczy: I can do that face! Look! With my ears tucked back too!
+f_pies_przebranie: Who gave him my glasses? Missing since the costume party!
+f_pies_mruzy: Asleep! I'll braid his ears before he catches on.
+f_buldog_lezak: Lucky it's a lounger, not a swing. I'd have pushed him to the clouds by now!
+f_mops_koc: Looks like a banana that won't come out of its peel.
+f_pies_glowa: I can tilt my head further! And… bonk. Somersault.
+f_pies_usmiech: Teeth out! With monkeys that's not always a smile, so tell me: joking?
+f_kot_lata: I said let go of the swing at the bottom, not at the top!
+f_kot_kaptur: Peekaboo! Not playing? Then I'll go under the hoodie and you find me!
+f_kot_dumny: I'll put a berry on his nose. Let's see how long he stays so dignified.
+f_kot_jezyk: Tongue on chin, one eye shut. Ten points in the funny face contest!
+f_kot_miau: Arguing with the ceiling! I'll climb on the lamp and answer from up there.
+f_wiewiorka: Grab a stone and whack it! That's how capuchins do it. One good one!
+f_surykatki: A pyramid! I'm going on top! Hold my tail!
+f_kaczatko: A bath duck that swims by itself! Where do you wind it up?
+f_kaczki_mama: All those kids and nobody's acting up? Let me show them how it's done.
+f_leniwiec: You're hanging too? Great! Now swing! Come on! Hello?
+f_pingwin_spacer: I'm following him and copying: stomp, stomp, hands back. He hasn't noticed!
+f_pingwin_dmuchany: A striped cane with a hook on top! I'll hook my tail on and swing!
+f_alpaka_fryzura: I could groom that mop till nightfall. And find a couple of combs in there.
+f_alpaka_nos: Boop on the nose! I didn't do it. I just really, really wanted to.
+f_sowa: Staring contest? One, two… I lost. Again! Lost again!
+r_wydra_maluch: Little one, tickle Mom's tummy! It'll be a boat with waves!
+f_szop_lisc: My partner in crime! I make faces, you grab the bananas. As usual.
+f_szop_beczka: Sitting in a barrel and nobody's rolling it? What a waste!
+r_panda_zza_drzewa: I see you, Patches! Now I'll hide and you count to a hundred!
+f_pies_nos: Too close to the camera! My selfies are all nostrils too.
+f_wombat_rycina: Somebody colored him in and never went over the lines! I couldn't have.
+f_zaba_krolewna: Lend me the crown a sec! Queen Monkey declares a no-cleaning day!
+f_dom_sowa: I'll climb on the roof and give it a banana-peel mustache.
+f_auto_jajko: It opens at the front like a fridge! Are there bananas in there?
+r_balwan_potwor: I made a scary face at him and he's copying me! I like him!
+f_glowa_gliniana: Tickle, tickle, and nothing. Toughest customer of my career!
+r_koza_drzewo: Hey, that's my department! Goats on rocks, monkeys on branches!
+f_kosmos_plecak: A monkey went to space too! I bet she did a hundred somersaults up there.
+f_kosmos_selfie: A space selfie and not one silly face? What a waste of a rocket!
+r_kapibara_zrodlo: One more tangerine! And another! Oh… That one wasn't me.
+r_kot_kubki: A prankster who looks you right in the eye! I always giggle and get caught.
+r_leniwiec_wyscig: Go on! Go on! I'll give him a push. Just a little. With my tail.
+r_zolw_deskorolka: I can skate on my hands holding the shades with my tail! Beat that, turtle!
+r_smok_tort: Ooh-ooh-aah, a campfire! Who brought bananas to roast?
+r_owce_plot: Swap their fence for a trampoline! Who'd want to sleep then!
+r_slon_drzewo: Psst, little elephant! I can see your ears, trunk and the whole elephant!
+r_hustawka_krowka: Me next, me next! Jump, cow! I want to go higher than the chick!
+r_jez_balonik: Give him a banana to hug! Worst case, we get a smoothie.
+r_surykatki: Now! No, too late! Again, little one, I'll say when. Now! Oh.
+r_pingwiny_domino: Again! I'll throw the snowball, you stand in a line. A nice straight one!
+r_chomik_policzki: Macaques carry food in their cheeks too, but a beach ball? Let me try!
+r_sowa_glowa: She twists her head like a jar lid! What's inside?
+r_pies_ogon: Got it! Now swing on it. No? Weird, works for us.
+r_zyrafa_szalik: Best climbing rope in the world! First one to the giraffe's head!
+r_panda_sniezka: Again! Again! That panda speaks my language!
+r_zolw_autobus: Tickets, please! Bananas accepted. The ducklings ride for a peel.
+r_aksolotl_babel: I've been blowing in my straw all day, not one fish in a bubble. How?
+r_mysz_ciezary: Let me lift! All the cheese! No? Half! Maybe one slice?
+r_dino_kicha: I'll slip him another dandelion. For science! And giggles.
+r_balwan_plaza: The parrot took the nose, so I take the coconut. I'll leave the hat, I'm good!
+r_hipopotam_wanna: Cannonball into the tub! And they told me that's not allowed!
+r_karton_szpieg: A box with a tail! I'll jump in and it'll be a box with two.
+r_szop_wata: Don't cry, raccoon! A stick is half the fun. It makes a great drumstick.
+r_lis_nurek: Give him a good spin, he'll be a pinwheel! The tail's all set.
+r_renifer_lampki: I want the plug! On, off, on, off, on!
+r_krolik_magik: Now tap me! Maybe you'll get two monkeys!
+r_kot_choinka: Scoot over, kitty! There's room in that tree for one more troublemaker.
+r_wydry_lapki: Titis twine tails, otters hold paws. I want to get tangled with someone too!
+r_pingwin_lodowka: So a penguin turns off the fridge light! I knew someone was in there!
+r_jajko_nogi: Race you! Me on my hands, you in your shell. Go!
+r_zaba_mucha: That fly pulls better pranks than me! She's in my gang.
+r_owca_suszarka: So much fluff! Running jump! One, two… pff!
+r_koala_budzik: I'll plant a second alarm clock. And a third. And a fourth on the wardrobe!
+g_bizon_galop: Give me a ride! I'll grab the shaggy bits and yell: faster!
+g_husky_wyje: I can do that! Awoo! Now together, in harmony, out the window!
+g_jez_drepcze: I'm not grooming this gentleman. I tried. Once.
+g_kakadu_lot: Cockatoos can dance to music, seriously! She flaps her wings, I swish my tail!
+r_koliber_kwiat: A straw built right into her face! Where do you get those? I keep losing mine!
+g_kot_biegnie: Chasing someone who ran out of the picture! Must be a monkey, we've been doing that for ages.
+g_kot_myje_malucha: Family grooming in a bowl! Scooch over, I know my stuff!
+g_kot_slupka: Walking on two legs! One more week and he'll peel a banana. Competition!
+r_kot_supel: Leg, tail, ear, leg… I can do that too! Ouch. Who'll untie me?
+g_kot_ziewa: A mouth like a howler's! Turn up the sound, see if it carries across the river.
+g_panda_bambus: Sits and eats, sits and eats… I've invented eleven pranks in the meantime!
+r_pandy_zapasy: Tickles on the left, tickles on the right! I'm the referee and I tickle too!
+g_papuga_mikrofon: Gimme, gimme, gimme the mic! Hello? Ooh-ooh-aah! Thank you, that's all.
+r_pies_lody: Ice cream on his nose! Hold still, doggy, I'll clean you up. Yum.
+r_pingwin_mysli: Looking for something? A banana? I'll climb on his head and look higher!
+g_pingwiny_czulosci: Beak grooming! And don't tell me it's about fluff. That's love!
+g_slon_czlapie: Trunk for a swing, back for a slide. It's a walking playground!
+g_wielblad_klus: His legs tangle so funnily that I'm running to the kitchen like that!
+r_wiewiorka_chowanego: I run around the trunk and she's always on the other side! She cheats better than me!
+r_wydra_pralka: Splash, splash! Now straight at the audience! Who's in the front row?
+r_wydra_turla: Grass tickling her tummy! Make room, I'm ticklish everywhere!
+f_pies_dziura: Always check the wall is paper first! Mine wasn't.
+r_lew_ryk: The mane comes off! I knew it! Hand it over, my turn to try it on!
+r_tygrys_ogorek: Lemur, you genius! Tomorrow we do the same with a banana!
+r_zebra_kasa: Beep! Beep! Now me! How much is a monkey? Tail sold separately?
+r_nosorozec_wieza: That was a butterfly! For once in my life it really wasn't me!
+r_bobr_wykalaczka: A whole tree for one toothpick? For an ice pop stick he'd need the forest!
+r_kucyk_rog: I'll stick a banana on! I'll be a banan-icorn and eat myself.
+r_foka_curling: Give me the broom! I'll sweep the wrong way and see where she ends up!
+r_alpaka_aparat: From the other side I'll squish my nose and two hands on the glass! Art!
+
+[film]
+I'm sitting still! A whole minute! Well, almost! Oh, I got up.
+I do all the actors' faces. Watch me, I'm closer!
+Can I press pause? And again? One more time?
+A peel landed on the keyboard. Keep watching, you can't see a thing!
+I'll sit on your head, best view in the house.
+
+[film_zwierzeta]
+If a monkey shows up, I'm yelling “Auntie!” Fair warning!
+I can imitate any animal! Guess this one: moo! Wrong, it was a lion.
+
+[film_jedzenie]
+I licked the screen. Tastes like screen.
+Where's the banana? Banana goes with everything! Even soup. I think.
+
+[film_gry]
+Give me the controller! I'll press everything at once, it always works!
+Jumping and collecting? I do that every day, without electricity!
+
+[film_sport]
+Gimme the ball! I can kick with my hand and throw with my foot!
+A somersault after every point! If you're not flipping, you're not cheering.
+
+[film_auta]
+I'd steer with my feet and peel a banana with my hands.
+Honk! Go on, honk! Again! Beep-beeep!
+
+[film_bajka]
+Every good cartoon needs a troublemaker. If they're short, I'm free!
+I'll make up the sequel! It's got a vine and a hundred bananas.
+
+[film_straszny]
+Eyes shut, ears shut, mouth shut! Tell me when it's over!
+My tail's gone all bristly like a brush. Anyone need sweeping?
+I'll throw a banana at the scary thing! Or better, hide with the banana!
+Aaah! I'm on the lamp! When did I get on the lamp?!
+[film_smieszny]
+I'm memorizing every gag! Premiere tomorrow in our kitchen.
+I laughed myself off the swing! Rewind, I'll fall again!
+Hee, hee, hic! Hee, hic! I've got the giggle hiccups! Hic!
+I can do that too! Watch! Wham! Now who's funnier?
+[film_nauka]
+But why? And what for? Can we take it apart?
+Let's do an experiment! I've got a stone, a nut and tons of enthusiasm.
+
+[film_podroze]
+Packing my suitcase: banana, banana, toothbrush, banana.
+Are there vines? I don't do sightseeing by stairs.
+
+[piosenka]
+“{tytul}” sounds like the password to a secret banana stash!
+I'll drum on my tummy, you grab some spoons and a pot lid!
+I'm singing backup: ooh-ooh! Now you: aah-aah!
+
+[piosenka_szybka]
+Hop, hop, flip! First one to stop hands over a banana!
+Legs dance, hands clap, the tail does all the rest!
+Faster! Even faster! Soon I'll be dancing on the ceiling!
+
+[piosenka_wolna]
+Swinging nice and slowly… Nope, can't do slow. Wheee!
+Hush… I'm grooming you in time with the music. Not one bit of fluff.
+This tune makes my tail curl up like a snail.
+
+[piosenka_smutna]
+No monkeying around today. I'm a bit sad along with the song.
+I'll give you half a banana. For a sad day, half is enough.
+
+[piosenka_swieta]
+I'm hanging bananas on the tree! They're yellow, almost like stars.
+Hear that? I'm not shaking the presents! That's sleigh bells in the song!
+[film_smutny]
+Waaah! Got a tissue? Banana peel makes a terrible one!
+Don't cry! Look, a banana nose! Not even a tiny smile?
+I'll wrap my tail around your wrist. That's how monkeys hug when things get sad.

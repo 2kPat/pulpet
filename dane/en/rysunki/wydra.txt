@@ -1,0 +1,67 @@
+[rysunek]
+domek: A house! A locker room for the whole team! I'm going in to wave from the window!
+namiot: A tent! Sports camp has begun! First drill: lying around inside.
+podest: A one-line diving board! I'll sit on it and wait for someone to pour in water!
+schody: Stairs to the slide! I'm at the top! Now where's the slippery part?
+lozko: A bed! On my back, paws on tummy, the final whistle blows… zzz.
+krzeslo: The coach's chair! I sit down and holler: more somersaults, team!
+chmura: Clouds are just fluffy water! I'm on my back, drifting across the sky!
+jablko: An apple! I like my snacks with scales, so I'll just gulp the lines. Two points!
+marchewka: A carrot like a relay baton! I take the handoff and munch pure crayon!
+ryba: A FISH! Best drawing in the world! On my back, on my tummy and chomp!
+kosc: A bone? Fish bones I know, this kind not so much. I nibble the crayon, it's a draw!
+lody: Ice cream! A slide for the tongue! Slip, slip and the scoop's gone!
+tort: A cake for the champion! We slice it for the whole team, meaning me! Chomp!
+grzyb: A mushroom! None grow in rivers, so I'll count it as crayon. Crunch!
+pilka: A ball! Finally something bigger than my pebble! Pass, shoot, roll!
+balon: A balloon! I bumped it with my nose and it went out of bounds! Upward out of bounds!
+slonce: Sun after practice! My fur dries, my tummy warms up, pure joy.
+ksiezyc: The moon! It makes the tides, thanks, pal! Yaaawn… match over.
+serce: A heart! Give me a paw, we'll hold on and no wave can part us.
+gwiazda: A star! My wish: a slide from the desktop straight into the river! Splash!
+kwiatek: A flower! It smells like a riverside meadow. Diving in nose first for one more sniff!
+drzewo: A tree! Just enough shade for a halftime break. Half the match, half a fish!
+choinka: A Christmas tree! Victory dance around it! Miss a step and you somersault!
+balwan: A snowman! Frozen water in three balls! Brilliant! Hop, hop, hooray!
+buzka: A happy face passes me a smile! I catch it and send one right back to you!
+ludzik: That's you on the player card! High five, the team's complete!
+kotek: A kitty! Hi! Wanna learn to swim? No? But your whiskers are perfect!
+prezent: A present! A flat pebble? A round pebble? Unwrap it, the whistle's blown!
+auto: A car! Gas, turn, controlled skid! Wheee, first place!
+duch: A ghost! It's not on our team! Dive underwater, now!
+parasol: An umbrella! An otter hiding from water? My friends would never believe it!
+spirala: A spiral like a whirlpool! It spins me, spins me… Stop, now the field's spinning!
+strzalka: An arrow! The race course is marked! Three, two, one, I'm off!
+blyskawica: Lightning! Everyone out of the water! The ref stops play and I curl up!
+pudelko: A running jump into the box! Clean landing, the judges give it a ten!
+klatka: Whistle! There's nowhere to slide in a cage, so I forfeit this one.
+[rysuje]
+Live action on screen! The line's in the lead and I'm cheering!
+Draw, draw! I'm guessing in my head and so far I'm losing!
+[nie_wiem]
+Zero points, I didn't get it! Requesting a hint and overtime!
+Seaweed? A twisty slide? Seaweed soup? Tell me what it is!
+I swam all around it and missed! What's this a drawing of? I'm stalling!
+[zmazane]
+A wave washed the drawing away! Clean beach, new round, let's keep drawing!
+[uwieziony]
+Out of bounds all around! The whole field is now a few steps and me!
+They closed the pool with a player inside! Hello, lifeguards!
+I'm stuck! Not even half a somersault fits in here, I checked!
+[prosi]
+A hammer, please! One good shot at that line and it's a goal!
+Erase one little bit and I'll build you a slide. Deal? Paw on it!
+[wolny]
+Goooal! Otter on the loose! Thanks, that was the pass of the season!
+I can swim wherever I like again! Thank you, as a prize, you get to hold my pebble!
+[zepsute]
+Crash! The drawing scattered like shells on the shore. Shall we pick the prettiest?
+Splash, crash, gone! Shame, I was just turning it into a goalpost.
+[mlotek]
+Hey, headers are for balls only! No harm done, but I demand a free kick!
+[sciana]
+A hurdle on the course! I hop on the line and balance like on a board!
+
+[napis]
+New team cheer! One, two, three: “{co}”! Even louder, splash!
+I slide along the letters and at the finish it spells “{co}”! One point for the crayon!

@@ -1,0 +1,155 @@
+[rozmowy]
+pies: Looking for a bone? My horn can dig up the whole garden! | Woof! Go! Where? Everywhere! First everywhere, then there!
+pies: I pushed you the tire. Will you fetch it? | Woof! Fetching! Rolling! Stuck under it! Again!
+kot: Excuse me, is this pouf free? | Meow. The pouf is me. And no, it isn't.
+kot: I bumped a shelf and all the mugs fell. | All at once? Amateur. One by one, keeping eye contact.
+krolik: Sorry! I fell into your burrow. All of me. | All?! That's no burrow now, it's a truck tunnel! Roomy!
+krolik: Let's race! I'm running straight! | And I zigzag! Hop! I turned! You still going straight? Hello?
+panda: Look out, coming through! Will you move? | No. But you may roll me. I was heading that way anyway.
+panda: I broke your bamboo. By accident! | Wonderful, ready in pieces. Now break that one too.
+zolw: Out of the way, I can't brake! Why aren't you fleeing? | I am. Since this morning. Kindly appreciate the pace.
+zolw: I've got armor and a horn, you've only got armor. | You use yours for accidents. I use mine for thinking.
+pingwin: A black and white post? Who put it here? | A tailcoat, sir, a tailcoat! A post wouldn't bow.
+pingwin: My brakes don't work on ice! | On your tummy, my good sir! Dignity can wait till the finish!
+chomik: Something squeaked. Did I step on it or is it talking? | Talking! And I demand a separate lane for trucks!
+chomik: I spun your wheel with my horn. Good? | Too good! I haven't been able to get off for an hour! Record!
+lis: Sniff, sniff… Someone here ate berries and isn't saying. | Better nose than eyes? Awful. My whole plan was for eyes.
+lis: There's some sock hanging off my horn. | Don't move, that's my pickup point. More are coming.
+jez: I sniffed the grass and the grass huffed at me! | Huff. I'm the grass. The grass requests one step back.
+jez: Who piled these leaves on my racetrack? | Huff. That's no pile and no track. It's my house. Was.
+wiewiorka: Something's hopping on my horn. A fly? | Squirrel! You've got a nutcracker on your nose! Tap it!
+wiewiorka: I stomped and all your acorns fell off the tree. | Mine?! So that's where they were?! Stomp under that one too!
+sowa: Professor, today I came to class through the door! | I see. Hoo! Next time kindly open it first.
+sowa: You see at night, I can't by day. Will you help me? | Left. Right. Stop. Hoo, I said stop! …That was my desk.
+papuga: I hear birds like to sit on a rhino's back. | A stage on wheels! A stage on wheels! On tour, driver!
+papuga: I say “sorry” about a hundred times a day. | Sorry! Sorry! I'll say it for you! You just keep smashing!
+zaba: I hear “ribbit.” Am I standing on someone? | Not yet. But we're moving the throne to the windowsill, just in case.
+zaba: Water's collected in my footprint. | Ribbit! I hereby annex it! Now please stomp me out a lake!
+kaczka: I'm racing straight for a puddle! Anyone in there? | Quack! Iceberg dead ahead! All hands to starboard!
+kaczka: Sit on my back! Where are we sailing? | Quack! A battleship! Every captain dreams of one!
+swinka: Don't be scared, I brake. Usually. | Wheek! “Usually”?! I'm in my tunnel and like you lots from here!
+swinka: Where are you? I can't see a thing. | Wheek… behind your leg. Nobody picks on someone behind that.
+koala: Shall I shake the tree so your leaves drop? | No, thank you… last time it was me that dropped.
+koala: I've run around the desktop all morning! And you? | I watched you. It was utterly exhausting.
+szop: My tire's gone. It was black and round. | I've got one for sale. Regulars get a discount.
+szop: I bumped your tree and shiny things fell out! | What shiny things? That's gravel. Very shiny, private gravel.
+wydra: I can't get into water. I can only fall in. | Falling in is basic training! Run, splash and you're on the team!
+wydra: I kicked your pebble. It flew over the horizon. | World record! Team, we've got a cannon! Now where's a pebble?
+aksolotl: My nose is stuck to the glass. Who lives there? | Me! And why is there a second nose growing on your nose?
+aksolotl: I stomped and your water rippled. | You're the one who makes the sea?! Thanks! Can you do mountains too?
+krowka: I ate the hay, string and all. Now what? | Moo, that's fine. Was there a bell on it? I'm looking for mine.
+krowka: Your horns are so wide! What are they for? | Drying laundry! Hook your line on yours, just don't run!
+kapibara: Sorry! I couldn't stop and fell into your hot spring! | You came to the right place. Everyone falls in once. Sit.
+kapibara: Around you I don't even feel like charging. | You could charge slowly. Over here. For some hay.
+slon: Two gray giants! Will the desktop hold us? | It will. Just no stomping together. We did it once. I remember.
+slon: I don't remember where I left my tire. | Behind the lamp. I remember the lamp too. It was whole then.
+hipopotam: I've got a horn, you've got a huge mouth. Who's scarier? | Hee, nobody! We're two dumplings, yours has an antenna!
+hipopotam: The mud's dried on me. I look like a statue. | Hold still, the pigeons will be along! Or else… SPLOSH!
+tygrys: Let's hunt the plush toy together! I run, you sneak. | Grrr! You stomp so loud I can't hear my own sneaking!
+tygrys: Were you sneaking up on me? I didn't notice. | I was sneaking in front of you! An hour! I even waved!
+lew: Good day! Who's sitting on that little chair? | That's a throne! With a king on it! Come closer! Not that close!
+lew: Can I be your knight? I have my own armor. | I dub thee knight! And a lance… oh, you've got one! On your nose!
+lampart: They say you're in a tree. I can't see you! | Psst. You can't see the tree either, so I don't feel special.
+lampart: I found you by nose! You smell of leaves and confidence. | Psst. One of those has to change. I'll change the leaves.
+zebra: A crosswalk! I think you're meant to slow down here? | At last, someone who knows the rules! Slower, darling. SLOWER!
+zebra: I look at you and everything flickers. Is it my eyes? | It's chic, darling. For the nearsighted, I also come in wide stripes.
+zyrafa: Hi, streetlamp! When do you light up? | Oh, it's me, the giraffe. I only light up when I get a compliment.
+zyrafa: Can you see from up there if anyone's on the track? | Nobody. Just a wall. Did I mention the wall?
+malpka: Someone's sitting on my back yelling “giddy-up”! | Ooh-ooh-aah! Taxi! To the bananas, and step on it!
+malpka: I slipped on a peel. Is it yours? | No! But can I see that again? It was magnificent!
+krokodyl: Sniff! You smell of river and rubber duck. | Snap! How do you know about the duck?! I'm meant to be scary!
+krokodyl: We both have tough skin. What good is it? | We can hug and neither of us says “ouch.”
+pandka: Someone's huffing. Is it me or you? | Me! Fiercely! You just puff, I huff professionally!
+pandka: I ran over a pine cone. It went flat. | My cone! …Oh, now it fits under my tail. Make me three!
+leniwiec: I charged at you an hour ago. Did it show? | Oh, was that you? I was just about to shout “look out.”
+leniwiec: I rush and rush and never get anywhere. | I don't rush and don't get there either. Same thing.
+alpaka: I drove into something soft. A pillow? | Mmm, that's me. Remove the horn slowly, with the grain.
+alpaka: I straightened your mirror with my horn. It cracked a bit. | I see myself seven times now. I forgive you sevenfold.
+kangur: Wrestling? You've got gloves, I've got a horn! | Fighter goes to his corner… Wait, you ARE a corner! Ref!
+kangur: I headed the ball and it went “pssss.” | Skewered! Coach said “header,” not “kebab”!
+lemur: I can turn each ear a different way! | Left takes the bass, right the chorus! You're our sound guy!
+lemur: I see striped fog. Is that you or a crosswalk? | It's a star! The zebra's act isn't till after the break!
+surykatka: You've got great eyesight. Can I stand on your back? | A tank with a lookout tower! The Kalahari's seen nothing like it!
+surykatka: I drove over your burrow. Did it cave in? | Door seven closed. But there's a new one, rhino shaped!
+renifer: You've got a whole tree on your head. I've got one peg. | Jingle! Yours doesn't snag on clouds. I envy your landings!
+renifer: I got the sleigh going and can't find the brake! | Jingle! Captain here, snowdrift landing in three, two… poof!
+foka: I can slide on my belly too! I just don't stop! | Clap, clap! Grace! Style! Mind the windbreak! Clap…
+foka: The ball's stuck on my horn. | Arf! Balancing without a wobble! I practiced that all summer!
+misio: I need someone to hug. Everything I touch breaks. | You've come to the right bear. I don't break, I just squish.
+misio: I smashed a watermelon with my horn. By accident! | The loveliest “by accident” I've ever heard in my life.
+fenek: Excuse me, am I stomping too loud? | I heard you get up. I heard you planning to get up.
+fenek: Today I'm tiptoeing, just for you. | Much appreciated. The glass stopped at the edge of the table.
+smok: You've got a hoard, I've got a tire. | Black, round… And shiny when it's wet? It's going on the list!
+smok: I stepped on something shiny. It crunched. | Hic! Was a bottle cap, now a medal. Updating the books.
+dino: You were here before everyone! What was it like? | Quiet. Giant ferns. And nobody apologized to wardrobes.
+dino: We stomped together and the rug slid away. | That's not a rug, it's a continent! It started like this last time too.
+jednorozec: You've got a horn, I've got a horn. Are we family? | Naturally. I'm the ballroom edition, you're the bulldozer edition.
+jednorozec: I see you! You're the only one I see from far off! | That's what glitter's for, dear. I shine extra for you.
+kucyk: Race? I start slow, but then! | Whoa! By “then” I'm asleep in the stable with a medal!
+kucyk: Did I win? I didn't see the finish line. | I beat you, you beat the line. It's over there by the bin.
+owieczka: Ting? Someone's at the door! | Baa, that's just my little bell. Please don't answer at a run.
+owieczka: I snagged your curl on my horn. | Baa… just carry on. We'll find each other by the thread.
+bobr: I'll help with your dam! I can push! | Anyone can push. Can you stop? Thought so.
+bobr: You built a wall here. I've just met it. | It was load-bearing. Crew, a helmet for him, and start over!
+kurczak: Something fluffy is sitting on my nose. Who's that? | Peep! I conquered the mountain! And the mountain talks!
+kurczak: I'm afraid I won't notice you. | Peep! Then I'll go first and be your horn! Peep! Make way!
+mysz: Who's saying “beep, beep”? Am I reversing? | Pip! Me! But yes, back up! You're standing on my cheese!
+mysz: I can't see you, but I smell cheese. | Pip! Your nose cracked my password in three seconds.
+nosorozec: Thud! I beg your pardon, Mr. Wardrobe! | It's me, cousin! I just apologized to the wardrobe. For you!
+nosorozec: Who should give way to whom? | You to me? Or me to you? Thud. Good, settled.
+
+[glodny]
+Tank's empty! Any minute I'll chew a curtain by mistake.
+Looking for food by nose, my eyes only found a slipper.
+That rumble isn't the engine. This time it really is my belly.
+[czestuje]
+Here, for you! A bit squashed, I carried it with feeling.
+Delivery! The truck's brought you half a bowl!
+Eat up. I'll watch that nobody runs into us. Usually it's me.
+[dziekuje]
+Sniff… all gone? Oh, I ate it! Thanks from a whole ton of heart!
+Crunch! So good! I'll repay you and break nothing doing it!
+Delicious! I'm touched, under all this thick skin.
+[odmawia]
+No, thank you. Rhinos only fill up on green.
+Sniff… that's not hay. Thanks, and sorry to be so blunt.
+I sniffed it from every side and no, thank you, I'll pass.
+[co_traci]
+Shame! Even I can see it's delicious.
+You're missing something big. I'd know, I rarely miss things, I hit them.
+Then into me it goes! Vroom, crunch, gone!
+[do_zabawy]
+Playtime! You laugh and I apologize to the furniture!
+I've got a run-up and at last a target! Run!
+Here I go! If I hit the wardrobe, it doesn't count.
+[goni]
+Stomp, stomp, stomp! I can almost see you!
+I'm chasing you! That is you, right? Please say it's you!
+[ucieka]
+I'm running away! No idea where to, but very fast!
+Ha! Out of the way, icons! Rhino on the run!
+[walka]
+Pretend wrestling! Turning my horn the other way, to keep it friendly.
+Who'll shove whom? Fair warning: I'm a bulldozer by trade.
+To battle! Just stand where I can see you. Closer. There!
+[wygrana]
+I won! Unless I was wrestling the armchair.
+Victory! And not one broken cup! Double success!
+[przegrana]
+Thud. The floor won, and you won with it.
+I give up! I didn't notice when I lost. Literally.
+[zazdrosc]
+Hello, I've got a soft spot too! Behind the ear! Just have a look!
+I hear petting and feel nothing. So it's not for me.
+I'll pull up closer. Oh my, I'm in the middle. Pure coincidence.
+[lubi]
+I recognize you from afar. Wardrobes, still no.
+For you I'd learn to brake.
+Under this armor it's soft, and you live in there a bit.
+[nie_lubi]
+I'm not ignoring you. I just can't see you. This time it's on purpose.
+I'll be driving through here soon. Just saying it, to the room.
+You're in my way. And my way is anywhere I run.
+[spi_razem]
+Parking beside you. Parallel. Thud. Almost parallel.
+I snore like a truck but heat like a stove. Good night!

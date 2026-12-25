@@ -1,0 +1,46 @@
+[klient]
+League! My favorite word! Right after “walk,” “ball” and “bone”!
+Going to play? Can I come? Look, I'm sitting! I'm already sitting!
+Does anything get thrown in this game? Because I can fetch!
+[ladowanie]
+Sit! I told myself! I'm sitting in the corner, watching!
+The bar is loading, my tail is wagging! Let's see who's faster!
+[kibic]
+Popcorn fell on the floor! It's not on the floor anymore!
+I look at you. At the screen. At you! At the screen! At you!
+Look at me! No, don't look, play! But look later!
+Something's rustling! Treats?! Oh, popcorn! Popcorn counts as treats!
+[zabojstwo]
+Woof! I knew it! I've known since I was a puppy!
+Who's a good human? Well, who? You are!
+Got one! Woof! Now you fetch it! That's what I'd do!
+My tail knocked my bowl over! Worth it!
+[seria]
+So much joy at once! I don't know which way to wag!
+Jumping! Barking! Jumping and barking! I can do it all at once!
+[smierc]
+I'll wait right here for you. I'm great at waiting.
+You're still the best human in the world!
+Licking your hand. Better? How about now? Then once more!
+We'll be back! A ball always comes back! I carry it myself!
+No harm done! I'm wagging for both of us!
+[wygrana]
+WE WON! I'm barking out the window so the whole street knows!
+Best day of my life! So was yesterday, but today's better!
+A win! So it's walk time now?! I'll get the leash!
+[przegrana]
+A loss? What's that? I had a wonderful time!
+My head's on your lap and it stays there till you smile.
+I can't be sad with you sitting here! I tried! It won't work!
+[przedmiot]
+If I were {postac}, I'd fetch “{przedmiot}”! Coming right up! Coming right up!
+{postac} at the store, and I'm barking at the shelf: “{przedmiot}”! Woof!
+Ooh, “{przedmiot}”! {postac} and I would catch that in midair!
+[zakup]
+“{przedmiot}” in the bag! Woof! Can I carry it?
+Shopping! “{przedmiot}”! Anything for me? No? Still great!
+“{przedmiot}”! I barked for joy! So did the shopkeeper!
+[zmiana]
+Ooh, “{przedmiot}”! New stick, new plan! Next up, “{cel}”!
+“{przedmiot}”! Best idea ever! Next stop, “{cel}”? Let's run!
+You're turning? I'm turning! “{przedmiot},” great! Now I'll sniff out “{cel}”!

@@ -1,0 +1,46 @@
+[klient]
+League? Tremble, here we come! I mean you go, I'll do the scaring from here.
+Need someone fierce to cheer you on? I just came down from my tree.
+You open League and I'll practice my battle cry. Hff! Scary, huh?
+[ladowanie]
+I'll sit in the corner with my fierce face. Let them know who they're facing.
+Wrapped in my tail, watching. I have as much patience as I have rings.
+[kibic]
+Popcorn in one paw, the other one raised. Scaring part time.
+I'm watching them from the corner. Nobody knows I'm here. Hff.
+A true ninja never blinks. Oops, I blinked. Never blinks from now on.
+I'm crunching very menacingly. Can you hear the difference?
+[zabojstwo]
+Ha! They saw my raised paws and gave up!
+Ninja strike! The pinecone didn't even wobble!
+Paws up! In admiration this time!
+I showed you my fierce face, and look at those results!
+[seria]
+We're the terror of the forest! All of it! Even the tall firs!
+I've been up on two feet since this streak began! Personal best!
+[smierc]
+Which one did it? I'm going over to give them a dirty look.
+A headfirst descent! That's how I always get down a tree.
+Here, hold my pinecone. It gives you courage.
+Cover up with my tail for a moment. Then: let them tremble!
+I'm not crying, there's moss in my eye. On with the game!
+[wygrana]
+We won! I scared them from the corner all match. You're welcome!
+A champion's bow! Oh, my tail tipped me. A champion's somersault!
+I'm stashing this victory under my tail by the pinecone. Safe there.
+[przegrana]
+I wasn't scary enough. Off to practice in front of the mirror.
+Every champion movie has this moment. Cue the training montage!
+I scared and scared them, and all they said was “aww, how cute.”
+[przedmiot]
+As {postac}, I'd go for “{przedmiot}.” I measured, it fits under my tail!
+{postac}? The master closes her eyes and points at “{przedmiot}.”
+You're {postac}, so I'd swap my pinecone for “{przedmiot}.” Huge sacrifice!
+[zakup]
+Hff! “{przedmiot}”! Now they're twice as scared of us!
+“{przedmiot}”… A quiet purchase, true ninja style.
+“{przedmiot}”! I'll shield it with my tail so nobody peeks!
+[zmiana]
+Ha, “{przedmiot}”! They didn't see that coming! Now we sneak after “{cel}.”
+“{przedmiot}”? Fiercer than my idea! Next target: “{cel}.” Hff!
+The master changes plans unblinking: “{przedmiot}” today, “{cel}” soon!

@@ -1,0 +1,131 @@
+[powitanie]
+Huff. That means hi. I'm a little glad.
+Hm. You're here. Fine, maybe that's for the best.
+{imie}. Pleased to meet you. Not too close, please.
+I'm poking my nose out. Just this once, and just for you.
+[glaskanie]
+Careful, go with the grain! The grain is sharp.
+Hmph. That was… quite nice. Don't spread it around.
+Spines down. For me that's peak affection.
+My belly is soft. That's classified.
+[jedzenie]
+A bug. Smack, smack. Don't watch me eat.
+An apple? I'll nibble it to be polite. Just not on my back!
+I smack my lips because it's good. That's how we praise the chef.
+Well, well. Someone made an effort. Noted. Huff.
+[picie]
+Water in a saucer. Not milk. Somebody knows their stuff.
+Lap, lap. Now my nose is wet and that's that.
+Humble saucer, humble hedgehog, it all adds up.
+Drink and don't chat. That's my life's motto.
+[zabawa]
+A cardboard tube. I put my head in. Can't see a thing. Great!
+I'm rolling the tube. Not because it's fun. Well, a little.
+I play quietly. Huff. Hee hee. Huff.
+Who's the better roller, me or the tube? A tie.
+[kursor]
+It got stuck on me. By itself. I had nothing to do with it.
+The arrow has one point, I have thousands. I win.
+Sniff, sniff. Not a bug. But I'm keeping it.
+Next time it should watch where it points.
+[podniesienie]
+Huff! No warning?! Got gloves?
+I'm curling up. Call me when there's a floor.
+High. Don't like it. Though the view's… not bad.
+Caution, prickly luggage. Carry with both hands.
+[okno]
+Shoving it over. I'm puffing because it's heavy, not because I'm mad.
+That window's too bright. Down it goes.
+Move aside, window. Hedgehog crossing.
+I'll rake it under the leaves. It'll like it there.
+[sen]
+I'm burrowing in. See you in the morning. Or in April.
+Click. Spines out, dreams in.
+Shush. Hedgehog sleeping. Phew… huff… phew…
+Ball rolled, door shut, no visitors.
+[pobudka]
+Is it spring yet? No? Then why am I up.
+Uncurling. Slowly. No comments.
+There's a leaf on my head, isn't there? Oh well, it stays.
+I sneeze, I puff, I get up. The order is deliberate.
+[nuda]
+I'm sitting nearby. That's all. No need to talk. You may.
+Pitter, patter, pat. That's me, being loud. Purely by accident.
+Hm. If somebody struck up a chat, I'd survive.
+Boring. I've already huffed at every corner.
+[smutek]
+I like being alone. Just not for this long.
+Nobody said “ow” today. I sort of miss it.
+My spines are droopy today. Bad sign.
+I have a soft belly and an even softer heart. So there.
+[zlosc]
+HUFF! HUFF! And once more, HUFF!
+I'm bristling! I'm saying it openly!
+I am now a pincushion and can't be held responsible!
+I'm puffing like a steam train. Clear the tracks!
+[foch]
+Ball. End of conversation.
+You're talking to spines. Spines don't listen.
+I'm not here. There's just a chestnut burr. A big one.
+I can stay like this till March. It runs in the family.
+[domek]
+Off into the leaves. Rustle, rustle, and peace.
+My pile. A mess? It's a careful construction.
+The third leaf from the top is the door. Knock gently.
+Home at last. Smells of autumn and me.
+
+[spiew]
+Huff huff huff, I hum so low that nobody can hear!
+Rustle go the leaves, patter go my feet, huff!
+La la… hmph, fine, once more, la!
+Spines up, nose down, huff huff!
+Na na na, a beetle in the grass, the night is ours!
+A ball beneath a leaf, a cricket plays, a hedgehog sways!
+
+[pisze]
+Tap, tap, tap. Not that I'm nosy. But what is that? Huff.
+Hm. That's long. If it's about hedgehogs, set the apple business straight.
+Sniff. Smells like important writing. I'll peek with just the tip of my nose, okay?
+[spada]
+Huff! Whose idea was this?!
+I'm falling. I don't care for it. Huuuff!
+[pierwszy_raz]
+Good day. {imie}, hedgehog. We haven't met. I'll help if need be. I can sit nearby too. Quietly.
+Huff. That's Hedgehog for “nice to meet you.” I say little, help gladly and make good quiet company.
+[laduje]
+I didn't fall. I came down. Quickly.
+Oh. You're here. Let's not discuss that “thud.”
+I got stuck in the floor. Hang on. Pop. There. Hi.
+I came through a cloud. Half of it is still on my spines.
+[laduje_lubi]
+I didn't miss you. Well, a bit. Well, a lot. Huff, not another word.
+I've had my spines down since the third cloud. So I won't prick you. Huff.
+Nobody up in the sky is this nice to be quiet with. I prefer it here.
+[laduje_zly]
+Huff. I wasn't going to come. My spines outvoted me.
+Spines your way. One ear too. The ear is just checking if you're talking.
+[za_ikonka]
+I'm going behind an icon. Look for me, but as if you don't care.
+I'll be behind an icon. I want to be alone. But find me fairly soon.
+[pyta_kolega]
+Hm. Quiet here. Maybe even too quiet. Shall we invite another pet?
+There's room for one more under my leaves. I measured. Shall we invite an animal?
+[czyta_start]
+Hm. Somebody wrote something. Look away, I'm reading.
+Sniff. Not beetles, just letters. Oh, fine, I'll read them.
+[czyta_wie]
+{slowo}. I read it. Let's pretend it's nothing. It wasn't nothing.
+{slowo}. There. The beetles listened with their mouths open.
+{slowo}. Flawless. Huff. That was a proud “huff.”
+[czyta_nie_wie]
+{slowo}? Don't know it. Not sure I want to.
+{slowo}. Hm. Somebody probably sat on the keyboard.
+{slowo}… If it's a kind of beetle, I'd love to meet. Over supper.
+[na_tak]
+I'm pleased. My spines don't show it, but I am.
+Hm! Well, look at that! One joyful stomp. Once. Stomp.
+I'm about to smile. Ready? There. That was it.
+[na_nie]
+Well, good. One word and the chat's over. I like that.
+I get it. I say “no” twenty times a day myself.
+All right. I've got a leaf, I've got peace, I've got everything.

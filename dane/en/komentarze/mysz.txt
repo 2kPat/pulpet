@@ -1,0 +1,158 @@
+[obrazki]
+f_pies_oczy: He saw me come out of the hole in the wall. Pip! Let's say I was never here.
+f_pies_przebranie: Fake account! Plastic nose, real ears. Reporting it.
+f_pies_mruzy: Asleep or faking? Tiptoeing past with my tail in my paw. Pip.
+f_buldog_lezak: His snoring makes the crumbs bounce in my hole. I want that lounger!
+f_mops_koc: Wrapped up like a cheese in paper! Only the nose left to sniff.
+f_pies_glowa: He's tilting his head to find a signal. Try closer to the window.
+f_pies_usmiech: A crooked grin and fluff in high definition. That's my new wallpaper!
+f_kot_lata: Cats have a flying version now?! Where do I report that bug?!
+f_kot_kaptur: A cat in a hood means a hacker. Changing my mouse hole password now!
+f_kot_dumny: Pretending to gaze at the clouds, whiskers aimed right at me. Pip!
+f_kot_jezyk: I can see every tooth from here. No, thanks, a photo is plenty.
+f_kot_miau: The cat filed a ticket: “Not enough mice.” Rejected, no reason given.
+f_wiewiorka: A cousin with a broom for a tail. Mine's thinner but fits behind cupboards.
+f_surykatki: Is that all of you? Mouse family photos need panorama mode.
+f_kaczatko: Floating with no gear at all! I need a walnut shell just for a puddle.
+f_kaczki_mama: Neat little line! Our nest has more kids and not one stands straight.
+f_leniwiec: Did the picture flip or is that just him? Checking the display settings.
+f_pingwin_spacer: Walking right down the middle! I stick to walls. Where's the wall here?
+f_pingwin_dmuchany: Nice headphones. I use mine to check the cat's still snoring.
+f_alpaka_fryzura: I'd move into those bangs with the whole family. Window on the ear side.
+f_alpaka_nos: Way too zoomed in! Where's the “shrink alpaca” button?
+f_sowa: An owl! Tail tucked, whiskers quiet. Tell her I've gone to visit my aunt.
+r_wydra_maluch: Little one plugged into Mom, charging. Do not disconnect!
+f_szop_lisc: Mask, night shift, handy paws. Hello, fellow professional!
+f_szop_beczka: A round nest, almost like mine. But where does he keep the cheese?
+r_panda_zza_drzewa: She snacks in secret behind a tree, me behind the fridge. Just a size thing.
+f_pies_nos: That nose would plug my whole hole in the wall. Back up, doggy!
+f_wombat_rycina: Round as a loaf! A tummy like that would jam in my front door.
+f_zaba_krolewna: I click “kiss” and wait for the prince to download. Stuck at one percent.
+f_dom_sowa: An owl as big as a house?! I only wanted a tiny hole in the wall!
+f_auto_jajko: Door at the front, just like a fridge. See if there's cheese inside!
+r_balwan_potwor: Teeth but no nose. I'm not scared of anyone who can't even smell cheese!
+f_glowa_gliniana: Froze at a very pleasant moment. Please do not restart.
+r_koza_drzewo: Goats in trees, cats on cabinets… Good thing the floor's all mine!
+f_kosmos_plecak: While he's up there, he can check what kind of cheese the Moon is!
+f_kosmos_selfie: The whole station instead of a face! Any crumbs in that helmet? Mine would.
+r_kapibara_zrodlo: A capybara's a rodent like me! Somebody fed this one very good cheese.
+r_kot_kubki: “Delete” three times and not one “undo.” Typical cat!
+r_leniwiec_wyscig: Progress bar, 99 percent, stuck since yesterday. We've all been there.
+r_zolw_deskorolka: A turtle on wheels! Good thing cats haven't thought of that.
+r_smok_tort: Cake burned, candle standing. For my birthday, cheese please. Served cold!
+r_owce_plot: The black one sidles along the fence. Mouse style! Safest way there is.
+r_slon_drzewo: She can't see an elephant?! Cousin, wipe your whiskers, he's behind a twig!
+r_hustawka_krowka: One cow hop and the chick's in the clouds! I couldn't budge that seesaw.
+r_jez_balonik: Balloons and spikes are like mice and cats. Tricky friendship! Sweet, stubborn thing.
+r_surykatki: I poke out whiskers first, then nose. They pop out all at once!
+r_pingwiny_domino: So small, yet right on top! We little ones always land soft.
+r_chomik_policzki: Neighbor, load the cheese last! Then it pops out first, straight to me.
+r_sowa_glowa: Head like a hamster wheel! Round and round, and I sneak along the wall.
+r_pies_ogon: A tail is for balancing on the clothesline, not for biting!
+r_zyrafa_szalik: That's my auntie! Took the order without asking the client's size.
+r_panda_sniezka: Growing like my crumb stash under the cupboard. Mine doesn't roll, though.
+r_zolw_autobus: I take half a seat, so half a ticket, please. And wait for the little one!
+r_aksolotl_babel: Fish uploaded to the cloud. Literally!
+r_mysz_ciezary: See her?! My own flesh and blood! We're splitting that post-workout cheese!
+r_dino_kicha: So huge, and a bit of fluff knocked him back! Small is mighty, I always say.
+r_balwan_plaza: A spare carrot under the hat! I keep spare cheese under the bed.
+r_hipopotam_wanna: The whole bath on the floor! I wash in a bottle cap and splash no one.
+r_karton_szpieg: That box has cat eyes! From now on every carton gives me a password.
+r_szop_wata: Cheese is smarter. It's got holes already, so it has nothing more to lose.
+r_lis_nurek: A fox hunting mice under snow? Good thing I live indoors, under the floor!
+r_renifer_lampki: My cousin the electrician! One plug and the reindeer's at full brightness!
+r_krolik_magik: Where an elephant fits, a mouse has a palace! I'll take that hat as a nest.
+r_kot_choinka: A Christmas tree with a cat installed! My cheese can wait till January.
+r_wydry_lapki: They hold paws! In our nest we braid tails for the night.
+r_pingwin_lodowka: He lives in the fridge?! Where do I apply for the cheese shelf?
+r_jajko_nogi: Left with the shell on his head? I wore a thimble like that once. Highly recommend!
+r_zaba_mucha: Tongue too short, fly on nose. I shoo pests like that with my tail!
+r_owca_suszarka: The dryer makes you bigger?! One minute, please, I've always wanted to be a size L!
+r_koala_budzik: Hit “snooze” with all his might. The alarm clock is now a flat screen.
+g_bizon_galop: That stampede knocked a picture off my wall! A bit quieter, Mr. Bison?
+g_husky_wyje: A GPS with a complaint feature. “Turn around if possible, awooo!”
+g_jez_drepcze: A self-propelled brush! Sweeps the path and never needs charging.
+g_kakadu_lot: White as cream cheese, and it flies! Good thing I only guard the floor.
+r_koliber_kwiat: Her wings beat as fast as my heart when I see a cat!
+g_kot_biegnie: Cats were running over a century ago?! Great-grandma must have been in great shape!
+g_kot_myje_malucha: A bowlful of kittens! Good, they're busy washing. Slipping past, pip.
+g_kot_slupka: On two legs he reaches a higher shelf! Moving my cheese today.
+r_kot_supel: Tangled like earphones in a pocket. I'm not untangling that!
+g_kot_ziewa: The cat's shutting down! One more minute and the kitchen's mine. Pip!
+g_panda_bambus: Nibbling from the edge, just like me! Only my bamboo is yellow with holes.
+r_pandy_zapasy: Two pandas like that could roll right over my nest! A bit to the left, please.
+g_papuga_mikrofon: A voice recorder with feathers! Records everything and plays it back unasked.
+r_pies_lody: A whole bowl of ice cream for one tongue! I'd settle for what's on his nose.
+r_pingwin_mysli: Beak in the air, crumbs all down below! Who taught him to search?
+g_pingwiny_czulosci: We groom behind the ears like that too! Ours only takes two seconds.
+g_slon_czlapie: They say elephants fear mice. Stride on, big fella, it's my day off.
+g_wielblad_klus: A camel has humps on its back, I have some behind the cupboard. Of crumbs!
+r_wiewiorka_chowanego: Incognito mode on, but your paws show. Needs a patch, cousin!
+r_wydra_pralka: Otter on the “delicate fur” cycle. The spin started by itself!
+r_wydra_turla: Spinning after her own tail! I do that with mine when it rains.
+f_pies_dziura: A hole in the wall? That's my thing! Who ordered the extra large?
+r_lew_ryk: Tiny, but what a voice! From tomorrow I squeak at lions. Practicing on cats.
+r_tygrys_ogorek: A big cat fled from a cucumber! Ordering three crates for my doorstep.
+r_zebra_kasa: The barcode only worked upside down. Just like a USB plug.
+r_nosorozec_wieza: Rhino built it, butterfly toppled it. Never underestimate the small!
+r_bobr_wykalaczka: Once a tree, now a toothpick. I do exactly that to cheese.
+r_kucyk_rog: Fake horn detected at first lick. Should've made it out of cheese!
+r_foka_curling: Broom fails, fish works. Only cheese can move me, too.
+r_alpaka_aparat: A smudge all over the screen! Not mine, my tongue's the size of a dot.
+
+[film]
+I'm sitting by the speaker. The bass tickles my whiskers.
+Don't move that other mouse, or a bar pops up and blocks my view!
+Great picture quality. Crumb quality on the floor isn't bad either.
+Pause when I run out of cheese. So, any second.
+Whispering so I don't disturb: pip.
+[film_zwierzeta]
+Is there a cat in this? Asking for a friend.
+If a mouse flashes by, a screenshot for my mom, please.
+[film_jedzenie]
+If they show cheese, pause! I want a good, calm look at it.
+[film_gry]
+I hear clicking. Someone's working my cousin very hard!
+No gamer gets far without a mouse. Just a reminder.
+[film_sport]
+I'm cheering in ultrasound. Nobody hears it, but it's deafening!
+[film_auta]
+Nice car, but you can't park it under the baseboard.
+[film_bajka]
+In cartoons mice talk and wear little coats. To me it's a documentary.
+[film_straszny]
+Tail tucked away, whiskers too. Watching through a hole in a box.
+Please skip to where someone turns on the light. Pip!
+I hid in your sleeve. Tell the sleeve when it's all over.
+[film_smieszny]
+I laugh so squeakily that only bats can hear me.
+Pi-hee-hee! Saving this joke as “joke, final version, really the last one.”
+I laughed so hard the cheese fell out of my cheek. Wait, was that there since Tuesday?
+[film_nauka]
+Saving to memory. I don't have much, but it's very fast.
+[film_podroze]
+The farthest I've been is behind the washing machine. Exotic too, recommended.
+
+[piosenka]
+“{tytul}” sounds like a password no one could crack.
+Tail left, tail right, Enter!
+I sing harmony, only so high you'll have to take my word for it.
+[piosenka_szybka]
+Click, double-click, triple-click! I can barely keep up with the drums!
+It beats as fast as my heart, and that does several hundred a minute!
+Cranking up the revs! The fan in my wheel is whirring!
+[piosenka_wolna]
+Switching to power saving mode. It's lovely in here.
+With a tune like this even cheese ages more nicely.
+Whiskers drooping in time. Calm transfer complete.
+[piosenka_smutna]
+I'll give one tiny squeak and it'll be fine. Peee…
+Small mouse, small sorrow. It still barely fits inside.
+
+[piosenka_swieta]
+Lights, bells, gingerbread crumbs. My favorite update of the year!
+Santa uses the chimney, I use the gap under the door. Pros respect each other.
+[film_smutny]
+Pip… Pass me a tissue? A corner will do, the rest can be my blanket.
+My eyes are leaking. Move the keyboard away or I'll short-circuit it.
+Don't be sad, I'm right here. I'm small, but I comfort at full size.

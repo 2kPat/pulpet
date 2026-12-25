@@ -1,0 +1,155 @@
+[rozmowy]
+pies: Someone's barking down there. Hello, I can hear you all the way up here! | Woof! Who said that? Where's your head? I like the legs!
+pies: The ball's stuck on the bookcase. Shall I nose it down? | Yes! You're the best! Now let it get stuck again!
+kot: You're on top of the bookcase. At last, someone at eye level. | I'm higher. By two centimeters. Kindly don't straighten up.
+kot: You knocked off a vase, but I caught it with my nose. | Experiment ruined. Now I have to knock off another.
+krolik: From here I see three carrots and one rabbit. | Where are the carrots?! Oh, and hi! Hop, hop, which way?!
+krolik: I peeked into your burrow. The rest of me stayed out. | I've got three exits and you plugged the one with a view!
+panda: The bamboo's getting taller. Shall I trim the tops? | Oh, yes. You do the tops, I'll do the bottoms, the middle can wait.
+panda: Giraffes nap for five minutes and wake up rested. | Five minutes? It takes me that long to start a yawn.
+zolw: It'll take me quite a while to bend down to you. | And me to look up. Let's meet halfway. On Tuesday.
+zolw: A house on your back! My head pokes out of my roof. | Mine too. That's what a front door is for.
+pingwin: I need a bow tie for my neck. Any style advice? | A necktie, dear lady. Two meters, in discreet patches.
+pingwin: Up here snow only reaches my lashes. And down there? | Up to the bow tie! Wonderful! Envy us, please.
+chomik: Something squeaked by my hoof. Is that you, tiny one? | Manager, not tiny one! And kindly step off the pantry!
+chomik: My bite rides down my neck forever. And yours? | Mine's not going anywhere! It's in my cheek, waiting for winter!
+lis: I see you, foxy. That bush is thick, but low. | From above doesn't count! Bushes only work from the front!
+lis: Four of my white socks are gone. | Four? Not me. I only take left ones, so two at most.
+jez: Oh, what a nice brush! Did someone drop it? | Huff. The brush has a name. And it combs nobody without asking.
+jez: I knocked some leaves onto your pile. From the very top! | Hm. Fresh. No holes. I'm not saying thanks. But I noticed.
+wiewiorka: You're so fast! I haven't finished saying “good mor…” | Ning! I was on the roof! Back already! Saying something? Bye!
+wiewiorka: Your pine cone is hanging on my horn. | That's a stash! Highest around! Just remind me I have it!
+sowa: I'll fetch you any book from the top shelf. | Hoo! You're hired. The ladder is retiring.
+sowa: I'm reading over your shoulder. Your book's upside down. | It's an advanced exercise. Hoo… do keep it to yourself.
+papuga: I pick leaves with my tongue. What's yours for? | Gossip! Arias! Gossip! Did I mention gossip?
+papuga: At night I hum so low that hardly anyone hears. | I hear it! I hear it! And I've been humming it to the whole street!
+zaba: I blinked and made a breeze. Are you still on your leaf? | Ribbit! What lashes! I appoint you Royal Fan!
+zaba: So which of us is the Highness, you or me? | Highness is a title, not a height! Make a note of that up there!
+kaczka: I see a cloud. It'll reach us in a quarter hour. | Quack! I'm drafting you aboard as the crow's nest!
+kaczka: I stand in a puddle and you swim around me. | Quack! Around? Under you! You're the tallest bridge on the route!
+swinka: Don't be afraid, it's just my head. Arriving slowly. | Wheek! An eagle! No… eagles don't have lashes like that. Hello!
+swinka: You've stood under my belly all morning. Comfy? | Very! Four pillars and a patchy roof! I'm staying forever!
+koala: At last, a neighbor on my floor! Hello there on the branch. | Oh… neighbor. Please stomp quieter. Or don't, I'm asleep.
+koala: I nibbled your leaf. It smells like cough syrup! | That's why koalas… don't cough. They just… yawn.
+szop: You're wearing a mask. Going to a ball? | To work. And you, in those patches? Undercover too?
+szop: From up here I can see behind your back. That's my balloon. | Since when is security five meters? Here. I was never here.
+wydra: I have to do the splits to drink. It's a bit embarrassing. | Splits, over water? Team, we've got a gymnast! Ten points!
+wydra: You threw a pebble and I caught it with my tongue. | Half a meter of tongue! You're our goalie from now on!
+aksolotl: I'm peeking into the aquarium. Who's waving at me? | Me! And why does the sun have lashes and horns today?
+aksolotl: Are those feathery things on your head ears? | They're gills! Is your neck a platform? When's the head due?
+krowka: You've got bangs in your eyes, I've got a cloud in mine. | Moo, then let's chat blind! I'm the shaggy one down below!
+krowka: I chew everything twice too. A leaf rides my elevator. | Mine takes the stairs! Four stomachs, and a stop at each one.
+kapibara: I came to you for some calm. It's windy up top. | Rest your head beside me. The neck can come when it likes.
+kapibara: I stepped into your spring. It barely reaches my ankles. | Wait. The calm rises, floor by floor.
+slon: I'm whispering from the top. Can you hear me, big guy? | With these ears I can even hear you smile.
+slon: I wiped your ear. There was dust from last Tuesday. | I kept it as a memento. But I'd rather remember you wiping it.
+hipopotam: I see two ears and a nose in the water. Where's the rest? | Blub! Underwater! And yours? I only see four knees!
+hipopotam: You splashed me up to patch number seven. | Hee hee! I aimed at your head! Tomorrow, a longer run-up!
+tygrys: My patches grow along with me. And your stripes? | Grrr! The stripes are ready made! I'm growing into them!
+tygrys: May I hide in your box with you? Just my head? | Come in! My fortress gets a tower! The flaps won't shut.
+lew: I bent down to see the king. Where is he? | Here! And I'm not too short, you're too tall!
+lew: From here I see your whole kingdom. Smallish. | You're looking from the wrong end! From below it's huge! Rrr!
+lampart: In Latin I'm part camel and part leopard. | Psst. Leopard? Then why can't you hide?
+lampart: I ate the leaves of your hideout. Oh dear, now I can see you. | Agent's tree: bald. Agent's neighbor: very full. End of report.
+zebra: I watch the horizon, you mow the grass. We're a fine pair. | Patches with stripes? In fashion, a crime. In friendship, a hit!
+zebra: The balloon fled to the ceiling. I got it. Yours or mine? | Ours! I'll bop from below, you from above. Let it decide.
+zyrafa: Oh, at last someone on my floor. Good day! | How nice! It's been years since anyone told me I had a leaf on my nose.
+zyrafa: Shall we wrap necks and watch the clouds? | Carefully. Last time it took all day to untie us.
+nosorozec: Hello down there! You're hugging my leg. | You're not a tree?! Oh my! And we were getting along so well!
+nosorozec: Turn right, now straight. Look out, ahead of you… | At last I've got navigation! What's ah… Bonk. Now I know.
+malpka: You climbed me before I could say hello. | No elevator! Ooh-ooh-ah, hi! What floor is this?
+malpka: Who wrapped me in paper from hooves to horns? | Mummy! Mummy! No idea who! I was only holding the roll!
+krokodyl: I bend to the water and a log winks at me. | That's me! Drink in peace. I'm just swimming with duckie.
+krokodyl: I looked into your mouth. The last tooth is very far away. | Really? I've never been there! Wave to it for me!
+pandka: You're on a branch with paws up. Shall I lift you down? | No! That was a threat! Well, a bit of a request too.
+pandka: Your tail would be great for dusting my horns. | My tail doesn't clean! My tail looks good! Oh, just once.
+leniwiec: I've been saying good morning since dawn. Nothing. | I'm answering… I started with a smile. Words are on the way.
+leniwiec: I ate the leaf right beside you. You didn't budge. | Give me till Saturday. I'll be outraged.
+alpaka: A long neck too! How nice to meet family. | Mmm, mine's just for every day. Yours is an evening gown.
+alpaka: I nibbled something soft. Wasn't that a little cloud? | That was my bangs! Pfff! …Did you get it even, though?
+kangur: Your head keeps flashing past my nose. | 'Cause it's the… hop!… easiest way… hop!… to chat… hop!
+kangur: You put a hoop around my neck. A necklace? | It's a basket! Three meters, regulation! Stand straight!
+lemur: I always see the sunrise first. | Then holler from the balcony when it's up! I'll announce it!
+lemur: Your tail's wrapped around my neck. What a warm scarf. | I'm mid-chorus and can't unwind! Sing with me!
+surykatka: I can stand guard with you. I see very far. | A watchtower that walks by itself?! Reporting: I'm deeply moved!
+surykatka: What's that “pip” of yours? Only the dot gets up here. | It means: don't move that leg, you're on exit four!
+renifer: I nibbled a twig and it was your antler. Forgive me. | Turbulence! That's my antenna! I need it to reach the tower!
+renifer: You flew right by my horn again. | Jingle! I'll hang a red light on it. Aviation rules!
+foka: Want to slide down my neck on your belly? | Arf-ow! A water park! Bravo you, bravo neck, clap, clap!
+foka: I passed you the ball. It's coming from very high. | Got it! No! Got it! Clap! Has it been falling since yesterday?
+misio: I smell honey. It's on the highest branch. | The highest? You've just become my best friend.
+misio: I picked you an apple from the very top. Catch! | Caught it! With my tummy. That counts too.
+fenek: What's the news in my acacia's crown? I can only see it. | Three ants. One wants to know why you're eating her house.
+fenek: Do you pour tea from high up? I'll gladly hold the pot. | From giraffe height? The desert never dreamed of such foam!
+smok: You have wings! What do clouds look like from above? | Hic! So far I only fly to the windowsill. You're closer.
+smok: You puffed smoke right into my cloud. I'll sneeze! | Not on the hoard! The bottle caps are sorted by shine!
+dino: I hear some dinosaurs had even longer necks. | True! My uncle's was nine meters. He never found a scarf that fit.
+dino: Top leaves for me, a low fern for you. | Rawr! Like the Jurassic! Lunch used to fall on my head there too.
+jednorozec: You have one horn, I have two little ones. Want a loan? | No thanks, one shines for three. Yours are… fuzzy? Cute.
+jednorozec: Your rainbow got caught on my neck. | Leave it! A rainbow on a giraffe is the right scale at last!
+kucyk: Where are you, little horse? I only hear clopping. | It's PONY! And over here! Look lower! Even lower! Brrr!
+kucyk: My head crossed the line first. My legs came later. | I lost by a neck! By your neck! That doesn't count! Brrr!
+owieczka: I took you for a little cloud sitting on the grass. | Baa… sorry, it's only me. I can pretend, if needed.
+owieczka: You're white, the desktop's snowy. How do I find you? | Jingle. Here. Sorry I match so well.
+bobr: You're building with twigs I nibbled bare. | Professionally debarked. Looking for work in construction?
+bobr: Sweet lodge! My whole right leg fit inside. | That's the hallway. I'll have the rest built by Friday.
+kurczak: Hello, little one. Do you see me from down there? | Peep! Four trees, and they can talk! Good morning, forest!
+kurczak: Will you count my patches? I can't see them all. | One, two, eight! I can't count any higher yet! I'm zero years old!
+mysz: Today I'll visit you. Will I fit in your mouse hole? | Pip! The nose will. The rest must wait in the upload queue.
+mysz: It gets lonely up top. Will you sit with me? | Coming! Patch by patch. Climb progress: forty percent.
+
+[glodny]
+My tummy requests a leaf. The request took half an hour to reach my head.
+I peek at the top shelf and it's bare. I could go for something green.
+I'm hungry from top to bottom. That is a lot of hungry.
+[czestuje]
+I picked two morsels. The one from the very top is yours.
+Bending down with a treat… one more floor… here!
+Help yourself. With my neck, you'll be done before I've swallowed mine.
+[dziekuje]
+Oh, thank you! My mouth's happy already, the rest of me will hear soon.
+Something this good was worth bending for. Thank you!
+Delicious! I'll enjoy it the whole length of my neck.
+[odmawia]
+No, thank you. I only eat things that rustle in the wind.
+I have four stomach chambers and none volunteered. But thank you!
+I've looked it over from above, and under, and thank you. It's not for me.
+[co_traci]
+Pity! That's a top-shelf flavor.
+You don't know what you're missing. I see it very clearly from here.
+Oh well, I'll eat it myself. That's two whole meters of enjoyment.
+[do_zabawy]
+Shall we play? My legs say “yes,” my head will answer shortly.
+The little clouds are playing, so can we! I'll start from the top!
+I can see from up here you're bored. We'll fix that!
+[goni]
+I'm running! It looks like slow motion, but that's an illusion!
+My head's caught up already! Legs, faster!
+[ucieka]
+Hee hee! Four long legs, all running away in different directions!
+I see you from above! You turn left, so I go right!
+[walka]
+A neck duel! I've got mine, you bring whatever you have.
+Play wrestling? You'll see my moves coming a long way off.
+This is a battle stance, not the splits. Let's begin!
+[wygrana]
+I won! And by a whole neck!
+Victory! Now a bow. It'll take longer than the fight.
+[przegrana]
+I'm falling… falling… still falling a bit… Flop. Bravo to you!
+I lost. My legs got tangled, and my head was the last to know.
+[zazdrosc]
+Hello, someone up here likes petting too!
+My head just happens to be right under your hand. It's been there for five minutes.
+Lots of petting down there, I see. All I've had today is the wind.
+[lubi]
+I see the whole horizon, and still I look out for you.
+You're worth bending for. Even that low.
+A giraffe's heart weighs eleven kilos. You have your own room in it.
+[nie_lubi]
+I'm looking down on this. And this time, not just because I'm tall.
+Oh, was someone talking to me? It's awfully windy up here.
+Let's keep a neck's length apart. My neck.
+[spi_razem]
+Folding up beside you. Legs, neck, head… done. Good night.
+I'll hum us a lullaby. Very low, so we don't wake the clouds.

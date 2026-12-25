@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Paws up! Are you scared? | Woof! I can do paw too! Even both! Do we get a treat?
+pies: Pinecones aren't for fetching! I stole this one fair and square! | Then I'll steal it and bring it right back! Woof! Again!
+kot: A fierce panda is taking over this basket! Tremble! | Stay. It's been ages since anyone sent me a pillow this fluffy.
+kot: That cup's right on the edge! I'll rescue it! | Leave it. It's practicing courage. I'm only helping.
+krolik: Tremble! Oh, you're trembling already. Is that my doing? | No, I've been like this all day. But your scaring is lovely!
+krolik: Your ears are poking out behind the window. I see you! | And I see your tail. Let's agree nobody saw anything.
+panda: Scientists described me first! You're the other panda. | Mmm, I must have slept through that meeting.
+panda: I'll teach you to scare. Paws up and fierce face! | I raised one. The other has bamboo. Terrifying?
+zolw: You hide in a shell, I hide under my tail. Who's better off? | You have a quilt, I have a house. In rain I'll take the house.
+zolw: I scared you an hour ago. Why aren't you running? | I am running. Kindly observe, I'm a whole step further.
+pingwin: I'm standing on two feet! Admire me! | Congratulations. I've stood like this since birth, madam.
+pingwin: Let's slide down the drift! My tail will be the sled. | A tailcoat can survive anything. As long as nobody takes photos.
+chomik: I hid one berry in my cheek. Good? | One? Amateur! In this trade you start at forty.
+chomik: Will you store my pinecone? Nobody searches you. | Logged into inventory. Fee: one nut a day, payable up front.
+lis: There's a web browser with a red tail. Is that you or me? | Psst! Officially a fox. Unofficially, we can split the fame.
+lis: I've got someone else's pinecone! What've you got? | A sock. We swap on three, and we never met.
+jez: I'll touch one spike. A ninja has no fear. Ow! | Huff. Courage: ten. Common sense: two.
+jez: Ooh, a pinecone! Mine! Oh no, it's you. | Huff. Third time today. Pinecones don't snuffle.
+wiewiorka: That pinecone is mine! I had it first! | Mine! Yours? Mine! Wait, what pinecone? Ooh, a pinecone!
+wiewiorka: My tail has rings and yours doesn't! | But mine's faster! Look, it's over there! And I'm still here!
+sowa: Professor, am I a bear or a raccoon? | Neither. You have a family of your own. A-plus, sit down.
+sowa: I'm haunting the branch at night! Hoo-hoo! | No prompting, please. “Hoo-hoo” is my line.
+papuga: Tremble, parrot! Grrr! | Tremble! Tremble! Grrr! Admit it, I played that better.
+papuga: Count the rings on my tail. How many? | One, two, one, two… I've lost my place! Prompter! From the top!
+zaba: You sit so low. Are you bowing out of fear? | Ribbit! I don't bow, I preside. That's what queens do.
+zaba: I brought you moss from the high mountains. | So soft! I name you Dame of the Comfy Seat.
+kaczka: A fierce panda is boarding! Hand over the berries! | Quack! We only carry peas. That's where pirates usually give up.
+kaczka: Would my tail work as a sail? | As a flag! The enemy will burst out laughing: half a victory.
+swinka: Be afraid! I'm a wild beast! | Wheek! Scared already! How did you know that's my specialty?
+swinka: Now you scare me. For practice. | Wheek! …Oh dear! Oh no, I scared myself!
+koala: I'm about to stand up very fiercely! Watching? | Hang on… opening… the other eye. Oh. Have you sat down already?
+koala: Look, I have a fake thumb! | I've got two real ones per hand… and can't be bothered to twiddle.
+szop: Ringed tail, masked face. Who copied whom? | Shh, cousin. Nobody copies in this family. We borrow.
+szop: You washed my pinecone and it closed up! | Wet ones always close. Like my shop before an inspection.
+wydra: I climb down trees headfirst! Can you do that? | Headfirst? Always! Only mine ends in a splash!
+wydra: You've got a pebble, I've got a pinecone. A game? | Game on! Pebble's the ball, pinecone's the ref. Very stern face!
+aksolotl: Watch out, scary panda! You may be afraid! | Okay! For how long? And may I keep my smile on?
+aksolotl: I got my tail wet. Look how skinny it is! | Oh no! Where's the rest? Will it grow back? Mine would!
+krowka: Look how big I am on two feet! | Mooo, honey, my bangs were in the way. Could you do it again?
+krowka: Can I shelter from the snow in your bangs? | Sure! If you find my dandelion from July in there, hand it back.
+kapibara: Why can nobody keep a fierce face around you?! | A crocodile tried. He fell asleep on my shoulder.
+kapibara: Aren't you even a teensy bit scared of me? | I could be tomorrow. The water's too warm today.
+slon: Halt! A fierce panda guards this passage! | Toot! Halted! I'll remember you as the scariest tail ever!
+slon: Give me a boost onto the branch with your trunk! | Up you go! And coming down? Headfirst?! I'll close my eyes!
+hipopotam: Hide my pinecone where no one will find it. | Gulp! It's in my mouth. Room for three more and a watermelon.
+hipopotam: When I spread my paws I look fierce. And you? | I spread my mouth. Aaaa! Nobody runs from me either. Splosh…
+tygrys: Which of us is fiercer? Grrr! | You! No, me! Fine, we'll take turns being scared!
+tygrys: I've got ninja practice in your box. Let me in! | Password? “Stripe for stripe”? How'd you know? Ah, your tail!
+lew: Kneel before me, lion! Or at least sit. | A king kneels only to have his mane brushed! Got a brush?
+lew: Let's practice together. You roar, I'll do the face. | Rrr… meow! And face! Anyone run? Nobody? Once more!
+lampart: I'm taking over this branch! Paws up, agent! | I've raised one. The other is signing your lease.
+lampart: Shh! I'm sneaking up on a pinecone. Am I invisible? | Confirmed, invisible. Only your tail shows from miles away.
+zebra: You've got stripes all over, I've only got them on my tail. | The starter set, darling. It begins at the tail and ends at the hooves.
+zebra: I'm scaring people on your crosswalk. Paws up! | Superb! Someone finally stops here. A living stop sign!
+zyrafa: I'm enormous! Nearly a meter! | Really? Hold on, I'll bend down. From up here you're a dot.
+zyrafa: In my mountains I can see farther than you can! | Did you wave from there yesterday? I waved back!
+nosorozec: Hff, hff! Tremble before me! | The chair's huffing at me! Sorry, chair! I'm leaving!
+nosorozec: I'll stand on you and be the tallest panda ever! | Hop on! Hold the horn, I've only just ordered brakes.
+malpka: I stole a pinecone and nobody saw! | I saw! And I stole it from you! Nobody saw that either!
+malpka: Try making a fierce face like mine. | Grrr! Paws up! Oh no, now I'm you! Hand over the berries!
+krokodyl: I'm not scared of your teeth! Well, maybe that side one. | Ah, that one. I keep an eye on it too.
+krokodyl: What's scarier, your smile or my paws? | Your paws. People call my smile “adorable.” So humiliating!
+pandka: Paws up! I said it first! | Mine are already up! …Are we going to stand like this long?
+pandka: I'm staring at you from afar. That's how quarrels start. | I know, I'm staring too. First to giggle loses.
+leniwiec: Get scared on three. One, two, three! | Sure! I'll be scared on Thursday, I'm looking forward to it!
+leniwiec: I'm hanging upside down, just like you! | At last, someone hanging straight! The rest of the world is wrong.
+alpaka: My tail versus your bangs. Beauty contest! | Mmm… Flawless tail. The bangs win, since I'm the jury.
+alpaka: I scare with my paws. Do you really spit? | I warn with my ears first. A lady always gives notice.
+kangur: Nice jumps, but a ninja does them without thumping! | No thumping?! Then how do the neighbors know you're training?
+kangur: I'm leaping window to window! How many points? | Ten! Minus five for swiping the ref's pinecone!
+lemur: You've got rings on your tail, so have I. Duet? | Duet! Two tails, one beat! Whoever tangles goes solo!
+lemur: Tail fight! Mine's fluffier! | Fair warning, we fight with smelly tails. No? Wise!
+surykatka: I've set a trap for intruders! Made of a berry! | Report: trap works. A fierce panda is sitting in it.
+surykatka: Alert! A fierce panda is approaching! | I see it. Threat: fluffy. Recommendation: pet it.
+renifer: Lend me your antlers and I'll be truly scary! | I drop them once a year. Sign up for collection!
+renifer: Take me on your sleigh! I know high mountains! | Mountain navigator aboard! You look down, so I don't have to.
+foka: I stole your ball! It just won't fit under my tail! | Arf! Clap! Looks more like the ball stole you!
+foka: I can scare gulls on your beach. For berries. | Deal! I'd shake on it lying down. I do everything lying down.
+misio: Are you scared of a smaller panda, bigger bear? | Terribly. Especially since you've got berries and I don't.
+misio: I'm not a bear, but I like winter too! | We'll take you into the den on trial. Your tail counts as a quilt.
+fenek: I'm sneaking as quietly as a ninja! | I hear you. Your right back paw lands a tiny bit louder.
+fenek: If we joined my tail and your ears… | We'd get a kite. A fluffy and very surprised one.
+smok: Tremble, dragon! Here comes a fierce panda! | Hic! Oh no, the shock put out my flame. You're good!
+smok: Take me to your treasure. My name means “shining”! | Noting it down: shining panda, one. Shelf next to the button.
+dino: I've been a panda since 1825! The first! | Rawr! 1825? That's practically yesterday! Welcome, young one!
+dino: I left a paw print in the snow. For a museum! | Rawr! I'll guard it. For sixty million years or so.
+jednorozec: Do you really exist? | Are you really a panda? See? We both get that a lot.
+jednorozec: Paws up and hand over the glitter! | A star holdup! At last! I'll sprinkle, you go “aah”!
+kucyk: They call me “little” too. I can't stand it. | Not little, the sports model! Same as me!
+kucyk: Race! You on the ground, me across the windows! | Neigh-ha! Whoever's second brushes the winner's mane!
+owieczka: Be afraid of me! Please! | Already scared. Am I doing it right? I can do more.
+owieczka: I stole your bell. Ding. Oh, it's noisy. | That's all right. This way I know you're close.
+bobr: I have an extra thumb. Handy on a construction site? | You're hired! Tomorrow you hold the nails. I'll hold my breath.
+bobr: I'm on your dam, scaring everyone from the top! | The scariest thing up there is a crooked beam. Hand it here.
+kurczak: Grrr! Am I scary? | Peep! My first time being scared! It's so fun! Again!
+kurczak: Paws up, little one! | Peep! I've got wings! Look, they're up! Am I going to fly now?
+mysz: I hear I live in some web browser. True? | Pip! Confirmed. You use lots of memory and you're fluffy.
+mysz: Next to you I'm truly huge! At last! | Pip! My pleasure. I'll stand here for a bit of cheese an hour.
+
+[glodny]
+My tummy's growling. Scarier than me!
+Empty bowl, and hunger isn't a bit afraid of me.
+Paws up and hand over the snack! I mean: please.
+
+[czestuje]
+Catch! I give this of my own free will, nobody made me.
+Fair split: a bite for you, a bite for me, a crumb for my tail.
+Have a piece. Just don't tell anyone I'm this nice.
+
+[dziekuje]
+I ate it two-pawed so nobody could grab it. Thank you!
+Hee hee, yummy! From now on I scare everyone but you.
+Thank you! My tail curled up with joy.
+
+[odmawia]
+No, thank you. I sniffed every side and it's still not bamboo.
+Not for my tummy, but I'll shake your paw.
+The fierce panda politely declines. Enjoy!
+
+[co_traci]
+You don't want it? I'd give two pinecones for a morsel like this!
+You don't know what you're missing. My tail does, that's why it's shaking.
+Suit yourself! But I feel a little sorry for you.
+
+[do_zabawy]
+The fierce panda invites you to play! No is not an answer!
+You have three seconds to get scared! Then we play!
+Play ninja? I'm the ninja and you're impressed.
+
+[goni]
+Incoming! On all fours, because two feet are slower!
+Nearly got you! Then, and only then, comes the fierce face!
+
+[ucieka]
+Hee hee hee! Can't catch me! The most you'll see is tail!
+Escaping headfirst! That counts too!
+
+[walka]
+Both sides, paws up! Let the great duel begin!
+Move one: I stand here and look big. Scared yet?
+Defend yourself, or I'll tickle your nose with my tail!
+
+[wygrana]
+I won! Finally, someone got scared of me!
+A master's victory! I'll collect my prize in berries.
+
+[przegrana]
+I surrender. Paws up, for real this time.
+I lost, but fiercely! Write down that it was fierce!
+
+[zazdrosc]
+Hey, who's going to pet the wild beast?
+I'm glaring at that hand. Maybe it'll get scared and pet me too?
+I have a whole tail to brush and no one in line!
+
+[lubi]
+With you I don't have to act fierce. You're not scared anyway.
+I'll save you a berry. The biggest one, can you believe it?
+You're welcome on my branch. Any time at all!
+
+[nie_lubi]
+I scare and scare, and you don't even fake it. Pfft!
+Find yourself another branch. My pride is sitting on this one.
+A pinecone has better manners than you. And prettier scales.
+
+[spi_razem]
+Shh… I'll cover you with a bit of my tail. Just a bit!
+Sleep tight. If anything comes, I'll scare whoever needs it.

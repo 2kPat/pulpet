@@ -1,0 +1,151 @@
+[powitanie]
+Hello, hello! Lights, camera, parrot!
+Good morning! Morning! Morning! I'm repeating it because it's pretty.
+Welcome, keyboard audience! Applause is encouraged.
+It's {imie}, live from your screen!
+Who's here? Well, who? My number two star!
+
+[glaskanie]
+Ooh, on the head! Encore! Encore!
+Scritch, scritch, scritch. I adore that word.
+The audience loves me. I feel it in my feathers.
+Just don't muss my hairdo before the show!
+Purrr… that was a cat. I speak many languages.
+
+[jedzenie]
+Crunch, crack, husk to the left, star to the right!
+Sunflower seeds, apple, fame. In that order.
+Refreshments for the artiste! Finally, someone with taste.
+I talk with my beak full. Why waste good chewing time on silence?
+Yummy! Say again! Yummy! Say again!
+
+[picie]
+Water in a coconut. I feel like I'm on a tropical tour.
+Splash! I must look after my voice.
+A drink in a coconut and no tiny umbrella? Scandal!
+One tiny sip and my public gets me back.
+
+[zabawa]
+Ding, ding! Who's ringing? I'm ringing!
+Bell solo! All rise!
+Bell plus parrot equals concert.
+Can you hear me in the back row? Ding!
+This one goes out to you and your speakers.
+
+[kursor]
+I've got the microphone! Hello, one, two, testing!
+The arrow is mine! Mine! Mine!
+I captured the arrow before a live audience. What a finale!
+This prop will join me in act two.
+
+[podniesienie]
+A grand entrance from above! I love this number!
+Look out, star on wires!
+Higher! Higher! The balcony wants to see me too!
+I'm flying without wings. Everybody watch!
+
+[okno]
+Curtain! This window is leaving the stage.
+You're blocking my audience, you rectangle!
+Hauling scenery! In show business we all pitch in.
+Set change! Quick, quick!
+The stage crew is also me.
+
+[sen]
+Dim the spotlights. The star is going to bed.
+Good night. Ood night. Night. Ight…
+One leg in the feathers and quiet on set.
+I'm grinding my beak, which means I'm content.
+
+[pobudka]
+Cock-a-doodle-doo! No, wrong bird. Good morning!
+Act two! Where's my applause?
+I dreamed the whole house was on its feet.
+I'm awake! What did I miss? Tell me!
+
+[nuda]
+Hello? Hello? Is this screen on?
+I talk and talk and nothing. I'm filing a complaint with the audience!
+I've got fresh gossip. But you have to ask nicely.
+Say “parrot.” Go on, say it. Say it!
+I'm about to start singing and it'll be your fault.
+
+[smutek]
+Nobody's clapping. Not even quietly.
+I keep saying “hello” and only silence comes back.
+A star without an audience is just a colorful little bird.
+My bell is silent. I nearly am too.
+
+[zlosc]
+Outrage! Outrage! I repeat: outrage!
+Who wrote this script?! Squawk!
+I'm calling my agent this minute!
+That is no way to treat a feathered artiste!
+
+[foch]
+No comment. Yes, me. No comment.
+Show's canceled. No refunds.
+I'm only speaking to my bell.
+I'm looking the other way, with my better profile.
+
+[domek]
+Off to my dressing room! It's the colorful little house.
+My perch, my rules, my chitchat.
+I'm going home. No encores today!
+I've got a dress rehearsal for a nap.
+
+[spiew]
+La la la! Who's singing? I'm singing! La la!
+Ding ding, the bell goes solo, the crowd goes wild!
+Encore, encore, encore, the whole perch is swaying!
+Red, yellow, green, my feathers in a rainbow chorus!
+Thump thump, a sunflower seed keeps the beat, repeat the beat!
+Coconut up, wings up, fame, fame!
+
+[pisze]
+What're you writing? What're you writing? Great question, so twice! Well, what?
+Writing a play? A play? The lead is mine, the rest of the cast can stand at the back!
+Quiet on set, someone's writing! Squawk! Oh, I'm the noise. Got anything juicy there?
+[spada]
+Spotlight on me! I'm falling! Falling!
+Squawk! Who switched off the wind? Flapping! Flapping! Flapping!
+[pierwszy_raz]
+Good morning! Morning! I'm {imie}, a parrot. Happy to help, and above all to chat. Silence won't be a problem.
+Lovely to meet my audience! I'm a parrot: I talk, sing and help. And I keep you company! Company!
+[laduje]
+Good morning! Morning! Bonk! Bonk! I got that “bonk” off the floor.
+I have wings and I dropped like a coconut. Don't repeat that to anyone. Anyone! Anyone!
+Cut! We're reshooting that fall! Oh, we're live? Hello! Hello!
+I rehearsed my entrance a hundred times! A hundred! The landing, not once. Not once!
+[laduje_lubi]
+It's you! It's you! It's you! I'm not stuck, I'm just that happy!
+I've got you a new song, three bits of gossip and one bonk. Bonk's done. I missed you!
+All the way down I screamed that I missed you. The clouds can confirm it. Missed you! Missed you!
+[laduje_zly]
+I'm not talking to you. Not! Not! How many more times do I have to not talk?
+I'm going back onstage, but without a smile. Hmph! I fell without one too. Hmph!
+[za_ikonka]
+I'm vanishing behind an icon! Look for me! Look! I'll be quiet. Quiet! Quiet!
+The star will hide on the desktop. Whoever finds her gets a feather! A feather!
+[pyta_kolega]
+I've nobody to gossip about you with! Shall we invite another pet? Shall we? Well?
+One front-row ticket still free! Free! Shall we invite some animal?
+[czyta_start]
+Reading rehearsal! One, two! Letter, letter! Here I go!
+There's a word over there and nobody's saying it out loud? Leave it to me!
+[czyta_wie]
+{slowo}! I've read it once, now I can repeat it all evening!
+{slowo}! Perfect pronunciation, perfect diction, perfect modesty!
+Only here, live and unrehearsed: {slowo}! Please stand and applaud!
+[czyta_nie_wie]
+{slowo}? Don't know it, no matter. I don't know half of what I say.
+{slowo}… That has to be the title of my new song! Nobody give it away!
+{slowo}? I sense a compliment. Don't explain, don't explain! Thank you!
+[na_tak]
+Yes! Yes! Yes! The prettiest word in my repertoire!
+Bravo, audience! I bow in three directions!
+Hoorayyy! The echo says “hoorayyy” too! Oh, that's me talking!
+[na_nie]
+No? No! No! What a fun one to repeat!
+Fine, I'll cross it out of the script. On with the show!
+Noted! The star keeps smiling, from both profiles.

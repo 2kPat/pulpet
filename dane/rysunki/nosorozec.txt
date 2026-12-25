@@ -54,8 +54,6 @@ Gumka też będzie dobra! Tylko nie zetrzyj mi rogu, bardzo go lubię.
 [wolny]
 Brama otwarta! Dziękuję! Runda honorowa, proszę schować wazony!
 Znów mam rozbieg! Uściskałbym cię, ale wolę cię w całości.
-[sam_wyszedl]
-Zniecierpliwiłem się i wyszedłem górą. Dwie tony, a jak piórko! Łup.
 [zepsute]
 Łup! Tym razem to nie ja! Proszę zapisać datę i godzinę!
 Rysunek się potłukł? Znam ten dźwięk, zwykle zaraz po nim przepraszam.

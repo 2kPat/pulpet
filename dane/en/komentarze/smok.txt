@@ -1,0 +1,168 @@
+[obrazki]
+f_pies_oczy: I opened my jaws right in front of him. Easy, pup, it was just a yawn.
+f_pies_przebranie: A knight in disguise! I can tell, because the nose doesn't match the rest.
+f_pies_mruzy: That's how I hold in a spark near the curtains. Total focus.
+f_buldog_lezak: He lies on that lounger like I lie on my hoard. Mine just has more bottle caps poking me.
+f_mops_koc: A hood and a solemn face… He's come with a riddle! Dragons love riddles, ask away.
+f_pies_glowa: A tag on your collar! Pup, would you swap it for two buttons and a paper clip?
+f_pies_usmiech: My first fangs looked exactly like that. Nobody was scared of those either.
+f_kot_lata: A cat with no wings can fly, and I've got wings and can't. No comments, please.
+f_kot_kaptur: A hoodie lair! Dark, warm, and a guard inside peeking out with one eye.
+f_kot_dumny: That's the look of someone with more bottle caps than me. How many? Come on!
+f_kot_jezyk: Jaws wide open and not a single flame. I know just how you feel, kitty.
+f_kot_miau: Still practicing that roar. Not bad, kitty, now add a little smoke!
+f_wiewiorka: A fellow collector! But why is she eating the exhibits?
+f_surykatki: Watching for knights in every direction at once. I'm hiring the whole pile!
+f_kaczatko: Fluff, a beak, no sparks. At that age I'd already singed the nest.
+f_kaczki_mama: Sitting by the water and not drinking the whole river. Smarter than my cousin.
+f_leniwiec: I once hung like that from the ceiling of my lair. All my bottle caps fell out.
+f_pingwin_spacer: A smart gentleman heading my way. With my first-class certificate? No? Shame.
+f_pingwin_dmuchany: Lovely scarf, but very flammable. I promise to puff the other way.
+f_alpaka_fryzura: Looks like I sneezed on her head. Wasn't me! I have witnesses.
+f_alpaka_nos: Nose to nose, and here come my hiccups. Hic! Phew, only smoke.
+f_sowa: The examiners had that exact face at my fire-breathing test. Retake's in May.
+r_wydra_maluch: I sleep on my treasure, and her treasure sleeps on her. Also a fine system.
+f_szop_lisc: A masked thief is looking toward my lair! Sitting on the button, not blinking.
+f_szop_beczka: Nice lair, raccoon, but it's empty. Start with one bottle cap, the rest will follow.
+r_panda_zza_drzewa: All of it raw, poor thing! Shall I roast that twig for you?
+f_pies_nos: Two deep caves, damp and drafty. I wouldn't move in, but I'd take the tour.
+f_wombat_rycina: In old pictures dragons are fighting knights, and he's just lying there. Wise!
+f_zaba_krolewna: Green, shiny, wearing a crown. Into the treasury, place of honor!
+f_dom_sowa: Fierce brows and eyes like gold plates. I'm ordering that door for my treasury.
+f_auto_jajko: I hatched out of something very similar. Mine had no license plate, though.
+r_balwan_potwor: Relax, monster, I'm only passing by. Not breathing in your direction.
+f_glowa_gliniana: Evenly fired on every side. Fine work, my compliments to whoever did the heating.
+r_koza_drzewo: She eats way up top, so no shoemaker can slip her any sulfur. Clever goat!
+f_kosmos_plecak: He flies with a backpack! So my wings are just the old model.
+f_kosmos_selfie: What a shiny visor… Astronaut, what do you do with it after the flight?
+f_pies_dziura: A hole in a white wall and nobody's yelling? Such a fuss over my scorched one!
+r_kapibara_zrodlo: Want that water just a tad warmer? I'll puff from underneath.
+r_kot_kubki: That was my tea! I had only just warmed it up, cat!
+r_leniwiec_wyscig: He's getting to that finish line like I'm getting to first class. Slowly, but with dignity.
+r_zolw_deskorolka: A scaly relative in shades! Every family needs somebody cool.
+r_smok_tort: Who filmed this?! I was only sixty, and I had terrible hiccups!
+r_owce_plot: One, two, three… That black one smells funny. Sulfur? No, thank you.
+r_slon_drzewo: I hid behind a haystack once. I sneezed, and there was no more haystack.
+r_hustawka_krowka: My turn, cow! Just once in my life I want to fly without flapping.
+r_jez_balonik: Balloons don't last long at my place either. One tender puff and the party's over.
+r_surykatki: I know that one. Everyone's gone home, and only then does my flame come out. Hic!
+r_pingwiny_domino: I line up bottle caps in my treasury like that. One sneeze and I start over.
+r_chomik_policzki: A portable treasury! Roomy, comfy, sadly explosive.
+r_sowa_glowa: Small, glowing and flying. That firefly is me, once I pass my exam.
+r_pies_ogon: I caught my own tail once too. I thought it was a golden snake.
+r_zyrafa_szalik: So much neck to warm! One breath from me and the mouse could take a break.
+r_panda_sniezka: My landings look a lot like that. I just don't run off for another one.
+r_zolw_autobus: A shell full of ducks! The best-guarded treasure that ever rode through town.
+r_aksolotl_babel: I blow smoke rings. He blows whole bubbles with a filling. So jealous!
+r_mysz_ciezary: Two giant gold coins! What, cheese? And I'd already cleared space in the treasury.
+r_dino_kicha: A distant relative, and he sneezes without fire. Lucky day for that dandelion.
+r_balwan_plaza: A carrot theft in broad daylight! That's why I number all my treasures.
+r_hipopotam_wanna: Emptied the tub in one jump! My cousin had to drink and drink that river.
+r_karton_szpieg: That's how the best treasures vanish: quietly, in a box. Off to count my caps.
+r_szop_wata: I washed a ruby once. It turned out to be a lollipop.
+r_lis_nurek: He dives into snow like I dive into bottle caps. At least snow doesn't clink.
+r_renifer_lampki: Antlers full of sparkles! Reindeer, I have a spare corner in my lair, move in.
+r_krolik_magik: I feel for him. I go for a big flame and out comes a hic.
+r_kot_choinka: The guard sits right inside the treasure, and it hangs on branches. Genius!
+r_wydry_lapki: Checking on the treasure even in her sleep. She learned from the best!
+r_pingwin_lodowka: Good day, neighbor from the cold cave! I live in the warm one.
+r_jajko_nogi: What speed! After hatching I was scared to take my shell off for ten years.
+r_zaba_mucha: Green, takes aim and misses. Sister, put it there!
+r_owca_suszarka: Dragons used to be the ones drying sheep. Now machines do everything.
+r_koala_budzik: A sensible creature. A dragon gets woken once a century, not every morning.
+g_bizon_galop: Running so hard he raises dust. I raise smoke from my nose, and I do it sitting down.
+g_husky_wyje: All that noise and the windows didn't even fog. I'd have everyone toasty by now.
+g_jez_drepcze: Very thin, pointy scales. A dragon, budget edition.
+g_kakadu_lot: Wing up, wing down… Taking notes! My flying exam comes right after fire.
+r_koliber_kwiat: Dozens of flaps a second! I manage one a week.
+g_kot_biegnie: Over a hundred years ago? Oh, I remember that cat from the yard.
+g_kot_myje_malucha: Small fluffy treasures need polishing too. Good work!
+g_kot_slupka: Up on two legs like a dragon on a coat of arms! Just don't ask for fire.
+r_kot_supel: He had no treasure, so he curled up around himself. Practical.
+g_kot_ziewa: A mouth like that and nothing but kibble inside. What a waste of talent!
+g_panda_bambus: Bamboo goes off like fireworks in a fire. I won't tell her, let her eat in peace.
+r_pandy_zapasy: A duel with no sword, armor or horse. That's one I'd sign up for!
+g_papuga_mikrofon: I puffed into a microphone once to test it. Then there was nothing left to test.
+r_pies_lody: Ice cream! Mine always turns to soup after one breath.
+r_pingwin_mysli: A helmet with a chin strap! A winter knight! Quick, I'm a snowdrift.
+g_pingwiny_czulosci: They check feathers like I check scales. No one ever does my back. Volunteers?
+g_slon_czlapie: Now that's a grown-up dragon stomp! It'd knock the buttons right off my shelf.
+g_wielblad_klus: All that speed with no wings! Maybe I should run first and fly later?
+r_wiewiorka_chowanego: Pretending she isn't there because she's guarding nuts. A colleague!
+r_wydra_pralka: All that water by choice! I'd stay out for a week.
+r_wydra_turla: Wriggling like me when I've got an itchy scale between my wings.
+r_lew_ryk: A guinea pig breathes fire better than I do! Excuse me, who's giving her lessons?
+r_tygrys_ogorek: So green, and so terrifying! Cucumber, what's your secret? Nobody fears me.
+r_zebra_kasa: How many bottle caps for a zebra? That's a long receipt, and I only have three.
+r_nosorozec_wieza: The tower fell with no dragon anywhere near! Please put that in writing, for later.
+r_bobr_wykalaczka: One treasure out of a whole tree, and so proud. A collector with standards!
+r_kucyk_rog: Next to me that horn would last one breath. My horns are sugar-free.
+r_foka_curling: I'd puff on her ice and she'd slide faster. And a bit deeper.
+r_alpaka_aparat: First lick it, then take it home! That lens is shiny, I don't blame her.
+
+[film]
+Big, flat, glowing. Can a screen go in the treasury?
+I brought popcorn. It was plain corn until I sneezed.
+I'm sitting quietly, just smoking a bit. It's the excitement.
+Your tea went cold during this movie. One puff?
+Who's on the dragons' side here? I always ask at the start.
+
+[film_zwierzeta]
+The dragon segment is probably after the commercials. I'll wait.
+I could play a lizard. I'd tuck in my wings.
+
+[film_jedzenie]
+That's undercooked. Tell them to call me.
+
+[film_gry]
+In games there's always a dragon at the end. That's my cousin, a professional loser.
+
+[film_sport]
+A gold medal? And who guards it afterward? I happen to be free.
+
+[film_auta]
+The smoke comes out the back? Weird design. Mine's up front.
+
+[film_bajka]
+If a knight shows up, I'm covering my eyes. Tell me later if they made friends.
+
+[film_straszny]
+I got so scared I lit every candle in the room. There you go, atmosphere.
+That scared my hiccups away! Thank you, Mr. Monster! Hic. Never mind.
+I put out my spark so he won't spot us. Now it's dark and that's worse!
+[film_smieszny]
+Don't make me laugh this close to the drapes! Hic!
+That laugh came out my nose, smoke and all. Relax, it's not a fire, it's a joke!
+Ha, ha, hic! A laugh, a hiccup, a laugh, a hiccup. Who's going to stop me now?
+[film_nauka]
+Will they finally explain where the spark in my throat comes from? I only guess.
+
+[film_podroze]
+Do they have decent caves over there? Asking as a possible tenant.
+
+[piosenka]
+“{tytul}” sounds like something worth keeping in the treasury.
+My bottle caps are hopping to the beat. Hear them jingle?
+I'm humming harmony, hence the little cloud.
+
+[piosenka_szybka]
+Sparks flying in time, everything's under control! Almost!
+My wings are flapping by themselves. I lifted off! Two whole centimeters!
+My tail's keeping the beat. Sorry about the flowerpot.
+
+[piosenka_wolna]
+Flame turned down low, like a candle. Isn't it nice in here?
+Dragons sleep a hundred years to lullabies like this. Starting now.
+Curled up on my hoard, listening. The button is listening too.
+
+[piosenka_smutna]
+That blew my little flame out. I'll relight it after the chorus.
+Even the treasury feels sad when something like that is playing.
+
+[piosenka_swieta]
+Ornaments, tinsel, everything glitters! A dragon must have invented the holidays.
+I'll light the candles on the tree. Or maybe let's use string lights.
+[film_smutny]
+Hand me a tissue and pull back fast. I sniffle sparks. Hic… sniff.
+I'll lend you my bottle cap to cheer you up. Till the movie ends. Okay, till tomorrow.
+I'd hug that hero. He'd get a bit singed, but he'd be warm.

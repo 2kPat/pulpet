@@ -322,6 +322,13 @@ Licz powoli! Muszę jeszcze schować brzuszek i chichot.
 Pobiegnę cichutko. Tup, tup… Tego nie było słychać!
 Gra w chowanego! Zasada jest jedna: szukać do skutku.
 
+[za_paskiem]
+Chowam się tam, gdzie mieszkają ikonki. Tylko ich nie obudź!
+Liczę do trzech i już mnie nie ma! Dolny pasek nic nie wie.
+Szukaj nisko. Niżej. Jeszcze niżej. O, tam!
+Schodzę do piwnicy, pod sam pasek zadań. Nie zamykaj drzwi!
+Zapnij pasek! Bo ja się właśnie za nim chowam.
+Udaję ikonkę. Kliknij mnie, a otworzę się na oścież!
 [za_ikonka]
 Teraz chowam się na pulpicie. Szukaj mnie!
 Hop, w głąb ekranu! Znajdź mnie między ikonami!
@@ -1034,3 +1041,57 @@ Coś w tle zajmuje komputer. Po grze mogę sprawdzić, co to.
 Czuję, że jakiś program w tle podkrada komputerowi siły. Zajmiemy się nim po grze.
 Oprócz gry ciężko pracuje coś jeszcze. Przypomnij mi o tym po grze!
 Komputer ma teraz dwie roboty naraz: grę i coś w tle. Potem to sprawdzimy.
+[pokaz_glask]
+Poznajmy się! Pogłaszcz mnie: przejedź po mnie myszką tam i z powrotem.
+Najpierw najważniejsze: głaskanie! Pomiziaj mnie myszką po grzbiecie.
+Spróbuj mnie pogłaskać. Wystarczy pojeździć po mnie kursorem.
+Krok pierwszy: głaski! Kursor na mnie i ruszaj nim w tę i we w tę.
+Lubię mizianie. Pojeździj po mnie myszką, a zobaczysz serduszka!
+[pokaz_menu]
+A teraz kliknij mnie prawym przyciskiem. Nakarmisz mnie tam i znajdziesz zabawy.
+Krok drugi: prawy przycisk myszy, prosto we mnie! Tam jest jedzenie i zabawa.
+Chcesz mnie nakarmić? Kliknij mnie prawym przyciskiem.
+Mam tajne menu! Prawy klik we mnie i już je widać.
+Teraz prawy przycisk! Kliknij mnie, a pokażę, co umiem.
+[pokaz_okno]
+Ostatnie: w oknie mnie przebierzesz albo zmienisz na innego zwierzaka. Otworzyć?
+Mam szafę ubranek i prawie pięćdziesięciu kolegów na zmianę. Otworzyć okno?
+Chcesz zobaczyć ubranka i inne zwierzaki? Otworzę okno.
+Imię, ubranka, tryb spokojny albo rozrabiaka: to wszystko jest w oknie. Otworzyć?
+Ubierzesz mnie? Szafa jest w oknie programu. Otworzyć?
+[pokaz_koniec]
+To wszystko! Okno znajdziesz też później: prawy klik, „Opcje”, „Wszystkie ustawienia”.
+Gotowe, już się znamy! Okno czeka pod prawym klikiem: „Opcje”, „Wszystkie ustawienia”.
+Koniec zwiedzania. Do okna wrócisz tak: prawy klik, „Opcje”, „Wszystkie ustawienia”.
+Umiesz już wszystko! Reszta jest tu: prawy klik, „Opcje”, „Wszystkie ustawienia”.
+Zwiedzanie zaliczone! W razie czego: prawy klik, „Opcje”, „Wszystkie ustawienia”.
+[razem]
+Jesteśmy razem już {ile} dni! Świętujemy?
+{ile} wspólnych dni! Liczę je na łapkach i zaczyna mi ich brakować.
+Dziś mija {ile} dni razem. Tort może być wirtualny.
+{ile} dni na jednym ekranie i ani jednego nudnego!
+Czy to już {ile} dni? Przy tobie czas pędzi jak ja za przysmakiem.
+[wspomina_glaski]
+Głaski od ciebie: {ile}. Tak, liczę. Każdy był dobry.
+Licznik głasków pokazuje {ile}. Jest jeszcze miejsce na następny.
+Policzone głaski: {ile}. Pierwszy był najbardziej zaskakujący.
+Wynik głaskania: {ile}. Do rekordu świata brakuje niewiele. Chyba.
+Gdyby głaski świeciły, przy wyniku {ile} niepotrzebna byłaby lampka.
+[wspomina_smakolyki]
+Smakołyki od ciebie: {ile}. Brzuszek przesyła podziękowania.
+W moim notesie z jedzeniem stoi {ile}. Zostały też okruszki na okładce.
+Liczba zjedzonych przysmaków: {ile}. Liczba żalów: zero.
+Pysznych wspomnień: {ile}! Zapamiętuję je brzuszkiem.
+Smakołyki: {ile}. Miejsce w brzuszku: zawsze się znajdzie.
+[wspomina_zabawy]
+Wspólne zabawy: {ile}. Która teraz? Pytam z ciekawości.
+Nasz licznik zabaw pokazuje {ile}. Łapki same się rwą do następnej.
+Mam w głowie album ze wspólnych zabaw. Stron: {ile}.
+{ile} razy zabawa z tobą i ciągle mi mało!
+Wynik wspólnych zabaw: {ile}. Nudy: ani jednej.
+[wspomina_dni]
+Licznik wspólnych dni pokazuje {ile}. Lubię, jak przeskakuje.
+Wspólne dni: {ile}. Znam już twój pulpit jak własny domek.
+{ile} dni razem, a ja wciąż lubię patrzeć, jak klikasz.
+Tyle dni razem! Dokładnie {ile}. Mam to zapisane w sercu i w pliku.
+Za nami {ile} dni. Przed nami, mam nadzieję, dużo więcej.

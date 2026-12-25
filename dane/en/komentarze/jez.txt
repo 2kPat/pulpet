@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: Looks like he sniffed me. I did warn him I prickle.
+f_pies_przebranie: Weak disguise. I pose as a chestnut burr and nobody's caught on yet.
+f_pies_mruzy: He's pretending nobody's home. Solid fellow.
+f_buldog_lezak: Sleeping with his belly on show. A ball would be safer. And more dignified.
+f_mops_koc: Wrapped up and not up for talking. I liked him at once.
+f_pies_glowa: He heard a beetle under a leaf. Huff. I was here first.
+f_pies_usmiech: Grinning since dawn. A hedgehog smiles once a quarter, and under a leaf.
+f_kot_lata: A cat in the air. Good. At least it isn't sitting by my saucer.
+f_kot_kaptur: Stays in and peeks. That's how I look out of the leaves when called.
+f_kot_dumny: Nose in the air. I lift mine too, but only when I smell worm.
+f_kot_jezyk: That's how I yawn in October. Then see you in April.
+f_kot_miau: Why all the racket. One good huff and it's settled.
+f_wiewiorka: The upstairs neighbor is crunching again. Guess whose leaves get the shells.
+f_surykatki: A crowd. Everyone cuddling. I'd break out in spines if I hadn't already.
+f_kaczatko: It swims. So can I, I just don't brag. Well, now a bit.
+f_kaczki_mama: Quacking from dawn, guaranteed. I'm moving my leaf pile to the far bank.
+f_leniwiec: Doesn't move, doesn't talk. A neighbor like that is a treasure.
+f_pingwin_spacer: Alone, in silence, no “how are you.” The perfect walk.
+f_pingwin_dmuchany: Earmuffs, so as not to hear anyone. Where does one buy those?
+f_alpaka_fryzura: Her hair sticks up and everyone wants to pet it. Mine sticks up too. I'm waiting.
+f_alpaka_nos: Too close. One more step and she'll see why.
+f_sowa: Says little and glowers. We have plenty in common.
+r_wydra_maluch: Baby asleep on a tummy. Works for us too, if the baby lies spines up.
+f_szop_lisc: Another night owl in the area. Let's see who says “good day” first.
+f_szop_beczka: A log, dim light, back to the guests. Tastefully furnished.
+r_panda_zza_drzewa: Sits in the greenery, smacking her lips. Approved, though I'd pick a beetle.
+f_pies_nos: Please, bring that nose a bit closer. People only do it once.
+f_wombat_rycina: Without spines I'd look just like that. Not a word to anyone.
+f_zaba_krolewna: A crown only prickles on top. My model covers everything.
+f_dom_sowa: A house that scowls at guests from the doorstep. I'll take it.
+f_auto_jajko: A little car curled into a ball. Finally, someone learned from a hedgehog.
+r_balwan_potwor: That's me when somebody wakes me in February.
+f_glowa_gliniana: Eyes closed, faint smile. So the guests have left.
+r_koza_drzewo: I'm not saying a word. But leaves work best on the ground, as a blanket.
+f_kosmos_plecak: Silent, dark, no neighbors. Shame there's nothing to burrow into.
+f_kosmos_selfie: Took a picture and didn't show his face. Very good picture.
+r_kapibara_zrodlo: There. Somebody else wears the fruit, and hedgehogs have been blamed for centuries.
+r_kot_kubki: That's why I drink from a saucer on the floor. It can't fall any lower.
+r_leniwiec_wyscig: Moves like me after waking in March. I'm rooting for him. Quietly.
+r_zolw_deskorolka: He has a shell to hide in and he zooms about in plain view. What a waste.
+r_smok_tort: For my birthday, one beetle, please. No candle.
+r_owce_plot: The black one. No jumping, no pretending, goes around. We understand each other.
+r_slon_drzewo: A stick is no hideout. You need a leaf pile. Four parks' worth for him.
+r_hustawka_krowka: And that's why I play with a paper tube. Alone. On the ground.
+r_jez_balonik: I know, brother. Mine was a beach ball. For one second.
+r_surykatki: Came out only once everyone had gone. That's not late, that's sensible.
+r_pingwiny_domino: Should've stood apart. I always say so.
+r_chomik_policzki: I round out before winter too. But I wouldn't touch a beach ball.
+r_sowa_glowa: Keeps watch on a firefly without getting up. I trot after a beetle half the night.
+r_pies_ogon: My tail is short and it leaves me in peace. Recommended.
+r_zyrafa_szalik: A scarf goes on me once. Then it snags and stays forever.
+r_panda_sniezka: I roll better. But I've never seen snow. I'm asleep by then.
+r_zolw_autobus: Nobody wants to ride on my back. Wonder why. Not complaining.
+r_aksolotl_babel: A private bubble floating away from company. The fish won the day.
+r_mysz_ciezary: Well done, little one. Now who's going to pick the confetti off my spines?
+r_dino_kicha: Sniffing makes me sneeze too. I just don't make a show of it.
+r_balwan_plaza: A bird's stealing his nose. Nobody steals anything off me. Spines. I recommend them.
+r_hipopotam_wanna: All the water on the floor, a duck on his head. A saucer would've done.
+r_karton_szpieg: Freeze and pose as an object. Good school. Only the bone is unnecessary.
+r_szop_wata: Wash your food and you go hungry. I eat worms straight from the ground.
+r_lis_nurek: That's what you get for poking your nose into other piles. He tried mine once.
+r_renifer_lampki: I walked into lights like that once. Each spine lit up. Let's not revisit it.
+r_krolik_magik: Sat quietly in a hat until someone pulled him out. My sympathies, elephant.
+r_kot_choinka: Sits covered in needles and thinks he's a hedgehog. The star gives him away.
+r_wydry_lapki: Holding paws. Hm. Nothing, nothing. Something got in my eye.
+r_pingwin_lodowka: Cold, dark, the door shuts. Booked from November to March.
+r_jajko_nogi: Barely out and already running. It was so peaceful inside.
+r_zaba_mucha: Supper sits on her nose, unafraid. My beetle shows more respect.
+r_owca_suszarka: Puffed up worse than me and no one's scared. Hm. Comforting.
+r_koala_budzik: Long arm, one move, silence. I must practice that before winter.
+g_bizon_galop: Charging along without a thought for anyone asleep under the leaves. Huff.
+g_husky_wyje: Sits on a cushion, gets driven around, and complains. Even I can't do that.
+g_jez_drepcze: Cousin's off to work. No chatting please, beetles won't wait.
+g_kakadu_lot: All those photos to show a bird flapping. Nobody studies hedgehog puffing. Good.
+r_koliber_kwiat: Buzzes and hovers like a fat beetle. I got hungry, and it's a bird. Letdown.
+g_kot_biegnie: Showing off with a gallop. Hedgehogs can be quick too. Nobody ever asks.
+g_kot_myje_malucha: Compulsory washing. Nobody has yet dared to lick me.
+g_kot_slupka: Up on two feet for a toy. I'd get up for an earthworm, at most.
+r_kot_supel: Curled up but left the paws outside. Beginner.
+g_kot_ziewa: Yawns as if he'll sleep all winter. Amateur. He'll last till supper.
+g_panda_bambus: Alone under a bush, crunching, not sharing. A very healthy attitude.
+r_pandy_zapasy: Wrestling me is quick. One “ow” and my evening's free.
+g_papuga_mikrofon: They're still asking her? She's said it all. Twice. Before dawn.
+r_pies_lody: Smacking away, head in the bowl. Finally, someone with manners.
+r_pingwin_mysli: Checking that no one's coming. No one is. See the relief?
+g_pingwiny_czulosci: Nibbling necks. With us that takes gloves and long consideration.
+g_slon_czlapie: He takes steps like that, then the whole street blames a hedgehog for stomping.
+g_wielblad_klus: Two humps on his back and nobody calls them apples. Lucky fellow.
+r_wiewiorka_chowanego: She thinks nobody can see her. I won't tell, it's finally quiet.
+r_wydra_pralka: Too much splashing. Dew on the grass washes too, and without the din.
+r_wydra_turla: Rolling is a skill. First you tuck in the belly, madam.
+f_pies_dziura: Came in through the wall. He could've knocked. Or not come at all.
+r_lew_ryk: Small and quiet until someone goes too far. My “huff” works the same way.
+r_tygrys_ogorek: Fled from a cucumber. A smooth one. Not a single spine. Tiger, really.
+r_zebra_kasa: Conveyor belt, bright lights, a line. I shop at night, in the grass. No receipt.
+r_nosorozec_wieza: All was well until someone dropped in. Guests, every time.
+r_bobr_wykalaczka: So much racket for one toothpick. I'm wearing a few thousand.
+r_kucyk_rog: Glued on a spike to be liked more. It doesn't work that way for me.
+r_foka_curling: They push, scrub and wave, and she just stops. I respect that seal.
+r_alpaka_aparat: Nice mountains, quiet, nobody. And of course someone had to barge in.
+
+[film]
+I'm watching. And please don't mention that I'm smiling.
+Lights off, I'm nocturnal. Oh. Better movie already.
+Too much talking. But I'll stay, seeing as I've uncurled.
+There's a spot next to me. Spines folded. Just saying.
+Hm. Not bad. I was muttering. You didn't hear that.
+[film_zwierzeta]
+If they show a hedgehog, it had better just puff. Or I won't buy it.
+Animals are fine. Especially the ones that keep quiet.
+[film_jedzenie]
+All those pots and not a word about beetles. Huff.
+[film_gry]
+In games everybody avoids the spikes. Just like in life. Suits me.
+[film_sport]
+My money's on whoever's sitting alone on the bench.
+[film_auta]
+I only like cars parked. Speaking as someone who walks at night.
+[film_bajka]
+A cartoon. Oh well. I don't like it at all. Shush, I can't hear.
+[film_straszny]
+I've curled up. Not from fear. It's just comfy.
+Dark, rustling, somebody puffing. Relax, that's me puffing.
+A monster. Pfft. Let him try petting me.
+[film_smieszny]
+Huff. Huff-huff. That's not laughing, it's a sniffle.
+My snout twitched. It's a cramp. Not a smile. A cramp.
+Hee hee. Don't turn around. Nobody here is laughing.
+[film_nauka]
+Calm and to the point. All talks should be like that. Short.
+[film_podroze]
+Nice. I've toured the hedge. All of it. Took me three nights.
+
+[piosenka]
+“{tytul}” sounds like something I hum under the leaves when no one's listening.
+My foot's tapping. It's just cold. Draw no conclusions, please.
+It'll do. From a hedgehog there's no higher praise.
+[piosenka_szybka]
+I'm stomping. In protest. Being on the beat is a coincidence.
+My spines are clacking like castanets. I didn't ask for that.
+Crickets couldn't keep up. I say that with respect. Huff.
+[piosenka_wolna]
+Quiet, slow, and nobody jumping. At last.
+The leaves rake themselves into a pile to this one.
+My spines have relaxed. They'll be back up soon. One more verse.
+[piosenka_smutna]
+I'll curl into a ball, all right? Just for this one song.
+Spines on the outside, nothing but “oh dear” inside.
+
+[piosenka_swieta]
+I usually sleep through the holidays. Since I'm up, leave it on.
+A Christmas tree smells of woods and prickles. It gets me. Merry Christmas. Huff.
+[film_smutny]
+Something got in my eye. The whole movie got in it.
+Pass a tissue. Don't ask why. I can't wipe my nose on spines.
+Are you sad? Hm. Here, have my leaf. It's the best one I've got.

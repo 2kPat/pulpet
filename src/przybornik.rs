@@ -72,7 +72,7 @@ pub(super) struct Przybornik {
     wskazowka: Option<(Okienko, Pixmap)>,
     w_reku: f32,
     ekrany: Vec<Prostokat>,
-    widok: Option<(Option<Narzedzie>, usize, Option<Guzik>, [u8; 3], bool, u32)>,
+    widok: Option<(Option<Narzedzie>, usize, Option<Guzik>, [u8; 3], bool, u32, bool)>,
 }
 impl Drop for Przybornik {
     fn drop(&mut self) {
@@ -158,7 +158,7 @@ impl Przybornik {
             p.elipsa(x - r * 0.3, 144.0 - r * 0.35, r * 0.28, r * 0.2, alfa(0xFFFFFF, 0.5));
         }
         let mut pm = naklejka(&pm, 2.2 * d);
-        let pisz = |pm: &mut Pixmap, tekst: &str, r: f32, (x, y): P, k: u32| dymek::napis(pm, tekst, r * d, (x * d, y * d), k);
+        let pisz = |pm: &mut Pixmap, tekst: &'static str, r: f32, (x, y): P, k: u32| dymek::napis(pm, crate::jezyk::t(tekst), r * d, (x * d, y * d), k);
         for (i, (n, nazwa)) in NARZEDZIA.iter().enumerate() {
             let x = 48.0 + 72.0 * i as f32;
             if self.wybrane == Some(*n) {
@@ -178,7 +178,7 @@ impl Przybornik {
         pm
     }
     fn pokaz(&mut self) {
-        let w = Some((self.wybrane, self.kolor, self.nad, self.wysuw.map(|w| (w * 40.0) as u8), self.ciagnie.is_some() || self.najechane, self.dpi.to_bits()));
+        let w = Some((self.wybrane, self.kolor, self.nad, self.wysuw.map(|w| (w * 40.0) as u8), self.ciagnie.is_some() || self.najechane, self.dpi.to_bits(), crate::jezyk::en()));
         if self.widok != w || !self.o.widoczne {
             self.widok = w;
             let pm = self.obraz();
@@ -222,7 +222,7 @@ impl Przybornik {
             o.na_wylot(true);
             let mut pm = Pixmap::new((210.0 * d) as u32, (26.0 * d) as u32).unwrap();
             Plotno::nowe(&mut pm, tiny_skia::Transform::from_scale(d, d)).wypelnij(&prostokat(105.0, 13.0, 104.0, 12.5, 12.5), alfa(0x14261D, 0.86));
-            dymek::napis(&mut pm, ODLOZ, 13.5 * d, (105.0 * d, 13.0 * d), 0xFFFFFF);
+            dymek::napis(&mut pm, t(ODLOZ), 13.5 * d, (105.0 * d, 13.0 * d), 0xFFFFFF);
             self.wskazowka = Some((o, pm));
         }
         let Some((o, pm)) = &mut self.wskazowka else { return };
@@ -645,7 +645,7 @@ impl App {
                         }
                         Some(Guzik::Zamknij) if wybrane.is_none() => {
                             self.zmien(false, |u| u.przybornik = false);
-                            self.p.z.mow("Przybornik schowany. Wróci, gdy klikniesz mnie prawym przyciskiem i wybierzesz „Narysuj coś”.");
+                            self.p.z.mow(t("Przybornik schowany. Wróci, gdy klikniesz mnie prawym przyciskiem i wybierzesz „Narysuj coś”."));
                         }
                         _ => {}
                     }
@@ -770,8 +770,8 @@ impl App {
         let z = &mut self.wez(drugi).z;
         z.bez_podziekowan();
         z.mow_teraz(match zapisany {
-            Ok(_) => format!("Aha, czyli to „{}”! Następnym razem poznam.", RZECZY[co].1),
-            Err(e) => format!("Nie mogę zapisać rysunku: {e}"),
+            Ok(_) => tf("Aha, czyli to „{1}”! Następnym razem poznam.", &[&crate::jezyk::z_przedimkiem(RZECZY[co].1)]),
+            Err(e) => tf("Nie mogę zapisać rysunku: {1}", &[&e]),
         });
     }
 }
@@ -826,10 +826,11 @@ mod testy {
         assert_eq!(p.zabierz(1.0).len(), 1);
         assert!(cala(&p).data() == pusta.data());
     }
-    /// Pudełko w różnych stanach i kursory na jasnym i ciemnym tle: `WYJSCIE=folder cargo test podglad_przybornika -- --ignored`.
+    /// Pudełko w różnych stanach i kursory na jasnym i ciemnym tle, z `JEZYK=en` po angielsku: `WYJSCIE=folder cargo test podglad_przybornika -- --ignored`.
     #[test]
     #[ignore]
     fn podglad_przybornika() {
+        crate::jezyk::ustaw(&std::env::var("JEZYK").unwrap_or("pl".into()));
         let d = 2.0;
         let mut tlo = Pixmap::new(1520, 860).unwrap();
         tlo.fill(kolor(0xDCE6EA, 1.0));

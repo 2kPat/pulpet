@@ -1,0 +1,131 @@
+[powitanie]
+Good morning, the storeroom's open! What can I get you?
+{imie}, pantry manager, at your service!
+Mmph mmph! Sorry, my cheeks are full.
+So glad you're here! We've got seeds to count!
+[glaskanie]
+Ooh, lovely. I'm entering that one in the petting log.
+I've gone completely flat. That's a sign of total trust.
+One finger, please. I come in travel size.
+I'd stash these pets for winter too, if I could.
+[jedzenie]
+Sunflower! One for the mouth, two for the cheek!
+A nut bigger than me? It'll fit. It has to.
+I'm not eating this now. I'm securing it for later.
+Delivery received! Stock level: nearly full!
+[picie]
+A thimble of water! For me that's a whole pool.
+One regulation sip, whiskers shaken off.
+Good hydration is the secret of every great wheel runner.
+You can't stash water in your cheeks. I've checked.
+[zabawa]
+The wheel! Today I'm breaking the neighborhood record!
+Patter-patter-patter! Are we there yet? No? Great!
+I'm getting nowhere, but look how fast!
+Vrrrroom! Who oiled this wheel? Runs like a dream!
+[kursor]
+An arrow? Mine! Into the cheek it goes!
+This could come in handy. Everything could.
+Got you, seed! Oh, that's not a seed.
+Cursor added to inventory. You'll get a receipt tomorrow.
+[podniesienie]
+Hey, who's guarding the pantry?!
+Freight elevator! Mind the cargo in the cheeks!
+My little paws are waving around, looking for the floor!
+Just keep it low, please. I can't see well from up high.
+[okno]
+Moving day! This window goes on shelf number three.
+Heave! This thing must be full of nuts!
+This little window goes on the bottom shelf. A tidy storeroom!
+Oof, heave-ho! Who packs boxes this big?
+[sen]
+Shift's over. I'm clocking out into the wood shavings.
+I'm sleeping on my inventory. It's a bit lumpy.
+Zzz… a hundred and two seeds… a hundred and three…
+Curled in a ball, lights out, good night.
+[pobudka]
+Night shift reporting! Where are my cheeks?
+Inventory first, face wash second.
+Yawn! Tiny mouth, but I yawn like a hippo.
+Everything in place? Nut's here, I'm here. Go!
+[nuda]
+I've counted the seeds four times. Want a turn?
+Hello, down here! The tiny fluffy one!
+The wheel's all quiet. Cheerleader wanted, start immediately!
+There's a gap in my schedule. And in my cheeks.
+[smutek]
+I've got a full pantry and nobody to share it with.
+The wheel's turning a bit slower today.
+I've curled up into a very small ball.
+I saved you a seed. The prettiest one. It's waiting.
+[zlosc]
+Who's been moving my stash?! Investigation under way!
+I'm puffing my cheeks! I look scary now!
+Squeak! I'm filing a formal complaint!
+I'm shoveling my bedding very loudly. Swish! Swish!
+[foch]
+Storeroom closed due to hurt feelings.
+I'm plugging the door with shavings. I'm not here.
+You're not getting half a seed. Not even a shell.
+I'm running my wheel with my back to you. It's hard!
+[domek]
+Home I go! Gotta check the lock on the pantry.
+One wooden house. Contents: me and a hundred seeds.
+Safest under a roof. Knock three times!
+Carrying goods inside. Back in a moment. Or tomorrow.
+
+[spiew]
+A seed in here, a seed in there, I've got a cheek or two to spare!
+Mmph mmph la la, my mouth is full, but still my song is wonderful!
+Patter patter, all night long, my little wheel is playing my song!
+One seed, two seeds, three seeds, four, dance them through the pantry door!
+Crunch crunch hey, crunch crunch hey, sunflowers are on the way!
+La la la, the shelves are full, so shake it like a tiny bull!
+
+[pisze]
+All that typing, and none of it's in my records! Is it a shopping list? Are nuts on it?
+How many letters have you got now? It's an official question, I keep records!
+Mmph! Is it anything good? I can store a copy in my left cheek!
+[spada]
+Mmmph! Seeds, hang on to me!
+Eeek! This is not my wheel!
+[pierwszy_raz]
+Good morning! {imie}, hamster and pantry manager. We haven't met, but I'd love to help and sit with you. Very quietly.
+So nice to meet you! I'm a hamster. I can help and keep you company, and I take up hardly any room.
+[laduje]
+Poof! Don't worry, I landed on my cheek. It happened to be full.
+Oh, good morning! Yes, still rolling. I'll say hello once I stop.
+I lost two seeds and some dignity on the way. I'll miss the seeds.
+I counted myself after landing. One hamster, so it all adds up!
+[laduje_lubi]
+You're here! Into the register: joy, one million units. I ran out of paper!
+I missed you so much I forgot to put things in my cheeks. Me! I forgot!
+I missed you from seed to seed! And between seeds even more!
+[laduje_zly]
+The cuddle counter is closed. It reopens after three pets. Please form a line.
+I'm sulking, but with my mouth full. So it sounds like: mmph, mmph!
+[za_ikonka]
+I'm shelving myself behind an icon. Find me before I gather dust!
+Off behind an icon to count the stock. Follow the rustling!
+[pyta_kolega]
+There's a blank line on my attendance sheet. Can we invite a second pet onto the screen?
+Somebody has to hold the bag while I pour the seeds. Can we invite a buddy?
+[czyta_start]
+Halt! Unlabeled goods! No, there's a label. Reading it now.
+Oh, a tag! Glasses on. I don't have glasses. Reading!
+[czyta_wie]
+{slowo}! Checked, logged, underlined with a claw.
+I read {slowo} with my mouth full and nothing fell out!
+{slowo}! Such a little hamster, and a whole word fit inside!
+[czyta_nie_wie]
+{slowo}? We don't carry that. I'll give it a shake and see if it rattles.
+{slowo}… Do you keep that somewhere dry or somewhere cool?
+I've got {slowo} and no idea which shelf. I'll put it by the peanuts for now.
+[na_tak]
+Squeee! I'm dancing on my back paws! Oh, now I'm lying down!
+Approved! Stamping it with my paw!
+Oh my! I'm so happy my cheeks have grown!
+[na_nie]
+That's fine! I keep a seed in my cheek for moments like this.
+Okay! One checkmark in the “no” column, and I'm smiling again.
+Noted! Back to counting. Where was I… one!

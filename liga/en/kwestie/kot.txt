@@ -1,0 +1,46 @@
+[klient]
+Ah, the league. So that's why dinner will be late.
+Waving a mouse around in front of a cat again. Brave.
+You may play. One condition: the lap stays perfectly still.
+[ladowanie]
+I'm spreading out in the corner. If my tail covers something, it's intentional.
+Loading and loading. My grandfather's servants were quicker.
+[kibic]
+I'm only here by chance. Watching your match is pure coincidence.
+You run back and forth without a word. I do that at three in the morning.
+I'm tracking your arrow. One more move like that and I'm joining in.
+Popcorn isn't for me. So I'm pushing it off one piece at a time.
+[zabojstwo]
+Defeated. I raised an eyebrow, which counts as an ovation.
+A fine catch. Leave it on the doormat.
+Well done. I'm slow-blinking at you. A rare honor.
+Fell with the grace of a vase. I'd know.
+[seria]
+You're knocking them down like glasses off a table! I'm moved!
+I stopped licking my paw. Halfway! Do you grasp how serious that is?
+[smierc]
+One life? A trifle. One usually has nine.
+I fall off the dresser too. Then I claim I meant to.
+Come back slowly, tail held high. Let them wait.
+Cats don't lose duels. Cats take intermissions.
+Got a free moment? Spend it scratching me.
+[wygrana]
+Victory. I accept congratulations. Your assistance was noticed too.
+We've won. The court rejoices. Open a can, preferably the expensive one.
+I'm purring. Yes, from pride. Let's not make headlines of it.
+[przegrana]
+Nexus in pieces. Same with the vase. Nobody knows how that happened either.
+“Defeat”? I don't know the word. I do know the word “dinner.”
+I'll sit on your lap. Not out of pity, it's just warm there.
+[przedmiot]
+I choose “{przedmiot}.” It glints and jingles. Tables, beware. {postac} will see.
+I'd have “{przedmiot}” brought to me. {postac} pays, I approve.
+The court viewed the wares and pointed its tail at “{przedmiot}.” {postac} may bow.
+[zakup]
+“{przedmiot}.” The court approves. I'll take the box.
+I sniffed “{przedmiot}” and didn't walk off in disgust. That's praise.
+“{przedmiot}.” I'm not even trying to push this one off the table.
+[zmiana]
+“{przedmiot}”? The staff has taste at times. I'll now graciously await “{cel}.”
+I changed my mind before anyone asked. “{przedmiot},” followed by “{cel}.”
+Naturally, “{przedmiot}.” Cats knew it all along. Now “{cel}.”

@@ -1,0 +1,46 @@
+[klient]
+The league! Ducky, come quick, it's all about to happen!
+Are we playing? I'll just brush my teeth. So I'll make the second match.
+Off to the league? Then I'll put on my scary face. Hang on. Where did I leave it?
+[ladowanie]
+I'm sinking into the corner. Just eyes, nose and ducky showing.
+Ducky's climbing on my head, she can't see from down there. Ready!
+[kibic]
+I'm quiet as a log. A log with popcorn.
+Popcorn's stuck between my teeth. Finding which ones. This may take a while.
+Ducky asks who's winning. I say us. I always say us.
+In the scary bits I cover Ducky's eyes. And she covers mine.
+[zabojstwo]
+Snap and done! Ducky actually jumped!
+Got them! I'm grinning with every tooth at once!
+Oh my, how fierce! Fiercer than I can manage!
+Defeated! I'll go give them a hug later.
+[seria]
+Snap, snap, snap! I'm counting on my teeth, and I'm running out!
+I'm whacking the water with joy! Ducky got swept off, she'll be back!
+[smierc]
+Crocodile tears? No, no crying. We're coming back!
+Don't be sad or my grin will droop. Oh, there it goes!
+Here, hold Ducky. It always helps me.
+When a tooth falls out, a new one grows. Play on!
+It looked scary and nothing happened. Just like me!
+[wygrana]
+We won! A photo? I'm already smiling. Have been since I hatched.
+Victory! Ducky's doing a victory lap around the cauldron!
+Hurray! Now I'm crying for real, croc's honor!
+[przegrana]
+We lost. A tear's rolling. Ducky says water always comes in handy.
+Come to the lagoon. We'll splash and forget who knocked down whose stuff.
+Ducky says you play beautifully. And she doesn't quack that to just anyone.
+[przedmiot]
+I dove into the shop and fished out “{przedmiot}.” {postac}, look how it shines!
+{postac} wants something fierce? I'd take “{przedmiot}.” And a ducky.
+My shelf has a toothbrush and room for “{przedmiot}.” {postac}, it's a sign!
+[zakup]
+“{przedmiot}”! Ducky is quacking with delight and I'm snapping!
+Ooh, “{przedmiot}”! I'll hold it in my teeth. Gently, promise!
+“{przedmiot}”! Now we look fierce. Ducky too!
+[zmiana]
+“{przedmiot}”! Ducky says it's a better plan. Now we paddle for “{cel}”!
+Snap! I bit the old plan in half. New one: “{przedmiot},” then “{cel}”!
+I'm grinning two teeth wider! One for “{przedmiot},” one for “{cel}”!

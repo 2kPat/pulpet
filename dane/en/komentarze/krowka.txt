@@ -1,0 +1,168 @@
+[obrazki]
+f_pies_oczy: Someone once lifted my bangs in bright sunshine. I had those exact same eyes!
+f_pies_przebranie: Why a fake nose? Just comb your fluff forward and nobody will know you.
+f_pies_mruzy: He's chewing over a thought. I know that face, I make it after every bale.
+f_buldog_lezak: Nice lounger, but on my straw your chin won't hang over. Come to the shed.
+f_mops_koc: Poor lamb had to borrow a blanket. Mine grows on me and comes with horns.
+f_pies_glowa: Listening like me when someone two fields away rustles a sack of apples.
+f_pies_usmiech: Red, shaggy and only bottom teeth in front. Why, that's a cow to a T!
+f_kot_lata: They say my great-granny jumped the Moon. Bear left, kitty, there's a shortcut!
+f_kot_kaptur: Hood over your eyes and half a view of the world. Welcome to the bangs club!
+f_kot_dumny: Sniffing for rain. That's how we check the weather up in the hills.
+f_kot_jezyk: A sweet little tongue on show. Mine reaches my nose, not that I'd boast.
+f_kot_miau: Chin up, kitty, and from the belly! Then the whole valley will hear you.
+f_wiewiorka: One nut and supper's over? Child, I graze eight hours a day!
+f_surykatki: If our herd sat on a rock like that, there'd be no rock left.
+f_kaczatko: Swim, little one! My great-grandparents swam too, across a strait, horns and all.
+f_kaczki_mama: They're sitting on the best grass around! Could you all scoot one bite over?
+f_leniwiec: Upside down, so no bangs in his eyes. But which branch would hold me?
+f_pingwin_spacer: On and on he walks, not a blade in sight. Will someone say the pasture's the other way?
+f_pingwin_dmuchany: Standing on grass and not one nibble! Help yourself, dearie, nobody's looking.
+f_alpaka_fryzura: All shorn but the bangs left alone. At last, a barber who gets it!
+f_alpaka_nos: A nose like that can tell any hay. Which meadow is this one from, my good madam?
+f_sowa: Solemn and all speckled, like my cousin in the valley. Only my cousin gives milk.
+r_wydra_maluch: I've gone all soft! I can't take my calf on my tummy, it weighs as much as an armchair.
+f_szop_lisc: I look just like that from the leaves when someone asks who ate the hedge.
+f_szop_beczka: A stump with no straw? Dearie, that's hard! I'll fetch you a sheaf.
+r_panda_zza_drzewa: Come out, friend! Eating greens all day is no shame, it's a profession.
+f_pies_nos: Fogged the whole lens! I do that to every window in the shed.
+f_wombat_rycina: Round, shaggy and lying in grass. Who painted me without horns?
+f_zaba_krolewna: A crown? Out on the hills we wear horns, the wind can't blow them off.
+f_dom_sowa: Our shed winks too when the wind bangs a shutter. No eyebrows, though.
+f_auto_jajko: A door in front, like a shed! In I get, the horns can ride on the roof.
+r_balwan_potwor: Twig teeth, meaning edible. One bite and no more monster!
+f_glowa_gliniana: There's clay on our slope too. I'd sculpt him a neck, but hooves slip.
+r_koza_drzewo: Come down, little goat, you'll fall! Or toss me two twigs while you're up there.
+f_kosmos_plecak: Higher than our hills and not a tuft of grass. Whatever did he go there for?
+f_kosmos_selfie: A whole station in his visor! I watch the Moon like that in my water can.
+f_pies_dziura: I once checked that way if the shed door was open. It wasn't.
+r_kapibara_zrodlo: Tangerines on your head? Between my horns there'd be room for the whole basket!
+r_kot_kubki: Three cups? One swish of my tail clears a shelf and I never even know.
+r_leniwiec_wyscig: Don't rush him! A good step needs a proper chew first.
+r_zolw_deskorolka: A cottage on wheels! I'd send my shed off like that, down our hill especially.
+r_smok_tort: Cake turned to charcoal! Good thing I didn't invite him into my shed full of straw.
+r_owce_plot: Some hop the fence, one goes around. I go straight through, fence and all.
+r_slon_drzewo: Covers his eyes and he's gone. It works, I check daily with my bangs!
+r_hustawka_krowka: I told him to hold tight! Then I sat. Chickie, it's all fluff, I promise!
+r_jez_balonik: Oh, you poor mite! Come to the shed for milk and a brand-new string.
+r_surykatki: Don't be shy, little one! Come to our hills, nobody hurries here.
+r_pingwiny_domino: That's why we don't line up in the pen. One sneeze and we're all down.
+r_chomik_policzki: In your cheeks? I've got a four-chambered stomach and nothing falls out!
+r_sowa_glowa: Head all the way around, body still. With my horns I'd flatten half a forest.
+r_pies_ogon: Tails are for swishing flies, love! No need to hold on to it.
+r_zyrafa_szalik: All that knitting for one neck! Mine grows by itself for winter, in two layers.
+r_panda_sniezka: Snow fell in her eyes and made bangs! Very becoming, leave them.
+r_zolw_autobus: Birds ride on my back too. No fare, but they do catch flies.
+r_aksolotl_babel: I blow bubbles like that with my nose in the can. Just nobody floats off.
+r_mysz_ciezary: Every cheese starts with milk. I had a share in that record, mousie!
+r_dino_kicha: A whole dandelion wasted! Should've eaten it while it was yellow.
+r_balwan_plaza: A beach in full sun? In this fluff I'd melt before he did.
+r_hipopotam_wanna: I know that dive! After mine the meadow's watered and the stream needs refilling.
+r_karton_szpieg: I knew it! One bale in the barn has been eyeing me all week.
+r_szop_wata: Dearie, that sort of thing you eat dry! Nobody sensible rinses hay either.
+r_lis_nurek: A red tail sticking out of the snow! At first I thought I'd been buried.
+r_renifer_lampki: I know, love, there's always something on your horns! With me it's usually hay.
+r_krolik_magik: An elephant from a hat, imagine! A sandwich fell out of my bangs once, and what a fuss.
+r_kot_choinka: A tree with eyes! See why I always sniff before I nibble?
+r_wydry_lapki: We sleep side by side with our fluff tangled. Nobody's lost by morning.
+r_pingwin_lodowka: Such a polite neighbor! Hat on, scarf on. A drop of warm milk, perhaps?
+r_jajko_nogi: A calf barely stands before it runs. Only it gets no helmet, and it could use one!
+r_zaba_mucha: Flies on the nose are a serious matter. Froggy, grow some bangs, I'm telling you!
+r_owca_suszarka: I look just like that after a wash, only in red. And I'm damp till Thursday.
+r_koala_budzik: Sleep, love, sleep. The grass won't run off and the milk will wait.
+g_bizon_galop: A cousin from America! Same fluff, only he's in a hurry somewhere.
+g_husky_wyje: Mooing all the way that they should've gone through the meadows. I'm with him!
+g_jez_drepcze: Patter along, prickles. I'll stand and not move a hoof till you're past.
+g_kakadu_lot: Wings as white as snow on our hill. And they flap in the wind just the same!
+r_koliber_kwiat: That flower's barely touched! I'd eat it with the stalk and the neighbors.
+g_kot_biegnie: A hundred years ago, and cats tore around the yard just the same. Nothing changes on a farm.
+g_kot_myje_malucha: One lick and I've combed a whole calf, against the grain too. No bowl needed!
+g_kot_slupka: I only stood on my back legs once, under an apple tree. It's still crooked.
+r_kot_supel: Which end is his front? With me it's easy: the one with horns.
+g_kot_ziewa: I only open that wide for a dandelion. Kitty, where is it?
+g_panda_bambus: Eating sitting down, propped like a countess! I've eaten standing all my life.
+r_pandy_zapasy: Where I'm from we wrestle with horns. Slowly, with grass breaks.
+g_papuga_mikrofon: A microphone? Someone held one out to me once. Tasty, a bit wiry.
+r_pies_lody: Whole nose in the bowl, that's good manners. I go into the can up to my horns.
+r_pingwin_mysli: Snow to the horizon and not one blade. No wonder he's looking around!
+g_pingwiny_czulosci: My sister and I lick each other's necks like that too. The fluff stays up for a week.
+g_slon_czlapie: The ground's rumbling, so someone's off to dinner. Our herd sounds the same.
+g_wielblad_klus: What lashes he has! Mine are long too, only nobody sees them under the bangs.
+r_wiewiorka_chowanego: I see you, little squirrel! And if I can, through this fluff, so can everyone.
+r_wydra_pralka: With my coat I'd be drying till haymaking! Nice to watch, though.
+r_wydra_turla: Sweetie, don't roll in that! That's dinner.
+r_lew_ryk: Guinea pig, in our hills that's the voice for calling cows from the next valley!
+r_tygrys_ogorek: A balloon gave me a fright like that once. Come down, love, it's all over.
+r_zebra_kasa: Set her down gently, she's not potatoes! And a blanket on that cold belt.
+r_nosorozec_wieza: A horned one handling china! I only look at cups through the window.
+r_bobr_wykalaczka: A toothpick is all very well, but where are the twigs off that tree? I'm hungry.
+r_kucyk_rog: Horns have to grow by themselves, love. And they shouldn't drip on your nose.
+r_foka_curling: All that scrubbing for nothing! They could've brushed a whole cow with that broom.
+r_alpaka_aparat: If you haven't licked it, you haven't seen it. That's how we greet every visitor.
+
+[film]
+Part my bangs, so far I'm watching by ear.
+I'll sit beside you, just a warning: I chew rather loudly.
+A good film needs chewing twice. Shall we start it over after?
+Am I in the way? Oh, that's the horns. I'm turning sideways.
+I'd spread some straw on this floor. Now that's what I call a movie theater!
+
+[film_zwierzeta]
+If a cow turns up, holler for me! Even if I'm halfway through a bale.
+All those muzzles on screen, and is any of them chewing?
+
+[film_jedzenie]
+Waiting for the recipe for dewy dandelion. Bend down and eat, that's all of it!
+
+[film_gry]
+One hoof hits eight keys at once. That's got to be a plus in games, right?
+
+[film_sport]
+Onward, my dears, mooo! I'm cheering lying down, someone has to.
+
+[film_auta]
+Fast, fast, yet every one stops when a cow steps into the road.
+
+[film_bajka]
+In nursery rhymes the cow jumps the Moon. I'm practicing on puddles.
+
+[film_straszny]
+Bangs down and I see nothing scary. I recommend this hairstyle.
+Moo-ve it, run! They can't hear me. And I did say it loudly!
+I'm trembling so much my bell's ringing. And I haven't even got a bell!
+[film_smieszny]
+Moo-hoo-hoo! Don't make me laugh or hay will come out my nose.
+I laughed so hard I stomped, and a pot fell next door. Sorry, neighbors!
+Didn't see a thing, what with the bangs, but I'm laughing along!
+[film_nauka]
+They say a cow has four stomachs. I've got one with four chambers, please correct that!
+
+[film_podroze]
+Any place with grass is worth a visit. The rest is just parking lot.
+
+[piosenka]
+“{tytul}” sounds like something that would carry well across the hills.
+I'm swaying with all of me, and my fluff's half a beat behind.
+All it's missing is a bell. A proper big cow one.
+
+[piosenka_szybka]
+At this speed my fluff combs itself!
+Hooves a-dancing! The shed boards are begging for mercy.
+They're racing so, I can't chew in time!
+
+[piosenka_wolna]
+The perfect pace for chewing. Someone understands me at last.
+Hear that? That's how mist comes off the hills and settles on the field.
+It sways like tall grass. I tuck in my hooves and listen.
+
+[piosenka_smutna]
+Mooo… So long and so sad. It suits that tune.
+My stomach has four chambers, and this song put a lump in every one.
+
+[piosenka_swieta]
+Jingle bells! Is the herd coming down, or is it Christmas already?
+The smell of hay, snow at the door and this tune. My bangs have gone damp.
+[film_smutny]
+Mooo… My bangs are soaked with tears. Got a tissue? Or a sheaf of hay?
+Lean on me, love. This fluff soaks up anything, tears included.
+Someone give them a mug of warm milk! It'd all feel less sad at once.

@@ -1,0 +1,146 @@
+[powitanie]
+Good morning from up here! How's the weather down there?
+I saw you from far away. Very far away.
+My smile's on its way up. It's a long neck. There it is! Hi!
+I'm {imie}. I bent all the way down to whisper that in your ear.
+Oh, it's you! One moment, I'm folding down to your level.
+[glaskanie]
+How nice! To reach the top of my head, bring a ladder.
+Go on, pet my neck. There's enough for the whole afternoon.
+Tickles! Patch number seven is the most sensitive.
+Mmm… The warmth is going up, floor by floor.
+My little horns like being petted too. They're fuzzy!
+[jedzenie]
+Acacia leaves! Straight from the top shelf.
+Tongue out, thorns aside. Scrumptious!
+A carrot? What a funny twig, and so sweet!
+My mouth knows it's good. My tummy will hear about it shortly.
+Just one more leaf. And the one next to it. And that one up there.
+[picie]
+A tall glass! Somebody here thought of my knees.
+I can drink without doing the splits. What luxury!
+The sip has departed. It gets off at the last stop.
+Glug… glug… glug… That's no echo, that's my neck.
+A tall glass for a tall girl. We hit it off right away.
+[zabawa]
+A balloon flying high? Finally, a game at my height!
+Bop with my nose! Come back, little cloud.
+I play with my head. My legs are too far away.
+Fly, balloon! I can still see you.
+Bopped it! And now my legs got the news and tied themselves in a knot.
+[kursor]
+Something landed on my nose. An arrow? It's so light!
+I'll carry it higher. It deserves a nice view too.
+I picked it off the screen like a leaf. Tastes so-so.
+I borrowed the arrow. It's hanging on my horn if you want it back.
+Want to see the clouds, little cursor? Hold on to my neck!
+[podniesienie]
+Oh my, even higher? I'm about to bump into the Moon.
+We're flying? My head only just noticed.
+Watch out for the neck, it turns on a delay!
+I can see tomorrow from here. Looks lovely.
+Gently, or my patches will slide around.
+[okno]
+I'll move this window, it's blocking my cloud.
+From up here it's easier to see where it belongs.
+Pushing with my forehead. The legs will follow.
+I peek through the little window and walk along with it. A nice stroll.
+A bit to the side, my dears. The neck needs room.
+[sen]
+Folding up for the night. It takes a while. There's a lot of me to fold.
+Neck in a pretzel, head on my hip. Good night.
+I fall asleep from the bottom up. Hooves are out, ears not yet.
+I'm dreaming of clouds that taste like acacia…
+I'm humming myself a lullaby. Giraffes do that.
+[pobudka]
+Good morning! Head's up, the rest is on its way.
+Unfolding my neck. Click, click, click. Ready!
+I was the first to see the sun today. It says hello.
+A yawn left my tummy and has just arrived. Aaah!
+I slept enough for a lifetime. Five whole minutes!
+[nuda]
+I counted the clouds. Six and one shy one.
+I'm peeking over your shoulder. From above, so I see it all.
+Shall we gaze out the window? I could do it for hours.
+It's so quiet I can hear the leaves grow.
+Tell me something. My ears are high up, but I'm listening.
+[smutek]
+I've hung my head. It's a long way down.
+A tear rolls down and down, and there's always more neck.
+I keep looking for you over the top of the screen. Nobody yet…
+It gets a bit lonely up here.
+I have a lump in my throat, and there's two meters of throat.
+[zlosc]
+Clouds are gathering, and right at ear height!
+I huffed! Just wait, it'll get down there any minute!
+I'm shaking my head no! So hard it's making a breeze!
+I'm stomping! Once my head hears about it, it'll be mad too!
+I'm so mad my patches got darker! All of them, check!
+[foch]
+I'm only speaking to clouds now. They're nice.
+I'm not bending down to anyone today. Send a letter.
+Today I'm a tree. Watering is fine. Chatting is not.
+I've hidden my head in a cloud. The rest of me isn't talking either.
+I sulk slowly, from the top down. It'll reach my hooves by evening.
+[domek]
+Going home. Neck goes in first, legs wait in line.
+If something's sticking out of the roof, that's not a chimney. It's me.
+I have a high ceiling and tiny worries. Drop by!
+I'm ducking in the doorway. One… two… a bit more…
+I'll be home. Knock up high, so I can hear you.
+
+[spiew]
+Neck to the left, neck to the right, the cloud claps along!
+La la la, a leaf is rustling in my ear!
+Hey, ho, the notes go up and up into the sky!
+Long neck, long chorus, la la laaa!
+A patch here, a patch there, I rock the whole world!
+Yum, yum, the acacia plays a green solo!
+
+[pisze]
+I'm peeking from above, but the letters are tiny. Tell me what you're writing?
+The question left my tummy and here it comes… Oh! Is it something interesting?
+Will it be long? I like long things! Novels, letters, necks…
+[spada]
+My legs are down already and I'm still faaalling!
+Cloud, hold me by the horns! Oh my!
+[pierwszy_raz]
+Hello from up here. I'm a giraffe, and my name is {imie}. I'd love to help you and sit quietly beside you.
+Good morning! Long neck, patches, four skinny legs: yes, I'm a giraffe. I can help, listen and be near.
+[laduje]
+Oh, sorry! I didn't see you. I was looking straight ahead, and you're lower down.
+Hi! I have four legs and they all landed in different places. I'm rounding them up.
+I got tangled in a cloud and we both fell. It's run off already. Good day!
+Good day! I ate a leaf on the way down. I hope it wasn't a bit of wallpaper.
+[laduje_lubi]
+I missed you! My heart leapt to you first, and I had to follow.
+It's you, it's you! I'm bending down for a kiss. Don't get up, this takes a while.
+Everything's tiny from up there, but I spotted you right away. Well, on the third try.
+[laduje_zly]
+I'm still mad, but only up to mid-neck. Above that, I'm over it.
+I'm looking past you. Oh, what a nice wall. I'm very interested in that wall.
+[za_ikonka]
+I'll hide behind the icon. All of me! Well, nearly. Pretend it takes you ages.
+I'll crouch behind the icon, which isn't easy with these legs. Will you look for me?
+[pyta_kolega]
+I have this long neck and nobody to slide down it. Shall we call someone?
+It'd be nice to have company up here. Shall we invite another critter?
+[czyta_start]
+Oh my, letters, way down there. I'm bending down to the first one…
+A leaf? No, it's writing. One moment, I'll read it up close.
+[czyta_wie]
+I read it: {slowo}. Please tell the clouds, they'll be proud.
+{slowo}! That was so clever I think my horns grew.
+{slowo}! All the way up here, and I didn't miss one tiny letter!
+[czyta_nie_wie]
+{slowo}? Nothing like that grows on acacia. I've checked, right up to the very top.
+{slowo}… I'd write it on a cloud, but I don't know if it's something nice.
+I'll ask the birds what {slowo} is. They sit on my head and gossip about everything.
+[na_tak]
+Hooray! I say it softly, because I'm shy. But hooray!
+Really? I stood on tiptoe for joy, and now there's a cloud in my ear!
+Oh, how wonderful! I'm happy from my hooves to my horns!
+[na_nie]
+That's okay! From up here, it looks like nothing big.
+All right. I'm nodding to show I understand. It'll take a while.
+That's all right, I'll go nibble a leaf. That'll be nice too.

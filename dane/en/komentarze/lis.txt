@@ -1,0 +1,168 @@
+[obrazki]
+f_pies_oczy: The look of a dog who just found an empty laundry basket. I know nothing.
+f_pies_przebranie: Amateur. A disguise starts at the tail, the nose comes last.
+f_pies_mruzy: The guard has closed his eyes. Tiptoes, everyone, you carry the sock.
+f_buldog_lezak: I checked, he's out cold. Sadly, that lounger won't fit in my den.
+f_mops_koc: Blanket up to the ears, grim face. Boss of a rival gang, no question.
+f_pies_glowa: He heard us. Act like a shrub and don't rustle.
+f_pies_usmiech: Red, fluffy and up to something. We surely share a great-grandma.
+f_kot_lata: The cat took the air route. Adding the sky to my escape plan.
+f_kot_kaptur: Hood over the eyes, faking sleep. I know that trick, it's mine.
+f_kot_dumny: Nose that high, she'd never notice her cushion sliding away.
+f_kot_jezyk: One eye shut, one on watch. Finally, someone who does this properly.
+f_kot_miau: The gray one makes the racket, the red one gets blamed. Always the red one.
+f_wiewiorka: Watch where it buries the rest. Asking out of pure professional curiosity.
+f_surykatki: That many eyes on one rock. We're not sneaking up from this side today.
+f_kaczatko: Relax, I'm only looking. Even a fox can get misty-eyed by the water.
+f_kaczki_mama: Her back's turned and she still knows I'm here. How do moms do that?
+f_leniwiec: The perfect partner. Sees everything, and can't tattle until next week.
+f_pingwin_spacer: A suit on the beach? Only posing as a tourist. Suspect number one.
+f_pingwin_dmuchany: I've got a scarf, earmuffs on the way. He can keep the cane, I have honor.
+f_alpaka_fryzura: A big red mop of hair and everyone stares. Relax, cousin, you get used to it.
+f_alpaka_nos: No, I haven't seen any alpaca wool sock. Please don't look at me like that.
+f_sowa: She sees everything at night, even me. I'll offer her half my cheese.
+r_wydra_maluch: I'd tuck my cubs in a den, she keeps hers mid-water. Gutsy!
+f_szop_lisc: A mask in broad daylight? Buddy, those are for after dark!
+f_szop_beczka: One way in and no way out back? Raccoon, let's talk security.
+r_panda_zza_drzewa: Black and white, hiding in green. I have a camouflage course for her.
+f_pies_nos: A nose like that finds any stash. I'm re-burying everything tonight.
+f_wombat_rycina: Digs better dens than me and poses as a plush toy. Brilliant cover.
+f_zaba_krolewna: A silver crown and no guards. I'm saying nothing, just thinking loudly.
+f_dom_sowa: Who builds a house that stares? We'll go around the back.
+f_auto_jajko: An egg on wheels! I always dreamed of eggs that deliver themselves.
+r_balwan_potwor: That's one snowdrift I'm not diving into. It has teeth.
+f_glowa_gliniana: Eyes shut, little smirk. He knows who took the socks and he's not telling.
+r_koza_drzewo: Cousin gray fox climbs trees, but a goat? No peace anywhere anymore.
+f_kosmos_plecak: All white on a black background, visible for miles. Who picked that outfit?
+f_kosmos_selfie: The whole station shows in that visor. I counted doors and windows. No reason.
+f_pies_dziura: He made himself an emergency exit! I underestimated that dog.
+g_bizon_galop: Walk behind him in broad daylight and you're invisible. A screen with fur.
+g_husky_wyje: A relative, but a total blabbermouth. He's not coming on secret missions.
+g_jez_drepcze: Curls up before I can say “good morning.” Who's been talking about me?
+g_kakadu_lot: So many feathers! I've only got one in my den. Found it, fox's honor.
+r_koliber_kwiat: Snacks, leaves no trace, vanishes. A pocket-sized professional.
+g_kot_biegnie: Running off with something in its mouth? Unproven for over a century.
+g_kot_myje_malucha: Covering the whole gang's tracks at once. Mom knows her business.
+g_kot_slupka: Paws up, innocent eyes. I know that pose. Henhouse, three in the morning.
+r_kot_supel: Tangled in his own tail. Mine would never do that to me.
+g_kot_ziewa: Same colors as me, so family. Yawning after a night job, let him sleep.
+g_panda_bambus: Chews loudly, in daylight, in plain view. Very brave or very new at this.
+r_pandy_zapasy: Can't agree on how to split the loot. That's why I work alone.
+g_papuga_mikrofon: Anything but a microphone! She saw me at the clothesline!
+r_pies_lody: The guard dog's nose is in the ice cream. We have about four minutes.
+r_pingwin_mysli: Checking that nobody's watching. I am! And I'll take half that herring.
+g_pingwiny_czulosci: Whispering in each other's ears. Either love or a plan. Here's hoping both.
+g_slon_czlapie: With footprints like those, anyone can find us. No tail can sweep that.
+g_wielblad_klus: Running by day, mid-desert, with luggage. Never heard of being discreet.
+r_wiewiorka_chowanego: Your head's showing! Behind a tree you hide all of you, not most.
+r_wydra_pralka: Washing his fur to lose the scent. The old stream trick, a classic.
+r_wydra_turla: Rolls over her own tracks and poof, gone. Writing that one down.
+r_kapibara_zrodlo: Buried in tangerines and not running off to the woods? Beyond me.
+r_kot_kubki: Wrong! You don't make eye contact after, you vanish around the corner.
+r_leniwiec_wyscig: A whole day for one step. Now that's how a true master sneaks.
+r_zolw_deskorolka: Shades, scarf, fast wheels. He's fleeing something, I know the signs.
+r_smok_tort: Evidence burned, candle playing innocent. Clean job, dragon.
+r_owce_plot: The black one doesn't jump, just walks around. She's in my gang.
+r_slon_drzewo: Ears flat, tail tucked, breathe out. Elephant, you need private lessons.
+r_hustawka_krowka: Catapult, then drift off on a dandelion. I'm taking that whole escape plan.
+r_jez_balonik: Good thing hedgehogs don't collect socks. They'd all be full of holes.
+r_surykatki: Everyone's underground and she's still cheering. Been there, at a henhouse.
+r_pingwiny_domino: Who threw that snowball? Not me. The tail will vouch.
+r_chomik_policzki: A stash in your cheeks! No digging, no map. Only the beach ball was too much.
+r_sowa_glowa: No sneaking up behind a neck like that. I checked. Twice.
+r_pies_ogon: He actually caught it! My tail is far too clever for that.
+r_zyrafa_szalik: That scarf would make four hundred socks. I did the math in my head.
+r_panda_sniezka: Rolling means no paw prints. Genius, I'm trying it tomorrow.
+r_zolw_autobus: I rode him once without a ticket. The snail inspector is still after me.
+r_aksolotl_babel: Fish gone in a bubble, silent and traceless. That pink one has talent.
+r_mysz_ciezary: From tomorrow, I'm calling mice “ma'am.”
+r_dino_kicha: A sneeze gives away any hideout. That's why I only sniff berries.
+r_balwan_plaza: A spare under his hat and he tells no one. A snowman who thinks like a fox!
+r_hipopotam_wanna: Wet prints all over the floor, culprit still in the tub. Rookie.
+r_karton_szpieg: A box with a peephole! And I've been wearing a bush on my head for years.
+r_szop_wata: You don't wash loot, you bury it. Although cotton candy in dirt… hmm.
+r_lis_nurek: Tail straight, clean entry, heading northeast. Ten points!
+r_renifer_lampki: A red nose that lights up too? In my line of work, that's a disaster.
+r_krolik_magik: An elephant in a hat! And I can't fit a sixth pair of socks in my den.
+r_kot_choinka: Red fur, up in the branches, only eyes showing. Cat, looking for work?
+r_wydry_lapki: They hold paws, I hold my tail. I don't drift away either.
+r_pingwin_lodowka: A hideout half a meter from the fish! Why do I still live in the woods?
+r_jajko_nogi: They say I took an egg. Look, it ran off on its own, it's on tape!
+r_zaba_mucha: The fly hid right under her nose. Nobody ever looks there.
+r_owca_suszarka: A wolf in that sheep's clothing would be drying till spring.
+r_koala_budzik: Long arm, quiet job, zero witnesses. What a waste of a sock-snatcher.
+r_lew_ryk: Small, quiet, then that roar! That guinea pig is my new distraction.
+r_tygrys_ogorek: One cucumber and the tiger's up a palm. Stealing the idea, not the veggie.
+r_zebra_kasa: Red light at the checkout? By then I'm already around the corner.
+r_nosorozec_wieza: That's why my loot lies flat underground. No butterflies land there.
+r_bobr_wykalaczka: There was a tree, now there's no tree. Even I can't vanish things like that.
+r_kucyk_rog: A disguise your partner can eat is a poor disguise.
+r_foka_curling: Everyone has a bait. Hers is fish, mine is berries. Keep it quiet!
+r_alpaka_aparat: Blocked the view and smeared the footage. Alpaca, since when do you work for me?
+
+[film]
+I'll sit by the exit. Just a habit.
+I know how this ends. I'll tell you for a handful of berries.
+Enjoy the movie. I'll browse the sock drawer meanwhile.
+That hero is leaving tracks! Use your tail, sweep with your tail!
+Lights off. Let my vertical pupils get something out of this too.
+
+[film_zwierzeta]
+If they show a fox, it wasn't me. I have an alibi, I'm sitting right here.
+I know that whole cast from the woods. Half of them help me count chickens.
+
+[film_jedzenie]
+Memorizing the recipe and the kitchen's address. Mostly the address.
+
+[film_gry]
+I'd go around the side, through the bushes. Nobody ever guards the bushes.
+
+[film_sport]
+Grab the ball, run to the den, game over. Why has no one thought of it?
+
+[film_auta]
+Fast, but way too loud. A serious job is done on tiptoe.
+
+[film_bajka]
+In cartoons the fox gets the best plan and the worst ending. Who writes these?
+
+[film_straszny]
+I covered my eyes with my tail because of the draft. Indoors. From the screen.
+Escape plan: you go left, I go under the blanket. Or we both do.
+I'll go check the den is really shut. For the third time.
+[film_smieszny]
+Laugh loud, go on. A laughing human doesn't watch the drawers.
+I laughed so hard all my hidden socks fell out! Oops.
+Good one! I'd have finished by slipping on a sock, though.
+[film_nauka]
+Knowledge is the only loot you never have to bury.
+
+[film_podroze]
+Let's go somewhere they hang laundry outdoors.
+
+[piosenka]
+“{tytul}” sounds like the password to a secret stash. Memorized.
+I hum under my tail so nobody finds out this fox has an ear for music.
+A good tune covers footsteps. I mention it for no reason at all.
+
+[piosenka_szybka]
+A beat like fleeing the laundry room! Left, right, hop over the fence!
+Dancing in two socks, each from a different pair!
+Tail spinning, paws jumping, nobody's watching the drawer!
+
+[piosenka_wolna]
+A tune like this takes the plotting right out of me.
+I curl into a red circle and listen from under my tail.
+Sounds like evening at the edge of the woods, with nobody chasing me.
+
+[piosenka_smutna]
+Clever plan: don't get choked up. The plan failed.
+Burying my nose in my tail. Pure coincidence that the song is sad.
+
+[piosenka_swieta]
+People hang up socks by the fireplace themselves? I'm so touched.
+Snow falls, bells jingle, and I'm picking a drift to dive into.
+[film_smutny]
+Dry your eyes on my tail. Return it after, I only have one.
+Poor things. I'll sneak in tonight and leave them some berries.
+Tissues? I have a hundred. Don't ask where from. Cry freely.

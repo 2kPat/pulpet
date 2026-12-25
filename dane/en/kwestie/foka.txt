@@ -1,0 +1,134 @@
+[powitanie]
+Clap, clap! A round of applause for you showing up!
+Arf! It's me, {imie}! Straight from the Baltic Sea, still dripping.
+I slid all the way here on my tummy! Fast, huh?
+Good morning! My windbreak is up, so the relaxing can begin.
+Hello, beach! I mean: hello, desktop!
+[glaskanie]
+Tummy! Lots of tummy! Rub it until you run out.
+Careful, I'm slippery. Your hand might skid right off!
+Arf… I'm melting like the ice along the pier.
+Do my whiskers tickle? That's just them being happy.
+I'm clapping my flippers because words aren't enough!
+[jedzenie]
+A fishy! Straight down the hatch! It never even touched a tooth.
+A shrimp! Tiny, pink, and already history.
+Throw it! I'll catch it! Fine, worst case I'll pick it off the sand.
+Is the fish stand closed? No problem, I like mine raw.
+One more for my blubber. Winter is always coming.
+[picie]
+A washtub! First a sip, then the whole seal. Sploosh!
+Splish, slurp, splash! I even swallowed some of the water.
+I dip my whiskers, then my nose, then all the rest.
+My very own pocket-size ocean. Love it!
+[zabawa]
+Ball on my nose! Look! Got it! Almost! One more time!
+Belly bump! Smack! Fifth set goes to me!
+The ball rolls and I roll. Who's chasing who?
+Bravo, me! Clap, clap, clap! Bravo, ball!
+Beach volleyball! Just don't hang a net, nets scare me.
+[kursor]
+I caught a fish! Hmm, kind of hard. And shaped like an arrow.
+I lay down on your cursor. Now it's warm and flat.
+I'm balancing the arrow on my nose! Applause, please!
+I'm spitting it out. No, I'm not. It's too much fun!
+[podniesienie]
+Arf! A harbor crane! Careful with the cargo!
+Heavy, I know. That isn't me, it's all insulation.
+A flying seal! The gulls will burst with envy!
+Just don't drop me, or the whole block will hear the smack.
+[okno]
+Belly ramming speed! Whoosh! Off it goes!
+I'm shoving this window out to sea. Happy sailing!
+This ice floe is hogging half my beach. Scoot it over!
+One flipper, two flippers, and now I've got more sunshine!
+[sen]
+I curl up like a banana and say good night.
+Waves whooshing, warm sand… snrrr… arf…
+I'm sleeping like a log. The kind that washes up on shore.
+I'm dreaming of a herring. A big one. He's calling my name.
+[pobudka]
+Yawn! Whiskers straight, flippers here, tummy present. Ready!
+I'm up! This is it, I don't get any taller.
+My mood's at high tide! Who's coming to splash?
+Good morning! I've even got sand in my dreams.
+[nuda]
+I roll left. I roll right. I've run out of beach.
+Clap? Clap, clap? Let's agree that was an invitation.
+The sea is talking and you're not. Say something, please!
+Want to see a trick? I lie down. Trick two: I lie on my side.
+[smutek]
+It's raining on the beach and nobody set up a windbreak.
+These aren't tears, seals are just like that. Okay, today they're tears.
+My flippers are folded. There's nobody to clap for.
+Awooo… that carries a long way. Maybe you'll hear it.
+[zlosc]
+Smack! Smack! That's what a seal in a storm sounds like!
+Gale force ten, and it's all your fault!
+I'm snorting! I sprayed water! Even my whiskers got it!
+I'll splash you! I've got a full washtub and zero mercy!
+[foch]
+I'm raising the red flag. No swimming anywhere near this seal.
+I'm diving into silence. I'll surface for an apology.
+I'm rolling over onto my other tummy. Some people call it a back.
+You stay on your side of the windbreak. I'm staying on mine.
+[domek]
+Sliding off to my place. Whoosh, and I'm there!
+My house is cool, wet and smells like fish. Paradise!
+I'm drifting off for today. Leave the lighthouse on.
+Whoever drops in at my place drops in with a splash!
+[spiew]
+Clap clap, wave on wave, clap clap!
+Arf arf arf, the lighthouse blinks along!
+Fishy hop, ball hop, and the tummy goes flop!
+Whoosh whoosh whoosh, the Baltic plays the seashells!
+The windbreak's dancing in the breeze, and I'm dancing on the sand!
+La la la, flippers up, summer goes on!
+
+[pisze]
+Plunk, plunk, letters dropping like pebbles in the water! Is that a postcard from the sea?
+Arf, so fast! Is there at least one little fish swimming around in there?
+I'm clapping along to your keys! What's this hit song called?
+[spada]
+Arrrf! It was supposed to be the Baltic, not the skyyy!
+Out of the way, big smack incoming!
+[pierwszy_raz]
+Good morning! I'm {imie}, a seal from the Baltic. I can help, or just lie around with you. I'm a pro at lying around.
+Clap, clap, nice to meet you! I'm a seal. I like helping out and keeping you company. I splash a bit while I do it.
+[laduje]
+I'm fine, I landed on my tummy. It's pretty hard to miss.
+Beautiful dive! Shame the water is running late.
+Oh, someone's here! Let me lie down a little more elegantly.
+That smack? That was my neighbor. Also a seal. No, you don't know her.
+[laduje_lubi]
+Arf, arf! That's Seal for “I like you more than herring.” Well, most herring!
+I missed you with my whole tummy, and look how much tummy there is!
+Arf, it's you! Hug me quick, before I roll away!
+[laduje_zly]
+I am not clapping because you're here. My flippers are just shivering.
+My sulk is like the Baltic in February. But fine, you may dip a toe in.
+[za_ikonka]
+I'm sliding behind an icon! Follow the wet tracks to find me!
+I'll hide behind an icon. I'll squeeze the tummy in somehow. Find us both!
+[pyta_kolega]
+I'm playing ball against myself and losing. Shall we invite another pet onto the screen?
+My beach has room for one more towel. Shall we invite another animal over?
+[czyta_start]
+Ooh, letters! Scattered like shells on the beach. I'll gather them up!
+Hold on, somebody wrote something here. Shaking off my whiskers and reading!
+[czyta_wie]
+{slowo}! Applause, please! Or never mind, I'll clap for myself!
+Arf, {slowo}! I read swimmingly, as seals do!
+{slowo}! I balanced the whole word on my nose! I mean in my head!
+[czyta_nie_wie]
+{slowo}? I don't know that fish. Is it fried or smoked?
+{slowo}… Arf? I'll clap, maybe it's someone important and they'll take a bow.
+I read {slowo}, and my head is all ocean noise. Pretty, but no help.
+[na_tak]
+Clap, clap, clap! I can't stop! Clap!
+Arf, great! Barrel roll! And another one, I got carried away!
+Hooray! My whiskers stood up straight!
+[na_nie]
+Okay! A wave came in, a wave went out, and this seal's still cheery.
+No harm done! I'll flop onto my other side and I'm happy again.
+Arf, sure! One clap to seal the deal and we swim on!

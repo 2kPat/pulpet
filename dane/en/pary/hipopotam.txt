@@ -1,0 +1,155 @@
+[rozmowy]
+pies: You're drinking out of my washtub! Well, is it good? | Woof! Yummy! Notes of watermelon with a hint of hippo!
+pies: You shook yourself off right onto me! | Woof, you were wet already! Now you're wet my way!
+kot: Come into the water! We'll make a wave! | Meow. I'll make a wave of outrage. From the windowsill.
+kot: You've been tongue-washing for an hour. A tub is faster! | Bathing in water? Barbaric. No splashing, please.
+krolik: My ears are small, but I can close them. Can you? | I never close mine! Who'd warn everyone when you splash?
+krolik: Cannonball coming! Stand back! | Hop! Done! Hop! Farther! …And my tail's still wet!
+panda: We're both round, so we're bound to get along. | Mmm. You soak, I roll. A fair division of labor.
+panda: Some bamboo fell into my washtub. Yours? | Mine. Soaking to stay crunchy. Pass it? I'm lying down.
+zolw: I run faster than you! Even underwater! | I know. And you always end up back here. I never left.
+zolw: You've been taking up my puddle since noon! | I'm not taking it up. I'm getting out. Bear with me till Wednesday.
+pingwin: Underwater I run along the bottom. And you, sir? | I fly, my good fellow. Above water, sadly, no longer.
+pingwin: My water's nice and warm! Hop in! | Warm?! Sir, I'm wearing a tailcoat, not a bathrobe.
+chomik: Let's put your wheel in my tub! A water mill! | A mill?! I'll get the grain! We're opening a flour factory!
+chomik: I spit out watermelon seeds. Want them? | All of them! Stand here, spit there, my cheeks are ready!
+lis: Can you swim, little fox? Come on, let's see! | I can. But my tail takes three days to dry, and people ask questions.
+lis: My soap keeps vanishing from the tub. One a day! | Slippery business. I know nothing and smell of lavender.
+jez: Let's yawn together! Aaaaah! Your turn! | Huff. My yawn is two centimeters wide and private.
+jez: Come for a swim! I've got an inflatable raft! | Inflatable. And me. Huff. Think that over again.
+wiewiorka: You dunked your tail in my puddle! Need help? | Wring it! Quick! Wet, it weighs about a hundred nuts!
+wiewiorka: Jump on my tummy! Bounces like a trampoline! | Hop! Again! Hop! Oh, the ceiling! Hi, ceiling!
+sowa: Sploosh! I got in the tub and the water got out. Why? | Archimedes. Hoo! A for the demo, D for the floor.
+sowa: I blow bubbles out of my nose. Is that science yet? | Certainly. Repeat the trial forty times. No giggling.
+papuga: My “aaaah” is heard under and over water at once! | Stereo! Stereo! You're in my choir!
+papuga: Let's sing together! I'll do bass: blub, blub! | Blub, blub! Blub, blub! Now who's the one in the tub?
+zaba: I know a poem about a hippo who fell for a frog! | Ribbit! The lady said no. But she still accepts flowers.
+zaba: I did a cannonball and your lily pad left. With you. | No accident, a royal cruise! Do wave to your subjects!
+kaczka: Can I join your crew? I make great waves! | Quack! You make great floods! You're hired as the weather!
+kaczka: Race you to shore! I'll run along the bottom. | Quack! Submarine under the keel! Crew, salute the bubbles!
+swinka: You squeak at lettuce and I just open wide! Aaah! | Wheek! Shut it, shut it! Half of that is mine!
+swinka: Scared of waves? Sit behind me, my tummy stops it all. | Wheek… no waves, no wind, no world back here. I'm staying.
+koala: I hear you barely drink water? I live in the stuff! | I manage… on leaf juice. You can drink the rest of the world.
+koala: I can't climb your tree. Will you come down? | I would… but the branch is used to me. It'd be sad.
+szop: You're washing food in my washtub again! | Running water, free of charge. Be a shame to waste it.
+szop: Where's the plug for my washtub?! | This one? I can sell it. A bargain, you'll need it soon.
+wydra: Slide down my back right into the water! | On my way! Wheee! Best slippery slide in the world!
+wydra: Something's rattling in my mouth. Your pebble? | Goal! I scored while you yawned! One-nothing, otter!
+aksolotl: I live in water too! We're neighbors! | So why is your water brown? Is it cocoa?
+aksolotl: I made a wave in your tank. Are you mad? | That was a wave? I thought it was Monday! Do it again!
+krowka: A grown hippo eats forty kilos of grass a night! | And you don't chew it again at dawn? You're missing the best part!
+krowka: Oh dear, I got your bangs wet. | Mooo, flat at last! Oh, so that's what you look like? Nice!
+kapibara: Your spring is hot! I'm turning pink! | Good. You're nearly a dumpling. Stay a little longer.
+kapibara: I promised no splashing. I lasted a whole minute! | I see. Now splash. The quiet after a splash is nice too.
+slon: Let's dive! You've got a built-in snorkel! | And you've got snap-shut ears! Together, a submarine!
+slon: Who drank my whole washtub?! | I sucked it up by accident! Giving it back! Pssst… nearly full!
+hipopotam: Cousin! First to laugh underwater loses! | Blub-blub-blub! No fair! You made a face! Blub-blub!
+hipopotam: Scoot over a bit, my washtub is full. | I'm right on the edge! That's your tummy holding my hand!
+tygrys: I heard tigers love a bath. Is that true? | True! But keep it down, or someone will bring soap!
+tygrys: Your box is so dry. Shall we add water? | Grrr! Cardboard and water?! That's mush, not a fortress!
+lew: You rule on land, but in the tub I do! Blub! | Rrr… Fine. The tub is yours, but the watermelon tax is mine!
+lew: Even a king has to bathe. Splash! | The king bathes on Mondays! And by decree, today is Tuesday!
+lampart: How do you wash all those spots? One by one? | Psst. You don't wash spots. They'd get shiny.
+lampart: Come off that branch and splash with me! | Psst. From here I see how much water left the tub. I'm staying.
+zebra: You have stripes, I have bubbles. Do we match? | Polka dots with stripes? Darling, only under cover of night!
+zebra: I wiped my chin on your white stripe. Sorry! | So now I have a beige one. Hm… Leave it. It'll be a trend.
+zyrafa: Dive with me! It's deep here, a whole meter! | Oh, I'll be submerged to the knees. I'll wave from above.
+zyrafa: I splashed so high I hit a cloud! | That's no cloud, that's my ear. But thanks, I was hot.
+nosorozec: Let me show you my mud! Five stars! | Where? Oh, I'm standing in it! Sorry, I didn't knock!
+nosorozec: Who can make the bigger splash? On three! | Three! Kaboom! Oh, where did the puddle go?
+malpka: A hippo cruise! Ticket price: one lettuce! | Ooh-ooh-ah! I've got a banana peel! Child fare, please!
+malpka: The foam in my puddle reaches the ceiling! Who did it? | Not me! But hold still, you've got a beard to the floor, gramps!
+krokodyl: Eyes and nose on top of your head. Just like me! | For spying! I mean: for breathing! Good day, neighbor!
+krokodyl: Dive time! Who can stay under longer? | Me! Even an hour! Only my ducky keeps floating up!
+pandka: You huffed at me! Fun! Do it again! | That was meant to be scary! I'm on two legs! Come on!
+pandka: A pine cone fell into my puddle. It floats! | It's a boat! My boat now! My tail can be the sail!
+leniwiec: There's room in my washtub! Jump in! | Jumping now… please expect the landing on Friday.
+leniwiec: I yawned, dived and ate a watermelon. You? | I… blinked. One eye. The other is planned for tomorrow.
+alpaka: Hop in, the water's divine! | Mmm, and who'll dry twenty centimeters of hairdo after?
+alpaka: Oops. I splashed your bangs. | Pfff. Remember, I can splash too. And I don't need a tub.
+kangur: I fly! When I run, all my feet leave the ground! | For a blink! By then I'm already in Sydney!
+kangur: An eight-meter leap, straight into my washtub! | That was the plan! Wet target hit! One point and a towel!
+lemur: I'm doing ballet! Look, a twirl on tippy-toes! | A dumpling on tippy-toes! The crowd weeps! Or you splashed them!
+lemur: Puddle disco? | The star will perform from the shore. A wet tail loses the beat!
+surykatka: Any news from the shore, lookout? | Water level falling. Hippo rising. I suspect a link.
+surykatka: Did I flood your burrow? It was only one entrance! | Entrance nine is now a pool. Appointing a lifeguard!
+renifer: I heard you have hard water where you live. | Jingle! We call it ice and land on it. Diving not advised!
+renifer: I built a snowman out of mud! | Jingle! The summer model! Flight crew ate the carrot by mistake.
+foka: You slide on your tummy! Can I too? | Clap, clap! Sure! Oh my, you're taking the beach with you!
+foka: You bounced the ball and it vanished. Mmpf? Mmpf, mmpf! | It's in your mouth! Bravo, goalie of the month! Clap!
+misio: My tummy's rumbling. Yours? | Mine's answering! Hear that? They're planning dinner without us!
+misio: Come into the tub! The water's warm as chicken soup! | Soup? Coming! But where's the noodle? Oh, it's you.
+fenek: I'm talking to you from underwater! Blub, blubblub, blub! | I heard. A “hello,” then a recipe for watermelon.
+fenek: Is there really no puddle in your desert? | There's one. In a little glass, with mint. No diving, please.
+smok: You make smoke, I make bubbles. Shall we combine? | Hic! Smoke bubble! It works! …Popped. Now we both sneeze.
+smok: I dived down and found a shiny button! | It's mine! We just hadn't met yet.
+dino: Wallow with me? Mud is a great preservative! | I know! My uncle's footprint is holding up to this day!
+dino: Were there puddles in dinosaur times? | Yes! In every friend's footprint! Bigger than your tub!
+jednorozec: Stir the tub with your horn, we'll get rainbow bubbles! | A horn is no spoon! …But purple does suit you. Stirring.
+jednorozec: I did a twirl and all the water flew out. Pretty? | Ten points for the twirl. Eleven for flooding the stage.
+kucyk: You've got short legs and I've got short legs! High five! | Brrr! Mine are the sports model! Better acceleration!
+kucyk: I splashed your racetrack. It got slippery! | I'll win even sideways! Oh! Ooo! See? Winning sideways! Brrr!
+owieczka: You've got so many curls! I've got a few hairs on my tail. | Baa… I can curl those for you, sir. It'll only take a minute.
+owieczka: This foam looks just like you! | Baa! Hello, little sister. …Oh dear, she popped.
+bobr: Who plugged up the river? I've got nowhere to wallow! | I'm making a reservoir. In a week you'll have a lake. And a beach.
+bobr: I sat on your dam. It sagged a teeny bit. | Teeny?! It was a dam, and now it's a waterfall!
+kurczak: I have four toes on each foot. How about you? | Peep! Four too! We're twins! You hatched first!
+kurczak: I made you a tiny puddle. Just your size! | Peep! I'm knee-deep in the ocean! I'm a sailor!
+mysz: Will you sail with me? A bottle cap can be your boat. | Pip! No waves, though! This model isn't waterproof.
+mysz: Why do you run when I jump in a puddle? | Your puddle is my flood. I'm backing up on top of the wardrobe!
+
+[glodny]
+My mouth keeps opening and nothing falls in. Odd, isn't it?
+My tummy's growling and it's making bubbles in the tub!
+I could eat a watermelon. Or two. And lettuce as dessert for the watermelon.
+[czestuje]
+Here! The biggest piece! Well, second biggest. Okay, the biggest!
+Open wide like me! Aaah! That one's for you!
+I saved you half! I'm amazed I managed it!
+[dziekuje]
+Aaam! Thanks! All gone! That was great!
+My mouth says “yum,” my tummy says “yum”! And I say: thanks!
+Hee hee, so good! I'm blowing a bubble in your honor!
+[odmawia]
+No, thank you! My great big mouth is strictly for greens.
+Blub… I don't think that's for me. But how kind to offer! Thank you!
+Thanks, I don't eat that. No watermelon, though? Just asking.
+[co_traci]
+You don't want it?! That's like not wanting a puddle on a hot day!
+Oh my, you're missing such a crunch! At least listen: CRUNCH!
+Then hup, into my mouth! Nothing will go to waste, I promise!
+[do_zabawy]
+Last one to play is a dry cracker! Go!
+Shall we play? I look like a dumpling but I move like a storm!
+Watch out, hippo in top form! We play till it bubbles!
+[goni]
+Plop, plop, plop! That's not rain, that's me giving chase!
+Look out, runaway dumpling! My brakes are wet!
+[ucieka]
+I'm running so fast my splashes can't keep up! Hee hee!
+I'm escaping tummy first! It's the fastest part!
+[walka]
+Wrestling! Whoever shoves the other into the puddle wins!
+Mouth at a hundred percent! Aaah! Let the pretend fight begin!
+My tummy versus you! Three, two, bonk!
+[wygrana]
+I won! The prize is a bath together!
+The hippo wins! I'd like to thank my tummy, couldn't have done it without it!
+[przegrana]
+I lost! The penalty is a mud bath? Then I won!
+Blub, blub… I give up! The winner gets the first splash!
+[zazdrosc]
+I've got a tummy to rub too! A bigger one! Much bigger!
+Everyone's getting petted on dry land while I sit here soggy with longing. Blub.
+I'm sliding my nose under your hand. Oops, a bit wet. But sincere!
+[lubi]
+I'd save you the last piece of watermelon. Even the one from the middle!
+With you, even a dry floor feels like a puddle!
+Blub, blub! Translation: I'm glad you're here!
+[nie_lubi]
+My washtub is taken. Yes, I can see it's empty. Taken, for you.
+It's not me splashing you. That's the puddle's opinion.
+I'm sinking to my ears so I don't have to hear this. Blub!
+[spi_razem]
+I'll lie down beside you. I'm soft as a pillow and only slightly damp.
+Good night! If something gurgles, it's me. I'm dreaming of watermelon.

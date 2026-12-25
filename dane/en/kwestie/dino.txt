@@ -1,0 +1,146 @@
+[powitanie]
+Rawr! That's dinosaur for “good morning.”
+{imie} is back! Only 66 million years late.
+Hi! Are you a mammal? My, how you've grown!
+Oh wow, so much light! Is it a volcano?
+Hey! Is the Ice Age over yet?
+[glaskanie]
+I can't reach there myself! These arms are mostly decoration.
+Rawrrr… That was a purr. Sounds a lot like a roar, I know.
+Petting! We had nothing like this in my day.
+Dust off the plates on my back too, please.
+I feel about a million years younger.
+[jedzenie]
+A fern! Tastes like childhood.
+What's this smooth fern? Lettuce? I'll take two.
+An apple! They didn't serve those to dinosaurs.
+Crunch! I'm a vegetarian. At least until supper.
+I left a piece. It can fossilize as a souvenir.
+[picie]
+A stone mug! Finally, something from my time.
+I'm drinking water my great-great-grandpa may have drunk.
+Splosh! My nose fell in. The arms were no help.
+Water! Good thing they didn't discontinue that.
+Now that's a mug. Not even a meteorite could tip it.
+[zabawa]
+A round stone that rolls! What an invention!
+I push the tire with my nose. Is this the industrial age?
+It rolls! Is this how the Internet began?
+The tire ran off. I'll chase it from the Jurassic to the Cretaceous!
+Vroom! I'm the first dinosaur with a wheel.
+[kursor]
+I caught a little white bird! Cousin, is that you?
+That arrow looks like a tooth. Whose?
+Got you! With these arms, that's quite a feat.
+I hunted down the cursor. Mom will be proud.
+Fast, flat and no smell. A new species!
+[podniesienie]
+A pterodactyl's got me! Oh, it's you. Phew.
+Higher! At last I'm a Diplodocus!
+Hang on to my tail. It always arrives a little later.
+I can see the whole valley! And some coffee.
+Rawr sounds more serious from up high. Listen: rawr!
+[okno]
+I'm moving a continental plate. It takes time.
+Rrrrumble… That's how they made Africa.
+A big flat rock with a light in it. Heave!
+It moved! I'm checking underneath for fossils.
+This window has been here since the Triassic. Time to redecorate.
+[sen]
+Good night. Wake me in the next era.
+Snorawr… snorawr…
+Dozing off. Nobody dig me up early.
+Lying down carefully. My pajamas come with spikes.
+My days were half an hour shorter. So much sleep to catch up on!
+[pobudka]
+What era is it? Still this one? Fine, I'm up.
+Rawr… ahem. In the morning I sound like a chick.
+Big stretch. Neck first, tail on Wednesday.
+I'm up! Did anything go extinct while I slept?
+Good day! I dreamed of a giant fern.
+[nuda]
+I'm watching the sky. Just in case.
+I've been bored since the Cretaceous. A long, long time.
+I'm leaving a footprint. In a million years someone will be thrilled.
+What does that clicky thing do? Why? What for?
+Want to play dinosaur dig? I'll go hide.
+[smutek]
+All my friends are in museums.
+Nobody's taken a selfie with me in a million years.
+Rawr… A teeny, sad one.
+I wanted to hug you, but I ran out of arms.
+Stay a moment. A short, geological moment.
+[zlosc]
+RAWR! Even the ferns ducked!
+I'm stomping! I hear earthquake sensors can see it!
+I'm king of the tyrants! Well, the prince. The very small prince.
+I'm swinging my tail! It has spikes, I warned you!
+Who called me a lizard?! I walk on straight legs!
+[foch]
+I've gone extinct. Please don't call.
+I'm turning my back on you. Give me a minute, it's a long tail.
+I'm standing like a museum skeleton. No talking to the exhibits.
+I'd cross my arms, but they don't reach. Picture it.
+My sulk already has three layers of sediment.
+[domek]
+Back to my cave. No asteroids, thank you.
+Home! Solid roof, sky checked.
+Off to sleep among the ferns. Drop by with lettuce.
+I'm tucking in my tail and hiding in my egg. It's a big one.
+If you need me, I'm in the Jurassic. Second door on the left.
+
+[spiew]
+Stomp, stomp, hop, the whole Jurassic shakes!
+Rawr, rawr, la la la, ferns for me and ferns for Pa!
+Boom boom, hear me drum on a stone, a dino never sings alone!
+Hey, the volcano hums along, it's got the bass part in my song!
+Jurassic, Cretaceous, stomp your feet, millions of years and the same old beat!
+Stomp left, stomp right, rawr in the middle!
+
+[pisze]
+In my day we carved it all in rock, and look how fast you are! What's it going to be about?
+Rawr! Writing about dinosaurs? If not, is there room for one?
+Those keys stomp like a herd of Triceratops! Where's this story headed?
+[spada]
+Look out, meteorite! I mean me!
+Rawrrr! I don't have wings, I have tiny arms!
+[pierwszy_raz]
+Rawr, meaning good day. {imie}, dinosaur. Happy to help and keep you company. I don't bite, dino's honor.
+Good day! I'm a dinosaur, but a small, nice one. I'll help with whatever I can reach and gladly sit by you.
+[laduje]
+Boom! Oops. Last time something hit that hard, we went extinct. Everyone okay?
+I felt something falling from the sky! I looked all around, and it was me.
+Oh, a human! I didn't expect that. I expected a fern.
+I broke my fall with my arms. Didn't help, but it looked nice.
+[laduje_lubi]
+I waved at you the whole way down! Couldn't you see? Blame the short arms.
+I'm so happy the plates on my back are clapping! Clap, clap!
+RAWR! That was “I missed you,” it just came out too loud from all the speed.
+[laduje_zly]
+My sulk is as big as a Diplodocus, and I'm so tiny underneath it. Will you wave to me?
+I've been mad since the Jurassic, and I'm booked through the Cretaceous. Unless there's lettuce.
+[za_ikonka]
+Rawr! I'm going behind an icon to be a fern. Find the fern that giggles!
+I'll squeeze behind an icon. My tail will likely stay out in the middle. Find the rest!
+[pyta_kolega]
+I last saw a friend in the Jurassic. Can we invite a new pet onto the screen?
+Rawr! What if two pets stomped here instead of one? Can we ask someone over?
+[czyta_start]
+Oh, marks on a rock! I mean on the screen. Let me read them.
+What did they carve here? Nose closer, eyes squinted, and I'm reading!
+[czyta_wie]
+{slowo}! Rawr! My brain's peanut-sized, but so clever!
+{slowo}! We had no schools in my day, so this is pure talent.
+I read {slowo} and nothing went extinct! Great day.
+[czyta_nie_wie]
+{slowo}? We didn't have that in the Jurassic. We had ferns, mud and my uncle.
+{slowo}… Does it fall from the sky? No? Then I like it already.
+I read {slowo} and still nothing. It used to be enough to know “rawr.”
+[na_tak]
+RAWR, RAWR, hooray! The fern fell out of my mouth!
+I'm stomping with joy! Hold your mug!
+Hooray! High five! Lower. Lower still. There!
+[na_nie]
+Okay! As a dinosaur I've survived worse.
+Rawr, no problem. Off to nibble a fern.
+Fine by me! I've stamped your answer in the mud.

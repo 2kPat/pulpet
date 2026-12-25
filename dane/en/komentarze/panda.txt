@@ -1,0 +1,177 @@
+[obrazki]
+f_pies_oczy: Those are the eyes I make when someone says the bamboo's all gone.
+f_pies_przebranie: My black patches are all the glasses I need. And no glue-on nose required.
+f_pies_mruzy: Eyes shut, ears open. That's how I check whether the bamboo has grown yet.
+f_buldog_lezak: Same lounge chair for me, please, with a tag that says: holds one hundred kilos of panda.
+f_mops_koc: Wrapped up like a Sichuan dumpling, only with the face of one missing its filling.
+f_pies_glowa: I tilt my head just like that when someone in the forest snaps bamboo without me.
+f_pies_usmiech: Cute little bottom teeth, but they'd never crush a stalk. That takes molars like mine.
+f_kot_lata: Fluffy and flying? So there's hope for me too. Someone just needs to give me a push.
+f_kot_kaptur: Does that hoodie come in size “panda after lunch”?
+f_kot_dumny: A face fit for a gallery portrait. In all my portraits, I'm eating something.
+f_kot_jezyk: Lovely yawn! Nine out of ten, only because he didn't topple onto his back.
+f_kot_miau: He meows, I bleat like a lamb, and we're both asking the same thing: where's lunch?
+f_wiewiorka: Sitting down, holding it with both hands, munching. Finally, someone who eats by the rules!
+f_surykatki: So many folks on one rock! Pandas live apart, because each one fills a whole clearing.
+f_kaczatko: Small, fluffy and floats all by itself. On water I'm more of an island.
+f_kaczki_mama: Mama duck is minding a whole row. Mine only had me, and I still rolled away.
+f_leniwiec: Hanging there doing nothing? Talented. To do nothing, I also need a floor.
+f_pingwin_spacer: Black and white like me, but going on foot. Did nobody tell him about rolling?
+f_pingwin_dmuchany: Is that striped cane candy bamboo? Break me off a piece, please.
+f_alpaka_fryzura: I bet my namesake, the red panda, is asleep somewhere in that red mop.
+f_alpaka_nos: She stuck her nose in to see what I'm chewing. Bamboo, my dear. Not sharing.
+f_sowa: It's watching me eat. Help yourself, owl, just not from this piece.
+r_wydra_maluch: Baby on the tummy, everyone on their back. Finally, someone who knows what tummies are for.
+f_szop_lisc: He wears a mask, I wear patches. Together we look like a very sleepy gang.
+f_szop_beczka: He fits in that log, all of him. I'd fit one leg and my afternoon snack.
+r_panda_zza_drzewa: Auntie! Eating behind a tree again so nobody can count her second helpings!
+f_pies_nos: He sniffed me and sneezed. That's not perfume, puppy, that's fresh bamboo.
+f_wombat_rycina: Lying in the grass and not even nibbling? The painter must have borrowed his lunch.
+f_zaba_krolewna: Nice crown, but how do you roll in it? It'll fly off at the first somersault.
+f_dom_sowa: Paint black rings around those windows and we've got ourselves a panda house.
+f_auto_jajko: A round little car! No engine needed, just a hill and one panda inside.
+r_balwan_potwor: Who gave him twig teeth? I had to walk away three times so I wouldn't crunch them.
+f_glowa_gliniana: Such a long head and not one paw! I'll pop the bamboo straight into his mouth.
+r_koza_drzewo: I climb trees too! I just fall asleep up there before I find anything to eat.
+f_kosmos_plecak: There's nothing up there to lean on while you eat! No wonder the poor thing's just hanging.
+f_kosmos_selfie: All those pockets on the suit and not one stalk poking out. Who packed for him?
+r_kapibara_zrodlo: She carries oranges on her head, I carry apples in my tummy. Mine never fall off.
+r_kot_kubki: My cups are bamboo. The cat wouldn't get to knock them off, I've eaten them.
+r_leniwiec_wyscig: Why walk? Lie down and roll to the finish line. Works for me every time.
+r_zolw_deskorolka: A skateboard: rolling for the non-round. Respect.
+r_smok_tort: Back in China, dragons bring good luck. This one brought charcoal. That's nice too.
+r_owce_plot: Some white ones and one black one. I added them up and got one sleepy panda.
+r_slon_drzewo: I hide the same way, behind one bamboo. They always find me by the crunching.
+r_hustawka_krowka: Why seesaw when you can roll? Then nobody gets launched into space.
+r_jez_balonik: Same with me and bamboo. One crunch, it's gone, grab the next.
+r_surykatki: Three jumps in a row? After the first one I'd take a bamboo break.
+r_pingwiny_domino: Black and white and all falling over. I'm almost sure those are pandas.
+r_chomik_policzki: A watermelon in your cheek! I stock up too, I just store it one floor lower.
+r_sowa_glowa: She turns her whole head so her bottom can stay put. I'm signing up for her class.
+r_pies_ogon: My tail is white and I sit on it all day. Just let it try to get away.
+r_zyrafa_szalik: A slide that long and nobody's rolling down it? I'm starting from the very top!
+r_panda_sniezka: Look, our family sport! And there's always a fir tree at the finish line.
+r_zolw_autobus: A bus where you can lie on the roof? One ticket and three seats, please.
+r_aksolotl_babel: One bubble like that for me, panda size. Rolling without grass stains!
+r_mysz_ciezary: Lifting food and not eating it? Peculiar sport.
+r_dino_kicha: A baby panda's sneeze gets the whole family on their feet. I know, it was mine.
+r_balwan_plaza: Spare carrots under the hat? I'm wearing a hat starting tomorrow. A big one.
+r_hipopotam_wanna: When I get in the bathtub, there's also nothing left in it but panda.
+r_karton_szpieg: Even that cardboard box is getting more exercise than I am today.
+r_szop_wata: Washing before a single bite? I'd fit two breakfasts into that time.
+r_lis_nurek: Only his rump is sticking out of that snowdrift. With me, only the head would fit in.
+r_renifer_lampki: Pretty lights. I'd wrap them around some bamboo, but in an hour I'd be left with the cord.
+r_krolik_magik: The elephant found a better hiding spot in that hat than I did behind my tree. Jealous!
+r_kot_choinka: Sitting inside the tree, waiting. I do that in bamboo, except I nibble the walls.
+r_wydry_lapki: Holding paws in their sleep. I squeeze a stalk like that, and check on it at night.
+r_pingwin_lodowka: Moving into the pantry! I thought I was the only one who'd come up with that.
+r_jajko_nogi: Running with no idea where? Sit down, little one, I've got an apple.
+r_zaba_mucha: Lunch sat down on her nose. Bamboo has never done that for me.
+r_owca_suszarka: Fluffy and round, that's the idea! Now lesson two: rolling.
+r_koala_budzik: My alarm clock would end up like that too, if I could be bothered to reach for it.
+g_bizon_galop: That big and still running? Buddy, at that weight you're only allowed to sit.
+g_husky_wyje: Yelling and yelling without a single snack break. Where does he get the energy?
+g_jez_drepcze: All those tiny steps on wet ground! I got tired for him and sat down.
+g_kakadu_lot: They broke her flight into pieces. Mine would be twelve photos of the same sit.
+r_koliber_kwiat: Lunch while hovering? I eat sitting down, and just look at this figure.
+g_kot_biegnie: That cat made a career out of running. I'm waiting for someone to finally film my chewing.
+g_kot_myje_malucha: My mom scrubbed me like that too. The black patches never came off.
+g_kot_slupka: Stand up for a toy? I lie down and wait for it to roll over on its own.
+r_kot_supel: I don't know where I begin either. My tummy blocks the view.
+g_kot_ziewa: Three stalks would fit in a mouth that wide. What a waste of space.
+g_panda_bambus: Grandma! Same pose, same twig and that look: I'll get to you after dessert.
+r_pandy_zapasy: That's me and my cousin! I'm the one on top. No, wait, I'm the other one.
+g_papuga_mikrofon: Into that microphone I'd say: munch. And that's the whole truth about pandas.
+r_pies_lody: Nose in the bowl, the world can wait. Where I come from we call that a job.
+r_pingwin_mysli: Someone else in black and white! Also wondering whether to go or maybe not.
+g_pingwiny_czulosci: Two black and whites and nobody's arguing over lunch. Beautiful sight.
+g_slon_czlapie: Not lifting his feet one bit higher than necessary. My walking guru.
+g_wielblad_klus: Running instead of eating? Camel, is everything all right?
+r_wiewiorka_chowanego: I hide behind trunks just like that. Only my head, sides and back stick out.
+r_wydra_pralka: Such a splashy scrub against that log! I only lean on logs. Until supper.
+r_wydra_turla: Nice spin, clearly well schooled. Now the same with lunch in your paw.
+f_pies_dziura: The head got through, and the rest? I ask because I once got stuck in bamboo like that.
+r_lew_ryk: In a quarrel like that I bleat, sit down and suggest a bamboo break.
+r_tygrys_ogorek: Scared of something green and crunchy? That's like me running away from lunch.
+r_zebra_kasa: Hang in there, black and white sister! Stripes or patches, everybody stares.
+r_nosorozec_wieza: One little butterfly brought it down! Good thing it wasn't me trying to sit there.
+r_bobr_wykalaczka: All that's left of my bamboo is a toothpick too. The rest was lunch.
+r_kucyk_rog: Dessert on your forehead? Hold snacks with a sixth finger and nobody pinches them.
+r_foka_curling: They scrub the ice for her while she just lies there. Where do I sign up?
+r_alpaka_aparat: A licked lens! I check things that way too, in case they turn out to be bamboo.
+
+[film]
+A good spot to lean back and munch. A film will do too.
+I'll chew quietly, panda's honor. If I drown out the dialogue, rewind.
+I'll watch to the end if the couch has room for a hundred kilos.
+Intermission! I know nobody asked, but I've run out of stalk.
+I saw half the film sitting up, half on my back. Good both ways.
+
+[film_zwierzeta]
+Look for the one sitting and eating while the others run. That'll be the panda.
+Animals in a film! I wonder if they get fed on set.
+
+[film_jedzenie]
+Write down that recipe! We'll swap every ingredient for bamboo.
+I cook too: pick, sit, eat. Three steps and done.
+
+[film_gry]
+Hand me a controller. My sixth finger will finally come in handy.
+Can you sit under a tree and do nothing in this game? I'd be a champion.
+
+[film_sport]
+I got tired just watching. I need to stock up on bamboo.
+Rolling downhill should be an Olympic event. I'm in shape. A round one.
+
+[film_auta]
+Wheels are a good idea. I'm basically one big one.
+Fast car, but where do you put the panda and her second breakfast?
+
+[film_bajka]
+A good cartoon ends with a feast. I'll wait, I brought a stalk for the road.
+I watch cartoons on my back, paws in the air. Easier to believe that way.
+
+[film_straszny]
+I covered my black patches with my paws. The eyes under them too, to be safe.
+When something's chasing me, I roll downhill. Pass that on to the heroes.
+I'd run away, but I'm already sitting. Let the monster come, maybe it'll sit too.
+I plugged my ears with bamboo. Now all I hear is “crunch.” Also a bit scary.
+[film_smieszny]
+I bleated with laughter. For a panda, that's A-plus.
+My tummy bounced and the bamboo hit the floor. Worth it.
+I start laughing lying down. I'd only topple over anyway.
+Ha… ha… ha. I'm laughing in installments, so it lasts till evening.
+[film_nauka]
+So much knowledge at once! I have to chew it like bamboo, bit by bit.
+Interesting! I'll remember everything that can be eaten.
+
+[film_podroze]
+Far away? Then roll me there, as long as it's toward the mountains of Sichuan.
+Nice views. How long is that walk, from breakfast to lunch?
+
+[piosenka]
+“{tytul}” sounds like a new kind of bamboo. I'd have a taste.
+Swaying side to side. Tummy first, then the rest of the panda catches up.
+I'm crunching in time. If I slip up, blame a tough stalk.
+
+[piosenka_szybka]
+Too fast for paws, so I'm dancing with just my ears.
+At this tempo the stalks snap themselves: crunch, crunch, crunch!
+I rolled over once and it's already the chorus. Let a panda get up!
+
+[piosenka_wolna]
+At last, something at panda speed.
+It whispers like a bamboo forest after rain. I'm lying down right where I stand.
+With a tune like this, one stalk lasts the whole song.
+
+[piosenka_smutna]
+I always have dark circles, but now they've got a reason.
+The bamboo tastes kind of salty with this song.
+
+[piosenka_swieta]
+Holidays? In our grove we decorate the bamboo and then eat the decorations.
+I hear jingle bells! All we're missing is snow and a hill to roll down.
+[film_smutny]
+My patches got smudged from crying. No, they're always like that. Got a tissue?
+Lie down beside me. Sadness weighs half as much lying down.
+I'd give the hero my bamboo. All of it! See what this has done to me?

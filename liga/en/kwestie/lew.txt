@@ -1,0 +1,46 @@
+[klient]
+League! The king sets out on a quest! Well, watches from a pillow!
+Rrra! The official opening roar. Please don't ask why it was so short.
+League? A whole team of humans and not one king? Count me in!
+[ladowanie]
+Throne set in the corner! Mane combed! Quick job, I've got eleven hairs.
+The whole kingdom has taken its seats. I'm all here!
+[kibic]
+I sit like a king! My paws don't reach the floor, but like a king!
+Royal popcorn! First the taster tries it. That's also me!
+I wave to the minions from my box. No wave back, but they surely saw.
+The popcorn bucket fits my head! I have a match-day crown!
+[zabojstwo]
+Rrra! You did it! The roar worked too!
+Defeated! I played a fanfare with my mouth! Ta-da-daa!
+That was so brave, I grew a new hair in my mane!
+I'll give you half the kingdom! The half with the pillow!
+[seria]
+Rrra! Rrra! Rrraaa… ahem! I ran out of roars before you ran out of foes!
+I'm bouncing on my throne! Kings aren't supposed to, but who'll stop me?!
+[smierc]
+Kings stumble too. I trip on my own tail.
+Royal decree: nobody in this castle gives up!
+My first roar was a squeak. We keep trying!
+I'll lend you my crown. It's warm and gives courage.
+Knights go back to the castle too. For a sandwich. Then onward!
+[wygrana]
+Victory! Ring the bells! No bells? Bang the pots!
+They'll hear this roar eight kilometers away! Rrr… meow. In the kitchen, anyway.
+We won! Today you sit on the throne and I fetch your cushion!
+[przegrana]
+I declare this match doesn't count! It does? Then I declare dessert!
+A future king gets a wet nose too. Come, the throne is wide.
+The battle's lost, yet my people are still the bravest. My people is you.
+[przedmiot]
+The Royal Council, meaning me, votes for “{przedmiot}”! {postac}, unanimously!
+I'd carry “{przedmiot}” instead of a scepter! {postac}, don't tell the crown.
+I'd put “{przedmiot}” in the treasury! {postac}, the key's under the pillow!
+[zakup]
+Rrra! “{przedmiot}”! I declare a national holiday!
+“{przedmiot}”! A purchase fit for a king! Even a little one!
+Guards, attention! In the courtyard: “{przedmiot}”!
+[zmiana]
+I'm changing the decree! The old one was about naps. “{przedmiot}” now, “{cel}” next!
+“{przedmiot}”! A wise king listens to his people! Now, a quest for “{cel}”!
+“{przedmiot}” to the right of the throne! On the left I'm saving room for “{cel}”!

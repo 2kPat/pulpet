@@ -61,9 +61,6 @@ Proszę o gumkę albo młotek! W zamian nauczę cię lewego prostego!
 Jestem z powrotem na boisku! Dziękuję! Hop, hop, piątka lewą!
 Zwycięska akcja w ostatniej minucie! Dziękuję, ten punkt jest twój!
 
-[sam_wyszedl]
-Doliczony czas minął, więc wyskoczyłem górą. Skok wzwyż zaliczony!
-
 [zepsute]
 Faul na rysunku! Młotek dostaje czerwoną kartkę i siada na ławce!
 Rysunek rozbity na części! Czas na przerwę i dobry klej!

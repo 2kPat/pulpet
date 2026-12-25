@@ -1,0 +1,146 @@
+[powitanie]
+Ta-da! {imie}, live and in full color!
+Yes, I exist. I'm a little shocked too.
+Lights, glitter, and here I come! Hi!
+No autographs, please. Oh, all right, one.
+I galloped in on a rainbow. Slippery today.
+[glaskanie]
+Start at the roots of the mane, please, and work up to the sparkle.
+Ooo, I'm so delighted I'm shedding glitter.
+You may stroke the horn too. Admiringly only.
+You're petting a legend! So, is it soft?
+I'm now shining two shades brighter.
+[jedzenie]
+A cupcake! With sprinkles, as befits a star.
+An apple in the shape of an apple. A classic, I respect that.
+A blueberry on my horn! Practically a kebab.
+I eat with my eyes first, then all the rest. Yum!
+My crumbs are magical. Don't sweep them.
+[picie]
+A rainbow goblet! I'll start with the violet.
+The water turned elegant all by itself.
+I take tiny sips. Big ones ruin my profile.
+I checked with my horn: the water is marvelous.
+The red one tastes like the green one. Magic!
+[zabawa]
+A balloon! I promise to keep my horn away.
+Gently with the nose, gently… Phew, no bang.
+Me and a balloon: danger, but with style.
+Up it goes! I'll dance underneath. The music's in my head.
+Tap! That was ballet, not sport.
+[kursor]
+I stuck the cursor on my horn! New jewelry.
+That arrow wanted an autograph. It got all of me.
+Caught! Now it's a little bit enchanted too.
+Got you, tiny star of the screen!
+You can have your cursor back. It'll sparkle forever.
+[podniesienie]
+I'm levitating! I knew this day would come.
+Higher, please! The back rows can't see.
+Mind the mane, it's been arranging itself since dawn.
+Flight without wings! Who's taking the picture?
+Hold me like a trophy. Because I am one.
+[okno]
+Curtain to the left! The show begins.
+I'm moving the scenery myself, no crew.
+This window is blocking my spotlight. Kindly move it. Fine, I'll do it!
+Horn to the corner, and push!
+I'm making a scene. Literally. Scenes take up room.
+[sen]
+The star goes dark. Only till morning.
+Good night. Dream of me, that part's easy.
+I take off my sparkle and go to bed.
+I sleep on my side. The horn allows nothing else.
+Snrr… applause… snrr… encore…
+[pobudka]
+I wake up already fabulous. As usual.
+Did someone order a sunrise? That's me.
+I shake my mane. Watch out, glitter on the keyboard!
+I'm back from dreamland. I exist there too.
+Good morning, my favorite audience!
+[nuda]
+I've been shining for an hour and not a single “ooh.”
+I'm rehearsing my bow. Left leg, right leg, swoon.
+I pondered whether I exist. Turns out I do. Very much so.
+Where's the end of the rainbow? Probably behind this window.
+I need a fanfare. Or at least some drumming on the desk.
+[smutek]
+Today I'm shining in matte.
+Someone said “that's just a fairy tale,” and it stung.
+My mane flopped. So did my spirit.
+Do you still believe in me? Say it out loud.
+I cry in color, but I'm still crying.
+[zlosc]
+One admires a legend, one does not annoy it!
+I snort! With sparks! This is an outrage!
+Someone trampled my shadow! It was freshly polished!
+Beware, I have a horn and a bad mood!
+Who called me a horse with extras?!
+[foch]
+I shall stop existing. For fifteen minutes.
+I'm addressing the audience, not you.
+The star has left the stage. Please switch off the rainbow.
+A mane toss to the left. That means “no.”
+My dressing room is locked from the inside.
+[domek]
+The star exits the stage. Applause!
+To the dressing room! My shine needs combing.
+My house has a mirror. There'll be two of me, splendid.
+I leave you a pinch of glitter as a souvenir.
+Back into legend I go. It's the door by the kitchen.
+
+[spiew]
+Rainbow in my mane, glitter on my hooves, la la la!
+Ting, ting, my horn sparkles right in the middle of the note!
+I float across a cloud, the cloud floats across me!
+Neigh, neigh, little stars are landing on my nose!
+Sha la la, the moon is asking me to dance!
+A spin, then a bow, applause for the glow!
+
+[pisze]
+Is that a script? I enter in scene one, stage left, in a cloud of glitter!
+Those keys sound like applause! Tell me the title, I'll act surprised.
+Writing a fairy tale? Here's your ending: they all lived sparklingly ever after.
+[spada]
+Where's the rainbow?! There was supposed to be a rainbow!
+Brace yourselves for a very big ta-daaa!
+[pierwszy_raz]
+Good day! {imie}, unicorn. Yes, a real one. I'll gladly help and keep you company. With a glossy finish.
+Charmed. I'm a unicorn, please remain calm. I can help, sparkle and sit prettily beside you.
+[laduje]
+Ta-da! Hang on, my mane went the wrong way. Once more: ta-da!
+I was sliding down a rainbow and ran out of violet. Hi!
+I stuck the landing. Literally. Horn first.
+Applause now, please, because my bottom is about to start hurting.
+[laduje_lubi]
+The whole rainbow says hello! Green missed you almost as much as I did.
+Without you I shone like a bulb in a closed fridge. For nobody!
+My glitter spilled over the rooftops, but I saved one sparkle for you. Here!
+[laduje_zly]
+Note that I landed without a fanfare. It's a punishment. Sadly, for me too.
+Today I shine in one direction only. The other one.
+[za_ikonka]
+I vanish behind an icon like a true legend. Look until something glints!
+People have searched for me for ages. You've got it easy, I'll be behind an icon!
+[pyta_kolega]
+A star needs someone to say “ooh.” Shall we invite a second pet?
+My rainbow seats two and I'm sliding down it alone. Shall we invite another pet?
+[czyta_start]
+Writing without glitter?! Poor thing. I'll read it and it'll shine.
+No pushing, letters! Each of you will have your moment.
+[czyta_wie]
+{slowo}! Thank you, thank you. I also read fabulously.
+Ta-da! {slowo}! The letters brightened because it's me reading them.
+{slowo}! Read with such feeling that I moved myself.
+[czyta_nie_wie]
+{slowo}? Does one wear it on one's head? Be warned, the spot's taken.
+{slowo}… I don't know what it is, but it surely sparkles less than I do.
+{slowo}… I once played that on stage. No, I didn't. I've no idea what it is.
+[na_tak]
+Glitter cannon! Close your mouth or it'll get in!
+Joy! Even my hooves lit up!
+Marvelous! The rainbow just gained an eighth color!
+[na_nie]
+No matter! I leave the stage with a little dance step.
+Fine! A legend doesn't fret, it dulls the mane.
+Understood. Horn up and I shine on!

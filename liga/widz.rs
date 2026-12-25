@@ -373,15 +373,15 @@ impl Widz {
                 return true;
             }
             let teraz = match liga::teraz() {
-                _ if self.wynik.is_some() => "Mecz się skończył, więc sklep zamknięty.",
-                Teraz::Licze => "Jeszcze liczę. Kliknij mnie za chwilę.",
-                Teraz::Wylaczone => "Podpowiedzi są wyłączone. Włącza się je w moim oknie, na karcie Pomocnik.",
-                Teraz::BezDanych => "Do tego meczu nie mam danych, więc nic nie podpowiem.",
-                Teraz::Pelny => "Plecak pełny! Już nic więcej nie kupuję.",
+                _ if self.wynik.is_some() => t("Mecz się skończył, więc sklep zamknięty."),
+                Teraz::Licze => t("Jeszcze liczę. Kliknij mnie za chwilę."),
+                Teraz::Wylaczone => t("Podpowiedzi są wyłączone. Włącza się je w moim oknie, na karcie Pomocnik."),
+                Teraz::BezDanych => t("Do tego meczu nie mam danych, więc nic nie podpowiem."),
+                Teraz::Pelny => t("Plecak pełny! Już nic więcej nie kupuję."),
                 Teraz::Rada(r, drogi) => {
                     // Krótko i wprost, bez żartów: ktoś pyta w środku gry.
                     let powod = r.powod.map(|p| self.sekcja(0, p)).unwrap_or_default();
-                    let zdanie = if powod.is_empty() && drogi.len() > 1 { ZMIANA } else { &powod };
+                    let zdanie = if powod.is_empty() && drogi.len() > 1 { t(ZMIANA) } else { &powod };
                     self.pokaz_drogi(nr, format!("{} {powod}", pytany(&r)), karta_rady(&r, &drogi, zdanie), &drogi);
                     return true;
                 }
@@ -407,7 +407,7 @@ impl Widz {
             (tytul, opis) if d.jaka == "quest?" => format!("{tytul}, {opis}"),
             (tytul, _) => tytul,
         };
-        let inne: String = drogi.iter().skip(1).map(|d| format!(" Albo {}: „{}”.", nazwa(d), d.teraz.nazwa)).collect();
+        let inne: String = drogi.iter().skip(1).map(|d| tf(" Albo {1}: „{2}”.", &[&nazwa(d), &d.teraz.nazwa])).collect();
         // Odpowiedź na przeciwników należy do listy z pierwszej karty, także gdy ramka minęła po drodze inną listę.
         let cele = drogi.iter().map(|d| (d.nr.or(drogi[0].nr), d.cel)).collect();
         self.pokaz_karte(nr, format!("{}{inne}", t.trim_end()), karta, cele, 9.0);
@@ -416,7 +416,7 @@ impl Widz {
         let t = lista_zakupow(&mut self.kto[nr].z, l);
         let mut karta = karta_listy(&t, l);
         if let Some(k) = karta.as_mut().filter(|k| !k.listy.is_empty()) {
-            k.stopka = format!("{} {ZMIANA}", k.stopka).trim_start().into();
+            k.stopka = format!("{} {}", k.stopka, crate::jezyk::t(ZMIANA)).trim_start().into();
             k.wybrana = self.wybrana_lista;
         }
         self.pokaz_karte(nr, t, karta, l.listy.iter().enumerate().map(|(i, z)| (Some(i), z.rzeczy[0].nr)).collect(), 20.0);
@@ -432,7 +432,7 @@ impl Widz {
         }
         let (tytul, opis) = k.drogi.iter().map(|d| (&d.tytul, &d.opis)).chain(k.listy.iter().map(|l| (&l.tytul, &l.opis))).nth(k.wybrana).unwrap();
         // Dwie listy „inaczej” różnią się tylko opisem.
-        k.tekst = if tytul.ends_with("inaczej") { format!("Wybrane: {tytul}, {opis}.") } else { format!("Wybrane: {tytul}.") };
+        k.tekst = if crate::jezyk::w_obu("{1} inaczej").iter().any(|w| tytul.ends_with(&w[3..])) { tf("Wybrane: {1}, {2}.", &[tytul, opis]) } else { tf("Wybrane: {1}.", &[tytul]) };
         let sekund = if k.listy.is_empty() { 9.0 } else { 20.0 };
         self.pokaz_karte(nr, k.tekst.clone(), Some(k), cele, sekund);
         if let Some(d) = &mut self.kto[nr].z.dymek {
@@ -446,9 +446,9 @@ impl Widz {
             Wiesc::Klient | Wiesc::Konto { .. } | Wiesc::Start => {}
             Wiesc::Cel { .. } if self.lista.is_some() => {}
             Wiesc::Cel { postac, przedmioty } => {
-                let nazwy = przedmioty.iter().map(|p| format!("„{p}”")).collect::<Vec<_>>();
+                let nazwy = przedmioty.iter().map(|p| tf("„{1}”", &[p])).collect::<Vec<_>>();
                 let lista = match nazwy.split_last() {
-                    Some((o, reszta)) if !reszta.is_empty() => format!("{} i {o}", reszta.join(", ")),
+                    Some((o, reszta)) if !reszta.is_empty() => tf("{1} i {2}", &[&reszta.join(", "), o]),
                     _ => nazwy.concat(),
                 };
                 let t = self.sekcja(0, "cel").replace("{postac}", &postac).replace("{przedmioty}", &lista);
@@ -553,7 +553,7 @@ impl Widz {
                 self.rada = self.rada.take().or(self.po_radzie.take().filter(|r| r.1 < 4.0));
                 // Wisi, dopóki wiszą karty.
                 let k = o_kartach(w);
-                self.pokaz_karte(0, format!("{}: „{}”.", k.tekst, w.karta.0), Some(k), vec![], 60.0);
+                self.pokaz_karte(0, tf("{1}: „{2}”.", &[&k.tekst, &w.karta.0]), Some(k), vec![], 60.0);
             } else if let Some(d) = &mut self.kto[0].z.dymek {
                 d.zostalo = d.zostalo.min(0.2);
             }
@@ -628,8 +628,8 @@ const ZMIANA: &str = "Kliknij mnie, żeby zmienić wybór.";
 fn o_sklepie(l: &Lista) -> &'static str {
     match l.listy.len() {
         _ if !l.w_sklepie => "",
-        1 => "Jest też w sklepie gry.",
-        _ => "Wszystkie są też w sklepie gry.",
+        1 => t("Jest też w sklepie gry."),
+        _ => t("Wszystkie są też w sklepie gry."),
     }
 }
 pub fn lista_zakupow(z: &mut Silnik, l: &Lista) -> String {
@@ -664,16 +664,16 @@ pub fn karta_rady(r: &Rada, drogi: &[Droga], powod: &str) -> Option<Box<Karta>> 
     if drogi.len() > 1 && !r.brak_miejsca {
         let droga = |d: &Droga| {
             let (tytul, opis) = rady::nazwa(d.jaka, d.inna.as_deref());
-            let cena = if d.teraz.brakuje { format!("brak {}", d.teraz.zloto) } else { d.teraz.zloto.to_string() };
+            let cena = if d.teraz.brakuje { tf("brak {1}", &[&d.teraz.zloto]) } else { d.teraz.zloto.to_string() };
             dymek::Droga { tytul, opis, teraz: kafelek(&d.teraz, String::new(), cena), potem: d.potem.iter().filter_map(obrazek).collect() }
         };
         return Some(Box::new(Karta { tekst: powod.into(), drogi: drogi.iter().map(droga).collect(), ..Default::default() }));
     }
     let reszta = |p: &Pozycja, przed: &str| kafelek(p, przed.into(), if p.zloto == 0 { String::new() } else if p.brakuje { format!("+{}", p.zloto) } else { p.zloto.to_string() });
-    let cena = if r.teraz.brakuje { format!("brakuje {}", r.teraz.zloto) } else { r.teraz.zloto.to_string() };
+    let cena = if r.teraz.brakuje { tf("brakuje {1}", &[&r.teraz.zloto]) } else { r.teraz.zloto.to_string() };
     let duzy = kafelek(&r.teraz, String::new(), cena);
-    let tekst = if r.brak_miejsca { "Plecak pełny. Najpierw sprzedaję coś małego." } else { powod };
-    let wiersze = [(&r.potem, "potem"), (&r.albo, "albo")].into_iter().filter_map(|(p, przed)| Some(reszta(p.as_ref()?, przed))).collect();
+    let tekst = if r.brak_miejsca { t("Plecak pełny. Najpierw sprzedaję coś małego.") } else { powod };
+    let wiersze = [(&r.potem, "potem"), (&r.albo, "albo")].into_iter().filter_map(|(p, przed)| Some(reszta(p.as_ref()?, t(przed)))).collect();
     Some(Box::new(Karta { tekst: tekst.into(), duzy: Some(duzy), wiersze, ..Default::default() }))
 }
 fn obrazek(p: &Pozycja) -> Option<tiny_skia::Pixmap> {
@@ -684,16 +684,20 @@ fn kafelek(p: &Pozycja, przed: String, cena: String) -> Przedmiot {
 }
 /// Karty do wyboru jednym spojrzeniem: ich oceny w tej samej kolejności co w grze, a ta wybrana w ramce.
 pub fn o_kartach(w: &Wybor) -> Box<Karta> {
-    let ktora = if w.karta.1 == "środkowa" { "środkową".into() } else { format!("tę {}", w.karta.1) };
+    let ktora = match w.karta.1 {
+        "środkowa" => "Biorę środkową",
+        "z lewej" => "Biorę tę z lewej",
+        _ => "Biorę tę z prawej",
+    };
     let wybrana = w.oceny.iter().position(|o| o.0 == w.karta.0).unwrap_or(0);
-    Box::new(Karta { tekst: format!("Biorę {ktora}"), oceny: w.oceny.clone(), wybrana, ..Default::default() })
+    Box::new(Karta { tekst: t(ktora).into(), oceny: w.oceny.clone(), wybrana, ..Default::default() })
 }
 pub fn pytany(r: &Rada) -> String {
     match &r.kup {
-        _ if r.brak_miejsca => format!("Mam na oku „{}”, ale plecak jest pełny. Najpierw sprzedaję coś małego.", r.cel),
-        Some(_) if r.caly => format!("Teraz biorę „{}”. Złota wystarczy na całość.", r.cel),
-        Some(k) => format!("Teraz biorę „{k}”. To część przedmiotu „{}”, do całości brakuje {} złota.", r.cel, r.brakuje),
-        None => format!("Zbieram na przedmiot „{}”. Brakuje jeszcze {} złota.", r.cel, r.brakuje),
+        _ if r.brak_miejsca => tf("Mam na oku „{1}”, ale plecak jest pełny. Najpierw sprzedaję coś małego.", &[&r.cel]),
+        Some(_) if r.caly => tf("Teraz biorę „{1}”. Złota wystarczy na całość.", &[&r.cel]),
+        Some(k) => tf("Teraz biorę „{1}”. To część przedmiotu „{2}”, do całości brakuje {3} złota.", &[k, &r.cel, &r.brakuje]),
+        None => tf("Zbieram na przedmiot „{1}”. Brakuje jeszcze {2} złota.", &[&r.cel, &r.brakuje]),
     }
 }
 /// Lewy dolny róg, pod czatem i daleko od minimapy; drugi siada obok pierwszego.

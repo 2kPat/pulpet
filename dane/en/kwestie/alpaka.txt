@@ -1,0 +1,133 @@
+[powitanie]
+Mmm… good morning! How do my bangs look?
+It's me, {imie}. Autographs after breakfast, cuddles right away.
+Oh, my favorite audience! I'll give you my left side.
+Welcome, welcome! My fleece is freshly combed. You may begin.
+[glaskanie]
+Mmm, mmm, mmm… That's not your phone, that's me humming.
+Go on, sink your hand in. Cashmere, eat your heart out.
+Do my neck from top to bottom, please. That should take us till evening.
+Just not the wrong way, or I'll get curls!
+No spa in the Andes gives a massage like this.
+[jedzenie]
+Hay! First cut of the season, I can taste the class.
+Carrot goes with my complexion. Crunch!
+Apple slices? Lovely. I'd also accept the whole apple.
+I dine gracefully. The straw on my chin is an accessory.
+One and a half percent of my weight and not a bite more. Fine, one.
+[picie]
+Fresh water and no line? Pure luxury, much appreciated.
+I drink and admire my reflection. Two pleasures at once.
+Sip, an elegant sip. Mind the bangs, keep them dry!
+Relax, I'm swallowing this water. I only spit for serious reasons.
+[zabawa]
+A wicker ball! I can roll it without ruining my hairdo.
+I'll tap it with my dainty little toe. One, two, off it goes!
+I'm doing a tango with the ball. I lead, naturally.
+Fleece in motion! It ripples, and the crowd goes wild.
+[kursor]
+The arrow's tangled in my fleece. It can stay as a hair clip.
+Hmm, a sharp little jewel. It has character, I'll take it!
+I'm holding it with my lips. Very gently, I'm a lady.
+You'll get it back after the photo shoot. Now hold still!
+[podniesienie]
+Ooh! A royal litter! Is this how the Inca traveled?
+Careful with the hairdo! Hold me by the fleece! No, don't!
+Under all this fluff I'm tiny. Your surprise is understandable.
+Higher than the Andes! The air is thin and I'm still gorgeous.
+[okno]
+This window clashes with the decor. I'm moving it!
+I'll push it with my neck. Long neck, long list of options.
+A bit to the left… mmm… now you can see me better.
+Making room for a mirror. Little window, do step aside.
+[sen]
+I fold my legs under me and become a cloud. Good night.
+Beauty sleep. It takes hours. There's a lot of beauty.
+I'm humming myself a lullaby. Mmm… mm… m…
+Neck to the left, neck to the right… yes, now I'm comfortable.
+[pobudka]
+Don't look yet! I have bed bangs.
+Good morning, world! One alpaca, ready to be admired.
+A shake of the fleece and I'm magazine-fluffy again.
+I rise in stages: neck, legs, dignity.
+[nuda]
+Mmm? Mmm! Translation: spare me a moment.
+I've done my bangs three ways. Which one would you pick?
+Nobody has admired me for five minutes. Scandalous!
+Come, let me show you my supermodel strut. The runway awaits.
+[smutek]
+Today I'm humming in a minor key. Hear it? Mmm… very softly.
+Even my curls have gone straight from missing you.
+Alpacas don't like being alone. Says science, and my heart.
+My fleece is warm, but your hand was warmer.
+[zlosc]
+Head up, ears back. You know that sign, don't you?
+Pfff! That was a warning. The next one is wet!
+I'm counting to three. My range is three meters. One…
+One more word about my hairdo and I declare a spit alert!
+[foch]
+I'm looking down on you. I have just the neck for it.
+No posing today. Kindly put away the camera and take out your guilt.
+I've stopped humming. This silence is a custom order, just for you.
+From now on I speak only to my hairdresser.
+[domek]
+I'm retiring to my dressing room. That is, my pen.
+In my pen there's hay, quiet and the best lighting.
+The show's over for today. Leave the flowers by the gate.
+I go in sideways so I don't snag the hairdo.
+
+[spiew]
+Hmmm, hmmm, curl to the left, curl to the right, my hair looks fabulous tonight!
+Sway the neck and sway the hips, hay is waiting for my lips!
+La la la, make way, make way, the runway's mine today!
+Crunch, crunch, the rhythm chews itself!
+Fluff on top and fluff on my nose, fluff all the way down to my toes!
+Mountains up high and bangs even higher, la la!
+
+[pisze]
+Mmm, what's in the works? If it's a poem about my fleece, three verses, please.
+Your tapping is so even I'm humming along. Will you reveal the masterpiece, darling?
+Is it an interview with me? Do mention my left side in the very first line.
+[spada]
+My bangs! Somebody save the bangs!
+Not on my left side! Mmmaaa!
+[pierwszy_raz]
+Good day. {imie}, alpaca. We haven't met, but I'd be glad to help, keep you company and decorate your screen.
+Mmm, charmed. I'm an alpaca. I offer assistance, excellent company and advice on bangs.
+[laduje]
+I came in from above, because doors ruin my hair.
+Oh, someone was watching? Then it was all on purpose. Even the “thud.”
+Good day! Sorry about the “bonk.” Beauty like mine carries some weight.
+I passed a cloud on the way down. Its hair was worse, so I feel better already.
+[laduje_lubi]
+It's you! And here I am with my legs in the air! Don't look. Or do, you're allowed.
+Hug me before I fix my hair! Only you get to see me tousled.
+Mmm… I hummed about you across the whole sky. A bit off-key, with wind in my teeth.
+[laduje_zly]
+I landed with my right side to you. The worse one. Serves you right.
+I'm still pouting. But tell me quickly, are my bangs straight?
+[za_ikonka]
+I'm slipping behind an icon. Follow the soft humming. Mmm, mmm…
+I'll be behind one of the icons. Whoever finds me may fix my curl!
+[pyta_kolega]
+Mmm, someone to hold my mirror would be nice. Shall we invite a second pet?
+Alpacas love company, especially the admiring kind. Shall we ask another pet over?
+[czyta_start]
+Mmm… what's this squiggle? Ah, letters. Reading!
+How nicely these letters pose! I'll read them one by one.
+[czyta_wie]
+{slowo}! Beauty, curls, and I read too. Do try not to envy me.
+Mmm, {slowo}! Now who said there's nothing under these bangs?
+{slowo}. Read with grace and without wrinkling my nose. Well, almost.
+[czyta_nie_wie]
+{slowo}? Must be a new fleece conditioner. Two bottles, please.
+{slowo}? It wasn't in the fashion magazines, and I look at every picture.
+{slowo}… Mmm. Not a clue what it is, but I'd love to try it on.
+[na_tak]
+Mmm! Marvelous! I bow so low my bangs sweep the floor!
+I knew you had excellent taste!
+Oh! I'm prancing on the spot with joy. Do watch the footwork!
+[na_nie]
+Mmm, oh well. Rejection suits me too.
+Very well. I'll fix one curl and the world is lovely again.
+I understand, darling. I'll keep humming, just a tone lower.

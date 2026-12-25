@@ -54,8 +54,6 @@ Odprujesz gumką kawałek tej kreski? Dam ci za to autograf w paski!
 [wolny]
 Nareszcie luźniejszy krój! Dziękuję, w galopie mi najbardziej do twarzy!
 Iii-ha! Pasy znów otwarte dla ruchu! Masz gust i dobre serce.
-[sam_wyszedl]
-Zamknięcie wyszło z mody, zanim ktoś przyszedł. Przestąpiłam górą, z gracją.
 [zepsute]
 Łup! Styl zburzony, dosłownie. A tak ładnie pasował do pulpitu!
 Rysunek w strzępach! Krytycy powiedzą, że to sztuka. Ja, że bałagan.

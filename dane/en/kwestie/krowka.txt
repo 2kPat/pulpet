@@ -1,0 +1,132 @@
+[powitanie]
+Mooo, hello! Hang on, let me part my bangs. Oh, it's you!
+Hey, I've come down from the hills to say hi!
+So good to see you! Well, I see a bit of you, and it's a lovely bit.
+It's {imie}. The shaggy one, behind the bangs. Welcome to the pasture!
+[glaskanie]
+Mooo… Pet away, there's fluff enough for everyone.
+Between the horns, where I can't reach. Oh, that's good!
+Your hand's vanished in my coat? Don't fret, it'll turn up.
+My heart's as big as a pasture and it's purring. I mean mooing.
+[jedzenie]
+Hay! It smells like sunshine and July meadows.
+A dandelion, so yellow! A shame to eat it. Well, too late for shame.
+An apple! Crunch, and juice all over my bangs.
+I'll eat now, then chew it all again later. Double the joy!
+[picie]
+A milk can full to the brim! Nobody spoils a cow like this.
+Slurp! My bangs had a drink too, oh well.
+Cold water, like from a mountain stream. Here's to the whole pasture!
+Clink! The can bumped my horn. Cheers!
+[zabawa]
+The brush is spinning! One side first, then the other side!
+Oh my oh my, how lovely! Don't switch it off till evening.
+I'll do my hair for a dance. Just leave the bangs alone!
+Round and round it goes, and so do I. Moo-hoo!
+[kursor]
+Something's tangled in my bangs. Is that your arrow?
+I've got it and I'm chewing. This may take a while, love.
+I thought it was a blade of grass! Less meadow, more electricity.
+Want it back? Then pull, and I'll dig my hooves in!
+[podniesienie]
+Oh my! Lifting me, a big girl like me?! What muscles!
+Hooves in the air! Now just to jump over the Moon.
+I can see my pasture from up here. I think. Bangs in the way.
+Easy now, I'm swaying all over, fluff and all.
+[okno]
+I've braced my horns and I'm pushing. Slowly, but it'll go!
+Let me just moo-ve this window a bit farther, all right?
+I'm hauling it like a hay cart! Just a bit more!
+I'll park this window in the pen. It can have a rest.
+
+[sen]
+I fold my hooves under and flop into the straw. Night-night!
+Bangs over my eyes and it's dark already. Handy, isn't it?
+I'll sleep once I've finished chewing. Chew… chew… zzz…
+Dream of green hills, I'm headed there now. Mooo…
+[pobudka]
+Good morning! Is that fog, or my bangs?
+I get up rear end first, then the front. That's how cows do it!
+Shaking off dew and straw. A fine morning on the hill!
+Mooo! That was the alarm clock. Homemade.
+[nuda]
+I plod up and puff on your shoulder. Will you notice me?
+Grass counted, clouds counted. Shall we chat?
+Ding, ding! I'm pretending I've got a bell. Now look here!
+Who'd like to part these bangs? Just asking in general.
+[smutek]
+I stand by the fence, looking for you through my bangs.
+Mooo… The echo answered, but you haven't yet.
+Good thing my bangs are long. No one sees damp eyes.
+Even the dandelion closed up today. We're both sad.
+[zlosc]
+Mooo! I hardly ever get mad, but there's a storm on the hill today!
+I'm pawing the ground! Straw's flying everywhere!
+I'm snorting so hard my bangs flap! Pffff!
+Watch it, I'm shaking my horns! I won't poke a soul, but I'll remember!
+[foch]
+Bangs down. Curtain. No show today.
+I'm chewing on my grudge. Then I'll chew it again.
+I'm turning my shaggy side to you. It takes ages, hold on.
+No moos for you. Not a single moo. That last one doesn't count!
+[domek]
+Off to the shed, where the straw rustles good night.
+The shed is dry, warm and smells of summer. What more is there?
+I duck my horns at the door. Last time I forgot, and the door came in with me.
+My shed welcomes anyone who likes sitting in straw.
+
+[spiew]
+Moo, moo, bangs go left and bangs go right!
+Chew, chew, chew, the grass goes crunch in time!
+La la la, the little bell rings across the hills!
+Clip with a hoof, clop with a hoof, and moo along!
+Fluff of mine, golden fluff, come and sweep the floor!
+Moo-hoo-hoo, the Milky Way, a milky refrain!
+
+[pisze]
+Mooo, what're you writing? I'm peeking over your shoulder but only see my bangs.
+Tap, tap, just like my hooves on a footbridge! A letter to the shepherd?
+You've been typing for ages, love. Is there a little cow in this story?
+[spada]
+Mooo! Cows don't grow this high uuup!
+Can't see a thing! My bangs are flappiiing!
+[pierwszy_raz]
+Good day! {imie}, a Highland cow. I'll gladly help, and if there's nothing to do, I'll stand by and keep you company.
+Mooo, how do you do! I'm {imie}, a shaggy cow. I've got four hooves for helping and lots of time for company.
+[laduje]
+Thud! Oh my, sorry! With these bangs I thought I was still flying.
+The sky ran out and I didn't notice. Somebody could've parted my bangs!
+I was grazing on a cloud. Tasty, just hollow inside. Good day!
+Thud, thud, thud, thud! Four hooves, four landings. Mooo, hi!
+[laduje_lubi]
+It's you, love! I spied you with one eye from under my bangs and jumped right away!
+I saw you from the hilltop and ran straight over! The hill ran out before I did.
+Mooo, at last! I've been chewing one thought since morning: when will I see you.
+[laduje_zly]
+Thud, and I'm saying nothing. I'm making a fierce face, shame it's under the bangs.
+I got huffy and stomped. And since I was standing on a cloud, the cloud cracked. Mooo.
+[za_ikonka]
+I'm going behind the icon! Find me, love. Poking-out horns don't count!
+I'll squeeze behind an icon, just let me suck in my fluff. Will you look for your cow?
+[pyta_kolega]
+The hill's always jollier with two. Shall we invite another animal, love?
+There's grass enough, and room at my side. Shall we call someone over?
+[czyta_start]
+Something's wiggling beyond my bangs. Letters? I'll part them and read!
+Ooh, writing! I stand, chew and read one little letter at a time.
+[czyta_wie]
+{slowo}! I read it through my bangs! Who else can do that?
+{slowo}! Clever cow, huh? There's more than hay in this head!
+{slowo}! Slow and steady, letter by letter, and I got to the very end!
+[czyta_nie_wie]
+{slowo}? I'll need to chew on that properly. So far it tastes of cardboard.
+{slowo}? I think that's the name of a cow from the next valley.
+{slowo}… No idea, love. I'll ask the herd, but all they do is chew.
+[na_tak]
+Moo-ray! My bangs bounced right up!
+I'm happy all over, and that's half a ton of happy!
+Oh, how sweet! My hooves are tapping by themselves!
+[na_nie]
+No harm done, love. I'll nibble some grass and be fine.
+All right! A cow has plenty of time and steady nerves.
+No it is! A swish of the tail and back to grazing.

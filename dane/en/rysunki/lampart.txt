@@ -1,0 +1,76 @@
+[rysunek]
+domek: A house. A safe house. I step in and check the window. Street's clear.
+namiot: Field camp. Tail hidden in the tent, eyes on the outside.
+podest: An observation shelf. Level, stable. Jump. Seated. Nobody heard a thing.
+schody: Stairs. Too easy, but up I go. Summit occupied, excellent visibility.
+lozko: A suspiciously comfy bed. I'll investigate with my eyes closed. Hrr…
+krzeslo: A chair in the half dark. I sit. Now I ask the questions.
+chmura: The highest hideout of my career. I lie down on a cloud and vanish into fluff.
+jablko: An apple. A leopard won't touch fruit. I just remove the lines, orders are orders.
+marchewka: A carrot. Rabbit bait, I know that trick. I eat the evidence, meaning the crayon.
+ryba: A fish. Target spotted, seized, consumed. Report to follow once I lick my whiskers.
+kosc: This bone was bound for the stash on the branch. It won't make it. Crunch.
+lody: Ice cream. Code name “Frost.” I lick up the lines before the intel melts.
+tort: Checking that nobody pops out of the cake. Clear. I eat only the lines.
+grzyb: A mushroom. Hat over its eyes, one leg, no papers. Confiscating the lines.
+pilka: I tapped the ball. The object is rolling, I'm tailing it from a safe distance.
+balon: One poke and the balloon escaped upward. I have no wings. Chase called off.
+slonce: The sun. In full light camouflage fails. Oh well. Warming my spots, one by one.
+ksiezyc: The moon. Sole witness to my night patrols. Yaaawn. That yawn never happened.
+serce: A heart. No procedure for this. My spots went soft. Keep it between us.
+gwiazda: I sent a star my wish. In code. Hint: scratches behind the ear.
+kwiatek: Sniffing the flower. No bug detected. I rate the scent as disarming.
+drzewo: My tree. Today I sit under it, in the shade, to throw off the enemy.
+choinka: A Christmas tree. Orders: blend in. That's why I'm dancing. The only reason.
+balwan: A snowman. Hasn't blinked once, a true pro. I leap for joy, but silently.
+buzka: Password: smiley face. Reply: my smiley face. Correct, you may pass.
+ludzik: A wanted poster. I recognize you at once. Welcome to the agency.
+kotek: A cat. A cousin with no spots, must be undercover. I greet with a tail flick.
+prezent: A present. No ticking, good. Rustles, even better. May I defuse the bow?
+auto: Company car. The engine goes vroom, in a whisper. Off to tail some icons.
+duch: A ghost! Vanishes better than I do! Tactical retreat, quick and not at all panicky.
+parasol: A classic spy umbrella. I hide under it, my spots might run.
+spirala: A spiral. Attempted hypnosis. I'm immune. So why is the whole branch spinning?
+strzalka: An arrow. One of ours left me a trail. I'm running, cover me.
+blyskawica: Lightning! I've been spotted from the air! Curl up and don't breathe!
+pudelko: A box. Perfect hideout. I get in. If anyone asks: just a spotted package.
+klatka: An empty cage, door open. A trap for amateurs. Not going in. Watching from afar.
+
+[rysuje]
+Watching your hand. Line by line. Don't reveal the plan, I'll work it out.
+I'm lying low and taking notes. Something's forming. Tension rising.
+
+[nie_wiem]
+Unknown cipher. Who coded this? Send the key, or at least a hint.
+Three theories: a map, a trap, an aunt. Which one is true?
+An agent knows everything. Except this. What is it? Asking discreetly.
+
+[zmazane]
+Evidence destroyed, the drawing's gone. Professional work. The eraser joins the team.
+
+[uwieziony]
+An ambush. Line on every side. I walked into it like a trainee.
+Agent trapped. Keeping calm. Spots slightly less so.
+Oh no. Surrounded by pencil. They didn't cover this in training.
+
+[prosi]
+Outside support required. Tool: hammer. Target: the line. Discreetly.
+Note smuggled from the cell: need an eraser. Destroy this message once read.
+
+[wolny]
+Sprung from the pencil's clutches. Thank you. I owe you one, no questions asked.
+Free. Thanks. That purr isn't emotion, it's radio static.
+
+[zepsute]
+Drawing smashed in one blow. The hammer doesn't know the meaning of “quietly.”
+Bang, dust, loose lines. I saw nothing, I happened to be looking away.
+
+[mlotek]
+A hammer on an agent? You'll get nothing out of me. Well, maybe one “hey.”
+
+[sciana]
+Roadblock. Hand-drawn. I climb on top and take control of the area.
+
+[napis]
+Message intercepted: “{co}.” Memorized. I won't eat the desktop, too big.
+Writing in the field: “{co}.” Password or reply? Better not ask out loud.

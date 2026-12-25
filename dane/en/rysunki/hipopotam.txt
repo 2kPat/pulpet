@@ -1,0 +1,76 @@
+[rysunek]
+domek: A house! I squeezed in, hooray! I'm peeking out the window because my tummy's stuck in the door.
+namiot: A tent! I go in holding my breath. One sneeze and I'll be wearing it as a cape!
+podest: A platform! Hop and I'm seated! Did someone hear a crack? Thought I did too.
+schody: Stairs! Plod, plod, plod… phew! So where's the water slide?
+lozko: A bed! I lie down like a dumpling on a plate. Be brave, springs! Snorrr…
+krzeslo: A little chair! Half of me sits down. The other half waits its turn.
+chmura: A cloud! It's a puddle that hasn't fallen yet! I'm lying here waiting for the sploosh.
+jablko: An apple! Aaaam! It was here somewhere… Oh, there it is, behind a tooth!
+marchewka: A carrot! In my mouth it looks like a toothpick. Crunch, gone!
+ryba: Little fish, we know each other from the river! I'll swallow the outline, you swim off.
+kosc: A bone! I got this big on grass alone. Okay, one line, just to taste. Aaam!
+lody: Ice cream! A cool bath for the tongue! Lines licked, tummy dripped on.
+tort: A cake! I blow out the candles with my nose, pfff! It's pretend frosting, and my chin's still a mess.
+grzyb: A mushroom! Hippos prefer grass, but the lines go down smoothly. Aaam!
+pilka: A ball! Round like me! I nudge it and now I can't tell which of us is rolling!
+balon: A balloon! I bumped it with my nose and off it went. Bye, biggest bubble in the world!
+slonce: The sun! I'm drying my tummy. Oh my, a dry hippo? Five minutes, tops!
+ksiezyc: The moon! Aaaaaah! Such a big yawn I almost swallowed it!
+serce: A heart! I'm melting… Look out, I'm turning into a puddle of happiness.
+gwiazda: Little star, I wish for a washtub as big as a lake! Or just the lake.
+kwiatek: A flower! I sniff ever so gently, or it'll vanish up my nose, petals and all.
+drzewo: A tree! I sit in the shade. My tummy didn't fit, so it's sunbathing.
+choinka: A Christmas tree! I twirl on my tippy-toes! Ornaments, hang on to those branches!
+balwan: A snowman! He's got a tummy on top of a tummy! I bounce till it booms! Brother dumpling!
+buzka: A laughing face! Look, me too! Aaaah! Can you see all my teeth yet?
+ludzik: It's you! Sploosh, hi! Mind the lines, I give wet hugs!
+kotek: Hi, kitty! I know, you don't like water. I'll stand back so I don't splash.
+prezent: A present! Be a bathtub, be a bathtub! Unwrap with teeth or tummy?
+auto: A car! I got in and the tires sat down. Vroom, straight to the car wash!
+duch: A ghost! Aaaah! Diving! Where's the water when a hippo needs it?!
+parasol: An umbrella! I'm hiding! Nose stays dry, the rest gets happily soaked.
+spirala: A spiral! I follow it with my eyes, then my nose, then… plop, I'm sitting.
+strzalka: An arrow! It must point to the river! I'm off, clear the way, I can't brake!
+blyskawica: Lightning! I'm hiding all of me behind my own ear! Can you still see me?
+pudelko: I squeezed in! The box has four corners, I have none, and we fit perfectly!
+klatka: A cage in my size? I don't believe it and I won't check! I like my puddles without bars.
+
+[rysuje]
+I'm sitting very quietly, not even splashing. What's it turning into?
+Line, line, plop, line! Is there going to be water in it?
+
+[nie_wiem]
+I don't know what it is, but I'd love to jump into it. May I?
+A watermelon on roller skates? Blub? Warm? Cold? Wet?
+My mouth fell open. I'll close it once you tell me what that is.
+
+[zmazane]
+Splosh, and the drawing washed away! All clean in here now, like after a wave.
+
+[uwieziony]
+Oh no, a trap! And a dry one! Not a single puddle, just lines!
+Someone drew around me, and it's a snug fit. One breath and my tummy hits the sides!
+Blub? I'm stuck between lines like a watermelon in a crate. Where's the exit?
+
+[prosi]
+Grab the hammer and tap, tap the line! I'd lean on it myself, but there'd be a landslide.
+Eraser, hammer, anything wet! My washtub is waiting out there!
+
+[wolny]
+Sploosh into freedom! Thank you! For the rescue I'll blow my biggest bubble!
+Hooray, my tummy has elbow room again! Thanks, I'm off to celebrate in a puddle!
+
+[zepsute]
+Crack goes the drawing! Hippo's honor, I didn't sit on anything this time!
+A line here, a line there! It burst like a puddle after my jump!
+
+[mlotek]
+Hee hee, that hammer tickles! Look, my tummy will be rippling till evening!
+
+[sciana]
+A little fence? Tummy first, then legs, oof… And I'm standing on the line!
+
+[napis]
+Aaam… No, I won't eat it! I'll read it first: “{co}.” Tasty letters!
+I said “{co}” underwater and it came out as three beautiful bubbles!

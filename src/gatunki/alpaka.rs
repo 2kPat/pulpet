@@ -115,8 +115,8 @@ impl Postac for Zwierzak {
     }
     fn efekty(&self, p: &mut Plotno, z: &Poza) {
         // Loki na szyi zasłaniają zapięcie peleryny, więc wiąże się ją jeszcze raz na wierzchu.
-        if let (true, Some((2, barwa))) = (z.sen < 0.3, z.stroj.ma(ubranka::PLECY)) {
-            let k = *ubranka::MIEJSCA[ubranka::PLECY].1[2].kolory.get(barwa).unwrap_or(&0xE23D4E);
+        if let (true, Some((2 | 3, _))) = (z.sen < 0.3, z.stroj.ma(ubranka::PLECY)) {
+            let k = z.stroj.rzecz(ubranka::PLECY).1;
             let c = w_pozie(z, [(136., 142.), (130., 140.), (146., 196.), (122., 126.)]);
             let sznur = [(-30., -2.), (-14., 11.), (4., 14.), (20., 9.), (30., -3.)].map(|(x, y)| (x + c.0, y + c.1 - podskok(z)));
             p.linia(&sznur, 7.0, jasniej(k, 0.12));

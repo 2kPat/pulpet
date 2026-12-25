@@ -1,0 +1,67 @@
+[rysunek]
+domek: A house! Boing inside! Peekaboo from the window! Guess my way out. The chimney!
+namiot: A tent! I'm going in to tell a scary story about an empty banana bunch.
+podest: A plank in midair! Hup! I sit and swing my legs, and my tail swings separately.
+schody: Stairs! Two at a time, three at a time, backwards! I'm at the top, now what?
+lozko: A bed! A hundred bounces first, and then slee… snrrr…
+krzeslo: A chair! I'm sitting nicely, pretty as a picture. Because it is a picture! Hee hee!
+chmura: A cloud! A cotton trampoline! Done bouncing, lying down. Okay, one more bounce!
+jablko: An apple! That's a round banana, only you can't unzip it. Chomp, chomp!
+marchewka: A carrot is a banana that sat in the ground too long. Crunch, and it's gone!
+ryba: A fish! I don't eat fish, but crayon lines tickle my tongue. Hee hee, more!
+kosc: A bone! Harder than a nut, and I lost my stone somewhere. I'll just eat the picture!
+lody: Ice cream! I lick from the bottom, it's funnier. Drip, drip on the desktop, don't look!
+tort: Cake! Whose birthday? Mine! And if not, I'll still blow out the candles and eat it!
+grzyb: A mushroom! Cap on head, stem in mouth. Or the other way around? Yum, other way!
+pilka: A ball! I roll it with my foot, kick it with my hand, and my tail's in goal!
+balon: A balloon! Flick and whoosh! Come back, I wanted to swing on the string!
+slonce: Sunshine! I'll drape on a branch like a towel. Flip me in a minute!
+ksiezyc: Someone hung a banana in the sky! Oh, the moon. Is that why I'm yawning?
+serce: A heart! For me? My tail's curling into another, so they make a pair!
+gwiazda: A star! I wish for a banana. And a swing. Wish three is for tomorrow!
+kwiatek: A flower! Sniff, sniff… achoo! I've got a petal on my nose, is it pretty?
+drzewo: A tree! Not climbing, not climbing… Sitting in the shade! See? Half a whole minute!
+choinka: A Christmas tree! I'm dancing around it, looking for a branch where I can be an ornament!
+balwan: A snowman! Hop, hop! But why's there a carrot on his nose and not a banana?
+buzka: The face pulls a face, I pull a face! Who'll laugh first? Hee hee, me!
+ludzik: It's you! Hi, stick person! Lean down, let me check you for stick fleas!
+kotek: A cat! Hi, whiskers! I'll pull your tail… Hang on, where is your tail?
+prezent: A present! What opens it? Teeth? Feet? Everything at once?
+auto: A car! Vroom, beep, beep! I steer with my tail and wave to people with my hands!
+duch: A ghost! Boo! Wait, did I go “boo” or did he? Off to the vine!
+parasol: An umbrella! I sit under it and do the rain with my mouth: drip, drop, plop!
+spirala: A twirly! I somersault into the spiral and come out… um… where's the floor?
+strzalka: An arrow! Someone says that way! Off I go on all fours, the tail's number five!
+blyskawica: Lightning! Eeek! Hands on ears, feet on eyes, tail over everything else!
+pudelko: A box! I'm sitting inside! Guess the present? A monkey! Hee hee, surprise!
+klatka: Ooh-ooh-aah, a cage? I'll swing on the bars, but only from this side! I'm not going in!
+[rysuje]
+What are you drawing? What, what? Don't tell! Or tell! No, I'll wait! Done yet?
+I'm watching upside down, the drawing comes out faster that way. What'll it be?
+[nie_wiem]
+A banana! No? Two bananas? A banana in a hat? I give up, tell me!
+Ooh-ah! Looks like me after sliding off the chandelier. Who is it?
+I'm scratching my head with hand and foot at once and still stumped. Tell me?
+[zmazane]
+Hey, where's the drawing? I was just about to somersault on it!
+[uwieziony]
+Hello! Who locked up the monkey? There isn't even a vine in here!
+A cage! Ooh-ooh-aah! I'm making faces for free, but only until lunch!
+I've patted every single line with hands, feet and tail. No door!
+[prosi]
+A hammer! Grab the hammer! Whack the line, and I'll yell “again!”
+Rub me a hole with the eraser! Monkey-sized! Okay, monkey-with-banana-sized!
+[wolny]
+I'm free! A flip, another flip and a kiss on the nose for you!
+Saved! Thank you! You get half a banana. The big half!
+[zepsute]
+Smash! It went everywhere! My turn! Gimme the hammer! Gimme, gimme!
+Bang! Now it's a jigsaw puzzle! This goes here, that goes there, and this goes in my mouth!
+[mlotek]
+Knock, knock! Who's there? Monkey! Hammers are for nuts, not noggins!
+[sciana]
+A line in my way? That's a ladder! One, two, and I'm on top!
+
+[napis]
+Hanging head down, I can see “{co}”! Hee hee, works this way too!
+A swing made of letters! “{co}”! I swing on the first and leap off the last!

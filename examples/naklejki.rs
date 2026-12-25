@@ -23,6 +23,6 @@ fn main() {
     arkusz(format!("{folder}/zwierzaki.png"), 10, 160.0, WSZYSTKIE.iter().map(|g| (g.odmiany[0].1, Stroj::default())).collect());
     fastrand::seed(11);
     let ubrani = ["pies", "kot", "pandka", "krowka", "sowa", "jednorozec", "zyrafa", "pingwin", "tygrys", "krolik", "slon", "zaba", "koala", "smok", "lis", "alpaka"];
-    arkusz(format!("{folder}/ubranka.png"), 8, 200.0, ubrani.iter().filter_map(|id| znajdz(id)).map(|g| (g.odmiany[0].1, Stroj::losowy())).collect());
+    arkusz(format!("{folder}/ubranka.png"), 8, 200.0, ubrani.iter().filter_map(|id| znajdz(id)).map(|g| (g.odmiany[0].1, Stroj::losowy(10))).collect());
     println!("zwierzaków {}, odmian {}, ubranek {}", WSZYSTKIE.len(), WSZYSTKIE.iter().map(|g| g.odmiany.len()).sum::<usize>(), MIEJSCA.iter().map(|m| m.1.len()).sum::<usize>());
 }

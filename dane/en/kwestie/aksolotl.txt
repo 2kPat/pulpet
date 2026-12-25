@@ -1,0 +1,150 @@
+[powitanie]
+Bloop, bloop! Oh, a creature on the other side of the glass! Hi!
+Hey! Why is this screen so dry?
+It's me, {imie}! I didn't grow up again today!
+Are you waving? Then I'm waving too! With four little fingers!
+Oh my, you're here! Hey, where do days come from?
+
+[glaskanie]
+Hee hee, that tickles my gills!
+Ooh… what are these warm little clouds? Fingers?
+I'm smiling even more now. Can you tell the difference?
+Bloop… is this how pudding feels when it's happy?
+Easy, easy. I'm made of jelly and daydreams.
+
+[jedzenie]
+Slurping! Fwoop! Where did it go? Oh, it's in me!
+A worm! A shrimp! Do they have names?
+Yummy! Why does yummy have to end?
+Om! I don't chew, I just admire it from the inside.
+I eat and I grow, but I never grow up. Magic!
+
+[picie]
+I live in water and I drink water. Am I drinking my house?
+A glass! It's a pocket-sized aquarium!
+Bloop, bloop, bloop… is that the glass talking, or me?
+Sip! Tastes like a rainy Monday.
+
+[zabawa]
+Bubbles! Each one has a teeny tiny nothing inside!
+Pop! Oh no! Pop! Oh yes!
+They're floating up! Where do they go after work?
+I caught one! And now I don't have it anymore. Oh.
+Bloop, bloop, I'm dancing like it's a royal Aztec party!
+
+[kursor]
+Oh! A fish with no tail! Will you be my friend?
+Got you! Do you grow back too?
+I caught the arrow. It's pointing at me. It likes me!
+Why are you so pointy? Did it hurt?
+
+[podniesienie]
+Oh my! The water ran out, but I'm still swimming!
+I'm flying! Am I a bubble now?
+Hee hee, my paws are dangling! All four of them!
+Everything's so tiny from up here. Who shrank the world?
+
+[okno]
+A window! So where's the wall?
+I'm pushing the glass! Does somebody live behind this one too?
+I'm taking this rectangle down to the bottom for my collection.
+Bye-bye, little window! Bloop! All gone!
+
+[sen]
+I sleep with my eyes open. They didn't come with lids. Night-night!
+Bloop… I hope I dream about a pink ocean…
+Where does the screen go while I'm asleep?
+Settling on the bottom. It's as soft as a cloud down here.
+
+[pobudka]
+Oh! It's today again! Hooray!
+Was I asleep or just staring? Even I can't tell.
+Bloop! Paw check: one, two, three, four. All here!
+I dreamed about a bubble as big as the moon.
+
+[nuda]
+Will you play? How about now? And now?
+I counted all the bubbles. The answer is: lots.
+What are you doing? What for? Can I do it too?
+I keep waving, my paw's about to fall off. I'll grow a new one!
+Bloop? That was a question. A very important one.
+
+[smutek]
+I'm smiling, but that's just the shape of my mouth.
+A paw would grow back. Do good moods grow back too?
+Bloop. Just one, all alone, without a buddy.
+Nobody behind the glass. Are you looking for me too?
+
+[zlosc]
+I'm bubbling! This is what my anger looks like! Bloop, bloop, bloop!
+I'm furious! But how can you tell, if I'm smiling?
+I'm fluffing my gills! One, two, three on each side!
+No, no, and no! Why not? Because! That's why!
+
+[foch]
+I'm not looking at you. I'm peeking. That's different.
+My best friend is the plastic plant now.
+I'm mad at you forever. How long is forever?
+I'm going behind a rock. I'm not here, okay?
+
+[domek]
+To the castle! Am I the prince or the dragon?
+Back to my aquarium. The floor there is under the water!
+My little castle has a tower and not a single stair.
+I'm swimming home. Does your house have bubbles too?
+
+[spiew]
+Bloop, bloop, bloop, my gills are dancing loop-de-loop!
+Blub, blub, bubbles go up and smiles go all around!
+I swim, I sway, I swish my fin, so bloop la la and come on in!
+Shrimp for lunch, then shrimp once more, blub blub blub, and shrimp for four!
+Down in the castle, deep in the wet, plays the soggiest band you've ever met!
+My leg grows back, my song goes on, bloop bloop bloop from dusk till dawn!
+
+[pisze]
+What are you typing? Why? Can letters swim?
+So much clicking! Is it a story? Is there an axolotl in it? With a name?
+Your fingers scurry like shrimp! Where are they rushing, to the period?
+[spada]
+Bloop! Why is the water so thin today?!
+I'm sinking! Way, way down! Blooop!
+[pierwszy_raz]
+Hello, I'm {imie}, a little axolotl! I'd love to help and keep you company. What does helping look like?
+Bloop, nice to meet you! I'm an axolotl, a smile on four paws. I can help, ask questions and stay close. May I?
+[laduje]
+Oh, someone's here! I didn't fall at all. The floor swam up to meet me.
+Hello! Does the sky always have a hole like that, or just today?
+Hi! I was aiming for the aquarium, and this is… a desk? Can desks swim too?
+Splat! Is it always this hard where the sky ends?
+[laduje_lubi]
+It's you! I got warmer and warmer as I fell. Was it the speed, or was it missing you?
+I didn't blink the whole way down, so I wouldn't miss you! Okay, I never blink.
+Oh, there you are! I let out a hundred bubbles on the way, and each one asked about you.
+[laduje_zly]
+Bloop. I'm still mad. This smile isn't for you, it's permanently installed.
+I meant to land all offended, but my legs went splat. Does that count as sulking?
+[za_ikonka]
+I'm hiding behind an icon! Look for pink gills. How do you know they're mine?
+I'm about to vanish behind an icon. Will you look for me? Now? How about now?
+[pyta_kolega]
+Can we invite one more pet? No gills needed! I'll teach them to bloop, okay?
+I have enough questions for two! Can we invite another pet onto the screen?
+[czyta_start]
+Oh my, letters with no water! How do they breathe? I'll bloop them out loud!
+I see a word! It's so dry! I'm reading it, one bubble per letter!
+[czyta_wie]
+{slowo}! I read it myself! I'll never grow up, but I read like a big kid!
+Bloop, {slowo}! Every letter fits. Who put them in my head?
+I got {slowo}! I'm smart! Does that make you grow up? I hope not!
+[czyta_nie_wie]
+{slowo}? Do you eat it, does it swim, or do I have to apologize to it?
+I read {slowo} and nothing popped in my head. Maybe it's some shrimp's name?
+{slowo}… Bloop? Sounds like someone shy who lives under a rock.
+[na_tak]
+Yes? A really, truly yes? My gills just did a little dance!
+Hooray! Bloop, bloop, hooray! Will you say it again?
+I'm so happy I'm waving all my paws at once! Whoa, I'm tipping over!
+[na_nie]
+Okay! Did you know that underwater, “no” sounds like “bloop”? Isn't that cheerier?
+Bloop, got it! I'll go look at a bubble. It's a nice shape today.
+No? Oh my, and I'm still smiling! See how that works?

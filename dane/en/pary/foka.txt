@@ -1,0 +1,169 @@
+[rozmowy]
+pies: I can shake a paw too! Here you go, one flipper! | Woof! Wet and smells like herring! Best paw ever!
+pies: No dogs allowed on the beach. I'll hide you behind my windbreak! | Woof! I mean: arf! I'm a seal! The kind with ears!
+kot: You've got whiskers like mine! Do you catch waves with them too? | I don't go in water. Water sits in a bowl and waits for me.
+kot: Your fish lived in a can? How did it swim in there? | A cat doesn't ask. A cat stares at the can until it opens.
+krolik: I roll, you hop. First one to the pier? | Me! But I came back so you wouldn't have to roll alone. Hop!
+krolik: You're digging a hole on the beach! Is it for a sandcastle? | Emergency exit. You can put your castle on top.
+panda: Lie down, eat, lie down. How do you know my daily schedule? | It's my schedule. I think you copied.
+panda: My windbreak stands on sticks. Pretty, huh? | Sticks? Wooden? Crunchy? Just asking.
+zolw: Off for a swim in the sea? | I was. Then the tide went out and the sea outran me.
+zolw: Let's have a lying-on-the-sand contest! | I started in May. But I'll give you a head start.
+pingwin: Who comes to the beach in a tailcoat? Smack! | Someone who takes the sea seriously, madam.
+pingwin: I slid on my tummy farther than you! Clap for me! | Indeed. But I slid in a bow tie. Style counts.
+chomik: Will you stash a herring in your cheek for me? For later! | Mmpf?! Fish counter's closed! Always was and always will be!
+chomik: What's in your cheeks? Seashells? | Sunflower seeds! But I'll open a new aisle for seashells.
+lis: My flip-flops are gone! And I don't even have feet! | Exactly. So nobody got hurt, right?
+lis: You're diving headfirst into snow! The sea's the other way! | Shh, I'm listening. Not a sound down there, just a seal giggling.
+jez: Clap! A sea urchin on the beach! | Hedgehog. Urchins get the ocean view. I get a leaf pile. Huff.
+jez: Lie down on the air mattress! There's room! | Air mattress? Me? Think about that for a second. Huff.
+wiewiorka: You bury nuts on the beach? The waves will take them! | Take them?! Will they give them back?! Hey, sea! Question!
+wiewiorka: Lie down next to me and rest! Look at the sky! | Lying! Looked! Done! What's next?!
+sowa: Clap, clap! Great lecture! When's the fish? | Questions usually follow applause. I didn't expect that one.
+sowa: Professor, what's deeper: the sea or science? | Science. The sea at least has a lifeguard.
+papuga: Sit on my nose! I can balance a ball, so I can balance you! | Higher! Higher! Just don't sneeze! Don't sneeze!
+papuga: Say “fishy”! Please! Just say it! | Fishy! Fishy! Where are you going? I was just reading my lines!
+zaba: You're slippery like me! Shall we slide down the dune together? | Queens do not slide. Queens are glided down with honors.
+zaba: You go “splash” and I go “smack”! | Ribbit. Behold the royal orchestra. You are the drum.
+kaczka: Is this your harbor or my beach? | Quack! Harbor at dawn, beach by noon, ocean when it pours.
+kaczka: I'm playing buoy! See how nicely I bob? | Quack! Oh boy, I've already tied my boat to you.
+swinka: A gray seal is a “sea pig” in Latin! Like you! | Wheek! I have an auntie in the ocean?! Is she scared too?
+swinka: Come out on the pier! It's safe, it stands on posts! | Posts on what? And what's the floor on? On WHAT?! Eeek!
+koala: You smell like a cough drop! Where'd you get that? | From a tree. One leaf… every two naps.
+koala: Clap, clap! Nap's over! | Thank you for the applause. I'll doze… once more, as an encore.
+szop: Seals and raccoons are distant family! Clap, cousin! | Family? Then my cut is smaller. But there's a cut.
+szop: Why are you washing my fish? | It's been in the same water its whole life. Need I say more, boss?
+wydra: We jump in on three! One, two… | Splash! Sorry, I can't count to three while dry!
+wydra: I'll throw the ball, you throw the pebble, till sunset! | And after sunset we swap! Best team on the waves!
+aksolotl: I'm coming up for air! Don't you need to? | Nope! But you can bring me some. Is it fresh?
+aksolotl: My water's salty. How about yours? | Fresh! But everyone says I'm sweet. Can water be both?
+krowka: From the mountains to the seaside! Like everyone in July! | Mooo! And all I see is windbreak. Oh wait, that's my bangs!
+krowka: Seal milk is as thick as cream! What's yours like? | Mooo! You bring cream, I bring milk, winter does the rest. Gelato!
+kapibara: Let's lie together and do nothing! | All right. But let's do it properly, no rushing.
+kapibara: I'll put something on your head! A ball! Or a fish! Or me! | Just one at a time. Two birds and a turtle today already.
+slon: An elephant seal is a seal too! Are we family? | Yes! I knew right away! By the nose and the appetite!
+slon: Will you fill up my washtub? Just a teeny bit! | Teeny bit? Oh dear. Is that your washtub floating away?
+hipopotam: That's my washtub! Scoot or I'm climbing in on top! | Blub! Climb in! The water already climbed out.
+hipopotam: I've got six centimeters of coziness under my skin! You? | No idea! The tape measure ran out around breakfast!
+tygrys: You have whiskers and like water! Try being a seal! | Okay, but a fierce one! Grr, clap! Anyone scared? Clap!
+tygrys: Why are you standing by my windbreak? | Stripes on stripes! Nobody will find me here. Shh.
+lew: Clap, clap! Applause for your coronation, Your Majesty! | Rrr, what loyal subjects! Why are the subjects eyeing my bowl?
+lew: I built you a sandcastle, Your Majesty! | Rrr! I take my throne! …Oh. It will make fine ruins.
+lampart: A leopard seal is a seal! Do you know it? | An agent on a deep-water assignment. I can't confirm or deny.
+lampart: I found your paw prints in the sand! | Those are the decoys. You missed the real ones. Phew.
+zebra: You got a striped tan! Did you lie under a fence? | I was born this way. I understand the envy.
+zebra: You gallop along the shore like in a movie! Clap! | A black-and-white one. That's why it's so classy.
+zyrafa: Can you see Sweden from up there? | I can! They say hi and ask whose windbreak that is.
+zyrafa: The water's only waist deep! Come in! | Whose waist? It's at my ankles and I can't see you.
+nosorozec: Pass the ball! Just not with the horn… pssst. | Passed! Now it's a hat.
+nosorozec: Get off me! I'm a seal, not a blanket! | Sorry! Gray, soft and lying down. I was almost sure.
+malpka: Look, I'm balancing a ball on my nose! | I had it on my head! Then my tail! Then… where's the ball?
+malpka: Clap, clap! Can you talk Seal? | Clap! Can you do Monkey? Hang by your tail! Oh, yours is tiny.
+krokodyl: You're lying there with your mouth open! Waiting for ice cream? | That's how I cool off. But if something drops in, it stays.
+krokodyl: Your rubber duck is floating in my washtub! | It's on vacation! Just don't splash, or it squeaks.
+pandka: Paws up! Let's do the wave in the stands! Clap! | That was supposed to be scary! …Fine, one more wave.
+pandka: You're sweeping my beach with your tail! Thanks! | I'm looking for a pine cone. None? What can I borrow here?
+leniwiec: Race! Me on my tummy, you on your claws! | Finally, someone who makes me look like a sprinter.
+leniwiec: The tide came in, the tide went out. And you? | I'm still waving at them. I'll catch the next one.
+alpaka: There's a sea breeze! What does your hairdo say? | The wind has an appointment. It styles me Wednesdays, mmm.
+alpaka: I'll take your picture with the sea behind you! Clap! | Move the sea a bit left, please. I'm blocking it.
+kangur: Volleyball, but no net! Nets scare me. | No net? Then it's just “volley”! I'm serving! Hop!
+kangur: Warm-up? Great! I'm already on my tummy! | Now push-ups! …Team, that's not a push-up, that's a nap.
+lemur: Scoot over, the sun is for everybody! | I'm scooting! One side, two sides, and tummies together!
+lemur: Play something nautical and I'll clap! | Clap away! My tail will do a lighthouse: black, white, black!
+surykatka: Lifeguard on duty! Is it safe to swim? | Peep! It is. No eagles, gulls under surveillance.
+surykatka: What a lovely sunbathing pit you dug! | It's a bunker. But yes, with an ocean view.
+renifer: You're jingling on the beach! Selling ice cream? | Jingle! I'm hauling snow. Like ice cream, but for everyone.
+renifer: I made a snow angel! Can you see it from above? | Jingle! I can. A very round and happy angel.
+foka: Clap, clap! Who started it? | Clap! I don't know! Clap! Who knows how to stop?!
+foka: The blanket fits one seal. What do we do? | Bunk beds! Climb on me, you'll get a better sea view.
+misio: Why are you sitting by my ice hole? | Waiting to say “hi.” Since this morning. With my own bowl.
+misio: Is that a watermelon? Then it's peace between us! | It was a peace offering. I ate some of the peace on the way.
+fenek: You like sand too! Come on, we have the whole beach! | Beach? That's a sample. I've got the full set at home, in the Sahara.
+fenek: Put your ear to a shell, you'll hear the sea! | I hear it. Plus three windbreak fights all the way down the coast.
+smok: Put out that grill! I eat my fish raw! | Hic! Too late. It's smoked now. Sorry!
+smok: I found amber on the beach! Want to see? | What amber? There is no amber. It's in the hoard now.
+dino: I'm lying here like a fossil! How am I doing? | Very professional! 66 million more years and you're in a museum.
+dino: Did dinosaurs go to the seaside too? | Yes! Back then the sea was everywhere, and not one windbreak.
+jednorozec: I've seen you on a mug! And on pajamas! And on a backpack! | In person I'm bigger and I don't fade in the wash.
+jednorozec: A sunset over the sea! Clap, clap! | Thank you, thank you. Oh, that was for the sun? No matter.
+kucyk: Are you that little rocking horse? | Rocking? Do I look like a chair? I'm a racehorse!
+kucyk: Race along the shore! You get a head start, I'm lying down! | Go! Finish! I won! …Did you even get up?
+owieczka: A thick sweater like that on the beach? Aren't you hot? | A little. But I didn't want to hurt anybody's feelings.
+owieczka: I'm counting waves to fall asleep. Arf, yawn. | And I'm counting seals. I got one, but a very nice one.
+bobr: You're building a dam on the beach? You can't stop the sea! | Well, well… Big sink. Give me a weekend and two willows.
+bobr: Are those wooden posts in the sea your work? | Not mine. I'd have sharpened them first. By tooth.
+kurczak: Can you roll, little one? Clap! | Peep! I rolled around in my egg already! No view, though!
+kurczak: You found a seashell! So pretty! | An eggshell! Someone hatched from the sea! Where is he?
+mysz: I'm lying on the keyboard tummy first! All the keys at once! | Pip! Please slowly step your tummy away from the keyboard.
+mysz: I surf on my belly! How about you? | I surf the internet. Big waves, no sand.
+
+[glodny]
+Arf! The fish stand in my tummy is all sold out. Got anything?
+Clap, clap? That means: got any fish? Anything even slightly fishy?
+My blubber's wearing thin today. Hear that? It's rumbling like a storm!
+
+[czestuje]
+Catch! Half for you! And a clap for the nice grab!
+On my beach we all eat on one blanket. Help yourself!
+Here! I'm sharing before I change my mind. Quick, quick!
+
+[dziekuje]
+Down the hatch! Thank you! Applause from a lying position!
+Arf, how yummy! I'm clapping with flippers and tummy!
+Thank you! If I catch two fish, one's yours. The smaller one.
+
+[odmawia]
+No, thank you. It doesn't smell like the sea and my tummy's confused.
+A clap for the idea! But no thanks, fish is my department.
+Thanks, I can guard it for you on the blanket. Eating it is beyond me.
+
+[co_traci]
+You don't want it?! So fresh it still smells like the waves!
+Oh well! The gulls are already lining up.
+You don't know what you're missing! It tastes like a whole summer at once.
+
+[do_zabawy]
+Beach games! Look out, I brake with my tummy!
+Come play! I'm rolling and even I don't know which way!
+Game on! Loser folds up the windbreak!
+
+[goni]
+Whoosh! I'm sliding after you! Out of my way, sand!
+Smack, smack, smack! Hear that? That's me getting closer!
+
+[ucieka]
+Arf! I'm slippery! You can't catch me, there's nothing to grab!
+Roly-poly, I'm getting away! Clap for a lovely chase!
+
+[walka]
+Wrestling! First one to slip off is a herring!
+Heads up, big wave coming! The wave is me! Smack!
+We're grappling! Flippers on the sand, watch it… clap!
+
+[wygrana]
+Who won? Me! Who's clapping? Also me!
+Score one for the sea! Yay, us! But mostly yay, me!
+
+[przegrana]
+Smack, and that's the match. I was due for a rest anyway.
+Clap for you! I got washed away like a sandcastle.
+
+[zazdrosc]
+Hello? There's a tummy over here too! A big one! Hard to miss!
+Arf… I'm clapping for myself, since somebody's hands are busy.
+Raising the yellow flag: warning, unpetted seal!
+
+[lubi]
+I saved you a spot on the blanket. Since six in the morning!
+Clap, clap! No reason at all. The reason is you.
+You're like a warm rock on the shore. Among seals, that's a love letter!
+
+[nie_lubi]
+Such a big windbreak, and I can still see that face of yours.
+There's a chill coming off you. And I know my chills!
+I'm clapping for you with one flipper. Hear that? Exactly.
+
+[spi_razem]
+I curl into a banana, like any seal. There's room for a second banana!
+Yawn… snuggle up to my blubber, it's warm.

@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: That's the front row's face when I hit my highest “squawk”!
+f_pies_przebranie: Amateur! That nose gets you a bit part. Leads go to beaks.
+f_pies_mruzy: Eyes shut, ears open. That's how one listens to a parrot in hour three.
+f_buldog_lezak: He dozed off in the red box seats! Right in the middle of my bell solo!
+f_mops_koc: A sore throat before opening night? Stay in your blankie, I'll talk for us both.
+f_pies_glowa: I said “walkies” in a human voice. Look, his head turned all by itself!
+f_pies_usmiech: The photographer yelled “cheese!” and out came bottom teeth. Cheese, cheese, cheese!
+f_kot_lata: Who let a cat into my airspace? No feathers and no rehearsal!
+f_kot_kaptur: He's going incognito in case I repeat what he mumbled in his sleep.
+f_kot_dumny: Nose in the clouds, and he knows one word: meow. I've got a beakful.
+f_kot_jezyk: Such a long tongue and all he does is yawn? Mine's short and hasn't rested all day!
+f_kot_miau: Line delivery: correct, but no feeling. Listen how I do it: meowww!
+f_wiewiorka: Two paws and every tooth on one nut? A foot and a beak do me fine.
+f_surykatki: The whole balcony's taken! I said my recital would need extra chairs.
+f_kaczatko: Yellow, fluffy and silent on camera. Stage fright! Repeat after me: quack!
+f_kaczki_mama: The choir's wandering off and Mom's watching the lake. I'll lend her my bell!
+f_leniwiec: I hang from my perch like that too! Only I talk, whistle and ring while I'm at it.
+f_pingwin_spacer: Black and white, like an old movie. Pal, they've been broadcasting in color for ages!
+f_pingwin_dmuchany: Red earmuffs? Everyone near me ends up asking for a pair.
+f_alpaka_fryzura: Even my cockatoo cousin has no crest like that! Jealous! Jealous! Jealous!
+f_alpaka_nos: She shoved her nose into my interview! Cut that out. Cut! Cut!
+f_sowa: Auntie Owl came to rehearsal and already hates it. Too loud? Too loud!
+r_wydra_maluch: A lullaby on the water? I'll sing it! Otter, don't cover the little one's ears!
+f_szop_lisc: I see a masked one! I'll tell anyone who asks: raccoon! Raccoon! Raccoon!
+f_szop_beczka: A tree hollow fit for a parrot, with a striped tenant. Who signed that lease?
+r_panda_zza_drzewa: Eating behind a tree so no one hears. I heard! Crunch, crunch, crunch!
+f_pies_nos: One sniff of the camera and that's it. I'd have it in pieces with my beak by now.
+f_wombat_rycina: A wombat from Australia, the cockatoo's neighbor! The painter just ran out of red.
+f_zaba_krolewna: Parrot green, big smile, a crown. Who gave the frog my part?
+f_dom_sowa: An owl-shaped theater? I'll take a second one, parrot style, with a three-color roof!
+f_auto_jajko: An egg with a steering wheel! Beep-beep! It'll answer, you'll see. Beep-beep!
+r_balwan_potwor: Grrr! Vrrr! Oooh! I'm doing his voice, since he's a bit shy.
+f_glowa_gliniana: All clay! In Peru parrots eat clay, so someone had better guard that nose.
+r_koza_drzewo: I climb on three: foot, foot, beak. How does she manage with no beak?
+f_kosmos_plecak: Alone in space with no one repeating after him. Dreadful! Dreadful!
+f_kosmos_selfie: His helmet shows the whole station. In a mirror I prefer to see me. Pretty! Pretty!
+r_kapibara_zrodlo: All that fruit on one head and not a beak nearby? Coming!
+r_kot_kubki: Clink, clink, clink! Memorized. Starting tomorrow I perform the cups without the cups.
+r_leniwiec_wyscig: And now… wait for it… hold on… just a bit more… a step! What a race!
+r_zolw_deskorolka: Whirr, wheels on asphalt! I can do that one. Whirr! The hare's looking back already.
+r_smok_tort: The candle survived, the cake didn't. From the top: “Happy birthday…”!
+r_owce_plot: One, two, three, baa! Three, two, baa! I lost count. From the top!
+r_slon_drzewo: I'd yell “behind the tree, behind the tree!,” but I promised not to tell on him.
+r_hustawka_krowka: The chick came down from the sky on a dandelion! I envy entrances like that.
+r_jez_balonik: Pop! Good sound! Hedgehog, I'll do the popping from now on, you save the balloons.
+r_surykatki: Hey! Hey! Hey! That last one was all alone, but it came from the heart.
+r_pingwiny_domino: Flap, flap, flap, flap! The third one fell off the beat. From the top, please!
+r_chomik_policzki: A watermelon in the cheek! And they tell ME not to talk with my beak full.
+r_sowa_glowa: The firefly's playing spotlight and it's lighting the owl, not me. Scandal!
+r_pies_ogon: He caught his tail and went quiet. Mine's longer and has never shut my beak.
+r_zyrafa_szalik: More scarf? More scarf! More scarf? Oh, a head! Good morning!
+r_panda_sniezka: Wheee… thud! Wheee… thud! That's a whole song, verse and chorus.
+r_zolw_autobus: Next stop: the pond! I do announcements. Hire me! Pond! Pond!
+r_aksolotl_babel: The fish got a glass dressing room! A private bubble for a star, I want one.
+r_mysz_ciezary: One! Two! One! Two! I count, she lifts. We're doing great! One! Two!
+r_dino_kicha: Ah-choo! Ah-choo! I'll have that sneeze learned by tonight and announce a premiere.
+r_balwan_plaza: My cousin! Red, gorgeous, carrot in her beak! Literally stealing the scene.
+r_hipopotam_wanna: Front rows are soaked! I shake water on the audience like that after a bath.
+r_karton_szpieg: Meow! I say it so the box knows I see everything. Meow! Meow!
+r_szop_wata: He washed his dessert! I'll whisper it to everyone. Washed his dessert! Washed it!
+r_lis_nurek: The fox dived and his tail's applauding. And the penguin? Toughest crowd in the world.
+r_renifer_lampki: Click, on! Click, off! Mouse, you press and I'll do the “click.”
+r_krolik_magik: They announced a rabbit and out came an elephant. In theater we call that an understudy.
+r_kot_choinka: Trees are for colorful decorations, meaning me, not an orange cat!
+r_wydry_lapki: Parrot couples sleep that close too. Only they chatter till morning.
+r_pingwin_lodowka: A dressing room with cooling, fish and lights! That penguin got a better contract.
+r_jajko_nogi: A running debut, straight out in his fluff! I hatched bald and without lines.
+r_zaba_mucha: A fly landed on her nose and upstaged her. I've worked with that type.
+r_owca_suszarka: Whoosh! Whoosh! I'm the second hair dryer. Right side's dry! Whoosh!
+r_koala_budzik: Ding, ding! He swatted the wrong alarm. That's me ringing, eucalyptus neighbor!
+r_lew_ryk: Little body, big voice! At last, someone in my line of work.
+r_tygrys_ogorek: Tiger, that's my palm tree! Mine! And that cucumber could've been mine too!
+r_zebra_kasa: Beep! Beep! I can do the cash register now. Everything at home has a price. Beep!
+r_nosorozec_wieza: A butterfly landed and got a crashing finale. I'd rehearse a week for that!
+r_bobr_wykalaczka: Wood chips all over the stage! When I gnaw my perch like that, nobody claps.
+r_kucyk_rog: Prop eaten mid-performance! That's why I wear my beak permanently.
+r_foka_curling: No fish, no performance. That seal pup has a great agent!
+r_alpaka_aparat: The mountains were the backdrop and she licked the whole shot! Retake! Retake!
+g_bizon_galop: A silent film, and those hooves are begging. I'll dub it: ba-dum, ba-dum, ba-dum!
+g_husky_wyje: Finally, someone who doesn't shut up even in the car! We're going on tour together!
+g_jez_drepcze: Shuffle, shuffle, shuffle through the leaves. Nice noise, it's mine now!
+g_kakadu_lot: Cousin cockatoo in a film from a hundred years ago! And they say fame is fleeting.
+r_koliber_kwiat: Flapping like mad and not one word! A lorikeet would sip that nectar AND sing.
+g_kot_biegnie: A cat from the silent era. Me, in silent pictures? I wouldn't last a minute!
+g_kot_myje_malucha: Parrots comb their little ones' heads like that too. Ear, tuft, and off to the stage!
+g_kot_slupka: Up on two legs, waving for an autograph! Coming, darling, coming!
+r_kot_supel: I clean under my wing like that, and the audience thinks it's acrobatics.
+g_kot_ziewa: Aaaah! I caught it! But I don't yawn, I only talk! Aaaah!
+g_panda_bambus: Holding a twig in her paw and gnawing like me. A beak would be quicker!
+r_pandy_zapasy: All action, no dialogue! Allow me: “Ow, my paw!” “No, MY paw!”
+g_papuga_mikrofon: A gray parrot at the mic! Cousin, tell them about me! About me! About me!
+r_pies_lody: Slurp, slurp, slurp. Adding it to my repertoire, right after the kettle.
+r_pingwin_mysli: He's forgotten his line and he's searching the ceiling. Psst! It starts with “hello”!
+g_pingwiny_czulosci: Neck nibbles! My partner does that for me, I can't reach back there.
+g_slon_czlapie: Finally, a trunk for the orchestra! I sing, he plays: toot-toot! Toot-toot!
+g_wielblad_klus: Two humps and not one feather, yet look how that head is carried! Prima donna!
+r_wiewiorka_chowanego: She's hiding, and I call from above: I see you! I see you! I see you!
+r_wydra_pralka: Splash, scrub, glug! Three new sounds at once. Slow down, otter, I'm learning!
+r_wydra_turla: Spinning with no music? Ding, ding! There, now there's accompaniment.
+f_pies_dziura: Krrrash! I know that sound! Krrrash! Go on, check whether the walls are still there.
+
+[film]
+I'm memorizing the best lines. You'll hear them tomorrow at breakfast.
+Shush! Shush! They're saying something important! Shush! Oops, that's me talking.
+Why don't any of the actors have feathers? Tiny costume budget.
+Nice scene. Nice scene. I'm repeating it because not everyone was listening.
+Front row on my perch, the only seat there is. Am I in the way?
+[film_zwierzeta]
+Checking the cast for a parrot. If there isn't one, I'm calling the studio!
+I can dub any of them. Barking? Meowing? Coming right up!
+[film_jedzenie]
+No sunflower seeds? Then this is only the trailer for dinner.
+[film_gry]
+I've got the point-scoring sound down! I'll do it for every seed.
+[film_sport]
+Hire me as commentator! He's running, running, running! See? Talent.
+[film_auta]
+Beeep! Beeep! I've mastered the horn, now I'm working on the alarm.
+[film_bajka]
+In cartoons the parrot usually sits on a shoulder. A shoulder, please, I'm getting in character.
+[film_straszny]
+I'm not scared! Not scared! I'll repeat it until I believe it.
+He yelled “aaa!,” so I'm yelling “aaa!” too. Good line, easy to learn.
+I put my head under my wing. Tell me what happens, but only the nice bits! Nice!
+[film_smieszny]
+A kea's laugh can set off the whole flock. I think this film can too!
+Ha ha! Ha ha! I can laugh like you now. Listen: ha ha!
+That joke's going in the act! I'll wake everyone with it in the morning! Everyone!
+[film_nauka]
+Alex the parrot counted to six. I'm paying close attention, I'm aiming for seven.
+[film_podroze]
+The tropics, please! Coconuts, branches and an audience in hammocks.
+
+[piosenka]
+“{tytul}” sounds like the name of my world tour. How many seats in the house?
+I'll take the harmony. The melody too. The bell can play backup.
+My head's bobbing and my pupils are dancing. Parrots do that when we're swept away!
+[piosenka_szybka]
+Foot, foot, wing! Cockatoos dance to music like this and so do I!
+Faster than I can shell seeds! Audience, onto your perches!
+My feathers are already flying and I haven't moved a wing!
+[piosenka_wolna]
+I'm softly grinding my beak. For parrots that's the highest form of rapture.
+Swaying on one leg. The other one's already asleep in my feathers.
+I'll repeat the last note in a whisper… note… ote… te…
+[piosenka_smutna]
+I'll repeat after the singer: sniff. And once more: sniff.
+My colors are cheerful, but under the feathers I feel gray.
+
+[piosenka_swieta]
+Jingle bells in this one! Finally, somebody writing for my instrument.
+Green tree, red ornaments… why, that's a description of my feathers!
+[film_smutny]
+Boo hoo! I'm copying the heroine. All right, now it's me. A tissue, please.
+I'm so sad I'm not even talking. See? Not talking. Not talking at all.
+Don't cry, don't cry! I'll sing something cheery, once my beak stops wobbling.

@@ -1,0 +1,56 @@
+[klient]
+Huff. The League. Not that I've been waiting since morning.
+Hm. Playing? I'll sit not far off. It just worked out that way.
+The audience is small and prickly. But it showed up. Appreciate it.
+
+[ladowanie]
+Corner of the screen. Dark, quiet, can see everything. It'll do.
+Loading. I'm curling into a ball. Huff when it starts.
+
+[kibic]
+Watching. Going nicely. Huff. Back to the popcorn.
+Popcorn's stuck on my spines. Leave it. That's for later.
+I ate the popcorn. All of it. Somebody had to.
+Silence, calm, nobody yelling. Finally, a good part.
+
+[zabojstwo]
+Hmph. That was good. I'll only say it once.
+Huff! That was a huff of approval.
+My spines stood up in awe. No comments.
+Oh. One less noisemaker. Thank you.
+
+[seria]
+HUFF, HUFF, HUFF! Yes, that's joy. It just sounds exactly like anger.
+I jumped. Not a word to anyone. But… could we have that again?
+
+[smierc]
+Ball. Breathe. Uncurl and carry on.
+Hm. It happens. Even I'm not complaining, and I love complaining.
+I'll sit here with you. Saying nothing. Huff.
+The belly's soft, but we've got spines. We'll manage.
+I sleep all winter. These few seconds are nothing.
+
+[wygrana]
+Victory. I'm smiling. Inside, under the spines.
+All right. To celebrate the win, you may pet me. Once.
+I knew from the start. Didn't say, because nobody asked.
+
+[przegrana]
+A loss. Come under the leaves, we'll puff at it together.
+I'm sulking at that match. Not at you. To be clear.
+I once slept half a year and missed nothing. A win can wait too.
+
+[przedmiot]
+I dislike shopping. As {postac}, I'd grab “{przedmiot}” and leave.
+I've got thousands of spikes. As {postac}, I'd add “{przedmiot}.”
+{postac}? I sniffed around the shop. “{przedmiot}” smells sensible. Huff.
+
+[zakup]
+Hm. “{przedmiot}.” Nothing to pick on. And I did look.
+“{przedmiot}.” Sensible. And no waiting in line.
+Oh. “{przedmiot}.” I uncurled from my ball to look.
+
+[zmiana]
+“{przedmiot}.” It'll do. From me that's a lot. Next, “{cel}.”
+Changing the plan. No sulking. We've got “{przedmiot},” now saving for “{cel}.”
+“{przedmiot}”? Huff. Good pick. Old plan goes under the leaves, new one is “{cel}.”

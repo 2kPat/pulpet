@@ -54,8 +54,6 @@ Masz gumkę? Odśnież mi nią kawałek kreski, tak na szerokość poroża.
 [wolny]
 Pas wolny! Dziękuję obsłudze naziemnej, następny lot masz gratis!
 Dzyń, dzyń, jestem wolny! Nos świeci mi z wdzięczności jak latarnia!
-[sam_wyszedl]
-Zgoda nie nadeszła, więc wystartowałem pionowo i wyszedłem górą.
 [zepsute]
 Rysunek się rozbił! Komisja lotnicza ustaliła przyczynę: młotek.
 Sypie się jak śnieg z dachu! Szkoda rysunku, ale widok prawie świąteczny.

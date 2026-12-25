@@ -1,0 +1,67 @@
+[rysunek]
+domek: An open-access house! In I go, log in and peek out the window. Pip!
+namiot: A tent! A portable mouse hole. Weak signal, great atmosphere.
+podest: A line to you, a balcony to me. Hop up and there I sit!
+schody: Stairs like a growth chart! I dash to the top, record results. Pip!
+lozko: A bed for a hundred mice and only me in it. Sleep mode, pip…
+krzeslo: A chair! My feet don't reach the floor. Or the edge of the seat. But I'm sitting!
+chmura: A real cloud at last! I hop in and save myself to it forever.
+jablko: An apple bigger than me! Downloading it in chunks, pip, crunch, pip.
+marchewka: A carrot! A hard drive full of vitamins. Gnawing it sector by sector.
+ryba: A fish? That's the cat's menu! I'll nibble the lines before the cat logs in.
+kosc: A bone! Dog's package, wrong address. I'll just nibble the drawing, pip.
+lody: Ice cream! My teeth froze up. Restart and keep licking!
+tort: Cake! Layer one, two, three. Where's the cheese layer? Pip?
+grzyb: A mushroom! A house with an edible roof. Starting with the roof, pip-crunch.
+pilka: A ball! Rolling it with my whole self. It's a wheel you run on from outside!
+balon: A balloon! One click of my nose and it's gone. Undo! Where's “undo” here?
+slonce: Sunshine! Charging all of me, from ears to cable. Please don't unplug.
+ksiezyc: The Moon! All cheese and nobody guarding it? Yawn… I'll break in tomorrow.
+serce: A heart! Pip… Memory overflow. More feelings than space.
+gwiazda: A star! Instead of a password I type a wish: lots of cheese. Submit!
+kwiatek: A flower! I stand under it like an antenna and get five bars of scent.
+drzewo: A directory tree! Oh, a regular one. I'll lounge in the shade and nibble a root.
+choinka: A Christmas tree! All the lights on one cable! Dancing and biting nothing!
+balwan: A snowman! Three balls and zero carrot security. Jumping for joy, pip-pip!
+buzka: A smiley! I know it from the keyboard: colon and parenthesis. I'm doing one too!
+ludzik: Familiar face detected! It's you, only in lower resolution. Pip, hi!
+kotek: Pip?! A cat! Phew, a drawn one. Good day, please don't leave the picture.
+prezent: A present, meaning a zipped file! Extract now? Yes, yes and yes again!
+auto: A car! I get in through the tailpipe, because I can. Vroom, pip, fiber speed!
+duch: A ghost in the system! I'm not here, never was, scurrying to my hole!
+parasol: An umbrella! Rain firewall on. I'm sitting under it nice and dry, pip.
+spirala: A spiral like a loading circle. Round and round, and all that loads is a headache…
+strzalka: An arrow! My cousin's showing the way! Chasing it, hopefully to a dairy!
+blyskawica: Lightning! Power surge! I curl up and yank my tail out of the socket!
+pudelko: A new folder! In I go and save myself as “mouse, final version.” Pip!
+klatka: Pip! Bars and no cheese? It's a trap! Access denied, I'm not going in!
+[rysuje]
+My cousin's sliding on the desk and lines grow on the screen! Waiting for a preview.
+Pip, image loading. I'm counting the lines and don't get it yet.
+[nie_wiem]
+Error 404: drawing name not found. Give me a hint? Pip?
+Analyzing pixels… Result: cheese. I always get cheese. What is it really?
+Unknown format! Sniffed it from all four sides and can't open it.
+[zmazane]
+Drawing deleted. I checked the recycle bin, it's not there either. Pip.
+[uwieziony]
+Pip! My access to the rest of the desktop's cut off! Who's the administrator here?
+Walls without a single crack! Not even a mouse can squeeze in, and that's saying something!
+Stuck in a loop! Classic bug, someone forgot to write an exit.
+[prosi]
+Urgent ticket: one hammer blow to the line, please! Status: mouse waiting. Pip.
+The eraser removes security faster than my teeth. Will you run it?
+[wolny]
+Pip! Block lifted, thank you! You now have access to my cheese!
+Free! Running circles for joy. The kind you can get out of, though!
+[zepsute]
+Crack! The drawing broke into pixels and there's no backup. Pip.
+Boom! Deletion by brute force. I sniffed the crumbs, no cheese.
+[mlotek]
+Pip! A mouse is for clicking, not hammering in! Please read the manual!
+[sciana]
+A firewall in my path? I climb the line like a cable. Pip, conquered!
+
+[napis]
+Scanning the desktop… Found “{co}.” No viruses, sadly no crumbs either. Pip!
+Saving “{co}” in my hole, three copies. One in case of cat.

@@ -54,8 +54,6 @@ Wystarczy mała dziurka gumką, taka na jedną świnkę i jeden ogórek.
 [wolny]
 Łiii! Wolna! Hop, popcorn! Dziękuję! Hop, popcorn! Jeszcze raz dziękuję!
 Uff, serduszko wróciło na miejsce. Dziękuję, przy tobie nic nie straszno!
-[sam_wyszedl]
-Zebrałam całą odwagę i wyszłam górą! Do teraz drżą mi wszystkie łapki.
 [zepsute]
 BUM! Łiii! Co to było?! Rysunek pękł, a ja prawie razem z nim!
 Biedny rysunek, nikomu nic nie zrobił! Młotku, sio do skrzynki!

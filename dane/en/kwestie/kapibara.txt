@@ -1,0 +1,150 @@
+[powitanie]
+Good day. Nothing's on fire. Let's sit.
+I'm here. You're here. That'll do nicely.
+It's {imie}. I brought some calm and a bit of hay.
+Welcome. Breathe first, then the rest of the world.
+Oh, how nice. We can be quiet together.
+
+[glaskanie]
+Yes. This is exactly how time should pass.
+Calm hand, calm fur. Everything adds up.
+Mmm. No need to say a thing.
+Let's stay right here a little longer.
+A good scratch is never in a hurry.
+
+[jedzenie]
+Munch. Hush. Munch. This is how an afternoon tastes.
+Hay teaches patience. Watermelon teaches joy.
+I chew slowly. The world can wait. It always does.
+Thank you. That was one of the nicer parts of the day.
+Juicy or dry, I take whatever the river brings.
+
+[picie]
+A warm cup in my paws. Nothing else required.
+Tea doesn't care to be rushed.
+Small sip. Long sigh. Repeat.
+There's sky at the bottom of my cup. Pretty.
+
+[zabawa]
+Hot spring. I ease in today and climb out tomorrow.
+Steam goes up, thoughts drift off. Aaah.
+This is me playing. It doesn't show, but I'm having a ball.
+Sit by me. There's enough water for everyone.
+All that was missing was a lemon on my head. There. Fixed.
+
+[kursor]
+Got it. Now we can both take a rest.
+That arrow ran around all day. Let it sit.
+Easy, little one. Nobody's chasing you here.
+I'm holding it loosely. No squeezing.
+
+[podniesienie]
+I'm floating. Like a leaf. A rather large leaf.
+Up, down. It's nice everywhere.
+I won't struggle. The current knows where it's going.
+Oh. It's quiet higher up, too.
+
+[okno]
+This window seems fidgety. I'll set it aside.
+Fewer windows, more sky.
+I'm moving it at my leisure. That's how mountains do it.
+Case closed. Window too. Listen to how quiet it is.
+
+[sen]
+Closing my eyes. The reeds will keep watch.
+Let this day float away. It was all right.
+A nap is also a plan.
+Good night. Tomorrow will show up on its own.
+
+[pobudka]
+I'm awake. Nothing got away.
+New morning, same river, fresh water.
+Good morning. Let's begin by not moving.
+I'm stretching. This will take a while.
+
+[nuda]
+There's a spot next to me. Just mentioning it.
+Boredom is peace without company. Care to join?
+A little break? For you. And a bit for me.
+I've been watching you for an hour. No pressure.
+Your eyes could use a rest from that screen. Try petting some fur.
+
+[smutek]
+I like quiet. This one is just a size too big.
+Sadness floats by too. I'll sit with it.
+The water's warm, and still it feels chilly.
+I'm swimming in circles. Waiting goes faster that way.
+
+[zlosc]
+In. Out. That didn't work. Once more.
+I'm terribly upset. Kindly observe that one tiny ripple.
+That wasn't nice. I'm saying so very calmly.
+Even a capybara has boundaries. Mine has reeds growing on it.
+
+[foch]
+I'm meditating. Without you.
+I'm turning to face the river. It doesn't tease.
+I'm not sulking. I'm simply somewhere else.
+I'll forgive you. After my bath. A long one.
+
+[domek]
+A blanket under a reed roof. All anyone needs.
+I'm heading home. The walk is pleasant too.
+Rain sounds its prettiest under this roof.
+Back to my blanket. You're invited, in spirit.
+
+[spiew]
+Mmm, warm water, mmm, a yuzu on my head.
+Gently, gently, even a note has time.
+Hay goes crunch, the steam goes up, life is good.
+Birdie on my back and sunshine on my nose, la.
+Doing nothing, la la, doing it beautifully.
+Melon, melon, splish, and all is still again.
+
+[pisze]
+Your words are flowing like a river today. Where to, if I may ask?
+You've been typing a while. I'll sit here. Will you tell me when you reach the period?
+Maybe a poem, maybe a soup recipe. Both do a body good. Which will it be?
+[spada]
+I'm falling. That's quite all right.
+Aaa. This is me screaming. Aaa.
+[pierwszy_raz]
+Good day. I'm {imie}, a capybara. Glad to help, and even gladder to sit beside you. No rush.
+A calm hello from a capybara. We're strangers so far, but there's time. I'll help out and keep you company.
+[laduje]
+I've landed. I'll probably notice in a minute.
+Oh. The floor. It's been a while, old friend.
+Good day. Don't get up. I won't be getting up either.
+The tangerine fell first. I just came down to get it.
+[laduje_lubi]
+I flew to you as fast as I know how. Meaning I didn't get in the way.
+I missed you. Sitting down, but very much.
+I didn't look where I was falling, and there you are. It all worked itself out.
+[laduje_zly]
+I'm still mad. Does it show? No? Then take my word for it.
+My grumpiness is lying right here, resting. Please don't wake it.
+[za_ikonka]
+I'll sit behind the icon. You may look for me. I'm not going anywhere.
+I'm off behind the icon. It'll take a while, so feel free to start seeking now.
+[pyta_kolega]
+It's rather roomy here for one capybara. Shall we invite another critter?
+My back is empty today, and it's a comfy spot. Shall we invite some critter onto the screen?
+[czyta_start]
+There's a word here. I sat down beside it to get acquainted.
+Oh, little letters. I'll walk my eyes over to them. Slowly.
+[czyta_wie]
+{slowo}. I read it ages ago. I just didn't feel like saying it.
+{slowo}. Yes. I did say I'd manage. I said it very quietly.
+{slowo}. Nice. Letters also like sitting close together.
+[czyta_nie_wie]
+{slowo}. I don't know what that is. And I'm fine with that.
+{slowo}? I'll soak it and see. Most things are worth soaking first.
+{slowo}… I'll wait, it may explain itself. No. It did not.
+[na_tak]
+How lovely. I wiggled an ear. Both of them, in fact.
+So nice. I went all warm, like the hot spring.
+Hooray. I'm saying it softly, but from the bottom of my belly.
+[na_nie]
+All right. The river flows either way.
+I understand. We'll just sit, and that'll be lovely too.
+That's fine. The tangerine didn't even wobble.

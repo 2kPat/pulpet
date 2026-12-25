@@ -1,6 +1,6 @@
 //! Czyta na głos słowo, które widzi obok siebie na ekranie: literuje je i mówi, co o nim myśli.
 //! Czytaniem zajmuje się sam Windows na tym komputerze. Obraz ma wielkość małej kartki, zostaje w pamięci i od razu znika.
-use crate::plotno::P;
+use crate::{jezyk::en, plotno::P};
 use windows::{
     Graphics::Imaging::{BitmapPixelFormat, SoftwareBitmap},
     Media::Ocr::OcrEngine,
@@ -20,15 +20,35 @@ const TEMATY: [(&str, &[&str]); 9] = [
     ("slowo_gra", &["gra ", "gry ", "grę ", "gracz", "mecz", "wygran", "przegran", "poziom", "turniej", "game", "player", "level", "score", "match"]),
     ("slowo_milosc", &["miłoś", "kocha", "serc", "przyjaźń", "przyjaci", "przytul", "buzia", "całus", "love", "heart", "friend"]),
 ];
+const TEMATY_EN: [(&str, &[&str]); 9] = [
+    ("slowo_jedzenie", &["food", "pizz", "coffee", "cake", "breakfast", "lunch", "dinner", "supper", "burger", "cookie", "chocolat", "sandwich", "pasta", "cheese", "recipe", "restaurant", "snack", "fruit", "bread", "soup ", "soups ", "dessert", "delicious", "tasty", "yummy", "pancake", "bacon", "candy"]),
+    ("slowo_zwierze", &["animal", "puppy", "puppies", "kitten", "kitty", "cats ", "dogs ", "bird", "fish ", "fishes", "horse", "rabbit", "bunny", "hamster", "tiger", "lion ", "lions ", "monkey", "bears ", "cows ", "duck ", "ducks ", "penguin", "elephant", "turtle", "wildlife", "pets "]),
+    ("slowo_praca", &["work ", "works ", "working", "worker", "jobs ", "office ", "offices ", "report", "meeting", "project", "invoice", "deadline", "business", "client", "task ", "tasks ", "contract", "boss ", "manager", "schedule", "spreadsheet", "colleague", "company", "career"]),
+    ("slowo_wolne", &["holiday", "vacation", "relax", "weekend", "trip ", "trips ", "travel", "friday", "saturday", "sunday", "beach", "getaway"]),
+    ("slowo_pieniadze", &["money", "price", "sale ", "sales ", "shop", "cash", "discount", "coupon", "cost ", "costs ", "paid ", "payment", "bank ", "banks ", "dollar", "budget", "cheap", "store ", "stores ", "wallet"]),
+    ("slowo_dom", &["home ", "homes ", "house", "family", "families", "garden", "kitchen", "bathroom", "bedroom", "sofa ", "couch", "room ", "rooms ", "apartment", "cozy ", "pillow", "blanket"]),
+    ("slowo_pogoda", &["weather", "rain ", "rainy", "raining", "snow", "sunny", "sunshine", "storm", "cloud", "wind ", "windy", "foggy", "thunder", "forecast", "temperature", "umbrella"]),
+    ("slowo_gra", &["game", "gaming", "player", "playing", "level", "score", "match ", "matches ", "tournament", "winner", "victory", "puzzle"]),
+    ("slowo_milosc", &["love", "heart", "friend", "hugs ", "kiss ", "kisses ", "valentine", "darling", "romantic", "romance", "wedding"]),
+];
 pub fn temat(slowo: &str) -> Option<&'static str> {
     let s = format!("{} ", slowo.to_lowercase());
-    TEMATY.iter().find(|t| t.1.iter().any(|p| s.starts_with(p))).map(|t| t.0)
+    if en() { &TEMATY_EN } else { &TEMATY }.iter().find(|t| t.1.iter().any(|p| s.starts_with(p))).map(|t| t.0)
 }
 
 /// Czegoś takiego lepiej nie czytać na głos przy ludziach.
 const BRZYDKIE: [&str; 62] = [
     "kurw", "chuj", "huj", "pierd", "pierdo", "jeb", "pizd", "cip", "dziwk", "dup", "seks", "porn", "kutas", "fiut", "cwel", "pedal", "pedał", "szmat", "ruch", "gwalt", "gwałt", "gown", "gówn", "gowien", "gówien", "sra", "zdzir", "nazi",
     "hitler", "fuck", "shit", "bitch", "cunt", "nigg", "sex", "dick", "slut", "whore", "cock", "penis", "vagin", "pussy", "rape", "tits", "boob", "asshole", "fag", "nude", "naked", "xxx", "suicid", "cyck", "sperm", "dildo", "burdel", "szczać", "szczyn", "debil", "idiot", "kretyn", "blowjob", "wank",
+];
+/// To samo dla angielskiego; `W_SRODKU` to kawałki z listy wyżej, które siedzą też w zwykłych słowach („recipe”, „grape”, „peacock”), więc liczy się tylko początek.
+const BRZYDKIE_EN: [&str; 17] = ["bastard", "piss", "twat", "orgas", "erotic", "horny", "retard", "fetish", "molest", "incest", "genital", "semen", "tranny", "hooker", "stripper", "kinky", "jerkoff"];
+const W_SRODKU: [&str; 4] = ["cip", "dup", "rape", "cock"];
+const SMUTNE_EN: [&str; 17] = ["wars ", "grief", "griev", "mourn", "coffin", "cemeter", "tragic", "depress", "violen", "divorc", "illness", "disease", "terroris", "massacre", "corpse", "assault", "injur"];
+/// Same w sobie nic nie znaczą, a po angielsku stoją w co drugim miejscu.
+const PUSTE_EN: [&str; 48] = [
+    "that", "this", "with", "from", "have", "your", "will", "been", "were", "they", "them", "than", "then", "what", "when", "where", "which", "while", "there", "their", "these", "those", "would", "could", "should", "about", "into", "just", "also", "only",
+    "some", "such", "very", "more", "most", "much", "many", "each", "does", "here", "over", "upon", "must", "might", "because", "other", "after", "before",
 ];
 /// Z tego nie wypada żartować (początki słów; spacja na końcu = całe słowo).
 const SMUTNE: [&str; 38] = [
@@ -38,6 +58,9 @@ const SMUTNE: [&str; 38] = [
 /// Gdy coś takiego widać obok, nie czyta tam niczego.
 fn tajne(slowo: &str) -> bool {
     let s = slowo.to_lowercase();
+    if en() && (["credential", "signin", "logon", "username"].iter().any(|t| s.contains(t)) || ["ssn", "otp"].contains(&s.trim_matches(|c: char| !c.is_alphanumeric()))) {
+        return true;
+    }
     ["hasł", "haseł", "passw", "passcode", "logowani", "zaloguj", "login", "cvv", "cvc", "pesel"].iter().any(|t| s.contains(t)) || s.trim_matches(|c: char| !c.is_alphanumeric()) == "pin"
 }
 /// Zwykłe słowo, które da się przeliterować: bez cyfr, haseł, adresów i nazw w środku pisanych wielką literą.
@@ -46,7 +69,8 @@ pub fn dobre(s: &str) -> Option<String> {
     let n = s.chars().count();
     let male = s.to_lowercase();
     let cale = format!("{male} ");
-    if SMUTNE.iter().any(|s| cale.starts_with(s)) {
+    // „chorus” i „chores” nie mają nic wspólnego z chorobą.
+    if SMUTNE.iter().any(|s| cale.starts_with(s) && !(en() && *s == "chor")) || en() && (PUSTE_EN.contains(&male.as_str()) || SMUTNE_EN.iter().any(|s| cale.starts_with(s)) || BRZYDKIE_EN.iter().any(|b| male.contains(b))) {
         return None;
     }
     let samogloski = male.chars().filter(|c| "aeiouyąęó".contains(*c)).count();
@@ -55,7 +79,10 @@ pub fn dobre(s: &str) -> Option<String> {
     if ["suka", "suko", "suki", "ciota", "cioty", "zabić", "zabij", "śmierć"].contains(&male.as_str()) {
         return None;
     }
-    ((4..=11).contains(&n) && s.chars().all(|c| c.is_alphabetic() && crate::dymek::zna(c)) && wielkosc && samogloski * 6 >= n && samogloski < n && !BRZYDKIE.iter().any(|b| male.contains(b))).then(|| s.into())
+    let brzydkie = |b: &&str| if en() && W_SRODKU.contains(b) { male.starts_with(*b) } else { male.contains(*b) };
+    // „strength” ma jedną samogłoskę na osiem liter, polskie słowa najwyżej na sześć.
+    let gestosc = if en() { 8 } else { 6 };
+    ((4..=11).contains(&n) && s.chars().all(|c| c.is_alphabetic() && crate::dymek::zna(c)) && wielkosc && samogloski * gestosc >= n && samogloski < n && !BRZYDKIE.iter().any(brzydkie)).then(|| s.into())
 }
 
 /// Szuka w prostokącie słowa, zaczynając od największych liter. Oddaje je razem z miejscem na ekranie.
@@ -140,7 +167,17 @@ mod testy {
         }
         assert_eq!((temat("Pizzeria"), temat("Kotlet"), temat("kot"), temat("stół")), (Some("slowo_jedzenie"), None, Some("slowo_zwierze"), None));
         for (s, _) in TEMATY {
+            assert!(TEMATY_EN.iter().any(|t| t.0 == s), "{s}");
             assert!(crate::teksty::sekcja(crate::teksty::OGOLNE, s).len() >= 4, "{s}");
         }
+    }
+    #[test]
+    fn po_angielsku_wybiera_angielskie() {
+        crate::jezyk::ustaw("en");
+        for (s, ma_byc) in [("Recipe,", true), ("(holiday)", true), ("COFFEE", true), ("strength", true), ("grapes", true), ("peacock", true), ("chorus", true), ("duplicate", false), ("don't", false), ("that", false), ("There", false), ("cat", false), ("https", false), ("report.pdf", false), ("hello123", false), ("iPhone", false), ("shit", false), ("Bastards", false), ("rapes", false), ("kurwa", false), ("funeral", false), ("divorced", false), ("killed", false), ("pogrzeb", false)] {
+            assert_eq!(dobre(s).is_some(), ma_byc, "{s}");
+        }
+        assert_eq!((temat("Recipes"), temat("pies"), temat("works"), temat("Lovely"), temat("table")), (Some("slowo_jedzenie"), None, Some("slowo_praca"), Some("slowo_milosc"), None));
+        assert!(["Password", "Username:", "Sign-in", "PIN", "SSN:", "credentials"].iter().filter(|s| tajne(s)).count() == 5 && !tajne("hotpot") && !tajne("spinning"));
     }
 }

@@ -54,8 +54,6 @@ Wytrzyj gumką dziurę! Taką na małpkę! No dobrze, na małpkę z bananem!
 [wolny]
 Jestem na wolności! Fikołek, drugi fikołek i całus w nos dla ciebie!
 Uratowana! Dziękuję! Dostaniesz pół banana. To większe pół!
-[sam_wyszedl]
-Nudy! Wyszłam górą! Kto robi klatkę dla małpki bez sufitu? Hi hi!
 [zepsute]
 Łup! Ale się rozprysło! Teraz ja! Daj młotek! Daj, daj!
 Bach! Zrobiły się puzzle! Układam: to tu, to tam, a to do buzi!

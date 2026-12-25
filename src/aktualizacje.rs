@@ -1,6 +1,9 @@
 //! Automatyczne aktualizacje z wydań na GitHubie: sprawdzenie, pobranie, kontrola skrótu i podmiana pliku programu.
 //! Działający zwierzak i jego okno same zauważają nowy plik i przesiadają się na niego.
-use crate::ustawienia::{self, Ustawienia};
+use crate::{
+    jezyk::{t, tf, w_obu},
+    ustawienia::{self, Ustawienia},
+};
 use serde::Deserialize;
 use std::{
     ffi::c_void,
@@ -28,6 +31,8 @@ const NOWY: &str = "PulPet-nowy.exe";
 const STARY: &str = "PulPet-stary.exe";
 /// Więcej niż to nie jest naszym programem.
 const LIMIT: usize = 200 << 20;
+/// Po tym zdaniu `pilnuj` poznaje, że trzeba spróbować wcześniej.
+const BRAK_SIECI: &str = "Brak internetu albo GitHub nie odpowiada.";
 /// Na bardzo wolnym łączu program pobiera się długo, ale nie bez końca.
 const CZAS: Duration = Duration::from_secs(3600);
 
@@ -44,7 +49,7 @@ pub fn pilnuj() {
             let _ = fs::remove_file(p.path());
         }
         while dostepne() {
-            let brak_sieci = Ustawienia::wczytaj().aktualizacje && sprawdz(|_| ()).is_err_and(|e| e.starts_with("Brak internetu"));
+            let brak_sieci = Ustawienia::wczytaj().aktualizacje && sprawdz(|_| ()).is_err_and(|e| w_obu(BRAK_SIECI).contains(&e.as_str()));
             sleep(Duration::from_secs(if brak_sieci { 3600 } else { 24 * 3600 }));
         }
     });
@@ -55,7 +60,7 @@ pub fn sprawdz(mow: impl Fn(String)) -> Result<Option<String>, String> {
     let m = Miejsce {
         api: format!("https://api.github.com/repos/{WLASCICIEL}/{REPOZYTORIUM}/releases/latest"),
         pliki: format!("https://github.com/{WLASCICIEL}/{REPOZYTORIUM}/releases/download/"),
-        exe: std::env::current_exe().map_err(|e| format!("Nie wiadomo, gdzie leży program: {e}"))?,
+        exe: std::env::current_exe().map_err(|e| tf("Nie wiadomo, gdzie leży program: {1}", &[&e]))?,
         dane: ustawienia::folder(),
     };
     zaktualizuj(&m, WERSJA, uruchamia_sie, mow)
@@ -70,33 +75,33 @@ struct Miejsce {
 }
 
 fn zaktualizuj(m: &Miejsce, moja: &str, proba: fn(&Path, &str) -> bool, mow: impl Fn(String)) -> Result<Option<String>, String> {
-    let zapis = |e: io::Error| format!("Nie da się zapisać nowej wersji obok programu: {e}");
+    let zapis = |e: io::Error| tf("Nie da się zapisać nowej wersji obok programu: {1}", &[&e]);
     fs::create_dir_all(&m.dane).map_err(zapis)?;
     // Zwierzak i jego okno to dwa procesy; aktualizuje naraz tylko jeden.
     let blokada = File::create(m.dane.join("aktualizacja.blokada")).map_err(zapis)?;
     if blokada.try_lock().is_err() {
-        return Err("Aktualizacja już trwa.".into());
+        return Err(t("Aktualizacja już trwa.").into());
     }
-    mow("Sprawdzam, czy jest nowa wersja…".into());
+    mow(t("Sprawdzam, czy jest nowa wersja…").into());
     let Some((wersja, plik)) = najnowsze(&pobierz(&m.api, 4 << 20, CZAS)?, moja)? else { return Ok(None) };
     // Program mógł już zostać podmieniony, a działa jeszcze poprzedni.
     if fs::read(&m.exe).is_ok_and(|b| skrot(&b) == plik.skrot()) {
         return Ok(None);
     }
     if !plik.browser_download_url.starts_with(&m.pliki) {
-        return Err("Nowe wydanie prowadzi pod obcy adres, zostaje obecna wersja.".into());
+        return Err(t("Nowe wydanie prowadzi pod obcy adres, zostaje obecna wersja.").into());
     }
-    mow(format!("Pobieram wersję {wersja}…"));
+    mow(tf("Pobieram wersję {1}…", &[&wersja]));
     let bajty = pobierz(&plik.browser_download_url, LIMIT, CZAS)?;
     if bajty.len() as u64 != plik.size || skrot(&bajty) != plik.skrot() || !to_program(&bajty) {
-        return Err("Pobrany plik jest uszkodzony, zostaje obecna wersja.".into());
+        return Err(t("Pobrany plik jest uszkodzony, zostaje obecna wersja.").into());
     }
     let nowy = m.dane.join(NOWY);
     let wynik = zapisz(&nowy, &bajty).map_err(zapis).and_then(|_| {
         if !proba(&nowy, &wersja) {
-            return Err("Nowa wersja nie uruchamia się na tym komputerze, zostaje obecna.".into());
+            return Err(t("Nowa wersja nie uruchamia się na tym komputerze, zostaje obecna.").into());
         }
-        podmien(&m.exe, &nowy, &wolne_miejsce(&m.dane)).map_err(|e| format!("Nie da się podmienić programu: {e}"))
+        podmien(&m.exe, &nowy, &wolne_miejsce(&m.dane)).map_err(|e| tf("Nie da się podmienić programu: {1}", &[&e]))
     });
     if wynik.is_err() {
         let _ = fs::remove_file(&nowy);
@@ -125,11 +130,11 @@ impl Plik {
 
 /// Wersja i plik z odpowiedzi GitHuba, jeśli są nowsze niż `moja`.
 fn najnowsze(json: &[u8], moja: &str) -> Result<Option<(String, Plik)>, String> {
-    let w: Wydanie = serde_json::from_slice(json).map_err(|_| "Niezrozumiała odpowiedź GitHuba.")?;
+    let w: Wydanie = serde_json::from_slice(json).map_err(|_| t("Niezrozumiała odpowiedź GitHuba."))?;
     if !nowsza(&w.tag_name, moja) {
         return Ok(None);
     }
-    let plik = w.assets.into_iter().find(|p| p.name == PLIK).ok_or("W nowym wydaniu nie ma jeszcze programu. Spróbuj później.")?;
+    let plik = w.assets.into_iter().find(|p| p.name == PLIK).ok_or(t("W nowym wydaniu nie ma jeszcze programu. Spróbuj później."))?;
     Ok(Some((w.tag_name.trim_start_matches('v').to_owned(), plik)))
 }
 
@@ -224,11 +229,11 @@ pub enum Blad {
 impl From<Blad> for String {
     fn from(b: Blad) -> String {
         match b {
-            Blad::Siec => "Brak internetu albo GitHub nie odpowiada.".into(),
-            Blad::Kod(403 | 429) => "GitHub prosi o przerwę. Spróbuj za godzinę.".into(),
-            Blad::Kod(404) => "Nie ma jeszcze żadnego wydania.".into(),
-            Blad::Kod(kod) => format!("GitHub odpowiedział błędem {kod}. Spróbuj później."),
-            Blad::Inny(co) => co.into(),
+            Blad::Siec => t(BRAK_SIECI).into(),
+            Blad::Kod(403 | 429) => t("GitHub prosi o przerwę. Spróbuj za godzinę.").into(),
+            Blad::Kod(404) => t("Nie ma jeszcze żadnego wydania.").into(),
+            Blad::Kod(kod) => tf("GitHub odpowiedział błędem {1}. Spróbuj później.", &[&kod]),
+            Blad::Inny(co) => t(co).into(),
         }
     }
 }

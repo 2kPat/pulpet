@@ -1,0 +1,76 @@
+[rysunek]
+domek: I'll get into this house today, if I hustle. I'll wave from the window on Thursday.
+namiot: Somebody pitched the tent already? Then I'm three days ahead! In I go.
+podest: I'm sitting on this shelf instead of hanging under it. Progress? I'll say tomorrow.
+schody: By the time I climbed these stairs, the first step had grown moss. Worth it.
+lozko: A bed! Strange to lie instead of hang. Falling asleep will take… al… rea…
+krzeslo: Sitting down… still sitting down… sitting some more… there, I'm seated!
+chmura: It drifts along slowly and rushes nobody. A cloud to fall for. I'm lying down!
+jablko: First bite of apple today, the core's penciled in for next month.
+marchewka: From where I am, the carrot grows upward. I munch from the end, meaning the start.
+ryba: Fish are too fast for me. This drawn one can't swim off, so I'll eat the lines at least.
+kosc: I'd be digesting a bone till retirement. I'll just eat the crayon, done by fall.
+lody: By the time I reach ice cream, it's usually soup. This time I'll make it, it's just lines!
+tort: A cake! From my birthday last spring, it just got here. I'll eat the lines, guests get the icing.
+grzyb: A mushroom like that grows in my fur, next to the algae. I eat pencil, not neighbors.
+pilka: I pushed the ball and it got away! I'm chasing it. Expect us after Sunday.
+balon: I barely grazed the balloon and it's in the sky. Youngsters are always in such a hurry.
+slonce: My algae are clapping, the sun's out! Warming my belly, my back's next in line.
+ksiezyc: The moon? I only just finished saying “good morning”! Aaa… aaa… still the same yawn.
+serce: A heart! I was moved right away, which is rare for me. The tear arrives tomorrow.
+gwiazda: Dear star, I wish for… one moment… wish loading. Just don't fall!
+kwiatek: I started sniffing the flower this morning and the scent's just arriving. Mmm, lovely!
+drzewo: All these years up top, and I never knew the tree had a ground floor! Sitting in shade.
+choinka: I'm dancing by the Christmas tree, honest! Play me on fast-forward and you'll see me go wild!
+balwan: Finally, someone slower than me! Snowman, I'm jumping for joy, you can almost see it!
+buzka: That face has my smile! Mine's factory-fitted and stays on even in my sleep.
+ludzik: The little person has your eyes, so it's you. I'll start waving, done by evening.
+kotek: Don't run off, kitty, my greeting's long. “Helll…” To be continued tomorrow.
+prezent: A present! If I start untying the bow now, I'll be done by next Christmas.
+auto: I hop in the car and floor it! Four meters a minute, seatbelts, please!
+duch: I'm fleeing the ghost! Fleeing right now! Don't look at me like that, this IS my sprint!
+parasol: By the time I get under the umbrella, the rain will stop. Well, I'll catch the next one.
+spirala: This spiral's making my head spin. Nothing faster has ever happened to me.
+strzalka: The arrow says run. I'm running! Let me know if it changes its mind on the way.
+blyskawica: Lightning is my total opposite! I'm ducking, half of me has ducked already!
+pudelko: Getting into the box. Left leg today, right tomorrow. Enjoying it in advance!
+klatka: Not going in a cage! I'm fleeing it now. Check tomorrow, I'll be a centimeter farther.
+
+[rysuje]
+You draw so fast! I'm still admiring the first line. Very well done.
+Waiting to see what it'll be. Waiting's my specialty, take your time.
+
+[nie_wiem]
+Give me a moment… a day or two… No, I don't know after all. What is it?
+Maybe you look at it upside down? I am. Still no idea!
+A leaf? A bigger leaf? A very odd leaf? That's all my guesses. A hint?
+
+[zmazane]
+The drawing's gone? I was just preparing to be amazed! I'll save it for the next one.
+
+[uwieziony]
+Oh no, a trap! I only noticed it now. Has it been here long?
+I'm locked in! Though at my pace, walking around these lines takes a whole year.
+I watched that line circle me. I meant to hop aside. Maybe in May.
+
+[prosi]
+A hammer would sort it in a second. With my claw I'll be done in three years or so.
+Could you erase that line? No hurry. Wednesday works too.
+
+[wolny]
+Free! Thank you! I'm dashing to freedom! Watch, I'll be out by evening!
+Already? I hadn't even settled in! Thanks from all my fur and algae!
+
+[zepsute]
+Crash! I'll jump with fright as soon as the bang reaches me.
+The drawing's in pieces! I'd put it back together, I'm free till spring.
+
+[mlotek]
+Hammer tap received. I'll say “hey!” once it reaches my head. Oh… hey!
+
+[sciana]
+Ooh, a line! It doesn't budge. I liked it at once. I'll climb on, I've got all day.
+
+[napis]
+I read all of “{co}”! It only took me one afternoon.
+Starting to read… “{co}”… and done. That's my reading for the week.

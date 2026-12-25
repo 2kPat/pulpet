@@ -22,6 +22,20 @@ impl Okno {
             self.stan = ustawienia::wczytaj("stan.json");
         }
     }
+    /// Serduszko z numerem poziomu w środku.
+    pub(super) fn serce_z_poziomem(&mut self, ui: &Ui, srodek: Pos2, poziom: u32) {
+        let (ctx, bok) = (ui.ctx().clone(), 24.0);
+        let px = (bok * ui.pixels_per_point()).round() as u32;
+        let tex = self.tekstura(&ctx, ("serce z poziomem", px), 0, px, || obrazek(px, 26.0, ui.pixels_per_point(), |p| serce(p, 13.0, 13.0, 9.5, 0xF25353)));
+        let r = Rect::from_center_size(srodek, Vec2::splat(bok));
+        ui.painter().image(tex.id(), r, Rect::from_min_max(Pos2::ZERO, pos2(1.0, 1.0)), BIALY);
+        ui.painter().text(srodek - vec2(0.0, 1.0), Align2::CENTER_CENTER, poziom, czcionka(11.5, true), BIALY);
+    }
+    /// Co i na którym poziomie czeka jako następne.
+    fn nastepna_nagroda(&self) -> Option<(u32, &'static str)> {
+        let mam = zabawy::najlepszy(&self.stan.przyjazn);
+        (mam + 1..=10).find_map(|n| crate::ubranka::nagroda(n).map(|r| (n, jezyk::t(r.nazwa))))
+    }
     fn przyjazn(&self) -> Przyjazn {
         self.stan.przyjazn.get(&self.u.gatunek).cloned().unwrap_or_default()
     }
@@ -45,7 +59,11 @@ impl Okno {
             }
         }
         let pole = Rect::from_min_size(lg, vec2(9.0 * krok + bok, bok));
-        let opis = format!("Przyjaźń: poziom {} z 10", p.poziom());
+        let mut opis = tf("Przyjaźń: poziom {1} z 10", &[&p.poziom()]);
+        if let Some((n, co)) = self.nastepna_nagroda() {
+            opis += "\n";
+            opis += &tf("Nagroda na poziomie {1}: {2}", &[&n, &co]);
+        }
         let r = ui.interact(pole.expand(5.0), Id::unique(("serduszka", bok as u32)), Sense::hover());
         r.widget_info(|| WidgetInfo::labeled(Role::Label, true, &opis));
         r.on_hover_text(opis);
@@ -60,13 +78,13 @@ impl Okno {
         let (t, ppp, lg, szer) = (ctx.time(), ctx.pixels_per_point(), ui.cursor().min, ui.available_width());
         let g = wybrany(&self.u);
         let mut lista = vec![
-            (CHOWANY, "Chowany", "Kliknij to, co wystaje zza okna, krawędzi ekranu albo ikony."),
-            (KUBKI, "Trzy kubki", "Zgadnij, gdzie jest smakołyk. Z każdą rundą szybciej."),
-            (PREZENT, "Prezent", "Przyniesie paczkę. Kliknij ją i zobacz, co jest w środku."),
-            (OBRAZEK, "Śmieszny obrazek", "Wyciągnie go zza ekranu. Kliknij obrazek, a zniknie."),
+            (CHOWANY, jezyk::t("Chowany"), jezyk::t("Kliknij to, co wystaje zza okna, ikony albo paska zadań.")),
+            (KUBKI, jezyk::t("Trzy kubki"), jezyk::t("Zgadnij, gdzie jest smakołyk. Z każdą rundą szybciej.")),
+            (PREZENT, jezyk::t("Prezent"), jezyk::t("Przyniesie paczkę. Kliknij ją i zobacz, co jest w środku.")),
+            (OBRAZEK, jezyk::t("Śmieszny obrazek"), jezyk::t("Wyciągnie go zza ekranu. Kliknij obrazek, a zniknie.")),
         ];
         if self.u.snieg && self.u.domek && zabawy::swieta(zabawy::dzis()) {
-            lista.push((CHOINKA, "Ubieranie choinki", "Poprawi bombkę i przełączy lampki. Klikaj też samą choinkę."));
+            lista.push((CHOINKA, jezyk::t("Ubieranie choinki"), jezyk::t("Poprawi bombkę i przełączy lampki. Klikaj też samą choinkę.")));
         }
         let kol = if lista.len() == 4 { 2 } else { 3 };
         let rzedy = lista.len().div_ceil(kol) as f32;
@@ -103,7 +121,7 @@ impl Okno {
         match wybrana {
             Some(nr) if self.dziala => self.kaz(t, (Polecenie::Zabawa, nr)),
             Some(_) => {
-                self.powiedz(t, "Najpierw wypuść mnie na ekran.".into());
+                self.powiedz(t, jezyk::t("Najpierw wypuść mnie na ekran.").into());
                 self.zacheta_od = if self.bez_ruchu { -9.0 } else { t };
             }
             None => {}
@@ -112,23 +130,23 @@ impl Okno {
         ui.add_space(6.0);
         let (u, d) = (&mut self.u, self.dziala);
         let mut co = None;
-        grupa(ui, "Rysowanie", false, |ui| {
-            let opis = "Ołówek, gumka i młotek w pudełku. Zwierzak zgaduje, co powstało, i się tym bawi, a przez kreski nie przejdzie. Narysuj kółko wokół niego!";
-            wiersz(ui, d, &mut co, &mut u.przybornik, "Przybornik na ekranie", opis, &[("Rysuj", Polecenie::Rysuj, 0), ("Zmaż rysunki", Polecenie::Zmaz, 0)]);
+        grupa(ui, jezyk::t("Rysowanie"), false, |ui| {
+            let opis = jezyk::t("Ołówek, gumka i młotek w pudełku. Zwierzak zgaduje, co powstało, i się tym bawi, a przez kreski nie przejdzie. Narysuj kółko wokół niego!");
+            wiersz(ui, d, &mut co, &mut u.przybornik, jezyk::t("Przybornik na ekranie"), opis, &[(jezyk::t("Rysuj"), Polecenie::Rysuj, 0), (jezyk::t("Zmaż rysunki"), Polecenie::Zmaz, 0)]);
         });
         if let Some(r) = co {
             self.kaz(t, r);
         }
         if self.u.drugi.is_some() {
             let sniezki = self.u.sniezy() && zima();
-            grupa(ui, "We dwójkę", false, |ui| {
+            grupa(ui, jezyk::t("We dwójkę"), false, |ui| {
                 let sceny: Vec<_> = SCENY.iter().enumerate().filter(|(i, _)| *i != SNIEZKI || sniezki).collect();
                 let szer = (ui.available_width() - 16.0) / 3.0;
                 for rzad in sceny.chunks(3) {
                     ui.horizontal(|ui| {
                         ui.spacing_mut().item_spacing.x = 8.0;
                         for (i, nazwa) in rzad {
-                            if ui.add_enabled_ui(self.dziala, |ui| guzik_szer(ui, nazwa, false, szer, 38.0)).inner.clicked() {
+                            if ui.add_enabled_ui(self.dziala, |ui| guzik_szer(ui, jezyk::t(nazwa), false, szer, 38.0)).inner.clicked() {
                                 self.kaz(t, (Polecenie::Para, *i));
                             }
                         }
@@ -137,18 +155,50 @@ impl Okno {
                 }
             });
         }
-        grupa(ui, "Przyjaźń", false, |ui| {
+        grupa(ui, jezyk::t("Przyjaźń"), false, |ui| {
             let (p, lg) = (self.przyjazn(), ui.cursor().min);
             self.serduszka(ui, lg + vec2(0.0, 6.0), 22.0);
             ui.allocate_space(vec2(10.0, 36.0));
             let poziom = match p.do_nastepnego() {
-                0 => "Najwyższy poziom. Lepszych przyjaciół nie ma.".into(),
-                n => format!("Poziom {} z 10. Do następnego serduszka: {n} pkt.", p.poziom()),
+                0 => jezyk::t("Najwyższy poziom. Lepszych przyjaciół nie ma.").into(),
+                n => tf("Poziom {1} z 10. Do następnego serduszka: {2} pkt.", &[&p.poziom(), &n]),
             };
             ui.label(egui::RichText::new(poziom).size(15.5).color(TUSZ));
+            let razem: Vec<_> = [(p.dni, jezyk::t("Wspólne dni")), (p.glaski, jezyk::t("Głaski")), (p.smakolyki, jezyk::t("Smakołyki")), (p.zabawy, jezyk::t("Zabawy"))].into_iter().filter(|(n, _)| *n > 0).map(|(n, co)| format!("{co}: {n}")).collect();
+            if !razem.is_empty() {
+                ui.label(egui::RichText::new(razem.join("  ·  ")).size(15.5).color(TUSZ));
+            }
+            self.nagrody(ui);
             ui.add_space(3.0);
-            ui.label(egui::RichText::new("Punkty daje głaskanie, karmienie i zabawa. Nigdy nie przepadają, a każdy gatunek ma swoje.").size(14.0).color(CICHY));
+            ui.label(egui::RichText::new(jezyk::t("Punkty daje głaskanie, karmienie i zabawa. Nigdy nie przepadają, a każdy gatunek ma swoje. Rzeczy z szafy są wspólne dla wszystkich.")).size(14.0).color(CICHY));
         });
+    }
+
+    /// Pięć nagród w rzędzie; te, które jeszcze czekają, są blade i mają na sobie poziom.
+    fn nagrody(&mut self, ui: &mut Ui) {
+        const BOK_N: f32 = 74.0;
+        let (ctx, ppp, mam) = (ui.ctx().clone(), ui.pixels_per_point(), zabawy::najlepszy(&self.stan.przyjazn));
+        let px = ((BOK_N - 12.0) * ppp).round() as u32;
+        ui.add_space(6.0);
+        let lg = ui.cursor().min;
+        let mut czeka: Vec<_> = MIEJSCA.iter().enumerate().flat_map(|(m, (_, r))| r.iter().enumerate().map(move |(i, r)| (m, i, r))).filter(|x| x.2.od > 0).collect();
+        czeka.sort_by_key(|x| x.2.od);
+        for (n, (m, i, rzecz)) in czeka.into_iter().enumerate() {
+            let pole = Rect::from_min_size(lg + vec2(n as f32 * (BOK_N + 8.0), 0.0), Vec2::splat(BOK_N));
+            ui.painter().rect_filled(pole, ROG + 2.0, BIALY);
+            let tex = self.tekstura(&ctx, ("nagroda", m, i), 0, px, || ubranko(m, i, 0, px, 1.6 * ppp));
+            let zamkniete = rzecz.od > mam;
+            ui.painter().image(tex.id(), pole.shrink(6.0), Rect::from_min_max(Pos2::ZERO, pos2(1.0, 1.0)), BIALY.gamma_multiply(if zamkniete { 0.38 } else { 1.0 }));
+            if zamkniete {
+                self.serce_z_poziomem(ui, pole.right_bottom() - vec2(13.0, 13.0), rzecz.od);
+            }
+            let nazwa = jezyk::t(rzecz.nazwa);
+            let opis = if zamkniete { tf("{1}, od {2}. poziomu", &[&nazwa, &rzecz.od]) } else { tf("{1}, już w szafie", &[&nazwa]) };
+            let r = ui.interact(pole, Id::unique(("nagroda", n)), Sense::hover());
+            r.widget_info(|| WidgetInfo::labeled(Role::Label, true, &opis));
+            r.on_hover_text(opis);
+        }
+        ui.allocate_space(vec2(1.0, BOK_N + 4.0));
     }
 
     /// Wybrany zwierzak wygląda zza okna, a pod kursorem wychyla się bardziej.

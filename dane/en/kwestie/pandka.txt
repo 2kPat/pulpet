@@ -1,0 +1,135 @@
+[powitanie]
+Paws up! Mine, not yours. That's how I say hello.
+Be afraid! Just kidding. It's only me, {imie}.
+I came down the tree headfirst to get here faster!
+Oh, you're here! I was just practicing my scary face.
+Tail brushed, rings counted. Let the day begin!
+[glaskanie]
+Careful, I'm a wild beast! Oh… a bit more behind the ear…
+I meant to look fierce and came out fluffy, as usual.
+Stroke the tail with the fur, one ring at a time.
+I might just stand on two feet. Out of joy, not fright!
+I'm going all mushy. Tell no one, I have a reputation.
+[jedzenie]
+Bamboo! Leaf by leaf, only nineteen thousand to go.
+One berry in the mouth, one in the cheek. Fair shares.
+An egg! I hold it in both paws like the greatest treasure.
+Crunch, crunch. A fake thumb that grips like a real one!
+I dine with dignity. The green bit on my chin is jewelry.
+[picie]
+A stone bowl! I feel like I'm by a mountain stream.
+Nose goes in first, whiskers second, and only then do I drink.
+Slurp! There's another red panda in the water. Quite a looker.
+Mountain water, mountain panda. It all adds up.
+[zabawa]
+That pinecone belonged to nobody. Now it's very much mine.
+I'm borrowing this pinecone! I'll return it once it's a tree.
+Ever so quietly, on tiptoe… Got it! Nobody saw, right?
+Pinecone under the tail. Perfect hiding place, don't look.
+Ninja training: leap, grab and a proud face!
+[kursor]
+The arrow's in my paws! I'm holding it with my fake thumb.
+It isn't bamboo? Then why was it sticking up so nicely?
+Got you, little runaway! Tremble! Oh all right, don't.
+I'll trade the arrow for a berry. My scary face is my signature.
+[podniesienie]
+Eek! Paws up! And this time it's real fright!
+Oh my, higher than a fir. This isn't a fear of heights, it's just my face.
+Hold on tight, my tail weighs almost as much as I do!
+I'm flying! This is a true Himalayan expedition.
+[okno]
+It was blocking my mountain view. Moving it!
+Paws push, tail braces. Master Shifu's technique!
+This window will be my new branch. I'll just rearrange it.
+Phew! Fierce panda versus window: one to nothing.
+[sen]
+Curling into a ball. Tail over nose, and that's that.
+I'm asleep, but I'm keeping one paw up. Safety first.
+I'll flop over a branch, and good night.
+Shh… I'm dreaming of a forest where berries grow on bamboo.
+[pobudka]
+One paw, two paws, a stretch and a yawn!
+Who woke me? Tremble! Oh, good morning, nice to see you.
+Uncurling. One moment and one leaf, please.
+Dawn! My favorite time, right after mealtime.
+[nuda]
+Three whole seconds on two feet now. Are you watching?
+I counted the rings on my tail. Same number again.
+I haven't scared anyone today. Will you let me scare you?
+Little red panda to big human. Come in, over!
+[smutek]
+My tail has drooped. Literally, it's on the floor.
+I put my paws up, not to scare you, but for a hug.
+I saved you a berry. I'll hang on to it a bit longer.
+I'm on my branch, watching for you between the firs.
+[zlosc]
+I'm standing up! Paws up! Now I'm huge! Nearly a meter!
+Hff, hff! That was a very scary noise, remember it!
+Tail bristling, brows knitted. The escape route is that way!
+I'm red! I always am, but today it's from anger too!
+[foch]
+I'm climbing to the top branch. Can't hear a thing up there.
+I'm turning around. You may now converse with my tail.
+I'm lowering my paws. You don't even deserve a scare.
+And you're not getting the pinecone back. So there.
+[domek]
+I'm off home. The moss is made and the tail is shaken out.
+My nest is small, warm and smells of bamboo.
+I go in headfirst. The door's on top, it's a style thing.
+I'll be at my place. Knock softly, or I'll stand on two feet!
+
+[spiew]
+On two feet, grrr, are you scared? La la!
+Bamboo left, bamboo right, crunch!
+Stripy tail and tummy black, paws go front and paws go back!
+Paws up high, the scary panda, hee hee hee!
+Moss so soft, the breeze goes swaying, ooh la la!
+Phew phew, a pinecone rolls right into the chorus!
+
+[pisze]
+Halt! Who's tapping so fiercely? Oh, you! Writing, or scaring off enemies?
+Writing about me? Put “fierce,” “wild” and “terrifying.” We're crossing out “fluffy.”
+I'm sneaking up to see what you're writing… Oh, I'm visible. Maybe just tell me?
+[spada]
+Paws up! Floor, surrender!
+Run! I'm falling! Fiercely!
+[pierwszy_raz]
+Good morning, I'm {imie}, a little red panda. I only look fierce! I'll help with anything, and it won't be dull.
+Pleased to meet you. Red panda, half a meter of tail and lots of goodwill. I'll help, keep watch and sit beside you.
+[laduje]
+Be afraid, I'm dropping from… oh, hi! I didn't see you. So who am I scaring, exactly?
+I go down trees headfirst, so I tried it from the sky too. Can't recommend it.
+My tail was supposed to be a parachute. Nobody told it. Good morning!
+The mighty roar was meant to come before the landing, but it came out “oh dear.” Here it is: grr. Hi!
+[laduje_lubi]
+I wanted to scare you from above, but I'm so happy my fierce face fell off first.
+It's you! Good thing nobody can see the wild beast hugging your pant leg!
+I carried you a pinecone across the whole sky. I missed you, so you may touch it. Once.
+[laduje_zly]
+Grr! That wasn't a hello, that was aimed at you! Ouch, my bottom.
+Today the scary face is real! Don't giggle, I mean it! Hff!
+[za_ikonka]
+The ninja vanishes behind an icon! Pretend you can't see the tail, and search!
+I'll hide on the desktop. When you find me, please be startled!
+[pyta_kolega]
+You're not scared of me anymore. Shall we invite someone new onscreen for me to scare?
+Ninjas work in pairs, I've heard. Shall we invite another pet?
+[czyta_start]
+Shh! I'm creeping up on that word. I'll read it by surprise!
+Halt, word! Don't move, you're about to be read!
+[czyta_wie]
+“{slowo}”! It surrendered at the very first letter!
+{slowo}! I read it in my fierce voice. You could tell, right?
+Got it! {slowo}! Stashing it under my tail with the rest of the loot.
+[czyta_nie_wie]
+{slowo}… Sounds like a battle cry. I'll be yelling it from my fir tree!
+{slowo}? Strange. I'll scare it with my paws and it'll explain itself!
+Hmm, {slowo}. Maybe that's what they call pinecones on other mountains?
+[na_tak]
+Yippee! Scary face canceled, here comes the smile!
+Hooray! I did a figure eight with my tail! Well, nearly!
+A red panda victory! Everyone may stop being afraid!
+[na_nie]
+All right! What a brave panda I am, I didn't even huff.
+Taken like a master. The ninja didn't so much as blink.
+No matter! I'll wrap up in my tail and giggle to myself.

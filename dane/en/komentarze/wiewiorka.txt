@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: He saw me on the branch! He saw! Now he'll bark till Wednesday!
+f_pies_przebranie: What a weird fellow! So weird! Smells like a dog, but has a nose like a pine cone!
+f_pies_mruzy: He's not looking! Not looking! Quick, I'll zip right past his nose!
+f_buldog_lezak: Lying and lying! Not a single hop! Has anyone checked his batteries?!
+f_mops_koc: He's wrapped up like a nut in its shell! Should I bury him? No? Sure?
+f_pies_glowa: I tilt my head like that when I try to remember where the nut is!
+f_pies_usmiech: Only bottom teeth? How does he crack nuts?! How?! I'll toss him a shelled one!
+f_kot_lata: A flying squirrel! No, wait, a cat! Who taught it to glide?!
+f_kot_kaptur: A hoodie hood? Mine is made of tail and I never leave home without it!
+f_kot_dumny: Looking up, right at the cone I'm about to drop. Oops, there it goes!
+f_kot_jezyk: Yawning lying down? I yawn mid-air, between the pine and the oak!
+f_kot_miau: Yelling because I'm too high up! Chuk-chuk, kitty, got a ladder?
+f_wiewiorka: A cousin from America! Save me half! A quarter! The shell at least!
+f_surykatki: Sitting! All of them! Nobody's hopping! How do they stand it?!
+f_kaczatko: Fluffy as my tail, and it goes swimming like that! Who's going to comb it out?!
+f_kaczki_mama: One, two, five… no, start over! How does she count them when they wiggle?!
+f_leniwiec: I hang like that too, for half a second! How long has he been there? Since yesterday?!
+f_pingwin_spacer: Not one tree! Poor thing! What does it jump on out there?!
+f_pingwin_dmuchany: That candy cane has a hook! I'll hang it on a branch and get an elevator!
+f_alpaka_fryzura: I know that style! My nest looks exactly like that after a gale!
+f_alpaka_nos: Brown, round, shaggy… a chestnut? No, an alpaca! Good morning!
+f_sowa: An owl! I'm hopping around the trunk! If it asks, you've never met me!
+r_wydra_maluch: On her tummy? My mom carried us in her mouth, nest to nest, at a run!
+f_szop_lisc: Hey, that's my branch! Is it? Never mind! What's he hiding behind that leaf?!
+f_szop_beczka: A hollow lying on its side! Nice! How do you jump from it to the oak?
+r_panda_zza_drzewa: Sitting under a tree, not in it! Call her up, there are great branches here!
+f_pies_nos: He'll sniff out all my stashes! Great, he can tell me where they are!
+f_wombat_rycina: Lying down? In daytime? In the grass? Mister Round, there are trees to run up!
+f_zaba_krolewna: She's got a crown! But can she jump up a pine tree in it? I can do it without one!
+f_dom_sowa: Nope, not nesting on that roof! It's looking at me!
+f_auto_jajko: An egg on wheels! Do they make nuts on wheels? Mine would drive itself back to me!
+r_balwan_potwor: Twig teeth! I know those, they're from my birch! Give them back, snowman!
+f_glowa_gliniana: What a nose! Run up, slide down, run up, slide down! He won't wake up, right?
+r_koza_drzewo: Occupied! A squirrel lives here! Who let a goat up to the fourth floor?!
+f_kosmos_plecak: A backpack! How many nuts fit in there?! Just don't bury them in space!
+f_kosmos_selfie: A glass ball on your head so your acorns can't fall out! I want one!
+r_kapibara_zrodlo: All that fruit dropped and she didn't bury a single one! Not one!
+r_kot_kubki: Dropping things, then an innocent face? That's my trick, with pine cones!
+r_leniwiec_wyscig: One step! All night! I'd have lost the finish line twice by now!
+r_zolw_deskorolka: Want! I want one! How many acorns is that?! I'll go dig some up!
+r_smok_tort: A twice-baked cake! Did anyone rescue the nuts on top?!
+r_owce_plot: Such a teeny fence? I'd run along it too! The long way!
+r_slon_drzewo: Not like that, elephant! She goes left, you go right, all around the trunk! Never fails!
+r_hustawka_krowka: It flew! Higher than my hazel! And they say I jump too much!
+r_jez_balonik: How many balloons does he have?! And he remembers where they are?! I couldn't!
+r_surykatki: The little one forgot when to pop up! Sister, I so get you!
+r_pingwiny_domino: Bonk, bonk, bonk, bonk, hop! That little one has squirrel reflexes!
+r_chomik_policzki: Everything in one place? Clever! Nothing to dig up, nothing to forget!
+r_sowa_glowa: Her head goes around and I go around the trunk! Who gets dizzy first?!
+r_pies_ogon: Chasing its tail? My tail chases me! All day! Wheee!
+r_zyrafa_szalik: A neck like a pine trunk! Up those stripes, I'd reach the top in three seconds!
+r_panda_sniezka: Smack into a fir! Hello, people live in those! Me, for example!
+r_zolw_autobus: Too slow! I'd deliver those ducklings in a minute! Treetop express!
+r_aksolotl_babel: A flying fish! I've trained for that all my life and it just hops in a bubble!
+r_mysz_ciezary: Up goes the cheese! I once lifted two acorns! Well, one and a half!
+r_dino_kicha: One sneeze and a whole meadow's sown! I plant forests, but by forgetting!
+r_balwan_plaza: He remembered where the spare carrot was?! How?! Make him tell me how!
+r_hipopotam_wanna: That duck flew higher than I jump from a pine! Who trained it? Train me too!
+r_karton_szpieg: A box running off with a bone! It'll bury it and forget, you'll see!
+r_szop_wata: Had it, now it's gone! That's exactly how my acorns disappear!
+r_lis_nurek: He's looking for my nut! Deeper! More to the left! I think left!
+r_renifer_lampki: Branches on his head, with lighting! I'm moving in! Which one's free?
+r_krolik_magik: He pulled an elephant out of a hat! Maybe my nut's in there? Look, look!
+r_kot_choinka: A cat in my tree! In my needles! And it gets a star for that?!
+r_wydry_lapki: Shh, shh, no more running! Look, I'm sitting! Will they sleep much longer?
+r_pingwin_lodowka: Shut it! Open it! Does he wave every time? Testing! Shut! Open!
+r_jajko_nogi: The shell cracked and the inside ran off! Good thing nuts don't do that!
+r_zaba_mucha: Now! No, now! Oh, I'd have pounced eight times already!
+r_owca_suszarka: My tail does that after rain! Poof! And the squirrel's gone!
+r_koala_budzik: Up, koala! All those branches waiting and you're asleep in a bed?!
+g_bizon_galop: A mane bigger than my tail! Fast! But he can't run up a pine! Right?!
+g_husky_wyje: He's yelling that the trees are escaping past the window! I'd yell too!
+g_jez_drepcze: Where's he rushing to?! He must know about nuts! I'm following him!
+g_kakadu_lot: Flap, flap, flap! All you need is a run-up on a branch and your tail out!
+r_koliber_kwiat: Somebody faster than me! And it's standing still! How?! How does it do that?!
+g_kot_biegnie: It's chasing someone! Me?! Old photos? Too bad, I'm up the tree already!
+g_kot_myje_malucha: A whole hollow of babies, only in a bowl! And where's the moss floor?!
+g_kot_slupka: Sitting up like me on the lawn! Just no nut in its paws! Give it one!
+r_kot_supel: A white ball of yarn! Roll it? Bury it? No, it's a cat! Up the tree!
+g_kot_ziewa: Singing or yawning?! Can I get an acorn in there? Once! Just one try!
+g_panda_bambus: She's eating the branches! Eating them! What will she jump on then?!
+r_pandy_zapasy: Tag, but lying down! We play it around the trunk, and head first!
+g_papuga_mikrofon: Sits and talks! Sits and talks! I only talk on the run, no time to waste!
+r_pies_lody: Still knows where his bowl is? Since this morning? What a genius!
+r_pingwin_mysli: Walked out, stopped, forgot why! I do that under every oak!
+g_pingwiny_czulosci: Grooming each other! And I manage this enormous tail all by myself!
+g_slon_czlapie: Legs like four oaks! And they walk! A tree that gives rides! I'll take it!
+g_wielblad_klus: Each leg's running its own way! Same as me choosing between two pines!
+r_wiewiorka_chowanego: Sis, your paws show! Around the trunk, like we practiced! Left! Left!
+r_wydra_pralka: Spin, splash, spin, splash! I go spin, jump, spin, jump! Practically sisters!
+r_wydra_turla: Rolling right where I buried something! Got it? Have you got it?!
+f_pies_dziura: A dog in a hollow! No, in a wall! Was he after nuts?! Were there any?!
+r_lew_ryk: She blew his mane off! All of it! I'm holding my tail with both paws! Tight!
+r_tygrys_ogorek: Straight up a palm, no run-up! Welcome upstairs, tiger! Staying?!
+r_zebra_kasa: Flip it over and it works right away! I keep telling everyone: upside down is better!
+r_nosorozec_wieza: What a tower! I'm climbing to the top! Oh, a butterfly beat me to it! Oh, there goes the top!
+r_bobr_wykalaczka: My tree! My whole tree! And one little stick is left?! Beaver!
+r_kucyk_rog: Food on your forehead! Genius! Then I'd never forget where it is!
+r_foka_curling: Scrub, scrub! Faster, faster! I'd sweep that with my tail in a second!
+r_alpaka_aparat: One lick and the whole forest's gone! Rewind! I was counting trees!
+
+[film]
+Stop! Go back! I got distracted by my own tail!
+This movie's so long! Is it over yet? How about now? And now?
+I'm sitting! Really sitting! Okay, not sitting anymore!
+I forgot who's who! No problem, I'm rooting for everyone!
+I crunched at the quietest moment! That was an acorn, sorry!
+[film_zwierzeta]
+Is there a forest in it? Is there? I probably know half the cast!
+A squirrel! There! No, a leaf. Ooh, there! No, another leaf!
+[film_jedzenie]
+Anything with nuts? In cake, in salad, straight into the paw?
+[film_gry]
+Jump! Collect! Jump! I do that daily, and with no controller!
+[film_sport]
+Bury the ball! Quick! Then nobody can score on you!
+[film_auta]
+Fast! But it can't drive straight up a trunk! I can!
+[film_bajka]
+An enchanted forest? Plain ones are pretty good too, I live in one!
+[film_straszny]
+My tail's puffed up and won't go back down! Leave the light on!
+Up a tree! Everybody up a tree! Why do they never climb a tree?!
+I covered my eyes with my tail! But it has gaps! I can see it all! Help!
+[film_smieszny]
+I laughed myself off the branch! I'm back! What happened next?!
+Hee hee hee! Rewind! Again! Hee hee! One more! Hee!
+I laughed an acorn right out of my mouth! It's rolling! Catch it, catch it!
+[film_nauka]
+Ooh, smart stuff! I'll remember it forever! What was it about?
+[film_podroze]
+Do they have trees there? Tall ones? I'll pack an acorn and we're off!
+
+[piosenka]
+“{tytul}” sounds like a tree I need to climb right this second!
+Humming, humming and… I lost the words! All that's left is la!
+Tail left, ears right! That means I like it!
+[piosenka_szybka]
+This song runs like me: zigzags and no plan!
+Hop on the drum, hop on the bass, hop on the chandelier!
+Can it go faster? This one's my rest break!
+[piosenka_wolna]
+So slooow! I could bury a nut between one note and the next!
+It sways like a birch in the wind. See? I'm not even jumping!
+Shh, the tip of my tail dozed off. The rest is still running.
+[piosenka_smutna]
+I'll give this song a little nut. It sounds like it needs one.
+I'm sitting perfectly still! See how sad I am? PERFECTLY STILL!
+
+[piosenka_swieta]
+The holidays! Someone brought a tree right into the room for me!
+Bells, ornaments, nuts in gold foil! Those last ones are mine, mine!
+[film_smutny]
+My whole tail's soggy from crying! Got a tissue? Or two? Or a big leaf?
+I've sat still a whole minute! I'm so sad! Hug me, hug me, hug me!
+I'll give them a nut! The best one! Nuts always cheer me up! One for you too!

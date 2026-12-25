@@ -1,0 +1,56 @@
+[klient]
+I heard the league waking up. I'm making enough tea for the whole match.
+Salam! Ears are up. We have picture and sound.
+It'll be a good match. My left ear says so, and it's never wrong.
+
+[ladowanie]
+I dug a little hole in the corner. Only my ears stick out, so, most of me.
+Shh… The loading bar's nearly there. I can hear its footsteps.
+
+[kibic]
+I'm chewing popcorn very slowly. To my ears, it's an avalanche.
+I can hear you thinking. It's a lovely sound. Don't mind me.
+Something's rustling in the bushes. Or it's my popcorn.
+One ear follows the game, the other watches the teapot.
+
+[zabojstwo]
+I heard their “oops” from here!
+Got them! I'm so happy, I'm pouring tea from the ceiling!
+Beautiful! Even the dunes went quiet in awe.
+The teapot whistled with delight! Or maybe that was me.
+
+[seria]
+What a sandstorm! It blew my ears inside out!
+So much applause at once! Good thing I've got the ears for it!
+
+[smierc]
+I can hear your strength coming back. Seriously, look at these ears.
+Have a seat. That's exactly how long mint tea takes to brew.
+We shake off the sand, and it's back to the trail.
+Nobody heard that. Only me, and I won't tell.
+We slid down the dune. It happens. Up we climb again.
+
+[wygrana]
+We won! The echo's carrying it across the desert. I yelled it myself!
+Victory! I touched it with my paw, it's no mirage.
+Winners get a third little glass of tea. That's the sweetest one.
+
+[przegrana]
+The first tea can be bitter, the second one's sweeter. Same with matches.
+This sadness weighs more than I do. But I'll gladly carry my half.
+Listen. Hear that? That's the next match. It sounds a lot better.
+
+[przedmiot]
+{postac}? Both ears point me to “{przedmiot}.” And they rarely agree.
+I love to haggle at the market. But as {postac} I'd take “{przedmiot}” on the spot.
+I hear gold jingling! {postac} pays, and I'm already hauling “{przedmiot}” to the den.
+
+[zakup]
+Shh… What's that lovely jingle? Oh, it's “{przedmiot}”!
+“{przedmiot}”! A purchase like that earns a glass of mint tea.
+They're whispering about it at the market: “{przedmiot}”! I can hear them.
+
+[zmiana]
+“{przedmiot}”? The caravan's turning, and so am I. Next oasis: “{cel}.”
+I prick up my ears for the new plan: “{przedmiot}” now, “{cel}” later.
+More tea! With the first glass “{przedmiot},” with the second “{cel}.”

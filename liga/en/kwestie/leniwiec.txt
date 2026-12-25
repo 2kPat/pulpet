@@ -1,0 +1,46 @@
+[klient]
+The league? Great. I started heading there on Tuesday.
+I wish you goo… good lu… I'll finish during the match.
+My fur moths want to watch too. We'll all fit.
+[ladowanie]
+Heading to the corner of the screen. I should make the second half.
+I'm racing the loading bar. It's ahead, but I sense it tiring.
+[kibic]
+I watch on a delay. Over here you're still buying your first boots.
+Popcorn's been heading to my mouth since the start. I smell it!
+I eat popcorn upside down. The bucket lasted two seconds.
+What a pace! Someone out there just took a whole three steps!
+[zabojstwo]
+Defeated! My smile's on its way, due in a minute.
+Gone already? I was just inhaling for “watch out”!
+My algae turned green with pride!
+I'm clapping! The paws should meet before supper.
+[seria]
+So happy I let go with one paw! I'll let go with the other next chance I get!
+All my fur moths flew out in awe! They're applauding, hear it?
+[smierc]
+Going back so soon? I'd take till Sunday to get ready!
+From my side it looked like a flight upward!
+Chin up. For me that's down, but you know.
+There's time for everything. There's still time to win too.
+Nothing's lost. I've only just started cheering for you.
+[wygrana]
+Victory! I'm happy now, it'll show tomorrow.
+We won! In one day! I'd be knocking down that Nexus till spring.
+A win! My victory dance starts soon. First step on Thursday.
+[przegrana]
+The loss hasn't reached me yet. Let's make the most of the meantime.
+Hang with me a while. The blues will drop out of your pockets.
+One match is one leaf. And we've got the whole tree.
+[przedmiot]
+I'd hang “{przedmiot}” on a claw. {postac} probably has a backpack.
+It's two days to the shop, but “{przedmiot}” is worth it. {postac} is closer.
+I'd order “{przedmiot}” for delivery in March. {postac} doesn't have to wait that long.
+[zakup]
+“{przedmiot}”! Already? I was still looking for the wallet.
+“{przedmiot}.” I nod with approval. Please hold a moment.
+My fur moths are whispering: “{przedmiot},” how classy!
+[zmiana]
+“{przedmiot}”! Great, my plan hadn't started yet anyway. So now, “{cel}.”
+I'll hang the new plan beside me. “{przedmiot}” higher up, “{cel}” below.
+“{przedmiot},” lovely! We'll get “{cel}” too. I'm setting off today.

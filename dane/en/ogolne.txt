@@ -1,0 +1,1097 @@
+[woda]
+Time for a sip of water. Your brain says thanks.
+Water o'clock! Sadly, coffee doesn't count.
+One glass of water and back to business.
+Hydration calling! A few gulps and you're done.
+Plants watered? Good. Now it's your turn.
+Water: no password, no ads, no updates. Highly recommended!
+When was your last glass of water? If you have to think, it's been too long.
+Quick water break. I'll guard the screen.
+
+[oczy]
+The 20-20-20 rule: look at something 6 meters away for 20 seconds.
+Your eyes would like a break. Gaze into the distance and count to twenty.
+Peek out the window for 20 seconds. I'll watch the cursor.
+Blink a few times and look far away. The monitor won't run off.
+Find the farthest spot in the room and stare at it for 20 seconds. Go!
+Enough pixels for a moment. What's new outside?
+Give your eyes 20 seconds off. A short vacation, but well earned.
+
+[ruch]
+Get up and have a really good stretch. Better already!
+Your chair needs a rest. Do it a favor and stand up for a bit.
+Two minutes of movement! A stroll to the fridge counts.
+Shoulders back, chin up, and a few steps around the room.
+Your spine has some complaints. Best hear them standing up.
+Stretch those legs before they forget what they're for.
+Five squats? Or three. Or at least stand up.
+Field trip time! Even if it's just around the desk.
+
+[minutnik]
+Ding, ding! Time's up.
+The timer has finished counting. Mission accomplished!
+Three, two, one, zero. Done!
+Ready! If it's pasta, run to the kitchen.
+Hello, hello! The timer just hit zero.
+Time ran out. Don't blame me, the clock said so.
+Brrring! Right on time, down to the second.
+
+[przypomnienie]
+Remember this? I do:
+Knock, knock! A reminder:
+As promised, your reminder:
+An important message from you, to you:
+A sticky note that says “don't forget”:
+The moment has come:
+Reporting in: it's time!
+I've been keeping watch, so here it is:
+
+[dysk]
+Space left on the disk: {ile}. Time for a little cleanup?
+It's cramped in here! Free disk space: {ile}.
+The disk is bursting at the seams. Left: {ile}.
+Free space: {ile}. How about emptying the trash?
+I keep tripping over files! Only {ile} left on the disk.
+Disk space left: {ile}. The Downloads folder is acting all innocent.
+
+[bateria]
+Battery: {ile}. Where's the charger?
+Battery left: {ile}. A cable, please!
+The battery's down to {ile}. The computer's getting hungry.
+We're fading! Battery: {ile}.
+Plug in the charger before it all goes dark. Left: {ile}.
+The juice is running out! Left in the battery: {ile}.
+
+[ram]
+Memory's almost full: {ile}. Want to close something?
+The computer's sweating. Memory in use: {ile}.
+Memory in use: {ile}. Are all those browser tabs really needed?
+Memory: {ile}. One more tab and the computer will forget its own name.
+Traffic jam in the memory! In use: {ile}. Close something, please.
+The computer's out of breath. Memory used: {ile}.
+
+[noc]
+It's late. There'll be another day tomorrow, and a brighter one.
+That's my third yawn. Must be a sign.
+Bedtime. The internet will still be here in the morning.
+Save, close, pillow. In that order.
+The moon's on shift. Ours ended ages ago.
+At this hour even the cursor moves slower.
+I've been hearing “five more minutes” for an hour. Bed!
+The best update there is: eight hours of sleep.
+
+[swieta]
+Merry Christmas! May your cocoa be hot and your presents just right.
+Happy holidays! May the cookies never run out.
+Want to trim the tree? I'll take the bottom branches.
+Something smells like gingerbread. I'll go make sure.
+They say animals talk on Christmas Eve. I practice all year.
+Those cookies are for Santa. I'm only testing them. Twice.
+The lights are tangled already. Christmas really is coming!
+There's still room under the tree. I'd fit there perfectly.
+Who's been good this year? Me! Well, since Tuesday.
+
+[snieg]
+A flake landed on my tongue! Tastes like winter.
+Snow! First time this year! Well, first time in five minutes.
+A snowflake usually has six arms. I count them with my tongue.
+I'm rolling around in it, because I can!
+Brrr! Can I stay out five more minutes?
+Snow down your collar is the worst kind of surprise.
+Someone spilled powdered sugar all over the screen!
+Fresh snow looks white because its crystals scatter all the colors of light at once.
+Cold feet, warm heart.
+
+[balwan]
+All done! His name is Gus and he doesn't care for radiators.
+The snowman's up! Just don't let anyone eat his nose.
+Three balls, one carrot, and we've got a new neighbor.
+The last one had a crooked head. This one's is crooked with character.
+The snowman says he's guarding my house. He says it very quietly.
+Please don't hug him. It makes him melt.
+Borrowed scarf, borrowed hat, a smile all his own.
+Knock him down and build him again? Anytime!
+
+[sniezka]
+Snowball to the cursor! Ten points!
+Bull's-eye! Well, almost.
+Snowball fight! It's me against the cursor!
+Missed? That was a warning shot.
+Your turn now, throw one!
+Right in the arrow!
+A chilly hello, I know.
+Heads up, cold front moving in!
+
+[oberwanie]
+Splat! Right on the nose!
+I've even got snow in my ears!
+Okay, that was a good shot.
+I'm sneezing snow! Achoo!
+Again! Again!
+I'll pay you back the first chance I get.
+
+[oberwanie_dosc]
+Hey! This is getting less funny.
+Enough snowballs! I'm soaked from head to toe.
+Grrr. One more and it's war.
+I'm counting these snowballs. And I remember every one.
+Not the nose! We agreed, not the nose!
+Oh yeah? Now it's my turn.
+I'm cold, I'm wet and I'm getting cranky.
+Me again? Why not the snowman, for once?
+
+[oberwanie_foch]
+Game over. From now on, I've never heard of snowballs.
+I'm offended. Officially and soggily.
+I'm not talking to anyone with aim that good.
+I'm in a huff. An ice-cold one.
+Apologies accepted in cuddles only. Long ones.
+That was my last dry spot.
+I'm sitting here to dry. Do not disturb.
+We're out of snowballs. And out of patience.
+
+[zgoda]
+All right, friends again. That's that.
+I feel better. Staying grumpy is tiring.
+My bad mood left. It didn't even say where it was going.
+You're forgiven! I remember, though. A little.
+Phew. The whole world feels softer already.
+Okay, done being mad. What are we doing?
+My good mood's back! It was just around the corner all along.
+Truce? Truce.
+
+[jeszcze_zly]
+Hmph. That's okay, I suppose. Carry on.
+Getting warmer… but I'm still mad.
+It won't be that easy.
+Well… it's sort of nice. But I'm not looking.
+A bit more. And maybe something to eat.
+I'm pretending this has no effect on me.
+
+[kursor_zly]
+Nope, you're not getting it back! Serves you right!
+My mouse now. Apologies first.
+Pull all you like. I've got time.
+I'm in charge now, and the cursor's coming with me.
+Grrr! I'll let go once I've cooled off.
+Let's see who drags whom!
+
+[kursor_oddany]
+Oh fine, here you go. I'm still mad, though.
+Phew… that's quite a grip. You win.
+It's a tie. Let's call it that.
+I'm letting go because I'm tired, not because I'm nice.
+Next time I'll hold on tighter!
+
+[balwan_zburzony1]
+Oh. He was standing there a second ago…
+Gus?! Gus, say something!
+Three balls went three ways. That happens. I think.
+He fell apart! Must be the wind. Right?
+Hm, a flat-pack snowman. I liked him better assembled.
+That's a bit sad. But there's plenty of snow, so I'll rebuild.
+He had such nice buttons… Oh well, another one's on the way.
+The carrot's fine! So he can still be saved.
+The snowman sat down and crumbled. I'll help him up.
+Thud! Well, every snowman has an off day.
+Farewell, snowman. Hello, next snowman!
+
+[balwan_zburzony2]
+What?! His scarf hadn't even settled yet!
+That was no accident. That's a hobby.
+Hey! I'm building here, not running a bowling alley!
+I see that cursor. And I see it playing innocent.
+What did the snowman ever do to anyone? He just stood there!
+Fine. I'll build him again. With a fierce face on.
+That carrot in the snow is giving me a very disappointed look.
+My patience is made of snow too. And it's melting.
+Hello! There's a “do not touch” sign here! Well, in my head!
+Phew. Breathe in, breathe out, ball, ball, ball…
+This goes in my notebook. On the page “Crimes Against Snowmen.”
+
+[balwan_zburzony3]
+ENOUGH! Gus had plans for tomorrow!
+The snowman again! AGAIN! Who's in charge of winter here?!
+Steam's coming out of my ears! I'll melt all the snow!
+Snow alert! Cursor, to the principal's office!
+Grrr! As of now, the hat and the carrot are under protection!
+I'm stomping! See me stomping? It's a very angry stomp!
+This isn't a snowman anymore, it's a series! And I hate this episode!
+I'm a ball of rage! Small and adorable, but a ball!
+I'll build him out of concrete! Somebody tell me where concrete is!
+Rrrr! Even my nose is scrunched up with anger!
+I'm sending Santa a complaint! With attachments!
+
+[balwan_obraza]
+That's it. Construction site closed until further notice.
+No more building today. The snowman asked for time off.
+The carrot goes in the soup. That's how this ends.
+I'm handing back the scarf and hat. Manage without me.
+I'm packing up the site. Goodbye, snowballs. Goodbye, buttons.
+Gus moved to the North Pole. No cursors up there.
+You get no snowman. What you get is a lovely view of my back.
+I'm putting down my shovel. Pointedly. And very slowly.
+Maybe tomorrow. If the snow says sorry. And not just the snow.
+The building crew has left the site. The crew being me.
+Now I'm the snowman: a frosty stare and not a word.
+
+[balwan_gracza]
+Is that a snowman?! For me?! A real one?!
+Oh my! The most beautiful snowman on the whole desktop!
+Ladies and gentlemen, a world champion of snow sculpting!
+So round! In all the right places, and a few extra!
+I'm going to be his best friend. I'm telling him right now!
+He has buttons! A nose! Everything you need to be happy!
+Such talent, wasted on spreadsheets!
+My snowman's already asking if he can move in next door.
+Just looking at him warms my heart. I hope it isn't warming his!
+He needs a name! My vote goes to Frosticus.
+I'd like an autograph. In the snow, please!
+
+[wielka_kula]
+What a ball! I think it has its own weather!
+Is it still growing? Or am I shrinking?
+That's no snowball. That's a planet!
+Goodness. You can probably see it from space.
+I'm standing next to it and I feel like a crumb.
+Just don't roll it downhill! Please, please!
+Snowball of the century! Watch and learn, winter!
+That'll make a three-story snowman. With an elevator.
+It took all the snow and didn't even say thank you!
+Look at that shadow! Even the shadow is huge!
+Respect! A ball like that should have its own zip code.
+
+[odsniezanie]
+Look out below! Snowdrift coming down!
+Whump! Window cleared. I've earned a cup of tea.
+Hop, and the snow's gone. Well, it's still there. Just lower.
+A window can't see a thing under a hat like that. Let me help!
+Desktop snow removal, good morning!
+Sweeping, sweeping… Oh, something was written here!
+Snow down, window up. Everything in its place.
+That overhang was begging for a little whack.
+Winter didn't catch me off guard. I caught winter off guard!
+Oops. All the snow landed on the taskbar.
+Sidewalk cleared, cursors may now stroll!
+
+[prezent]
+I've got something for you! Don't shake it. Okay, once.
+Here! Wrapping it took longer than finding it.
+Surprise! The bow's a bit chewed, but lovingly.
+Ding-dong! Desktop courier with a delivery!
+It's for you. Open it before I burst with curiosity!
+I'm not telling what's inside. It starts with “not telling.”
+A present! No occasion. Or the occasion is that you exist.
+Found, wrapped, delivered. The rest is up to you.
+My hiding place was so good, I've been looking for this since Tuesday.
+Click the bow! Click it! I won't look. I'm looking!
+Small box, but a lot of joy fits inside.
+
+[prezent_otwarty]
+Do you like it? Do you? Say you like it!
+Ta-da! I call dibs on the paper, it's going in my bed.
+Did I get it right? I have no receipt, just a good heart.
+This is the one! A wish list tipped me off. And a hunch.
+Hooray! It's yours now. Although we could share.
+The best part? Your face! The second best: the box.
+And now I sit in the box. That's part of the present too.
+Phew, I kept the secret for a whole minute!
+See? Free ribbon!
+Giving presents is even more fun than eating them!
+Remember this moment. I'll remember the rustle of the paper.
+
+[choinka]
+That ornament was hanging crooked. Now it's crooked on purpose.
+A tiny bit to the left… Perfect! A tree straight off a postcard.
+Checking that the lights work. They do! Checking once more.
+I can see myself in an ornament. What a cute face lives in there!
+This ornament is not a ball. I keep telling myself: not a ball.
+The tree smells of the forest. And a bit of my house.
+The star on top shines because I look at it every day.
+Click the tree and the lights glow differently. Magic!
+
+[chowany_start]
+Let's play hide-and-seek! Close your eyes and count to ten!
+One, two, three, now I'm hiding! Look behind the windows.
+Vanishing! Whoever finds me first gets to pet me.
+No peeking! Through your fingers counts too!
+Watch out, I'm about to disappear like a hidden folder!
+My hiding spot is so good, even I get lost in it.
+You seek, I hide. It's a big desktop. Good luck!
+Count slowly! I still have to tuck in my tummy and my giggle.
+I'll sneak off quietly. Tip, tap… You didn't hear that!
+Hide-and-seek! There's one rule: seek until you find.
+
+[za_paskiem]
+I'm hiding where the little icons live. Don't wake them!
+Count to three and I'm gone! The taskbar knows nothing.
+Look low. Lower. Lower still. Oh, there!
+I'm off to the basement, under the taskbar. Don't shut the door!
+Fasten your seatbelt! I'm diving behind the taskbar.
+I'm posing as an icon. Click me and I'll pop wide open!
+[za_ikonka]
+Now I'm hiding on the desktop. Come find me!
+Hop, deep into the screen! Find me among the icons!
+Look for me on the desktop! I'm pretending I open on double-click.
+Watch out, I'm jumping through a window! See you on the desktop!
+I'll hide behind one of the icons. Which one? Shh!
+I'm about to disappear! Move the windows and search the desktop!
+
+[za_ikonka_podpowiedz]
+Hello, this is a voice from the desktop! I'm behind one of the icons.
+Hint: move your windows aside and take a good look at the icons.
+Psst! Something's sticking out behind an icon. Could be me.
+I'm not in any window. That leaves the desktop!
+It's tight back here behind this icon. Which one, I won't say!
+
+[chowany_szuka]
+Hee, hee! Cold, cold, freezing cold…
+I'm not here! I'm not over there either!
+Just whispering: wrong window.
+Shhh, I'm being an icon.
+Is that your cursor? It went right past!
+Warmer! Or colder. Depends which way you're going.
+Hint: I'm behind something rectangular.
+I'm holding my breath. Search faster, please!
+Something sticking out? No, no. That's just decoration.
+It's boring in here. Want a hint?
+Somebody just giggled. Definitely not me. Hee, hee!
+
+[chowany_znaleziony]
+Oh, you got me! It was the giggle.
+Found! And it was so lovely and snug in there.
+Bravo! Nothing gets past you!
+No way! That hiding spot was supposed to last for years!
+My tummy gave me away. It always sticks out.
+That fast? I want a rematch! I'll hide better this time!
+Hooray, someone looked for me! That's the nicest part.
+Peekaboo! Hang on, that was supposed to be your line!
+One, two, three, you win!
+The finder gets a prize: me!
+Okay, I admit it. You could see a bit of me behind that window.
+
+[chowany_wygral]
+It's been an eternity! Well, almost a minute. I win!
+Nobody found me! Hide-and-seek champion of the world!
+All right, I'm coming out. My hiding spot has no snacks.
+It's me! Right here all along! You couldn't see a thing!
+Ta-da! The finest hiding spot in desktop history.
+Here I am, here I am! You can stop worrying now.
+I emerge with my head held high. And dust on my nose.
+Giving up? Then I shall graciously come out.
+
+[kubki_start]
+Three cups, one treat. Watch closely, I'm quick!
+Swish, swoosh! Now, where's the treat?
+Treat here, treat there… and now who knows where!
+Shuffling! Don't blink or you'll miss it all.
+Ladies and gentlemen, the grand show of cup magic!
+Whoever guesses this one has eyes like binoculars.
+Cup, cup, cup. My afternoon snack is waiting in one.
+Easy now. The treat's nervous too.
+Round and round… I've made myself dizzy. Guess!
+No peeking underneath! One click only.
+Attention, the Golden Cup tournament begins!
+
+[kubki_dobrze]
+Yes! Treat found! How did that happen?!
+Bravo! I guess I need to shuffle faster.
+Yes! Straight to the right cup!
+Amazing! Eyes of a hawk and fingers of a surgeon!
+Got it! My tummy is wiggling its congratulations.
+A point for you. A lesson for me.
+Hooray! Next time the cups are wearing hats.
+Seeing through magic like that? Respect!
+Correct! The treat didn't even try to escape.
+Good one! I suspect a sixth sense.
+A masterful pick! Cue the fanfare: ta-da-da-daa!
+
+[kubki_zle]
+Empty! The treat is laughing in the cup next door.
+Aw, not this time. So close! Just a cup away, two at most.
+Miss! I'm quicker than the eye, hee, hee.
+Only air lives in this cup. That's nice too.
+Not here! Don't worry, I get mixed up sometimes.
+The treat wins this round. It's terribly pleased with itself.
+Peekaboo, empty cup! Another go?
+Sadly, no! But the look on your face was priceless.
+The treat sends greetings from next door.
+No harm done. Sometimes the treat doesn't know where it is either.
+Fooled you! I learned from the best: the TV remote.
+
+[przyjazn]
+Guess what? I like you more and more. It's been tested!
+Our friendship just grew. It barely fits in the window!
+Next friendship level! The prize is more of me.
+I have two favorite places now: my house and next to you.
+From today I share my food with you. Well, the crumbs.
+I'm saving you in my heart. On the disk you might get deleted.
+We know each other better now. I can tell when you're typing angry!
+We're a great team: you click, I cheer.
+Half my little heart was yours. Now you've got all of it.
+The moment you move the cursor, I cheer up.
+Our friendship doesn't need a charger!
+High five! You've been promoted to best human.
+
+[nowe_slowa]
+I know song lyrics now! I search online by title and artist. You can turn it off in the Behavior tab.
+
+[nowe_rysunki]
+Now you can draw for me on the desktop! Right-click me and choose “Draw.”
+[nowe_lyzwy]
+I've got ice skates and roller skates! They're in the app window, under footwear. Put them on me and watch!
+[aktualizacja]
+I've got a new version! I feel one decimal wiser.
+Update complete. Didn't hurt a bit, thank you!
+Something about me has changed. Check it isn't my ears!
+New version, same little heart!
+I picked up a few new tricks. Go find them!
+Fresh from the update. I still have that new smell.
+No restarts, no bars stuck at 99%. That's how it's done!
+Renovation finished! A bit more joy inside.
+New stuff on board! I know half; we'll discover the rest together.
+Updated! The old jokes stayed, don't worry.
+Ding! Something new got installed. Here's hoping it's more treats.
+
+[nowy_rok]
+Happy New Year! May all your work save itself.
+New year, new treats! That's my resolution.
+Wishing you nothing but good news and a full bowl!
+Three, two, one… hop! We made it!
+My fireworks are silent. My ears thank me.
+May the new year be soft, warm and free of badly timed updates.
+This year I'll only chase the cursor on even days. And odd ones.
+All the best! There'll be lots of playtime, I'll see to it.
+New year, first big stretch! And now, first breakfast!
+I wish you as much peace as I have during a nap.
+New Year's resolution: more petting. We'll have to work on it together.
+
+[film_start]
+Seat taken, popcorn ready. Roll the film!
+Ooh, a show! The popcorn's on my side, purely by chance.
+Shh, it's starting. I'll crunch as quietly as I can.
+Best seat in the whole theater: right next to you.
+Who brought the popcorn? The popcorn brought itself!
+I'm sitting up front. From the back I can't see past my own head.
+Watching together? Then I'll take the popcorn.
+Lights off? No? Then let's pretend they are.
+
+[film_zerka]
+Are you seeing what I'm seeing?
+I'd love to share my popcorn, but the glass is in the way.
+Still there? Good, it's cozier together.
+Who are you rooting for? I'm with whoever has the most popcorn.
+If I doze off, nudge me at the best part.
+I knew that would happen. Okay, I'm guessing.
+No skipping, I even watch the credits.
+That kernel looked at me first.
+Don't blink, the best bit's coming. My gut says so.
+The one on the left is up to something. It's always the left one.
+If I were in that movie, everyone would have snacks.
+Am I crunching too loud? I can crunch in a whisper.
+Pretty pictures. Shame you can't sniff them.
+Just checking you're not asleep. I'm not. Much.
+It's nice sitting together like this. That's all, back to watching.
+
+[film_pytanie]
+So, are you enjoying this movie?
+Good, isn't it? Pet me if you agree.
+A fine pick for today, don't you think?
+Are we watching to the very end? Credits too?
+It just got interesting, huh?
+Be honest: better than work?
+Comfy over there? Because I am.
+Want to watch something else after this?
+Are you dying to know what happens next too?
+Do you like that background music too?
+This is the good part, right?
+Would you give this a high five? I would.
+Are you craving something crunchy too?
+Want to make it a tradition? Movie, popcorn and me?
+Is it just me, or is this really nice to watch?
+Do you agree popcorn is half the movie?
+
+[film_tak]
+So we think alike!
+Great, let's keep watching.
+I'll take that petting as a “yes.”
+Great! The petting's great too.
+I think so too. Hush, it's still going.
+Wonderful. Best company in the whole theater!
+Noted: yes. Returning to my post.
+Oh, I feel the same. And one more pat, please.
+
+[film_pusto]
+All gone. Who ate it? Because surely not me.
+Not a single kernel. So this is a sad movie after all.
+The bucket has a hole. At the top. That's where it all goes.
+Popcorn's finished and the plot's only just getting going.
+I shook it, I begged it, nothing. Empty.
+Hello, staff? We need a refill over here.
+Nothing left but air. Unsalted.
+Rock bottom. Literally.
+Maybe if I look sad, some will fall from the sky?
+A moment of silence for the last kernel.
+
+[film_koniec]
+The end already? We were sitting so nicely.
+Five stars. Six for the popcorn.
+That was good! Want to watch another?
+My feet fell asleep, but it was worth it.
+My favorite parts were the start, the middle and the end.
+Now who's cleaning up these crumbs? Oh, look, a window!
+Next time I pick. It'll be a movie about food.
+I'll stretch my legs and go tell my house all about it.
+
+[muzyka_start]
+“{tytul}”? Headphones on!
+Ooh, “{tytul}” is on. My feet are moving by themselves.
+“{tytul}.” Good choice, says my nodding head.
+Turning it up in my imagination: “{tytul}.”
+Now playing: “{tytul}.” I call the dance floor.
+“{tytul}”! Nobody can sit up straight through this one.
+I hear “{tytul},” so I'm already tapping.
+Top of my charts today: “{tytul}.”
+
+[obrazek]
+Well, well, and they said there was nothing behind the screen.
+This is a good one. I'm hanging it up in my house.
+Now this is nice! I can't stop looking.
+Someone lost this behind the monitor. Now it's ours.
+All that tugging, but just look at it!
+I've got a whole album back there. This is only the beginning.
+All this was lying behind the screen and nobody told me?!
+A break for something nice. Here you go.
+Attention, a one-picture exhibition has just opened.
+Dust blown off, ready for viewing.
+
+[duma]
+Well, well. Who can do that? I can do that!
+You may leave your applause next to my bowl.
+Came out perfectly. High-fiving myself in my head.
+This is success, seen from the side. The other side's just as good.
+Remember this moment. I'm already framing it.
+A full ten. Out of five.
+Autographs available now. No line.
+Modesty? I know the word. By sight.
+
+[zawroty]
+Oh dear… why are there three cursors?
+Stop, I'm getting off! Where's the floor?
+It's spinning… the desktop's spinning… or is it me.
+Somebody stop this merry-go-round.
+I see stars. That second one's rather pretty.
+Left is on the right, and up seems to have gone for a walk.
+Hang on… let the screen stand up straight first.
+Does flying always end in… so many circles?
+
+[nowe_okno]
+Ooh! A new window! What can you see in it?
+Hop! Something just sprouted here!
+Whoa, that wasn't there a moment ago!
+A new window. Can you see outside through it?
+Who's there? Aha, a program. Good day, program!
+Well, that popped up! With no warning at all.
+A new neighbor on the desktop! I wonder if it likes pets.
+That window's really fresh. It still smells of clicking.
+
+[ciekawosc]
+Hm? Does that arrow want something from me?
+That cursor's just standing there… is it waiting for something?
+I look at the arrow. The arrow looks at me. Who'll blink first?
+What have you got there? Show me! Come on!
+The cursor looks different from this side. And different again from this one.
+I wonder what an arrow thinks about when it's not moving.
+Not a twitch. Is it asleep? Or faking?
+Hello, arrow! Lost something?
+
+[wstyd]
+Nobody saw that. Right? Right?!
+That was practice. It was meant to look exactly like that.
+Oh dear. Can we cut that from the recording?
+Let's agree you were looking somewhere else just then.
+Ahem. Lovely weather today, isn't it?
+The floor's crooked. It's definitely the floor.
+Blushing? No, that's glare off the monitor.
+Today's score: bad luck one, me zero.
+
+[tesknota]
+Tap, tap, tap… and here I sit.
+Sigh. That keyboard is so lucky. It gets touched all day.
+The keys have you all day. I envy the letter A.
+I'm not bothering you. Just sighing. Very quietly.
+Would you look my way? Even with one eye?
+When you're done, I'm here. With my back to you, but here.
+I wonder if that document can gaze as nicely as I can.
+Write something about me in there. Can be short.
+
+[przytulanie]
+I don't want anything. You're here and I like that.
+This cursor smells like you. I'm staying.
+Cuddle! No occasion and no waiting in line.
+Right next to you is the warmest spot on the desktop.
+I'll just stand here a while. To keep you company.
+You're my favorite human. I don't tell that to every arrow.
+A day gets nicer as soon as there's someone to lean on.
+Affection delivery. No returns accepted.
+
+[rozespanie]
+What? Where? Five more minutes…
+Someone took my dream away at the best part.
+Mhm… getting up… in my head.
+Yaaawn… what time is it? And who invented it?
+Quiet… the dream was almost over.
+One eye's awake. The other disagrees.
+Please speak slowly. I'm still booting up.
+Is it day already? Who approved that?
+
+[glaskanie_dosc]
+Okay, okay. You've used up your petting allowance for now.
+Stop! Any more petting and I'll start to glow.
+That was nice. Now I'd like a little space, please.
+Technical break. Petting will resume later.
+Enough! I'm stocked up on affection until Friday.
+I love you, but from here. At this distance.
+Hey, keep that up and you'll wear a hole in me!
+That's enough for now. Not offended, just scooting over.
+
+[glaskanie_jeszcze]
+More! That was only the warm-up!
+Don't stop! You missed a spot! This one, right here!
+More, more! I can do this all day!
+Who said “enough”? Certainly not me!
+The other side too, please! And the first one all over again!
+Petting is my favorite sport. Another round?
+Oh yes, just like that! Please make a note of that spot!
+You may put the mouse down in an hour. Or two.
+
+[rysunek_znowu]
+Ooh, {co} again! Phew, nobody erased anything.
+Back for a moment. Pretty as a picture: {co}!
+One more time! Because I can.
+Someone drew this for me and I'm not supposed to play?
+The lines are still holding. Just checking!
+This is the best spot on the whole screen.
+I think these lines missed me.
+Nothing like your very own patch of screen.
+
+[lyzwy]
+Look out, I'm skating! Still practicing the stopping.
+The desktop's as slick as ice. Perfect!
+Why toddle when you can glide?
+Watch this! A pirouette, no hands.
+Applause and hot cocoa, please.
+Swish, swish… Hear that? Those are my blades.
+The judges' scores: six, six and a little heart.
+One foot, other foot, and away!
+I promise not to scratch the screen. Mostly.
+The rink is open! Admission: one pat.
+
+[rolki]
+Wheels on my feet, wind in my ears!
+Out of the way, icons! Coming through!
+Last one to the trash bin buys the ice cream!
+On roller skates even the taskbar feels short.
+The brake? It's at the back. I think.
+Too many wheels and zero plan. Off I go!
+The whole desktop is my skate park.
+One more lap and I'll rest. Promise!
+A helmet would be handy… But my hairdo matters more.
+Roll, roll! These wheels do all the work for me.
+
+[pyta_chowany]
+I've got a great hiding spot nobody knows about. Want to play hide-and-seek?
+You count to ten, I giggle behind an icon. Are we playing hide-and-seek?
+I hide so well that I can't find myself until dinner. Want to play hide-and-seek?
+One, two, three, you're it! How about a game of hide-and-seek?
+
+[pyta_zabawka]
+A game needs just three things: you, me and this: {rzecz}. Want to toss it?
+Guess what's behind my back! Hint: {rzecz}. Will you throw it for me?
+Someone here is lying around, bored stiff: {rzecz}. Want to toss it around?
+Target practice time! Starring: {rzecz}. Will you throw with me?
+
+[pyta_jedzenie]
+There's a whole orchestra in my tummy, and it's hungry. Can I have some food?
+I check my bowl every minute and it's still empty. Could you toss me something tasty?
+For one treat I'll do my sweetest face. Will you treat me?
+Breakfast was so long ago, I can't remember it. Could I have a bite of something?
+
+[pyta_balwan]
+The carrot's waiting and dying to be a nose. Want to build a snowman?
+I'll roll the snow, you guard the carrot before I eat it. Want to build a snowman?
+There's just enough snow for one gent with a broom. Want to build him together?
+We could use someone who stands still and breaks nothing. Want to build a snowman?
+
+[pyta_snieg]
+It's as white as a freezer in here. Want me to clear the snow off the screen?
+Pretty snow, but where did the desktop go? Should I shovel the drifts?
+I've got a shovel and loads of energy. Want me to sweep the snow off the screen?
+I think your icons live under that drift. Want me to dig out their front door?
+
+[pyta_przerwa]
+We've been at this computer a while. Want me to remind you to take a break in 20 minutes?
+The chair knows us by heart by now. Want me to call a break in 20 minutes?
+We've sat so long, our legs dozed off without us. Want me to call you for a break in 20 minutes?
+The screen's been staring at us for ages. Want me to remind you to step away in 20 minutes?
+
+[pyta_zart]
+There's a joke on the tip of my tongue and it tickles. Want me to tell it?
+I know a good joke. Well, so-so. But I tell it brilliantly! Want to hear it?
+I told this joke to the mirror and it laughed all day. Do you want to hear it too?
+If the joke isn't funny, I'll laugh for both of us. Want me to tell it?
+
+[pyta_ciekawostka]
+Psst! I've got a fun fact about someone very pretty: me. Want to hear it?
+I know something about me that'll wow everyone at dinner. Want me to tell you?
+Pets like me have their secrets. Want me to let you in on one?
+One day I'll be in textbooks. Want a fun fact before everyone else gets it?
+
+[pyta_rysunek]
+There's nothing on my wall but one lonely nail. Will you draw me something?
+A house, a sun, even a wonky dot will do. Will you draw me something?
+The crayons are bored, and so am I. Will you draw something just for me?
+I've got an empty frame and lots of hope. Will you draw me a picture?
+
+[pyta_cisza]
+My mouth just won't stay closed today, I know. Should I talk a bit less?
+I chatter like a radio that lost its knob. Should I pipe up less often?
+I seem to interrupt even when you're silent. Should I talk less?
+I can be quiet too, really! I practice every night. Should I talk less?
+
+[pyta_drzemka]
+My eyes are closing, one faster than the other. May I go take a nap?
+I'm yawning so wide you can see my breakfast. May I lie down for a bit?
+Hear that? My pillow is calling me by name! May I go take a nap with it?
+A short nap and I'll be ready for more silliness. May I doze off?
+
+[pyta_obrazek]
+I've got a picture no straight face can survive. Want to see?
+I keep looking at this picture and snickering. Do you want to see it too?
+I know a cure for serious faces. Want me to show you a funny picture?
+Put your drink down first, trust me. Want to see a funny picture?
+
+[pyta_kubki]
+Three cups, one treat and my innocent face. Want to play?
+Bet you can't guess where I'll hide the treat. Want to play three cups?
+I shuffle so fast, even the treat gets lost. Up for a game of three cups?
+Got a sharp eye? Let's test it on three cups! Want to play?
+
+[muzyka_start_smutna]
+“{tytul}.” This one's a bit sad. I'll sit with you.
+“{tytul}”… Nobody bounces to this one. For this one, we sit close.
+Oh, “{tytul}.” Headphones on, serious face on.
+“{tytul}.” Shh, this is a slow-nodding kind of song.
+“{tytul}” is playing. It makes my tummy go all soft.
+[piosenka_smutna]
+So pretty, and yet it squeezes inside.
+Just in case, I have a free shoulder. Small, but there.
+I listen and look at the floor. That's how it's done, right?
+I'm not crying. The headphones are just sweating.
+Something cheerful after this one, please. But not right away.
+We need sad songs too. Like rain.
+I'm swaying very slowly. Feel free to join.
+Somebody felt awful and something beautiful came out.
+[spiew_smutny]
+Mmm… mmm… oh dear… mmm…
+Ooo… ooo… I feel all funny… ooo…
+Hmmm… sniff… hmmm… sniff…
+Laaa… la… no, I can't… la…
+Wooo… wooo… softly… wooo…
+[czyta_pyta]
+{slowo}? What does that actually mean?
+Ooh, {slowo}! Nice word. What is it?
+{slowo}… {slowo}… nope, don't know it. What is that?
+Wait, wait… {slowo}? Can you eat it?
+{slowo}? That's a new one! Will you explain?
+I see a word: {slowo}. Is that good or bad?
+{slowo}… Sounds clever. What's it about?
+Um… {slowo}? I'm pretending I know. What does it mean?
+{slowo}? Is that a name or a dish?
+Asking for a friend: {slowo}, what's that?
+{slowo}! Fun to say. But what does it mean?
+Hm, {slowo}… Something to sleep on, I bet. Am I close?
+What are you up to? I see: {slowo}. Is it hard?
+{slowo}? We've never had that word in my house. What does it mean?
+[pyta_ikony]
+Oops, sorry, I got carried away and the icons went on a trip. Want me to put them back?
+Whoops! The icons are looking a bit… artistic. Sorry! Want me to put them back the way they were?
+I meant to tidy up and made icon salad. Sorry! Want me to put them back where they were?
+The icons moved by themselves! Okay, it was me, sorry. Want me to put them back?
+Goodness, what a messy desktop. And it's my mess. Sorry! Want me to put the icons back?
+I had a great time, the icons less so. Sorry! Want me to carry them back to their spots?
+[slowo_jedzenie]
+{slowo}! Just reading that made my tummy rumble.
+{slowo}… Even the letters look tasty. May I lick the screen?
+Someone typed {slowo} and didn't even pass me a spoon! Not okay.
+{slowo}! A word like that calls for a napkin under the chin.
+[slowo_zwierze]
+{slowo}! Could that be family? I'll wave just in case.
+{slowo}? Oh, I know that one! We say hi over the fence.
+{slowo}… They write about other animals and not a letter about me!
+Attention, {slowo} on screen! Scoot over, let's make room.
+[slowo_praca]
+{slowo}… Sounds serious. Putting on my clever face.
+{slowo}! A word that hard deserves a cookie.
+{slowo}? Happy to help! I'm good at sitting on papers and sighing.
+{slowo}! I can hear someone far away pouring more coffee.
+[slowo_wolne]
+{slowo}! The prettiest word on the whole screen!
+{slowo}? Packing a blanket, some snacks and you!
+{slowo}! Please don't wake me before ten.
+I read {slowo} and suddenly I'm lying here more comfortably.
+[slowo_pieniadze]
+{slowo}! Can that be swapped for treats?
+{slowo}? My piggy bank holds a button and half a cookie. Enough?
+{slowo}… I pay for everything in hugs. Keep the change.
+{slowo}! The wallet pricked up its ears, and it hasn't got any.
+[slowo_dom]
+{slowo}! I instantly feel warm and a bit sleepy.
+{slowo}? Fine, but no vacuum cleaner! It yells at me.
+{slowo}… I call the softest spot! First come, first flop.
+{slowo}! A word like that makes me want slippers.
+[slowo_pogoda]
+{slowo}! And me with no umbrella and no hat.
+{slowo}? Let me check out the window. Oops, wrong window!
+{slowo}! Taking rain boots and sunglasses, just in case.
+{slowo}… I'll stick my nose outside and tell you if it's true.
+[slowo_gra]
+{slowo}? Count me in! What are the rules?
+{slowo}! Warming up: one, two, oof, that'll do.
+{slowo}! Cheering with all my might: hooray, hooray, hop!
+{slowo}… If I win, it counts. If I lose, it was just practice.
+[slowo_milosc]
+{slowo}! Oh my, I think I'm blushing. Does it show?
+{slowo}… A word like that needs a hug. You're closest!
+{slowo}! I'll save that one for gloomier days.
+{slowo}? My heart went soft, and then all the rest of me.
+[pyta_komputer]
+The computer's been huffing and puffing for minutes. Want to see what's wearing it out?
+Phew, it's warm down here! The computer's working flat out. Want me to check why?
+Something's been keeping the computer very busy for a while. Want me to find out what it is?
+Hear that whirring? Something is keeping the computer busy. Want me to take a look?
+[pyta_gry]
+What a game! Next time, may I sit in the corner of the screen and watch?
+Was that fun? Next game, I'd love to sit in the corner with popcorn. May I?
+I heard a game and I wasn't there! May I watch from the corner next time?
+I've got popcorn and nothing to watch. May I sit in the corner while you play?
+[pomoc_mam]
+Got it! I found something we can improve.
+Aha, gotcha! I've got a question for you.
+All checked. I have an idea, maybe more than one.
+Well, look at that, something to tidy up! Let me tell you.
+[pomoc_w_porzadku]
+Everything's checked and fine. Nothing here for me to fix.
+I peeked in every corner. The computer's doing great, so I'm leaving it be.
+Clean, light and breezy! No work for me here.
+All checked! The computer's perfectly well, so I'm changing nothing.
+[pomoc_pamiec]
+{program} is holding {ile} of memory and we're running out. Want me to close it?
+The biggest memory user is {program}: {ile}. Want me to close it to make some room?
+Memory's bursting at the seams, and {program} has {ile} of it. Want me to close it?
+Free memory is short. {program} takes {ile}. Still need it, or should I close it?
+[pomoc_procesor]
+{program} is taking {ile} of the processor and slowing everything down. Want me to close it?
+The processor's wheezing, and {program} takes {ile} of it. Want me to close it?
+The processor's hardest job is {program}: {ile}. Want me to close it so it can breathe?
+{program} is running the processor at {ile}. Still need it, or should I close it?
+[pomoc_karta]
+{program} is using {ile} of the graphics card. Want me to close it for a smoother picture?
+The graphics card is swamped, and {program} takes {ile} of it. Want me to close it?
+The graphics card's toughest load is {program}: {ile}. Want me to close it to lighten things up?
+{program} holds the graphics card at {ile}. Still need it, or should I close it?
+[pomoc_praca_dysku]
+The disk can't keep up, and {program} is moving {ile}. Want me to close it?
+{program} is wearing out the disk: {ile}. Want me to close it so the rest runs faster?
+The biggest disk user is {program}: {ile}. Want me to close it?
+The disk keeps churning, mostly because of {program}: {ile}. Still need it, or should I close it?
+[pomoc_pewnosc]
+Sure you want to close {program}? Save anything important in it first.
+Just to be sure: is everything in {program} saved, so I can close it?
+{program} is about to close. Are you sure nothing in it is unsaved?
+Asking again so nothing gets lost. Is everything in {program} saved? Want me to close it?
+[pomoc_pewnosc_karty]
+Really close {program}? Private tabs and unsent forms will be lost.
+{program} will close all its windows and tabs. Is nothing downloading or half filled in?
+Just to be sure: forms sent, downloads done? Then should I close {program}?
+Before I close {program}: private tabs can't be restored. Really close it?
+[pomoc_slychac]
+{program} is playing sound or using the mic right now, so I won't close it.
+I can hear something in {program}, maybe a call. I'm leaving it alone.
+Stop, {program} is using audio. I don't want to cut off a call or your music.
+I won't close {program} now, there's sound or a call going on in it.
+[pomoc_odmowa]
+Windows won't let me close {program}. You can do it with the X button.
+{program} has more rights than I do and won't listen. Nothing changed.
+I couldn't close {program}. It stays open, and the X button is all yours.
+I'm not allowed to close this program: {program}. It stays as it was.
+[pomoc_uwaga]
+The computer's struggling a bit, but this is one thing I can't safely fix.
+The exclamation mark means things are tight, but I have no good tip. Hands off.
+Not all is perfect, but I can't close or change anything here without risk.
+Something's taxing the computer, but nothing worth closing now. I'm leaving it be.
+[pomoc_niezapisane]
+There's an unsaved file in {program}, so hands off. Save and close it anytime.
+Stop! Something in {program} isn't saved. Save it first, I'm not closing anything.
+{program} has unsaved changes. I'm leaving it alone so nothing gets lost.
+Not closing this: unsaved work waits in {program}. Save it, then use the X.
+[pomoc_program_pyta]
+{program} is still asking something. Take a look, I won't click anything for you.
+{program} won't close right away, maybe it's asking to save. The answer is yours.
+I'm waiting, {program} still has a question. Peek at its window.
+{program} is still open. It probably wants to save something, so I won't rush it.
+[pomoc_ekran]
+Your screen can do {ile} Hz but shows less. Want me to set it higher for smoother motion?
+The screen can refresh {ile} times a second but is doing less. Want me to turn that on?
+This monitor has a hidden talent: {ile} Hz! Want to try it out?
+The cursor and windows could move more smoothly, the screen can do {ile} Hz. Want me to set it?
+[pomoc_ekran_dobrze]
+Can you see all right? No answer in {ile} seconds and I'll restore the old setting.
+Changed! Keep it? If you click nothing, it all reverts in {ile} seconds.
+Smoother? Keeping it? Silence for {ile} seconds means I undo the change.
+The new refresh rate is on. Keep it? Without a “Yes” in {ile} seconds, it reverts.
+[pomoc_ekran_zostaje]
+It stays! The screen now runs at {ile} Hz. You can change it in Windows display settings.
+Done, {ile} Hz. Wiggle the mouse and see how smoothly it glides!
+Saved: {ile} Hz. A real treat to look at!
+From now on the screen shows {ile} Hz. Smooth as skating on ice!
+[pomoc_ekran_wraca]
+The screen is back to the old setting. Nothing changed.
+Undone! The picture is just as it was.
+Back to how it was. The screen works just like before.
+Staying as before. The screen is set just like it was.
+[pomoc_ekran_nie_da]
+Windows wouldn't allow changing the refresh rate. The screen stays as it was.
+No luck, the screen rejected that setting. Nothing changed.
+Hm, this screen said no after all. I'm leaving it as it was.
+Windows said “no,” so the refresh rate stays unchanged.
+[pomoc_zasilanie]
+The computer's plugged in but still saving energy. Want me to open the settings to change that?
+Windows is in power saver mode with the charger plugged in. Want me to show you where to switch it?
+We've got plenty of power, yet the computer's holding back. Want me to open the power settings?
+It could work faster, but power saving is on. Want me to open the power settings?
+[pomoc_dysk]
+Only {ile} left on drive C, and Windows likes some elbow room. Want me to open disk cleanup?
+Free space is getting low: {ile}. Want me to open the Windows tool that helps tidy up?
+Drive C is almost full. Left: {ile}. Want me to open cleanup? I won't delete a thing.
+Left on drive C: {ile}. Want me to show you what's taking up the most space?
+[pomoc_start_windows]
+Programs that launch with Windows: {ile}. Want me to show the list, so you can turn off extras?
+The number of programs starting with Windows is {ile}. Want me to open the list?
+The computer wakes this many programs along with itself: {ile}. Want me to show you the list?
+Entries on the Windows startup list: {ile}. Want me to open it, so you can switch something off?
+[pomoc_otwiera_dysk]
+Opening! Check the list before removing, deleted files can't be recovered.
+Here's your disk space. Only you delete, and it's forever, so check twice.
+Opening up. Start with temporary files, and go carefully with Downloads.
+There, this Windows screen shows what takes space. Only remove what you know.
+[pomoc_otwiera_start]
+Opening! Only turn off what you know. You can switch each one back on later.
+Here's the list. A disabled program still works, it just won't start by itself.
+Opening up. You'll feel the difference next time you turn the computer on.
+Done! Best leave antivirus and drivers on, the rest is your choice.
+[pomoc_otwiera_zasilanie]
+Opening! Find the power mode and pick a faster one. Same way to switch back.
+Here are the power settings. While plugged in, feel free to pick performance.
+Opening up. One click changes the power mode, and one click undoes it.
+Done! Change the power mode and the computer will stop holding back.
+[pomoc_wynik]
+All aired out! Here's what it did:
+Phew, much lighter! Look:
+Done! Here's the difference:
+The computer can breathe. Proof:
+[pomoc_prawie_nic]
+Honestly? This time it did next to nothing:
+I won't pretend, the difference is tiny:
+Done, but no miracles:
+Measured fair and square, no big change:
+[pomoc_nic]
+Okay, I'm not touching anything. Everything stays as it was.
+Sure, I'll leave the computer just the way it is.
+No it is! Nothing changed.
+All right, hands off. If you change your mind, right-click me.
+[pomoc_ladowarka]
+The computer runs slower on battery. Plug in the charger to give it more oomph.
+A tip: this laptop will be quicker with the charger than on battery alone.
+The battery makes the computer hold back. The charger should help!
+If there's a charger handy, plug it in. Everything gets livelier on power.
+[pomoc_restart]
+Days since the computer restarted: {ile}. “Restart” helps, “Shut down” doesn't.
+One more thing. Days without a restart: {ile}. Pick “Restart” when you have a moment.
+Days without a restart: {ile}. Even computers need a fresh start. “Restart” does it.
+Days since the last fresh start: {ile}. Save your work and pick “Restart” sometime.
+[gra_start]
+I'll sit quietly in the corner and watch. Good luck!
+Ooh, we're playing! Popcorn's here, let's start.
+Taking the best seat in the house. Go for it!
+Pretend I'm not here. I'm only crunching.
+It's starting! I'm crossing everything I've got for you.
+[gra_kibic]
+You're doing great! That's how it looks from here, anyway.
+No idea what's going on, but go you!
+Remember to blink. And to sip some water.
+It's nice here. I could sit like this for hours.
+The popcorn's shrinking, the excitement's growing.
+Relax those shoulders and play on!
+All those buttons and everything under control. Respect!
+Crunch, crunch. Don't mind me.
+Whatever you're doing, keep doing it!
+[gra_ciezko]
+Something in the background is keeping the computer busy. I can check after the game.
+Some background program is nibbling at the computer's strength. Let's deal with it after the game.
+Something besides the game is working hard. Remind me once you're done!
+The computer has two jobs now: the game and something in the background. We'll check later.
+[pokaz_glask]
+Let's get acquainted! Pet me: move the mouse over me, back and forth.
+First things first: petting! Rub my back with the mouse.
+Try petting me. Just wiggle the cursor all over me.
+Step one: pets! Put the cursor on me and rub to and fro.
+I love a good rub. Run the mouse over me and watch for hearts!
+[pokaz_menu]
+Now right-click me. That's where you feed me and find games.
+Step two: right mouse button, right on me! That's food and fun.
+Want to feed me? Click me with the right button.
+I've got a secret menu! One right-click on me and there it is.
+Now the right button! Click me and I'll show you what I can do.
+[pokaz_okno]
+Last one: there's a window where you dress me up or swap me for another pet. Open it?
+I've got a wardrobe and almost fifty friends who can fill in for me. Open the window?
+Want to see the clothes and the other pets? I'll open the window.
+A name, clothes, calm mode or rascal mode: it's all in the window. Open it?
+Will you dress me up? The wardrobe is in the app window. Open it?
+[pokaz_koniec]
+That's it! You can find the window later too: right-click, “Options”, “All settings”.
+Done, now we know each other! The window is under right-click: “Options”, “All settings”.
+End of the tour. To get back to the window: right-click, “Options”, “All settings”.
+You know it all now! The rest is here: right-click, “Options”, “All settings”.
+Tour complete! If you need it: right-click, “Options”, “All settings”.
+[razem]
+We've been together for {ile} days! Shall we celebrate?
+{ile} days together! I count them on my paws and I'm running out of paws.
+That makes {ile} days together today. The cake can be virtual.
+{ile} days on one screen and not a single boring one!
+Is it {ile} days already? With you, time runs like me after a treat.
+[wspomina_glaski]
+Pets from you: {ile}. Yes, I'm counting. Every one was good.
+The petting counter says {ile}. There's room for one more.
+Pets counted: {ile}. The first was the most surprising.
+Petting score: {ile}. Not far from the world record. I think.
+If pets could glow, a score of {ile} would beat any desk lamp.
+[wspomina_smakolyki]
+Treats from you: {ile}. My tummy sends its thanks.
+My food notebook says {ile}. There are crumbs on the cover too.
+Treats eaten: {ile}. Regrets: zero.
+Tasty memories: {ile}! My tummy keeps them all.
+Treats: {ile}. Space in my tummy: there's always some.
+[wspomina_zabawy]
+Games we've played: {ile}. Which one's next? Just curious.
+Our game counter says {ile}. My paws are itching for the next one.
+There's an album of our games in my head. Pages: {ile}.
+We've played {ile} times and I still want more!
+Score for games together: {ile}. Boring ones: none.
+[wspomina_dni]
+Our day counter says {ile}. I love it when it ticks up.
+Days together: {ile}. I know your desktop like my own home.
+{ile} days together and I still like watching you click.
+So many days together! Exactly {ile}. It's saved in my heart and in a file.
+{ile} days behind us. Many more ahead, I hope.

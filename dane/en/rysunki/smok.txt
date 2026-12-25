@@ -1,0 +1,67 @@
+[rysunek]
+domek: A house! A lair with a window and a chimney. Finally my smoke has somewhere to go.
+namiot: A tent! I'm going in with my mouth shut, because canvas doesn't care for sparks.
+podest: A rock ledge, thin as a line! I'll sit on it and guard the area.
+schody: Stairs up the tower! There's usually a princess waiting at the top. Here I am! And… empty.
+lozko: A bed! No bottle caps under my back, what a luxury. Hic… good night.
+krzeslo: A throne! Fine, a chair. But I sit on it like a first-class dragon.
+chmura: A cloud! I landed on it belly first. Let's tell everyone I flew here.
+jablko: An apple! One puff and it's baked. Oops, charcoal. I'll eat that too.
+marchewka: A carrot! Orange with a pointy tip, almost like a flame. Crunch!
+ryba: A fish! I smoke it with my very own nose, and there's dinner.
+kosc: A bone! I'll crunch half and file the other half in the treasury. Oh, it's gone.
+lody: Ice cream! I just have to beat my own breath… Too late, I'm drinking it.
+tort: A cake! I lit all the candles with one “hic.” Now I'll slice it, meaning bite it.
+grzyb: A mushroom! Toasted cap, crispy stem. Head chef: me.
+pilka: A ball! I'm rolling it to the treasury like the biggest pearl on earth.
+balon: A balloon! A tiny tap with my claw. Off it flies, and I'm still on the ground. Pff!
+slonce: The sun! The biggest gold coin in the sky. I'm basking and appraising.
+ksiezyc: The moon! A silver coin, slightly nibbled. Yaaawn… out came some smoke.
+serce: A heart… Inventory number: one. All the other treasures move over for it.
+gwiazda: A star! I wish for first class in May. And a cupcake for today.
+kwiatek: A flower! I only breathe in to sniff it. Breathing out happens safely around the corner.
+drzewo: A tree! I rest under it with my mouth closed. That's our agreement.
+choinka: A Christmas tree with so many shinies! I dance around it and keep the sparks in my belly.
+balwan: A snowman! I hop around at a distance, because company melts fast near me.
+buzka: A smiley face! Look, I can do one just like it. Fangs included at no extra cost.
+ludzik: It's you! This portrait now hangs in my treasury, right above the buttons. I bow!
+kotek: A kitty! Welcome to the lair. I'm the heater, make yourself at home.
+prezent: A present! I shake it… does it jingle? Say it jingles! Can I open it?
+auto: A car! Smoking pipe, growling engine. Oh no, that's been me all along. Vroooom!
+duch: A ghost! Aaa! You can singe a knight, but this one has nothing to grab!
+parasol: An umbrella! I'm ducking under, because a rained-on dragon is nothing but steam.
+spirala: A spiral! That's how I once chased my tail. Hic… the whole lair is spinning.
+strzalka: An arrow from a treasure map! I'm off before the knights see it!
+blyskawica: Lightning! Who's out-blasting me?! I'm curling up, I didn't start it!
+pudelko: A treasure box! Let me see what's missing… Me! In I go, collection complete.
+klatka: Bars? This has knights written all over it! Hic… I'll view this cage from my safe lair.
+[rysuje]
+A treasure map? Castle plans? Draw away, the dragon will smoke patiently.
+Scritch, scratch across the screen… I wonder if it's something for the treasury.
+[nie_wiem]
+The treasury appraiser is stumped. What is it? A jewel, a bottle cap, a meatball?
+It's a riddle, right? Dragons love riddles, but I'd like the first letter, please.
+Looks like a knight who walked into a door. Did I get it? No? Then what is it?
+[zmazane]
+Hey, that drawing was already listed in my treasury! Crossing it out, with sorrow and smoke.
+[uwieziony]
+A wall all around the dragon! The knights finally thought of something clever. Hic!
+I walked into a trap, and all my treasure is on the other side of that line!
+I'm stuck in a tower with no windows. This usually happens to princesses!
+[prosi]
+I'll pay one bottle cap per hammer tap. Okay, two. This dragon is negotiating!
+I don't want to use fire, I might hurt the screen. Got a wall eraser?
+[wolny]
+Freedom! A fiery fanfare! Hic! Oh well, a smoky one. Thank you!
+Dragon rescued! You get a place of honor in my hoard, right next to the bottle caps.
+[zepsute]
+Kaboom! I asked for a lair makeover, not a demolition of the whole neighborhood!
+The drawing is in smithereens! The crumbs go to the treasury, maybe I'll glue them someday.
+[mlotek]
+Hey! A scale isn't an anvil! All that tapping knocks sparks out of my nose, hic!
+[sciana]
+A line across my way? I claw my way up, and now I'm on the castle walls.
+
+[napis]
+Secret runes! I deciphered them: “{co}.” The treasury didn't open, I'll keep trying.
+Into the treasury: one inscription, “{co},” mint condition, slightly crayoned.

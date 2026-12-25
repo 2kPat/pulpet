@@ -1,0 +1,67 @@
+[rysunek]
+domek: What a sweet house! May I? I've wiped my hooves and I'm peeking out the window.
+namiot: A tent! Our whole flock fits, that's you and me. Do come in.
+podest: A little footbridge! I hopped on, ting! May I sit a while? I'll be very good.
+schody: Stairs like the path up to the pasture. Up I go, my bell counts the steps.
+lozko: A little bed! Thank you. Counting: one sheep in the sheets… and I'm asleep. Baa…
+krzeslo: A chair for me? Really? I'll perch on the edge so I don't crumple it.
+chmura: A cloud! Auntie, is that you? I'll lie beside you, we'll be cozy.
+jablko: An apple! I'll save you half. Oh… Sorry, I ate it by accident.
+marchewka: A little carrot! Thank you kindly. Crunching softly, so nobody wakes.
+ryba: Sorry, fishy! Lambs don't eat fish. I'll just nibble the lines, all right?
+kosc: A bone? Not for lambs, but I hate to offend. I'll eat just the crayon.
+lody: Ice cream! Cold as frost on grass. Is it proper to lick in company? Baa!
+tort: Cake! I'll sing happy birthday, curtsy, and only then ask for a slice.
+grzyb: A mushroom! Mom said not to touch strange ones. But a drawn one is all right, isn't it?
+pilka: A ball! I herd it into the pen and it runs off. Just like a little lamb.
+balon: A balloon! One touch and off it floated. Say hi to Great-Grandma, she flew like that too!
+slonce: Sunshine! Drying my curls one by one. Are you nice and warm too?
+ksiezyc: The moon is grazing the stars. Baa… I'm yawning, sorry, covering my mouth.
+serce: A heart! Is it really for me? All my curls are touched.
+gwiazda: A star! My wish: may nobody in the flock get lost. Not you either.
+kwiatek: A flower! Only sniffing, lamb's honor. At most I'll eat it with my eyes.
+drzewo: Good day, Mr. Tree. May I sit in your shade? Thank you, ting.
+choinka: A Christmas tree! Bell plays, hooves dance and my curls play snow. Baa!
+balwan: A snowman! So round I took him for a cousin. Hopping for joy, ting, ting!
+buzka: What a nice face! I'm answering with the same smile. Did it come out well?
+ludzik: Good day! Oh, it's you! I'll bow to you and to the drawing.
+kotek: Good day, kitty. Not disturbing? I wear a little bell too, listen.
+prezent: A present! Not touching, only looking. Might I at least untie the bow?
+auto: A car! I drive slowly and give way to all. Instead of honking I go ting.
+duch: Baa! A ghost! Sorry to run off, it's nothing personal!
+parasol: An umbrella! Wool takes ages to dry, so I'll pop underneath. Thank you!
+spirala: This spiral curls like my curl! The longer I look, the more I… baa…
+strzalka: An arrow! Is the flock going that way? Me too, so I'm not left behind! Ting!
+blyskawica: Lightning! My head's in my wool. Could you hold my hoof?
+pudelko: Is this box free? Thank you! One sit and it's lined with wool.
+klatka: Oh dear, a cage… Thank you kindly, but no. My curls would catch in the bars. Baa!
+[rysuje]
+I'm not disturbing you, only peeking past a curl. What a straight line!
+Will it be a meadow? Or a fence? I'll wait quietly.
+[nie_wiem]
+I'm so sorry, I don't recognize it. Should I curtsy to it?
+Very pretty! And may one ask what it actually is? Baa?
+Perhaps a sheep just after shearing? Please don't be mad, I'm only guessing.
+[zmazane]
+Oh dear, the drawing's gone. I didn't even get to say goodbye.
+[uwieziony]
+Oh my, a pen with no gate. Excuse me, will this take long?
+Baa… A line all round, and my flock's outside. The flock, meaning you.
+I went all round three times, very politely. The exit didn't answer.
+[prosi]
+Sorry for the bother… Could the hammer tap that line? Gently.
+If the eraser has a free moment, I'm just standing here quietly. Ting.
+[wolny]
+Thank you, thank you, thank you! From my curls, my bell and me.
+I've found the gate! Running to the flock, meaning straight to you. Ting!
+[zepsute]
+Oh dear, it's all in pieces. Shall I gather the little lines in a basket?
+Baa! What a bang! I hid in my own wool. Is it over?
+[mlotek]
+Excuse me, I'm not a nail! The hammer's got stuck in my curls anyway.
+[sciana]
+A fence of one line! If you're counting sheep to fall asleep, here you go: one. Hop, over!
+
+[napis]
+Do I see right? “{co}”? How lovely! Ting, my bell thinks so too.
+I stood quietly by the words “{co}.” May I be the period at the end?

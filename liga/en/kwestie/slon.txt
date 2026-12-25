@@ -1,0 +1,46 @@
+[klient]
+Ooh, League! I remember your last match. All of it. With sound effects.
+Starting League? I'll roll up my trunk so I don't press anything.
+League! I'm folding my ears so I don't block your map.
+[ladowanie]
+I'll sit in the corner. The corner groaned a bit, but it's holding.
+Reading the players' names. In twenty years I'll still know them.
+[kibic]
+I catch popcorn with my trunk. Every third one lands in my ear, for later.
+I know this map by heart. Every bush. Even the shy one.
+I'm crunching very quietly. For an elephant.
+Fanning you with my ears. The computer likes it too.
+[zabojstwo]
+Toot-toot-toot! Got 'em! Saved to elephant memory!
+What a hit! My ears actually applauded!
+Down they go! I was so happy I tied my trunk in a bow!
+I saw that! I'm telling the whole herd!
+[seria]
+One after another! I'm stomping so hard your icons are jumping!
+Toot-toot-TOOOT! That's no alarm, that's me being proud!
+[smierc]
+I remember everything. Except what happened just now.
+Here's my trunk. Grab on and up we get!
+I trip over my own nose all the time, and I always get up too.
+There's an elephant behind you. That's quite a lot of backup.
+I'm taking a trunkful of air. You breathe too.
+[wygrana]
+We won! I've got a trunkful of water and I'm ready to celebrate!
+Victory! I'm holding an elephant parade. A one-elephant one, for now.
+We won! I'll be reminding you every year!
+[przegrana]
+A loss goes in one ear and out the other. They're big ones.
+Want to vent? I've got pillow-size ears for that.
+I'll remember your good plays. The rest I'll blow into a tissue.
+[przedmiot]
+As {postac}, I'd grab “{przedmiot}” with my trunk and not let go.
+{postac}? I'd take “{przedmiot}” and a banana for the road.
+I remember this shop. As {postac}, I'd go for “{przedmiot}” there.
+[zakup]
+“{przedmiot}”! I'll remember this purchase forever. With the date.
+Toot-toot! “{przedmiot}”! My ears are rippling with delight.
+Nice buy. I've inspected “{przedmiot}” from every side with my trunk.
+[zmiana]
+“{przedmiot}”! I'm forgetting the old plan. A first! Now it's “{cel}.”
+We've got “{przedmiot},” lovely! Tying a trunk knot to remember: “{cel}.”
+A toot of approval for “{przedmiot}”! And I know where we go next: “{cel}.”

@@ -515,9 +515,10 @@ impl Silnik {
     }
     /// Przerwany z głową za krawędzią wsuwa się z powrotem płynnie, a nie przeskokiem.
     pub(super) fn zza_krawedzi(&mut self) {
-        let x = self.x;
-        (self.x, self.y) = self.w_ekranie((self.x, self.y));
+        let (x, y) = (self.x, self.y);
+        (self.x, self.y) = self.w_ekranie((x, y));
         self.poprzedni.0.dx += (x - self.x) / self.s;
+        self.poprzedni.0.lot += (self.y - y) / self.s;
     }
     /// Zwierzaka nie widać za krawędzią, zza której wyciąga.
     pub(super) fn za_krawedzia(&self, g: &Wyciaganie) -> Option<Prostokat> {

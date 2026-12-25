@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: The ref made that exact face when I cleared the whole field.
+f_pies_przebranie: A benched player trying to sneak back on. I see you, number seven!
+f_pies_mruzy: Total focus before the jump. So when is he finally going to jump?
+f_buldog_lezak: I lie just like that in the heat, only in shade and on dirt. Recovery!
+f_mops_koc: Wrapped to the ears, like me in Mom's pouch. I had that serious face too.
+f_pies_glowa: He heard the word “training”! Or “walk.” Both start with a hop.
+f_pies_usmiech: That's the smile of someone who won by half a hop. Congrats, little guy!
+f_kot_lata: He jumped higher than me! On legs that short! I demand a replay.
+f_kot_kaptur: Sitting in a pocket, just peeking. I did that too, for eight months.
+f_kot_dumny: She's nailed the podium face. Now she just needs to win something.
+f_kot_jezyk: Yawning during warm-up? Five hops and it'll pass!
+f_kot_miau: Arguing with the ref! I'm with you, that foul was clear.
+f_wiewiorka: Eats with both paws at once. I use the left, the right's for high fives.
+f_surykatki: A gymnastics pyramid! The one on top surely has the best leap.
+f_kaczatko: I swim like that, legs taking turns! On land I can only do both at once.
+f_kaczki_mama: All those kids and not one pouch! Mom duck is a real athlete.
+f_leniwiec: Hanging from the bar, hour three. Will someone tell him the exercise is over?
+f_pingwin_spacer: Sand like that is for jumping, not toddling. Shall I show you, pal?
+f_pingwin_dmuchany: Standing at attention, not one hop. Maybe his feet are cold?
+f_alpaka_fryzura: Every hairdo of mine flops when I jump. I doubt she trains at all.
+f_alpaka_nos: Checking if there's anything in my pocket. Boys don't have pockets, alpaca!
+f_sowa: That's how a coach looks when you're one minute late for jumps.
+r_wydra_maluch: Mom carries the little one up front, like ours! She just forgot the pocket.
+f_szop_lisc: One, two, three, raccoon behind the tree! I hopped over and tagged you!
+f_szop_beczka: Curled up like in a pouch, but a wooden one. Soft is better, I've checked.
+r_panda_zza_drzewa: Snacking on the bench! Panda, you're on in five minutes.
+f_pies_nos: Nose to nose, like boxers before a fight! Only then he licked me.
+f_wombat_rycina: My Aussie neighbor! A wombat's pouch faces backward, because of the dirt.
+f_zaba_krolewna: Long jump champion! She got that crown for her score, not her birth.
+f_dom_sowa: A gym that watches whether I'm exercising. I'm doing it, I'm doing it!
+f_auto_jajko: I'll clear it with no run-up. Lengthwise too. Who's measuring?
+r_balwan_potwor: A boxing snowman! Nice snarl, but his guard is dreadful.
+f_glowa_gliniana: Head high, calm face, only the legs forgot to show up for practice.
+r_koza_drzewo: I've got kangaroo cousins who live in trees. Did the goat train with them?
+f_kosmos_plecak: One hop and you never come down! Where do I sign up for that training?
+f_kosmos_selfie: A photo from the top of the jump! If I got that high, I'd brag too.
+f_pies_dziura: Bursting onto the field through a paper banner! That's how stars arrive.
+g_bizon_galop: An unstoppable striker! I'd simply jump over him.
+g_husky_wyje: A sports commentator in the back seat. Yelling since the first minute!
+g_jez_drepcze: Race walking, featherweight division. Knees working, steady pace, bravo!
+g_kakadu_lot: A fellow Aussie! She flaps, I jump, and we meet halfway.
+r_koliber_kwiat: Hovering and not dropping! My longest leap would be long over.
+g_kot_biegnie: Trot, speed up, gallop! And when's the hop?
+g_kot_myje_malucha: No wash, no game! My mom even cleaned inside the pouch. With her tongue!
+g_kot_slupka: Up on the hind legs, boxing with the front! Add a tail prop and he's ours.
+r_kot_supel: Stretching champion! In a knot like that my long feet would stick out the door.
+g_kot_ziewa: Singing the anthem before the match! All rise, left paw on your tummy.
+g_panda_bambus: Sitting with her back propped. A tail is comfier, speaking as an expert.
+r_pandy_zapasy: We wrestle standing up, propped on our tails. Lying down? I'll allow it!
+g_papuga_mikrofon: A post-match interview with feathers this smooth? So she sat on the bench.
+r_pies_lody: A veteran after the last match! Coach doesn't count his scoops.
+r_pingwin_mysli: Standing on snow and not hopping? In that cold I'd never stop!
+g_pingwiny_czulosci: Necks need a rub after a match! Whoever massages makes the starting lineup.
+g_slon_czlapie: Walking and not one hop. Fine, I'll hop for him!
+g_wielblad_klus: Camels run around Australia too, really! Only those have one hump.
+r_wiewiorka_chowanego: Clinging to the trunk by claw tips! I'd push off and fly onward.
+r_wydra_pralka: Ten spins in the water! After two I wouldn't know which way is hop.
+r_wydra_turla: Somersault, bridge, roll! Grass gives the best bounce, I should know.
+r_kapibara_zrodlo: Gold in balance! I couldn't sit a minute with one tangerine.
+r_kot_kubki: Three shots, three hits on the floor. Left paw? Left counts double.
+r_leniwiec_wyscig: One more step, you've got this! I've been cheering since yesterday and my voice is gone.
+r_zolw_deskorolka: Nice jumping, hare, but your tail's too short! Come to practice.
+r_smok_tort: False start! We blow on three and he fired on two.
+r_owce_plot: White ones: nice takeoff. Black one: disqualified, but what class!
+r_slon_drzewo: The best hideout is Mom's pouch. Little elephant, does your mom have one?
+r_hustawka_krowka: Leap of the season, and he was just sitting! Landing's a ten too.
+r_jez_balonik: You're not getting near the ball either, hedgehog. You're our fan now!
+r_surykatki: A wave in the stands! The last one was late, so once more, everyone!
+r_pingwiny_domino: Whole team down, the smallest on the podium. One good hop did it!
+r_chomik_policzki: Two pockets, in his cheeks! And I didn't get even one.
+r_sowa_glowa: Neck warm-up, full circle! I can only do that with my ears.
+r_pies_ogon: You don't bite a tail, you sit on it! World's best chair.
+r_zyrafa_szalik: A fan scarf for the whole team! Enough for the subs too.
+r_panda_sniezka: Slide, crash, grin and back up. She's on the national squad!
+r_zolw_autobus: Run, number four, run! Longer bounds! This bus has poor acceleration!
+r_aksolotl_babel: The fish left the field in a bubble! Who's in goal now?
+r_mysz_ciezary: Straight back, steady paws, cheese up! A world record you can eat.
+r_dino_kicha: I can barely jump backward. All he needs is a sneeze!
+r_balwan_plaza: Christmas is in summer in Australia, so our snowmen look just like that.
+r_hipopotam_wanna: Splash ten, ducky ten, bathtub zero. He wins!
+r_karton_szpieg: I sneak like that too. Only hopping, so the box gets a bit noisy.
+r_szop_wata: Athlete's fuel does not get a bath! Oh well, have half my carrot.
+r_lis_nurek: Nice takeoff, clean entry into the snow, no exit.
+r_renifer_lampki: Lit up like a scoreboard! One to nothing for the red nose.
+r_krolik_magik: That hat is a dream pouch! An elephant fits and there's room left.
+r_kot_choinka: A leap out of the tree and a star on his head at once! Gold for the orange guy!
+r_wydry_lapki: A team that sticks together after the whistle. My paw trembled. The left.
+r_pingwin_lodowka: In the heat I lick my arms to cool off. He just shuts the door!
+r_jajko_nogi: All legs and already running! At his age I was the size of a jelly bean.
+r_zaba_mucha: Fly one, frog zero! Chin up, froggy. Or don't, it's still sitting there.
+r_owca_suszarka: I know millions of sheep in Australia. No team has one this inflated!
+r_koala_budzik: Neighbor koala! Sleeps twenty hours a day and still has those reflexes!
+r_lew_ryk: Knockout by voice in round one! A champion's belt in the pocket-weight class!
+r_tygrys_ogorek: A standing jump onto a palm! A cucumber as coach? Noting that idea.
+r_zebra_kasa: Auntie's at the register! I bet she gives change straight from her pouch.
+r_nosorozec_wieza: Gold-medal building, butterfly defense needs work. Overtime!
+r_bobr_wykalaczka: Jaw training, one long set! I guess the toothpick is the trophy.
+r_kucyk_rog: Eating a teammate's trophy right off his forehead! Yellow card, unicorn.
+r_foka_curling: No jumping, just sliding, and still dead center! I'm signing up for ice.
+r_alpaka_aparat: She reached that camera before anyone could say “cheese”!
+
+[film]
+Shall we take a halftime break, like in a match? With squats.
+I'm sitting on my tail, so the chair's free. Put your feet up.
+Replay! I want to see that move in slow motion.
+I jumped in surprise. Two meters, if anyone's keeping score.
+My eyes watch and my legs train. That's teamwork.
+[film_zwierzeta]
+Why do they all need four legs? Two and a solid tail are plenty!
+You can spot the kangaroos: the camera can't keep up.
+[film_jedzenie]
+Only grass goes into the athlete's diet log. So far, a blank page.
+[film_gry]
+A double jump over three squares? Hand me the controller, I'll show you eight meters!
+[film_sport]
+Coach, I'm ready! I can sub in for everyone at once!
+[film_auta]
+I can do seventy an hour too. Very briefly, but without a license.
+[film_bajka]
+I heard my stories in the pouch, through the fur. Best seat in the house!
+[film_straszny]
+I jumped clear up to the ceiling. I'll come down for the credits.
+Hop away! Who runs from a monster? Amateurs!
+My heart's jumping higher than me, and that's my sport!
+[film_smieszny]
+Laughing works the abs! Two more sets, don't stop.
+Ha, ha! I fell over! My tail didn't catch me, it was laughing too!
+Substitution! Somebody laugh for me, I'm out of breath!
+[film_nauka]
+A warm-up for the brain! Then ten hops to let it settle.
+[film_podroze]
+How many hops from here? Eight meters each, so I'll pack sandwiches.
+
+[piosenka]
+I'll take “{tytul}” for the warm-up. A squat every verse!
+My tail taps the beat and my legs wait for the whistle.
+Good tune, springy! It bounces nearly as well as I do.
+[piosenka_szybka]
+Hop on one, hop on two, ceiling on three! I love this tempo!
+We're jumping! Anyone on the floor over a second does a push-up!
+Finally, somebody playing at seventy an hour!
+[piosenka_wolna]
+Post-training stretch. Ears loose, tail loose, breathe.
+It rocks like the pouch when Mom hopped very slowly.
+Even I don't jump to this one. Well, a tiny bit, on tiptoes.
+[piosenka_smutna]
+No jumping today. This song's too heavy to hop to.
+Let's find a pocket to hide in. Sad songs sound best in there.
+
+[piosenka_swieta]
+Down in Australia these songs come with a beach and thirty degrees Celsius!
+Forget the sleigh, try a kangaroo. Package under the arm and hop!
+[film_smutny]
+Toss me a tissue, I'll catch it! Oh no, I can't see through the tears.
+Heads up, team! Huddle up and hug it out.
+Sniff. I want the pouch. Mom's, there were no sad movies in there.

@@ -13,7 +13,7 @@ pub static USPOSOBIENIA: &str = include_str!("../dane/usposobienia.txt");
 pub fn sekcja(tekst: &'static str, nazwa: &str) -> Vec<&'static str> {
     let mut w_srodku = nazwa.is_empty();
     let mut wynik = vec![];
-    for l in tekst.lines().map(str::trim).filter(|l| !l.is_empty()) {
+    for l in crate::jezyk::plik(tekst).lines().map(str::trim).filter(|l| !l.is_empty()) {
         if let Some(s) = l.strip_prefix('[').and_then(|l| l.strip_suffix(']')) {
             w_srodku = s == nazwa;
         } else if w_srodku {

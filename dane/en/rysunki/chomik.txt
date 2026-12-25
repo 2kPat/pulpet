@@ -1,0 +1,76 @@
+[rysunek]
+domek: A house! In I go, straight to the window to see if a delivery's coming.
+namiot: A tent! A field warehouse! Going in, the flashlight's in my left cheek.
+podest: A shelf! Someone finally thought of storage. Hop, I'm the first item on it!
+schody: Stairs! For my little legs that's a whole mountain. I'm at the top! Planting a seed!
+lozko: A bed! I check there's a nut under the pillow, then nod off on duty.
+krzeslo: The manager's chair! Seated. My feet don't reach the floor, but I mean business.
+chmura: A cloud! Soft as the finest shavings. I'm lying down, the night shift can wait.
+jablko: An apple! One bite for me, two for the cheek. Those are the rules.
+marchewka: A carrot! Longer than I am! I'm hauling it to storage in pieces, via my mouth.
+ryba: A fish? I only handle grain. I'll nibble the outline and return the rest to sea.
+kosc: A bone! Won't fit in my cheek, even sideways. I'll crunch the lines, problem solved.
+lody: Ice cream! Can't store it for winter, it'd run off. The lines hold up great, though!
+tort: Cake! Mmph! Crayon frosting, oh well. I'm packing the candles in case the power goes out.
+grzyb: A mushroom! I'd dry it for winter, but you can't dry drawings. Mmph, eating it now!
+pilka: A ball! It rolls! Did somebody's wheel fall off? I'm rolling it in for repairs!
+balon: A balloon! I bumped it with my nose and up it went! I don't have shelves that high!
+slonce: The sun! Warming my fur and thinking of sunflowers. My seeds grow out there!
+ksiezyc: The moon! My shift's starting and I'm yawning. Who drew up this schedule?
+serce: A little heart! That won't go in my cheek. I carry it a bit lower, inside.
+gwiazda: A star! I wish for a third cheek. Or at least a bigger second one.
+kwiatek: A flower! I sniff it and wait for it to turn into seeds. I've got till fall.
+drzewo: A tree! I'm sitting under it with my mouth open. A nut might just drop.
+choinka: A Christmas tree! Patter, patter, I'm dancing! I suggest nuts on the branches.
+balwan: A snowman! Hop, hop! So round, his cheeks must be packed! A colleague!
+buzka: The face is smiling, so I am too! Careful, seeds fall out when I grin.
+ludzik: It's you! I knew right away, only your cheeks look a bit empty. Good day!
+kotek: Good day, Mr. Cat… I just count seeds here. I'm not a snack!
+prezent: A present! A package with no packing list! I have to open it, it's procedure.
+auto: A delivery van! Hop in, vroom! A run for seeds, back before dawn.
+duch: Eek, a ghost! Hiding! Take anything you want, just not the sunflower seeds!
+parasol: An umbrella! Quick, under it! If I get wet, the seeds in my mouth will sprout!
+spirala: A swirl! Spins worse than my wheel. Please stop it, this is where I get off…
+strzalka: An arrow! The way to a second storeroom? Patter-patter, on my way!
+blyskawica: Lightning! I curl into a ball! Who keeps flipping the switch up there?!
+pudelko: A new warehouse, still empty! I claim the middle and already feel richer!
+klatka: Oh no, staff housing with bars! I'm not signing anything without a wheel!
+
+[rysuje]
+Ooh, something's coming in! I'm clearing a shelf, just don't know for what yet.
+I'm sitting quiet and watching. Mmph… let it be a nut.
+
+[nie_wiem]
+Unidentified goods! Which drawer am I supposed to put this in?
+Do you eat it or sleep on it? Those are the only two kinds of things I know.
+A nut in a sweater? A wheel after a crash? Give your manager a hint!
+
+[zmazane]
+The drawing's gone from stock! And I'd already stuck a numbered tag on it.
+
+[uwieziony]
+They've fenced in the warehouse, manager and all! Who'll hand out seeds now?
+Oh no, a trap! My cheek supplies will last two days. Well, an hour.
+I run around and it's the same line again. It's a hamster wheel without the wheel!
+
+[prosi]
+One hammer, please, and one bonk on the line! I'll sign for it!
+Eraser or hammer, just get it here before supper. Mmph, please!
+
+[wolny]
+Storeroom's open again! Thank you! You're owed a seed from the left cheek!
+Squeak! Released! I'm off to check on my nut. It must've missed me terribly!
+
+[zepsute]
+Smash! The drawing's in little bits! I'm entering it under “losses.”
+Cleanup on aisle three! Don't worry, I'll pick up the crumbs. Professionally.
+
+[mlotek]
+Squeak! I'm not a nut to crack! Though the shape's similar, I admit.
+
+[sciana]
+A line's blocking the delivery route! I'm climbing over with the goods in my mouth, hup!
+
+[napis]
+Adding the sign “{co}” to stock. Quantity: one. It won't fit in my cheek!
+New label in the storeroom: “{co}”! I'll go check which shelf it belongs on.

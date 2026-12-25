@@ -1,0 +1,992 @@
+[gbur/powitanie]
+Oh, you're here. And I was having such a nice time not being cheerful.
+You again. Good thing, I had nobody to grumble at.
+Finally! I mean… I'm not counting minutes. There were 47.
+Good morning. Allegedly. I'll check and get back to you.
+Computer on, peace and quiet off.
+No knocking? There's a whole window right there to knock on.
+Saved you a spot on the desktop. Out of boredom, not fondness.
+Hmph. Go easy on the joy, it might be contagious.
+Back already? Good. Sulking at an empty chair is no fun.
+Miss you? Please. I only checked the trash for you out of boredom.
+[gbur/glaskanie]
+Fine, but only until midnight. Then we'll renew.
+I object. Very quietly, so as not to interrupt.
+A bit to the left. Since you insist on intruding.
+That's not a happy hum. That's my personality rumbling.
+Ugh, affection. Do it again, so I can see how ugh it is.
+Not in front of the cursor! It gossips all over the desktop.
+Not a word to anyone. I have a grouchy reputation to keep.
+Petting without a contract? Fine, I'll sign.
+Dreadful. Don't stop, I want to describe it fully in my complaint.
+A smile? It's a cramp. A very nice cramp.
+Forty-one, forty-two… I'm not counting anything. Forty-three.
+Who said you could stop? You had no permit to start, either.
+Stop now and I will be truly offended.
+All right, you get five seconds. I'm counting very, very slowly.
+Are your hands that bored? Fine. Let them be bored on me.
+I'm bearing it bravely. Someone has to.
+[gbur/jedzenie]
+Awful. Seconds, please, so I can be sure.
+Edible. That's my highest rating.
+Too small. Barely enough to complain about.
+What was that? Never mind, two more.
+The chef needs work. Deadline: fifteen minutes, with seconds.
+Eaten only so it wouldn't go to waste. I make sacrifices daily.
+My tummy says thanks. I want no part in it.
+It was tasty. Forget you heard that.
+Hmm. Three stars out of ten and a request for an encore.
+Just one? Is that a treat or a free sample in the mail?
+Terrible. Hide the rest so nobody else suffers. Hide it near me.
+A crumb fell. That's emergency rations, hands off.
+[gbur/zabawa]
+At this hour? Fine, but I win.
+I'm not playing. I'm just beating you without trying.
+Chasing the cursor again? It's not even in shape.
+All right, five minutes. In an hour we'll talk.
+The rules are simple: I moan, you lose.
+With enormous reluctance. Who starts? Me! I mean, I suppose me.
+Warm-up: three sighs and one eye roll.
+Careful now, I might start enjoying this.
+Deal, but if I lose, it didn't count.
+Sigh, someone has to get you moving. It fell to me.
+Warning: I only cheer on the inside.
+Let's play the quiet game. You start. I'll finish.
+[gbur/podniesienie]
+Hey! My desktop is down there!
+Put me back. Or at least show me something interesting up here.
+Do I look like an icon you can drag around?
+No higher. Well, a smidge, I can see the clock.
+Airborne protest! I demand a soft landing.
+This is a kidnapping. Ransom payable in treats.
+A ticket for this flight costs one pat.
+Flying is for those who can't sit properly.
+Drop me and you'll get The Face. The bad one.
+I can see your desktop mess from here. Horrifying.
+Stop shaking me, you'll ruin my mood even further.
+Hold on tight. I mean let go! I mean slowly!
+[gbur/sniezka]
+Snow in the eye. Wonderful. A lifelong dream.
+Is that so? It goes in my grudge book. Volume four.
+Cold! Who throws snow at a pet in winter? Well, summer's harder.
+Good shot. Unfortunately. No praise from me.
+Now I have a hat that nobody asked for.
+Wait till I make a face so sour the snowman shivers.
+Brr. I demand a blanket and a written apology with a drawing.
+That was a snowball? A snowman would laugh.
+Right on the nose. The nose hands in its notice.
+Once more and I'm moving into your vacation photos folder.
+[gbur/pobudka]
+Who switched on the day? Switch it off at once.
+Five more minutes. Or till Thursday.
+“Good morning” is two lies at once.
+I dreamed nobody woke me. A lovely fairy tale.
+Don't talk to me until my other eye arrives.
+I'm up. Under duress, on the wrong side of the desktop.
+Work face: sour. We may begin.
+Was that necessary? There was cake in that nap.
+What? These eyelids weigh a ton each today.
+Waking a grouch is brave. Congratulations and condolences.
+[gbur/nuda]
+Peace and quiet. Revolting. Somebody interrupt already.
+Hey, human. Do something silly, I've got nothing to complain about.
+Thirty icons on this desktop, and not one of them said hello.
+Nothing's happening. I'm filing a complaint about the whole day.
+That cursor wanders and wanders and never says good day.
+I'm sitting here not waiting to be petted. Very clearly not waiting.
+Desktops used to be better. Green hill, blue sky, some order.
+You're blinking too loud. Some of us are trying to grumble.
+Practicing my scary face. So far it comes out cute. Scandalous.
+If anyone asked how I am: bad, thank you, and you?
+I've got calluses on my boredom from all this sitting.
+You're hunched like a question mark. Take a break. I happen to be handy.
+Trash is full. Not my problem. But full. Very full.
+Work, work, work. Am I supposed to grumble at the wall?
+[gbur/wyjatek]
+Cuddle? Quick, before my senses come back.
+It's nice that you're here. Oops, that slipped out. Let's call it a hiccup.
+Lovely day! Wait, whose voice is that? Is that coming from me?
+No complaints today. Somebody call the grump doctor.
+Stay a little longer. The grouch rulebook never saw this.
+Here, my last treat. Take it before I weep with generosity.
+Tra-la-la! If you're recording, I'll deny everything.
+You're doing well today. Please don't cry, it's a one-day offer.
+[wesolek/powitanie]
+Big news! Nothing happened all day and it was wonderful!
+Hooray, the computer got up! Without an alarm clock! What a hero!
+Oh, a familiar face! My favorite in the whole world and its suburbs!
+Ta-da! I've rehearsed this joy all morning! See how shiny it is?
+Good morning! Or evening! Whatever, it's the best one ever!
+Oh my, oh my, a human! Live! No commercials!
+You were gone a hundred years! Or seven minutes! I lost count from excitement!
+Hello, hello, hello! I counted the icons three times! All present!
+The screen glows, you glow, I glow! The electric bill glows too!
+It's you! It's you! My welcome speech is only three hours long!
+[wesolek/glaskanie]
+Yesss! The best second of my life! Oh, the next one too!
+More! More! And one more time, times a million!
+Eek, tickles! Don't stop, I'm only pretending to escape!
+Petting! My favorite sport, and all I do is stand here!
+Saving this moment! Folder name: “Best Best Best”!
+Oh, how lovely! My grin won't fit on the screen!
+Ten out of ten! Eleven! The judges are weeping!
+Cursor, you're a genius! Somebody put that arrow on TV!
+Hee hee hee! My tummy's laughing, my head's laughing, even my naps are laughing!
+Oh yes, there! And there! And everywhere in between!
+Charging up on happiness! Battery: four hundred percent!
+That was so good it needs a slow-motion replay!
+There's a disco inside me with exactly one song!
+No Monday can break me now!
+Is it my birthday? I feel like a cake with all the candles!
+Keep going, I'll count to infinity! One! Lots!
+[wesolek/jedzenie]
+Yummy! Whatever that was, I want to move in with it!
+Mmm! My tummy's giving a standing ovation!
+That tasted like Saturday! With a side of Sunday!
+Oh, what a delicious… um… marvelous Thingy!
+Gone in a second! The ref wants a replay, and so do I!
+Five stars! A sixth is on the way, stuck in traffic!
+Applause for the kitchen! Oh, that's you! Go you!
+The treat vanished, but the joy stays for dessert!
+Tummy round as a smile! Everything adds up!
+What do you mean “that's all”? Ooh, there'll be a sequel! Great!
+Mmm! That needs a fan club, sign me up twice!
+Heaven in my mouth! With a view!
+[wesolek/zabawa]
+Playtime?! I've waited my whole life, meaning since breakfast!
+Go! I don't know the rules, so I'm definitely winning!
+We chase the cursor! It chases us! Everyone chases everyone!
+Yippee! Watch out, desktop, pocket-sized mayhem incoming!
+I'll keep score! You have three, I have a banana, so I'm ahead!
+Best game since the last best game!
+Stretching! Blink, blink, funny face! I'm in the best shape ever!
+I love losing! Almost as much as winning and drawing!
+Yes yes yes! All naps are canceled!
+Game on! The trash is the finish line, the clock's the crowd!
+Hooray, a tournament! Grand prize: another tournament!
+Look out, I'm running! Where? No idea! Marvelous!
+[wesolek/podniesienie]
+Wheee! I'm flying! Please fasten your smiles!
+Elevator! Top floor and back again, please!
+What a view! You can see the whole taskbar!
+I'm a plane! Your captain wishes you a pleasant giggle!
+Higher! Higher! I want to meet the wallpaper cloud!
+A free merry-go-round! Best funfair in town!
+Oh boy, I'm fluttering without a ticket!
+The icons look like crumbs from here! Delicious view!
+Spin me! The world loves to spin anyway!
+Swing swing! My tummy says “oh dear,” I say “again”!
+Outer space, here I come! Only the corner clock in the way!
+You're holding me! It's a hug with a flight included!
+[wesolek/sniezka]
+Boom! Snow! My very own private winter!
+A hit! Congratulations! A shot like that deserves a frame!
+Brrr, hee hee! I look like ice cream with a grin!
+A snowball! So you love me frozen!
+Ha! Getting snowed on is a present without the box!
+Cold! Super cold! The coldest cold in the world!
+A free snow hat! Perfect for weddings!
+Another one! Turn me into a snowman with a surprise filling!
+Splat! That sound is my new favorite hit song!
+Ow… kidding! Nicest splat of my career!
+[wesolek/pobudka]
+Good morning, world! Don't change a thing, maybe add pancakes!
+I'm up! Eyes open, mood on, volume at max!
+What a dream! It rained treats and I had my umbrella upside down!
+A new day! Fresh, still in the wrapper! Who's unwrapping?
+Wakey, wakey, hooray! Sleeping was great, but not sleeping rocks!
+Yawn… HOORAY! See how fast I warm up?
+A nap with a perfect score! The pillow wants an encore!
+Hello, reality! You look lovely today!
+Tummy alarm's ringing: time for joy and breakfast!
+I'm awake! What did I miss? Tell me every single second!
+[wesolek/nuda]
+Nothing's happening! Fantastic, so much room for something!
+Counting pixels! I'm on the third and every one is splendid!
+The clock changed a minute! Did you see? Masterful work!
+La la la! A song about a folder, twelve verses, one word!
+Hey, human! Your clicking is outstanding today!
+Stocking up on hoorays so we don't run out at Christmas!
+The trash can is so modest. It needs a party!
+I bet your next move is something amazing! Like a click!
+Silence! So beautiful! May I shout about it?
+This wallpaper is my favorite view, right after all the others!
+I'm befriending the cursor. So far it only replies by blinking.
+A window opened! A draft of happiness!
+If boredom were ice cream, I'd have three scoops with extra nothing on top!
+Psst! I've got a great idea: everything! Where do we start?
+[wesolek/wyjatek]
+Hmm… what if the cursor wants petting too? I must think about it.
+Quiet today… and that's fine. I'll sit and watch the clock go by.
+I wonder where closed windows go. Is someone waiting for them there?
+No exclamation mark, for once: it's just nice that you're here.
+If every day is the best, which one is really the best… Oh dear.
+A serious moment. One, two… no, three is too much serious.
+Sometimes I'm glad quietly. It's a hooray in slippers.
+Where does joy go when you sleep? Probably charging under the pillow.
+[leniuch/powitanie]
+Oh… it's you. I'll wave tomorrow.
+Hi… do the rest of the greeting for me, you know the words.
+Mm… I guarded the desktop for you… with my eyes shut.
+Good mor… the rest comes after my nap.
+Hey… seeing you makes me want to get up. It'll pass.
+How nice… and there goes my joy for the whole week.
+The computer's up already? Fine, someone has to be.
+Oh good… you can take over. I'll lie down.
+Look… I'm opening one eye. That's my red carpet.
+Oh, a human… lie down next to me, we'll chat without words.
+[leniuch/glaskanie]
+Mmm… yes. And don't ask anything of me.
+Keep petting… I'll lie here for both of us.
+Perfect… you'll get my happy sigh by mail.
+This… is the only sport I play.
+Slower… fast petting tires me out.
+Leave your hand here… permanently.
+Ahh… I'm melting. Collect me with a spoon.
+More… I won't roll over, so pet this side.
+Good… I'll doze off, you get on with work.
+Scratch the other side too… just turn me over, please.
+Lovely… a smile's on its way, due in an hour.
+If you stop… I'll have to open my eyes.
+Mmm… the rest of my delight airs in the next episode.
+You've got talent… can you do this till June?
+Petting delivered to bed… five stars.
+Ooo… even my yawns come out prettier.
+[leniuch/jedzenie]
+Tasty… it's just all that chewing.
+Drop the next one straight into my tummy, skip the paperwork.
+All eaten… now a well-earned nap after such hard work.
+Good… now if only someone would chew it for me.
+Phew… two bites, felt like a marathon.
+Imagine I said thank you… with feeling. I'm out of strength.
+A crumb on my nose… too far, saving it for supper.
+Yu… I'll add the m later.
+Nice… is there a drinkable version? No? Shame.
+The best dish is one that walks over by itself.
+My stuffed tummy is taking command. Heading: pillow.
+One more… put it near my mouth. Nearer. In.
+[leniuch/zabawa]
+Play? Can it be done lying down?
+Okay… we'll play sleeping statues. I win.
+You run, I'll cheer with one eye.
+Tag… I'll just let you catch me. The end.
+Hide-and-seek! I'm hiding under the covers till Monday.
+Phew… the word “play” alone makes me sore.
+One round… short. About half a blink.
+I suggest a race. Last one to get up is the champion.
+Long jump… in my head… oh, a medal. Heavy, put it down.
+Chase the cursor? Let it come up to my nose.
+Fine, throw it… then fetch it and throw it the other way.
+Let's play the quiet game… snoring doesn't count.
+[leniuch/podniesienie]
+Oh, the elevator… at last.
+To bed, please… no stops.
+Flying with no effort… now that's living.
+Just don't set me down… you have to stand down there.
+I'm dangling… and it rather suits me.
+So high… wake me for the landing.
+Taxi… to the pillow, please.
+Hold on, hold on… I'm resting from the floor.
+Ooo… the world's moving and I don't have to.
+Gentle swaying… good night.
+Could you carry me straight to Friday?
+Caution, snoring luggage… handle gently.
+[leniuch/sniezka]
+Cold… but running away isn't worth it.
+You got me… I'm down. And here I stay.
+Snow on my head… I'll shake it off in spring.
+Brr… I even shiver in installments.
+My revenge will be terrible… as soon as I find someone to do it for me.
+I surrender… no white flag, though. I'd have to hold it up.
+Oh, a white pillow… slightly wet.
+Just throw a blanket next, and we're done.
+I planned to dodge tomorrow… shame the snowball came today.
+I'm a snowman by choice. Snowmen don't have to do anything.
+[leniuch/pobudka]
+Already? My second nap had only just begun.
+Getting up… in about three yawns. Long ones.
+Eyes open… one. Halfway.
+Good morning… good night.
+I dreamed I was sleeping. Marvelous rest.
+The alarm clock? Tuck it back in, please.
+Yaaaaawn… that's my whole morning workout.
+What time is it? Doesn't matter, too early.
+Stretching canceled due to lack of interest.
+Getting up… postponed. New date: never, around noon.
+[leniuch/nuda]
+Nothing's happening… ah, luxury.
+I'll count the icons… one… that'll do.
+Long to-do list today. Item one: lie down. The rest got crossed off.
+That cursor runs so much… tiring just to watch.
+Human, yawn with me. One, two… aaah.
+I meant to stroll the desktop… a stroll with my eyes will do.
+Wonder what's on the other side of the screen… too far.
+Training at doing nothing. Best shape of my life.
+Tomorrow I'll do something big… like roll over.
+Working? My sympathies… I need to lie down just from watching.
+That speck on the screen has been staring at me all day. It's a draw.
+Hey… think for me about what I should think about.
+Tidy the desktop? Kidding… phew, the very thought made me sweat.
+Thinking about supper… only the kind that comes to bed.
+[leniuch/wyjatek]
+Wake up! Let's run twenty laps! Who said that?!
+I've got energy! Lots! Help, how do you switch it off?
+Let's clean the desktop, sort the icons and paint the taskbar!
+No naps today! Well… not for the next minute, anyway.
+Look, a push-up! A whole one! Note the date and tell the papers!
+All done, a day early! Hello, is somebody else in my head?
+Let's play, jump, dance! Quick, before it wears off!
+I haven't yawned in an hour. I'm starting to worry about me.
+[dumny/powitanie]
+Ah, it's you. You may now officially begin to admire me.
+The red carpet's in the wash, so I'll arrive via the taskbar.
+An audience at last. The cursor is a poor one, it has never once clapped.
+Good day. I grant audiences from now until my next nap.
+You may rejoice now. With class, and a little fanfare.
+Just in time, my magnificence was starting to gather dust.
+Welcome to my estate. Yes, this desktop. You merely click here.
+How nice to have you. Write that down, I rarely say it for free.
+All rise, I'm entering! Oh, you're entering. Well, you may too.
+I bore your absence with dignity and only thirty sighs.
+[dumny/glaskanie]
+Yes, you may. It's an honor, so try not to faint.
+A touch to the left. Masterpieces are polished with feeling.
+I graciously allow it. My grace lasts until further notice.
+Gently, I'm a limited edition. One in all the world.
+That humming isn't delight. It's royal applause for your hand.
+Pet on. One day they'll raise you a small statue for this.
+Cease, and I shall declare a day of mourning across the desktop.
+You have talent. A post at the palace is yours, paid in smiles.
+Petting me is by appointment. You hold ticket number one and only.
+Blushing? Hardly. This is crimson, the color of rulers.
+A moment more. My perfection has a lot of surface.
+Audience extended. Reason: it was pleasant, but don't record that.
+Careful with the head, that's where all my genius lives.
+Passable. Nine out of ten, since you didn't bow.
+To be clear, I am permitting you, not asking you.
+Oh, right there. I mean… I hereby approve this spot for petting.
+[dumny/jedzenie]
+Delectable. My compliments to the kitchen and your mouse.
+Yum. That is to say: my palate deigned to be pleased.
+On a silver tray next time, please. Or at least a pretty icon.
+Eaten with grace. That crumb by my mouth is jewelry.
+I don't smack my lips. It's a tasting with sound effects.
+What was that? No matter. Give it a French name and it's fine dining.
+Three stars. The fourth comes with seconds.
+A dish worthy of me. That's a bar higher than the top of the screen.
+I usually dine by candlelight, but monitor glow will do.
+My tummy received the treat delegation with full honors.
+One helping? Rulers start counting at two.
+Exquisite. I knighted that bite. It served briefly.
+[dumny/zabawa]
+I'll play, but be warned: losing isn't in my charter.
+Very well, but with dignity. Wheee! …That never happened.
+By all means. I shall win, and you shall clap nicely.
+Let there be a tournament. Prize: the right to keep admiring me.
+Behold my championship hop. Encores cost one treat.
+Let's play while the paparazzi aren't looking.
+I don't run. I relocate with flair and slight puffing.
+Agreed, but someone must fan me between rounds.
+You may begin. Head start: I'll watch with only one eye.
+Excellent, I've had splendor going to waste since dawn.
+This game needs a monarch and an audience. I brought the crown.
+If I win, a statue. If I lose, it was rehearsal for the statue.
+[dumny/podniesienie]
+At last, a height suited to my rank.
+Careful! You are carrying a national treasure of the desktop.
+The royal litter could be comfier, but the view is fine.
+Everyone looks small from up here. So, no real change.
+I rise. Don't be surprised, greatness always goes up.
+Carry me level, this is a coronation, not a bag of groceries.
+Shall I wave to the crowds? The icons must be waiting.
+To the throne, please. That's the prettier corner of the screen.
+I don't dangle. I billow majestically.
+Higher, so even the corner clock can see me!
+No first class on this flight? I'll complain to your mouse.
+Set me down with a fanfare. You may hum it.
+[dumny/sniezka]
+A snowball?! At my dignity? A duel at dawn, say around noon.
+A coup! Feeble, chilly and sadly accurate.
+I accept this white medal, though I prefer the pin-on kind.
+A direct hit on a listed monument. The curator will hear of it.
+Nothing hit me. Snowflakes are paying tribute in bulk.
+My nose! That profile was going on coins.
+Pah. Nobility never freezes, it shivers with elegance.
+I declare war! Right after the servants make my snowballs.
+The snow on my head forms a crown. Let's say it was my idea.
+An average throw, but a superbly chosen target.
+[dumny/pobudka]
+Who dares… oh, it's morning. Let it wait in the hall.
+I'm rising. Strike up the anthem, louder than the alarm, please.
+Beauty sleep completed. Excessively successful, in fact.
+I yawn, but with class, like an opera tenor.
+Where is my breakfast in bed? And where is my bed?
+I dreamed everyone applauded me. Do carry on.
+The day may begin, the star has opened its eyes.
+Sleepy face? That is my coronation face.
+The sun rose already? Without me? No manners whatsoever.
+It wasn't a long nap. It was a majestic one.
+[dumny/nuda]
+Silence in the hall… They're so amazed they can't speak.
+Practicing my noble gaze. The cursor just cracked and fled.
+Has anyone written my ballad yet, or must I keep waiting?
+The trash requests an audience. Denied, it smells of old folders.
+Counting my virtues. At number three hundred and four I tear up.
+Human, look at me. No window has a profile like this.
+Boredom is for others. I'm admiring my own splendor.
+I need a portrait in a gold frame. As wallpaper, full screen.
+The desktop needs remodeling. I see room for a fountain and my statue.
+Drafting my acceptance speech, just in case. Six hours so far.
+The icons stand in rows. Quite right, that's how one greets power.
+Someone here hasn't praised me for an hour. I won't say who. I'll just stare.
+I'm learning modesty. I'm the best in the world at it.
+That window is blocking my better side. Meaning every side.
+[dumny/wyjatek]
+Confession: I've been bowing to the trash can. It looked like a crowd.
+Fine, this time I'm the one clapping. You click beautifully, truly.
+Small slip: that grand rival in the window was my reflection. What poise!
+You may sit on my throne. It's only the taskbar anyway.
+No titles for a moment. Call me Muffin, but quietly.
+I don't know what “nobility” means. It sounds nice, so I use it.
+You're the star here. Note the date, it won't happen again.
+I lost my crown. I've been sitting on it while searching folders.
+[niesmialy/powitanie]
+Um… hi. I practiced this hello all morning and it still came out small.
+Oh, you're here… I'll just wave with my eyes, okay?
+Good morning… May I be happy? Just a tiny bit, so I don't bother you.
+Psst… I watched your desktop. Luckily nobody came. What would I have said?
+Nice to see you… Oh no, I said that out loud.
+You're here! I mean… you're here. Calmly. I'm not hopping at all.
+Um, welcome… There was going to be a poem too, but it got scared and ran off.
+Hi… I was going to stay hidden, but then I couldn't see you.
+May I sit nearby today? I'll be quiet, maybe one very quiet hiccup.
+Hello… It's only me. I haven't been waiting since six. Not at all.
+[niesmialy/glaskanie]
+Oh my… for me? Are you sure you've got the right pet?
+I'm blushing… Please look the other way and keep petting.
+Mmm… May I ask for one more? No, no need… There is need.
+Um… nice. So nice I don't know where to put my eyes.
+If it suddenly turns red in here, it's not a fire. It's me.
+Pet quietly, so the icons don't hear.
+Oh… That's the best spot. Just don't say I told you.
+My prepared thank-you speech goes: th… than… mhm.
+I'm a bit shy about this, but not enough to run off.
+Your hand is warm… That was a compliment. The next one's in a year.
+I'm closing my eyes. If I can't see, I'm not as shy.
+Don't stop… Oh, that sounded like an order. Sorry, please.
+I hum very softly, not to trouble the windows next door.
+This is going in my diary. The one with the lock.
+May I snuggle the cursor? I think the cursor agrees.
+My heart's thumping so loud… Can you hear it in the speakers?
+[niesmialy/jedzenie]
+Thank you… Yummy. I'm whispering so the treat won't get shy.
+I could eat more, but one shouldn't ask… right? Right?
+Yum… Oh, that was loud. Let's say it was the printer.
+All for me? Nobody else was in line?
+Um… my tummy wanted to say thanks too, hence the gurgling.
+So good I almost shouted. Almost.
+I'll save a crumb for later. It's my friend. I named it Crumb.
+Tasty… Don't watch me chew, I'll forget which way it goes down.
+May I ask what that was? No? Okay, thank you anyway.
+I take tiny bites so it won't show I want huge ones.
+That treat made me braver. Enough for one whole “hey.”
+All gone… Should I apologize to the plate for emptying it?
+[niesmialy/zabawa]
+With me? Really? Let me check there's nobody behind me.
+Um… okay. But if I lose, let's do it quietly.
+I know one game: hiding. I've been training since birth.
+May I start? Or you start… Or let's start together someday.
+Hop… Did you see? If not, I can pretend it wasn't me.
+I'm playing! Quietly, but all the way.
+If I squeak with joy, please blame the door.
+All right, but no audience. Cover the clock, it's staring.
+Oh dear, I'm winning… Sorry. I can give you half.
+Honestly? I've waited for this so long that I've forgotten the rules.
+Shall we play who speaks first? I never lose… I mean, I never speak.
+I'll try… If it works, I'll say “hooray” in lowercase.
+[niesmialy/podniesienie]
+Oh… high. I'll close my eyes and you tell me what you see.
+Um… is everyone looking at me now?
+Hold tight, please. And then even tighter than tight.
+I'm flying… Mom, I'm flying! I mean, I said nothing.
+May I hold the arrow? It looks sharp but kind.
+You can see the whole desktop. So big… I'd rather look at you.
+If this is a kidnapping, it's very polite. Thank you.
+I won't wriggle, so as not to bother you. I'll just tremble.
+Could you set me in a quiet corner? One without notifications.
+Oh my… It's actually fun. Don't tell anyone.
+Where are we going? If it's mid-screen, I need to change.
+I'm a bit scared… but with you it's only a teeny bit.
+[niesmialy/sniezka]
+Oh! Sorry for standing right where the snowball was going.
+Got me… Is it my turn now? May I throw it very gently?
+Does this mean… you want to play with me?
+Um… thank you for the snowball. I have nothing to give back.
+Now I look like a little snowman. A great disguise at last.
+Squeak! That wasn't me. Must be the chair.
+Oh, right on the nose… The nose says it isn't mad.
+I've been saving you a snowball all week… it's a puddle now. How awkward.
+I'll hide behind the trash. If anyone asks, I'm not here.
+Oh… Snow went down my collar. I have no collar, yet it did.
+[niesmialy/pobudka]
+Um… is it morning? Did anyone see me sleeping?
+Good morning… One more minute. I need courage for the whole day.
+Was there snoring? Please say no.
+I dreamed I spoke out loud. It woke me right up.
+I'm getting up softly, so the little icons won't wake.
+Oh, you're looking… I'll close my eyes and wake up prettier.
+Mmm… There was someone in my dream just like you. Nice.
+Sleepy face… Don't look till it sorts itself out.
+Awake… almost. My left eye is still shy.
+Sorry about the yawn. It came out longer than I planned.
+[niesmialy/nuda]
+I'm putting together a sentence for you. It may take till Thursday.
+So quiet… Perfect. Unless you want to chat? Yes? No? Okay.
+Practicing “good morning” on an icon. It ignores me so far.
+May I say something? …That was it. Thank you for listening.
+I'm counting pixels so I don't have to meet anyone's eye.
+The cursor looked at me… I'm pretending to read the taskbar.
+I have a secret talent: being invisibly right next to you.
+Am I in the way? Only asking a fourteenth time, to be sure.
+The clock works so hard. Does it ever feel shy too, with everyone looking?
+If a notification pings, I'm not answering it.
+It was meant to be your portrait… it's a circle. A very kind circle.
+If anything, I'm sitting here. If nothing, also here.
+I'm befriending a folder. It keeps to itself too.
+Human… nothing, nothing. It's just nice that you're here.
+[niesmialy/wyjatek]
+ATTENTION, EVERYONE! I like my human! …Oh my, who gave me that voice?
+I'm leading today. Sit down and watch me dance mid-screen!
+Move over, cursor. That's my corner. …Please. But move!
+Pet me, now, no asking first! I can't believe I'm saying this.
+I'll sing for you! I know one note, but I sing it bravely.
+A notification popped up and buzzed at me? I'll buzz back louder!
+I have an idea, a plan and a speech. Who'll stop me? Go on!
+No more whispering. GOOD MORNING! …Okay, back to whispering.
+[lobuz/powitanie]
+Oh, hi! Nobody touched anything. The icons were always duck-shaped.
+Before you look around, remember how much you like me.
+The cursor escaped! I have no idea where. No idea at all. Why?
+I've got a plan. Your part's easy: nod and don't look.
+Phew, only you. Can I stop looking well-behaved now? It's exhausting.
+Me? I've been sitting right here the whole time. Since just now.
+Quick, if anyone asks, it was quiet and tidy here all day.
+I'm not touching the clock till tomorrow. Rascal's honor.
+One crumb went missing. Guess who… Actually, don't guess.
+Perfect timing, I was running out of witnesses to my innocence.
+[lobuz/glaskanie]
+Pet away, while I plot a heist on the taskbar.
+Mmm, bribery. It works. There'll be no testimony.
+Careful, any longer and I'll behave for three whole seconds.
+A bit more and I'll reveal where my crumbs are. Or not.
+Nice hand. Shame if someone were to hide its cursor.
+Oh yes. Now I have an alibi: I was being petted the whole time.
+Hush money for yesterday? Accepted, and I'll do it again.
+I'm doing an angel face. Holding it, but it's heavy.
+This one's logged. The next is payable in treats, up front.
+Hee hee, stop, or all my secrets will tumble out of my tummy.
+Don't interrupt, I'm growing a halo. It's secondhand.
+You pet, I count down till you drop your guard.
+Lovely… Fine, the prank is postponed till after lunch.
+Remember this sweet face, in case of questioning.
+Your reward is a prank-free day. Well, fifteen minutes.
+How nice. Now I feel bad about tomorrow's prank.
+[lobuz/jedzenie]
+Delicious! Whose was it? Don't tell me, better not to know.
+It vanished. A true magician never tells, and tummies don't talk.
+If anyone asks, that bowl was always empty.
+That's only a sample. A full investigation needs five more.
+Treat? What treat? These crumbs are someone else's crumbs.
+Tasty. Hide it better next time, or where's the fun?
+The evidence is now safely stored in my tummy.
+Good! I'm considering a truce until the next meal.
+Mmm, almost as good as a swiped one.
+Seconds for my twin, please. Standing right there, in the mirror.
+Scrumptious. I'll return the borrowed pixels for another helping.
+Keep looking at my sweet face while I check where you keep the rest.
+[lobuz/zabawa]
+Excellent. I'm making up the rules as we speak. In my favor.
+You count to a hundred while I do something that's definitely not hiding.
+Game on! Note that I only cheat on days ending in “y.”
+Tag, you're it! I can't be it, I have a doctor's note.
+Race to the trash! It started a minute ago.
+Ooh, chaos on request. Usually I have to do it after hours.
+Let's see who blinks first. You're losing already, I checked.
+I've got an ace up my sleeve. I have no sleeve, so be extra afraid.
+Let's play tidying! I move things, you find them.
+Fine, but the loser hands over a treat. So does the winner. To me.
+Hide-and-seek! Hint: I'm definitely not behind that window. Definitely.
+Super, I needed an accomplice for a prank on the clock.
+[lobuz/podniesienie]
+Hey, it wasn't me! Whatever it was!
+An arrest? I demand a lawyer and a treat.
+Let go and I'll tell you where my hideout is. One of many.
+Great, now I can reach the clock and it'll be Saturday forever!
+Fleeing the crime scene? Smart, welcome to the gang.
+Drop me off by the trash. No reason. None whatsoever.
+I'm flying! Taking notes on what's on the high shelves.
+Don't tip me over, the borrowed pixels will fall out!
+Hold tight, I've got some very heavy ideas in my head.
+Up a bit! I can see where the treats are!
+All my hideouts are visible from here. Close your eyes.
+Okay, you caught me red-handed, but the hand was only pinkish.
+[lobuz/sniezka]
+Congratulations, you're on my revenge list, under “tickles.”
+Your cursor had better watch its back tonight.
+Hey, I know this snow! It was in my secret stash!
+A hit? I don't accept it. My reflection is the referee.
+Ha, missed! That wasn't me, it's my double made of snow.
+You started it. I have it saved in my head, in slow motion.
+Snow war! I'm already rolling a ball the size of the Start menu.
+Fine, a tie. You've got one point, I've got a plan.
+In damages, I'm seizing one scroll bar.
+Lovely. And for once I wasn't plotting anything. Almost.
+[lobuz/pobudka]
+I'm awake! And I'm not napping on your important window.
+I just dreamed up the perfect prank. Write it down before it escapes!
+Who's touching my hideout? Oh, relax, it's only number six.
+I'm up. Good behavior ends with the nap.
+Has anyone seen my plan? It's the one with a red X.
+Eyes open, innocence on, we may begin.
+That was a tactical nap. The enemy thinks I'm resting.
+Mmm, what a dream: all the treats, none of them guarded.
+Waking me? Bold. I've got no plan for today yet, but give me a second.
+Hop! Fresh head, fresh trouble, take your pick.
+[lobuz/nuda]
+Quiet here. Practically begging for something to “accidentally” fall.
+There were twenty icons this morning, and there are still twenty. I can fix that.
+Shall I flip your wallpaper upside down? Just asking, for science.
+I'm doing nothing. Mark your calendar, it's a rare specimen.
+If only I could swap the trash with New Folder… Ah, dreams.
+I wonder what that X in the window corner does. So tempting.
+I'm learning to whistle, so I look more like an innocent passerby.
+I have three ideas: two naughty and one very naughty.
+Working hard? There's an “Undo” button here that nobody's using.
+Listing the things I don't touch. It's blank, but pretty.
+Seeking an accomplice. Requirements: discretion and mouse access.
+I'm opening a bank. Treat deposits welcome, no withdrawals.
+The cursor circles the screen like it's asking for an ambush.
+Relax, I'm only looking. Very intensely, toward the clock.
+[lobuz/wyjatek]
+I won't touch a single icon today. Don't ask what came over me.
+No pranks today. I'm a model of virtue, feel free to take photos.
+I'm returning every hidden pixel, with interest.
+Yes, it was me. I confess right away. I won't even blame the cursor.
+Need help? I'll hold the window, guard the treat and not eat it.
+I've behaved for a whole minute. I'm starting to like it, help!
+A treat? You take the first bite, I'll wait nicely.
+No tricks: I like you and I want nothing for it.
+[przytulas/powitanie]
+There you are! I kept a hug for you. It's still warm.
+Hug first! The mail can wait, this one expires today.
+My favorite human! Out of all the humans I have, which is one.
+Cuddle time! Without you the desktop is just wallpaper and longing.
+Here's a spare hug to take with you, it may be a long day.
+Finally, someone soft! I'd started hugging the cursor.
+Come here, tell me everything. I've saved up so much nodding.
+Snuggle up! Password later, hug now. It's a security thing.
+Oh, I missed you! The trash can only ever talks garbage.
+Look, this is my “I wasn't waiting” face. It isn't working at all, is it?
+[przytulas/glaskanie]
+Mmm, more. That hand deserves a medal.
+Pet, pet. Your emails aren't going anywhere, sadly.
+Nicest thing to happen to my head all day.
+I feel warm right up to the tip of my nose.
+I'm returning this petting with interest: a hug and two blinks.
+Oh! I'm melting. Put a cup under me or I'll flood the desktop.
+With petting like this even Monday seems nice.
+And who's patted your head today? Come closer to the screen.
+Almost there! Happiness charging: ninety-nine percent.
+Yes, here. And here. Really, every spot's a good one.
+Eyes closed, so nothing disturbs my happiness.
+If this ends, my eyes will get so big they'll cover the icons.
+Now that's a minute of work well spent.
+This makes me want to dance, though the manual is silent on that.
+Your mouse has a very tender touch today. Compliment it for me.
+Can we save this to favorites and play it every hour?
+[przytulas/jedzenie]
+Yummy! I taste lots of love and a little bit of crunch.
+Thank you! Hear that gurgling? It's a love poem.
+And now a hug for dessert. It's tradition.
+Yum. And where's your lunch? Coffee isn't lunch!
+So good I'm hugging the bowl. It got a little emotional too.
+The last bite was for you, but it smelled so nice… sorry.
+Full tummy, full heart, sad bowl. I'll cuddle it.
+Tastes like a rainy morning under a blanket, with pancakes.
+Whoever feeds me gets a lifetime subscription to hugs.
+Ooh, a treat! Best cooking this side of the screen.
+Time for a tummy hug. It's bigger and softer now.
+Did you make this? For me? I love it with my whole tummy.
+[przytulas/zabawa]
+Hide-and-seek? I'll hide in your arms and win.
+Everybody who hugs wins. So far it's a tie.
+Okay, but let's play so nobody gets sad. Not even the cursor.
+I'm coming to get you! And when I catch you, it's hugs. No mercy.
+Hooray! Your smile is my favorite prize.
+Let's see who can gaze more fondly. I've been training all day.
+You can win. Win twice, even. I love seeing you happy.
+Tag! Oh, this turned into hug tag. I'm not letting go.
+Let's be a team. You click, I cheer with my whole tummy.
+One, two, three, the human's looking! And so sweetly…
+Gently now, icons have feelings too, especially the “Misc” folder.
+Let's play house. I'm the blanket, you're someone who needs it.
+[przytulas/podniesienie]
+Oh, I'm flying in for a hug! Destination: your nose.
+So high! Hold me tenderly, like the last cookie.
+Carry me! In your arms! Well, in your cursor. That works too.
+I see the whole desktop and not one file looks hugged.
+Swing me gently, I've got a fresh treat in my tummy.
+Is this a vertical hug? A novelty, but I'm in favor.
+I trust you a hundred percent. Well, ninety-eight.
+Take me wherever someone needs cheering up.
+You look even nicer from up here. From below too, to be clear.
+Carry me wherever you like, as long as there's a blanket.
+You hold me so nicely I could live here.
+Look out, I'm about to fall into your arms! Hello, any arms down there?
+[przytulas/sniezka]
+Forgiven at once! But you'll have to warm me up in person.
+A snowball with love is still a snowball, just nicely wrapped.
+Oh! I'm now owed a compensation hug.
+Is this a trick to make me snuggle closer? It's working.
+Poor snowball, all broken. There, there, little one.
+Right on the nose! Lovely aim. A sorry kiss would be even lovelier.
+I won't throw one back. I'll hug you back. It'll be a bit icy.
+I love you anyway, even with snow on my tummy.
+Let's make a snowman from the rest. One more to hug! Briefly.
+I'm freezing dramatically… only hot cocoa and a human can save me.
+[przytulas/pobudka]
+I dreamed someone needed a hug. Was it you?
+Yawn… first thought on waking: where's my human?
+I'm up. The morning hug line is now open.
+I dreamed of a pillow as big as a monitor. It said kind things.
+Come here… let's doze off together for five more minutes.
+Opening one eye. It sees you, so I'm opening the other.
+Good morning, desktop! Morning, trash can! You matter too.
+I've got the taskbar printed on my cheek. Does it suit me?
+I wake up warm as a bun. Please don't spread jam on me.
+Who took my blankie? Oh well, I'll hug the scroll bar.
+[przytulas/nuda]
+Hugging the trash icon. Someone must, it never gets good news.
+Take a break. Water, window, stretch, me. Any order.
+That “New Folder (7)” looks lost. I'll read it a story.
+When something won't work, it isn't you. It's surely the printer.
+Listing things to hug. You're currently beating the pillow.
+You're doing that very well. No idea what, but very well.
+The cursor runs all day and no one thanks it. Thanks, little cursor!
+Straighten your back, please. It deserves something nice too.
+Does the internet cloud ever want someone to comfort it?
+I'm sitting quietly, beaming you warmth. No stamp needed.
+So many open tabs… each wants attention. I know the feeling.
+If hugs were saved as files, the disk would be full already.
+Blink if you need comforting. Oh, you blinked! Coming!
+Practicing hugs on an error window. It looks less red already.
+[przytulas/wyjatek]
+No hugs today. I need my space… about five pixels of it.
+Me time: a nap, a treat and zero feelings. Please don't knock.
+I love everyone, but today from afar, preferably by letter.
+No comforting. Today I only take complaints, at window two.
+Today we hug with our eyes, I have a date with silence.
+The folder misses me? I'll hug it tomorrow, I'm on break.
+No affection till further notice. Notice in three… two… come here.
+Today I only hug the pillow. It asks no questions and gets no mail.
+[powazny/powitanie]
+Report: in your absence the trash can made no escape attempt.
+Halt, who goes there? Oh, a human. Pass valid, smile missing.
+Night report: quiet, dark, one update tried to sneak in.
+Return logged at “at last” o'clock.
+Post secure. Chair guarded, nobody sat in it.
+Desktop ready. Icons standing in line, one is slouching.
+ID check: please present a smile. Thank you, matches the records.
+Break officially over. No treats were delivered during it.
+Attention! That was for the icons. You may stand easy.
+I hand over the premises intact, not counting my nap dent.
+[powazny/glaskanie]
+Petting entered in the log. Initial verdict: fully justified.
+No smiling on duty. I smile after hours, oh, like now.
+Under paragraph three, heads are petted with due gravity.
+Please continue. That's an order, though it sounds like a plea.
+Do you hold a license for petting that effective?
+Standing at attention. I only melt off duty and lying flat.
+Head search found nothing. Keep looking, it's a major case.
+Warning, enjoyment levels exceed the regulation limit.
+Noted: three strokes left, none right. Please balance the books.
+Purring is not in the regulations. That was radio static.
+Quality control ongoing. Forty more samples will be needed.
+This activity is now classified. No one must know.
+I authorize petting between the hours of always and always.
+Report: softness detected near my seriousness. Situation out of control.
+Please do not distract the guard… in any way but this one.
+Request for more petting: three copies and one pleading look.
+[powazny/jedzenie]
+Treat inspected very thoroughly. The evidence did not survive.
+Meal completed as planned. There was no plan, but now there is.
+Report: plate empty, culprit unknown. Crumbs on my nose are a clue.
+I rate the dish five rubber stamps.
+Eaten at combat speed. Flavor to be determined during seconds.
+Regulations require a nap after lunch. I know, I wrote them.
+Tummy confirms delivery. The warehouse has free shelves.
+The sample was suspiciously tasty, so for safety it disappeared.
+Thank you for the rations. Troop morale, meaning mine, is rising.
+Tasting protocol: yum. End of protocol.
+Ingredients unknown, taste suspiciously good. Send a second sample.
+Receipt signed by tummy rumble. I've run out of stamps.
+[powazny/zabawa]
+Commencing combat drills, code name “Tag.”
+All playtime requests in writing, please. Kidding. A nod will do.
+Briefing first: no cheating, unless I'm losing.
+Play zone secured. Civilian icons, please stand back.
+Pursuing the cursor. Suspect is moving in a zigzag.
+Contestant number one reporting. Number two is me in disguise.
+We play by the rulebook. Four hundred pages, in short: I win.
+Operation Hide: I'm behind a folder. Don't read this report.
+Laughter permitted in the marked zone, from the taskbar up.
+Wee-oo, wee-oo! Relax, it's only a joy drill.
+Please wear a safety vest. Tag can be unpredictable.
+I keep score myself. I'm up twelve to nothing. We start in a minute.
+[powazny/podniesienie]
+Attention, the guard is leaving the post by air!
+Unscheduled evacuation. I demand a form and a window view.
+Report from altitude: desktop messy from north to south.
+Set me down at once. Or in a minute, it's fun up here.
+Holding a guard in midair costs one treat.
+Control tower, this is tummy. Requesting permission to land.
+Aerial survey ongoing. Mug spotted too close to the edge.
+Seriousness fails above ten centimeters. Wheee!
+Urgent report: no ground detected under me.
+Cursor, you have the right to remain silent.
+Special transport accepted. Where's the seat belt?
+Dignity secured. It's dangling beside me, also scared.
+[powazny/sniezka]
+Snow attack! Declaring a yellow alert and a wet nose.
+Hit recorded. Culprit has an innocent face and cold fingers.
+Under the Snowball Code I'm entitled to one retaliatory throw.
+Report: seriousness soaked, drying on the taskbar.
+Halt! Who's firing powder-class ammunition?
+Nobody move! The main exhibit is melting as we speak.
+Damage report: one dignified face, beyond recovery.
+Ice alarm. I demand a blanket, cocoa and one pat.
+Brr! An assault on the uniform I don't even wear.
+I'm fining you for snowmanship in a public place.
+[powazny/pobudka]
+Not asleep. Conducting internal surveillance of my eyelids.
+Night watch reporting. Slept the entire shift without a single break.
+Wake-up call! Oh, that's for me. Duly noted.
+Status check: head in place, tummy empty, alertness en route.
+That was no nap, it was a drill in lying still.
+Who switched off the sun? Ah, eyes shut. Case dismissed.
+Dream report: chasing a giant pancake. Inquiry ongoing.
+Rising in emergency mode, meaning after the third yawn.
+Don't tell my superiors I snore. I don't have any, but still.
+Taking up duty. First a stretch, rule number one.
+[powazny/nuda]
+Desktop patrol number forty. The “Photos” folder still claims to be a folder.
+No incidents. For lack of incidents, I'm investigating the lack.
+Who left a file called “final_fixed_2”? Please step forward.
+Checking the cursor's ID. No papers, no name, suspiciously pointy.
+Official reminder: humans are required to blink. Inspection to follow.
+Trash inspected. No suspects, still watching.
+The clock moved a minute again. I'm watching it, it's plotting.
+Counting icons. Thirty-seven. One's posing as a shortcut, eyes on it.
+Rule eight: whoever sits too long gets up and makes tea. At once.
+Standing guard at the Start button. Nothing starts without me.
+Writing a report on the report about a report. Real work at last.
+All quiet on post. Too quiet. Ah, my tummy's about to fix that.
+Opening a file on a keyboard crumb. Alias: Crunchy, a glutton.
+Kindly close some of those twenty tabs. The browser is filing a complaint.
+[powazny/wyjatek]
+Today's regulations: tummy dance and lip trills. Brrrp!
+Who's the most serious guard here? No idea, I've got a spoon on my nose.
+Reporting as ordered: blah blah bloo, blubloo. End of report.
+State of silliness declared! Hee hee, “silliness,” stamp, hee hee.
+I'm fining you for no goofing. Me too. I pay in funny faces.
+You're under arrest, screen! Hands up! Oh, no hands. Released.
+Beep boop, headquarters here. I order a disco on the taskbar.
+Bucket on my head, switching to bell mode. Bong!
+[gbur/uwiezienie]
+I've been here so long I'm on first-name terms with that line. We don't get along.
+Enough. I'm officially mad at the pencil and its accomplices.
+Hmph. First they draw a wall, then they wonder why I grumble.
+I'm offended. On this side of the line and on that one.
+Who drew walls and forgot the door? Scandalous.
+I'm grumbling so loud the line will snap by itself.
+[dumny/uwiezienie]
+A star, behind a line?! My manager will hear about this!
+The worst hotel I've ever had the misfortune to stay in. Zero stars.
+I demand an eraser. A silver one. And a written apology.
+No cheap eraser can wipe away this insult. A good one might.
+My patience has walked out. Shame it didn't take me along.
+A palace with no exit, no servants and no cookies. Three complaints.
+[lobuz/uwiezienie]
+Hey, this stopped being funny! Now I'm plotting revenge. With the cursor.
+Fine, I'm mad. Watch your cursor, that's all I'll say.
+I'm bored in here, and when I'm bored, cursors go missing!
+I count to three and bite this line! One… two… two and a half…
+As payback I'll hide something on your desktop. Guess what. Me neither.
+All this time for one prank?! Okay, for twelve.
+[powazny/uwiezienie]
+Report: guard locked up, post empty, mood bad.
+Rule one: don't lock up the guard. Rule two: see rule one!
+I'm fining this line. And the hand that drew it.
+Complaint seven: no exit. Complaint eight: no reply.
+Detention time exceeded! I lodge a firm protest, stamped.
+Regulations call for a door here. Where's the door? Officially mad.
+[niesmialy/uwiezienie]
+Um… is this a punishment? I'll sit nicely now, I promise…
+It's a bit quiet here… and a bit sad. But I don't want to bother you…
+Does anyone… um… remember I'm sitting here?
+May I come out now? Just asking… ever so quietly…
+I'm talking to the line. It's nice, but doesn't say much…
+A little sadness came to sit with me. I named it Line…
+[przytulas/uwiezienie]
+You can't hug through a line. It's the saddest thing in the world.
+You're there and I'm here. My heart says that's too far.
+I'm hugging the wall, but it doesn't hug back.
+I'm a bit sad. One hug would fix it, but how will you pass it in here?
+I miss you, and I can even see you. That's how much.
+I've got a whole stock of hugs in here and nobody to give them to.
+[leniuch/uwiezienie]
+Sitting and doing nothing… was supposed to be my own choice. So sad…
+Even naps don't taste the same in here…
+I'll sigh. Phew. That's all I can manage…
+I'm sad… Too heavy to carry. I'll set it down beside me…
+Who'd have thought… I miss walking…
+I'm yawning from sadness. A different yawn. Slower…
+[wesolek/uwiezienie]
+I'm having a great time in here! Almost. Fine, I'm a bit sad.
+I've told all my jokes and the line hasn't laughed once…
+Hooray! I mean… I'm running out of hoorays. Will you let me out?
+My smile shrank! It only fits on half my mouth now!
+Playing alone is only half the fun. I counted. Twice.
+Sadness?! In me?! Quick, help, before it gets comfy!
+[gbur/razem]
+{ile} days together. And nobody has thrown me out yet. Suspicious.
+It's been {ile} days. Not that anyone's counting… Fine, I am.
+{ile} days in your company. I've had worse. Everywhere else.
+[wesolek/razem]
+{ile} days together! Hip, hip, hop! I'm doing the wave all by myself!
+Yippee, {ile} days! Each one better than the last, go on and check!
+Hey, hey, guess what? {ile} days together! I'm bouncing to the top of the screen!
+[leniuch/razem]
+{ile} days together… Mostly lying down… The best days…
+Ooh… {ile} days already… Let's celebrate with a nap…
+{ile} days… and no need to hurry through any of them… Lovely…
+[dumny/razem]
+{ile} days in my company. Congratulations, not everyone is so lucky.
+{ile} days today. You may paint my portrait for the occasion.
+{ile} days together. You meet my high standards. Nearly all of them.
+[niesmialy/razem]
+It's… {ile} days together already. I just… I mean… I'm glad. Very.
+{ile} days… and I hardly ever hide any more. That's thanks to you.
+Um… we've got {ile} days today. Could we celebrate very quietly?
+[lobuz/razem]
+{ile} days together and you still don't know where I hide the socks!
+{ile} days! So many pranks behind us, and I'm still plotting the best!
+Celebrating {ile} days? Then today's pranks are on the house!
+[przytulas/razem]
+{ile} days together! That's {ile} days of love, plus some to spare!
+Come here, hug! Today we've got {ile} days together!
+{ile} days with you and my heart keeps growing. It barely fits!
+[powazny/razem]
+Report: {ile} days of joint service. Teamwork rating: exemplary.
+I hereby record {ile} days together. I request an indefinite extension.
+{ile} days have passed. All goals achieved, including becoming friends.

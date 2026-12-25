@@ -1,0 +1,46 @@
+[klient]
+Excuse me, are we going to play? I'll keep my hooves crossed for you.
+Is there a meadow in League? I could graze while you play.
+A team is several of us, isn't it? So we've got a flock!
+[ladowanie]
+I'll sit in the little corner, all right? I'll take up one ball of yarn's worth.
+There's still time to comb my curls, so I cheer looking nice.
+[kibic]
+Popcorn looks like tiny lambs. I don't have the heart to eat it.
+It's nice here beside you. Even with all that scary running around.
+Do those little creatures have a shepherd? I worry about them.
+I have one question, but it'll wait politely till the match ends.
+[zabojstwo]
+Oh my, it worked! My bell rang by itself!
+Bravo! Nobody will be mad at us, will they? Then bravo!
+Clapping my hooves. Softly, so as not to distract.
+How brave! I'd have introduced myself first.
+[seria]
+I'm so happy my curls have curled a second time!
+Oh dear, so many lying down! Shall I fetch blankets?
+[smierc]
+Never mind. You can hide in my wool.
+I'll make room for you in the middle of the flock. It's warmest there.
+May I say something? You're doing well.
+I'll blow on it so it won't hurt. Better now?
+I'll ring my bell when it's time to go back. Oh, very soon!
+[wygrana]
+We won! Thank you, everyone, the other side too!
+I jumped for joy! All four feet at once!
+Is this our victory? May I hold it? How soft.
+[przegrana]
+Somebody had to win. How nice of us to let them.
+We lost together, so there's only half the sorrow per head.
+No matter. Count sheep with me? There's just one, it'll be quick.
+[przedmiot]
+Good day, {postac} and I would like “{przedmiot},” please. Have a lovely day!
+As {postac} I'd choose “{przedmiot}.” But I don't like to interfere.
+{postac} at the shop? I'd even give some wool for “{przedmiot}.”
+[zakup]
+Oh my, “{przedmiot}”! Such a pretty choice. May I stroke it?
+“{przedmiot},” how lovely! And did we thank the shopkeeper?
+My curls are simply delighted: “{przedmiot}”!
+[zmiana]
+Oh, “{przedmiot}”! I hadn't thought of that, how clever. So now “{cel}”?
+The whole flock's in favor: “{przedmiot}”! And then, if we may, “{cel}.”
+“{przedmiot}”! Very nice. Shall we save up for “{cel}” now?

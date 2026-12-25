@@ -290,6 +290,7 @@ impl Seans {
 impl Silnik {
     /// „Obejrzyj ze mną film” i „Posłuchaj ze mną muzyki”; drugie wywołanie kończy.
     pub fn razem(&mut self, co: Co) {
+        self.pokaz = None;
         self.od_uwagi = 0.0;
         let s = &mut self.seans;
         if s.co == Some(co) || s.reczny == Some(co) {
@@ -304,6 +305,7 @@ impl Silnik {
     }
     /// Biegnie w to miejsce i ogląda stąd, z popcornem.
     pub fn ogladaj_tutaj(&mut self, cel: P) {
+        self.pokaz = None;
         let s = &mut self.seans;
         (s.reczny, s.pomin, s.co) = (Some(Co::Film), None, Some(Co::Film));
         s.od_nowa();
@@ -328,6 +330,11 @@ impl Silnik {
     pub(super) fn daj_spokoj(&mut self) {
         let s = &mut self.seans;
         (s.reczny, s.co, s.pomin) = (None, None, s.gra.clone().or_else(|| s.ostatnia.clone()));
+    }
+    /// Przerwa na coś ważniejszego: to samo zacznie się potem od nowa.
+    pub(super) fn odloz_seans(&mut self) {
+        (self.seans.reczny, self.seans.co) = (None, None);
+        self.seans.od_nowa();
     }
     /// Ktoś przestawił go ręką, więc ogląda z tego miejsca.
     pub(super) fn postawiony(&mut self) {
@@ -364,7 +371,8 @@ impl Silnik {
         (s.brak, s.bylo) = (if jest { 0.0 } else { s.brak + dt }, s.bylo || jest);
         s.nowe = if slychac.is_some() && slychac != s.co { s.nowe + dt } else { 0.0 };
         // Reklama w środku listy piosenek nie przerywa tańca.
-        if s.reczny.is_none() && s.nowe > if s.co == Some(Co::Muzyka) { 12.0 } else { 1.2 } {
+        // Kto właśnie oprowadza, do filmu i tańca wraca po ostatnim kroku.
+        if s.reczny.is_none() && self.pokaz.is_none() && s.nowe > if s.co == Some(Co::Muzyka) { 12.0 } else { 1.2 } {
             s.co = slychac;
         }
         // Na prośbę ogląda i słucha także to, czego nie wykryto, ale nie całą noc.
@@ -414,7 +422,9 @@ impl Silnik {
         }
 
         let zly = self.ust.emocje && self.gniew > 0.0;
-        let wolny = matches!(self.stan, Stan::Stoi | Stan::Siedzi | Stan::Smutny | Stan::Spi | Stan::WDomku | Stan::Idzie { po: Po::Nic, .. } | Stan::Tanczy(_)) && self.rzecz.is_none() && self.foch <= 0.0;
+        let wolny = matches!(self.stan, Stan::Stoi | Stan::Siedzi | Stan::Smutny | Stan::Spi | Stan::WDomku | Stan::Idzie { po: Po::Nic, .. } | Stan::Tanczy(_)) && self.rzecz.is_none() && self.foch <= 0.0
+            // Z pytaniem nad głową nie ucieka spod myszki.
+            && !self.dymek.as_ref().is_some_and(|d| d.pyta);
         match s.co {
             Some(Co::Film) if wolny => self.idz_na_film(sw),
             Some(Co::Muzyka) if wolny && !zly && !self.byl_nieobecny && s.sluchawki >= 1.0 && s.odpoczywa <= 0.0 && s.bez_rytmu <= PODCAST && !matches!(self.stan, Stan::Tanczy(_)) => {

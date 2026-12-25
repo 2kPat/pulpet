@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: I know that look. We made it when something lit up in the sky.
+f_pies_przebranie: A new species! Huge nose, glass eyes. I'll name it Spectaclosaurus.
+f_pies_mruzy: He's shut his eyes to wait for the next era. Good method, highly recommended!
+f_buldog_lezak: Layer one: lounger. Layer two: bulldog. A geologist would be delighted.
+f_mops_koc: Ready for the Ice Age! No dinosaur ever had a blankie.
+f_pies_glowa: I told him how many millions of years old I am. He's trying to count.
+f_pies_usmiech: All teeth and fluff, just like the neighbors' raptor!
+f_kot_lata: In my day pterosaurs flew, and now cats? What progress!
+f_kot_kaptur: The first mammals sat in burrows eyeing us just like that. I remember!
+f_kot_dumny: That face says, “We survived and you didn't.” Fine, congratulations.
+f_kot_jezyk: A full-face yawn! Where I'm from, one of those flattened the ferns.
+f_kot_miau: Almost a rawr! Just add two r's and a few tons.
+f_wiewiorka: Bury that nut deep! In a million years it'll make a lovely fossil.
+f_surykatki: Lined up like a museum display, only with the fur left on. How much are tickets?
+f_kaczatko: A great-grandkid! Dinosaurs never vanished, they just learned to quack.
+f_kaczki_mama: A family reunion by the water and nobody invited me? Yoo-hoo, cousin!
+f_leniwiec: Sloths used to be big as elephants. This one shrank in the wash.
+f_pingwin_spacer: A dinosaur in a tailcoat! Seriously, penguins are family. The fancy side.
+f_pingwin_dmuchany: Cousin, how you've grown! Oh, a decoration. Shame, I was about to say hi.
+f_alpaka_fryzura: Not even a Triceratops had a frill like that on its head!
+f_alpaka_nos: What is it? Why is it curly? Why so close?
+f_sowa: Grandma Raptor looked exactly like that when somebody didn't finish their dinner.
+r_wydra_maluch: My mom weighed a few tons, so there were no belly rides. So jealous!
+f_szop_lisc: Nicely hidden in the leaves. Oops, I think I'm eating his hideout.
+f_szop_beczka: Peeking to see if a new era's started outside. I always check too.
+r_panda_zza_drzewa: A plant eater! I'll sit with her. But where do they serve the ferns?
+f_pies_nos: Exhibit one: “Nose, preserved intact.” Please don't touch!
+f_wombat_rycina: An old picture? That's yesterday to me! My portraits are made from bones.
+f_zaba_krolewna: I remember frogs from the Jurassic. The crown must've come after us.
+f_dom_sowa: The house looks like a bird, and birds are dinosaurs. So it's a dinosaur with a door!
+f_auto_jajko: An egg on wheels! I bet a little bus will hatch out of it.
+r_balwan_potwor: Green eyes and crooked teeth? My whole class looked like that.
+f_glowa_gliniana: They dug it up and it's smiling. Dig me up gently too, please.
+r_koza_drzewo: Trimming the tree from the top! Brachiosaurus did that from the ground.
+f_kosmos_plecak: Hello up there! Is anything big heading our way? Asking from experience.
+f_kosmos_selfie: You need long arms for selfies. In mine it's all nose.
+r_kapibara_zrodlo: Things keep falling on her from the sky, and she doesn't care? We took it a lot harder.
+r_kot_kubki: Three cups wiped out without a trace. Ask that cat about the dinosaurs, too.
+r_leniwiec_wyscig: The continents will drift apart before his second step. Go, sloth, go!
+r_zolw_deskorolka: I've known turtles since the Triassic! No shades back then.
+r_smok_tort: A dragon is a dinosaur that overdid the hot sauce.
+r_owce_plot: I count eras to sleep: Triassic, Jurassic… and the black one skipped ahead.
+r_slon_drzewo: I hid in the sand once. They looked for me for a few million years!
+r_hustawka_krowka: If a T. rex had jumped on that, the chick would be on Mars by now!
+r_jez_balonik: It popped and he's straight onto the next. With grit like that, he'd survive any era!
+r_surykatki: A second late? I was 66 million years late and felt silly too.
+r_pingwiny_domino: Cousins lying in layers, youngest on top. Just like in rocks!
+r_chomik_policzki: Stuff, stuff, then boom! I knew a volcano with cheeks like that.
+r_sowa_glowa: To look back I have to turn all of me, tail too. She just uses her neck!
+r_pies_ogon: I don't catch mine, it has spikes. I checked once. Once was enough.
+r_zyrafa_szalik: Diplodocus had a cold neck all his life. Sheep hadn't been invented!
+r_panda_sniezka: Round and it rolls! The winter edition of my stone wheel.
+r_zolw_autobus: In my day you rode a Diplodocus. It had bus stops along its neck!
+r_aksolotl_babel: A fish in a ball, like a mosquito in amber! Only much jollier.
+r_mysz_ciezary: Tiny paws and she lifts two cheeses! I'm still working on one leaf.
+r_dino_kicha: Hey, that's me! I sneezed once and they say Africa moved.
+r_balwan_plaza: Cousin Parrot stole something again. Sorry about my family, Mr. Snowman!
+r_hipopotam_wanna: Bam, empty tub! That's how craters form, usually minus the rubber duck.
+r_karton_szpieg: You don't steal bones! You label them and put them in a display case.
+r_szop_wata: The cotton candy went extinct in three seconds. Sorry, raccoon, I know the feeling.
+r_lis_nurek: Excavation! So far only the tail shows, the rest of the fox is a layer down.
+r_renifer_lampki: Something's flashing red! Meteorite? No? Phew, just a nose.
+r_krolik_magik: Our Diplodocus came out of a smallish egg. Now that was a trick!
+r_kot_choinka: There was always somebody in the evergreens. Ours just had bigger teeth.
+r_wydry_lapki: To reach my arms you'd have to float very, very close. Any takers?
+r_pingwin_lodowka: A private Ice Age, with watermelon! My cousin's living the dream.
+r_jajko_nogi: I ran straight out of the egg too! My shell's in a museum now.
+r_zaba_mucha: I saw the very same fly in amber. It was sitting much more politely.
+r_owca_suszarka: My cousins wore fluff before it was cool. But never this much!
+r_koala_budzik: An alarm clock flat as a fossil. Sleep, koala, till the next era!
+g_bizon_galop: Triceratops horns were once taken for bison horns. Hi, cousin by mistake!
+g_husky_wyje: My mom could pick out my roar two valleys away. He wouldn't get lost either!
+g_jez_drepcze: Spikes on the back, short legs, pitter-patter. They released me in mini size!
+g_kakadu_lot: A cousin from the black and white era! Mine was in color, just never filmed.
+r_koliber_kwiat: Hush, the world's smallest dinosaur is having lunch! Yes, the buzzy one.
+g_kot_biegnie: An old movie? Cute. Where I'm from, a century is one fern break.
+g_kot_myje_malucha: Mom scrubbed my back plates, each on both sides. Took the whole Jurassic!
+g_kot_slupka: Two legs, little front paws, waving. Reminds me of someone… Me!
+r_kot_supel: If he fossilized like that, a paleontologist would spend three years on him.
+g_kot_ziewa: So small, yet opens like an Allosaurus! Luckily it's only a yawn.
+g_panda_bambus: She sits, she munches greens, and nobody chases her. She won evolution!
+r_pandy_zapasy: When we wrestled like that, valleys formed. How delicate, these pandas!
+g_papuga_mikrofon: A dinosaur's giving an interview! Cousin, tell them about me. And ferns.
+r_pies_lody: So it's an Ice Age, but in a bowl? That kind doesn't scare me!
+r_pingwin_mysli: Cousin checks the sky too, left side, right side. Family habit.
+g_pingwiny_czulosci: Who'd have thought we dinosaurs would turn into such cuddlers!
+g_slon_czlapie: Good thud, very correct. But why is his tail in front? And there's another one in back?
+g_wielblad_klus: Two humps and so proud? I have seventeen plates and don't parade them around.
+r_wiewiorka_chowanego: I peeked at Allosaurus from behind a fern that way. Good luck, little one!
+r_wydra_pralka: Swirl, splash, foam! That's how oceans formed, only it took longer.
+r_wydra_turla: Pressing circles in the grass! In a million years they'll call it a dino track.
+f_pies_dziura: Something's hatching from paper! An egg is comfier, but welcome to the world.
+r_lew_ryk: The pig's rawr: ten out of ten. Mammals were always small and underrated.
+r_tygrys_ogorek: He left a vegetable and fled?! Lemur, share, I eat greens too!
+r_zebra_kasa: Better not scan me. It'd say: “Best if used by the Cretaceous.”
+r_nosorozec_wieza: Something small drops from the sky and it all falls down. Rings a bell.
+r_bobr_wykalaczka: Trees vanished after my lunch too, but nobody gave me a toothpick!
+r_kucyk_rog: A Triceratops would've lent him one, he had three! No cone, though.
+r_foka_curling: Continents move the same way. They sit and sit, and then somebody throws a fish.
+r_alpaka_aparat: I remember those mountains growing! And now someone's tongue is blocking them.
+
+[film]
+Who's that? Why? What happened before? Okay, okay, I'll be quiet.
+I'll sit in the back. My plates block everyone's view.
+I'd clap, but my hands don't meet. Rawr instead of applause!
+I've got a fern to crunch. I'll pick up the crumbs next era.
+In my day we watched the stars in the evening. It had a big cast.
+
+[film_zwierzeta]
+All new models! They came out after my time.
+If you see a bird, wave. That's family!
+[film_jedzenie]
+Will they be serving fern with a side of fern? Asking for the whole Jurassic.
+[film_gry]
+I can only reach one button. Pressing it! Rawr!
+[film_sport]
+I'd jump for joy, but then someone would have to flatten the field again.
+[film_auta]
+Wheels! At last someone appreciates my round stone!
+[film_bajka]
+Long ago? How long? Jurassic or Cretaceous?
+[film_straszny]
+I'd cover my eyes, but my arms don't reach! I can see everything! Help!
+That's a monster? My auntie had bigger teeth and baked fern pies.
+If it jumps out, so do I! Straight into your lap!
+[film_smieszny]
+I'm laughing and the whole house shakes. Is that still me, or is it an earthquake?
+Ha, ha, rawr! I'd slap my knee, but it's too far.
+We were laughing at that back in the Triassic. Still works!
+[film_nauka]
+I'm checking whether they got us right. I was there, after all!
+[film_podroze]
+It used to be all one continent. You could walk everywhere.
+[piosenka]
+“{tytul}”? So modern! The last rock music I heard was actual rocks.
+My bird cousins sing prettier, but I do the bass. Rawr!
+I'd add more stomping. A stomp after every line!
+[piosenka_szybka]
+Stomp, stomp, stomp! The ferns are dancing and nobody asked them!
+Short arms, but look them go! Come closer and you'll see!
+The tail's dancing too! Kindly move the mug and the lamp!
+[piosenka_wolna]
+Calm as a Jurassic afternoon when everyone was digesting.
+With a tune like this, I could slowly fossilize from happiness.
+It rocks me like a fern in a warm breeze. Rawr, whispered.
+[piosenka_smutna]
+Big animal, big tear. Careful, it may splash.
+The last time I felt this sad, that rock was on its way.
+
+[piosenka_swieta]
+The Christmas tree smells like home! Evergreens were our main course.
+Bells on my tail spikes! I turn around and we have a concert.
+[film_smutny]
+Bring the tissue right to my nose, my arms don't reach.
+Come, I'll hug you! I mean, you do the hugging and I'll stand here.
+Rawr… sniff. I last cried like this when the ferns ran out.

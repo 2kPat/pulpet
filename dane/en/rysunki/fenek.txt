@@ -1,0 +1,76 @@
+[rysunek]
+domek: A house! It's a den, just above ground. My ears get to look out the window first.
+namiot: A tent in the desert! I'm going in to make mint tea. The caravan can wait.
+podest: A platform! I hop up and sit. My ears are getting better reception already!
+schody: Stairs! Every step plays a different note. At the very top I can hear the neighbors.
+lozko: A bed without a grain of sand? Luxury! One ear for a pillow, one for a blanket.
+krzeslo: A chair! I'm sitting. There's a backrest, but where's the earrest?
+chmura: A cloud! In the Sahara I see one a year. I'm lying on it, and I don't dare blink.
+jablko: An apple! I took a bite and the echo came back from three dunes away. Juicy!
+marchewka: A carrot! I crunch, and it's like a rock quarry in my ears. What a delicious racket!
+ryba: A fish in the desert! Someone's very lost. I'll eat it before it asks for directions.
+kosc: A bone! A fox would bury it, but I don't want to dig up your desktop. I'll just crunch the lines.
+lody: Ice cream! Where I live, it lasts four seconds. I'm licking the lines, quick, quick!
+tort: A cake! I can hear the candles crackling. Crunch… and the frosting crunches like crayon!
+grzyb: A mushroom! So it rained somewhere? Tell me about the rain while I munch on the lines.
+pilka: A ball! It rolls and booms like a drum. I'll nudge it with my paw, gently!
+balon: A balloon! I touched it and off it flew. Phew, my ears were bracing for a big BANG.
+slonce: The sun! An old friend from the Sahara. I spread my ears like two deck chairs.
+ksiezyc: The moon over the dunes… I can hear it softly shining. I'm yawning all the way to the tips of my ears.
+serce: A heart! Shh… I hear it beating. Oh, that's mine. It always does that around you.
+gwiazda: A star! I whisper my wish. Whoever's meant to hear it will.
+kwiatek: A flower! I'm sniffing it, and I hear a bee inside. Excuse me, I'll only be a second.
+drzewo: A tree! To a fennec that's a whole oasis. I settle in and pour the tea.
+choinka: A Christmas tree! The ornaments jingle, my ears clap, and I'm dancing. Hop, hop!
+balwan: A snowman! We make ours out of sand, and they don't hold up as well. I'm jumping till my ears flap!
+buzka: A smile from ear to ear! I'll try it too. For me, that's a long way.
+ludzik: Salam! It's you! It looks just like you, but the ears could be bigger.
+kotek: Salam, kitty! Nice ears, very pocket-sized. Would you like some mint tea?
+prezent: A present! I put my ear to it… something rustles! Can I open it? Very quietly?
+auto: A car! Me inside, ears out the window. Vroom over the dunes, just don't honk!
+duch: A ghost! Run! I didn't hear him at all, and I hear EVERYTHING!
+parasol: An umbrella! Taking cover. My left ear fits, my right ear fits… well, almost.
+spirala: A swirl like a shell! I put my ear to it and now the whole screen hums and spins.
+strzalka: An arrow! The oasis is that way? I'm running! The ears have already arrived.
+blyskawica: Lightning! Thunder comes next, and I have THESE ears! I'm hiding!
+pudelko: It's a real sound box! I'm sitting inside, and I can hear my own whiskers. Marvelous acoustics!
+klatka: The wind plays these bars so out of tune. I'll listen from a distance. I'm not going in!
+
+[rysuje]
+Scritch, scritch… I hear that line growing. What will it be?
+I'm peeking over a dune, very quietly. Even my ears are holding their breath.
+
+[nie_wiem]
+I put my ear to it, and it's not saying anything. Will you whisper what it is?
+A camel with no humps? Humps with no camel? I give up!
+A mirage! I see something's there, I just don't know what. Will you help?
+
+[zmazane]
+Swish, and the drawing's gone. The wind does the same thing on the dunes.
+
+[uwieziony]
+A line all the way around? I can hear my own ears echo. Oh no, it's a trap!
+A den with no exit! I always dig four. Who designed this thing?
+I'm going in circles like a caravan with no map: line, line, and that same line again.
+
+[prosi]
+Tap the line with the hammer. But very quietly, my ears are right here!
+I whisper: eraser. I whisper louder: hammer! Can you hear me on that side?
+
+[wolny]
+It's open! I hear the wind, the dunes and my own joy! Thank you!
+My ears came out first, and the rest of me followed! You rescued me, so the tea's on me!
+
+[zepsute]
+CRACK! To you it's a drawing, to me it's a drum right by my ear!
+It crumbled like a sandcastle made of dry sand. I heard every crumb.
+
+[mlotek]
+Ouch, not the ear! Now it's ringing like a whole caravan!
+
+[sciana]
+A line? To me it's just a skinny dune. I'm climbing up, and my ears are keeping me balanced.
+
+[napis]
+The crayon scratched, I listened, and out came “{co}.” Sounds nice in both ears!
+“{co}”… I whispered it to a dune and the echo asked for an encore.

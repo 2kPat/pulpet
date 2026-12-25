@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: Thump! He's spotted something! No idea what, but I've warned the whole warren!
+f_pies_przebranie: That nose isn't twitching one bit, so it's fake. You can't fool a rabbit!
+f_pies_mruzy: Eyes shut in broad daylight? Then who's watching the sky?!
+f_buldog_lezak: Flop on the lounger and out cold! I keel over like that too when I'm happy.
+f_mops_koc: He tucked his ears under the blanket? How will he hear the fridge now?
+f_pies_glowa: Tilting his head to hear better. With ears like mine there's no need.
+f_pies_usmiech: Sweet bottom teeth, but where are the front ones on top? What does he mow clover with?
+f_kot_lata: A hawk in cat fur! Everybody underground! Thump, thump!
+f_kot_kaptur: Sleeping with half an eye, just like me. Except it's me it's watching.
+f_kot_dumny: Sticking out that chin! I rub mine on furniture so everyone knows whose it is.
+f_kot_jezyk: Flopped on its side and yawning? I only trust fresh hay that much.
+f_kot_miau: Why all the yelling? Just tip over your bowl.
+f_wiewiorka: She holds her snack in her paws! I have to chase mine all over the floor with my nose.
+f_surykatki: They stand guard, we thump the alarm. Let's start a company!
+f_kaczatko: Fluffy as my tail, and it gets wet without a care! I'm in awe.
+f_kaczki_mama: Only that many babies? At our place that'd be a quiet Tuesday.
+f_leniwiec: All day in one spot and not a single hop? I get itchy after a minute.
+f_pingwin_spacer: Waddling instead of hopping. Maybe nobody told him it's allowed?
+f_pingwin_dmuchany: Earmuffs! For my ears you'd need two sleeping bags.
+f_alpaka_fryzura: That mop looks like prime hay. May I nibble the edge?
+f_alpaka_nos: Nose to nose! That's the rabbit hello. Pleased to meet you, I'm the small one.
+f_sowa: I've frozen. Even my nose stopped. Tell me when it flies off.
+r_wydra_maluch: Cuddling the baby all day! My mom popped in for five minutes and hopped off.
+f_szop_lisc: Someone's in the leaves! Good thing I sniff first and nibble after.
+f_szop_beczka: A wooden burrow! You can gnaw the walls from inside. Genius!
+r_panda_zza_drzewa: Nibbling without listening out? Fine, I'll prick up my ears for both of us.
+f_pies_nos: My nose sniffs tick-tick-tick, and that one must inhale a whole meadow at once!
+f_wombat_rycina: A digger! I can tell by the claws. I wonder how many exits his burrow has.
+f_zaba_krolewna: We both jump, and she got the crown? Who is even counting these hops?!
+f_dom_sowa: A building with owl eyes! I'm hopping down the other side of the street, zigzag.
+f_auto_jajko: Does the Easter Bunny drive this? Asking as the competition.
+r_balwan_potwor: No carrot nose. Don't look at me like that, it was a holiday!
+f_glowa_gliniana: By that face, it's quietly purring with its teeth.
+r_koza_drzewo: She's grazing up top, so all the clover below is mine! Hop!
+f_kosmos_plecak: I hear a rabbit lives on the Moon. Say hello from me!
+f_kosmos_selfie: And where do the ears go in that helmet? I'm not flying without ears.
+r_kapibara_zrodlo: Splash after splash and nothing! I'd have been in the burrow after one.
+r_kot_kubki: Three crashes and not one was an alarm! At least my thumping means something.
+r_leniwiec_wyscig: One hop to the finish! My paws are itching to give him a push!
+r_zolw_deskorolka: The hare's a distant cousin. I told him: nap, fine, but after the finish line!
+r_smok_tort: Carrot cake next time. And have someone without fire blow out the candle!
+r_owce_plot: Nice jumps, but without a twist in midair it's just a warm-up.
+r_slon_drzewo: Dig a burrow, little elephant! In your case, start two weeks ahead.
+r_hustawka_krowka: Even I don't hop that high! Cow, for me, please jump half as hard.
+r_jez_balonik: Bang! I thumped so hard the burrow has a fourth exit now.
+r_surykatki: Model lookout work from the burrow! The little one checked twice, well done.
+r_pingwiny_domino: Something's flying and they stand in a row?! Zigzag, every bird its own way!
+r_chomik_policzki: Melon, cheese, ball, and not one leaf? Unhealthy, neighbor!
+r_sowa_glowa: She has to turn her head, I see all around without turning. Phew, a draw.
+r_pies_ogon: I only know my tail by hearsay. How did he ever reach his?!
+r_zyrafa_szalik: All that yarn and nobody bit through it? Hold me back, my teeth are itching!
+r_panda_sniezka: After a ball like that you shake out your ears, and she's off sliding again!
+r_zolw_autobus: Hop, little one, hop! Flapping won't stop a bus!
+r_aksolotl_babel: Don't panic, fishy, I'll bite that bubble open! What are front teeth for?
+r_mysz_ciezary: Shaking like my nose, and she lifted two cheeses! Bravo, mousie!
+r_dino_kicha: Dandelions aren't for sniffing, they're for munching! Leaves first, bottom up.
+r_balwan_plaza: Two carrots in one head! May I look after that hat for him?
+r_hipopotam_wanna: Rabbits don't get baths. After a flood like that, everyone can see why!
+r_karton_szpieg: Boxes are for chewing! With me around, that spy would have no walls left.
+r_szop_wata: The stick's left? Great! Gnawing the stick is the best part of dessert.
+r_lis_nurek: The fox is looking for someone under the snow. I'm not there. Not at all.
+r_renifer_lampki: All those cords out in the open! Hold me, my teeth are going on their own!
+r_krolik_magik: Uncle Magician! I asked him to check who else lives in that burrow!
+r_kot_choinka: The tree moved by itself! I moved too. Straight into the burrow.
+r_wydry_lapki: Sleeping on their backs, tummies out! I'm not that brave yet.
+r_pingwin_lodowka: A burrow with cooling and a light, but only one exit. I knock: thump, thump!
+r_jajko_nogi: See? Eggs run around by themselves! I'm not the one delivering them!
+r_zaba_mucha: I can't see right in front of my nose either. Fly, that's cheating!
+r_owca_suszarka: Just like me in molting season! There'll be fluff even in the tea.
+r_koala_budzik: It rings and he sleeps on?! Our whole warren would be standing at attention.
+g_bizon_galop: All hooves in the air! So big, and he's hopping!
+g_husky_wyje: On trips I sit flat and say nothing. He must be talking for us both.
+g_jez_drepcze: Thump, thump, thump! He just walks like that, and I think every step's an alarm.
+g_kakadu_lot: Huge wings! Before I read it was a parrot, I was already underground.
+r_koliber_kwiat: His wings go as fast as my nose! Who'll get tired first?
+g_kot_biegnie: Great-great-grandpa zigzagged away from that one. Thank you, Grandpa!
+g_kot_myje_malucha: Ears! Don't forget the little ears! My mom always started there.
+g_kot_slupka: Almost a bunny sit-up! All that's missing is the ears on top.
+r_kot_supel: I wash all over too, but I keep pausing to listen.
+g_kot_ziewa: A lion, travel size! I laid my ears back just in case.
+g_panda_bambus: That stalk vanishes like my dill does. Tip first, no pauses!
+r_pandy_zapasy: Rolling like me with my wicker ball! But which one is the ball?
+g_papuga_mikrofon: She talks, I listen. With ears like these, that's a fair split.
+r_pies_lody: Nose in the bowl and no looking around?! Lick, check the sky, lick!
+r_pingwin_mysli: Checking left, right and the sky. We could use a lookout like that over the burrow!
+g_pingwiny_czulosci: Just like me and my sister! We nibble behind each other's ears.
+g_slon_czlapie: The whole warren can hear him! Lovely ears, but do wear slippers.
+g_wielblad_klus: Long legs, short ears. The other way around and he'd make a rabbit!
+r_wiewiorka_chowanego: She froze, waiting for us to leave. A classic! I learned that in the meadow.
+r_wydra_pralka: All that water, and for fun?! Just watching, I had to shake off my paws.
+r_wydra_turla: Flipping with joy! We do that in midair, but on grass counts too.
+f_pies_dziura: He tunneled through to the other side! For a first burrow, very nice.
+r_lew_ryk: The neighbor from the next hutch! She yells just like that when she smells my dill.
+r_tygrys_ogorek: Green, crunchy, fragrant, and he runs off?! Lemur, save me a slice!
+r_zebra_kasa: A flip onto the back and it turns green! I always said green is best.
+r_nosorozec_wieza: I was so happy it worked that I thumped. That wasn't me, was it?
+r_bobr_wykalaczka: I have to wear my teeth down too, but with a whole tree at once?
+r_kucyk_rog: A carrot on his forehead wouldn't melt! I'd eat it off him, but it wouldn't melt.
+r_foka_curling: Flop on the tummy and she slides! I flop too, but I stay where I drop.
+r_alpaka_aparat: She blocked the whole meadow! And I'd just spotted some clover there!
+
+[film]
+My left ear watches with me, the right one guards the hallway.
+I sit sideways, so I can see the movie and you at once.
+My nose is going, so it's getting interesting!
+I'm munching hay. Too loud? Then I'll munch in a whisper.
+I'm spread out like a pancake on the rug. Best seat in the house!
+[film_zwierzeta]
+Who in there eats grass? Paws up! I'll be friends with those.
+If a long ear flashes by, call me! It may be family.
+[film_jedzenie]
+Cooking and cooking, when dill is best straight from the garden.
+[film_gry]
+Jumps and tunnels? In that field I'm at the very top level!
+[film_sport]
+I only count the jumps. So far I'm winning.
+[film_auta]
+Fast, sure, but on a zigzag turn they don't stand a chance against me!
+[film_bajka]
+In storybooks, rabbits wear waistcoats. I'm fine in just my fur.
+[film_straszny]
+I'm thumping to warn them! Thump! Thump! Why can't anyone hear me?!
+Why are they going in there?! Hop the other way! Always the other way!
+I've measured: four hops to the burrow from here. In the dark, two will do!
+[film_smieszny]
+A jump with a twist! That's exactly how a bunny laughs.
+I'm laughing with my whole nose! Tick-tick-tick, I can't keep up!
+My paws are shaking with laughter! Usually it's fear!
+[film_nauka]
+Ears at attention. Clever things fall into them by themselves.
+[film_podroze]
+I'll pick the country with the most clover. Have they shown it yet?
+
+[piosenka]
+“{tytul}” sounds like the name of a very nice burrow.
+One ear takes the tune, the other the words. That's why I have two.
+I'm softly grinding my teeth. That's my applause!
+[piosenka_szybka]
+Hop, hop, spin! Who recorded my paws?
+I'm thumping, but this time it's no alarm, bunny's honor!
+My ears are flying about like two jump ropes!
+[piosenka_wolna]
+I lay my ears on my back and glide through tall grass.
+Soft as the fur under my chin.
+My nose has slowed down. That hardly ever happens.
+[piosenka_smutna]
+My ears drooped all by themselves. Look, both of them.
+I'd hop, but my legs say “not to this song.”
+
+[piosenka_swieta]
+Sleigh bells! I'll leave the reindeer a carrot. Half. All right, the greens.
+In winter everyone sits close, like in our burrow. I like that.
+[film_smutny]
+My nose is going, but that's not sniffing around anymore. Got a tissue?
+My ears flopped. I'll dry my eyes on them, they're long, enough for you too.
+Snuggle up, that's what my fur is for. The sun will come out for them soon.

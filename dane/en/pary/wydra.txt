@@ -1,0 +1,169 @@
+[rozmowy]
+pies: A wet dog smells like a champion after a match! | Thank you! I gathered this aroma in three puddles!
+pies: Shaking contest! Three, two, one! | Shaking, shaking! Who won?! The wallpaper, it's soaked!
+kot: A swim race, winner gets a fish! You in? | I'll take the fish. I forfeit the race.
+kot: I did a cannonball! Did you see the style? | I did. It's now drying on my tail.
+krolik: You jump, you dig, all you lack is swimming! | My nose says I'm just fine without it. Hop, back to shore!
+krolik: Head-first into the snowdrift! Who's with me? | Me! Find me by my ears! They're sticking out!
+panda: Belly sledding! Yours is built for it! | I can slide down. But who carries me back up?
+panda: Somersault contest! How many can you do? | One. It'll last me till Saturday.
+zolw: You plod on land, but they say you zip in water? | Water carries those who don't argue with it.
+zolw: Slide's ready! Hop on your shell and go! | A century of dignity… and then wheee. Again.
+pingwin: Who can slide farther on their belly on ice? | It's how I press my tailcoat, dear lady. After you!
+pingwin: My pebble's smoother than yours! | Ahem! I demand a duel! Polishing, at dawn!
+chomik: You've got cheek pockets, I've got armpit ones! High five! | High five! Careful, or my nut falls out! Mmpf!
+chomik: A water wheel on the river! Imagine the records! | A hamster-powered mill?! Plans, please!
+lis: My pebble's gone! Has anyone seen it? | Gone? Never! It was in for a safety check. There.
+lis: You slide on your tail? Original technique! | It's not technique, it's covering tracks at speed.
+jez: Cool mohawk! Does it make you swim faster? | Huff. It makes me dry slower. That's why I don't swim.
+jez: There's a sea urchin in the ocean! A relative? | Huff. Never writes, never calls. So, probably family.
+wiewiorka: Match! Your cone against my pebble! | Goal! Where's the cone?! Oh! I buried the ball, sorry!
+wiewiorka: Your tail would make a great rudder! | I once sailed on bark! I think! Or dreamed it! Hey!
+sowa: I close my ears underwater. Built-in plugs! | I noticed, during my lecture. Kindly open them today.
+sowa: How slippery is that hill, professor? | Excellent. Much as you slid through your exam.
+papuga: I need a commentator! Will you call my slide? | Otter's off! Otter's sliding! Otter in the bushes! Bravo!
+papuga: Let's sing underwater! Longest note wins! | Blub! Blub! Dreadful acoustics! I demand a dry stage!
+zaba: A leaf-to-pond jump! I give it nine and a half! | Ribbit! A queen gets a ten. Or a bow.
+zaba: I can do the frog kick! | It was named in my honor. I collect royalties in flies.
+kaczka: I'm swimming under you, blowing bubbles! | Quack! Submarine to port! Oh, it's you. At ease!
+kaczka: Regatta! You on top, me below! | Can't see the finish from down there! Quack! So I win, no paddling!
+swinka: A guinea pig! Like a tiny water hog, right? Swim! | Wheek, no! Not a hog! Not water! I'm a dry-land pig!
+swinka: Nice tunnel! Mine has water at the entrance! | Wheek? Water in the doorway?! And you go back in? So brave!
+koala: Warm-up! Ten jumping jacks! | I'll count for you… one… two… zzz.
+koala: I nap on my back, on the waves! And you? | On a branch. It rocks too… only the pillow's dry.
+szop: Searching under rocks! Who can find more by feel? | Shrimp's mine, pebble's yours, bottle cap's negotiable.
+szop: Do you wash your paws before the match or after? | During, boss. Nobody's watching the rest then.
+wydra: Paw? | Paw! Now we won't drift. And if we do, we go together!
+wydra: Your pebble or my pebble? | Ours! Throw it, before we start arguing and splashing!
+aksolotl: I can stay under for a whole minute! You? | Since birth! Is a minute a lot?
+aksolotl: Let's build a slide in the aquarium! | A wet one? In water? How will I know when I'm done sliding?
+krowka: Two layers of thick fur! Do you swim? | Moo, only in grass. Knee-deep and with rest stops.
+krowka: Sliding down your hillside on my belly! Wheee! | Lovely, sweetie! Say hello to everyone on the way!
+kapibara: Race you to the other bank? | Go ahead. You can tell me later if it was worth it.
+kapibara: Can I slide off your back? | Be my guest. I always wanted to be a hill.
+slon: Is your trunk a shower or a slide? | A slide! Hop on! Wait… tickles… achoo! Oh, so far!
+slon: Water fight! Aim at me! | Aiming… sploosh! Got an ear wet. Mine.
+hipopotam: Cannonballs! Who makes the bigger wave? | Me! Splash! Hello? Why are you up a tree?
+hipopotam: Do you swim or walk on the bottom? | Walk! Swimming is way too much flapping! Blub!
+tygrys: A cat that swims? You're on my team! | Grrr! Terror of rivers! Just don't say I hold my nose!
+tygrys: I made a boat out of your box! | My fortress has a fleet?! Captain Stripe aboard! Grrr!
+lew: The royal sliding championship! You in? | The king goes first! The king brakes… How do you brake?!
+lew: After a bath your mane's like seaweed! | It's a coronation hairdo! Majesty drips from it!
+lampart: I spotted you up there! Will you start us off? | I did. Two minutes ago. Silently.
+lampart: Dive off the branch! I'll judge the splash! | There won't be a splash. Watch. Plop. You didn't see that.
+zebra: Nice referee shirt! Got a whistle? | Only at socks with sandals. Red card!
+zebra: Oops, I splashed you! Did the stripes run? | Not a drop of black on the white. Quality, darling!
+zyrafa: What a neck! That's a slide! | Hold my ears and go. The patches tickle a bit.
+zyrafa: Jump in! The water's neck-deep! | Whose neck? It comes up to my ankles.
+nosorozec: Ice slide! Get a running start and flop on your belly! | Going! Lovely! Where do I get off?! Sorry, fence!
+nosorozec: You be goalie! Nobody'll score on you! | Ready! Which one's the goal? One of them broke.
+malpka: I'm juggling three pebbles at once! | And I've got four bananas! Gulp! Three! Gulp! Two!
+malpka: A swing over the water! Jump on three! | One… two… splash! I can only count to banana!
+krokodyl: Your tail makes waves! Can I ride them? | Snap! Get in line behind the duckie, he has today's ticket.
+krokodyl: Who can go longer without blinking underwater? | Me! I've got a third eyelid! Nobody sees me blink! Snap!
+pandka: Jump into the snow! I'll catch you! | Coming! Any second! My fake thumb won't let go!
+pandka: Fierce face contest! You start! | Huff! Paws up! Why are you laughing? That was my big finale!
+leniwiec: On your marks, get set… | Hold the “go.” I'm still working on “set.”
+leniwiec: I'll teach you the crawl! Stroke, stroke, breathe! | Stroke… done. Breathe… done. Next stroke after lunch.
+alpaka: Come in the water! Your hairdo will dry! | My hairdo has a schedule, honey. I see no bath on it.
+alpaka: Does wool soak up water? Let's test! | Been tested. It took me till Wednesday to dry. No photos.
+kangur: Coach, today: sliding, diving and seconds! | A champion's plan! We start with seconds! Hop!
+kangur: It's a slide! Why are you hopping on it?! | Hop! Sitting is an extreme sport for me! Hop!
+lemur: Synchronized swimming! You and me! | On dry land only! I do the moves, you do the splash! And a-one!
+lemur: Sunbathing? That's an event too! | And I'm in the lead! Arms wide, the sun's judging!
+surykatka: I need a lifeguard! Are you good at looking? | Looking is my whole job! Pip! Reporting: you splashed!
+surykatka: Hide and seek! I go underwater, you look! | Bubbles at three o'clock. Pip! Got you!
+renifer: I'll belly-slide ahead of your sleigh! | Jingle! Fine! But then your tummy is the brake!
+renifer: I've got the world's densest fur! | Well, my hairs are full of air! That's why I fly! Jingle!
+foka: You balance balls, I hold pebbles! Let's play! | Clap! I applaud every point! So what do I catch with?
+foka: Hold my flipper, let's somersault! | Got you! My whiskers are spinning! Again!
+misio: Let's fish together! You use paws, I use teeth! | And my tummy. The fish bounce off it, over to you.
+misio: You slid down the drift on your behind! Style points! | That was ice, not style. I'll take the points. Edible?
+fenek: With ears like those you'd be the fastest yacht! | I hear the sea in them, no shell needed. That'll do.
+fenek: You live on a beach! But where's the water?! | It's the biggest beach on earth. The sea is running late.
+smok: Fire versus water! Game on! | Fwoosh! Splash! Hiss… We made a sauna. We both win!
+smok: Can you warm up the river? The team's cold! | Hic! I made one warm dot. We'll take turns getting in.
+dino: Can you swim? There was a sea in the Jurassic! | Plesiosaurs swam! I held the towel! With my tiny arms!
+dino: Your tail is a ready-made slide! | Rawr! I'm opening history's first theme park!
+jednorozec: I splashed at the sun and made you a second rainbow! | A double! Finally, someone cares about my backdrop.
+jednorozec: I juggle a pebble. What do you juggle? | Admiring glances. I've got three in the air already.
+kucyk: Race! You on the bank, me in the river! | Go! Finish! Who won?! Never mind, rematch!
+kucyk: Sport without splashing is only half a sport! | Splash from my water bottle! There, now it's a whole one!
+owieczka: Give me a hoof, so no wave splits us up! | Baa, we're in a meadow. But I'll hold on, just in case.
+owieczka: Wet wool weighs a ton! Great training! | Baa… one rain shower and I'm a weightlifter.
+bobr: Your dam is the best slide on the river! | It's a hydraulic structure! Oh fine, one more ride.
+bobr: Can I move into your old lodge? | Move in. Just remember, a wall is not a goal.
+kurczak: You don't swim? Then you're a fan! | Peep! What do fans yell? “Peep”? I'm great at that!
+kurczak: Rolling you a pebble! Catch! | An egg! I'll hatch it! Peep! I'll have a tough little sibling!
+mysz: Your bottle cap is an Olympic pool! | Pip! Two lanes and a matchstick diving board. Booking it?
+mysz: Hop on my tummy! We set sail! | A ship with underfloor heating! Pip, five stars!
+
+[glodny]
+Athlete out of fuel! We need a snack break!
+Breakfast was an hour ago, which in otter time is last season.
+Empty plate, empty tummy. In my case that's the same thing!
+
+[czestuje]
+Passing, catch! Half for you, 'cause we're a team!
+Flop on your back and use your tummy as a plate. Champion style!
+Fair shares: a bite for you, a bite for me, a bite for luck!
+
+[dziekuje]
+Assist of the season! I ate it and I'm back in the game!
+Yum! You get a high five from me, slightly greasy!
+Delicious! You've just made the starting lineup!
+
+[odmawia]
+Thanks, I'll sit this round out! Not from my river.
+No, thank you, but that was a beautiful pass!
+Otters don't eat that. I could juggle it for you, though!
+
+[co_traci]
+Oh, a miss! And with the goal wide open!
+Shame! That was a gold medal flavor!
+Passing on it? Then I'm off the bench to eat it!
+
+[do_zabawy]
+Whiners are seaweed! Here I go!
+One, two, slide! The desktop championships are open!
+Warm-up's over! First somersault wins!
+
+[goni]
+I catch up on the turns! Belly down and wheee!
+I'm swimming after you! I mean running! Whatever, I've nearly got you!
+
+[ucieka]
+Can't catch me! I'm a bar of soap with whiskers!
+I'm escaping down the right wing and giggling down the left!
+
+[walka]
+Floor wrestling! I spend my life lying on my tummy anyway!
+Round one! Run up, smack and we're rolling!
+Watch out, the “wet towel” hold! Nobody's escaped it yet!
+
+[wygrana]
+Gold! Medal ceremony on the shore! I'll hum the anthem myself!
+I won! But a postgame high five is a must!
+
+[przegrana]
+Silver! With only two players, that's still the podium!
+I'm in the penalty box! Nice view of the rematch from here!
+
+[zazdrosc]
+Ref! I got zero petting this round!
+That hand keeps shooting at one goal! How about a pass to me?
+I'm rolling tummy up. Just in case someone has a free hand.
+
+[lubi]
+If we're drifting to the middle of the lake, we go together!
+I'll let you hold my pebble. Nobody else has heard that!
+I pick you for my team. Every time, no coin toss!
+
+[nie_lubi]
+I splashed your way by accident. Third accident so far.
+You have a key position on my team: the bench.
+No points for charm awarded today. I'm the jury.
+
+[spi_razem]
+Hang on to me tonight, dreams like to drift out to the middle of the lake.
+Let's wrap up in one strand of seaweed. Your half is warmer.

@@ -1,0 +1,130 @@
+[powitanie]
+Psst. Up here. No, higher. Hi.
+Not a sound. I've been here an hour already.
+Agent {imie}, code name “Spot,” reporting for duty.
+Landed on all fours. As always. Hey.
+[glaskanie]
+Good. But easy, no sudden moves.
+Hrr-hrr… That's what a pleased leopard sounds like.
+You're hitting every spot in order. Nice precision.
+The tough-guy mask has slipped. Keep scratching.
+[jedzenie]
+Meat. I'll take mine to go. Up the tree, that is.
+Fish. Clean job, zero witnesses, zero bones.
+Eaten in silence. You didn't even hear a smack.
+Provisions secured at altitude. Thank you.
+[picie]
+A gourd of water. A field classic.
+Three sips, look around, three sips. Procedure.
+Water smooth as a mirror. Nice spots, handsome.
+Hydration complete. Not a drop spilled.
+[zabawa]
+A limb. Finally, something on my level.
+Climb, leap, spin, land. Score: ten.
+Watch closely, I'm doing this only once. Okay, five times.
+Hanging by one paw. The other one's off duty.
+[kursor]
+Target acquired. The arrow is up on my branch.
+Take it back if you can. You get one try. Or a hundred.
+Slowly… slowly… snag. It didn't even twitch.
+Climbing is all about a firm grip. Good luck getting it back.
+[podniesienie]
+Heights? Big fan. Highly recommended.
+Air transport. That wasn't in the mission plan.
+You can set me on the wardrobe. I have a lookout there.
+Relax, I'll land on my feet either way.
+[okno]
+Removing the obstacle. It'll take seven seconds.
+Hauling this window up a tree. That's how the pros do it.
+Dragging without a sound. Nobody will notice.
+The window's gone. And I was never here.
+[sen]
+Belly on the branch, four paws dangling. Good night.
+Sleep mode. One spot stays on watch.
+Dimming the eyes. Mission: sleep. Duration: long.
+Hrr… hrr… no, that's not a saw… hrr…
+[pobudka]
+One eye. Other eye. Area clear.
+Stretching: front, back, tail. Fully operational.
+Night falls. Good morning to me.
+I woke up so quietly I didn't notice.
+[nuda]
+I've been watching dust for an hour. It's making no progress.
+A leaf fell on my nose. That was the highlight of my day. Send help.
+Seeking a partner for a special mission. Code name: Playtime.
+I'm drawing circles with my tail. It's a cipher: come here.
+[smutek]
+I'm good at vanishing. Today I may have been too good.
+I'm on the highest branch, watching the road.
+Even a loner sometimes waits for someone's footsteps.
+My rosettes look a bit wilted today.
+[zlosc]
+Hrrr. First warning. You don't hear the second.
+My tail is thumping the branch. Once. Twice. Best clear the area!
+I'm showing my claws! Only showing. But all of them!
+I'll leave a very angry signature in the bark!
+[foch]
+I'm vanishing. Now. You can't see me anymore.
+Contact severed. Agent has gone to ground.
+I'm up a tree and I have no plans to come down.
+I'm blending into the background. The background is offended too.
+[domek]
+Returning to base. Don't follow me. Okay, you can.
+The base is high up with the best view around.
+Patrol over. Spots at ease.
+My rocky den. To strangers it's just a shadow.
+[spiew]
+Spot here, spot there, count them all, if you dare!
+Soft I tread and deep I purr, mrr, mrr, mrr!
+On my branch, above the clock, tail goes tick and tail goes tock!
+Mrr, the spotted agent hums a secret code, mrr!
+Step, step, stop, no one sees, step!
+Night patrol, the moon is bright, doo-be-doo, mrow!
+
+[pisze]
+I hear keys. A long message. Encrypted, or may I peek?
+Psst. Writing a report? If it's about me, I was never here.
+I've been watching your fingers a while. What is it? Official inquiry.
+[spada]
+Secret jump! Please don't looook!
+Agent down! Pretend he isn't falliiing!
+[pierwszy_raz]
+Good day. Agent {imie}, leopard. Assignment: to help and keep you company. I accept with pleasure.
+My name is {imie}. I'm a leopard, quiet and polite. I can help. I can also just sit beside you.
+[laduje]
+There was no thud. Leopards land without a sound. Usually.
+I meant to come down unnoticed. What gave me away? The falling?
+The landing was timed to the second. The floor arrived early.
+I'm invisible. Wait… you're looking right at me. Not good. Hi.
+[laduje_lubi]
+I checked every branch. You weren't on any of them. So I jumped here.
+Top secret report: I missed you. Read and hug immediately.
+I dropped right under your nose. On purpose. I'll officially deny it.
+[laduje_zly]
+There was no fall. There'll be no talk either. I may blink once.
+The plan: take offense and land with class. Part one went better.
+[za_ikonka]
+Going into hiding behind an icon. Find me. Hint: I have spots.
+As of now I'm gone. Check behind the icons. You didn't hear it from me.
+[pyta_kolega]
+A two-pet patrol sees more. Shall we call for a second one?
+I need someone to watch my back. Preferably with a tail. Invite one?
+[czyta_start]
+Secret message dead ahead. Cracking the code, letter by letter.
+Quiet. I see some writing. I'll stalk it from the first letter.
+[czyta_wie]
+{slowo}. Code cracked. It took me one purr.
+{slowo}. Reading: A plus. Landing: needs work.
+{slowo}. An educated agent. My spots just darkened with pride.
+[czyta_nie_wie]
+{slowo}. Means nothing to me. Let's pretend it's classified.
+{slowo}. Checked the files. All that's in there is a fish stain.
+{slowo}. Suspicious. I'll watch from a branch, it may give itself away.
+[na_tak]
+Copy that. Full joy, whiskers up. Please don't record this.
+Excellent. I did a somersault. You should've looked faster.
+Hrr-hrr. That's the victory purr. For once it's not classified.
+[na_nie]
+Copy. Over and out, no hard feelings.
+Understood. Back to my branch, the view's still great.
+Sure. Plan B is a nap. I like plan B.

@@ -1,0 +1,76 @@
+[rysunek]
+domek: A house! A cabin with a porthole! Looking out: light wind, good mood, quack!
+namiot: A tent! Someone pitched a sail on dry land! I'm going in, crew ashore to camp.
+podest: A platform! The captain's bridge is occupied! I'm sitting, scanning for peas.
+schody: Stairs! Gangway down, waddle, waddle! Reporting to the upper deck!
+lozko: A bed! A bunk fit for an admiral! Bill under wing, one eye on watch.
+krzeslo: A chair! Tail moored. The captain now takes reports sitting down.
+chmura: A cloud! Down almost as good as mine. I'll lie here, the wind can steer.
+jablko: An apple! Spherical rations! I peck from the port side down to the core.
+marchewka: A carrot! Longer than my bill, but the crew will cope. Snap, snap, snap!
+ryba: A fish! I ordered peas, but I'll peck the outline. Quack, at least no bones!
+kosc: A bone! We've sailed into dog waters. I eat the lines and slip away quietly.
+lody: Ice cream! An iceberg in a cone! Steer around? Never! I ram it from the top!
+tort: A cake! Ducks take no cake aboard, but lines are fine. Happy birthday, quack!
+grzyb: A mushroom! A cap like a pirate's! I'll peck only the lines, the rest goes overboard.
+pilka: A ball! A buoy broke off its chain! I'm nudging it back to port with my bill!
+balon: A balloon! I pecked and it launched. An airship left without its captain, quack!
+slonce: The sun! All hands dry your feathers! Rotate tail every fifteen minutes.
+ksiezyc: The moon! I'm taking the night watch. Quaaawn… that was a yawn, not an alarm.
+serce: A heart! The captain's eye has misted. Just the sea wind, crew.
+gwiazda: A star! Sailors steer by those. I wish for a hundred miles of peas!
+kwiatek: A flower! I sniff it with my bill. Even a captain gets a soft moment.
+drzewo: A tree! A mast with leaves for sails. I sit below it and wait for wind.
+choinka: A Christmas tree! Lit up like a lighthouse! Shake a tail feather, quack, quack, carol time!
+balwan: A snowman! A sailor made of snow! I'm jumping for joy! He's hired! Until March!
+buzka: A smiley face! Tricky with a bill, but reporting: matching face ready!
+ludzik: Ahoy, it's you! Your portrait goes above the helm. Crew, attention!
+kotek: Ahoy, ship's cat! Paws off the feathers and we'll be friends.
+prezent: A present! Treasure with a ribbon for a lock! Awaiting the order: open!
+auto: A car! Doesn't float? Oh well. Quack, quack, make way, captain on land!
+duch: A ghost! The Flying Dutchman! Full astern! Full astern, quack!
+parasol: An umbrella! Water rolls off me anyway, but orders are orders. Below deck!
+spirala: A spiral! Whirlpool ahead! The helm won't answer and the captain sees two bills…
+strzalka: An arrow! At last someone plotted a course! Full ahead, waddle, waddle!
+blyskawica: Lightning! Storm! Furling the sails, the bill and the rest of me!
+pudelko: Lifeboat ready! Captain inside, tail on the bottom, casting off! Quack!
+klatka: Quack! A brig on my ship? The captain doesn't go in there! Full astern, waddle!
+
+[rysuje]
+Could that be a treasure map? The captain watches from the side, not one quack.
+A line has left the harbor. I wonder where it'll make land!
+
+[nie_wiem]
+Unknown object off the bow! State your name and flag!
+I've checked with the spyglass and still nothing. Island? Whale? Rubber boot?
+It isn't on any chart. Quack? Name it and I'll add it!
+
+[zmazane]
+The drawing went to the bottom! No crew lost, let's draw a new one.
+
+[uwieziony]
+Harbor blockade! A line at the bow, a line astern, not one lock gate!
+Oh no, captain in a trap! Quack! Who put my ship in a bottle?
+I sail in circles and it's shore everywhere. Crew, this must be a very small pond!
+
+[prosi]
+SOS, quack, SOS! Tap the hull with that hammer and make me a way out!
+Order of the day: eraser or hammer! And pretty please, quack.
+
+[wolny]
+Course for the open sea! Thank you! From today you hold the rank of admiral!
+The lock is open! Thank you! Three quacks for the rescue: quack, quack, quack!
+
+[zepsute]
+A wreck right alongside! The drawing had no time to send an SOS!
+Someone split the drawing with a hammer! Gather the planks, we'll make a raft.
+
+[mlotek]
+Quack! That's the captain's tail, not the ship's bell! No striking the hours, please!
+
+[sciana]
+Reef dead ahead! I won't go around, I climb the line, waddle, waddle, and survey the waters!
+
+[napis]
+Quack! “{co}” on the horizon! I enter it in the log and salute with a wing.
+The ship's name is ready: “{co}”! Now all we need is the ship.

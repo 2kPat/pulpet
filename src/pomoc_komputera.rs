@@ -2,6 +2,7 @@
 //! Zamknięcie programu potwierdza się dwa razy. Moduł jest częścią `okna.rs`.
 use super::*;
 use crate::{
+    jezyk::ulamek,
     dymek::lista::{Wiersz, Znak},
     komputer::{self, Czego, Ekran, Kandydat, Krzyzyk, Pomiar, ProbaEkranu},
     silnik::Dymek,
@@ -16,6 +17,8 @@ const NA_EKRAN: u64 = 15;
 /// Przyciski przez chwilę nie działają, żeby drugi klik z rozpędu niczego nie potwierdził.
 const MARTWE: f32 = 0.5;
 const MARTWE_PEWNOSC: f32 = 1.2;
+/// Ekran po zmianie odświeżania gaśnie na chwilę, a „Tak” stoi tam, gdzie przed chwilą.
+const MARTWE_EKRAN: f32 = 2.5;
 
 #[derive(Clone, Debug)]
 enum Rada {
@@ -63,7 +66,7 @@ enum Krok {
     Mierzy(Receiver<Pomiar>),
 }
 pub(super) struct Pomoc {
-    /// Dymek, który należy do pomocy. Kliknięty znika, a to znaczy „dość”.
+    /// Dymek, który należy do pomocy.
     nr: u32,
     krok: Krok,
     rady: Vec<Rada>,
@@ -88,15 +91,15 @@ fn rozejrzyj(wyslij: &Sender<Wiesc>) -> Option<()> {
         Some(())
     };
     powiedz(znak(p.brakuje(Czego::Procesora)), format!("{:.0}%", p.procesor))?;
-    powiedz(if p.karta.is_some() { znak(p.brakuje(Czego::Karty)) } else { Znak::Czeka }, p.karta.map_or("nie wiadomo".into(), |k| format!("{k:.0}%")))?;
-    powiedz(znak(p.brakuje(Czego::Pamieci)), format!("{} z {:.0} GB", ulamek(p.pamiec.0), p.pamiec.1))?;
+    powiedz(if p.karta.is_some() { znak(p.brakuje(Czego::Karty)) } else { Znak::Czeka }, p.karta.map_or(t("nie wiadomo").into(), |k| format!("{k:.0}%")))?;
+    powiedz(znak(p.brakuje(Czego::Pamieci)), tf("{1} z {2} GB", &[&ulamek(p.pamiec.0), &format!("{:.0}", p.pamiec.1)]))?;
     let s = pulpit::stan();
     powiedz(znak(s.dysk_gb < MALO_NA_DYSKU), format!("{} GB", s.dysk_gb))?;
     let (ekrany, prad) = (komputer::ekrany(), s.bateria.is_none_or(|b| b.1));
     let wolny = ekrany.iter().find(|e| za_wolny(e)).filter(|_| prad);
-    powiedz(znak(wolny.is_some()), wolny.or(ekrany.first()).map_or("nie wiadomo".into(), |e| format!("{} Hz", e.teraz)))?;
+    powiedz(znak(wolny.is_some()), wolny.or(ekrany.first()).map_or(t("nie wiadomo").into(), |e| format!("{} Hz", e.teraz)))?;
     let ciezkie = komputer::kogo_zamknac(&p, &komputer::do_zamkniecia(&p));
-    powiedz(znak(!ciezkie.is_empty()), match ciezkie.len() { 0 => "w porządku".into(), n => format!("{n} do sprawdzenia") })?;
+    powiedz(znak(!ciezkie.is_empty()), match ciezkie.len() { 0 => t("w porządku").into(), n => tf("{1} do sprawdzenia", &[&n]) })?;
     let rady = rady(ciezkie, s.bateria, komputer::oszczedza_prad(), wolny.cloned(), s.dysk_gb, komputer::na_starcie());
     let mut slowa = vec![];
     if s.bateria.is_some_and(|b| !b.1) && p.ciezko() {
@@ -110,9 +113,6 @@ fn rozejrzyj(wyslij: &Sender<Wiesc>) -> Option<()> {
 const MALO_NA_DYSKU: u64 = 15;
 fn za_wolny(e: &Ekran) -> bool {
     e.umie >= e.teraz + 20
-}
-fn ulamek(x: f32) -> String {
-    format!("{x:.1}").replace('.', ",")
 }
 /// Od tego, co daje najwięcej od razu, do tego, co pomoże dopiero przy następnym starcie.
 fn rady(ciezkie: Vec<(Kandydat, Czego)>, bateria: Option<(u8, bool)>, oszczedza: bool, ekran: Option<Ekran>, dysk_gb: u64, na_starcie: usize) -> Vec<Rada> {
@@ -129,15 +129,15 @@ fn porownaj(przed: &Pomiar, po: &Pomiar, zamkniete: &[(String, String)]) -> (boo
     let (pamiec, procesor) = (wolne(po) - wolne(przed), przed.procesor - po.procesor);
     let znak = |dobrze| if dobrze { Znak::Dobrze } else { Znak::Czeka };
     let mut w = vec![
-        Wiersz { znak: znak(pamiec >= 0.3), nazwa: "Wolna pamięć".into(), wartosc: format!("z {} na {} GB", ulamek(wolne(przed)), ulamek(wolne(po))) },
-        Wiersz { znak: znak(procesor >= 5.0), nazwa: "Procesor".into(), wartosc: format!("z {:.0} na {:.0}%", przed.procesor, po.procesor) },
+        Wiersz { znak: znak(pamiec >= 0.3), nazwa: t("Wolna pamięć").into(), wartosc: tf("z {1} na {2} GB", &[&ulamek(wolne(przed)), &ulamek(wolne(po))]) },
+        Wiersz { znak: znak(procesor >= 5.0), nazwa: t("Procesor").into(), wartosc: tf("z {1} na {2}%", &[&format!("{:.0}", przed.procesor), &format!("{:.0}", po.procesor)]) },
     ];
     // Komunikatory po krzyżyku lubią zostać przy zegarze i dalej zajmować pamięć.
     let zostaly: Vec<_> = zamkniete.iter().filter(|(exe, _)| po.programy.iter().any(|p| p.exe == *exe && p.pamiec_gb > 0.05)).collect();
     // Procesor skacze sam z siebie, więc jego spadek to zasługa zamknięcia tylko wtedy, gdy coś się naprawdę zamknęło.
     let ulga = procesor >= 10.0 && zostaly.len() < zamkniete.len();
     for (_, nazwa) in zostaly {
-        w.push(Wiersz { znak: Znak::Uwaga, nazwa: nazwa.clone(), wartosc: "dalej działa w tle".into() });
+        w.push(Wiersz { znak: Znak::Uwaga, nazwa: nazwa.clone(), wartosc: t("dalej działa w tle").into() });
     }
     (pamiec >= 0.3 || ulga, w)
 }
@@ -150,13 +150,13 @@ impl App {
         }
         let (wyslij, skad) = channel();
         std::thread::spawn(move || rozejrzyj(&wyslij));
-        let wiersze: Vec<_> = CO.iter().enumerate().map(|(i, n)| Wiersz { znak: if i == 0 { Znak::Teraz } else { Znak::Czeka }, nazwa: (*n).into(), wartosc: String::new() }).collect();
+        let wiersze: Vec<_> = CO.iter().enumerate().map(|(i, n)| Wiersz { znak: if i == 0 { Znak::Teraz } else { Znak::Czeka }, nazwa: t(n).into(), wartosc: String::new() }).collect();
         let tekst = self.naglowek(1);
         let nr = self.p.z.pokaz_dymek(Dymek { tekst, lista: wiersze.clone(), zostalo: 20.0, ..Default::default() });
         self.pomoc = Some(Pomoc { nr, krok: Krok::Patrzy { skad, wiersze }, rady: vec![], przed: Pomiar::default(), slowa: vec![], zamkniete: vec![], cos_zrobione: false });
     }
     fn naglowek(&self, ktory: usize) -> String {
-        format!("Rozglądam się… {ktory} z {}", CO.len())
+        tf("Rozglądam się… {1} z {2}", &[&ktory, &CO.len()])
     }
     /// Podmienia listę w wiszącym już dymku, bez mrugania.
     fn odswiez_liste(&mut self, nr: u32, tekst: String, lista: Vec<Wiersz>, sekund: f32) {
@@ -213,22 +213,19 @@ impl App {
                     Err(TryRecvError::Empty) => p.krok = Krok::Patrzy { skad, wiersze },
                     Err(TryRecvError::Disconnected) => {
                         self.p.z.dymek = None;
-                        return self.p.z.mow("Coś mi się pomyliło w liczeniu. Spróbuj za chwilę jeszcze raz.");
+                        return self.p.z.mow(t("Coś mi się pomyliło w liczeniu. Spróbuj za chwilę jeszcze raz."));
                     }
                 }
             }
             Krok::Czyta(do_kiedy) => {
-                // Inne zdanie w dymku nie przerywa pomocy, tylko jego zamknięcie.
-                if self.p.z.dymek.is_none() && do_kiedy > Instant::now() {
-                    return self.podsumuj(p);
-                }
-                if do_kiedy > Instant::now() {
+                // Kto zamknął dymek, już przeczytał i chce iść dalej. Kończy dopiero „Nie”.
+                if do_kiedy > Instant::now() && self.p.z.dymek.is_some() {
                     p.krok = Krok::Czyta(do_kiedy);
                 } else {
                     return self.nastepna_rada(p);
                 }
             }
-            // Dymek zamknięty albo bez odpowiedzi: to też jest „Nie”.
+            // Brak odpowiedzi to też „Nie”.
             Krok::Pyta { .. } if zniknal => return self.podsumuj(p),
             krok @ Krok::Pyta { .. } => p.krok = krok,
             // Przeglądanie wszystkich okien w każdej klatce tylko męczyłoby komputer.
@@ -316,9 +313,20 @@ impl App {
         p.nr = self.p.z.pokaz_dymek(Dymek { tekst, pyta: true, pewnosc, zostalo: NA_ODPOWIEDZ, ..Default::default() });
         p.krok = Krok::Pyta { o, nazwa, pewnosc };
     }
-    /// Dymek pomocy dopiero co się pokazał, więc to klik z rozpędu po poprzednim.
+    /// Dymek pomocy, którego klik nie rusza: jeszcze sprawdza albo dopiero co się pokazał, więc to klik z rozpędu po poprzednim.
     pub(super) fn za_wczesny_klik(&self) -> bool {
-        self.p.z.dymek.as_ref().is_some_and(|d| self.pomoc.as_ref().is_some_and(|p| p.nr == d.nr) && d.wiek < if d.pewnosc { MARTWE_PEWNOSC } else { MARTWE })
+        let (Some(d), Some(p)) = (&self.p.z.dymek, &self.pomoc) else { return false };
+        p.nr == d.nr && match p.krok {
+            Krok::Patrzy { .. } => true,
+            Krok::Ekran { .. } => d.wiek < MARTWE_EKRAN,
+            _ => d.wiek < if d.pewnosc { MARTWE_PEWNOSC } else { MARTWE },
+        }
+    }
+    /// Kliknięty zwierzak, który właśnie coś zapowiada, od razu przechodzi do rzeczy. `false` = zwykłe głaskanie.
+    pub(super) fn dalej_w_pomocy(&mut self) -> bool {
+        let Some(Pomoc { krok: Krok::Czyta(do_kiedy), .. }) = &mut self.pomoc else { return false };
+        *do_kiedy = Instant::now();
+        true
     }
     /// Zaczęła się gra albo film na cały ekran: po powrocie nikt nie pamiętałby pytania. Ekran na próbę wraca przy tym sam.
     pub(super) fn porzuc_pomoc(&mut self) {
@@ -331,13 +339,16 @@ impl App {
         let Some(d) = self.p.z.dymek.as_ref().filter(|d| self.pomoc.as_ref().is_some_and(|p| p.nr == d.nr)) else { return false };
         // W pytaniu „na pewno?” z lewej strony, tam gdzie przed chwilą było „Tak”, jest „Zostaw”.
         let tak = self.p.dym.guzik(k, self.p.dpi).map(|lewy| lewy != d.pewnosc);
+        // Klik obok przycisków niczego nie rozstrzyga; tylko próbę ekranu cofa, bo ten mógł się rozjechać.
+        if tak.is_none() && self.pomoc.as_ref().is_some_and(|p| matches!(p.krok, Krok::Pyta { .. })) {
+            return true;
+        }
         self.p.z.dymek = None;
         if let Some(tak) = tak
             && let Some(p) = self.pomoc.take()
         {
             self.odpowiedz_pomocy(p, tak);
         }
-        // Obok przycisków: dymek zniknął, więc `krok_pomocy` uzna to za „Nie”.
         true
     }
     fn odpowiedz_pomocy(&mut self, mut p: Pomoc, tak: bool) {
@@ -419,7 +430,7 @@ impl App {
             std::thread::sleep(Duration::from_millis(1800));
             let _ = wyslij.send(m.zmierz());
         });
-        let tekst = "Mierzę, ile to dało…".into();
+        let tekst = t("Mierzę, ile to dało…").into();
         p.nr = self.p.z.pokaz_dymek(Dymek { tekst, zostalo: 6.0, ..Default::default() });
         p.krok = Krok::Mierzy(skad);
         self.pomoc = Some(p);
@@ -501,5 +512,40 @@ mod testy {
         for s in s {
             assert!(crate::teksty::sekcja(include_str!("../dane/ogolne.txt"), s).len() >= 4, "{s}");
         }
+    }
+    #[test]
+    fn po_angielsku_z_kropka_i_po_ludzku() {
+        crate::jezyk::ustaw("en");
+        let p = |zajete, procesor| Pomiar { pamiec: (zajete, 8.0), procesor, ..Default::default() };
+        let (_, w) = porownaj(&p(7.0, 60.0), &p(4.5, 20.0), &[]);
+        assert_eq!(w.iter().map(|w| (w.nazwa.as_str(), w.wartosc.as_str())).collect::<Vec<_>>(), [("Free memory", "from 1.0 to 3.5 GB"), ("Processor", "from 60 to 20%")]);
+        assert_eq!((program("a.exe", 6.0).ile(Czego::Pamieci), Program { dysk: 45.2, ..Default::default() }.ile(Czego::Dysku)), ("6.0 GB".into(), "45 MB per second".into()));
+        assert!(CO.iter().all(|n| t(n) != *n));
+    }
+    /// Dymki pomocy: `WYJSCIE=folder JEZYK=en cargo test podglad_pomocy -- --ignored`.
+    #[test]
+    #[ignore]
+    fn podglad_pomocy() {
+        crate::jezyk::ustaw(&std::env::var("JEZYK").unwrap_or("pl".into()));
+        let zdanie = |s, i: usize, ile: &str| crate::teksty::sekcja(crate::teksty::OGOLNE, s)[i].replace("{program}", "Google Chrome").replace("{ile}", ile);
+        let kto = Program { pamiec_gb: 6.0, dysk: 45.0, ..Default::default() };
+        let wartosci = ["71%".into(), "12%".into(), tf("{1} z {2} GB", &[&ulamek(14.1), &16]), "212 GB".into(), t("nie wiadomo").into(), tf("{1} do sprawdzenia", &[&2])];
+        let wiersze: Vec<_> = CO.iter().zip(wartosci).enumerate().map(|(i, (n, wartosc))| Wiersz { znak: [Znak::Uwaga, Znak::Dobrze][i % 2], nazwa: t(n).into(), wartosc }).collect();
+        let p = |zajete, procesor, programy| Pomiar { pamiec: (zajete, 16.0), procesor, programy, ..Default::default() };
+        let wynik = porownaj(&p(14.1, 71.0, vec![]), &p(8.3, 24.0, vec![program("a.exe", 1.0)]), &[("a.exe".into(), "Discord".into())]).1;
+        let obrazy = [
+            dymek::lista::rysuj_liste(&tf("Rozglądam się… {1} z {2}", &[&5, &6]), &wiersze, 1.5, 0.5),
+            dymek::rysuj_pytanie(&zdanie("pomoc_pamiec", 0, &kto.ile(Czego::Pamieci)), 1.5, 0.5, None, false),
+            dymek::rysuj_pytanie(&zdanie("pomoc_praca_dysku", 0, &kto.ile(Czego::Dysku)), 1.5, 0.5, None, false),
+            dymek::rysuj_pytanie(&zdanie("pomoc_pewnosc", 0, ""), 1.5, 0.5, None, true),
+            dymek::lista::rysuj_liste(&zdanie("pomoc_wynik", 0, ""), &wynik, 1.5, 0.5),
+            dymek::rysuj(t("Mierzę, ile to dało…"), 1.5, 0.5, None),
+        ];
+        let mut tlo = Pixmap::new(1600, 760).unwrap();
+        tlo.fill(crate::plotno::kolor(0xBFD6E6, 1.0));
+        for (i, o) in obrazy.iter().enumerate() {
+            tlo.draw_pixmap(20 + 530 * (i as i32 % 3), 20 + 380 * (i as i32 / 3), o.as_ref(), &Default::default(), Default::default(), None);
+        }
+        tlo.save_png(format!("{}/pomoc.png", std::env::var("WYJSCIE").unwrap())).unwrap();
     }
 }

@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: He just looked up and saw where I end.
+f_pies_przebranie: I tried glasses and a fake nose too. They still recognized me. I wonder how.
+f_pies_mruzy: Just resting his eyes for five minutes? For giraffes that's nearly the whole night.
+f_buldog_lezak: Sprawled out in a second! I unfold the lounger, then my legs, and then it's evening.
+f_mops_koc: All of him fits under one blanket. I'm chilly from the third floor up.
+f_pies_glowa: Lovely head tilt! Mine needs two meters of free space to the side.
+f_pies_usmiech: Only bottom teeth! Giraffes don't have top front ones either. High hoof!
+f_kot_lata: We passed this morning at ear level. Very polite, he bowed.
+f_kot_kaptur: My horns always snag in hoods. Somehow the kitty got those ears to fit.
+f_kot_dumny: A photo from way below! That's what all my portraits look like.
+f_kot_jezyk: Pink and so tiny! Mine is almost black and reaches my nose, with some to spare.
+f_kot_miau: It's calling me from down there! I'm coming, kitty. Coming. One more meter…
+f_wiewiorka: My next-branch neighbor. I take leaves, she takes nuts, we never quarrel.
+f_surykatki: Climbing on top of each other to see over the hill. They only had to ask me.
+f_kaczatko: Water right under its bill! And I have to do the splits for every sip!
+f_kaczki_mama: Our babies start life with a two-meter drop. Ducklings have it easy!
+f_leniwiec: At this height we all know each other. He's the only one who says hello upside down.
+f_pingwin_spacer: What a long shadow! By evening, mine reaches the next watering hole.
+f_pingwin_dmuchany: That scarf reaches his knees? On me it'd be a little bow.
+f_alpaka_fryzura: I'd love bangs like that, only it's terribly windy up here.
+f_alpaka_nos: Face that close? To get mine, a photographer would need a ladder.
+f_sowa: I hear she lives in an underground burrow. All those wings, and no interest in clouds?
+r_wydra_maluch: Asleep together on the water. We doze standing up. Less splashing.
+f_szop_lisc: I move a leaf aside and there's a raccoon. That wasn't on the menu.
+f_szop_beczka: He got all of himself into a log! I could fit maybe one knee in there.
+r_panda_zza_drzewa: The panda has the ground floor, so I'll take care of the top. Enjoy!
+f_pies_nos: That's how I say hello when my neck comes down too fast.
+f_wombat_rycina: All of him on one page! My portrait takes five, taped together.
+f_zaba_krolewna: She wears a crown, I wear fuzzy horns. I bow. This takes a while.
+f_dom_sowa: At last I can talk to a building eye to eye.
+f_auto_jajko: A darling little egg! I'll take the version with a sunroof. A very tall one.
+r_balwan_potwor: Twigs for teeth and not one leaf on any. Not tempted, thank you.
+f_glowa_gliniana: A long face and blissful calm. All it lacks is my eyelashes.
+r_koza_drzewo: Welcome, new neighbor! Leaves on the left are mine, we'll share the rest.
+f_kosmos_plecak: I waved as he flew past. He waved back, so I'm visible from orbit.
+f_kosmos_selfie: Now that's strong sun! My dark tongue wouldn't burn. The rest would.
+f_pies_dziura: Head in the new room, the rest still in the old. That's an ordinary day for me.
+g_bizon_galop: He gallops and his neck doesn't sway at all. Oh. No neck. Sorry.
+g_husky_wyje: With a car ceiling that low, I'd complain loudly too.
+g_jez_drepcze: Little one, I see your whole route from here! Left after the third leaf.
+g_kakadu_lot: Is that grid for measuring? For me you'd have to tape on a few sheets.
+r_koliber_kwiat: A long tongue and breakfast straight off the twig. Join the club, tiny one!
+g_kot_biegnie: He's speeding up and not one leg gets tangled! How does he manage all four?
+g_kot_myje_malucha: My mom had to bend two meters down to wash me. There was always time to escape.
+g_kot_slupka: Up on two feet to be taller. Sweetie, that's only the beginning.
+r_kot_supel: Lick your own ear? I can! It just takes ages to untwist my neck.
+g_kot_ziewa: He yawns with his whole face at once. Mine arrive by elevator.
+g_panda_bambus: Holding the twig in her paws. All I have is a tongue and good manners.
+r_pandy_zapasy: Our boys wrestle with their necks. From afar it looks like dancing cranes.
+g_papuga_mikrofon: To bring me a microphone you need stilts. You're warmly invited.
+r_pies_lody: Ice cream down a two-meter throat… I'd have the shivers from lunch till dinner.
+r_pingwin_mysli: I check the weather like that too, only up close.
+g_pingwiny_czulosci: Neck to neck, the sweetest hello. Ours takes longer. There's more to hug.
+g_slon_czlapie: Good day, savanna neighbor! I recognize your back. It's the part I always see.
+g_wielblad_klus: Long ago, people took giraffes for camels with patches. Hello, cousin!
+r_wiewiorka_chowanego: From below you're invisible, dear. From above, I can see you very nicely.
+r_wydra_pralka: She had a whole bath before I could bend down to the water.
+r_wydra_turla: Lying down in grass I can do. Getting up is usually a job for another day.
+r_kapibara_zrodlo: Keep stacking. Four more tangerines and they'll be right under my nose.
+r_kot_kubki: Keep your mugs up here with me. No kitty can reach them.
+r_leniwiec_wyscig: I'd win that race by a neck. My legs wouldn't even have to start.
+r_zolw_deskorolka: I'd ride along with him, but there are bridges on the way.
+r_smok_tort: By the time my puff makes it up my neck, the candle has burned out. Cake saved.
+r_owce_plot: They're jumping? Over that? I thought it was lawn edging.
+r_slon_drzewo: I hide behind an acacia. They always find me. My head sticks out and keeps snacking.
+r_hustawka_krowka: The chick saw my horns from above! Nobody's managed that before.
+r_jez_balonik: With spikes, go gently. I hug the acacia with my tongue, leaf by leaf.
+r_surykatki: The littlest cheers late. My joy has to ride up my neck first, too.
+r_pingwiny_domino: If I stood last, they'd all be up before I finished toppling.
+r_chomik_policzki: Everything came back at once! My leaves come back one at a time, for more chewing.
+r_sowa_glowa: If I turned my head like that, I'd end up as a corkscrew.
+r_pies_ogon: His tail's right under his nose. Mine lives in another part of town.
+r_zyrafa_szalik: At last, someone thinking of my throat! Mouse, which floor are you on?
+r_panda_sniezka: A panda snowball with just the head sticking out. With me, it'd be a whole floor.
+r_zolw_autobus: I don't fit on any bus. At least this one has no roof!
+r_aksolotl_babel: The fish is going up! I'll greet it when it reaches my level.
+r_mysz_ciezary: Lovely! I lift my own head off the ground daily. Does that count?
+r_dino_kicha: Sneezed and slid away. My sneezes take so long, I have time to apologize first.
+r_balwan_plaza: Mister Snowman, I'll hand you the next coconut straight from the top of the palm.
+r_hipopotam_wanna: I'd have to bathe in shifts. Hooves today, neck on Friday.
+r_karton_szpieg: I'd sneak just like that, only in ten boxes stacked up.
+r_szop_wata: A pink cloud melted in the pond! That's why I keep mine in the sky.
+r_lis_nurek: Hop and his nose is in the snow? Mine would arrive after the thaw.
+r_renifer_lampki: I'd like some for my horns too. Just one little light each. Nothing fancy.
+r_krolik_magik: With me, that trick would need an intermission. Horns first, the rest after coffee.
+r_kot_choinka: I'm used to looking a fir tree right in the star. First time a cat looked at me from there.
+r_wydry_lapki: Their nap outlasts my whole night. Sleep tight, I'll watch over you from up here.
+r_pingwin_lodowka: I usually see just the top of the fridge. Who knew such a nice gentleman lived inside!
+r_jajko_nogi: My life also began with a fall, two meters. It's all been looking up since.
+r_zaba_mucha: I have half a meter of tongue, and flies still sit on my nose. Chin up, froggy.
+r_owca_suszarka: They made a cloud out of a sheep! Send her up, I have a spare spot.
+r_koala_budzik: Such a long arm! I understand him. I have one oversized part too.
+r_lew_ryk: A mane just sailed by under my chin. Shall I return it to Mister Lion?
+r_tygrys_ogorek: A tiger's up the palm, eye to eye with me. Relax, it's only a cucumber.
+r_zebra_kasa: I see the end of the line. There's another zebra back there, pretending they've never met.
+r_nosorozec_wieza: I could've put that teapot up there without climbing. And I'd get the butterfly its own table.
+r_bobr_wykalaczka: Mister Beaver, my breakfast was on that tree. Are there any leaves left, at least?
+r_kucyk_rog: My head's so high nobody could eat that ice cream. Not even me.
+r_foka_curling: The target shows best from above. One more meter, seal… Oh, the fish helped.
+r_alpaka_aparat: With half a meter of tongue I could lick that camera from the next mountain over.
+
+[film]
+I sat in the back row so I don't block anyone. The back row's in the garden.
+I see everything from above, including the crumbs on your keyboard.
+I saw that twist coming from far off. Not saying a word.
+I'm chewing leaves, because popcorn is so loud. One must have movie manners.
+I got teary up here. My heart will hear about it in a moment.
+[film_zwierzeta]
+To show a giraffe the camera always has to back up. I try not to take it personally.
+Nice savanna? See if the acacias are trimmed evenly on top. That's us.
+[film_jedzenie]
+Beautifully served, but why so low? All the best things are kept on top of the fridge.
+[film_gry]
+Why hop on platforms? Just stretch your neck to the next level.
+[film_sport]
+I'd score a basket with my nose, hooves on the floor. That's why I don't play. It feels rude.
+[film_auta]
+I'm shopping for a car. So far the winner is an open truck and a tunnel-free route.
+[film_bajka]
+I hum softly to the cartoon. Giraffes do that at night, and hardly anyone knows.
+[film_straszny]
+I've put my head in a cloud. Let my hooves watch, they're the brave ones.
+Oh, don't go there! I can see what's around the corner! Why does nobody ask me?
+So far only the top of me is scared. Let's not tell the hooves.
+[film_smieszny]
+A laugh just left my tummy. It should be up here by the next joke.
+Hee hee! I laughed my horns into the ceiling. Twice. It was a good joke.
+I'm giggling and my whole neck ripples! I'll have a sore laugh tomorrow.
+[film_nauka]
+I have seven neck bones, same as you. That one's on me, no charge.
+[film_podroze]
+Nice over there. And clouds? Do they come down to head height, or will I need tiptoes?
+
+[piosenka]
+“{tytul}” carries all the way up here. The clouds want one more verse.
+I'm swaying my neck. Please leave some room on both sides.
+The chorus has reached my knees and they like it very much.
+[piosenka_szybka]
+My legs are dancing and my head's just asking what song this is.
+Somebody move the chandelier before we bump into each other!
+Four long legs and a beat like this? I'll untie myself after the song!
+[piosenka_wolna]
+A note drifts by like a cloud. I move my ear so I don't bump it.
+My lashes are drooping. The neck's still listening, floor by floor.
+Music like this folds me into a question mark.
+[piosenka_smutna]
+My tears have a very long way to fall. Drip… wait… drop.
+I have a long neck, so the lump in my throat is long too.
+
+[piosenka_swieta]
+I'll put the star on the tree with no chair. Play on, my dears.
+I hear sleigh bells! The sleigh must be passing my horns.
+[film_smutny]
+Is it raining? No, that's me crying, sorry. Got a tissue on a long stick?
+I'd hug them all with my neck. There'd be enough for them and for you.
+Shh, it's all right. I'll hum them something, maybe they'll hear it over there.

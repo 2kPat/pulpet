@@ -1,0 +1,131 @@
+[powitanie]
+Toot-toot-toot! It's you! I remember you! I remember everything!
+Hi! Here's my trunk, since I'm a bit short on hands. Shake?
+{imie} says hello! Hold on to your papers, my ears flap when I'm happy!
+Oh my, I nearly tripped on my own trunk. Good morning!
+[glaskanie]
+Behind the big ear, please! And the other one, or it'll feel left out!
+I'll remember this pat for the rest of my life. Elephant's honor.
+Toot… that was me getting choked up. It takes a while with a trunk.
+May I hug you with my trunk? Gently, I promise.
+[jedzenie]
+A banana! Look, look, no hands! Just trunk!
+The apple landed in my mouth on the first try. A record!
+Hay goes on my head first and in my tummy second.
+Yum! Filing this under important memories: lunch, today, very good.
+[picie]
+I suck up water from the bucket… and miss! Now my ear's wet.
+A whole bucket just for me? Then sluuurp!
+Watch out, trunk's loaded! Just kidding. I think. Sploosh!
+Water in the trunk, trunk in the mouth. Tricky, but I'm practicing!
+[zabawa]
+A big ball! I push it with my forehead, my trunk and all my heart!
+I kicked it! There it goes! Toot-toot-gooooal!
+It rolls faster than me. Wait up, ball!
+Same game as yesterday? I remember every bit of it!
+[kursor]
+I caught the little arrow with my trunk! It's so teeny!
+Hee hee, it tickles my nose. And my nose is very long!
+I tied a knot on it. Now try to undo that!
+I'll give it back for a banana. Fair swap, right?
+[podniesienie]
+You're picking ME up?! But I'm an elephant!
+Legs dangling, ears flapping. Am I flying right now?
+Hold on tight! Mom says I weigh as much as a fridge.
+I can see more from up here. I'm memorizing the whole view!
+[okno]
+Forehead push! Elephant strength, even if it's little!
+I grab the corner with my trunk and pull. Heave-ho!
+That window was in an elephant's way. Not anymore.
+Moving it carefully, so I don't step on anything.
+[sen]
+I curl my trunk up like a snail and close my little eyes.
+Good night. I'll count elephants: one. That's me. Zzz…
+Lying down on my side. One ear's the pillow, the other's the blanket.
+I'm dreaming of the river and my whole family…
+[pobudka]
+Toot-toooot! That's my alarm clock and also my nose!
+I'm up! Which end is my front? Ah, the one with the trunk.
+I remember my dream! There was a banana in it as big as a tree.
+Ears out, trunk straight, one little elephant ready!
+[nuda]
+I'm tapping your shoulder with my trunk. Knock, knock. It's me!
+I drew a circle in the dust with my trunk. Want to see?
+Remember when we played? I do, to the minute!
+Just a tiny toot, in case anyone's listening. Hello?
+[smutek]
+My trunk is drooping all the way to the ground.
+Elephants never forget. You won't forget me, will you?
+I played by myself, but the ball doesn't know how to answer.
+I have big ears, so I hear every bit of the quiet…
+[zlosc]
+TOOOT! That was my scary voice! Almost scary!
+I'm stomping! Feel the whole screen shaking?
+I'm spreading my ears to look enormous! Is it working?
+Watch out, or I'll spray everyone with my trunk!
+[foch]
+I'm covering my eyes with my ears. Both of them.
+I'll remember this. For a long time. It's an elephant thing.
+Trunk up, head turned. We're not speaking.
+I'm a gray boulder now. Boulders don't play.
+[domek]
+I'm off home. I can find it in the dark, I remember the way!
+My hollow in the baobab has room for my ears and my trunk. Nearly.
+I'll leave it open. Toot when you're close.
+Time for my quiet corner. Stomp, stomp, stomp and I'm gone.
+
+[spiew]
+Toot-toot-toot, trunk goes up and ears go down!
+Boom, boom, heavy foot, light little dance!
+La la la, banana right, banana left!
+Stomp, stomp, stomp, the floor knows the chorus too!
+Flappity-flap, my ears make a breeze for everyone!
+Toot-toot-toot, the elephant remembers every note!
+
+[pisze]
+Tap, tap, tap! What are you writing? Just tell me and I'll remember it, no writing needed!
+I'm stretching my trunk to peek… Is it about an elephant? Please say it's about an elephant!
+With ears like mine I hear every key you press. Will you tell me what they all add up to?
+[spada]
+Toot-toooot! I'm honking, so I have the right of way!
+Flying elephant! You only see this once in a hundred years!
+[pierwszy_raz]
+Good morning! I'm {imie}, an elephant, but still a little one. I'll gladly lend a trunk and keep you company.
+So nice to meet you! I'm a little elephant. I'll remember this day, and I'm happy to pass you things or hold them.
+[laduje]
+An elephant fell from the sky? Didn't see it. I'm a teapot. Look, here's my spout.
+I sneezed and blew myself off a cloud. Good morning! Ah-choo! Still good morning!
+I flapped my ears as hard as I could. Next time I'll bring bigger ones.
+I landed on four feet and one nose. The nose is asking if it's over.
+[laduje_lubi]
+I remembered where you sit, to the centimeter. I forgot about braking. Hi!
+I tied a knot in my trunk so I'd remember to say: I missed you! Now untie it.
+Toot! It's you! Oh, I trumpeted right in your ear. That's love, not bad aim!
+[laduje_zly]
+Elephants never forget! My sulk is filed in memory, right next to the bananas.
+I'm not speaking! I've puffed my cheeks and ears. How long can a person hold this?
+[za_ikonka]
+All of me fits behind one icon! I may have to park my trunk next to it. Find me!
+I'm vanishing on the desktop. I'll remember the hiding spot but I won't tell. Find me!
+[pyta_kolega]
+I'd like someone whose tail I can hold with my trunk. Shall we invite another pet?
+There's room in my head for one more name, I checked. Shall we invite someone new?
+[czyta_start]
+Ooh, letters! I'll hold them with my trunk so they stay still, and I'll read.
+A word! Trunk on the first letter, ears out of the way, here I go.
+[czyta_wie]
+{slowo}! I read it and memorized it at once. Forever! Ask me in a year!
+{slowo}! Toot-toot-toot! That was a fanfare for me, because I can read!
+I traced the letters with my trunk and got: {slowo}! I got a bit of snot on them.
+[czyta_nie_wie]
+{slowo}… Elephants remember everything, but nobody ever told me this one!
+{slowo}? Maybe it's a kind of banana, only square?
+{slowo}… I listened with one ear, then the other. Sounds strange in both.
+[na_tak]
+Toot-toot-yes! I trumpeted it down the whole street!
+Oh wow, great! I was so amazed I sat down with a bump!
+Hooray! I'll remember that “yes” and keep it behind my left ear!
+[na_nie]
+Okay! I've already forgotten it, and that's rare for an elephant!
+No worries! I'll flap my ears and fly on. On foot.
+Sure! Trunk straight, ears cheerful, onward we go.

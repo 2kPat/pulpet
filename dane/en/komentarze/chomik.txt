@@ -1,0 +1,159 @@
+[obrazki]
+f_pies_oczy: That's my face when the seed count comes up one short.
+f_pies_przebranie: No pass, no entry to the storeroom. Not even with a nose like that.
+f_pies_mruzy: He's counting his stock in his head. I know that focus, don't disturb.
+f_buldog_lezak: Cheeks like that and he sleeps with them empty? Half a sack of seeds would fit!
+f_mops_koc: Buried up to the ears. I do the same, only in shavings.
+f_pies_glowa: Someone behind the wall opened a bag of sunflower seeds. I heard it too!
+f_pies_usmiech: All those teeth showing, and not one husk between them. Must be new to the business.
+f_kot_lata: An airborne cat?! I'm putting a roof on the pantry immediately!
+f_kot_kaptur: He's eyeing my house from under that hood. Extra shavings by the door tonight.
+f_kot_dumny: She's sniffing around for my stash. Cold, colder, freezing!
+f_kot_jezyk: She yawns almost as wide as I do. Almost, since I've got pouches too.
+f_kot_miau: Calling for supper with an empty mouth? I carry mine in my cheeks, to be safe.
+f_wiewiorka: Cousin eats it right away instead of saving it. Who taught her economics?!
+f_surykatki: The whole family on one rock? I'd be squabbling over space in a minute.
+f_kaczatko: Wet to the belly and happy about it? My baths are strictly sand.
+f_kaczki_mama: Today's count: one mom, all babies present. I'm signing the report.
+f_leniwiec: If I hung like that with full cheeks, a week's work would spill out.
+f_pingwin_spacer: He's inspecting the sand warehouse. Relax, colleague, there's plenty in stock.
+f_pingwin_dmuchany: A candy cane out in the open! Somebody never heard of hiding supplies.
+f_alpaka_fryzura: I could hide the whole winter delivery of nuts in that mop.
+f_alpaka_nos: No, there's nothing in my cheeks. Why do you ask, ma'am?
+f_sowa: She looks like she knows my night shift schedule. I'm taking the long way.
+r_wydra_maluch: Belly as a shelf! Clever. My shelves are on the sides of my mouth.
+f_szop_lisc: Halt, you in the mask! Show me your paws and return the sunflower seeds.
+f_szop_beczka: A whole barrel and just one raccoon in it. All that room for seeds!
+r_panda_zza_drzewa: Eating in secret so no one asks for a bite. Fully support.
+f_pies_nos: A nose bigger than my wheel! Kindly don't sneeze toward the house.
+f_wombat_rycina: Looks like a hamster who finally ate his entire stockpile.
+f_zaba_krolewna: One silver crown, quantity one. Logged, the frog may return to the pond.
+f_dom_sowa: I'm looking for a place for my second storeroom, but this one stares too much.
+f_auto_jajko: Door in front, perfect for unloading. I'll take it for seed deliveries!
+r_balwan_potwor: Twig teeth? Proper front teeth are orange, and they grow on their own.
+f_glowa_gliniana: Smiling like someone who just locked a full pantry.
+r_koza_drzewo: I get dizzy on a thick book, and she's lunching at the top of a tree!
+f_kosmos_plecak: Nice big backpack. Too bad it's not in his mouth. His hands would be free.
+f_kosmos_selfie: Round head, stuffed cheeks. Why, that's a hamster in orbit!
+r_kapibara_zrodlo: Stacking oranges on your head?! That's what cheeks are for, cousin!
+r_kot_kubki: Three cups lost. I'm writing a report, and the culprit's staring at me.
+r_leniwiec_wyscig: At least he can see a finish line. I've yet to meet one on my wheel.
+r_zolw_deskorolka: Wheels are essential! I've only got one, but it spins all night.
+r_smok_tort: Crossing the cake off the stock list. The candle stays in inventory.
+r_owce_plot: Who counts sheep? You count seeds! A sheep can't be stored for winter.
+r_slon_drzewo: Elephant, best bury yourself in shavings. I'll order four truckloads.
+r_hustawka_krowka: And that's why I don't invite cows onto my wheel.
+r_jez_balonik: Give me the fragile goods to carry. My cheeks don't prickle.
+r_surykatki: The smallest keeps good hours. I also get up once everyone's gone in.
+r_pingwiny_domino: Sloppy stacking! Only the little one knows how to shelve himself.
+r_chomik_policzki: Uncle, no! The ball gets packed first. That was your own lesson!
+r_sowa_glowa: She spins her head, I spin all of me. Nearly the same profession.
+r_pies_ogon: Your own tail in your mouth? Into the cheek, pal, it'll come in handy!
+r_zyrafa_szalik: One scarf used up all the wool in stock! Who approved this?!
+r_panda_sniezka: Round and round and again. It's a hamster wheel, only downhill.
+r_zolw_autobus: The fourth can ride with me. I have two free seats, left and right.
+r_aksolotl_babel: Fish packed in bubble wrap. Professional job, pink colleague!
+r_mysz_ciezary: Bravo, neighbor! Now put that cheese on the shelf, I need to log it.
+r_dino_kicha: Good thing it's only fluff. Sneezing with full cheeks, now that's a disaster!
+r_balwan_plaza: A spare carrot under the hat! Finally, someone who thinks like me.
+r_hipopotam_wanna: Too big and he got in anyway. I take a running start with nuts too!
+r_karton_szpieg: A box stealing a bone?! I'd better go check that my boxes are where I left them.
+r_szop_wata: Loss: one cotton candy. Cause: washing. Advice: store in a dry place.
+r_lis_nurek: Digging with your head?! Tunnels start with paws, Mr. Fox. I give lessons.
+r_renifer_lampki: How much power does that draw? Hook him to my wheel, it's cheaper!
+r_krolik_magik: An elephant in a hat! And they doubt a nut fits in my mouth.
+r_kot_choinka: This is why I never hang nuts on the Christmas tree. A cat lives there!
+r_wydry_lapki: They sleep nicely. My bed only has room for me and a nut.
+r_pingwin_lodowka: Lives in a pantry and waves, too. My dream, only warmer!
+r_jajko_nogi: An egg's escaped the shelf! Catch it! Oh, it's a chick now. Different column.
+r_zaba_mucha: A delivery right on the nose, and she won't sign for it! What a mess.
+r_owca_suszarka: All that fluff for bedding! Gathering it as it flies, my nest will win prizes.
+r_koala_budzik: That alarm was for me! It's dark, so it's wheel time.
+g_bizon_galop: Runs all night and stays in the same spot. A soulmate from the wheel!
+g_husky_wyje: Howling because it's a long trip and the snacks are in the trunk, not his mouth.
+g_jez_drepcze: A night shift colleague! All those leaves and he collects nothing. Odd.
+g_kakadu_lot: A grid behind, every flap counted. Finally, proper paperwork!
+r_koliber_kwiat: Eats on the wing and saves nothing for later?! Nerve-racking work.
+g_kot_biegnie: They were running a century ago too?! I'm putting a second lock on the pantry.
+g_kot_myje_malucha: Kittens in the bowl! Now where am I supposed to pour my seeds?
+g_kot_slupka: He's reaching for the top shelf! Good thing my storeroom's in the basement.
+r_kot_supel: I curl up like that, only my legs don't stick out. They're too short.
+g_kot_ziewa: Gate wide open and no goods in sight. I'd have a nut in there.
+g_panda_bambus: Sitting in the warehouse eating the stock! Who hired this panda?!
+r_pandy_zapasy: And that's why I live alone. With two tenants the bedding flies.
+g_papuga_mikrofon: I'd give an interview too, but my mouth's full. Mmph, no comment!
+r_pies_lody: You can't save ice cream for winter, so he rescues what he can. Noble.
+r_pingwin_mysli: Went out with an empty beak? I don't take a step without a full mouth.
+g_pingwiny_czulosci: Looking for seeds in each other's feathers. There'd be one behind my ear too.
+g_slon_czlapie: I'll hire him to haul sacks. Paid in sunflower, one seed per step.
+g_wielblad_klus: Two humps of supplies on his back, at a run! My new idol.
+r_wiewiorka_chowanego: I see you, cousin! At least give me back the shells from my nut.
+r_wydra_pralka: All that water for one wash? All I need is two paws and a tongue.
+r_wydra_turla: Finally, someone taking a dry bath! All she needs is sand.
+f_pies_dziura: He broke clean through! I could use a specialist like that for new corridors.
+r_lew_ryk: Small pig, lungs the size of a hangar. The mane goes to the lost and found.
+r_tygrys_ogorek: Tiger flees a cucumber, lemur takes over the goods. Clean work!
+r_zebra_kasa: Striped item, code won't scan, three-meter receipt. Just another day.
+r_nosorozec_wieza: Cups get stacked flat, Mr. Rhino! Regulations, rule one.
+r_bobr_wykalaczka: The toothpick's his, that pile of shavings is mine! Bedding till spring!
+r_kucyk_rog: You don't carry ice cream on the outside. In a cheek nobody could nibble it!
+r_foka_curling: Saw a fish and got moving. A nut works on me the same way.
+r_alpaka_aparat: Glass licked clean, not a crumb. I'm hiring her to clean the pantry.
+
+[film]
+One eye on the movie, the other on the pantry.
+Popcorn? Three kernels for my cheek, please, for the second half.
+From here I mostly see colored blobs. Very well acted blobs!
+Shh, not rustling! Just moving a seed from left cheek to right.
+Tell me when there's a break. I need to do my storeroom rounds.
+[film_zwierzeta]
+Checking the cast for a hamster. If there's none, I'll file a grievance.
+Nice animals. I wonder which of them has stocked up for winter.
+[film_jedzenie]
+With a movie like this, my cheeks fill up all by themselves. With imagination.
+Noting the recipe. Step one: buy double and hide half.
+[film_gry]
+The game backpack has a limit? So do my cheeks, but I don't recognize it.
+Collecting things all night isn't a game, it's my full-time job!
+[film_sport]
+I'm training along with them, only my track is round, and it spins.
+[film_auta]
+Nice engine, but how many nuts fit in the trunk?
+[film_bajka]
+A journey to a land far, far away… and nobody packed snacks?
+[film_straszny]
+You want scary? Empty shelves in January. The rest doesn't bother me. Much.
+I'm not here. This is just a ball of wood shavings. Trembling.
+Put your finger in my cheek, it's safe there! No more of you will fit.
+[film_smieszny]
+Don't make me laugh with my mouth full, or seeds will hit the screen!
+Squee, hee hee! Quieter, or we'll wake all the nuts!
+I'm only laughing with my left cheek, the right one's occupied.
+[film_nauka]
+Listening closely. I stash knowledge too, there's room in my left cheek.
+[film_podroze]
+Lovely place, but who'd guard my stash for two weeks?
+
+[piosenka]
+“{tytul}” sounds like a fine sign for the pantry door.
+I'm swaying so much the nuts are clacking in my cheeks.
+Good song. I'll take two and save one for winter.
+[piosenka_szybka]
+The wheel speeds up on its own to this!
+Patter-patter! The perfect tempo for a new night record!
+Can't count seeds to this. Lost my place at seven already!
+[piosenka_wolna]
+Perfect for laying seeds out in neat rows.
+Slowing the wheel… a bit more… and stopped. Lovely.
+Soft as fresh shavings. Just burrow in and listen.
+[piosenka_smutna]
+I'm tucking this song in my cheek for a rainy day. Sniff.
+Slowing the wheel. You don't run to a tune like this.
+
+[piosenka_swieta]
+The holidays mean a huge nut delivery! Opening a second storeroom.
+I'm leaving my guests a whole seed under the tree. That's how generous I am.
+[film_smutny]
+Got a tissue? Mine's in my cheek, under the nuts.
+Here, a seed to cheer you up. It's a bit damp, I've been crying.
+Someone hug him! I would, but I only reach his ankle.

@@ -61,9 +61,6 @@ Gumką ciach i po parawanie? Proszę płetwami, proszę wąsami!
 Droga do morza wolna! Klask, klask, klask! Dziękuję!
 Szuuu, wyślizgnęłam się! Za ratunek oddaję pół śledzia. To mniejsze pół.
 
-[sam_wyszedl]
-Nikt nie przyszedł, to zrobiłam hop górą. Plask słychać było aż na Helu!
-
 [zepsute]
 Ouu! Rysunek rozbił się jak łódka o falochron!
 Tyle odłamków! Zaraz mewy pomyślą, że to frytki.

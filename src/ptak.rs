@@ -85,7 +85,7 @@ pub fn cialo_rozpostarte(p: &mut Plotno, k: &dyn Postac, z: &Poza, [blizsze, dal
         pochyl(p, 1.0);
         p.przesun(-12.0 - 4.0 * z.siad.max(z.sen), 9.0 + 7.0 * z.siad.max(z.sen) - podskok);
         match z.stroj.jakie[ubranka::PLECY].0 {
-            ubranka::PELERYNA => p.skaluj(1.4, 1.05, 126.0, 130.0),
+            ubranka::PELERYNA | ubranka::GWIEZDNA => p.skaluj(1.4, 1.05, 126.0, 130.0),
             // Plecak wisi pionowo, a nie leży na boku, i wystaje zza skrzydła.
             0 => {
                 p.przesun(-15.0, 13.0);

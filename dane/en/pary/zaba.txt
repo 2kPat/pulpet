@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Ribbit! When a queen walks in, you bow! | Bowing! Sitting! Shaking paws! I can do it all at once!
+pies: My jester didn't show. Who will amuse me? | Me! I'm chasing my tail! Look! Almost! Almost!
+kot: On your knees before the pond's crown! | I don't kneel. The best I can do is stretch in your direction.
+kot: You fell in the pond. The whole court laughed. | I didn't fall. I was checking the water's still wet. It is.
+krolik: You hop too? Come to the royal games! | Hop! I'm in! Is the trophy made of dill?
+krolik: Hop over this window, hop over that! Who's next? | Hop! Hop! Stop. My nose says there's a puddle past the third.
+panda: Why aren't you kneeling before your queen? | I'm lying down. It's like kneeling, only more thorough.
+panda: Your belly would make a fine trampoline! | Bounce away. Just not at mealtime. So, never.
+zolw: I'm sending you with a letter across the pond. | I'll deliver it. Your great-granddaughter will be touched.
+zolw: I'm sitting on your shell. A very slow throne. | A slow throne has never yet thrown a queen.
+pingwin: A tailcoat! Someone dressed for my pond ball at last! | An honor, Your Highness. Is the floor slippery?
+pingwin: Snow on my leaf! I'm off to hibernate! | Do sleep. I'll stand by and shovel your crown.
+chomik: The court seeks a Minister of Supplies. | Mmpf! I volunteer! My ministry's already in my cheeks.
+chomik: The royal fly is missing. Show me your cheeks! | Mmpf! Seed, seed, nut… ooh, a button! No fly!
+lis: There will be no kiss, sly one. I'm not enchanted. | I was only asking where you keep the crown.
+lis: My invisible crown is gone! | Odd. Nobody saw anything. And I stood closest.
+jez: Come closer and bow. Without the needles! | Huff. Without them I'm an apple. I'll bow from here.
+jez: Your spikes punched holes in my leaf. My throne! | Hm. Now it's ventilated.
+wiewiorka: I've invited you to the ball. Will you remember the date? | I will! What date? What ball? Is it now? Let's dance!
+wiewiorka: The whole court is tripping on your acorns! | You found them?! Last year's?! Your Highness, I love you!
+sowa: A queen sings here at night. Ribbit, ribbit! | Shaky rhythm, but a grand voice. C plus.
+sowa: When will someone disenchant me with a kiss? | In Grimm, the frog hits a wall. I wouldn't rush it.
+papuga: Nobody croaks as grandly as I do! | Ribbit, ribbit! That was the top shelf version. Literally!
+papuga: Tell my people the queen is going to bed. | The queen's off to bed! Night night! Encore! Night night!
+zaba: Two queens in one pond? Out of the question. | My leaf, your leaf, flies split in half. Ribbit, sister?
+zaba: I dreamed I was a tadpole again. | Me too! We had such pretty little tails. Ribbit…
+kaczka: Who let a fleet into my pond? | The captain's just dropping in for coffee. Quaffee!
+kaczka: Ribbit and quack! Let's form a ship's band! | Quack on one, ribbit on two! Just don't drown out the horn!
+swinka: Don't squeak, little one. My court will protect you. | Wheek? A court? Like tennis? With flying balls?
+swinka: I appoint you lady-in-waiting. What can you do? | Hear a bell pepper from three rooms away! Wheek! Ooh, there!
+koala: Are you a guest or a step to my throne? | I can be… anything that doesn't have to get up.
+koala: You fell asleep in the middle of my audience! | Not true… I fell asleep before it.
+szop: Who washed my invisible crown? | I did. Now it's so clean you can see it even less.
+szop: How much is that shiny fly? | It's a brooch. But for you, it's a fly. Certified.
+wydra: You're splashing in my pond without a permit! | One permit, please! For flips, cannonballs and seaweed hats!
+wydra: I dive and my hairdo doesn't budge! | 'Cause you don't have one, Highness! Wheee, chase me!
+aksolotl: I used to wear gills too. I outgrew them. | Why? Were they too tight? I wear mine on the outside!
+aksolotl: Come live in my pond. Forever. | Okay! I'm not planning to grow up anyway! Blub, blub!
+krowka: People once put a frog in milk so it wouldn't sour. | Moo, poor thing! You can have milk with me, beside the mug.
+krowka: Your bangs make a great roof over my leaf. | Do stay! At last someone can tell me what's in front.
+kapibara: I'll sit on your head. It's an honor! | Go ahead. The bird just left, the seat's warm.
+kapibara: The whole court is squabbling! Do something! | I did. I sat down.
+slon: So big! You shall be my royal coach. | Toot-toot! Hop on! Window seats are behind the ears!
+slon: Just don't step on my leaf! | Never! I remember them all. You love the holey one best.
+hipopotam: My pond overflowed! Was that you? | Splosh! I've only put one leg in. May I do the other?
+hipopotam: Your back is the finest island around. | Blub, blub! Attention, island going under! Hold your crown!
+tygrys: You're scaring my flies. | They're really afraid of me?! Grrr! Dear flies!
+tygrys: Tail in the pond, ears in the grass. Who's your prey? | You! I mean… don't look yet, I'm not ready!
+lew: A king with no mane and a queen with no crown. Well. | My mane's growing! Is your crown growing too?
+lew: Scoot over on that throne. We'll both fit. | Fine. But we take turns roaring: me “rrr,” you “ribbit.”
+lampart: I see you on that branch. You're reflected in my pond. | Hrr. I'll have to question that water.
+lampart: Agent, find me a prince. | Found three. Two are toads. The third is asleep.
+zebra: Black, white, black, white… Are you a crossword? | Yes! Across: five letters, elegant.
+zebra: You shall be my coronation carpet! | A carpet is walked on. I am admired.
+zyrafa: I have the longest tongue in the whole pond! | Mine's half a meter long and purple. But what a pretty pond!
+zyrafa: Ribbit! Can you hear me up there? | I can! The cloud requests a song the rain knows.
+nosorozec: That was my palace! That leaf under your foot! | A leaf? Phew. I feared it was someone I knew.
+nosorozec: Look out! The head of the pond sits here! | Sniff… smells of lily. Sorry about that, head!
+malpka: I'm looking for a court jester. Start at once. | Ooh-ooh! Paid in bananas? I've been jesting since dawn!
+malpka: Who ate my crown of flowers?! | See no… munch… hear no… munch… speak no… burp.
+krokodyl: Ribbit! You can't fool me, log! | Sna… I mean, creak. Logs say “creak.”
+krokodyl: Your rubber duck took my leaf! | She's only sunbathing. Quack! That was her, not me!
+pandka: I'm green, you're red. The court is delighted! | Summer and fall! Then who shovels the snow?
+pandka: What a tail! Perfect for a coronation cloak. | Taken! It's my blanket.
+leniwiec: The audience was at noon. Where were you? | On my way to the last one.
+leniwiec: Something green grows on your fur. My color! | It's algae. By spring I'll grow you a little cape.
+alpaka: My complexion is pure dew. No creams. | Mmm, dew? Noted. Does it work on bangs?
+alpaka: Make me a ball gown. Out of wool. | For a pond? Mmm, after one dance it'll be a sock.
+kangur: Long legs, big leaps… Are you a frog in fur? | Hop! And you're a wet kangaroo? Join our team!
+kangur: Your ball landed in my pond! | Corner kick! Highness, please croak it back into play!
+lemur: Ribbit! Band, play! The queen opens the ball! | Who's croaking that steady beat? You? You're hired on bass!
+lemur: Ladies rule with you too? A wise nation. | Mom eats first and we applaud. The system works!
+surykatka: Who has guard duty at my pond today? | Ten-hut! Me! Two lilies, reeds straight, fly at three o'clock!
+surykatka: Salute when the queen jumps! | Peep! Saluting! But please get off my head now.
+renifer: All those antlers for one head? | They're for ornaments, Highness. And guests' coats.
+renifer: I'll sleep all winter. Wake me for presents. | Jingle! Noted: one waterproof package.
+foka: You clap when you see me. Exquisite manners. | Clap, clap! I can bow too! Splat! Oh, that was my belly.
+foka: Who won the splashing contest? | The ceiling! It's the wettest! Clap, clap!
+misio: Your paw is as big as my balcony. | Have a seat. Fair warning, the balcony scratches its belly.
+misio: You ate all the snacks for my royal tea party! | I left the flies. That's just how generous I am.
+fenek: There are no ponds in the desert! How do you live? | Quietly. Very quietly. Without croaking.
+fenek: You're eavesdropping on a secret court meeting! | I don't eavesdrop. I simply have ears.
+smok: I hear dragons kidnap princesses. I'm ready. | Hic! No kidnapping today, I'm counting my gold. Thursday?
+smok: One “hic” from you and my pond steams! | It's not a leak, it's a sauna. Hic! Free for the court.
+dino: My line is older than yours! | Really?! So you were croaking while I slept in my egg?
+dino: Your footprint made a brand new pond! | Rawr! I have another foot, want the set?
+jednorozec: A crown and a horn! We look like a storybook cover! | Ah! Stand on the left, I'm too bright on the right.
+jednorozec: You spilled glitter in my pond! | Not spilled. I gave the water its premiere.
+kucyk: Can you jump my pond? I'll do it in three hops! | I'll do it in one! Watch! Plop. A new diving record!
+kucyk: The queen's coach needs four horses. | I have four legs! That nearly adds up! Get in!
+owieczka: Why are you looking at the ground, dear? | Baa… the crown's invisible. I'm scared I'll step on it.
+owieczka: You dipped a hoof and half the pond soaked into your wool! | Sorry! I'll wring myself out and return every drop.
+bobr: Build me a palace! With a tower, a deck and a fly house! | Fly house with a door or without? With one, they'll leave.
+bobr: The pond's water has risen. So have my spirits. | Dam good day! Spirit-raising comes free with the dam.
+kurczak: Kiss a frog and it might turn into a princess! | Peep! Mwah! Still a frog! That's even better!
+kurczak: I was a tadpole. A tail and not a single leg. | Peep! I was an egg! All walls and not one window!
+mysz: I rule here. What power does a mouse have? | Administrator. The queen has a guest account. Pip.
+mysz: I hereby decree: everyone jumps today! | Sent it to the printer. It jammed, but it's jumping too.
+
+[glodny]
+The royal tummy is croaking louder than I am. Unacceptable!
+Has anyone seen my lunch fly by? The last one buzzed left.
+Her Highness is hungry. From crown to tiny toes.
+
+[czestuje]
+A court treat! The finest morsel in the pond, help yourself.
+I graciously grant you half. Court, take note!
+Have a taste from my leaf. It's an honor, and not a bad flavor.
+
+[dziekuje]
+Slurp! The court accepts your gift and requests more.
+Superb! I grant you the Order of the Lily, first class.
+Snap! Gone before I could say thank you. So: thank you!
+
+[odmawia]
+No, thank you. The queen eats only what buzzes or crawls.
+My court chef would be offended. I must decline.
+My tongue didn't even unroll, and it knows its stuff. No, thanks.
+
+[co_traci]
+Refusing a queen? Lucky for you I'm gracious. And hungry.
+Such a dish, and you turn up your nose! Well, seconds for the crown.
+You don't know what you're missing. Half the pond would croak all night for this!
+
+[do_zabawy]
+Let the royal games begin! Hop, hop, splash!
+I command you to play! I'll start, the reeds will clap!
+The queen takes off her crown and puts on a good mood. Let's play!
+
+[goni]
+Her Highness in pursuit! Make way! Hop, hop!
+Stop! It isn't done, running from the crown like that!
+
+[ucieka]
+Ribbit-ribbit! Over the window, under the window and I'm gone!
+A queen doesn't flee! A queen hops in a new direction!
+
+[walka]
+A puffing duel! I'll start: fwooooo!
+Ribbit! Stand and fight! Croaking and splashing allowed!
+The queen rolls up her sleeves. No sleeves? So much the worse!
+
+[wygrana]
+The pond prevails! Reeds, you may bow!
+I won! I graciously permit you to rise and applaud.
+
+[przegrana]
+I lost? Ribbit. I'm changing the rules and we start over.
+A queen doesn't fall. A queen checks whether the floor is soft.
+
+[zazdrosc]
+Excuse me, what about the crown? Crowns get petted too!
+Ribbit? Ribbit! There's a neglected monarch over here!
+Petting, in my presence, and it isn't me? A pond-wide scandal!
+
+[lubi]
+For you I'll step off my lily. I only do that for lunch.
+You have a standing invitation to court. No bowing, a smile will do.
+I was looking for a jewel for my crown, and it's sitting right beside me.
+
+[nie_lubi]
+Ribbit. The audience ended before it began.
+This conversation is drying up my dew. Out of sheer annoyance.
+A queen has manners. So she'll only say: ribbit.
+
+[spi_razem]
+I'll lie beside you. Court asleep, guards asleep, me too. Ribbit…
+Take half a leaf for a blanket. The other half is for the crown.

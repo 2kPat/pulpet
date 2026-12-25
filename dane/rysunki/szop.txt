@@ -54,8 +54,6 @@ Ile za dziurkę zrobioną gumką? Płacę guzikami, od ręki, bez rachunku!
 [wolny]
 Wolność! Dziękuję, szefostwo! Cały następny towar masz za pół ceny!
 Wychodzę za dobre sprawowanie! No dobrze, dzięki tobie. Mam dług.
-[sam_wyszedl]
-Areszt bez dachu? Amatorszczyzna. Wyszedłem górą, nikt nic nie widział.
 [zepsute]
 Łup! I z towaru pierwszej klasy zrobiły się części zamienne. Biorę!
 Kto to stłukł?! W moim sklepie obowiązuje zasada, że stłuczone to kupione!

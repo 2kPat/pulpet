@@ -54,8 +54,6 @@ Zetrzyj kawałek gumką, a zrobię ci zjeżdżalnię. Umowa? Łapka!
 [wolny]
 Goool! Wydra na wolności! Dzięki, to było podanie sezonu!
 Znowu płynę, dokąd chcę! Dziękuję, w nagrodę potrzymasz mój kamyk!
-[sam_wyszedl]
-Dogrywka się dłużyła, więc prześlizgnęłam się górą. Plusk i po meczu!
 [zepsute]
 Łup! Rysunek rozsypał się jak muszelki na brzegu. Zbieramy najładniejsze?
 Chlup, łup i nie ma! Szkoda, właśnie robiłam z niego bramkę.

@@ -1,0 +1,56 @@
+[klient]
+Sploosh! League time! I'm filling the tub, because I only watch wet!
+Game on! A watermelon to warm up. The whole thing fit. Mmf!
+I sink to my eyes and watch. The rest of me cheers underwater.
+
+[ladowanie]
+Parking my tub in the corner. Oops, splashed the map. Hee hee!
+Loading? Time for seven bubbles. Blub, blub… Six and a half!
+
+[kibic]
+A whole bucket of popcorn in one bite. Any seconds?
+The popcorn fell in my tub. I've invented soup!
+I'm being very quiet. Those bubbles are pure excitement, honest!
+You stroll the map, I soak my tummy. Life is good.
+
+[zabojstwo]
+I snorted with joy! Sorry about the droplets!
+Got one! Twirl time! Oops, that was a wide one!
+Bravo! You've earned a watermelon. Half of one. Oops. The rind.
+Aaaah! My mouth dropped open in awe and stayed that way!
+
+[seria]
+A cannonball for every one! There's not a drop left in the tub!
+I'm dancing on tippy-toes! A hippo on tippy-toes means it's marvelous!
+
+[smierc]
+No worries. I always bounce back off the bottom.
+Sink, bubble, surface. And we play on!
+Deep breath! For my mom, one lasts five minutes!
+It's just a quick dip. We'll be right out.
+Blowing you a bubble to cheer you up. Blub!
+
+[wygrana]
+Is there a trophy? Pop it right in my mouth, the biggest one will fit!
+We won! Even my bubbles say “hooray” today instead of “blub”!
+The happiest dumpling in the whole river reports: we won!
+
+[przegrana]
+Losses wash right off in warm water. There's room in my tub, come on!
+I land nose first in the mud sometimes too. And you know what? It's kind of nice.
+I've got a watermelon and you can have the middle. I never give anyone the middle!
+
+[przedmiot]
+As {postac}, I'd go for “{przedmiot}.” Plus one little bar of soap, hee hee!
+I'm stuck in the shop door! But as {postac} I'm still reaching for “{przedmiot}”!
+{postac} and “{przedmiot}”? Yum! Like the first watermelon of summer!
+
+[zakup]
+Sploosh! “{przedmiot}”! I'm so happy I'm jumping in the tub!
+“{przedmiot}”! Yum! I mean: oh, how pretty!
+A bubble in honor of the new item! Blub! “{przedmiot}”!
+
+[zmiana]
+“{przedmiot}”! Hee hee, what a surprise! Now let's sploosh after “{cel}”!
+My old plan got soggy! The new one says “{przedmiot},” and under it “{cel}”!
+A tippy-toe spin and a new plan! “{przedmiot}” now, “{cel}” after watermelon!

@@ -1,0 +1,67 @@
+[rysunek]
+domek: A house with no lock? In I go. From the window I'll check nobody followed us.
+namiot: A tent! Field base number two. Today's password: sleeping bag and sock.
+podest: A shelf just right for one fox and three socks. I'm hopping up on watch.
+schody: Stairs! Tiptoeing, because there are surely socks drying in the attic.
+lozko: A bed? The classic fox trap. I'll gladly fall into it, good night.
+krzeslo: The gang leader's chair! I sit, cross my tail over my paw and scheme.
+chmura: A hideout on a cloud! Nobody looks for a fox up here. Lying low, way up high.
+jablko: An apple with no witnesses and no gardener. Hiding the evidence, crunch!
+marchewka: A carrot? Accepting it on the rabbit's behalf. He'll read about it in the paper.
+ryba: A fish swam right onto the desktop! Swiping it before the cat finds out.
+kosc: A bone, probably the dog's. The evidence disappears bite by bite.
+lody: Ice cream! The rest will melt and so will the trail. The perfect crime, slurp!
+tort: The cake will vanish under mysterious circumstances. I'll frame the raccoon with crumbs.
+grzyb: A mushroom in a hat, so it's working undercover. I'll eat it, disguise and all.
+pilka: A ball! I'll nose it straight to my den. That's what I call shipping.
+balon: I'll poke the balloon just once… It escaped upward! Respect, great getaway.
+slonce: Sunshine! Warming my tail and suspending all schemes for an hour.
+ksiezyc: The moon's on duty, so my shift begins. Just one little yawn… aaah.
+serce: A heart! Usually I do the stealing, but someone just swiped mine.
+gwiazda: A star! My wish is classified. Hint: you wear it on your foot.
+kwiatek: Sniff, sniff. The flower smells innocent. Just like me after a bath.
+drzewo: A tree! I sit under it and melt into the trunk. Can't see me in the shade? Exactly.
+choinka: A Christmas tree! Just dancing around it. Ornaments? What ornaments? Only dancing.
+balwan: A snowman! Buttons but no socks. I like him anyway, hop, hop!
+buzka: That face is grinning, so I am too. Two little innocents, no suspects here.
+ludzik: That's you, just like on a wanted poster! Relax, the fox won't tell. Hi!
+kotek: Good day, cat. You don't see me, I don't see you. Deal?
+prezent: A present! I'll shake it, sniff it, peek under the ribbon. Just quality control.
+auto: The getaway car is here! Vroom, step on it, before anyone counts the socks!
+duch: A ghost! I never touched that bedsheet, I swear! Vanishing into the bushes!
+parasol: An umbrella! Dry, dark and quiet underneath for plotting. Triple profit.
+spirala: This spiral spins better than I spin tales, and I'm a pro. Whoa, woozy…
+strzalka: An arrow! A secret sign from my partner. I'm dashing where it points!
+blyskawica: Lightning! Hiding under my tail. This time I really didn't do anything!
+pudelko: Perfect stash: box on top, me inside. I'll deliver the socks after dark.
+klatka: An empty cage? Ha, ha, old trick. I invent traps like that. Not going in.
+[rysuje]
+Drawing a treasure map? I'm sitting quietly, only my nose keeps leaning in.
+A line here, a line there… Is that a pantry break-in plan? Watching closely.
+[nie_wiem]
+Hmm, a code. I'll buy a hint for one berry. All right, two.
+My guess: a sock after washing. No? It's the other sock after washing.
+I creep up, peek from under my tail, still nothing. What is it? I won't tell a soul.
+[zmazane]
+The drawing vanished without a trace! Don't look at me like that, I'm surprised too.
+[uwieziony]
+It's a raid! Lines on every side and not a single back exit!
+Fox in a fix! Who betrayed my plan? I suspect the pencil.
+A clever trap. I couldn't have thought of it myself, and that hurts most.
+[prosi]
+Psst! Smuggle in a hammer and give one good tap. I pay in left socks.
+Let's negotiate: the eraser makes a hole in the line, and I forget the ransom.
+[wolny]
+Freedom! That rescue earns you one berry and one secret.
+Tail intact, fox intact, liberty restored. Thanks, beautiful job!
+[zepsute]
+Crash goes the drawing! I was only the lookout.
+The evidence is in smithereens. I'll sweep it up with my tail, we saw nothing.
+[mlotek]
+Hey! You're tapping a fox, not a safe! There really are no socks in here!
+[sciana]
+A fence made of one line? Henhouses have taller ones. Up and over!
+
+[napis]
+Code cracked! It says “{co}.” Ha, ha, nothing gets past me.
+Nice sign, that “{co}.” I'll carry it off tonight, letter by letter, unnoticed.

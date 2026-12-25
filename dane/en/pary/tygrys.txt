@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Grrr! Did I scare you? Just a smidge? | Woof! So much! Do it again, but throw a ball this time!
+pies: Shh! I'm hunting a snowman. Flank him on the left! | Been there! He has sticks for arms! Can I take one?
+kot: Our genes are 95 percent the same! | The missing five are called good manners.
+kot: I've got a huge box. We can both fit! | Indeed. I'll be inside, and you guard the flaps.
+krolik: I stalked you for a whole minute! Surprised, huh? | What surprise? My ears have tracked you since breakfast.
+krolik: That window made a funny click. You go first! | Hop! Going first! In the opposite direction!
+panda: Your bamboo grove is a great spot for ambushes! | It was. I ate your hideout for breakfast.
+panda: Hide-and-seek? I'll get in my box! | And I'll lie in the snow and vanish. Well, half of me.
+zolw: Surrender! The tiger got you in one leap! | Relax. I'll start being scared around Wednesday.
+zolw: You've got a shell, I've got a box. Whose fort wins? | Yours lasts till the first rain. Mine, a hundred years.
+pingwin: Halt, who goes there? And why in a suit?! | A friend. And it's a tailcoat. Suits are for shoveling.
+pingwin: My Siberian cousin says snow is harmless. True? | True. It's summer that's dangerous, my dear sir.
+chomik: I keep my trophies in a box. And you? | Mmpf! In my cheeks. Four nuts and the pantry key.
+chomik: I hear your wheel all night. Don't stop, okay? | I knew it! That's why I work overtime.
+lis: You're orange, I'm orange. You sneak, I sneak! | So when something vanishes, blame the one in stripes.
+lis: Someone took the trophies out of my box! | I left the blankie. A fox has principles too.
+jez: I hunted down a ball! Ow! Ow! Ow! | Huff. The ball hunted you down too.
+jez: Not scared. I'm standing far off for the wide view. | Hm. Suits you over there. One more step back, perfect.
+wiewiorka: I'll catch you! Tigers climb trees too! | Up is easy! What about down? I'm on the next one already!
+wiewiorka: Who dumped acorns in my box?! | Maybe me! Can't remember! Check under the snow too!
+sowa: Is there someone in the dark? Asking for a friend. | Yes. Me. Please tell your friend I'm on watch.
+sowa: How many stripes do I have? You know everything! | A hundred and seven. The last one's chocolate, wipe it.
+papuga: Shh! I'm sneaking. Don't give me away! | He's sneaking! He's sneaking! Left side! Cheer the tiger!
+papuga: You're repeating what I say in my sleep?! | “Blankie, don't go.” Best line of the season!
+zaba: Tigers love water! I'm jumping in your pond! | It was a deep pond. Now it's on the shore. Thanks so much.
+zaba: Waiting for someone on that lily pad? A prince? | For a tiger who'll finally quit trampling my lilies.
+kaczka: I can swim! Will you take me on your crew? | Aye. Just don't wag, you rock the whole fleet.
+kaczka: Let's make a boat from my box! | Cardboard and water? The captain's fetching a life ring.
+swinka: No, don't run! That “grrr” was a smile! | Wheek! Then smile quieter! Yes, like that. Good day.
+swinka: There's room in the box for one more brave one. | Wheek? Is there a back door? I'll chew one now! Munch.
+koala: Ambush! I'm pouncing on you from the bushes! | Okay… just not on my tummy. My nap's in there.
+koala: Sleep tight. The tiger's standing guard! | Thank you… I'll sleep the usual amount, only braver.
+szop: Mask, quiet paws… Learning from a tiger? | Psst! You sneak up on the loot. I've got it already.
+szop: My box flap has disappeared! | What a coincidence. I have a flap for sale. Nearly new.
+wydra: I love water! I sit in it right up to my neck! | Only your neck? Dive! I'm waiting at the bottom!
+wydra: That snow slide is… high. Very. | Give me your paw! On three! One… and we're down!
+aksolotl: I am the Great Hunter! Fear me! | Blub! How do you do that? Will you show me?
+aksolotl: I lost a stripe! Or I'm counting wrong… | I regrow whole legs! Wait, your stripe will grow back too!
+krowka: In Japan they painted stripes on cows. Against flies! | Moo, how clever. And what were you painted against?
+krowka: I'm hiding behind your bangs. What a jungle! | Be my guest. I can't see you either, so it's fair.
+kapibara: Grrr! Why are you never scared? | I tried it once. I didn't care for it.
+kapibara: I'm off to the water! Tigers soak on hot days. | I know. I've been saving your spot since morning.
+slon: One leap and I'm on your back! | Hop! Hang on to my ears! Where can I drop you?
+slon: Elephants fear mice? I won't tell anyone. | And I remember who sleeps with a lamp. Not telling either.
+hipopotam: Who's better in water, a tiger or a hippo? | You swim on top, I run below. A tie with bubbles!
+hipopotam: This box is small. I barely fit in. | I got in! Now it's flat and very comfy. Splat!
+tygrys: Hey! Where did you get my stripes?! | They're mine! Let's count: one, two… I'm lost. Half each?
+tygrys: I'm not scared of the dark at all. You? | Me neither. So why are we both holding the lamp?
+lew: I'm heavier, I can swim, and you're the king?! | A king doesn't swim. He gets ferried. Rrr… ahem!
+lew: Your mane looks like a sleeping hedgehog. | And your stripes look like plaid that ran out of paint!
+lampart: Sneaking lesson! Can you see me? | Saw the tail, heard the breathing, smelled the fish. All along.
+lampart: Take me up on your branch! Not too high. | You're on it. It's the one three centimeters up.
+zebra: You've got stripes too! Who copied whom? | Mine are black and white, so older. You're the color edition.
+zebra: I'm hiding behind you, stripes on stripes! | Yours run the wrong way. You're ruining my whole pattern.
+zyrafa: I'm sneaking! Nobody can see me, right? | I saw you three screens ago, sweetheart.
+zyrafa: Check from up there for anything scary in the room. | There is. A striped tail. Sticking out of a box.
+nosorozec: Stop! This is an ambush and you ran into it! | There was an ambush here? Sorry, I'll pay for it.
+nosorozec: Careful, in the middle there's my… | Crash! Your what? Oh, a new hat! With flaps!
+malpka: Come down and play! Hunter's honor! | Catch me by the tail! No, that's a vine! Also a vine!
+malpka: Mud stripes? Is that supposed to be me?! | Grrr! Did I frighten you? A teeny bit? Hi!
+krokodyl: Phew, a comfy log. I'll sit here a bit. | Snap. Sit, sit, the log's resting too.
+krokodyl: Teach me a fierce face. Mine comes out smiling. | Mine too, since birth. Let's ask the rubber duck.
+pandka: You're a panda too? Where are your black patches? | She's named after me! I was first! And fiercer!
+pandka: Us striped tails should stick together! | Team Striped Tail! I'm in charge, you look scary.
+leniwiec: Watch how slowly I sneak! Mastery! | You're racing like mad. Sit down or you'll get winded.
+leniwiec: Tag! You're it! | Fine. Watch for me next Thursday.
+alpaka: Grrr! Here comes the terrible tiger! | Vertical stripes are slimming. Great choice. You were saying?
+alpaka: My nose is cold. Spare some wool? For a friend. | Snuggle up, just not the bangs. Your friend fits too.
+kangur: I jump box to box! And you? | Continent to continent! Okay, rug to rug!
+kangur: Stop kicking balls into my fortress! | That's a fortress? I took it for a goal! Three to nothing!
+lemur: A ringed tail! Just like mine! | You've got pinstripes, I've got disco lights! Let's dance!
+lemur: Hop! I caught a black-and-white string! | That's my tail! But you've got rhythm, so you're in the band.
+surykatka: How did you find me?! I was in a box! | The box had a tail and was giggling. I put it in my report.
+surykatka: I guard everyone. So who guards me? | Me, from dawn. Then my cousin. Sleep, hunter.
+renifer: Deer think I'm green! What about you? | Same here. Nice to meet you, bush with whiskers!
+renifer: Give me a sleigh ride! Only low, it's… windy. | Captain understands. Flying ten centimeters over the rug.
+foka: Stripes versus spots! Who swims prettier? | Spots! Stripes smear on the turns. Clap!
+foka: I'll catch a fish if someone holds my paw. | I'll hold it! Holding fee: one fish.
+misio: Arm wrestle? Warning, I'm fierce! | Okay. Warning, I'm cuddly.
+misio: Is your den very dark? What happens then? | Then you can't see how much I ate. All upside.
+fenek: I sneak so quietly even you can't hear! | I hear your heart. It's thumping like you're scared of me.
+fenek: Something's scratching under the floor. Say it's nothing! | A woodworm. Tiny. Scared too, I hear its knees.
+smok: Tiger and dragon, China's famous pair of champions! | Hic! So which champion opens this jar of peppers?
+smok: My lamp went out! Will you light up my box? | Fire and cardboard? Hic! I'll bring you a flashlight instead.
+dino: Show me your teeth! Are they bigger than mine? | My cousin's were like bananas. Mine are just right for ferns.
+dino: Were dinosaurs scared of the dark? | No way! We get scared when the sky turns too bright.
+jednorozec: I thought you were from a fairy tale! | And I thought tigers feared nothing. Let's forgive each other.
+jednorozec: We're off on a treasure hunt! Coming? | Treasure stands before you, gleaming. Quest over, applause!
+kucyk: I run like the wind! Only not for long. | That's just a gust! I'm the wind. A short one, but wind!
+kucyk: Will you braid my mane? Oh right, I don't have one. | I'll braid your tail. The pattern's ready-made!
+owieczka: I can be gentle. Listen: pfrrr! | Baa… was that a sneeze or a compliment?
+owieczka: I'm counting sheep to fall asleep. One… then what? | Sorry, there's just me. I can walk past a few times.
+bobr: This is my cardboard fortress! | My, my… Who folded it like that for you? It needs redoing.
+bobr: Do brave hunters wear hard hats? | On a job site, everyone does. You come with your own warning tape.
+kurczak: Grrr! I'm a fierce tiger! | Peep! And I'm a chick! Isn't it great everyone's something!
+kurczak: Get behind me! That window looks suspicious! | Peep? It asks to save changes. Save! I like changes!
+mysz: Gotcha! Oh my, you're so little. | Little, but I have access to your night light. Squeak.
+mysz: Who made a little hole in my box? | That's the service door. I pop in to check you're not scared.
+
+[glodny]
+My tummy growled so fiercely that I scared myself.
+The hunt for supper is over. Result: one crumb. Help?
+The great hunter is hungry. So is the little hunter inside.
+
+[czestuje]
+I hunted this for us! Okay, it was given to me. Take half!
+Here, a piece of the catch. Heroes share with the team.
+Dig in! Just leave me that bite from the very middle.
+
+[dziekuje]
+Pfrrr! That's tiger for “thank you.” And a bit for “yum.”
+So good! I'll grow a new stripe from this!
+Thank you! First I hunted it for pretend, then ate it for real.
+
+[odmawia]
+No, thank you. I sniffed it, it sniffed me, and we parted ways.
+Tigers don't eat that. Not even the bravest. But thanks!
+I'd rather not. I'll circle it and pretend to hunt something else.
+
+[co_traci]
+You don't want it? I tracked it through the whole kitchen for you!
+Too bad! For a taste like that I'd give two boxes. With flaps!
+Oh well, double portion for me. A hero must make sacrifices.
+
+[do_zabawy]
+Want to play hunting? You run, I'll pretend to be a bush!
+I count to three and pounce! One, two, two and a half…
+The great hunter is off to play! The box must wait a moment!
+
+[goni]
+I see your little tail! I'm right behind it! Almost! Grrr!
+Tiger leap! Oops, too far. Turning around, still chasing!
+
+[ucieka]
+I'm not fleeing! I'm leading you straight into an ambush!
+Help, someone's chasing me! This is great! Again!
+
+[walka]
+Wrestling! Claws in, fierce faces, here we go!
+Fair warning: tickles are my weak spot! No, you didn't hear that!
+I pounce on one, roll on two, and ask for a break on three!
+
+[wygrana]
+I won! Did anyone see? Somebody please say you saw!
+Stripes rule! Give me your paw, I'll help you up.
+
+[przegrana]
+I'm only sitting here to set up a new ambush. Clever, right?
+I lost because it tickled! Rematch after a nap under the blankie!
+
+[zazdrosc]
+Hey! Stripes to count over here too! Over a hundred, untouched today!
+I'm not jealous. My head just happened to end up under your hand.
+The fierce tiger very fiercely requests one pat.
+
+[lubi]
+With you beside me I could sleep without the lamp. Well, almost.
+I'll make room for you in my box. I have nothing more precious.
+When you're near, my roar gets braver. Listen: grrr!
+
+[nie_lubi]
+You need a password to enter my box. And I'm not telling you.
+I'm going to sulk in my box. Knock before apologizing.
+Grrr. That wasn't hello. That was a warning about the blankie.
+
+[spi_razem]
+I'll sleep beside you so nobody gets scared of the dark. Nobody meaning me.
+Take half the blankie. The other half is guarding my tail.

@@ -1,0 +1,76 @@
+[rysunek]
+domek: A house with no water and no glass! I go in and look out. Now who's watching whom?
+namiot: A tent! A castle made of cloth! Do people use their gills on camping trips too?
+podest: A little shelf! Hop, I'm sitting! Am I an aquarium decoration now?
+schody: Stairs! My castle doesn't have any. I'm at the top! Where do they go next?
+lozko: A little bed! I sleep with my eyes open. Don't worry, that's how it's meant to be.
+krzeslo: A chair has four legs, so do I! Sitting down. Do its legs grow back too?
+chmura: A cloud is water that forgot itself, right? I'm lying on it and I don't sink!
+jablko: An apple! I'll eat the lines around it and look for a worm. Wormy, are you in there?
+marchewka: A shrimp with no legs? Oh, a carrot! Fwoop… Why does it taste like crayon?
+ryba: A fishy! I wanted to ask its name, but it's already slurped up. Fwoop!
+kosc: A bone! I'm mostly jelly inside. If I eat the lines, maybe I'll firm up?
+lody: Ice cream! So, water that's holding its breath? I lick the line and it isn't even cold!
+tort: A cake! Whose birthday? Mine? I'm turning zero again! Om, a line with frosting!
+grzyb: A mushroom! Do shrimp hide under it from the rain? I'm only nibbling the lines.
+pilka: A ball! A bubble that never pops! I push and push, and it doesn't take offense!
+balon: A balloon! Boop! Oh, off it goes. What time will it be back?
+slonce: The sun! I'm warming my tummy. Can it swim? Every evening it drops into the sea!
+ksiezyc: The moon! First a croissant, then a ball. Does everything grow back for it too? Yaaawn…
+serce: A heart! For me? I'd smile wider, but I've run out of face.
+gwiazda: A star! I wish for… can I ask for more wishes? And a shrimp?
+kwiatek: A flower! I'm sniffing it with my gills. Is it sniffing me? What do I smell like?
+drzewo: A tree! It loses a leaf and grows a new one? We're family! I'll sit in its shade.
+choinka: A Christmas tree! I'm dancing and it just stands there. Is it shy, or doesn't it know the steps?
+balwan: A snowman! All water, and standing at attention! I can jump. Can he hop at all?
+buzka: A smiley face! Hang on, I've had that one since birth! Who copied whom?
+ludzik: That's you, only on my side of the glass! Hi! I'm waving every finger I've got!
+kotek: Good day, kitty! I'm an amphibian, not a fish. That's important, will you remember?
+prezent: A present! What's inside? And inside the inside? Can I peek? Can I?
+auto: A car! Vroom, bloop, vroom! And which button is for swimming?
+duch: A ghost! Yikes, I'm off! He's even more see-through than I am!
+parasol: An umbrella! I'm hiding so I don't get wet. Wait, I love getting wet!
+spirala: The swirl goes round and round… Oh dear, did someone pull the aquarium plug?
+strzalka: An arrow! I'm running where it points! How does it know where I want to go?
+blyskawica: Lightning! I'm curling up! Electricity and water don't get along, and I'm all water!
+pudelko: A dry aquarium! I'm sitting inside and it's heavenly. Where do you pour the water in?
+klatka: A striped aquarium? I'm not going in, all my water would leak out between the bars!
+
+[rysuje]
+Ooh, a line! Where is it going? Can I go with it?
+The drawing grows bit by bit, just like my leg! What will it turn into?
+
+[nie_wiem]
+I don't know what that is! Hooray, something new! Does it know what it is?
+A bubble with a knee? A sock for a fish? Give me a hint, bloop!
+I look from the front, I look from the back, and it's still a mystery. What is it?
+
+[zmazane]
+The drawing's gone! Bloop? That's okay, everything grows back on me. Does it on a drawing?
+
+[uwieziony]
+Oh my, a line all around! Is this my new aquarium? Where's the water?
+I swim left: a line. I swim right: a line. Who's got the door?
+Oh no, I'm trapped! Does it know I only look like I'm smiling?
+
+[prosi]
+What does that hammer do? Will it go bonk on my line? How about now?
+An eraser works too! Bloop, please! I'm waving all four paws at once!
+
+[wolny]
+I'm outside! Is everything else on the inside now? Thank you!
+Hooray, bloop, bloop! Thank you! Can I have a bit of the line as a souvenir?
+
+[zepsute]
+Crack! The drawing crumbled! If it gets a shrimp, will it grow back?
+Oh dear, nothing but pieces! Which one of them is the drawing now?
+
+[mlotek]
+Knock? Who's there? I'm made of jelly, the hammer just boings off! Again?
+
+[sciana]
+A line in my way! Who lives up there? I'm going up to ask!
+
+[napis]
+Bloop! I read “{co}”! Who taught the crayon to talk?
+“{co}”… Will those letters grow some more, or are they all grown up?

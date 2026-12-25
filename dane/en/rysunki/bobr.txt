@@ -1,0 +1,76 @@
+[rysunek]
+domek: A house! In I go for the inspection. Looking out the window: view matches the plans.
+namiot: A tent, a house for people in a hurry. Well, it'll last one night.
+podest: A platform! Jumped on, sat down, no sag. I can stamp the papers.
+schody: Stairs! Even steps, not one creak. All it needs is a handrail at the top.
+lozko: A bed! Quitting time came on its own. Lying down, no drilling next door, please.
+krzeslo: A chair! Four legs and none of them chewed. Sitting before that changes.
+chmura: A cloud! Who builds these things without foundations? I lie on it and admire the nerve.
+jablko: An apple! I'll nibble around it, like a trunk. Stand back, it's coming down!
+marchewka: A carrot! First I'll whittle it, then eat the shavings. Zero waste.
+ryba: A fish? Everyone thinks beavers eat fish. We eat bark! I'll chew up only the lines.
+kosc: A bone! That's the dog's order, wrong address. I'll gnaw the outline, to keep it tidy.
+lody: Ice cream, and where's the stick? They left out the best part! Fine, I'll chew the drawing.
+tort: A cake! Even layers, sweet mortar. I'm dismantling it line by line.
+grzyb: A mushroom on a building site?! Unacceptable! Removing it by tooth, to the last line.
+pilka: A ball! Not one straight wall, who signed off on this? I'll push it, let it roll!
+balon: A balloon! I poked it to see if it was fixed down properly. It wasn't.
+slonce: The sun! Best lumber dryer there is. I'll lie down and dry out a bit too.
+ksiezyc: The moon! Lighting for the night shift. I'm yawning, but strictly on duty.
+serce: A heart… That wasn't in the estimate. Hang on, it's just sawdust in my eye.
+gwiazda: A star! I wish for straight planks and a dry cellar. Nothing else needed.
+kwiatek: A flower! Sniffing it. Now that's what I call a turnkey finish.
+drzewo: A tree! I'm sitting in its shade, teeth to myself. It's costing me a lot.
+choinka: A Christmas tree! I dance, tail slap! No nibbling, beaver's honor. Not until the holidays are over.
+balwan: A snowman! Ball on ball and not a single nail! I'm hopping with admiration!
+buzka: A happy face, so inspection passed with no notes. I grin just like that, in orange.
+ludzik: Wood morning, that's you! Good likeness, you're just missing a hard hat.
+kotek: Wood morning, kitty! We're hiring for mouse patrol, part time. Interested?
+prezent: A present! Sturdy box, contents unknown. I've got the tools to open it, just nod!
+auto: A car! I take the wheel and go for supplies. Vroom! Who ordered sticks?
+duch: A ghost on site! I'm off! It walks through walls I built myself!
+parasol: An umbrella! Temporary roofing, approved. I'll wait under it till the tar paper goes on.
+spirala: A swirl! A shaving straight off the plane. One look and my inner level goes haywire.
+strzalka: An arrow! Detour that way? I run, I slap my tail, I don't argue.
+blyskawica: Lightning! I duck! Who's in charge of the wiring around here?!
+pudelko: A studio with no windows, but the walls are plumb. I'll take it, moving in now!
+klatka: Bars not made of wood, so I can't chew my way out. Thanks, I'll stay by the entrance.
+
+[rysuje]
+Oh, a project's taking shape. I'm standing aside and not lecturing. Well, maybe a bit.
+Steady line, skilled hand. What'll it be, a bridge or a barn?
+
+[nie_wiem]
+I've checked this plan from every side and nothing. Which way is up?
+Solid work, but what is it? I've got to write something in the paperwork.
+Half bridge, half teapot? I've never had a job like this.
+
+[zmazane]
+Wiped clean! Site's cleared, ready for a new drawing.
+
+[uwieziony]
+They've walled me in! Even wall, tight seal, they just forgot the door.
+Oh no, a trap! I couldn't build one this solid myself. All right, I could.
+Walked all the way round: no doors, no windows. Who approved this?
+
+[prosi]
+Hammer in hand and give that wall a knock! I'll direct the job from inside.
+An eraser will do too. But before quitting time, please, the dam's waiting.
+
+[wolny]
+Breakthrough! Nice clean work! Thank you, I'll write you a glowing reference.
+Free beaver! Clap, clap goes the tail! Twigs for the whole crew.
+
+[zepsute]
+Who ordered the demolition?! That drawing was structurally sound!
+Smashed to bits. We sort the rubble: straight lines here, crooked ones there.
+
+[mlotek]
+Hey, that's a hard hat, not a nail! We hit boards, not the foreman!
+
+[sciana]
+A wall in the middle of the road? Up I climb, and I'll check the level too.
+
+[napis]
+Inspecting the sign “{co}”: letters standing, nothing wobbles. Stamped!
+The “{co}” sign is properly installed. Tested it with my tail, it won't fall off.

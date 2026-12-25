@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: Did he see the world for the first time today too? I made that exact face!
+f_pies_przebranie: Good day, Mister Big Nose! I don't know you, and you smell like a puppy.
+f_pies_mruzy: He's dreaming he's in an egg. It's like that in there: dark and nice.
+f_buldog_lezak: He spread out like a yolk! Can he be gathered up later?
+f_mops_koc: He found himself a soft shell! Even left a hole for his face.
+f_pies_glowa: He tilts his head when he doesn't know. I'd have to walk like that all day!
+f_pies_usmiech: So many teeth! I had one, on my beak, and it already fell off.
+f_kot_lata: Big, fluffy, and flying! So fluff is enough? I'll check!
+f_kot_kaptur: He's under a sweatshirt like me under Mom's wing. Any room in there?
+f_kot_dumny: That's how you hold your head when you drink! Kitty, the drop's gone down.
+f_kot_jezyk: Did your pink tongue escape? Tuck it in, it looks like a worm!
+f_kot_miau: He looks up and peeps, just like me when I want a wing. Somebody pick him up!
+f_wiewiorka: What a huge seed! How many pecks is that, Mrs. Tail?
+f_surykatki: So many siblings! All keeping warm in a heap, like us under the lamp.
+f_kaczatko: Yellow! Fluffy! That's my brother, only someone let him out on the wet part!
+f_kaczki_mama: One mom and a whole row of fluff! I'll stand at the end, maybe she won't count.
+f_leniwiec: Is he upside down, or am I? Peep, who's going to check?
+f_pingwin_spacer: A bird! A big one! And he walks too! Sir, my legs are shorter!
+f_pingwin_dmuchany: So big and no real feathers yet? Then I've got time.
+f_alpaka_fryzura: Her fluff only grew on her head. Mine grew everywhere right away!
+f_alpaka_nos: Hello, down here! Are you made of curls all over, ma'am?
+f_sowa: Auntie, why the stare? I didn't do anything! I've only been alive since yesterday!
+r_wydra_maluch: Asleep on Mom's tummy. I sleep under Mom. Which is warmer, who knows?
+f_szop_lisc: I see you, Mister Glasses! My first ever win at hide-and-seek!
+f_szop_beczka: He got a round room too. To get out: tap, tap, done!
+r_panda_zza_drzewa: Panda's greens crunch too! I thought only my lettuce could do that.
+f_pies_nos: Two caves! Peep? Peep? Nobody answers, there's just a warm wind.
+f_wombat_rycina: Someone drew a fluffy egg with ears! And it's looking at me!
+f_zaba_krolewna: The green lady has a silver comb! Mine hasn't grown yet.
+f_dom_sowa: That house is looking at me! Mister House, I'm just passing by, peep!
+f_auto_jajko: An egg on wheels! And I broke mine. Nobody told me you could drive it!
+r_balwan_potwor: He's cold and his grin is all twigs. Somebody should take him under a wing.
+f_glowa_gliniana: Eyes closed because he hasn't finished hatching. We'll wait!
+r_koza_drzewo: A goat on a perch! I was told that spot was for chickens.
+f_kosmos_plecak: Someone came out of the whole Earth like out of an egg! And can fly already!
+f_kosmos_selfie: A round window with a tiny spaceship in it. Tap, tap, who lives there?
+r_kapibara_zrodlo: Orange eggs fell on her head and not one broke!
+r_kot_kubki: I can do that with my beak too! Tap, tap, gone. Then I make that face.
+r_leniwiec_wyscig: He took a step! Bravo! It took me ages to take my first one too.
+r_zolw_deskorolka: I thought you threw shells away. He took his out for a ride!
+r_smok_tort: One candle is a whole year! Dragon, what's it like being that grown up?
+r_owce_plot: White cloud hops, next cloud hops! And the dark one goes around. Rain?
+r_slon_drzewo: I do the same! I shut my eyes and I'm gone. That elephant gets it!
+r_hustawka_krowka: That's me! Almost me! Went to space and was back before naptime!
+r_jez_balonik: It popped like my shell, but nobody came out. Maybe the next one?
+r_surykatki: He popped up alone and went “hooray”! I peep at the wrong time too. I like him.
+r_pingwiny_domino: The big ones are down and the little one's on top! So one day that could be me?
+r_chomik_policzki: I have a crop for seeds! But a ball? I don't think a ball is a seed.
+r_sowa_glowa: She twisted her head all the way around! Who's going to unscrew it?
+r_pies_ogon: He caught it! I've never even seen my tail. Can you check it's there?
+r_zyrafa_szalik: The neck went on and on, with someone nice at the end! Worth the wait.
+r_panda_sniezka: She rolled into a big white egg and came out herself! She does what I do!
+r_zolw_autobus: Wait for the last one! His legs are as short as mine!
+r_aksolotl_babel: The fish went back into an egg! Are you allowed to do that?
+r_mysz_ciezary: Small, and she lifted it! Tomorrow I'll try with a seed. A biggish one.
+r_dino_kicha: Look out, flying fluff! Mine's holding on, but don't sneeze my way.
+r_balwan_plaza: He keeps a spare beak under his hat! Where's my spare?
+r_hipopotam_wanna: My yellow sister's sitting on top! I want that too, just without water.
+r_karton_szpieg: There are eyes in the box! Something's hatching! Ooh, it has a tail already!
+r_szop_wata: There was a pink cloud and now there's a stick. Peep… I'll give him a seed.
+r_lis_nurek: He pecked the snow so hard he fell in! Did you find a seed, fox?
+r_renifer_lampki: So many little suns on his antlers! Can you warm up under him?
+r_krolik_magik: Such a big elephant from that hat! I barely fit in my egg.
+r_kot_choinka: Kittens grow on this tree! The orange one's ripe.
+r_wydry_lapki: They hold on so neither one disappears. Will you hold my wing?
+r_pingwin_lodowka: A bird in the cold! Sir, it's warmer under my lamp!
+r_jajko_nogi: I know this! First dark, then crack, then world! Hi, little brother!
+r_zaba_mucha: She missed? That's okay! I missed my first seed too.
+r_owca_suszarka: I was wet and then fluffy too! Only she forgot to stop.
+r_koala_budzik: You can't flatten a rooster like that! I'll practice, then I'll come over. Cock-a… peep!
+r_lew_ryk: Small and fluffy, and what a roar! My turn! Peep! Did anything else fall off him?
+r_tygrys_ogorek: A big striped man afraid of something green! I pecked one yesterday, no problem.
+r_zebra_kasa: The striped lady goes “beep”! And I go “peep”! She almost has it!
+r_nosorozec_wieza: Don't cry, butterfly! I sat once and something fell over too. Me.
+r_bobr_wykalaczka: All that tapping and there was a little stick inside! In my tapping there was me.
+r_kucyk_rog: I'm waiting for something to grow on my head too. Just don't eat it, okay?
+r_foka_curling: White fluff riding on its tummy! I slide on my bottom. By accident.
+r_alpaka_aparat: The big lady kissed me through the glass! Now my whole world is wet.
+g_bizon_galop: When he runs, the ground goes boom. When I run, it goes peep. No, that's me.
+g_husky_wyje: Mister Dog's telling a very long story! I understood one word: awooo.
+g_jez_drepcze: Short legs and lots to do, just like me! Wait, I'm coming too!
+g_kakadu_lot: Aha! Wings up, wings down! I'll try it with my little ones.
+r_koliber_kwiat: She pecks and hovers! I peck and stand, and sometimes fall over.
+g_kot_biegnie: First you walk, then you run. When do you fly? I'm waiting for that part!
+g_kot_myje_malucha: Babies in a bowl, like seeds! Oh, it's bath time. Phew.
+g_kot_slupka: The kitty stood on two feet! Bravo, where I'm from everyone walks like that!
+r_kot_supel: It's a ball of yarn! Fluffy and white! Peep! The yarn is washing itself!
+g_kot_ziewa: What a big mouth! All of me would fit. I'll just stand over here.
+g_panda_bambus: Sitting on her bottom and crunching! How do you do that? I always roll over.
+r_pandy_zapasy: Counting paws: one, two, eight! So it's one very big panda?
+g_papuga_mikrofon: Auntie Parrot's talking to a ball on a stick. Does the ball talk back?
+r_pies_lody: He put his whole nose in the bowl! I once put my whole self in one.
+r_pingwin_mysli: Looking for the sun! Sir, it's up there, round and yellow. Like me!
+g_pingwiny_czulosci: They're pecking and nobody's peeping? That means they like each other!
+g_slon_czlapie: Was the elephant in an egg once? It must have been enormous!
+g_wielblad_klus: Why does he have two little hills? Is someone warming under them?
+r_wiewiorka_chowanego: A head! Gone. There! Gone! Best game in the world!
+r_wydra_pralka: A wet bath? Chickens bathe in sand, because sand doesn't drip!
+r_wydra_turla: Rolling like an egg down a hill! How does it know where to get up?
+f_pies_dziura: A puppy's hatching! Now the paws! You can do it, I remember how it was!
+
+[film]
+This little window tells stories? How does it know we're watching?
+I'm watching a movie! My first ever! When do you clap?
+I hid behind your hand. Just for a second, that noise was big.
+Is it over? No? Now? Peep, so long and so good!
+Can the ones inside see us too? I waved just in case.
+[film_zwierzeta]
+So many of them! All with different fluff! I didn't know you could.
+Which one's my auntie? The one with feathers? Hello, Auntie!
+[film_jedzenie]
+I pecked the screen and it's flat. Who hid the taste?
+[film_gry]
+You can have three lives? I only just started my first!
+[film_sport]
+Who are we cheering for? The fast one? Can I cheer for all?
+[film_auta]
+The wheels go round by themselves! I have to move my feet one at a time.
+[film_bajka]
+Once upon a time? You mean the day before yesterday, before I hatched?
+[film_straszny]
+I'm getting up your sleeve. It's like an egg in there, nothing scary.
+I want my egg back! Who's got the shell glue?!
+I shut my eyes and the scary part's still going! Where's the volume?
+[film_smieszny]
+Peep-peep-peep! Something's hopping in my tummy! Is that laughing?
+I laughed so hard I lost a feather! My only one!
+Why is it funny? Never mind! Ha, ha, peep!
+[film_nauka]
+I memorized it all! Please repeat from the beginning.
+[film_podroze]
+The world's bigger than the yard? Wait, let me pack a seed!
+
+[piosenka]
+“{tytul}” sounds like a name. Can it be my middle one?
+Where did all those birds in the speaker come from? And they all know the words!
+My favorite song of my whole life! I've heard two now.
+[piosenka_szybka]
+My feet dance by themselves, I just stand on them!
+Is that a drum or my heart? Both! Peep, peep, peep!
+Hop, hop! Lost the beat! Hop! Found it, it was under my foot!
+[piosenka_wolna]
+Sounds like Mom talking to me through the shell.
+I'm chirping softly because I feel good. Hear it? It goes with the music.
+My eyes are closing, and the song has me under its wing.
+[piosenka_smutna]
+Peep… The smallest peep I've got. Because it's sad.
+I want to go under a wing. Anybody's. Just till the song ends.
+
+[piosenka_swieta]
+A holiday! Where are the eggs? Wrong holiday? There's more than one?
+Is snow fluff that lost its chick?
+[film_smutny]
+Peep… My eyes are dripping on my fluff. Got a tissue? A teeny one.
+Why are they sad? Let's give them a seed! A seed always helps me.
+Hold me to your cheek. I'm warm, and that melts the sad.

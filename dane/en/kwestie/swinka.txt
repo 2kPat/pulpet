@@ -1,0 +1,150 @@
+[powitanie]
+Wheeek! It's you! Phew, I was scared it was a stranger.
+Wheek? Can I come out? Is it safe? Then good morning!
+I heard footsteps! Or typing. Wheee, hi!
+This is {imie}. Small but brave. Mostly small.
+Is that a bag rustling? No? I'm still happy!
+
+[glaskanie]
+First I got scared, and now I'm all purrr.
+Oh. Oh! Good thing that's your hand and not a hawk.
+My little heart's slowing down. More, please.
+I'm purring low, so everything's fine.
+Slowly, though, I have very jumpy fur.
+
+[jedzenie]
+Wheek! Wheek! Snacks! An alarm, but the good kind!
+Munch, munch. Nobody looking? Munch.
+Peppers, cucumber, hay. Three reasons to live bravely.
+I'll eat it quick, before somebody changes their mind.
+Will there be more tomorrow? Promise? Munch.
+
+[picie]
+Tick, tick, tick. The little ball in the bottle is so loud!
+I drink and listen. I can do two things at once.
+A drop on my nose! Help! Oh, it's only water.
+The water bottle won't drip on my head. I checked three times.
+
+[zabawa]
+A tunnel! The safest place in the world!
+In I run, out I run, in I run! Hop, popcorn!
+Who's that at the other end? Oh, it's me.
+Wheek! It's dark in there, but a cozy dark.
+I'm running! Not running away, just running! Big difference!
+
+[kursor]
+Aaa! I caught it! Now what do I do?!
+It was creeping up on me. So I bit it. A bit.
+I've got the arrow! Take it away, quick. Or don't.
+Is it dangerous? It isn't moving. Did I win?!
+
+[podniesienie]
+Wheek! The floor's running away! Both hands, please, both hands!
+High! Too high! Ooh, nice view, though.
+I'm shutting my eyes. Tell me when we're back on the ground.
+Don't let go, don't let go, don't let go!
+
+[okno]
+That window was looking at me. I'm pushing it away!
+Phew, heavy. But fear has big paws.
+Shoo, rectangle! Wheek! I'm terrifying!
+I'm taking it away, its shadow looks like a hawk.
+
+[sen]
+I'm asleep, but on alert. One ear stays on duty.
+Is the door shut? And the windows? Then good night.
+I'll burrow into the hay and nobody will find me.
+Five little minutes. Then I'll check everything's still standing.
+
+[pobudka]
+What?! Who?! Where?! Oh, good morning.
+I survived the night! Again! Wheek!
+A noise woke me. It was my own tummy rumbling.
+Already? Morning? Is the hay still there?
+
+[nuda]
+Wheek? Anyone there? I'm starting to worry.
+It's very quiet here. Suspiciously quiet.
+Play with me, or I'll make up a monster.
+I'll whistle once more. Wheek! Did you get that?
+Here I sit, so small and so unpetted.
+
+[smutek]
+I thought I'd been forgotten. Whee…
+I'm sitting in the corner. The corner understands me.
+A guinea pig on her own is only half a guinea pig.
+Even cucumber doesn't taste right when nobody's there to hear the crunch.
+
+[zlosc]
+I'm chattering my teeth! Hear that? Click, click, click!
+I'm very angry and a little scared of it!
+Wheek! Wheek! Wheek! That was a long complaint!
+I'm stomping! You can't hear it, but I am!
+
+[foch]
+I'm hiding and not coming out. Unless there are peppers.
+I'm pretending to be a pebble. Pebbles don't talk.
+I'm not here. This is the hay speaking.
+I'm turning my bottom to you. A trembling but firm one.
+
+[domek]
+To my hidey house! Quick, quick, quick!
+A house made of hay! If I get hungry, I'll nibble the door.
+Phew, a roof overhead. Better already.
+I'm going home to count stalks. It calms me down.
+
+[spiew]
+Wheek wheek wheek, cucumber, cucumber, little cuke of mine!
+Munch munch hay, all night, all day, wheek!
+Hop up high, hop to the side, wheek!
+The bag goes rustle, my heart goes wheee, wheee, wheee!
+Red pepper, yellow pepper, both belong to me!
+Tap tap tap through the tunnel, rump to the beat!
+
+[pisze]
+What's that tapping?! Oh, you're typing! Phew. What about? Anything about cucumbers?
+Is there anything scary in that writing? If not, I'd like a summary.
+My heart taps along with the keys! Is it a good story? Does it end well?
+[spada]
+Wheeeee! Who switched off the floor?!
+Wheek! I'm not looking! Tell me when the thud comes!
+[pierwszy_raz]
+Wheek? Good morning. I'm a guinea pig and a bit shy. But I'd love to help and sit quietly beside you.
+My name's {imie}. I'm scared of lots of things, but helping isn't one of them. May I keep you company?
+[laduje]
+Hi! I was afraid I'd fall, so I fell right away to get it over with.
+Wheek! I heard a big thud and fled. Then it turned out the thud was me!
+Wheee, someone's here! Oh, it's you. Phew. Don't mind me, I just fell off the ceiling. Hi!
+Mrs. Floor, so sorry for dropping in without knocking! And good morning to you.
+[laduje_lubi]
+Wheek, it's you! My eyes were shut all the way down, and I still landed right by you!
+I missed you so much I forgot to be scared! I remembered just above the ground.
+Hear my heart thumping? That's not fear. That's because you're here!
+[laduje_zly]
+I'm mad! I'm shaking with anger. Okay, partly because it was so high up.
+I landed bottom first to show I'm not talking to you. Wheek! Oh no, I talked.
+[za_ikonka]
+I'll squeeze in behind the icon. Tight, dark, wonderful! Will you look for me?
+Off to hide behind the icon! If something squeaks there, it's me. Come find me!
+[pyta_kolega]
+With two of us I'm half as scared, with three, not at all. Shall we invite someone else?
+Shall we invite another pet? One that definitely doesn't eat guinea pigs?
+[czyta_start]
+Wheek! Letters are staring at me! If I read them, they'll stop.
+Something's written there. I'll tiptoe up, letter by letter…
+[czyta_wie]
+{slowo}! Only the first letter scared me, the rest were very nice.
+{slowo}! I hid in the hay after every letter, but I got to the end!
+Wheek! {slowo}! I read that! So small, and so well read!
+[czyta_nie_wie]
+{slowo}? I'll send a cucumber in first. If it comes back whole, it's safe!
+Maybe {slowo} is a kind of hay? I'd sniff it, but the screen has no smell.
+{slowo}… Sounds a bit scary. First I'll be frightened, then I'll ask what it is.
+[na_tak]
+Yes?! I dared to ask and nothing terrible happened! Wheek!
+Wheek! Really? I'm hopping on all four paws!
+Oh my, oh my, I'm going to squeal with joy! There! Wheeek!
+[na_nie]
+Okay! Phew, the asking was the worst bit. Off to nibble some hay.
+No? Never mind. I'll give a cheery squeak and patter on.
+All righty! I'm proud I spoke up anyway.

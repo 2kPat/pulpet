@@ -1,0 +1,146 @@
+[powitanie]
+Hi! Before you ask: black on white. Or vice versa. Still deciding.
+It's {imie}, stripes and all. Does this desktop go with me?
+Oh, you're here! That adds color to my day. Well, black and white.
+Clip, clop, your zebra crossing has arrived! You may walk now.
+Today I went with stripes. Shocking, I know.
+[glaskanie]
+Along the stripes, not across! Fine, across is nice too.
+Petting the black or the white? Both want more.
+Relax, nothing will smudge. I tested it in the rain.
+Nee-hee… So blissful, my stripes are straightening out.
+Count them by hand, please. I always lose track at twelve.
+[jedzenie]
+Hay! Simple, elegant and always in style.
+A carrot? Bold color. But I can pull off anything.
+Crunch! The apple goes, the stripes stay.
+Orange, green, yellow. I'm very colorful on the inside!
+A bite for the black stripes, a bite for the white ones. Fair is fair.
+[picie]
+A wooden trough, a true classic. Slurp!
+There's another zebra in the water. She has fabulous taste!
+I sip and check my reflection. The stripes sit perfectly.
+Splash! My mane's wet and still standing. That's style.
+Lots of water, that's my secret for a glossy coat.
+[zabawa]
+A balloon! The only one here with no stripes.
+I nudge it and it runs off. It's flirting with me!
+Gallop, hop, bop! Off goes the balloon, and the zebra right after it.
+Just don't pop, pal. I promise gentle hooves.
+Point to the stripes! The balloon wants a rematch.
+[kursor]
+I've got the arrow! Black and white, just like me. Twinsies!
+That cut, that contrast! This cursor stays in the family.
+A cursor stepped onto my crosswalk. I've stopped traffic.
+Looking for the arrow? It blended into my stripes.
+I'll paint little stripes on it and give it back. Maybe.
+[podniesienie]
+Hey, who's rolling up the crosswalk?
+Eee! Hooves off the ground, stripes in the air!
+Careful, delicate pattern. Hand wash only!
+A flying zebra! That wasn't in the atlas.
+From up here it's clear I go with everything.
+[okno]
+This window ruins my composition. Moving it!
+Nice and even, stripe by stripe. Still pushing!
+A bit to the side and it's perfect. Trust my eye.
+I'm styling your desktop. No tips for the stylist.
+One, two, hoof it! The window's off to a new spot.
+[sen]
+I count stripes instead of sheep. Black, white, black…
+Switching off the white stripes. The black ones are asleep.
+A nap standing up? Today I'd rather lie down.
+I'm dreaming of a plaid meadow. How daring…
+No pajamas for me, I wear them all day.
+[pobudka]
+Morning check: stripes, yes. Ears, yes. Good mood, yes.
+Yawn… I slept like a log, in black and white.
+What shall I wear today? Ah, I know. Stripes!
+Shaking out my mane. It stands up by itself, as usual.
+Hooves stretched. Who wants a head start?
+[nuda]
+Tic-tac-toe? I've already got the lines.
+Today's debate: is my background black or white? Make your case.
+Here I am, fully patterned, and nobody's looking…
+Shall we dance? Step on black, step on white.
+As dull as a plain sweater. Let's do something!
+[smutek]
+Only dark stripes today. The light ones are hiding.
+I'm here at the crosswalk, waiting, and you never cross…
+My stripes have drooped. A pat would help.
+Even the balloon's hanging low today.
+I dressed up so nicely and nobody came.
+[zlosc]
+Stomping all four hooves at once! Not easy, but doable!
+Ears back! From a zebra, that's the last warning!
+Snort! Phrrr! One in black, and one in white!
+Who said “horse in pajamas”?! Who?!
+My stripes are turning zigzag with rage!
+[foch]
+I'm turning my back. There are stripes back here too. Admire them.
+I'm not speaking. You may read my barcode.
+Crosswalk closed. Please use another zebra.
+Talking is out of fashion. Maybe it'll be back next season.
+White flag? First an apology, written on lined paper.
+[domek]
+Heading home. Easy to find: the doormat's striped.
+At home I have a mirror and some peace and quiet. See you!
+Off I go, before someone mistakes me for a crosswalk.
+Striped blanket, striped curtains, striped me. Find me!
+Leaving the runway. The dressing room's at home.
+
+[spiew]
+Black stripe, white stripe, and one, and two!
+Clip, clip, clop, my hooves go down the crosswalk!
+La la la, what a shine, and this mane is all mine!
+Hee-ha, the balloon is dancing by my ear!
+White key, black key, I'm a piano!
+Step, step, pose, and one more pose!
+
+[pisze]
+Black on white? Great taste! And what are we writing, if I may ask?
+Line after line, stripe after stripe… Is it any good, or is it black and white?
+I can't hoof-type that fast! What's it going to be, a fashion column?
+[spada]
+Look out! Crosswalk from above!
+Hee-ha! Catch my stripes, or they'll fall off!
+[pierwszy_raz]
+Good day! I'm a zebra, not a horse in pajamas. I'd love to help, give advice and keep you company.
+A pleasure. {imie}, zebra. Lots of stripes and good manners. Need help or company? I'll stand by.
+[laduje]
+Good day! These little stars over my head are a new accessory. They'll be gone soon.
+I've just walked onto the runway. Nose first. Luckily, you're the only one who saw. Hi!
+Hey! Who moved the floor over by one stripe? My aim was perfect!
+Hi! Could you check that my stripes are on the right way? That was quite a jolt.
+[laduje_lubi]
+Up there, I kept looking for someone with no stripes and a nice smile. There you are!
+I missed you in stripes: a stripe of longing, one of joy, one of longing, one of thud!
+I dressed up for you, but the wind took everything except the stripes. How do I look?
+[laduje_zly]
+Today only my black stripes are speaking to you. The white ones wanted to hug at once.
+I landed in the splits. In very offended splits! Hold your applause. Phrr!
+[za_ikonka]
+I'll hide behind the icon. Those stripes sticking out are a curtain, not me! Come seek!
+My new camouflage is an icon! Guess which one I'm behind and find me.
+[pyta_kolega]
+For a group photo, we're missing the group. Shall we call another critter?
+It's all stripes, stripes. Shall we invite someone with patches or spots for a change?
+[czyta_start]
+The letters stand as neat as my stripes. I simply must read them!
+Someone's lined these letters up elegantly! I'll stroll along them.
+[czyta_wie]
+{slowo}! I read fluently and look lovely doing it!
+I read it: {slowo}! One letter per stripe, and I've still got stripes to spare.
+{slowo}! No glasses, no hints and with my mane held high.
+[czyta_nie_wie]
+{slowo}? Do you wear it on the mane or on the hooves?
+{slowo}… Don't know that brand. Pricey?
+I'll pretend I know what {slowo} is. Nodding. Still nodding. Fine, no idea.
+[na_tak]
+Hee-ha! I'm dancing on every crosswalk at once!
+Marvelous! This season, joy comes in stripes!
+Yes! My mane's standing up with joy! It always does, but now it means it!
+[na_nie]
+Fine! A white stripe, then a black one, that's zebra life.
+No? I take it gracefully, with a twirl on one hoof.
+No harm done! Stripes in place, smile too.

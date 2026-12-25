@@ -54,8 +54,6 @@ Wystawiam trąbkę nad kreską i macham. Może być gumka, może być banan!
 [wolny]
 Tru-tu-tuuu! Wolny słoń! Dziękuję, ściskam cię trąbką z całych sił!
 Uszy znowu mieszczą się po bokach! Dziękuję, tego się nie zapomina.
-[sam_wyszedl]
-Czekałem, czekałem, a potem przelazłem górą, noga za nogą. Słonie też umieją!
 [zepsute]
 Łup i po rysunku! Dobrze, że mam go całego w pamięci.
 Ojej, same okruszki kredki! Pozbieram trąbką, byle nie kichnąć… psik!

@@ -61,9 +61,6 @@ Może być gumka, może być młotek, byle przed kolacją. Mmpf, proszę!
 Magazyn znowu czynny! Dziękuję! Należy ci się pestka z lewego policzka!
 Pii! Wypuszczony! Pędzę sprawdzić, czy orzech beze mnie nie zmarniał!
 
-[sam_wyszedl]
-Nikt nie szedł, więc wylazłem górą. Z pełnymi policzkami, to się liczy podwójnie!
-
 [zepsute]
 Bach! Rysunek w drobnych kawałkach! Wpisuję w rubrykę „straty”.
 Stłuczka! Spokojnie, okruszki zbieram ja. Zawodowo.

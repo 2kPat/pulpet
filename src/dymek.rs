@@ -137,7 +137,7 @@ pub fn rysuj_pytanie(tekst: &str, dpi: f32, ogonek_x: f32, nad: Option<bool>, pe
     wpisz(&mut pm, &CZCIONKA, &t.uklad, (4.0 + d(15.0), 3.0 + d(10.0)), |_| TUSZ);
     let ((gx, gy), odstep, (pw, ph)) = guziki((pm.width() as f32, pm.height() as f32), dpi);
     // Żółty jest tylko lewy, jak główny przycisk w oknie aplikacji. Przy pewności to ten bezpieczny.
-    let [lewy, prawy] = if pewnosc { ["Zostaw", "Zamknij"] } else { ["Tak", "Nie"] };
+    let [lewy, prawy] = if pewnosc { ["Zostaw", "Zamknij"] } else { ["Tak", "Nie"] }.map(crate::jezyk::t);
     for (cx, tak, napis, tlo, brzeg) in [(gx, true, lewy, 0xFFCB3D, 0xD9971A), (gx + odstep, false, prawy, 0xEDF4FA, 0xA6C1D6)] {
         let tlo = if nad == Some(tak) { jasniej(tlo, 0.35) } else { tlo };
         let mut p = Plotno::nowe(&mut pm, Transform::identity());

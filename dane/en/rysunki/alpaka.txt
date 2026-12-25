@@ -1,0 +1,76 @@
+[rysunek]
+domek: A little house! A dressing room with a window. I'll peek out often so nobody misses me.
+namiot: A tent! Camping with class, mmm… Now I just need a hook for my mirror.
+podest: A podium! At last someone thought of a pedestal. I'm seated, admire away.
+schody: Stairs! I climb slowly, as if to collect an award. I'll take the flowers at the top.
+lozko: A bed! Beauty sleep begins immediately. Only wake me if you bring a comb.
+krzeslo: A salon chair! I'm sitting. Just the ends, please, not a millimeter more.
+chmura: A cloud! I lie down, and who can say where it ends and I begin?
+jablko: An apple! I'll bite from the prettiest side. Meaning any side, mmm…
+marchewka: A carrot! I crunch it with my left side showing, it tastes best that way.
+ryba: A fish? I'm strictly on hay, darling. I'll nibble a line, just to keep you company.
+kosc: A bone? There must be a mix-up with my order. I'll just eat the outline, it's slimming.
+lody: Ice cream! The real kind would glue my bangs together. But crayon lines? I'll lick away.
+tort: A cake for a star! I'll eat only the lines, one must watch one's figure.
+grzyb: A mushroom in a hat! I'll munch the drawn stem and try the hat on. Very flattering.
+pilka: A ball! A nudge of the nose, a step, a twirl. This isn't a match, it's choreography.
+balon: A balloon! I barely brushed it with my nose and off it flew. I have that effect.
+slonce: The sun, my personal spotlight! I'm warming my curls, please don't block it.
+ksiezyc: The moon! What a profile, almost like mine. Mmm… aaah… and now I'm yawning.
+serce: A heart! From an admirer? Mmm… my fleece just curled with emotion.
+gwiazda: A star for a star! I wish for a hundred years of good hair.
+kwiatek: A flower! I'm sniffing it, mmm… It would look lovely behind my ear, no?
+drzewo: A tree! I'll sit in the shade, because sunlight shows my roots.
+choinka: A Christmas tree! We're both dancing, I sway my neck, she sways her ornaments.
+balwan: A snowman! I'm leaping with delight and he's freezing. Who'll knit him a scarf from my wool?
+buzka: A smiley face! I'm making the very same face. Photo, quick, while I hold it!
+ludzik: Why, it's you, darling! Welcome! I see the likeness, I'd only fix the hair.
+kotek: Good day, kitty! Divine whiskers, lovely ears. Who does your grooming?
+prezent: A present! If it's a new comb, I shall weep gracefully. May I unwrap it?
+auto: A car! I'll arrive as if it's a movie premiere. Slowly, or the wind will steal my bangs!
+duch: A ghost! Kindly keep back, I can spit three meters! Even through a bedsheet!
+parasol: An umbrella! I'm taking cover, bangs first. After rain I'd look like a mop.
+spirala: A swirl! What a twist, like a fresh curl! I stare and my neck starts spinning.
+strzalka: An arrow, pointing to the runway! I'll run, and slow down for the audience.
+blyskawica: Lightning! I duck! One of those and I'd have a perm till Easter!
+pudelko: Mmm… a private box! I settle in like a cashmere shawl in gift wrap.
+klatka: Vertical stripes are slimming, but no thank you. My bangs won't fit in that cage!
+
+[rysuje]
+Mmm… A portrait? If it's mine, don't skimp on room for the bangs.
+I'm not peeking, merely stretching my neck. What will it be?
+
+[nie_wiem]
+Modern art! I'm nodding as if I understand. What is it?
+A wig? A wedding hat? Tell me, I won't hum it to a soul.
+Mmm? That was an “mmm” with a question mark. A hint?
+
+[zmazane]
+The drawing's erased! And I was already choosing a frame. Good thing I'm still here.
+
+[uwieziony]
+A line on every side? Mmm… Of course, they always rope off the masterpieces.
+Oh no, a trap! And without a mirror! That's no way to treat a star.
+No hay, no exit, everything one color. Who decorated this place?
+
+[prosi]
+The hammer's in the toolbox, darling. One elegant tap and I'm out.
+The eraser, please, softly, like thinning out my bangs. Mmm?
+
+[wolny]
+Free! Now I'd like wind in my hair and a drumroll. Thank you, darling!
+Mmm, mmm! That's the anthem of gratitude. I'd hum louder, but I'm all choked up.
+
+[zepsute]
+A hammer to a work of art? Even I don't spit on paintings!
+The drawing's in pieces… A pity, I looked so good next to it.
+
+[mlotek]
+A hammer to the hairdo?! I didn't feel it through the fleece, but my bangs!
+
+[sciana]
+A line across my runway? I'll step up onto it. I look better up high anyway.
+
+[napis]
+Mmm… “{co}.” That crayon has style, nearly as much as my bangs.
+“{co}” on the desktop! I'll stand beside it, darling, so it looks more expensive.

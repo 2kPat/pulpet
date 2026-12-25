@@ -1,0 +1,46 @@
+[klient]
+Team huddle! You play, I'll splash from the stands!
+We're playing? My pebble's already wearing its fan scarf!
+League! Match time! Just checking the screen isn't too dry.
+[ladowanie]
+I'll lie on my back in the corner. Best seats in the house!
+While it loads: paws in the middle and a cheer! Splash!
+[kibic]
+Popcorn on my tummy, paws behind my head. Ready to cheer.
+I'm dunking my paws in a bowl for a better clap. Smack!
+I'm hunting for the river on the map. I always start there.
+I'm calling the match for my pebble. It's on the edge of its rock.
+[zabojstwo]
+Goooal! Referee Pebble allows it!
+I'm clapping with every wet part of me! So, all of me!
+What a play! I flopped on my back in amazement.
+Down they go! Paw bump! Yes, it's wet.
+[seria]
+Multiple goals in one play! I'm tossing a fish on the field!
+Wave after wave! It's flooding my seat! Let it flood!
+[smierc]
+A moment on the bank and we'll dive right back in!
+I've got your paw. We won't drift anywhere.
+Slides sometimes end underwater. And then up we pop!
+Water in your ears? Shake it out and off we go!
+I'll cheer as long as the game's on. And after that too.
+[wygrana]
+A win! I'm riding it like a wet rock slide, wheee!
+We did it! A seashell trophy for the whole crew!
+Champions! Everyone in the water, clothes and all!
+[przegrana]
+We lost, but the slide's still open. Coming?
+They won the match, but I've got you on my team.
+My pebble says it was close. It knows its sports.
+[przedmiot]
+As {postac} I'd tuck “{przedmiot}” under my arm. Next to my pebble.
+{postac} takes the field, and I pass over “{przedmiot}”!
+Diving for “{przedmiot}”! As {postac}, I don't surface without it.
+[zakup]
+Splash! “{przedmiot}”! I'm doing the wave in the stands!
+My pebble inspected “{przedmiot}” and it's nodding. Me too!
+“{przedmiot}”! That buy gets a wet high five!
+[zmiana]
+Lineup change! “{przedmiot}” goes on, “{cel}” starts warming up!
+We'll ride your current! “{przedmiot}” now, and “{cel}” on the far bank.
+“{przedmiot}”! Pebble's thrilled! Scarves on and let's cheer for “{cel}”!

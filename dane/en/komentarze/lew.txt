@@ -1,0 +1,158 @@
+[obrazki]
+f_pies_oczy: The look of a subject hearing my roar for the first time. Quite right!
+f_pies_przebranie: Guards, a spy at court! Who comes to see the king wearing a borrowed nose?
+f_pies_mruzy: He shut his eyes because my mane shines so. A normal reaction to a king.
+f_buldog_lezak: Twenty hours of naps a day? I grant him honorary savanna citizenship!
+f_mops_koc: Somebody's borrowed my coronation robe. And with such a solemn face!
+f_pies_glowa: He hears my decree with his head tilted. A model subject, give him a medal!
+f_pies_usmiech: Grin to the side, teeth at attention. I appoint him court jester!
+f_kot_lata: My cousin's flying! From tomorrow lions have an air force too. Signed: me.
+f_kot_kaptur: How a king goes among his people in secret: hood over ears, fierce glare.
+f_kot_dumny: Who gave this cousin majesty lessons? Mine don't start for a year!
+f_kot_jezyk: Wide, wider! Now add some voice and you've got a lion's roar.
+f_kot_miau: A petition to the throne! Speak, cousin, but one complaint at a time.
+f_wiewiorka: A whole fluffy tail, and I only got a tuft at the end. I demand the rest!
+f_surykatki: Neighbors from Africa posing for a portrait! Just missing a king in the middle.
+f_kaczatko: The royal fleet has sailed! The admiral has fluff on his head, just like me.
+f_kaczki_mama: Our whole pride minds the little ones too. The lioness aunties say hi!
+f_leniwiec: He bows to the king, only upside down. I appreciate the effort!
+f_pingwin_spacer: At last, someone comes to court in tails! Please follow his example.
+f_pingwin_dmuchany: A guard in earmuffs! No wonder he didn't hear my roar.
+f_alpaka_fryzura: Goodness, what a mane! The barber's address, now! Royal command!
+f_alpaka_nos: Curls down to the snout! I've got eleven hairs so far. Straight ones.
+f_sowa: Stern yellow eyes! I appoint her roar teacher. I daren't meow near her.
+r_wydra_maluch: A throne on Mom's tummy! Soft, warm, and floating. Mine's still a pillow.
+f_szop_lisc: He's got a mask but no invitation. The savanna ball isn't till Saturday!
+f_szop_beczka: Curled up alone in a trunk? In a pride he'd nap on an uncle. Much softer!
+r_panda_zza_drzewa: Just greens, no roast? The royal cook must have a word with this panda.
+f_pies_nos: A lion enters mane first, this dog nose first. Everyone has their fanfare!
+f_wombat_rycina: I want an old portrait like that! Just paint in some spare mane, please.
+f_zaba_krolewna: Hold on! The frog has a crown already and I'm still waiting for mine?!
+f_dom_sowa: A castle with fierce eyebrows! Mine must glare at intruders like that.
+f_auto_jajko: A coach just right for a king! We'll only need a window open for the mane.
+r_balwan_potwor: An ice monster! Rrr! And look, frozen with fear. This roar really works!
+f_glowa_gliniana: A statue of the last king? He's smiling because his council meetings are over.
+r_koza_drzewo: She sits in the tree's crown, and a crown's a crown. Your Goatness!
+f_kosmos_plecak: From there you see my whole kingdom at once! Tell him to wave.
+f_kosmos_selfie: A mirror for a face. Bring him closer, I'll check how my mane sits!
+r_kapibara_zrodlo: A crown of tangerines! Tall, fragrant, edible. Why did nobody give me one?
+r_kot_kubki: Three mugs, zero remorse! Cousin rules with a firm paw, and I take notes.
+r_leniwiec_wyscig: Day, night, one step. I sleep just as much and nobody claps for me!
+r_zolw_deskorolka: I name the turtle Prince of Speed! The hare may carry his scarf.
+r_smok_tort: He meant to blow and out came fire. I mean to roar and out comes meow. I get it!
+r_owce_plot: The black sheep won't jump on command. Now that's spirit! I'm making her an adviser.
+r_slon_drzewo: Neighbor Elephant's hiding again! The savanna pretends not to see. Me too.
+r_hustawka_krowka: Left with no fanfare, returned by dandelion. That's a royal entrance!
+r_jez_balonik: I decree: hedgehog balloons shall be made of tin. The heart stays.
+r_surykatki: Paws up at the sight of me? A medal of perseverance for the smallest!
+r_pingwiny_domino: The smallest reached the top and seized power. There's hope for me!
+r_chomik_policzki: The royal treasury should hold as much as those cheeks. Minus the blast.
+r_sowa_glowa: Head all the way round, just like that! My mane would tangle halfway.
+r_pies_ogon: My tail has a tuft on the end. If I caught it, I'd paint something.
+r_zyrafa_szalik: All that yarn for one neck! Now where's a ball for the king to come from?
+r_panda_sniezka: No snow on the savanna. Can you roll like that in sand? Asking officially.
+r_zolw_autobus: The fourth duckling missed it? Bus, halt! In the king's name!
+r_aksolotl_babel: Pink, mane on his gills, and he puffs so the fish fly. Lion lungs!
+r_mysz_ciezary: Shaking all over and not giving up. That's exactly how I train my roar!
+r_dino_kicha: He sneezed louder than I roar. Where does one pick such dandelions?
+r_balwan_plaza: Hat, shades, coconut! Not even the king gets vacations like that.
+r_hipopotam_wanna: Hippos hog my watering hole, now the tub! At least the duck got a throne.
+r_karton_szpieg: A cousin hunting in a box? Our lionesses do it without the packaging.
+r_szop_wata: A pink mane dissolved in water?! I'm not going near the pond again!
+r_lis_nurek: Fine brush on that tail! My tuft would never be found in a drift like that.
+r_renifer_lampki: Who dares shine brighter than the king? Oh, it's for the holidays. Pardoned!
+r_krolik_magik: A pal from the savanna was in the top hat! We've been looking all morning.
+r_kot_choinka: An orange cousin with a star claims to be Tree King. Recognized till January.
+r_wydry_lapki: Quiet, all, the otters are sleeping! Whoever roars… Fine, I can't anyway.
+r_pingwin_lodowka: He waves from his ice castle! The savanna king salutes the fridge king.
+r_jajko_nogi: On the run, helmeted, straight ahead! The kingdom needs messengers like that.
+r_zaba_mucha: Flies land even on lions' noses. That's what my tail tuft is for: shoo!
+r_owca_suszarka: A dryer like that is a dream! Five minutes and I'd have a grown-up mane!
+r_koala_budzik: We sleep the same hours, the koala and I. Alarm clocks are enemies of state!
+g_bizon_galop: A mane, a beard, and shaggy pants! Mister Bison, what shampoo?
+g_husky_wyje: I'm hiring him as herald! Nobody's ever proclaimed a decree that long.
+g_jez_drepcze: All bristled and marching proudly. I walk like that when training my mane.
+g_kakadu_lot: Wings opening like a curtain. Please repeat that at my entrance!
+r_koliber_kwiat: Just watching makes me lie down. A lion flaps his tail at most.
+g_kot_biegnie: An ancestor's portrait, and it moves! I'll hang it in the throne room.
+g_kot_myje_malucha: Mom styles my mane with her tongue too. Before subjects! Shameful, but nice.
+g_kot_slupka: Up on two legs, waving to the crowd. He's rehearsing the royal balcony!
+r_kot_supel: Four paws in four directions. That's how a king marks his borders!
+g_kot_ziewa: Cover your ears and watch: that's a roar! All he lacks is a mane.
+g_panda_bambus: Sprawled as on a throne, snack in paw. This panda knows how to rule!
+r_pandy_zapasy: I wrestle my siblings just like this. Sister usually wins, but hush.
+g_papuga_mikrofon: The royal spokesperson! Repeat: the mane is growing as scheduled.
+r_pies_lody: His whole head in the bowl! That's the lion's share, served chilled.
+r_pingwin_mysli: Posing in profile, like on a coin! Put me on the other side, please.
+g_pingwiny_czulosci: The king politely looks away. Well, one eye is peeking.
+g_slon_czlapie: When an elephant strolls by, even a lion steps aside. I call it diplomacy.
+g_wielblad_klus: Head high, proud step! Is he a king too? Nobody told me.
+r_wiewiorka_chowanego: Peeking out to see if the king's watching. He is, he is!
+r_wydra_pralka: Lions prefer a dry bath, by tongue. Hey, the mane! No splashing, please!
+r_wydra_turla: Belly up in front of the subjects? In my castle only the king may do that!
+f_pies_dziura: Straight through the wall, unannounced! So what do I need a fanfare for?
+r_lew_ryk: Uncle, that was a wig?! Guinea pig, when are you free for roar lessons?
+r_tygrys_ogorek: My cousin fled from a cucumber! I'd leap too, but with more dignity, onto a throne.
+r_zebra_kasa: The zebra has a barcode. What would a king ring up as? I'd say: priceless!
+r_nosorozec_wieza: One butterfly took the whole tower! I'm promoting it to general.
+r_bobr_wykalaczka: A king can do that too… Fine, can't. Beaver, be my Minister of Wood!
+r_kucyk_rog: I feel for the pony. I once wore a spaghetti mane.
+r_foka_curling: Lies in the middle and waits to be served. Who taught her to rule? Not me?
+r_alpaka_aparat: Bow first, lick after! Does nobody here know royal protocol?
+
+[film]
+Quiet, please, the king is watching! Crunching allowed, respectfully.
+I wonder if the hero has a mane. Without one he's just an extra.
+I reserve the royal box, meaning the comfier corner of the screen.
+Am I in the way? Well, in a kingdom the king gets the best seat.
+If I were in it, I'd roar in every scene. Or at least meow.
+[film_zwierzeta]
+Looking for family on screen. It's a big pride, someone surely made it in!
+If they show the savanna, we rise. I'll hum the anthem.
+[film_jedzenie]
+And where's the lion's share? I can collect it in person, no box.
+The royal taster is free and sitting right here. It's me!
+[film_gry]
+No thumbs, so I'll give orders: left, left, jump!
+[film_sport]
+So much running! A lion does one sprint, then lies down till evening.
+[film_auta]
+That engine roars better than me. Who taught it, and what's a lesson cost?
+[film_bajka]
+Every proper fairy tale needs a king. If need be, I'm free Tuesdays.
+[film_straszny]
+I'm not scared at all! My mane's standing up because of the draft.
+Decree: for the movie, the king sits under a blanket. Out of courage!
+A king doesn't flee. He moves the capital behind your back.
+Halt, spook, in the king's name! It can't hear me, right? Good.
+[film_smieszny]
+The king laughs with dignity. Then he falls off the throne.
+Ha, ha, rrraaa! Laughing got me the best roar of my life!
+I order you to stop, my tummy hurts from laughing! No, more!
+[film_nauka]
+A king must be wise, so I'm studying. The court may write down the hard words.
+[film_podroze]
+Nice place, I'm adding it to the kingdom! Let me check where it is.
+[piosenka]
+“{tytul}”? The kingdom needs an anthem, and that sounds proud!
+I'd add one good roar, right after the chorus.
+My tail tuft is conducting. Orchestra, watch the tuft!
+[piosenka_szybka]
+My mane bounces to the beat, every hair on its own!
+The whole savanna's stomping! Zebras left, elephants very gently!
+The ball is open! Whoever won't dance signs my decrees.
+[piosenka_wolna]
+To this I could lie under an acacia till evening. Today's or tomorrow's.
+A waltz for a king too lazy to leave his throne. Perfect!
+I can't purr like a kitten, but I rumble with feeling. Rrrm…
+[piosenka_smutna]
+Even a king may be moved. I order a tissue.
+A small roar, very quiet: rau… It was that last note that did it.
+
+[piosenka_swieta]
+I'll tie a bell to my tuft and herald the holidays from both ends!
+Snow in the song, acacia outside. Lion holidays can be white too!
+[film_smutny]
+Kings don't cry. This tissue is for my tail tuft.
+The king commands everyone in this movie to hug at once! Us too!
+Rest your head on my mane. It's small, but it'll hold one tear.

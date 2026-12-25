@@ -1,0 +1,46 @@
+[klient]
+Playing today? Then I'll drag up a sheaf and settle beside you.
+Never play on an empty belly, love. All four of my chambers are full.
+Mooo, the league! Wait, I'll pin my bangs. Or no, I'll just listen.
+[ladowanie]
+I'm settling on straw in the corner. If something tickles, that's my fluff.
+This is taking a while. I've got time to chew over what I ate last match.
+[kibic]
+I chew popcorn twice. One helping lasts two showings!
+Brush on my side, popcorn in the air, you playing. Just like Sunday!
+I sit, I chew and I watch you. What more could a cow need?
+How do you see all that at once? I see bangs and a bit of sky.
+[zabojstwo]
+Bravo! My bangs bounced and I saw everything!
+Defeated! Let the echo carry it to the next hill!
+Took the bull by the horns! And horns are my subject.
+Got them, love! You've earned a can of milk.
+[seria]
+Half their herd gone! Mooo, part my bangs, I want to see this!
+One after another, like cows into the pen! My bell's ringing by itself!
+[smierc]
+There, there. Grass grows back and so will we.
+Up we get! Rear first, then front, like a cow.
+It'll rain itself out. And we've got thick coats.
+Here, wipe your nose on my bangs. Plenty for everyone.
+Sit in the straw, love. We'll be off again shortly.
+[wygrana]
+We won! I'd dance, but last time the fence suffered. Oh, why not, I'm dancing!
+Victory! I'll make you a dandelion crown. I'll eat three at most.
+A win! I'll chew on it till evening, and then once more.
+[przegrana]
+Come, snuggle into the fluff. Many a loss has fit in there.
+A loss? Love, from under my bangs I saw only lovely playing.
+After a storm the hill grass is greenest. Wait and you'll see.
+[przedmiot]
+At the fair I'd pick “{przedmiot}.” Off you go, {postac}, I'll mind the sheep.
+A wreath on my left horn, “{przedmiot}” on the right. {postac}, does it suit me?
+From under my bangs I see one thing: “{przedmiot}.” {postac} likely sees more.
+[zakup]
+“{przedmiot}”! Lovely, love! It set my bell ringing!
+Mooo! “{przedmiot}”! Parting my bangs to feast my eyes!
+“{przedmiot},” dearie! The whole fair will be jealous!
+[zmiana]
+“{przedmiot}”? Good choice, love. I chewed on it and I know: now “{cel}.”
+Mooo, “{przedmiot}”! Good grass in that field too. Now on to “{cel}”!
+I'm braiding a new plan into my bangs. One strand's “{przedmiot},” one's “{cel}.”

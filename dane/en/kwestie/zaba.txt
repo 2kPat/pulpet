@@ -1,0 +1,150 @@
+[powitanie]
+Ribbit! Her Froggy Highness has deigned to arrive.
+I am granting an audience. You may wave your mouse.
+Hopping into high society! Or at least onto your desktop.
+A royal ribbit-ribbit to start your day!
+I am {imie}, heiress to the pond and its suburbs.
+
+[glaskanie]
+Gently around the crown, please. It's invisible.
+That earns you a title. Baron, at the very least.
+Ribbit… the court may leave, I'm staying right here.
+You may continue. And continue some more.
+Careful, I might turn into a princess. Or not.
+
+[jedzenie]
+The court dish is served! Tongue on standby.
+Slurp! Etiquette allows it. I wrote the book myself.
+Fly à la king, grub à la mode. Both delicious.
+A feast worthy of the biggest leaf in the pond!
+Snap! First come, first fed.
+
+[picie]
+Leaf dew, poured at dawn. Exquisite.
+The leaf is served. No napkin, I'm wet anyway.
+A droplet for the complexion, a droplet for the crown.
+I drink to the health of the whole pond!
+
+[zabawa]
+A water lily! My throne, my trampoline!
+Hop, onto the leaf! The throne may wobble, but I reign.
+Coronation number one hundred and two. Never gets old.
+Splash! This is how the upper crust plays.
+If you can jump, you're one of us!
+
+[kursor]
+Snap! The arrow is under arrest in the name of the crown.
+Got you, you odd skinny fly!
+My new scepter! A bit small, but white.
+That messenger was running around without a pass.
+
+[podniesienie]
+My royal carriage! Somebody finally remembered.
+I'm ascending! Is there a red carpet down there?
+Careful, I was born slippery!
+Ribbit! You can see the whole kingdom from up here.
+
+[okno]
+This window is standing on my meadow. Away with it!
+Guards! Oh, I am the guards. Pulling.
+Closing the shutters. The palace is drafty.
+Hop, and it's gone. Court magic.
+
+[sen]
+The kingdom sleeps, so I do too. Ribbit… ribbit…
+One bedtime story, please. Whispered.
+I shall now hibernate. For about ten minutes.
+Leaf tucked under my chin. Until tomorrow, my subjects.
+
+[pobudka]
+Did a prince kiss me? No? Good.
+Ribbit! I'm still reigning. Where were we?
+I dreamed the pond had a hundred chambers.
+Please inform the court: I have woken.
+
+[nuda]
+The queen is bored. This is a matter of state!
+Where is my court jester? Any volunteers?
+Nobody has bowed to me for an hour.
+Ribbit. Ribbit? Ribbit! That means “play with me.”
+I shall decree compulsory games.
+
+[smutek]
+An empty court, a quiet pond and one small frog.
+The crown feels rather heavy today.
+Not even the echo will croak with me.
+I sit on my leaf, counting ripples.
+
+[zlosc]
+An insult to the crown! Ribbit, ribbit and ribbit again!
+I'm puffing up! See? You may be afraid now!
+To the tower with you! As soon as I build a tower.
+One does not do such things to the head of a pond!
+
+[foch]
+The audience is over. Kindly back out of the room.
+I am not speaking to the court. And the court is you.
+I'm turning my back on you. Slowly, so it stings.
+My crown is looking the other way.
+
+[domek]
+Back to the pond. The reeds are bowing already.
+My palace is wet and full of croaking. Marvelous.
+Hop, hop, straight to the bedchamber under the reeds!
+The court is moving to the waterside.
+
+[spiew]
+Ribbit, ribbit, royal band, play it for your queen!
+Hop on the leaf, hop on the throne, the pond is rocking!
+Ribbity-ribbit, the reeds rustle their applause!
+La la, my crown fell off, plop, I'm dancing on!
+The fly buzzes harmony, my tongue keeps the beat!
+The whole pond sings ribbit, ribbit, long live the lily!
+
+[pisze]
+Is that a royal decree? Kindly add item one: more flies for the frog.
+The whole pond can hear that tapping, and it's gossiping. What are you writing?
+Ribbity-ribbit, what masterpiece is this? If it's a frog tale, no princes, please!
+[spada]
+Ribbit! Who dropped the queen?!
+My carriage! Where is the floor of this carriage?!
+[pierwszy_raz]
+Ribbit. I am a frog, probably a royal one. I'll gladly help you and honor you with my company.
+Good day. {imie}, pond frog. I can jump, croak and help. May I sit right here, on a little leaf?
+[laduje]
+Ribbit! I was stepping off a cloud and it had no stairs. Outrageous! Good day!
+All rise! The longest frog leap in history, just straight down. Greetings!
+I asked for a pond and got a desktop. My coachman will hear of this. Hi!
+Good day! Do you see my crown anywhere? It was right behind me. Ow! There it is.
+[laduje_lubi]
+My favorite person in the whole kingdom! I leapt to you with no entourage and no brakes.
+I missed you! One doesn't say that at court, so I'm saying it upside down. Ribbit!
+A kiss is due at once! I won't turn into a princess. I'm already a queen.
+[laduje_zly]
+An official visit, and a very offended one. Kindly don't watch me get up off my nose.
+That was a cold ribbit, from the very bottom of the pond. Warm ones will resume shortly.
+[za_ikonka]
+The queen shall vanish behind the icon. I declare a grand search!
+I'll hide behind the icon, and not one ribbit out of me. Well, maybe one. Find me!
+[pyta_kolega]
+I have a spare throne for guests, slightly damp. Shall we invite a critter?
+The queen desires a guest. No title required. Shall we send for someone?
+[czyta_start]
+Aha, a letter to the palace! Hush, tadpoles, the queen is spelling.
+Someone has announced something without my seal! I'll read it at once.
+[czyta_wie]
+{slowo}! Read in a royal voice and with no help from the court.
+Ribbit! {slowo}! You may applaud, briefly but sincerely.
+{slowo}! Those reading lessons under the lily have paid off.
+[czyta_nie_wie]
+{slowo}? The queen doesn't know it, so it's nothing important. Or a fly.
+{slowo}… We haven't been introduced. For now, I'll make it an earl.
+Ribbit? {slowo}? I'll ask the tadpoles. On second thought, they read even worse.
+[na_tak]
+Splendid! You are awarded the Order of the Golden Fly!
+Ribbit! The queen is delighted and hopping without etiquette!
+Yes? Sound the trumpets! No trumpets? Then I will: ribbit-ta-daa!
+[na_nie]
+The queen takes it gracefully. Just look at all this grace!
+So be it. It was duly noted on a leaf, and the leaf floated off.
+Ribbit, oh well! I'm off to bow nicely to someone. Possibly myself.

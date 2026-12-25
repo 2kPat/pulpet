@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: He saw me suck up water with my nose, and his face got stuck like that.
+f_pies_przebranie: Nice fake nose. Give me a call, buddy, when it grows down to the floor.
+f_pies_mruzy: He's trying to recall where he buried the bone. I remember, but I'm not telling.
+f_buldog_lezak: I tried a lounge chair like that once. We call it a rug now.
+f_mops_koc: One blanket covers all of him. It would cover my left ear.
+f_pies_glowa: He tilts his head to hear better. For that I just spread my ears.
+f_pies_usmiech: Cute teeth, like little seeds! My molar will be as big as a brick one day.
+f_kot_lata: Someone big and round is coming our way. Shall I hold out a trunk or a pillow?
+f_kot_kaptur: Instead of a hood I pull an ear over my eyes. Works, just a bit drafty.
+f_kot_dumny: Kitty sticks her nose up for show. When I stick mine up, I'm getting bananas.
+f_kot_jezyk: A yawn without a trumpet doesn't count. Want to see how it's done?
+f_kot_miau: Too quiet for a complaint. File it by trunk and they listen at once.
+f_wiewiorka: I can pick up a nut too! With two fingers at the very end of my nose.
+f_surykatki: One on top of another? My family tried that once. Only once.
+f_kaczatko: Swimming with no snorkel? Brave baby! I always stick my trunk up.
+f_kaczki_mama: On our walks the little one holds Mom's tail. With the trunk, so nobody gets lost.
+f_leniwiec: I'll scratch his tummy with my trunk. He'll be delighted, only not till tomorrow.
+f_pingwin_spacer: His footprints look like buttons. Mine leave whole paddling pools on a beach!
+f_pingwin_dmuchany: Red earmuffs! Same for me, please, size: two umbrellas.
+f_alpaka_fryzura: I've got seven hairs sticking up on my head and they're all jealous of her.
+f_alpaka_nos: Sniffing the camera that close? I'd sniff it from the next room.
+f_sowa: So tiny, and she makes me stand up straight. Fine, I even straightened my trunk.
+r_wydra_maluch: Mom's tummy as a cradle! I weighed a hundred kilos at birth, so nobody volunteered.
+f_szop_lisc: A few leaves and he's hidden! A whole baobab can't hide me.
+f_szop_beczka: My baobab hollow is like that, only he managed to fit his ears in too.
+r_panda_zza_drzewa: She hid her snack behind the tree, but my trunk can turn corners.
+f_pies_nos: A very promising nose! Two more meters and welcome to the family.
+f_wombat_rycina: A page that size only fit my ear. The other one's on the back.
+f_zaba_krolewna: A crown would slide down my trunk to the ground. I'd rather wear hay.
+f_dom_sowa: Eyes, check, roof, check, but they forgot the trunk. What does this house drink with?
+f_auto_jajko: Door in front! So the trunk gets in first and the rest of me jogs alongside.
+r_balwan_potwor: Don't be scared, snowman! Elephants look fierce too, and we're afraid of bees.
+f_glowa_gliniana: A long nose, but totally stiff. How does he scratch his back with it?
+r_koza_drzewo: That goat climbed a tree for leaves. I'd just ask the tree to bend down.
+f_kosmos_plecak: Nothing weighs anything up there? Not even an elephant? Packing bananas, I'm coming!
+f_kosmos_selfie: He held out his arm for a photo. I have a selfie stick built into my face.
+f_pies_dziura: I once looked through a wall too. First came the nose, then came the bill.
+g_bizon_galop: All that weight, galloping! Elephants just do a very serious walk.
+g_husky_wyje: Arguing about the route? Bring an elephant next time. The map's in our heads.
+g_jez_drepcze: Watch your feet, hedgehog coming! I'm standing on three until he's past.
+g_kakadu_lot: She flaps and she flies! I've flapped my ears for a year and only got cooler.
+r_koliber_kwiat: Long beak straight into the flower. I know that trick, only I take the whole bouquet.
+g_kot_biegnie: He's been running like this for over a hundred years. Someone has to remember it, so I will.
+g_kot_myje_malucha: Mom washes me with the shower on her face. Nobody complains it's too dry.
+g_kot_slupka: Kitty, no need to stand on tiptoe. Point at it and I'll nose it down to you.
+r_kot_supel: He's all tied up! I only tie a knot in my trunk when I need to remember something.
+g_kot_ziewa: I checked his mouth. One tongue, no trunk, you can close it.
+g_panda_bambus: So polite, twig by twig. A whole bush drives into my mouth at once.
+r_pandy_zapasy: My cousin and I wrestle like that, trunk to trunk. Then we sort out whose is whose.
+g_papuga_mikrofon: Gray like me and loud like me. So why does she need a mic?
+r_pies_lody: Nose in the ice cream and not slurping any up?! Who'll teach him, if not me?
+r_pingwin_mysli: He's remembering something. Give him a moment, not everyone's an elephant.
+g_pingwiny_czulosci: Grandma fixes my ears like that before we go out. Only with her trunk.
+g_slon_czlapie: Family on screen! I'm still wearing his hand-me-down baggy pants.
+g_wielblad_klus: He carries supplies in his humps. I carry where the bananas grow in my head.
+r_wiewiorka_chowanego: Good tree, but you forgot to cover your eyes! That's the part that makes you invisible.
+r_wydra_pralka: Scratching her back on a log! Elephants love that too. Logs love it less.
+r_wydra_turla: If I rolled around like that, there'd be a pond on that spot.
+r_kapibara_zrodlo: With a tower like that, no ear flapping allowed. I'd never manage.
+r_kot_kubki: My tail does that whenever I turn around. And he does it on purpose?!
+r_leniwiec_wyscig: Take your time, I'll remember the result. Even if it's next year.
+r_zolw_deskorolka: One skateboard per foot and I'll ride like that too! Who's got four?
+r_smok_tort: Should've called me. One trunkful of water and no problem.
+r_owce_plot: I counted them all and remembered every one. That's why I'm still awake.
+r_slon_drzewo: Shh, don't tell the mouse! I use the same hiding spot and no one's found me yet.
+r_hustawka_krowka: I'll catch him with my trunk if need be! Ready… oh, he's back by dandelion.
+r_jez_balonik: I'll hold that balloon for him with my trunk, away from the spikes. Long noses help.
+r_surykatki: Three burrows, so watch where you step. I'm tiptoeing, little one!
+r_pingwiny_domino: If my family played dominoes like that, the whole town would feel it.
+r_chomik_policzki: He packs his cheeks, I pack my memory. Nothing's exploded out of mine yet.
+r_sowa_glowa: Forgot which way she started? I remember: left.
+r_pies_ogon: I caught my own tail with my trunk once. Didn't know which end to let go either.
+r_zyrafa_szalik: Mouse, when you're done with that neck, can I get one for my trunk? Polka dots!
+r_panda_sniezka: I usually toss sand on my head. From now on it's snow, like the panda!
+r_zolw_autobus: A bus with no horn? Hire me, mine's in my nose.
+r_aksolotl_babel: I blew into the river with my trunk once. The fish still talk about that storm.
+r_mysz_ciezary: Bravo, mouse! And that story about elephants being scared of you? Just gossip. I think.
+r_dino_kicha: A dandelion up the nose? For me that's two meters of tickling.
+r_balwan_plaza: A spare nose under the hat! Mom, where do we keep the spare trunk?
+r_hipopotam_wanna: Splashed out every drop. Don't worry, I'll top it up, I've got a full trunk.
+r_karton_szpieg: Nice box impression! My boulder is good too, but it never steals bones.
+r_szop_wata: I sometimes rinse my grass before eating it. Never cotton candy, though. I've memorized that.
+r_lis_nurek: Headfirst dive? My trunk would come out the other side of the drift.
+r_renifer_lampki: I'll untangle him with my trunk, bulb by bulb. Just don't switch him on, it tickles!
+r_krolik_magik: I remember that top hat! Awfully tight, especially around the ears.
+r_kot_choinka: The tree's shaking and I didn't even touch it. Word of an elephant!
+r_wydry_lapki: We twine trunks instead of holding paws. So nobody gets lost, too.
+r_pingwin_lodowka: Everyone asks how to get an elephant into a fridge. That one's been taken for ages!
+r_jajko_nogi: I walked on day one too. Only I tripped over my nose, not a rock.
+r_zaba_mucha: For flies I have ears, a tail and a trunk. The frog had one shot and bad luck.
+r_owca_suszarka: After my bath Mom dusts me with sand. I dry off too, but I never come out fluffy.
+r_koala_budzik: The koala has a trunk for a hand! But why wear it on the side?
+r_lew_ryk: So tiny, with a voice like a trumpet! Who in my family gave her lessons?
+r_tygrys_ogorek: Hang on, tiger! I'll steady the palm with my trunk, it's swaying a lot.
+r_zebra_kasa: Zebra, I've got you memorized! Four legs, stripes, nice. No scanning needed.
+r_nosorozec_wieza: I held my breath, a whole trunkful, so I wouldn't blow it over. And then a butterfly came!
+r_bobr_wykalaczka: A whole tree for one toothpick? The bark was still good, I'd have eaten it!
+r_kucyk_rog: His tongue can't reach that ice cream. I'd curl my trunk and goodbye horn.
+r_foka_curling: Why a broom? One puff from my trunk and the seal's on target. Fish too.
+r_alpaka_aparat: She blocked all the mountains at once! It only takes me one ear.
+
+[film]
+I'm memorizing the whole thing. In ten years I'll tell it to you scene by scene.
+Is my ear blocking your screen? What about the other one?
+I sucked up the popcorn with my nose. By accident. The whole tub.
+I hear low sounds with my feet. This film has a very interesting floor!
+Checking which of them can trumpet. So far nobody's owned up.
+[film_zwierzeta]
+Look for someone big and gray with a nose to the floor. That's one of ours!
+If they show elephants, I'll toot hello. Warn the neighbors.
+[film_jedzenie]
+I reached for the food and bumped the screen. All I got was a nose print.
+[film_gry]
+I hold the controller in my trunk. I press everything at once and hope.
+[film_sport]
+At stadiums they blow horns to cheer. They learned that from us!
+[film_auta]
+Somebody honked! I answered politely, as one should.
+[film_bajka]
+If it gets sad, here's my ear. It's as good as four tissues.
+[film_straszny]
+I'm hiding behind a chair. You can't see me at all, right?
+My ears are covering me, you and half the screen. Now it's quite a nice film.
+Is that a ghost or a bedsheet? One puff of my trunk and we'll know.
+[film_smieszny]
+I laugh through my trunk, so it gets a bit windy and a bit drippy.
+Toot-ha-ha! My laugh has to travel the whole trunk, so I finish last!
+I'll remember that joke all my life. I'll still be laughing as a grandpa!
+[film_nauka]
+Don't take notes. There's an elephant sitting next to you.
+[film_podroze]
+My grandma knows the way to every watering hole. I'll ask her about this one too.
+
+[piosenka]
+“{tytul}” stays in my head forever. With an elephant that's no figure of speech.
+I fan my ears to the beat. Music and a breeze, two for the price of one!
+I'll play you this one on my trunk. I happen to have it on me.
+[piosenka_szybka]
+I'm dancing on two feet out of four, to give the floor a chance!
+Faster, faster! My trunk's spinning like a jump rope!
+My ears are clapping on their own! Flap, flap, and one more flap!
+[piosenka_wolna]
+I swing my trunk like a pendulum. Left… right… and my eyes get heavy.
+When a song's this slow, elephants hug with their trunks. Got a spare one?
+I hum so low only the floor hears me. And my aunt across the river.
+[piosenka_smutna]
+I'll remember this one. Elephants do, especially the sad ones.
+Trunk down, ears down. A tissue, please. A big one.
+
+[piosenka_swieta]
+The bells lead and I play the trumpet part! That's the whole orchestra covered.
+I remember last year's present: a banana with a bow. Again?
+[film_smutny]
+I cry through my trunk, so it's a full shower. Got a tissue? Or a bucket?
+I'll remember that scene forever. Can we watch something with a banana next?
+I'll hug you with my trunk, okay? Sadness shrinks a bit when there's two of you. I've checked.

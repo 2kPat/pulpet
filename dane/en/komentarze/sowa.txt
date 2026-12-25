@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: Eyes wide open, full attention. At last, a student who stays awake.
+f_pies_przebranie: The fake nose gives it away: a pupil who has already failed my exam once.
+f_pies_mruzy: Pondering with eyes closed. I use that method during morning lectures.
+f_buldog_lezak: Asleep by day, in company, without shame. I hereby name him an honorary owl.
+f_mops_koc: A round head and all eyes? For a moment I took him for another owl.
+f_pies_glowa: A tilt of about 40 degrees. A nice start, a little short of my 270.
+f_pies_usmiech: Noted: bottom teeth, a lopsided smile. An owl must say all that with eyebrows.
+f_kot_lata: Flight with no wings and no rustle. Formula, please, I'll check it on the board.
+f_kot_kaptur: Dark, warm, narrow entrance. The cat has discovered the tree hole all on its own.
+f_kot_dumny: Nose in the air like a dean on opening day. And where are the publications?
+f_kot_jezyk: Yawning after the night shift. I feel for my colleague, I clock out at dawn myself.
+f_kot_miau: A loud question, but unclear. Raise your paw and start from the beginning.
+f_wiewiorka: My neighbor from the tree hole downstairs. She crunches right when I'm asleep!
+f_surykatki: Class photo, the desert year. The one right on top is surely the star pupil.
+f_kaczatko: Swimming from day one. An owlet that age hasn't even opened its eyes.
+f_kaczki_mama: A class trip to the water. The teacher faces away, unable to swivel her head like me.
+f_leniwiec: He hangs upside down, so I read him from the end. Conclusion: a nap. Intro: also a nap.
+f_pingwin_spacer: A bird in formal dress crossing the beach. Bound for a symposium on herring, no doubt.
+f_pingwin_dmuchany: Earmuffs on the outside? A bird's ears hide under its feathers. Factual error!
+f_alpaka_fryzura: A long-eared owl wears two modest tufts. Here the limit has clearly been exceeded.
+f_alpaka_nos: Step back, please, I see poorly up close. Who is this? An armchair? A rug?
+f_sowa: A burrowing owl! My cousin from down the hole! We both got Grandma's stare.
+r_wydra_maluch: The youngster studies on Mom's tummy. Mine got a branch and pure theory.
+f_szop_lisc: I know him from the night shift. He counts trash cans, I count rustles.
+f_szop_beczka: Hollow trunk, dim light, silence. Raccoon, is the room next door free?
+r_panda_zza_drzewa: Snacking under the desk, or behind the tree. Sure the teacher can't see.
+f_pies_nos: Research by nose, I see. Mine is mostly decoration, I work by ear.
+f_wombat_rycina: A print from my favorite shelf! The wombat page is the most worn.
+f_zaba_krolewna: In stories she waits for a kiss, in textbooks for a fly. I trust the textbook.
+f_dom_sowa: At last, a building worthy of learning! Those brows, those eyes. Which faculty?
+f_auto_jajko: Shaped almost like an owl egg, though ours are nearly round. Wheels are new.
+r_balwan_potwor: Scary? A snowy owl would perch on top of him and not even blink.
+f_glowa_gliniana: Bust of a listener in the back row. Captured just after my introduction.
+r_koza_drzewo: My lecturing branch, with a goat on it. Eating the teaching materials, too.
+f_kosmos_plecak: Total silence in flight. Owls spent millions of years working on that.
+f_kosmos_selfie: That domed helmet reflects everything around it. I simply turn my head.
+r_kapibara_zrodlo: The tower's base was too narrow. We'll cover it in the lecture on building.
+r_kot_kubki: Three mugs, three trials, gravity works. The cat repeated the experiment diligently.
+r_leniwiec_wyscig: I slept all day and sat all night in the stands. I missed nothing.
+r_zolw_deskorolka: I've taught the tortoise and the hare for years. No skateboard in the sources!
+r_smok_tort: Cake to charcoal, candle unharmed. Write it down: results contradict the hypothesis.
+r_owce_plot: I'm up all night, so I counted every one. The black one goes under remarks.
+r_slon_drzewo: Standing by a trunk and playing bark is my method. The elephant skipped a chapter.
+r_hustawka_krowka: A lever question: cow goes down, so chick goes where? Correct, to the stars.
+r_jez_balonik: I meet this hedgehog at night, always with a sad string. Now I understand.
+r_surykatki: Taking attendance: one's here, two's here, three checked in after the bell.
+r_pingwiny_domino: Domino theory, the feathered edition. The youngest saved herself with a jump.
+r_chomik_policzki: I swallow things whole too, but I've never had a beach ball in my pellet.
+r_sowa_glowa: A full circle? Cousin, we stop at 270 degrees! What would biology say?
+r_pies_ogon: Thesis: the tail is fleeing. Proof: tail caught. Now the pup has no research topic.
+r_zyrafa_szalik: A giraffe has seven neck vertebrae, I have fourteen. So who should get that scarf?
+r_panda_sniezka: Rotation with a gain of snow. The panda signs up for a retake at once.
+r_zolw_autobus: The school bus left without the latecomer. I'll accept a note, even a quacked one.
+r_aksolotl_babel: The task was: one small bubble. The pupil tried hard and we're a fish short.
+r_mysz_ciezary: One mouse, two cheeses and balance. An A in physics and an A in gym!
+r_dino_kicha: Fluff goes left, dinosaur goes right. And I'm the bore about action and reaction?
+r_balwan_plaza: A spare carrot means he did his homework on parrots. Outstanding!
+r_hipopotam_wanna: A submerged body displaces water. The hippo displaced all of it, duck included.
+r_karton_szpieg: My left ear heard cardboard, my right one paws. A cat, without question.
+r_szop_wata: Sugar dissolves in water, page twelve. The raccoon only looked at the pictures.
+r_lis_nurek: The great gray owl dives into snow too. It just knows how to get up afterward.
+r_renifer_lampki: All-night lighting? I object! Some of us work in the dark around here.
+r_krolik_magik: I checked the rabbit's arithmetic. He was off by some five tons.
+r_kot_choinka: Glowing eyes in the branches! For a moment I thought it was a relative.
+r_wydry_lapki: Long-eared owls sleep together in winter too. We check by ear, though, not by paw.
+r_pingwin_lodowka: Door shuts, light goes off. I'm envious, the perfect study for an owl.
+r_jajko_nogi: Running first, hatching second? I'll have to revise the whole chapter on eggs.
+r_zaba_mucha: A fly right on your nose is the worst case. I couldn't see it either.
+r_owca_suszarka: Same sheep, only more air in the wool. Make a note, please.
+r_koala_budzik: Who sets an alarm for a night animal? The koala has my full support.
+r_lew_ryk: The smaller, the louder. A pygmy owl reminds me of that at every meeting.
+r_tygrys_ogorek: One turns just the head, not the whole tiger. No palm tree required.
+r_zebra_kasa: Read upside down, she finally makes sense. I once held a textbook that way.
+r_nosorozec_wieza: Tower capacity: one teapot. The butterfly exceeded it by two wings.
+r_bobr_wykalaczka: There was a tree hole with a library in there! All that's left is a bookmark.
+r_kucyk_rog: A vanilla pony, a short-lived species. Striking it from the atlas before the ink dries.
+r_foka_curling: Sweeping reduces friction, fish increases enthusiasm. The fish won.
+r_alpaka_aparat: Everything blurs up close for me too. But tongue first? A curious case.
+g_bizon_galop: He gallops without a sound, because it's a silent film. In person he'd wake me at noon.
+g_husky_wyje: A long, loud statement with no thesis. I prefer one well-founded “hoo.”
+g_jez_drepcze: I can hear him from across the park. Colleague, one walks more quietly at night!
+g_kakadu_lot: A wing against a grid, frame by frame. I listen for a rustle and find none!
+r_koliber_kwiat: A hummingbird can even fly backward. An owl has to look behind her first.
+g_kot_biegnie: That nineteenth-century cat is still running. The mouse went home long ago.
+g_kot_myje_malucha: Ear inspection before class. Nobody leaves the bowl!
+g_kot_slupka: Raising both paws at once. Yes, my furry colleague, I'm listening!
+r_kot_supel: To wash my back I turn my head. The cat has to turn the whole cat.
+g_kot_ziewa: Yawning in full sun in the middle of the sidewalk. A very sensible hour to sleep!
+g_panda_bambus: She reads the twig from top to bottom and bites through every chapter.
+r_pandy_zapasy: A scholarly debate between two pandas. No arguments, plenty of rolling.
+g_papuga_mikrofon: Excellent pronunciation, content needs checking. Cite your sources!
+r_pies_lody: Nose in the bowl, deaf to the world. I'm like that over a good footnote.
+r_pingwin_mysli: Left, right, and that's the whole range? Colleague, that's barely a neck warm-up!
+g_pingwiny_czulosci: Mutual preening, the chapter on affection. I always read it twice.
+g_slon_czlapie: I hear every foot separately. One, two, three, four. A complete elephant.
+g_wielblad_klus: Two humps, therefore Bactrian. Whoever said “dromedary” may sit down.
+r_wiewiorka_chowanego: Her impression of bark is rather good. The tail, however, failed Camouflage.
+r_wydra_pralka: Such a racket by the trunk! I moved my lecture three trees over.
+r_wydra_turla: Testing the grass with her whole coat. A large sample, green conclusions.
+f_pies_dziura: One makes holes in paper with a hole punch, sir! Small, round ones.
+
+[film]
+I'm noting the plot threads on my branch. A short quiz follows the credits.
+Lamp off, please. I watch most closely in the dark.
+Someone moving behind the couch? Stay put, I can check without moving anything but my head.
+I can hear a wrapper rustling two rooms away. Concentrate, please.
+Hoo! Pardon me, I hoot when the plot thickens.
+[film_zwierzeta]
+If they confuse a tawny owl with an eagle owl, I'm filing a written complaint.
+I'm waiting for the owl. It usually enters at night, without a rustle and with great class.
+[film_jedzenie]
+I've copied down the recipe. It's only missing the pellet step.
+[film_gry]
+Leave the night level to me. After dark I have no equal.
+[film_sport]
+I train much the same way, just without the fans and after midnight.
+[film_auta]
+The whole neighborhood can hear that engine. My wings have a silent mode.
+[film_bajka]
+In cartoons the owl wears glasses and gives advice. No glasses here, but advice, yes.
+[film_straszny]
+A creaking attic, something hissing in the dark? Relax, that's my cousin the barn owl.
+There are no ghosts, textbook, page fourteen. Please read it to me once more.
+I didn't turn away because I'm scared. The wall behind us is simply fascinating today.
+[film_smieszny]
+That joke needs a footnote. Hoo hoo! Now I get it, no footnote required.
+Hoo, hoo, hoo! Order, please! Hoo, hoo! That was for me, I'm writing myself up.
+Allow me to explain why it's funny: he fell. Hoo hoo! End of lecture.
+[film_nauka]
+Correct, correct, and there's a small inaccuracy. I'll send them a memo from my branch.
+[film_podroze]
+Kindly start the sightseeing at dusk. I sleep through every city by day.
+
+[piosenka]
+“{tytul}” sounds like a thesis topic. I could be your supervisor.
+One of my ears sits higher than the other. I hear this song split-level.
+I'd hum along with the singer, but my repertoire is one syllable: hoo.
+[piosenka_szybka]
+Tempo above normal! I'm bobbing my head through all 270 degrees.
+I'm hopping for research purposes. The branch has lodged objections.
+This rhythm can't be analyzed sitting down. Hoo-hoo, hop!
+[piosenka_wolna]
+This is how the night sounds while everyone sleeps. I have a front-row seat to that concert.
+Soft as the edge of my wing. Hardly a rustle.
+I'm closing my upper lid… I mean the lower one. We close the lower one to sleep.
+[piosenka_smutna]
+Hooo… hooo… Just some midnight hooting. It suits this tune.
+A wise head knows it's only a song. The eyes have other ideas.
+
+[piosenka_swieta]
+Winter night, snow and stars. Somebody has described my working hours.
+A plush mouse under the tree, please. Field exercises don't run themselves.
+[film_smutny]
+Tears are salty. That's science. Dripping on my notes, that's emotion.
+Might I have a tissue? For purposes of… oh, never mind, I'm just sad.
+Do come under my wing. For sad scenes, science knows nothing better.

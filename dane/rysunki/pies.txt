@@ -54,8 +54,6 @@ Siad zrobiony, łapa podana, oczy wielkie. Zetrzesz tę kreskę? Proszę!
 [wolny]
 Wolny! Minęła minuta, a stęskniłem się za tobą jak za cały rok!
 Dziękuję, dziękuję, hau! Teraz liżę cię po ręce aż do kolacji!
-[sam_wyszedl]
-Nie wytrzymałem i hop górą! Bo ty tu, a ja tam, to przecież bez sensu!
 [zepsute]
 Bum! Rysunek się rozleciał! Który kawałek mam aportować? Wszystkie?!
 Hau! Ale huk! Szczekam na młotek, żeby wiedział, kto tu pilnuje!

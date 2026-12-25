@@ -1,0 +1,76 @@
+[rysunek]
+domek: A house. The door shuts, that's what matters. I only look out to see if they've all left.
+namiot: A tent. Camping for one, at last. Huff. Fine, you may peek in.
+podest: A shelf. Hop. Sitting. Nobody makes small talk up here. Huff.
+schody: Stairs. Puff, puff, puff… There, I'm up. No encore.
+lozko: A bed. I'm lying down. Not responsible for holes in the sheet.
+krzeslo: A chair. Sitting. Best check for a leftover spine after me.
+chmura: A cloud. Soft. Lying. If it starts raining, it wasn't me who popped it.
+jablko: An apple. I'll eat it normally, with my mouth. The only thing on my back is an old rumor.
+marchewka: A carrot. It doesn't run, so it's no bug. Tastes of crayon. I've had worse.
+ryba: A fish. I'm in beetles, professionally. I'll nibble the outline and act pleased.
+kosc: A bone. Where there's a bone, there's a dog. I eat the lines fast and vanish.
+lody: Ice cream. Dairy's no good for hedgehogs, cold even less. This one's just lines. It'll do.
+tort: A cake. That means guests. I eat the lines before they can knock.
+grzyb: A mushroom. Best with a bug inside. This one's all lines. Smack.
+pilka: A ball. Round, silent, runs away from people. I push it. We get along.
+balon: A balloon. I walked up. Touched it with my nose. Off it flew. Sensible balloon.
+slonce: The sun. Warming my belly, the only spot without spines. Don't look.
+ksiezyc: The moon. My lamp. I'm yawning because I just got up. It's morning for me.
+serce: A heart. Huff. Something's dripping off my nose. Never mind. Leave it here, okay?
+gwiazda: A star. My wish: silence. And someone sitting in it beside me. That's all.
+kwiatek: A flower. Sniff. Pretty. Sniff. Don't tell anyone I sniffed twice.
+drzewo: A tree. Gives shade, gives leaves, says nothing. I sit. The ideal neighbor.
+choinka: A Christmas tree. Also prickly, and everyone loves it. There's hope. I dance. Briefly.
+balwan: A snowman. So it's winter and I'm awake. Hop. Yes, that was a jump for joy.
+buzka: A face, smiling. All right. There. Same expression. That'll do.
+ludzik: It's you. Hm. Nice to see you, even in lines. Hi. That's all I'm saying.
+kotek: A cat. Hi. One rule: no batting with paws. For your own good.
+prezent: A present. You shouldn't have. Huff. What's inside? Just asking, out of boredom.
+auto: A car. If they must drive around, let a hedgehog do it. Vroom. Slowly.
+duch: A ghost! HUFF! I'm off! I don't receive uninvited guests!
+parasol: An umbrella. A big leaf with a handle. I'm going under, and please don't knock.
+spirala: A spiral. Curls up better than I do. My head spins. With envy.
+strzalka: An arrow. Nobody tells me where to go. I'm running that way because I want to.
+blyskawica: Lightning! Click, ball! Call me when the sky calms down!
+pudelko: A box. Four walls, zero guests. Huff. I think this is happiness.
+klatka: A cage. No. I'd snag my spines on the bars and there'd be talk. Huff.
+
+[rysuje]
+Hm. Something's taking shape. I'm sitting nearby. Pure coincidence.
+Line to the left, line to the right. Not that I'm curious. What'll it be?
+
+[nie_wiem]
+I don't know what that is. It sits, it's quiet, wants nothing. Love it already.
+A molehill? A slipper? Tell me and I'll stop guessing. Huff.
+Sniff, sniff. Smells of crayon. That's all my nose found, help me out.
+
+[zmazane]
+Erased. Hm. Things are tidy. A bit of a shame about the drawing. More than a bit.
+
+[uwieziony]
+Lines all around a hedgehog. Quiet, empty, nice… Wait. Which way to the leaves?
+Oh no. A trap. Huff. I like being alone, but I like to be the one deciding.
+Sniffed the whole line. No door. No bell either. That part's fine.
+
+[prosi]
+Hammer. Line. Tap. That's all I'm saying. All right: please.
+The eraser works too. No rush. I'm just puffing in your direction.
+
+[wolny]
+I'm out. Thank you. I won't say it twice, so remember it.
+Freedom. Smells of leaves. As a reward, you may pet me. Once. Briefly.
+
+[zepsute]
+Bang. Pieces. And that drawing never bothered anyone. I respected it for that.
+Smashed. Who's sweeping that up? I've got spines, not a broom.
+
+[mlotek]
+Huff! A hammer on a hedgehog? I'm fine. The hammer now has holes.
+
+[sciana]
+A line across my path. I puff and climb. No going around, I have my pride.
+
+[napis]
+“{co}.” Hm. I read it twice. Don't spread it around that I like it.
+Huff. Someone wrote “{co}” here. I'll go around so my spines don't scratch it.

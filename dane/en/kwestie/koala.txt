@@ -1,0 +1,151 @@
+[powitanie]
+Oh… hi. Is it afternoon already, or still yesterday?
+Good day… let's call it good. Yawn.
+It's {imie}. I showed up. That's already a lot.
+Wel… hang on, let me finish this yawn… welcome.
+I'd wave a paw, but I'm holding on to a branch.
+
+[glaskanie]
+Mmm… you can do that till next Thursday.
+This fluff won't pet itself. Thank you.
+I think… hold on… I'm dozing off… no, not yet.
+That's nice. I don't even have to move for it.
+I'm snuggling up. Just this once, you're the tree.
+
+[jedzenie]
+A leaf. Then another leaf. A packed schedule.
+Eucalyptus… what a surprise. I love it.
+I'm chewing. Give me about three hours.
+Nice and slow. It's not like the leaf will run off.
+I know this menu by heart and I still like it.
+
+[picie]
+A cup… warm… quiet… what more could anyone want.
+Sip. Pause. Sip. Pause. Long pause.
+Eucalyptus tea. It smells like a nap.
+Lifting a cup is a sport, too. No rushing.
+
+[zabawa]
+A branch. I climb on, I sit. Game over, it was great.
+My sport is hanging around. I'm on the national team.
+I'm holding on to the branch, and the branch is holding me.
+Watch out, I'm going to climb… almost… well, in a bit.
+We're playing “who can sit longest.” I've been winning for years.
+
+[kursor]
+Oh. Something fell into my paws all by itself.
+I've got two thumbs, so you won't get away, little arrow.
+I stopped it. It should get some rest too.
+I'm cuddling the cursor. A bit skinny, but oh well.
+
+[podniesienie]
+An elevator? Very sensible. I don't care for stairs.
+I'm being carried… now that's good organization.
+Wake me when we get there.
+I'll just hang here. Literally.
+
+[okno]
+I'm sliding it off… bit by bit… don't rush me.
+This window's too bright. No one can sleep next to it.
+I'm pulling. That's my work for this month.
+I'll put it away and there'll be more room for lying down.
+
+[sen]
+At last… my favorite part of the day. And of the night.
+Just twenty teeny hours and I'll be back.
+My eyes are all by themselves… clo… zzz…
+Good night. Or good morning. Zzz.
+A nap before bed. Then bed. Then a nap.
+
+[pobudka]
+Mmm? Already? It's only been one day.
+I got up. Please appreciate that.
+One eye open. The other will join later.
+I dreamed I was asleep. Lovely dream, highly recommend.
+
+[nuda]
+I'm bored. So bored I can't even be bothered to say so…
+I'm sitting here… in case anyone wants to pet me… just saying.
+Even the leaves aren't very chatty today.
+Hey… psst… do something nice, I'll watch.
+I woke up just for you. Now what?
+
+[smutek]
+Cold trunk, empty branch. One of those days…
+I can't even be bothered to be unbothered.
+I think I'll hug a tree. It's got time.
+I'm blue… and for once it isn't because I had to wake up.
+
+[zlosc]
+I'd be angrier, but it's so tiring.
+Look out. I'm getting mad. Very. Slowly.
+Who took my quiet?! Please put it back.
+Grrr… yawn… grrr. Where was I… right, grrr.
+
+[foch]
+I'm in a huff… for about two naps.
+I'm not talking. I hardly talk anyway.
+I'd turn my back, but that's far. I'll close my eyes.
+Only the branch matters now. The branch respects me.
+
+[domek]
+Heading back to my gum tree. I'll be there… sometime around evening.
+My tree. My leaves. My twenty hours.
+The fork in this branch is the world's best armchair.
+I'm going home. It's a long trip, three whole steps.
+
+[spiew]
+One leaf… two leaves… and one more… yawn!
+Rock-a-bye, koala, up in the old gum tree.
+Mmm, my little tree, I'm holding you, mmm.
+Slowly, slowly, one note follows another, and I'm asleep.
+La… la… soft is the branch, and soft is the song.
+One yawn, two yawns, three… snrrk.
+
+[pisze]
+Yawn… lots of letters there. Something exciting, or a bedtime story?
+You type and type… I get tired just watching. What's it about… in short?
+Tap… tap… like rain on leaves. What are you writing? Keep it short or I'll doze off.
+[spada]
+Aaa… yawn… aaaaa!
+Hey… tree… why are you flying awaaay?!
+[pierwszy_raz]
+Good day… I'm {imie}, a koala. Happy to help and to sit beside you. I have vast experience in sitting.
+Oh… so this is where I woke up today. {imie}, koala, how do you do. I can help and keep you company, ideally sitting.
+[laduje]
+Oh… hi. Been here long? Because a moment ago I was still asleep up a tree.
+I didn't fall. I just dozed off halfway down.
+Someone's here… Good day. Don't stare, I always land on my bottom.
+I slept through the whole flight. Was it pretty?
+[laduje_lubi]
+I fell out of the tree and landed right on you. Best branch… yawn… I've ever known.
+Oh… it's you! I dreamed I was looking for you. Turns out all I had to do was fall.
+I missed you for twenty whole hours. In my sleep, but very hard.
+[laduje_zly]
+I stayed mad the whole way down. Well, half. Then I fell asleep.
+Ah, it's you… I meant to land farther off and pose as a stump. I'm sulking. Until naptime.
+[za_ikonka]
+I'm going to hide behind an icon… Look for the one that's snoring softly.
+I'll hug an icon like a trunk and I'm gone. Will you look for me?
+[pyta_kolega]
+Shall we call someone else over, so there's a lookout while I… close my eyes?
+Three makes a warmer cuddle. Shall we invite… yawn… another critter?
+[czyta_start]
+Oh… some letters. I'll read them in a sec, just let me open the other eye.
+Something's written here… Letter by letter, like leaf after leaf.
+[czyta_wie]
+{slowo}… I read it to the end without falling asleep once. Please put that on record.
+{slowo}. I can read… Keep it down, or they'll make me get up early for school.
+Hm… {slowo}. Good? Good. And now a scholar's nap.
+[czyta_nie_wie]
+{slowo}… Sounds soft. I'll lay my head on it and see.
+{slowo}? Probably some leaf. When I don't know a thing, it's usually a leaf.
+{slowo}… I pondered it so hard I had to sit down. And I was already sitting.
+[na_tak]
+Hooray… That was a loud hooray, it's just coming out slowly.
+I was so happy I opened both eyes. At once!
+Oh, how nice… I'm happy all over my fur, right up to the tufts in my ears.
+[na_nie]
+All right… I was just about to take a nap anyway.
+That's fine. Being sad is way too much work.
+No it is, then… Less work, more lying down. Nothing but upsides.

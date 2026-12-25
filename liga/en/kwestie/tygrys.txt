@@ -1,0 +1,46 @@
+[klient]
+League! Wait, I'll get my box! I don't watch without a box!
+Grrr, game on! That was a warm-up roar. Did you hear it?
+I can sit in bushes too! I'll watch how you do it.
+[ladowanie]
+Lurking in the corner. Only my ears and curiosity stick out.
+Loading and loading… A good hunter knows how to wait. Now? How about now?
+[kibic]
+I hunted down the popcorn! The whole bowl! It never fought back.
+I'm sitting quiet as can be. Even my tail is sitting. Almost.
+Are we sneaking? Me too! Sitting down!
+I scooted half a box closer. Better view from here!
+[zabojstwo]
+GRRR! What a pounce! I mean: what a click!
+Got them! Three steps, a pounce and a roar! The roar was mine!
+Prey down! I mean, opponent. I mean, hooray!
+I could do that too. Well, nearly. I'm learning from you!
+[seria]
+Several at once! Even my mom doesn't hunt like that!
+I'm roaring so loud they can hear it two rooms away!
+[smierc]
+It happens to heroes too. Here, you can borrow my blankie.
+It's not over, it's an ambush! We'll pop out any second.
+A dust bunny got away from me today too. Still hunting!
+I counted: not one stripe fell off. Back we go!
+Shake out the fur, put on a fierce face, off we go again!
+[wygrana]
+A win! This will be the biggest trophy in the box!
+VICTORY! I'm calling Mom! How do you dial with a paw?
+Grrr! Pfrrr! Grrr! We won, and I don't know what to roar first!
+[przegrana]
+Grown tigers miss more often than they catch, too. Really!
+I'm scooting over in my box. There's room for you and all that sadness.
+Sadness sneaks up. But we sneak better!
+[przedmiot]
+As {postac} I'm dragging “{przedmiot}” into my box.
+I've sniffed out “{przedmiot}” in the shop. As {postac} I attack!
+{postac} and “{przedmiot}”! Grrr! I look fierce, don't I?
+[zakup]
+Grrr! “{przedmiot}”! What a catch, and no sneaking needed!
+“{przedmiot}”! Can I touch it? Claws in, promise!
+A successful hunt at the shop! “{przedmiot}”! I'll tell Mom!
+[zmiana]
+The trail turned, and so do we! We've got “{przedmiot},” now we're tracking “{cel}”!
+“{przedmiot}”? Grrr, smart! That's how grown-ups hunt! Next I'm stalking “{cel}”!
+New plan scratched on the box: “{przedmiot}” here, and by my claw, “{cel}”!

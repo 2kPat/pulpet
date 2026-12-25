@@ -1,0 +1,156 @@
+[obrazki]
+f_pies_oczy: He's seen what time it is. That never happens to me. I don't own a watch.
+f_pies_przebranie: Looking for himself in borrowed glasses. I already found myself. I was inside all along.
+f_pies_mruzy: He's meditating. After the first fifty years it gets easier.
+f_buldog_lezak: A lounger must be unfolded first. My bed's on my back, always ready.
+f_mops_koc: A soft shell. A curious invention. Mine isn't machine washable.
+f_pies_glowa: Head tilted, as if he heard a great question. Or the word “walk.”
+f_pies_usmiech: I've no teeth at all, so let him smile for us both.
+f_kot_lata: Even heavy things can be light. I tell myself that while hauling my shell.
+f_kot_kaptur: Tucked in, watching the world from the inside. I know that address.
+f_kot_dumny: Nose in the air, you walk right past the dandelions. I look down and eat better.
+f_kot_jezyk: A fine yawn. Mine began this morning and is still opening.
+f_kot_miau: Yelling “now, this instant.” It'll pass, in about a hundred years.
+f_wiewiorka: It'll bury a nut, forget it, and a tree will grow. I'll wait for the shade.
+f_surykatki: Stacked up like a tower. My house only fits one head, but comfortably.
+f_kaczatko: The duckling drifts, the water drifts, time drifts. I'll walk along the bank and meet them there.
+f_kaczki_mama: A whole row waiting for Mom. Youngsters who can wait. There is hope.
+f_leniwiec: We're having lettuce together in ten years. I don't want to rush him.
+f_pingwin_spacer: Walking slowly, with dignity. He'll pass me, but he'll do it nicely.
+f_pingwin_dmuchany: Stands still, says nothing, rushes nowhere. A mere decoration, and it understands everything.
+f_alpaka_fryzura: Fashion always returns. I remember that hairdo from last time.
+f_alpaka_nos: Her nose got all the way here. Mine is setting out to greet it, please wait.
+f_sowa: Said to be wise, like me. We keep quiet, so nobody's disappointed.
+r_wydra_maluch: Lying on your back without panic! For a tortoise, that's the highest level of mastery.
+f_szop_lisc: He hides behind a leaf, I hide in myself. I never need to find a bush.
+f_szop_beczka: Renting a home in a log. I got mine outright when I hatched.
+r_panda_zza_drzewa: Sits, eats greens, doesn't hurry. There it is in black and white: I'm right.
+f_pies_nos: The nose has arrived, the dog's on the way. I travel like that too, neck first.
+f_wombat_rycina: I remember him being drawn. They told us to hold still for an hour. I stayed a week.
+f_zaba_krolewna: A crown on her head, and still she smiles. I carry a whole house, and I don't complain either.
+f_dom_sowa: A house that watches the road. Mine only watches my back.
+f_auto_jajko: Round, hard, someone inside. People have finally understood the shell.
+r_balwan_potwor: A monster today, a puddle tomorrow. And I'm very fond of puddles.
+f_glowa_gliniana: It's been smiling for years and nobody rushes it. I'm considering that line of work.
+r_koza_drzewo: I admire from below. The leaf will fall someday, right in front of me.
+f_kosmos_plecak: Two tortoises circled the Moon before people did. Backpacks were built in.
+f_kosmos_selfie: Tucked his head in his shell and only then took the photo. That's the proper way.
+r_kapibara_zrodlo: The tower fell, but she endures. She'd make a splendid tortoise.
+r_kot_kubki: Every mug falls someday. The cat merely shortens the wait.
+r_leniwiec_wyscig: Why such a hurry? The finish line isn't going to run away.
+r_zolw_deskorolka: That's me in my youth! The hare still asks where I got the wheels.
+r_smok_tort: My cake already has a hundred candles. That dragon could light them at once.
+r_owce_plot: They've jumped like that for ages, and the fence still stands. My compliments to the carpenter.
+r_slon_drzewo: The mouse searches too fast. I'd spot the elephant by about Wednesday.
+r_hustawka_krowka: It rode home on a dandelion puff. Excellent taste in transportation.
+r_jez_balonik: He hugged too hard. That's the beauty of a shell: it never pops anything.
+r_surykatki: The smallest wasn't late. Everyone else was early.
+r_pingwiny_domino: A snowball to my shell? Tock. Still standing. They should've put me first.
+r_chomik_policzki: I carry all I own too. I've never once needed a beach ball.
+r_sowa_glowa: She looked all the way around in one second. That would take me an afternoon.
+r_pies_ogon: He caught what he chased, and grew sad. That's why I don't chase.
+r_zyrafa_szalik: Stitch by stitch, up to the clouds. The mouse works at my pace.
+r_panda_sniezka: Anyone can go downhill. Uphill, everyone walks at my speed.
+r_zolw_autobus: My brother in public transit! His schedule is in weeks.
+r_aksolotl_babel: The fish got a shell made of air. Lovely. Just please don't knock.
+r_mysz_ciezary: She lifts two cheeses and gets confetti. I lift a house every day, quietly.
+r_dino_kicha: Turtles saw the dinosaurs. I can confirm: dandelions tickled their noses.
+r_balwan_plaza: They stole his nose and he didn't flinch. My finest pupil.
+r_hipopotam_wanna: He jumped in, and now there's nothing to sit in. You enter a puddle one foot at a time.
+r_karton_szpieg: A box with legs underneath. I've held that patent for 200 million years.
+r_szop_wata: I'd make that cotton candy last till Sunday. It would still vanish, just more calmly.
+r_lis_nurek: Tucked his head in like a tortoise. He just forgot the rest of him.
+r_renifer_lampki: Tangled, yet shining. I know philosophers who couldn't manage that.
+r_krolik_magik: Small hat, big elephant. Small shell, big thoughts. No surprise.
+r_kot_choinka: A tree looked at me with green eyes. I waited a day. It was a cat.
+r_wydry_lapki: One paw is all it takes not to get lost. Mine's free until tomorrow.
+r_pingwin_lodowka: He has a home, some quiet, and he shuts the door behind him. We understand each other.
+r_jajko_nogi: Kept a bit of shell on its head. Sensible. I kept the whole thing.
+r_zaba_mucha: She hunted the fly, and it came by itself. Sitting was all it took.
+r_owca_suszarka: She grew and grew until she scattered. For back coverage, I suggest something firmer.
+r_koala_budzik: The alarm tried to teach him haste. The koala taught it peace.
+g_bizon_galop: Rushing for over a century and still in the same photo. I did warn him.
+g_husky_wyje: Asking where we're going and why so fast. A fair question.
+g_jez_drepcze: Leaf, step, leaf. Spikes instead of a shell, but a sensible pace.
+g_kakadu_lot: They cut the flight into little pieces. At last I can keep up.
+r_koliber_kwiat: By the time I count his flaps, the flower will wilt. I don't count, I watch.
+g_kot_biegnie: He was walking so beautifully! And then he had to go and gallop.
+g_kot_myje_malucha: One wipe each spring will do for me. A soft cloth, over the shell.
+g_kot_slupka: Stood on two feet to reach higher. I tried once. Getting up took a week.
+r_kot_supel: Curl up without a shell, and you'll have to untangle yourself later.
+g_kot_ziewa: Lay down mid-path. A good start. Now stay there till fall.
+g_panda_bambus: A whole afternoon on one stick of bamboo. So young, and already so wise.
+r_pandy_zapasy: Wrestling to lay each other down. If they just lay down first, it'd be a tie.
+g_papuga_mikrofon: They ask the parrot because she answers at once. My answer would be ready by spring.
+r_pies_lody: A gray muzzle knows what matters. Ice cream melts, so I forgive the hurry.
+r_pingwin_mysli: Looked left, then right. All that motion and it's not yet noon.
+g_pingwiny_czulosci: Neck to neck. I keep mine tucked in for just such occasions.
+g_slon_czlapie: Walking and walking, still in the same spot. I have Thursdays like that.
+g_wielblad_klus: Two humps, and still he rushes. I have one, a hard one, and I get everywhere in time.
+r_wiewiorka_chowanego: Peeking to see if anyone's looking. I once hid for a whole winter.
+r_wydra_pralka: Water spins, otter spins. I'll enter that puddle when both are done.
+r_wydra_turla: Rolling through a meadow and not one bite taken. The young never notice what they're lying on.
+f_pies_dziura: He broke through a wall to look at the world. Mine came with a hole already in it.
+r_lew_ryk: My shell is fused to my spine. No roar can blow it off.
+r_tygrys_ogorek: A cucumber has never caught anyone. I know, I raced one.
+r_zebra_kasa: Third try and it's done? I'd stand in that line with pleasure.
+r_nosorozec_wieza: The butterfly did nothing. The tower was only waiting for an excuse.
+r_bobr_wykalaczka: Such a rush for one toothpick. And I don't even have teeth.
+r_kucyk_rog: He wished to be someone else, and it melted. I'll stick with my shell.
+r_foka_curling: Stopped just short of the goal to think. I understand her completely.
+r_alpaka_aparat: By the time someone wipes that lens, the mountains will have grown. I'll wait.
+
+[film]
+I'm watching closely. The beginning is just reaching me.
+Please don't skip ahead. Somebody lives in that part too.
+A whole film in one evening? Where are you all rushing?
+I'm stretching my neck for a better view. It'll get there before the end.
+I'll tuck my head in for a while. Knock when the meaning shows up.
+[film_zwierzeta]
+Running, flying, jumping. Who told them they had to?
+They should film a tortoise in slow motion. Then you can see the sprint.
+[film_jedzenie]
+Why so many spices? A dandelion seasons itself, with sunshine.
+[film_gry]
+Several lives in one game? I have one, but it's long.
+[film_sport]
+I cheer for the one in last place. I know him well, it's usually me.
+[film_auta]
+A house on wheels is a good idea. Mine's on feet.
+[film_bajka]
+Once upon a time… I remember. Lovely weather back then.
+[film_straszny]
+I'll watch the ending from inside. Inside the shell, not the film.
+I shout that someone's behind him. By the time I finish, it's the credits.
+I advise him to get in his shell. No shell? Then this is a scary film indeed.
+[film_smieszny]
+I'll laugh on Thursday. A good joke can wait.
+Ha. That was the first ha. The second is on its way.
+I'm laughing into my shell. Hear that echo? It's laughing too.
+[film_nauka]
+Knowledge sinks in slowly. At last, something at my pace.
+[film_podroze]
+I meant to go there. I fell about eighty years short.
+[piosenka]
+“{tytul}” is a fine subject for reflection. I'll come back to it in the fall.
+A shell has good acoustics. I hear everything twice.
+I'm humming along. I've only reached the first note.
+[piosenka_szybka]
+Who's chasing it? Someone tell that song it's safe now.
+I'm dancing. It'll be visible tomorrow.
+My shell bounced a whole millimeter. Madness.
+[piosenka_wolna]
+At last someone has kept a decent tempo.
+Good for walking, chewing and thinking, all at once. Off I go.
+It speeds up a bit at the end, but I forgive it.
+[piosenka_smutna]
+I'm tucking my head into my shell. Sadness sounds better in there.
+Sad, but lovely. I'll listen slowly, to the very end.
+
+[piosenka_swieta]
+I remember the holidays a century ago. Same snow, worse lettuce.
+I'm setting off for the Christmas tree now. I'll make it by next year.
+[film_smutny]
+A tissue, please. Good thing a shell doesn't leak from the inside.
+Sadness is a guest too. It sits, sighs and leaves. And I stay with you.
+The shell is hard, but inside I've gone all soft. Come, let's have a cry. No rush.

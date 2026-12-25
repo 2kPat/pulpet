@@ -61,9 +61,6 @@ Rozkaz dnia: gumka albo młotek! I ładnie proszę, kwa.
 Kurs na pełne morze! Dziękuję! Od dziś masz u mnie stopień admirała!
 Śluza otwarta! Dziękuję! Trzy kwaknięcia na cześć ratunku: kwa, kwa, kwa!
 
-[sam_wyszedl]
-Pomoc utknęła na mieliźnie, więc wyfrunęłam górą. Od czego są skrzydła!
-
 [zepsute]
 Rozbity wrak tuż przy burcie! Rysunek nie zdążył nadać SOS!
 Ktoś rozłupał rysunek młotkiem! Zbieramy deski, będzie tratwa.
