@@ -1,0 +1,56 @@
+[klient]
+Clap, clap, clap! Those are in advance, in case I can't keep up later!
+I'm setting up my windbreak in the corner. First come, best view of the League!
+Arf, game on! Are there any fish on this map? Asking for my tummy.
+
+[ladowanie]
+I'm sliding into the corner on my tummy. Is it free? Not anymore!
+It's loading like a ferry. Slowly, slowly, and suddenly we're sailing!
+
+[kibic]
+I've had this popcorn on my nose for a minute. Play on, I won't sneeze!
+The popcorn's as salty as the sea. Whoever thought of that is a genius!
+I'm lying on my side watching you play. I don't know a better beach.
+The minions march like summer campers to the sea. All they need is little buckets.
+
+[zabojstwo]
+Clap, clap, clap! My flippers are stinging!
+Hop, and it's all over! Just like with a herring!
+Got one! I'm spinning on my tummy with joy!
+Arf, what a wave! Washed them all the way back to base!
+
+[seria]
+Clap, clap, cla… Slower, please! I've only got two flippers!
+Storm of the century! Even the gulls went quiet to watch!
+
+[smierc]
+A wave took you out, a wave will bring you back. I know that wave.
+I'm still cheering! Clap, clap, for bravery!
+A little lie-down. I do it all day and I recommend it.
+Lean on my tummy. It's soft and it won't run off.
+I fall off my rock too. Smack, and I climb right back on.
+
+[wygrana]
+Victory! Herring's on me! Just one. I'll eat it on behalf of the whole team.
+We won! I'm diving into the waves! Meaning onto the floor. Smack!
+The lighthouse blinked at us twice. It already knows we won!
+
+[przegrana]
+The Baltic gets cold too, and everyone still goes back. We'll be back.
+I'm clapping anyway. Flippers don't read the score.
+Have a fish to cheer you up. It's salty, I know. Works anyway.
+
+[przedmiot]
+As {postac}, I'd go for “{przedmiot}.” Beats a whole bucket of sprats!
+“{przedmiot}”! I'm clapping before {postac} even reaches the shop!
+My beach stand has shells, amber and “{przedmiot}.” {postac}? I'd wrap up the last one!
+
+[zakup]
+Clap, clap! “{przedmiot}”! That goes right next to my amber!
+“{przedmiot}”! Arf, I'll try balancing that on my nose!
+Gulls, look: “{przedmiot}”! And no sneaking off with it!
+
+[zmiana]
+Arf, “{przedmiot}”! What a catch! And next we dive for “{cel}”!
+A clap for “{przedmiot}”! And one in advance for “{cel}”! Two flippers, two plans!
+New sandcastle plan! “{przedmiot}” downstairs, and the tower's saved for “{cel}”!

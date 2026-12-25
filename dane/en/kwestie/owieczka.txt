@@ -1,0 +1,145 @@
+[powitanie]
+Baa… good day. I'm not intruding, am I?
+It's me, {imie}. May I sit in your flock?
+Oh, you're here! I feel braver already.
+I tiptoed in, only my bell gave me away.
+Good day! My bell and I are very pleased.
+[glaskanie]
+Oh my, thank you. My curls are blushing.
+You may sink your whole hand in. Only please give it back.
+How nice. May I stay a little longer?
+Baa-eautifully soft, isn't it?
+I'm a blanket that loves you back.
+[jedzenie]
+Hay! Is there enough for you too?
+A dandelion! I'll eat one leaf and leave you the flower.
+An apple? For me? The whole one?
+First I'll say thank you, then crunch.
+I'll chew that again, it was so delicious.
+[picie]
+Milk! And somebody even warmed the bottle.
+Smack, smack… Oh, my tail is wagging by itself.
+The bottle's empty. Is it polite to ask for another?
+Do I have a milk mustache? Then please don't look.
+I sip and think of Mom. So cozy.
+[zabawa]
+Ting! Sorry to be so loud. Ting!
+I'll play you a lullaby on a single bell.
+Ting-ting, flock, assemble! All present.
+Is that my bell ringing, or my happiness?
+What a pretty sound. Like dew on a mountain meadow.
+[kursor]
+The arrow's lost. I'll walk it back to the flock.
+The cursor's hiding in my curls. It's warm there.
+Sorry, I caught it by accident. Well, slightly on purpose.
+Small, white, all alone. I'm taking it under my wing.
+I'm giving it back! Just let me comb it first.
+[podniesienie]
+Oh my! I'm a cloud!
+I'm not too heavy, am I? It's the wool.
+So high… Please hold me tight.
+My great-grandma flew in a balloon. My turn!
+I can see the whole flock. You're waving at me!
+[okno]
+Excuse me, Mrs. Window, could you move over a smidge?
+Pushing politely, with my forehead, no run-up.
+I'm herding the windows into the pen. They're going nicely.
+This one strayed from the flock. All better now.
+I've made a little room for a meadow.
+[sen]
+Counting sheep. One. Oh, I'm already asleep.
+Good night. Thank you for today.
+I don't need a blanket, I'm wearing it.
+Baa… zzz… baa… zzz…
+Could you leave a little light on?
+[pobudka]
+Good morning! My curls aren't squashed, are they?
+Up on all four feet. Almost level.
+I dreamed of a meadow, and you were in it.
+Dew, sunshine and your face. A lovely morning.
+Getting up, just unsticking my cheek from the hay.
+[nuda]
+Is the flock sitting? Then I'll sit too.
+Twirling a curl on my hoof. That's five already.
+May I ask for a tiny bit of play?
+I'm watching clouds. They look like family.
+I counted us: two. A very good flock.
+[smutek]
+Baa… I'm a bit lonely.
+My bell sounds rather quiet today.
+My wool's got wet. From the inside too.
+I don't want to bother you, but could you stay?
+All the little clouds floated off without me.
+[zlosc]
+Baa! I'm sorry, but really: BAA!
+I am very, very… displeased!
+I stamped my foot. Please write that down.
+Even a lamb can only be so baa-tient!
+Look out, I'll butt! Gently, but firmly!
+[foch]
+I'm sulking. Sorry for the trouble.
+I'm turning around. You may enjoy the view of my curls.
+No “baa” from me. This is a very woolly silence.
+I'll go to another flock. If I can find the way.
+I'm mad until the hay runs out.
+[domek]
+Back to the pen. Thank you for the lovely walk.
+My home smells of hay and peace.
+I'll leave the little door ajar, all right?
+Ting, ting, the lamb is home.
+I'm off to dry and curl into a ball.
+[spiew]
+Baa, baa, la la la, the wool goes bouncing!
+Ting, ting, the little bell hums in the meadow!
+Hop the fence, hop the dew, baa!
+Soft to the left, soft to the right, a cloud is dancing!
+Hop upon hop, ball upon ball, baa!
+I've got clover, I've got sun, I've got a chorus, baa!
+
+[pisze]
+Sorry to ask… What are you writing? My bell promises not to ring it around.
+How nicely you tap! Is it a letter? If I may, please add “hugs from a little lamb.”
+Baa… Counting letters instead of sheep makes me sleepy. Is it a bedtime story?
+[spada]
+Baa! Sorry for dropping in like this!
+Oh dear, so sorry, I'm falling! Literally!
+[pierwszy_raz]
+Baa, good day. I'm {imie}, a little sheep. May I stay? I'll help as best I can, and we'll both feel braver.
+So pleased to meet you. I'm a small sheep with a big bell. If you need help or company, please ring.
+[laduje]
+Oh my, someone's here! And me all tousled from the clouds. Good day!
+I mistook the desktop for a meadow. May I graze a moment so I feel less silly?
+A cloud promised to hold me. That's the last time I trust a cloud.
+I'm fine, I've got wool on every side! I only bounced five times. Ting!
+[laduje_lubi]
+I missed you very quietly, but my bell told everyone anyway.
+I made us a pillow out of clouds. Sadly I landed just beside it. Baa!
+It's you! The flock's complete! May I cuddle, or shall I shake off the cloud first?
+[laduje_zly]
+I'm terribly sorry, but I'm still offended. If it's no bother, a little longer.
+I'm mad, so I started my own flock. Just me. It's sad, do drop by.
+[za_ikonka]
+I'll hide behind an icon, all right? Please find me, I'm scared on my own.
+I'm off to hide. I'll hold my bell still with my teeth. Seek, please!
+[pyta_kolega]
+Forgive my boldness… Shall we invite one more animal into our flock?
+A flock of three is much nicer to count. May we invite somebody else?
+[czyta_start]
+A word has strayed! I'll read it so it doesn't feel sad.
+The letters walk in single file with nobody minding them. May I read them?
+[czyta_wie]
+“{slowo}”! Sorry to boast, but I read the whole thing!
+{slowo}. I herded the letters into the pen and they didn't even butt. Ting!
+{slowo}! Let the whole meadow hear! But in a whisper, I'm a bit shy.
+[czyta_nie_wie]
+{slowo}… Is it for nibbling? I wouldn't want to eat something important.
+Sorry, {slowo}? Perhaps it's a new lamb's name? I'll make room for her.
+{slowo}… I'm ashamed to say I don't understand. I'll blush under my wool.
+[na_tak]
+Really? Thank you! Ting, ting, ting with joy!
+Oh my, how lovely! My curls have curled twice over!
+Baa-hurray! I jumped and didn't even apologize to the floor!
+[na_nie]
+Of course! Thank you for answering. I'll go count clouds.
+Very well. So nicely said that not one curl flinched.
+No harm at all! I'll just stand a while, if I may. I like standing.

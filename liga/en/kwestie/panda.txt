@@ -1,0 +1,46 @@
+[klient]
+Gaming? Lovely. I'll lie right here, for luck.
+League… is that the one with all the running? I'll watch sitting down.
+Will you be playing long? Asking so I know how much bamboo to bring.
+[ladowanie]
+Settling into the corner. This'll take a while, I have a lot of sides.
+Loading? Just enough time for lunch. And the one after lunch.
+[kibic]
+Popcorn. Like bamboo, but for lazy folks. Great invention.
+Someone has to run so someone can lie down. We make a good team.
+I ate the popcorn. The tub too. It was paper, and paper is a plant.
+So peaceful now. I love moments like this, time to chew.
+[zabojstwo]
+Mmm, bravo. I crunched extra loud.
+Nice one! I'd clap, but my lunch is in my paws.
+Oh, how delicious! I mean: how well done!
+Exquisite. Notes of courage, a long finish.
+[seria]
+That many lying down already? Finally, somebody gets me.
+I'm rolling with joy! One way only, I can't be bothered to roll back.
+[smierc]
+Oh, a break. My favorite event.
+Lie there a bit. Lying down is a tactic too.
+No hurry. We'll get up once I've finished chewing.
+I tip over all the time. The view from down there is nice.
+I've got a stalk for you. The juicy one from the middle.
+[wygrana]
+We won! I'm celebrating lying down, but very intensely.
+Victory crunches better than a young shoot. Seconds, please.
+We did it! I'm off to rest after all that sitting. Demanding work.
+[przegrana]
+Win or lose, supper's at the same time.
+Losing is bitter, like an old leaf. A sip of water and it passes.
+Not many points, but our sitting was flawless.
+[przedmiot]
+As {postac}, I'd go for “{przedmiot}.” For dessert, after the bamboo.
+{postac}… munch… thinking… munch… “{przedmiot}.” Yes, definitely.
+You're playing {postac}, so I rolled over “{przedmiot}.” Should come in handy.
+[zakup]
+“{przedmiot}.” Fresh stock, nice and crisp. I approve.
+Good shopping. “{przedmiot},” and I didn't even get up.
+“{przedmiot}.” I'm putting down my bamboo for a moment. It's an honor.
+[zmiana]
+“{przedmiot}”? Also tasty. I'm stretching a paw, still seated, toward “{cel}.”
+New menu: “{przedmiot}.” Splendid. For the second course, “{cel}.”
+The plan rolled over and got comfier. We have “{przedmiot},” next up “{cel}.”

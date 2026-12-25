@@ -1,0 +1,76 @@
+[rysunek]
+domek: A little house… there's bound to be a bed in it. I'll go check, for twelve hours or so.
+namiot: A tent… a bedroom to go. I'm in and peeking out. With one eye.
+podest: Oh, a ledge… like a branch, only straight. I hopped up. That's this month's exercise.
+schody: I don't care for stairs… but I climbed to the top. Put that in the history books.
+lozko: A bed… finally, someone drew something with me in mind. Good night till… Monday… zzz.
+krzeslo: A chair… that's a stump with a back. I'm sitting, since standing is overrated.
+chmura: I'm lying on a little cloud… soft as a nap. No vacuuming the sky today, please.
+jablko: An apple? Doesn't grow on gum trees, so I'll just eat the lines. Ever so slowly…
+marchewka: A carrot… what a strange leaf. I'll nibble the crayon, just don't tell my branch.
+ryba: A fish isn't a leaf… though its tail is a bit leafy. I'll eat the pencil and resume yawning.
+kosc: A real bone would take me a year to chew… Luckily the drawn kind melts like a wafer.
+lody: Brr, ice cream… I'll just lick the lines, because the cold might actually wake me.
+tort: A cake without a eucalyptus layer? Oh well… I'll eat the drawing, candles can wait.
+grzyb: A mushroom from under the tree… my downstairs neighbor. I'm only nibbling crayon, honest.
+pilka: I pushed the ball and it's rolling… I won't chase it, I have my dignity and my drowsiness.
+balon: I tapped the balloon and off it flew… no climbing at all. I envy such ease.
+slonce: Dear sun… warm my tummy, and I can take it from there. The falling asleep, I mean.
+ksiezyc: The moon… so, aaah… officially bedtime. Unofficially, it's been that since morning.
+serce: A little heart… I've gone all soft. I'll hug it tight, like my own trunk.
+gwiazda: Dear star… I wish the day had thirty hours. For sleeping.
+kwiatek: I'm sniffing the flower… nice. It's no eucalyptus, but you can tell it's trying.
+drzewo: A tree! I'm sitting under it, because I need a nap before the climb.
+choinka: For a Christmas tree even I'll dance… I sway to the left… the right comes after the holidays.
+balwan: A snowman… stands all day and nobody wakes him. I was so impressed I hopped… ow, knees.
+buzka: That face is smiling… so am I, have been for a while. You just can't see it under the fur.
+ludzik: A little person… that's you, right? I can tell, because you're awake. Hi…
+kotek: A kitty… I hear you only sleep sixteen hours. Welcome, fellow beginner.
+prezent: A present… pillow, I hope. I'd untie the ribbon, but I'm busy yawning.
+auto: A car… vroom… vroom… Good thing it's drawn, because I nod off at the wheel.
+duch: A ghost?! I fled so fast that half of me is still asleep back there.
+parasol: Under an umbrella it's dark, dry and quiet… Let's pretend it rains till Monday.
+spirala: A spiral… round… and round… and my head droops. It's a lullaby for the eyes.
+strzalka: Follow the arrow? Okay… I'm running… this is what my running looks like, don't laugh.
+blyskawica: Lightning! I curled into a ball… and since I'm down already, I might stay…
+pudelko: A box… the walls prop me up… I don't even have to sit. Genius… zzz.
+klatka: A cage… I'd have to get up, walk in and then be scared. Too much bother… pass.
+
+[rysuje]
+Draw, draw away… that scratching is so nice my eyes are gluing shut.
+Something's taking shape… don't spoil it… I'll stay up till the end… probably.
+
+[nie_wiem]
+Hmm… eucalyptus? No? Then I'm out of ideas for this week.
+I'm looking with one eye and I don't know. The other doesn't either. What is it?
+Is it a pillow? Say it's a pillow… I'm really counting on a pillow.
+
+[zmazane]
+The drawing's gone… so I must have dreamed it. I'll sleep on, maybe it'll come back.
+
+[uwieziony]
+Oh no… I'm trapped. I'm about to panic… right after a nap.
+To escape I'd have to stand up first… A hopeless situation. Literally.
+Fenced in by lines… and nobody even drew me a branch. Outrageous… yawn.
+
+[prosi]
+Maybe the hammer… one good whack? But tap softly, people sleep here.
+An eraser will do… gently, like behind an ear. I'll wait lying down.
+
+[wolny]
+Freedom… thank you. I'll celebrate with a twenty-hour rest.
+Oh, a way out… I'd hug you, but you'll have to come closer. Thanks.
+
+[zepsute]
+Bang! There goes the drawing… Don't hammers have quiet hours? Daytime ones too?
+Smashed… and it was so quiet and never shone in anyone's eyes. A good neighbor.
+
+[mlotek]
+A bonk on the head? That alarm clock is broken… Try again next year.
+
+[sciana]
+A line in my way… too far to go around. I'll scramble up, though it's no gum tree.
+
+[napis]
+“{co}”… I read the whole thing. That's all the reading for today.
+I read… I yawned… I finished: “{co}.” Worth opening an eye for.

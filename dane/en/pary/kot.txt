@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Your tail is noisy. Can it be switched off? | I don't know! I never even switched it on! Woof!
+pies: You barked under my window, so I closed it. | With that X in the corner?! Will you teach me?! Please!
+kot: This windowsill is mine. | Mine. I suggest each of us occupies all of it.
+kot: You're slow-blinking at me. A confession, cousin? | Speck of dust. But I saw you blink back.
+krolik: Why the hurry? No one's chasing you today. | Not today, but I'm practicing, since you stare so! Hop!
+krolik: You flicked your feet and hopped off. Meaning? | A rabbit insult. I picked the smallest one. Thump!
+panda: You eat twelve hours a day? When do you sleep? | The other twelve. My schedule's full. Crunch.
+panda: Black and white, round and motionless. Good cushion. | I'm in the middle of a meal. Lie down on the left side.
+zolw: I invited you for Tuesday. It's Friday. | I set off on Monday. I had a feeling.
+zolw: Carrying your house on your back? No staff, I see. | You hunt for boxes. I arrived in mine.
+pingwin: A tailcoat before six? Most improper. | And fur in July, good sir? But I didn't say a word.
+pingwin: Herring is served at room temperature. | From ice, on ice, with ice. We're not savages.
+chomik: What's in your cheeks? This is official. | Mmpf nothing! It's a smile! Inspection over!
+chomik: Your wheel squeaks at three in the morning. | And you gallop at four! The schedule must be kept!
+lis: Slit pupils? Suspiciously elegant. | Borrowed from a cat. Not from you, relax. I think.
+lis: My red dot has gone missing. Know anything? | No dot sighted. I do have a sock with polka dots.
+jez: Do sit by me. Or actually, farther off. | Huff. The first thing we've ever agreed on.
+jez: I've puffed up my fur. Admit it's fearsome. | Soft. Watch how the professionals do it. Hff!
+wiewiorka: Come down from that tree when I'm talking. | Come up! Come up! Can you get down after? Exactly, ha!
+wiewiorka: Your tail is bigger than you. Excessive. | It's a duvet, an umbrella and a rudder! Yours just sulks!
+sowa: You work nights too? Finally, someone with class. | I run evening classes. The windowsill is room two.
+sowa: I know a poem about an owl and a cat. In a boat. | Pea green, I believe. You row, I recite.
+papuga: Repeat after me: the cat is the most beautiful. | The parrot is most beautiful! Sorry, it's my accent!
+papuga: You meowed in my voice. That's plagiarism. | A tribute! Meow! Hear that? Better than the original!
+zaba: A princess of the pond? Never heard of at court. | Ribbit! A king of the sill? No word of it in the pond!
+zaba: Something damp is sitting on my window. | That is crown dew! Do not wipe it, merely admire!
+kaczka: Water rolls off your back. I'm impressed. | Quack! Dip a paw, you landlubber! I mean: land cat!
+kaczka: Quack more quietly. I've been napping since dawn. | Quack! You lie like an anchor! But anchors hold something!
+swinka: Not a pig and not from Guinea. Who approved this? | Wheek, not me! And is “cat” correct? Are you sure?
+swinka: Relax, I'm only looking. | Wheek! But your looking is awfully loud!
+koala: I sleep sixteen hours a day. Beat that. | Twenty… Sorry, I slept through the medal ceremony.
+koala: I climbed your tree. Coming down is under review. | Review away… I've been reviewing for a year.
+szop: You washed your hands. Where's the rest of the bath? | Hands are the basic package. You still dry-clean, boss?
+szop: My little fish was lying here. | Was it? No witnesses. I do have a great deal on fish.
+wydra: You get in water willingly? Who forces you? | The water! It calls my name! Yours too, splash!
+wydra: You chase fish in person? I have staff for that. | Is it tasty without a chase?! Hop in, you're goalie!
+aksolotl: A fish with hands. Who authorized this? | I'm not a fish! Are you a rug with whiskers?
+aksolotl: I watch the aquarium. It's my television. | Ooh! And I watch you! So which of us is the show?
+krowka: I hear milk is your department. My respects. | Mooo! Grown cats do better with water, but drop by to chat!
+krowka: I'm lying on you because you're a heated sofa. | Lie away, kitty. Just part my bangs so I can see you.
+kapibara: There's no one I can be silent with so well. | I know. I've heard how beautifully you do it.
+kapibara: I'm on your back. This is the throne now. | The throne is pleased. The king weighs as much as a nice thought.
+slon: You're big. Will you shade my nap? | Will do! Memorizing: cat, two o'clock, left side!
+slon: You knocked over a vase with your trunk? Respect. | By accident! You really do it on purpose?!
+hipopotam: I bathe in sunbeams. You bathe in mud. | My beams are extra thick! Hop in! Hey, where're you going?
+hipopotam: Don't yawn in my direction. It's drafty. | Aaaa! It's a smile! Hold your whiskers or they'll fly, hee!
+tygrys: Cousin, you like water? In public? | Grrr! It's camouflage! Fine, it's also kind of fun.
+tygrys: One box cannot hold two rulers. | You be ruler, and I'll be the box monster! Grrr!
+lew: You're king of the beasts, I'm king of the house. | Let's split it! I take the savanna, you take the sofa!
+lew: Hear how a professional does it: prrr. | Lions can't do that! But my roar's ready! Rrr… meow. Oh.
+lampart: I'm up on the dresser. Who looks down on whom now? | Me. From the curtain rod. Don't turn around.
+lampart: Passable stalking, for someone in dots. | They're rosettes. And you purr mid-mission. Audible.
+zebra: I know striped cats. They wear it more casually. | That's tabby, darling. Stripes are another collection.
+zebra: I'm lying in the walkway. Kindly go around. | But I'm a crosswalk! You've got green in a minute.
+zyrafa: I'm usually the one looking down on people. | Oh, I'll bend. There, now our whiskers touch.
+zyrafa: I push mugs off shelves. You off clouds, perhaps? | I knocked off a leaf once. I still wonder where it landed.
+nosorozec: That's my armchair. The broken one is yours. | It was whole when I sat down! I'm so sorry!
+nosorozec: Come in quietly, I'm just dozing off. | Stomp… stomp… Was that quiet? Sorry, that was the closet.
+malpka: Stop copying me. | Stop copying me! Meow! Look, I'm licking my paw!
+malpka: You pulled my tail. I demand an explanation. | I thought it was a bell! And look, it works!
+krokodyl: My smile is mysterious. Yours is… detailed. | Snap! Sixty-six details and every one brushed!
+krokodyl: We can both lie motionless for hours. | I pose as a log. What do you pose as? Busy?
+pandka: In Latin you're the “shining cat.” Says who? | Science! Paws up, and kindly admire me!
+pandka: That scary two-legged stance of yours is adorable. | Hff! It was meant to be scary! How adorable, exactly?
+leniwiec: Next to you I look hardworking. | Thank you… that's kind… Oh, you're gone.
+leniwiec: I tossed you some yarn on Monday. Catching it? | Catching. My paw has set out. The yarn can wait.
+alpaka: Someone truly cares for their hair here. Bravo. | Mmm, a tongue for a comb? A daring school of thought.
+alpaka: Only camels and the ill-bred spit. | The camel's my cousin, sweetie. Step back three meters.
+kangur: I leapt on the fridge with no run-up. Classy? | Classy! Now three sets of ten fridges!
+kangur: Do sit down. Your hopping rattles my fountain. | Sitting? Don't know that sport! Show me? Hop!
+lemur: The sun patch on the sill is mine. All of it. | Stay, stay! I'll just sit in the middle and spread my arms!
+lemur: Thirteen stripes on your tail. Why so many? | One per song! Yours only plays “not now.”
+surykatka: You snap to attention as I enter. Quite right. | Not for you. There's a fly behind you. But welcome!
+surykatka: Someone reported that I slept on the keyboard. | The report is classified. It has four hundred letter “k”s.
+renifer: Those antlers make a superb scratcher. May I? | Please! Left side's rough, ornaments hang on the right!
+renifer: I redecorated the tree my way. It's lying down now. | Tower confirms emergency landing. Losses: three ornaments.
+foka: Whiskers, a fish diet, lying about all day. | Ooh! So I'm a water cat! Clap, clap!
+foka: Applause after my nap, not before. | Clap… oops! My flippers just… clap! Sorry!
+misio: They call you “bear” and me “kitty.” Outrageous. | They call me “dumpling” too. Want a hug?
+misio: You're taking the sofa. I only need the middle. | Then lie on me. I am the middle of the sofa.
+fenek: I whispered about your ears in the other room. | I know. Thanks for “impressive.” I heard the rest too.
+fenek: You live in the world's largest litter box. Congrats. | That's the Sahara! My living room! No digging!
+smok: You're warm as a stove. You may sit by me. | Hic! And you may sit a bit farther. Save the whiskers.
+smok: I knocked off your button. It lay crooked. | Number seventeen?! You're going under “losses”!
+dino: I've reigned here since morning. Your family? | About 160 million years! But we had no sofa!
+dino: Your arms are short. Who opens your cans? | A human! Yours too? Rawr! Now that's civilization!
+jednorozec: There's room for one star on this desktop. | Agreed! So nice of you to come and see me.
+jednorozec: Your glitter is on my fur. Take it back. | Can't. Glitter chooses the worthy. Congratulations!
+kucyk: Where are you galloping? The bowl is here. | For a medal! You win at lying down, I take the rest!
+kucyk: A cat-sized horse. A sensible design. | Cat?! Measure again! I'm on the tips of my hooves!
+owieczka: You look like my pillow, only you walk. | Baa… I can hold still a bit. Do you usually sleep long?
+owieczka: I'm counting you to fall asleep. One. Done. | Baa… nobody's ever counted me that fast. Good night.
+bobr: You gnawed my scratching post. | Fixed it. It stood crooked. Invoice comes tomorrow.
+bobr: Build me something worthy. With a view of birds. | Palace or box? Right, silly question. Box.
+kurczak: You look as if the world began this morning. | Peep! It did! I was there! Where were you?
+kurczak: That's my ball of yarn, not your brother. | How do you know? It's yellow and fluffy! Peep, family!
+mysz: I declare a truce. There's tuna in my bowl today. | Truce saved. Backup too. Squeak.
+mysz: I caught a mouse today. It had a cord and two buttons. | Pip! My cousin says it's still ticklish!
+
+[glodny]
+The bowl has been empty four minutes. I report a catastrophe.
+I sit by your plate and sigh. That's not begging, it's art.
+I can see the bottom. Summon the kitchen council at once.
+
+[czestuje]
+I left you a bite. Not from kindness, it just happened.
+Help yourself. The king eats first, but today I'll bend.
+I'm pawing half my portion your way. Tell no one.
+
+[dziekuje]
+I accept this offering. It tastes as if I'd ordered it.
+Purrr. That was a thank-you. I can repeat it once at most.
+Superb. The royal kitchen sends its compliments. Meaning me.
+
+[odmawia]
+I sniffed it. I take one step back. No, thank you.
+Fascinating. People actually eat that? I'll pass.
+No, thank you. I'm burying it with an imaginary paw, out of courtesy.
+
+[co_traci]
+Your loss, my dinner. An ideal arrangement.
+Declining? Well, one either has taste or acquires it. Slowly.
+I shall eat it very slowly, so you feel properly sorry.
+
+[do_zabawy]
+Run. You get three seconds and half the rug.
+I bumped you by accident. I'm accidentally awaiting revenge.
+I declare playtime. Dress casual, start unannounced.
+
+[goni]
+I'm not running. I'm moving with dignity, just very fast.
+I'll get you around the corner! Then I'll sit as if nothing happened.
+
+[ucieka]
+This is no escape! It's a strategic retreat to the dresser!
+Mrrow, too slow! This court has quick paws!
+
+[walka]
+I turn sideways and arch my back. Now there's twice as much of me.
+A duel! Claws sheathed, honor out in the open.
+Front paws hold, back paws kick. A classic. Let us begin.
+
+[wygrana]
+Victory. I shall now wash a paw, as though it were nothing.
+I won. Make my statue out of tuna.
+
+[przegrana]
+I let you win. Guests should go home with a good story.
+I did not lose. I'm sitting exactly where I planned to.
+
+[zazdrosc]
+Petting over there? The hand clearly has the wrong address.
+I'm not jealous. That mug is on the edge by coincidence.
+Seven strokes for someone else. I counted. Seven.
+
+[lubi]
+You may lie in my sun patch. It's the highest honor there is.
+I slow-blink at you. Those who know cat manners will understand.
+Your company hardly disturbs my nap at all.
+
+[nie_lubi]
+I tolerate you. Tuesday to Thursday, during office hours.
+I'm not looking down on you. This is just how I sit.
+Your presence has been noted and put on a shelf.
+
+[spi_razem]
+I'll lie beside you. If anyone asks, you're the one next to me.
+You're decently warm. I'll stay till morning, no commitment.

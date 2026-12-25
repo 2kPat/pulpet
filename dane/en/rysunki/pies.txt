@@ -1,0 +1,67 @@
+[rysunek]
+domek: A doghouse! A big one! No, a cottage! I'm inside, can you see me in the window?! Woof!
+namiot: A tent! Camping! You, me and a sausage! I'll guard the door from inside!
+podest: Hup onto the ledge! Sit! I'm sitting! I gave the order and I obeyed it!
+schody: Stairs! First one to the top? Me! I was racing alone, but what a thriller!
+lozko: A bed! And nobody's saying “off”! I'll lie here as long as I can. Zzz…
+krzeslo: A chair! I'm sitting at the table like a person! What's for dinner? Woof!
+chmura: A cloud! Pure dog fur, like our rug! I'm lying here, wagging at high altitude!
+jablko: An apple! I meant to fetch it, but it ate itself. Throw another?
+marchewka: A carrot! A stick you can eat! The world is wonderful! Crunch!
+ryba: A fish! I usually roll on these, but this one I'll eat. Yum, crayon flavor!
+kosc: A bone! A BONE! How do you know what I dream about?! Crunch, best drawing ever!
+lody: Ice cream! Lick! All gone! Was it ever there? It was! Again, again!
+tort: Cake! Are we celebrating that today is today? Great reason! Yum, woof, happy today to you!
+grzyb: A mushroom! In the woods, a good dog asks first. But crayon ones don't count, yum!
+pilka: A BALL! A drawn one! No need to even throw it, I'm already chasing it! Woof, woof!
+balon: A balloon! A ball that falls up! Hop! Hop! Can't reach it! What fun!
+slonce: Sunshine! Belly up and one paw in the air, so it gets a tan too!
+ksiezyc: The moon! Arooo! Sorry, had to, family tradition. And now a yaaawn…
+serce: A heart! Mine's just like that, only bouncier! I like you! Did I say that already? I like you!
+gwiazda: A star! I wish for you! Wait, I've already got you! Then one stick, please!
+kwiatek: A flower! Sniff! A bumblebee was here, then a cat, then you! Smells lovely!
+drzewo: A tree! Sniffed and filed away. I'm sitting in the shade and behaving like a gentleman!
+choinka: A Christmas tree! A decorated stick! I'm dancing and my tail has not hit a single ornament! Yet!
+balwan: A snowman! He's got sticks! Two! Hop, hop, not touching, just jumping! Well, maybe one?
+buzka: A face is smiling at me! Tongue out, ears up, now we're laughing together!
+ludzik: That's you! And here's you again! Two of you! Happiest day of my life!
+kotek: A cat! Woo… I mean, how do you do! I promised to be nice. Can we sniff and make up?
+prezent: A present! Can I rip the paper? Can I? Can I? Something in there squeaks, I know it!
+auto: A car! Road trip! Head out the window, tongue in the breeze! Just not to the vet!
+duch: A ghost! Woof! I'll protect you! From behind the couch! Very far behind the couch!
+parasol: An umbrella! So it's raining, and we're going for a walk anyway! I'm waiting under it!
+spirala: A spiral! Someone drew me chasing my tail! The room's spinning! Again!
+strzalka: An arrow! There's something great that way! I'm off! No idea why, but I'm off!
+blyskawica: Lightning! A BOOM always comes after it! I'm hiding under the blanket, you come too!
+pudelko: Woof! I'm sitting in a box! I'm staying forever! Or till dinner! Best box in the world!
+klatka: A cage?! Woof, no! Good dogs live on the couch! You can draw a couch too, right?!
+[rysuje]
+Your hand's moving! Are you throwing something? No? Drawing? Also great! I'll watch!
+I'm sitting, I'm watching, my tail's sweeping the floor! Will it be something for me?!
+[nie_wiem]
+Woof! I have no idea what that is and I love it already! Will you tell me? Will you?
+I tilt my head left. Then right. Woof? Is it for throwing?
+I sniffed the whole drawing. It smells like you, that's all I've got. What is it?
+[zmazane]
+The drawing ran away! I'm searching! Not under the blanket! Draw another one, woof!
+[uwieziony]
+Woof! A line here, a line there! I can't get to you! Disaster!
+I keep running in circles and there's always a line! A nice one! But where's the way out?
+I'm locked in! Is this about that slipper? Sorry about the slipper!
+[prosi]
+The hammer's in the toolbox! Fetch! Your turn to fetch and my turn to cheer!
+I've sat, I've shaken, my eyes are huge. Will you erase that line? Please!
+[wolny]
+Free! It's been one minute and I missed you like it was a whole year!
+Thank you, thank you, woof! Now I'm licking your hand until dinnertime!
+[zepsute]
+Boom! The drawing fell apart! Which piece should I fetch? All of them?!
+Woof! What a bang! I'm barking at the hammer so it knows who's on guard!
+[mlotek]
+Hey! A hammer on a dog? Wrong tool, I get scratched, not nailed! Right here!
+[sciana]
+A line in my way! Sniff it? Go around? Nope, hop on top! Hooray!
+
+[napis]
+Woof, writing! “{co}”! Best I've seen all day! Can I carry it to my doghouse?!
+I'm reading it out loud: “{co}”! So, good dog?! Does reading earn a treat?!

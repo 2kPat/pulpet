@@ -54,8 +54,6 @@ Gumka, gumka, kto ma gumkę?! Dam orzeszka! Jak go znajdę! Dam dwa!
 [wolny]
 Wolna, wolna, wolna! Dziękuję, dziękuję, już lecę szukać orzechów!
 Hop! Skok! Obrót! Wypuszczona! Masz u mnie orzecha! Gdzieś go mam!
-[sam_wyszedl]
-Czekałam całe cztery sekundy! Wieczność! Wyskoczyłam górą! Ziuuu!
 [zepsute]
 Trzask! Pękło! Był w środku orzech?! Nie było?! To po co łupać?!
 Rozsypało się na wszystkie strony! Zbieram, zbieram, zakopię kawałki!

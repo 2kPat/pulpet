@@ -1,0 +1,76 @@
+[rysunek]
+domek: A house! Like a cave, but with a window? I'm checking nothing's falling from the sky.
+namiot: A tent! From the side, it looks a bit like my auntie. In I go, careful with the spikes.
+podest: A rock ledge! Hop, I'm sitting! I'm an exhibit, tickets at the door.
+schody: Stairs! Layer by layer, from the Triassic to today! I'm at the top! Rawr!
+lozko: A bed! In my day you had a fern and that was it. Good night, see you next era.
+krzeslo: A chair! Sitting down, only where's the hole for the tail?
+chmura: A cloud, and not from a volcano! I'm lying here and nothing's smoking. What an age!
+jablko: An apple! Fruit from the future! I waited the whole Cretaceous for it. Crunch!
+marchewka: A carrot! Someone had to dig it up. My favorite kind of excavation! Crunch!
+ryba: A fish! One of those once crawled ashore and now we have you. I'll just eat the lines.
+kosc: A bone! Uncle, is that you?! Phew, just a drawing. I'll eat it, and we never speak of this.
+lody: Ice cream! An Ice Age in a cone! I lick the lines and keep an eye out for mammoths.
+tort: A cake! Will 66 million candles fit on it? Hurry, I'm already eating the drawing!
+grzyb: A mushroom! An old family, older than mine. A bow… and crunch, just one little line.
+pilka: A ball! Or is it an egg? I'm rolling it gently in case somebody hatches.
+balon: A balloon! I boop it with my chin, arms won't reach. It flew off like a pterodactyl!
+slonce: The sun! Same one as in the Jurassic, I recognize it! Plates out, charging to 100 percent.
+ksiezyc: The moon! In my day it hung a bit closer. Aaaah… I've been yawning for ages.
+serce: A heart! Mine's bigger than my arms, so it's hard for me to show it.
+gwiazda: A star! Just please don't fall! That's my whole wish.
+kwiatek: A flower! I remember when they introduced those. Sniffing, still new to me!
+drzewo: A tree! I flop in the shade and wait for a Diplodocus to drop me a twig.
+choinka: A Christmas tree! I know conifers from the Jurassic, but never so dressed up! Stomp!
+balwan: A snowman! So somebody survived the Ice Age! Hop, hop, congratulations!
+buzka: A happy face! I grin just like that. Relax, these are salad teeth.
+ludzik: It's you! Mammal, two legs, nice face. Rawr, meaning good day!
+kotek: Rawr, kitty! I hear your ancestors had saber teeth. Will you show me?
+prezent: A present! Short arms, long ribbon. Will you help before I fossilize?
+auto: A car! I hear it runs on leftovers from my time. So I'm driving! Vroom!
+duch: A ghost! I'm off! What if it's somebody I know from the museum?!
+parasol: An umbrella! Does it work on meteorites too? Hiding, just in case.
+spirala: A swirl! I knew one like that, an ammonite. He made me dizzy too.
+strzalka: An arrow! Pity nobody gave us one 66 million years ago. I'm running!
+blyskawica: Lightning! I duck! Last time it also started with a little light in the sky!
+pudelko: An eggshell! A bit square, but cozy. I'll hatch all over again!
+klatka: A dinosaur behind bars? They made a movie about that. The fence didn't hold. Let's not.
+
+[rysuje]
+A rock painting! I'll sit and watch prehistory being made.
+One line, another line… Are we hatching a new species?
+
+[nie_wiem]
+I don't know it, and I know everything up to the late Cretaceous. What is it?
+A fossil? A map? A tail with no owner? Why? What for?
+Scientists will argue about this in a million years. Will you tell me today?
+
+[zmazane]
+The drawing's gone extinct! I know the feeling. Will you draw the next species?
+
+[uwieziony]
+Oh no, a trap! If I'm stuck here a million years, I'll end up in a display case!
+A line all around… Is this a museum already? Where's the sign with my name?
+A dinosaur pen! I've seen that movie. The pen didn't hold.
+
+[prosi]
+A hammer! That's how you dig up dinosaurs! Bonk the line and I'm discovered!
+An eraser works too. My arms don't reach, I tried for a whole era.
+
+[wolny]
+A successful dig! All in one piece, not one bone missing! Thank you!
+Rawr! Freedom! I'm about to stomp with joy, so hold the mug!
+
+[zepsute]
+Boom! The drawing's in smithereens! Wasn't me, my arms are too short!
+Such tiny pieces… A paleontologist will be gluing this till retirement.
+
+[mlotek]
+Tap, tap? No fossil here, it's me! Still warm! Rawr!
+
+[sciana]
+A new mountain range on the route! Stomp, stomp uphill and I'm on the line!
+
+[napis]
+A rock painting! Deciphering: “{co}.” Scientists will study this for years!
+Rawr! “{co}”! Not even my uncle left marks that pretty in the mud.

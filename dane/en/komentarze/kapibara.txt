@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: That dog has seen too much at once. I'd suggest warm water and nobody talking.
+f_pies_przebranie: I don't need to know who that is. There's room on the riverbank for noses too.
+f_pies_mruzy: Our friend has drifted off. Let's save him the warm spot.
+f_buldog_lezak: Spread out like a river after rain. Beautiful technique.
+f_mops_koc: A towel after the bath and a serious face after the bath. I know that kind of evening.
+f_pies_glowa: Head tilted to let the water out of the ear. Sensible.
+f_pies_usmiech: My teeth grow however they please, too. The smile still comes out fine.
+f_kot_lata: Floating without water. Interesting. I'll keep mine with water.
+f_kot_kaptur: All tucked away, just the eyes showing. That's how we take a bath.
+f_kot_dumny: Catching the sun with just a chin. I use all of me, and there's plenty.
+f_kot_jezyk: One eye shut, soft rug, tongue off duty. All it needs is water.
+f_kot_miau: So much yelling, and the bird on my back didn't even wake up.
+f_wiewiorka: A small cousin with enormous focus. I get tired just watching.
+f_surykatki: Everyone's sitting on one rock. Usually I'm the rock.
+f_kaczatko: A friend from the water. When those little feet tire, my back is free.
+f_kaczki_mama: Daycare by the water. In my herd, the aunties take turns.
+f_leniwiec: A neighbor from South America. Same pace, just hung differently.
+f_pingwin_spacer: Off to the water. Quite right. Nearly every path should lead there.
+f_pingwin_dmuchany: Out in the frost in a scarf. When a hot spring and some steam would do.
+f_alpaka_fryzura: The birds would adore that. My back doesn't offer such luxury.
+f_alpaka_nos: That's a question. The answer is yes, there's hay enough for two.
+f_sowa: So many worries stored in those eyebrows. Warm water would loosen them.
+r_wydra_maluch: A water bed with a mom for a cradle. I wouldn't change a thing.
+f_szop_lisc: Come on out of the leaves. Nobody gets chased around a capybara.
+f_szop_beczka: The barrel's there already. Just add warm water up to the neck.
+r_panda_zza_drzewa: Greens, shade and a comfy backrest. I'll sit nearby. We don't have to talk.
+f_pies_nos: Came to say hello. I'll stay put, sniff as long as you like.
+f_wombat_rycina: Round, in the grass, no plans. Someone drew my afternoon long ago.
+f_zaba_krolewna: Nice crown. A tangerine on the head smells better, though.
+f_dom_sowa: Even a house can fret. I'd plant it some reeds next door.
+f_auto_jajko: Small car. I won't fit. No matter, I wasn't going anywhere.
+r_balwan_potwor: He isn't mean. He just hasn't thawed yet.
+f_glowa_gliniana: Long nose, closed eyes, pure bliss. For a moment I took it for a mirror.
+r_koza_drzewo: All that climbing for one leaf. My grass grows right at mouth height.
+f_kosmos_plecak: Quiet up there, roomy and unhurried. But who will ever sit on that back?
+f_kosmos_selfie: The whole world shows in his visor. Water does that for me, if I sit still.
+r_kapibara_zrodlo: That's me every Thursday. The tangerines fall, and then they come back anyway.
+r_kot_kubki: Such is life for cups that live up high. Mine stands on the grass.
+r_leniwiec_wyscig: He took a step? I don't see what the hurry is.
+r_zolw_deskorolka: The hare puffs, the tortoise rolls, I sit. Each of us has arrived.
+r_smok_tort: The cake has passed on. A watermelon wouldn't burn so easily.
+r_owce_plot: I counted up to two sheep. After that I just drifted.
+r_slon_drzewo: The tree is skinny, the river is wide. There's room for the elephant and me.
+r_hustawka_krowka: Saw the clouds and came home on fluff. A good day for a chick.
+r_jez_balonik: It popped, oh well. We'll sit quietly a while and blow up the next one.
+r_surykatki: Up, down, up, down. Watching it makes me want to sit.
+r_pingwiny_domino: Piled on each other, almost like my herd on the bank. Comfy at last.
+r_chomik_policzki: Not all at once, little cousin. A watermelon knows how to wait.
+r_sowa_glowa: Only the head moves, the rest is resting. Exactly how I bathe.
+r_pies_ogon: He spun and spun and sat down. The sitting was the best part.
+r_zyrafa_szalik: Row by row, no fuss, all the way to the clouds. That's how I eat a meadow.
+r_panda_sniezka: Down and up, down and up. I'll wait in the hot spring.
+r_zolw_autobus: Number four can ride on me. We leave when everyone's aboard. Or tomorrow.
+r_aksolotl_babel: The little fish floated upward. Water makes exceptions now and then.
+r_mysz_ciezary: You did it, bravo. Now put down the cheese, sit and do nothing. That matters too.
+r_dino_kicha: The flower shoved him, and he went back to sniff it. That's how friendships start.
+r_balwan_plaza: Lost his nose, kept his cool. I'd ask him into the hot spring, but better not.
+r_hipopotam_wanna: One eases into the water, friend. That way it stays put.
+r_karton_szpieg: Sit down and be a box. That part of the plan I understand.
+r_szop_wata: Water sometimes brings things, sometimes takes them. Today it took the cotton candy.
+r_lis_nurek: Snow is water that hasn't made up its mind. The fox checked.
+r_renifer_lampki: Standing, glowing, not tugging. That's how one wears things on one's head.
+r_krolik_magik: The elephant wanted a quiet place to sit. The hat was vacant.
+r_kot_choinka: A star fell on him, tangerines fall on me. Lucky us.
+r_wydry_lapki: Holding on and floating. That's all I know about life.
+r_pingwin_lodowka: A pleasant gentleman. Lives next to a watermelon. I'll befriend him, slowly.
+r_jajko_nogi: Barely hatched and already running errands. Sit by me, tiny one.
+r_zaba_mucha: Someone's usually sitting on my nose too. Give it a while and you're friends.
+r_owca_suszarka: I dry in the sun. It takes longer, but nothing explodes.
+r_koala_budzik: The sun wakes me when it reaches the bank. No need to switch it off.
+g_bizon_galop: So big, and galloping. I can run too. I prefer not to bring it up.
+g_husky_wyje: He'll get it all off his chest and doze off at the next bend. Nice trip.
+g_jez_drepcze: Very busy and a little damp. Walk under my belly, it doesn't drip there.
+g_kakadu_lot: Flapping like that for over a century. I'd have spent it lying down.
+r_koliber_kwiat: All that flapping just to stay put. I stay put without any.
+g_kot_biegnie: Running for over a hundred years and not one offer of water. Let's pour some.
+g_kot_myje_malucha: Yours or not, a baby needs washing. In my herd nobody asks whose it is.
+g_kot_slupka: The cat reaches. I wait for things to fall. It works with tangerines.
+r_kot_supel: Tied in a knot. Warm water undoes everything.
+g_kot_ziewa: A nice yawn. Mine takes longer, there's more to open.
+g_panda_bambus: Sits, eats, sits. I have no notes.
+r_pandy_zapasy: Nobody won, but the grass got flattened. It'll be soft to lie on.
+g_papuga_mikrofon: I was interviewed once. I said nothing for an hour. Lovely piece, they tell me.
+r_pies_lody: Nothing chasing him, nothing calling. Just him and the bowl. A master.
+r_pingwin_mysli: Looked left, looked right. That's plenty for one day.
+g_pingwiny_czulosci: With someone to nibble your neck, you hardly need grass. Well, almost.
+g_slon_czlapie: When you're big, there's no need to rush. They'll see you anyway. I've tested it myself.
+g_wielblad_klus: Running and running without one puddle on the way. My sincere condolences.
+r_wiewiorka_chowanego: Sitting, staring, doing nothing. Cousin, we're alike after all.
+r_wydra_pralka: A vigorous bath. I roll over too, usually after lunch.
+r_wydra_turla: Bath, then grass, then bath. I know of no other schedule.
+f_pies_dziura: Came in through the wall. No harm done, there's tea enough.
+r_lew_ryk: My little cousin. Blinked a long time, spoke briefly. That's the way.
+r_tygrys_ogorek: It's nice up a palm too. Let him sit, we're in no hurry.
+r_zebra_kasa: I have no stripes. I must be priceless. I can live with that.
+r_nosorozec_wieza: A butterfly sat down and the tower lay down. One sits on me every day, and I'm still sitting.
+r_bobr_wykalaczka: A cousin from the riverside. All that work to pick his teeth. Grass never gets stuck.
+r_kucyk_rog: One had a horn, the other ate it. Both are wearing ice cream now. Fair.
+r_foka_curling: All that pushing and scrubbing. They could have just waited and served lunch.
+r_alpaka_aparat: The mountains will stick around. The alpaca wanted to say hi now.
+
+[film]
+Nice to watch. It would be even if nothing happened.
+I've sunk into this movie right up to my nostrils.
+If anyone in there is rushing, it surely isn't on our account.
+It could go on longer. Or shorter. I'm sitting either way.
+Scoot over a bit. A capybara watches with her whole width.
+[film_zwierzeta]
+Any of these animals could lie down by me. There's grass enough.
+I'm watching for friends from the river. No rush.
+[film_jedzenie]
+So many ingredients. Grass has one and lacks nothing.
+[film_gry]
+In every game I look for the lake and stay there. That counts.
+[film_sport]
+My event is the long-distance bath. I'm in top form.
+[film_auta]
+They're going fast. A river gets you there too, only quieter.
+[film_bajka]
+A good cartoon is like warm water. I don't ask where it flows.
+[film_straszny]
+Sit behind me. I'm wide.
+Something jumped out. The tangerine on my head twitched.
+That monster yells because he's short on sleep. He should lie down.
+[film_smieszny]
+I'm laughing. Inside. Very loudly.
+Ha. Excuse me, I got carried away.
+I'll laugh in a moment. Here it comes. Oh. Ha, ha.
+[film_nauka]
+Knowledge soaks into me slowly, like rain into a meadow.
+[film_podroze]
+Pretty places. In each one I check one thing: is there anywhere to soak?
+
+[piosenka]
+“{tytul}” sounds like the name of a quiet little cove.
+My ears are small, and yet the whole tune fit inside.
+The bird on my back is listening too. It's bobbing.
+[piosenka_szybka]
+This song is running. I'm cheering it on from the bank.
+I'm dancing. It's that slight movement of the right ear.
+The spring water is already bouncing. I'm still thinking it over.
+[piosenka_wolna]
+At last, someone singing at river speed.
+This tune floats along and isn't trying to pass anybody.
+Steam, dusk, a melody. I'll stay till tomorrow.
+[piosenka_smutna]
+A sad one? Let's sit side by side and let it play.
+I'm sitting calmly. Inside I'm sitting too, just a bit more sadly.
+
+[piosenka_swieta]
+Snow on my head, warm water under my chin. That's my kind of holiday.
+Sleigh bells can jingle slowly, too. I'll wait.
+[film_smutny]
+Here's my side. Cry into it all you like, it dries fast.
+A sad bit. Let's share one tissue, you take the left, I'll take the right.
+Things will work out for him. Usually you just sit and wait.

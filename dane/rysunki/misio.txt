@@ -54,8 +54,6 @@ Czy gumka mogłaby zjeść kawałek kreski? Ja próbowałem, bez miodu nie idzie
 [wolny]
 Wolny miś! Chodź, przytulę cię w podziękowaniu. Szeroko i długo.
 Dziękuję! Teraz brzuszek idzie pierwszy, a ja za nim. Do lodówki.
-[sam_wyszedl]
-Czekałem, czekałem, zgłodniałem. No to wygramoliłem się górą.
 [zepsute]
 Trach! Rozsypało się jak herbatnik. Czy te okruszki są czyjeś?
 Ojej, po rysunku. Miś zdjąłby czapkę, ale ma tylko uszka.

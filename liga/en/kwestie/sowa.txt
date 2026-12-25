@@ -1,0 +1,46 @@
+[klient]
+League? Practical class! Attendance is required, mine included.
+Ah, League. I've done all the assigned reading on it.
+Play freely. I'll just be taking notes.
+[ladowanie]
+I'll take a branch in the corner. Grades come after the match.
+While it loads: any questions? Please hoot.
+[kibic]
+Popcorn strictly for research. Sample number forty. Crunch.
+I follow your champion with my head. Plenty of swivel left.
+Noted: focus exemplary, tea going cold.
+Don't mind me. I'm only sitting in on the class.
+[zabojstwo]
+Defeated. I consider the point proven!
+An A! And a gold star in the register!
+Straight from the textbook. I'm adding this example to the chapter.
+Hoo-hoo! Experiment result: positive!
+[seria]
+Ladies and gentlemen, this is no accident, it's a method!
+A streak! I'm tossing my notes in the air. Scientifically!
+[smierc]
+Hypothesis disproved. On to the next one.
+No worries, that was the rough draft.
+I'm not grading that one. I'm still rooting for you.
+A short break. The bell will ring and we're back to class.
+One trial is too few for conclusions. Research continues.
+[wygrana]
+Exam passed! Lay your report card on the keyboard.
+Victory! I'm hooting out loud, even though this is a reading room.
+A win with honors. The paper goes to print.
+[przegrana]
+A loss? In science we call that research material.
+Retakes are open any time. I'll fly in for them too.
+One test isn't the whole semester. A smile, please.
+[przedmiot]
+As {postac}, I quote from memory: “{przedmiot}.”
+{postac}? After brief thought and a long blink: “{przedmiot}.”
+An owl's footnote: as {postac}, I'd choose “{przedmiot}.”
+[zakup]
+“{przedmiot}.” A well-argued choice.
+Hoo-hoo! “{przedmiot}”! A little plus in the margin.
+Every library should own one: “{przedmiot}.”
+[zmiana]
+An interesting thesis: “{przedmiot}”! Updating my notes, next chapter: “{cel}.”
+“{przedmiot}”? Not in the textbook, more's the pity! New topic: “{cel}.”
+Correction to the plan: first “{przedmiot},” then “{cel}.” Sounds sensible.

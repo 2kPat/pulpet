@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Peep! Your tail's broken! It won't stop shaking! | It's happy! Just wait till you see the rest of me shake!
+pies: Throw the yarn ball! I can fetch too! | Great! Wait, who throws if we're both fetching?!
+kot: What whiskers! Are you a grandpa? | I'm a cat. That's a much higher office.
+kot: You sleep on the keyboard! Are you hatching letters? | Yes. By morning a letter will hatch, all “ggggg.”
+krolik: You've got wings on your head! Do you fly? | They're ears! Sit between them, it's snug. Hop!
+krolik: Will you dig me a burrow? Just big enough for one of me! | I dug it for two. I'd worry about you in there alone.
+panda: Fluffy and round! Are you a big chick? | Possibly. I don't remember hatching, I was asleep.
+panda: I'm hiding in your fur! Find me! | Not looking. You're warming my patch. Stay till spring.
+zolw: We're walking together and I'm still first! Peep! | Good. Tell the finish line I'll be a bit late.
+zolw: You wear your shell on your back! I lost mine! | You came out too soon. I waited till mine grew.
+pingwin: Are you a waiter, sir? One seed, please! | I'm a gentleman. But I'll serve the seed with a bow.
+pingwin: Your dad holds the egg! On his feet! Did it ever fall? | Never. Papa stood that way two months. In tails, naturally.
+chomik: Where do you keep seeds? I use my tummy! | Tummies have no zipper! Let me show you cheek storage.
+chomik: You run in the wheel, I run beside! Who wins? | Me! Forty laps! And why are you in the kitchen?!
+lis: Peep! Mom said not to chat with the orange one. | Wise mom. Did she mention lending socks?
+lis: I see a tail behind the snow! Is that you? | The tail's me. The rest isn't here. Let's agree on that.
+jez: You've got fluff too! Why is yours pokey? | It's grown-up. Snuffle. You may touch the front. Once.
+jez: You went all round! Are you an egg? | Yes. I'll hatch when you leave. Or in five minutes.
+wiewiorka: You planted a nut! What will grow? | A nut? In the ground? Where?! Show me, kid!
+wiewiorka: Race you to the pinecone! One, two… | Me! Now! Been and back! What came after “two”?
+sowa: Why? What for? What's that? Why like that? | Hoo. First time anyone's tired out the professor.
+sowa: Your eyes are so bright! How do you turn them off? | With my eyelids. By day. Which is, alas, right now.
+papuga: Someone said “peep”! Do I have a brother? | Peep! Peep! It's me! A sister! A colorful one!
+papuga: Teach me a long word! I only know “peep”! | Sunflower! Sunflower! No? Then peep! A classic!
+zaba: Peep! Green and wet! Are you lettuce? | A queen, not lettuce! Peck me and get a lily!
+zaba: You had a tail once? Where is it now? | I swapped it for legs. A court secret, hatchling.
+kaczka: Why can you swim and I can't? | I've got flippers, little one. You've got a captain, quack.
+kaczka: I'm following you! Where are we going? | I was following you, quack! Captains don't always know.
+swinka: You go “wheee” and I go “peep”! Nearly the same! | Really? What scares you? Everything scares me!
+swinka: A tunnel's like an egg with two exits! | Wheek, exactly! You can always hatch the other way!
+koala: Get up! The day has hatched! | Let it… sit in its shell a bit longer.
+koala: Three weeks in my egg! I slept almost all of it! | Three weeks? Nonstop? Teach me, master.
+szop: I've got a worm! Will you wash it? | Washing's free. Drying and discretion cost extra.
+szop: Why so dark under your eyes? Didn't you sleep? | It's a mask, kid. I work nights. You can be my flashlight.
+wydra: You're on your back! Where's your table? | On my tummy! Always with me! Joining, little one?
+wydra: I slid down the snow on my bottom! First time! | Ten points! The otter team accepts fluffy ones!
+aksolotl: I grow every day! You? | Me, never! Will you tell me how it ends?
+aksolotl: I lost a feather! Should I cry? | It'll grow back! My leg did! Will your egg, too?
+krowka: You've got hair in your eyes! I had shell on my head! | Moo, we get each other. Couldn't see either?
+krowka: Why do you eat the same hay twice? | It was so yummy the first time! Moo.
+kapibara: Can I sit on you? I barely weigh anything! | Sit. When you're big, sit anyway.
+kapibara: What are we doing? And now? And now? | The same. See how well we're doing?
+slon: Peep! You've got two tails! One's in front! | That's a trunk! I'll pass you a seed, you'll love it!
+slon: Do you remember when I hatched? | I do! Tuesday! You wore your shell a bit crooked!
+hipopotam: My legs are like little sticks! Yours? | Like four stumps! Stand behind me in the wind! Blub!
+hipopotam: Look! I can bathe in one single drop! | Splosh! I started like that too. Then I ran out of drop!
+tygrys: Peep! Someone scribbled stripes on you! | Grr! It's camouflage, you can't see me! …You can? Oh.
+tygrys: A box is like an egg! Are you hatching? | Shh, I'm lurking! Fine, I'm hatching. Grrr, here I am!
+lew: One day I'll grow a comb on my head! You? | A mane! First one's king. Second gets to be minister!
+lew: I'll practice crowing, you roar! Cock-a… oops! | Rrr… meow! The savanna trembles. Probably laughing.
+lampart: You've got dots! Who pecked you like that? | They're spots. Top secret. You saw nothing.
+lampart: I found you on the branch! Peep, peep, peep! | Tracked down by a rookie puffball. I'm retiring.
+zebra: Which part of you should I like, white or black? | At last, a serious question! Have a seat, little one.
+zebra: I pecked the snow and made stripes! Like yours! | Those are dots, darling. Take dots to the leopard.
+zyrafa: Hello! Is it tomorrow up there yet? | Not yet, but I see it coming. It'll be a nice one!
+zyrafa: When you eat a leaf, does it travel long? | Two floors down, change trains, then tummy.
+nosorozec: I had a shell-breaking tooth on my beak! You? | Got one too! Still hatching. Mostly through walls.
+nosorozec: Peep! I'm here! Lower! Even lower! | Oh, a talking dandelion! I'll move, I'm blocking your sun.
+malpka: Monkey, you walk exactly like me! | Pitter-patter, peep! Just need your fluffy tail. Lend it?
+malpka: A banana has a shell! Who'll hatch out of it? | Dessert! Look, here it comes! And… gulp! Gone.
+krokodyl: Green log, may I walk on you? | Snap! I mean: please do! At last, someone asks first!
+krokodyl: I'll count your teeth! I can count to three! | Count to three twenty times. You're almost done!
+pandka: Boo! Am I scary? What else do I need to learn? | Stand on two feet! Oh, you are! Genius!
+pandka: I counted your tail stripes and fell asleep! | I always do too. That's why I sleep under my tail.
+leniwiec: One, two, three, go! …Hello? | Haven't I left? Over here it's only “two.”
+leniwiec: I'm two days old! And you're still on that branch! | Two days went by? I thought I blinked.
+alpaka: What fluff! Did you just hatch too? | Mmm, no. This is called styling. But you have promise.
+alpaka: Comb me like you! I've got three whole feathers! | Mmm. One left, two right. There, now you have style.
+kangur: I stood on the ball a whole second! Did I win? | You won! The trophy's bigger than you, sleep in it!
+kangur: I jumped into the snow and I'm gone! | Team, find that player! Yellow, loud, no number!
+lemur: I can dance! Tap, tap, bonk! | The “bonk” is on beat, it stays! All: tap, tap, bonk!
+lemur: I'm sitting belly to the sun, like you! | Careful, you're all yellow! That's enough for today!
+surykatka: Peep! Eagle! No, butterfly! No, a dot! | Attention, rookie! Zeal: A. Report: C.
+surykatka: I'm at attention! How long do you do this? | Till the guard changes. Great job! I'll go get a worm.
+renifer: You've got twigs on your head! Can I nest there? | Jingle! One first-class seat left. Hop aboard!
+renifer: It's snowing fluff! Is a giant hen molting? | It's snow. I'll warn the tower: possible hen en route.
+foka: Where are your legs? Haven't they hatched yet? | Arf! Been waiting all my life. Till then, I roll!
+foka: You're clapping? I only took a step! | Clap, clap! I can't take even one! Good for you!
+misio: Are you snow with eyes? | Yes. The warm kind of snow. Come here, I'll hug you.
+misio: I made a footprint by yours! Where is it? | Inside mine. Looks like we walked together.
+fenek: Why are your ears so big? | The better to hear you with. Relax, wrong story.
+fenek: Peep! …Peep! …Peep! Can you hear me? | Three dunes over, a camel's asking who's peeping.
+smok: You've got hiccups! I can too! Peep-hic! | Hic! Lovely! Only after my “hic” it gets warmer.
+smok: I'm snowed in! Can you blow very gently? | Fwooo. Done. There was a drift, now it's spring.
+dino: A falling star! Peep! Will you make a wish? | Yes: may the next one fall somewhere else. Far away.
+dino: When I grow up, will I be like you? | Other way around! I shrank, and out came you.
+jednorozec: You've got a candle on your head! Birthday? | It's a horn, darling. But I take presents daily.
+jednorozec: They say you're from a tale. I'm from an egg! | A tale, an egg: we both made a great debut.
+kucyk: I'm small and you're small! So who's big? | Nobody! I declare we're just the right size!
+kucyk: Race! Me on two legs, you on four! | Deal! Halve my score and it's a tie!
+owieczka: I don't have a flock! There's only one me! | Mine's only me too. Stand close, it'll be a crowd.
+owieczka: Your bell goes “ding”! Who hatched it? | Baa, I don't know… But you can be its little brother.
+bobr: You gnawed a whole tree! Looking for a worm? | No, kiddo. It's a house. The worm moved downstairs.
+bobr: I built a house from three sticks! It stands! | Well, well… Three sticks, none crooked. Respect.
+kurczak: Peep! Are you me? Did I hatch twice?! | No, I'm me! And you're the other me!
+kurczak: I'm already two days old! You? | Three! Listen to your elders: yellow seeds are good!
+mysz: I click on you and nothing happens! Are you broken? | Pip. I'm wireless. And ticklish.
+mysz: Your cheese has holes! Did something hatch out? | The smell. Holes are free, take all you want.
+
+[glodny]
+Peep! There's a hole in my tummy! Did a seed fall out?
+My tummy said “grr.” What does it want? Do you know?
+I'm hungry! First time today! Well, sixth.
+
+[czestuje]
+One for me, one for you. I can share!
+Here! I only pecked it once, the rest is brand new.
+I'm sharing! First time ever! Am I doing it right?
+
+[dziekuje]
+Thank you! I'm warm in my tummy and around it!
+Peck, peck, thank you! When I grow up I'll give back two!
+Peep! My first food present! Thank you!
+
+[odmawia]
+No, thank you! My beak can't do that yet.
+Thank you, but I think that's food for big ones. Or other ones.
+Peep, no, thanks. But I'd love to watch it disappear!
+
+[co_traci]
+Don't want it? Really? But it's crunchy!
+You don't know what you're missing! Me neither, but it's lots!
+Then I'll eat yours too! A peck for me, a peck for you!
+
+[do_zabawy]
+I've got new legs and I want to try them! Shall we play?
+Want to play? Play what? Never mind, I'm already playing!
+I'll count to three and start! That's as high as I go!
+
+[goni]
+Pitter-patter! Stop, my legs are short!
+I'm running! My fluff's left behind! Peep-peep-peep!
+
+[ucieka]
+Can't catch me! I'm tiny and everywhere! Peep, peep!
+Running away and giggling at once! I can do two things!
+
+[walka]
+Watch out, I'm fierce! See how puffed up I am!
+Are we wrestling? I'll start: peep! Your turn!
+Rooster fight! Well, one rooster. Coming soon.
+
+[wygrana]
+I won?! Me?! I have to peep this to somebody!
+Victory! My first ever! Where do you keep it?
+
+[przegrana]
+Bonk. I'm sitting. It's pretty from down here too!
+I lost! That was fun, let's lose again!
+
+[zazdrosc]
+Peep? Does that hand have a sister? I'll take the other one.
+There's a little head here too! It's tiny, petting it takes no time!
+Something's poking my fluff. Is that jealousy? Take it away!
+
+[lubi]
+I saw you and memorized you. With chicks that's forever!
+With you, the world is a bit less too big.
+If I still had an egg, I'd invite you in.
+
+[nie_lubi]
+You're… you're… I don't know any rude words yet! But just wait!
+I'm not following you! Look, not coming! Am I not-coming right?
+My yarn ball is nicer than you. And it rolls.
+
+[spi_razem]
+Scoot a little. I'm small, but I sleep wide.
+Peep… it's like under a wing here. Night.

@@ -1,0 +1,177 @@
+[obrazki]
+f_pies_oczy: That's the face of someone who opened the jar and found no honey.
+f_pies_przebranie: I dressed up as a berry bush once. Ate my costume, end of party.
+f_pies_mruzy: Shh, he's starting to hibernate. Sitting up! I must try that.
+f_buldog_lezak: Chin drooping, tummy flat out. My den would give him a loyalty card.
+f_mops_koc: Sniffles? Honey, blanket and off to the den. Doctor Bear is never wrong.
+f_pies_glowa: Did someone say “supper”? I'd tilt my head too. And the rest of the bear.
+f_pies_usmiech: He grins like me when asked who ate all the pancakes.
+f_kot_lata: So round, and it flies! After lunch I can't even get off the couch.
+f_kot_kaptur: It's not spring yet, kitten. Cover up and sleep till the first berries.
+f_kot_dumny: Sniffing something far away. I smell it too. Fish, three houses down.
+f_kot_jezyk: Nice yawn, it just needs more bass. Listen to a pro: uaaawwmm!
+f_kot_miau: He's yelling that the bowl is empty. I stand behind him. All the width of me.
+f_wiewiorka: One nut at a time? I shake the whole hazel tree and sit underneath.
+f_surykatki: A whole family on one rock! Back home, that rock fits half a bear.
+f_kaczatko: Paddle closer to shore, little one. When I get in, there'll be waves.
+f_kaczki_mama: They've formed a line! What's being served? Whatever, I'm joining.
+f_leniwiec: Hanging like a ripe pear and nobody picks it. Sorry, I got hungry.
+f_pingwin_spacer: Me from the north, him from the south. Only a desktop could do it!
+f_pingwin_dmuchany: I'd hug the fellow, but he's holding a candy cane. Cane first, hugs after.
+f_alpaka_fryzura: Hair like after scratching your head on a pine. Great salon, I know it!
+f_alpaka_nos: Pardon? No, that wasn't my stomach rumbling. Fine, it was.
+f_sowa: My snoring woke her. Sorry, Mrs. Owl, winter's a long one.
+r_wydra_maluch: Her tummy fits one little one. Mine fits a whole daycare and the teacher.
+f_szop_lisc: Whoever ate the leftovers has crumbs on the whiskers. Got you! Me too? Oh.
+f_szop_beczka: Nice den, but no door. Come winter, it'll be drafty on the rump.
+r_panda_zza_drzewa: Cousin! Greens again? Come over to mine for fish.
+f_pies_nos: A nose the size of the screen! Can I borrow it? I lost a jar in the woods.
+f_wombat_rycina: They painted a little bear! No? But the paws? The tummy?
+f_zaba_krolewna: Green, shiny, grinning ear to ear… Watermelon! No, a frog. Shame.
+f_dom_sowa: I knocked for something sweet and the house frowned. Trying next door.
+f_auto_jajko: I'd hop in, but then someone would have to peel the car off me.
+r_balwan_potwor: Relax, that's his hungry grin. People avoid me then too.
+f_glowa_gliniana: Eyes closed, blissful smile. Someone just licked a honey spoon.
+r_koza_drzewo: That's how you go up for honey too. Under me the branch sounds different.
+f_kosmos_plecak: Wave to the Great Bear for me! That's my auntie.
+f_kosmos_selfie: Is there a fridge in that visor? I wouldn't fly without one.
+r_kapibara_zrodlo: A bath where dessert rains down! I'll sit beside her with my mouth open.
+r_kot_kubki: Let me finish it before you push! I can't watch cocoa go to waste.
+r_leniwiec_wyscig: I'll leave a sandwich at his finish line. No, I'll eat it before it dries.
+r_zolw_deskorolka: One paw would fit on it. The rest of the bear can jog alongside.
+r_smok_tort: No panic! I'll scrape off the charcoal, there's surely cream underneath!
+r_owce_plot: Count the rest for me. I drop off at sheep two and wake in spring.
+r_slon_drzewo: I hid behind a birch once. Tummy stuck out both sides.
+r_hustawka_krowka: A hare sat on my seesaw after lunch. He sent a postcard from a cloud.
+r_jez_balonik: Come hug a bear, hedgehog! Not one spike gets through this fur.
+r_surykatki: Nobody woke me for rehearsal either. I leave the den and it's May.
+r_pingwiny_domino: A bear should stand at the end. Every domino stops at me.
+r_chomik_policzki: A whole melon in one cheek?! Teach me, little one! I'll pay in berries.
+r_sowa_glowa: It glows but doesn't buzz? Won't lead to honey. Save your neck, owl.
+r_pies_ogon: My tail's so short I spent all summer looking for it.
+r_zyrafa_szalik: One that long for me too, please. I'll wear it sideways.
+r_panda_sniezka: My cousin knows what winter's for! Scoot, my turn. And warn that tree.
+r_zolw_autobus: I'll walk, little turtle. After lunch I count as four passengers.
+r_aksolotl_babel: The fish is getting away, and packed to go!
+r_mysz_ciezary: Bravo! And what happens to the cheese after the contest? Tummy's asking.
+r_dino_kicha: I stuck my nose in a beehive once. I shot backwards too, only faster.
+r_balwan_plaza: Grab the coconut with both paws and squeeze it into your mouth. Demo?
+r_hipopotam_wanna: My baths also leave a dry tub and a wet ceiling.
+r_karton_szpieg: You can spot a bear in a box at once. The box doesn't reach the floor.
+r_szop_wata: Dessert first, wash paws after! I said so, but who listens to a bear.
+r_lis_nurek: That's how I dive for supper! Only my splash is heard across the bay.
+r_renifer_lampki: I usually sleep in December. I had no idea winter twinkles so nicely!
+r_krolik_magik: Tap again! Maybe there was a honey jar standing behind the elephant.
+r_kot_choinka: I climbed a Christmas tree once too. It's a shrub now.
+r_wydry_lapki: Both of them would have to hold one of my paws. I'll happily lend it.
+r_pingwin_lodowka: I open the fridge at night and there's a lodger! He can stay, melon's mine.
+r_jajko_nogi: Way to go, up and running! My first steps were toward the bowl.
+r_zaba_mucha: Same with me and jars: my tongue runs out before the honey begins.
+r_owca_suszarka: I'm that wide after winter. Then I scratch on a pine and the pine gets the fur.
+r_koala_budzik: A koala isn't a bear, but it kills an alarm clock in true bear style.
+g_bizon_galop: Big, shaggy, with a hump on the neck. Uncle, is that you?
+g_husky_wyje: I sing like that too, when we miss the turn for the doughnut shop.
+g_jez_drepcze: Off to find a winter bed! Take a leaf, hedgehog, it'll do as a blanket.
+g_kakadu_lot: She flaps and flies. I flapped all morning and only made a draft.
+r_koliber_kwiat: So tiny and already knows where the sweet stuff is! Honey's on me, little one.
+g_kot_biegnie: Running for a century without stopping for one berry. Tough cookie!
+g_kot_myje_malucha: Licking that kitten just like I lick a honey jar. Every last corner!
+g_kot_slupka: That's how you check the top shelf. Good, kitty, now lean your paws on it.
+r_kot_supel: Twisted into a pretzel. Please don't show me such things before lunch.
+g_kot_ziewa: Tiny, and yawns for the whole street! There's a spot in my den right now.
+g_panda_bambus: Cousin, how long can you chew sticks? Here's a spoon of honey for flavor.
+r_pandy_zapasy: Family wrestling! Wait for me, I was always on the team, as the mat.
+g_papuga_mikrofon: They poke something at her beak and she talks to it? I'd have bitten first.
+r_pies_lody: Ice cream's gone and he's still licking. Respect! The bottom is the best part.
+r_pingwin_mysli: Checking if it's about to rain herring. I check daily too.
+g_pingwiny_czulosci: So gently, just beak tips? Wait, let me show you a full-bear hug.
+g_slon_czlapie: Plodding like me to the kitchen at night. He just doesn't pretend to be quiet.
+g_wielblad_klus: Two pantries on his back! He can wait for winter in comfort.
+r_wiewiorka_chowanego: I was scratching on that tree with someone in it! Sorry, ma'am, bumpy?
+r_wydra_pralka: Back on the log, right, left, a bit lower… Ahh. She knows scratching!
+r_wydra_turla: I do that in spring to wake my tummy. The rest of the bear wakes later.
+f_pies_dziura: Broke through the wall nose first! There must be a kitchen on the other side.
+r_lew_ryk: That guinea pig earned a basket of berries! And get the lion a hat.
+r_tygrys_ogorek: Scoot over, tiger! If you're running, I'd better run too.
+r_zebra_kasa: I'm behind her with a basket of honey. Take your time, I've opened one.
+r_nosorozec_wieza: Oh dear, everything broke! And the cookies? Did anyone save the cookies?
+r_bobr_wykalaczka: The toothpick's ready. So where's the dinner that comes before it?
+r_kucyk_rog: Carried ice cream on his own head and didn't eat it! I wouldn't make it to the corner.
+r_foka_curling: A fish on the ice! Seal pup, save me the tail! I'll hold the broom.
+r_alpaka_aparat: Someone must've been eating a honey sandwich while filming. Alpaca, save some!
+
+[film]
+Scoot over a bit. And a bit more. Bears sit wide.
+I'm watching with one eye. The other's guarding the bowl.
+Rumbling? That's not the speakers, that's me.
+If I snore in bass, turn it up. I won't mind.
+That popcorn won't eat itself. I volunteer.
+
+[film_zwierzeta]
+If a bear shows up, we wave! Bound to be family.
+When they show fish, wake me. When they show honey, even more so.
+
+[film_jedzenie]
+I can't watch this. Without a spoon.
+Add honey! Hello! I don't think they can hear me.
+
+[film_gry]
+One big button for the bear, please. I have wide paws.
+Is there a level where you pick berries? I'd stay on it.
+
+[film_sport]
+Bowling is my favorite sport. I like my bowls full.
+I did three squats today. To reach the bottom shelf of the fridge.
+
+[film_auta]
+The trunk's what matters. How many watermelons fit?
+Nice car. Do the seats come in bear size?
+
+[film_bajka]
+Lean on my tummy and let's watch. Warmer than a den.
+I know one story: once there was a bear and he ate. The end.
+
+[film_straszny]
+I'm not scared at all. I went under the blanket for crumbs.
+I'll roar at this movie and it'll calm down.
+Hide behind me! Only I wanted to hide behind you. We're going in circles.
+I ate all the popcorn out of fright. And the bucket. Will that door creak much longer?
+[film_smieszny]
+I laugh in bass till the jars rattle on the shelf.
+Hold the bowl, my tummy's bouncing!
+Ha, ha! Laughing makes me hungry. So do serious movies, actually.
+I laughed so hard I lost a cookie in my fur. No matter, it's for later.
+[film_nauka]
+Clever. And how does this relate to honey?
+I store knowledge like winter fat. By spring it's all burned off.
+
+[film_podroze]
+I'll go anywhere there's a river full of fish.
+Take me with you! I only need two seats and the whole trunk.
+
+[piosenka]
+“{tytul}”… I'll be humming that in the den till spring.
+I'm scratching my back on the screen edge right on the beat.
+My part is “mmm.” I come in at the chorus, please listen closely.
+
+[piosenka_szybka]
+Look out, the bear's dancing! Somebody hold the cupboards.
+My tummy is half a beat behind, but it's catching up!
+At this tempo I could catch two salmon at a time.
+
+[piosenka_wolna]
+Pretty lullaby. Tell me in spring how it ends.
+I rock like an ice floe on calm water.
+This song is like honey: long, slow and good.
+
+[piosenka_smutna]
+Come to the bear. Sad songs should be heard in a hug.
+Sometimes even honey tastes bitter. That's news to me.
+
+[piosenka_swieta]
+A twelve-course holiday feast and one bear. I can manage.
+Holidays! Hang gingerbread on the tree and I'll guard it. Closely.
+[film_smutny]
+Sniff… Got a tissue? Blanket size works best for a bear.
+Come under my paw, it's warm. Nudge me when the sad part's over.
+The hero cries, I cry, and the popcorn got salty. That's something, at least.

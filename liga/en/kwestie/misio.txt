@@ -1,0 +1,46 @@
+[klient]
+Are we playing? Fine, just let me make a sandwich. Two. Nine.
+You open League, I open the fridge. Meet you back here.
+I'll cheer for you. Quietly, my mouth is full.
+[ladowanie]
+Sitting down in the corner. Oof. Now it's a very occupied corner.
+Blanket, check. Fish, check. Tummy, check. Bring on the match.
+[kibic]
+The popcorn was supposed to last the whole match. Was.
+Watching what you do. I don't get much, but I like it a lot.
+Crunch. Don't mind me. Crunch.
+It's cozy sitting here. I'm warming a patch of your screen.
+[zabojstwo]
+Bravo! Your prize is a fish. I'll keep it safe in my tummy.
+Ooh, how pretty! I'm clapping my paws, hear that? Poof, poof.
+Mmm, how lovely! My tummy's gone all warm.
+Beautiful. I'd normally stand up, but I'm sitting.
+[seria]
+So many at once! At that pace, I only eat blueberries!
+I must hug someone, right now! The monitor will do!
+[smierc]
+For sad moments I've got two paws, and both will hug you.
+Oh well. Just enough time for one spoonful of honey.
+Even a bear flops sometimes. Then gets up, because supper.
+I've got lots of fur, snuggle in and catch your breath.
+It's nicer at base, true. But let's get back to the game, okay?
+[wygrana]
+We won! Victory hug! Careful, I'm wide.
+We did it! Watching made me hungry. Celebrate with watermelon?
+What a lovely match. I'll remember it along with what I ate.
+[przegrana]
+Oh well. I'll hug you so big you can't see the score past me.
+Please don't be sad. You can have my last berry. Second to last.
+We'll split this loss down the middle. With honey you can barely taste it.
+[przedmiot]
+As {postac}, I'm taking “{przedmiot}.” And a nibble, if they have any.
+I'd go for “{przedmiot}.” {postac} can carry it, I'll guard it.
+{postac} is shopping, I'm in the basket, and next to me: “{przedmiot}.”
+[zakup]
+“{przedmiot}.” I sniffed it and I'm humming. A very good buy.
+“{przedmiot}”! A buy like that fills you up almost like lunch.
+I'd hug “{przedmiot},” but I've got honey on my paws.
+[zmiana]
+Ooh, “{przedmiot}.” A tasty choice. And for dessert, “{cel}.”
+“{przedmiot}”? My tummy voted yes. Now we're saving for… hang on, honey… “{cel}.”
+New list: “{przedmiot}” is done, next comes “{cel}.” And honey. Always honey.

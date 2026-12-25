@@ -1,0 +1,168 @@
+[obrazki]
+f_pies_oczy: That's the face of a goalie who just let one slip through his paws!
+f_pies_przebranie: Diving goggles with a nose included? I'll take a set for the whole team!
+f_pies_mruzy: Eyes shut before the dive. You've got this, buddy! Three, two…
+f_buldog_lezak: The sub dozed off on the bench. No substitutions today.
+f_mops_koc: Straight from pool to blanket, textbook! But that face says we lost.
+f_pies_glowa: Water in the ear! Tilt more and hop on one leg, it helps.
+f_pies_usmiech: Teeth out, bangs in the wind. Fresh off the slide, I can tell!
+f_kot_lata: Gorgeous jump! I'm docking a point for no water underneath.
+f_kot_kaptur: Won't come out of the locker room. Somebody mentioned the game's in a pool.
+f_kot_dumny: Chin up high, great! That's how beginners swim. Now let's add water.
+f_kot_jezyk: Jaw warm-up complete! Now paws, and three somersaults on the rug!
+f_kot_miau: Hollering for someone to fill the pool. On it, kitty: filled to the top, with a slide!
+f_wiewiorka: Eats with its paws, like me! But why not on its back, with that mattress of a tail?
+f_surykatki: Team photo! Captain on top, everyone else, please don't slide off.
+f_kaczatko: Bobbing like a cork! Otter babies start out that fluffy too.
+f_kaczki_mama: Coach has a full squad. The question is who jumps in first!
+f_leniwiec: I hear sloths are great swimmers! I'm putting it on the relay, last leg.
+f_pingwin_spacer: A waddle on sand, a torpedo underwater. Don't be fooled!
+f_pingwin_dmuchany: Our most loyal fan! Scarf on, earmuffs on, out in all weather.
+f_alpaka_fryzura: Way too nice a hairdo to dunk. Swim cap for our friend, quick!
+f_alpaka_nos: Asking if belly-sliding ruins wool. No idea, let's find out together!
+f_sowa: Head referee. Never blinks, never claps, definitely saw my foul.
+r_wydra_maluch: Mom and baby in the comfiest boat in the world! Wave, that's family!
+f_szop_lisc: Raccoon, come out of the bushes! You can swim and we're one player short.
+f_szop_beczka: Does that barrel roll? Scoot over, I'm riding with you!
+r_panda_zza_drzewa: Snacking at halftime and thinking the coach can't see. She sees!
+f_pies_nos: A wet nose is half of swimming! The other half is the rest of the dog. Jump in!
+f_wombat_rycina: Round and solid. Put him in goal! Nothing's getting past.
+f_zaba_krolewna: A champion of the frog kick! I handed her that crown myself.
+f_dom_sowa: Two windows up top, a door below. So where's the slide to the river?
+f_auto_jajko: All aboard, team, pebbles on laps. Next stop: the river!
+r_balwan_potwor: Slick, hard, fierce face. We've got ourselves a goalpost!
+f_glowa_gliniana: You can't pinch a nose like that underwater. Mine shuts by itself!
+r_koza_drzewo: The tallest diving tower! Goat, did you check there's a pool?
+f_kosmos_plecak: Adrift and nobody's holding a paw! That one's going to float off!
+f_kosmos_selfie: Cool aquarium hat! I'd top it up with water and add a shrimp.
+f_pies_dziura: Crossed the finish line and took the wall along! A-plus for enthusiasm.
+g_bizon_galop: The striker's charging up the middle! Who's in goal? Not me, I hope!
+g_husky_wyje: Lungs like that, stuck in a car? Come cheer in the stands with me!
+g_jez_drepcze: Wet and slippery, and he's walking? Little guy, your belly's faster!
+g_kakadu_lot: Slow-motion replay! I'd like one like that of my river dive.
+r_koliber_kwiat: Eating on the go, no sitting! Coach says that's unhealthy. I'm the coach.
+g_kot_biegnie: Jog, jog and a sprint finish! That record has stood over a hundred years!
+g_kot_myje_malucha: Wash first, pool after! It's posted right there by the bowl.
+g_kot_slupka: A block at the net! Kitten, you're on the volleyball team now!
+r_kot_supel: A somersault paused halfway! Respect, that's the hardest part.
+g_kot_ziewa: Yelling “goal!” for the whole yard. No idea who scored, but I'm happy for them!
+g_panda_bambus: Snack on the belly, back propped up. Add water and it's my place!
+r_pandy_zapasy: Black-and-white versus black-and-white! How do you score that?
+g_papuga_mikrofon: Post-match interview! Wait for it: “It was a team effort.”
+r_pies_lody: Went diving for dessert! Top-level ice diving.
+r_pingwin_mysli: Thinking and thinking… Jump in, ponder later! That's been my method for years.
+g_pingwiny_czulosci: They nibble necks, we hold paws. Every team has its thing!
+g_slon_czlapie: Let's get him in the pool! We'd have waves all day.
+g_wielblad_klus: All that sand and no pool?! I'm not signing up for that meet!
+r_wiewiorka_chowanego: Peeking around the post at our tactics. A spy from another team!
+r_wydra_pralka: Sis is practicing our signature spin! Half a twirl more and splash!
+r_wydra_turla: That's how you dry your fur, watch and learn! Roll, roll, back in the water.
+r_kapibara_zrodlo: All those tangerines on one head! I'd start juggling after the first.
+r_kot_kubki: Three shots, three hits! Too bad it's the wrong goal.
+r_leniwiec_wyscig: One slide to the finish line, problem solved! Who'll help me carry water?
+r_zolw_deskorolka: Anyone can do that on a board! I go that fast on my belly, in mud.
+r_smok_tort: Way too much windup on that blow! Try again with a new cake. Fish flavor's fine.
+r_owce_plot: Hurdles with a bed at the finish! Best evening sport there is.
+r_slon_drzewo: Should've hidden underwater! An elephant comes with its own snorkel.
+r_hustawka_krowka: World's best trampoline! All it needed was a lake to land in.
+r_jez_balonik: Take a pebble, hedgehog! It won't pop, and you can love it just as much.
+r_surykatki: Missed the wave, but cheered the loudest. That's a winner to me!
+r_pingwiny_domino: All down in one throw! Snow bowling, I'm writing down the score.
+r_chomik_policzki: I have a pocket under my arm, but no beach ball fits in it. Respect!
+r_sowa_glowa: Spinning like a pebble in my paws! Except pebbles don't have beaks.
+r_pies_ogon: I know that loop! It's quicker in water, but sitting down after is trickier.
+r_zyrafa_szalik: A fan scarf for the whole stand! We'd all fit under it.
+r_panda_sniezka: A snow slide! Otter tip: go on your belly, and skip the tree.
+r_zolw_autobus: Does this bus swim? If so, I want a front seat and a waterfall!
+r_aksolotl_babel: I blow bubbles daily, but with a passenger? A brand-new event!
+r_mysz_ciezary: She presses cheese, I crack shells. Let's open a gym!
+r_dino_kicha: Off he slid, like me on a wet riverbank! Again, again!
+r_balwan_plaza: All that sea behind him and he won't go in! Scared he'll become a wave?
+r_hipopotam_wanna: Cannonball! No water left in the tub, straight tens on the board!
+r_karton_szpieg: Steals the bone and breaks down the wing! Who coached that box?
+r_szop_wata: My clam survives any washing. Raccoon, switch to shellfish!
+r_lis_nurek: A head-first dive without a drop! The water's just a little thick today.
+r_renifer_lampki: Tangled up like me in seaweed! Too bad mine doesn't light up.
+r_krolik_magik: Substitution! Rabbit off, elephant on!
+r_kot_choinka: Popped up like a seal from an ice hole! But where'd he get the star?
+r_wydry_lapki: My favorite moment of the day. Give me a paw, just checking you're there.
+r_pingwin_lodowka: A fish on the shelf, slippery underfoot. That penguin knows how to live!
+r_jajko_nogi: Running in a helmet! Bravo, safety comes first on the field.
+r_zaba_mucha: Missed! The fly leads one-nothing and is now sitting on the goalpost.
+r_owca_suszarka: I have the world's densest fur and I still can't explode like that!
+r_koala_budzik: What a serve! That alarm clock never had a chance to return it.
+r_lew_ryk: Win by knocked-off hairdo! Guinea pig, take a bow!
+r_tygrys_ogorek: A record standing jump onto a palm! The cucumber stays on as coach.
+r_zebra_kasa: Green light only once she was on her back! See? On your back, it all flows.
+r_nosorozec_wieza: So close! Practice with pebbles. They're heavier, and butterfly-proof.
+r_bobr_wykalaczka: The river neighbor's in peak form! Tree down before halftime.
+r_kucyk_rog: The other team ate his horn! I've never seen a foul like that.
+r_foka_curling: A belly slide right into the target! With a fish at the finish line! Just like home.
+r_alpaka_aparat: Wet glass and you can't see a thing. Just like the river after a downpour!
+
+[film]
+I'm lying on my back, snacks on my tummy. Roll it!
+Who's winning? Doesn't matter, I'm rooting for the wet ones!
+Hold paws, team, so nobody drifts off during the show.
+I'll tap my pebble if it gets boring. No tapping so far!
+Decent first half. I expect more splashing after the break!
+
+[film_zwierzeta]
+I'm on otter watch! If one shows up, I'll yell “she's with us!”
+I test everyone the same way: can they swim or not?
+
+[film_jedzenie]
+Chopping on a table? Tummies are quicker, and there are no dishes!
+
+[film_gry]
+A water level! Hand me the controls, this is my turf!
+
+[film_sport]
+Finally! Scarf on, pebble in paw, let's yell!
+
+[film_auta]
+Sideways through the turn! I go down the bank like that, minus the wheels.
+
+[film_bajka]
+In a good cartoon somebody has to fall in the water. Waiting!
+
+[film_straszny]
+Give me your paw. Not that I'm scared. Teams stick together!
+Grab a paw, a pebble and get in the water! I bet monsters can't swim!
+I'm covering an eye with my pebble! The other one's peeking. I only have one pebble.
+[film_smieszny]
+I'm laughing so hard my pebble fell off my tummy!
+I'm rolling with laughter! Three full spins, a new record!
+I'm drumming on my belly! Take that joke into overtime, please!
+[film_nauka]
+Go on, study! Me, I already know how to open clams with a rock.
+
+[film_podroze]
+Is there a river there? Is there? Then I'm packing my pebble!
+
+[piosenka]
+“{tytul}” sounds like our team anthem. Approved!
+I'll tap it out with my pebble on a shell. One, two and…
+I wonder how it sounds underwater. I'll check and be right back!
+
+[piosenka_szybka]
+Somersault, slide, somersault! Who's counting spins?
+I only hit this speed on the slide! Zoom!
+Dance time! Whoever stands still guards the pebbles!
+
+[piosenka_wolna]
+I'll lie on my back and let this tune carry me.
+It rocks like a calm bay. Catch my paw, I'm about to nod off.
+To a melody like this even a river would slow down.
+
+[piosenka_smutna]
+Give me your paw. Otters hold on so they don't drift into the blues.
+My pebble's listening too. It's wet on one side. That was me.
+
+[piosenka_swieta]
+Sleigh bells, snow on the ground, the whole bank's a slide!
+For Christmas I'd like a pebble. Just like mine, only a second one!
+[film_smutny]
+My eyes are leaking and I haven't even been swimming! Got a tissue?
+I hold your paw and you hold mine. No sadness can sweep us away.
+Someone should take their paws and somersault with them. That'd help right away!

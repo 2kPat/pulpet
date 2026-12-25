@@ -958,3 +958,35 @@ Hura! To znaczy… hura mi się kończy. Wypuścisz mnie?
 Uśmiech mi się skurczył! Mieści się już tylko w połowie buzi!
 Zabawa w pojedynkę to pół zabawy. Policzone. Dwa razy.
 Smutek?! U mnie?! Szybko, ratuj, zanim się rozgości!
+[gbur/razem]
+{ile} dni razem. I jeszcze nikt mnie nie wyprosił. Podejrzane.
+Minęło {ile} dni. Kto by to liczył… No dobra, ja.
+{ile} dni w twoim towarzystwie. Bywało gorzej. Wszędzie indziej.
+[wesolek/razem]
+{ile} dni razem! Hip, hip, hop! Robię falę za cały stadion!
+Juhu, {ile} dni! Każdy fajniejszy od poprzedniego, sprawdź sobie!
+Ej, ej, wiesz co? {ile} dni razem! Skaczę do sufitu ekranu!
+[leniuch/razem]
+{ile} dni razem… Większość na leżąco… Najlepsze dni…
+Ooo… to już {ile} dni… Świętujmy drzemką…
+{ile} dni… i do żadnego nie trzeba było się spieszyć… Pięknie…
+[dumny/razem]
+{ile} dni w moim towarzystwie. Gratuluję, to nie każdemu się trafia.
+Dziś {ile} dni. Pozwalam ci zrobić mi z tej okazji portret.
+Mija {ile} dni razem. Spełniasz moje wysokie wymagania. Prawie wszystkie.
+[niesmialy/razem]
+To już… {ile} dni razem. Ja tylko… to znaczy… cieszę się. Bardzo.
+{ile} dni… i już prawie wcale się nie chowam. To dzięki tobie.
+Em… mamy dziś {ile} dni. Możemy świętować po cichutku?
+[lobuz/razem]
+{ile} dni razem i ciągle nie wiesz, gdzie chowam skarpetki!
+{ile} dni! Tyle psot za nami, a najlepsze dopiero knuję!
+Świętujemy {ile} dni? To ja dziś psocę za darmo!
+[przytulas/razem]
+{ile} dni razem! To {ile} dni miłości i jeszcze trochę na zapas!
+Chodź, przytul! Dzisiaj mamy {ile} wspólnych dni!
+{ile} dni z tobą i serduszko mam coraz większe. Ledwo się mieści!
+[powazny/razem]
+Raport: {ile} dni wspólnej służby. Ocena współpracy: wzorowa.
+Odnotowuję {ile} dni razem. Wnioskuję o przedłużenie bez terminu.
+Upłynęło {ile} dni. Wszystkie cele osiągnięte, w tym zaprzyjaźnienie się.

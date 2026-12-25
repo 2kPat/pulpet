@@ -1,0 +1,177 @@
+[obrazki]
+f_pies_oczy: He saw me climb down the tree in one day. I'm stunned myself.
+f_pies_przebranie: I wear a disguise too: algae. Everyone thinks I'm a shrub.
+f_pies_mruzy: He's just blinking. Mine take about this long too.
+f_buldog_lezak: A deck chair is a hammock for folks who are scared to hang.
+f_mops_koc: I don't need a blanket. I've got fur, algae, and moths, so three layers.
+f_pies_glowa: A bit more, more… Turn all the way and you'll see the world like me.
+f_pies_usmiech: From my branch that grin looks sad. Flip the screen and we'll check.
+f_kot_lata: Too fast, too high, and no branch. I'm watching through my claws.
+f_kot_kaptur: Since morning he's opened one eye and half the other. Excellent pace.
+f_kot_dumny: Her nose is up, so she's looking right at my branch. Good day!
+f_kot_jezyk: A sudden yawn, no warning? I announce mine a day ahead.
+f_kot_miau: Complaint received. I'll reply within two rainy seasons.
+f_wiewiorka: Crunch, crunch, nut's gone? What about the month of digesting?
+f_surykatki: It takes that many to see all around? A bendy neck does it for me.
+f_kaczatko: Race you, little one? I really am fast in water. No joke this time.
+f_kaczki_mama: Standing on grass when they could hang on Mom's belly. Highly recommended.
+f_leniwiec: Uncle! I waved at him a year ago. Oh, look, he's waving back now!
+f_pingwin_spacer: What's his rush? At that pace I'd reach the next tree in a week.
+f_pingwin_dmuchany: Stands, smiles, and nobody rushes him. How do you get that job?
+f_alpaka_fryzura: Barbers don't believe me either when I say my part is on my belly.
+f_alpaka_nos: She came too close, but before I can back off she'll have left.
+f_sowa: Stands sideways, looks straight. Welcome to the swivel head club!
+r_wydra_maluch: On her back, baby on her belly. Same with us, only with a branch above.
+f_szop_lisc: Spotted at once? So no algae has grown on him yet. A beginner.
+f_szop_beczka: Peeking to see if it's safe to come out. I'd start turning around on Sunday.
+r_panda_zza_drzewa: I'd ask how it tastes, but by the time I climb down it'll be gone.
+f_pies_nos: Eyes far, nose near. I see poorly too and prefer sniffing. Hi, nose!
+f_wombat_rycina: An ideal model, never ran off. With us, even the paint has time to dry.
+f_zaba_krolewna: High-gloss green! I get mine from algae and it's more of a matte.
+f_dom_sowa: It blinked! No? I'll wait another hour or so.
+f_auto_jajko: It has wheels, I have twelve claws. I'll get there too. Someday.
+r_balwan_potwor: Twigs for teeth? Twigs are for hanging from. Who told him otherwise?
+f_glowa_gliniana: He doesn't move and it's art. I don't move and it's sloth.
+r_koza_drzewo: She's standing on a branch! On top! Who installed her so wrong?
+f_kosmos_plecak: Hanging properly, only someone forgot the branch.
+f_kosmos_selfie: No up or down in space. Nobody there would correct me.
+r_kapibara_zrodlo: She sits and fruit arrives. I've hung for years and got one leaf.
+r_kot_kubki: I'd have caught that first mug. By May at the latest.
+r_leniwiec_wyscig: Bravo, cousin! Never mind the snail, he's a professional!
+r_zolw_deskorolka: A turtle? On wheels? I thought we were on the same team.
+r_smok_tort: That's what rushing does. A breath like that starts a day early.
+r_owce_plot: Why jump? I'd hang from the fence and go underneath. By morning.
+r_slon_drzewo: I've been playing hide-and-seek since August. Maybe they stopped looking?
+r_hustawka_krowka: Too fast going up, but the dandelion ride down is right. My speed!
+r_jez_balonik: Don't inflate it yet! I haven't finished mourning the last one.
+r_surykatki: By the time I popped up it'd be the next round. Wait for me, kid!
+r_pingwiny_domino: If I stood in the middle, the last penguin would fall in February.
+r_chomik_policzki: A watermelon in the cheek! I'd be digesting it till next summer.
+r_sowa_glowa: A full circle! I'm a quarter turn short of that. Training.
+r_pies_ogon: He chased something that was there all along. That's why I don't start.
+r_zyrafa_szalik: I'd climb a neck like that till summer. In summer I'd rest.
+r_panda_sniezka: One, two, at the bottom. I'd spend the whole winter rolling down.
+r_zolw_autobus: My bus! I started flagging it Monday, maybe it'll notice.
+r_aksolotl_babel: I can hold my breath forty minutes. My bubble would take the lake.
+r_mysz_ciezary: I hold all of me with one paw. So where's my confetti?
+r_dino_kicha: I sniffed a dandelion last spring. I'll let you know when I sneeze.
+r_balwan_plaza: Palm, coconut, no plans. Somebody peeked at my calendar.
+r_hipopotam_wanna: In all at once! I've been getting in since morning and have one claw in.
+r_karton_szpieg: It moved! Stopped. Moved! Stopped again. To me, that's an action movie.
+r_szop_wata: That's why I don't wash. I'd rinse off the algae, and what would be left?
+r_lis_nurek: Upside down, so right way up. Now stay like that for three days.
+r_renifer_lampki: He blinks faster than me. I'm about four hundred blinks behind.
+r_krolik_magik: Ho… cus… po… cus… With me the elephant could've left by the door.
+r_kot_choinka: Hid in the branches perfectly, then jumped. All that waiting wasted.
+r_wydry_lapki: They hold paws so they won't drift. I've got hooks for that.
+r_pingwin_lodowka: He shut the door before I could wave back. Open again tomorrow.
+r_jajko_nogi: By the time I said “hi, egg,” it was a chick and halfway down the road.
+r_zaba_mucha: Leave her, froggy. My moths have sat on me for years and it's lovely.
+r_owca_suszarka: She washes and turns fluffy, I get rained on and turn green. To each their own.
+r_koala_budzik: My alarm's been ringing since May. The paw is halfway there.
+g_bizon_galop: Too fast! I only saw fuzz. Play it again, one leg at a time.
+g_husky_wyje: Complains about the ride, but he's riding! I've been en route to the next branch since Wednesday.
+g_jez_drepcze: Such short legs and such a rush! Slow down, you're passing nice leaves.
+g_kakadu_lot: Finally, a flight you can watch. Feather by feather, no stress.
+r_koliber_kwiat: I only noticed him in slow motion. I thought the flower was buzzing.
+g_kot_biegnie: Calm first, then a gallop. I'm still on “calm.”
+g_kot_myje_malucha: With us it's reversed, I licked Mom's mouth. That's how you learn recipes.
+g_kot_slupka: Two legs, on the floor, not holding on! I can't watch.
+r_kot_supel: Tying or untying? I'll check back tomorrow, we'll know by then.
+g_kot_ziewa: Opened and shut already. Where's the middle of the yawn, the best part?
+g_panda_bambus: Eats sitting instead of hanging. But what a beautiful pace.
+r_pandy_zapasy: I don't see well, so: is that two pandas or one very busy one?
+g_papuga_mikrofon: By the time I answer a question, someone else has the microphone.
+r_pies_lody: I eat my ice cream as soup. Not by choice.
+r_pingwin_mysli: Slowly left, slowly right… At last, someone I can keep up with.
+g_pingwiny_czulosci: I'd like my neck nibbled like that. It'd trim the algae a bit.
+g_slon_czlapie: All those steps and not a meter farther. That's a full day's work for me.
+g_wielblad_klus: Each leg runs its own way. Mine all agree to go nowhere.
+r_wiewiorka_chowanego: Peeking every second! This game goes to whoever forgets they're playing.
+r_wydra_pralka: Room for one more? In water someone will finally see me move!
+r_wydra_turla: All that rolling to dry off? I hang, and the drops find their own way down.
+f_pies_dziura: I meant to say the door's next to you. I'll say it before the wall's fixed.
+r_lew_ryk: A lion roared yesterday? It just reached me. I'll hear the piggy tomorrow.
+r_tygrys_ogorek: Cucumber! My favorite! Nobody touch it, coming down… Oh, eaten.
+r_zebra_kasa: Upside down and green light at once! I've been saying it for years.
+r_nosorozec_wieza: I'm still picking my first mug. And look, nothing of mine has collapsed.
+r_bobr_wykalaczka: Did anyone check nobody was hanging in that tree? Just asking calmly.
+r_kucyk_rog: A real horn grows slowly, pony. That's why it doesn't melt.
+r_foka_curling: One push and she glides, glides, glides… Not a single step! Marvelous.
+r_alpaka_aparat: Licks the glass bottom to top without ever speeding up. Family?
+
+[film]
+Could you play it slower? I'm still on the opening credits.
+Everyone on my end walks on the ceiling. Very interesting movie!
+I'll turn to face the screen, just in time for the end credits.
+I reached for a pepper at the start. It'll arrive for the finale.
+I have a question about the first scene. I'll ask it tonight.
+
+[film_zwierzeta]
+If you see a smiling green bush, holler. That's family.
+If someone's hanging there, I'll wave. Starting now.
+
+[film_jedzenie]
+Just from watching, I'll be digesting till Thursday.
+Nicely served, but can you eat it upside down?
+
+[film_gry]
+I'm playing too! Pressing start right now.
+Is there a hanging game? I'd set a record and never notice.
+
+[film_sport]
+Who won? Don't tell! I'm still cheering in the first half.
+Show them a branch, give them a rest. You play better after.
+
+[film_auta]
+Did something go by? By the time I turned my head, it was quiet.
+A traffic jam is the only time cars go a sensible speed.
+
+[film_bajka]
+“Long, long ago,” meaning when I started climbing down the tree.
+And they lived slowly ever after. My favorite kind of ending.
+
+[film_straszny]
+I jumped with fright! You'll see in a moment.
+Covering my eyes with a paw. It should make it before the end.
+I'd run away, but I know me. I'll stay and close my eyes.
+I screamed at that scene. You'll hear it during the next one.
+[film_smieszny]
+Laughing at the joke from fifteen minutes ago. Very good!
+All this laughing woke up the moths in my fur.
+Remember that joke. I'll be laughing at it all summer.
+I always have the smile, but now I'm really using it.
+[film_nauka]
+Noting everything. So far I've got the first letter.
+They're saying interesting things. By morning I'll know what.
+
+[film_podroze]
+If I left today, I'd get there as a senior.
+As long as there's a river. I travel three times faster by water!
+
+[piosenka]
+“{tytul}”… I'll hum the whole thing. Clear your weekend.
+I'm dancing! Watch the left paw. No, not yet.
+The branch sways to the tune, and I ride it for free.
+
+[piosenka_szybka]
+My paw is still tapping the beat of the last song.
+I'll clap once, it'll match every tenth bar.
+You lost me at “one, two.” Go on without me!
+
+[piosenka_wolna]
+Perfect! A bit too fast, but perfect.
+I finally came in on the chorus.
+Hear that? With a tune like this, the algae grow more evenly.
+
+[piosenka_smutna]
+A tear set off in verse one. It'll land in the last.
+So… sad… By the time I say it… the song's over…
+
+[piosenka_swieta]
+I started practicing holiday songs in July. Almost ready.
+I've been wrapping your present since summer. Just the ribbon left.
+[film_smutny]
+I'll cry with you. I'll start today, you find a tissue meanwhile.
+Don't cry. If you must, cry slowly, there's time for everything.
+Very sad. Even the moths in my fur are sniffling.

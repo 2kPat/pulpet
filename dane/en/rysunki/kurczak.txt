@@ -1,0 +1,76 @@
+[rysunek]
+domek: This egg has a door and a window! Oh, it's a house! I go in and peep through the glass!
+namiot: My first campout! A tent is like a shell made of blanket! Peep, I'm in already!
+podest: Hop onto the little shelf! Made it! I'm perched like a big rooster!
+schody: Every step is taller than me! Hop, hop, peep… I've reached the top!
+lozko: Such a big bed for one of me? I curl into an egg and… peep… zzz…
+krzeslo: Do you sit on this or hatch it? Oh, a chair! Then I sit and wait!
+chmura: Mom, is that you? Oh, a cloud! It's fluffy, so I'll lie down anyway.
+jablko: Peck, peck the apple! Is the worm inside drawn too? No? Too bad!
+marchewka: A long beak with no bird! Oh, a carrot! Tap, tap, all gone!
+ryba: I can't do fish yet, I'm only zero! I'll just peck the little lines!
+kosc: A bone? No seed inside, I checked! I'll peck out the crayon and play puppy.
+lody: I pecked the ice cream and my beak froze! I'll stick to the lines. Peep, brr!
+tort: A cake for my zero years? I peck up the lines, but where's the candle? Oh, zero! Got it!
+grzyb: The mushroom has an umbrella and it isn't raining! Only pecking lines, promise!
+pilka: What a huge egg! Oh, a ball! I push, it rolls, and nobody peeps!
+balon: I pecked the balloon and off it flew! Without wings! I want to do that!
+slonce: The sun! Just like my brooder lamp, only bigger! Toast me, toast me!
+ksiezyc: Somebody nibbled the sun and switched it off! It's called the moon? Yaaawn…
+serce: A heart! My fluff got warmer right away! Is that called “love”?
+gwiazda: A star! My first wish! I want there to be a world tomorrow too!
+kwiatek: Stuck my beak in the flower up to my eyes! Peep, so that's what “pretty” smells like?
+drzewo: The tree stands on one leg and doesn't fall! I'll sit in the shade, like under a wing.
+choinka: My first Christmas! Peep, peep, pitter, patter, I'm dancing around the tree!
+balwan: Three eggs, one on top of another! Hop, hop, snowman, when will you hatch?
+buzka: The face is happy! About what? No matter, me too! Smiling with my whole beak!
+ludzik: A little person! Kind eyes, so it's you! Hello, I'm the one with the fluff!
+kotek: A kitty! Peep, hello! Why are you licking your whiskers? You're nice, right?
+prezent: A present is an egg with corners and a bow! Tap, tap, who's going to hatch?
+auto: The car goes beep-beep? I go peep-peep! My feet don't reach, but off we go!
+duch: Peep! A ghost! A walking bedsheet! I'm running under a wing! Anybody's!
+parasol: An umbrella is a wing on a stick! I hide, and nothing drips on my fluff!
+spirala: I look at the spiral and I look, and… uh-oh. My feet went left and I went right!
+strzalka: The arrow's pointing! I'm running to see what! Pitter, patter! Where's “there”?
+blyskawica: Peep! Lightning! The sky cracked like a shell! I'm ducking, I'm very very small!
+pudelko: A square egg! Oh, a box! I hop in and I'll hatch all over again! Peep!
+klatka: Peep! This egg is all bars! Not going in, I only just got out of the last one!
+
+[rysuje]
+Ooh! A little line! And it's growing! Is it still hatching?
+Peep? What'll it be? How about now? Now? I can't stand still!
+
+[nie_wiem]
+Peep? There was nothing like that in the egg! First time out here too! What is it?
+Is that my mom? No? My auntie? Then who is it, peep?
+Maybe it hasn't hatched yet, and then we'll see! Should I sit on it?
+
+[zmazane]
+Peep! The drawing was here and now it isn't! Where do drawings go when they're gone?
+
+[uwieziony]
+Peep! I'm in an egg again?! But I already hatched!
+Oh no, I'm inside the drawing! Peep, where does it open?
+I'm stuck! I tap and tap, but this shell just won't crack! Peep, help!
+
+[prosi]
+A hammer is a big beak, right? Tap on the line, help me hatch!
+Can an eraser make holes? One please, in chick size!
+
+[wolny]
+I hatched! Twice in one life! Thank you, peep, peep, peep!
+The world's big again! Thank you! You can have my very best seed!
+
+[zepsute]
+Boom! The drawing cracked and there's nobody inside! I checked every piece!
+Peep! It's broken! If I sit on it, will it grow back together?
+
+[mlotek]
+Tap? Come in! Oh, that's no knock, that's a hammer! Hey, I've already hatched!
+
+[sciana]
+A line's in my way and won't let me by! Hop, hop, up top! Good day, line!
+
+[napis]
+The first thing I ever read: “{co}”! Peep! I'm zero and I can already do it!
+I peck it letter by letter: “{co}”! Peep! I think I'm full from reading!

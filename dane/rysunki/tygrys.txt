@@ -54,8 +54,6 @@ Wytrzyj gumką małe wyjście, a nauczę cię najtajniejszego pomruku. Pfrrr?
 [wolny]
 Grrr-hura! Tygrys znów w dżungli! Dziękuję, należysz do mojej wyprawy!
 Pfrrr! Uratowany! To znaczy… i tak miałem plan. Ale dziękuję!
-[sam_wyszedl]
-Dość czekania! Jeden tygrysi skok górą i po klatce. Szkoda, że bez widowni!
 [zepsute]
 ŁUP! Rysunek poległ w walce z młotkiem. Cześć jego kreskom, grrr.
 Kto tak huknął?! Wcale nie podskoczyłem! To ogon, on tak ma!

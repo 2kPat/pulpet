@@ -1,0 +1,177 @@
+[obrazki]
+f_pies_oczy: I stood up on two feet and look how scared he got! It works!
+f_pies_przebranie: Stuck on a nose to look scarier? Clever! I just put my paws up.
+f_pies_mruzy: He's not looking! Quick, hide the pinecone before he opens his eyes.
+f_buldog_lezak: That's how I hang off a branch on hot days. All this gentleman lacks is a tail to swing.
+f_mops_koc: A blanket? Oh, he didn't come with a wrap-around tail. Poor thing.
+f_pies_glowa: He tilted his head because he can't tell whether to fear me. Hint: yes.
+f_pies_usmiech: Red, fluffy and baring his teeth to frighten people. My student!
+f_kot_lata: Took a shortcut off a fir tree. I told you: we go down headfirst and slowly.
+f_kot_kaptur: Hidden almost to the eyes. A good ninja, only the pink nose gives him away.
+f_kot_dumny: A face like it has twelve rings on its tail. Didn't show the tail, though. Suspicious.
+f_kot_jezyk: Roaring like a tiger! No, yawning. People mix up those two faces on me as well.
+f_kot_miau: Pretty fierce, kitty. Now paws up and I'll almost believe you.
+f_wiewiorka: Tail over the back, nut in the paws. Nice, but where are the rings?
+f_surykatki: Stacked on top of each other to look bigger. I just have to raise my paws.
+f_kaczatko: Yellow and brown, which is practically red. Welcome to the family.
+f_kaczki_mama: My mom carried me in her mouth from nest to nest. These ones have to walk!
+f_leniwiec: Upside down, bravo! But why stay put? That's how you come DOWN a tree.
+f_pingwin_spacer: I've been creeping after him for ten steps. Don't look back, penguin!
+f_pingwin_dmuchany: Four times my size and not scaring a soul! What a waste of height.
+f_alpaka_fryzura: Who put a red panda on her head? Hey, cousin, get down from there!
+f_alpaka_nos: I stand there with my paws up and she comes closer. Am I doing it wrong?
+f_sowa: Starting a quarrel by staring? That's my method! I'm staring right back.
+r_wydra_maluch: She cuddles a baby on her tummy, I cuddle a pinecone. Neither of us is giving it up.
+f_szop_lisc: Cousin raccoon! A distant relative, but we share the face mask and the branches.
+f_szop_beczka: First-class tree hollow. Add some moss and I can move in.
+r_panda_zza_drzewa: Oh, the big one who borrowed my name. Probably my lunch as well.
+f_pies_nos: Help, he's sniffing after my berry! Swallow it and look innocent.
+f_wombat_rycina: They drew him lying down. They drew me on an old Chinese scroll too, only prettier.
+f_zaba_krolewna: A silver crown and nobody guarding it? It'd sit nicely on my tail.
+f_dom_sowa: That house is frowning to scare me. All it's missing is paws up.
+f_auto_jajko: Small, round and scares nobody. Paint a mask on it and it'll be fearsome!
+r_balwan_potwor: Finally, someone truly scary! Get a photo of us together, with me in front.
+f_glowa_gliniana: I spent five minutes frightening it. Not one eye opened.
+r_koza_drzewo: Up a tree with no claws? And coming down headfirst? This I have to see!
+f_kosmos_plecak: I live four thousand meters up, but this fellow has really overdone it.
+f_kosmos_selfie: Behind a visor like that you could make fierce faces and nobody would know. Wasted!
+r_kapibara_zrodlo: Oranges from the sky! I'll stand beside her on two feet and catch.
+r_kot_kubki: Knocking them off? Who does that! You take a cup quietly and hide it under your tail.
+r_leniwiec_wyscig: A snail passed him without even looking back. Should I give it a paws-up scare?
+r_zolw_deskorolka: His scarf streams out almost like a tail. Almost.
+r_smok_tort: He meant to blow and it came out fierce. With me it's always the other way around.
+r_owce_plot: Counting sheep? I count bamboo leaves and nod off around twelve thousand.
+r_slon_drzewo: Paint yourself red and sit in the moss, little elephant. It's worked for ages.
+r_hustawka_krowka: Red, shaggy, bangs in the eyes! Cow, you're gorgeous, just no more jumping.
+r_jez_balonik: Such a fierce bang that I jumped up on two feet. Teach me that!
+r_surykatki: Paws up is my move! The smallest did it scariest, because it came as a surprise.
+r_pingwiny_domino: Someone yelled that a fierce red panda was coming, and down they all went. No comment.
+r_chomik_policzki: My cheek holds one berry. That one's got a whole beach vacation in there.
+r_sowa_glowa: Fireflies are for paws, not necks. She really needs a fake thumb.
+r_pies_ogon: A tail is for wrapping up at night, puppy. Berries go in the mouth.
+r_zyrafa_szalik: Colored rings one after another! That's my tail in giraffe size.
+r_panda_sniezka: Big panda, big snowball. I'd sled down on my own tail.
+r_zolw_autobus: Is the seat on the tortoise's head taken? Too bad, it's the best spot for scaring.
+r_aksolotl_babel: He trapped a fish with one puff! I huff and huff, and nothing.
+r_mysz_ciezary: The mouse put her paws up, with cheese in them! Scariest pose I've ever seen.
+r_dino_kicha: A huge dinosaur lost to a dandelion. Next to him I'm seriously dangerous.
+r_balwan_plaza: That parrot swiped his nose in broad daylight. Masterful. Taking notes.
+r_hipopotam_wanna: All that water for one wash? I lick a paw, wipe an ear and I'm done.
+r_karton_szpieg: The tail! Tuck in your tail! Always the same with beginner ninjas.
+r_szop_wata: Don't cry, cousin! Stand up on two feet and scare the water, maybe it'll give it back.
+r_lis_nurek: A red tail sticking out of the snow. I swear, this time it isn't me.
+r_renifer_lampki: I want lights like that on my tail. A different color for every ring!
+r_krolik_magik: Out popped an elephant and the magician froze! That hat out-scares me.
+r_kot_choinka: Orange, up an evergreen, making a fierce face? My branch! My idea!
+r_wydry_lapki: Night night, otters. No scaring anyone today, I'll tiptoe past.
+r_pingwin_lodowka: He's got a fridge for one. In my mountains there's a fridge behind every tree.
+r_jajko_nogi: Legs wide, shell on head and straight at a rock! Fierce. Almost like me.
+r_zaba_mucha: The fly isn't the least bit scared of her. That feeling rings a bell.
+r_owca_suszarka: I puff up my fur to look scary. I come out looking exactly like that sheep.
+r_koala_budzik: One swat and the alarm's gone! Fierce, and in his sleep. I'm jealous.
+g_bizon_galop: Big, shaggy and charging! Paws up! He didn't slow down. I'm climbing a tree.
+g_husky_wyje: All that yelling from a seat? Stand up on two feet, then they'll turn around.
+g_jez_drepcze: He bristles and I bristle, but I'm the only one who gets petted afterward.
+g_kakadu_lot: Spreading her wings to look bigger. Very good! And a fierce beak too.
+r_koliber_kwiat: Hovers, sneaks the nectar and vanishes. I want ninjas like that on my team!
+g_kot_biegnie: No color in that photo, so who knows, maybe he was orange? Must have been, look at him run.
+g_kot_myje_malucha: So little and didn't even put his paws up? I'll show him how to protest!
+g_kot_slupka: Stand straight! Paws higher! Now the face… Lovely, I'm terrified!
+r_kot_supel: All that's missing is a tail over the nose. Then it'd be me on a frosty night.
+g_kot_ziewa: Mouth open, teeth out, and it still came out cute. I know that problem.
+g_panda_bambus: Remember our deal, big one! Thick stalks are yours, the top leaves are mine.
+r_pandy_zapasy: Big ones just start rolling around. We small ones glare long and hard first.
+g_papuga_mikrofon: Gray, calm and everyone listens! And I have to stand up on two feet.
+r_pies_lody: Will he ever turn around? I had a certain plan involving that ice cream.
+r_pingwin_mysli: On two feet, but flippers down. Lift them! Oh, instantly scarier.
+g_pingwiny_czulosci: It was meant to be a beak duel and turned into cuddles. My scares all go that way.
+g_slon_czlapie: Someone that big doesn't even have to raise his paws. Unfair.
+g_wielblad_klus: Two humps and a tail like a string. I prefer it the other way around.
+r_wiewiorka_chowanego: I go down trees headfirst too! Let's meet halfway down the trunk.
+r_wydra_pralka: Quiet, otter! You're spooking that other red panda who lives in the water.
+r_wydra_turla: I'd lend her my pinecone for that rolling. For a minute. Supervised.
+f_pies_dziura: A red one bursting straight out of a wall! Now that I haven't tried.
+r_lew_ryk: So tiny, and she blew the lion's hairdo apart! Piggy, be my coach.
+r_tygrys_ogorek: All those years of scary faces, and a cucumber would've done? Where do I get one?
+r_zebra_kasa: She's on her back and can't raise her paws! Let her go, I'll scare the register.
+r_nosorozec_wieza: One butterfly landed and it all came down. And I have to stand up on two feet!
+r_bobr_wykalaczka: Teeth like that and nobody's scared? Beaver, let's make fierce faces together!
+r_kucyk_rog: A horn on the forehead does add menace. A bit less when it's an ice cream cone.
+r_foka_curling: He waves a broom and the seal isn't scared. I'll show him how to raise his paws!
+r_alpaka_aparat: Mountains! My mountains! Scoot over, alpaca, I'm looking for my fir tree.
+
+[film]
+Is my tail in the way? Then watch the rings, they're interesting too.
+I'm up on two feet to see better. Not from fright at all.
+I'm sitting on top of the window like on a fir. Best balcony ever!
+Who's the fiercest one here? I'd like to practice faces with them.
+There was a berry here. I was watching and it walked into my mouth.
+
+[film_zwierzeta]
+No little red panda? I'd be happy to join.
+Watch the pros do their scaring! I'll try it on you tonight.
+
+[film_jedzenie]
+My fake thumb is already holding a fork.
+If an egg shows up, pause it. I need to say goodbye.
+
+[film_gry]
+A true ninja sneaks and doesn't click that loudly.
+I'll take a character with a tail. If there isn't one, why even play?
+
+[film_sport]
+I'd put my paws up to cheer, but everyone would run off.
+How many points for climbing down a tree headfirst?
+
+[film_auta]
+Red goes fastest. I say that as a redhead.
+Vroom! That engine growls scarier than me. More practice needed.
+
+[film_bajka]
+In cartoons the little hero beats the big one. Quite right, I'm all for it!
+I'll wrap us in my tail. First one asleep hands over the pinecone.
+
+[film_straszny]
+They should be scared of ME! Standing up on two feet right now!
+I'm climbing to the highest shelf. Call me when it's over.
+That monster raises its paws too! It copied me! Not scared anymore. Much.
+Let's scare it together: you go “boo,” I'll do the face. On three!
+[film_smieszny]
+I twittered with laughter. Yes, red pandas can do that.
+I tried to keep my fierce face. Lasted three seconds.
+Hee hee! Stop it, or nobody will ever be scared of me again!
+I'm laughing upside down, I was climbing down. The giggles run into my nose!
+[film_nauka]
+Did they mention the red panda was first? Just curious.
+I'm listening! The cleverest sentences go under my tail with the pinecones.
+
+[film_podroze]
+Anywhere high with fir trees! At the beach I'd have nothing to dangle from.
+Packed my pinecone and my tail. Off to the Himalayas!
+
+[piosenka]
+“{tytul}” sounds like the name of a secret ninja move.
+I have seven different voices. Today I'm singing backup with all of them.
+Swinging my tail: red ring, pale ring, and from the top.
+
+[piosenka_szybka]
+Paws up! Finally nobody's running away, they're dancing!
+With this beat I'd get down a fir tree in three seconds.
+Leap, grab, spin! That was dancing, not tripping.
+
+[piosenka_wolna]
+Curling into a ball, tail on nose. Don't turn it down.
+That's how the firs whisper when it gets dark over the mountains.
+This tune is melting my scary face all by itself.
+
+[piosenka_smutna]
+I'm hugging my own tail. Want to borrow the tip?
+So sad I forgot to stand up on two feet.
+
+[piosenka_swieta]
+Put me on the tree! Red, fluffy, striped, what more could you want?
+The nicest pinecone off the tree is already at my place. Don't look.
+[film_smutny]
+I raised my paws to hide my tears and now they show even more. Got a tissue?
+Sniff. I'll wipe my nose on my tail, you pick any ring you like.
+Here's a pinecone to cheer you up. Yes, the best one. See how sad I am?

@@ -1,0 +1,169 @@
+[rozmowy]
+pies: You threw me the ball? Catching it now! When was that? | Monday! No worries, my tail's been wagging ever since!
+pies: You wag your tail faster than I think! | Woof! What are you thinking about? The ball? I am!
+kot: Nice ceiling! The kind with a rug! | That's the floor, my dear. You're upside down. As usual.
+kot: You knocked off a mug! I'll catch it! …Oh, it's down. | I appreciate the gesture. Next one, a week's notice.
+krolik: You're fleeing from me? I'm flattered! | Just in case! I fled, came back, and you're still starting!
+krolik: I hear you once lost a race to a tortoise! | It was a fable! One time! Why won't anyone let it go?!
+panda: I started eating at dawn! Just lifting a leaf. | I started my fifth breakfast then. Enjoy your first.
+panda: Let's somersault together! Does Wednesday suit you? | Wednesday I'm napping. From morning until Friday.
+zolw: A race, friend? To that leaf! | I left before you finished asking. We'll arrive by autumn.
+zolw: You overtook me! Yesterday, around noon! | Forgive my recklessness. I was younger then.
+pingwin: I'm faster in water than on land! | I know it, dear sir! Dignity on land, a rocket in water.
+pingwin: I'm freezing! The shivers arrive tonight. | Then you've time to put on a scarf. How convenient!
+chomik: Your wheel makes a nice breeze! My algae thank you! | Plant ventilation? Adding it to the price list! Tap-tap!
+chomik: Before I say “hi,” you'll fill your whole pantry! | Filled it! Sorted it! Hi! Oh, you're still on the “h”?
+lis: You stole my cucumber! I mean, I'm about to notice! | Psst! Robbing you is too easy. It'll be back before you see.
+lis: I've got an alibi! I've been on this branch all week! | Best alibi in the business. May I borrow it Saturday?
+jez: You have spikes on your back, I have them on my paws! | Huff. Mine say “go away.” Yours say “I hang.”
+jez: You live in leaves? Me too! | You in the ones on the tree, me in the fallen. No mix-ups.
+wiewiorka: Hi! How was your… oh, you're gone. | I'm here! It was good! I did three trees! Hi! Bye!
+wiewiorka: You buried a nut in my fur? In the algae? | Oh! It'll grow! You'll be a tree hanging on a tree!
+sowa: I can turn my head 270 degrees! You? | Likewise. At last, someone who takes a broad view.
+sowa: I've got the answer to last year's question! | Late work, but on topic. B plus.
+papuga: How… are… you do… | Do! Do! Do what?! Finish, the audience can't take it!
+papuga: I know one song! It goes like this: “ai”! | Ai! Ai! Short and catchy, we'll play it all night! Ai!
+zaba: I'm as green as you! Mine just took longer to grow! | Ribbit! Court colors! I dub you Count Alga.
+zaba: Your Highness jumped? I missed it! Once more? | Ribbit! Sixth jump already! The queen's out of breath!
+kaczka: I swim three times faster than I walk a branch! | Quack! So how fast? …Aha. The crew has time to dine and pine.
+kaczka: I'll reach your harbor before winter! | The lighthouse stays lit. A passenger worth waiting for!
+swinka: Don't worry, I never jump out suddenly! | Wheek! But you're getting closer! Since yesterday!
+swinka: I've been smiling at you for an hour! | Wheee! How nice! By the fifth time I wasn't scared!
+koala: Your branch or mine, friend? | The nearer one… we'll find out which tomorrow.
+koala: I did thirty meters today! On the road all day! | Don't tell me… the number alone wore me out.
+szop: Will you wash my fur? Just leave the algae and moths! | Washing around the dirt? That costs double.
+szop: I found something shiny! Before I picked it up… | …it was in my jar. Come for the finder's fee when you arrive.
+wydra: I can hold my breath for forty minutes! | Wow! I manage a few! Coach, why were you up a tree?!
+wydra: I'm going down your slide! Can you tell? | Sure! I've slid twelve times and keep passing you!
+aksolotl: You never grow up, and I never hurry! | So who gets serious first? Nobody? Hooray!
+aksolotl: Moths live in my fur! Does anyone live on you? | No! Do they pay rent? Have names? May I meet them?
+krowka: One dinner takes me a month to digest! | Moo, my stomach has four parts and it's in no hurry either!
+krowka: Such long fur! Do algae grow in yours? | Just one dandelion once, dear. I ate it. Bye, garden.
+kapibara: Two birds and a turtle nap on you! Room for me? | Yes. By the time you get here, they'll have slept enough.
+kapibara: Which of us is calmer? | Not answering. That sounds like a race.
+slon: My great-great-grandpa was as big as an elephant! | Toot! Really?! Then we're heavyweight cousins!
+slon: I'll tell you a joke! Remember the start? | I do! You began in May. Can't wait for the end!
+hipopotam: In water we're both light as feathers! | Splash! You a feather, me a very, very big feather!
+hipopotam: I'd take a bath, but I'd miss my algae! | A garden on your back?! I've just got mud! Plant me one!
+tygrys: You've hunted me! Congrats! I fled for ages! | Grrr… You never moved! That doesn't count!
+tygrys: Hide-and-seek? I'll find you by Sunday! | Grrr! I've been in the box since Wednesday! Hint: box!
+lew: I'll count the hairs in your mane! Done by spring! | There are eleven! Count! By spring there'll be twelve!
+lew: You sleep twice as long as me, and I'm the lazy one! | A king doesn't sleep! He rules eyes shut! Rrr… zzz…
+lampart: Nobody can see me in the leaves! | Medal-worthy camouflage. The smile gave you away.
+lampart: You lie on the branch, I hang under it! | Best downstairs neighbor. Never bangs on the ceiling.
+zebra: Are those stripes moving, or am I just slow? | That was me running! You're looking at a memory.
+zebra: I'm crossing at your stripes! I've made it to the white one! | Darling, three fashion seasons are stuck behind you.
+zyrafa: I have more neck bones than you! Nine! | Nine?! I've got seven! Where do you keep them all?
+zyrafa: Acacia together? You pick, I chew! | Picked you a month's worth. Just right for bite one!
+nosorozec: Look out, I'm hanging here! | Sorry! We already crashed. Didn't feel it? I'll wait!
+nosorozec: You've got no brakes and I've got no gas! | Together we're one decent car! Vroom!
+malpka: Swing me, but in first gear! | There is no first! There's fifth and there's somersault! Hang on!
+malpka: Ha! Good one! That's your joke from yesterday! | Hee hee! I've told forty since! You're behind!
+krokodyl: You lie so still! Are we related? | A log and a sloth. Two masters, zero audience.
+krokodyl: I'm smiling at you, just upside down! | Snap! Put both smiles together, you get a full circle!
+pandka: You raised your paws! I'll start clapping! | Not for clapping! Tremble! …Okay, clap.
+pandka: I'll take your pinecone! Just hold still till tomorrow! | A ninja won't wait! But I'll watch, you try so nicely.
+leniwiec: Hi, cousin! Long time no… | …see! I finished it so we'd make it before winter.
+leniwiec: First to the end of the branch wins! | So thrilling! My heart's pounding! When? Now? Oh!
+alpaka: My fur grows the other way! Yours? | Mmm… every way at once. But a part down the belly? Classy.
+alpaka: Will you comb me? Careful with the tenants! | Moths?! Mmm… I'll stick to compliments from afar.
+kangur: Hop a bit slower, I only see your tail! | A slower hop is called standing, pal!
+kangur: Coach, I'm doing a squat! Now I'll get up! | Bravo! Squat of the week! Because it'll take one!
+lemur: I'm dancing with you! Look, that's the step! | Waiting… waiting… There! The crowd goes wild! Next one!
+lemur: Play something slow, I can't keep up with my paw! | A ballad! One beat a minute! My tail dozed off.
+surykatka: Reporting for guard duty! On time, right? | Duty was yesterday. Lateness noted, smile too.
+surykatka: Watch out, a leaf's coming at yooou… | It fell. Alert received after the fact. Thanks anyway!
+renifer: Put me on the sleigh team! We'll deliver presents! | We will. In June. Everyone will be very surprised.
+renifer: I mailed Santa a letter! Two years ago! | Just arrived! Captain confirms: coconut inbound!
+foka: Don't clap yet, I'm halfway through my trick! | Arf! I'm clapping for encouragement! Clap… clap… Good tempo?
+foka: I swim too! Shall we swim to the island? | Clap! I'll swim, snack, return, and wave you off!
+misio: I'm hugging you! Arms arrive after supper! | Then I'll eat supper and wait in the same pose.
+misio: You sleep half the winter, and I'm the lazy one! | Names mislead. I'm a “honey bear” and I eat melon.
+fenek: Good… | …day. Sorry, I heard it as soon as you thought it.
+fenek: It's damp and green here! What's the desert like? | Dry. A cactus says hi to your algae.
+smok: Breathe carefully, moths fly to the light! | Hic! Ooh, they're circling me! My first fans!
+smok: I've guarded this branch for years! Never escaped! | Nor has my bottle cap! We're superb guards.
+dino: High five! My paws are free, yours are short! | Rawr! You're too slow, I can't reach. Perfect pair!
+dino: I missed the age of dinosaurs! | Rawr! No matter. I missed the end of it.
+jednorozec: You sparkle! I see it now! About to be amazed! | I'll hold the pose. A heartfelt “ooh” is worth the wait.
+jednorozec: Glitter got in my algae! I'm all aglow! | An upside-down Christmas tree! You learned from me.
+kucyk: Fingers crossed for your race! When do you start? | I won it this morning! And three more! Keep crossing!
+kucyk: Slow down a sec! I'll show you a nice view! | An athlete never slows! …Oh. Nice. Been here long?
+owieczka: I'm rocking on the branch! Count me to sleep? | One… Sorry, I think I dozed before the second swing.
+owieczka: I heard your bell! It just got here! | Oh, that was yesterday's “good morning.” Still valid!
+bobr: Don't fell my tree! It takes me a week to get down! | Relax. A tree with a tenant is protected. I've got paperwork.
+bobr: I'll help build! I'll hold the beam! | Hold it! My first ever coat hook that smiles!
+kurczak: Hi, little one! You'll grow before I finish greeting! | Peep! Grown already! Hi! Do you always live on the ceiling?
+kurczak: Climb onto my belly! It's like a hammock! | Peep-peep! A hammock that laughs! Never had one of those!
+mysz: You click faster than I blink! | Pip! You just have a low frame rate. Adorable.
+mysz: Look, I'm walking! I'm like a progress bar! | Pip! Ninety-nine percent. Since yesterday. Lifelike!
+
+[glodny]
+I'm hungry! It started yesterday, it just reached me today!
+Got something green? I'll wait, it's my specialty!
+My tummy's rumbling, just very slowly: rrrum… bllle…
+
+[czestuje]
+Help yourself! Before I lift my bit, yours will be gone!
+Half for you! Passing it… one moment… almost there!
+Go ahead! For me it's a month's supply anyway!
+
+[dziekuje]
+Thank you! You'll hear my “yum” by evening!
+Eaten within the same week! A personal best! Thanks!
+Delicious! I think. The flavor's arriving shortly!
+
+[odmawia]
+No, thank you! My tummy's still on last week!
+That's not a leaf, is it? I'll watch you eat. I like watching!
+I don't eat that, but it smells lovely! I can almost smell it!
+
+[co_traci]
+You don't know what you're missing! I'll find out in a month!
+Don't want it? You've got till Friday to change your mind!
+Shame! It took me two days to fetch and it was worth it!
+
+[do_zabawy]
+Playtime! I'm reaching out… don't move… still…
+We start on three! One… two comes after my nap!
+Let's play slow motion! I know all the tricks!
+
+[goni]
+I'm chasing you! Really! An hour ago I was half a meter back!
+I've almost got you! “Almost” is a very roomy word!
+
+[ucieka]
+I'm escaping! Wind in my algae! A whole four meters a minute!
+Hee hee! You can't catch me! Fine, you can.
+
+[walka]
+Wrestling! My hold has set off, expect it Wednesday!
+Let's fight! You start, I'll finish. Someday!
+Got you! Three claws and no plan for what's next!
+
+[wygrana]
+I won! Rejoicing is scheduled for this evening!
+Victory! No idea how, I was still doing the opening bow!
+
+[przegrana]
+I lost? Already? I was still warming up!
+I'm sitting down, and you know what? Finally, nowhere to rush to!
+
+[zazdrosc]
+I'm green with envy! No, that's algae.
+Pets for me too, please! I'm opening my arms, it takes a while!
+Could someone visit me too? I'm pettable from ear to claw!
+
+[lubi]
+I like you! Since last month, but I'm only saying it now!
+For you, I hurry! It doesn't show, but I do!
+For you I'll grow my finest algae! The greenest ones!
+
+[nie_lubi]
+You can go! You'll be back before I notice anyway!
+That wasn't nice! I'll answer when I think of something. By summer!
+You rush and rush, and the nice view stayed here. Next to me!
+
+[spi_razem]
+I'll hang next to you! I don't snore, that's the moths rustling.
+Good night! Sending a yawn, it'll arrive around midnight.

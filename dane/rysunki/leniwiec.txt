@@ -61,9 +61,6 @@ Zetrzesz tę kreskę gumką? Nie pali się. Środa też mi pasuje.
 Wolny! Dziękuję! Wybiegam na wolność! Zobaczysz, do wieczora wybiegnę!
 Już? Nie zdążyłem się nawet zadomowić! Dziękuję z całego futra i glonów!
 
-[sam_wyszedl]
-Znudziło mi się, a mnie mało co nudzi. Wyszedłem górą. Kto widział, ten świadek.
-
 [zepsute]
 Trach! Podskoczę ze strachu, jak tylko ten huk do mnie dojdzie.
 Rysunek w kawałkach! Ułożyłbym go z powrotem, mam wolne do wiosny.

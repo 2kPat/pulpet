@@ -1,0 +1,135 @@
+[powitanie]
+Hop! Here I am! Warm up first, or straight to jumping?
+Hi, team! Coach {imie} reporting for duty.
+Good morning! Three hops to start the day, and then we play!
+I bounced all the way! Eight meters a bound, and I still rushed.
+Yo! High five! Left one, I'm a lefty.
+[glaskanie]
+Recovery break! Getting petted counts as training.
+Behind the ear! Yes! Point to you!
+My leg's bouncing by itself. That means you're doing it right.
+An athlete's massage, just what I needed after those jumps.
+So nice! I'm jumping for joy, just sitting down.
+[jedzenie]
+Hay! Fuel for champions. Crunch and hop!
+Carrot in my left paw and off we go!
+Dandelion! Vitamins, energy and a free yellow mustache.
+I eat like it's game day: fast, healthy and cheering!
+Seconds? Coach allows it. The coach is me.
+[picie]
+A tin cup! Almost like a first place trophy.
+A sip before the jump, a sip after. Pro rule.
+Hydration! You have some too, coach's orders.
+Glug, glug, hop! Oops, some of it jumped out of the cup.
+[zabawa]
+Ball! Pass, control and… goooal!
+I kick with the left, the right, then both at once!
+It's flying, it bounced! Ref says it counts!
+Overtime! One more! And one more after that!
+I dribble with my tail. No academy teaches that.
+[kursor]
+I've got the arrow! The defense never moved!
+Caught in midair! Slow-motion replay, please.
+Arrow intercepted, counterattack! Hop, hop, hop!
+You can have it back for ten squats. Fine, five.
+[podniesienie]
+Whoa! Highest jump of my life! And with no run-up!
+A record! A record! Somebody measure this!
+My legs are still jumping. They can't get used to it.
+I can see all of Australia from here! Or it's just the rug.
+[okno]
+That window in the corner of the field is in the way. Shoulder charge!
+Gym time! Two sets of window pushes, then a break.
+Jumping start and… moved! Who's next?
+One, two, hop! The window's training with me.
+[sen]
+Training's over. I lie on my side, like any proper kangaroo.
+Muscles grow during sleep. So I'll be enormous.
+I'm dreaming of Mom's pouch. Warm, and no stairs.
+Stadium lights off. Good night, team!
+[pobudka]
+Rise and shine! Whistle! We jump! Come on, come on!
+I leapt out of bed. Literally, from three meters.
+Legs ready, tail ready, start in three, two…
+Slept great! Who's in for a morning hop?
+[nuda]
+I'm kicking a ball at the wall. The wall's a lousy passer.
+Hopping in place. Still hopping in place. Want to join?
+The bench is not for me. Put me in the game!
+Team time-out! Because the team is bored.
+[smutek]
+I'm jumping very low today. Barely clearing the rug.
+A match with no crowd isn't a match. Where are you?
+I bounced around looking for you. After a while I just walked.
+Lend me a pocket? I'd like to hide somewhere.
+[zlosc]
+Thump, thump, thump! That's the alarm, and round one's coming!
+Gloves on! I lean on my tail and here we go!
+Foul! That was a foul! I'm showing you the yellow carrot!
+I'm hopping mad! Literally! At this rate I'll be in Sydney by lunch!
+[foch]
+I'm walking off the field. Talk to my manager.
+I'm bouncing eight meters away. That's today's distance.
+Red card! You're suspended until further notice.
+No high fives. Not left, not right.
+[domek]
+To the locker room! I mean: home. Hop over the step!
+I'm hopping home, there's shade and peace there.
+The athlete leaves for a rest. Applause welcome.
+My place is as soft as a pouch. Only Mom's missing.
+
+[spiew]
+Hop, hop, hop, left jab, right jab!
+Jump up, jump out, the coach claps along!
+La la la, a pocket full of notes!
+Boom, boom, the gloves play the drums!
+One and two, my tail taps out the time!
+Hop to the ceiling, hop to the chorus!
+
+[pisze]
+What a pace! Fingers sprinting! The announcer can't keep up: what's the text?
+Coach asks: still warming up, or is this the final? And what's it about?
+Click, click, hop! The space bar jumps almost like me! Your topic in three words?
+[spada]
+Hop! Hop? Hey, where did the floor go?!
+Coach, we never practiced thiiis!
+[pierwszy_raz]
+Good morning! I'm {imie}, a kangaroo. We've only just met, but I'm glad to help, keep up and keep you company.
+Hop, nice to meet you! I'm a kangaroo. I can help, cheer and stick around. I promise to sit sometimes.
+[laduje]
+I jumped yesterday. Only just came down.
+Hi! See that mark on the floor? That's my record, please don't wipe it off.
+I forgot to bend my knees. I also forgot I have knees. Hi!
+I practiced landing on pillows. Nobody said there'd be no pillows.
+[laduje_lubi]
+I wanted to leap right into your arms, but I misjudged it. Do-over?
+I'm jumping for joy! Even after that fall! See me bouncing?
+The team's complete! You, me and a new bump on my tail.
+[laduje_zly]
+I brought a ball, but I'm not passing! Well, one pass. A bad one.
+Sulk overtime! About five minutes left, then we can hug.
+[za_ikonka]
+Hop behind an icon! Come find me, I'll try not to bounce.
+Hiding behind an icon. Do three squats and start searching!
+[pyta_kolega]
+No one to high five when your hands are busy. Shall we invite a second pet?
+The team needs a player, one spot open! Shall we invite an animal onto the screen?
+[czyta_start]
+Stop! There's a word on the field! I'll jump over it letter by letter!
+Warming up my eyes! Left, right, both at once! Reading!
+[czyta_wie]
+{slowo}! Finish line! I beat the alphabet!
+{slowo}! All the letters cleared in one bound!
+And it's {slowo}! High five me, I can't do it myself!
+[czyta_nie_wie]
+{slowo}? Don't know that sport. Where do I sign up?
+{slowo}… Do you kick it, throw it or run away from it?
+That's a new one: {slowo}! I'll ask Mom, she has everything in her pouch.
+[na_tak]
+I'm about to punch a hole in the ceiling with my head! Hop!
+Hop! Hop! Hop! Somebody stop me!
+High five! Another high five! And one for the tail!
+[na_nie]
+Sure! We play on, no whistle.
+No problem! Two hops and I'm good as new.
+Accepted! A good player doesn't argue with the ref.

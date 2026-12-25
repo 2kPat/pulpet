@@ -61,9 +61,6 @@ Wymaż mi gumką kawałek ogrodzenia. Szeroki, bo mam rogi i dużo kudłów!
 Hala, moja hala! Dziękuję, kochanie! Dzyń, dzyń na twoją cześć!
 Wypuszczona na wypas! Chodź, poliżę cię w czoło, z czystej wdzięczności!
 
-[sam_wyszedl]
-Stałam, żułam, nikt nie szedł. To przelazłam górą, jak przez płot u sąsiada.
-
 [zepsute]
 Ojej, roztrzaskane! Drzazgi z ołówka mam nawet w grzywce!
 Bum, i nie ma rysunku! Echo jeszcze chodzi po górach. Muuu, szkoda!

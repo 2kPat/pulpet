@@ -1,0 +1,46 @@
+[klient]
+Atten-shun! League on the horizon! Entire desktop on alert!
+League? I'll watch the rest of the world. Play in peace.
+League launched. I'm taking the watch for the whole match.
+[ladowanie]
+I stand tall in the corner. Lookout post open.
+Loading. I'll check the bushes before we go in there.
+[kibic]
+Popcorn counted. One kernel goes missing after every report.
+Current status: you play, I watch, no eagles.
+I see a bush. It looks innocent. I'll keep watching it.
+On tiptoe for five minutes now. Nobody told me to.
+[zabojstwo]
+Peep! Intruder sent back to base!
+Reporting: one fewer on the horizon!
+Spotted, confirmed, applauded!
+Defeated! The whole mob stands up in admiration!
+[seria]
+A report, a second report, another! I can't write that fast!
+The horizon's thinning out! More and more! Peep, peep, PEEP!
+[smierc]
+Retreating is a maneuver too. We practice it from birth.
+A moment in the burrow never hurt anybody.
+I'll guard everything till you're back above ground.
+Reporting: fighting spirit intact, the rest will be back shortly.
+I'm not leaving my post. Play on!
+[wygrana]
+Victory! For once I'm not watching the sky, only you.
+Territory taken! I raise the flag. Meaning my tail.
+Report of the day: a win! I'll read it out three times.
+[przegrana]
+Report: a loss. One hug attached.
+We all make it back to the burrow. The rest is details.
+The sun comes up tomorrow too. I check daily.
+[przedmiot]
+As {postac}, I draw “{przedmiot}” from stores. Signed with a paw.
+{postac} on watch? I'll be taking “{przedmiot}.”
+Target locked: “{przedmiot}.” As {postac} I'm already running there.
+[zakup]
+Reporting a delivery: “{przedmiot}”! The whole burrow cheers!
+Peep! “{przedmiot}” is in stock. From now on I guard twice as hard.
+Inspection complete. “{przedmiot}”: a model purchase!
+[zmiana]
+New orders! “{przedmiot}”: check. Next in our sights: “{cel}.”
+Reporting: “{przedmiot}” is a great move. New point on the map: “{cel}.”
+Peep! Half a turn: here's “{przedmiot},” and in my binoculars, “{cel}”!

@@ -22,7 +22,7 @@ fn main() {
     fastrand::seed(l(8, 1.0) as u64);
     let e = Prostokat { x0: 0.0, y0: 0.0, x1: 1920.0, y1: 1032.0 };
     let mut z = [(1, 800.0), (2, 1040.0)].map(|(i, x)| {
-        let ust = Ustawienia { gatunek: a[i].clone(), ciekawostki: false, zarty: false, domek: false, rozmiar: l(9, 150.0) as u32, stroj: if l(7, 0.0) > 0.0 { Stroj::losowy() } else { Stroj::default() }, ..Default::default() };
+        let ust = Ustawienia { gatunek: a[i].clone(), ciekawostki: false, zarty: false, domek: false, rozmiar: l(9, 150.0) as u32, stroj: if l(7, 0.0) > 0.0 { Stroj::losowy(10) } else { Stroj::default() }, ..Default::default() };
         let mut z = Silnik::nowy(ust, Default::default(), 1.0, (x, 700.0), (x, 1000.0));
         z.zima = true;
         z

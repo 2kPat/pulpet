@@ -54,8 +54,6 @@ Proszę o otwarcie bramy! Gumką, po cichu, zanim orzeł się zorientuje.
 [wolny]
 Oblężenie zakończone! Dziękuję za odsiecz i wracam na posterunek!
 Pip-pip! Teren odzyskany! Wpisuję ci do akt medal za odwagę!
-[sam_wyszedl]
-Posiłki się spóźniały, więc wykonałam manewr górą. Melduję ucieczkę!
 [zepsute]
 Huk na prawym skrzydle! Rysunek rozbity, strat w surykatkach brak!
 Kto wydał rozkaz burzenia?! Odłamki zabezpieczam, młotek pod nadzór!

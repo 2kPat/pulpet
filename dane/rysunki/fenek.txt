@@ -61,9 +61,6 @@ Szepczę: gumka. Szepczę głośniej: młotek! Słychać mnie po tamtej stronie?
 Otwarte! Słyszę wiatr, wydmy i własną radość! Dziękuję!
 Uszy wyszły pierwsze, reszta za nimi! Za ratunek stawiam herbatę!
 
-[sam_wyszedl]
-Herbata mi stygła, więc przeskoczyłem górą. Uszy robiły za skrzydła.
-
 [zepsute]
 TRZASK! Dla ciebie to rysunek, a dla mnie bęben przy samym uchu!
 Rozsypał się jak zamek z suchego piasku. Słyszałem każdy okruszek.

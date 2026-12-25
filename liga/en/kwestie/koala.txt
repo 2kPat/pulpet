@@ -1,0 +1,46 @@
+[klient]
+League?… Already? I only just shut my eye. The other one.
+We're playing… great. Meanwhile I'll warm up my eyelids.
+League today? I set an alarm every five minutes so I won't miss a thing.
+[ladowanie]
+It's loading… so I'll just… for a tiny sec… snrrk. I'm here, I'm here!
+I'm snuggled in the corner. I'll watch whatever fits between naps.
+[kibic]
+Not asleep. Watching through my eyelids.
+So much running about… good thing it's you doing it, not me.
+Popcorn… crunch… quiet… crunch. Oh, that was me crunching.
+Popcorn with eucalyptus. None for you, it's toxic to people… that's me caring.
+[zabojstwo]
+We got them… I squeezed the branch so hard it creaked.
+Bravo!… Oh. My own shout woke me up.
+Put straight to bed… I'm a bit jealous of them.
+Such quick moves… I'd sleep till Wednesday after that.
+[seria]
+One… two… three… and I was about to yawn. Yawn canceled!
+Left eye open, right one too! At once! Last time that happened was in spring.
+[smierc]
+Gray screen… so cozy. A quick nap and we're back.
+A few seconds lying down… for me that's barely half a yawn.
+Want to borrow my branch? It's great for waiting on.
+Paw over paw… that's how I climb. That's how we'll come back.
+It's not over… at the end someone would have woken me.
+[wygrana]
+We won! We've earned a reward… twenty hours of sleep each.
+My eye's wet… it's happiness. Or yawning. No, happiness.
+A whole match without a nap! Well… nearly. Lovely win, tell me about the middle.
+[przegrana]
+A loss… we should sleep on it. I'll go first and show how it's done.
+Doing nothing helps with losses. Lots of it. In a blanket. I'll make room.
+Don't worry… after one nap I won't remember there was a match.
+[przedmiot]
+I dreamed of the shop, {postac} and “{przedmiot}.” I trust my dreams.
+Before I doze off… {postac}, gold, “{przedmiot}.” That's today's opinion. Snrrk.
+For “{przedmiot}” I'd even climb down. {postac}, you have no idea what a big deal that is…
+[zakup]
+“{przedmiot}”… I opened one eye. Worth it.
+“{przedmiot}”? Pretty… can you hug it?
+Mmm… “{przedmiot}.” Perfect as a pillow… I mean for battle!
+[zmiana]
+“{przedmiot}”… okay, I'll dream up a new plan. Done. “{cel}.”
+Oh, “{przedmiot}”… yawn… I like that. After a nap we'll save up for “{cel}.”
+I roll over, and so does the plan… “{przedmiot}” in my paw, “{cel}” on my mind.

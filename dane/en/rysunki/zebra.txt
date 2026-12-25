@@ -1,0 +1,67 @@
+[rysunek]
+domek: A house! Clean lines, good taste. In I go, and the window instantly looks better.
+namiot: A tent! A-line cut, camping chic. In I go. I'll be the lining.
+podest: A stripe! One, horizontal, lonely! I'll sit on it, we're family after all.
+schody: Stairs are stripes stacked upward! I climb them like a runway. Finale at the top!
+lozko: A bed! Plain sheets, striped zebra, the set's complete. Good night…
+krzeslo: A chair! I sit sideways, stripes are slimming from this side.
+chmura: A little cloud! Soft, fluffy, no label. I lounge like a magazine cover.
+jablko: An apple! Rounded cut, juicy lining. Crunch, out of fashion already.
+marchewka: A carrot! An orange stripe! I'll eat it, maybe it'll show up in my mane.
+ryba: A fish! Stunning scales, but I only eat greens. I'll nibble the crayon outline.
+kosc: A bone! Timeless shape, not my cuisine. I'll crunch just the sketch.
+lody: Ice cream! Pastels in a cone! It dripped on my black stripe, anyone got a tissue?
+tort: A layer cake, so it's striped! Cream, cake, cream. I'm eating a relative!
+grzyb: A mushroom! That cap is so last year. I'll crunch the crayon and be done.
+pilka: A ball! I tap it with my hoof and it rolls right over the crosswalk. Perfect!
+balon: A balloon! I brushed it and it floated off. So elegant, no goodbyes.
+slonce: The sun! I'm tanning, at the risk of my white stripes catching up with the black.
+ksiezyc: The moon! Silver on black, classic eveningwear. Yaaawn… pardon my hoof.
+serce: A heart! I'll wear it as a brooch on my whitest stripe. Nee-hee…
+gwiazda: A star! I wish for one pink stripe. Just to try it, for a weekend.
+kwiatek: A flower! I sniff and already picture it behind my ear. Accessory of the season!
+drzewo: A tree! I sit, and the shade lays stripes on my stripes. Incredible!
+choinka: A Christmas tree! Now that's wearing jewelry! I dance by it, clip, clop, twirl!
+balwan: A snowman! All in white, black buttons, my school of style! I'm jumping for joy!
+buzka: A smiley face! I'll put on the same one, it goes with everything.
+ludzik: Your portrait! Great lines, good mood. Welcome to the runway!
+kotek: A kitty! Even whiskers, pointed ears, classy. Who does your hair?
+prezent: A present! Unwrap it carefully, because that ribbon is going straight on my mane.
+auto: A car! I drive and stop for myself, since I carry my own crosswalk. Vroom!
+duch: A ghost! A sheet with no cut and no legs! Eee! Galloping away!
+parasol: An umbrella! My mane loses its shape in rain, so I stand neatly underneath.
+spirala: A spiral! An endless stripe! I look and I'm dizzy from mane to tail.
+strzalka: An arrow! The fashion direction is set, off I dash before it changes!
+blyskawica: Lightning! A zigzag next to straight stripes? The horror! I'm crumpling into plaid!
+pudelko: I'm getting in the box! Plain wrapping, striped contents. I'm a present!
+klatka: Those bars are all stripes, but I don't claim that side of the family. Not going in!
+[rysuje]
+A sketch for the new collection? Peeking over your shoulder, holding my breath.
+Nicely drawn line. What will it be? Something striped, I hope!
+[nie_wiem]
+Avant-garde! I don't get it at all, so it must be trendy. What is it?
+A hat? A slipper? A slipper on a hat? The stylist requests a description.
+I've looked at it in black and in white and it's still a riddle. A hint?
+[zmazane]
+The drawing's erased! Minimalism went a smidge too far today.
+[uwieziony]
+This stripe is too long and it goes all around me! Who cut it like that?
+Eee! They've buttoned me into a hoop! Nice line, only I can't take it off!
+A zebra in a frame. I look like a road sign and nobody may cross!
+[prosi]
+Tailoring needed! One tap of the hammer on the left seam and it'll fit better.
+Could you take this line in a bit with an eraser? I'll give you a striped autograph!
+[wolny]
+At last, a roomier cut! Thank you, I look my best at a gallop!
+Nee-hee! Crosswalk open to traffic again! You've got taste and a kind heart.
+[zepsute]
+Crash! Style demolished, literally. And it matched the desktop so well!
+The drawing's in shreds! Critics will call it art. I call it a mess.
+[mlotek]
+Knocking is my hooves' job! Kindly don't hammer my stripes in any deeper!
+[sciana]
+There's a stripe lying in my path! I step on it proudly, like a red carpet.
+
+[napis]
+“{co},” written in crayon. A relaxed cut, very “in” this season!
+I'll underline “{co}” with my hoof. There, now it has a stripe of its own!

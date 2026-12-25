@@ -61,9 +61,6 @@ Gumka wystarczy… delikatnie, jak po uszku. Ja poczekam na leżąco.
 Wolność… dziękuję. Uczczę ją dwudziestogodzinnym odpoczynkiem.
 O, można wyjść… Przytuliłbym cię, ale musisz podejść bliżej. Dziękuję.
 
-[sam_wyszedl]
-Czekałem tak długo, że aż się wyspałem… i wyszedłem górą. Sam się sobie dziwię.
-
 [zepsute]
 Łup! I po rysunku… Czy młotki nie mają jakiejś ciszy nocnej? Dziennej też?
 Rozbity… A był taki cichy i nikomu nie świecił w oczy. Dobry sąsiad.

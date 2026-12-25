@@ -61,9 +61,6 @@ Zetrzesz gumką małe wyjście? Takie na nosek, reszta się jakoś przeciśnie!
 Kłap, kłap, hura! Wolny krokodyl! Dziękuję, masz tu mój największy uśmiech!
 Wypływam na szerokie wody! Dziękuję ja i dziękuje kaczuszka, kwa!
 
-[sam_wyszedl]
-Cierpliwość skończyła mi się jak pasta do zębów. Wdrapałem się i wyszedłem górą!
-
 [zepsute]
 Trach! Rysunek w kawałkach! To nie moje zęby, mam świadka, gumowego!
 Ojej, rozpadł się! Pozbieram kreski do paszczy, żadna nie zginie. Obiecuję!

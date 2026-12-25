@@ -1,0 +1,46 @@
+[klient]
+Oh, League! I'll peek from above and whisper nice things.
+League's opening, and not a cloud up here. A good sign.
+Playing? I see the whole screen from here. And a bit of the room next door.
+[ladowanie]
+Folding up in the corner. My head sticks out, but it's no bother.
+Loading… From my height I can see the start already.
+[kibic]
+I swallowed the popcorn, but it's still traveling down.
+I'm holding my head aside, so I don't cast a shadow on the map.
+I see the map and the dust on top of the closet. The map wins.
+I'm humming softly to your game. Mmm… That's how giraffes cheer.
+[zabojstwo]
+We got 'em! From above it looked even prettier.
+Joy is riding up my neck… Here it is! Yippee!
+Down they go! My hooves will be clapping any second now.
+Oh my, how neat! A leaf for you.
+[seria]
+My head's spinning, and it's a long way up!
+What a play! The clouds parted to have a look.
+[smierc]
+It's sunny behind that cloud. I checked in person.
+Chin up. I'll show you how it's done.
+I started life with a fall. And look where my head is now!
+I'm bending right down to you. There, there. Shall we get up?
+Let's play on before the sadness makes it all the way up my neck.
+[wygrana]
+We won! I'll hang it on a cloud for all to see.
+Victory! I'm dancing. My legs will join on the second chorus.
+I looked around from up here. Nobody's happier than us.
+[przegrana]
+Sadness lives down low. Come higher, I'll show you the view.
+Lean on my neck. There's enough for the whole team.
+I only hang my head so I can hug you with it.
+[przedmiot]
+As {postac}, I'd reach to the top shelf for “{przedmiot}.”
+{postac}? I peeked into the shop through the roof. I'll take “{przedmiot}.”
+As {postac}, I'd hang “{przedmiot}” on my little horn.
+[zakup]
+“{przedmiot}”! Even from up here I can tell it's a good buy.
+Oh my, “{przedmiot}”! I'm bending down for a closer look.
+For “{przedmiot}” you get a leaf from the very treetop.
+[zmiana]
+“{przedmiot}”! I didn't spot that from above, and it's so nice. Next, “{cel}.”
+We've got “{przedmiot},” so I turn my neck. One moment… Oh, there's “{cel}”!
+The wind blew the right way: “{przedmiot}”! Now we reach higher, for “{cel}.”

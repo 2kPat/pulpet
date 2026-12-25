@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Knight, do you swear loyalty to me for all time? | Since yesterday! Does loyalty come with a ball?
+pies: I'm roaring at this snowman and he won't budge! | I've barked since morning. He's got snow in his ears!
+kot: Cousin, you belong to the royal family too! | Belong? You all belong to me.
+kot: A grown lion roars for eight kilometers! | I meow once and the bowl is full. Who's king here?
+krolik: I'm a king! And what's your title? | The Easter Bunny. Look it up, I'll wait in the burrow.
+krolik: I'm practicing surprise roars. Here comes one! | My ears heard it before you thought of it. Hop!
+panda: Black-and-white fur! Did someone forget to color you? | The crayons were bamboo. I ate them.
+panda: The realm calls! Who'll move this window with me? | I'll lean on it and doze. It'll move itself.
+zolw: I've been waiting ages for my mane! | Ages are my specialty. You've got a few years left.
+zolw: Race you to the house! The king starts first! | Run along. I'm wearing my house. I win.
+pingwin: A fine tailcoat! At last, someone knows court manners. | Thank you. And is Your Highness always so… tousled?
+pingwin: Snow on the royal carpet! Who'll clean this up?! | Please don't. At last someone made the bed properly.
+chomik: The lion's share of the stores belongs to the king! | Mmpf! All in my cheeks now. Please file a request.
+chomik: You run in that wheel and you're still here! | And you sit on a throne and still have no mane.
+lis: My crown is missing. Look me in the eye, fox! | Looking. That thing on my head is a hat. Gold. Spiky.
+lis: Guard my popcorn, I'm off to practice roaring. | Guarded. Now nobody can ever steal it.
+jez: Bow before your king! | Huff. If I bow, I'll prick you. Your choice.
+jez: My mane will be fiercer than your spines! | Manes get combed. Spines get avoided.
+wiewiorka: My tail has a tuft, yours is a whole brush! | I sweep my tracks! Where's the nut? Swept that too!
+wiewiorka: A decree! Item one… Hello, where are you? | Item two, please! I've run past item one!
+sowa: Professor, the lion is king of the jungle, right? | Lions live on the savanna. F. Sit down, Your Majesty.
+sowa: The king's asleep, so hoot more quietly! | This is night class. Attendance required, snoring counts.
+papuga: Nobody can copy my roar! Rrr… ahem. | Rrr… ahem! Even my little cough is better.
+papuga: Get off my stage! I mean, my window! | I'll leave when the applause does. So never!
+zaba: There's one ruler on this desktop. Me! | Ribbit. And who crowned you? The whole pond crowned me.
+zaba: I don't see this crown of yours, frog! | You have to bow low. Lower. There, now.
+kaczka: Captain, I name you Sea Lion! | Quack? Sounds like a promotion. Or like a seal.
+kaczka: My mane got soaked, your feathers are dry! How?! | Like water off a duck's back. Captain's word, quack!
+swinka: Tremble not, piggy. The king is in a gentle mood. | Wheek! I'm not trembling, I'm vibrating with courage!
+swinka: Are you hopping in my honor? | I'm hopping because: pepper! Okay, a bit for you too.
+koala: I sleep twenty hours a day, as befits a king! | Amateur… Sorry, I yawned. What were you saying?
+koala: Rise, the king is passing! | Pass again… in the afternoon. I'll try then.
+szop: Who emptied the royal bowl? Masked one, testify! | The mask is just looks. I only washed it. From inside.
+szop: This spoon shines like a scepter! How much? | Free for a king. You only pay for silence.
+wydra: I won't belly-slide on snow! It's beneath a king! | The snow is, too! Oh, there you go! Wheee!
+wydra: That pebble is a crown jewel! To the treasury! | I have my own. Under my arm. Really, there's a pocket!
+aksolotl: You've got a mane on your cheeks! How?! | Those are gills! Does your mane breathe? Why not?
+aksolotl: When I grow up, I'll be a great king. You? | I never grow up! Why would you want to?
+krowka: Bangs down to your nose! I dream of those! | Moo, have half. I'll finally see who I'm talking to.
+krowka: Let's roar together! I'll start: rrr! | Mooooo! Oh, sorry. I think your crown blew off.
+kapibara: The king sounds the alarm! All to your posts! | My post is in the warm water. I'm already manning it.
+kapibara: Everyone likes you. Tell me how you rule! | I don't. I sit nearby.
+slon: You're bigger, but I'm the king. Odd, huh? | I'll remember! I recall your first roar too: meow.
+slon: I need a fanfare for the king's entrance! | Toot-toot-tooo! Oh dear, I blew the king away. Again?
+hipopotam: My jaws are more impressive than yours! | Aaaah! Mine fit a whole watermelon. And your crown.
+hipopotam: By royal command: no more splashing! | Blub. The order sank. Shall I dive for it?
+tygrys: The stripes on your forehead spell “king” in Chinese?! | Grew that way! Call me Your Stripiness.
+tygrys: Leave my yarn and get back in your box! | The box wanted to befriend the yarn. The box, not me!
+lew: Who dares wear my mane?! | Let's count. I've got twelve hairs. You've got eleven, bro!
+lew: I yawn and you follow! Are you a copycat? | A copy-lion! Yawns run in the family. Aaah, again!
+lampart: Come down and bow, cousin! | I'm bowing now. Can't tell? Then I'm doing it right.
+lampart: The snowman ignores me. I need a secret agent! | I questioned him. He keeps saying: drip, drip.
+zebra: A striped carpet rolled out for me! | That's no carpet, it's me. And kings look before crossing.
+zebra: The king rules: you're white with black stripes! | And the king is cookie colored. See how it stings?
+zyrafa: A king looks down on everyone! | Interesting. So how's the weather down there, Majesty?
+zyrafa: Bend down! Orders are whispered in the ear! | Speak. Just wait, the order is climbing up my neck.
+nosorozec: Halt! Who charges the throne at such speed?! | That was a throne? Sorry! I thought it was the finish.
+nosorozec: Is that horn a crown you wear on your nose? | Don't know. I can't see that far.
+malpka: Stop mimicking the king! | “Stop mimicking the king!” Ooh-ooh, I can do the fierce face!
+malpka: Who hung my throne on the lamp?! | See no, hear no, speak no. But what a view you've got!
+krokodyl: A lion never cries. And you've got a tear! | A crocodile one. Supper was simply delicious.
+krokodyl: Ferry the king across the river on your back! | Hop on, at the back. The duckling always rides up front.
+pandka: Paws up! Oh, yours already are. | That's my fierce look! Be afraid! Please.
+pandka: Rings on your tail! Royal jewelry? | Yes, everyday ones! Do you paint with that tail brush?
+leniwiec: I summoned you to the throne on Monday! | Coming, coming. Which Monday was that?
+leniwiec: You hang upside down before the king?! | It's a bow. I started it in March.
+alpaka: Dreamy bangs! Who does your hair? | Wind and talent. And yours, darling? A pillow?
+alpaka: Will you spare wool for a royal cloak? | I could. But then everyone will stare at the cloak.
+kangur: Kangaroos have a pouch, right? Hide my crown? | Moms have pouches! I've got a ball. Catch!
+kangur: A king doesn't hop. He strides! | Fine, stride! Eight meters in one step, go!
+lemur: Girls rule your troop? Then what does the king do? | Same as with lions. Looks nice and sleeps a lot!
+lemur: Your tail has rings, mine a tuft. Duel? | Better a concert! Mine drums, yours paints the poster!
+surykatka: Guards! Is the kingdom safe? | Attention! I see a fierce lion! Oh, it's you. Safe.
+surykatka: Who approaches from the taskbar side? | The cursor! One, white, armed with an arrow!
+renifer: Antlers! That's a crown in size XXL! | I grow a new one yearly. Is yours under warranty?
+renifer: Harness the sleigh! The king rides to his people! | Tower reports excess baggage: one throne. We fly standing!
+foka: May a king with a mane go in the water? | With a swim cap! Pool rules, item three. Clap!
+foka: At last, someone who claps before the act! | Clap, clap! And after the act there's fish, right?
+misio: Who's stronger: a king or a bear? | Let's hug. First to let go loses.
+misio: The king gives a feast! What will you bring? | An appetite. And two spoons, in case the king loses his.
+fenek: You'll hear my roar at the edge of the desert! | I know. I heard you inhale. Yesterday.
+fenek: Listen out for who's nibbling the royal popcorn! | Crunch, crunch… in C sharp. Majesty, it's you.
+smok: A proper castle has a dragon in the cellar. Come! | Hic! Is there a trinket shelf? I've got four hundred.
+smok: The throne room's drafty. Light the fireplace! | Hic! Smoke's ready. Fire ships separately.
+dino: What's fiercer: my mane or your plates? | Plates! But you can cuddle a mane. You win.
+dino: Give me your paw to seal our alliance! | Here! Come closer… closer… a tiny bit more…
+jednorozec: I know you! Aren't you from a coat of arms? | We hold the shield! I'm on the right, my good side.
+jednorozec: Hold my crown, I'm going to roll. | Hung it on my horn. Oh! Fits much better.
+kucyk: My kingdom for a horse! Or at least a pony! | Deal! Half a horse, so half a kingdom.
+kucyk: You've got a mane too? Who allowed it?! | It grew by itself. Yours didn't? Oh dear.
+owieczka: Don't be scared, just practicing my fierce face. | Baa… very nice. Does Your Majesty have a smiley one?
+owieczka: The king seeks a pillow worthy of the throne. | Baa… I could be it. Just please don't fidget.
+bobr: Build me a castle! With a tower and a moat! | Moat right away, that's my line. Tower Thursday.
+bobr: Why is my throne so low today? | It wobbled, so I evened the legs. Four times.
+kurczak: Bow, little one! I am king of the animals! | Peep! I'm an animal?! Great! Since when?
+kurczak: Rrraaa! Well, was that scary? | Peep! Do it again! It styled my fluff nicely!
+mysz: Know the tale where a mouse frees a lion from a net? | I do. Our net is wireless, so it'll go faster.
+mysz: You're so tiny, yet I'm braver beside you. | It works both ways. Pip. Connection stable.
+
+[glodny]
+My tummy's roaring. Louder than my mouth, which is embarrassing.
+The royal bowl is bare. Any morsel for the crown?
+I could eat the lion's share of anything. Even a small one.
+
+[czestuje]
+A lion's share for me and another for you. That works too!
+From my table to yours: a royal treat!
+A good king feeds his people first. Quick, I'm sorely tempted!
+
+[dziekuje]
+A gift for the king! Yum. You get half the savanna.
+A flavor worthy of a crown! You've made my tummy's honor roll.
+Delicious! The next national holiday will be in your honor.
+
+[odmawia]
+Thank you, but that isn't on the royal menu.
+The king tried that once as a cub. His roar turned into a squeak.
+I appreciate the gesture, but my tummy has banned it.
+
+[co_traci]
+Refusing a dish from the royal table? Chroniclers will shake their heads!
+The king will take that helping too. Heavy crown, heavy tummy!
+You don't know what you're missing. The whole savanna would line up for this.
+
+[do_zabawy]
+I declare the royal games open! Rrr, here I go!
+Playtime! Hits on the crown don't count!
+Enough sitting on the throne. His Majesty wishes to romp!
+
+[goni]
+Halt in the name of the crown! And of my short little legs!
+The king approaches! Huffing and puffing, but approaching!
+
+[ucieka]
+A strategic retreat! That's what kings call running away!
+Crown slipping, tummy wobbling, and you still can't catch me!
+
+[walka]
+I challenge you to a duel! Soft paws, hard honor!
+Let the joust begin! Whoever lands on their back loses!
+Get ready for fierce face number four!
+
+[wygrana]
+Victory! Enter it in the chronicle and underline it twice!
+The king prevails! Fanfare and second helpings, please!
+
+[przegrana]
+I'm sitting on the floor because I ordered it. It's the new throne!
+I lost royally. Now kindly give me back my tail.
+
+[zazdrosc]
+And the king? He has a pettable head too! Here, under the crown!
+Who approved petting out of turn? The line starts with me!
+I scoot my throne closer. Closer. Ooh, my mane under your hand!
+
+[lubi]
+There's a cushion beside my throne. Nobody sits there but you.
+With you I don't need to roar. I feel big anyway.
+I appoint you the Realm's Best Company. With no end date!
+
+[nie_lubi]
+Keep your distance. Two tails from the throne, that's the rule.
+My kingdom has one sun and you're blocking it.
+I'm not angry. You're just last on the audience list.
+
+[spi_razem]
+Lying down beside you. Lions sleep in prides, and two is a pride.
+The king snores, but he's a splendid heater. Fair trade.

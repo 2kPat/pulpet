@@ -143,10 +143,12 @@ impl Zycie {
 
     /// Jedno losowe zdarzenie ze świata albo od człowieka.
     fn zdarzenie(&mut self) -> String {
+        self.jedno(fastrand::u32(..60))
+    }
+    fn jedno(&mut self, co: u32) -> String {
         let k = fastrand::usize(..self.z.len());
         let dwa = self.z.len() > 1;
         let sw = &mut self.sw;
-        let co = fastrand::u32(..60);
         let z = &mut self.z[k];
         match co {
             0 => z.ciekawostka(),
@@ -220,7 +222,7 @@ impl Zycie {
         let (id, n) = (gatunek(), fastrand::usize(..8));
         self.zmien(drugi, |u| match co {
             0..=2 => u.wybierz(id),
-            3 => u.stroj = crate::szkielet::Stroj::losowy(),
+            3 => u.stroj = crate::szkielet::Stroj::losowy(10),
             4 => _ = u.odmiany.insert(u.gatunek.clone(), n),
             5 => u.imie = "Fąfel".into(),
             6 => u.rozmiar = fastrand::u32(60..=400),
@@ -401,4 +403,115 @@ fn losowe_zycie_we_dwoch() {
         }
     }
     println!("ziaren {}, padło {}, scen {}, naraz psocili {}, na sobie {:.0} s, w kinie razem {:.0} s, w tym na sobie {:.0} s", ile - start, w.przerwane, w.scen, w.naraz, w.na_sobie, w.kina_razem, w.kino_na_sobie);
+}
+
+/// Szuka zacięć: trzęsienia, skoków i dreptania w miejscu. Spokojny świat i jeden zwierzak, żeby każde znalezisko było jego winą.
+/// `ZIARNA=0..40 KROKI=60000 cargo test --lib nie_zacina_sie -- --nocapture`.
+#[test]
+fn nie_zacina_sie() {
+    let ze = |n: &str, d: &str| std::env::var(n).unwrap_or(d.into());
+    let (ziarna, kroki) = (ze("ZIARNA", "0..4"), ze("KROKI", "20000").parse::<u32>().unwrap());
+    let (a, b) = ziarna.split_once("..").unwrap();
+    let mut zle = std::collections::BTreeMap::<String, (u32, String)>::new();
+    for n in a.parse::<u64>().unwrap()..b.parse().unwrap() {
+        fastrand::seed(n);
+        let mut s = Zycie::nowe();
+        let g: Vec<_> = gatunki::gotowe().collect();
+        s.zmien(false, |u| {
+            (u.gatunek, u.rozmiar, u.drugi) = (g[n as usize % g.len()].id.into(), 140, None);
+            if n % 3 == 2 {
+                u.zapros(g[fastrand::usize(..g.len())].id);
+            }
+        });
+        s.z[0].ustaw_zime(n % 2 == 0);
+        let dt = 1.0 / 60.0;
+        let (mut obroty, mut stare) = (VecDeque::<f32>::new(), (s.z[0].x, s.z[0].y, s.z[0].kier, s.z[0].stan));
+        let mut stary = (stare.0, stare.1);
+        // Skąd i kiedy zaczął iść.
+        let (mut droga, mut najdalej) = ((0.0f32, stare.0, stare.1), 0.0f32);
+        for i in 0..kroki {
+            if czy(dt * 0.12) {
+                let k = fastrand::u32(..60);
+                // Bez zmian ustawień, monitorów i pełnego ekranu: tam przeskok jest zamierzony.
+                if !matches!(k, 25..=32 | 43 | 47 | 48 | 50..) {
+                    s.jedno(k);
+                    // Zawracanie na polecenie to nie trzęsienie.
+                    obroty.clear();
+                }
+            }
+            // Od czasu do czasu ktoś coś narysuje: kreskę, półkę, schodek albo kółko.
+            if czy(dt * 0.03) {
+                let (x, y) = if czy(0.4) { (s.z[0].x, s.z[0].y - 60.0) } else { punkt(&s.ekrany[..1]) };
+                let (r, od, ile) = (los(80.0, 320.0), los(0.0, 6.0), fastrand::choice([0.6, 1.5, 3.2, 6.3]).unwrap());
+                let luk = (0..=40).map(|i| { let a = od + ile * i as f32 / 40.0; (x + r * a.cos(), y + r * a.sin()) });
+                let kreska = if czy(0.5) { luk.collect() } else { vec![(x - r, y), (x, y + los(-60.0, 60.0)), (x + r, y)] };
+                s.z[0].dodaj_rysunki(vec![(vec![crate::rysunek::Kreska { p: kreska, kolor: 0xE5484D }], None)]);
+                s.z[0].kreski_zmienione();
+            }
+            if czy(dt * 0.01) {
+                s.z[0].malowanie.rysunki.clear();
+                s.z[0].kreski_zmienione();
+            }
+            // Kursor nie skacze, bo za nim skakałby też zwierzak, który go trzyma.
+            let trzyma = s.z.iter().any(|z| matches!(z.stan, Stan::TrzymaKursor { .. }));
+            s.kursor = s.sw.kursor.take().or(trzyma.then_some(s.kursor)).unwrap_or((600.0 + 500.0 * (i as f32 * 0.004).sin(), 600.0 + 400.0 * (i as f32 * 0.0027).cos()));
+            (s.lewy, s.v) = (false, (0.0, 0.0));
+            s.krok(dt);
+            s.lewy = false;
+            let z = &s.z[0];
+            if let Some((zn, od, d)) = std::env::var("SLEDZ").ok().and_then(|v| { let q: Vec<u64> = v.split(',').map(|x| x.parse().unwrap()).collect(); Some((q[0], q[1] as u32, q[2] as u32)) })
+                && zn == n && (od..d).contains(&i) && i % 6 == 0
+            {
+                println!("{i} ({:.0},{:.0}) v({:.0},{:.0}) t{:.1} para {} {:?} | {}", z.x, z.y, z.v.0, z.v.1, z.t, z.para, z.stan, z.gdzie_skacze());
+            }
+            let nazwa = |st: &Stan| format!("{st:?}").split(['(', ' ', '{']).next().unwrap().to_string();
+            let po = match z.stan { Stan::Idzie { po, .. } => format!(" po {}", format!("{po:?}").split(['(', ' ', '{']).next().unwrap()), _ => String::new() };
+            let mut zglos = |co: &str, ile: f32| {
+                let k = format!("{co}: {}{po} (z {})", nazwa(&z.stan), nazwa(&stare.3));
+                let w = zle.entry(k).or_insert_with(|| (0, format!("ziarno {n} krok {i} {} {ile:.0} ({:.0},{:.0}) {:?}", z.g.id, z.x, z.y, z.stan)));
+                w.0 += 1;
+            };
+            let t = i as f32 * dt;
+            if z.kier.signum() != stare.2.signum() {
+                obroty.push_back(t);
+            }
+            while obroty.front().is_some_and(|q| t - q > 1.5) {
+                obroty.pop_front();
+            }
+            if obroty.len() >= 5 {
+                zglos("trzęsie się", obroty.len() as f32);
+                obroty.clear();
+            }
+            // Liczy się to, co widać: przy zmianie stanu rysunek dojeżdża za miejscem.
+            let widac = z.x + (z.uklad.dx + z.reszta.dx) * z.s;
+            let widac = (widac, z.y - (z.uklad.lot + z.reszta.lot) * z.s);
+            let skok = odl(widac, stary);
+            stary = widac;
+            // Za krawędzią okna zmienia kryjówkę, gdy go nie widać.
+            let w_grze = z.stan == Stan::Zabawa && stare.3 == Stan::Zabawa;
+            if skok > 60.0 * z.s.max(0.5) && !w_grze && !matches!(z.stan, Stan::TrzymaKursor { .. }) && !matches!(z.stan, Stan::Trzymany | Stan::Laduje | Stan::ZNieba { .. } | Stan::WDomku) && !matches!(stare.3, Stan::WDomku | Stan::ZNieba { .. }) {
+                zglos("przeskok", skok);
+            }
+            if matches!(z.stan, Stan::Idzie { .. }) {
+                droga.0 += dt;
+                najdalej = najdalej.max(odl((z.x, z.y), (droga.1, droga.2)));
+                if droga.0 > 2.0 {
+                    if najdalej < 6.0 * z.s {
+                        zglos("drepcze", droga.0);
+                    }
+                    (droga, najdalej) = ((0.0, z.x, z.y), 0.0);
+                }
+                if z.przeszkody.skoki.0 >= 5 {
+                    zglos("skacze w kółko", 8.0);
+                }
+            } else {
+                (droga, najdalej) = ((0.0, z.x, z.y), 0.0);
+            }
+            stare = (z.x, z.y, z.kier, z.stan);
+        }
+    }
+    for (k, (ile, gdzie)) in &zle {
+        println!("{ile:4} {k}\n       {gdzie}");
+    }
+    assert!(zle.is_empty(), "{} rodzajów zacięć", zle.len());
 }

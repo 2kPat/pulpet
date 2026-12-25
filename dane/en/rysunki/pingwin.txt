@@ -1,0 +1,67 @@
+[rysunek]
+domek: What a residence! I shall tour the house and bow from the window.
+namiot: A tent? Camping in tails? Very well, but I'll have my sleeping bag pressed.
+podest: An elegant ice ledge. Hop! Pardon the leap, I am now seated with dignity.
+schody: Opera house stairs! Tall steps, short legs, yet I ascended with class.
+lozko: A bed? I usually sleep standing, but for that pillow I'll make an exception. Night.
+krzeslo: A chair! With your permission, I'll sit. Tails to the sides, and done.
+chmura: A cloud! Grandmother said no penguin would get here. I'm writing to her now.
+jablko: An apple? It never visits my pantry. Out of courtesy I'll taste the outline.
+marchewka: A carrot? I've only seen them on snowmen's faces. I'll sample the contour.
+ryba: A fish! Herring in crayon sauce! Bow tie straightened, you may serve.
+kosc: A bone? Waiter, this is the dog's order! Oh well, I'll nibble the sketch.
+lody: Ice cream! At last, something at room temperature. My room's.
+tort: A cake! First a speech… or I'll just eat. Frosting dislikes long speeches.
+grzyb: A mushroom! One removes one's hat in company, so allow me to eat it.
+pilka: A ball! The largest pebble I've ever seen. I roll it to you, do accept it.
+balon: A balloon! I brushed it with a flipper and up it soared. I confess I'm envious.
+slonce: The sun! I'll undo one button of the tailcoat. Just briefly, please don't look.
+ksiezyc: The moon! Such a tactful lamp. I yawn into my flipper and bid good night.
+serce: A heart! A handkerchief, please. I'm not crying, the floe is just melting.
+gwiazda: A star! A gentleman doesn't reveal his wish. I'll only say it swims and is a herring.
+kwiatek: A flower! Exquisite scent. I'd wear it, if my tailcoat had a buttonhole.
+drzewo: A tree! We haven't any, so I introduced myself. It let me sit in its shade.
+choinka: A holiday tree! A ball at last! Flipper out, turn, bow, and again!
+balwan: A snowman! A countryman! I hop for joy, though the tailcoat disapproves.
+buzka: What a charming smiley! I return the smile as far as a beak permits.
+ludzik: Your portrait! Worthy of a court painter's brush. My compliments!
+kotek: Esteemed cat, a pleasure. Only be advised that the herrings are counted.
+prezent: A present? For me? One mustn't tear the paper… Perhaps just one corner?
+auto: A limousine! In I get, and the tails fit too. To the opera, please, vroom!
+duch: A ghost! And uninvited! I withdraw at a slide, with all due respect!
+parasol: An umbrella! A gentleman always has room for another. Do step under.
+spirala: Next to this spiral a waltz is a stroll. My bow tie's whirling… Who moved the ballroom?
+strzalka: An arrow! Excuse me, I'm in a hurry. Waddling as fast as is proper!
+blyskawica: Lightning! Kindly switch off the sky at once! I'm hiding in my tailcoat right up to the beak!
+pudelko: A private opera box, box-shaped! I enter, fix my bow tie and await the opera.
+klatka: I do beg your pardon, but bars don't go with my tailcoat. I'll stand outside.
+[rysuje]
+I watch in delight, flippers behind my back, as at a gallery opening.
+What is taking shape? I won't ask, a gentleman awaits the unveiling.
+[nie_wiem]
+Ahem. An outstanding work, yet I confess: I don't know what it depicts.
+Is it a herring taking a bath? No? A hint, please, discreetly.
+I tilt my head like an expert. The expert is baffled. What is it?
+[zmazane]
+The drawing has left the exhibition? I hadn't yet signed the guest book.
+[uwieziony]
+Ladies and gentlemen, someone has drawn a line around me. It isn't done at a ball.
+I seek a door, a porter, a bell. There is only a line. A peculiar hotel.
+A tasteful interior, I admit, but no exit was provided. Ahem!
+[prosi]
+Might the hammer ask this line to dance? Once, but firmly.
+A small favor: the eraser, right here, at bow tie height. I'd be obliged.
+[wolny]
+My deepest gratitude! Accept a pebble, the prettiest in my collection.
+Back in society! I bow in thanks so low that my bow tie touches the ice.
+[zepsute]
+The painting's shattered! I'll summon the curator, a broom and iced tea for my nerves.
+Such a racket in the gallery! That hammer evidently received no invitation.
+[mlotek]
+I beg your pardon! One may knock for a gentleman, but on a door!
+[sciana]
+A threshold in mid-parlor? I lift my tails and step up onto the line.
+
+[napis]
+“{co}.” What calligraphy! I shall have it embroidered on my bow tie.
+I hereby read aloud: “{co}.” Ladies and gentlemen, applause for the crayon!

@@ -1,0 +1,67 @@
+[rysunek]
+domek: A house! I rolled right in. I'll watch others work from the window.
+namiot: A tent… Camping is a nap in the fresh air, with a roof. I approve.
+podest: A line to sit on. I hopped up, and that was my exercise for the week.
+schody: Stairs? Whose idea was this… Step, rest, step, rest. Phew, the summit!
+lozko: A bed! The most beautiful drawing in the history of art. Good night.
+krzeslo: A chair! Finally someone understands my needs. Sitting down, not getting up.
+chmura: A cloud! It drifts while I just lie there. The perfect way to travel.
+jablko: An apple! It rolled over so I wouldn't have to get up. Such manners.
+marchewka: A carrot, meaning bamboo that grew the wrong way. Decent crunch.
+ryba: A fish? I don't know much about fish. But crayon lines crunch like young shoots.
+kosc: A bone? Hard and no leaves. I'll eat the crayon, since I've settled in beside it.
+lody: Ice cream! A dessert you don't have to chew. Someone thought of the weary.
+tort: A bamboo cake? No? Oh well, I'll make the sacrifice. Just slide it closer.
+grzyb: A mushroom! Sits, does nothing and wears a hat. I admire it bite by bite.
+pilka: A ball! I nudged it with my bottom. Roll on, dear, I'll wait here.
+balon: A balloon! One pat and off it went. Even that has more pep than me today.
+slonce: Sunshine! My white bits tan, my black bits toast. I just supervise.
+ksiezyc: The moon! Yaaawn… So all of today's naps were just rehearsals.
+serce: A heart… Mmm. Warm like after third breakfast, only a bit higher up.
+gwiazda: A star! I wish bamboo would come to me by itself. And knock softly.
+kwiatek: A flower! I recommend sniffing it sitting down. Add a stalk and it's a bouquet.
+drzewo: A tree! The shade's already laid out, just sit. Climbing some other time.
+choinka: A holiday tree! I dance sitting down, paws only. I might stand for the chorus.
+balwan: A snowman! Round and in no hurry. I actually jumped! Once.
+buzka: A smiley! I smile just like that. It's the one exercise I do daily.
+ludzik: It's you! Hi! Now draw yourself lying down, we'll chat better that way.
+kotek: Good morning, kitty. Sixteen hours of sleep a day? Respect, colleague.
+prezent: A present! I'll unwrap it after my nap. Unless it rustles… Bamboo always rustles!
+auto: A car! You drive it sitting down? You should've said so! Vroom, mmm.
+duch: A ghost! I'm rolling for it, that's the fastest way! Make room, please!
+parasol: An umbrella! Rain or no rain, it's an excuse to sit under it.
+spirala: A spiral… It spins and I'm the one getting tired. My head's rolling too.
+strzalka: An arrow! If I must, I'll run. Every meter earns me a second lunch!
+blyskawica: Lightning! I curl into a ball, tail out. Wake me after the storm!
+pudelko: A bed with rails all around. Someone called it a box, I call it today's plan.
+klatka: A cage? I'd have to get up to go in. I'm a bit scared and a bit can't be bothered.
+[rysuje]
+You draw, I lie here and admire. A fair division of labor.
+That's a long line. I got tired just looking. What's it going to be?
+[nie_wiem]
+Looks like bamboo to me. Everything's bamboo if you squint right.
+I thought about it all break. Two breaks. I give up, what is it?
+Sit on it, crunch it or hug it? I have no further questions.
+[zmazane]
+Erased? And I went and got up to take a closer look.
+[uwieziony]
+I've been shut in. Good news: I wasn't going anywhere anyway.
+A line all around and the bamboo on the other side. Now this is serious.
+I always wanted a room of my own. But with a door. And a kitchen.
+[prosi]
+Could you tap the line with a hammer? I'll help by lying very quietly.
+You can rub the line out with the eraser. No hurry. Just before lunch.
+[wolny]
+Freedom! I rolled out and I'm resting from the ordeal at once.
+Thank you! For a rescue like that you get a bamboo stalk. Almost a whole one.
+[zepsute]
+Crack! I thought someone was snapping bamboo. Too bad, it was only the drawing.
+It fell apart and now it's lying there. Nobody gets that drawing like I do.
+[mlotek]
+Hey, who's hammering a panda? Although… once more on the back would be a massage.
+[sciana]
+A line in my way? Too far to go around. I'll climb on it and sit right down.
+
+[napis]
+Mmm… “{co}.” I read it without getting up, so five bamboos out of five.
+I leaned on the words “{co}.” Not soft, but excellent back support. Crunch.

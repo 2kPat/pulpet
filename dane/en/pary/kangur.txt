@@ -1,0 +1,155 @@
+[rozmowy]
+pies: You fetch, I kick. Shall we play? | Woof! Kick! I'll bring it! Kick! I'll bring it! Who's winning?
+pies: Three warm-up hops and off we go! | Woof! I've been warming up since birth! Can we go? Now?
+kot: Great stretch! How many times a day do you train? | Between naps. So seventeen. Sport does not interest me.
+kot: I challenge you to a high jump! | I've been on the wardrobe all morning. When will you start?
+krolik: When something scares me, I thump my foot. You too? | Thump! Sure! What happened? Nothing? Let's flee for fun!
+krolik: Shall we hop in the snow? We'll leave great tracks! | My dots, your commas! We'll write a whole sentence!
+panda: Ten crunches! One, two! | I've got one tummy. A big one. It counts for ten.
+panda: Forward roll, done! Now backward! | Backward takes planning. Pencil me in for spring.
+zolw: Let's race! I'll give you a head start till tomorrow. | The hare did too. He still doesn't like to talk about it.
+zolw: I do eight meters in one bound. You? | Also eight. In one week. But I know every leaf on the way.
+pingwin: High five, athlete! | I prefer a bow, but very well. Left flipper, I take it?
+pingwin: My legs slide all over on ice! How do you do it? | Small steps, dear sir. And no ambition whatsoever.
+chomik: How far did you run on the wheel today, champ? | Nine kilometers! And I'm still right where I was!
+chomik: Coach's tip: empty your cheeks before a run. | That's training weight! Two nuts a side!
+lis: Join the team! You've got such quick legs. | Psst, do you lock the locker room? Asking about the socks.
+lis: One of my boxing gloves is gone. The left! | Always the left. Terrible streak. Was it soft inside?
+jez: You stomp at night louder than I do in training! | Huff. You stomp to win. I stomp so they'll back off.
+jez: Curl into a ball, we're short one! | Huff. Fine. Take me on the chest.
+wiewiorka: You leap branch to branch! Who trained you? | Nobody! Never! I just can't stop! Where's stop?!
+wiewiorka: Time for a short break. | A break?! Done! It's over! Why are you still sitting?!
+sowa: Why think before a jump? A jump's a jump! | To know where one will land. Hoo. Too late.
+sowa: Will you pass me in PE? I jump really high! | First a quiz on gravity. Hoo! Knees take it too.
+papuga: Will you commentate my match live? | Kangaroo on the ball! Kangaroo! Shoots! And I look great!
+papuga: Who blew the whistle? I'm the ref! | Fweee! Penalty! Fweee! Offside! Ah, the power!
+zaba: Always squat before a jump! One! | Ribbit! The Queen's been squatting all day. Throne position.
+zaba: Lily pad jumping contest! Can I join? | You, on my lily pad? Ribbit! Then it's a diving contest.
+kaczka: Shall we do a relay? You swim a bit, I jump a bit! | Quack! Deal! My leg is the puddle, yours: the rest of Earth!
+kaczka: I jumped over your puddle! | Quack! A whole ocean in one bound, no ticket! Crew stunned!
+swinka: I built you a course: tunnel, jump, tunnel! | Wheek! I'll stay in the first tunnel. No obstacles in there!
+swinka: Oops, did my whistle scare you? | Wheek! Nothing happened! So what was my sprint time?
+koala: A fellow Aussie! Two hops and I'm with you! | Oh… then I'll wait for you. It's what I do best.
+koala: Training! You hang, I count the seconds. | Count quietly… and wake me at a million.
+szop: Nimble paws! You'd make a great goalie! | Grabbing other folks' stuff and keeping it? I'll take the job.
+szop: My jumping trophy stood right here! | It stood and looked nice. Now it looks nice elsewhere.
+wydra: Me on land, you in water. Dream team! | Squad! No opponents! So we're already winning!
+wydra: I scored a goal with your pebble. My toe! | You juggle a pebble, coach! Let's cool that toe. Splash!
+aksolotl: How many push-ups can you do on those tiny arms? | Why push them up? They're up already!
+aksolotl: I stubbed my toe! A week with no training! | Why don't you grow a new one? That's what I do!
+krowka: How's your form? Jumped any hurdles? | Mooo, one! It was a drawing, but it counts!
+krowka: Get in goal. I'll shoot! | Mooo! I saw the ball! Or my bangs! I saved one of them!
+kapibara: Warm-up! Arm swings! Coming? | Joining in thought. My thoughts are very stretched now.
+kapibara: I trained all day and everything hurts. | Get in the spring. In here muscles don't have to win anything.
+slon: The ball's stuck in the tree! Lend me your nose? | Here! Plus three from last week. I remember whose.
+slon: Jump rope! You swing with your trunk, I jump! | Toot, hop, toot, hop! I feel like I'm jumping too!
+hipopotam: Cannonball is not a sport! | Blub! Athlete wet, ref wet, stands wet! That's a success!
+hipopotam: Three laps around the washtub! Run! | Does inside count? I'm doing one now. Sitting down.
+tygrys: Sneaking? On the field you run and yell! | Grrr! I'm yelling inside! That's much harder!
+tygrys: Home stretch! Sprint, hunter! | Grrr! Sprinting! Oh… a box. Run on without me!
+lew: Your Majesty, join the game! What position? | The throne! Bring the goal closer, I'll shoot sitting!
+lew: The ref is showing the king a yellow card! | Treason! …It's quite pretty, though. May I keep it?
+lampart: I jump eight meters! You? | Six. Fish in my teeth, uphill and with no witnesses.
+lampart: The ball went up a tree and won't come back! | Intercepted. You'll need a password. The password is secret.
+zebra: At last, someone in proper referee kit! | Darling, I don't blow whistles. I raise an eyebrow.
+zebra: I only jump on your white stripes! | Kids do that on crosswalks. My respect for you grows.
+zyrafa: That hoop's very high. Give me a boost? | Oh, hand me the ball. I'll place it there, like a leaf.
+zyrafa: I jumped up to your nose! Did you see my face? | I did. Grass on your whiskers. Jump again, I'll get it.
+nosorozec: You're in goal. Nobody will get past you! | And where is it? …Ah, it was the thing that just cracked.
+nosorozec: False start! No whistle yet! | I can't stop! Sorry! Did I win?
+malpka: Show me a flip! Great! Now a double! | Ooh-ooh-ah! Triple for free! Your turn, coach! Hello?
+malpka: Who swapped my ball for a coconut? | Me! But your face after that kick is a gold medal!
+krokodyl: I hear your Aussie cousins jump too! | Snap! Straight up out of the water! I practice in the tub.
+krokodyl: Jaw training! And one and two! | Snap and snap! At last, a sport where I have the edge!
+pandka: Speed climbing! On your marks, get set… | Already at the top! Fierce, fast and… aaah… sleepy.
+pandka: You kicked a pine cone into your own tail. Own goal! | That's no own goal, it's a trade! It's mine for good!
+leniwiec: The hundred meter dash! Ready? | Ready. Wake me for the medal ceremony.
+leniwiec: Let's watch my jump in slow motion! | Slow motion? That's how my live broadcasts look.
+alpaka: Squat, jump, squat! Your turn! | Mmm, sweaty wool? I'll stay in the VIP box.
+alpaka: Who can sink one from five meters? | Pfff! Got it in. Oh, with a ball? You should've said.
+lemur: Warm-up to music? Is that a thing? | One and two, tail up! You keep yours down? Sad song!
+lemur: You hit my forehead with your tail. Foul! | That's choreography! Your forehead came in a beat early!
+surykatka: I need someone to watch for offsides. | Reporting! Offside! Offside! And three left from yesterday!
+surykatka: Surprise jump! Did I scare you? | I saw you the whole flight. I had time to wave.
+renifer: You fly, I just don't come down for a while. | Jingle! Same as my first lesson. Add a cloud!
+renifer: I'd rather kick snowballs than throw them. | Tower! Snowman-sized snowball on final approach!
+foka: Can you jump? Show me! | Smack! Three centimeters! Beach record! Clap, clap, clap!
+foka: Match! You bounce with your nose, me with my foot! | Arf! One to nothing! I'll clap for both teams, to keep it fair!
+misio: Nap's over, training time! | That was training. For winter sleep. I'm in peak shape.
+misio: The athlete's diet: hay, carrot, water. | And honey? Honey comes from flowers. Flowers are salad.
+fenek: I'm jumping in the Australian desert! Hear me there? | Now and then my spoon drops. That must be you.
+fenek: I yelled “pass” and you did nothing! | I plugged my ears. At my end of the field it was a gale.
+smok: Will you light the torch at the opening ceremony? | Hic! Lit. Just please take down the curtain.
+smok: The winner donates the medal to a museum! | Donates?! It shines! Dragons don't donate, they collect!
+dino: You have a big tail too! Do you prop on it? | Rawr! Mine was once so long it reached the next era!
+dino: The world jumping record belongs to my family! | My cousins' jumps just never got measured.
+jednorozec: I'll jump over your rainbow! Bet? | Jump, darling. Just remove your cleats, it's freshly hung.
+jednorozec: Penalty kick! Can you keep goal? | A star doesn't save. A star distracts. Watch: sparkle!
+kucyk: You gallop, I jump. Who's faster? | Me! You spend half the track in the air! Brrr!
+kucyk: Medal ceremony! Hop up on the podium! | Alone! No help! Brrr… Fine, boost me. But tell no one.
+owieczka: Will you join our team? | Baa… do they hug you after a loss? Then yes.
+owieczka: I need cheering! Shout “hop” really loud! | Baa… hop. Sorry if that was too loud.
+bobr: I need hurdles for running. Can you make some? | Oak, built to last. Jump high, they won't give.
+bobr: Where are my wooden goalposts?! | Posts? Well, well. I wondered why they were so even. Crunch.
+kurczak: In sport, big feet matter! Show me yours! | Peep! I have two! They keep bumping into each other!
+kurczak: First practice! Jump! | Peep! Hop! Could you see light between me and the floor?
+mysz: You look like a sprinter. What's your best time? | Pip! Depends on the connection and where the cheese is.
+mysz: I jump and you nod. Are you counting? | Up, down, up, down. I thought it was the scrollbar.
+kangur: Let's high five! Left! | Smack! Finally, someone I hit on the first try!
+kangur: Remember Mom's pouch? Warm, soft… | And breakfast in bed! Best hotel I ever stayed at.
+
+[glodny]
+Energy at zero, belly playing the anthem. Coach calls a food break.
+My jumps keep getting lower. That means it's time to eat!
+No lunch, no record. Who's got something green?
+[czestuje]
+Passing to you! Catch half my portion!
+The team eats together. Here, you'll need it for the second half!
+I saved you the better piece. From the left paw, from the heart!
+[dziekuje]
+Goal! Straight into the tummy! Thank you!
+Thanks! After that I'll reach the ceiling!
+Delicious! I'm giving you the assist.
+[odmawia]
+No, thank you. That's not on my training menu.
+Thanks, but I play on grass and eat grass. I'll have to pass on that.
+Thanks, I'll sit this one out! Kangaroos don't get far on that.
+[co_traci]
+Such a chance right at the goal, and a miss! Oh well, I'll eat it.
+Pity! This flavor stands on the podium, right in the middle.
+You don't know what you're missing! My tummy wins by forfeit!
+[do_zabawy]
+Training disguised as play! Whoever laughs is captain! Hop!
+A victory lap for two! We give it a hundred percent!
+Opening whistle! I'm giving you three hops' head start!
+[goni]
+I'm right behind you! One more bound!
+Somebody cheer for me! I've almost got you!
+[ucieka]
+Hop, hop, bye! See you in eight meters!
+Fake left, jump right! Hee hee, the defense is frozen!
+[walka]
+The ring's open! Pretend boxing, tickling allowed!
+I lean on my tail and invite you to round one!
+My gloves are as soft as pillows. Let's spar!
+[wygrana]
+Pretend knockout! Shake my paw, the left. Great fight!
+Champion of the desktop! We split the medal, we fought together.
+[przegrana]
+Knockout! The ref's counting and I'm laughing. Congrats!
+I lost! The coach will be furious. Oh dear, the coach is me.
+[zazdrosc]
+The bench reports: ready to be petted!
+Waiting for my turn. Number one, left ear warmed up.
+Petting overtime over there, and I haven't played a single minute!
+[lubi]
+With you on the team, any score is a good one.
+If I had a pouch, I'd carry you in it to every match.
+I jump higher when you're watching. It's been measured!
+[nie_lubi]
+All I've got for you today is the bench.
+You're in a different league. I didn't say a higher one.
+I'll bounce off a little way. Eight meters should do it.
+[spi_razem]
+Training's over. I'll lie beside you, muscles grow better in pairs.
+Good night, team. My tail will be our pillow.

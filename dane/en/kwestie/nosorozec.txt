@@ -1,0 +1,145 @@
+[powitanie]
+Stomp, stomp, stomp! Hello? Is that you or a chair?
+Here I am! So sorry about the door.
+{imie} reporting for duty, horn first!
+Sniff, sniff… I know that smell! It's you!
+I charged over to say hi and now I can't stop!
+[glaskanie]
+My skin is thick, but I feel everything. Don't stop.
+Behind the ear! That's where the armor's soft.
+I'm not purring. It's the engine. Yes, definitely the engine.
+I promise not to stomp with joy. Stomp. Oops.
+You're petting a tank and the tank is melting.
+[jedzenie]
+Hay! Charge!
+Acacia has thorns? I hadn't noticed.
+An apple got stuck on my horn. Self-service!
+Chomp, crunch! Sorry, I eat with a running start.
+Seconds, please. And seconds of the seconds.
+[picie]
+A whole barrel? Perfect! That's one little sip.
+Glug, glug! My horn's getting wet, no harm done.
+I drank it all. Some is on the floor, sorry.
+Cheers to everyone I bumped into today!
+I see the bottom! Or my own knee. Hard to say.
+[zabawa]
+A tire! It rolls! I roll too!
+One tap of the horn and off it went! Who'll stop it? Not me!
+Vroom, vroom! Truck coming through, clear the corner!
+I drove into the tire. So soft! Again!
+Victory lap! Spectators, please stand back from the track.
+[kursor]
+Something's buzzing by my nose! A fly? An arrow? Got it!
+I speared the cursor on my horn. By accident, honest!
+Small, white and fast. But I'm faster!
+Now I've got two horns. One of them even clicks!
+I'll give it back, just tell me which way to look.
+[podniesienie]
+Whoa! Who switched off the floor?!
+You're lifting a rhino! You deserve a medal!
+Don't let go! The floor would take it very hard.
+My legs are still running. Where to, though?
+Jet-powered rhino! Zoooom!
+[okno]
+Sorry, that window was on my route. Not anymore.
+The bulldozer's here! Where do you want it?
+The window has corners, I've got a horn. Both pointy! We'll get along!
+Push, push! Someone said it's delicate? Oh dear.
+Making room for a run-up. Just a little remodeling.
+[sen]
+Rhino parking. Engine off.
+Snrrr… That's no storm, that's me. Sleep tight.
+Lying down on my side. Thud. Sorry, neighbors.
+I'm dreaming of mud. Nice and warm, up to my ears…
+Even a tank has its blanky.
+[pobudka]
+Where's the wall? Ah, here. Hi, wall!
+Got up on the right foot. And the left. And two more!
+I yawned and something fell off a shelf. I'll tidy up!
+Tank's full! Morning charge in three, two, one!
+Sniff! Smells like a new day and possibly apples.
+[nuda]
+I've got a run-up and no target. Can you help?
+I'm sharpening my horn on the air. Swish, swish.
+Race to the edge of the screen? You get a head start!
+Riddle: what do I see? I don't know either, I'm really asking.
+Tap… tap… That's me, stomping gently so as not to disturb.
+[smutek]
+Thick skin on the outside, all soft and empty on the inside.
+I don't even feel like stomping. Stomp. Hear that? Feeble.
+Everything's blurry. Today it's not my eyes' fault.
+I haven't bumped into anything all day. Not even you.
+The tire's lying down, so am I. Will you join us?
+[zlosc]
+Fwoosh! Steam out of my nose! Move the furniture!
+I'm mad as a rhino! And I'd know!
+My brakes are off! Anyone in front had better run!
+I'm about to charge! Just show me which way!
+Stomp! Stomp! Stomp! Is it shaking? Good!
+[foch]
+Armor closed. Opening hours: someday.
+I'm not looking at you. I couldn't see you anyway.
+I'm standing with my horn to the wall. The wall gets me.
+My sulk weighs two tons. Even I can't lift it.
+I'm not stomping at you. That's what silence sounds like.
+[domek]
+Returning to base! Is the door open? Well, it is now.
+Everything in my house is a little dented and all mine.
+I park backwards. No, forwards. Fine, sideways.
+Going for a lie-down. The furniture sighs with relief.
+The house is solid. I checked with my horn, three times.
+[spiew]
+Boom, boom, boom, horn goes forward, tail goes up!
+Kaboom, was that a drum or a wardrobe?
+Stomp, stomp, stomp, the ground goes thump, and every teacup learns to jump!
+Vroom, vroom, the horned truck rolls to the beat!
+La la la, I can't see a thing, but I'm dancing!
+Horn to the left, horn to the right, mind the lamp!
+
+[pisze]
+What a clatter! Just like me, only with fingers. Where are those letters rushing to?
+I squint and squint… and still can't see what you're typing. Read it to me?
+I'd write something too, but one foot covers the whole keyboard. What are you making?
+[spada]
+Look out below! I've got no brakes!
+Aaah! Something gray is falling! I think it's me!
+[pierwszy_raz]
+Good day! I'm {imie}, a rhino. I don't see well, but I'm good company and glad to help. I'm bowing! At you, right?
+Nice to meet you! I'm a rhino, two tons of good intentions. I can help, sit with you and go easy on the furniture.
+[laduje]
+Thud! That was thunder, not me. Good day, wardrobe! Oh, not a wardrobe, it's you?
+Oh, hi! I almost missed you. Actually I'm still missing you. Where are you?
+Was I falling for long? I thought I'd landed ages ago. Good day!
+I landed on my horn and spun like a top for a bit. Are you on the left or the right?
+[laduje_lubi]
+Sniff, it's you! I meant to approach gently and came straight out of the sky. Missed you!
+I've hugged the chair and the monitor. This time it's surely you! Don't move!
+Stomp! Two tons of missing you fell from the sky. The floor's cracking, I'm bursting!
+[laduje_zly]
+Hmph. I didn't notice you. And this time it's not my eyes' fault!
+Still mad! Stomp! Could you just turn me so I'm facing you?
+[za_ikonka]
+Pulling in behind an icon. If something cracks, I've made it. Come find me!
+Look for a gray boulder behind an icon. Boulders don't usually huff, but this one does.
+[pyta_kolega]
+I could use someone to shout “wall!” at me. Shall we invite another pet?
+Stomping sounds twice as good as a duet! Shall we invite one more pet over?
+[czyta_start]
+I see letters! Or ants. I'll get closer and read.
+Something's written here! Squinting, aiming my horn and reading.
+[czyta_wie]
+{slowo}! My nose was on the glass, but I read it!
+{slowo}! Now who needs glasses? Fine, me. But I read it!
+{slowo}! I hit every letter and nothing broke!
+[czyta_nie_wie]
+{slowo}? Sounds like something I walked into in the hall yesterday.
+I read it: {slowo}. If that's someone I bumped, I'm terribly sorry.
+{slowo}… Might be a make of truck. Big and gray. I like it already!
+[na_tak]
+Yes?! Stomp, stomp, hurray! Someone hold the vases!
+Great! High five! For you or for the wall, we'll see.
+Vroom! My engine whistled with joy!
+[na_nie]
+Okay! Turning around. That'll take me about half the desktop.
+That's fine! It bounced off my armor. Didn't hurt a bit.
+Sure, got it! I'll stand here and pretend to be a wardrobe.

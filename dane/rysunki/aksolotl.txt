@@ -61,9 +61,6 @@ Gumką też można! Bul, proszę! Macham czterema paluszkami naraz!
 Jestem na zewnątrz! Czy to teraz wszystko inne jest w środku? Dziękuję!
 Hura, bul, bul! Dziękuję! A dostanę kawałek kreski na pamiątkę?
 
-[sam_wyszedl]
-Czekałem, czekałem i wypłynąłem górą, jak bąbelek. A tak wolno?
-
 [zepsute]
 Trzask! Rysunek się rozsypał! A jak dostanie krewetkę, to odrośnie?
 Ojej, same kawałki! Który z nich jest teraz tym rysunkiem?

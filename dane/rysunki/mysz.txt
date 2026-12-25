@@ -54,8 +54,6 @@ Gumka usuwa zabezpieczenia szybciej niż moje ząbki. Uruchomisz ją?
 [wolny]
 Pip! Blokada zdjęta, dziękuję! Od dziś masz dostęp do mojego sera!
 Wolna! Kręcę kółko z radości. Ale takie, z którego da się wyjść!
-[sam_wyszedl]
-Przekroczono limit czekania. Znalazłam lukę u góry i już mnie tam nie ma.
 [zepsute]
 Trzask! Rysunek rozpadł się na piksele, a kopii zapasowej brak. Pip.
 Bum! Usuwanie w wersji siłowej. Obwąchałam okruszki, sera nie ma.

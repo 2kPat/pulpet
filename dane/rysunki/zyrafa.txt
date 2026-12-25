@@ -54,8 +54,6 @@ Zetrzyj mi gumką kawałek płotka, proszę. Nogi tęsknią za spacerem.
 [wolny]
 Dziękuję! Kopytka już tańczą, radość dojedzie do głowy za chwilę. O, jest!
 Wypuszczona! Schylam się aż do ciebie, żeby podziękować z bliska.
-[sam_wyszedl]
-Dopiero teraz widzę, że ten płotek sięga mi do kostek. Wyszłam górą.
 [zepsute]
 Ojej, stłukło się! Z góry wygląda jak puzzle. Może ktoś je ułoży?
 Młotek zrobił łup, a uszy usłyszały po chwili. Szkoda ślicznego rysunku!

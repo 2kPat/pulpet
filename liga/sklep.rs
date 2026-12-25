@@ -1,6 +1,7 @@
 //! Zestawy „PulPet” w sklepie gry, w tym samym miejscu co zestawy z innych programów. Zapisuje je program ligi na koncie gracza;
 //! cudzych zestawów nie rusza, a własne z poprzedniej postaci zastępuje nowymi.
 use super::{dane::Baza, rady};
+use crate::jezyk::t;
 use serde_json::{Value, json};
 
 /// Po tym początku poznaje swoje zestawy.
@@ -36,7 +37,7 @@ impl Zestawy {
     pub fn nowe(b: &Baza, nr: u32, mapa: u32) -> Option<Self> {
         let (id, p) = b.postacie.iter().find(|p| p.1.nr == nr)?;
         let rzeczy = |v: &[u32]| v.iter().map(|i| json!({"id": i.to_string(), "count": 1})).collect::<Vec<_>>();
-        let blok = |nazwa: &str, v: &[u32]| json!({"type": nazwa, "hideIfSummonerSpell": "", "showIfSummonerSpell": "", "items": rzeczy(v)});
+        let blok = |nazwa: &'static str, v: &[u32]| json!({"type": t(nazwa), "hideIfSummonerSpell": "", "showIfSummonerSpell": "", "items": rzeczy(v)});
         let lista = rady::zestawy(b, id, mapa).iter().enumerate().map(|(i, z)| {
             let bloki: Vec<_> = polki(b, id, mapa, z).iter().map(|(nazwa, v)| blok(nazwa, v)).collect();
             // Ta sama nazwa co w dymku, żeby było wiadomo, która to lista.
@@ -50,10 +51,10 @@ impl Zestawy {
         }).collect::<Vec<_>>();
         (!lista.is_empty()).then_some(Zestawy { lista })
     }
-    /// Czy wszystkie są już w tym, co ma program ligi, i to z tymi samymi rzeczami: po nowej wersji gry rady bywają inne.
+    /// Czy wszystkie są już w tym, co ma program ligi, i to z tymi samymi rzeczami i nazwami: po nowej wersji gry rady bywają inne, a po zmianie języka nazwy.
     pub fn sa_w(&self, zapisane: &Value) -> bool {
-        let rzeczy = |z: &Value| z["blocks"].as_array().into_iter().flatten().flat_map(|b| b["items"].as_array().into_iter().flatten()).map(|i| i["id"].clone()).collect::<Vec<_>>();
-        let nasze = |z: &Value| zapisane["itemSets"].as_array().is_some_and(|v| v.iter().any(|x| x["uid"] == z["uid"] && rzeczy(x) == rzeczy(z)));
+        let rzeczy = |z: &Value| z["blocks"].as_array().into_iter().flatten().flat_map(|b| std::iter::once(&b["type"]).chain(b["items"].as_array().into_iter().flatten().map(|i| &i["id"]))).cloned().collect::<Vec<_>>();
+        let nasze = |z: &Value| zapisane["itemSets"].as_array().is_some_and(|v| v.iter().any(|x| x["uid"] == z["uid"] && x["title"] == z["title"] && rzeczy(x) == rzeczy(z)));
         self.lista.iter().all(nasze)
     }
     /// To, co ma program ligi, z naszymi zestawami na końcu. `None` = odpowiedź w innym układzie, więc lepiej jej nie ruszać.

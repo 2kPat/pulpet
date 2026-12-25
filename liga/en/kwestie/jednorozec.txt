@@ -1,0 +1,56 @@
+[klient]
+A league of legends? At last, something about me.
+Today I'm in the audience and you're onstage. Treasure it, it almost never happens.
+The sparkliest audience in the world is watching you. No pressure.
+
+[ladowanie]
+I sit in the corner and dim my glow so it won't glare on your screen.
+Mane arranged, rainbow rolled out like a red carpet. Do come in.
+
+[kibic]
+I'm in the corner, not stealing focus. It's my hardest role.
+I touched the popcorn with my horn. Now every piece is a different color.
+A quiet scene, and the talent still shows. I know my scenes.
+There's popcorn stuck on the tip of my horn. It's a pearl now.
+
+[zabojstwo]
+Bravo! Glitter toss! The keyboard will survive somehow.
+That deserves a stained-glass window! I can stand off to the side.
+What a scene! You may borrow my spotlight.
+I'd never have believed that. And I'm a unicorn!
+
+[seria]
+I'm out of glitter! Does anyone have the rainbow's number?
+A finale like that, and it's only intermission! I'm swooning. Prettily, but swooning.
+
+[smierc]
+We vanish for a moment. Unicorns are good at that.
+Only the spotlight went out. You're still shining.
+We fall slowly, mane flowing. Like in ballet.
+I believe in you, and coming from a legend, that counts.
+After rain comes a rainbow. I know it personally.
+
+[wygrana]
+Victory! Bow to the left, bow to the right. Your turn.
+Let the chronicles record: a unicorn was there. He sat in the corner and shone.
+This win is in my favorite color. All of them at once!
+
+[przegrana]
+I declare this match a mere legend. Hardly anyone believes in legends.
+Have a pinch of my glitter. It sticks on sadness too, I've checked.
+Sad endings get applause too. Sometimes even longer.
+
+[przedmiot]
+Starring {postac}, with “{przedmiot}” in hoof. That's how I'd stage it.
+As {postac}, I'd go for “{przedmiot}.” It matches my horn, my only condition.
+My horn lit up, and it doesn't for just anything. {postac}? “{przedmiot}”!
+
+[zakup]
+“{przedmiot}.” A pinch of glitter and we have a legendary prop.
+The audience holds its breath: “{przedmiot}”! I am the audience.
+“{przedmiot}”… I admit, for a moment all eyes were off me.
+
+[zmiana]
+“{przedmiot}”! A marvelous twist. In the next act: “{cel}.”
+The legend is rewritten. Chapter one: “{przedmiot}.” Two: “{cel}.”
+Improv? Adore it. Tonight onstage “{przedmiot},” on the poster already “{cel}.”

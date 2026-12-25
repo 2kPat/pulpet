@@ -370,7 +370,7 @@ impl Silnik {
             self.po_uczuciu(u);
             return (0.0, 0.0);
         }
-        let do_kursora = if self.kursor.0 > self.x { 1.0 } else { -1.0 };
+        let do_kursora = self.ku(self.kursor.0, self.kier);
         let blisko = odl((self.x, self.y - 75.0 * s), self.kursor) < 230.0 * s;
         // Wejście i wyjście każdego uczucia są łagodne; `zamach` to mały przysiad na początek.
         let wyj = 1.0 - plynnie(t, dl - 0.4, dl - 0.05);
@@ -473,7 +473,7 @@ impl Silnik {
             Wstyd => {
                 // Odwraca się, kuli i czerwieni, a potem dwa razy zerka, czy ktoś widział.
                 if t < 0.1 {
-                    self.kier = -do_kursora;
+                    self.kier = -self.ku(self.kursor.0, -self.kier);
                 }
                 let zerka = plynnie(t, 1.0, 1.15) - plynnie(t, 1.5, 1.65) + plynnie(t, 2.3, 2.45) - plynnie(t, 2.8, 2.95);
                 (ukl.sx, ukl.sy) = (1.0 + 0.02 * m, 1.0 - 0.05 * m);
@@ -543,7 +543,7 @@ impl Silnik {
             Dosc => {
                 // Odwraca się, ogon chodzi jak bat, a oko pilnuje ręki.
                 if blisko {
-                    self.kier = -do_kursora;
+                    self.kier = -self.ku(self.kursor.0, -self.kier);
                 }
                 ukl.sy = 1.0 - 0.05 * zamach;
                 merda = 24.0 * (t * 12.0).sin() * m;

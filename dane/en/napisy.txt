@@ -1,0 +1,1172 @@
+Zwierzaki	Pets
+Zabawy	Games
+Zachowanie	Behavior
+Pomocnik	Helper
+Wszystkie	All
+Domowe	House pets
+Zagroda	Farm
+Las	Forest
+Sawanna	Savanna
+Dżungla i busz	Jungle and bush
+Woda i lód	Water and ice
+Bajka	Fairy tale
+Nie udało się otworzyć okna: {1}	Couldn't open the window: {1}
+Zabawy i przyciski zadziałają, gdy wypuścisz zwierzaka na ekran.	Games and buttons will work once your pet is out on the screen.
+Nie udało się zapisać: {1}	Couldn't save: {1}
+Nie udało się uruchomić: {1}	Couldn't start: {1}
+{1} i {2} to {3}	{1} and {2} are {3}
+Zaproś drugiego	Invite another
+Dwa zwierzaki naraz: rozmawiają, bawią się i dzielą jedzeniem	Two pets at once: they talk, play and share food
+Imię zwierzaka	Pet's name
+Enter zapisuje imię	Press Enter to save the name
+Kliknij, żeby nadać imię	Click to give a name
+przyjaźń z tobą	friendship with you
+Pożegnaj	Say goodbye
+Zabierz z ekranu	Take off screen
+Już biegnie…	On the way…
+Wypuść na ekran	Let out on screen
+Nakarm	Feed
+Napój	Drink
+Zabawka	Toy
+Sztuczka	Trick
+Zagadaj	Chat
+Powie żart albo ciekawostkę	Tells a joke or a fun fact
+Rasa i kolor	Breed and color
+Ubranka	Outfits
+Losuj strój	Random look
+Zdejmij	Take off
+Zrób naklejkę	Make sticker
+Zapisze zwierzaka jako obrazek z przezroczystym tłem	Saves your pet as an image with a transparent background
+Naklejka gotowa, folder z nią już się otwiera.	Your sticker is ready, and its folder is opening.
+Nie udało się zapisać naklejki: {1}	Couldn't save the sticker: {1}
+{1}, kolor {2}	{1}, color {2}
+Rozmiar	Size
+Pogłaszcz: {1}	Pet: {1}
+Popisuje się sam z siebie, najchętniej: {1}.	Shows off on its own. Favorite trick: {1}.
+Stoi na ekranie ({1}). Bez niego śpi, gdzie popadnie.	Stands on the screen ({1}). Without it, your pet sleeps anywhere.
+Gada	Talks
+Zagaduje	Starts chatting
+Co jakiś czas sam odzywa się w dymku. Gdy długo piszesz, spyta o czym. Nie widzi, jakie to klawisze.	Speaks up now and then in a bubble. If you type for a while, asks what about. Can't see which keys.
+Ciekawostki	Fun facts
+Opowiada prawdziwe rzeczy o swoim gatunku.	Shares true facts about its species.
+Powiedz jedną	Tell me one
+Żarty	Jokes
+Czasem rzuci sucharem.	Drops a dad joke now and then.
+Opowiedz	Tell a joke
+Pytania	Questions
+Czasem coś proponuje: zabawę, przerwę, porządek po sobie. Odpowiadasz w dymku „Tak” albo „Nie”.	Sometimes suggests a game, a break or tidying up after itself. You answer “Yes” or “No” in the bubble.
+Czyta słowa z ekranu	Reads words on screen
+Czasem zauważa słowo przy kursorze i pyta, co znaczy. Robi to na tym komputerze, niczego nie zapisuje ani nie wysyła.	Sometimes notices a word near the cursor and asks what it means. Works on this computer; nothing is saved or sent.
+Zapytaj o jedno	Ask about one
+Dźwięki	Sounds
+Odzywa się głównie wtedy, gdy się nim zajmujesz.	Makes sounds mostly when you play with it.
+Milknie, gdy coś gra	Quiet when something's playing
+Nie wydaje dźwięków, gdy słychać film, muzykę albo rozmowę w innym programie.	Makes no sounds while a movie, music or a call is playing in another app.
+Bawi się	Plays
+Sztuczki	Tricks
+Pokaż popis	Show trick
+Pokaż odruch	Show habit
+Pokaż inną	Show another
+Śmieszne obrazki	Funny pictures
+Czasem wyciąga coś zza krawędzi ekranu i mówi, co o tym myśli.	Sometimes pulls something in from the screen edge and says what it thinks.
+Pokaż jeden	Show one
+Puść fajerwerki	Launch fireworks
+Rzuć śnieżką	Throw a snowball
+Ulep bałwana	Build a snowman
+Potocz kulę	Roll a snowball
+Posprzątaj śnieg	Clear the snow
+Śnieg	Snow
+Od grudnia do lutego pada śnieg, a obok domku stoi bałwan.	From December to February it snows, and a snowman stands by the house.
+Zabawy na śniegu	Snow games
+Sam z siebie lepi bałwana, toczy kule, łapie płatki i odśnieża.	Builds snowmen, rolls snowballs, catches flakes and shovels on its own.
+Śnieg się zbiera	Snow piles up
+Leży na dole ekranu i na oknach. Potrząśnij oknem, a spadnie; kliknij śnieg i przytrzymaj, a rzucisz śnieżką.	It settles at the bottom of the screen and on windows. Shake a window to drop it; click and hold the snow to throw a snowball.
+Humory	Moods
+Każda rasa ma swój charakter: minę, chód i odzywki. Cieszy się, tęskni i złości, a zły humor poprawia głask, jedzenie i zabawa.	Every breed has its own face, walk and lines. It gets happy, lonely and angry; petting, food and play fix a bad mood.
+Razem	Together
+Filmy	Movies
+Gdy oglądasz YouTube, film albo stream na Discordzie, siada przed ekranem z popcornem. W Discordzie sprawdza tylko, czy obraz się rusza; niczego nie zapisuje. Drugie kliknięcie przycisku kończy.	When you watch YouTube, a movie or a Discord stream, it sits down with popcorn. On Discord it only checks whether the picture is moving; nothing is saved. Click the button again to stop.
+Obejrzyj ze mną	Watch with me
+Siada w rogu gry na cały ekran, ogląda i czasem coś powie. Kliknięcia przechodzą do gry. Na słabszym komputerze może zabrać trochę płynności. Liga ma własny przełącznik.	Sits in the corner of a full-screen game, watches and sometimes comments. Clicks go through to the game. May cost a few frames on a slower computer. League has its own switch.
+Siada w rogu gry na cały ekran, ogląda i czasem coś powie. Kliknięcia przechodzą do gry. Na słabszym komputerze może zabrać trochę płynności.	Sits in the corner of a full-screen game, watches and sometimes comments. Clicks go through to the game. May cost a few frames on a slower computer.
+Gry	Video games
+Muzyka	Music
+Gdy leci piosenka, zakłada słuchawki i tańczy w jej rytm. Dźwięk nie jest nagrywany i nie wychodzi z komputera. Drugie kliknięcie przycisku kończy.	When a song plays, it puts on headphones and dances to the beat. Sound is never recorded and never leaves your computer. Click the button again to stop.
+Posłuchaj ze mną	Listen with me
+Napisy przy piosenkach	Song captions
+Pokazuje tytuł i słowa albo własne przyśpiewki w dymku, bez głosu.	Shows the title and lyrics, or its own ditties, in a bubble, silently.
+Prawdziwe słowa piosenek	Real song lyrics
+Szuka tekstu w internetowej bazie LRCLIB. Wysyła do niej tytuł i wykonawcę, także z YouTube, gdy tytuł filmu wygląda na piosenkę. Gdy słowa idą nie w porę, popraw je w trakcie piosenki, nawet kilka razy.	Looks up lyrics in the online LRCLIB database. Sends it the title and artist, also from YouTube when a video title looks like a song. If the lyrics are off, adjust them during the song, even several times.
+Spóźniają się	They're late
+Spieszą się	They're early
+Cofnij poprawkę	Undo adjustment
+Psoci	Mischief
+Łapie kursor	Grabs cursor
+Potrafi złapać strzałkę myszy i chwilę jej nie oddać.	May catch the mouse pointer and hold on to it for a moment.
+Rusza oknami	Tugs windows
+Czasem przeciągnie albo zwinie otwarte okno.	Sometimes drags or minimizes an open window.
+Przeciągnij	Drag
+Zminimalizuj	Minimize
+Rusza ikonami	Moves icons
+Przestawia ikony na pulpicie. Zawsze da się je odłożyć.	Rearranges desktop icons. You can always put them back.
+Przesuń jedną	Move one
+Odłóż na miejsce	Put back
+Psoci też w czasie gry	Mischief during games too
+Gdy wyłączone, przy grze i filmie na pełnym ekranie nie wyciąga obrazków, nie łapie kursora i nie rusza oknami. W League of Legends myszy nie dotyka nigdy.	When off, it won't pull in pictures, grab the cursor or move windows during full-screen games and movies. In League of Legends it never touches the mouse.
+Mieszka	At home
+Schowany	Hidden
+Znika z ekranu, a jego domek zostaje.	Leaves the screen, but its house stays.
+Cisza i spokój	Peace and quiet
+Siedzi albo śpi, nie zagaduje i nie psoci.	Sits or sleeps, with no chatting and no mischief.
+Domek na ekranie	House on screen
+Idź do siebie	Go home
+Idź spać	Go to sleep
+Chodzi po całym ekranie	Walks all over the screen
+Wyłącz, a zostanie przy dolnej krawędzi.	Turn off to keep it at the bottom edge.
+Zawołaj	Call over
+Pokazuj na pełnym ekranie	Show in full screen
+Gdy wyłączone, znika na czas filmu albo gry i sam wraca.	When off, it leaves during a movie or game and comes back on its own.
+Program	App
+Język	Language
+Zwierzak sam wyjdzie na ekran po włączeniu komputera.	Your pet comes out by itself when the computer starts.
+Otwórz program dwuklikiem z folderu, żeby to włączyć.	To turn this on, open the app by double-clicking it in its folder.
+Uruchamiaj z Windowsem	Start with Windows
+Windows nie pozwolił tego zmienić: {1}	Windows didn't allow this change: {1}
+Teraz jest wersja {1}. Nowe pobiera z GitHuba, najwyżej raz dziennie.	You have version {1}. New ones come from GitHub, once a day at most.
+Sprawdź teraz	Check now
+Aktualizuj automatycznie	Update automatically
+To najnowsza wersja: {1}.	You have the latest version: {1}.
+Wersja {1} już jest. Za chwilę wszystko samo się przełączy.	Version {1} is here. Everything will switch over in a moment.
+Pilnuje	Looks after
+Woda	Water
+Przypomni, żeby się napić.	Reminds you to have a drink.
+Oczy	Eyes
+Zasada 20-20-20: co 20 minut przez 20 sekund popatrz w dal.	The 20-20-20 rule: every 20 minutes, look into the distance for 20 seconds.
+Ruch	Movement
+Przypomni, żeby wstać i się przeciągnąć.	Reminds you to get up and stretch.
+Komputer	Computer
+Ostrzeże, gdy kończy się miejsce na dysku, bateria albo pamięć. Zapyta, czy pomóc, gdy komputer długo ciężko pracuje.	Warns you when disk space, battery or memory runs low. Offers to help when the computer has been working hard for a while.
+Przewietrz	Air out
+Jak się ma?	How is it?
+Zapamięta	Reminders
+Odliczy	Timer
+Wpisz od 1 do 1440 minut	Enter 1 to 1440 minutes
+{1} min, zostało {2}	{1} min, {2} left
+Wyłącz	Turn off
+Pod ręką	Handy
+Wytnij fragment ekranu	Snip the screen
+Kalkulator	Calculator
+Folder Pobrane	Downloads folder
+Nie udało się otworzyć: {1}	Couldn't open: {1}
+Opróżnij kosz…	Empty Recycle Bin…
+Zablokuj komputer	Lock computer
+Odlicza {1} min	Counting down {1} min
+Liga	League
+Ogląda ze mną ligę	Watches League with me
+W czasie meczu League of Legends siada z popcornem w lewym dolnym rogu gry i kibicuje. Zna też poziom i rangę z otwartego programu ligi; te dane nie opuszczają komputera. Gra musi być w trybie Borderless.	During a League of Legends match, it sits in the bottom left corner with popcorn and cheers. It also knows your level and rank from the open League client; that data never leaves your computer. The game must be in Borderless mode.
+Mówi, co by kupił i wybrał	Says what it would buy and pick
+Przed grą pokazuje listę przedmiotów na Twoją postać, a kliknięty w grze mówi, jaki teraz. Patrzy, co kupujesz, i dopasowuje do tego plan. Odzywa się też po śmierci i przy wyborze kart w ARAM: Mayhem. Nazwy kart czyta z obrazu gry i niczego nie zapisuje.	Before the game it shows an item list for your champion; click it in game to hear what's next. It watches what you buy and adjusts the plan. It also speaks up after a death and when you pick augments in ARAM: Mayhem. It reads augment names from the game image and saves nothing.
+Listy w sklepie gry	Lists in the game shop
+Po wyborze postaci dopisuje do sklepu zestawy „PulPet”, np. AP i On-Hit. Program ligi zapisuje je na Twoim koncie obok innych zestawów, a tych zwierzak nie rusza.	After champion select it adds “PulPet” item sets to the shop, e.g. AP and On-Hit. The League client saves them to your account next to your other sets, which your pet leaves alone.
+Litery na kartach	Letters on augments
+Na każdej karcie rysuje ocenę S, A, B albo C dla Twojej postaci. Riot zabrania pokazywać procenty wygranych kart, a o literach nie pisze. Jeśli wolisz nie ryzykować, wyłącz je.	Draws an S, A, B or C grade for your champion on each augment. Riot forbids showing augment win rates and says nothing about letters. If you'd rather not risk it, turn them off.
+Śpiewa w czasie gry	Sings during the game
+Gdy leci piosenka, zakłada słuchawki i pokazuje jej słowa, ale rady mają pierwszeństwo. Potrzebuje włączonych słów piosenek na karcie Zachowanie.	When a song plays, it puts on headphones and shows the lyrics, but tips come first. Needs song lyrics turned on in the Behavior tab.
+Dane pobiorą się przy pierwszym meczu	Data will download at your first match
+Dane z gier ARAM, łatka {1}	Data from ARAM games, patch {1}
+{1}. Źródło: github.com/czgreat/aramhex-data (CC BY-NC 4.0). PulPet nie jest produktem Riot Games i Riot go nie sprawdzał ani nie poleca.	{1}. Source: github.com/czgreat/aramhex-data (CC BY-NC 4.0). PulPet isn't a Riot Games product, and Riot hasn't reviewed or endorsed it.
+O czym? Np. wyjąć pranie	About what? E.g. take out the laundry
+O czym przypomnieć	What to remind you about
+Za ile minut	In minutes
+O godzinie	At a time
+O której godzinie	At what time
+Zapamiętaj	Remind me
+Wpisz godzinę, np. 14:30	Enter a time, e.g. 14:30
+Usuń	Delete
+Głośność	Volume
+Ile pada	How much falls
+rzadziej	less often
+częściej	more often
+wcale	never
+co {1} min	{1} min
+Ile?	Time
+Ile minut odliczyć	How many minutes to count down
+Odlicz	Start
+Od 1 do 1440 minut	1 to 1440 minutes
+Minutnik	Timer
+Najpierw wypuść zwierzaka	Let your pet out first
+Za ile minut dać znać?	Ring in how many minutes?
+minęło	passed
+jutro {1}	tomorrow {1}
+za {1} dni, {2}	in {1} days, {2}
+Przyjaźń: poziom {1} z 10	Friendship: level {1} of 10
+Chowany	Hide and seek
+Kliknij to, co wystaje zza okna, ikony albo paska zadań.	Click what peeks out from a window, icon or taskbar.
+Trzy kubki	Three cups
+Zgadnij, gdzie jest smakołyk. Z każdą rundą szybciej.	Guess where the treat is. Every round gets faster.
+Prezent	Present
+Przyniesie paczkę. Kliknij ją i zobacz, co jest w środku.	Brings you a package. Click it to see what's inside.
+Śmieszny obrazek	Funny picture
+Wyciągnie go zza ekranu. Kliknij obrazek, a zniknie.	Pulls it in from off screen. Click the picture to make it go away.
+Ubieranie choinki	Tree trimming
+Poprawi bombkę i przełączy lampki. Klikaj też samą choinkę.	Fixes an ornament and switches the lights. Click the tree itself, too.
+Najpierw wypuść mnie na ekran.	Let me out on the screen first.
+Rysowanie	Drawing
+Ołówek, gumka i młotek w pudełku. Zwierzak zgaduje, co powstało, i się tym bawi, a przez kreski nie przejdzie. Narysuj kółko wokół niego!	A pencil, an eraser and a hammer in a box. Your pet guesses what you drew and plays with it, but can't cross the lines. Draw a circle around it!
+Przybornik na ekranie	Drawing toolbox on screen
+Rysuj	Draw
+Zmaż rysunki	Erase drawings
+We dwójkę	For two
+Przyjaźń	Friendship
+Najwyższy poziom. Lepszych przyjaciół nie ma.	Top level. Friends don't get any better.
+Poziom {1} z 10. Do następnego serduszka: {2} pkt.	Level {1} of 10. Points to the next heart: {2}.
+Punkty daje głaskanie, karmienie i zabawa. Nigdy nie przepadają, a każdy gatunek ma swoje. Rzeczy z szafy są wspólne dla wszystkich.	Petting, feeding and playing earn points. They never expire, and each species has its own. The wardrobe is shared by all.
+Piesek	Puppy
+Kotek	Kitten
+Królik	Bunny
+Panda	Panda
+Żółw	Turtle
+Pingwin	Penguin
+Chomik	Hamster
+Lisek	Fox
+Jeż	Hedgehog
+Wiewiórka	Squirrel
+Sowa	Owl
+Papuga	Parrot
+Żabka	Frog
+Kaczuszka	Duck
+Świnka morska	Guinea pig
+Koala	Koala
+Szop pracz	Raccoon
+Wydra	Otter
+Aksolotl	Axolotl
+Włochata krówka	Highland cow
+Kapibara	Capybara
+Słonik	Elephant
+Hipopotamek	Hippo
+Tygrysek	Tiger
+Lewek	Lion cub
+Lamparcik	Leopard cub
+Zebra	Zebra
+Żyrafa	Giraffe
+Nosorożec	Rhino
+Małpka	Monkey
+Krokodylek	Crocodile
+Panda czerwona	Red panda
+Leniwiec	Sloth
+Alpaka	Alpaca
+Kangurek	Kangaroo
+Lemurek	Lemur
+Surykatka	Meerkat
+Reniferek	Reindeer
+Foczka	Seal
+Niedźwiadek	Bear cub
+Fenek	Fennec fox
+Smoczek	Dragon
+Dinuś	Dino
+Jednorożec	Unicorn
+Kucyk	Pony
+Owieczka	Sheep
+Bóbr	Beaver
+Kurczaczek	Chick
+Myszka	Mouse
+Różowy	Pink
+Dziki	Wild
+Złoty	Golden
+Czarny	Black
+Albinos	Albino
+Biała	White
+Karmelowa	Caramel
+Brązowa	Brown
+Czarna	Black
+Suri	Suri
+Europejski	European
+Kanadyjski	North American
+Syryjski złoty	Golden Syrian
+Dżungarski	Djungarian
+Roborowskiego	Roborovski
+Kremowy	Cream
+Perłowy	Pearl
+Stegozaur	Stegosaurus
+Triceratops	Triceratops
+T-rex	T. rex
+Diplodok	Diplodocus
+Piaskowy	Sand
+Jasny	Pale
+Rudawy	Reddish
+Szara	Gray
+Pospolita	Harbor
+Obrączkowana	Ringed
+Harfowa	Harp
+Nilowy	Nile
+Karłowaty	Pygmy
+Tęczowy	Rainbow
+Nocny	Midnight
+Różany	Rose
+Białobrzuchy	White-bellied
+Uszaty	Long-eared
+Cynamonowy	Cinnamon
+Łaciaty	Spotted
+Żółte kaczątko	Yellow duckling
+Kaczor krzyżówka	Mallard drake
+Kaczka krzyżówka	Mallard hen
+Pekińska	Pekin
+Mandarynka	Mandarin
+Rudy	Red
+Szary	Gray
+Walabia	Wallaby
+Piaskowa	Sand
+Czekoladowa	Chocolate
+Południowy	Southern
+Biały	White
+Szary pręgowany	Gray tabby
+Rudy pręgowany	Orange tabby
+Syjamski	Siamese
+Trikolor	Calico
+Brytyjski niebieski	British Shorthair, blue
+Aligator	Alligator
+Gawial	Gharial
+Wiedeński biały	White Vienna
+Baran	Lop
+Kalifornijski	Californian
+Ruda	Red
+Żółtawa	Yellow
+Srebrna	Silver
+Kasztanowy	Chestnut
+Gniady	Bay
+Siwy	Gray
+Srokaty	Pinto
+Izabelowaty	Palomino
+Żółty	Yellow
+Zielononóżka	Polish Green-legged
+Jedwabisty	Silkie
+Lampart	Leopard
+Czarna pantera	Black panther
+Irbis śnieżny	Snow leopard
+Jaguar	Jaguar
+Katta	Ring-tailed
+Wari czarno-biały	Black-and-white ruffed
+Wari rudy	Red ruffed
+Sifaka	Sifaka
+Trójpalczasty	Three-toed
+Dwupalczasty	Two-toed
+Zielonkawy	Mossy green
+Lwica	Lioness
+Biały lew	White lion
+Ciemnogrzywy	Dark-maned
+Lis polarny	Arctic fox
+Srebrny	Silver
+Krzyżak	Cross fox
+Kapucynka	Capuchin
+Makak japoński	Japanese macaque
+Szympansik	Baby chimp
+Sajmiri	Squirrel monkey
+Tamaryna cesarska	Emperor tamarin
+Polarny	Polar
+Brunatny	Brown
+Spirit	Spirit bear
+Łaciata	Pied
+Indyjski	Indian
+Sumatrzański	Sumatran
+Czarnogłówka	Blackheaded
+Czarnonosa Valais	Valais Blacknose
+Panda wielka	Giant panda
+Brązowa z Qinling	Brown Qinling
+Himalajska	Himalayan
+Chińska	Chinese
+Jasna	Light
+Ara zielona	Green macaw
+Ara czerwona	Scarlet macaw
+Ararauna	Blue-and-gold macaw
+Falista	Budgie
+Kakadu	Cockatoo
+Żako	African gray
+Kundelek	Mutt
+Husky	Husky
+Dalmatyńczyk	Dalmatian
+Owczarek niemiecki	German shepherd
+Labrador	Labrador
+Golden retriever	Golden retriever
+Corgi	Corgi
+Pudel	Poodle
+Buldog	Bulldog
+Basset	Basset hound
+Adeli	Adélie
+Cesarski	Emperor
+Skalny	Rockhopper
+Maskowy	Chinstrap
+Mały niebieski	Little blue
+Brązowy	Brown
+Leśny	Forest
+Czerwononosy	Red-nosed
+Afrykański	African
+Zielony	Green
+Ognisty	Fire
+Lodowy	Ice
+Wawelski	Wawel
+Uszatka	Long-eared owl
+Śnieżna	Snowy owl
+Płomykówka	Barn owl
+Puszczyk	Tawny owl
+Pójdźka	Little owl
+Ciemna	Dark
+Trójkolorowa	Tricolor
+Ruda gładka	Smooth red
+Czarno-biała	Black and white
+Rozetka	Abyssinian
+Kremowa	Cream
+Blond	Blond
+Rudobrązowy	Cinnamon
+Ciemny	Dark
+Bengalski	Bengal
+Syberyjski	Siberian
+Pręgowiec	Chipmunk
+Europejska	Eurasian
+Kałan morski	Sea otter
+Arirania	Giant otter
+Wyderka orientalna	Asian small-clawed
+Żaba wodna	Water frog
+Rzekotka drzewna	Tree frog
+Chwytnica kolorowa	Red-eyed tree frog
+Drzewołaz niebieski	Blue poison dart frog
+Żaba trawna	Common frog
+Ropucha szara	Common toad
+Stepowa	Plains
+Źrebak	Foal
+Grevy'ego	Grevy's
+Górska	Mountain
+Klasyczny	Classic
+Błotny	European pond
+Stepowy	Steppe
+Czerwonolicy	Red-eared slider
+Promienisty	Radiated
+Zielony morski	Green sea
+Siatkowana	Reticulated
+Masajska	Masai
+Rothschilda	Rothschild's
+Podskok	Little hop
+Puszcza bąbelki	Blowing bubbles
+Pluje do celu	Target spitting
+Buduje tamę	Building a dam
+Napycha policzki	Stuffing its cheeks
+Wykluwa się z jajka	Hatching from an egg
+Uszy jak radary	Radar ears
+Piłka na nosie i brawa	Ball on the nose and applause
+Nurkuje w kałuży	Diving into a puddle
+Tęcza spod kopytek	Rainbow from the hooves
+Turla się w kulce	Rolling up in a ball
+Otrzepuje się z wody	Shaking off the water
+Bumerang z kieszonki	Boomerang from the pouch
+Balansuje yuzu	Balancing a yuzu
+Drzemka z bańką	Nap with a bubble
+Ugniata kocyk	Kneading a blanket
+Krokodyle łzy	Crocodile tears
+Radosny hops	Happy hop
+Puchata kulka	Fluffy ball
+Grzywa jak z reklamy	Shampoo-ad mane
+Leniuchuje na gałęzi	Lounging on a branch
+Skacze bokiem	Hopping sideways
+Zwisa z gałęzi	Hanging from a branch
+Wielki ryk	Mighty roar
+Nurkuje w śnieg	Diving into the snow
+Skórka od banana	Banana peel
+Zjeżdża na brzuszku	Belly slide
+Ciągnie wielki ser	Hauling a huge cheese
+Motylek na rogu	Butterfly on the horn
+Liczy owieczki	Counting sheep
+Fikołki	Somersaults
+Wspina się na bambus	Climbing bamboo
+Taniec z nutkami	Dancing to the music
+Goni własny ogon	Chasing its own tail
+Ślizg na brzuchu	Belly slide
+Dzwoni i świeci noskiem	Jingling with a glowing nose
+Prysznic z trąby	Trunk shower
+Kicha serduszkiem	Sneezing a heart
+Kręci głową dookoła	Turning its head all the way around
+Kopie norkę	Digging a burrow
+Popcorning	Popcorning
+Myje jabłko	Washing an apple
+Skok z zasadzki	Ambush pounce
+Zakopuje orzech	Burying a nut
+Żongluje kamykiem	Juggling a pebble
+Łapie muchę	Catching a fly
+Gubi paski	Losing its stripes
+A kuku ze skorupy	Peekaboo from the shell
+Sięga po listek	Reaching for a leaf
+domek	house
+akwarium	aquarium
+chatka w Andach	cabin in the Andes
+żeremie	beaver lodge
+drewniany domek	wooden house
+wielkie jajo	giant egg
+nora w wydmie	den in a dune
+kra na zimnym morzu	ice floe on a cold sea
+błotne spa	mud spa
+zamek w chmurach	castle in the clouds
+sterta liści	pile of leaves
+gniazdo w szuwarach	nest in the reeds
+namiot w buszu	tent in the bush
+kocyk pod daszkiem	blanket under a canopy
+eukaliptus	eucalyptus
+wiklinowy koszyk	wicker basket
+łódka z żaglem	sailboat
+norka w pagórku	burrow in a hill
+szopka ze słomą	barn full of straw
+czerwona stajenka	little red stable
+skrzynka na jajka	egg crate
+skalna grota	rocky grotto
+wachlarz palmy	palm fan
+hamak w liściach	hammock in the leaves
+jaskinia w skale	cave in the rock
+nora pod korzeniem	den under a root
+domek na drzewie	tree house
+gawra w zaspie	den in a snowdrift
+dziura w serze	hole in the cheese
+błotko pod akacją	mud patch under an acacia
+bacówka	shepherd's hut
+bambusowa altanka	bamboo gazebo
+czerwony lampion	red paper lantern
+domek pod palmą	house under a palm tree
+buda	doghouse
+igloo	igloo
+szałas w śniegu	shelter in the snow
+dziupla w baobabie	hollow in a baobab
+jama ze skarbem	treasure den
+dziupla	tree hollow
+nora ze strażnicą	burrow with a lookout
+kolorowy namiocik	colorful little tent
+przewrócony kosz	tipped-over trash can
+ruiny w dżungli	jungle ruins
+norka nad wodą	burrow by the water
+staw	pond
+pod akacją	under an acacia
+wysepka	little island
+wysoka chatka	tall hut
+Pogadajcie	Chat
+Berek	Tag
+Zapasy na niby	Play-fight
+Bitwa na śnieżki	Snowball fight
+Poczęstunek	Share a snack
+Podroczcie się	Tease each other
+Przytulcie się	Cuddle
+Zdrzemnijcie się	Take a nap
+sianko	hay
+koperek	dill
+marchewka	carrot
+bambus	bamboo
+jabłko	apple
+kość	bone
+mięsko	meat
+rybka	fish
+sałata	lettuce
+mniszek	dandelion
+krewetka	shrimp
+słonecznik	sunflower seed
+orzech	nut
+jagody	berries
+jajko	egg
+robaczek	bug
+żołądź	acorn
+mucha	fly
+groszek	peas
+papryka	bell pepper
+ogórek	cucumber
+arbuz	watermelon
+miska wody	bowl of water
+kocia fontanna	cat fountain
+poidełko z kulką	water bottle
+bambusowy kubek	bamboo cup
+kamienna miseczka	stone bowl
+wiaderko z lodem	bucket of ice
+blaszany kubek	tin mug
+spodeczek wody	saucer of water
+skorupka orzecha z wodą	nutshell of water
+konewka	watering can
+kokos ze słomką	coconut with a straw
+liść z rosą	dewy leaf
+filiżanka	teacup
+słoik lemoniady	jar of lemonade
+muszla z wodą	shell of water
+szklanka z bąbelkami	fizzy drink
+czarka herbaty yuzu	cup of yuzu tea
+naparstek	thimble
+banan	banana
+liście akacji	acacia leaves
+wiadro z wodą	bucket of water
+balia z wodą	tub of water
+gliniany dzban	clay jug
+królewski puchar	royal goblet
+miska z tykwy	gourd bowl
+drewniane koryto	wooden trough
+wysoka szklanka	tall glass
+beczułka	small barrel
+kubek ze słomką	cup with a straw
+kociołek	cauldron
+ser	cheese
+ziarenka	seeds
+paproć	fern
+babeczka z posypką	cupcake with sprinkles
+ostra papryczka	hot pepper
+gałązka wierzby	willow twig
+róg z wodą	horn of water
+tęczowy kielich	rainbow goblet
+kamienny kubek	stone mug
+kufel z lodem	frosty mug
+miętowa herbata	mint tea
+wydrążony pieniek	hollow stump
+butelka mleka ze smoczkiem	baby bottle of milk
+bidon	sports bottle
+kieliszek na jajko	egg cup
+nakrętka z wodą	bottle cap of water
+opona	tire
+balonik	balloon
+gumowa kaczuszka	rubber ducky
+karton	cardboard box
+huśtawka z opony	tire swing
+kanka z wodą	milk can of water
+piłka tenisowa	tennis ball
+duża piłka	big ball
+kłębek wełny	ball of yarn
+laserowa kropka	laser dot
+wiklinowa kulka	wicker ball
+skarpetka	sock
+rolka po papierze	cardboard tube
+szyszka	pine cone
+nakręcana myszka	wind-up mouse
+błyskotka	shiny trinket
+kamyk	pebble
+śnieżka	snowball
+kołowrotek	exercise wheel
+kałuża	puddle
+liść lilii	lily pad
+konar	branch
+gorące źródło	hot spring
+dzwonek	bell
+bąbelki	bubbles
+tunel	tunnel
+obrotowa szczotka	spinning brush
+Czapka Mikołaja	Santa hat
+Zimowa czapka	Winter hat
+Nauszniki	Earmuffs
+Wianek	Flower crown
+Kapelusz maga	Wizard hat
+Korona	Crown
+Poroże	Antlers
+Hełm kosmonauty	Space helmet
+Kokarda	Bow
+Czapka żabka	Frog hat
+Okrągłe okulary	Round glasses
+Serduszka	Heart glasses
+Gwiazdki	Star glasses
+Słoneczne	Sunglasses
+Szalik	Scarf
+Muszka	Bow tie
+Dzwoneczek	Jingle bell
+Kurtka	Jacket
+Zimowy sweter	Winter sweater
+Sztormiak	Raincoat
+Strój pszczółki	Bee costume
+Plecaczek	Backpack
+Skrzydełka	Wings
+Peleryna	Cape
+Spodenki	Shorts
+Rękawiczki	Mittens
+Kalosze	Rain boots
+Łyżwy	Ice skates
+Rolki	Roller skates
+Typ gburowaty	Grumpy type
+Typ wesoły	Cheerful type
+Typ leniwy	Lazy type
+Typ dumny	Proud type
+Typ nieśmiały	Shy type
+Typ łobuzerski	Rascal type
+Typ przytulaśny	Cuddly type
+Typ poważny	Serious type
+rywale	rivals
+znajomi	acquaintances
+dobrzy koledzy	good buddies
+przyjaciele	friends
+Mały	Small
+Średni	Medium
+Duży	Large
+Wcale	None
+Mało	Light
+Średnio	Medium
+Dużo	Heavy
+Brak internetu albo GitHub nie odpowiada.	No internet, or GitHub isn't responding.
+GitHub prosi o przerwę. Spróbuj za godzinę.	GitHub needs a break. Try again in an hour.
+Nie ma jeszcze żadnego wydania.	There are no releases yet.
+GitHub odpowiedział błędem {1}. Spróbuj później.	GitHub returned error {1}. Try again later.
+Adres bez szyfrowania.	The address isn't encrypted.
+Odpowiedź jest podejrzanie duża.	The response is suspiciously large.
+Nie wiadomo, gdzie leży program: {1}	Can't tell where the program is: {1}
+Nie da się zapisać nowej wersji obok programu: {1}	Can't save the new version next to the program: {1}
+Aktualizacja już trwa.	An update is already in progress.
+Sprawdzam, czy jest nowa wersja…	Checking for a new version…
+Nowe wydanie prowadzi pod obcy adres, zostaje obecna wersja.	The new release points to an unknown address, so you'll stay on this version.
+Pobieram wersję {1}…	Downloading version {1}…
+Pobrany plik jest uszkodzony, zostaje obecna wersja.	The downloaded file is damaged, so you'll stay on this version.
+Nowa wersja nie uruchamia się na tym komputerze, zostaje obecna.	The new version won't run on this computer, so you'll stay on this one.
+Nie da się podmienić programu: {1}	Can't replace the program: {1}
+Niezrozumiała odpowiedź GitHuba.	GitHub's response made no sense.
+W nowym wydaniu nie ma jeszcze programu. Spróbuj później.	The new release doesn't include the program yet. Try again later.
+Wierny entuzjasta, cieszy się ze wszystkiego	Loyal enthusiast, happy about everything
+Sprytny i wdzięczny, jedyny w swoim rodzaju	Clever and grateful, one of a kind
+Uparty gaduła, kocha śnieg i długie biegi	Stubborn chatterbox, loves snow and long runs
+Niezmordowany biegacz, źle znosi nudę	Tireless runner, bored in no time
+Czujny strażnik, lubi mieć zadanie	Alert guard, likes having a job to do
+Wesoły łakomczuch, wskoczy do każdej kałuży	Jolly foodie, jumps into every puddle
+Łagodny przyjaciel wszystkich, ekspert od przytulania	Gentle friend to all, expert hugger
+Odważny pasterz na krótkich nóżkach	Brave herder on very short legs
+Bystrzak z klasą, uczy się sztuczek w mig	Classy whiz, picks up tricks in a snap
+Marsowa mina, chrapanie i serce z waty	Stern face, loud snoring and a heart of mush
+Uszy do ziemi, oczy do litości, kanapa na zawsze	Ears to the floor, pleading eyes, a couch for life
+Dumny arystokrata, głaskanie tylko na jego zasadach	Proud aristocrat, petting strictly on its own terms
+Podwórkowy łowca, zna każdy zakamarek	Backyard hunter, knows every nook
+Rudy kumpel, pierwszy do zabawy i do miski	Orange buddy, first to play and first to the bowl
+Tajemniczy cień, w środku pieszczoch	Mysterious shadow, a softie inside
+Największy gaduła wśród kotów, nie znosi samotności	Chattiest cat of all, hates being alone
+Charakterek w trzech kolorach	Full of attitude, in three colors
+Flegmatyk o pluszowych policzkach	Easygoing soul with plush cheeks
+Pedant w białym futrze, ciągle się myje	Neat freak in white fur, always washing
+Czujny i nieśmiały, z radości kica	Watchful and shy, hops for joy
+Żywy i wesoły, wszędzie go pełno	Lively and cheerful, all over the place
+Nieufny dzikus, znika przy pierwszym szeleście	Wary wild one, gone at the first rustle
+Spokojny i łagodny, z niebieskimi oczami	Calm and gentle, with blue eyes
+Miękki pieszczoch z opadniętymi uszami	Soft snuggler with floppy ears
+Zrównoważony i delikatny, lubi stały rozkład dnia	Balanced and gentle, likes a steady routine
+Leniwa smakoszka, żyje od bambusa do bambusa	Lazy gourmet, lives from bamboo to bamboo
+Rzadki gość z gór, chowa się za bambusem	Rare mountain guest, hides behind bamboo
+Biała jak kulka śniegu, turla się dla zabawy	White as a snowball, rolls around for fun
+Powolny filozof, nigdzie się nie spieszy	Slow philosopher, never in a hurry
+Ostrożny, na byle szelest wskakuje do wody	Cautious, dives in at any rustle
+Uparty kopacz, potrafi przespać pół roku	Stubborn digger, can sleep for half a year
+Miłośnik opalania, rumieni się od urodzenia	Sunbathing fan, blushing since birth
+Wieczny wędrowiec, w wodzie całkiem szybki	Eternal wanderer, quite fast in the water
+Gwiazdy na skorupie, nosi je jak koronę	Stars on the shell, worn like a crown
+Dżentelmen we fraku, ceni dobre maniery	Gentleman in a tailcoat, values good manners
+Ciekawski zbieracz cudzych kamyków	Curious collector of other penguins' pebbles
+Cierpliwy olbrzym, sam spokój	Patient giant, calm itself
+Zadziorny skoczek z żółtymi brwiami	Feisty hopper with yellow eyebrows
+Drzemie po kilka sekund, kłóci się całą resztę dnia	Naps for seconds at a time, argues the rest of the day
+Nieśmiały nocny marek w granatowym fraczku	Shy night owl in a little navy tailcoat
+Kierownik spiżarni, wszystko chowa w policzki	Pantry manager, stashes everything in its cheeks
+Samotnik z zasadami, spokojny na dłoni	Loner with principles, calm in your hand
+Łagodny maluch w futrzanych kapciach	Gentle little one in furry slippers
+Najmniejszy i najszybszy, nie daje się złapać	Smallest and fastest, impossible to catch
+Perełka wśród śpiochów, wstaje na kolację	A pearl among sleepyheads, up in time for dinner
+Chytry złodziejaszek skarpetek	Sly little sock thief
+Wytrwały piechur, mróz mu niestraszny	Hardy hiker, unafraid of the frost
+Merda ogonem jak pies, ciągnie go do ludzi	Wags its tail like a dog, drawn to people
+Krzyż na grzbiecie i maniery z wyższych sfer	A cross on its back and high-society manners
+Zrzęda o miękkim sercu	Grouch with a soft heart
+Domowy nieśmiałek, prycha ze strachu	Shy homebody, huffs when scared
+Sprinter, woli uciec, niż się zwinąć	Sprinter, would rather run than roll up
+Pachnie szarlotką i chce się przytulać, ostrożnie	Smells like apple pie and wants a hug, carefully
+Każda łata z innej przygody	Every patch from a different adventure
+Różowe oczy, wiecznie przymknięte	Pink eyes, forever half shut
+Roztrzepana gaduła, wiecznie szuka orzechów	Scatterbrained chatterbox, always looking for nuts
+Śmiała bywalczyni parków, sama podejdzie po orzech	Bold park regular, walks right up for a nut
+Zapobiegliwa zbieraczka, ostrzega ćwierkaniem	Thrifty gatherer, chirps out warnings
+Zawsze w wieczorowym futrze	Always in evening fur
+Najrzadsza w parku i trochę tym speszona	Rarest in the park and a bit shy about it
+Pani profesor, ma wykład na każdy temat	Professor owl, has a lecture on everything
+Mistrzyni udawania gałęzi	Master of pretending to be a branch
+Białe opanowanie, czuwa także za dnia	Snow-white calm, on watch by day too
+Nocna śpiewaczka bez talentu do śpiewu	Night singer with no talent for singing
+Pilnuje swojego drzewa i głośno o tym pohukuje	Guards its tree and hoots loudly about it
+Mała i śmiała, kłania się wszystkiemu, co ją dziwi	Small and bold, bows to anything surprising
+Gwiazda estrady, mówi bez przerwy	Star of the stage, talks nonstop
+Towarzyska gwiazda, łatwo się zaprzyjaźnia	Sociable star, makes friends easily
+Ćwierka od rana, kocha towarzystwo	Chirps from sunrise, loves company
+Przytulanka z wielkim głosem, nie znosi nudy	Cuddler with a huge voice, hates being bored
+Ostrożny mędrzec, zapamięta każde słowo	Cautious sage, remembers every word
+Czerwona jak alarm i tak samo głośna	Red as an alarm and just as loud
+Królewna stawu, lubi ukłony	Princess of the pond, fond of bows
+Malutka, a kumka na całą okolicę	Tiny, but croaks for the whole neighborhood
+Śpi cały dzień, straszy czerwonymi oczami	Sleeps all day, startles you with red eyes
+Mały, śmiały i jaskrawy	Small, bold and bright
+Cicha i skromna, lubi chłód	Quiet and modest, likes it cool
+Flegmatyczna ogrodniczka, woli chodzić, niż skakać	Unhurried gardener, would rather walk than hop
+Kapitan żeglugi kałużowej	Captain of puddle shipping
+Puchaty maluch, chodzi za tobą krok w krok	Fluffy little one, follows you step by step
+Elegant z zieloną głową, kwacze półgłosem	Dapper green-headed gent, quacks in an undertone
+Głośna i zaradna, trzyma załogę w ryzach	Loud and capable, keeps the crew in line
+Domatorka, spokojna i towarzyska	Homebody, calm and sociable
+Wstydliwa piękność, mieszka w dziupli	Bashful beauty, lives in a tree hollow
+Strachliwa pieszczocha, piszczy na widok jedzenia	Timid snuggler, squeals at the sight of food
+Z radości podskakuje jak popcorn	Pops like popcorn when happy
+W ubarwieniu galowym, pilnuje pory sałaty	In formal colors, punctual about lettuce
+Sierść w każdą stronę, pomysły też	Fur in every direction, ideas too
+Miękka jak budyń, kolana to jej ulubione miejsce	Soft as pudding, laps are its favorite place
+Śpioch i przytulak, energię odkłada na jutro	Sleepyhead and hugger, saves energy for tomorrow
+Większy, puchatszy i niewyspany mimo dwudziestu godzin snu	Bigger, fluffier and still sleepy after twenty hours of sleep
+Trzyma się człowieka jak eukaliptusa	Clings to people like a eucalyptus
+Nocny handlarz, wszystko obmaca łapkami	Night trader, feels everything with its paws
+Słoneczna maska, z każdego kosza robi imprezę	Sunny mask, turns any trash can into a party
+Liczy swoje skarby i nikomu nie pożycza	Counts its treasures and lends them to no one
+Cień z obrączkami na ogonie, wychodzi, gdy nikt nie patrzy	A shadow with a ringed tail, out when nobody's looking
+Sportsmenka, ze wszystkiego robi zawody	Athlete, turns everything into a contest
+Dryfuje na plecach z kamykiem pod pachą	Drifts on its back with a pebble under one arm
+Hałaśliwa kapitanka wielkiej rodziny	Noisy captain of a big family
+Drobna wiercipięta, wszystko sprawdza paluszkami	Tiny fidgeter, checks everything with its fingers
+Wiecznie uśmiechnięty, dziwi się wszystkiemu	Always smiling, amazed by everything
+Z samego dna jeziora i z takim samym humorem	From the very bottom of the lake, with a mood to match
+Świeci jak moneta i dobrze o tym wie	Shines like a coin and knows it
+Leży na dnie i to jest cały plan dnia	Lies on the bottom, and that's the whole plan
+Różowe skrzela, wielkie serce	Pink gills, big heart
+Dobroduszna góralka z grzywką na oczach	Kind-hearted highlander with bangs over its eyes
+Pierwotna barwa rasy i pierwotny upór	The breed's original color and original stubbornness
+Słoneczna jak łąka w lipcu	Sunny as a meadow in July
+Czysta grzywka mimo błota po kolana	Clean bangs despite knee-deep mud
+Zagląda na świat zza srebrnej zasłonki	Peeks at the world from behind a silver curtain
+Oaza spokoju, dogada się z każdym	Oasis of calm, gets along with everyone
+Każdy może się o nią oprzeć i prawie każdy to robi	Anyone can lean on it, and nearly everyone does
+Ratowniczka gorących źródeł, czuwa z wody	Hot spring lifeguard, on watch from the water
+Czuły, wszystko pamięta, potyka się o własną trąbę	Tender, remembers everything, trips over its own trunk
+Cichy ogrodnik z gęstego lasu	Quiet gardener from the deep forest
+Maluje trąbą i chlapie z rozmachem	Paints with its trunk and splashes in style
+Przywykł do pałaców, prosi o dywan	Used to palaces, requests a rug
+Chlapie, burczy i łatwo się złości	Splashes, grumbles and gets mad easily
+Nieśmiały samotnik, woli las od tłoku	Shy loner, prefers the forest to a crowd
+Policzki rumiane na stałe, uścisk wagi ciężkiej	Permanently rosy cheeks, heavyweight hugs
+Wielki łowca, który trochę się boi	Great hunter who's a little bit scared
+Śnieżny wędrowiec w grubym futrze	Snowy wanderer in a thick coat
+Niebieskie oczy i mina z portretu	Blue eyes and a face from a portrait
+Najmniej groźny z tygrysów, najbardziej puchaty	Least scary of the tigers, and the fluffiest
+Przyszły król, ćwiczy groźny ryk	Future king, practicing a scary roar
+Zaradna łowczyni, trzyma rodzinę razem	Resourceful huntress, keeps the family together
+Król, który woli nie przemawiać	A king who would rather not give speeches
+Najciemniejsza grzywa w okolicy i najkrótsza cierpliwość	Darkest mane around and the shortest patience
+Cichy agent i akrobata, mówi mało	Silent agent and acrobat, says little
+Nieśmiały duch gór, nie umie ryczeć	Shy mountain ghost, can't roar
+Pewny siebie siłacz, kocha wodę	Confident strongman, loves water
+Nocna warta, widać tylko oczy	Night watch, only the eyes show
+Stylistka w paski, pilnuje dobrego gustu	Stripe stylist, guardian of good taste
+Kudłaty maluch na za długich nogach	Shaggy little one on legs too long
+Niezależna samotniczka w cienkie paseczki	Independent loner in thin little stripes
+Zwinna alpinistka, stromizny jej niestraszne	Nimble climber, not afraid of steep slopes
+Łagodna i rozmarzona, wszystko widzi z góry	Gentle and dreamy, sees everything from above
+Łaty jak liście winorośli, spojrzenie z góry	Patches like vine leaves, looks down on everyone
+Zajrzy każdemu do okna, najchętniej w porze śniadania	Peeks in every window, ideally at breakfast time
+Tak rzadka, że sama się dziwi	So rare it surprises itself
+Rozpędzony czołg z miękkim sercem	Speeding tank with a soft heart
+Nerwowy samotnik, najpierw szarżuje, potem pyta	Nervous loner, charges first, asks later
+Opancerzony pływak, miłośnik błota	Armored swimmer, big fan of mud
+Mały i włochaty, ciągle sobie podśpiewuje	Small and hairy, always humming a tune
+Pomysłowa psotnica, ma siedem pomysłów na minutę	Inventive prankster, seven ideas a minute
+Wynalazczyni, z każdego kamienia zrobi narzędzie	Inventor, turns any rock into a tool
+Miłośniczka ciepłych kąpieli i śnieżek	Fan of warm baths and snowballs
+Mały myśliciel, uwielbia łaskotki	Little thinker, loves being tickled
+Żywe srebro, w grupie najraźniej	Quicksilver, happiest in a group
+Ma wielkie wąsy i jeszcze większe plany	Has a big mustache and even bigger plans
+Groźny tylko z uśmiechu	Its smile is the only scary part
+Wyluzowany mieszkaniec bagien	Laid-back swamp resident
+Nieśmiały rybak z bardzo długim pyskiem	Shy fisher with a very long snout
+Unika słońca, bo cera wymaga troski	Avoids the sun, that complexion needs care
+Staje na dwóch łapkach i udaje groźną	Stands on two paws and pretends to be scary
+Ogon w pierścienie, łapki w cudzych jabłkach	Ringed tail, paws in someone else's apples
+Zawija się we własny ogon i robi obok miejsce	Wraps up in its own tail and makes room for you
+Najpowolniejszy z powolnych, zawsze pogodny	Slowest of the slow, always cheerful
+Sprinter wśród leniwców, czyli nadal powolny	A sprinter among sloths, so still slow
+Porasta glonami, bo nie chce puścić	Covered in algae, because it won't let go
+Elegantka z grzywką, dba o fryzurę	Elegant, with bangs and a strict hair routine
+Słodka jak nazwa, miękka jak sweter	Sweet as the name, soft as a sweater
+Pluje tylko z ważnych powodów, a ma ich sporo	Spits only for good reasons, and has plenty
+Zerka spod grzywki i liczy, że nikt nie patrzy	Peeks out from under its bangs, hoping nobody's looking
+Dredy fruwają w rytm każdej piosenki	Dreadlocks fly to the beat of every song
+Trener, który nie umie usiedzieć	A coach who can't sit still
+Mały i płochliwy, za to bardzo skoczny	Small and skittish, but a great jumper
+Kieszenie pełne cudzych drobiazgów	Pockets full of other people's trinkets
+Skacze prosto w objęcia	Hops straight into your arms
+Dusza towarzystwa z pasiastym ogonem	Life of the party with a striped tail
+Słoneczny imprezowicz, najpierw się opala	Sunny party animal, sunbathes first
+Najgłośniejszy krzykacz w całym lesie	Loudest screamer in the whole forest
+Urodzony tancerz, po ziemi skacze bokiem	Born dancer, hops sideways on the ground
+Rudy szalik na szyję, sam się zawiązuje	A red scarf that ties itself around your neck
+Strażniczka na posterunku, widzi wszystko	Guard at its post, sees everything
+Schodzi z warty, żeby coś zmalować	Leaves its watch to get into trouble
+Pilnuje norki i ma uwagi do wszystkich	Guards the burrow and has notes for everyone
+Kapitan zimowych lotów, zawsze gotowy na święta	Captain of winter flights, always ready for the holidays
+Świąteczny przewodnik z lampką na nosie	Holiday guide with a light on its nose
+Cichy jak las po śniegu	Quiet as a forest after snowfall
+Biały jak pierwsza strona bajki	White as the first page of a fairy tale
+Wesoła plażowiczka, na zmianę klaszcze i drzemie	Cheerful beachgoer, claps and naps in turns
+Ciekawska i głośna, zagląda wszędzie	Curious and loud, peeks in everywhere
+Ostrożna, najpierw długo się przygląda	Cautious, takes a good long look first
+Mała, okrągła i bardzo czujna	Small, round and very alert
+Biała kluseczka, robi wielkie oczy	White dumpling, makes big eyes
+Łakomczuch, przytula się całym sobą	Big eater, hugs with its whole body
+Wytrwały pływak i samotny wędrowiec	Enduring swimmer and lone wanderer
+Mistrz drzemki, jesienią myśli tylko o jedzeniu	Master napper, thinks only of food in the fall
+Ostrożny wspinacz, w razie czego ucieka na drzewo	Careful climber, heads up a tree just in case
+Wielkie uszy, słyszy nawet szept	Huge ears, hears even a whisper
+Uszy jak radary, a najgłośniejsze jest własne serce	Ears like radars, and the loudest thing is its own heart
+Pustynna sprężynka, kopie doły dla sportu	Bouncy desert pup, digs holes for sport
+Mały strażnik skarbów, łatwo się zapala	Small guardian of treasure, quick to flare up
+Gorąca głowa, najpierw zionie, potem myśli	Hothead, breathes fire first, thinks later
+Chłodny tylko z wierzchu	Cold only on the outside
+Cichy lotnik, ożywa po zmroku	Quiet flyer, comes alive after dark
+Krakowski łakomczuch, barany omija z daleka	A foodie from Kraków, steers clear of sheep
+Mały wielkolud, dziwi się nowym czasom	Little giant, amazed by modern times
+Zamyślony, kolce ma na wszelki wypadek	Lost in thought, keeps the spikes just in case
+Uparciuch z trzema rogami, zawsze idzie prosto	Stubborn, with three horns, always goes straight
+Wielki głos, małe rączki, ogromne serce	Big voice, tiny arms, enormous heart
+Długi, łagodny i trochę spóźniony	Long, gentle and running a bit late
+Gwiazdor z rogiem, wszędzie zostawia brokat	Star with a horn, leaves glitter everywhere
+Kolorowy showman, zawsze w dobrym humorze	Colorful showman, always in a good mood
+Cichy marzyciel, rozkwita po zmroku	Quiet dreamer, blossoms after dark
+Romantyk, wzrusza się byle czym	Romantic, moved by the smallest things
+Gwiazda pierwszej wielkości, lubi luksus	Star of the first magnitude, fond of luxury
+Mały sportowiec, uparty i ambitny	Little athlete, stubborn and ambitious
+Opiera łeb na ramieniu i zostaje	Rests its head on your shoulder and stays
+Zna każdy skrót do stajni	Knows every shortcut to the stable
+Otwiera każdą furtkę, także zamkniętą	Opens every gate, locked ones too
+Złota sierść, grzywa jak z reklamy szamponu	Golden coat, mane from a shampoo ad
+Łagodna, wszystko lubi robić w stadzie	Gentle, likes doing everything with the flock
+Ufna i ciekawska, chodzi za człowiekiem jak piesek	Trusting and curious, follows people like a puppy
+Liczy całe stado i nigdy przy tym nie zasypia	Counts the whole flock and never falls asleep doing it
+Ma własne zdanie i własną ścieżkę	Has its own opinion and its own path
+Pracuś, ciągle coś buduje	Hard worker, always building something
+Budowniczy z rozmachem, śpiewa przy pracy	Builder who thinks big, sings on the job
+Każdą tamę poprawi, choć była dobra	Fixes every dam, even the good ones
+Ciekawskie maleństwo, nie lubi być samo	Curious little one, hates being alone
+Żywe i samodzielne maleństwo, woli łąkę od kurnika	Lively, independent little one, prefers a meadow to a coop
+Puchaty i łagodny jak kotek	Fluffy and gentle as a kitten
+Puchaty cień, który boi się własnego cienia	Fluffy shadow, scared of its own shadow
+Cicha i szybka, znika przy każdym hałasie	Quiet and quick, gone at every noise
+Oswojona i ciekawska, człowieka zna od pokoleń	Tame and curious, has known people for generations
+Zna drogę do każdego sera	Knows the way to every cheese
+Tańczy w kółko i zaprasza innych	Dances in circles and invites others
+ Bateria: {1}%, ładuje się.	 Battery: {1}%, charging.
+ Bateria: {1}%.	 Battery: {1}%.
+Nie widzę okna, które dam radę ruszyć. Powiększonych na cały ekran nie uciągnę.	I can't see a window I could move. Maximized ones are too heavy for me.
+Tu nie ma już czego zwijać.	There's nothing left to tuck away here.
+Nie widzę ikony, którą da się przesunąć, nie rozpychając innych.	I can't see an icon I could move without shoving the others.
+Wszystkie ikony są na swoich miejscach.	All the icons are where they belong.
+Gotowe! Ikony są tam, gdzie były.	Done! The icons are back where they were.
+Nie dam rady odłożyć teraz ikon: {1}. Jeśli zmieniły się monitory, spróbuj po powrocie do starych.	Icons I can't put back right now: {1}. If your monitors changed, try again with the old ones.
+Na swoje miejsca wróciło ikon: {1}. Uparło się i zostało: {2}. Spróbuj jeszcze raz za chwilę.	Icons moved back: {1}. Too stubborn to budge: {2}. Try again in a moment.
+Na dysku C zostało {1} GB ({2}%). Pamięć zajęta w {3}%.{4} Komputer działa od {5} godz. {6} min.	Drive C has {1} GB free ({2}%). Memory in use: {3}%.{4} The computer has been on for {5} h {6} min.
+Odliczam {1} min. Dam znać!	Counting down {1} min. I'll let you know!
+Dobrze, już nie odliczam.	Okay, I've stopped counting.
+Tu już jest czyściutko!	It's already spotless here!
+Za mało śniegu na kulę. Daj mu chwilę napadać.	Not enough snow for a ball. Let it fall for a while.
+Teraz nie pokazuję słów żadnej piosenki, więc nie mam czego poprawić.	I'm not showing any lyrics right now, so there's nothing to adjust.
+Nie mogę zapisać ustawień: {1}	I can't save the settings: {1}
+Tocz kulę po śniegu, a urośnie. Puść spokojnie, żeby ją odłożyć, albo zamachnij się i rzuć!	Roll the ball through the snow and it grows. Let go gently to set it down, or swing and throw!
+Domek schowany. Wróci, gdy klikniesz mnie prawym przyciskiem i wybierzesz „Pokaż domek”.	House hidden. To bring it back, right-click me and choose “Show house”.
+Zmaż wszystkie rysunki	Erase all drawings
+Schowaj przybornik	Hide the toolbox
+To jest…	This is…
+Zmaż ten rysunek	Erase this drawing
+Rysuj dalej	Keep drawing
+Pokaż zwierzaka	Show pet
+Schowaj zwierzaka	Hide pet
+Okno zwierzaka…	Pet window…
+Zakończ	Quit
+Przeproś	Say sorry
+Pobaw się	Play
+Skończ	Stop
+Narysuj coś	Draw
+Śnieżka	Snowball
+Do siebie	Go home
+Chodź tu	Come here
+Pokaż domek	Show house
+Opcje	Options
+Przewietrz komputer	Air out the computer
+Domek	House
+Cisza	Quiet
+Schowaj	Hide
+Pokaż	Show
+‹ Wróć	‹ Back
+Wszystkie ustawienia	All settings
+Ogląda filmy	Enjoys movies
+Słucha muzyki	Enjoys music
+Napisy piosenek	Song lyrics
+Na pełnym ekranie	In full screen
+Obrazki	Pictures
+Ogląda ligę	Watches LoL
+Zadaje pytania	Asks questions
+w dobrym humorze	in a good mood
+strzela focha	in a huff
+w złym humorze	in a bad mood
+w krainie snów	in dreamland
+pęka z dumy	bursting with pride
+z zawrotami głowy	feeling dizzy
+bardzo ciekawi się światem	curious about everything
+trochę wstydu	a bit embarrassed
+trochę smutno	a little sad
+na razie dość głaskania	enough petting for now
+w nastroju na przytulanie	in a cuddly mood
+jeszcze trochę strachu	still a bit scared
+jeszcze pół we śnie	still half asleep
+w świetnym humorze	in a great mood
+Nie umiem czytać na tym komputerze. W Windows brakuje rozpoznawania tekstu dla twojego języka.	I can't read on this computer. Windows has no text recognition for your language.
+Nie widzę obok siebie żadnego łatwego słowa. Postaw mnie przy jakimś tekście.	I can't see any easy words near me. Put me next to some text.
+Super! Przy następnej grze siadam w rogu. Wyłączysz to w oknie, w „Zachowaniu”.	Great! Next game, I'll sit in the corner. You can turn it off in my window, under “Behavior”.
+Dobrze, od teraz będzie tu trochę ciszej. Zmienisz to w oknie, w „Zachowaniu”.	Okay, I'll be a bit quieter from now on. You can change it in my window, under “Behavior”.
+Ołówek	Pencil
+Gumka	Eraser
+Młotek	Hammer
+Prawy przycisk lub Esc: odłóż	Right-click or Esc: put away
+Przybornik schowany. Wróci, gdy klikniesz mnie prawym przyciskiem i wybierzesz „Narysuj coś”.	Toolbox hidden. To bring it back, right-click me and choose “Draw”.
+Aha, czyli to „{1}”! Następnym razem poznam.	Aha, so it's {1}! I'll know it next time.
+Nie mogę zapisać rysunku: {1}	I can't save the drawing: {1}
+Procesor	Processor
+Karta graficzna	Graphics card
+Pamięć	Memory
+Wolne na dysku C	Free on drive C
+Ekran	Screen
+Programy	Programs
+nie wiadomo	unknown
+{1} z {2} GB	{1} of {2} GB
+w porządku	all good
+{1} do sprawdzenia	{1} to check
+Wolna pamięć	Free memory
+z {1} na {2} GB	from {1} to {2} GB
+z {1} na {2}%	from {1} to {2}%
+dalej działa w tle	still running
+Rozglądam się… {1} z {2}	Looking around… {1} of {2}
+Coś mi się pomyliło w liczeniu. Spróbuj za chwilę jeszcze raz.	I got my numbers mixed up. Try again in a moment.
+Mierzę, ile to dało…	Measuring the difference…
+{1} MB na sekundę	{1} MB per second
+Zostaw	Keep
+Zamknij	Close
+Tak	Yes
+Nie	No
+Dziś za krawędzią ekranu pusto.	Nothing behind the edge of the screen today.
+{1} (poziom {2})	{1} (level {2})
+Staje słupka	Stands up tall
+namiot	tent
+półka	shelf
+schody	staircase
+łóżko	bed
+krzesło	chair
+chmurka	cloud
+ryba	fish
+lody	ice cream
+tort	cake
+grzyb	mushroom
+piłka	ball
+balon	balloon
+słońce	the sun
+księżyc	the moon
+serce	heart
+gwiazda	star
+kwiatek	flower
+drzewo	tree
+choinka	Christmas tree
+bałwan	snowman
+buźka	smiley face
+ludzik	stick figure
+kotek	kitty
+prezent	present
+auto	car
+duch	ghost
+parasol	umbrella
+spirala	spiral
+strzałka	arrow
+błyskawica	lightning bolt
+pudełko	box
+klatka	cage
+moc umiejętności	ability power
+siła ataku	attack damage
+powrót zdrowia	health regen
+zdrowie	health
+częstsze umiejętności	ability haste
+przebijanie pancerza	armor penetration
+pancerz	armor
+ochrona przed magią	magic resist
+przebijanie ochrony przed magią	magic penetration
+szybszy bieg	move speed
+szybsze ataki	attack speed
+ciosy krytyczne	critical strikes
+powrót many	mana regen
+lepsze leczenie i tarcze	better heals and shields
+leczenie atakami	life steal
+leczenie obrażeniami	healing from damage
+osłabianie leczenia	weaker enemy healing
+{1} i {2}	{1} and {2}
+szybkie ataki	fast attacks
+siła i zdrowie	damage and health
+leczenie i tarcze	heals and shields
+wytrzymałość	toughness
+Oni się leczą	They heal
+osłabia leczenie	weakens healing
+Dużo magii	Lots of magic
+chroni przed nią	protects from it
+Dużo ciosów	Lots of attacks
+daje pancerz	gives armor
+Mają tanki	They have tanks
+przebija pancerz	pierces armor
+Inny początek	Other start
+ta sama lista	same list
+Quest z karty	Card quest
+tego wymaga	needs this
+jeśli ją masz	if you have it
+po trochu	a bit of all
+{1} inaczej	{1} variant
+Na start	To start
+Najpierw	First
+Potem	Then
+Inne buty	Other boots
+Też dobre, na wymianę	Also good, to swap in
+Gdy dużo się leczą	If they heal a lot
+Gdy mają dużo magii	If they have lots of magic
+Gdy mają dużo siły ataku	If they have lots of attack damage
+Gdy mają tanki	If they have tanks
+Mecz się skończył, więc sklep zamknięty.	The match is over, so the shop is closed.
+Jeszcze liczę. Kliknij mnie za chwilę.	Still working it out. Click me in a moment.
+Podpowiedzi są wyłączone. Włącza się je w moim oknie, na karcie Pomocnik.	Tips are off. You can turn them on in my window, on the Helper tab.
+Do tego meczu nie mam danych, więc nic nie podpowiem.	I have no data for this match, so no tips from me.
+Plecak pełny! Już nic więcej nie kupuję.	Backpack full! I'm done shopping.
+ Albo {1}: „{2}”.	 Or {1}: “{2}”.
+Wybrane: {1}, {2}.	Picked: {1}, {2}.
+Wybrane: {1}.	Picked: {1}.
+„{1}”	“{1}”
+{1}: „{2}”.	{1}: “{2}”.
+Kliknij mnie, żeby zmienić wybór.	Click me to change the pick.
+Jest też w sklepie gry.	It's in the game shop too.
+Wszystkie są też w sklepie gry.	They're all in the game shop too.
+brak {1}	need {1}
+brakuje {1}	need {1}
+Plecak pełny. Najpierw sprzedaję coś małego.	Backpack full. I'd sell something small first.
+potem	then
+albo	or
+Biorę środkową	I'd take the middle one
+Biorę tę z lewej	I'd take the left one
+Biorę tę z prawej	I'd take the right one
+Mam na oku „{1}”, ale plecak jest pełny. Najpierw sprzedaję coś małego.	I've got my eye on “{1}”, but the backpack is full. I'd sell something small first.
+Teraz biorę „{1}”. Złota wystarczy na całość.	Now I'd buy “{1}”. There's enough gold for all of it.
+Teraz biorę „{1}”. To część przedmiotu „{2}”, do całości brakuje {3} złota.	Now I'd buy “{1}”. It's part of “{2}”, which needs {3} more gold.
+Zbieram na przedmiot „{1}”. Brakuje jeszcze {2} złota.	Saving up for “{1}”. Gold still needed: {2}.
+Systemowy	System
+Mam coś dla ciebie! W szafie czeka nowa rzecz: {1}.	I've got something for you! There's something new in the wardrobe: {1}.
+{1}: to nagroda za {2}. poziom przyjaźni. Głaszcz mnie, karm i baw się ze mną!	{1}: a reward for friendship level {2}. Pet me, feed me and play with me!
+{1}, od {2}. poziomu	{1}, from level {2}
+{1}, już w szafie	{1}, already in the wardrobe
+Nagroda na poziomie {1}: {2}	Reward at level {1}: {2}
+Wspólne dni	Days together
+Głaski	Petting
+Smakołyki	Treats
+Tryb	Mode
+Spokojny	Calm
+Normalny	Normal
+Rozrabiaka	Troublemaker
+Nie rusza myszki, okien ani ikon i rzadko się odzywa.	Leaves the mouse, windows and icons alone and rarely speaks.
+Zagaduje co parę minut i czasem coś spsoci.	Chats every few minutes and sometimes plays a prank.
+Psoci dużo częściej i gada co chwilę.	Many more pranks and lots of chatter.
+Szczegóły zmienisz niżej.	You can change the details below.
+Teraz masz własne ustawienia. Wybór trybu je zmieni.	You're using your own settings. Picking a mode will change them.
+Oprowadź mnie od nowa	Show me around again
+Imprezowa czapeczka	Party hat
+Opaska z serduszkami	Heart headband
+Aureola	Halo
+Medal przyjaźni	Friendship medal
+Gwiezdna peleryna	Starry cape
+Mam coś dla ciebie! W szafie czekają nowe rzeczy w nagrodę za naszą przyjaźń.	I've got something for you! There are new things in the wardrobe as a reward for our friendship.
+Mam teraz siedzieć cicho. Wyłącz ciszę albo pokaż mnie na ekranie, a chętnie oprowadzę!	I'm supposed to be quiet right now. Turn off quiet mode or show me on screen, and I'll gladly give you the tour!
+Psoci częściej	More pranks
+Tak jak w trybie „Rozrabiaka”.	Just like in “Troublemaker” mode.
+Teraz siedzę cicho przy grze. Kliknij jeszcze raz, jak skończymy!	I'm keeping quiet during the game. Click again when we're done!

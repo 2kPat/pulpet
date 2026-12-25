@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Who's a good dog?! | Me! No, you! No, me! It's a tie, let's go run!
+pies: You throw the ball and I'll fetch! | No, you throw, I fetch! Uh-oh. Who throws?!
+kot: You're wagging your tail! So you like me! | In dogs, maybe. In cats, it's the final warning.
+kot: People say we fight like cats and dogs! | Nonsense. I don't fight. You just make noise.
+krolik: I can fetch a stick! Can you? | I can eat it before you get it back. Crunch!
+krolik: My leg thumps when I get scratched! Yours too?! | I thump as an alarm. About you, for instance. Thump!
+panda: You chew sticks all day! Will you teach me?! | Step one: don't chase them. Step two: crunch.
+panda: Race you to that corner of the screen?! | You run. I'll roll there and arrive by snack time.
+zolw: I've run around you eight times already! | And I've had one whole thought. A lovely one.
+zolw: You hid inside yourself like a buried bone! | Bones get buried and forgotten. Please remember me.
+pingwin: Nice tuxedo! All I have is a collar! | A collar calls for a bow tie, sir. Never a clip-on.
+pingwin: I brought you a pebble! Just a plain one from the yard! | Plain? My dear sir, that's how we propose.
+chomik: I can fit one ball in my mouth! And you? | Forty seeds, and I can still talk about it. Mmpf!
+chomik: You run in a wheel! Where does it get you?! | In shape! You chase your tail and never ask where.
+lis: A dog's nose and a cat's eyes! What are you?! | A cousin. From the side of the family people whisper about.
+lis: A sock is missing! Will you help me sniff?! | Sure! You look over there. Not here, I've checked.
+jez: I sniffed you and now my nose has dots! | Hmph. That's what spines are for. Next time, sniff with your eyes.
+jez: You rolled into a ball! Should I throw you?! | No throwing. No fetching. No licking. Hmph.
+wiewiorka: Come down from the tree! I just want to play! | You come up! You can't? Aww! Till tomorrow, then, bye!
+wiewiorka: I buried a bone and I know where! And your acorns? | Sure do! There! Or here! Or maybe that was your bone!
+sowa: Your head turns almost all the way! Do they give prizes for that?! | Two hundred seventy degrees. The prize is the view.
+sowa: I finished school! Sit, shake, lie down! | Three subjects? Congratulations. Come try college.
+papuga: Someone yelled “walk”! I was at the door in a second! | That was me! My big number! Full house every time!
+papuga: Can you say “good dog”?! | Good dog! An encore costs one sunflower seed. Good dog!
+zaba: Shake?! I always shake! | One doesn't shake with a princess, one bows. Lower!
+zaba: I licked you hello! Wow, you're slippery! | Ribbit! Frogs get kissed, not licked. Do finish the story.
+kaczka: I can do the doggy paddle! Can you? | Duck paddle! Also fine, and my ears stay dry. Quack!
+kaczka: Can I fetch you something, captain?! | Quack! A keen deckhand at last! Fetch me a puddle!
+swinka: I hear you do popcorn! Where is it?! | Wheek, right here! Popcorning is my happy jump! Boing!
+swinka: Hear that?! Someone's opening the fridge! | Wheek! You wag, I squeal! They can't say no!
+koala: Get up! It's a new day! Look how much day there is! | I saw one already… last week.
+koala: I'm guarding your tree! No stranger gets past! | Thanks. Wake me when nobody comes.
+szop: You've got a mask! Should I bark “burglar”?! | Shh, pal! These are sunglasses. The nighttime kind.
+szop: The trash tipped over and I've got the guilty face! | Hold that face. I'll just back out the rear.
+wydra: Shaking off after my bath! Sorry if you're close! | I stood here on purpose! Again, from the head down!
+wydra: Will you throw me your pebble?! | Can't, I love it too much! Hold it. Give it back!
+aksolotl: You're smiling! Me too! What are we so happy about?! | No idea! I was born this way! What's your reason?
+aksolotl: I'd shake your paw, but there's glass in the way! | Press yours up, I'll press mine! Does this count as a walk?
+krowka: I'm wagging at you! Can you see through those bangs?! | I see a bit of tail! But a very cheerful bit!
+krowka: I'm herding you to the barn! Am I doing it right?! | Beautifully, pup. I was headed there, but it's nicer with you.
+kapibara: I can't sit still! How do you do it?! | I sit. Then I don't get up. It's all in part two.
+kapibara: Can I rest my head on you?! Just one second! | Go ahead. Seconds run long around here.
+slon: I was bragging about my nose, then I saw yours! | It's big, but I trip on it! Yours at least stays put!
+slon: I forgot where I buried my bone! | Third flower from the left! It rained and you hummed! I remember!
+hipopotam: I jumped in a puddle and it blinked! | Those are my eyes! The rest of me is below! Splosh, hi!
+hipopotam: Look how wide I can smile! | Lovely! Now me! Aaaaah! Can you still see the sky?
+tygrys: Are you a cat?! A hundred-kilo one?! | Yes! Just don't bark too loud, or I'll get… nervous!
+tygrys: Can I get in your box with you?! | “Woof” isn't the password! Oh, fine. Squeeze in!
+lew: I'll be your guard! I can bark at the mail carrier! | I name thee Grand Barkmaster! Arrest the letters too!
+lew: There's one bone and two of us! Now what?! | The lion's share for me, puppy joy for you! Deal?
+lampart: Found you! My nose led me right here! | I was invisible. Noses don't count.
+lampart: I caught the arrow! All by myself! Did you see?! | I saw. I'm the one who chased it your way.
+zebra: I can use a zebra crossing! Sit, wait, go! | Bravo! But you walk around me, not across me.
+zebra: Dogs don't see many colors, but I see all of you! | At last, an audience that appreciates black and white!
+zyrafa: Woof! Can you hear me up there?! | Loud and clear! Your “woof” just arrived. Hello!
+zyrafa: I'd lick your nose, but I can't reach! | Then I'll reach. My tongue's almost half a meter. Slurp!
+nosorozec: Want to charge together?! One, two, three! | Charging! Where's the fence? Sorry, it's gone now!
+nosorozec: Sniff, sniff! You say hi with your nose too! | I see best with it! You're a dog. Or an ottoman?
+malpka: Did you throw it?! You did! Where is it?! | Behind my back! That's three times you fell for it, love you!
+malpka: I brought your banana! It's a bit slobbery! | Keep it! That's banana in dog sauce now!
+krokodyl: I can pretend to be a log too! Look, I'm lying down! | Logs don't wag. But not bad for a first try!
+krokodyl: A rubber ducky! Does it squeak?! I love squeakers! | Snap! You take one end, I take the other, it's a duet!
+pandka: You're up on two feet! Who taught you to beg?! | That's not begging! It's my scariest pose! Tremble!
+pandka: My tail wags by itself! What can yours do? | It balances me and doubles as a blanket. No wagging needed!
+leniwiec: Walk! Walk! Are you coming?! | Coming! Get the leash Friday, I'll be at the door Saturday.
+leniwiec: I chased you for an hour and you didn't even run! | I was fleeing. Nice of someone to finally notice.
+alpaka: You smell like a rug! And I love rugs! | Rugs dream of smelling like me. Thank you. I think.
+alpaka: My drool can fly a whole meter! And yours? | Three. And I aim, my dear.
+kangur: I jumped half a meter for a stick! Is that high?! | Nice warm-up! Boing! Now the stick's up a tree!
+kangur: Coach! I did a hundred laps after my tail! | Great! Now a hundred the other way to unwind!
+lemur: My tail's banging on the floor! Boom, boom, boom! | Drums! At last! You're in the band!
+lemur: Can I chase your tail?! It's got stripes! | Chase your own! Mine has a concert at four.
+surykatka: Let's stand guard! I'll bark, you look! | Accepted. Something's creeping up. Report: it's your tail.
+surykatka: Woof! Woof! A leaf fell! | Leaf confirmed. Good work. At ease, and wag.
+renifer: I pulled a sled once too! The wrong way! | It happens! I once landed in the wrong county. Welcome aboard!
+renifer: You've got sticks on your head! Can I have one?! | I drop them every year. I'll save you the best, jingle!
+foka: You bark like me! Are you a sea dog?! | Aye! And you must be a land seal. Nice ears!
+foka: You're clapping for me?! What for?! | For being you! And for a fish, if one should turn up!
+misio: I had a teddy bear once! It lost an ear fast! | Both of mine are in place. No tooth inspections, please.
+misio: You sleep all winter?! Who throws the ball then?! | Nobody. The ball sleeps too. Under my tummy.
+fenek: What ears! Did you hear me bark?! | I did. I also heard you planning it.
+fenek: I buried a bone! Don't tell anyone where! | It clinked on a pebble, two steps from the fence. I'm quiet as a dune.
+smok: Fire from your mouth?! I've only got drool! | Stand closer. You'll be my fire department!
+smok: I have a hoard too! One ball and half a slipper! | Half a slipper?! Into the ledger! Is the other half missing?
+dino: I saw bones in a museum! No chewing allowed! | That was my uncle! Thanks for not burying him!
+dino: Give me your paw! Paw, please! | Reaching with all my might! Come closer, it's a short one!
+jednorozec: You've got a stick stuck on your forehead! Need help?! | It's a horn, my dear. Legendary. It is not for fetching.
+jednorozec: I barked at a rainbow and it vanished! Sorry! | It's on a break. Bark more sweetly and it'll do an encore.
+kucyk: Race?! To the fence and back?! | I win on the way there, you win back, we split the medal!
+kucyk: Let's roll a giant snowball! Who goes first?! | Me! And dibs on the snowman's nose! Carrots are my fuel!
+owieczka: I counted the flock! One! All there! | And a dog makes two. You always forget yourself, pup.
+owieczka: I guard you at night! I count you and… nod off! | I know. Then I quietly guard you. Jingle.
+bobr: I brought a stick! Will you throw it?! | Throw building supplies? Sit. There'll be a wall here.
+bobr: I've got ten more sticks! And a branch! And an umbrella! | Best supplier around. The umbrella goes on the roof.
+kurczak: Hi there, little yellow ball! Oh wow, it talks! | Peep! I'm not a ball! I think! I only just hatched!
+kurczak: You've been following me all day! How come? | Because you know where we're going! You don't? Even better!
+mysz: I'll chase you a tiny bit, okay?! Just pretend! | Chase the one by the computer. It has a cord, it won't get far.
+mysz: I've got a secret password! “Who's a good dog”! | Too weak, everyone knows the answer. Add a number and a bone.
+
+[glodny]
+My tummy's barking! That's hunger, not anger.
+My bowl is empty and my eyes are enormous. Help a pup?
+I could eat a bone. Or two. Or whatever you've got, that too!
+
+[czestuje]
+Here, half my dinner! The bigger half, because I like you!
+Go on, take it! I only licked it once. Okay, maybe three times.
+I'm sharing! My paw is shaking, but my tail's very proud!
+
+[dziekuje]
+For me?! All gone! Thank you! Why does it vanish so fast?!
+Woof! Best treat since breakfast!
+Thank you! My nose will remember this all my life!
+
+[odmawia]
+I sniffed it, I licked it and… no. But thanks for thinking of me!
+No, thank you! Wow, first time in my life I've ever said that!
+Turns out even a dog has standards. News to me! Thanks anyway!
+
+[co_traci]
+You really don't want it? Then I volunteer! Someone has to be brave!
+No? Then put it on the floor! The floor is mine!
+Aw, too bad! You don't find stuff like that even under the table!
+
+[do_zabawy]
+Playtime! Playtime! Any game at all, as long as there's running!
+Front down, rump up! In Dog that means “let's play”!
+Ready to start?! I already did! Just now!
+
+[goni]
+I'm chasing you! No clue what I'll do if I catch you, but here I come!
+My paws keep slipping on the wallpaper! Wait! No, run!
+
+[ucieka]
+Can't catch me! Or can you? Both versions are great!
+I'm running away, but my wagging keeps slowing me down!
+
+[walka]
+Pretend grrr! I'm wagging, so you know I'm kidding!
+Wrestling! Simple rules: whoever falls down gets a belly rub!
+Look out, nose attack! A wet one! No mercy!
+
+[wygrana]
+I won! I'm the champion! May I lick your ear now?
+Hooray, mine! Rematch in three seconds, I can't hold out longer!
+
+[przegrana]
+If you lose and get a belly rub, you win! Who's rubbing?!
+Beaten and happy! Again! Again!
+
+[zazdrosc]
+Hello, my head's here too! I'm sliding it under that hand!
+Am I sitting too quietly? Woof! I'm pettable too! Woof!
+I'm glad you're getting petted. My tail's glad. The rest is waiting.
+
+[lubi]
+With you, even being bored is like going for a walk!
+If there were only one ball in the world, it'd be ours!
+I hear you coming and my tail takes off without me!
+
+[nie_lubi]
+You're getting barked at three times today! Or four, we'll see!
+Your smell is not on my list of favorites. For now!
+This bowl, this blanket and this corner are mine! The rest too, but less!
+
+[spi_razem]
+Three turns around and I flop down next to you. You're my pillow now!
+If I run in my sleep, don't wake me. We're chasing something in there together!

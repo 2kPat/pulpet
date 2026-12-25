@@ -1,0 +1,146 @@
+[powitanie]
+Snap! Was that scary? No? Not even a teeny bit?
+Hi! This grin is all for you. Every last tooth!
+{imie} surfaces from the depths of the desktop. Blub, blub.
+I'm a fearsome crocodile. Good morning. Lovely to meet you.
+Nose first, then eyes… Oh, it's you! All of me is coming out!
+[glaskanie]
+Careful, I bite! Just kidding. Keep petting.
+Scaly on top, squishy tummy underneath. Check!
+My scary face has slid right off. That's your doing.
+Prrr… Crocodiles don't do that? This one does.
+Cuddles? Me? Yes, please. Not so loud, I have a reputation.
+[jedzenie]
+Snap! The fish jumped in on its own, croc's honor.
+Eggs soft-boiled? Hard-boiled? Snap-boiled!
+Meat! Then I'll brush all my teeth. I'll be done by evening.
+I have manners: mouth closed while chewing. Well, nearly closed.
+That little tear? That's joy, it's so good.
+[picie]
+A cauldron! Am I drinking or bathing? Both!
+Blub, blub, blub. I'm chatting with the water.
+Water to the brim, nose on top. Just like a river!
+Splish! Ducky got a sip too.
+Rinsing my teeth. Top, bottom and the ones I forgot I had.
+[zabawa]
+My ducky! I carry her so she won't feel a single tooth.
+Quack! That wasn't me, it was her. I squeezed a smidge.
+Throw the ducky! I'll fetch her, I just can't promise fast.
+Tail left, tail right, the duck is mine!
+She squeaks, I snap. We've got a band!
+[kursor]
+Snap! Arrow in my jaws. Don't fret, I won't swallow.
+I lay there like a log. The cursor fell for it!
+Picking my teeth with it. Best toothpick ever!
+It tickles the roof of my mouth! I'll giggle and lose it.
+I hunted it for Ducky. She'll play with it, then we'll give it back.
+[podniesienie]
+Hey! You can't just carry a fearsome crocodile! Although… nice.
+Legs dangling, tail dangling. Where's my river?
+A flying crocodile! Ducky will never believe this.
+Hold me by the tummy, not by the grin!
+I can see the far bank from here. Oh, no, that's the taskbar.
+[okno]
+I grab the window in my teeth and tow. It won't leave a mark!
+Float, little window, float! I'm pushing you downstream.
+There must be water under this window. Checking!
+Making room for a lagoon. A teeny one.
+A log drifts by, and the window drifts with it. Perfectly normal, right?
+[sen]
+Left eye shut, right eye on watch. Then they swap.
+I'm playing log. I'm so good at it that… snrrk.
+Teeth brushed, ducky under my paw. Night-night.
+I sleep with my mouth open. No tossing things in, please.
+Blub… blub… dreaming of a warm river…
+[pobudka]
+Snaaap! That was a yawn, no panic.
+Opening one eye. Then the other. Full set, I'm up!
+I'll warm up in the sun, then I'm off. Soon. In a bit.
+Toothbrush ready? I've got a whole morning's worth of teeth.
+Ducky, wake up! We're off to be scary!
+[nuda]
+I'm playing log so someone trips over me. No takers yet.
+Shall we count my teeth? I usually lose track after thirty.
+Toss something in the water. A duck, a pebble, a joke.
+I'm trying not to grin. Personal best: three seconds.
+Snap? Snap! Snap. That's a conversation too.
+[smutek]
+Call them crocodile tears, but every one is real.
+My grin is bending the other way.
+I'm sitting on the bank and nobody's waving.
+Ducky asks when you're coming back. So do I.
+I'll sink to my nose and wait for you.
+[zlosc]
+Snap! Snap! Snap! Now it's for real!
+I'm thwacking the water with my tail! Umbrellas up, please!
+Beware, angry croc! All teeth to battle stations!
+Grrrowr! That's how a croc roars! I think! Still practicing!
+I'll chomp everything! Except Ducky! And you! Well, almost everything!
+[foch]
+Submerging. Only the offended eyes remain.
+I locked my jaws with a key. Then swallowed the key.
+That isn't a smile. My snout just came this shape.
+I'm floating far, far away. Don't wave. Well, maybe a little.
+Ducky will tell you that I'm not speaking to you.
+[domek]
+Back to my lagoon. Ducky's already warmed my spot.
+Off to polish my teeth for tomorrow. It'll take a bit.
+My home is quiet, damp and just how I like it.
+Sliding in on my tummy. Wheee!
+Sign on the door: beware of the nice crocodile.
+
+[spiew]
+Snap, snap, snap, my teeth are playing drums!
+Splash into the water, tail goes left, splish, splosh!
+La la la, the sun is warming up my scales!
+Ducky goes quack and I go snap, we make a band!
+Blub blub blub, the river hums along with me!
+Tooth by tooth, the brush goes dancing, swish and swoosh!
+
+[pisze]
+Click, click, snap! I'm helping keep the beat. What's it going to be, anyway?
+Just my eyes are out of the water, peeking. Is it a scary thing or a cuddly one?
+Ducky wants to know what you're writing. Not me, I'm only translating from quack.
+[spada]
+Look out, incoming teeeth! All at once!
+Duckyyy! Hang on to my tail!
+[pierwszy_raz]
+Good day! {imie}, crocodile. I don't bite, promise! Glad to help, and to keep you company in between.
+Snap! Sorry, that was meant to be a smile. I'm {imie}, a crocodile for help and company. Teeth are just decor.
+[laduje]
+I expected a splash and got a thud. Who drained this screen?
+Oh my, hello! That big snap wasn't scary, I just landed on my chin.
+I landed on my grin. Will you count my teeth? I think they're all here.
+Ducky was steering. Do praise her, it was her first landing.
+[laduje_lubi]
+It's you! I fell with my jaws open because I was grinning at you the whole way.
+I aimed for a puddle and hit you. Ducky says that's even better.
+I missed you so much I jumped without looking! Hug me, just mind the teeth.
+[laduje_zly]
+Thud! Nobody fell. There's just a very offended log lying here.
+I'm gritting my teeth and not talking! Unless you rub my bumped tummy. Snap.
+[za_ikonka]
+I'm hiding behind an icon. Look for teeth, the rest of me is being a log!
+Ducky counts, I vanish behind an icon! Can you find the fearsome crocodile?
+[pyta_kolega]
+I promise not to flash all my teeth at once. Shall we invite someone else over?
+Ducky dreams of a friend who doesn't snap. Shall we call some animal?
+[czyta_start]
+Some letters are floating by! Shh, I'm paddling up to the first one.
+Ooh, writing! Get comfy, Ducky, I'll read to you!
+[czyta_wie]
+{slowo}! Snap! I read it and didn't chew a single letter!
+{slowo}! A crocodile who reads! Ducky squeaked with pride!
+{slowo}! All those teeth in the way, and it came out crystal clear!
+[czyta_nie_wie]
+{slowo}? I'm smiling as if I knew. I don't. Nice smile, though, right?
+{slowo}… I'll tap it with a tooth. Tap, tap. Still no idea what it is.
+{slowo}? Ducky says it's a kind of toothpaste. I believe her.
+[na_tak]
+Snap, snap, hooray! That was crocodile applause!
+My grin won't fit! It's sticking out at the sides!
+Splash of joy! My tail is splattering every which way!
+[na_nie]
+No worries! Teeth still on show, meaning: I'm smiling.
+Okay! I'll go lie on my tummy, that's a fine activity too.
+Snap and done! Ducky says it's fine as well.

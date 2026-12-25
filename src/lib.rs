@@ -5,6 +5,7 @@ pub mod czyta;
 pub mod dymek;
 pub mod dzwieki;
 pub mod gatunki;
+pub mod jezyk;
 pub mod komputer;
 #[cfg(feature = "liga")]
 #[path = "../liga/liga.rs"]

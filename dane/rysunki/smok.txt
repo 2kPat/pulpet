@@ -54,8 +54,6 @@ Ogniem nie chcę, bo szkoda ekranu. Masz może gumkę do ścierania murów?
 [wolny]
 Wolność! Fanfara z ognia! Hik! No trudno, fanfara z dymu. Dziękuję!
 Smok ocalony! Masz honorowe miejsce przy moim skarbie, zaraz obok kapsli.
-[sam_wyszedl]
-Odsiecz nie przyjechała, więc przeleciałem górą. No dobrze, przelazłem.
 [zepsute]
 Łubudu! Prosiłem o remont jamy, a nie o rozbiórkę całej okolicy!
 Rysunek w drobny mak! Okruchy biorę do skarbca, może kiedyś skleję.

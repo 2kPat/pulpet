@@ -1,0 +1,46 @@
+[klient]
+Pip! League launch detected. Plugging in my whiskers.
+Will you be clicking that other mouse? That's my cousin. Gently!
+League's running. Checked from the inside, I'm in the cables.
+[ladowanie]
+I'm pushing that loading bar with my nose. Heavy!
+I'll grab twenty pixels in the corner. That's all I need.
+[kibic]
+One kernel of popcorn and I've got supper for three days.
+Tracking your cursor. It's family, I have to watch out for it.
+I'm crunching very quietly so I don't disrupt the signal.
+You click faster than I run in my wheel. Respect.
+[zabojstwo]
+What a click! My cousin in your hand is bursting with pride!
+Target deleted. Recycle bin emptied. Pip!
+Pip! Saving this moment. And making a backup.
+Hit confirmed. Whiskers picking up full signal!
+[seria]
+Delete, Delete, Delete! My key's stuck! Pip!
+My counter's overheating! Cooling it with water from the cap!
+[smierc]
+Restart. Things always run better after a restart.
+Did we drop off the map? I'll reload us in a sec, pip.
+Temporary error. You're working just fine.
+I've got a cheese crumb to cheer you up. All yours.
+I'm little, but I'm cheering in full resolution.
+[wygrana]
+Win saved to disk! And on a sticky note, to be safe.
+PIP! This time it's capitals out of joy!
+Access to victory granted! The password was: cheese.
+[przegrana]
+That match had a few holes. So does cheese, and it's great!
+I suggest turning the sadness off and on again. Works on me.
+Report: no points, fun was had, enough cheese for two.
+[przedmiot]
+I chewed my way into the shop! {postac} and I are eyeing “{przedmiot}.”
+{postac}? One database query and I've found “{przedmiot}.”
+As {postac}, I'm installing “{przedmiot}.” There's room on the disk.
+[zakup]
+Pip! “{przedmiot}”: downloaded, checked, ready.
+New hardware! “{przedmiot}” and not a single virus.
+“{przedmiot}”… It's not cheese, but I'd drag it home right now!
+[zmiana]
+Plan version 2.0: ticking off “{przedmiot},” adding “{cel}.” Pip!
+“{przedmiot}”? Smarter than my algorithm! Recalculating… Now “{cel}.”
+Good idea detected: “{przedmiot}.” Opening a new folder: “{cel}.”

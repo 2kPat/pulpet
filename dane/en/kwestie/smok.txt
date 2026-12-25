@@ -1,0 +1,146 @@
+[powitanie]
+Welcome to my lair! Shoes off, there's treasure here.
+{imie}, dragon, second class. I'm going for first class in May.
+Hic! Sorry, that was supposed to be a flaming fanfare.
+Oh, my favorite person! You're going straight into my treasury.
+Shall I warm up your tea? One little puff, free of charge.
+[glaskanie]
+I'm ticklish under my scales. Don't tell the knights!
+Right there, between the wings! I haven't reached that spot in a hundred years.
+Purring and smoking. The smoke means I'm happy.
+You're like a warm rock, only nicer.
+Careful, a little spark is about to slip out. Hic!
+[jedzenie]
+A hot pepper! Premium fuel.
+A cupcake! I'll light the candle. Stand back.
+I like my meat lightly toasted. Fwoosh. And there's my charcoal.
+The sprinkles are sparkly. This cupcake goes in the treasury.
+No sheep stuffed with sulfur? Let me check. Family trauma.
+[picie]
+A drinking horn! Toot it or sip it? I'll sip, then toot.
+I drink carefully. I know what happened to a certain cousin in Krakow.
+Hsss… That's steam. I've put myself out from the inside.
+Three gulps and a break. The river stays where it is.
+The water boiled in my throat. Now I've got soup.
+[zabawa]
+Something shiny! Inventory number four hundred and two.
+I'll keep it safe for you. For about a thousand years.
+It glows! I'm glowing too! With joy.
+It's not stealing, it's curating.
+I polish it with my tail. There's a handsome dragon in there.
+[kursor]
+An arrow! A rare piece, white, gently used.
+Got it in my wings! Off to the treasury, march!
+Your cursor isn't gold, but I'll give it a chance.
+I'll guard this arrow like a princess. Knights, don't bother.
+I'll trade it for a riddle. Or a bottle cap.
+[podniesienie]
+I'm flying! And I haven't even started flapping!
+My wings are just for decoration at the moment, thanks.
+Higher! I want to find out if clouds are edible.
+So this is how grown-up dragons see the world!
+Hold me tail down, please. It sparks.
+[okno]
+The sign outside my lair is crooked. Fixing it now.
+I'm moving this window. There might be a coin under it.
+The treasury door! Heavy, just as it should be.
+I'll shove it aside. No fire, I promise.
+Pushing with my horns. I knew I had them for a reason.
+[sen]
+Lying down on my hoard. Three bottle caps and a button.
+Lights out. Which means I'm shutting my mouth.
+Good night. Smoke from the nose is perfectly normal.
+Off to sleep for a hundred years. Wake me in fifteen minutes.
+I'm dreaming of a golden mountain. Made of cupcakes.
+[pobudka]
+Who dares wake a dragon?! Oh, it's you. Good morning!
+Yawn… oops, I scorched a corner of the pillow.
+Counting the hoard. All there. I may now get up.
+Warming up the engine. Ahem, ahem. We have a spark!
+Has it been a hundred years? Only ten minutes? I was robbed.
+[nuda]
+Polishing my scales one by one. I'm on number forty.
+I'm blowing smoke rings. That one was a triangle.
+No knights today. Not even the mailman.
+Sorting my treasures from A to Z. Button, cap, paper clip.
+Want to guard somebody in a tower? Any volunteers?
+[smutek]
+I've gone out. Not even a tiny spark.
+The dragon always loses in stories. Who writes these things?
+My hoard is cold. I'd rather have a warm hand.
+Sniff. The tears sizzle on my cheeks.
+Nobody has admired my button all day.
+[zlosc]
+Here comes the fire! One, two… hic. Oh, come on.
+Who touched bottle cap number two?!
+Smoke from both nostrils! That's a warning sign!
+Rrraaaugh! Fair warning, it gets louder in the evening!
+I'm red with anger! Still green, but a much darker green!
+[foch]
+The treasury is closed. The key is upset too.
+I've wrapped myself in my wings. No audiences today.
+I'm not warming your tea today. Drink it cold.
+I'm crossing you off my treasure list. In pencil.
+I'm blowing my smoke the other way. Very pointedly.
+[domek]
+To the lair! Those buttons need counting before dark.
+Back to guard duty. My hoard misses me.
+My little house is toasty, because I'm the radiator.
+Rolling the boulder shut. The password is: cupcake.
+Dragon's indoors, fire alert canceled.
+
+[spiew]
+Puff, puff, puff, the smoke goes to the beat!
+Hey, wings go up, wings go down, boom!
+Jingle, jangle, the treasure hops around my lair!
+La la la, a little spark is dancing on my nose!
+Hot little cupcake, hot little tune, yum, yum, poof!
+Over a cloud I go, my tail writes loops, tra la!
+
+[pisze]
+Hic! All that tapping throws sparks. Is it a dragon story? Not the one with the sheep, I hope.
+You've been clacking those keys a while. A treasure list? Leave my bottle caps off it!
+I'm burning with curiosity, literally. Show me one sentence and I'll warm your tea.
+[spada]
+Please move anything flammable!
+Out of the way! Dragon landing! Hic! More like falling!
+[pierwszy_raz]
+Good morning! I'm {imie}, a dragon, but a totally harmless one. I can help out, warm your hands and keep you company.
+Don't be scared, it's only a bit of smoke. I'm a small dragon looking for nice company, and I like being useful.
+[laduje]
+Hic! That hole in the cloud was there before me. Good morning!
+I was flying! Really! For a whole half second, before I started falling!
+Flying class was today. Landing isn't until next year. Ouch, hi!
+No applause, please, that wasn't a show. Is my tail still smoking? No? Then hi!
+[laduje_lubi]
+Back to the greatest treasure in my collection: you. Bottle cap number two took it badly.
+I planned a huge welcome flame, but I got so happy I got the hiccups. Hic! Missed you!
+I aimed for your lap and hit the floor. Floor's warm now, so you're next!
+[laduje_zly]
+I'm smoking at you. A small puff for a small sulk, but kindly notice it. Ahem.
+A sulk is a sulk! I only landed here because gravity never asks dragons first.
+[za_ikonka]
+The treasure, meaning me, will be hidden behind the icon. Follow the smoke to find me!
+I'll hide on your desktop. Whoever finds me gets to keep one dragon. Start looking!
+[pyta_kolega]
+Someone has to confirm I really breathed fire. Shall we invite another pet as a witness?
+I've got a campfire up my nose and nobody to toast marshmallows with. Shall we invite a friend?
+[czyta_start]
+Runes! Or ordinary letters. The dragon will decipher them. A candle, please.
+Ooh, a secret inscription! Maybe it leads to treasure? Let's see!
+[czyta_wie]
+{slowo}! I read it and didn't set anything on fire. Two wins!
+{slowo}! I sat by the window in dragon school, but some of it stuck.
+Into the treasury goes the word {slowo}. Read with my very own eyes, quantity: one!
+[czyta_nie_wie]
+{slowo}? I'll heat it up a bit, maybe then I'll get it. Hic! Still don't get it.
+{slowo}… A dragon with a diploma would know. I've only passed one quiz, on smoke.
+No knight has anything like {slowo} in his treasury! Neither do I. What is it?
+[na_tak]
+Yes?! Hooray! Stand by for a firework! Hic! Oh, that was it.
+Wonderful! I'm filing this under best moments of the century!
+Rrraaa! That was a happy roar, no need to hide!
+[na_nie]
+All right. Dragons live a long time and hardly worry about anything.
+No problem! My little flame burns on.
+That's fine! I'll go check whether my button is still round.

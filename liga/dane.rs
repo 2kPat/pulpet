@@ -2,6 +2,7 @@
 //! Karty i przedmioty: AramHex (github.com/czgreat/aramhex-data, CC BY-NC 4.0). Nazwy: Data Dragon i CommunityDragon.
 use crate::{
     aktualizacje::{Blad, pobierz, skrot},
+    jezyk::{t, tf},
     ustawienia,
 };
 use serde::{Deserialize, de::DeserializeOwned};
@@ -138,7 +139,7 @@ impl Ikona {
 pub struct Rzecz {
     pub nazwa: String,
     /// Dwie najważniejsze rzeczy, które daje, zwykłymi słowami.
-    pub daje: String,
+    pub daje: Vec<&'static str>,
     pub ikona: Option<Ikona>,
     pub cena: i32,
     /// Dopłata za złożenie; dla najprostszych rzeczy cała cena.
@@ -158,6 +159,13 @@ pub struct Rzecz {
     mapy: Vec<u32>,
 }
 impl Rzecz {
+    /// „moc umiejętności i mana”.
+    pub fn opis(&self) -> String {
+        match self.daje[..] {
+            [a, b] => tf("{1} i {2}", &[&t(a), &t(b)]),
+            _ => self.daje.first().map_or(String::new(), |a| t(a).into()),
+        }
+    }
     pub fn tag(&self, t: &str) -> bool {
         self.tagi.iter().any(|x| x == t)
     }
@@ -302,10 +310,10 @@ const STATYSTYKI: [(&str, &str); 19] = [
     ("Life Steal", "leczenie atakami"),
     ("Omnivamp", "leczenie obrażeniami"),
 ];
-/// „moc umiejętności i mana”: pierwsze dwie statystyki, bo Riot zaczyna od najważniejszych.
-fn co_daje(p: &Przedmiot) -> String {
+/// Pierwsze dwie statystyki, bo Riot zaczyna od najważniejszych.
+fn co_daje(p: &Przedmiot) -> Vec<&'static str> {
     let statystyki = p.description.split_once("<stats>").and_then(|s| s.1.split_once("</stats>")).map_or("", |s| s.0);
-    let mut v: Vec<&str> = vec![];
+    let mut v = vec![];
     for linia in statystyki.split("<br>") {
         // „<attention>40</attention> Ability Power” albo „Base Mana Regen” za liczbą.
         let nazwa = linia.rsplit('>').find(|k| !k.trim().is_empty()).unwrap_or_default().trim().trim_start_matches("Base ");
@@ -321,7 +329,7 @@ fn co_daje(p: &Przedmiot) -> String {
         v.push("szybszy bieg");
     }
     v.truncate(2);
-    v.join(" i ")
+    v
 }
 
 pub fn wczytaj() -> Option<Baza> {

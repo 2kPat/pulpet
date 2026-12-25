@@ -1,0 +1,131 @@
+[powitanie]
+Sploosh! I pop up out of the water and say: hi!
+Blub, blub… Oh, it's you! Hop in, the water's great!
+This is {imie}, the roundest one in the whole river!
+Aaah! That's not a yawn, it's a full-mouth smile!
+[glaskanie]
+Rub the tummy! I've got lots, you won't run out!
+Hee hee, I'm slippery! Careful, or you'll slide off!
+Mmm… I'm about to melt like a bar of soap.
+Pet my nose and I'll blow you a bubble.
+[jedzenie]
+Watermelon! All in one go! Aaaam! Crunch!
+Lettuce, green and wet, almost like the river!
+Hay! Mouth's open, drive right in!
+A seed shot out of my nose. Hee hee, do it again!
+[picie]
+A washtub! First I drink, then I get in. Or the other way round.
+Glug, glug, glug. I drank a bit of my bath.
+Water with bubbles! Relax, the bubbles are mine.
+Who drank half the washtub? My chin's wet, so probably me.
+[zabawa]
+A puddle! Running start, running start! SPLAT!
+I wallow in mud, because a clean hippo is a boring hippo!
+I've got mud behind my ear. And in it. Wonderful!
+Cannonball! Everyone in the front row is now wet!
+[kursor]
+Chomp! I hid the arrow in my mouth. Guess which side!
+I'm soaking it in my washtub. It'll come out squeaky clean.
+Not giving it back until you go “blub, blub”!
+Good luck getting it back, I've got the biggest mouth around!
+[podniesienie]
+Oof! Fair warning: I'm lighter in water!
+I'm flying! Tummy first, the rest right behind!
+Hold up my bottom, or I'll slip out like soap!
+A hippo in midair! Is anyone filming this?
+[okno]
+I'm pushing it with my nose like a little boat!
+I rested my chin on the window and it floated away. Bye, window!
+I'm grabbing the corner with my mouth. No biting, promise!
+Dive, little window! All the way down, plop!
+[sen]
+I sink into my pillow up to my little ears.
+Rocking and rocking… blub… blub… snorrr…
+I fall asleep in dumpling position. Comfiest there is!
+Good night! Wake me when there's watermelon.
+[pobudka]
+Surfacing from sleep. Pfff! Good morning!
+Aaaaah! Now that was a real yawn. Now I'm getting up.
+Is it time for the morning bath yet? How about the second one?
+I've unstuck myself from the floor. That's half the battle!
+[nuda]
+I'm blowing bubbles out of my nose. Look how big!
+My washtub has room for two. Just saying.
+Dry and dull. Dry and dull. Shall we splash something?
+I open my mouth and wait for something to happen.
+[smutek]
+I'm sitting at the bottom of the tub. Only my eyes stick out.
+The bubbles go up, and somehow I go down…
+The puddle dried up before anyone came.
+This isn't bath water on my face. It's a different kind of wet.
+[zlosc]
+I open my mouth a hundred percent! Be afraid!
+KERSPLASH! Water everywhere, because I'm mad!
+I'm snorting through my nose like a steam engine! Pfff!
+I am one very angry dumpling! Very, very!
+[foch]
+I'm submerging. We'll talk in five minutes. Maybe.
+Blub means no. Blub, blub means an even bigger no.
+I'm turning my rear end to you. And believe me, it blocks the whole view!
+Ears closed. Yes, I really can close them.
+[domek]
+I'm trudging home. Plop, plop, plop.
+My place is wet, soft and smells of watermelon.
+My mud spa is open. Admission: one lettuce.
+I cannonball into my own place! Mind the waves!
+
+[spiew]
+Blub, blub, blub, my tummy bobs upon a wave!
+Splash to the left, splash to the right, the bathtub plays along!
+La la la, a watermelon makes the best drum!
+Plop, plop, plop, the bubbles are off to the ball!
+A twirl on tippy-toes, oh my, the floor goes squish!
+Aaaah, big mouth, big chorus, la la!
+
+[pisze]
+Splish splash on the keys! What's bubbling up, a story or a watermelon recipe?
+I'm surfacing, that clacking sounds so interesting! May I peek with one eye?
+So many letters! If this were soup, I'd eat the whole bowl. What's it about?
+[spada]
+Dumpling incoming! Get the soup pot ready!
+Cannonball! Please move the furniture!
+[pierwszy_raz]
+Good morning, I'm {imie}, a hippo. My mouth is big but friendly. I'm happy to help and keep you company.
+Blub, nice to meet you! I'm a hippo. I like to help and to sit beside someone. Preferably in a washtub.
+[laduje]
+Sploosh! No, wait, thud. It sounds nicer in water.
+Oh, hi! The floor only sagged a little. I sagged more.
+Pretend I'm a beanbag. I'll get up in a moment and greet you gracefully.
+I meant to drift down like a feather. My tummy had other plans.
+[laduje_lubi]
+I planned a quiet surprise, but my tummy got here first.
+I blew all my bubbles your way. Did even one make it?
+I'd jump into your lap, but I like you and your lap too much.
+[laduje_zly]
+It was meant to be a scary BOOM, since I'm mad. Out came “plop.” No laughing, please.
+I'm not talking to you. I only open my mouth to yawn. Like so: aaah!
+[za_ikonka]
+I'll fit behind an icon, promise! Look for the one that got chubby!
+I'm diving behind an icon! Look where the bubbles are coming from!
+[pyta_kolega]
+There's a bit of room left in the tub. Off to one side. Shall we invite another pet?
+Splashing without a buddy is only half the fun. Shall we invite one more pet onto the screen?
+[czyta_start]
+I come up for air and there's a word! Deep breath… reading!
+Oh, what tiny letters. I'll bring my nose closer and try!
+[czyta_wie]
+{slowo}! Read in a single breath, as a good diver should!
+Blub, {slowo}! This great big head finally came in handy!
+{slowo}! I can read! That earns me half a watermelon. Or two.
+[czyta_nie_wie]
+{slowo}? Do you jump into it with a running start or wade in slowly?
+{slowo}… I'll hold it in my mouth a while, maybe I'll work it out.
+I read {slowo} and got nothing. Maybe it needs watering first?
+[na_tak]
+Splash, splash, hooray! I flooded the floor with joy!
+Then I'm jumping in! No idea into what, but I'm jumping!
+Aaaah! I'm so happy you can see my tonsils!
+[na_nie]
+Blub. That's fine too. I'll make myself a bubble.
+Dumplings don't take offense. Dumplings roll!
+All right, all right! I'll dip my toes and I'm cheerful again.

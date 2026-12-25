@@ -1,0 +1,46 @@
+[klient]
+League?! There are monsters! I'm coming with you. Behind you.
+I'll be scared for the whole team, so your hands are free. Play!
+Wheek, League! Is there a tunnel in it? Asking just in case.
+[ladowanie]
+I picked a corner, it has two walls. No one can sneak up behind me.
+Burrowing into the hay. I see the match, the match can't see me.
+[kibic]
+The popcorn rustles, I rustle. We feel braver together.
+I'm squealing into a pillow so I won't distract you.
+Watching through my paws. I left a gap for the good bits.
+It's calmest under the turret. I'd move in there.
+[zabojstwo]
+Wheek! We can do that?! Okay, I'm breathing again!
+The scary one's gone? Oh my, bravo!
+I'm popping like popcorn! From joy, not fright!
+Defeated! And the only paws shaking are mine.
+[seria]
+Did I see that?! With my own eyes?! Without fainting?! Wheek!
+Wheek! Wheek! Wheek! One squeal for each of them!
+[smierc]
+A doorbell knocks me flat, and even I get back up.
+I'm scared, but I'm going back with you. Guinea pig's honor.
+The fright's over. Nibble some hay and we'll try again.
+My heart's pounding, but it pounds for us both. Onward!
+Have a cucumber. Everything's less scary after cucumber.
+[wygrana]
+We won?! I ate all the hay from nerves, but it was worth it!
+Victory! Tonight I'll sleep with my eyes closed!
+Wheek! Cucumbers for the winners! I can eat yours too.
+[przegrana]
+We lost. You can squeal, and I'll squeal with you. Wheek…
+Come into the hay. Sadness won't sniff us out there.
+The worst is behind us. Peppers lie ahead.
+[przedmiot]
+“{przedmiot}”? It doesn't bite? Then as {postac} I'd like it, please.
+My paw's shaking but pointing clearly: {postac} and “{przedmiot}.”
+As {postac} I take “{przedmiot}” and only then leave the house.
+[zakup]
+Wheek! “{przedmiot}”! I'm half as scared already!
+“{przedmiot}”! With that, even the vacuum is less frightening.
+So much courage at once! “{przedmiot}”! My hay jumped!
+[zmiana]
+“{przedmiot}”? Bold! I'd have pondered until morning. Now it's “{cel}”!
+Change of plan? Wheek! Oh, a good one! We've got “{przedmiot},” now “{cel}.”
+With you, change isn't scary. Well, a bit. “{przedmiot},” then “{cel}”!

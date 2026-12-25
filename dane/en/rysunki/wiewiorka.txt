@@ -1,0 +1,67 @@
+[rysunek]
+domek: A hollow with a door! Home! In I go, peek out, wave! Any nuts in here?
+namiot: A tent! Camping! Cones for supper, cones for breakfast! Coming in, coming in!
+podest: A branch! Straight as a line! 'Cause it is a line! Hop, I'm perched! One whole second!
+schody: Stairs! Hop-hop-hop-hop! I'm at the top! Can I go again?!
+lozko: A bed! No time to sleep, no time to slee… zzz…
+krzeslo: A chair! I sit! I wiggle! I sit! I wiggle! Comfy, comfy!
+chmura: A little cloud! Fluffy like my tail! I'm lying down! See?! Really lying down!
+jablko: An apple! There are seeds inside! Seeds! Crunch-crunch, almost there!
+marchewka: A carrot! Somebody buried it and remembered where?! How?! Share the secret! Crunch!
+ryba: A fish? Doesn't grow on trees, won't eat it! I'll crunch the crayon! Quick, quick!
+kosc: A bone! Squirrels do gnaw those, really, really! Good for the teeth! Crunch!
+lody: Ice cream! Hazelnut?! Say it's hazelnut! Cold, cold, cold, yum!
+tort: Cake! I'll eat one layer, bury another and forget about the third!
+grzyb: A mushroom! I dry these on a branch! No, no, this one I'll eat now! Crunch!
+pilka: A giant round nut! It won't crack! Oh, it's a ball! Rolling, rolling, rolling!
+balon: A balloon! I barely touched it! It's higher than the pine! Come back, come back!
+slonce: Sunshine! Stop, break, I'm toasting my tail! Okay, now the other side!
+ksiezyc: A nibbled nut in the sky! Oh, the moon! Yaaawn, sleep, sleep…
+serce: A heart! Mine does that too, pit-pit-pit-pat! I'll never bury this one!
+gwiazda: A star! A wish! A nut! No, two! No, a whole forest! Done, wished!
+kwiatek: A flower! Sniff-sniff-sniff! Pretty! Pollen on my nose! Achoo!
+drzewo: A tree! A tree! I'll sit in the shade! Then up, down and sit again!
+choinka: A Christmas tree! Who hung glowing nuts on a spruce?! I'm dancing, dancing!
+balwan: A snowman! I'm jumping! Higher! Did I bury something under him?! Jumping!
+buzka: A happy face! A smile! I can do that, look, look! Even with a nut in my mouth!
+ludzik: It's you! You're all sticks! Hi, hi! So where are my acorns?
+kotek: A cat! Up the tree! Oh, it's a drawing! Hi, kitty, hi! Just don't chase me!
+prezent: A present! Does it rattle?! Nuts! It's gotta be nuts! Open it, open it!
+auto: A car! Faster than me? Pfff! Okay fine, I'll ride! Vroom-vroom-vroom!
+duch: A ghost! Ghost-ghost-ghost! I'm off to the highest branch! Zooom!
+parasol: An umbrella! I've got one too, my tail! This one's bigger! Hiding, hiding!
+spirala: A spiral! Round, round, round, like circling a trunk! Oh, the forest's spinning!
+strzalka: That way! The arrow says that way! That's where the nuts are! Running, running!
+blyskawica: Lightning! Chuk! Tail over head, curl up, I'm not here, not here!
+pudelko: A box! Empty! So it's for nuts! Or for me! I'm sitting in it, I fit, I fit!
+klatka: No, no, no, no! Bars! My tail will get stuck! Bye, cage, I'm off up a tree!
+[rysuje]
+What's it gonna be? What's it gonna be?! Faster, or I'll crack like a shell!
+A line! Another! My eyes chase every one! A nut? Can't tell yet!
+[nie_wiem]
+Can't place it! Did I know and forget? Or did I never know? What is it, what?!
+A nest after a storm? A pine cone on vacation? Tell me, I can't sit still!
+Peeking from the left! The right! From below! Still nothing! Hint, hint!
+[zmazane]
+Where's the drawing?! Did I bury it? Not me? Can't remember! Draw a new one!
+[uwieziony]
+I run, a line! I turn back, a line! I swerve, a line! Help, it's all lines!
+Shut in! Shut in! Nuts out there, me in here! Whose idea was this?!
+I'm stuck like a nut in a shell! Now I know how they feel! Awful!
+[prosi]
+A hammer! Crack it like a nut! Tap and I hop out! Quick, quick!
+Eraser, eraser, who's got an eraser?! I'll pay a nut! If I find it! Two nuts!
+[wolny]
+Free, free, free! Thank you, thank you, off to find my acorns!
+Hop! Leap! Spin! I'm loose! I owe you a nut! I've got it somewhere!
+[zepsute]
+Crack! It broke! Was there a nut inside?! No?! Then why crack it?!
+It flew everywhere! Gathering, gathering, I'll bury the bits!
+[mlotek]
+Chuk-chuk! I'm not a nut! See the tail?! Nuts don't have tails!
+[sciana]
+A line in my way! Hop on the line! Great branch! I'll run right along it!
+
+[napis]
+Letter, hop, letter, hop! “{co}”! I read it! Again, again!
+“{co}”! I'll bury these words for winter! Can't? Then I'll bounce next to them!

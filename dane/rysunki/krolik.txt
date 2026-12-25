@@ -61,9 +61,6 @@ Wystarczy dziurka od gumki, taka na królika! Nosek już przy niej czeka!
 Hop, hop, wolność! Skok z obrotem specjalnie dla ciebie! Dziękuję!
 Znowu czuję wiatr w uszach! Dziękuję, oddam ci pół marchewki! To większe pół!
 
-[sam_wyszedl]
-Nosek nie wytrzymał czekania. Jeden wielki hyc i wyszedłem górą!
-
 [zepsute]
 Trzask! Aż podskoczyłem! Rysunek w okruszkach, a ja już prawie w krzakach!
 Ojej, rozbity! Kto posprząta tyle kreseczek? Mogę je schrupać?

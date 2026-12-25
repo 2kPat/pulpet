@@ -1,0 +1,76 @@
+[rysunek]
+domek: A beach cottage! I slide in and peek out. Sea view? Almost!
+namiot: A tent! Whoosh, belly first inside! I brought the sand in with me, free of charge.
+podest: A dock! Hop and I'm sitting! Who's tossing fish and who's clapping?
+schody: Lighthouse stairs! Flop, flop, flop… phew! I can see the whole Baltic from here!
+lozko: A bed! Soft as sand after sunset. I set down my tummy and… arf… snrrr…
+krzeslo: A chair! I sit down and my tummy sits next to me. We just about fit.
+chmura: A cloud! A fluffy ice floe! Tummy in the middle and I drift over the beach.
+jablko: An apple? No fins, no scales. I'll eat the lines and leave the core for the gulls.
+marchewka: A carrot! I was hoping for fish with parsley. Tastes like crayon, not herring.
+ryba: A FISH! Clap, clap, clap! Now you see it, now you don't! Draw a whole school!
+kosc: A bone? Fish bones I get, but this? I'll eat the lines and give the rest to a dog.
+lody: Ice cream from the stand by the pier! Odd flavor. Crayon? I'd have picked sardine.
+tort: A cake! Who forgot the herring on top? I'll eat the lines and clap happy birthday!
+grzyb: A mushroom! Can it swim? No? Then I'll just crunch the lines.
+pilka: A ball! Mine! I push it with my nose and give chase! Everyone leaps off their towels!
+balon: A balloon! I bumped it with my nose and off to the gulls it went. Arf, come back, that was my act!
+slonce: The sun! Tummy up, flippers out. Please flip me over in an hour.
+ksiezyc: The moon! It's in charge of the tides, you know? And of my yawns. Arf-aawn…
+serce: A heart! My eyes are wet. Seals are like that, but today it's your fault.
+gwiazda: A star! Starfish or sky star? Either way, I wish for a herring!
+kwiatek: A flower! I sniff it with my whiskers. It doesn't smell like fish and I still love it!
+drzewo: A tree! A windbreak with leaves! The whole beach is roasting and I've got the best shade.
+choinka: A Christmas tree! I'm dancing, clap, clap! I hear herring is served on Christmas Eve!
+balwan: A snowman! Now that's what I call blubber! I'm bouncing so hard my tummy smacks the floor!
+buzka: What a big smiley face! Mine matches now, only with whiskers and fish breath.
+ludzik: Arf, it's you! Clap, clap! But where did the bucket of fish go?
+kotek: A kitty! We've got the same whiskers! Hi! I like you, but I'm not sharing the fish.
+prezent: A present! It doesn't slosh or smell like herring. Let's unwrap it anyway!
+auto: A car! I clap on the horn: honk, honk! Off to the beach, with the window down!
+duch: A ghost! Arf, I'm out of here! Unless it's a gull in a bedsheet? Not checking!
+parasol: An umbrella! Whoosh underneath! Shade, cool, and nobody kicking sand in my whiskers.
+spirala: A swirl like a whirlpool! I'm spinning… Arf, which end is my tummy and which my back?
+strzalka: An arrow! Is the sea that way? Whoosh, across the desktop on my belly!
+blyskawica: Lightning! A storm over the beach! Flippers over my eyes, I'm pretending to be a rock!
+pudelko: Flop, and I'm in! My tummy filled every corner, nothing goes to waste!
+klatka: Arf, a cage! My tummy would jam in the door, then what? I'm staying on the beach!
+
+[rysuje]
+That's how you draw with a stick in wet sand! What's taking shape there?
+Arf, your line flows like a wave. My whiskers are quivering with curiosity!
+
+[nie_wiem]
+I'm clapping because it's pretty. But what is it, exactly?
+The sea washes up all sorts of things, but I've never seen one of those. What is it?
+A herring who's had a rough week? A windbreak in a gale? Give me a hint, arf!
+
+[zmazane]
+A wave rolled in and washed your drawing away. That's beach life, keep drawing!
+
+[uwieziony]
+Windbreak on every side! Who set it up like that, without a gate?
+Oh no, a seal in a trap! Arf! And high tide isn't till evening!
+I roll left: bonk. I roll right: bonk. This beach is cramped!
+
+[prosi]
+Clap, clap! One hammer tap on that line, please, and I'll show you a ball trick!
+One swipe of the eraser and bye-bye windbreak? Pretty please, flippers and whiskers!
+
+[wolny]
+The way to the sea is clear! Clap, clap, clap! Thank you!
+Whoosh, I slipped out! For rescuing me you get half a herring. The smaller half.
+
+[zepsute]
+Arf! Your drawing wrecked like a boat on a breakwater!
+So many little pieces! Any second now the gulls will think they're fries.
+
+[mlotek]
+Boing! The hammer bounced off my tummy! Blubber armor works, clap!
+
+[sciana]
+A line like a breakwater! I suck in my tummy going up, phew, and there's my sea view!
+
+[napis]
+Clap, clap! “{co}”! Just like writing in the sand, only the waves won't wash it off!
+I sounded out “{co}” from start to finish! That earns me a reading fish.

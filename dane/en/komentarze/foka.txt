@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: He looks like he's never seen a seal on dry land before. Arf, hi!
+f_pies_przebranie: He stuck on a nose and forgot the whiskers! Whiskers are how you spot real class.
+f_pies_mruzy: He's warming his face in the sun. All he needs now is a windbreak and sand in one ear.
+f_buldog_lezak: Tummy on the deck chair, chin in the sand. Save him a spot next to me!
+f_mops_koc: I know this one! July, a breeze off the Baltic, and you're on the beach in a blanket.
+f_pies_glowa: In German I'm a sea dog. He's probably working out if we're related.
+f_pies_usmiech: He's got the teeth for catching herring. Now I'll teach him to swallow them whole!
+f_kot_lata: Flying belly first! That's me underwater, only nobody takes my picture.
+f_kot_kaptur: He's hiding from the sea breeze and watching to see who takes his towel.
+f_kot_dumny: Face tipped up like a tourist on the first warm day. That nose will burn!
+f_kot_jezyk: I only open my mouth that wide for herring. Watch out, a gull might fly in!
+f_kot_miau: He's yelling that a gull stole his fish. I know that pain, arf!
+f_wiewiorka: A nut? That dry? You hold a shrimp the same way, and it's so much juicier!
+f_surykatki: One rock and the whole family. On our sandbar everyone squeezes into the middle too.
+f_kaczatko: Look at that tiny solo swimmer! I'll float alongside as a whiskery buoy.
+f_kaczki_mama: Summer camp by the water! Hey, counselor, there's room on my beach!
+f_leniwiec: Hanging by the feet to dry, like a towel after a swim. Should be ready by tomorrow.
+f_pingwin_spacer: All that lovely sand and he's on his feet! Tummy, pal, on your tummy!
+f_pingwin_dmuchany: Off on an expedition with a cane and a scarf! But did he pack herring for the road?
+f_alpaka_fryzura: Hair after a full day on the pier. Styled by the wind, set by the salt.
+f_alpaka_nos: Dry nose, hardly any whiskers. Sweetie, how do you find fish?
+f_sowa: The face of a lifeguard under a red flag. Little owl, when can we go in?
+r_wydra_maluch: My neighbor from the ocean! Baby on her tummy, because a tummy is the best bed.
+f_szop_lisc: Raccoons are my distant relatives, truly! Come on out, cousin, I've got herring!
+f_szop_beczka: Barrels are usually where herring live. So, raccoon, did they move out, or were they delicious?
+r_panda_zza_drzewa: A tree for a windbreak and some secret snacking behind it. The whole beach does that!
+f_pies_nos: What a gorgeous wet nose! Do you ever close it? I close mine before I dive.
+f_wombat_rycina: Who sunbathes like that? Roll onto your back, pal, let the tummy have a turn!
+f_zaba_krolewna: A crown for a puddle that small? I've got the whole Baltic and a bare head.
+f_dom_sowa: That house is watching for a storm. Its roof is frowning, so pack up the windbreak!
+f_auto_jajko: I'd drive to the beach in a little car like that! But will my washtub fit in the back?
+r_balwan_potwor: Chilly, slippery, little green eyes. Finally, someone to go sliding with!
+f_glowa_gliniana: I shaped one like that from wet sand. A wave came and left only the chin.
+r_koza_drzewo: She climbed a tree without a ladder, and I struggle with a curb!
+f_kosmos_plecak: Nice chunky suit! Mine's made of blubber and the zipper never sticks.
+f_kosmos_selfie: A window on his face like a diving mask! So where are his flippers?
+r_kapibara_zrodlo: Water as warm as soup, plus fruit dropping in! I'll take the Baltic in February.
+r_kot_kubki: I'd have caught those cups on my nose. Well, the first one. The rest on my tummy.
+r_leniwiec_wyscig: Everyone passes me on land too. Shall we lie down together and call it a tie?
+r_zolw_deskorolka: Who needs legs when you can slide! Turtle, my skateboard is my belly.
+r_smok_tort: That's why you never heat up herring! Come here, little dragon, I'll serve yours raw.
+r_owce_plot: I can't jump a fence, so I'm with the black sheep. Sideways, on my tummy.
+r_slon_drzewo: An elephant behind a stick, a seal behind a seashell. Hiding is tough for us big-boned types!
+r_hustawka_krowka: He flew like the ball off my nose! Except the ball never floats back on a dandelion.
+r_jez_balonik: That's my face when the beach ball drifts out to sea. Blow up another, hedgehog!
+r_surykatki: That's us at an ice hole: pop up, check the weather, and back down!
+r_pingwiny_domino: Bonk, bonk, bonk! Lie on your tummy and you can't fall over. I've been saying it for years!
+r_chomik_policzki: A beach ball goes on your nose, not in your cheek! Want me to show you?
+r_sowa_glowa: To look back like that I have to roll the whole seal over. It takes half the beach.
+r_pies_ogon: I only swim in circles after fish. At least a fish tastes good!
+r_zyrafa_szalik: A seal scarf takes just two stitches. My neck never got past the planning stage.
+r_panda_sniezka: Slide, bonk, and again! That's me with sand dunes, only the climb takes half a day.
+r_zolw_autobus: We glide along at the same speed, except I stop for a nap every few feet.
+r_aksolotl_babel: The hooded seal blows a balloon from its nose, this pink one from its mouth. Artists!
+r_mysz_ciezary: Clap, clap, clap! Mouse, could you lift a seal too? Just asking.
+r_dino_kicha: Fluff on your whiskers? One dive and it's gone! Follow me, dinosaur!
+r_balwan_plaza: Guard your food at the beach! Gull or parrot, they're all in the same gang.
+r_hipopotam_wanna: That's how you get into a washtub! Water on the neighbors, tummy inside. My star pupil!
+r_karton_szpieg: A box with a tail? I'll give it a sniff, it might be a delivery of fresh cod.
+r_szop_wata: I once took boardwalk cotton candy into the sea too. I cried until a herring swam by.
+r_lis_nurek: A ringed seal digs dens in the snow too. But all of it goes inside, little fox!
+r_renifer_lampki: He shines like a lighthouse on a point! Fishing boats would sail right into the woods.
+r_krolik_magik: He fit an elephant in a top hat! I fit in my washtub in installments.
+r_kot_choinka: He was looking for fish under the tree and got carried away all the way to the top.
+r_wydry_lapki: I sleep upright in the water like a bottle. Nobody's ever held my flipper yet.
+r_pingwin_lodowka: He lives next to a fish and hasn't eaten it? Scoot over, pal, I'll handle that!
+r_jajko_nogi: Where's he running to? The sea? Wait up, little one, I'll roll along with you!
+r_zaba_mucha: Froggy, you just lie down and do nothing. See? It came to you.
+r_owca_suszarka: I had fluffy white fur like that for three weeks! Then I grew up sleek.
+r_koala_budzik: Splat goes the alarm clock! My flipper would do the same, if I could reach it.
+r_lew_ryk: My Latin name means “sea pig,” so hello, cousin guinea pig! Arf! Whose mane is next?
+r_tygrys_ogorek: Up a palm tree over a cucumber? It goes great with herring! Come down, kitty, the lemur ate it!
+r_zebra_kasa: Striped like a windbreak! The checkout thought she was beach gear on clearance.
+r_nosorozec_wieza: I know this from sandcastles. It stands, it stands, a gull lands on it and splat!
+r_bobr_wykalaczka: I swallow fish whole, so there's nothing to pick. That tree could've stayed put!
+r_kucyk_rog: Should've stuck on a herring! It won't melt and no unicorn will touch it.
+r_foka_curling: That's me as a pup! I stopped short of the target and waited for a better offer.
+r_alpaka_aparat: A smooch all over the glass! I'd leave my nose print and a full set of whiskers.
+g_bizon_galop: That heavy and still running! After two meters of beach I've earned a nap.
+g_husky_wyje: Awooo! Me too, awooo! We're singing harmony, but he doesn't know any sea shanties.
+g_jez_drepcze: A sea urchin with legs! On the sidewalk! Who carried him out of the ocean?
+g_kakadu_lot: Looks like a gull, but hasn't stolen anyone's fries. Wings like that I respect!
+r_koliber_kwiat: All that flapping for one little drop? I don't even get up for a herring.
+g_kot_biegnie: Walking, walking, and suddenly zoom! Must've seen the fishing boat coming in.
+g_kot_myje_malucha: A washtub for babies! A bit dry, but Auntie Seal will bring the water.
+g_kot_slupka: Somebody toss that cat a ball! Already standing like a pro, clap, clap!
+r_kot_supel: I can only curl into a banana. That cat does a pretzel!
+g_kot_ziewa: Yawning on a warm paving slab. Scoot over, kitten, I'm sunbathing here!
+g_panda_bambus: Sprawled out, tummy up, with a snack. Swap the bamboo for cod and I've got a plan!
+r_pandy_zapasy: A tummy tangle! It must be so soft at the bottom of that pile. I'm joining!
+g_papuga_mikrofon: Hoover the seal talked like people too! Hand me that mic: arf, good morning!
+r_pies_lody: Who bought him ice cream from the stand by the pier? And did they have herring flavor for me?
+r_pingwin_mysli: Checking the wind and saying nothing. Just like a fisherman before heading out.
+g_pingwiny_czulosci: Lovebirds! I'll put up a windbreak for them and pretend I'm asleep.
+g_slon_czlapie: I've got an elephant seal in the family. But this elephant has legs! Four! What are they all for?
+g_wielblad_klus: He's running because someone said the sea is past all that sand. Go on, clap!
+r_wiewiorka_chowanego: Clinging to that trunk like a mussel to a breakwater. No wave will budge it!
+r_wydra_pralka: Splash! Spin! Splash! At last, someone who knows what water is for!
+r_wydra_turla: Rolling in grass because the sand never got delivered. Come over to my beach!
+f_pies_dziura: He stuck his head out like me from an ice hole! Grab a breath and dive back down!
+
+[film]
+I've claimed half the couch. My tummy has claimed the rest.
+Clap, clap! No idea what for, it just felt right.
+Slide the bowl over, I can only reach it with my whiskers from here.
+My eyes are leaking, but seals do that. Lovely scene, though.
+Am I in the way? I'll go banana-shaped and you can peek through the middle.
+[film_zwierzeta]
+I'm looking for someone with whiskers and no ears. If there is one, that's family!
+So many paws! Does anybody have flippers? Hello, flippers?
+[film_jedzenie]
+Breading, sauce, a squeeze of lemon… What for? Just hand over the fish!
+[film_gry]
+I hit four buttons at once with one flipper. I usually win by accident.
+[film_sport]
+Bravo, everyone! I'm clapping for both teams, because once I start I can't stop.
+[film_auta]
+I'd reach the sea in no time! Then circle for an hour looking for beach parking.
+[film_bajka]
+In legends a seal takes off her fur and dances on the shore. I'm keeping mine on.
+[film_straszny]
+I'm going under in my washtub. Tell me when it gets nice again.
+I'm clapping loudly so the monster thinks there are lots of us!
+Dark, wet and something's sloshing! Wait, that's just how I live.
+[film_smieszny]
+I'm rolling with laughter! Catch me before I fall off the desk!
+Clap, arf, ha, ha! I don't know which to do first!
+I snorted all over the screen. I'll wipe it off. Got a dry herring?
+[film_nauka]
+I'm listening with all my whiskers! Will there be anything about herring?
+[film_podroze]
+It's pretty there, but do they have a cold sea and a pier? No? Then I'm staying on the Baltic.
+
+[piosenka]
+“{tytul}” is just right for a concert by the pier. I'll bring a blanket and herring.
+I clap on one and three. Two keeps slipping off me.
+Seals can copy a tune. Arf, ar, arf! Recognize it?
+[piosenka_szybka]
+My tummy's bouncing by itself! I just make sure it comes back.
+Beach disco! Everybody dancing is kicking up sand!
+I'm clapping so fast my flippers are steaming!
+[piosenka_wolna]
+It rocks me like a wave near shore. I'm lying on sand and still floating.
+A sunset coming out of the speakers. Hush, let it wash over us.
+Even the gulls stopped squabbling for this one.
+[piosenka_smutna]
+My eyes are always wet, but this time they mean it.
+I flop down flat. That's how we listen to sad songs.
+
+[piosenka_swieta]
+Winter, an empty beach, snow on the dunes and me. We're singing a duet with the wind!
+Bells are ringing, the seal is clapping, herring's on the table. My favorite month!
+[film_smutny]
+A tissue won't cut it. Do you happen to have a beach towel?
+Don't be sad, I'll rest a flipper on your knee. It's wet, but it means well.
+Arf… awooo… Sorry, I always howl at sad movies. Pretty, isn't it?

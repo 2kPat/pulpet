@@ -1,0 +1,67 @@
+[rysunek]
+domek: A house! In I go, but my neck has to go out the chimney. Nice view!
+namiot: A tent! I fit halfway, the rest will sleep under the stars.
+podest: A platform for a giraffe? As if I were too short! I sit, legs in a little knot.
+schody: Stairs! My head's up top already, waiting for the legs. Here they come! All of me made it!
+lozko: A bed! Hooves stick out one end, head the other. I sleep in the middle.
+krzeslo: A little chair! I sit down in installments: tail first, then knees. Done!
+chmura: A little cloud! We only knew each other by sight, and now I'm lying on it.
+jablko: An apple this low? I usually pick them from above. Crunch, down the elevator!
+marchewka: A carrot! It grows down, I grow up, and we met right here. Yum!
+ryba: A fish? It didn't grow on an acacia, so I'll just nibble the lines. Tickly!
+kosc: A bone! Giraffes do chew those sometimes, honest. The crayon kind is good too.
+lody: Ice cream! The chill set off down my neck. I'll let you know when it reaches my tummy.
+tort: A layer cake! At last a cake my height. Yum, from the top!
+grzyb: A mushroom! So tiny I spent a minute bending down. Crunch, nothing but lines!
+pilka: A ball! I nudged it with my nose and it's rolling before my legs know we're playing.
+balon: A balloon! I tapped it with my nose and off it flew. I'll wave, I'm close enough.
+slonce: The sun! Up here it warms a tiny bit sooner. I'm drying my patches.
+ksiezyc: The moon! Good evening, neighbor. Aaah… A full-length yawn.
+serce: A heart! I'm warm from horns to hooves, and that's quite a distance.
+gwiazda: A star! I whispered my wish right in its ear, I'm close.
+kwiatek: A flower! I bend, I bend… there! It smells sweet. It was worth the trip.
+drzewo: A tree! Shade, cool and leaves right by my nose… May I nibble one?
+choinka: A Christmas tree! I dance beside it and can top it with a star, no ladder!
+balwan: A snowman! I'm hopping! He can have my scarf. It's enough for ten snowmen.
+buzka: A face is smiling! I send the same smile back from way up. Catch, it's coming!
+ludzik: It's you! From my height you always look like that. Good day!
+kotek: A kitty! Good day! Next time you're stuck in a tree, call me.
+prezent: A present! I hope it's a scarf! Though mine would come in three boxes. Shall we open it?
+auto: A car! Sunroof open, neck out, I see every traffic jam. Vroom!
+duch: A ghost! I'm off! My legs are running and my head is still saying hello!
+parasol: An umbrella! I take cover in stages. Hooves are dry, horns still getting wet.
+spirala: A spiral! My head's spinning, and it's a long way down… Oh my!
+strzalka: The arrow points that way! I can see the place already. Legs, hurry!
+blyskawica: Lightning! And I'm the tallest thing here! Folding flat to the ground, quick!
+pudelko: I fit in the box! Legs in, tummy in, and the neck serves as the antenna.
+klatka: Oh, no, thank you! In this cage the ceiling starts just above my knees.
+[rysuje]
+I'm peeking over your shoulder, from above. Lovely line! What will it be?
+I can't tell yet what's coming, but I've got the best seat in the house.
+[nie_wiem]
+From above it's a pancake. I bend down… still a pancake. What is it?
+Is it someone's scarf? Too short! Macaroni? Whisper it in my ear.
+I asked the clouds, they don't know either. And they see it all! What is it?
+[zmazane]
+The drawing's gone! I'm looking from up high and can't see it. Shall we draw a new one?
+[uwieziony]
+Oh my, shut in! Well, my legs are shut in. My head is still at large.
+A line around my hooves! I'm looking for a gate, but I can see from up here there isn't one.
+Someone's fenced me in like a young tree in the park! Will they water me too?
+[prosi]
+There's a hammer in the toolbox, I see it from here. Could you tap the line by my hoof?
+Could you erase a bit of this fence, please? My legs miss going for walks.
+[wolny]
+Thank you! My hooves are dancing, the joy will reach my head shortly. There it is!
+Set free! I'm bending all the way down to thank you up close.
+[zepsute]
+Oh my, it's in pieces! From up here it looks like a jigsaw puzzle. Who's good at those?
+The hammer went bang and my ears heard it a bit later. What a shame, it was a lovely drawing!
+[mlotek]
+A tap on the hoof? My head will find out tomorrow and be outraged then!
+[sciana]
+A line in the way? One leg, two, three… four! I'm standing on it, all of me!
+
+[napis]
+Even from my height I can clearly see: “{co}.” Lovely!
+Bending down, down… there! “{co}.” That was worth the ride down to the ground floor.

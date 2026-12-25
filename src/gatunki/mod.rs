@@ -58,6 +58,14 @@ macro_rules! gatunki {
             pary: include_str!(concat!("../../dane/pary/", stringify!($id), ".txt")),
             rysunek: include_str!(concat!(stringify!($id), ".rs")).len() > 1100,
         }),*];
+        /// W tej samej kolejności: ciekawostki, kwestie, komentarze, rysunki i pary.
+        pub static PO_ANGIELSKU: &[[&str; 5]] = &[$([
+            include_str!(concat!("../../dane/en/ciekawostki/", stringify!($id), ".txt")),
+            include_str!(concat!("../../dane/en/kwestie/", stringify!($id), ".txt")),
+            include_str!(concat!("../../dane/en/komentarze/", stringify!($id), ".txt")),
+            include_str!(concat!("../../dane/en/rysunki/", stringify!($id), ".txt")),
+            include_str!(concat!("../../dane/en/pary/", stringify!($id), ".txt")),
+        ]),*];
     };
 }
 

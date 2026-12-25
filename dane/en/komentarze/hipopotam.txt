@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: He looked into my mouth while I was yawning. Now he knows how deep it goes.
+f_pies_przebranie: A nose that big and no bubbles? Then why bother wearing it?
+f_pies_mruzy: Eyes shut and lungs full. Watch out, here comes a plop!
+f_buldog_lezak: Cheeks hanging out, tummy loose. He spreads like me in a washtub, only dry!
+f_mops_koc: Bundled up to the ears, like me in mud. Mine's warmer, it's from a puddle.
+f_pies_glowa: Draining water out of an ear, I know that one! I close mine before I jump.
+f_pies_usmiech: Four little teeth and that's the whole smile? Mine needs the chairs moved back.
+f_kot_lata: A cannonball straight from the sky! But where's his water?
+f_kot_kaptur: Kitty submerged in a hoodie up to the eyes. A true professional!
+f_kot_dumny: Nose up, deep breath! Somebody just surfaced.
+f_kot_jezyk: Nice little yawn, a practice one. Mine opens a hundred and fifty degrees!
+f_kot_miau: Complaining about being stuck on a dry rug. My whole tummy agrees!
+f_wiewiorka: That nut would get lost in my mouth. We'd be searching till tomorrow.
+f_surykatki: We lie like that too, one on top of another. Only in the river, so it sloshes more.
+f_kaczatko: He paddles on top and I walk along the bottom. Wave when I'm under you, kid!
+f_kaczki_mama: Water two steps away and they're sitting on grass?! Someone has to jump first!
+f_leniwiec: Stuck halfway through a dive! Go on, sloth, there's only the sploosh left.
+f_pingwin_spacer: Heading for the sea and not even running! I'd have splooshed three times by now.
+f_pingwin_dmuchany: A nice round tummy, like mine! Come into the tub, the earmuffs can stay out.
+f_alpaka_fryzura: How does she dry that after a bath? I have three hairs and never finish in time.
+f_alpaka_nos: A nose like that is begging for a bubble. Come on, alpaca, blub!
+f_sowa: I can glare like that too, just from the water. Hop in, owlet, we'll practice together!
+r_wydra_maluch: Mom as a raft! Mine used to carry me around the river on her back.
+f_szop_lisc: Sitting right in the middle of a salad and not eating it. What a waste!
+f_szop_beczka: A barrel with no water? Pal, you're using it backwards.
+r_panda_zza_drzewa: Greens taste best after dark! That's when I leave the river for the grass.
+f_pies_nos: Nostrils wide open! You have to shut them before diving, want me to show you?
+f_wombat_rycina: Nice grass, but where's the water? Painter, please add at least one puddle!
+f_zaba_krolewna: Queen of the puddle! May I have the left half of the mud, Your Wetness?
+f_dom_sowa: Eyes right on top, like mine. The rest of the house is probably soaking in a river.
+f_auto_jajko: Round, no corners, with a mouth that opens in front. My kind of vehicle!
+r_balwan_potwor: I'm not scared, it's just a frozen puddle. I'll wait till spring and jump in.
+f_glowa_gliniana: Made of mud all over and so happy. Didn't I tell you it works?
+r_koza_drzewo: Great diving board, goat! Want me to slide a washtub under you?
+f_kosmos_plecak: Floating and weightless, like me in water! Only you can't see any bubbles.
+f_kosmos_selfie: With a helmet like that I wouldn't have to come up every five minutes!
+f_pies_dziura: He surfaced out of a wall! Now a big “pfff” and a fresh breath.
+g_bizon_galop: Round like me, but in a sweater! Soaked in a river, he'd weigh twice as much.
+g_husky_wyje: Mouth wide, voice carrying half a river. He'd make a fine hippo!
+g_jez_drepcze: All those puddles and he walks on without trying one. Turn back, hedgehog!
+g_kakadu_lot: I flap like that when I leap into the river. My flight's shorter but my landing's louder.
+r_koliber_kwiat: He drinks hovering in midair. I drank Mom's milk underwater. A tie?
+g_kot_biegnie: He runs and nothing jiggles! My cheeks arrive a moment after I do.
+g_kot_myje_malucha: A dry bath, by tongue? You've got the bowl already, just add water!
+g_kot_slupka: On two legs? My tummy would tip me over and it'd be splat.
+r_kot_supel: I wanted to curl up like that. My tummy said no.
+g_kot_ziewa: Singing or yawning? I do both at once, and the reeds bend over.
+g_panda_bambus: Tummy on top, snacks within reach. All it needs is waist-deep water.
+r_pandy_zapasy: Two dumplings in the grass! Rolling is three times better in mud, do come.
+g_papuga_mikrofon: All that talking while dry and no sore throat? I'll bring some water. A tubful!
+r_pies_lody: He dove into the ice cream up to his eyes! This dog understands life.
+r_pingwin_mysli: Working out which side to jump from. Any side will do, as long as it splashes!
+g_pingwiny_czulosci: In the river, little fish nibble my neck. Out of love too, but it tickles!
+g_slon_czlapie: I know that walk, he's off to the river! He gets in, and the water comes to me.
+g_wielblad_klus: No drink for days and still running! I got thirsty just watching.
+r_wiewiorka_chowanego: She's holding on to that tree? If I leaned my tummy on it, there'd be no tree.
+r_wydra_pralka: Spinning like a washing machine! Make room, otter, I'm adding one hippo.
+r_wydra_turla: Rolling in grass with mud two steps away. Did nobody tell her?
+r_kapibara_zrodlo: Warm water, and snacks dropping on your head! Budge up a bit, capybara.
+r_kot_kubki: Empty cups, so it's just a clink. Full ones would at least go splash!
+r_leniwiec_wyscig: Put a puddle past the finish line. Anybody can run to a puddle.
+r_zolw_deskorolka: Nobody believed he's fast? Nobody believes me either, and I do thirty an hour!
+r_smok_tort: Should've blown underwater. Then you only get bubbles.
+r_owce_plot: All that jumping and not one puddle past the fence? I'm staying in my tub.
+r_slon_drzewo: I always win hide-and-seek, right up until I let out a bubble.
+r_hustawka_krowka: Nobody will seesaw with me. Now I see why.
+r_jez_balonik: I'd have squashed that balloon with my tummy. Also a bang, only louder!
+r_surykatki: That's how I surface too: hop, ears, plop! Only with me there's a wave.
+r_pingwiny_domino: Sliding around on their tummies! We do the same in our mud.
+r_chomik_policzki: He had a watermelon in his mouth and let it go?! I need to sit down.
+r_sowa_glowa: I can only spin my tail that fast. Better not stand behind me then.
+r_pies_ogon: Round and round, like water when you pull the plug! Now it's splash time.
+r_zyrafa_szalik: A scarf won't stay on me. My tummy starts right after my chin.
+r_panda_sniezka: The longer she rolls, the rounder she gets. A dream!
+r_zolw_autobus: Herons ride on my back, fare is one bubble. Ducklings go free!
+r_aksolotl_babel: What a bubble! Mine are sometimes bigger, just not always out of my nose.
+r_mysz_ciezary: I work out too! Mornings I lift my tummy off the riverbed, evenings I put it back.
+r_dino_kicha: I sneezed like that once in a full bathtub. The ceiling took till Friday to dry.
+r_balwan_plaza: Sunbathing with no sunscreen?! My pink one comes straight out of my skin.
+r_hipopotam_wanna: That's my cousin! Fine, it's me. And the ducky's mine too!
+r_karton_szpieg: I tried hiding in a box. I was wet, so the box dissolved.
+r_szop_wata: Don't be sad, raccoon! Now the whole pond is sweet. Shall we jump in?
+r_lis_nurek: Head under, bottom up. That's exactly how I hunt for soap in the tub!
+r_renifer_lampki: Please don't plug me in. I'm always wet!
+r_krolik_magik: If an elephant fit, so will I. Is there water in there?
+r_kot_choinka: A cat among the ornaments! So that's a cannonball too, just a dry one.
+r_wydry_lapki: I sleep in water too, except I keep sinking and bobbing back. No waking up!
+r_pingwin_lodowka: Excuse me, sir, just here for the watermelon! Please don't shut it yet!
+r_jajko_nogi: So round, and running! Pal, our kind rolls. It's quicker.
+r_zaba_mucha: Just dive with it on your nose! Where's a fly going to sit, on a bubble?
+r_owca_suszarka: Why dry off when the next bath is coming right up?
+r_koala_budzik: My alarm clock fell in the tub and now it goes blub. Great for sleeping.
+r_lew_ryk: Small, round, and roars like me down the whole river! Dumplings rule!
+r_tygrys_ogorek: A cucumber is just a skinny watermelon. Who in their right mind runs from that?!
+r_zebra_kasa: I once rested my tummy on a checkout. It said: watermelon, large, sold by weight.
+r_nosorozec_wieza: All those cups had water in them! That's no disaster, that's a fountain.
+r_bobr_wykalaczka: That tree could've been a dam and a pool for all! And he picked a toothpick.
+r_kucyk_rog: The horn's melting onto the grass. Will it make a puddle? Dibs!
+r_foka_curling: That's how I slide on wet tiles! Only my target is the fridge.
+r_alpaka_aparat: Wet glass, can't see a thing, lovely! That's how my underwater shots look.
+
+[film]
+I'm watching from the washtub. Only a little splashed onto the screen.
+That noise isn't a candy wrapper, it's water sloshing in my ear.
+I rested my chin on the edge of the screen. It's heavy, so it's staying till the end.
+Can we take a bath break? A short one, at halftime and at the end.
+The popcorn's too dry. Would you slice me a watermelon? Or just hand it over whole.
+[film_zwierzeta]
+If they show a river, look for two rocks with ears. That's my family!
+Hippos usually act with just their eyes. The rest of the actor is underwater.
+[film_jedzenie]
+I opened my mouth just in case. Something might fall out of the screen.
+[film_gry]
+Hand me the controls on the underwater level. On land all I do is roll.
+[film_sport]
+Is there diving too? I'd give extra points for splash!
+[film_auta]
+I'm waiting for the car wash scene. No car wash, no real road trip.
+[film_bajka]
+I'm sitting quiet as a dumpling in soup. And then what, and then what?
+[film_straszny]
+I'm submerging! Knock on the tub when it's all over.
+I'm puffing up to look scary. So far I just look round.
+Hide me! I know there's more of me than you, but try!
+[film_smieszny]
+I'm laughing underwater. That's where the bubbles come from. Yes, only from laughing.
+Ha, ha! My tummy's laughing and the rest of me bounces along!
+Stop, bubbles are coming out my nose! Hee hee, pop! There they go!
+[film_nauka]
+I wonder if they'll say I'm the whale's cousin. I'm waiting patiently.
+[film_podroze]
+Gorgeous, but where's the river? No river, I'm not getting off.
+
+[piosenka]
+“{tytul}” sounds like blub, blub, blub underwater. Pretty too!
+My tummy's the drum today. Go ahead, tap out the chorus.
+Underwater I listen with my chin, honest! But with you I use my ears.
+[piosenka_szybka]
+Splash, splash, splash! Dance in a puddle and you get the best drums for free!
+I'm wobbling like jelly, but right on the beat!
+I push off the bottom and away! That's how real hippos dance!
+[piosenka_wolna]
+I'm just drifting. Don't wake me, even if I float off under the desk.
+This music is like warm water right up to my ears.
+One bubble per verse. Nice and slow, so it doesn't break.
+[piosenka_smutna]
+I sink down to my eyes. Tears don't show, bubbles do.
+I've got thick skin, and this song still got through.
+
+[piosenka_swieta]
+For Christmas I'd like a bigger washtub. I'll tie the bow around my tummy.
+Jingle, jingle, blub, blub! Sleigh bells and me, a duet.
+[film_smutny]
+Let's cry into the tub together. At least we'll get a decent bath out of it.
+Snuggle up, I'm soft on all sides.
+I blew my nose and the tissue flew behind the wardrobe. Got another?

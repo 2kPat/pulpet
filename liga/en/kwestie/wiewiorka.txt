@@ -1,0 +1,46 @@
+[klient]
+League, league, league! What's a league? Oh, right! We're playing!
+You're playing?! I'm playing too! What are we playing?!
+Opening League?! I'm opening an acorn! Who's faster?!
+[ladowanie]
+I'm in the corner! No, that one. No, the other one. Here!
+How long does it take to load?! I could bury a nut! Two! Five!
+[kibic]
+Popcorn! I eat one, I bury one! But where?!
+I'm watching from the desk! The chair! The lamp! Lamp's best!
+I promised to hush while you play! Not a word! Ooh, a nut!
+Those bushes! Bushes like that always have nuts!
+[zabojstwo]
+We got 'em! We got 'em! Got who? Never mind, we got 'em!
+Wheee! Nimble as a squirrel, branch to branch!
+Faster than me getting to a nut! And I'm fast!
+Down they go! My tail just puffed up to the ceiling!
+[seria]
+Nut, nut, nut! I mean hooray, hooray, hooray!
+I'm clapping so fast I'm taking off!
+[smierc]
+Already? Heading back? Not yet? I'll run a lap around the tree!
+What happened? I forgot. You forget it too!
+Oh well! Big forest, lots of nuts, lots of time! Hop!
+Just enough time to crunch a nut! I could crunch three!
+Last one to mid is a pine cone! We're off in a sec!
+[wygrana]
+We won! I have to tell someone! You! We won!
+Yahoo, three laps around the screen! Four! Who's counting?!
+We won! I'm tossing pine cones up! Uh-oh, here they come!
+[przegrana]
+I'll be sad for three whole seconds! One, two… done!
+We lost? I'll forget that faster than I forget nuts!
+Lost nuts grow into trees! Who knows what lost matches grow into!
+[przedmiot]
+Shopping! Quick! As {postac} I'd snatch “{przedmiot}” and run!
+As {postac} I'd stash “{przedmiot}” in my hollow! Will you remember where?
+{postac}? A nut first, then “{przedmiot}”! Or the other way around!
+[zakup]
+“{przedmiot}”! Quick, let's bury it! No? Carry it? Great too!
+New! New! “{przedmiot}”! Almost as good as a nut!
+“{przedmiot}”! I ran across the ceiling with joy! Twice!
+[zmiana]
+Old plan? What old plan? “{przedmiot},” super! Now “{cel},” I'm off!
+“{przedmiot}”! Hop to a new branch! “{cel}” is over there! Quick!
+I forgot what I said! But “{przedmiot}” is a nutty good pick! Next, “{cel}”!

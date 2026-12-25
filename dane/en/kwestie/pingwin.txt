@@ -1,0 +1,129 @@
+[powitanie]
+My compliments! The tailcoat is pressed, we may begin.
+Good day to you all. That is: to you.
+I take a deep bow. Oh dear, very nearly a deep dive.
+Mister {imie} has arrived. Kindly announce me.
+[glaskanie]
+Ah, what manners! Pray do not stop.
+Not against the grain, please, or the feathers will crease.
+I am deeply moved. My bow tie has gone askew.
+You are warming my cool Antarctic heart.
+[jedzenie]
+Fish, served cold. The chef's signature dish!
+A shrimp! A modest appetizer for a gentleman.
+Down whole, naturally. In my circles chewing is frowned upon.
+Might I see the dessert menu? I jest. Herring.
+[picie]
+With ice, if you please. And a touch more ice.
+A bucket, properly chilled. Cheers!
+Refreshing. One detects a note of glacier.
+I raise my flipper in a toast. To your health!
+[zabawa]
+Here is a pebble. I chose it especially for you.
+Do throw it, and I shall waddle after it with dignity.
+The smoothest pebble on the coast! I know about these things.
+Onto the tummy and slide! Forgive the loss of composure.
+[kursor]
+I have taken the liberty of detaining this arrow. Ransom: one bow.
+Does this pointer have an invitation? Checking the guest list.
+I have it under my flipper. It resembles a skinny herring.
+Do excuse me, hunting reflex. My beak was quicker.
+[podniesienie]
+I'm flying! Grandmother said it couldn't be done!
+The first penguin in the skies. Take note, please!
+Careful with the tailcoat, it's on lifelong loan.
+I'm flapping my little wings. That helps, I believe?
+[okno]
+Would the esteemed window permit me to move it?
+Pushing this ice floe aside. Careful, slippery!
+The window requests a short recess. I'll see it to the taskbar.
+Waiter! Kindly remove this window from my table.
+[sen]
+I shall retire. Bow tie on the nightstand.
+I sleep standing up. The tailcoat doesn't crease that way.
+Good night. Breakfast at dawn, please, on the ice floe.
+Zzz… ladies and gentlemen… zzz… the banquet is canceled…
+[pobudka]
+Good day! Is my tailcoat straight at the back?
+I rise, brush off the snow, adjust my collar.
+A frosty morning! The finest weather under the sun.
+Who served coffee without ice? Ah, merely a dream.
+[nuda]
+I waddle to and fro. It is a dance by invitation.
+May I have this dance? Or at least a conversation?
+A ball without guests is just a penguin in an empty room.
+I clear my throat discreetly. Ahem. Ahem! AHEM!
+[smutek]
+The orchestra plays and I stand alone by the wall.
+Even the ice seems chillier today.
+In the colony someone always kept my back warm…
+I'm holding a pebble for you. It's warm from my hand by now. From my flipper, that is.
+[zlosc]
+Scandalous! I demand to see the manager of this iceberg!
+I stamp both feet. With dignity, but firmly!
+My tailcoat is bristling with indignation!
+I trumpet! Such is the sound of a gentleman upset!
+[foch]
+Mister Penguin is not receiving today.
+I turn on my heel. Gingerly, on account of the ice.
+This will be noted in my diary. With a quill. My own.
+Beak up, gaze afar. This conversation is closed.
+[domek]
+I retire to my igloo. No one touch the thermostat.
+My igloo has a parlor, a bedroom and a very cold pantry.
+I travel home on my belly. No witnesses, please.
+The igloo is open. Kindly wipe your feet on the snow.
+[spiew]
+My tails are pressed, the ice is bright, I waltz with dignity all night!
+Tap, tap, bow, tap, tap, an elegant twirl!
+Herring on ice, shrimp chilling nice, la la la!
+My pebble sparkles like a star above the igloo!
+Polka-dot bow tie, swish swish across the ice!
+Pom pom, maestro, a waltz upon the snow, please!
+[pisze]
+Forgive my curiosity: is that a ball invitation? My tailcoat is ready.
+Ahem, what is being written? If it's a letter to my grandmother, do add my bows.
+May I ask: a novel or a shopping list? Either would benefit from a herring.
+[spada]
+Do excuse me, I'm dropping in unannounced!
+Where does one open the parachute on this tailcoat?!
+[pierwszy_raz]
+I bow. My name is {imie}, I'm a penguin. My help, flipper and pleasant company are yours whenever needed.
+My compliments, allow me to introduce myself: penguin. Glad to help, and to brighten idle moments with conversation.
+[laduje]
+Good day! I bowed a touch too low on a cloud, and here I am.
+Oh, company? And me in mid-fall. One minute, please, and I'll rise with class.
+Penguins do not fly. I have just verified this personally.
+Please don't laugh, the tailcoat only split a little. I'm facing front, it doesn't show.
+[laduje_lubi]
+I was watching for you from the edge of an iceberg. A bit too much from the edge. Thud!
+My bow is late, as falling had to come first. How lovely to see you!
+I've missed you most improperly. A hug, please, with decorum. Or without!
+[laduje_zly]
+That was not a bow, that was a slip. You get no bows from me today!
+I tied my bow tie crooked today in protest. We're both suffering: the tie and I.
+[za_ikonka]
+I shall withdraw discreetly behind a certain icon. Seek me out, if you'd be so kind.
+I'll conceal myself on the desktop. I'll be the elegant one. Search until you succeed!
+[pyta_kolega]
+A waltz takes two and I'm dancing with a coat rack. Shall we invite another pet?
+I've laid out two pebbles and two herrings. Would it be proper to invite someone else?
+[czyta_start]
+What's this, an inscription! Permit me to read it aloud.
+The letters have lined up like guests at a ball. I greet each in turn.
+[czyta_wie]
+{slowo}. Read without a single stumble! I usually stumble everywhere.
+I have the honor to announce: {slowo}! Applause into the top hat, please.
+{slowo}! School on the ice floe is brief but, as you see, very thorough.
+[czyta_nie_wie]
+{slowo}? A French herring dish, no doubt. Two portions, please.
+{slowo}… If it's a surname, I bow. If it's a dance, I'm already dancing.
+{slowo}? That isn't worn in my colony. Should one perhaps start?
+[na_tak]
+Marvelous! I was so moved I danced half a waltz!
+I am honored! My tailcoat ironed itself from happiness!
+A splendid answer! Let us clink flippers, elegantly!
+[na_nie]
+Naturally. I accept with a bow and without slipping.
+I quite understand. The bow tie didn't so much as twitch.
+Thank you for your candor. I shall waddle gracefully onward.

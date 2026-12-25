@@ -1,0 +1,46 @@
+[klient]
+League's open. Nobody in there suspects you've got a fox.
+Ooh, an expedition! I have a plan. Step one: bushes.
+Off on a hunt? Tail brushed, wits fully charged.
+[ladowanie]
+I'll tuck into a corner of the screen. Best view is from hiding.
+Loading? Just enough time to run out for berries and slip back unseen.
+[kibic]
+I buried popcorn in three places. The fourth is my tummy.
+Munching quietly and memorizing all your tricks.
+I see you sneaking. Tail a tiny bit lower and it'll be perfect.
+I'm guarding the popcorn. It keeps disappearing, very strange.
+[zabojstwo]
+Got 'em! And no tracks, I swept with my tail.
+Walked right into the ambush! Whose plan was that? Ours!
+Crafty! Even I didn't know that one.
+Creep, pounce, silence. Straight out of fox school!
+[seria]
+One, two, next… Vanishing faster than socks in a dryer!
+More of them led astray! And astray is my home turf!
+[smierc]
+Shh… It's a ruse. Let them think we're gone.
+No worries. Every good den has a second way out.
+Gray screen? Perfect time for a new plan.
+We'll come back with a new trick. They won't see it coming.
+I'll sweep that under my tail. Never happened. Play on!
+[wygrana]
+We won! And we looked so innocent at the start!
+The plan worked from start to finish! Okay, from the middle.
+Victory! It goes in my collection, next to the left socks.
+[przegrana]
+This time they outfoxed us. Respect. I'm taking notes.
+A loss? I'll swap the signs, nobody will notice.
+No victory, but I did make off with their sock. The left one.
+[przedmiot]
+As {postac}, I slip out of the shop with “{przedmiot}” under my tail.
+{postac}? I went around the back of the shop and picked “{przedmiot}.”
+{postac} is playing today, so “{przedmiot}” is already in my stash.
+[zakup]
+“{przedmiot}”! Paid for with real gold. That works too, apparently.
+Psst… “{przedmiot}.” I'll guard it. There are foxes like me around.
+“{przedmiot}”! My tail is puffing up with pride.
+[zmiana]
+“{przedmiot}”? A perfect decoy! Even I fell for it. Now it's “{cel}.”
+New plan, even slyer! “{przedmiot}” under my tail, an eye on “{cel}.”
+“{przedmiot}”! Sweeping away the old plan's tracks. New trail: “{cel}.”

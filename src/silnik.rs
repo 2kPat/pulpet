@@ -34,6 +34,8 @@ mod jazda;
 mod niebo;
 #[path = "literuje.rs"]
 mod literuje;
+#[path = "oprowadza.rs"]
+pub mod oprowadza;
 use std::f32::consts::{PI, TAU};
 use tiny_skia::{Pixmap, PixmapPaint, Transform};
 
@@ -92,6 +94,10 @@ pub trait Swiat {
     fn ustaw_kursor(&mut self, p: P);
     /// Wszystkie ikony pulpitu, także te pod oknami. Czyta w tle: `None` znaczy „zapytaj za chwilę”.
     fn skrytki(&mut self, _z_obrazkami: bool) -> Option<Vec<Skrytka>> {
+        Some(vec![])
+    }
+    /// Ikony programów na pasku zadań. Też czyta w tle.
+    fn pasek(&mut self) -> Option<Vec<Prostokat>> {
         Some(vec![])
     }
     /// Czy w tym punkcie widać pulpit, a nie jakieś okno. `None`: leży tam coś naszego, więc nie wiadomo.
@@ -355,6 +361,10 @@ pub struct Silnik {
     powitanie: Option<&'static str>,
     /// Pierwsze uruchomienie w życiu: po powitaniu podpowie, jak otworzyć menu.
     pub nowy_dom: bool,
+    /// Trwa oprowadzanie po pierwszym uruchomieniu.
+    pokaz: Option<oprowadza::Pokaz>,
+    /// Ile sekund temu sam domagał się uwagi.
+    po_zaczepce: f32,
     w_locie: bool,
     po_sniegu: f32,
     /// Po ilu sekundach narysować następną klatkę.
@@ -479,6 +489,8 @@ impl Silnik {
             po_strachu: 5.0,
             powitanie: None,
             nowy_dom: false,
+            pokaz: None,
+            po_zaczepce: 0.0,
             w_locie: false,
             po_sniegu: 25.0,
             tempo_klatek: 0.016,
@@ -580,7 +592,11 @@ impl Silnik {
         o[self.ust.odmiana().min(o.len() - 1)].1
     }
     pub fn charakter(&self) -> Charakter {
-        charakter(self.g.id, self.rasa())
+        let mut c = charakter(self.g.id, self.rasa());
+        if self.ust.rozrabia {
+            c.psota = (c.psota * 2.0).min(2.6);
+        }
+        c
     }
     /// Bez humorów wszystkie zwierzaki mają zwykłą minę.
     pub fn usposobienie(&self) -> Typ {
@@ -658,7 +674,7 @@ impl Silnik {
         if s != Stan::Rysunek {
             self.przerwij_rysunek();
         }
-        self.przeszkody.przeskok = None;
+        (self.przeszkody.przeskok, self.przeszkody.skoki) = (None, (0, (f32::MAX, 0.0)));
         self.przerwij_figure();
         // Przerwane lepienie nie zostawia połowy bałwana.
         if self.stan == Stan::Lepi && s != Stan::Lepi {
@@ -730,7 +746,7 @@ impl Silnik {
         self.mow_tak(tekst, true);
     }
     fn mow_tak(&mut self, tekst: String, wazny: bool) {
-        let nazwa = if self.ust.imie.trim().is_empty() { self.g.nazwa } else { self.ust.imie.trim() };
+        let nazwa = if self.ust.imie.trim().is_empty() { crate::jezyk::t(self.g.nazwa) } else { self.ust.imie.trim() };
         let tekst = tekst.replace("{imie}", nazwa);
         if self.dymek.as_ref().is_some_and(|d| d.wiek < 1.2 && !d.slowa() || d.wazny || d.czeka()) {
             // Przypomnienia idą przodem i żadne nie przepada; zwykłe gadanie najwyżej trzy naprzód.
@@ -807,6 +823,7 @@ impl Silnik {
         }
         let zly = self.zly();
         self.udobruchaj(0.3);
+        self.zabawy.zapamietaj(self.g.id, |p| p.glaski += 1);
         if self.poglaskany_na_filmie() || self.poglaskany_przy_obrazku() {
             return;
         }
@@ -827,6 +844,7 @@ impl Silnik {
         }
         self.dl = self.t + 2.6;
         self.zaprzyjaznij(1);
+        self.pokazane(oprowadza::Krok::Glask);
     }
     pub fn daj(&mut self, r: Rzecz, zabawa: Option<Zabawa>) {
         self.wyjdz_z_domku();
@@ -1299,6 +1317,7 @@ impl Silnik {
         if self.przybywa() && !matches!(self.stan, Stan::ZNieba { .. } | Stan::Trzymany | Stan::Laduje) {
             self.przywitaj();
         }
+        self.krok_pokazu(dt);
         let przed = (self.x, self.y);
         let c = self.krok_stanu(dt, we, sw);
         self.wygladz_uklad(dt);
@@ -1331,6 +1350,8 @@ impl Silnik {
         self.tempo_klatek = match self.stan {
             Stan::Spi | Stan::WDomku if self.byl_nieobecny => 0.25,
             Stan::Spi | Stan::WDomku if self.czastki.is_empty() => 0.09,
+            Stan::Pulapka if self.drzemie_w_pulapce() && self.kursor_stoi > 240.0 => 0.25,
+            Stan::Pulapka if self.drzemie_w_pulapce() && self.czastki.is_empty() => 0.09,
             Stan::Stoi | Stan::Siedzi | Stan::Smutny | Stan::Ignoruje => 0.033,
             Stan::Oglada | Stan::Tanczy(_) => self.tempo_seansu(),
             Stan::Zabawa if self.pokazuje_obrazek() => 0.033,
@@ -1340,6 +1361,11 @@ impl Silnik {
         if self.malowanie.rysunki.iter().any(|r| r.rozpad.is_some() || r.znika) {
             self.tempo_klatek = 0.016;
         }
+    }
+
+    /// Strona, po której leży `x`; tuż nad zwierzakiem zostaje `teraz`, bo inaczej obracałby się co klatkę.
+    fn ku(&self, x: f32, teraz: f32) -> f32 {
+        if (x - self.x).abs() < 40.0 * self.s { teraz } else { (x - self.x).signum() }
     }
 
     /// Różnica między ostatnim układem poprzedniego stanu a pierwszym nowego rozkłada się na kilka klatek.
@@ -1480,13 +1506,21 @@ impl Silnik {
         // Wspólny film to też wspólny czas.
         self.od_uwagi += if razem { 0.0 } else { dt * ch.pieszczoch };
         self.foch = (self.foch - dt / 60.0).max(0.0);
-        if self.ust.cisza || self.ust.ukryty || zajety {
+        if self.ust.cisza || self.ust.ukryty || zajety || self.oprowadza() {
             return;
         }
-        if self.ust.emocje && self.foch <= 0.0 {
+        // Kto rzadko zagaduje, rzadko też domaga się uwagi.
+        let spokoj = match self.ust.gadanie_min {
+            0 => 3600.0,
+            m @ 10.. => m as f32 * 60.0,
+            _ => 0.0,
+        };
+        self.po_zaczepce += dt;
+        if self.ust.emocje && self.foch <= 0.0 && self.po_zaczepce > spokoj {
             // Im dłużej bez uwagi, tym mocniej: najpierw zaczepia, potem smutek albo złość, na końcu foch.
             let co_ile = dt / 40.0;
             if self.od_uwagi > 420.0 && fastrand::f32() < co_ile {
+                self.po_zaczepce = 0.0;
                 match fastrand::u8(..if self.od_uwagi > 1100.0 { 10 } else { 7 }) {
                     0..=2 => {
                         let cel = self.w_ekranie((self.kursor.0 + 70.0 * self.s, self.kursor.1 + 60.0 * self.s));
@@ -1521,6 +1555,7 @@ impl Silnik {
                         self.mow(t);
                         self.na_opak = if na_opak { 9.0 } else { 0.0 };
                     }
+                    _ if fastrand::f32() < 0.08 && self.wspomnij() => {}
                     _ if fastrand::f32() < 0.25 && self.powiedz_po_swojemu() => {}
                     (true, true) if fastrand::f32() < 0.4 => self.zart(),
                     (true, _) => self.ciekawostka(),
@@ -1667,7 +1702,9 @@ impl Silnik {
                     Po::Kursor => {
                         // Jadąc, stoi słupka, więc pyszczek ma wyżej i bliżej osi.
                         let (dx, dy) = if self.jedzie() { (18.0, 104.0) } else { (34.0, 76.0) };
-                        cel = (self.kursor.0 - self.kier * dx * self.s, self.kursor.1 + dy * self.s);
+                        // Podchodzi z tej strony, po której już jest; strona liczona z kierunku zmieniałaby się przy każdym obrocie.
+                        let bok = if self.x <= self.kursor.0 { 1.0 } else { -1.0 };
+                        cel = (self.kursor.0 - bok * dx * self.s, self.kursor.1 + dy * self.s);
                     }
                     Po::Domek => cel = (self.domek.0, self.domek.1 + 4.0),
                     Po::Przytul => cel = self.przy_kursorze(),
@@ -1699,10 +1736,11 @@ impl Silnik {
                 let przy_misce = po == Po::Rzecz && self.rzecz.as_ref().is_some_and(|r| r.zabawa.is_none() && r.z < 2.0 && odl((self.x, self.y), (r.x, r.y + 14.0 * self.s)) < 78.0 * self.s);
                 if we.lewy && po == Po::Kursor {
                     self.zacznij(Stan::Siedzi, 3.0);
+                } else if self.t > self.dl {
+                    // Przed dojściem, bo to, po co szedł, mogło zniknąć mu sprzed nosa i stałby tak bez końca.
+                    self.zacznij(Stan::Siedzi, 2.0);
                 } else if d < 9.0 * self.s + 3.0 || przy_misce {
                     self.doszedl(po, sw);
-                } else if self.t > self.dl {
-                    self.zacznij(Stan::Siedzi, 2.0);
                 }
             }
             Stan::Trik(t) => {
@@ -1781,6 +1819,7 @@ impl Silnik {
                         self.serca();
                     }
                     self.zaprzyjaznij(3);
+                    self.zabawy.zapamietaj(self.g.id, |p| p.smakolyki += 1);
                 }
             }
             Stan::Miejsce(r) => {
@@ -2143,7 +2182,7 @@ impl Silnik {
             }
             Stan::Ignoruje => {
                 // Odwraca się od kursora i zadziera nosek.
-                self.kier = if self.kursor.0 > self.x { -1.0 } else { 1.0 };
+                self.kier = -self.ku(self.kursor.0, -self.kier);
                 (c.siad, c.zlosc, c.patrz) = (1.0, 1.0, (1.0, -1.0));
                 self.poza.mrug = 1.0;
                 if koniec {
@@ -2185,6 +2224,17 @@ impl Silnik {
                 }
             }
         }
+        // Rzucony i zaczepiony w locie też wraca cały na ekran, cokolwiek teraz robi. W chowanego i z nieba wystaje celowo.
+        if !matches!(self.stan, Stan::Trzymany | Stan::WDomku | Stan::Ciagnie { .. } | Stan::Zabawa | Stan::ZNieba { .. } | Stan::Laduje)
+            // Ci sami dążą do celu na ekranie, a po drodze przechodzą przez styk monitorów, w którym `w_ekranie` by ich zatrzymał.
+            && !matches!(self.stan, Stan::Idzie { .. } | Stan::Laser | Stan::Toczy { .. } | Stan::Odsnieza { .. } | Stan::Rysunek)
+        {
+            let p = self.w_ekranie((self.x, self.y));
+            if odl(p, (self.x, self.y)) > 8.0 {
+                dojdz(&mut self.x, p.0, 14.0, dt);
+                dojdz(&mut self.y, p.1, 14.0, dt);
+            }
+        }
         if let Some(d) = &self.dymek {
             // Przy piosence rusza pyszczkiem do taktu, a na filmie nie gada z pełną buzią.
             if let Some(n) = self.wybrzmialo() {
@@ -2208,11 +2258,11 @@ impl Silnik {
         }
         // Staje z boku, żeby pyszczek był nad rzeczą.
         let z_boku = if r.zabawa.is_none() { 78.0 } else { 34.0 };
-        let kier = if (p.0 - self.x).abs() < 20.0 * self.s { self.kier } else { (p.0 - self.x).signum() };
-        let x = p.0 - kier * z_boku * self.s;
-        // Przy krawędzi ekranu nie ma tam miejsca, więc podchodzi z drugiej strony.
-        let miesci = (self.w_ekranie((x, p.1)).0 - x).abs() < 1.0;
-        (if miesci { x } else { p.0 + kier * z_boku * self.s }, p.1 + 14.0 * self.s)
+        let kier = if self.x <= p.0 { 1.0 } else { -1.0 };
+        // Przy krawędzi ekranu nie ma tam miejsca, więc podchodzi z drugiej strony; na styku monitorów bywa, że z żadnej, i wtedy staje najbliżej, jak się da.
+        let [tu, tam] = [kier, -kier].map(|k| p.0 - k * z_boku * self.s);
+        let miesci = |x: f32| (self.w_ekranie((x, p.1)).0 - x).abs() < 1.0;
+        (if !miesci(tu) && miesci(tam) { tam } else { tu }, p.1 + 14.0 * self.s)
     }
 
     fn doszedl(&mut self, po: Po, sw: &mut dyn Swiat) {
@@ -2250,6 +2300,7 @@ impl Silnik {
                 self.poza.radosc = 1.0;
                 self.powiedz("zabawa");
                 self.zaprzyjaznij(3);
+                self.zabawy.zapamietaj(self.g.id, |p| p.zabawy += 1);
             }
             Po::Schowaj(0) => {
                 self.upusc();
@@ -2261,6 +2312,7 @@ impl Silnik {
                 self.zacznij(Stan::Idzie { cel, bieg: true, po: Po::Schowaj(n - 1) }, 8.0);
             }
             Po::Kursor => {
+                self.kier = if self.x <= self.kursor.0 { 1.0 } else { -1.0 };
                 let kat = los(-0.5, 0.5) + if self.kier > 0.0 { 0.0 } else { PI };
                 let zly = self.zly();
                 let v = if zly { 230.0 } else { 170.0 } * self.g.tempo.max(0.6);
@@ -2637,8 +2689,12 @@ mod testy {
         przestawione: f32,
         /// Okna leżące nad tamtym.
         pub(super) nad: Vec<Okno>,
+        pub(super) pasek: Vec<Prostokat>,
     }
     impl Swiat for Atrapa {
+        fn pasek(&mut self) -> Option<Vec<Prostokat>> {
+            Some(self.pasek.clone())
+        }
         fn okna(&mut self) -> Vec<Okno> {
             let d = self.przestawione;
             let mut okna = self.nad.clone();
@@ -2887,6 +2943,100 @@ mod testy {
             assert!(z.dymek.as_ref().is_some_and(|d| d.tekst == "Inne" && !d.pyta), "{id}");
         }
     }
+    /// Wyrzucony z rozmachem za każdy brzeg, także zaczepiony w locie, po chwili stoi cały na ekranie.
+    #[test]
+    fn nie_da_sie_go_wyrzucic_za_ekran() {
+        let mut zle = vec![];
+        for nr in 0..160u64 {
+            fastrand::seed(nr);
+            let (mut z, mut sw) = (silnik(), Atrapa::default());
+            z.ekrany = EKRANY.to_vec();
+            (z.x, z.y) = (900.0, 700.0);
+            let kat = nr as f32 * 0.7;
+            let krok = |z: &mut Silnik, sw: &mut Atrapa, k: P, lewy: bool| z.krok(&Wejscie { dt: 1.0 / 60.0, kursor: k, lewy, bezczynny: 0.0, ekrany: EKRANY.to_vec() }, sw);
+            krok(&mut z, &mut sw, (900.0, 600.0), true);
+            z.chwyc();
+            let e = EKRANY[0];
+            let mut k = (900.0, 600.0);
+            for i in 0..40 {
+                if i > 28 {
+                    // Kursor sam zatrzymuje się na brzegu monitora.
+                    k = ((k.0 + kat.cos() * 170.0).clamp(e.x0, e.x1 - 1.0), (k.1 + kat.sin() * 170.0).clamp(e.y0, e.y1 + 47.0));
+                }
+                krok(&mut z, &mut sw, k, true);
+            }
+            let przerwa = fastrand::usize(..45);
+            for i in 0..300 {
+                krok(&mut z, &mut sw, k, false);
+                if i == przerwa {
+                    match nr % 5 {
+                        0 => z.poglaszcz(),
+                        1 => z.daj(z.g.jedzenie[0], None),
+                        2 => z.zacznij(Stan::Siedzi, 60.0),
+                        3 => z.zacznij(Stan::Spi, 60.0),
+                        _ => {}
+                    }
+                }
+            }
+            let p = z.w_ekranie((z.x, z.y));
+            if odl(p, (z.x, z.y)) > 12.0 && !matches!(z.stan, Stan::Zabawa) {
+                zle.push((nr, z.stan, z.x as i32, z.y as i32));
+            }
+        }
+        assert!(zle.is_empty(), "{} {zle:?}", zle.len());
+    }
+    /// Styk monitorów niczego nie zatrzymuje, a zabawka upuszczona prosto na zwierzaka nie kręci nim w miejscu.
+    #[test]
+    fn przechodzi_miedzy_monitorami_i_nie_kreci_sie_przy_zabawce() {
+        for gatunek in ["pies", "zolw", "krolik", "papuga"] {
+            for (bieg, od, cel) in [(false, 300.0, -400.0), (true, 300.0, -400.0), (false, -300.0, 400.0), (true, -300.0, 400.0)] {
+                let (mut z, mut sw) = (silnik(), Atrapa::default());
+                z.g = gatunki::znajdz(gatunek).unwrap();
+                (z.ust.gatunek, z.x, z.y) = (gatunek.into(), od, 900.0);
+                z.zacznij(Stan::Idzie { cel: (cel, 900.0), bieg, po: Po::Schowaj(0) }, 40.0);
+                let mut t = 0;
+                while matches!(z.stan, Stan::Idzie { .. }) && t < 40 * 60 {
+                    przez(&mut z, &mut sw, 1.0 / 60.0, (100.0, 100.0));
+                    t += 1;
+                }
+                assert!((z.x - cel).abs() < 40.0, "{gatunek} bieg {bieg}: stoi na {} zamiast {cel} po {} s", z.x, t / 60);
+            }
+        }
+        for dx in -9..=9 {
+            let (mut z, mut sw) = (silnik(), Atrapa::default());
+            (z.x, z.y) = (900.0, 700.0);
+            z.daj(Rzecz::Pilka, Some(Zabawa::Turla));
+            if let Some(r) = &mut z.rzecz {
+                (r.x, r.y, r.z, r.v) = (900.0 + 3.0 * dx as f32, 690.0, 0.0, (0.0, 0.0, 0.0));
+            }
+            z.zacznij(Stan::Idzie { cel: (900.0, 700.0), bieg: true, po: Po::Rzecz }, 15.0);
+            let (mut obroty, mut kier) = (0, z.kier);
+            for _ in 0..180 {
+                przez(&mut z, &mut sw, 1.0 / 60.0, (100.0, 100.0));
+                obroty += (z.kier != std::mem::replace(&mut kier, z.kier)) as u32;
+            }
+            assert!(obroty < 6, "{dx}: {obroty} obrotów, {:?}", z.stan);
+        }
+    }
+    /// Myszka leży nieruchomo, a on staje obok niej z każdej strony: łapie ją od razu, zamiast kręcić się w miejscu.
+    #[test]
+    fn nieruchomy_kursor_lapie_bez_trzesienia() {
+        for dx in -12..=12 {
+            for kier in [1.0, -1.0] {
+                let (mut z, mut sw) = (silnik(), Atrapa::default());
+                let kursor = (900.0, 500.0);
+                (z.x, z.y, z.kier) = (kursor.0 + 8.0 * dx as f32, kursor.1 + 76.0 * z.s, kier);
+                z.zacznij(Stan::Idzie { cel: kursor, bieg: true, po: Po::Kursor }, 7.0);
+                let (mut obroty, mut bylo, mut t) = (0, z.kier, 0.0);
+                while matches!(z.stan, Stan::Idzie { .. }) {
+                    przez(&mut z, &mut sw, 1.0 / 60.0, kursor);
+                    obroty += (z.kier != std::mem::replace(&mut bylo, z.kier)) as u32;
+                    t += 1.0 / 60.0;
+                }
+                assert!(matches!(z.stan, Stan::TrzymaKursor { .. }) && t < 1.5 && obroty <= 2, "{dx} {kier}: {:?} po {t} s, obrotów {obroty}", z.stan);
+            }
+        }
+    }
     #[test]
     fn usposobienie_slychac_i_widac() {
         for t in Typ::WSZYSTKIE {
@@ -2915,6 +3065,32 @@ mod testy {
         przez(&mut z, &mut sw, 1.0, (100.0, 100.0));
         assert_eq!(z.poza.typ, Typ::Zwykly);
         assert!(!gburowate.contains(&z.wypowiedz("glaskanie")));
+    }
+    /// To, po co szedł, znika w chwili, gdy dochodzi: siada, zamiast stać tak bez końca.
+    #[test]
+    fn nie_zawiesza_sie_gdy_cel_zniknie() {
+        for odstep in [0.0, 3.0, 40.0, 300.0] {
+            let (mut z, mut sw) = (silnik(), Atrapa::default());
+            z.rzecz = None;
+            z.zacznij(Stan::Idzie { cel: (z.x + odstep, z.y), bieg: true, po: Po::Rzecz }, 15.0);
+            przez(&mut z, &mut sw, 0.1, (100.0, 100.0));
+            assert!(!matches!(z.stan, Stan::Idzie { .. }), "odstęp {odstep}: {:?}", z.stan);
+        }
+    }
+    /// Kursor drży tuż nad nim, a on nie obraca się za każdym drgnięciem.
+    #[test]
+    fn nie_kreci_sie_pod_kursorem() {
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        przez(&mut z, &mut sw, 0.1, (100.0, 100.0));
+        z.zacznij(Stan::Ignoruje, 5.0);
+        let (mut obroty, mut kier) = (0, z.kier);
+        for i in 0..180 {
+            let k = (z.x + if i % 8 < 4 { 5.0 } else { -5.0 }, z.y - 60.0 * z.s);
+            przez(&mut z, &mut sw, 1.0 / 60.0, k);
+            obroty += (z.kier != kier) as u32;
+            kier = z.kier;
+        }
+        assert!(obroty <= 1, "obrócił się {obroty} razy");
     }
     #[test]
     fn trex_je_mieso_a_reszta_dinozaurow_rosliny() {

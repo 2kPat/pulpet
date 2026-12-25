@@ -1,0 +1,67 @@
+[rysunek]
+domek: A house: basically a tree hole with a roof. In I go, to lecture from the window.
+namiot: A tent. I declare the science camp open, night observations led by me.
+podest: A horizontal line, adequate load capacity. I'll perch on it as at a lectern.
+schody: Stairs! First step, second… doctoral. I've reached the very top.
+lozko: A bed. I know the theory of sleep, so straight to the practical. Zzz…
+krzeslo: A chair with a back! The university finally looks after its staff. I'm sitting.
+chmura: A puffy cloud, in Latin a cumulus. I'm testing its softness with my whole self.
+jablko: An apple! Newton watched one fall, I'm taking a bite. Crayon, slightly sweet.
+marchewka: Carrots are said to be good for the eyes. Mine need no help, I'm eating the crayon.
+ryba: A fish! I hereby apply to be a fish owl. My training starts at the tail.
+kosc: A bone. I usually return them in a pellet, but this one's crayon, so it's all going down.
+lody: Ice cream! Experiment: which vanishes first, the scoop or my dignity?
+tort: A cake! I'll discuss it layer by layer: cake, cream, cake, empty plate.
+grzyb: A mushroom! We never eat unknown ones, that's important. This one's crayon, so it passes.
+pilka: A ball, that is, a sphere. I give it a push, and note this: it rolls!
+balon: A balloon! I nudge it with my wing and up it goes. Buoyancy lab: passed.
+slonce: The sun! I usually sleep through this chapter, which is a mistake. So warm.
+ksiezyc: The moon, my colleague on the night shift! Yaaawn… pardon me, that was respect.
+serce: A heart! Hoo… there go my notes and all my professorial poise.
+gwiazda: A star! My wish: a full hall and nobody asking when recess is.
+kwiatek: A flower! I'm sniffing it for botanical purposes. Once more, to be sure.
+drzewo: A tree! My alma mater. I'll sit in the shade, office hours are open.
+choinka: A Christmas tree! I announce a holiday break with dancing. Attendance is required.
+balwan: A snowman! Three balls, one carrot, straight A's. Hop, hop!
+buzka: A smiley face! I'm copying its expression. For a beak, an outstanding result.
+ludzik: Why, it's you on the blackboard! Welcome, your front-row seat awaits.
+kotek: A cat! Ears, whiskers, zero notes. I greet my colleague from night classes.
+prezent: A present. Hypothesis: there's a book inside. Permission to unwrap!
+auto: A car! I have driving theory down to the last talon. In practice: vroom, hooo!
+duch: A ghost! Science doesn't recognize them, but I'm flying off just in case!
+parasol: An umbrella! In theory one may get wet. In practice I'm standing under it.
+spirala: A spiral. I follow it with my eyes, then my whole head and… the hall spins. Hooo.
+strzalka: An arrow, or rather a vector! It has direction and length, so off I speed!
+blyskawica: Lightning! I'm counting the seconds to the thunder. Under a desk, but counting!
+pudelko: A box! My hypothesis is that I'll fit. Hoo-hoo, the proof is sitting inside.
+klatka: We shall discuss the cage in theory only. No practical session inside is planned.
+[rysuje]
+Someone's drawing on the board! Silence in class, I'm watching and noting.
+A line, an arc, another line… The proof unfolds. I await the conclusion.
+[nie_wiem]
+An ambitious drawing. I've been through the whole atlas, and it needs a caption.
+Could it be a paramecium under a microscope? Or just a rain boot? A hint, please.
+Professors don't always know either. Don't tell the students! What is that, exactly?
+[zmazane]
+The board's been wiped. Good thing I copied it into my notebook first.
+[uwieziony]
+Hoo! A figure circumscribed around an owl. A fine problem, but where's the exit?
+I've been shut in a set with one element! The element objects. Hoo-hoo!
+I've surveyed the whole perimeter three times. No door, moderate panic.
+[prosi]
+I request a teaching aid, namely a hammer. This line is going to fail its exam.
+Whoever erases a bit of the perimeter gets an A for the whole semester!
+[wolny]
+Proof complete, owl at large! Thank you, A-plus!
+Hoo-hoo! The owl is free, the lecture resumes. My warmest thanks!
+[zepsute]
+Crash! Ladies and gentlemen, this is a drawing broken down into its elements.
+The exhibit's in pieces! Who uses a hammer in a museum? Step forward!
+[mlotek]
+Hoo! A head full of knowledge is not a nail! I'm complaining to the dean!
+[sciana]
+A line in my path. I hop up on it, one lectures better from a height.
+
+[napis]
+I read aloud, the class repeats: “{co}.” Hoo-hoo, an A for neat writing!
+“{co}”… Entering it in the catalog, under: crayon sources, very precious.

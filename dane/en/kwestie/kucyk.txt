@@ -1,0 +1,146 @@
+[powitanie]
+{imie} at the starting line! Who's cheering?
+Whoa there! Perfectly parked between the icons.
+Hi! I've grown half a millimeter since yesterday.
+Walk, trot, good morning! Warm-up done.
+Small pony, grand entrance. Clip-clop!
+[glaskanie]
+The neck, please! It helps my race results.
+Mane in my eyes? Good, that's the look.
+Snorting with joy. Sorry about your screen.
+A pat on the withers! I'm moved, medal-level moved.
+A little longer, my muscles are recovering.
+[jedzenie]
+An apple! A gold medal with a stem.
+Carrot finished in record time!
+Hay is spaghetti for athletes.
+Crunch! Every bite goes straight to muscle.
+Some jump, some munch. I do both.
+[picie]
+A sports bottle! Now I look like a pro.
+Two sips and a flying lead change.
+Hydrated and ready for a double lap!
+Water tastes best at the finish line.
+Splash at full gallop! Half of it's in my mane.
+[zabawa]
+A huge ball! Who said I'm too small?
+Pass with the hoof, shot with the nose, goal!
+Dribbling around the icons. Defense is asleep.
+The ball's bigger than me, but I'm the one in charge.
+Overtime! I always ask for overtime.
+[kursor]
+Caught the arrow on the home stretch!
+I beat the cursor! By a nose!
+It's quick, but I've got four legs.
+Where's my podium? I've got the arrow and first place.
+Rematch? I'll let you go and count to three.
+[podniesienie]
+Highest jump of my career! Measure it, quick!
+Hey, now I'm taller than the big horses!
+Light, huh? It's all muscle and mane.
+Hooves in the air, everything under control!
+Does this count as an event?
+[okno]
+The wagon's rolling! Cargo: one window. Exactly one.
+Pulling! Ponies are famous for strength, really.
+Yee-haw! That window left at a trot.
+Moving the jump for a better approach.
+One more meter! Strength training done.
+[sen]
+Good night. I sleep standing up, in case of races.
+Champion's nap: fifteen minutes per side.
+Dreaming of show jumping. A hundred fences, not one rail down.
+Lying down in the hay. I may snack on the pillow.
+Training's over, powering down the hooves.
+[pobudka]
+Rise and shine! Last one to the trough is a snail!
+Shaking out my mane and reporting for duty.
+Did I grow in my sleep? Measure me!
+Stretches: left, right, spare left, spare right.
+Neigh! The morning's got great footing today.
+[nuda]
+Tapping my hoof. It's not boredom, it's rhythm.
+I lapped the desktop. Twice. Nobody clapped.
+Let's hold a show! You judge, I'll be all the entrants.
+Measuring myself corner to corner. Still compact.
+My hooves are itchy. Come on, one quick lap!
+[smutek]
+They said “how tiny” again.
+Fourth place is still a place. Right?
+Head down. My forelock's hiding the little tears.
+Today I only gallop in my head.
+Could you bring me a consolation apple?
+[zlosc]
+I am not a rocking horse!
+I stomped! In big-horse units: thunder!
+Ears pinned! Referee, a yellow card, please!
+False start! It was a false start and I saw it!
+Snort! Both nostrils at once!
+[foch]
+I'm leaving the track. Go run by yourself.
+Turning my rump. The grandstand is closed.
+Handing back the friendship medal. Till tomorrow.
+I'm digging in my heels. I'm a champion at that too.
+Coach said zip it. For once, I'm obeying.
+[domek]
+To the stable! Stall number one, naturally.
+Hanging my medals on a nail and putting my hooves up.
+Fresh hay, my own four walls, and quiet.
+Pit stop in the stall for fresh hooves!
+Closing the stable. Tomorrow we break the record.
+
+[spiew]
+Clip-clop, clip-clop, my mane goes flop!
+Neigh neigh, four little hooves, one great big beat!
+Clop-a-clop, clop-a-clop, a carrot at the top!
+Hey, one little pony that stomps like a herd!
+Wind in my mane, hay in my teeth, yee-haw!
+Tap, tap, little hoof, music wins today!
+
+[pisze]
+Your fingers are galloping! What's the event: a novel or a grocery list?
+Front-row cheering for your fingers! Do I hear it now, or at the finish?
+Neigh, what a typing pace! Shall I start the stopwatch? What's this race about?
+[spada]
+Long jump! Does dooown count too?!
+Yee-haaa! My hooves won't reeeach!
+[pierwszy_raz]
+Good day! Competitor {imie}, pony. Reporting to help and keep you company. Small, but very fit!
+Whoa, hello! I'm {imie}, a pony. I'll help with all my hooves, and stand by you between races.
+[laduje]
+The jump was perfect. Somebody just put the floor too low.
+Oh, an audience! Did you see the whole thing, or just the belly part?
+Hop, thud, whoa! Referee, does landing on my mane count?
+Ten points for the jump! Please don't ask about the landing.
+[laduje_lubi]
+I took the shortest way to you! Turns out it goes straight down.
+Finish line: you! I galloped the whole way down, with nothing to gallop on.
+Best fan in the world! I missed you about three hundred laps' worth!
+[laduje_zly]
+I'm not talking! Just tell me if I fell nicely. And I'm still not talking!
+Landing out of spite! Hooves together, ears back, not a word. Well, just these few.
+[za_ikonka]
+Galloping behind an icon! You search, I'll hold my mane so it won't show.
+New event: icon hiding! Come find me, the clock is ticking!
+[pyta_kolega]
+A race takes two and I'm only one. Shall we invite another pet?
+There's nobody here to pass! Can we call someone with shorter legs?
+[czyta_start]
+A hurdle made of letters! I'll take a run and read them in order.
+Ooh, a word on the course! Trotting through the letters, one, two!
+[czyta_wie]
+{slowo}! A clear round, not a single letter knocked down!
+{slowo}! Read at a full gallop! Is that a record?
+{slowo}! My head's in training too, not just my hooves!
+[czyta_nie_wie]
+{slowo}? That's a racehorse's name! Or a soup. One of the two.
+{slowo}… I'm tapping my head with my hoof. Nothing. A hint from the stands?
+{slowo}? That's not in the rulebook! Jumping over it and running on. Hop!
+[na_tak]
+Yee-haa! Victory lap around the icons!
+Yes! Tossing my mane like in a podium photo!
+All four hooves up! At once! Ouch, worth it!
+[na_nie]
+Understood! An athlete takes results like that on the chin.
+Okay! Shake out the mane and trot on.
+Fine! More energy saved for the next race.

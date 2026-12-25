@@ -1,0 +1,46 @@
+[klient]
+League. A new match, an old question: where are we headed?
+You go from turret to turret. I go from leaf to leaf.
+The game calls you. Go. I'll follow with my eyes.
+[ladowanie]
+While it loads, we have time to be silent together. That's precious.
+I'll sit in the corner. By the time I've finished sitting, it'll start.
+[kibic]
+I'm eating a kernel of popcorn. By the end I plan to eat a second.
+I watch. I have nothing I need to do. Highly recommended.
+Everyone runs, only the turrets stand still. I side with the turrets.
+A quiet moment. I've been collecting these for a century.
+[zabojstwo]
+A flash and silence. A beautiful composition.
+Those who can wait don't miss. Lovely to watch.
+Bravo. I stretched my neck all the way out.
+Vanquished… Ah, what a steady hand.
+[seria]
+A storm that knows where it's going. I admire it.
+So much joy at once. I'll spread it over a week.
+[smierc]
+This isn't the end of the road. It's a rest stop with a bench.
+This moment will pass. I know my moments.
+Even mountains slide sometimes. They're still mountains.
+Tuck your head in for a bit. Then stick it out again.
+I was once stuck on my back. You do get up from that.
+[wygrana]
+Victory. We've reached the summit. Let's sit here a while. Why climb down?
+We got there. And they said we'd have to hurry.
+A win. I'll be enjoying it till summer.
+[przegrana]
+Who won today? In a hundred years I'll say we did.
+A loss is a road too. Just an uphill stretch.
+Defeat passes. So do dandelions, so let's eat one today.
+[przedmiot]
+As {postac} I'd take “{przedmiot}.” My house is on my back already.
+The shop asks, {postac} is silent. I answer: “{przedmiot}.”
+{postac}? I weighed every item one by one. I choose “{przedmiot}.”
+[zakup]
+“{przedmiot}.” A fine thing. The kind you wear for a hundred years.
+A buy with no haste and no regret. “{przedmiot}.” Beautiful.
+“{przedmiot}”… I blink with approval. A second blink this evening.
+[zmiana]
+A river bends and is still a river. “{przedmiot}” today, “{cel}” in time.
+Two paths, one mountain. “{przedmiot},” and then “{cel}.”
+“{przedmiot}.” A new road, nice views. At the end of it I see “{cel}.”

@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: The eyes of everyone who's ever tried to count my stripes.
+f_pies_przebranie: We know each other by stripes. No stripes, no ID. I have no idea who this is!
+f_pies_mruzy: He's squinting because my stripes flicker. The mirror does that to me too.
+f_buldog_lezak: A red lounger for tan patches. Nap or no nap, that look was no accident.
+f_mops_koc: Beige from toes to ears! Calm, soft, autumnal. Nine out of ten.
+f_pies_glowa: All in black, classy! I'd just add highlights to every other curl.
+f_pies_usmiech: Red fluff, a slanted smile. Asymmetry is very now.
+f_kot_lata: Gray fluff on blue! Nobody's ever walked a runway like that. Overhead.
+f_kot_kaptur: Hood up, one eye half shut. The look is called “Sunday, 11 a.m.”
+f_kot_dumny: Three colors at once? No wonder her nose is up. I make do with two.
+f_kot_jezyk: Black, a touch of orange, a pink accent inside. Now that's a classy yawn.
+f_kot_miau: Complaining it's all gray. Darling, add some white and it's a pattern.
+f_wiewiorka: A tail like a feather boa, a nut like a clutch bag. I know ladies like that.
+f_surykatki: Look at their backs: faint little stripes. Understated, but tasteful.
+f_kaczatko: A dark stripe right through the eye! So tiny, and already gets fashion.
+f_kaczki_mama: How do they know Mom with no stripes? I learned mine by heart.
+f_leniwiec: His fur grows the other way from hanging all his life. A hairdo with a concept.
+f_pingwin_spacer: A black-and-white stroll on the beach! Pal, we have the same tailor.
+f_pingwin_dmuchany: Striped scarf, striped cane. Welcome to the family, penguin.
+f_alpaka_fryzura: My mane stands without hairspray too, but this one went all out.
+f_alpaka_nos: Came up close for my stripes, since from afar they blur into gray. A connoisseur!
+f_sowa: Spots and yellow eyes. I'd go for stripes, but I won't say it, she's looking.
+r_wydra_maluch: Mom and baby in matching shades! Our foals start with brown stripes.
+f_szop_lisc: I see a mask. Now step out and show your tail, I hear it's striped!
+f_szop_beczka: A cover-shot glance over the shoulder. And the barrel for scenery, bravo.
+r_panda_zza_drzewa: Black and white hiding in greenery? Darling, I've tried. We always show.
+f_pies_nos: Nose up front, dog in the background. Daring composition. I'm sold.
+f_wombat_rycina: Brown from a very old collection. Hard-wearing and still flattering.
+f_zaba_krolewna: Silver on green, spot on! But what hat goes with stripes? I'm serious.
+f_dom_sowa: Dark stripes on the walls! The architect must have known a zebra.
+f_auto_jajko: It stopped right in front of me. A polite car. It knows a zebra crossing.
+r_balwan_potwor: Green eye, twig lips. Bold makeup, but it's missing a striped scarf.
+f_glowa_gliniana: All one color, and so pleased with himself. I'll have to think about that.
+r_koza_drzewo: On a branch, in hooves?! I'm scared of wet tiles.
+f_kosmos_plecak: White on black! Even space knows what to wear.
+f_kosmos_selfie: White suit, mirrored visor. No stripes, but there's class.
+f_pies_dziura: A white wall and suddenly a red head. I'd hang that over my couch.
+g_bizon_galop: Shaggy top, smooth bottom. The tailor quit halfway through that jacket. Good call.
+g_husky_wyje: White and gray, nearly my palette! With looks like that I'd be loud too.
+g_jez_drepcze: Spikes as even as my mane. He even picked leaves to match!
+g_kakadu_lot: Black-and-white film on a grid. At last, someone's filming in my colors!
+r_koliber_kwiat: Flapping so fast its wings blur. So do my stripes at a gallop.
+g_kot_biegnie: Stripes, gallop, black and white! Kitty, did we share a great-grandma?
+g_kot_myje_malucha: Whites separate, gentle cycle, dried in a bowl. Professional work!
+g_kot_slupka: Standing tall, waving, looking up. First posing lesson passed!
+r_kot_supel: If that white knot had stripes, it'd be easier to find the end.
+g_kot_ziewa: Picked gray pavement to make the orange pop. That one knows how to pose!
+g_panda_bambus: A green accent for black and white. Panda, you're reading my mind!
+r_pandy_zapasy: Whose paw is that? In our herd we ask that about stripes.
+g_papuga_mikrofon: A gray parrot with a red tail, and she doesn't even mention it? I'd open with that.
+r_pies_lody: Black tux, gray muzzle, a white dab of dessert on the nose. A gentleman.
+r_pingwin_mysli: One black line under the chin, instant character. Lines, I always say!
+g_pingwiny_czulosci: We do that too: I fix your mane, you fix mine and we're ready to go out.
+g_slon_czlapie: Sir, your pants are baggy at the knees. Drop by and we'll take them in.
+g_wielblad_klus: Head high, two humps, a one-off silhouette. Finding a coat must be murder.
+r_wiewiorka_chowanego: Gray fur on gray bark. I admit, I can't do that in stripes.
+r_wydra_pralka: Hand wash, with sloshing, no spin. Oh, wait. There's the spin.
+r_wydra_turla: Careful with that grass! Green takes weeks to come out of white stripes.
+r_kapibara_zrodlo: Orange accents on brown, great! I'd just take one off. Oh, there they all go.
+r_kot_kubki: The mugs clashed with the countertop. That's how I decorate too.
+r_leniwiec_wyscig: A checkered black-and-white finish line? For that, I'd actually run!
+r_zolw_deskorolka: Shades, scarf, purple board. The hare lost back in the dressing room.
+r_smok_tort: The cake was supposed to come in cream. It came in black. Also a classic.
+r_owce_plot: White, white, white and then black! At last, some rhythm.
+r_slon_drzewo: That sapling gives him one stripe. Camouflage takes about forty.
+r_hustawka_krowka: Her bangs flopped over her eyes. That's why mine stands up: I see who I'm landing on.
+r_jez_balonik: Spikes are a tricky fabric. For hugs, I'd suggest something with a softer pile.
+r_surykatki: Three brown coats and one late arrival. Fashionably late!
+r_pingwiny_domino: Black, white, black, white… They fell exactly into my pattern.
+r_chomik_policzki: Saved the color-striped ball for last. Always save the prettiest for dessert.
+r_sowa_glowa: A full turn and not a feather out of place. I need that hairspray for my mane!
+r_pies_ogon: Tail in your teeth? Tie it in a bow and say you meant to do that.
+r_zyrafa_szalik: Stripes, stripes, stripes, all the way up to the clouds! Mouse, you're my dressmaker now.
+r_panda_sniezka: White covered all her black. That's what one-color shopping does.
+r_zolw_autobus: The bus slowed because I'm lying across the road. The little one will make it. You're welcome.
+r_aksolotl_babel: Pink on blue and a fish under glass. Looks like a jeweler's window.
+r_mysz_ciezary: Yellow cheese, yellow confetti. A strongwoman who thought about accessories.
+r_dino_kicha: Turquoise and white fluff. A sneeze from the spring collection.
+r_balwan_plaza: Hat, shades and a change of nose. That's how you pack for vacation!
+r_hipopotam_wanna: A yellow duckie on the head is this summer's hat. No arguments.
+r_karton_szpieg: Freeze and blend in. I know that trick! It works for me, if I'm next to other zebras.
+r_szop_wata: You don't wash pink in a pond. I keep saying it, and look.
+r_lis_nurek: Red tail on a white field, first-class contrast! The rest of the fox is optional.
+r_renifer_lampki: The red nose ties it together. Without it those lights would be too much.
+r_krolik_magik: A black top hat with a red band? I'd live in it too, elephant.
+r_kot_choinka: A gold star looks better on orange than on green. The cat was right.
+r_wydry_lapki: Zebras take turns too: one sleeps, one keeps watch. No paws to hold, so we bump noses.
+r_pingwin_lodowka: A watermelon! The zebra of the fruit world, I'd know it anywhere. Oh, and hi, penguin.
+r_jajko_nogi: Shell as a helmet, orange legs. Kids today know how to dress.
+r_zaba_mucha: Flies get lost on stripes. Froggy, I'll lend you one for your nose.
+r_owca_suszarka: Big hair was supposed to be out, and look at this comeback! I'm impressed.
+r_koala_budzik: Sleeps in nothing but fur, like me. And no, it's not pajamas!
+r_lew_ryk: A lion looks younger without a mane. Don't give it back till spring!
+r_tygrys_ogorek: Stripes up and onto a palm! Even in a panic, pal, always keep your style.
+r_zebra_kasa: I told the lady twice: my code reads from the hooves! What do I owe for style?
+r_nosorozec_wieza: Lovely mugs, each one different. The butterfly was one accessory too many.
+r_bobr_wykalaczka: Started with a huge trunk, ended with one line. Lines I understand.
+r_kucyk_rog: A forehead ornament that lasted three bites. It matched the bangs perfectly.
+r_foka_curling: A target is just stripes rolled into circles. The seal knows where to lie.
+r_alpaka_aparat: Mountains for backdrop, face for the cover! Save the tongue for another shoot.
+
+[film]
+Costumes reviewed. Too few stripes, otherwise acceptable.
+I'm sitting sideways, the light from the screen loves my profile.
+Pause a second, I need to check my mane in the reflection. Perfect, carry on.
+I could star in black-and-white movies with no makeup.
+Who picked those curtains? Nothing, nothing, I'm watching.
+[film_zwierzeta]
+If there's a herd, look for the striped one. It's bound to be an aunt of mine.
+Whoever says “horse in pajamas” gets muted.
+[film_jedzenie]
+Nice plate, but no contrast. I'd add a carrot. And eat it.
+[film_gry]
+Health bar, energy bar… I have way more bars and none of mine go down!
+[film_sport]
+A referee in stripes? I trust him, black and white.
+[film_auta]
+Never mind how fast they go. What counts is whether they stop for zebras.
+[film_bajka]
+So many colors my stripes are blushing. We're watching to the end!
+[film_straszny]
+I've gone white with fright. Every other stripe, see?
+In the dark only half of me shows. So who just grabbed my white stripes?! Eee!
+The only thing scarier than the monster is its sweater. No, the monster! Eee!
+[film_smieszny]
+My stripes have gone wavy from laughing. Who's going to iron that?
+Nee-hee-hee! I'm neighing like a horse! Don't tell anyone I said that!
+I laughed so hard I sat on my own mane. Don't ask how. I don't know either!
+[film_nauka]
+Science has spent years on why I have stripes. They could've just asked. They're flattering!
+[film_podroze]
+Packed in a minute: stripes on and let's go.
+
+[piosenka]
+Today I'm wearing “{tytul}” with my stripes. A perfect fit.
+I come with keys, black and white. Just tell me what key we're in.
+This tune calls for a twirl. Once around, and the mane falls right back in place!
+[piosenka_szybka]
+Hooves to a gallop! Please, nobody use the crosswalk right now!
+I'm dancing so fast that black and white turn gray!
+Clip, clop, twirl and pose! The runway's mine!
+[piosenka_wolna]
+Zebras rest with their head on a neighbor's back. Lend me a shoulder?
+Slooowly… Even my stripes stopped racing each other.
+For a song like this you put on something soft. My coat will do.
+[piosenka_smutna]
+Today there seem to be more black stripes than white.
+Look, I'm standing sideways. I don't want the sniffles to show.
+
+[piosenka_swieta]
+For the holidays I'm adding one red stripe. Out of ribbon.
+A jingle bell on my mane and the winter look is done!
+[film_smutny]
+My tears are slaloming between the stripes. A tissue, please. A plain one will do.
+Lean on me. White stripes are for comforting, black ones for listening.
+Who sewed up such a sad ending? I'd alter it into a happy one. Sniff.

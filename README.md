@@ -1,13 +1,18 @@
 # PulPet, zwierzak na pulpicie
 
-Mały zwierzak, który mieszka na ekranie komputera z Windows. Chodzi po pulpicie i oknach, bawi się, śpi w domku, mówi ciekawostki i żarty po polsku, a zimą lepi bałwana. Można go głaskać, karmić, ubierać i rzucać mu śnieżki.
+*[English below](#in-english)*
+
+Mały zwierzak, który mieszka na ekranie komputera z Windows. Chodzi po pulpicie i oknach, bawi się, śpi w domku, mówi ciekawostki i żarty po polsku albo po angielsku, a zimą lepi bałwana. Można go głaskać, karmić, ubierać i rzucać mu śnieżki.
 
 ![49 zwierzaków w jednym stylu](zrzuty/zwierzaki.png)
 
 - **49 gatunków i 217 odmian:** od pieska (także pudla, buldoga i basseta) i kota po aksolotla, pandę czerwoną i jednorożca. Każdy ma własny domek, ulubione jedzenie, picie, zabawki, sztuczkę i odruch.
 - **Charaktery:** każda odmiana ma własny. Jest osiem typów: gbur, wesołek, leniuch, dumny, nieśmiały, łobuz, przytulas i strażnik. Widać je po minie i chodzie, a słychać w odzywkach. Buldog złości się po dwóch śnieżkach, labrador dopiero po dziewięciu.
+- **Na początek:** przy pierwszym uruchomieniu zwierzak w pół minuty pokazuje, jak go pogłaskać, otworzyć menu i zmienić. Powtórzysz to w oknie: **Zachowanie** → **Oprowadź mnie od nowa**.
+- **Trzy tryby:** Spokojny, Normalny i Rozrabiaka na górze **Zachowania**. Spokojny nie rusza myszy, okien ani ikon i mało mówi.
+- **Przyjaźń:** im więcej czasu razem, tym wyższy poziom. Zwierzak liczy wspólne dni, wspomina głaski i zabawy, a na poziomach 2, 4, 6, 8 i 10 daje nowe ubranko.
 - **Wejście z nieba:** po włączeniu spada znad monitora, ląduje obok domku i się wita, zależnie od tego, jak bardzo cię lubi.
-- **Chowany na pulpicie:** potrafi schować się za ikoną i czekać, aż go znajdziesz. Wystaje mu ucho albo ogon.
+- **Chowany na pulpicie:** potrafi schować się za ikoną, oknem albo paskiem zadań i czekać, aż go znajdziesz. Wystaje mu ucho albo ogon.
 - **Zabawy:** chowany, trzy kubki, prezenty, piłka, laser, śnieżki, lepienie bałwana i walka o kursor.
 - **Rysowanie po pulpicie:** przybornik z ołówkiem, gumką i młotkiem stoi na ekranie, a kreski powstają wprost na pulpicie. Zwierzak podchodzi, zgaduje, co to jest (zna 36 rzeczy), i bawi się tym: wchodzi do domku, wskakuje na półkę, kładzie się w łóżku. Gdy napiszesz mu słowo, przeczyta je (pismo rozpoznaje Windows na twoim komputerze, nic nie wychodzi do sieci). Gdy zgadnie źle, powiesz mu prawym przyciskiem na rysunku: **To jest…**. Przez kreski nie przejdzie, może na nie tylko wskoczyć, a obrysowany dookoła albo zamknięty w klatce siedzi w pułapce, dopóki jej nie rozbijesz młotkiem albo nie przetrzesz gumką (długo zamknięty zezłości się albo posmutnieje, zależnie od charakteru, a w końcu sam wyskakuje górą). Włączenie: prawy przycisk na zwierzaku → **Narysuj coś** albo okno zwierzaka → **Zabawy** → **Rysowanie**.
 - **Dwa zwierzaki naraz:** drugiego zaprosisz przyciskiem **Zaproś drugiego** w oknie zwierzaka (nad domkiem). Czasem sam zapyta, czy zaprosić kolegę. Zagadują się i odpowiadają sobie, a każda para gatunków ma własne rozmowy. Bawią się w berka, siłują na niby, zimą rzucają w siebie śnieżkami, a słowa piosenki śpiewają na zmianę, linijka jeden, linijka drugi. Gdy nakarmisz tylko jednego, drugi podejdzie i zwykle dostanie kęs: zje, jeśli to lubi, a jeśli nie, grzecznie odmówi. Jedne pary lubią się od początku, inne to rywale, którzy wolą się droczyć, ale wspólne zabawy i poczęstunki powoli to zmieniają. Możesz też wybrać im zabawę: **We dwójkę** w menu albo w karcie **Zabawy**.
@@ -15,9 +20,10 @@ Mały zwierzak, który mieszka na ekranie komputera z Windows. Chodzi po pulpici
 - **Obrazki zza ekranu:** co jakiś czas wyciąga zza brzegu monitora śmieszne zdjęcie albo gif (jest ich 100) i mówi, co o nim myśli. Przy dwóch monitorach zawsze z zewnętrznej strony. Każdy gatunek ma własne zdanie o każdym obrazku, o filmach i o piosenkach.
 - **Humory:** za dużo śnieżek, zburzony bałwan albo brak uwagi go złości. Zły tupie, nie tańczy, a kursor oddaje dopiero po porządnym szarpaniu. Humor wraca po głaskaniu, czymś dobrym do jedzenia, zabawie albo przeprosinach. Bywa też dumny, zawstydzony, zdziwiony, ciekawski, stęskniony albo zaspany, zależnie od tego, co się dzieje.
 - **League of Legends:** w czasie meczu siada z popcornem w rogu gry i kibicuje. Gdy go klikniesz, pokazuje do trzech dróg zakupów obok siebie, z ikonką, nazwą i ceną przedmiotu, a przy wyborze kart w ARAM: Mayhem oceny (S, A, B, C) wszystkich trzech dla twojej postaci. Trzeba go najpierw włączyć, opis [niżej](#league-of-legends).
-- **Ubranka:** 29 rzeczy w kilku kolorach. W łyżwach i rolkach naprawdę jeździ, zamiast chodzić. Każdy zwierzak pamięta swój strój, a gotowy strój zapiszesz jako naklejkę PNG.
+- **Ubranka:** 34 rzeczy, z czego pięć to nagrody za przyjaźń. W łyżwach i rolkach naprawdę jeździ, zamiast chodzić. Każdy zwierzak pamięta swój strój, a gotowy strój zapiszesz jako naklejkę PNG.
 - **Pomoc:** minutnik z dowolnym czasem, przypomnienia o wodzie, oczach i ruchu, stan komputera. **Przewietrz komputer** sprawdza, co go spowalnia, i proponuje, co z tym zrobić. O każdą rzecz najpierw pyta.
 - **Inne gry:** może usiąść w rogu dowolnej gry na cały ekran i popatrzeć. Domyślnie wyłączone, bo na słabszym komputerze kosztuje trochę płynności.
+- **Język:** domyślnie taki jak w Windows: polski albo angielski. Zmiana: **Zachowanie** → **Program** → **Język**.
 - **Spokój:** jedna opcja wycisza wszystko, zwierzak sam milknie, gdy gra albo mówi inny program, śnieg pada mało, średnio, dużo albo wcale, a na czas filmu albo gry na pełnym ekranie zwierzak sam znika (da się to przełączyć).
 
 ![Kot przy narysowanym domku, na półce i w pułapce rozbitej młotkiem](zrzuty/rysowanie.gif)
@@ -34,7 +40,11 @@ Mały zwierzak, który mieszka na ekranie komputera z Windows. Chodzi po pulpici
 
 ![Ubranka](zrzuty/ubranka.png)
 
+![Nagrody za przyjaźń](zrzuty/nagrody.png)
+
 ![Okno wyboru zwierzaka](zrzuty/okno.png)
+
+![Zachowanie i trzy tryby](zrzuty/tryby.png)
 
 ## Jak uruchomić
 
@@ -79,7 +89,7 @@ PulPet isn't endorsed by Riot Games and doesn't reflect the views or opinions of
 
 ## Co program robi na komputerze
 
-- Dla zabawy łapie kursor, przesuwa albo zwija okna i przestawia ikony na pulpicie. Każdą psotę można wyłączyć: okno zwierzaka → **Zachowanie** → **Psoci**. Ikon rusza najwyżej dwie, a potem pyta, czy je odłożyć. Wracają też przyciskiem **Odłóż na miejsce** w tym samym miejscu okna.
+- Dla zabawy łapie kursor, przesuwa albo zwija okna i przestawia ikony na pulpicie. Wszystkie naraz wyłącza tryb **Spokojny**, a pojedyncze: okno zwierzaka → **Zachowanie** → **Psoci**. Ikon rusza najwyżej dwie, a potem pyta, czy je odłożyć. Wracają też przyciskiem **Odłóż na miejsce** w tym samym miejscu okna.
 - **Czyta słowa z ekranu** (domyślnie wyłączone): co kilkanaście minut patrzy na mały kawałek ekranu przy kursorze i pyta, co znaczy jedno słowo. Czyta je sam Windows na tym komputerze, obraz od razu znika. Gdy obok jest hasło albo logowanie, nie czyta nic.
 - **Przewietrz komputer** patrzy, które programy obciążają procesor, pamięć, kartę i dysk. Program zamyka tylko po dwóch potwierdzeniach, tak jak krzyżykiem. Plików nie kasuje, a w sprawie dysku i startu Windows otwiera tylko ustawienia systemu.
 - Żeby poznać film i piosenkę, pyta Windows o tytuł tego, co właśnie gra, i sprawdza, który program wydaje dźwięk. Tempo piosenki liczy z głośności dźwięku na głośnikach, a stream na Discordzie poznaje po tym, że w jego oknie coś się rusza (obraz zmniejszony do 32×18 punktów). Mikrofonu nie używa, dźwięku ani obrazu nie nagrywa, nie zapisuje i nie wysyła. Wyłączenie: okno zwierzaka → **Zachowanie** → **Razem**.
@@ -118,8 +128,18 @@ Program powstaje w `target\release\zwierzak.exe`. Dźwięki powstały w ElevenLa
 
 ## In English
 
-PulPet is a small desktop pet for Windows 11 (64-bit). It walks around your screen and windows, plays, sleeps and talks (in Polish only).
+![The pet's window in English](zrzuty/window-en.png)
 
-Download **PulPet.exe** from the [latest release](../../releases/latest), put it in its own folder and run it. No installer, no admin rights. The program is not code-signed, so SmartScreen may warn you: choose *More info → Run anyway* only if you got the file from this page and trust it. You can compare its SHA-256 with `PulPet.exe.sha256`.
+PulPet is a small desktop pet for Windows 11 (64-bit). It walks around your screen and windows, plays, sleeps, tells jokes and fun facts, and builds snowmen in winter. There are 49 species in 217 varieties, each with its own character, home, food and toys. You can pet, feed and dress it, draw it a house on your desktop, or invite a second pet.
 
-To show lyrics while a song plays, it sends the title and artist to LRCLIB (lrclib.net); turn that off in **Zachowanie** → **Razem** → **Prawdziwe słowa piosenek**. It checks GitHub once a day for a new version and updates itself. To turn that off, open the pet's window → **Zachowanie** → **Program** → **Aktualizuj automatycznie**. To turn off autostart, use **Uruchamiaj z Windowsem** in the same place. To remove it, turn off autostart, right-click the pet → **Zakończ**, then delete `PulPet.exe` and the `PulPet-dane` folder. No telemetry.
+**Language:** the pet follows your Windows language. Polish Windows gets Polish, everything else gets English. To change it, open the pet's window → **Behavior** → **App** → **Language**.
+
+**Getting started:** download **PulPet.exe** from the [latest release](../../releases/latest), put it in its own folder and run it. No installer, no admin rights. On the first run the pet shows you around in about half a minute. Right-click it to see what it can do.
+
+**SmartScreen:** the program is not code-signed, so Windows may warn you. Choose *More info → Run anyway* only if you got the file from this page and trust it. You can compare its SHA-256 with `PulPet.exe.sha256`.
+
+**Mischief:** for fun, the pet grabs the cursor, moves windows and moves desktop icons (two at most, then it offers to put them back). If you don't want that, pick **Calm** at the top of **Behavior**, or turn off single pranks under **Mischief**.
+
+**What it sends:** to show lyrics while a song plays, it sends the title and artist to LRCLIB (lrclib.net). Turn that off in **Behavior** → **Together** → **Real song lyrics**. Once a day it checks GitHub for a new version and updates itself. Turn that off in **Behavior** → **App** → **Update automatically**. With the League of Legends add-on turned on (it is off by default), it also downloads item and card lists. No telemetry.
+
+**Removing it:** turn off **Behavior** → **App** → **Start with Windows**, right-click the pet's icon near the clock → **Quit**, then delete `PulPet.exe` and the `PulPet-dane` folder.

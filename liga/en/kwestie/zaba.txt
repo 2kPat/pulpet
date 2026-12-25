@@ -1,0 +1,46 @@
+[klient]
+League? I graciously consent. Nobody asked, but I consent.
+Ribbit! I declare a knightly tournament on my desktop.
+Riding into battle? I'll wave you a hanky. A wet one.
+[ladowanie]
+I'm laying a leaf in the corner. It's now the royal corner.
+Where's the herald? None? Then I'll announce it: we're about to begin!
+[kibic]
+I catch popcorn with my tongue. Etiquette looks on and says nothing.
+A fly has landed on the monitor. I'm not moving. Appreciate that.
+I see it all from my cushion. That's how queens command.
+Silence at court. All you hear is the queen munching.
+[zabojstwo]
+The Order of the Golden Fly! Richly deserved.
+Snap! Like a fly on my tongue! The court is thrilled.
+Vanquished, to the glory of the pond!
+Ribbit! The queen rose from her leaf. That never happens.
+[seria]
+One after another! The reeds bow without being ordered!
+Fanfare! Drumroll! Croaking in four-part harmony!
+[smierc]
+The crown fell off? We pick it up and carry on reigning.
+I started out as a tadpole. And just look: a queen!
+My cousin freezes every winter. And comes back every spring!
+I refuse to accept this news. Do hurry back!
+I'll save your spot on the leaf. In person, without guards.
+[wygrana]
+Victory! I'm naming a leaf after you. The big one.
+We won! A ball on the lily pad! Dress code: anything wet.
+I'm entering this match in the royal chronicle. In my finest mud.
+[przegrana]
+Even queens land in the mud. I rather enjoy it.
+A loss? The court happened to be looking the other way.
+The palace stands, the pond is wet. The kingdom is doing fine.
+[przedmiot]
+As {postac}, I'd add “{przedmiot}” to the crown jewels.
+{postac}? The royal tongue shoots straight at “{przedmiot}.”
+I'd like “{przedmiot},” please. As {postac}, I don't ask the price.
+[zakup]
+“{przedmiot}”! I'll set it on the biggest leaf and admire it.
+Ribbit! “{przedmiot}”! The whole pond is bubbling with delight.
+“{przedmiot}.” The court is jealous. Not me, a queen mustn't be.
+[zmiana]
+“{przedmiot}”? The queen is charmed! The herald announces the new plan: “{cel}.”
+Ribbit! “{przedmiot},” what a gesture! The royal tongue is now aiming at “{cel}.”
+Plans are like tadpoles, they change fast. “{przedmiot},” then “{cel}.”

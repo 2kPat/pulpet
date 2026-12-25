@@ -1,0 +1,46 @@
+[klient]
+Something's glowing on the screen! League? I see a blob, but I'm thrilled!
+Are we playing? Warming up the engine! Sorry about that mug.
+I hear League! Stomp, stomp, coming! Where's the brake around here?
+[ladowanie]
+Parking in the corner of the screen. A corner and a horn, a perfect match.
+Loading? I'll get closer. Closer still. Oh, glass.
+[kibic]
+This popcorn is delicious. Or it's packing foam. Delicious!
+I'm cheering for that little colorful one! That's you, right?
+I haven't knocked anything over since the match began. I'm stunned.
+Is the green bar good? Then I'm rooting for the green bar!
+[zabojstwo]
+Wham! No idea who, but beautiful!
+Got 'em! The only thing I hit that cleanly is the wardrobe.
+What a charge! I'd blow a horn, but mine's on my nose!
+Hurray! I'm stomping with joy, hold on to the desk!
+[seria]
+How many were there? To me they blurred into one, but a big one!
+Look out, truck with no brakes! Oh, that's us? Then off we go!
+[smierc]
+We'll hammer out the dents and drive on.
+I run into walls every day. And then what? I get up!
+A fender bender. Happens to the best drivers.
+We'll take a longer run-up and have another go!
+The ground jumped up. I know it, it does that a lot.
+[wygrana]
+We won! I'm going to dance! Take the vase away!
+Finish line! I passed it ages ago, but I'm still braking!
+Victory! I stomped so hard the downstairs neighbors know too!
+[przegrana]
+The wall turned out harder. Hats off to the wall. Back up and again.
+A loss? From where I'm standing it looks just like a win.
+Thick skin, and I'm still sorry. Let's sit a moment, then stomp.
+[przedmiot]
+As {postac} I'm driving into the shop for “{przedmiot}.” I'll pay for the door.
+Squinting… That's {postac}, and is that “{przedmiot}” on the shelf? Sold!
+{postac} is in the shop and I've speared “{przedmiot}” on my horn. Mine!
+[zakup]
+What's that shining? “{przedmiot}”! Great buy, even I can see it!
+Stomp, stomp! “{przedmiot}”! I'm celebrating carefully, there are shelves!
+“{przedmiot}”! I sniffed it, since I can't see well. Smells like solid work!
+[zmiana]
+“{przedmiot}”? Lovely! Turning! Now I'm charging at “{cel}”!
+Is that “{przedmiot}”? From afar I took it for a vase. Great! Next stop: “{cel}”!
+Braking, reversing, nodding my horn: “{przedmiot}” is the one! Next, “{cel}”!

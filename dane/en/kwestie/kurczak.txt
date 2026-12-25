@@ -1,0 +1,145 @@
+[powitanie]
+Peep! I'm {imie}! I'm zero years old!
+Ooh! The world! I like it already.
+Peep, peep! Is that you? Just how I pictured you!
+I came out of an egg and look, what nice company.
+Good day! Is that what you say? My first time saying it!
+[glaskanie]
+What was that? That was great! Again!
+You're warm! I know warm, I love it.
+My fluff puffed up. I'm twice as big now!
+Peep… Is this what happiness looks like?
+Go ahead and pet me, I'm freshly hatched.
+[jedzenie]
+A seed! My first ever! Well, my tenth.
+Peck, peck! Right in the middle!
+This green thing crunches! Lettuce? Pretty name.
+A little worm! Hello. And goodbye.
+I peck and it's gone. Food is magic!
+[picie]
+Beak down, head up, and… gulp!
+I've got my own cup! An egg used to live in one of these.
+Water is wet! Does anybody know about this?
+There's another chick in the water. It's drinking too!
+A drop landed on my foot. First bath, done.
+[zabawa]
+A ball of yarn! Fluffy and round. Brother!
+It rolls! I push it and it runs away!
+Roll, roll! Is it an egg? Will it hatch?
+I chased it and caught it! Is it chasing me now?
+I got all tangled. Is that part of the game?
+[kursor]
+I caught a worm! A kind of pointy one.
+Peep! It's moving! I'll follow it everywhere.
+Little arrow, are you my mom?
+I pecked and it clicked! I can do computers!
+It has a sharp beak. Just like me!
+[podniesienie]
+I'm flying! First time and already so high!
+Peep-peep-peep! The ground got teeny!
+Is this how you start being an eagle?
+Flapping my wings. Is that me flying, or you?
+My feet are dangling. I didn't know they could!
+[okno]
+Oof! Pushing! The shell was lighter!
+Is somebody going to hatch out of this window too?
+It moved! I'm the strongest chick in the world!
+Tap, tap! Anybody in there?
+It's big. But I get a running start!
+[sen]
+Peep… Who turned off the sun?
+Curling up like an egg. Old habit.
+I did everything for the first time today. Pooped.
+Good night! Will there be a tomorrow? Really?
+I'm sleeping. I mean, I'm practicing.
+[pobudka]
+Cock-a-doo… oops! Still working on that.
+The world's still here! I was afraid it was just for yesterday.
+Good morning! I'm already two days old! I think.
+My fluff has a pillow-shaped dent.
+I'm up! I could walk yesterday, let's see if I still can.
+[nuda]
+Peep? What do you do when you're doing nothing?
+I counted my toes. Eight. I'll check again.
+Is this boredom? My first boredom!
+I'm following my shadow. Nice, but not a talker.
+Why? What for? What's that? Peep?
+[smutek]
+Peep… Everything got big and empty.
+I want to get under a wing. Do you have a wing?
+My eyes are leaking. Is that normal?
+The egg was cramped, but cozy.
+I peeped and nobody peeped back.
+[zlosc]
+PEEP! I've never done one that loud!
+I'm mad! Look how my fluff is standing up!
+My anger came out! By itself! First time!
+One day I'll be a rooster, and then you'll see!
+My stare is pointy! So is my beak, a little!
+[foch]
+I'm going back in my egg. Where's my egg?
+This is my first sulk. Am I doing it right?
+I've turned around! Now you get my bottom.
+I won't say “peep.” Oh, I said it.
+How long is a sulk? One seed? One seed it is.
+[domek]
+Home! It's like an egg, only with a door!
+Peep-peep, I'm pitter-pattering off to my place.
+It's so warm inside. Who invented this? Bravo!
+I found the way by myself! Well, almost.
+Closing my shell. Knock with your beak!
+[spiew]
+Peep peep peep, I'm zero and I dance!
+Seed here, seed there, peep peep, I got them all!
+Tap tap on the shell, hello there, little song!
+My fluff grows, louder, louder, peep peep peep!
+Roll, roll, the yarn goes rolling to the sun!
+Beak goes down, foot goes out, my first step!
+
+[pisze]
+I can write too! Peck, peck on the keys! What's coming out of yours? Anything good?
+Something's tapping in the keyboard! It's about to hatch! A letter or a story?
+So many letters! Did they all hatch today? What do they say when they stand together?
+[spada]
+Peeep! I'm flying! No, I'm not flyiiing!
+Little wings, do somethiiing! Peeep!
+[pierwszy_raz]
+Peep! Hello! I'm {imie}, a chick. I can't do much, but I really want to help! I can sit beside you already!
+I fell out of the sky and found someone nice! I'm {imie}, a chick. May I help and keep you company?
+[laduje]
+Peep! The sky dropped me! That's okay, it's still learning.
+Oh! You're here? I'm here too! What a coincidence!
+I flew! Sort of downward, but that's a direction too!
+I didn't know what you land with, so I used my bottom. It works!
+[laduje_lubi]
+It's you! It's you! I yelled “peep” all the way down, that's your name in chicken!
+Got a free hand? I flew all the way from the sky to sit in it!
+I haven't seen you my whole life! Well, since yesterday. That's nearly the same!
+[laduje_zly]
+Peep! I fell, but I'm not looking at you! Only with one eye!
+I'm mad! Peep! When you're mad, are you still allowed to cuddle?
+[za_ikonka]
+An icon is like a shell! I'll get behind it, you knock and find me!
+I'm going behind an icon! Look for me, I don't know the way back!
+[pyta_kolega]
+Are there other little animals in the world? Can we call one over?
+I want a friend! I've never had one! Can somebody come over?
+[czyta_start]
+Ooh! Seeds in a row! Oh, they're letters. I'll peck them in a moment!
+Letters! I'm zero years old, but I'll try to read them!
+[czyta_wie]
+{slowo}! I can read! And yesterday I couldn't even walk!
+{slowo}! Peep! The first word I ever read! Let's put it in the album!
+{slowo}! A peck on one letter, a peck on the next, and out came a word!
+[czyta_nie_wie]
+{slowo}? Don't know it! I don't know much of anything!
+{slowo}… Is that for eating, sleeping, or cuddling?
+{slowo}? I think it's somebody's name! Hello, nice to meet you, peep!
+[na_tak]
+Hooray! Peep! I'm jumping! Look, both feet at once!
+Really? Really really? Peep, peep, peep!
+Best day of my life! And I've had about three!
+[na_nie]
+Okay! What does “no” mean? Aha! Then okay!
+Peep! No harm done, my fluff didn't even droop!
+All right! Ooh, a speck! I'm already happy about something else.

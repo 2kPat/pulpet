@@ -110,7 +110,7 @@ impl Silnik {
         self.dymek.take_if(|d| !d.wazny && !d.czeka());
         self.powiedz(jak);
         if std::mem::take(&mut self.nowy_dom) {
-            self.mow("Kliknij mnie prawym przyciskiem, a pokażę, co umiem.");
+            self.pierwsze_kroki();
         }
         // Kto w locie dostał polecenie, robi je, a nie popisuje się na powitanie.
         if !matches!(self.stan, Stan::Stoi | Stan::Siedzi) {

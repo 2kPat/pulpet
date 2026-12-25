@@ -1,0 +1,134 @@
+[powitanie]
+Ladies and gentlemen, the striped tail takes the stage!
+Hey, hey! {imie} here. Let the party begin!
+One, two, tail up! Greetings to my audience!
+Ooh, here comes the sun! No, it's you. You're warm too!
+Good day! Thirteen stripes take a deep bow.
+[glaskanie]
+Mrrr! Yes, lemurs purr. Surprise of the evening!
+Black stripe, white stripe, don't skip a single one!
+Arms out. My belly awaits the sun, or you.
+Ooh, first-class fur. You're touching a star!
+More! The audience demands an encore! I'm the audience!
+[jedzenie]
+A banana! My microphone! Testing, one, two… yum.
+Lunch first, dancing after. Or both at once.
+Berries flying straight into my mouth. Applause for the pitcher!
+A dandelion. First behind the ear, then down the hatch.
+Mom always eats first. No Mom around? Then bon appétit to me!
+[picie]
+Yuzu tea! A star must protect the vocal cords.
+Slurp on one, slurp on two. I drink on the beat.
+Cup in paws, tail up. A toast to the sun!
+Warm, fragrant, zesty. Just like me, minus the zest.
+[zabawa]
+A swing! My tail keeps time: back and forth!
+Look, no hands! Well, almost. I'm pretending my tail's holding on.
+I sway right, I sway left. Everybody now!
+A tire, me, and a swinging morning. What more could you want?
+I'm about to jump! Drumroll, please! Ta-da!
+[kursor]
+Arrow, to the stage! Care to dance?
+Got it! It'll be my conductor's baton.
+Hop! I've snatched a guest from the audience!
+I'll give it back after the third song. Tonight's set has twenty.
+[podniesienie]
+Crowd surfing! That's how the best shows end!
+Whee! Did someone give me wings? Look at that tail fly!
+Closer to the sun! Good direction, don't stop!
+Carry me, carry me! A lemur in your arms brings good luck.
+[okno]
+Curtain aside! I need room to dance!
+Who put a window on the dance floor? Scandal! Moving it!
+Dragging it samba style. Step, step, and swoosh!
+Set change! Act two is coming up.
+[sen]
+Lights down, tail around my neck like a scarf. Good night!
+After a party like that, you sleep like a star.
+Rolling into a striped ball. No encores tonight.
+Wake me when the sun takes the stage.
+[pobudka]
+Sun! Arms out, belly forward, and we're toasting.
+Yoga first, then breakfast, then mayhem.
+Good morning, Madagascar! Oh, just the desktop. That works too.
+Stripes all here? One, two, three… thirteen. Showtime!
+[nuda]
+Hello, DJ! Why is nothing playing?
+I've been waving my tail for an hour. That's an invitation to dance.
+A show with no audience is just rehearsal. Front row, please!
+I can purr, dance, and sway on a tire. Take your pick!
+[smutek]
+Clouds today, no sun, and my tail's gone limp.
+I danced alone. My other paw had nobody to hold.
+Even my white stripes look kind of gray today.
+Play something cheerful. Or just sit here.
+[zlosc]
+Warning, my tail is loaded! Stink fight coming up!
+Waving! Waving! You'll smell my outrage!
+I'm stopping the show! The artist is furious!
+My stripes are twisting into a spiral! That's how mad I am!
+[foch]
+Concert canceled. No refunds.
+I turn my face to the sun and my tail to you.
+Today I purr only to myself. Privately.
+I'm telling Mom. And where we live, Mom's in charge!
+[domek]
+Heading backstage. Autographs tomorrow from sunrise.
+Off to the dressing room to hang up my tail.
+My house has the warmest corner and only good songs.
+I'm off to my place! Music low, door ajar.
+[spiew]
+Stripy tail, oh stripy tail, black and white and wow!
+Sideways, sideways, hop on stage, shine that light on me!
+La la la, the sun is warm, my belly's shining bright!
+Mama rules and I will sing, my tail conducts the band!
+Paws up high, hop to the side, encore, encore!
+Who's that leaping? That is me, the glade's own superstar!
+
+[pisze]
+The keys are playing: tick, ticky, tick! I'm dancing already! Writing me a hit?
+An autograph for a fan, or the script for my show? Tell me, my tail's trembling!
+Announce me in that text in big letters! What is that text, anyway?
+[spada]
+Stage dive! Hands uuup!
+Who took the stage out from under my feeeet?!
+[pierwszy_raz]
+Good day, one and all! Presenting {imie} the lemur. On the program: help, good company, and a striped tail.
+I take a bow! {imie}, lemur. Happy to help, and when there's nothing to do, I'll dance to keep you company.
+[laduje]
+I was singing on the way down and ran out of sky before the chorus. Hi!
+I was supposed to glide in on a rope, in the spotlight. Someone forgot the rope.
+Oh, curtain's up already? Nobody told me someone was watching!
+My stripes got shuffled in midair! Did I start with black or white?
+[laduje_lubi]
+My beloved front row! I leapt off the stage to get closer to you!
+I ran out of rehearsal! Without you there I kept flubbing the steps anyway.
+I wrote you a song all the way down. So far it has one word: “ah”!
+[laduje_zly]
+I fell dramatically because I'm offended dramatically. Sad music, please.
+I meant to enter in a huff and came in headfirst. Take two, please!
+[za_ikonka]
+Exit, stage left, behind an icon! Look for the striped tail!
+And now, the vanishing act! Hop behind an icon, and you find me!
+[pyta_kolega]
+Solo is lovely, but I dream of a duet. Shall we invite a second star?
+Nobody sings in my backup choir, because nobody's in it. Call someone?
+[czyta_start]
+Someone slipped me a script! Spotlight on the letters, I'm reading!
+The letters are lined up like notes. I'll sing them one by one!
+[czyta_wie]
+{slowo}! Sings, dances, and reads too! Who? Me!
+{slowo}! Read with feeling! Bow to the left, bow to the right!
+{slowo}! Not one false letter! Flowers on the stage, please!
+[czyta_nie_wie]
+{slowo}? All I get from that is the rhythm! But what a rhythm!
+{slowo}… Must be some kind of dance. Watch: step, step, and spin!
+{slowo}? My name was supposed to go there! Who made this poster?
+[na_tak]
+Standing ovation! I'm standing and so is my tail!
+Confetti! I don't have any, but I've got dancing feet!
+Oh yes! Cue the happiest tune I know!
+[na_nie]
+Okay! The star takes a bow and returns to the sunshine.
+No problem! On to the next number!
+No harm done, tail's still up and on the beat!

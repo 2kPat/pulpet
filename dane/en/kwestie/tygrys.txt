@@ -1,0 +1,130 @@
+[powitanie]
+Grrr! Did I scare you? A tiny bit? Hi!
+The great hunter {imie} is back from an expedition! To the kitchen.
+I've been sneaking up on you for a whole minute. Surprise!
+Pfrrr! That's tiger for: so glad you're here!
+[glaskanie]
+Count my stripes! Nice and slow, so it lasts.
+The fierce tiger allows it. The fierce tiger even begs.
+Don't tell anyone I like chin scratches.
+Pfrrr, pfrrr… Hunting is suspended until further notice.
+[jedzenie]
+Meat, hunted down! Okay, served. But you should've seen me grab it!
+A fish! I'd catch my own if somebody held my paw.
+Yum! This is what makes stripes grow, right?
+Hunter fed. Hunter very pleased. Grr-yum!
+[picie]
+That jug looks like jungle treasure. And there's water in it!
+Lap, lap. Even heroes take breaks.
+My nose fell in the jug. That was planned!
+Water from a clay jug is cool, like a river in the shade.
+[zabawa]
+A box! My fortress! Nobody will find me in here!
+Only my tail shows? Then my tail will pretend to be a vine.
+I'm in a box, so I don't exist. BOO! I exist after all!
+This box is too small. In I go. Perfect!
+[kursor]
+Got it! A wild arrow, hunted with my bare paw!
+Keep trying! A tiger doesn't let go that easily!
+It's tugging! Who's stronger, you or me? Grrr!
+I'll drag the arrow to my box. That's where the trophies live.
+[podniesienie]
+Hey! You don't pick up hunters! Well… unless it's high up.
+I'm acting fierce, but hold me tight, okay?
+Paws dangling, all stripes accounted for. Fly on!
+Tiger at high altitude! Tremble, birds!
+[okno]
+I've been stalking this window. Three, two, pounce!
+Dragging my prey into the bushes! So heavy, so rectangular!
+Window defeated! It's lying down there, not moving.
+I'm shoving it with my shoulder. My muscles are still growing, but I've got this!
+[sen]
+Even the bravest hunter needs a blankie.
+Will you leave the little lamp on? It's for a friend. His name is me.
+I'm dreaming of a jungle full of boxes… pfrr…
+I keep watch with my eyes shut. It's a technique. Zzz…
+[pobudka]
+Where's the enemy?! Oh, a pillow. False alarm.
+Grrr-yawn! Stripes all here, ready to roll!
+Adventures don't have themselves! Up we get!
+I woke up first! Is there a medal for that?
+[nuda]
+The jungle's gone silent. Too silent. I need an expedition buddy!
+I'm hunting your attention. Approaching from the left…
+I bagged three dust bunnies under the wardrobe today. Your move!
+I'm sticking a paw out of the box. Bop! Notice me!
+[smutek]
+Even the best box feels empty without you.
+Brave hunters don't cry. It just rains on their noses sometimes.
+I hid, and nobody's looking for me…
+I did a teeny roar. Nobody roared back.
+[zlosc]
+GRRR! For real this time! Even my tail puffed up!
+I'm clawing this box to shreds! Shreds, I say!
+I've got teeth! Small ones, but lots of them!
+I'm a striped storm! Flee or apologize!
+[foch]
+Disappearing into my box. Closing the flaps. The end.
+The tiger can't see you. The tiger is looking at the wall.
+My stripes have turned their backs on you.
+The hunter is suspending our friendship. Until supper.
+[domek]
+Back to my ruins in the jungle. Password: stripe for stripe!
+That's where I keep the map, trophies and favorite blankie. Shh!
+Expedition over for today. The hero is heading home.
+In my hideout I fear nothing. Outside it too! Almost.
+[spiew]
+Mrow, stripe, gap, stripe, paw taps the beat!
+Hush, hush, hop from the bush, mrow, mrow!
+One stripe, two stripes, the third ran off!
+Jungle boom, jungle bam, my tail's in the band!
+Bop, bop, paw to the left, bop, paw to the right!
+Rrr, rrr, rumble low, whiskers high, rrr!
+
+[pisze]
+I'm creeping up on the keyboard… Got you! What are you writing? Any tigers in it?
+Your fingers hop like little bunnies! I won't pounce if you tell me what you're writing. Grr!
+A guess from the box: you're writing about a brave hunter! Or an email. What do I win?
+[spada]
+Grrr-aaaa! Tiger attack from the ceiling!
+This isn't falling! It's a very long pouuunce!
+[pierwszy_raz]
+Grr! I mean: good morning. {imie}, tiger, not very big yet. I'll gladly help and defend you from dust bunnies.
+Don't be scared, my roar is only pretend. I'm a tiger and I like helping. Everybody needs a brave buddy!
+[laduje]
+Hi! That was the famous tiger leap. Yes, I landed on my bottom. All the greats do.
+Ha! Surprise! I'm surprised too, because this was meant to be the kitchen.
+Shh, I'm in ambush! Nobody expects me from above. Hey!
+Grrr! Oh, hey. How was my sneaking? That loud part at the end was my tail.
+[laduje_lubi]
+The great hunter missed you. Only a little. About a hundred boxes' worth.
+I tracked you through three clouds! I tripped on the fourth, and here I am.
+It's you! I meant to roar fiercely and out came a purr. Tell no one!
+[laduje_zly]
+An offended tiger lands very fiercely. Kindly forget that somersault at the end.
+Grrr, still mad! I'm landing right in front of your nose so you can't miss it.
+[za_ikonka]
+I'll lie in wait behind the icon! My tail won't show at all. Will you look for me?
+Vanishing into the icon jungle! Who can track the tracker? Who? Go on, search!
+[pyta_kolega]
+A great expedition needs a second hunter. Shall we invite another pet?
+My box seats two! Well, one and a half. Shall we call someone to keep us company?
+[czyta_start]
+Shh! I've tracked down some writing! Creeping up from the first letter…
+These little letters don't know yet that I'm about to catch them. Grr!
+[czyta_wie]
+{slowo}! Caught whole, not one letter got away!
+Grrr, {slowo}! I can read and roar at once! Who's going to praise me?
+{slowo}! Hanging it in the box with my trophies. The first catch I haven't bitten!
+[czyta_nie_wie]
+{slowo}? I don't know that beast! Does it have claws? Does it chase or run away?
+Maybe {slowo} is people-talk for a box? I really hope it's a box.
+{slowo}… I'll puff up, just in case. Grr! Well, is it scared?
+[na_tak]
+Yes! Victory! I roar with joy: graaau!
+Yahoo! Three happy pounces and one somersault by mistake!
+I knew it! Tiger whiskers are never wrong!
+[na_nie]
+Okay! A brave hunter takes it with his tail held high.
+No? No matter, I'll go stalk my own shadow.
+Grr… I mean: all right! The grr was out of habit.

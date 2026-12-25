@@ -1,0 +1,168 @@
+[obrazki]
+f_pies_oczy: He's just seen that I exist. Give him a moment, everyone goes through it.
+f_pies_przebranie: A disguise so fans won't spot him. Nothing works for me, the horn sticks out.
+f_pies_mruzy: Eyes shut, making a wish. Louder, doggy, I don't read minds!
+f_buldog_lezak: That's me after a show. Only shinier, and without drooling on the furniture.
+f_mops_koc: A hooded sage! In legends he always knows the way to the unicorn.
+f_pies_glowa: I know, I know. “A horse? With a horn?” Stare calmly, you'll get used to it.
+f_pies_usmiech: Crooked smile, simple charm. A pinch of glitter and he's got his own show.
+f_kot_lata: Flying with no rainbow underfoot! Irresponsible, but what a spectacle.
+f_kot_kaptur: A star after the concert, do not disturb. I know that look from under a hood.
+f_kot_dumny: She carries herself as if she had a horn too. Darling, where did you hide it?
+f_kot_jezyk: Yawning at my performance?! No, that must be speechless admiration.
+f_kot_miau: I'd complain too if my cupcake came without sprinkles.
+f_wiewiorka: Holds that nut the way I hold a cupcake: with focus and respect for crumbs.
+f_surykatki: The fan club has lined up for a photo. Leave room for my horn!
+f_kaczatko: Ugly duckling? Who writes these fairy tales? It's gorgeous from page one!
+f_kaczki_mama: The whole audience is staring at the water. Hello, ducks, the rainbow's over here!
+f_leniwiec: Upside down, a rainbow looks like a smile. He knows it, you can see it on him.
+f_pingwin_spacer: He casts a blue shadow! Mine is sometimes rainbow, but I don't want to shame him.
+f_pingwin_dmuchany: He's holding a candy horn in his hand! Friend, that goes on your forehead.
+f_alpaka_fryzura: Who gave her that much volume? My mane demands an explanation.
+f_alpaka_nos: She came to check if I'm real. Sniff away, I smell of raspberries.
+f_sowa: She looks like she doesn't believe in legends. Madam Owl, do touch the horn.
+r_wydra_maluch: A cradle on the waves! I'll hang them a rainbow instead of a baby mobile.
+f_szop_lisc: Looking for a unicorn in the woods, a classic. Cold, cold… warmer!
+f_szop_beczka: In fairy tales, whoever pops out of a log grants wishes. Hello, raccoon?
+r_panda_zza_drzewa: Black and white, yet so pretty! Someday I'll show her purple. Good thing she's sitting down.
+f_pies_nos: A nose bigger than my horn. I must think this over in private.
+f_wombat_rycina: I was drawn in old engravings too. The difference is, somebody actually found this one.
+f_zaba_krolewna: Crown, gloss, smile. Don't kiss it, it's perfect already!
+f_dom_sowa: Someone turned an owl into a house. Don't look at me, I was at rehearsal.
+f_auto_jajko: A pumpkin coach, city model! Right color, but where's the ball?
+r_balwan_potwor: Every legend needs a monster. This one's still practicing the evil laugh.
+f_glowa_gliniana: A lofty forehead with nothing on it. Sculptor, you forgot the horn!
+r_koza_drzewo: Horned and up a tree! I bet people tell her such things don't exist too.
+f_kosmos_plecak: Higher than a rainbow! Ask if the end of it shows from up there.
+f_kosmos_selfie: A selfie among the stars and not one mane in the shot. Should've taken me.
+f_pies_dziura: He broke the fourth wall! I once made my entrance like that, horn first.
+r_kapibara_zrodlo: I'd spear those tangerines on my horn and nothing would topple. Patent pending.
+r_kot_kubki: Look to the audience, pause, the cup drops. This cat understands theater!
+r_leniwiec_wyscig: Building suspense before the finish. It's long, but as an artist I approve.
+r_zolw_deskorolka: Rolled past without sparing the hare a glance. Who taught him my entrance?
+r_smok_tort: A dragon, my colleague from the Legends Department! Always overdoes the effects.
+r_owce_plot: I show up in dreams too, but only after sheep two hundred. Hang in there.
+r_slon_drzewo: People have been looking for me for over two thousand years. Lessons available!
+r_hustawka_krowka: Straight to the stars! Chick, there's a unicorn constellation up there. Wave!
+r_jez_balonik: Nobody gets him like I do. I have just one spike, but it's on my forehead.
+r_surykatki: Late? Never! That was a solo, the star always comes out last.
+r_pingwiny_domino: Falling in rhythm, ending with a bow from the top. Ice ballet, tickets one fish!
+r_chomik_policzki: A finale like fireworks! Everything was in the air except sprinkles.
+r_sowa_glowa: That firefly circles like a spotlight. Where did she find such a lighting tech?
+r_pies_ogon: He caught what he chased and the spell broke. That's why I don't get caught.
+r_zyrafa_szalik: Colored stripes up to the clouds. The mouse knitted a rainbow and has no idea!
+r_panda_sniezka: Vanished, came back, new hat. She changes faster than I do between acts!
+r_zolw_autobus: The duckling sits on the head and steers. Only the stars steer me.
+r_aksolotl_babel: The fish floats off in a gleaming orb! I couldn't have conjured it better.
+r_mysz_ciezary: Confetti raining on somebody else. I'll bear it. With difficulty, but I will.
+r_dino_kicha: When I sneeze, glitter flies out. I always want another go too.
+r_balwan_plaza: A parrot stole his nose? Nobody's touching my horn, it's held on by magic.
+r_hipopotam_wanna: Jump, splash and a duck for a crown. That is how you make an entrance!
+r_karton_szpieg: Eyes in a box, and the dog thinks he's imagining it. People think that of me.
+r_szop_wata: A pink cloud that vanishes when you touch it. I thought only I could do that.
+r_lis_nurek: If I dove like that, my horn would be stuck till spring. Lovely tail, I admit.
+r_renifer_lampki: Glowing nose and antlers at once? Fine, in December the stage is his.
+r_krolik_magik: It happens. I once tried to conjure a cupcake and got a zebra.
+r_kot_choinka: A star drops onto his head and fits at once. My career began much like that.
+r_wydry_lapki: Loveliest duet of the year. I dim my mane and tiptoe off.
+r_pingwin_lodowka: A penguin lives in the fridge, yet I'm the one who doesn't exist?
+r_jajko_nogi: Debut at a sprint, already crowned with eggshell. He's learning from me!
+r_zaba_mucha: Perched on a frog's nose without even asking for an autograph. Manners!
+r_owca_suszarka: A cloud with a face! My rainbow has a job opening for one just like that.
+r_koala_budzik: He was dreaming of me, naturally, and then: ring! I'd be mad too.
+g_bizon_galop: Mane, horns, gallop… Did somebody order me without the shine?
+g_husky_wyje: A grand aria in a closed car! Dreadful acoustics, genuine emotion.
+g_jez_drepcze: Thousands of spikes and not one on the forehead. Think it over on your walk, kid.
+g_kakadu_lot: White, winged, in an old photo. A pocket-size Pegasus!
+r_koliber_kwiat: He shimmers in the sun like my mane. Who's been lending him glitter?
+g_kot_biegnie: They photographed cats over a century ago. They called me too, I didn't pick up.
+g_kot_myje_malucha: Stage makeup before the show. Patience, little ones, shine takes sacrifice.
+g_kot_slupka: Waving his paws, so he's calling me. Oh, it's for the toy. No harm done.
+r_kot_supel: Enchanted himself into a pretzel and forgot the spell to undo it.
+g_kot_ziewa: An “aaah” that could blow out the stage lights! Kitten, will you open for me?
+g_panda_bambus: Sits, crunches a stick and the whole world adores her. And I have to sparkle!
+r_pandy_zapasy: Fighting over a duet with me. Calm down, the stage fits three!
+g_papuga_mikrofon: Polly, repeat into the mic: unicorns exist. Once more, louder!
+r_pies_lody: A legend walked past and his nose stayed down. That ice cream must have sprinkles.
+r_pingwin_mysli: Beak up, waiting for all eyes. Good, but hold it a bit longer.
+g_pingwiny_czulosci: And they lived happily and well-groomed ever after. My favorite ending!
+g_slon_czlapie: Walks slowly so everyone gets a good look. Old school, bravo!
+g_wielblad_klus: His horns grew on his back, two of them. Magic sometimes misses.
+r_wiewiorka_chowanego: That's how legends start: some saw her, others say it was bark.
+r_wydra_pralka: All those droplets in the air are begging for a rainbow. Switching it on!
+r_wydra_turla: There's a four-leaf clover in there somewhere! Keep rolling, luck will stick.
+r_lew_ryk: A blown-off mane! I'll hold on to mine, and the horn too, just in case.
+r_tygrys_ogorek: One wave of a green wand and the tiger flies! Lemur, who taught you magic?
+r_zebra_kasa: Scan me and the register says “no such item.” A bit sad, but classy.
+r_nosorozec_wieza: Rhino, we horned ones stick together! Next tower, we build from cupcakes.
+r_bobr_wykalaczka: He carved himself a horn and put it in his teeth. Forehead, beaver, forehead!
+r_kucyk_rog: Sorry, pony! I saw a horn prettier than mine and panicked. It was delicious.
+r_foka_curling: A star won't budge for a broom. She's waiting for a serious offer, I get it.
+r_alpaka_aparat: Walked into frame uninvited and upstaged the mountains. I have a rival!
+
+[film]
+No unicorn in the cast? I understand, my radiance would frighten them.
+Admire the movie, and me during the dull bits. We'll share.
+This screen lights my mane beautifully. Don't touch it.
+A horn in the middle of the picture is a bonus. No extra charge.
+I believe in every hero. I know how it feels when nobody does.
+
+[film_zwierzeta]
+Animals, animals… And they'll shelve me with the fairy tales again.
+All adorable, but their foreheads are so empty.
+
+[film_jedzenie]
+Where are the sprinkles? Without them it's just a rough draft.
+
+[film_gry]
+In games I'm usually the secret level. Keep looking!
+
+[film_sport]
+They're missing points for artistic impression. And a mane category.
+
+[film_auta]
+I drive a rainbow. Zero emissions, tricky parking.
+
+[film_bajka]
+A fairy tale? Where I come from, that's the local news.
+
+[film_straszny]
+I've set my horn to night-light mode. That's for you. All right, for us.
+I don't believe in ghosts. I hear they don't believe in me either.
+That monster gets better entrances than me! That's the scariest thing here.
+[film_smieszny]
+I snorted glitter right into the keyboard. Worth it!
+Ha, ha, ha! This is so good I might have written it myself!
+I laughed till my horn rang. Hello? Who's calling? Hee hee!
+[film_nauka]
+Ask them when they'll finally discover me. I can send a photo.
+
+[film_podroze]
+Nobody's taken a camera to the end of the rainbow? Pity, I've got a cottage there.
+
+[piosenka]
+“{tytul}” sounds like the name of my concert tour.
+Stop, I'll make my entrance again, with smoke and a bow. Okay, play!
+My mane is rippling and there's no wind. That's what you call a good tune.
+
+[piosenka_szybka]
+I'm flinging glitter to the beat! Who'll clean it up? Irrelevant!
+Spin, leap, horn up! Photographers, where are you?
+My rainbow is blinking in time and I can't find the off switch.
+
+[piosenka_wolna]
+A melody like this makes me shine silver. My moonlight mode.
+It's as quiet as a glade where no one has found me yet.
+One tear, one sparkle. Legends get misty too.
+
+[piosenka_smutna]
+Today the rainbow comes in shades of gray only.
+A unicorn's tear grants a wish. I wish you a cheerful song after this one.
+
+[piosenka_swieta]
+Looking for a star for the treetop? Here I am. I'll come down after New Year.
+The holidays! The one month everyone believes in miracles. In other words, me.
+[film_smutny]
+A tissue, please. A plain one, patterns make my tears harder to see.
+Who wrote that ending?! I'd like another one, with a rainbow and a cupcake!
+Hide under my mane. All your sadness will fit in there.

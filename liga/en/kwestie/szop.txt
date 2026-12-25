@@ -1,0 +1,46 @@
+[klient]
+League's open? Then I'll set up my stall in the corner.
+Psst! Playing? I'm betting a whole berry on you.
+Ah, League. I know a guy from the shop there. Honest, they say.
+[ladowanie]
+I got the corner spot through a connection. I know this corner.
+While it loads: binoculars, perhaps? Hardly used.
+[kibic]
+Popcorn, one berry per fistful. Yours goes on credit.
+I'm peeking into your inventory. Just looking, paws to myself.
+Nice neighborhood. Lots of traffic and not a single stall.
+I'm counting your gold in a whisper. It soothes me.
+[zabojstwo]
+We've closed the deal! Got them!
+Elegant work. You can tell those paws were washed.
+Defeated, and the gold dropped right into our pocket!
+For a play like that I'll give an egg. A whole one. No haggling.
+[seria]
+That's not retail anymore, that's wholesale!
+Special offer: several for the price of one! Bravo!
+[smierc]
+Just the cost of doing business.
+Your credit's always good with me. Interest free.
+A secondhand life. Works like new!
+Brief supply interruption. We reopen shortly.
+After every dip comes a rise. Old market rule.
+[wygrana]
+A win! Goods this rare I'm not reselling to anyone.
+Pure profit! We split it down the middle, like partners.
+Victory! Supper's on me. I found it, but it's on me.
+[przegrana]
+In the red today. Tomorrow we open as usual.
+I've got something to cheer you up. Nearly whole, found it in the trash.
+I'm filing a complaint about that match. The receipt was here somewhere.
+[przedmiot]
+For “{przedmiot}” I'll give two shinies. As {postac}, even three.
+{postac}? I have an eye for goods: “{przedmiot},” mint condition.
+They've got “{przedmiot}” under the counter. As {postac} I'd take it, no haggling.
+[zakup]
+“{przedmiot}”! Good deal. And I know a good deal.
+First-class goods: “{przedmiot}.” Doesn't even need washing.
+Psst, “{przedmiot}”? At my market that's worth a fortune!
+[zmiana]
+“{przedmiot}”? That's what I call a nose for bargains! New list, now “{cel}.”
+Business is booming: “{przedmiot}” is in the bag, now saving up for “{cel}.”
+The customer's always right! “{przedmiot},” sold! Now for “{cel}.”

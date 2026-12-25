@@ -54,8 +54,6 @@ Drobna przysługa: gumką, o tu, na wysokości muszki. Będę zobowiązany.
 [wolny]
 Moja najgłębsza wdzięczność! Przyjmij kamyk, najładniejszy z kolekcji.
 Znów na salonach! Kłaniam się w podzięce tak nisko, że muszka dotyka lodu.
-[sam_wyszedl]
-Nie doczekawszy się lokaja, pozwoliłem sobie wyjść górą. W pełnym fraku.
 [zepsute]
 Obraz potłuczony! Wezwę kustosza, miotłę i mrożoną herbatę na nerwy.
 Cóż za hałas w galerii! Ten młotek najwyraźniej nie dostał zaproszenia.

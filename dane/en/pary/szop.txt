@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Can you keep quiet while someone digs in the trash? | I can! Woof! Woof! I can keep quiet! Woof! Oh.
+pies: A ball! Nearly new! Cheap! | That's my ball! You found it! You're the best! I'll take it!
+kot: Shoebox, mint condition. Special price for the boss. | Not interested. Close the flap behind you, please.
+kot: Nine lives and not one to spare? | All in use. I'm sleeping through one right now.
+krolik: I got a tip on a garden with dill. Coming? | My nose says there's a dog! You go, I'll thump!
+krolik: Someone chewed a cable. Know the culprit? | Not me! It was a carrot! Long, black, with a plug!
+panda: Dark circles? Are you in the night trade too, colleague? | No, in catering. Crunch.
+panda: Loose bamboo, bamboo by weight, bamboo under the counter! | Stop there. All three, and a pillow.
+zolw: How much for the shell? I'll buy it, tenant and all. | I'll consider it. Come back for my answer in a century.
+zolw: See you at eight. Sharp! | Fine. Of which year?
+pingwin: Would you rent out your tailcoat for one evening? | I take it off once a year, dear sir. When I molt.
+pingwin: Ice! Fresh ice, delivered! | You're selling ice… to me? I admire your nerve.
+chomik: I need storage for one night. Discreet. | Left cheek's vacant! Pay up front, in sunflower seeds!
+chomik: I hear you're looking for a nut business partner. | I'm looking for nuts! Since yesterday! Paws up, mister!
+lis: Partner, who's on lookout tonight? | You go in, I watch, and the cat takes the blame.
+lis: Why do you only ever take one sock? | Two is theft. One is the washing machine.
+jez: How much for a few spines? My client makes shoes. | Huff. They're attached. To me and to my opinion of you.
+jez: Deal? Shake on it. Ouch! | Huff. Deals can be prickly. Next time offer an apple.
+wiewiorka: I'll map your acorns for you. My cut's ten percent. | Ten percent of what? I don't know how many! Deal! Bye!
+wiewiorka: A pine cone for a nut. Fair trade. | Okay! Wait… that's my pine cone! And my nut! Hey!
+sowa: A ready-made essay, written by paw. Cheap. | Three mistakes in “raccoon.” Sit down, please.
+sowa: Three cups, one ball. Where is it, Professor? | In your left paw. See me for a retake.
+papuga: What's your price for silence? | Silence?! We don't stock that! We don't stock it!
+papuga: That bell's shiny. I'll buy it, no questions. | That's my stage partner! Jingle! We're under contract!
+zaba: A crown! Genuine soda bottle cap! | Ribbit! I'll take two. The second one's for weekdays.
+zaba: I washed my paws in your pond. Nothing went missing. | What about my curtsy? The curtsy's missing! Ribbit! Return it!
+kaczka: I've got cargo to get across the puddle. | What's in the crate? Peas? Quack! Anchors up for half!
+kaczka: Rubber duck, very lifelike. Cheaper for a captain. | Quack? It ignores orders. Just like my crew!
+swinka: Under-the-counter cucumber. Nobody saw. | Wheek! I saw! Wheek! Now everyone knows! Gimme!
+swinka: A house alarm! Last one in stock! | Wheek? What for? Wheek! Hear that? I'm already on!
+koala: Mattress, used once. Care to try it? | I'll try it… until next… zzz… sold.
+koala: We both leave humanlike prints. Got to be careful. | Mine are only on the branch. I have a lifelong alibi.
+szop: I'll sell you a button. | Sold! And I'll sell it back for two. Great business!
+szop: I watch you, you watch me. | Total trust! Wait… so who's watching the goods?!
+wydra: Underwater I search by fingertips alone. You? | Me too! Ooh, got something! Slippery! Your paw! High five!
+wydra: I'll give two shiny ones for that pebble. | There aren't two like it! He sleeps, swims and wins with me!
+aksolotl: What's the rent on that little castle? | Two bubbles! Is rent some kind of fish?
+aksolotl: I'll rinse my paws in your tank, okay? | You've got five fingers? I've only got four up front! Was one free?
+krowka: A comb for your bangs, boss lady! Cheap! | Moo, then I'd see everything! How frightening!
+krowka: I trade in milk. Are you in the business too? | Sweetie, I'm the entire board. Put that can down.
+kapibara: Peace and quiet for sale. New, boxed. | Got some. Take a bit of mine, you need it more.
+kapibara: Near you I forget what I meant to swipe. | Put your paws in warm water. They'll forget the rest.
+slon: You owe me an apple. Or I owe you. Who remembers? | Me! You owe me three! Since last Wednesday! And a button!
+slon: A nose like that is almost luggage. What does it hold? | Eight liters! Or one peanut! Achoo! Zero peanuts.
+hipopotam: I washed my paws in your tub. Any harm? | Yes! You washed off my best mud! A week's collection!
+hipopotam: My jar fell into your mouth. May I reach in? | Aaaa! Please! Just don't tickle, or I'll laugh!
+tygrys: Treasure map, mighty hunter. For the brave. | Grrr! Is it dark there? I'm asking for… my cardboard box!
+tygrys: We buy boxes! Cash on the spot! | It's no box, it's a fortress! But for some tape we can talk!
+lew: Crowns on sale, Your Majesty. Slightly bent. | Sold! Are manes on sale too? Mine's only a starter!
+lew: I do pay my taxes, sire. Just very quietly. | Too quietly! The treasury is empty and has paw prints!
+lampart: I'm after someone who can't be seen at all. | You're good at this. I'm right behind you.
+lampart: I can climb down a tree headfirst. | I saw. Straight into the trash can. Nice style.
+zebra: I wear stripes too, just on my tail. Came out cheaper. | A discreet accent! You've got taste, not just cunning.
+zebra: Your stripes, my mask. We look like a gang. | A duo, darling. Gangs don't have a stylist.
+zyrafa: Any jar on the top shelf? Just asking. | Three. And somebody's paw prints. Very familiar ones.
+zyrafa: Scarves by the meter! How many meters of neck? | Two! For the rest of winter my head stays in a cloud.
+nosorozec: Can you open this box? Gently, please. | Gently? Stomp! It's open. Sorry about the rest of the room.
+nosorozec: Glasses! You'll see who you're bumping into. | Oh! A raccoon! All this time I thought you were a slipper!
+malpka: Banana in gold foil! Foil comes free! | The foil's better! I'll eat the banana and make a crown!
+malpka: Someone stole what I found yesterday! | And today I found what someone stole yesterday! A tie!
+krokodyl: Dental floss, a hundred meters! Just the thing. | Snap! That'll do the top. Got a second spool for below?
+krokodyl: With a smile like that you could sell anything! | Customers stand far from the counter. Snap! Wonder why.
+pandka: Striped tail, patches on the face… Same factory? | Yes, but I'm the limited edition! Red and fierce!
+pandka: Let's split the pine cones. I hold, you count. | One, two… Paws up! Both! There's the third one!
+leniwiec: I've got a quick deal for you. | I know the second word. Could you explain… the first?
+leniwiec: A watch with a two-year warranty! | Just enough time for me to check what time it is.
+alpaka: Alpaca scarves for sale! Genuine! | Mmm, I know every hair of mine. Never seen that one. Pff!
+alpaka: A mirror! Hardly a scratch! | At last, someone pretty in this shop! Oh, it's me. Sold.
+kangur: Boxing gloves! Right one free! | I'm a lefty! So I pay for the one I win with! Hop!
+kangur: Trampoline for sale. Barely bounced. | To me?! That's selling water to fish! But show me! Hop!
+lemur: Tickets to your concert. Two bananas each. | But admission's free! Two?! Then give me four!
+lemur: We both have striped tails. Swap for a day? | You on stage, me in the trash? Let's stick to a duet!
+surykatka: I'm carrying nothing. This egg rolls by itself. | Halt! Egg detained pending questions! I'll crack this case.
+surykatka: Will you watch my log? I pay in grubs. | I looked inside. Peep! My report will fill three notebooks!
+renifer: Could you drop me a few packages a bit early? | Denied! No masked passengers on the nice list!
+renifer: Ornaments! Tinsel! A star! All off a Christmas tree! | Jingle! A tree has reported them missing! Turn around!
+foka: Secondhand shrimp. Barely touched. | Clap! I have no hands, so I only take first-flipper!
+foka: A windbreak! Last one left on the beach! | Ooh! Sold! By six in the morning there's no spot left!
+misio: I think this picnic basket belongs to nobody. | It did until breakfast. Now it's ours. Sandwich?
+misio: A winter stash! Jar of honey included! | I'll take the honey and sleep through winter. Where do I sign?
+fenek: Earmuffs! In your size, double price. | I heard you whisper “triple.” Tea?
+fenek: Sand! Genuine, straight from the Sahara! | I know that grain. Yesterday it lay by my door.
+smok: Got a duplicate bottle cap? I'll trade two lids. | A duplicate?! Every one is unique! Fine, show me the lids.
+smok: We both collect shinies. Partnership? | Deal! You bring them in, I lie on them. Equal shares!
+dino: Antiques fetch a good price. How old are you? | No idea! I started before counting was invented!
+dino: A stone cup! Very, very old! | That's mine! Lost it in the Cretaceous! Ooh, still water!
+jednorozec: I swept up your glitter and filled a jar. | Those are my best entrances! Label them with dates, please.
+jednorozec: Nobody will believe I trade with a unicorn. | That's why I want a receipt. Signed to me.
+kucyk: I can get you a medal. No running. | No running?! That's a button! Race me, then it's a medal!
+kucyk: Lucky horseshoe, nearly new! | That's mine! I've been galloping in circles all morning!
+owieczka: Wool! Straight from the lamb! That is, from you. | Baa… do I know about this?
+owieczka: That bell shines nicely. May I hold it? | Of course. That way it'll ring and tell me where you've gone.
+bobr: Planks, no invoice, chief. Bone dry. | Those are my planks. I signed them. With my teeth.
+bobr: Build me a safe. With thirteen locks. | Sticks make one lock. But I'll sit on it.
+kurczak: Kid, what was in the egg you came out of? | Me! What was in yours? You too? Cheep!
+kurczak: Trade lesson: you give a seed, I say thank you. | Peep! Trade is great! Have another one!
+mysz: Cheese! Holes included in the price! | Pip. I don't pay for holes. Weigh it again without them.
+mysz: You fit in any crack. Looking for work? | I have a job. Making sure you don't squeeze in. Squeak!
+
+[glodny]
+Business is booming, belly's empty. Lend me a bite, with interest?
+My pantry just finished taking inventory. Result: zero. Got anything?
+I feel around the bowl… Bottom. Cold, smooth and very sad.
+
+[czestuje]
+Free sample for you. Don't tell anyone, or there'll be a line.
+Half the goods are yours. Felt and approved, enjoy.
+Take it before I work out what I'm losing.
+
+[dziekuje]
+Eaten, no paperwork. Just need to wash my paws!
+Fresh, free and straight into my paws! How do you get connections like that?
+Thanks! You're going in my notebook. On the good side.
+
+[odmawia]
+Thanks, I'll pass. But I'll ask around, someone may want it.
+I've felt it from all sides, and no. No complaint filed.
+Not my line of goods, thanks. Here's to a quick sale!
+
+[co_traci]
+A chance like this won't come again. Well, maybe Thursday.
+Not interested? Then I'll buy it back from myself and eat it.
+Goods like these and no takers! The market's gone mad. Yum.
+
+[do_zabawy]
+Here's my offer: playtime, free. Today only, just for you.
+A contract for one game. No fine print. Signed, go!
+Fun delivered to your paws! One, two, and scram!
+
+[goni]
+Stop! Your change! I still owe you change!
+I'm running and everything in my pockets is jingling!
+
+[ucieka]
+Packing up the stall and running for it! Ha ha, see you tomorrow!
+Up a tree, out the window, under an icon! Nobody saw me!
+
+[walka]
+Wrestling! I've got the mask already, all I need is a crowd.
+Negotiations failed. Moving on to tickling!
+My paws are clean, so it'll be a fair fight. Nearly.
+
+[wygrana]
+I won! I'll award myself the prize, quietly.
+Deal of a lifetime: one fight and a hundred percent profit!
+
+[przegrana]
+I lost, but the button on the floor is mine.
+A defeat on deferred payment. Rematch next week.
+
+[zazdrosc]
+The petting went to the competition. Hard times for trade.
+Excuse me, I was here first. I have a ticket.
+What's that scratch going for? I'll outbid!
+
+[lubi]
+To you I'd sell at cost. In my line that's a love letter.
+Around you I don't count my buttons. Not before we meet, not after.
+I have lots of customers. Only you may sit on my trash can.
+
+[nie_lubi]
+For you I have a special price. Higher.
+Something stinks here, and this time it isn't the trash.
+Discounts ran out the moment I saw you. Pure coincidence.
+
+[spi_razem]
+You can have half my nest. Rent: one warm back.
+We sleep in shifts: together now, then together again.

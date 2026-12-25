@@ -34,12 +34,16 @@ use windows::core::{HSTRING, PCWSTR, w};
 
 macro_rules! kwestie {
     ($($id:literal)*) => {
-        fn kwestie(id: &str) -> &'static str {
-            match id { $($id => include_str!(concat!("kwestie/", $id, ".txt")),)* _ => "" }
-        }
-        #[cfg(test)]
-        const Z_TEKSTAMI: &[&str] = &[$($id),*];
+        /// Id gatunku, kwestie po polsku i po angielsku. Tablica, bo tłumaczenie szuka pliku po adresie, a ten musi być jeden.
+        static KWESTIE: &[(&str, &str, &str)] = &[$(($id, include_str!(concat!("kwestie/", $id, ".txt")), include_str!(concat!("en/kwestie/", $id, ".txt")))),*];
     };
+}
+fn kwestie(id: &str) -> &'static str {
+    KWESTIE.iter().find(|k| k.0 == id).map_or("", |k| k.1)
+}
+/// Polskie pliki ligi z angielskimi odpowiednikami.
+pub fn po_angielsku() -> impl Iterator<Item = (&'static str, &'static str)> {
+    KWESTIE.iter().map(|k| (k.1, k.2)).chain([(OGOLNE, include_str!("en/ogolne.txt"))])
 }
 kwestie!("aksolotl" "alpaka" "bobr" "chomik" "dino" "fenek" "foka" "hipopotam" "jednorozec" "jez" "kaczka" "kangur" "kapibara" "koala" "kot" "krokodyl" "krolik"
     "krowka" "kucyk" "kurczak" "lampart" "lemur" "leniwiec" "lew" "lis" "malpka" "misio" "mysz" "nosorozec" "owieczka" "panda" "pandka" "papuga" "pies" "pingwin"

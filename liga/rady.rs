@@ -1,5 +1,6 @@
 //! Co zwierzak kupiłby teraz na miejscu gracza. Czyste liczenie, bez sieci i ekranu.
 use super::dane::{Baza, Ikona, Postac, Rzecz};
+use crate::jezyk::{t, tf};
 
 #[derive(Clone)]
 pub struct Sytuacja {
@@ -52,7 +53,7 @@ pub struct Pozycja {
 }
 pub fn pozycja(b: &Baza, nr: u32, zloto: i32, brakuje: bool) -> Pozycja {
     let r = &b.rzeczy[&nr];
-    Pozycja { nr, nazwa: r.nazwa.clone(), daje: r.daje.clone(), ikona: r.ikona.clone(), zloto, brakuje }
+    Pozycja { nr, nazwa: r.nazwa.clone(), daje: r.opis(), ikona: r.ikona.clone(), zloto, brakuje }
 }
 #[derive(Clone, PartialEq, Debug)]
 pub struct Rada {
@@ -238,7 +239,7 @@ pub fn nazwa(jaka: &str, inna: Option<&str>) -> (String, String) {
         "quest?" => ("Quest z karty", "jeśli ją masz"),
         _ => ("Mix", "po trochu"),
     };
-    inna.map_or((tytul.into(), opis.into()), |i| (format!("{tytul} inaczej"), i.into()))
+    inna.map_or((t(tytul).into(), t(opis).into()), |i| (tf("{1} inaczej", &[&t(tytul)]), i.into()))
 }
 /// Zestawy do sklepu; pierwszy to lista, którą zwierzak sam by wybrał.
 pub fn zestawy(b: &Baza, postac: &str, mapa: u32) -> Vec<Zestaw> {

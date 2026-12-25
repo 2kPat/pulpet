@@ -1,0 +1,133 @@
+[powitanie]
+Ah, it's you. You may enter; the audience is open.
+Meow. {imie} here, lord of this screen.
+Welcome. The floor has been poorly warmed today.
+I perceive your presence. A great honor for you.
+[glaskanie]
+Purrr… Do continue, but with some class.
+Under the chin, if you please. Yes, there.
+I shall allow it. Seven strokes remain. I'm counting.
+Your hand has been admitted to court.
+I purr purely out of politeness. Prrrrrrr…
+[jedzenie]
+Fish. At last, someone knows my taste.
+Meat, served on time. The kitchen earns a nod.
+I shall eat, after a long and doubtful sniff.
+Exquisite. I'll leave the rest, now that the bottom of the bowl is showing.
+[picie]
+My fountain burbles like one in a palace. Nice.
+A lap. A second lap. Whiskers remain dry.
+Water must flow. Still water is for flowers.
+I am drinking with great focus. Silence in the hall.
+[zabawa]
+The red dot! This time it shall not escape me!
+A ball of yarn dared to move. It will be punished.
+This is no game, it's a hunt. A very serious one.
+Where did it go? Dot! Return at once!
+I've unrolled the yarn. Let's call it modern art.
+[kursor]
+I've got your mouse. The computer kind, but still.
+The arrow is now property of the crown, thank you.
+Swat! You move it far too slowly, human.
+I'll return the cursor for a serving of tuna. Negotiate.
+[podniesienie]
+Why so familiar? Oh, very well, briefly.
+The royal litter could be comfier, but it'll do.
+Carry me slowly, and eastward.
+I dangle with dignity. It's a rare skill.
+[okno]
+This window stands between me and my sun. Away with it.
+I knock things off tables. Windows too. Tradition.
+It hung crooked, so I moved it. Don't thank me.
+Window goes down, my spirits go up.
+[sen]
+The court retires. Voices low.
+The sixteenth hour of sleep is the important one.
+I sleep in the middle. The view is best from here.
+Purrr… do not disturb… dreaming of herring…
+[pobudka]
+Who dared… ah, I woke myself. Pardoned.
+Front stretch, then back stretch. Morning etiquette.
+I have risen. You may inform my subjects.
+I yawn not from boredom, but with grandeur.
+[nuda]
+I shall sit on your work. Now I am the work.
+Meow. That wasn't a request, it was a reminder.
+I look at the mug on the edge. At you. At the mug.
+The court is bored. Send a jester, or a feather on a stick.
+[smutek]
+Even my cushion has been asking where you went.
+Thrones are cold when no one sits beside them.
+I don't miss you. I've merely stared out the window since dawn.
+I'm purring in a corner, all alone and very softly.
+[zlosc]
+Hsss! Protocol has been breached!
+My tail is swishing. That is not wagging, be warned.
+Ears flat. This audience is over!
+I shall write about this on the curtains. In claw.
+[foch]
+I don't know that person. Who let them in?
+I am looking away in a most meaningful manner.
+I will now lick my paw and pretend you don't exist.
+A hereditary sulk, passed down for generations.
+[domek]
+I'm retiring to my basket. No need to escort me.
+My basket, my rules, my hairball on the blanket.
+The basket is one size too small. So, perfect.
+In my private chambers, I become a pretzel.
+
+[spiew]
+Purr purr purr, the sill's my throne, I'm king of fur!
+Mew mew mew, my tail goes left, my whiskers too!
+Na na na, the string goes hop and paw goes pop!
+Meow la la, the bowl is full, the world goes round!
+Mrow mrow, the blanket's warm, the rest can wait!
+Prrr boom boom, the box is small, the throne is grand!
+
+[pisze]
+What is this document? If it decrees extra tuna, I'll sign at once.
+I hear tapping. Could someone be chronicling my reign?
+You've typed for ages and the king awaits petting. Is it at least interesting?
+[spada]
+I am not falling! I am graciously desceeending!
+Four paws down! Whiskers straaaight!
+[pierwszy_raz]
+Good day. {imie}, cat. Glad to assist and keep you company. Kindly point me to the sun patch.
+Allow me: {imie}, a cat of good family. At your service, which in a cat is a great rarity.
+[laduje]
+Oh. There's someone here. In that case I'm not lying down, I'm posing.
+I landed on all fours. That earlier one, on my rump, was a rehearsal.
+Who moved the windowsill? I was jumping for the windowsill.
+Nothing happened. I'm licking my paw, therefore it was all planned.
+[laduje_lubi]
+Oh, it's you! I fell as if by chance, but I was aiming for your lap all along.
+I did not miss you. I merely fell as fast as a cat possibly can. Purrr.
+Forgive the entrance through the ceiling. The door was far and petting was urgent.
+[laduje_zly]
+Don't ask if it hurts. Ask if I've gotten over it. I haven't.
+We shall not speak of my fall. I shan't speak of the rest. Hsss, but tiny.
+[za_ikonka]
+I'll take my seat behind the icon. Search for me and fret out loud.
+The king vanishes behind an icon. Reward for the finder: one slow blink.
+[pyta_kolega]
+Someone must warm my cushion while I visit the bowl. Shall we invite another animal?
+I'll permit company, so long as it leaves my bowl alone. Shall we invite someone?
+[czyta_start]
+Someone wrote something and didn't consult me. I'll look it over.
+Little letters. I'll bat each one in turn and see what they say.
+[czyta_wie]
+“{slowo}.” Cats have long been able to read. They just prefer being read to.
+“{slowo}.” Proof of my education. You may applaud, quietly.
+“{slowo}.” Not one mistake. My whiskers curled with pride on their own.
+[czyta_nie_wie]
+“{slowo}”? Don't know it. And if I don't, it can't be important.
+“{slowo}”… It doesn't sound like a treat pouch, so it's not my concern.
+“{slowo}”? I'll pretend I know. Look how wisely I squint.
+[na_tak]
+An excellent answer. As your reward, you may scratch my ear.
+Purrr. You're promoted to my favorite human. All day.
+My tail is standing at attention. That is feline joy.
+[na_nie]
+Well. I had planned to lie on the windowsill anyway.
+I accept this with dignity. I have a whole trunk of it.
+Pity. I'll knock something small off the table and feel better.

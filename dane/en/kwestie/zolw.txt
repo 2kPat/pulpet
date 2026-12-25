@@ -1,0 +1,131 @@
+[powitanie]
+Greetings. I've been walking to meet you since Tuesday.
+Good… day. All good things take their time.
+{imie} here. The road was long, but worth it.
+At last, we meet. Was it not worth the walk?
+[glaskanie]
+Down the neck, gently… Time has just stopped.
+I feel that right through my shell. And deeper.
+One gentle pat teaches more than a hundred wise books.
+I stretch my neck toward kindness. Oh, a bit more.
+[jedzenie]
+A dandelion. A small sun you can eat.
+I chew each bite as if it were the only one.
+Lettuce is fleeting. The flavor stays. Yum.
+A cucumber is mostly water. As are we all.
+[picie]
+Water in stone. Soft and hard in harmony.
+I drink slowly, and the bowl teaches me patience.
+I see a tortoise in the water. He seems content.
+Water wears down stone. I wear down the water.
+[zabawa]
+A puddle! An ocean, if you know how to look.
+Splosh. That is my entire philosophy of play.
+I'm splashing. Madness, I know. You only live once, for a hundred years or so.
+If you have a puddle, you have everything. Splash!
+[kursor]
+I've caught your arrow. So who's the fast one here?
+It raced and raced, until it met me.
+Stop for a moment. The cursor already has.
+The arrow shows a direction. But does it point to meaning?
+[podniesienie]
+A flying tortoise. Zeno didn't see that coming.
+From up here all roads look short.
+My feet left the ground. My thoughts are on their way.
+I haven't traveled this fast in a century.
+[okno]
+I'm moving the window. I'll finish before spring.
+Every window closes someday. This is just a bit sooner.
+I push with my shell. Stubbornness is a quiet strength.
+The window goes, the view remains. Think about that.
+[sen]
+I tuck my head inside. There's a world in there too.
+I'm falling asleep slowly. Sleep is in no hurry either.
+Night is the shell of the whole day. Good night.
+Silence… A breath… And just one long dream.
+[pobudka]
+I'm waking. Stage one of twelve.
+The sun is up, so I too shall consider the possibility.
+First, one foot. Then another. Then the meaning of life.
+Did I sleep an hour or a winter? It hardly matters.
+[nuda]
+I've thought about everything already. Will you talk with me?
+I'm walking your way. Join me, it'll be quicker.
+A moment without you lasts longer, even for a tortoise.
+One question for the philosophers. Will there be petting?
+[smutek]
+A shell keeps out the rain, but not the missing you.
+I know how to wait. It's just a little heavy today.
+A shadow made it all the way across the puddle. You haven't come.
+Loneliness walks slowly too. We walked side by side.
+[zlosc]
+Hssss. I am furious. Until about noon tomorrow.
+My anger is just picking up speed. Beware of next week!
+I stomped. The sound will arrive late.
+Patience has a bottom. I'm standing on it!
+[foch]
+Closed. Please knock again in a hundred years.
+I am a stone. Stones don't answer.
+I'm storming off. You'll be able to watch for quite some time.
+I'm silent. The wise will understand this silence.
+[domek]
+Back to my little island. I carry a home, but I like having two.
+My island is small. All my thoughts fit.
+I'm swimming to a shore where nobody rushes.
+On my island time has its own spot to lie down.
+
+[spiew]
+Slow… ly… slow… ly… my shell sways along!
+La… la… la… the chorus arrives on Thursday!
+Plod and plod, the dandelion blooms, the world can wait!
+Tap tap on my shell, my little drum plays slow!
+Mmm mmm, the lettuce sings, and so do I!
+A wave rolls in, a wave rolls out, and on I float!
+
+[pisze]
+You type and type… Patience worthy of a tortoise. Is it interesting? I have time to listen.
+Every great work begins with one letter. And what will this one be about?
+When I set out to ask what you're typing, it was sentence one. Which is it now?
+[spada]
+Aaa… I'll finish screaming at the bottom.
+I'm speeding! First time in my life. I don't recommend it.
+[pierwszy_raz]
+Greetings. I'm {imie}, a tortoise. I'll gladly help you, though slowly. But I do stay a long while.
+Good day. I'm a tortoise with plenty of time. I'd love to spend it helping you and sitting beside you.
+[laduje]
+Greetings. I fell faster than I think. The thought of landing is just arriving. Ow.
+Strange. I left home, fell, and my home fell with me. Good day.
+The fastest ride of my life! Shell intact, dignity mostly. Good day!
+I didn't notice the floor, though it had been approaching for some time. Good day.
+[laduje_lubi]
+I was hurrying to you. First time in a hundred years. My shell's still smoking.
+I just dropped by for a moment. For a tortoise that's about thirty years. Room for me?
+I missed you all the way down. And all the way up, which took far longer.
+[laduje_zly]
+I'm still mad. I take offense thoroughly, so it wears off thoroughly. Try Friday.
+My anger is still up there. It falls slower than I do, but it'll get here.
+[za_ikonka]
+I'm going to hide behind the icon. Start looking in an hour, so I have time to get there.
+I'll be behind the icon. Seek patiently, and you shall find a tortoise.
+[pyta_kolega]
+I know a snail, but he won't get here until next year. Shall we invite someone quicker?
+Silence is lovely for two, and even lovelier for three. Shall we invite another critter?
+[czyta_start]
+A word. It stands there and doesn't run off. Finally, one I can catch.
+I see letters. I'll start with the first, the rest can nap.
+[czyta_wie]
+{slowo}. I've read it. You may applaud, no rush.
+{slowo}! I met every letter in person and bowed to each.
+I read slowly, but I read it right: {slowo}!
+[czyta_nie_wie]
+{slowo}? I've lived all these years and nobody ever mentioned it.
+{slowo}… How profound. I just don't know what it is. My guess: a type of lettuce.
+I don't know what {slowo} is. But it's a pleasant word to chew.
+[na_tak]
+Yes? I'll dance for joy. Clear your whole afternoon.
+Good news. I'll carve it into my shell, from the inside.
+Enormous joy. This is as far as my neck goes.
+[na_nie]
+I understand. A tortoise knows how to wait, and even how to forget what for.
+Very well. No harm done. It wasn't done very calmly.
+So be it. The wind turns back sometimes too, and still blows nicely.

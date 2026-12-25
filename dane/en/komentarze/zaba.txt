@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: It's his first time seeing a queen eat a fly. Don't stare, dear, it's dessert!
+f_pies_przebranie: A prince in disguise? No kisses until the nose comes off.
+f_pies_mruzy: Eyes shut, waiting for a kiss. Wrong customer, I'm the frog here!
+f_buldog_lezak: I lie on my lily pad exactly like that when the court isn't looking.
+f_mops_koc: A fleece stole, very elegant! But why is it so dry?
+f_pies_glowa: He heard me croak and froze in delight. Happens at all my concerts.
+f_pies_usmiech: Bottom teeth? I don't have a single one down there, and I still grin!
+f_kot_lata: So fluffy and jumping higher than me! Who lent that cat a lily pad?
+f_kot_kaptur: Elegant shade, but dry as an oven in there. Someone mist that hood!
+f_kot_dumny: Holds its chin higher than I do, and doesn't even own a pond!
+f_kot_jezyk: Tongue out and not one fly? What a waste!
+f_kot_miau: Fine voice, wrong words. Repeat after me, cat: ribbit!
+f_wiewiorka: Holding food in paws! In polite company, one uses one's tongue.
+f_surykatki: Crowds on a rock, just to see me! Wave, everyone, I'm floating past on my leaf.
+f_kaczatko: A neighbor from the pond! I'm teaching it to bow each time it passes my lily.
+f_kaczki_mama: Countess Duck with the whole nursery. There goes the best spot on the bank!
+f_leniwiec: My cousin the tree frog also sits in trees, but with toe pads and class.
+f_pingwin_spacer: A butler at last! Dew and two flies on a leaf, please.
+f_pingwin_dmuchany: My doorman for frosty days. The queen sleeps, so he wears the earmuffs.
+f_alpaka_fryzura: A fashionable wig! My head's so slippery, they all slide off into the pond.
+f_alpaka_nos: Wants a kiss! Oh no, she might turn into a princess and take my pond.
+f_sowa: I know that twilight stare far too well. Court, under the leaves, now!
+r_wydra_maluch: Mom on her back, heir on her tummy. In my pond we call that a royal barge.
+f_szop_lisc: That masked one feels around my pond at night! Lock up the water.
+f_szop_beczka: A bedroom in a dry log? Add moss and a puddle and then we'll talk.
+r_panda_zza_drzewa: Eats everything green! One moment, I'm green too…
+f_pies_nos: Big and wet, as a nose should be! The rest of the dog is dry, but that nose is noble.
+f_wombat_rycina: An ancestor's portrait? Impossible, too fuzzy. All of mine were smooth.
+f_zaba_krolewna: My coronation portrait! Silver, smile and shine, all correct.
+f_dom_sowa: Windows like my eyes, round and golden. The architect surely visited my pond.
+f_auto_jajko: A coach just right for a frog and one lily. Just fill it with water, please.
+r_balwan_potwor: Now he's frozen solid! My American cousin does that too, then thaws and hops.
+f_glowa_gliniana: A dreamy baron. Clay likes moisture, hence our understanding.
+r_koza_drzewo: Up on a branch, in hooves! Who allowed a goat to be a better frog?
+f_kosmos_plecak: One jump, but done properly. Ribbit, that's what I call scale!
+f_kosmos_selfie: A head round and shiny, almost like mine. But where did he put the smile?
+r_kapibara_zrodlo: A bath with fruit! My pond has only duckweed. Where's my housekeeper?
+r_kot_kubki: Knocks over the china and looks you in the eye! At my court that means a scolding on the leaf.
+r_leniwiec_wyscig: One frog hop and he'd be at the finish! Though he'd probably get around to it tomorrow.
+r_zolw_deskorolka: I know him from the pond! He always said he'd get himself some wheels one day.
+r_smok_tort: Fire at a party? A cultured person puts out candles with a wet hand!
+r_owce_plot: Nice jump, stiff landing. The frog gives lessons on Mondays.
+r_slon_drzewo: Nobody sees the elephant, nor my crown. Yet here they both are!
+r_hustawka_krowka: One hop and into space? My lily rocks more gently. No cattle allowed.
+r_jez_balonik: Puffing again! He's nearly as good at puffing up as I am. Shame about the spikes.
+r_surykatki: She bowed to an empty hall. I'd croak back, so she wouldn't feel silly.
+r_pingwiny_domino: The whole court fell on their bellies before me! A simple bow would have done.
+r_chomik_policzki: Our singers puff their cheeks like that too, but never with a watermelon!
+r_sowa_glowa: All that head-turning for one firefly, when a flick of the tongue would do. Amateur!
+r_pies_ogon: A tail? I had one as a tadpole. Don't get attached, puppy.
+r_zyrafa_szalik: I'll order the same for my hind legs. They're very long too!
+r_panda_sniezka: I spend winter asleep in the mud and she's rolling about! Such spirit.
+r_zolw_autobus: My pond's ducklings took the coach! Is the queen to run behind?
+r_aksolotl_babel: My amphibian cousin packs fish into bubbles! The family genius.
+r_mysz_ciezary: Whoever lifts two cheeses gets a title. Rise, Countess Gouda!
+r_dino_kicha: A gust like that would blow off all my lilies! A hanky for the gentleman, quick!
+r_balwan_plaza: A spare under the hat, bravo! I keep a fly under my crown for later.
+r_hipopotam_wanna: One splash and no water left! It's banned from my pond for life.
+r_karton_szpieg: A box stole a bone! I suspect one of my lily pads is a cat.
+r_szop_wata: Not every dessert enjoys a bath. Flies are waterproof, highly recommended!
+r_lis_nurek: In winter I'm the one sleeping down below, in mud. Do knock, Mister Fox!
+r_renifer_lampki: A nose like that will draw every moth around! I'll sit right beside it.
+r_krolik_magik: They say one kiss could turn me into someone bigger too. No, thank you.
+r_kot_choinka: A gold star right on the head! I'll trade you two lilies for it, kitty.
+r_wydry_lapki: Asleep on my water, holding paws! Very well, today I'll croak in a whisper.
+r_pingwin_lodowka: A little palace with a light and a watermelon! But so chilly, I'd sleep till spring.
+r_jajko_nogi: I started out with no legs, and it runs before hatching! Unheard of.
+r_zaba_mucha: That isn't me. And even if it were, that fly was invited onto the nose.
+r_owca_suszarka: A dryer? I shudder at the thought! A frog should be wet and glossy.
+r_koala_budzik: Ring before noon and you go in the pond. The koala was being polite.
+g_bizon_galop: That stomping makes my whole pond ripple! Gallop on tiptoe, please.
+g_husky_wyje: A back-seat soloist! Let's do a duet: he goes “awoo,” I go “ribbit.”
+g_jez_drepcze: Baron Hedgehog out strolling! He chose the wet sidewalk over a dry one. Excellent taste.
+g_kakadu_lot: A fan for the queen! White, huge and it waves itself.
+r_koliber_kwiat: My tongue twitched! Pardon me, sir, from afar you buzzed like a fly.
+g_kot_biegnie: A messenger running with a letter for the queen. For over a century! Where is it?
+g_kot_myje_malucha: I had hundreds of siblings and nobody washed us. The pond did it!
+g_kot_slupka: Up on your hind legs and nothing? Hind legs are for leaping, kitty. Hop!
+r_kot_supel: The deepest bow this court has ever seen! Untangle and reward that cat.
+g_kot_ziewa: Close your mouth or a fly gets in! Or don't. I try that too.
+g_panda_bambus: Bamboo today, my reeds tomorrow? Guards, watch the bank!
+r_pandy_zapasy: A jousting tournament! I'd toss the winner a lily, if I knew which one.
+g_papuga_mikrofon: Why did she get the microphone? I croak louder and always on topic!
+r_pies_lody: At last, someone who appreciates a good tongue! Ice cream or flies, it's all technique.
+r_pingwin_mysli: Butler, your cap has slipped to your chin! The guests are swimming in.
+g_pingwiny_czulosci: Engaged! You may wed on my lily pad, but do step on one at a time.
+g_slon_czlapie: One step makes a puddle, one puddle is a new palace. Keep stomping!
+g_wielblad_klus: Running in air that dry? My skin's drying out just watching. Dew, quickly!
+r_wiewiorka_chowanego: Hides, then keeps peeking to see if we're looking. I know that court game!
+r_wydra_pralka: Who's doing such loud laundry in my water? Washday is Wednesday!
+r_wydra_turla: Drying off completely?! On purpose?! Fetch a doctor!
+f_pies_dziura: Someone let a dog in through the wallpaper! Good thing it's handsome. Sit!
+r_lew_ryk: The king's wig flew off in front of guests! Hence my invisible crown.
+r_tygrys_ogorek: Green, smooth, and it makes tigers leap. That cucumber must be a relative!
+r_zebra_kasa: A lady, hooves up?! At my pond you pay with a bow, no scanning.
+r_nosorozec_wieza: Porcelain smashed to bits, and the culprit is a butterfly. My tongue will handle it.
+r_bobr_wykalaczka: Beavers make the best ponds! This one made a toothpick. We all have off days.
+r_kucyk_rog: You can't stick nobility on your forehead, pony. You have to hatch with it!
+r_foka_curling: They beg, they scrub, nothing. A lady only moves once the fish is served!
+r_alpaka_aparat: Someone finally moisturized that picture! The mountains look so fresh.
+
+[film]
+The queen is viewing. No croaking during the show, except mine.
+My eyes are on the sides, so I see the film and your snacks at once.
+This movie theater is terribly dry. Might I have some mist?
+Is that dot on screen a fly or the cursor? Tongue's ready.
+Why did nobody announce my entrance to the audience?
+[film_zwierzeta]
+I'm waiting for the pond. Without one, nature is only half finished.
+If they show a stork, warn me a minute ahead.
+[film_jedzenie]
+No flies on the menu? I'll write to the chef. In green ink.
+[film_gry]
+Jump! Again! In matters of jumping, listen to the frog.
+[film_sport]
+I give it eight ribbits out of ten. A good frog kick would earn more.
+[film_auta]
+A carriage louder than the whole pond in May. Impressive!
+[film_bajka]
+If anyone in this starts kissing frogs, I'm walking out.
+[film_straszny]
+I'm turning green with fright! Oh wait, I've always been green.
+Where's the bottom of a pond when you need it?
+I'm hiding behind my foot. It's webbed, so I can't see a thing. Try it!
+That monster walked in uninvited and didn't even bow! Guards! Oh. The guards ran first.
+[film_smieszny]
+I'm croaking with laughter! Finally, a croak well spent.
+Hahaha-ribbit! Unbecoming for a lady, but a queen may do anything!
+I appoint that funny one court jester! Make them do it again!
+[film_nauka]
+The court is getting educated. Tadpoles, sit and take notes!
+[film_podroze]
+How many hops is that? One, two… Call me a stork. Kidding! No storks!
+[piosenka]
+“{tytul}”? You may play it at my pond. Even after dark.
+All this lacks is three hundred frogs singing backup.
+I'll repeat it tonight from the reeds. The neighbors will be thrilled.
+[piosenka_szybka]
+Hop, hop, hop! The lily can't bounce fast enough!
+My hind legs are itching to dance, and they're half a pond long!
+A ball on the lily pads! Step on someone's toes and you owe them a bow.
+[piosenka_wolna]
+It rocks me like a lily pad on still water. Play on.
+Evening, mist on the pond and this tune. Ribbit, softly.
+To this we bow slowly, from nose tip to webbed toes.
+[piosenka_smutna]
+Ribbit… Somehow I'm at the low end of my range today.
+Rain fell straight out of my eye. Frogs like rain, but not that kind.
+
+[piosenka_swieta]
+I usually sleep through the holidays in mud. This year I'm singing out loud!
+The pond has frozen, so I have a glass ballroom. Sleigh bells, please!
+[film_smutny]
+My crown fogged up from crying! Who carries hankies at court? You? Yes, please.
+I command this to end well! Why is nobody listening? Sniff.
+A frog should be wet, but not this wet. Come under my leaf, sadness is lighter for two.

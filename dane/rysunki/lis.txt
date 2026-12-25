@@ -54,8 +54,6 @@ Negocjujmy: gumka robi w kresce dziurkę, a ja zapominam o okupie.
 [wolny]
 Wolność! Za ten ratunek należy ci się jagoda i jedna tajemnica.
 Kita cała, lis cały, wolność odzyskana. Dzięki, to była piękna robota!
-[sam_wyszedl]
-Wyszedłem górą, gdy nikt nie patrzył. W raporcie proszę wpisać: czary.
 [zepsute]
 Trach i po rysunku! Ja tylko stałem na czatach.
 Dowody rozbite w drobny mak. Zamiatam kitą i nic nie widzieliśmy.

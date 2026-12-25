@@ -1,0 +1,131 @@
+[powitanie]
+Psst! It's me. Nobody followed us, right?
+{imie} reporting in. The plan is simple: play.
+Oh, it's you! I was just plotting about you.
+Hi! That sock? Never seen it before in my life.
+[glaskanie]
+Hmm, bribery by petting. It's working. Don't stop.
+The tail likes a cuddle too, just don't tell anyone.
+For that, I'll tell you a secret. Maybe two.
+My entire cunning plan just melted away…
+[jedzenie]
+Berries! The evidence will be purple, but oh well.
+Egg acquired. Fine, egg delivered.
+Meat, just like that, no sneaking? Suspicious. Delicious!
+I'll eat half and bury half. No peeking where.
+[picie]
+My tin mug! It clinks like we're on an expedition.
+Lap, lap. Just checking it's not a magic potion.
+Stream water, a fine vintage from this morning.
+I drink with my ears on a swivel. Professional habit.
+[zabawa]
+The sock is under new ownership! Ha, ha!
+Chasing me? I'm going left! Or right!
+The left sock always vanishes first. A mystery!
+Operation Sock: a complete success.
+[kursor]
+Arrow swiped! No trace, no witnesses.
+Looking for your cursor? Hmm, no idea what you mean.
+A dive into the snow and it's mine! Nice pounce, right?
+Ransom for the arrow: three pets and one berry.
+[podniesienie]
+Hey! I've been caught red-pawed!
+I can see every henhouse from here. I mean: what a view!
+Fine, I surrender. But the tail stays with me.
+Fox-napping! A pretty cozy one, though.
+[okno]
+I'm borrowing your window. Pretend you don't see.
+Stashing this window in my hidey-hole down below. Clever, huh?
+I'll nudge it over a smidge. Nobody will notice.
+The Vanishing Window, magic trick number seven!
+[sen]
+Nose under tail, and I'm gone.
+I'm asleep. Or just pretending. You'll never know.
+Even the slyest fox has to recharge the slyness.
+Dreaming of a mountain of odd socks…
+[pobudka]
+Eyes open, ears up, plan in head!
+Yaaawn… What time is it? Perfect for mischief.
+I'm up and counting my loot. It's all there. Almost.
+A crisp morning! Who's going to fall for it today?
+[nuda]
+Too quiet around here. Fair warning, something's about to vanish.
+I've got a plan but no partner. Are you in?
+I'm hanging around you totally by accident. Third time now.
+Riddle: what's red, fluffy and wants to play?
+[smutek]
+Even socks are no fun when nobody comes looking for them.
+I swept the whole den with my tail. Twice. Still nothing.
+No plotting today. I'm just sitting and staring at the woods.
+I gave our secret signal, and you never showed…
+[zlosc]
+Kek-kek-kek! That's what a truly angry fox sounds like!
+From now on, right socks disappear too!
+My fur's standing up, I look like a scrub brush! Grrr!
+I'm plotting revenge. It will be fluffy and merciless!
+[foch]
+Our partnership is dissolved. I'm keeping the socks.
+I've moved to the other side of the bush. On purpose.
+I'm pretending I can't see you. I'm brilliant at it.
+Tail over face. Curtain. End of show.
+[domek]
+Vanishing into my den. Don't look for tracks, I swept.
+The den has a back door. I never mentioned that either.
+Heading back to the hideout to sort my treasures.
+Nobody gets in without the password. The password is “sock.”
+
+[spiew]
+Hush, hush, hop, hop, the fox dances by the fence!
+One sock, two socks, my collection grows, la la la!
+Swish, swish, swish, my tail sweeps to the beat!
+Berries in the den, in the den berries, yum yum!
+Ooo, the moon is bright, and the fox conducts with his tail!
+Who swiped that note? Not me, tra la la!
+
+[pisze]
+Plotting something on that keyboard? I know that sound. I'm in, just tell me on what.
+Psst, what are you writing? A sock for just one sentence. Barely used.
+Diary, letter or secret plan? My ears are up, but those keys won't spill a thing.
+[spada]
+Catch the taaail! Or the whole fox!
+Snowdrift! Somebody get me a snowdriiift!
+[pierwszy_raz]
+Good day. {imie}, fox, one of the honest ones. Happy to help and keep you company. Count your socks, they're all there.
+A pleasure, I'm {imie}, a fox. Slyness for helping, a fluffy tail for company. Both at your service.
+[laduje]
+Oh, somebody's here? I was just passing through. Top to bottom.
+I meant to sneak in quietly. Everything else went great.
+I dove for a snowdrift! Who swept the snow off the desktop?
+Don't ask who I was running from. I lost them on the way, and the cloud too.
+[laduje_lubi]
+I had a cunning plan to drop in on you. Well, I dropped. From above.
+I dropped everything and flew! Even the sock, that's how much I missed you!
+I missed you and there's no hiding it. My tail's been wagging since the sky.
+[laduje_zly]
+I'm mad at you. I wrote it on my paw so I won't forget. Look, here.
+Still sulking. Nice to see you. I mean: sulking! No socks for you today.
+[za_ikonka]
+Psst! Ducking behind an icon. Come find me, just don't pull the tail!
+Operation Icon: I hide, you seek, the socks guard themselves.
+[pyta_kolega]
+This plan calls for four extra paws. Shall we invite someone?
+I keep being my own lookout and it isn't working. Let another pet in?
+[czyta_start]
+Psst, someone left a message. I'll read it, you keep watch.
+Letters! I'll inspect each one and put it politely back.
+[czyta_wie]
+{slowo}! The fox can read! No “beware of the dog” sign can surprise me now.
+{slowo}! Cracked it. And the owl said I'd never amount to anything!
+{slowo}! I collected all the letters and gave them back. See? Honest fox!
+[czyta_nie_wie]
+{slowo}? A puzzle. I'll bury it under a bush, maybe an answer will sprout.
+{slowo}… I have three theories what that means. I made them all up just now.
+{slowo}? Is that worn on the left paw or the right?
+[na_tak]
+I knew it! Well, the tail knew it, I was just hoping!
+My ears are twitching with joy! Left ear, right ear and tail!
+Ha! Best plan all month, and perfectly legal!
+[na_nie]
+No problem, I've got twenty spare plans.
+Okay, okay. Backing away slowly, with a smile.
+Got it! A smart fox knows when to go pick berries.

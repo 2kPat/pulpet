@@ -1,0 +1,67 @@
+[rysunek]
+domek: A second house. I'm walking into it inside my own, so now I'm home twice.
+namiot: A tent. A home that wanders, like mine. In I go, I'll be there by evening.
+podest: A plain line. I sit on it, and already it's a place in the world.
+schody: Stairs. Step by step, and here is the summit. I began when I was young.
+lozko: A bed. I lie down without haste, sleep will wait for me anyway.
+krzeslo: A chair. A tortoise on a chair looks silly. Wisdom can take it.
+chmura: A cloud. It drifts, I lie. At last, someone's doing the walking for me.
+jablko: An apple. I used to wait for them to fall. Drawing one was quicker. Yum.
+marchewka: A carrot. It grew in the dark and came out sweet. Food for thought. Crunch.
+ryba: A fish. I'm a land tortoise, so I'll eat only its outline. It tastes of silence.
+kosc: A bone. I wear mine on the outside. Let's leave this one to the dogs. I'll chew the crayon.
+lody: Ice cream versus tortoise: a race I can't win. I lick what's left.
+tort: A cake. A year has passed and I'm still chewing the last slice. Yum.
+grzyb: A mushroom. Sprang up in one night, the hothead. So I eat it very slowly.
+pilka: A ball. I nudged it, and it's gone farther than I did all year.
+balon: A balloon. I touched it and it flew away. Some things don't need to be chased.
+slonce: The sun. It warms my shell from above and my thoughts from within.
+ksiezyc: The moon. The only one who travels at my pace. I like him. Yaaawn…
+serce: A heart. Under the hardest shell one beats too. Thank you.
+gwiazda: A star. Its light took a thousand years to get here. I hope it gets a rest.
+kwiatek: A flower. I sniff it and don't nibble. That is my greatest virtue.
+drzewo: A tree. It stays put and grows. My master. I sit in its shade.
+choinka: A Christmas tree. I dance around it. Look closely and you'll see movement.
+balwan: A snowman. I jumped for joy! A whole half centimeter. Who'd have thought.
+buzka: The face is smiling. I'm starting too. The corners will arrive in a minute.
+ludzik: A little figure. I study it and see you. Greetings. You look good in lines.
+kotek: Greetings, kitty. You have nine lives, and I have one, but a long one.
+prezent: A present. While it's closed, it holds everything. Still… let's open it.
+auto: A car. I sit at the wheel and pass myself from last week. Vroom.
+duch: A ghost! I'm withdrawing into my shell. Do call again in a hundred years!
+parasol: An umbrella. My back's had a roof since birth, and this will take care of my head.
+spirala: A spiral. A road to the inner self. It makes you terribly dizzy.
+strzalka: The arrow says: that way. I'm running! The screen isn't frozen, this is running.
+blyskawica: Lightning! Head, feet, tail, everything in. I'll wait it out till spring.
+pudelko: An empty box. I got in, and now it isn't empty. Happiness takes so little.
+klatka: I won't go in a cage. I'm fleeing as fast as I can. Yes, right now, look closely.
+[rysuje]
+A line begets a line. I watch and don't ask, the answer will come by itself.
+Someone is drawing. It's nice not to know what will grow out of it.
+[nie_wiem]
+I've looked for a long time and I do not know. A good start to any philosophy. What is it?
+Maybe a leaf. Maybe the universe. Maybe the leaf of the universe. A hint?
+I'll ponder it till Friday. Unless you tell me right now what it is.
+[zmazane]
+The drawing's erased. It wasn't here long, but I did grow fond of it. For me, that's fast.
+[uwieziony]
+A line around a tortoise. To be honest, I hadn't managed to go anywhere yet.
+A trap. I noticed it after an hour, I'll start panicking around Friday.
+A shell within a shell. Locked in twice, and I only did it to myself once.
+[prosi]
+A hammer would open this line faster than philosophy. I did try philosophy.
+Got an eraser and a free moment? I have no eraser, but plenty of moments.
+[wolny]
+The road is open. Thank you. I'm leaving at once. That is, after some thought.
+Freedom tastes like the first dandelion of spring. I bow to you, slowly.
+[zepsute]
+Drawing is slow, smashing is quick. You can guess whose side I'm on.
+A hammer makes strong points, but it isn't right. I'm sorry for that drawing.
+[mlotek]
+Knock. A good shell, hundred-year warranty. Please don't test it twice.
+[sciana]
+A line in my path. I don't go around, I climb. The summit's ahead and there's time.
+
+[napis]
+I've read it: “{co}.” I'll understand it by spring, there's no rush.
+Someone left “{co}” here. I'll walk around it and say what I think on Tuesday.

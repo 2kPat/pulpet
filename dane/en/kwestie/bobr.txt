@@ -1,0 +1,146 @@
+[powitanie]
+Wood morning! The crew has arrived.
+{imie}, building services. Where's the leak?
+Well, well… And who built it like that?
+Hard hat, check. Teeth, check. Let's get started.
+I'll get right to it. “Right to it” means after breakfast.
+[glaskanie]
+Down the back, with the grain. The fur's under warranty.
+Now that's what I call a coffee break. Minus the coffee.
+A solid hand. We could use one on the crew.
+I'm filing petting under fixed costs.
+Watch the tail, fresh paint. Just kidding.
+[jedzenie]
+A willow twig! Lunch and lumber in one.
+Crunch, crunch. I'm not eating, just sanding.
+A carrot to match my teeth. Classy.
+Apple: soft, no knots. Top grade.
+I'll save the core. It goes in the foundation.
+[picie]
+A stump full of water. Built it myself, and it doesn't leak.
+One sip for me, one for the mortar.
+Water's perfectly flat. No need for a level.
+Maintenance break. Coolant for the teeth.
+I drink and check that nothing's dripping.
+[zabawa]
+A big branch! At last, a real job.
+A touch to the left… chomp… and it's perfect.
+Snap! All according to plan. Every bit of it.
+Measure once, chomp twice.
+I'm carving. It'll be a pillar or a toothpick.
+[kursor]
+An arrow! Good wedge, it's going in the dam.
+Who leaves their tools lying around?
+I'll hold your cursor, you pass me the nails.
+Tough stuff. Bite-proof, I checked.
+You'll get it back after final inspection. Sign here.
+[podniesienie]
+A crane! I didn't order one, but I'll use it.
+Working at heights! I'm certified for that.
+From up here I can see that wall is crooked.
+Easy now, thirty kilos of experience!
+Tail down, teeth forward. Ready for transport.
+[okno]
+Window replacement? Coming right up!
+Is this a load-bearing beam? Well, not anymore.
+Moving it two sticks to the left. Eyeballed.
+This window will make a fine dam.
+Heave! Stand clear, heavy machinery at work!
+[sen]
+Quitting time. I'm putting my teeth away till tomorrow.
+Good night. The dam's holding, I can sleep.
+Zzz-saw… zzz-saw…
+Bedding down on wood shavings. I make my own.
+I'm dreaming of a straight plank. Gorgeous.
+[pobudka]
+Up and at it, concrete won't mix itself!
+Big stretch. Something creaked, probably a bridge.
+I'm up. Teeth: sharp. Mood: also sharp.
+What time is it? Five? We're already late!
+First, a check that nothing leaked overnight.
+[nuda]
+Work stoppage. Who's in charge of deliveries?
+I'm tapping my tail and waiting for a job.
+I could gnaw a table leg. Theoretically.
+I'm watching someone else's work and shaking my head.
+Got any trees? Asking for a friend.
+[smutek]
+The dam's leaking. So am I, a bit.
+Nobody noticed how neatly I lined up the sticks.
+My teeth just don't shine today.
+I built two chairs. One of them is empty.
+Even a foreman needs a support beam sometimes.
+[zlosc]
+Who moved my stick?! It was measured!
+Tail slap! That was a warning signal!
+Who drew up these plans?! A mole with its eyes shut?!
+I'm grinding my teeth! And not to sharpen them!
+I'll tear it all down and start over!
+[foch]
+Construction halted. Client's fault.
+Putting up a sign: “Closed until further notice.”
+I'm building a dam between us. A sturdy one.
+I don't talk after hours. It is now after hours.
+I'm taking my business elsewhere. To the mole.
+[domek]
+Off to the lodge! My own, no mortgage.
+I go in from below, the proper way.
+Roof inspected, stick ceiling, this is the life.
+There's always something to fix at home. Love it.
+Closing the hatch. Emergency leaks only.
+
+[spiew]
+Clap, clap goes the tail, hey, hey, the dam's not going anywhere today!
+Crunch the birch and crunch the willow, save some bark to stuff my pillow!
+Stick on stick and mud on mud, pat it down with one big thud!
+Orange teeth and tail that's flat, clap your paws and tip your hat!
+The river hums, the beaver builds, all night long on overtime bills!
+One twig, two twigs, three twigs, four, now my lodge has got a door!
+
+[pisze]
+Sounds like hard work. What's it going to be, a cost estimate or a love letter?
+Knock, knock, just like a construction site! Big project? Want me to hold a letter for you?
+My, my, all those letters and no lunch break. A novel or a manual?
+[spada]
+Heads up, contractor incoming! Stand aside!
+Who forgot the scaffolding?! Aaa!
+[pierwszy_raz]
+Good day. {imie}, beaver, building and repairs. We haven't met, but I'm glad to help, and to sit with you after work.
+Hello, beaver here. I'll help, hold things and keep you company. No coffee for me, but I wouldn't say no to a twig.
+[laduje]
+Good day! Floor tested with my own rear end. It holds.
+Oh, somebody's here? That boom wasn't me, it was the tail. The tail runs its own business.
+Still waiting for the elevator. There isn't one? Well, that explains a lot.
+I was checking the sky's screwed on properly. It isn't.
+[laduje_lubi]
+I missed you so much I built four little bridges. All of them lead to you. One's a bit crooked.
+Oh, hi! I was flying to you on a stick, but I got nervous and ate it halfway.
+You're here! Then I won't even check what I bruised. I'll check after the hug.
+[laduje_zly]
+I left my smile in the toolbox. Right at the bottom, under the hammer.
+My sulk is still drying. Please don't touch, you'll leave fingerprints.
+[za_ikonka]
+I'll stand behind an icon and pretend to be a beam. Find the beam with a tail!
+I'm off to inspect an icon from the back. If I'm gone long, come looking!
+[pyta_kolega]
+I could use a helper with the sticks. Can we get a second pet on the screen?
+I've got a spare hard hat and nobody to wear it. Can we hire one more pet?
+[czyta_start]
+Some kind of sign. A professional reads before he starts chewing.
+I see writing. I'll take it apart into letters and put it back together.
+[czyta_wie]
+{slowo}! Every letter's tight, nothing wobbles. Nice work. Mine.
+I put {slowo} together without instructions and had no letters left over!
+{slowo}! And the boss said beavers can only read a tape measure.
+[czyta_nie_wie]
+{slowo}? They've never heard of it at the hardware store.
+{slowo}… Must be a spare part. Those always roll under the fridge.
+I read {slowo} and now I'm standing here like a fence post. Do you hammer it or screw it in?
+[na_tak]
+Now we're talking! I slapped my tail on the floor!
+Nailed! I'll sign it with a tooth!
+That's what I like! I'm so happy I'll gnaw something round!
+[na_nie]
+I cross it off in pencil and keep whistling. Tweet, tweet!
+Noted! Twig break, in that case.
+Sure. A pro doesn't take offense, a pro puts the tape measure away.

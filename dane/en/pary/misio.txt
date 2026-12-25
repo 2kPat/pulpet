@@ -1,0 +1,169 @@
+[rozmowy]
+pies: You wag with your whole self. I've got a tail too, it's just shy. | Woof! Turn around! There it is! Hi, little tail!
+pies: I bit your ball. Thought it was a watermelon. | My ball! …So how does it taste? I always wanted to know!
+kot: You'd fit under my arm. It's toasty there. | I'll consider it. Brush and preheat the spot first.
+kot: I sat in your basket and got stuck. | At last, someone who understands what a small basket is for.
+krolik: Don't run! I'm big, but I'm squishy. | Not running! It's a running hello, only the other way.
+krolik: Come to my den. There's a blanket and berries. | And how many emergency exits? One?! Don't sleep there!
+panda: Cousin, what's for dinner? | Bamboo. And bamboo for dessert. Tastier with you, though.
+panda: Eat first, or roll down a snowdrift first? | Eat. Then we'll be easier to roll.
+zolw: Come for lunch. Can you make it by seven? | By the seventh spring, certainly. Don't reheat it.
+zolw: In winter I'd rather lie down and wait it out. | Winter passes without our help. Very kind of it.
+pingwin: Me north, you south. Where did we even meet? | On the desktop, sir. The only pole with a taskbar.
+pingwin: The ice is creaking. Under you or under me? | I dare say under you, sir. Kindly tiptoe.
+chomik: I carry my winter supplies in my tummy. You? | In your tummy?! How on earth do you take inventory?!
+chomik: I lost a berry. A little blue one. | Found, labeled, shelf six. Show a paw to claim it.
+lis: I'm big, so I'll be lookout. What are we guarding? | The pantry. From outside! Why are you already inside?
+lis: Looking for my socks? Bears don't wear any. | Shame! One would make me a sleeping bag. Think about it.
+jez: A hug? I'll do it very, very slowly. | Huff. Fine. But you're the one who'll say “ow.”
+jez: Scratch my back? You've got the gear. | Hmpf. Hold still. …There? Just don't go telling anyone.
+wiewiorka: Climb on my head, you'll have a tower. | Hop! I see a nut! No, your ear! I see the other one too!
+wiewiorka: I think I ate your nut. I don't remember. | I don't either! So nothing happened! Hey!
+sowa: Professor, is eating before bed allowed? | Allowed. A third supper too. The fourth is breakfast.
+sowa: I can't sleep. Tell me something clever. | Sleep is a process in which… Oh, he's snoring. Top student.
+papuga: I rumble in bass. Can I join your choir? | Bass! Bass! You're in! And at rehearsals you're the stage!
+papuga: Say “honey.” | Honey! Honey! Oh no, now I'm hungry too!
+zaba: Your Highness, I brought a watermelon. | Ribbit! Set it before the throne. Too big? Set it behind.
+zaba: I made you a puddle. I sat on snow and it melted. | A warm puddle in midwinter! The Order of the Wet Fur for you!
+kaczka: I'm sailing with you! I can paddle with my paws. | Welcome aboard! Sit in the middle. Middle! We're sinking!
+kaczka: Captain, any fish in this watering can? | Quack! Two liters of water, no fish and one hungry sailor!
+swinka: Scared of me? I'll shrink. There, I sat down. | Wheek! Still big! But now it's huggable big.
+swinka: That's just my tummy rumbling, don't be scared. | Wheek! I thought it was thunder! I hid under you from you!
+koala: You're hugging me like a tree. Much longer? | Trees don't rumble like that… but none was ever warmer.
+koala: Contest, who can sleep longer. Go! | Zzz… I started yesterday. You've got catching up to do.
+szop: What's good on your stall today? | For you? Your berries. Washed. Like new.
+szop: A fish for that shiny thing. Oh, the fish is gone. | That's called a down payment. It's gurgling in you now.
+wydra: I eat off my tummy too! My plate's just bigger. | Wow, that's no plate! That's a cafeteria for a whole team!
+wydra: I slid down a drift on my tummy! | Ten points! Look out, avalanche! Oh no, it's still you!
+aksolotl: You smile all the time. Got something nice in there? | No, it's just my face! Who lives in your tummy and rumbles?
+aksolotl: I'm going to sleep. Wake me for breakfast. | Which one? How will I know? How do you know it's not now?
+krowka: It's cold. Can I snuggle into your shag? | Moo, sure! Is that you? I thought it was a second haystack.
+krowka: Dandelions make honey, and you ate them! | Oh, sorry, dear. There's pollen on my nose, want it?
+kapibara: Your hot spring's warmer than my den. | Get in up to your neck. Leave your worries on the towel.
+kapibara: Does my rumbling tummy bother you? | No. It sounds like a distant river dreaming of watermelon.
+slon: I'll hug all of you! Oh, can't reach. | Then I'll hug you with my trunk! Enough left for a bow!
+slon: Which of us has the better nose for food? | Mine's longer, but yours is always first at the bowl!
+hipopotam: Can we both fit on one couch? | Splash! Sitting down! …As of today it's two couches.
+hipopotam: You bathe every day? I mostly dip my nose. | Every day, every hour! Jump in, the tub will stretch! Maybe!
+tygrys: I caught a fish. It was lying in a bowl. | Grrr! In my bowl! …But nice sneaking, respect.
+tygrys: You sleep with a night light? | It's for a friend! You just became him. Don't switch it off?
+lew: Your Majesty, are berries served at court? | As of today! I name you Royal Snacker to the Crown!
+lew: Your roar woke me. I thought it was an alarm clock. | My roar woke someone?! Rrr! Best day in the kingdom!
+lampart: Come off that branch for a hug. | Target: hug. Risk: squishing. Mission accepted.
+lampart: I didn't see you. Am I sitting on you? | Camouflage worked too well. Please stand up. Slowly.
+zebra: Are stripes slimming? Asking for a friend. My tummy. | Darling, stripes can do a lot, but not hide a watermelon.
+zebra: I sat on your crosswalk and fell asleep. | I noticed. Six icons are stuck in traffic because of you.
+zyrafa: What can you see from up there? A fridge, maybe? | I can. And I can see you already standing by it!
+zyrafa: An apple hit my head. Is it raining fruit? | That was me. Stay there, a pear's coming next!
+nosorozec: Ow! Was that you or a door? | Me! Sorry! You look like a couch. That was a compliment!
+nosorozec: I jumped for joy and something went boom. | I jumped too! We made a desktop-quake! Again?
+malpka: You left me the peel. Where's the banana? | It was inside! Honest! It was there, then chomp!
+malpka: You've been grooming me for an hour. Much left? | Left ear done! With you I've got work till spring!
+krokodyl: Watch the fish, I'll split it in a minute. | Snap! Oh dear. I don't think the watching went well.
+krokodyl: Your rubber duck is floating in my mug. | It's her private pool! Don't stir, she'll get seasick!
+pandka: Are you a panda too? Pocket size? | Pocket size, but my scary face is full size!
+pandka: Lend me your tail for a scarf? My nose is cold. | It comes as a set with me. Scoot, I'm sitting on your neck.
+leniwiec: One lunch a month? What do you do the rest of it? | Enjoy it! I'm still on last week's cucumber.
+leniwiec: I'll hug you. Tell me when to stop. | I'll say… soon… soon… Well, not just yet!
+alpaka: You're like a giant pillow with eyelashes. | Mmm… A compliment on the edge of a nap. Accepted.
+alpaka: I did my hair. I mean I lay on one side. | Mmm, the “pillow cut.” Daring, but you wear it with class.
+kangur: Coach, how many push-ups for one berry? | One! But a whole one! You did half and stayed down!
+kangur: I hopped like you and all the windows fell. | A record! Not for height, but a record! Do it again!
+lemur: I sway because I'm heavy. Is that dancing? | It's a hit! We'll call it “Bear and Gravity”!
+lemur: You've got thirteen stripes on your tail, I've got a pom-pom. | But you've got the best belly drum! Boom, boom! Let's play!
+surykatka: Since you're on guard, I'll eat in peace. | Peep! Report: suspect creeping toward the bowl. It's you.
+surykatka: Can I stand guard? I'll doze off, but standing. | Recruit, you're a second horizon. You're blocking the first!
+renifer: Any seats left on the sleigh? | There were four. You sat down. Flight full, thank you!
+renifer: Hey, northern neighbor, much snow up there? | Up to the antlers! We measure in antlers, the ruler's buried.
+foka: My tummy's bigger than yours! | Arf! Bigger maybe, but mine slides faster! Whoosh!
+foka: That fish is mine! I saw it first! | And I clapped at it first! Clap! You can have the smell.
+misio: Another bear? Snuggle up, we'll both fit. | We will. If we breathe in and haven't had dessert.
+misio: Someone slept in my bed and ate my watermelon! | Not Goldilocks, cousin. Me. It was delicious.
+fenek: You're so tiny! You'd fit in my slipper. | Thank you, but the slipper will hear you snore. And so will I.
+fenek: I only whispered to the fridge. How do you know? | I heard it answer. It says there's nothing left.
+smok: Will you heat my den? My nose is freezing. | Hic! There, all warm. The door was wooden, wasn't it?
+smok: The snowman lost his carrot. It wasn't me. | And now he's lost the rest. That was me. I just said hi.
+dino: I slept through winter. Did I miss anything? | Not much! I took one nap and missed the mammoths.
+dino: All those years with no fur? Weren't you cold? | Rawr! My pals had feathers. I had a fern scarf.
+jednorozec: Are you from a story? Me too! The three bears one. | I'm from the ones with wonders. But you got porridge, lucky!
+jednorozec: Your glitter's getting in my berries. | That's formal serving! Please eat slowly and say “ahh.”
+kucyk: Give me a ride? Just to the bowl. | Neigh-ha! Oof… ponies are very strong… could you carry me?
+kucyk: I rolled with the ball and the ball won. | It beat me once too! We both get silver. Podium!
+owieczka: You're so soft. A hug? | Oh my, yes please. Could it be one that lasts till evening?
+owieczka: I've got a wool blanket in my den, but you're warmer. | Wool? That must be my haircut from last year!
+bobr: You ate half a tree, I ate half a fridge. Who won? | Me, by a log. Fridges don't grow back.
+bobr: I leaned on your dam. Just a teeny bit. | Teeny?! The river has a new address now!
+kurczak: Hide in my fur, little one. | Peep! Warm, dark and snug. I'm back in the egg!
+kurczak: I grow from breakfast to breakfast. You? | Peep! Me too! I ate a seed and soon I'll be you!
+mysz: Watch where I sit. I don't always. | Pip! You're like an update: huge and always badly timed.
+mysz: Lie down on my paw, it's warm. | Pip… Soft, warm, no cable. Logging in for the whole night.
+
+[glodny]
+I've gotten hungry. Just a tad, like a bear in spring.
+Hear that thunder? No storm, that's my tummy.
+Only the bottom's left in the bowl. I don't care for bottoms.
+
+[czestuje]
+Half for you, half for me. But I lick the bowl.
+Help yourself. Food doesn't last long in my paws.
+Take some, it tastes better with you. I tried alone, it was worse.
+
+[dziekuje]
+I might get choked up. Just let me swallow first.
+Thank you! You've earned a hug in size XXL.
+Yum! How did you know I wanted some? Oh, the rumbling.
+
+[odmawia]
+No, thank you. I'm shocked too, but this bear doesn't eat that.
+I sniffed it three times. No fish in there, so I'll pass.
+Kind of you to ask. I'll wait for something with watermelon.
+
+[co_traci]
+Really not? Then my tummy will take one for both of us.
+You're missing out. I feel for you, but mostly I feel hungry.
+Shame. Bears dream about flavors like this all winter.
+
+[do_zabawy]
+Look out, bear wants to play! My paws are wide, run!
+Shall we play? Briefly, it's snack time after.
+Let's get moving! Bears can be fast, given a reason.
+
+[goni]
+Stop, it's only a hug! A very fast-moving hug!
+I'm running! Oof… running… Well, walking briskly!
+
+[ucieka]
+Hoo hoo! You won't catch this bear, not even on the turns!
+I'm off! The ground's shaking because I'm laughing!
+
+[walka]
+Wrestling! First one to burst out laughing loses.
+Tummy shoving! Mine's warmed up from lunch.
+This is a bear hold. Yes, it looks just like hugging.
+
+[wygrana]
+I won! I'm owed a champion's snack.
+Bear wins! I'll dance in a second, just let me catch my breath.
+
+[przegrana]
+I lost. It was lunch. Or the lack of it.
+I've sat down and I'm not getting up. Blanket me, please.
+
+[zazdrosc]
+And the bear? The bear has a tummy to scratch and plenty of time.
+I volunteer for petting. Paw's up, see it?
+Pets over there, and all this fur over here going to waste…
+
+[lubi]
+For you I'd even save my last fish. Well, the tail.
+You've got your own spot in my den. And half a blanket.
+Good you're here. My fur feels warmer already.
+
+[nie_lubi]
+Hugs for you are out of stock. Delivery date unknown.
+I'll stuff my mouth with berries so I don't say anything.
+You bother me like a crumb in bed. And not even a cookie crumb.
+
+[spi_razem]
+Scoot over a bit. Okay, a lot.
+I'm lying down next to you. Free heating, bonus snoring.

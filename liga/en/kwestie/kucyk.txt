@@ -1,0 +1,46 @@
+[klient]
+League! I always said I was tall enough for the big leagues!
+Saddle up the mouse! I'm already pawing the ground!
+Season's open! I'm coach, fan, and half the grandstand. The lower half.
+[ladowanie]
+Got my seat in the stands. I'll sit on some hay so I can see.
+The bar's moving! Inside lane, inside lane! Oh, it's just loading.
+[kibic]
+I cheer standing up. Sitting down I'm exactly the same height.
+Running around the popcorn bucket. Lap seven, I'm in the lead!
+Popcorn counts as training if you jump for it!
+I'm on the very edge of my seat. Farther back I can't see.
+[zabojstwo]
+Referee, write that one down! With a thick marker!
+Beaten by a nose! Clip-clop!
+Clear round! The crowd's stomping, all four feet!
+That talent is from my stable! Mine!
+[seria]
+Hop, hop, hop and not one rail down! The judges need a bigger scoreboard!
+Gallop! A gallop around the screen! Short legs, long celebration!
+[smierc]
+One rail down doesn't end the course. Giddy-up!
+Whoa, pit stop! A carrot, a sip of water, and we gallop again!
+Shake out your mane. Plenty of track left before the finish.
+You can't see me over the fence, but I always get there.
+From my height, a fall is nothing. Up we get!
+[wygrana]
+Gold! Get me a stool, I have to climb the podium!
+We won! I grew a whole centimeter, measure me right now!
+Victory! I'm snorting on the screen and not apologizing!
+[przegrana]
+Second place out of two. Silver is silver!
+Splitting an apple. You get the bigger half, I get the stem.
+Tough track, but we finished. Whoever finishes has earned some hay.
+[przedmiot]
+I may be small, but I could haul “{przedmiot}.” {postac} can handle it too!
+{postac} is pulling into the pits for gear! I'd bring “{przedmiot}” and a carrot.
+I'd strap “{przedmiot}” to the saddle. {postac} to the start, me to the stands!
+[zakup]
+“{przedmiot}”! I'll haul it in my cart myself! Well, almost myself!
+Clip-clop! “{przedmiot}”! A victory lap around the shop!
+“{przedmiot}”! That earns a ribbon! I'm pinning on the biggest one!
+[zmiana]
+Turning at a gallop! Easy! “{przedmiot}” in the saddle, “{cel}” at the finish!
+“{przedmiot}”! New track, same quick hooves! Next lap: “{cel}”!
+Snort! “{przedmiot}” is a medal pick! Saddle up and let's chase “{cel}”!

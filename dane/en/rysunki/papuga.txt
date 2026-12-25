@@ -1,0 +1,67 @@
+[rysunek]
+domek: A house! A house! I'll wave to my fans from that window. Line up!
+namiot: A tent! The circus is in town, and the main attraction's already inside. Me!
+podest: A stage! At last! I hop up, sit down and wait for the applause to die down.
+schody: Stairs! The star ascends and the orchestra swells! Fanfare!
+lozko: A bed! A star must sleep to shine. Quiet in the house… snrrr… squawk…
+krzeslo: The director's chair! I sit and instantly have notes. Action! Action! Action!
+chmura: A cloud! The best box seats in the house! I lie here awaiting my sunflower seeds.
+jablko: An apple! An apple! Seeds saved for the encore, the rest vanishes. Crunch, chomp!
+marchewka: A carrot! Looks like a microphone, so first a song, then a crunch!
+ryba: A fish? It's mute, I'm chatty, it'll never work. I'll just peck the lines!
+kosc: A bone? Wrong prop, this is the dog's play! I peck it, the show must go on.
+lody: Ice cream! Forbidden for the voice, required for the star. Brrr! Yum! Brrr!
+tort: A cake! And I was meant to jump out of it! Oh well, I'll eat my own entrance.
+grzyb: A mushroom! It tipped its hat, so I'm giving it a medal: peck, peck, peck!
+pilka: A ball! A rolling act, no safety net! Beak, foot, and applause please!
+balon: A balloon! No beak, or bang! A wing tap… off it flew! And with no rehearsal!
+slonce: The sun! Spotlight on me! Warmer! Warmer! A bit to the left, perfect!
+ksiezyc: The moon! Lighting for the finale. Aaah… not a yawn, a vocal warm-up.
+serce: A heart from the audience! I'm speechless. Me! Speechless! Speechless!
+gwiazda: A star! Another one? But I'm already here! Fine, my wish: an endless encore!
+kwiatek: A flower after the show! I sniff, bow and sniff. Oh, you really shouldn't have!
+drzewo: A tree! Leafy wings for my stage! I'll sit in the shade so I don't fade.
+choinka: A holiday tree! All those ornaments and I still have more colors. Duet!
+balwan: A snowman! Rooted to the spot, he's that enthralled! A dance just for him!
+buzka: A smiley! Smile for the camera! Me too! Once more! And once more!
+ludzik: My audience has a portrait! Hello! Hello! You're you! You're you!
+kotek: A cat in the audience! Meow! I mean: welcome! Paws stay in your lap.
+prezent: A gift for the artiste! Unwrap it! Unwrap it! Who said that? I said that!
+auto: A limo for the star! Vroom! Vroom! I'll do the horn myself: squawk!
+duch: A theater ghost! “Boo”! Who's booing my act?! Squawk, I'm off!
+parasol: An umbrella! My hairdo is saved! I duck under and sing in the rain, la la!
+spirala: It's spinning! Spinning! Spiral or parrot? The audience is whirling…
+strzalka: An arrow! Stage entrance that way! Running! Don't start without me!
+blyskawica: Lightning! That many photographers at once?! No, a storm! Head under wing!
+pudelko: A grand illusion! The parrot enters the box and… is still here! Bravo! Bravo!
+klatka: My contract says: no bars and a bowl of seeds! No cage for me! No! Squawk!
+[rysuje]
+Making me a poster? A poster! I'm watching, but pretending I'm not.
+I'm not saying anything! Not a thing! Just commentary in a whisper. A whisper!
+[nie_wiem]
+What is it? What is it? What is it? I'll repeat until someone answers!
+The critics are silent. I'm silent! That never happens! Will somebody say what it is?
+Let me guess! It's me? Me in profile? Me from behind? Then I've no idea!
+[zmazane]
+Who took the scenery?! The drawing vanished halfway through my line!
+[uwieziony]
+A cage?! A cage! A cage! A star behind bars, what a cheap script!
+A line all around and the audience on the other side! Who staged this?!
+No way out! No way out! I'm repeating it because it sounds dramatic!
+[prosi]
+Hammer! Hammer! Hammer! That's no echo, that's the artiste asking!
+Rub out the line and I'll dedicate a song to you. Or silence, your choice!
+[wolny]
+Free! Free! Act two plays without bars! I'd like to thank the rescue crew!
+Bravo you! Bravo me! The star is free, the audience is weeping!
+[zepsute]
+Crash! Crash! Lovely sound, it's going in the act. Crash!
+Who smashes the set before opening night?! A critic with a hammer, naturally!
+[mlotek]
+A hammer on an artiste?! Complaint! Feathers intact, only my pride is dented!
+[sciana]
+A line across the stage? Splendid, a platform for me! Up I go!
+
+[napis]
+I'm quoting the sign: “{co}”! I can go till evening, just give me some applause!
+A poster! A poster! And it says “{co}”! Gorgeous! But where's my photo?

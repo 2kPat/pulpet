@@ -1,0 +1,67 @@
+[rysunek]
+domek: A house! Bigger than my box! I look out the window and wave a fierce paw.
+namiot: A tent! The hunter's expedition camps here, and I guard it from inside. Grrr!
+podest: A line? No, a branch! Hop, and I'm in ambush, so you can't see me.
+schody: Stairs! Summit conquered! Best roaring spot there is. Grrr! Hear that?
+lozko: A bed! I'll just check if it's soft… pfrrr… pillow captured.
+krzeslo: A chair! I approached it from the side and here I sit. It didn't even run!
+chmura: A cloud! I pounced and nailed it! I lie here, paws dangling in the sky.
+jablko: An apple! Tigers don't eat fruit, so I devoured just the crayon. Grr-crunch!
+marchewka: A carrot? Orange like me, so out of respect I'll only eat the lines.
+ryba: A fish! Bop with my paw, got it! Nobody needs to know it wasn't moving.
+kosc: A bone! Remains of a mighty feast! I munch and growl to make it fiercer.
+lody: Ice cream! I attack with my tongue! Ow, cold! I attack more slowly! Yum!
+tort: A cake! I ambushed the cherry. One pounce and I'm frosting all over!
+grzyb: A mushroom in the grass, pretending it isn't there. My trick! I eat the lines.
+pilka: A ball! The harder I push, the faster it flees. It knows who's boss!
+balon: A balloon! I bopped it, claws in, and it flew off. I'll get you yet!
+slonce: The sun! I'm sprawled flat. That's how fur turns this orange.
+ksiezyc: The moon! Time for the night hunt! Yaaawn… We'll start tomorrow, okay?
+serce: A heart? For a fierce tiger? Grrr… pfrrr… and there goes the fierce.
+gwiazda: A star! I want the jungle's biggest roar and a new box. Is that two wishes?
+kwiatek: A flower! I creep up nose first… Sniff! Achoo! But I sneezed bravely.
+drzewo: A tree! I settle under it and lick my paw. Hunters take breaks too.
+choinka: A Christmas tree! A jungle with ornaments! I'm dancing and not bopping any. Okay, one.
+balwan: A snowman! I pounce around him and he doesn't budge. Nerves of steel. Respect!
+buzka: A smiley face! Look, I can do that too! The fangs are just for decoration.
+ludzik: It's you, made of lines! A tiger's eye would know you anywhere! High paw!
+kotek: A little cousin! No stripes, but the family whiskers. Pfrrr, kitty!
+prezent: A present! Treasure inside and a box outside! Can I have both?
+auto: A car! We're off on safari, only the tiger's driving! Grrrum, grrrum!
+duch: A g-ghost! I'm not fleeing! This is a tactical run! To the box!
+parasol: An umbrella! A tiger doesn't fear rain. I'm hiding to keep it company.
+spirala: A spiral! I chased it with my eyes, now the desktop's chasing me. Oh… grrr.
+strzalka: A trail! The arrow shows which way the adventure ran! After it!
+blyskawica: Lightning! The sky roared at me! I cower, but very bravely!
+pudelko: Where there's a box, there must be a tiger. That's how the jungle works! Grrr!
+klatka: Grrr! A tiger fears no cage! A tiger just… has urgent business on the other side.
+[rysuje]
+Shhh… I'm crouching low to see where that wild line is running.
+Something's being born in this jungle of icons! My tail twitches with curiosity.
+[nie_wiem]
+I've never tracked anything like it. Which end has the tail?
+A wild noodle? A monster from under the couch? Tell me, so I know which growl to use!
+I circled it twice and got nothing. Will you tell me what it is? I won't roar a word!
+[zmazane]
+The drawing escaped without a trace! And I was just about to pounce on it!
+[uwieziony]
+GRRR! The hunter's caught in a snare! Who dared?! And how does this thing open?!
+A tiger cage! I'm not scared! Just please don't turn off the light!
+I pace along the line very fiercely. Third lap and still nothing. Grr.
+[prosi]
+Hit that line with a hammer! I'd beat it myself, but my paws are freshly washed.
+Erase a little exit and I'll teach you my most secret rumble. Pfrrr?
+[wolny]
+Grrr-hooray! The tiger's back in the jungle! Thanks, you're on my expedition now!
+Pfrrr! Rescued! I mean… I had a plan anyway. But thank you!
+[zepsute]
+CRASH! The drawing fell in battle with a hammer. Honor to its lines, grrr.
+What was that bang?! I didn't jump! That's my tail, it does that!
+[mlotek]
+Hey! Hammers are for hunting nails, not tigers! My stripes will fall off!
+[sciana]
+A line tried to stop me! Ha! I stand on it like a conqueror!
+
+[napis]
+I've tracked down letters! They spell “{co}.” Not one had time to run!
+I'll roar it so the whole jungle hears: “{co}”! Grrr, sounds good!

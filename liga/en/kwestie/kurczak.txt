@@ -1,0 +1,46 @@
+[klient]
+League! What's a league? Never mind, I love it already!
+Peep! It opened! Like an egg, only there's a game inside!
+Can I watch? I know how to watch! Since yesterday!
+[ladowanie]
+I'll sit right here and hatch this match. Let's see what comes out!
+It's loading! My egg did that too. Three weeks and done!
+[kibic]
+Popcorn! It's a seed that hatched! Congratulations, seed!
+So many new things! Today they're all new! Yesterday too!
+Is that you? Who's that one? Where is everybody running? Peep?
+I sat on the popcorn. So toasty! Maybe I'll hatch a corncob!
+[zabojstwo]
+It was there, now it's gone! Are you doing magic?
+You can do that?! So far I can only peck seeds!
+Peep! You did that? I'll tell my grandchildren!
+Clapping my wings! Oh, so that's what they're for!
+[seria]
+One, two, three, lots! I can't count higher, but it's lots!
+Peep! Peep! Peep! I puffed up with joy and I can't un-puff!
+[smierc]
+Don't be scared, you'll hatch again in a moment!
+I fall over every three steps. Still walking!
+Snuggle into my fluff! Your whole nose will fit!
+All gray? My egg was gray too, and then came the world!
+Is it over? No? Phew! Then one more time!
+[wygrana]
+We won! My first win ever! Do they all come this shiny?
+I have to tell my aunties! All twenty-six billion!
+Peep! So that's what winning looks like? Another one for tomorrow, please!
+[przegrana]
+A loss? So now we cuddle? Okay, I'm on my way!
+Tomorrow's a new day! They said that yesterday and there really was one!
+It took me all day to crack my shell, and I thought I'd never make it.
+[przedmiot]
+When I'm as big as {postac}, I'll carry “{przedmiot}”! Tomorrow, that is!
+I'd give all my seeds for “{przedmiot}”! {postac}, how much is all?
+Peep! “{przedmiot}”! Don't know what it is, but I'm stomping for it! You too, {postac}?
+[zakup]
+Peep! “{przedmiot}”! My first shopping ever!
+“{przedmiot}”! So big! What kind of egg did that hatch from?
+Oh my, “{przedmiot}”! One peck, for luck! Tap!
+[zmiana]
+Peep! “{przedmiot}”! A new plan! I love new! And then “{cel},” right?
+“{przedmiot}”? Never heard of it! Now I have! If we save up, I'll meet “{cel}”!
+I can change plans! Starting now! “{przedmiot}” under my wing, “{cel}” in my dreams!

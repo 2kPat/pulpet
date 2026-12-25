@@ -1,0 +1,67 @@
+[rysunek]
+domek: A house! I hit the door this time. Peeking out the window, walls intact, hurray!
+namiot: A tent, not a bush! Going in very slowly so I don't come out the other side.
+podest: A curb in midair? Hup, parking! It's holding two tons, that's one solid line.
+schody: Stairs! Stomp, stomp, thud, stomp! Applause awaits at the top. Or a wall.
+lozko: A bed! It's soft, so it isn't a wall. Engine off, sleeping. Snrrr!
+krzeslo: A chair! I said hello to it first, then sat on it. That was awkward.
+chmura: A cloud! First time I ran into something and nothing broke. I'll lie down for a bit.
+jablko: An apple! Unless it's someone's head. Sniff… apple! Chomp, crunch!
+marchewka: A carrot's shaped like a horn! Sorry, cousin, but I'm hungry.
+ryba: A fish? I'm a hay person. But I'll slurp up the lines on the run!
+kosc: A bone? I was sure it was a twig. Oh well, already chewing, no brakes.
+lody: Ice cream! I drove in nose first, now my horn's vanilla. Radiator's cooling!
+tort: Cake! I took the candles for streetlights and turned right into the frosting. Chomp, happy birthday!
+grzyb: A mushroom! Or a very small stool. I'm eating it, so don't sit, just in case.
+pilka: A ball! I nudge it with my horn, tenderly. There it goes! And so do I!
+balon: A balloon! Horn aside, poking with my lip only… It floated off unharmed! Phew!
+slonce: The sun! So big that even I can see it! Warming up my armor.
+ksiezyc: The moon or a parking lot light? Yaaawn… Either way, I'm parked till morning.
+serce: A heart! Went right through the armor without even knocking. I'm about to fall to pieces.
+gwiazda: A star! I made a wish: wider doors. Everywhere. For the doors' sake.
+kwiatek: A flower! I braked in time, sniff! It smells lovely and it's whole, success!
+drzewo: A tree! I checked with my forehead: solid. Now I'm resting in its shade.
+choinka: A Christmas tree! Dancing two meters off. Ornaments and I have a difficult history.
+balwan: A snowman! I hop for joy and he wobbles. Relax, buddy, it's only me!
+buzka: A face! Up close I see it: a smile! Watch out, I'm grinning with my whole front!
+ludzik: A coat rack? No, it's you! No coat rack looks that nice. Good day!
+kotek: A cat! A drawn one, so I can't step on it. Nice to meet you, I'm the big one.
+prezent: A present! I'd open it with my horn, one good poke. Hope there's no glass inside.
+auto: A car! At last someone my size! Vroom! Brake? What brake?
+duch: A ghost! I thought it was a curtain! The curtain's looking at me! Reverse! Reverse!
+parasol: A giant mushroom? No, an umbrella! I'll stand under it till the world dries.
+spirala: This spiral is a roundabout with no exit! Round and round… Where's my front?
+strzalka: An arrow! At last someone told me which way! Chaaarge!
+blyskawica: Lightning! Two tons of fright huddle behind a flowerpot. You can't see me, right?
+pudelko: I parked in a box! Straight, between the lines, no dents! First time in my life!
+klatka: I'm not driving into a cage! One sneeze in there, bye bars, and I'd be apologizing.
+[rysuje]
+I see a smudge. Ooh, another smudge! Call me when it gets bigger.
+I'm standing without stomping so your line won't jump. What will it be?
+[nie_wiem]
+I squint, step closer, step back. Still a blob. A nice blob! What is it?
+Is it a chair? I always guess chair, I'll be right one day.
+Sniff… Crayon. That's all the nose says, and the eyes won't even try. A hint?
+[zmazane]
+The drawing's rubbed out? And I'd only just learned to walk around it!
+[uwieziony]
+Lines in front, behind and on the sides. Now who's parked badly?
+Looked for a way out. Hit a line. Then the same line again, backwards.
+Someone built a garage and forgot the gate! The rhino's stuck inside!
+[prosi]
+A hammer, please! I'd ram it, but there's no room for a run-up.
+An eraser's fine too! Just don't rub off my horn, I'm very fond of it.
+[wolny]
+The gate's open! Thank you! Victory lap, hide the vases!
+I've got a run-up again! I'd hug you, but I prefer you in one piece.
+[zepsute]
+Crash! It wasn't me this time! Please write down the date and time!
+The drawing broke? I know that sound, usually I'm apologizing right after.
+[mlotek]
+Someone's tapping a hammer on my armor? It's open! No pain, but my horn's ringing!
+[sciana]
+A line! I see it this time! No ramming, I'll climb politely over the top.
+
+[napis]
+Closer, closer still… “{co}”! Oops, sorry, I'm smudging it with my nose!
+Snort! A road sign saying “{co}”? Don't know that one, so I'm braking to be safe!

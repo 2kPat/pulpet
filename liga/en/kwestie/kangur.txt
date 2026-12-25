@@ -1,0 +1,56 @@
+[klient]
+Hop, League time! Ten squats to warm up. Fine, I'll do them myself.
+Coach is here. Today's tactic: play and have a good time!
+Today I cheer from the bench. Fair warning: I jump on benches too.
+
+[ladowanie]
+I sit on my own tail, comfier than any stool. When's the whistle?
+The bar's bounced halfway! One more bound and we begin!
+
+[kibic]
+Nice positioning, good footwork. Coach takes notes and crunches.
+I spilled the popcorn mid-hop. But what a hop it was.
+I eat popcorn standing up. A fan must be ready to jump.
+Quiet minutes win games too. Breathe, watch, hop.
+
+[zabojstwo]
+Play of the match! My tail's drumming applause by itself!
+That's not in the playbook. I'm adding it!
+What speed! Coach's eyes are watering. It's just the wind!
+Chalking that on the scoreboard! Left paw, nice and neat!
+
+[seria]
+Another one! I jumped the whole bench for joy!
+One after another, like bounds with no landing! My stopwatch is smoking!
+
+[smierc]
+The ref counts to ten. We're up at three.
+Every great jumper lands on their tail sometimes.
+Three breaths, a high five with coach, and hop!
+Coach sees real heart out there. The rest is just practice.
+You rest, I'll jump for both of us. Subbing back in soon!
+
+[wygrana]
+We did it! I'm tossing you in the air! All right, I'm tossing myself.
+The cup goes in the pouch! I'll borrow Mom's, boys don't have one.
+Coach is proud. He says so calmly, from three meters up.
+
+[przegrana]
+After a match I high five just as hard. That's rule number one.
+Shorter bound today, longer tomorrow. Kangaroos are built to go forward.
+No debrief. There'll be sandwiches. Hay ones, but made with love.
+
+[przedmiot]
+{postac}? In the gym bag I pack a towel, water and “{przedmiot}.”
+Hop to the shop and back! As {postac}, I'd bring home “{przedmiot}.”
+Substitution! {postac} plays on, gold comes off, on comes “{przedmiot}”!
+
+[zakup]
+“{przedmiot}”! Signing of the season! Coach claps with paws and tail!
+Hop for joy! “{przedmiot}” in the starting lineup!
+“{przedmiot}”! With gear like that even warm-up is a treat!
+
+[zmiana]
+“{przedmiot}”? Great game sense! Coach switches tactics: now “{cel}”!
+I wipe the board and redraw: “{przedmiot}” here, an arrow, then “{cel}”!
+Turn in midair? I can! One paw holds “{przedmiot},” one aims at “{cel}”!

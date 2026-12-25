@@ -122,7 +122,7 @@ impl Silnik {
     }
     pub(super) fn krok_pary(&mut self, g: Gest, dt: f32, c: &mut Cele) {
         let on = self.partner.unwrap_or((self.x + self.kier, self.y));
-        self.kier = if on.0 > self.x { 1.0 } else { -1.0 };
+        self.kier = self.ku(on.0, self.kier);
         c.patrz = self.patrz_na(on);
         let (gada, slucha) = (self.gada(), self.slucha);
         let u = &mut self.uklad;
@@ -438,7 +438,10 @@ impl Para {
                     }
                     z[o].idz_w_parze(self.cel, true);
                 }
-                let zlapany = self.t > 1.6 && odleglosc < self.zetkniecie + 14.0 * s || self.t > 15.0;
+                let przy_nim = (ucieka.0 - strona * self.zetkniecie, ucieka.1 + 2.0);
+                // Gdy drugi stoi tuż za stykiem monitorów, bliżej się nie da.
+                let blizej_nie = odleglosc < self.zetkniecie + 70.0 * s && odl(goni, z[k].w_ekranie(przy_nim)) < 12.0 * s;
+                let zlapany = self.t > 1.6 && (odleglosc < self.zetkniecie + 14.0 * s || blizej_nie) || self.t > 15.0;
                 if zlapany || self.t > 2.7 && self.t - dt <= 2.7 {
                     // Dwa dymki naraz by na siebie zachodziły, więc jeden milknie, zanim odezwie się drugi.
                     for d in z.iter_mut().filter_map(|z| z.dymek.as_mut()) {
@@ -458,7 +461,7 @@ impl Para {
                 } else {
                     // Dużo szybszy najpierw się tylko skrada, inaczej zabawa trwałaby sekundę. Staje obok, nie na drugim.
                     let bieg = z[k].g.tempo < 1.9 * z[o].g.tempo || self.t > 4.0;
-                    z[k].idz_w_parze((ucieka.0 - strona * self.zetkniecie, ucieka.1 + 2.0), bieg);
+                    z[k].idz_w_parze(przy_nim, bieg);
                 }
                 if zlapany {
                     let g = if k == 0 { [Gest::Cieszy, Gest::Klap] } else { [Gest::Klap, Gest::Cieszy] };

@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: I went “grrr” from behind the couch. Here's the result. I'm very proud of myself!
+f_pies_przebranie: Who's that?! Oh, a dog in glasses. I wasn't the least bit scared!
+f_pies_mruzy: Keeping watch with eyes shut! How does he know my secret tiger technique?
+f_buldog_lezak: He ambushed a nap and caught it whole. Beautiful work, bulldog!
+f_mops_koc: A fierce face and a blanket to the ears! At last, a warrior who gets me.
+f_pies_glowa: He heard my box rustle. Nobody move!
+f_pies_usmiech: Teeth out, but no rumble. I'll teach him a proper “grrr” in one day.
+f_kot_lata: I've practiced that pounce all week! His beat mine by a whole sky.
+f_kot_kaptur: A hoodie hideout, right between the knees. Clever, a box wouldn't fit there.
+f_kot_dumny: Nose so high the prey will stroll under his chin. Beginner's mistake!
+f_kot_jezyk: One eye's asleep and the tongue's gone exploring. We must track it down!
+f_kot_miau: Meowing across the whole house! Cousin, tigers say hello quietly: pfrrr.
+f_wiewiorka: With a tail like that I'd never get a box closed. How does she ever hide?
+f_surykatki: Which one of you is watching me? All of you?! I was just passing by.
+f_kaczatko: Want to swim together? Tigers love water, honest! I'll only splash a little.
+f_kaczki_mama: Mom on lookout, babies in a pile. Even a brave hunter likes Mom watching.
+f_leniwiec: I last a minute in an ambush. He's been hanging there since Tuesday. My new coach!
+f_pingwin_spacer: He leaves little arrows in the sand. Tracking for beginners!
+f_pingwin_dmuchany: Bop! It's fake. I knew all along, I did not flee behind the wardrobe.
+f_alpaka_fryzura: All that hair and not one stripe? I'll lend her two of mine, till Friday.
+f_alpaka_nos: She got closer than my best sneak ever did! Who's stalking whom here?
+f_sowa: She spotted me! And they said stripes make me invisible.
+r_wydra_maluch: Floating belly up and carrying a baby! I can only do stripes up.
+f_szop_lisc: Mask, leaves and a striped tail. He joins the hunting team, no test needed!
+f_szop_beczka: A round box made of wood?! Where do you order one of those?
+r_panda_zza_drzewa: Big, with claws, but she only eats greens. Phew! I mean: grrr!
+f_pies_nos: A nose like that can track anything! His first case: a missing sock.
+f_wombat_rycina: Lying in the grass without a single stripe. No wonder the painter found him!
+f_zaba_krolewna: Treasure from the jungle ruins! A green princess with a silver crown. The map was right!
+f_dom_sowa: My ears have white spots that pretend to be eyes. That house knows my trick!
+f_auto_jajko: It opens at the front like a box flap! I'm climbing in, let's go exploring!
+r_balwan_potwor: Green eyes, stick teeth. Lead on, I'll bravely guard the rear!
+f_glowa_gliniana: The stone guard dozed off on duty. Now, on tiptoe, to the treasure!
+r_koza_drzewo: A grown tiger's too heavy for that branch, and a goat stands there having lunch. Outrageous!
+f_kosmos_plecak: I'm not scared of heights at all. I'll just guard the Earth from this end.
+f_kosmos_selfie: A whole station fits in his visor! My box barely holds me and my tail.
+r_kapibara_zrodlo: I sit neck-deep on hot days too! Only nobody pelts me with fruit.
+r_kot_kubki: My cousin bagged three mugs and is blaming the wind. A pro!
+r_leniwiec_wyscig: He creeps up on the finish line so slowly it suspects nothing. Genius!
+r_zolw_deskorolka: Slipped by on the side and the hare never twitched. Ambush on wheels!
+r_smok_tort: No good with cakes, but he could light my little night lamp.
+r_owce_plot: Third sheep… fourth… I'm not asleep, I'm tracking! Fifth… pfrrr…
+r_slon_drzewo: You need stripes, elephant! I've been standing behind you for an hour and nobody's noticed.
+r_hustawka_krowka: The chick was alone above the clouds and never asked for a night-light. Very brave. Very.
+r_jez_balonik: That wasn't me jumping, it was the floor! Hedgehog, warn us before a bang.
+r_surykatki: I pop out of my box like that, with a yell. Also always to an empty room.
+r_pingwiny_domino: I'd have stalked them an hour, and a snowball flattened them in a second!
+r_chomik_policzki: Cheese, egg, watermelon… and a big ball?! Leave it, I was going to hunt that!
+r_sowa_glowa: She even sees what's behind her. Crossing “sneak up from behind” off the plan.
+r_pies_ogon: A brave hunter caught a tail. His own. I won't tell, I've been there.
+r_zyrafa_szalik: Stripes! A striped scarf! That giraffe is finally dressed properly.
+r_panda_sniezka: My cousin in Siberia said: watch out for snow. Never mentioned a panda inside!
+r_zolw_autobus: One ticket to the jungle! Just paint stripes on the bus, for speed.
+r_aksolotl_babel: I waited for that fish with a paw in the water, and it left by air! Unfair!
+r_mysz_ciezary: I lift two cheeses too! Always when nobody's looking. Trust me.
+r_dino_kicha: Achoo, and backward he rolled! My own roar knocks me back like that.
+r_balwan_plaza: Parrot, carrot… I saw nothing, my eyes were closed. Out of courage!
+r_hipopotam_wanna: I adore water! I get in backward so I can't see how deep it is.
+r_karton_szpieg: Hey, the box is my move! Cousin, half that bone for the idea.
+r_szop_wata: Tracked it, washed it, lost it. Hunter's rule: eat first, bathe after!
+r_lis_nurek: Fox hidden, tail waving on top. Now where have I met that tail problem?
+r_renifer_lampki: Tangled in a glowing vine! In our jungle they only come in green.
+r_krolik_magik: I was all set for a rabbit, and out came an elephant! Ambush canceled, everyone go home!
+r_kot_choinka: Eyes in the branches, silence, pounce! Lovely, cousin. The star was faster.
+r_wydry_lapki: Asleep in open water, no lamp, no box. Now that's real courage.
+r_pingwin_lodowka: A cold cave with fish on the shelf! Occupied. I'm left with my good old box.
+r_jajko_nogi: Left the shell but took a piece along. I'm like that with my box!
+r_zaba_mucha: Every hunter misses sometimes. Yesterday a butterfly sat on my tail.
+r_owca_suszarka: She grew and grew and poof! I stood far off, behind the door. Guarding the knob.
+r_koala_budzik: Bop! One move! The koala would be a great hunter, if he'd get up.
+g_bizon_galop: What a charge! Into the box I go. Not from fear, from good sense.
+g_husky_wyje: He gave away our position to the whole highway! Hunters on the road whisper.
+g_jez_drepcze: Scuffing leaves down the street, scared of nobody. You need spikes to pull that off!
+g_kakadu_lot: I pounce and pounce at that wing and it's up again! For a hundred years?
+r_koliber_kwiat: Pounce, miss. Pounce, miss. Fine, little hummingbird, you win. Enjoy.
+g_kot_biegnie: Stripes, soft step, sudden gallop! Great-grandpa hunter shows how it's done.
+g_kot_myje_malucha: Oh no, ear washing! No tiger has ever escaped that ambush.
+g_kot_slupka: Playing bear so the toy gives up. I'm writing that trick down!
+r_kot_supel: Tied himself in a bow! With stripes you can at least tell whose paw is whose.
+g_kot_ziewa: Whole jaws on show! He'd terrify the jungle if he weren't about to nod off.
+g_panda_bambus: Bamboo is my best hiding place and she's eating it! Leave me a bit!
+r_pandy_zapasy: Neither will let go! I'll wade in with my box as the third wrestler.
+g_papuga_mikrofon: I'm making sure nobody interrupts her. Grrr! Oops, sorry, that was me.
+r_pies_lody: So busy eating he can't hear a tiger two steps away. Will he leave me a spoonful?
+r_pingwin_mysli: He looks left… right… I lie in the snow, not breathing. He saw my stripes!
+g_pingwiny_czulosci: I thought it was a fight! They're preening. I'm a bit jealous. Shh.
+g_slon_czlapie: An elephant heading straight for my box! Oh well, we're moving.
+g_wielblad_klus: Two little hills, perfect for an ambush! But why are they running?
+r_wiewiorka_chowanego: Whoever peeks from behind a tree has a tiger's soul. Even a little one!
+r_wydra_pralka: Scoot over, otter, I'm coming in! I'll show you four-paw splashing.
+r_wydra_turla: Great sneaking grass, and she's steamrolling it! There goes my hideout, flat as a rug.
+f_pies_dziura: He busted through cardboard with his head! I did that before I found the flaps.
+r_lew_ryk: So tiny, and that roar?! I was just passing through. Fast. I'm already gone.
+r_tygrys_ogorek: That wasn't fear, it was scouting from a palm! Cucumbers can be sneaky. Shh.
+r_zebra_kasa: Stripes that beep?! Good thing mine are quiet. Try ambushing anyone with those!
+r_nosorozec_wieza: I know butterflies. One of those made me fall off a wardrobe once.
+r_bobr_wykalaczka: By the time he yelled “timber!” I was in my box. Tree still standing.
+r_kucyk_rog: Great costume, but edible. That's why I wear stripes, nobody licks those.
+r_foka_curling: Stands, watches, then dives right in for the fish! A born huntress.
+r_alpaka_aparat: Sprang in from the edge of the picture! A first-class ambush, just wet.
+
+[film]
+Shh, I'm focusing! A hunter doesn't even blink at a movie. Almost.
+I'm watching through a hole in my box. A one-eyed movie theater, but private!
+My tail's twitching with excitement. Ignore it, watch the screen!
+I'm creeping up on the screen bit by bit. Tomorrow I'll watch from inside.
+Does anyone in it have stripes? I'm rooting for them right away!
+[film_zwierzeta]
+If they show tall grass, look closely! There's definitely a tiger in there.
+Pfrrr! I'm waving to my cousins, in case they can see me.
+[film_jedzenie]
+I'll ambush that plate. But how do you get into the screen?
+[film_gry]
+Hide behind the crate! A crate is just a box, only tougher!
+[film_sport]
+Flank him on the left! Not that left, the tiger left!
+[film_auta]
+It growls, it shines, it has four rubber paws. Never tracked a beast like that!
+[film_bajka]
+If this cartoon needs a brave tiger, I'm free tonight.
+[film_straszny]
+The tiger isn't scared! But a friend asks if you could turn on the lamp.
+I'm under the box flap because you simply see better from here.
+That squeaking isn't me! It's the floor. The floor is terrified.
+I'm going to roar at that monster! Just hold my paw. Tighter.
+[film_smieszny]
+Pfrrr! I snorted, and this time it wasn't a hello!
+Ha-ha-grrr! The tiger laughs with his whole belly and waves his paws!
+I laughed myself out of the box! The box is laughing too, flaps flying!
+[film_nauka]
+I'll remember this and tell the jungle. I'll be a professor in stripes!
+[film_podroze]
+Packing the map and the blankie! How many pounces is that from the kitchen?
+[piosenka]
+“{tytul}”! A perfect password for a secret hideout. No one will guess.
+I tap my tail on the box wall. That's our percussion!
+I'm humming softly so the chorus doesn't bolt.
+[piosenka_szybka]
+You can't sneak to this one! My paws jump on their own!
+I'm spinning so fast my stripes might get mixed up!
+The box is hopping! I'm in it, so I'm hopping too!
+[piosenka_wolna]
+This tune sneaks on soft paws. Respect, fellow hunter.
+Calm as a river on a hot day, when only my head sticks out.
+Hunters get moved too. Please don't look at my whiskers.
+[piosenka_smutna]
+I'll roar later. Right now my throat's all tight.
+My stripes have slumped. Yes, stripes can do that.
+
+[piosenka_swieta]
+My Siberian cousins must be humming this, belly-deep in snow. No scarves!
+I'm hunting the first star! And the box the present came in.
+[film_smutny]
+Hunters don't cry! My whiskers are leaking. Pass a tissue, quick.
+You can snuggle in, I've got plenty of fur. I'll snuggle too, just to keep you company.
+I'd lend them my box. In a box every sadness gets smaller. Sniff.

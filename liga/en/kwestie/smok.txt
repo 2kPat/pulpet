@@ -1,0 +1,46 @@
+[klient]
+League! Just please don't tell me what they do to dragons in there.
+Firing up League? Let me, firing things up is my department.
+I hear you collect gold in this game. I'm all ears.
+[ladowanie]
+I'll spread my hoard in the corner and sit. Three caps, a button, a great view.
+I'll warm your tea while it loads. Fwoo. It's boiling a teeny bit.
+[kibic]
+I make my own popcorn. One kernel, one puff, pop.
+How much gold do we have now? Professional interest.
+All those towers, and not a princess in any of them.
+I'm sitting quietly and barely smoking.
+[zabojstwo]
+That play goes in the treasury. Next to the button!
+Hic! That was a salute in your honor!
+Got them! The gold clinks, the dragon cheers!
+Defeated! And without any fire. I'm impressed.
+[seria]
+Who's breathing fire here, you or me?! Marvelous!
+One after another! I was so amazed I blew a perfect smoke ring!
+[smierc]
+Dragons in this game come back too. I checked.
+The fire's low, but I've saved us a spark.
+Candle went out? I'll light a new one. Hic!
+I get beaten in stories too. And yet here I sit.
+Come under my wing, it's warm. We'll be back in the game soon.
+[wygrana]
+At last, a story where the dragon's on the winning side!
+We won! I'll handle the fireworks. Move the curtains.
+Added to the inventory: one victory, shiny, not a scratch.
+[przegrana]
+Our hoard didn't grow today. Here, hold my button.
+We lost. Still, my cousin in Krakow had a worse day.
+A little tear? Around me they evaporate right away.
+[przedmiot]
+As {postac}, I spend gold on “{przedmiot}.” It hurts, but I spend it.
+{postac}? Then I'm adding “{przedmiot}” to the collection.
+Am I playing {postac}? Then “{przedmiot}” goes on top of the hoard.
+[zakup]
+“{przedmiot}”! Gold spent, but look how it shines!
+To the treasury! “{przedmiot}” goes next to the bottle cap. Place of honor.
+Hic! “{przedmiot}”! Sorry, that was delight.
+[zmiana]
+“{przedmiot}”? I know treasure: gorgeous! Now we save up for “{cel}.”
+Recounting the hoard! “{przedmiot},” a cap, a button… and someday “{cel}.”
+Hic! The old plan went up in flames. We've got “{przedmiot},” now for “{cel}.”

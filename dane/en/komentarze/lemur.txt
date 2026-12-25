@@ -1,0 +1,177 @@
+[obrazki]
+f_pies_oczy: That's how an audience looks when I come on stage unannounced.
+f_pies_przebranie: Big nose, glasses, eyebrows… Now add a striped tail and it's a costume.
+f_pies_mruzy: Snout to the sun! Now spread those paws and we've got morning yoga.
+f_buldog_lezak: Everyone looks like that after my party. So it was a good one.
+f_mops_koc: An artist after the show: silence, a blanket, and warm yuzu tea.
+f_pies_glowa: Head left! Now right! Doggy, you've got a sense of rhythm!
+f_pies_usmiech: His teeth are a picket fence, mine are a comb. Literally, I groom with them.
+f_kot_lata: A stage dive! Audience, paws up, and catch!
+f_kot_kaptur: A star in disguise. I wear a hood too when fans wait under the tree.
+f_kot_dumny: My Latin name comes from a cat. Seeing that face, I don't object.
+f_kot_jezyk: A high C! A bit off key, but what a tongue!
+f_kot_miau: Singing to the ceiling, clear and full of complaint. Hired for the choir!
+f_wiewiorka: Crunch, crunch, rest, crunch… That has rhythm! She's my drummer now.
+f_surykatki: They start the day with sun too! Scoot over, where's my spot?
+f_kaczatko: Swimming on a sunny day? First, half an hour of belly toasting!
+f_kaczki_mama: Mom leads, the rest listen. Same with lemurs, and nobody argues.
+f_leniwiec: Hanging there, not budging. Who put a slow song on at my party?
+f_pingwin_spacer: Tailcoat on, and the stage is the other way! Turn that soloist around!
+f_pingwin_dmuchany: Earmuffs at my concert? I'd be hurt, but the striped scarf saves it.
+f_alpaka_fryzura: With hair like that you only sing old hits. Where's her microphone?
+f_alpaka_nos: One, two, testing… Not so close to the mic, alpaca, it'll squeal!
+f_sowa: A music critic. Sits in the front row and never smiles.
+r_wydra_maluch: Baby rides on Mom's tummy, just like ours do at first. Next stop, her back!
+f_szop_lisc: Dark patches around the eyes? Mister Raccoon, that's my stage makeup!
+f_szop_beczka: A cramped dressing room, but your own. Mine also has a tail hanger.
+r_panda_zza_drzewa: Black and white, no stripes? Somebody didn't finish that costume.
+f_pies_nos: Smell my tail, freshly scented! No? That's usually how I win duels.
+f_wombat_rycina: Album cover from great-great-grandpa's day. Title: “Ballads from the Grass.”
+f_zaba_krolewna: Where I'm from, Mom wears the crown. Hand it over before she finds out.
+f_dom_sowa: The concert hall is frowning at me. I'll soon cheer it up!
+f_auto_jajko: The perfect limo! Door in front, so I step straight onto the stage.
+r_balwan_potwor: Ice set, green lights, a touch of horror… So who's singing?
+f_glowa_gliniana: He's closed his eyes to hear my ballad. Finally, someone with taste.
+r_koza_drzewo: The balcony box is taken! That goat has the best view of the show.
+f_kosmos_plecak: Closer to the sun and not one cloud! Arms out, warm that belly!
+f_kosmos_selfie: That visor reflects everything but me. Retake the shot.
+r_kapibara_zrodlo: All that balance with no tail! I'd need every stripe for that act.
+r_kot_kubki: Clink, clink, clink, then a look at the crowd. A born percussionist!
+r_leniwiec_wyscig: I'll dance at the finish till he gets there. I've got a week of material.
+r_zolw_deskorolka: Shades, scarf, zero stage fright. That's how you roll onto a stage!
+r_smok_tort: Pyrotechnics too early! They weren't due till the chorus!
+r_owce_plot: Hop, hop, hop, neat as ballet. And the black one has a solo tonight.
+r_slon_drzewo: That curtain's a bit narrow, Mister Elephant. The crowd sees everything.
+r_hustawka_krowka: Flight, a pause in the clouds, a dandelion landing! Give that chick a stage!
+r_jez_balonik: Bang, silence, a sad string… I'm moved. The shortest ballad in the world.
+r_surykatki: The band left and she played a solo. Kid, it's in your blood!
+r_pingwiny_domino: The whole choir fell and the smallest bows on top. A born artist!
+r_chomik_policzki: Not even our trumpet player had cheeks like that.
+r_sowa_glowa: The spotlight roams and the star stays put? Other way round, people!
+r_pies_ogon: Superb pirouette. Only you don't bite a tail, you conduct with it!
+r_zyrafa_szalik: We ride up and up, and no elevator music? I'll sing something!
+r_panda_sniezka: Roll, thud, and a leap out in a white hat! That act goes in my show.
+r_zolw_autobus: The tour bus! Wait for the little one, I don't start without him.
+r_aksolotl_babel: A bubble machine! I'm booking him for the morning party.
+r_mysz_ciezary: Confetti right on cue! Who does her staging?
+r_dino_kicha: Achoo and a two-meter backslide. A new move, I'll dance it Saturday!
+r_balwan_plaza: I tan my belly too. Only there's no less of me afterward.
+r_hipopotam_wanna: Front rows soaked, duck on head. What a splash spectacular!
+r_karton_szpieg: The tail didn't fit in. Mine wouldn't want to, it has to be seen.
+r_szop_wata: The headliner vanished mid-act. Give him my banana for an encore.
+r_lis_nurek: Soloist under the stage, tail doing encores, penguin not clapping. Tough crowd.
+r_renifer_lampki: Lights ready! Reindeer blinks, I sing, the mouse stays on the plug!
+r_krolik_magik: A rabbit at rehearsal, an elephant on the night. Stage fright, I know it.
+r_kot_choinka: Burst out of the scenery with a star on top! Now that's an entrance!
+r_wydry_lapki: We sleep as a whole troop in one striped ball. Two is nice too.
+r_pingwin_lodowka: Door opens, light falls, star waves. Learn from him!
+r_jajko_nogi: Out meeting his public before opening night, in a shell hat. Bold!
+r_zaba_mucha: The fly got on stage and won't get off. I understand completely.
+r_owca_suszarka: I asked the hairdresser for a bit of volume. Now I see why they said no.
+r_koala_budzik: Swatted the first song of the day! I only get up to music and sun.
+g_bizon_galop: Flips that mane better than any guitarist! He could carry the amp too.
+g_husky_wyje: Knows the chorus, not the words, but what heart! Radio can retire.
+g_jez_drepcze: Quick feet, leaves rattling like shakers. That's a samba!
+g_kakadu_lot: Wings up, wings down, grid behind. A music video from a century ago!
+r_koliber_kwiat: That many flaps per bar? Even my tail would lose count.
+g_kot_biegnie: Started mellow, then picked up speed. That's how you plan a set!
+g_kot_myje_malucha: Grooming before the show! We use our teeth, and nobody escapes either.
+g_kot_slupka: Hands in the air! I know him, that's my front-row fan!
+r_kot_supel: My morning yoga is just sitting next to this. Who taught that cat?
+g_kot_ziewa: A tenor! Hear that aria? Me neither, but it looks difficult.
+g_panda_bambus: Playing the flute? No, eating it. Shame, she was holding it right.
+r_pandy_zapasy: We settle fights by waving tails. Theirs are too short, so they roll.
+g_papuga_mikrofon: A mic for the parrot while I stand here with a song ready?! Hello, producer?!
+r_pies_lody: A star after the show eats and skips the press. Respect.
+r_pingwin_mysli: Looking for the spotlight. Buddy, that's the sun, someone turn up the heat!
+g_pingwiny_czulosci: Shh, it's a ballad! Two beaks, one rhythm, no drums.
+g_slon_czlapie: Boom, boom, boom, boom. Best rhythm section ever, hold that tempo!
+g_wielblad_klus: Leg left, leg right, head high! Teach me that routine!
+r_wiewiorka_chowanego: Peeking past the curtain to count the crowd. Classic stage fright!
+r_wydra_pralka: Singing in the shower! Can't hear the words, but those moves say hit.
+r_wydra_turla: A back spin solo on a green dance floor! Leave her the spotlight!
+f_pies_dziura: An entrance through your own poster! No more doors for me either.
+r_lew_ryk: His wig fell off mid-aria! Lion, first rule of show business: good glue.
+r_tygrys_ogorek: Cousin! Entrance, pause, cucumber, bow! We learned that act together!
+r_zebra_kasa: I'm not putting my tail on that belt. Stripes like these are priceless.
+r_nosorozec_wieza: A butterfly takes the stage for one second and brings down the house. What a finale!
+r_bobr_wykalaczka: I ordered a wooden stage! Fine, I'll take that as a baton.
+r_kucyk_rog: Ate his prop mid-performance! That happens to me with bananas.
+r_foka_curling: Belly slide, a turn for a fish, a perfect finish! Tens all around!
+r_alpaka_aparat: Who's pushing into the shot like that?! That's MY job!
+
+[film]
+Quiet in the audience! I'm mostly talking to myself.
+Nice acting, but when does the dancing start?
+Turn the screen to the sun, my paws are getting cold.
+My tail's beating time to the dialogue. Don't mind me.
+No lemur in the cast. Can that still be fixed?
+
+[film_zwierzeta]
+Watch for a striped tail! If one shows up, we stand and applaud.
+I wonder who's in charge there. We go with Mom, highly recommended.
+
+[film_jedzenie]
+A chef's an artist too! Only the applause comes from your tummy.
+Please serve fruit with music. It tastes twice as good.
+
+[film_gry]
+How do I pick the striped character?
+I've got four paws and a tail. I'll play the whole team!
+
+[film_sport]
+Is stinky tail waving an event? I'm in top form.
+I jump along with them, only prettier and sideways.
+
+[film_auta]
+Top down, tail in the wind, music at full blast!
+Two horns, an engine, and wipers. That's a whole band!
+
+[film_bajka]
+Warming up my voice. In fairy tales someone always sings eventually.
+Looking for a king? I've got the right tail for a cape.
+
+[film_straszny]
+Switch on the sun! Lemurs don't perform in the dark.
+Whoever holds my paw gets an autograph. Quick!
+I don't like that music! Give me something with bongos, fast!
+I screamed, but in tune and on the beat. That counts as singing.
+[film_smieszny]
+Laughing and purring at once. It made a decent track.
+Good joke! I'm stealing it for my act.
+Ha, ha, encore! Do it again, but this time on the beat!
+They cracked me up so much my tail lost the beat! A career first!
+[film_nauka]
+Add a lecture on stripes. I can be the visual aid.
+All those facts and no backing track? I'll hum it, you'll remember faster.
+
+[film_podroze]
+A concert tour! Let's start in Madagascar, I have fans there.
+As long as the windows face east. I'll see the rest from a lounger.
+
+[piosenka]
+“{tytul}”! I'll announce it from the stage, just let me fix my tail.
+I'm purring harmony. Yes, lemurs purr, listen closely.
+Who's singing without me? Fine, I'll come in on the chorus.
+
+[piosenka_szybka]
+To the floor! My stripes are blurring into one streak!
+Left, right, tail up, and from the top!
+Now that's a beat! Even Mom's nodding, and Mom never nods.
+
+[piosenka_wolna]
+Facing the sun, arms out. Just the music for yoga.
+Lights down, tails up, and we all sway together.
+A ballad like this curls the whole troop into one ball.
+
+[piosenka_smutna]
+I wrap my tail around me like a blanket. That's the proper way to listen to a sad song.
+My eyes are round by nature and wet from this song.
+
+[piosenka_swieta]
+I'll drape my tail around the tree. The prettiest striped garland!
+Madagascar holidays: sun, a little drum, and me as the star on top.
+[film_smutny]
+Even my tail's drooping. A tissue, please, striped if you have it.
+This tune's too sad. Take my paw, I'll hum you a happier one.
+I'm moved in all thirteen stripes. Come on, let's curl into a ball.

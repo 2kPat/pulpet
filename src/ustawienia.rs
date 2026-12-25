@@ -9,6 +9,8 @@ pub struct Ustawienia {
     pub gatunek: String,
     /// Imię nadane przez właściciela; puste = nazwa gatunku.
     pub imie: String,
+    /// „pl”, „en” albo pusty: taki jak w Windows.
+    pub jezyk: String,
     /// Wybrana odmiana (rasa, kolor) dla każdego gatunku z osobna.
     pub odmiany: std::collections::BTreeMap<String, usize>,
     /// Strój zwierzaka, który jest teraz na ekranie.
@@ -61,6 +63,8 @@ pub struct Ustawienia {
     pub ustepuje: bool,
     /// Sam sprawdza i pobiera nowe wersje.
     pub aktualizacje: bool,
+    /// Psoci dwa razy częściej.
+    pub rozrabia: bool,
     /// Siedzi cicho i nie rozrabia.
     pub cisza: bool,
     /// Schowany sam zwierzak; domek zostaje.
@@ -115,6 +119,29 @@ pub struct Przypomnienie {
     pub tekst: String,
 }
 
+/// Jednym kliknięciem ustawia wszystko, co decyduje, jak bardzo zwierzak przeszkadza. Dźwięki, śnieg i zgody zostają, jak były.
+#[derive(Clone, Copy, PartialEq, Debug)]
+pub enum Tryb {
+    Spokojny,
+    Normalny,
+    Rozrabiaka,
+}
+impl Tryb {
+    pub const WSZYSTKIE: [Tryb; 3] = [Tryb::Spokojny, Tryb::Normalny, Tryb::Rozrabiaka];
+    pub fn ustaw(self, u: &mut Ustawienia) {
+        let psoci = self != Tryb::Spokojny;
+        for p in [&mut u.lapie_kursor, &mut u.rusza_okna, &mut u.rusza_ikony, &mut u.sztuczki, &mut u.obrazki, &mut u.pytania] {
+            *p = psoci;
+        }
+        u.gadanie_min = match self {
+            Tryb::Spokojny => 30,
+            Tryb::Normalny => 4,
+            Tryb::Rozrabiaka => 2,
+        };
+        (u.rozrabia, u.cisza) = (self == Tryb::Rozrabiaka, false);
+    }
+}
+
 /// Gęstość płatków i tempo, w jakim śnieg się zbiera.
 pub const OPADY: [(&str, f32); 4] = [("Wcale", 0.0), ("Mało", 0.4), ("Średnio", 1.0), ("Dużo", 2.5)];
 pub const ROZMIARY: [(&str, u32); 3] = [("Mały", 110), ("Średni", 150), ("Duży", 220)];
@@ -122,6 +149,16 @@ pub const ROZMIARY: [(&str, u32); 3] = [("Mały", 110), ("Średni", 150), ("Duż
 impl Ustawienia {
     pub fn gestosc_opadu(&self) -> f32 {
         OPADY.get(self.opad).map_or(1.0, |o| o.1)
+    }
+    /// `None` = ustawione po swojemu.
+    pub fn tryb(&self) -> Option<Tryb> {
+        Tryb::WSZYSTKIE.into_iter().find(|t| {
+            let mut u = self.clone();
+            t.ustaw(&mut u);
+            // Chwilowa cisza nie zmienia trybu.
+            u.cisza = self.cisza;
+            u == *self
+        })
     }
     /// „Wcale” wyłącza cały śnieg: także leżący, bałwana i śnieżki, nie tylko płatki.
     pub fn sniezy(&self) -> bool {
@@ -133,6 +170,7 @@ impl Default for Ustawienia {
         Ustawienia {
             gatunek: "pies".into(),
             imie: String::new(),
+            jezyk: String::new(),
             odmiany: Default::default(),
             stroj: Stroj::default(),
             stroje: Default::default(),
@@ -167,6 +205,7 @@ impl Default for Ustawienia {
             aktualizacje: true,
             snieg: true,
             opad: 2,
+            rozrabia: false,
             cisza: false,
             ukryty: false,
             zbiera_snieg: true,
@@ -327,6 +366,22 @@ impl Ustawienia {
 mod testy {
     use super::*;
 
+    #[test]
+    fn tryby_ustawiaja_i_rozpoznaja_sie() {
+        let mut u = Ustawienia { glosnosc: 15, czyta: true, snieg: false, ..Default::default() };
+        assert_eq!(u.tryb(), Some(Tryb::Normalny), "tak jest po zainstalowaniu");
+        for t in Tryb::WSZYSTKIE {
+            (u.cisza, u.gadanie_min) = (true, 7);
+            assert_eq!(u.tryb(), None);
+            t.ustaw(&mut u);
+            assert!(!u.cisza);
+            u.cisza = true;
+            assert_eq!((u.tryb(), u.glosnosc, u.czyta, u.snieg), (Some(t), 15, true, false));
+            assert_eq!(u.lapie_kursor || u.rusza_okna || u.rusza_ikony, t != Tryb::Spokojny);
+        }
+        u.rusza_ikony = false;
+        assert_eq!(u.tryb(), None);
+    }
     #[test]
     fn wcale_wylacza_caly_snieg() {
         let mut u = Ustawienia::default();

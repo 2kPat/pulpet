@@ -1,0 +1,67 @@
+[rysunek]
+domek: A house! A den with a window, what luxury. I'll sit inside and watch for pancakes.
+namiot: A tent for three, or for one bear. In I go, pass the marshmallows.
+podest: A little shelf! I'll sit and it'll be brave. Creak… Very brave.
+schody: Stairs! Each step earns one berry. I arrive at the top well fed.
+lozko: A bed! Covers up to my ears and I'm gone till spring. Snrrr… honey…
+krzeslo: A chair! I sit down carefully… It held! Clearly it likes bears.
+chmura: A cloud as soft as whipped cream. I'll lie a while, then taste the edge.
+jablko: An apple! I'll eat it with dignity, in two bites instead of one.
+marchewka: Carrots are healthy, so they don't count as food. Crunch, nothing happened.
+ryba: A fish straight off the desktop! Didn't even wet my paws. Yum, tail and all.
+kosc: A bone? So I'm late for dinner. Oh well, I'll crunch on the lines.
+lody: Ice cream! Cold like home, sweet like a dream. My nose got a helping too.
+tort: Cake! Please cut it in four, I can't manage eight.
+grzyb: A mushroom! Better with butter, but this bear isn't fussy. Yum.
+pilka: The ball is tummy all the way round. I push it with mine and we roll along.
+balon: A balloon! One nose boop and off it went. I can't, I'm full of lunch.
+slonce: Sunshine! Warm fur, tummy up. I'm melting and loving it.
+ksiezyc: The moon's like a pancake with a bite gone. Who started without me? Yaaawn, bed.
+serce: A heart! I went all warm inside, and there was no soup today.
+gwiazda: A star! I wish for a pot of honey. And a second spoon, for you.
+kwiatek: A flower! Sniff… Where there are flowers there are bees, and then honey!
+drzewo: A tree! Back scratched on the bark, bottom in the shade. Now I wait for fruit.
+choinka: A Christmas tree! Dancing slowly, stomp and stomp. I hear cookies come after.
+balwan: A snowman! Round and chilly, the spitting image of my polar uncle. Hi, Uncle!
+buzka: A face that happy means dessert's been served. I'll make the same one, just in case.
+ludzik: Oh, it's you! Even in a drawing your arms are just right for hugging a bear.
+kotek: Good day, kitty! I see whiskers but no bowl. I'll share my fish.
+prezent: A present! Sniff… Is it honey? And may I eat the ribbon right away?
+auto: A car! The bear got in, the springs sat down too. Vroom, to the bakery.
+duch: A ghost! I'm big, but I run like I'm tiny! To the den, quick!
+parasol: An umbrella! Dry ears. The rest of the bear sticks out, but it can wait.
+spirala: I thought it was a cinnamon bun, it's a spiral. Head spins, tummy insists.
+strzalka: An arrow! Surely to the fridge. Here comes the bear, hold on to your glasses!
+blyskawica: Lightning! Nose hidden in paws. Kindly cover the rest of the bear.
+pudelko: A box! I got in, the tummy fit, so did happiness. Please don't tape it shut.
+klatka: No cage for this bear, thanks. Not even with honey in it. Maybe… No, no.
+[rysuje]
+I'll sit by you and watch. Here's hoping it turns into something to eat.
+A line, another line… No rush, I've got time and crumbs.
+[nie_wiem]
+It's a pancake. Or a very tired pancake. Did I get it?
+I looked, I sniffed, no idea. Is it served warm?
+Scratching my ear and thinking. Don't know it, but I'd happily make friends.
+[zmazane]
+Drawing erased? Shame, I'd already picked my nap spot on it.
+[uwieziony]
+Oh no. The bear's locked in and there's not a single pantry in here.
+Lines all around. My tummy checked, there's no squeezing through.
+A locked-up bear! This won't end well, snack time is in an hour.
+[prosi]
+One hammer tap on that line, please. I'll suck in my tummy as far as it goes.
+Could the eraser eat a bit of line? I tried, it won't go down without honey.
+[wolny]
+The bear is free! Come get a thank-you hug. Wide and long.
+Thank you! Now my tummy goes first and I follow. To the fridge.
+[zepsute]
+Crack! It crumbled like a cookie. Are these crumbs anyone's?
+Oh dear, there goes the drawing. I'd take my hat off, but it's just ears.
+[mlotek]
+Hammering a bear? My tummy just wobbles. I'm not a pork chop!
+[sciana]
+A line in my path. Bears don't go around, they go over. Oof… and I'm up.
+
+[napis]
+I read “{co}.” It's like alphabet soup, now I'm hungry.
+There's a sign saying “{co}” and nobody's hugged it yet. On my way.

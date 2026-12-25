@@ -1,0 +1,168 @@
+[obrazki]
+f_pies_oczy: Pigeons make that face when I pass them at third-floor height.
+f_pies_przebranie: Passport check! Please remove the nose. No, the fake one.
+f_pies_mruzy: A passenger asleep before takeoff. My favorite kind, never asks if it's far.
+f_buldog_lezak: Seat reclined, belt undone, cheek in the aisle. Business class!
+f_mops_koc: Every sleigh passenger looks like this after an hour. I hand out blankets at boarding.
+f_pies_glowa: Banking left, thirty degrees. Exactly how I take a turn over the forest.
+f_pies_usmiech: A coat for minus thirty, a mood for July. Welcome to the crew!
+f_kot_lata: Fluffy object in my airspace! Kitty, flight number, and lower your landing gear.
+f_kot_kaptur: Blizzard, hood up, eyes in slits. I'd take that cat past the Arctic Circle.
+f_kot_dumny: Nose up, eyes half shut. Kitty, sleigh spotting is done at night!
+f_kot_jezyk: The crew's yawning, so it's polar night. Or Monday.
+f_kot_miau: Passenger reports she was promised a window seat. Noted, I'll pass it up the line.
+f_wiewiorka: Winter supplies are for later, not for now! Says me, with my mouth full…
+f_surykatki: Crew lined up for a photo, captain at the very top. All in order.
+f_kaczatko: A seaplane, mini edition! Waves checked, cleared for takeoff.
+f_kaczki_mama: Briefing before the flight south. Mom's counting wings, no baggage.
+f_leniwiec: This passenger won't miss the sleigh. He started boarding in July.
+f_pingwin_spacer: A neighbor from the other end of the globe! On sand? Did you run out of snow?
+f_pingwin_dmuchany: Scarf, earmuffs, candy cane. He's ready for the holidays and I haven't even combed!
+f_alpaka_fryzura: Antlers made of hair, clever! Mine fall off yearly, hers just get tousled.
+f_alpaka_nos: Fur right up to the nose! At last, someone dressed properly for winter.
+f_sowa: A stern air traffic controller. I report politely and make no jokes.
+r_wydra_maluch: Mom as a raft! My fur floats me too, but I carry passengers on top.
+f_szop_lisc: I was going to land here, among the leaves. Taken? Sorry, raccoon, flying on.
+f_szop_beczka: A round wooden single-seat cockpit. The pilot just refused to fly.
+r_panda_zza_drzewa: Fresh greens right under her nose! I spend half the winter hoofing up my lunch.
+f_pies_nos: Big nose, but no glow. He wouldn't get far in fog.
+f_wombat_rycina: Belly in the grass, paws forward. A classic landing with no gear.
+f_zaba_krolewna: Nice crown, but antlers still have room for a bell and a hat.
+f_dom_sowa: At last, a control tower that actually watches where I'm flying!
+f_auto_jajko: A door right in the nose, like a cargo plane! The sleigh goes in as two loads.
+r_balwan_potwor: I know him, that's Barry from the next drift. Always looks like that before breakfast.
+f_glowa_gliniana: Long nose, smooth brow, the wind goes right around. This passenger won't slow the sleigh!
+r_koza_drzewo: She landed in a tree. No judgment, in fog it's happened to all of us.
+f_kosmos_plecak: A higher ceiling than mine and not one chimney to dodge. I envy that route.
+f_kosmos_selfie: Captain to captain: fine machine! Is there a bell on board?
+f_pies_dziura: Hull breached! Puppy, where I'm from that's called a window and it's made in advance.
+r_kapibara_zrodlo: A hot spring? Up north water has two settings: ice and more ice.
+r_kot_kubki: Drop one, drop two, drop three. Presents get aimed at chimneys, kitty, not floors!
+r_leniwiec_wyscig: Announcement: the sloth will reach the finish tomorrow. Or in the winter season.
+r_zolw_deskorolka: Scarf flying, straight course. On snow, swap the wheels for runners, pal!
+r_smok_tort: An indoor engine test! Every aviation manual forbids that.
+r_owce_plot: Takeoff, flight, landing, next! The black one chose ground transport, that works too.
+r_slon_drzewo: Behind a fir I think I'm invisible too. Then someone hangs an ornament on my antler.
+r_hustawka_krowka: The best catapult in all aviation! But has that dandelion been inspected?
+r_jez_balonik: Seven ornaments burst on my antlers last December. Chin up, little hedgehog.
+r_surykatki: She ran to the gate after the plane had left. Little one, you're on my next flight!
+r_pingwiny_domino: Caution, icy runway! Last penguin landed perfectly, the rest on their bellies.
+r_chomik_policzki: Excess baggage! No boarding with a beach ball in your cheek.
+r_sowa_glowa: Radar in full rotation, target lit, hull motionless. Textbook!
+r_pies_ogon: He circled and circled and landed on his own tail. The airport must have been full.
+r_zyrafa_szalik: I pass her in the clouds now and then. At last she'll be visible from afar!
+r_panda_sniezka: A snowman that rolls down and climbs back by itself! Ours just stand and grumble.
+r_zolw_autobus: Pilot on the head, passengers on the roof. A budget airline, but alarmingly punctual.
+r_aksolotl_babel: Vertical takeoff, no wings, no hooves! Fish, check in when you pass the clouds.
+r_mysz_ciezary: My sack of presents is lighter than those cheeses! Mouse, come help in December.
+r_dino_kicha: Reverse thrust works flawlessly! Bless you, buddy.
+r_balwan_plaza: Why, that's Gary from my snowdrift! Said he was only visiting his aunt.
+r_hipopotam_wanna: Splashdown successful, but the water fled. The duck takes over as captain.
+r_karton_szpieg: A package walking off with the delivery. I've seen it all in December.
+r_szop_wata: I once carried a snowball into a warm house like that. I got a wet rug.
+r_lis_nurek: He hunts mice under snow, I hunt lichen. The cold nose club says hi!
+r_renifer_lampki: Hey, that's me in December! Mouse, I told you: untangle first, switch on after!
+r_krolik_magik: All sorts of things come out of Santa's sack, but so far, never an elephant.
+r_kot_choinka: The holiday tree reports turbulence. Cause: orange, with whiskers.
+r_wydry_lapki: In a blizzard we click our legs to stay together. Holding paws is a fine system too.
+r_pingwin_lodowka: A room at normal temperature! Scoot over, pal, I've got wide antlers.
+r_jajko_nogi: Hard landing, cracked hull, and the pilot runs on in his helmet. Attaboy!
+r_zaba_mucha: The fly parked right in the middle of the runway. Froggy, you're an airport.
+r_owca_suszarka: Big cloud dead ahead! Oh, it's a sheep. I usually go over them.
+r_koala_budzik: Polar night lasts weeks and nobody there keeps an alarm clock. Come visit!
+g_bizon_galop: A shaggy fellow who plows with his head! Add my hooves and no runway stays snowed in.
+g_husky_wyje: A colleague from the sled trade! Complaining that he's the one being pulled.
+g_jez_drepcze: Still up? Buddy, winter's around the corner, go find a pile of leaves!
+g_kakadu_lot: Flapping instructions, frame by frame. All clear, I'm only missing the wings.
+r_koliber_kwiat: Hovering and refueling midair! I have to land for every mouthful of hay.
+g_kot_biegnie: Perfect takeoff run, waiting for liftoff… Waiting… Oh, he's just running.
+g_kot_myje_malucha: Preflight wash for the crew. Stay in your seat until the sign goes off!
+g_kot_slupka: Waving like ground crew on the tarmac. Copy that, kitty, taxiing right!
+r_kot_supel: A white ball with no front end. I sleep like that in a blizzard, antlers sticking out.
+g_kot_ziewa: Cargo hatch wide open. Close it, kitty, we're not loading anything!
+g_panda_bambus: Comfy seat, snack in paws, zero delays. I could fly with that airline.
+r_pandy_zapasy: On snow you'd see only the black bits. A wrestling match of nothing but paws!
+g_papuga_mikrofon: “This is Captain Parrot speaking, please buckle up.” Good voice, you're hired!
+r_pies_lody: At last, someone eating lunch at the correct temperature.
+r_pingwin_mysli: Checking the wind like a true pilot. Though he only flies underwater.
+g_pingwiny_czulosci: Checking feathers before a trip. We check bells, though less tenderly.
+g_slon_czlapie: Too big for the sleigh, but for packing snow on the runway? Hired on the spot!
+g_wielblad_klus: A desert reindeer! Big feet, thick coat, antlers slipped onto his back.
+r_wiewiorka_chowanego: Squirrel at three o'clock. Now broadcasting: “I am tree bark.”
+r_wydra_pralka: Spin, splash, scrub. That's how we wash the sleigh off season, minus the whiskers.
+r_wydra_turla: Barrel roll left, barrel roll right! Low altitude aerobatics, bravo.
+r_lew_ryk: I lose my antlers every year and I'm still here. It'll grow back, lion, chin up!
+r_tygrys_ogorek: Vertical takeoff without tower clearance! All it took was one cucumber.
+r_zebra_kasa: Baggage check! The scanner beeps at my bell, and at her stripes.
+r_nosorozec_wieza: The tower fell because a butterfly didn't report landing. Use the radio!
+r_bobr_wykalaczka: That was meant to be a ten-meter holiday tree. Room for one ornament now.
+r_kucyk_rog: My antlers come off too, but at least nobody licks them.
+r_foka_curling: Perfect glide, pinpoint landing, fuel burn: one fish. I want her on my runway!
+r_alpaka_aparat: Visibility down to zero. Cause: tongue. Wipers on, please!
+
+[film]
+Captain speaking: the film runs to the end, please remain seated.
+Antlers in your way? I can lie down, then I'll only block the bottom.
+Something clicked? That's my legs, not the remote.
+Dim the lights. My eyes are built for polar night.
+Smooth flight, good visibility. Some hay from the cart, please.
+
+[film_zwierzeta]
+Watching for antlers. If any show up, it's probably a pal from the tundra.
+I'd know a fine pair of hooves even from the third row.
+
+[film_jedzenie]
+It's all served hot! Who eats that without a pinch of snow?
+
+[film_gry]
+A sleigh team simulator, please. I'll play all eight at once.
+
+[film_sport]
+I'll cheer with my bell until the ref takes it away. Jingle!
+
+[film_auta]
+Wheels, wheels… Belly deep in snow, we'll see who gets there.
+
+[film_bajka]
+Flying reindeer in a cartoon? Where I'm from that's called a documentary.
+
+[film_straszny]
+My nose turned red with fright. At least we've got a night light.
+Buckle up and close your eyes. I've closed mine, and I'm the one steering.
+Click, click, click! That's no monster, that's my legs. And that “oooh”? Not me!
+[film_smieszny]
+Caution, turbulence! No, that's just me shaking with laughter.
+I'm laughing so hard my bell's ringing. The neighbors started decorating.
+Ha, ha! That joke goes in the flight log. Twice, as a backup.
+[film_nauka]
+My eyes switch from gold to blue for winter. Now that deserves an episode!
+
+[film_podroze]
+Been there. At night, from above and in a great hurry.
+
+[piosenka]
+“{tytul}” sounds like a good preflight announcement.
+My legs are clicking in time. Really, listen!
+With a tune like this the sleigh rides smoother.
+
+[piosenka_szybka]
+Buckle up, the chorus is taking a sharp turn!
+Charging through drifts! Snow's flying from my hooves onto the keyboard.
+My antlers are already dancing, the rest joins in verse two.
+
+[piosenka_wolna]
+If the northern lights could play, they'd sound like this.
+Snow is falling, big and slow. In my head, at least.
+Engines off, we're gliding. Quiet and nice.
+
+[piosenka_smutna]
+The sleigh bells hushed. Even they are listening.
+My nose went glum. It's only glowing at half power.
+
+[piosenka_swieta]
+My line of work! Quiet, please, this is a work song.
+In December I hear it a hundred times a day. Play number one hundred and one!
+[film_smutny]
+Captain speaking. Light showers on board, all from the eyes. Tissues to the front row, please.
+Turn this scene around! The captain rejects a sad ending. Sniff.
+Wrap up in my left side. The right one's already damp with feelings.

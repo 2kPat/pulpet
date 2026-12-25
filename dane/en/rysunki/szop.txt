@@ -1,0 +1,67 @@
+[rysunek]
+domek: Psst, a house with no tenants? In I go. From now on it's a shop with a window.
+namiot: A tent! A folding stall, ideal for a quick move. I'm going in.
+podest: A straight line, meaning a counter! I sit and open up. Who's first in line?
+schody: Stairs to the attic! The best stuff lives up there. I'm at the top already!
+lozko: A bed! Testing before I sell it. The test will last until… zzz.
+krzeslo: The chairman's chair! I'm sitting. Do call me “Mr. Manager.”
+chmura: A cloud! A hideout nobody's got a ladder for. I lie here and keep watch.
+jablko: An apple! Wash first, munch second. The crayon runs a bit in the wash.
+marchewka: A carrot! Straight from the field, no invoice. I'm munching the evidence.
+ryba: A fish! Fresh, the line's still wet. Sold it to myself, no haggling.
+kosc: A bone! Some dog would pay a fortune for it. Too late, Mr. Pup, crunch!
+lody: Ice cream! I washed a scoop in the jar and it vanished. The rest goes unwashed!
+tort: A cake! Whoever cuts picks the slice. I'm cutting. I pick the whole thing.
+grzyb: A mushroom! I don't touch wild ones uncertified, but a crayon one? Yum!
+pilka: A ball! I'm rolling it around the corner before anyone asks who owns it.
+balon: A balloon! I only touched it with my paw and the goods flew off. Who'll refund me?
+slonce: The sun, free heating! I spread out my fur and pay no bill.
+ksiezyc: The moon! Time to open the night shift. Yaaawn… or right after a nap.
+serce: A heart? For me? That one's not for sale. Not even for a bucket of berries.
+gwiazda: A star! I'm ordering a wish. Discreet delivery, no witnesses.
+kwiatek: A flower! I'm sniffing a sample. Pure luxury, the price rises with each sniff.
+drzewo: A tree! The best deals happen in the shade. I sit and wait.
+choinka: A Christmas tree covered in shinies! I dance to create a distraction.
+balwan: A snowman! I hop, because his buttons are coal! I'll give a good price.
+buzka: A smiley face! I stock an identical one, look. No extra charge.
+ludzik: Someone's up on a poster! It's you! Is there a reward? Delighted to see you!
+kotek: A kitty! My respects. You take the left trash can, I take the right, deal?
+prezent: A present! I can open it so nobody ever knows. May I?
+auto: A car! No keys, but I've got clever paws. Vroom, delivery coming!
+duch: A ghost! Take everything, even the buttons! Just don't spook me!
+parasol: An umbrella! The space underneath is for rent. To me, free, effective now.
+spirala: A spiral! My head's spinning. I'm not signing anything now!
+strzalka: An arrow! Somebody leaked the way to the goods. I'm off before word gets around!
+blyskawica: Lightning! Who's taking flash photos?! I duck, I'm not here!
+pudelko: A good box, solid lines. Warehouse open! Stock: one raccoon, not for sale.
+klatka: I took nothing, I have witnesses! And I'll sell you this cage cheap, if you're quick.
+[rysuje]
+Psst, what's taking shape there? Asking for a colleague in the trade. Meaning me.
+Line by line, handmade work. I can already tell it'll be expensive.
+[nie_wiem]
+No idea what it is, but I'll sell it as an antique. What goes on the price tag?
+I felt it all over and still nothing. A lockpick? A pretzel? Tell me, I won't blab!
+Mystery goods! No label, no manual. What exactly am I looking at?
+[zmazane]
+The drawing's gone, and I have an alibi! Clean paws, go ahead and check!
+[uwieziony]
+It's a raid! They've got me surrounded by a line! I'm saying nothing without my lawyer!
+Locked up tight, and my lockpicks are in my other fur coat!
+Hey, it's a mistake! That cursor fell into my pocket by itself! Free the raccoon!
+[prosi]
+Psst! Smuggle me a hammer in a loaf of bread and we'll split some berries.
+How much for a hole made with an eraser? I pay buttons, on the spot, no receipt!
+[wolny]
+Freedom! Thanks, boss! You get the whole next shipment at half price!
+Released for good behavior! Fine, thanks to you. I owe you one.
+[zepsute]
+Crash! And first-class goods turn into spare parts. I'll take them!
+Who broke this?! In my shop the rule is: you break it, you've bought it!
+[mlotek]
+Hello, this is a head for business, not for tapping! It's going on your bill!
+[sciana]
+A fence made of one line? I know fences. Up I jump to scout for bargains.
+
+[napis]
+A sign saying “{co}”? Sold! I'll hang it over the shop and customers will flock.
+Handwritten “{co},” one of a kind! Who'll give more? I'm bidding a berry.

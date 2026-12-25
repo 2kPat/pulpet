@@ -1,0 +1,56 @@
+[klient]
+Wood morning! Which towers are we putting up? Oh, taking them down? I do that too.
+Program's running, nothing's leaking. Inspection passed, game on.
+League? All right. Hard hat on, thermos in paw, let's watch the work.
+
+[ladowanie]
+It's loading. Concrete has to set too, I'm not rushing it.
+Dragging a stump to the corner. I can see the whole site from here.
+
+[kibic]
+Popcorn, bark, popcorn, bark. A foreman's balanced diet.
+I've watched this job and haven't shaken my head once. That's a lot.
+Popcorn's light, dry and loose. It'd make good lodge insulation.
+Nice map. All it needs is a dam.
+
+[zabojstwo]
+Even and splinter-free. Doesn't even need sanding.
+My, my. A skilled hand, you can tell right away.
+Done ahead of schedule! Tail slap!
+Got them! I'm checking that off the job list.
+
+[seria]
+One, two, next! No crew of mine ever kept up a pace like that!
+Clap, clap, clap! My tail's overheating from the applause!
+
+[smierc]
+Minor breakdown. I fix those before breakfast.
+The water takes my sticks too. I just lay new ones.
+Curing time. I'll chew a twig and wait.
+No dam ever held on the first try.
+The foundation's good. The rest is touch-ups.
+
+[wygrana]
+That win stands straight, I checked with a level. Signing off, no notes.
+Their Nexus is demolished, rubble hauled away. Quitting time!
+Victory! Bark's on me for the whole crew. Birch, top shelf.
+
+[przegrana]
+We'll build the next match from what's left. You don't throw out good lumber.
+The report will say: sound design, let down by the weather.
+Pull up a stump. We'll sit quietly, like pros, and then get the tape measure.
+
+[przedmiot]
+{postac}? From the supplier I'd take “{przedmiot}.” The rest is finishing work.
+Tapped it, sniffed it, nibbled it. As {postac} I'd take “{przedmiot}.”
+On my site {postac} gets “{przedmiot}.” I don't skimp on equipment.
+
+[zakup]
+“{przedmiot}” delivered to site. Gave it a knock, nothing creaks.
+“{przedmiot}.” Now that's what I call a proper tool.
+“{przedmiot}”! Hard hat off out of respect. Just for a second. Safety rules.
+
+[zmiana]
+“{przedmiot}”? Good material. I'm revising the plan, next phase: “{cel}.”
+Client picks “{przedmiot},” foreman nods. Next on the estimate: “{cel}.”
+Pencil from behind the ear, new drawing: “{przedmiot}” here, room for “{cel}” there.

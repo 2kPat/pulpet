@@ -54,8 +54,6 @@ Możesz zetrzeć kreskę gumką. Bez pośpiechu. No, byle przed obiadem.
 [wolny]
 Wolność! Wyturlałam się i od razu odpoczywam po tych przeżyciach.
 Dziękuję! Za taki ratunek dam ci łodyżkę bambusa. Prawie całą.
-[sam_wyszedl]
-Zrobiło się nudno, więc przelazłam górą. Sportu wystarczy mi na cały tydzień.
 [zepsute]
 Trzask! Myślałam, że ktoś łamie bambus. Szkoda, to tylko rysunek.
 Rozsypał się i leży. Rozumiem ten rysunek jak nikt inny.

@@ -1,0 +1,168 @@
+[obrazki]
+f_pies_oczy: He didn't read the “Falling Tree” sign. Well, now he knows.
+f_pies_przebranie: Safety goggles with a nose guard? Finally, someone who takes safety seriously.
+f_pies_mruzy: He's listening for leaks. I shut my eyes for that too.
+f_buldog_lezak: Site helper, five past seven. I've written that lounger off.
+f_mops_koc: Insulation laid evenly, right up to the ears. Approved, no notes.
+f_pies_glowa: He's eyeballing the wall to see if it's straight. Old method, but a good one.
+f_pies_usmiech: Bottom teeth showing, but pale. Mine are orange, with iron!
+f_kot_lata: Flying over a construction site with no hard hat? Land immediately!
+f_kot_kaptur: Two legs, a hoodie on top, a tenant inside. Simple, honest construction.
+f_kot_dumny: The building inspector. She'll eye the ceiling, sigh and order it redone.
+f_kot_jezyk: Lying down, yawning, one eye on the job. A born site boss.
+f_kot_miau: Calling the handyman. If nothing's leaking, please wait your turn.
+f_wiewiorka: Cousin rodent. She takes the nuts, I take the whole tree. Deal.
+f_surykatki: Scaffolding made of coworkers, without one guardrail. Who signed off on this?
+f_kaczatko: Build a dam, you get a pond, and right away you get a duck. No extra charge.
+f_kaczki_mama: Tenants from my pond. I charge no rent, so long as they don't peck the dam.
+f_leniwiec: The pole's holding, good installation. Please remove the tenant before painting.
+f_pingwin_spacer: A clerk with our building permit. He's on foot, so we'll wait.
+f_pingwin_dmuchany: A striped red and white cane! Just the marker post the site was missing.
+f_alpaka_fryzura: Even I couldn't thatch a roof like that. I need that roofer's number.
+f_alpaka_nos: Nose test to see if the plaster's dry. It isn't.
+f_sowa: Hiring her as night watchman. Doesn't sleep, doesn't chat, doesn't nibble planks.
+r_wydra_maluch: A cradle without one nail, and it floats level. Respect, neighbor.
+f_szop_lisc: I see you, raccoon! Give back the hammer, you borrowed it for five minutes.
+f_szop_beczka: Neatly hollowed, rings in good order. Who chewed this? I'm hiring.
+r_panda_zza_drzewa: She's leaning on my material. Excuse me, ma'am, that tree's been ordered.
+f_pies_nos: Who's breathing down my neck while I work? You've fogged up my level!
+f_wombat_rycina: His droppings come out cube-shaped. A born bricklayer!
+f_zaba_krolewna: Queen of my backwater. For a free pond she could at least nod that crown.
+f_dom_sowa: They set the roof too low and now the house is mad. Needs a redo.
+f_auto_jajko: Cute, but I can't haul a single beam in it. Unless I carry it in my teeth.
+r_balwan_potwor: Sticks in the teeth I understand, I carry them that way. The rest gets demolished.
+f_glowa_gliniana: Good clay, fired just right. Only the nose went beyond the plans.
+r_koza_drzewo: A goat on the branch, and I've started on the trunk. Get down, break time!
+f_kosmos_plecak: Working at that height without a rope?! Who's the site manager here?
+f_kosmos_selfie: The whole station's in that visor. All bolts, not one stick. Weird.
+f_pies_dziura: Who builds walls out of paper? The dog's innocent, call the contractor.
+g_bizon_galop: A soil compactor, century-old model. They don't make them like that anymore.
+g_husky_wyje: Sounds like he's sawing an oak, and not one wood chip. All talk!
+g_jez_drepcze: Off to buy nails? He's already got them on his back.
+g_kakadu_lot: That grid's accurate to the millimeter. Oh, the bird's nice too.
+r_koliber_kwiat: Cordless drill, smallest model. The flower doesn't even shake.
+g_kot_biegnie: Someone yelled “wet concrete!” and off he goes. Cats just have to sign it.
+g_kot_myje_malucha: Tools get washed right after work. Small, white, a full set in a bowl.
+g_kot_slupka: Holding up the ceiling? Hang in there, kitty, I'm bringing a beam.
+r_kot_supel: Flat-pack furniture. Two legs and a tail left over.
+g_kot_ziewa: I only open that wide for a thick willow. He does it for an empty sidewalk!
+g_panda_bambus: You make scaffolding from bamboo, and she eats it. I understand her too well.
+r_pandy_zapasy: Two on one shovel, and the work's just lying there. So are they.
+g_papuga_mikrofon: Asking when the dam will be done? Tell them next week.
+r_pies_lody: Smoothed the bowl like I smooth mud on a wall. Precision tongue.
+r_pingwin_mysli: Hard hat strap on, eyes up. Finally, a proper site manager.
+g_pingwiny_czulosci: We beavers pair up for years too. A beam's easier to carry as a couple.
+g_slon_czlapie: A crane with four-leg drive. Slow, but never in the repair shop.
+g_wielblad_klus: Two humps and neither one level. And he's rushing like it's inspection day.
+r_wiewiorka_chowanego: Hang on tight, cousin, I don't chew this trunk. Well, not anymore.
+r_wydra_pralka: The neighbor's scrubbing on my timber. No splashing, please, it's drying!
+r_wydra_turla: Rolling the lawn with her whole body, edge to edge. Guess I can return the steamroller.
+r_kapibara_zrodlo: The bigger cousin, and she can't build a tower. Forgot the mortar!
+r_kot_kubki: A table edge needs a guardrail. Did I say so? I did. Three crashes.
+r_leniwiec_wyscig: I know a crew that did a bathroom at this pace. Still doing it.
+r_zolw_deskorolka: His own house, on wheels no less. The hare can only rent.
+r_smok_tort: Too much draft in the stove. You need a chimney guy, not a baker.
+r_owce_plot: That fence is shorter than my break. The black one found a gap in the design.
+r_slon_drzewo: I won't fell that sapling, I see it's taken. Too thin for a beam anyway.
+r_hustawka_krowka: Somebody botched the load math! Cow at the bottom, chick in orbit.
+r_jez_balonik: No balloons around nails. That's basics, hedgehog, basics.
+r_surykatki: Quitting time was a minute ago and she's just clocking in. I admire the spirit.
+r_pingwiny_domino: A wall with no braces, so down it came. The one on top must be the roof.
+r_chomik_policzki: Cousin hamster, for big loads we have a wheelbarrow!
+r_sowa_glowa: That's how you turn a screw, not a head! Half a turn more and she'll strip it.
+r_pies_ogon: A tail is for slapping alarms, pup. What you hold in your mouth is a stick.
+r_zyrafa_szalik: Chimney insulation, twelve floors. That mouse is hired.
+r_panda_sniezka: A wrecking ball with a crew inside. And the tree stood exactly as designed!
+r_zolw_autobus: The fourth one's late, like every lumber delivery. We wait and wait.
+r_aksolotl_babel: A watertight tank without one seam! Fishy, don't touch anything.
+r_mysz_ciezary: If she can lift two cheeses, she can hand me a beam. On site Monday!
+r_dino_kicha: Dust on the job, I know it well. You wear a mask to approach a dandelion.
+r_balwan_plaza: A spare part always on him. A snowman, but what a professional!
+r_hipopotam_wanna: And now it's dripping on the neighbors downstairs. Fine, I'll dam the hallway.
+r_karton_szpieg: Cardboard's no good for walls. For a cat, I see, it's just right.
+r_szop_wata: It gave out at the first splash. That's why I build with willow, not cotton candy.
+r_lis_nurek: That post went in crooked and it's still wobbling. Penguin, pass the level.
+r_renifer_lampki: Who strung these cables over the antlers? No clips, just wishful thinking!
+r_krolik_magik: Hat's load limit exceeded by one whole elephant. And the brim never budged!
+r_kot_choinka: Tree delivered with a cat inside. Reporting a hidden defect.
+r_wydry_lapki: Mooring by paw. Simple, cheap, and the current can't take you.
+r_pingwin_lodowka: Great insulation, no windows, happy tenant. Studio apartment of the year.
+r_jajko_nogi: The wall cracked, but the hard hat stayed on. Sensible kid.
+r_zaba_mucha: She eyeballed it, no tape measure. And now there's a fly on her nose.
+r_owca_suszarka: Too much expanding foam! It grows and grows, soon it'll be out the windows.
+r_koala_budzik: Hammered flat, not one crease. That metalworker is wasted under a blanket.
+r_lew_ryk: Whole roof torn off in one gust! That mane was badly fixed.
+r_tygrys_ogorek: The palm held a tiger at full speed. Noted: a good load-bearing post.
+r_zebra_kasa: It only fits when you flip it over. Same with the last plank in a dam.
+r_nosorozec_wieza: That tower was rated for a teapot, not a butterfly. The designer's innocent!
+r_bobr_wykalaczka: My uncle! They ordered a toothpick, they got a toothpick. Family precision.
+r_kucyk_rog: Glued on with ice cream, not a single screw. It was bound to go.
+r_foka_curling: The crew's scrubbing, the job's stalled. Only a fish bonus got things moving.
+r_alpaka_aparat: Washed the window, left a streak across half of it. I'm not signing that off.
+
+[film]
+Cardboard sets, I can tell by the corners. Oh well, roll it.
+That crunching is me. Instead of popcorn I have a willow twig.
+I'll take the aisle seat. The tail needs its own chair.
+I could take down a whole birch in the time this movie takes. With a break.
+The table under this screen wobbles. After the movie I'll chew one leg shorter.
+
+[film_zwierzeta]
+Will they show a beaver? If not, who do they think built all that?
+Nice terrain. I wonder whose river that is and whether it's been dammed.
+
+[film_jedzenie]
+Lovely presentation. Not a scrap of bark, though.
+
+[film_gry]
+Why all the running? First you put up a wall, then you play.
+
+[film_sport]
+The goal's crooked, two sticks to the left. Does nobody see it?
+
+[film_auta]
+All those horses under the hood, and the mud at my job site would still win.
+
+[film_bajka]
+A castle in the clouds, no foundations? Now that's a fairy tale.
+
+[film_straszny]
+Creaky doors, creaky stairs. Horrifying, nobody oiled a thing.
+A basement with no light?! You need an electrician down there, not a hero!
+I'm not scared. My teeth are chattering for practice.
+[film_smieszny]
+I slapped my tail laughing. Relax, it's not an alarm.
+Ha! What a beautiful trip! I can do that too, even without a plank.
+Stop, my hard hat's shaking! Ha, ha… and there it goes!
+[film_nauka]
+The theory checks out. Now somebody hold it while I screw it on.
+
+[film_podroze]
+I only tour bridges, dams and sawmills. You can skip the rest.
+
+[piosenka]
+“{tytul}” sounds like a well-sharpened saw. Clean.
+Load-bearing chorus, simple verse. You can build on that.
+I hum while I work, and I always have work. Play on.
+
+[piosenka_szybka]
+At this tempo the dam would be up before lunch!
+My tail's slapping on its own! Neighbors, don't panic, it's the chorus!
+Crunch, crunch, hop! The chips fly right on the drumbeat!
+
+[piosenka_wolna]
+Hard hat off. You don't hammer to a tune like this.
+Calm as the water behind my dam. And not a leak anywhere.
+Just right for after work, with a twig and paws in the water.
+
+[piosenka_smutna]
+The dam broke. The one in my eyes.
+A song like that could soften hardwood.
+
+[piosenka_swieta]
+That's a straight tree, no knots. I won't touch, just admire.
+I'd like a new ruler under the tree. The old one was made of wood. You know how it is.
+[film_smutny]
+Pass a tissue. Or the whole roll, this is a heavy job.
+Sawdust in my eye. In the other one too. And some up my nose.
+Don't worry, we'll build that poor soul a house. With a porch and a bench.

@@ -1,0 +1,137 @@
+[powitanie]
+You're here! You're here! Best part of the whole day!
+Woof! {imie} here, reporting for playtime!
+My tail's about to unscrew itself from pure joy!
+Oh wow, it's really you! I've been waiting forever!
+Good morning! You smell wonderful today!
+[glaskanie]
+Behind the ear! Yes, right there! Woof!
+More, more, more! Don't ever stop!
+Look out, belly coming up! Scratches, please!
+My leg's thumping all by itself. That means bliss!
+Best hand in the whole wide world. Nose-tested.
+[jedzenie]
+A bone! For me? Really and truly for me?!
+Crunch, crunch! Carrots make the best noise!
+Meat! Thank you, thank you, and are there seconds?
+All gone! The bowl's so shiny you can skip the washing.
+Yum! My favorite food again! They're all my favorite!
+[picie]
+Slurp, slurp, slurp! Half in my tummy, half on the floor.
+My water bowl! Today's flavor is adventure!
+Phew, nothing like dunking your tongue after a good run.
+My chin's soaking wet, and I'm about to share!
+[zabawa]
+Ball! Ball! BALL! Throw it!
+Got it! I'll bring it back! Well, I'll let go in a minute.
+Fetch is my job, my hobby and my reason for living!
+One more throw! The last one! Okay, the next to last!
+Running, zooming, catching! Did you see that jump?!
+[kursor]
+I caught the arrow! Am I a good dog?
+Woof! That little stick on the screen moves by itself!
+I fetched your cursor! Will you throw it again?
+Your arrow's in my mouth. It's a bit soggy, sorry!
+[podniesienie]
+Hooray, I'm flying! I'm an air dog now!
+Ears in the wind, paws in the air, this is great!
+Ooh, uppies! I've always dreamed of this!
+Higher! I bet you can see every ball in the world from up here!
+[okno]
+Tug, tug, tug! Grrr, best rope toy ever!
+This window wants a walk, so I'm taking it!
+I'll bury this little window at the bottom, like a bone!
+Woof, hup! I'm helping you tidy up, how am I doing?
+[sen]
+Three more laps around my tail and I'm asleep.
+Zzz… little ball… mine… zzz…
+What a day! Curling up into a donut. Night night!
+I'm sleeping, but one ear is still watching over you.
+[pobudka]
+I'm up! What are we doing? Whatever it is, I'm coming!
+One giant stretch and I'm ready for anything!
+I dreamed we were playing. Let's do it for real!
+Woof, a new day! Or the same one? Who cares, hooray!
+[nuda]
+Hey, hey! I've got a paw and you've got a hand. High five?
+Just putting this ball under your nose. No reason at all.
+I'm staring at you very, very hard. Can you feel it?
+Woof? Walk? Game? Scratches? I'll take any of them!
+Fifth delivery of my puppy eyes. Care to sign for them?
+[smutek]
+My tail just doesn't feel like wagging today…
+I'm sitting by the door, waiting. I can wait a long time.
+The ball's lying there all alone. A bit like me.
+I'll rest my head on my paws till you look at me again.
+[zlosc]
+Grrr! Okay, that was a small grrr. But still!
+I'm barking because I'm sad, and it comes out loud. Woof!
+I'm going to chew an imaginary slipper! There, chewing!
+All that wagging for nothing! I'm protesting with my entire dog!
+[foch]
+I'm not looking at you. Well, maybe with one eye.
+I'm turning my rump to you. The wagging is an accident.
+Today I am not a good dog. I am an offended dog.
+This sulk will last a very long time. About a minute.
+[domek]
+Off to my doghouse! Got to check if my blanket missed me.
+My house, my house! I guard it and it guards me.
+Heading home, but call me and I'll be back in a second!
+There's treasure in my house. I won't say what. A bone. It's a bone.
+
+[spiew]
+Woof, woof, la la la, tail goes left and tail goes right!
+Bone up high and paw down low, woof woof woof!
+Na na na, ball in flight, I could chase it day and night!
+Swish swish swish, leaves in the park, woof to the beat!
+Boom boom, my tail is drumming on the floor!
+La la la, throw me a stick and I'll love you real quick!
+Aroo aroo aroooo, the moon knows this chorus by heart!
+
+[pisze]
+You're typing! Great! No idea what, but I love it already! Is “walk” in there?!
+Woof! Those keys click so happily! Is it a letter to all the dogs in the world?!
+Sit! I'm sitting and watching you type! It's been ages! Anything good?! Tell me, tell me!
+[spada]
+Woof! Ground, here I come! Catch me!
+Fetch! Only this time I'm the stick!
+[pierwszy_raz]
+Woof, hello! I'm {imie}, a dog. I can help, guard things and sit beside you. Sitting is what I do best!
+Pleased to meet you, here's my paw! I'm here for company and help. I also volunteer to guard sandwiches.
+[laduje]
+I was chasing a bird and ran out of sky! Oh, hi! Where did it go?
+Woof! I did a sit from very high up! Does that count double?
+Who threw me? Can we do it again? Can we?
+I saw nothing, heard nothing, broke nothing. Hi there! Wag, wag!
+[laduje_lubi]
+I spotted you from up there and jumped. I thought about how high it was halfway down!
+I missed you for ages! How long was I gone? Five minutes? A whole five?!
+It's you! It's you! I aimed right under your hand, ready for scratches!
+[laduje_zly]
+I brought a grudge in my mouth! Not dropping it! Well, unless you throw it really far!
+I'm sitting sideways and sighing. Hear me sighing? Once more, then: hhhfff!
+[za_ikonka]
+Today you fetch me! Hup, behind an icon! Go find! Good human!
+I'll bury myself somewhere on the desktop. Can you find me? My tail will give hints!
+[pyta_kolega]
+I've got one rope and it has two ends! Can we invite another pet to pull the other one?
+I've got nobody to sniff hello! Can we invite one more pet over?
+[czyta_start]
+Woof! I've sniffed out a word! I'll bring it right over!
+Shh, shh! I'm reading! Sitting nicely and reading!
+[czyta_wie]
+{slowo}! I read it! Who's a smart dog? Well, who?
+Fetch complete! I chased that word down and here it is: {slowo}!
+{slowo}! I read it without barking once! Okay, once. Woof!
+[czyta_nie_wie]
+{slowo}? I've never sniffed that one! Can you chase it?
+{slowo}… I tilted my head both ways and still nothing. Is it a cat?
+{slowo}! Must be a command. Just in case, I'll sit, lie down and shake!
+[na_tak]
+YES?! A lap around the chair! And another! And one the other way!
+Hooray, hooray, woof! Tail switched to turbo!
+Best answer in the world! Here, let me lick it!
+[na_nie]
+Alright! That's great too! Everything is great!
+Okay! Still wagging, no harm done!
+No? That's a nice word too! It's almost “nose”!

@@ -13,7 +13,7 @@ use windows::{
         },
         Storage::FileSystem::GetDiskFreeSpaceExW,
         System::{
-            Com::{CLSCTX_LOCAL_SERVER, COINIT_APARTMENTTHREADED, CoCreateInstance, CoInitializeEx, CoTaskMemFree, CoUninitialize, IServiceProvider},
+            Com::{CLSCTX_INPROC_SERVER, CLSCTX_LOCAL_SERVER, COINIT_APARTMENTTHREADED, COINIT_MULTITHREADED, CoCreateInstance, CoInitializeEx, CoTaskMemFree, CoUninitialize, IServiceProvider},
             Power::{GetSystemPowerStatus, SYSTEM_POWER_STATUS},
             SystemServices::SFGAO_LINK,
             SystemInformation::{GetTickCount64, GlobalMemoryStatusEx, MEMORYSTATUSEX},
@@ -21,6 +21,7 @@ use windows::{
             Variant::VARIANT,
         },
         UI::{
+            Accessibility::{CUIAutomation, IUIAutomation, TreeScope_Descendants, UIA_BoundingRectanglePropertyId, UIA_ClassNamePropertyId},
             Shell::{
                 Common::ITEMIDLIST, IFolderView, IFolderView2, ILGetSize, IShellBrowser, IShellItem, IShellItemImageFactory, IShellWindows, SID_STopLevelBrowser,
                 SIGDN_DESKTOPABSOLUTEPARSING, SIIGBF_RESIZETOFIT, SVGIO_ALLVIEW, SVSI_POSITIONITEM, SWC_DESKTOP, SWFO_NEEDDISPATCH, ShellWindows,
@@ -53,6 +54,7 @@ pub struct Pulpit {
     /// Odczyt ikon w tle: od kiedy, czy z obrazkami i co wyszło (ikony i zmierzone przesunięcie obrazka).
     czyta: Option<(Instant, bool, JoinHandle<(Vec<Skrytka>, (i32, i32))>)>,
     przesuniecie: (i32, i32),
+    pasek: Option<(Instant, JoinHandle<Vec<Prostokat>>)>,
 }
 
 type Miejsce = (i32, i32);
@@ -146,6 +148,16 @@ pub fn klasa(h: HWND) -> String {
     let mut b = [0u16; 64];
     let n = unsafe { GetClassNameW(h, &mut b) };
     String::from_utf16_lossy(&b[..n.max(0) as usize])
+}
+
+/// Windows trzyma niewidzialne okna wielkości ekranu, które udają widoczne, a płachta do rysowania jest nasza.
+pub fn cudze_i_widoczne(h: HWND) -> bool {
+    let (mut ukryte, mut pid) = (0u32, 0);
+    unsafe {
+        let _ = DwmGetWindowAttribute(h, DWMWA_CLOAKED, &mut ukryte as *mut _ as *mut c_void, 4);
+        GetWindowThreadProcessId(h, Some(&mut pid));
+        ukryte == 0 && pid != GetCurrentProcessId()
+    }
 }
 
 impl Swiat for Pulpit {
@@ -255,6 +267,18 @@ impl Swiat for Pulpit {
             }
         }
     }
+    fn pasek(&mut self) -> Option<Vec<Prostokat>> {
+        if self.pasek.as_ref().is_some_and(|p| !p.1.is_finished()) {
+            return None;
+        }
+        match self.pasek.take() {
+            Some((kiedy, w)) if kiedy.elapsed().as_secs() < 5 => Some(w.join().unwrap_or_default()),
+            _ => {
+                self.pasek = Some((Instant::now(), std::thread::spawn(|| unsafe { ikony_paska() })));
+                None
+            }
+        }
+    }
     fn widac_pulpit(&mut self, (x, y): P) -> Option<bool> {
         unsafe {
             let h = GetAncestor(WindowFromPoint(POINT { x: x as i32, y: y as i32 }), GA_ROOT);
@@ -306,6 +330,39 @@ fn uklad(w: &IFolderView) -> windows::core::Result<Vec<(String, Pidl, Miejsce)>>
     }
 }
 
+/// Gdzie na pasku zadań stoją ikony programów; pyta tylko o ich miejsce, nie o nazwy.
+unsafe fn ikony_paska() -> Vec<Prostokat> {
+    unsafe {
+        let _ = CoInitializeEx(None, COINIT_MULTITHREADED);
+        let mut paski: Vec<HWND> = FindWindowW(w!("Shell_TrayWnd"), None).into_iter().collect();
+        let mut h = None;
+        while let Ok(n) = FindWindowExW(None, h, w!("Shell_SecondaryTrayWnd"), None) {
+            paski.push(n);
+            h = Some(n);
+        }
+        let mut v = vec![];
+        for h in paski.into_iter().filter(|h| IsWindowVisible(*h).as_bool()) {
+            let na = |r: RECT| Prostokat { x0: r.left as f32, y0: r.top as f32, x1: r.right as f32, y1: r.bottom as f32 };
+            let ikony = || -> windows::core::Result<Vec<Prostokat>> {
+                let u: IUIAutomation = CoCreateInstance(&CUIAutomation, None, CLSCTX_INPROC_SERVER)?;
+                let guziki = u.CreatePropertyCondition(UIA_ClassNamePropertyId, &VARIANT::from("Taskbar.TaskListButtonAutomationPeer"))?;
+                let pamiec = u.CreateCacheRequest()?;
+                pamiec.AddProperty(UIA_BoundingRectanglePropertyId)?;
+                let v = u.ElementFromHandle(h)?.FindAllBuildCache(TreeScope_Descendants, &guziki, &pamiec)?;
+                (0..v.Length()?).map(|i| Ok(na(v.GetElement(i)?.CachedBoundingRectangle()?))).collect()
+            };
+            let ikony = ikony().unwrap_or_default();
+            let mut r = RECT::default();
+            // shortcut: pasek z Windows 10 nie zna tych guzików, więc zwierzak wygląda tam w trzech stałych miejscach.
+            if ikony.is_empty() && GetWindowRect(h, &mut r).is_ok() {
+                let (r, bok) = (na(r), 24.0);
+                v.extend([0.3, 0.5, 0.7].map(|k| { let x = r.x0 + (r.x1 - r.x0) * k; Prostokat { x0: x - bok, x1: x + bok, ..r } }));
+            }
+            v.extend(ikony.into_iter().filter(|r| r.x1 > r.x0));
+        }
+        v
+    }
+}
 /// Miejsca wszystkich ikon pulpitu, także zasłoniętych, a z obrazkami: osiem wylosowanych razem z kształtem.
 /// `o` to przesunięcie obrazka względem miejsca, które podaje powłoka; zależy od rozmiaru ikon, więc mierzy się je przy obrazkach.
 /// Pusto, gdy ikony są ukryte albo pulpit nie odpowiada.
@@ -566,6 +623,14 @@ fn blisko(a: Miejsce, b: Miejsce) -> bool {
 #[cfg(test)]
 mod testy {
     use super::*;
+    /// Pokazuje, gdzie na prawdziwym pasku zadań stoją ikony.
+    #[test]
+    #[ignore = "pyta prawdziwy pasek zadań"]
+    fn ikony_na_pasku() {
+        let t = Instant::now();
+        let v = std::thread::spawn(|| unsafe { super::ikony_paska() }).join().unwrap();
+        println!("{} ikon w {} ms: {:?}", v.len(), t.elapsed().as_millis(), v.iter().map(|r| (r.x0 as i32, r.y0 as i32, r.x1 as i32, r.y1 as i32)).collect::<Vec<_>>());
+    }
     /// Pulpit z siatką: ikona postawiona na zajętym miejscu spycha sąsiadkę na pierwsze wolne.
     fn postaw(u: &mut Uklad, kto: &str, m: Miejsce) {
         if let Some(n) = u.iter().position(|i| i.1 == m && i.0 != kto) {

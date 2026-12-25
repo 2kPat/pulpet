@@ -1,0 +1,159 @@
+[obrazki]
+f_pies_oczy: Wheek! He heard that rustle too! What was it?!
+f_pies_przebranie: Odd nose, odd glasses! I'll whistle from the tunnel, maybe he'll say who he is.
+f_pies_mruzy: He shut both eyes and nothing happened. Maybe I'll try it someday?
+f_buldog_lezak: Sleeping out in the open?! With no roof?! What courage!
+f_mops_koc: Blanket to the ears and a watchful face. Is there room in there for one guinea pig?
+f_pies_glowa: I whistled “wheek” and he tilted his head like that. I think he speaks my language!
+f_pies_usmiech: Teeth showing… Is that a smile or chattering? With me it's the second.
+f_kot_lata: I said the sky was suspicious! Now there are cats flying in it!
+f_kot_kaptur: I lie exactly like that, only under hay and out of fear.
+f_kot_dumny: Nose in the air, good. If you look up, you don't see me down here.
+f_kot_jezyk: Big tongue, big teeth… He's only yawning, right? Right?!
+f_kot_miau: That “meow” is nothing. My “wheek” can be heard inside the fridge.
+f_wiewiorka: My cousin munches and hasn't looked behind her once! My hero.
+f_surykatki: Out in plain view and not scared? Then neither am I. Unless something rustles.
+f_kaczatko: So little and already in the water! A drop from my bottle terrifies me.
+f_kaczki_mama: A squeeze, some fluff and Mom on guard. That's exactly what safety looks like.
+f_leniwiec: Upside down and not squealing?! I scream at couch height.
+f_pingwin_spacer: Run, friend! Something blue is after you! Oh, your shadow. Mine does that too.
+f_pingwin_dmuchany: So big, and he wears earmuffs. So giants are scared of noise too!
+f_alpaka_fryzura: A neighbor from the Andes! It was always this windy up in our mountains.
+f_alpaka_nos: A fellow Andean! Did a bit of hay get tangled in your curls?
+f_sowa: I'm a pebble. A plain, boring pebble. Is it gone yet?
+r_wydra_maluch: Our babies run on day one, and look, this one rides around on Mom!
+f_szop_lisc: Those leaves have eyes! I always say so and nobody believes me!
+f_szop_beczka: Dark, snug, no peeking neighbors? Wheek, what a lovely home! Got hay?
+r_panda_zza_drzewa: Hiding and munching greens. That's my method, only in size XXL!
+f_pies_nos: That nose is sucking in air! Hold me, or I'll go flying with the hay!
+f_wombat_rycina: Lying in open grass with no roof at all! Quick, somebody draw him a house!
+f_zaba_krolewna: A crown on her head and nothing shakes! In one of those I'd rattle all over.
+f_dom_sowa: I'm not going in! That house is frowning and looks hungry!
+f_auto_jajko: A house on wheels! You can flee and hide at the same time!
+r_balwan_potwor: Green eyes and twig teeth! And who said I scare too easily?
+f_glowa_gliniana: All that rustling around and he's smiling. I envy those clay nerves.
+r_koza_drzewo: Something's rustling overhead! Oh, a goat. Phew. Wait… a goat in a tree?!
+f_kosmos_plecak: No floor, no hiding place and no herd! I'll squeal for him: wheek!
+f_kosmos_selfie: Hello, anyone in there? Wheek? Why is nobody answering?!
+r_kapibara_zrodlo: My biggest cousin! Everything's tumbling and she doesn't even twitch. Teach me, please!
+r_kot_kubki: Three crashes! I was under the couch after the first one.
+r_leniwiec_wyscig: Just rustle a bag past the finish line. I'd win in a second!
+r_zolw_deskorolka: The hare pants, the tortoise zooms. On a skateboard I'd squeal all the way.
+r_smok_tort: Fire! Smoke! And the candle just stands there unafraid. I want to be that candle!
+r_owce_plot: The black one walked around the fence! Finally someone cares about safety.
+r_slon_drzewo: So big, and he hides from a mouse! Finally someone who gets me.
+r_hustawka_krowka: I always check twice who's heading for the other end of the seesaw. Always!
+r_jez_balonik: Bang! Now who's going to get me out from under the hay? Another bang?!
+r_surykatki: The littlest one is me. First I check that it's really safe.
+r_pingwiny_domino: The smallest on the very top! All the little ones in the world shout: wheek!
+r_chomik_policzki: My mouth fits one stalk. And I hold it tight so it won't escape.
+r_sowa_glowa: She can see all around! Everywhere! I'm having supper under a roof tonight.
+r_pies_ogon: He caught himself! Now who'll let him go? I'm scared to go near.
+r_zyrafa_szalik: I rode up with one eye shut. And at the end there was a smile! Phew.
+r_panda_sniezka: She hit a tree and wants another go?! I need to sit down. I'm sitting.
+r_zolw_autobus: Stop! One baby got left behind! Wheek, Mr. Bus, wheek!
+r_aksolotl_babel: The fish has a round house and nobody can catch it in there. One for me, please!
+r_mysz_ciezary: Go, little one! Just don't drop the cheese! One bang and I'm moving into the tunnel!
+r_dino_kicha: So enormous, and he jumped at his own sneeze. I know that all too well.
+r_balwan_plaza: A vegetable under the hat, very clever! Where can I get one for my cucumber?
+r_hipopotam_wanna: He jumped in without checking if the water bites! Hang on, ducky!
+r_karton_szpieg: That box has a tail! I knew boxes were up to something!
+r_szop_wata: Gone! Vanished! Quick, raccoon, hold the stick or it'll run off too!
+r_lis_nurek: The fox has his head in the snow and can't see? Great, I'm dashing home!
+r_renifer_lampki: Blinking, flashing, and he stays calm?! Even the fridge light scares me.
+r_krolik_magik: He wanted a rabbit and got an elephant?! I'm checking who's in my house!
+r_kot_choinka: I told you trees don't shake by themselves! And who was right? Wheek!
+r_wydry_lapki: I stuffed hay in my mouth so I wouldn't squeak. That's how sweet it is!
+r_pingwin_lodowka: The fridge opened, so I whistled. And there's a penguin, not a pepper!
+r_jajko_nogi: Barely born and already running! Just like me, only without a shell.
+r_zaba_mucha: It sat on her nose and looked her in the eye! I'd faint, but politely.
+r_owca_suszarka: The dryer hums, the sheep grows, and I've got hay in both ears.
+r_koala_budzik: Smack and silence! I'd love that too, but the clock might smack back.
+g_bizon_galop: Hear that pounding?! Is it a bison or my heart? Both at once!
+g_husky_wyje: At last someone who squeals louder than me! Is he dodging the vet too?
+g_jez_drepcze: Something's walking on the leaves! Small! Spiky! Oh, Mr. Hedgehog. Good day.
+g_kakadu_lot: Huge wings above me! I know it's a parrot, but my rump's already in the tunnel.
+r_koliber_kwiat: A bird so tiny I didn't even hide. Well, only halfway.
+g_kot_biegnie: First he walks, then he speeds up… These photos are old? Are you sure?
+g_kot_myje_malucha: Kittens in a bowl?! A bowl is for cucumber! Wheek!
+g_kot_slupka: I stand on my back feet like that when pepper goes by. He must see it too!
+r_kot_supel: A ball of yarn with paws! Did it tie itself, or did someone catch it?! Wheek!
+g_kot_ziewa: Wheek! I yawned from fright! Now we've both got our mouths open. Now what?
+g_panda_bambus: Munching and munching and nobody rushes her! I'll have the same, with hay.
+r_pandy_zapasy: Are they fighting?! Oh, playing. Phew. I was about to whistle for help.
+g_papuga_mikrofon: My, what a big beak! And the hand with the mic isn't fleeing. Very brave!
+r_pies_lody: Nose in the bowl and zero watchfulness! I keep one eye on the door at cucumber time.
+r_pingwin_mysli: Checking nothing's coming from above. Nothing! I've checked four times.
+g_pingwiny_czulosci: Nice to have someone to nibble. A herd starts at two.
+g_slon_czlapie: A step, and I jump. A step, and I jump. Could you tiptoe?
+g_wielblad_klus: Running with his nose in the clouds! Who's looking down, where guinea pigs sit?!
+r_wiewiorka_chowanego: Shh, don't give her away! In the rodent family, hiding is serious business.
+r_wydra_pralka: Splashing and nobody made her?! I must think this over on some dry hay.
+r_wydra_turla: Rolling around without even a glance at the sky! Fine, I'll keep watch. Wheek!
+f_pies_dziura: They said walls only have ears! This one has eyes and a nose! Wheeek!
+r_lew_ryk: My sister blew the lion's hairdo off! I always said “wheek” has power!
+r_tygrys_ogorek: Scared of a cucumber?! At last I've found something I'm not afraid of!
+r_zebra_kasa: A red light and a beep! I jumped twice, and it's only shopping.
+r_nosorozec_wieza: A butterfly landed and it all came down! And they wonder why I'm scared of butterflies!
+r_bobr_wykalaczka: Chomp, chomp and the tree's gone?! Keep him away from my hay!
+r_kucyk_rog: It ate the horn right off his head! I'll keep my pepper in the tunnel, not on my forehead.
+r_foka_curling: Sliding with no brakes and not a squeak! You'd hear me all the way to the target.
+r_alpaka_aparat: I was sitting right by the screen, and now I feel licked. Wheek!
+
+[film]
+I'm watching from under the hay. I see half the screen, but it's safer.
+Who rustled? You, or somebody in the movie?
+Whisper to me before it gets loud. I'll make it to the tunnel.
+Got something crunchy? Peppers calm my nerves.
+When I go quiet, it means I'm watching. Or that I've frozen.
+[film_zwierzeta]
+Tell me right away if any of them hunts guinea pigs. If so, I'll sit farther back.
+I root for anyone who sits very quietly in the grass.
+[film_jedzenie]
+Wheek! Can I take a nibble out of this screen?
+Will they show peppers? I can wait all evening for a pepper.
+[film_gry]
+Extra lives? I could use one, for vacuuming day.
+Can you hide and wait in this game? I'd be the champion!
+[film_sport]
+I popcorn for both teams, so neither one feels left out.
+[film_auta]
+The engine's purring low, so it's content. It works the same with guinea pigs.
+[film_bajka]
+I like cartoons best, because you're allowed to watch them from under a blanket.
+[film_straszny]
+Turn it off! No, leave it! No, off! Fine, I'll peek through a stalk.
+Wheek! He opened that door! Why?! Doors are for closing!
+Tell me what's happening! I'm in the tunnel, plugging my ears. What? Can't hear you!
+[film_smieszny]
+I laughed so hard I jumped, and then I jumped again because the jump scared me.
+Wheek, wheek, wheek! Sorry, I can't laugh any quieter!
+I laughed so hard I blew hay over half the screen. I'm picking it up!
+[film_nauka]
+I'll learn something clever and be scared far more precisely.
+[film_podroze]
+Are they going to the Andes too? I'd wave to the family. From my blanket, of course.
+
+[piosenka]
+“{tytul}” sounds like a rustling bag, meaning the loveliest thing in the world.
+I listened carefully. Nothing scary's hiding in it, it's safe to hum.
+I'm squeaking harmony! It wobbles a bit, but that's for decoration.
+[piosenka_szybka]
+Hop, popcorn! My feet jump on their own, I just watch where!
+My heart's beating to the rhythm. It's always this fast, so it fits!
+Wheek, what a pace! Is this fleeing or dancing? Okay, call it dancing!
+[piosenka_wolna]
+Hear that low rumble? That's not the bass, that's me.
+Soft as little feet on hay. Nobody's sneaking up, I can breathe.
+With a song like this I could shut both eyes. Well, one and a half.
+[piosenka_smutna]
+Whee… My fur's gone flat with sadness.
+I'm burying myself in hay. Only my nose and my sorrow stick out.
+
+[piosenka_swieta]
+Sleigh bells! First I fled, now I'm waiting for a cucumber under the tree.
+Does Santa knock before he comes in? I'd rather he knocked.
+[film_smutny]
+Those aren't tears, that's cucumber juice. My eyes are messy eaters. Got a tissue?
+Whee… I've got a hay hankie. It's a bit prickly, but it'll do for two.
+I'll rest my chin on your hand and purr softly. It helps when you're sad. It helps me too.

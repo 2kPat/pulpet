@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: With eyes that big I'd see doors in time. So jealous!
+f_pies_przebranie: Glasses! Where do they give those out? A model with room for a horn, please.
+f_pies_mruzy: He squints just like me when I'm hunting for the exit. Looks like he's found it.
+f_buldog_lezak: Parked crosswise with his front sticking out. No ticket, he's asleep.
+f_mops_koc: Wrinkled brow, thick layer on the back. A baby rhino in a blanket!
+f_pies_glowa: I thought it was a rug. The rug tilted its head. I'm terribly sorry.
+f_pies_usmiech: Something sharp is poking out of his mouth. A horn, just a bit too low!
+f_kot_lata: Gray, heavy and at full speed, but in midair. How does he brake up there?
+f_kot_kaptur: Good thing he looked. I took him for a cushion and was about to sit.
+f_kot_dumny: Nose held high and nothing growing on it. Shame, nice spot for a horn.
+f_kot_jezyk: One eye shut, the other at half mast. Sees about as much as I do.
+f_kot_miau: A siren! Pulling over! Oh, it's a cat. Do carry on.
+f_wiewiorka: All that fuss over one nut? Mine crack open when I walk past.
+f_surykatki: I see a rock with smaller rocks on it, with eyes. Is that right?
+f_kaczatko: A wide road and not one chair. That little one knows where to drive.
+f_kaczki_mama: Convoy on the shoulder! Slowing to a crawl and tiptoeing by.
+f_leniwiec: Either he's upside down or I'm lying down again. Can someone check?
+f_pingwin_spacer: A waiter on the beach! Oh, a penguin. Sorry, from back here all I see is the tux.
+f_pingwin_dmuchany: I say good day, and nothing. Ah, earmuffs! I'll say it louder, then.
+f_alpaka_fryzura: I was about to nibble that red shrub when it blinked.
+f_alpaka_nos: At this distance I can finally see something! Good day, alpaca!
+f_sowa: Yellow headlights, and with the high beams on! Ma'am, you're dazzling me.
+r_wydra_maluch: Mom carries the little one on top. Mine walked behind me, apologizing to chairs.
+f_szop_lisc: Someone wipe that window, there are two black smudges. Oh, the smudges have whiskers!
+f_szop_beczka: A garage in a tree trunk! Went in nose first, now he's backing out by the mirrors.
+r_panda_zza_drzewa: She leaned on a tree and it's still standing! How does she do it?
+f_pies_nos: Big nose, little eyes, checks everything by smell. Brother! Sniff!
+f_wombat_rycina: Short, stocky, close to the ground. The city version of my model.
+f_zaba_krolewna: Three spikes on her head and I have one! She gets right of way.
+f_dom_sowa: I won't drive into that house, it's watching. Why don't others do that?
+f_auto_jajko: The door's at the front. Exactly where I usually hit things!
+r_balwan_potwor: Green light, so I went. That was an eye? My sincerest apologies!
+f_glowa_gliniana: He just stands there, smiling. That's the third time I've said good day.
+r_koza_drzewo: A goat in a tree? Thank you, I'll book an eye test.
+f_kosmos_plecak: No walls, no furniture, no braking. The place for me!
+f_kosmos_selfie: Lovely glass bowl on your head! I'll keep my horn well back. Beep, beep, beep.
+f_pies_dziura: I know holes in walls like that! Mine are bigger and shaped like me.
+g_bizon_galop: A shaggy truck at full throttle! Race? I'll take the lane with no trees.
+g_husky_wyje: Yelling at the driver which way to turn. I could use a navigator like that.
+g_jez_drepcze: A whole back full of horns! And I have enough trouble with just one.
+g_kakadu_lot: Flapping right by the wires and nothing snagged. Respect from a rhino!
+r_koliber_kwiat: She stopped just short of the flower, in midair! Braking lessons, please.
+g_kot_biegnie: First gear, then straight to fourth. Great transmission!
+g_kot_myje_malucha: Hand wash only, and there's a line in the bowl. Do they take my size?
+g_kot_slupka: He's waving at me! At a toy, they say, but I waved back, so we're friends.
+r_kot_supel: Which end is his front? Asking because I often have to work that out.
+g_kot_ziewa: A lion! I backed off very politely. Straight into the umbrella stand.
+g_panda_bambus: Swap a bite? She gives me bamboo, I give her thorny acacia.
+r_pandy_zapasy: One big cow rolling about. Two pandas? Really? Let me get closer.
+g_papuga_mikrofon: I once gave a long interview. Turned out it was a coat rack.
+r_pies_lody: That bowl's still standing? After lunch mine are usually completely flat.
+r_pingwin_mysli: A chin strap, so the helmet's on. Smart, I'll be driving through here.
+g_pingwiny_czulosci: So delicate! With my horn I can only kiss from a distance.
+g_slon_czlapie: Big, gray, thick skin. Dad? Oh, no, a trunk. Excuse me, sir.
+g_wielblad_klus: Speed bumps on his back! That's why I have accidents and he doesn't.
+r_wiewiorka_chowanego: Relax, she can come out. I'm looking for her at another tree anyway.
+r_wydra_pralka: That puddle's splashing itself! Oh, there's an otter in it. Good day! Sorry, bad eyes.
+r_wydra_turla: A rollover on the lawn! Is she okay? She likes it? Then me too!
+r_kapibara_zrodlo: On my horn that tower wouldn't wobble. Tangerine kebab!
+r_kot_kubki: He looks first, then knocks things off. I do it the other way round.
+r_leniwiec_wyscig: The finish is right under his nose and he's braking! I'll give him a little nudge. All two tons of it.
+r_zolw_deskorolka: Armor like mine, low suspension like mine. And only he got wheels!
+r_smok_tort: I ran up to a cake once. Wore a candle on my horn for the rest of the party.
+r_owce_plot: There was a fence here? So that's what the crunch was. Sheep, road's clear!
+r_slon_drzewo: The mouse and I are both looking for him. Nothing. Just a tree, sort of gray.
+r_hustawka_krowka: A cow jumped on and launched somebody. I do that on the couch.
+r_jez_balonik: I loved a balloon once. With a horn, those are very short friendships.
+r_surykatki: Popped up late, but at full throttle. I like that kind of player!
+r_pingwiny_domino: I swear, this time it wasn't me. I was standing here all along!
+r_chomik_policzki: Overloaded! For a cargo like that you call a truck. Me, for instance.
+r_sowa_glowa: Where's that firefly? Ahead? Behind? You talk, owl, I'll run.
+r_pies_ogon: Going round in circles? I once spent all Tuesday on one roundabout.
+r_zyrafa_szalik: A nice colorful pole. Wait, is it smiling at the top? Good day!
+r_panda_sniezka: A tree jumped into her path! Trees do that to me too.
+r_zolw_autobus: A duckling driving and no dents! Can I take my driving test with him?
+r_aksolotl_babel: A fish in a glass ball, and I have a horn. I'd better watch from afar.
+r_mysz_ciezary: I lifted a cheese once. Along with the table and the cloth.
+r_dino_kicha: He has a reverse gear for sneezing! I have no reverse at all.
+r_balwan_plaza: Instant nose replacement! My horn grows back too, but there's a wait.
+r_hipopotam_wanna: The tub survived?! What make is it? Mine never outlive me climbing in.
+r_karton_szpieg: A plain cardboard box. I don't see what's so funny.
+r_szop_wata: Right under his nose and it vanished? Welcome to my world, raccoon.
+r_lis_nurek: Drove in nose first and got stuck. I've done this, I'll hook up a tow rope.
+r_renifer_lampki: At last someone properly lit! Even I can steer around that one.
+r_krolik_magik: The rabbit says it's an elephant. To me it's a big gray rabbit.
+r_kot_choinka: I decorated a tree with my horn once. Looked like this, minus the cat.
+r_wydry_lapki: They sleep with the parking brake on so they won't roll away. Smart!
+r_pingwin_lodowka: I told you a fridge once waved at me! Nobody believed it.
+r_jajko_nogi: Shell over the eyes, full speed, then a rock. A little me!
+r_zaba_mucha: Missed from a meter? I've missed an open gate before.
+r_owca_suszarka: Big, white and soft. At last someone puts something safe on my route!
+r_koala_budzik: An alarm clock like a pancake! Mine look like that too. I sit on them.
+r_lew_ryk: Something orange and shaggy flew by. A bird? Oh, a mane. It's here on my horn, help yourself.
+r_tygrys_ogorek: I jump too when something pops up behind me. Usually a wardrobe.
+r_zebra_kasa: Good day, Mrs. Zebra! Oh, that was the conveyor belt. The zebra's the one on top. Good day!
+r_nosorozec_wieza: That's me! And it stood! Everyone saw it stand! Blame the butterfly!
+r_bobr_wykalaczka: He knocks trees down with his teeth, I do it by not looking. I've got a whole forest of toothpicks.
+r_kucyk_rog: A wafer-cone horn? Pony, it'll crumble at the first door.
+r_foka_curling: She stopped right at the target, all by herself! I'd still be sliding across the parking lot.
+r_alpaka_aparat: She smudged the lens and now everyone sees mountains the way I do. Welcome!
+
+[film]
+Who's blocking me? Oh, my own horn. I'll sit sideways.
+Whisper what you see. My ears are excellent, they swivel.
+I moved closer to the screen. I'll wipe off that nose print in a sec.
+The couch is creaking, not me. I'm sitting very gently.
+That character doesn't talk much. Oh, it's the lamp by the screen.
+[film_zwierzeta]
+Is that a rhino? And that? And now? Okay, tell me when there is one.
+If something gray runs across and the camera shakes, that's my cousin.
+[film_jedzenie]
+When they show lettuce, hold my tail. I take off without warning.
+[film_gry]
+A secret passage in the wall? My place gets new ones every week.
+[film_sport]
+I understand the run-up. Now let them show how they stop!
+[film_auta]
+The engine hums like me, but no horn on the front. Odd place to save money.
+[film_bajka]
+Hush, I'm quiet as a mouse. A two-ton one.
+[film_straszny]
+I can barely see, so I'm barely scared. Recommended!
+A monster?! Where? In the corner? Oh, the radiator. Looks menacing too.
+If something jumps out, I jump out first. Through the wall. Follow me.
+[film_smieszny]
+I stomped laughing. The downstairs neighbor now knows where the joke was.
+I didn't see who fell over, but it sounded delicious! Rewind?
+I laugh through my nose, so hold the curtains. Fwoo-ha-ha!
+[film_nauka]
+The letters slide about, but wisdom gets in through the ears. Turn it up!
+[film_podroze]
+Lots of space and little furniture. When do we leave?
+
+[piosenka]
+The song “{tytul}” got stuck in my ear. Usually I'm the one who gets stuck.
+I'm nodding to the beat. Move the lamp back one horn, please.
+That bass isn't the speaker. Sorry, stomping quieter.
+[piosenka_szybka]
+Full throttle! That floor had holes already, honest!
+I sped up in the verse, I'll brake somewhere past the chorus!
+Stomp, stomp, stomp! At last someone plays at charging speed!
+[piosenka_wolna]
+Engine idling. Purr… I mean: vroom.
+I dance very slowly. It gives the furniture time to move.
+This is lovely. Like mud, but for the ears.
+[piosenka_smutna]
+Something's dripping off my horn. Must be feelings.
+I stand like a tank, but inside I'm jelly.
+
+[piosenka_swieta]
+I'll hang one ornament on my horn. Carefully. Tinkle. Okay, a second one.
+This year I admire the tree from ten meters away. I promised.
+[film_smutny]
+The whole screen's gone blurry! Oh, tears. Got a tissue the size of a bedsheet?
+Skin two fingers thick, and the feelings went straight through.
+Don't be sad, I'm right here. I'd pat you, but I'd better pat the couch.

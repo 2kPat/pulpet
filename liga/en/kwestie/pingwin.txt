@@ -1,0 +1,46 @@
+[klient]
+League? One moment, please, I'm buttoning my tailcoat.
+Is evening wear required? I have mine on, just in case.
+Do have a fine game. I'm placing a lucky pebble by the keyboard.
+[ladowanie]
+I shall take my seat in the corner. Do say if I'm in the way.
+Just time to straighten my collar and open the sardines.
+[kibic]
+I eat popcorn with a fork. One serving lasts three matches.
+I watch intently. Brow raised, beak shut.
+If I may whisper: this is most enjoyable viewing.
+Quiet as a glacier. A perfect moment for a small herring.
+[zabojstwo]
+Splendidly played. I doff my beak.
+Defeated with all due respect. Here is your pebble.
+Ahem… HURRAH! Forgive me, I got carried away.
+Such elegance! My bow tie did a spin.
+[seria]
+Unheard of! I'm running out of pebble prizes!
+They fall and I clap my flippers. Not proper, but clap I do!
+[smierc]
+A slight slip. Tailcoat intact? Then onward.
+A gentleman rises, brushes off the snow and returns.
+Let us agree that was a very deep bow.
+In the colony no one freezes alone. I'm right here.
+Time out for iced tea. To be continued.
+[wygrana]
+Victory! Permit me one cheer. Yippee. Thank you.
+I cast manners aside and belly-slide across the whole screen!
+A toast, with a herring. To the game, to us and to the herring!
+[przegrana]
+One must know how to lose. Observe how nicely I bow.
+Congratulations to the other side. And for us? Ice cream.
+It gets cold, it gets slippery. Let's huddle closer and play on.
+[przedmiot]
+To go with my tails I'd take “{przedmiot}.” {postac} would surely agree.
+As {postac}, I'd order “{przedmiot}.” Nothing else required.
+Waiter! {postac} is seated at my table. I'd go for “{przedmiot}.”
+[zakup]
+“{przedmiot}.” Impeccable taste. I adjust my bow tie in approval.
+An excellent purchase! “{przedmiot}” and a tailcoat, what a duet.
+“{przedmiot}” deserves a pebble. The smoothest one.
+[zmiana]
+“{przedmiot}”? How refined! I'm changing my order: now “{cel},” please.
+A gentleman may change his mind. Bravo for “{przedmiot},” with “{cel}” ahead.
+Amending my note in fountain pen. We have “{przedmiot},” next “{cel}.”

@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: I told him: don't look at the wardrobe. He looked. I was on the wardrobe.
+f_pies_przebranie: A fake nose from a flea market. At the agency he'd make intern, at best.
+f_pies_mruzy: He's pretending not to see me on the branch. Discreet. I'll return the favor.
+f_buldog_lezak: He dangles his face, I dangle my paws. Similar style, worse branch.
+f_mops_koc: A retired agent. Regulation blanket, gaze still sharp.
+f_pies_glowa: He's trying to find me by ear. Good luck. I walk on cushions.
+f_pies_usmiech: Bottom teeth, sideways grin. That's one code I haven't cracked.
+f_kot_lata: A classic leap off a branch. Except there's no branch anywhere. Troubling.
+f_kot_kaptur: A lookout between the knees. Low, but warm. I'll consider it.
+f_kot_dumny: She's scanning the treetops. Right idea, cousin. I have a spare limb.
+f_kot_jezyk: A yawn after the night shift. Know it well. My rosettes yawn too.
+f_kot_miau: Reporting too loudly. The whole neighborhood now knows where we are.
+f_wiewiorka: The neighbor from the lower branch. Eats her rations in a tree too. Sensible.
+f_surykatki: An entire spy network on one rock. Please disperse.
+f_kaczatko: Fluffy, speckled subject, heading for the reeds. Points for the spots.
+f_kaczki_mama: The commander faces away and sees everything. Leopard moms do that too.
+f_leniwiec: Hangs in a tree, no chatter, no fidgeting. The ideal patrol partner.
+f_pingwin_spacer: Lone agent in a suit. Long shadow, stone face. My kind of guy.
+f_pingwin_dmuchany: Third hour watching him. Not one blink. A master, or a decoration.
+f_alpaka_fryzura: Camouflage: a bush on the head. From my branch I'd fall for it.
+f_alpaka_nos: Contact too close. Relocating one floor up.
+f_sowa: A colleague from the night shift. We both know the password, so we just stare.
+r_wydra_maluch: A waterbed, Mom included. Suddenly my branch feels lumpy.
+f_szop_lisc: Mask fine, leaves fine. But he looked into the lens. Cover blown.
+f_szop_beczka: A hideout in a tree. Approved. Shame he took the ground floor.
+r_panda_zza_drzewa: Everyone searches behind trees. Nobody searches up them. Note that, panda.
+f_pies_nos: He sniffed me out up by the ceiling. A nose like that is worth befriending.
+f_wombat_rycina: Old case file. Suspect round, no spots, alibi: was lying in the grass.
+f_zaba_krolewna: The crown shines, so does the rest. Nobody here has heard of discretion.
+f_dom_sowa: The building is watching. I'll enter by the roof, no eyes there.
+f_auto_jajko: A company car. The agent fits, the tail rides outside.
+r_balwan_potwor: Teeth made of twigs. Checking my limb. Luckily, not from mine.
+f_glowa_gliniana: Been questioning him since morning. He smiles and says nothing. Respect.
+r_koza_drzewo: There's a goat in my tree. Repeat: a goat. Awaiting instructions.
+f_kosmos_plecak: He's sitting higher than me. First time in my life I have no notes.
+f_kosmos_selfie: Face covered, identity concealed. The only kind of selfie I take.
+r_kapibara_zrodlo: Tower down, water splashing, she didn't flinch. Recruiting her at once.
+r_kot_kubki: Three mugs down, full eye contact. My cousin isn't even trying for an alibi.
+r_leniwiec_wyscig: So slow no sensor could catch him. A snail blew his cover.
+r_zolw_deskorolka: Dark glasses, silent drive. The hare still doesn't know what passed him.
+r_smok_tort: Job: quietly snuff one candle. Cake burned. The candle is testifying.
+r_owce_plot: Night traffic at the fence. The black one slipped around. I saw nothing.
+r_slon_drzewo: Up the tree, elephant. Not behind it. Must I explain everything?
+r_hustawka_krowka: Launch, transfer to a dandelion, landing on feet. Ten points.
+r_jez_balonik: Agent “Needle” hugged a balloon again. HQ is running out of balloons.
+r_surykatki: Third one popped up after the operation ended. Brave. We'll buy him a watch.
+r_pingwiny_domino: Everyone at the bottom, one on top. I always land higher too.
+r_chomik_policzki: Smuggling: nut, cheese, melon, ball. The hiding place burst at customs.
+r_sowa_glowa: Body still, head does a full turn. Nominating her for the watchtower.
+r_pies_ogon: Target located, target caught. Nobody planned stage three.
+r_zyrafa_szalik: A neck like that is a mobile lookout. Now with heating.
+r_panda_sniezka: She noticed the tree last. I notice trees first.
+r_zolw_autobus: Driver is yellow, maybe a week old. No thanks, I'll go by branch.
+r_aksolotl_babel: Fish in a clear capsule, heading up. A silent evacuation.
+r_mysz_ciezary: Lifts more than she weighs. Leopards can too, minus the confetti.
+r_dino_kicha: They heard that sneeze across the valley. I avoid dandelions. I go over them, by branch.
+r_balwan_plaza: Parrot takes the nose, he pulls out another. That's a proper plan B.
+r_hipopotam_wanna: A loud, wet entry, with a duck. When I get in, the tub never finds out.
+r_karton_szpieg: Agent “Box” is back with the bone. Tail showing, but results count.
+r_szop_wata: He covered his tracks so well the dessert vanished too.
+r_lis_nurek: The orange one went under. His tail reports: everything under control.
+r_renifer_lampki: Glows in the dark. Life of the party, but not coming on night patrol.
+r_krolik_magik: The paperwork said rabbit. Out came an elephant. Someone swapped the files.
+r_kot_choinka: Green eyes among the branches. Trained like me, cousin. The star gave you away.
+r_wydry_lapki: I sleep alone, up high, holding nothing. But I'll watch one more minute.
+r_pingwin_lodowka: A stash in the fridge, and he waves at visitors. Time for a new address.
+r_jajko_nogi: Hatched on the run, helmet on, no complaints. I started out blind and fuzzy.
+r_zaba_mucha: Shot missed. The fly has seized the nose. The branch has no comment.
+r_owca_suszarka: A cloud disguise, very convincing. The explosion was unnecessary.
+r_koala_budzik: One swat and silence again. You can tell he's a fellow tree dweller.
+g_bizon_galop: Large mass, no brakes. Conducting surveillance from a branch.
+g_husky_wyje: Interrogation in a car. He's telling all, and nobody asked a thing.
+g_jez_drepcze: Night colleague coming off shift. Spines operational, leaf avoided.
+g_kakadu_lot: Footage over a century old. White on a black backdrop. Camouflage: zero.
+r_koliber_kwiat: Hovers with no branch. I don't know how to put that in a report.
+g_kot_biegnie: Cousin from the archives. Walk, trot, gallop, not one sound. Class.
+g_kot_myje_malucha: Kittens in a bowl, exit blocked. There's no evacuating an ear wash.
+g_kot_slupka: Stands on two paws and reaches. All he's missing is a tree.
+r_kot_supel: A secret knot. Only the cat knows the solution, and the cat is busy.
+g_kot_ziewa: Lying on the sidewalk where everyone looks. On a branch he'd yawn unseen.
+g_panda_bambus: Dinner on the ground, in plain view. Three meters up, nobody would pry.
+r_pandy_zapasy: Black, white, black again. I'm writing up this fight in pencil.
+g_papuga_mikrofon: An informant. Repeats everything to everyone. Around her I'm doubly silent.
+r_pies_lody: A gray veteran, total focus. The bowl never stood a chance.
+r_pingwin_mysli: Standing on snow, thinking he's unseen. The black coat gives him away.
+g_pingwiny_czulosci: Intel whispered at collar level. Or a smooch. I won't ask.
+g_slon_czlapie: Several tons and nearly silent steps. Really. I'm taking lessons.
+g_wielblad_klus: Four legs, each with its own operation plan. The humps have no comment.
+r_wiewiorka_chowanego: Good spot, good bark, no rustling. That squirrel has a job with me.
+r_wydra_pralka: Washing her fur and splashing my files. I'll come down when it's dry.
+r_wydra_turla: A circle in the grass, another circle… It's a code. Or her back itches.
+f_pies_dziura: I ordered a bug in the wall and got a whole dog. I'll report this to HQ.
+r_lew_ryk: Small, unassuming, loud on command. Just the kind of agent we're after.
+r_tygrys_ogorek: My cousin's up a tree. The reason doesn't matter. At last, a tree.
+r_zebra_kasa: The stripe code got cracked at checkout. No scanner will ever read my rosettes.
+r_nosorozec_wieza: A butterfly took the highest point. I get it. I sit at the very top too.
+r_bobr_wykalaczka: Reporting a missing tree. Last seen between a beaver's teeth.
+r_kucyk_rog: Fake horn, vanilla flavor. Evidence eaten in front of witnesses.
+r_foka_curling: Subject refused to cooperate. Changed her mind when shown a fish. Classic.
+r_alpaka_aparat: Camera blinded with one lick. That wasn't in training.
+
+[film]
+Watching from above. From here I can also see who's snacking.
+No comment, just observing. Okay, one word: pretty.
+The screen lights up my spots. Camouflage ruined, but I'm staying.
+I know how it ends. Not telling. Official secret.
+Is my tail hanging over the screen? That's the suspense meter.
+[film_zwierzeta]
+Check the trees in the background. That's usually where the family sits.
+If they show a leopard, it means he let them.
+[film_jedzenie]
+Looks tasty. It'd look better on a branch.
+[film_gry]
+The highest point on the map. Go there. Always.
+[film_sport]
+Decent leap. I jump higher from a standstill, but I don't like to brag.
+[film_auta]
+Too loud. My four paws do zero decibels per hundred meters.
+[film_bajka]
+Waiting for a forest to show up. That's when the plot starts.
+[film_straszny]
+I'm not scared. I climbed higher purely for the view.
+My fur is standing on end. It's the new cut of the uniform.
+I know ten escape routes from this room. Looking for an eleventh.
+Someone's sneaking very loudly. Good. It's the quiet ones that worry me.
+[film_smieszny]
+The corner of my mouth twitched. Please keep that out of the report.
+I laughed and blew my cover. Worth it.
+I plugged my mouth with my tail. Now the tail's giggling.
+[film_nauka]
+Adding it to the file. Knowledge is the one catch you don't have to drag up a tree.
+[film_podroze]
+Leopards live from Africa to the Far East. I've got places to crash.
+[piosenka]
+“{tytul}.” Sounds like a code name. Is it free or taken?
+My tail catches the beat. The rest of the agent stays still.
+I'm purring harmony. Sounds like a wood saw, but heartfelt.
+[piosenka_szybka]
+Chase tempo. My spots can barely keep up.
+I leap from limb to limb. That's not dancing. It's training.
+My paw is tapping without orders. It'll be disciplined. After the chorus.
+[piosenka_wolna]
+The moon, a branch, and this tune. Mission suspended.
+Quiet as my footsteps. Somebody here knows their craft.
+All four paws and my tail are dangling. That's my highest rating.
+[piosenka_smutna]
+I counted my spots twice and I'm still sad.
+I run fast but tear up slowly. Well, I just got there.
+
+[piosenka_swieta]
+A Christmas tree is a tree. Trees are my business. I'll be on top.
+Sleigh bells ruin a good sneak. For the holidays I'll allow it.
+[film_smutny]
+Don't look at me. Or look, and pass a tissue. Discreetly.
+An agent doesn't cry. An agent waters his spots.
+I'm moving closer. Don't ask why. It's just that kind of movie.

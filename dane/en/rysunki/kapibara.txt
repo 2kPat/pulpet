@@ -1,0 +1,76 @@
+[rysunek]
+domek: A house made of lines. I'll pop in for a moment, meaning until evening, and gaze out the window.
+namiot: A tent. Quiet inside, river outside. I consider this camping trip a success.
+podest: A level ledge. I'm sitting. From here the world looks even calmer.
+schody: I climb stairs the way I'd climb a mountain: without a watch. Oh, the top. Nice and quiet up here.
+lozko: A bed appeared by itself. I won't argue with fate. Good night.
+krzeslo: A lifetime of sitting on the ground, and look, a chair. A nice change.
+chmura: That cloud looks like someone with no hurry. I'll lie down and we'll rest together.
+jablko: I bite the apple slowly, so every line gets its moment.
+marchewka: A carrot came to me on its own. Crunch. I do love these afternoons.
+ryba: I know the fish from the river. Good neighbors. So I'll nibble only the lines.
+kosc: I'll leave bones to the dogs. I'll eat just the outline. Tastes like a crayon after rain.
+lody: After a hot spring, ice cream is just right. I lick the lines and let the rest drift.
+tort: No occasion is the best occasion for cake. I'll nibble the lines and let the candles flicker.
+grzyb: This mushroom took its time growing, so I'll take mine eating. It tastes of pencil and quiet.
+pilka: I nudge the ball with my nose and watch where it floats. Let it choose.
+balon: I touched the balloon and it rose into the sky. I won't stop it. It has somewhere to be.
+slonce: The sun, close enough to touch. I squint and warm my sides, one at a time.
+ksiezyc: The river likes carrying the moon on its back. Aaah, I yawned it good night.
+serce: A heart. I'm as warm as in the spring, and I haven't even gotten in yet.
+gwiazda: I'm asking the star to make tomorrow like today. Maybe with watermelon.
+kwiatek: I won't pick the flower or eat it. I'll just sniff it and thank it for standing there.
+drzewo: I sit in the tree's shade. It rustles, I listen. A very successful conversation.
+choinka: The fir smells of forest. I sway beside it. It's a dance, just a calm one.
+balwan: A snowman is water that stood up to see the world. I could jump for joy. There. I did.
+buzka: A kind little face. I'll smile back and let the smile drift around the screen.
+ludzik: I know that face, it usually looks at me from the other side of the glass. Good day.
+kotek: Good day, cat. You may lie on my back, everyone does.
+prezent: I don't need to know what's in the present. Though that bow does tempt me a little.
+auto: I drive so slowly that turtles pass me. We wave at each other. It's nice.
+duch: A ghost. I step back, calmly, but still. All right, three steps.
+parasol: I like rain. Under an umbrella I like it even more, such pretty tapping.
+spirala: A spiral. Water swirls like that before it settles. I'll sit down, since I'm swirling too.
+strzalka: The arrow knows where to go, so I'll trust it. I'm running. For me, this is running.
+blyskawica: Lightning. I curl up quietly and count to the thunder. Every storm rains itself out.
+pudelko: Four walls and me inside. Nothing's missing here. Well, maybe a tangerine.
+klatka: A handsome cage, I'll admire it from afar. The river goes around bars, and so will I.
+
+[rysuje]
+Your hand draws, my eyes rest. We make a good team.
+I won't ask what it'll be. The drawing will tell us when it's done.
+
+[nie_wiem]
+I don't know what that is. And you know, a person can live quite peacefully that way. So can I.
+A melon, or maybe a mountain. I'd be happy with either. Which one is it?
+I look and I look. A rock? A cloud? Tell me when you find a moment.
+
+[zmazane]
+There was a drawing and it floated away. The screen is smooth again, like water at dawn.
+
+[uwieziony]
+A line all around. One could say trap. I say swimming pool, minus the water.
+Oh no, no way out. Good thing I wasn't going anywhere to begin with.
+Closed in on every side. A watermelon sits inside its rind too and doesn't complain.
+
+[prosi]
+I sat and I thought. There's a hammer in the toolbox, and it looks bored too.
+If an eraser floated through that line, I'd float after it. No rush.
+
+[wolny]
+The whole river's mine again. Thank you. That was a lovely gesture.
+I'm free. I feel the same, only wider. You're a kind soul.
+
+[zepsute]
+Knock, and there goes the drawing. Nothing lasts forever, not even pencil.
+It went back to being lines. Let's sit with them a while in silence.
+
+[mlotek]
+Was that a hammer? I thought a bird had landed on my head. Gentler, please.
+
+[sciana]
+There's a line in the way. I won't argue with it, I'll simply walk up it.
+
+[napis]
+Someone left “{co}” here. I read it slowly, letter by letter. That was nice.
+“{co}.” I'll sit by those words and we'll watch the sunset together.

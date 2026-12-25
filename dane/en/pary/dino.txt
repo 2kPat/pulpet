@@ -1,0 +1,169 @@
+[rozmowy]
+pies: I have a Rex in the family. A T. rex. You? | I have a Rex too! A dachshund! Short legs as well!
+pies: You're digging! Is it an excavation? | Burying! You dig up, I'll bury! Fun forever!
+kot: No cats in my day. How did that work out for you? | We took over the couches. The rest is details.
+kot: Why push the mug off the table? | Testing gravity. Still works. I'll check again tomorrow.
+krolik: Such long ears! Do you pick up volcanoes? | I pick up your stomping. Hop! The whole burrow jumped!
+krolik: Swap? My fern for your dill. | Hop! I'll mind the fern and eat the dill. Deal?
+panda: How many plants do you eat a day? Measured in ferns. | I count in hours. Twelve hours of bamboo.
+panda: You're rolling! Are you a tire? | On a good day. Push me toward the bamboo?
+zolw: Finally, someone who remembers my time! | I do. You said you'd be back in a moment.
+zolw: So glad they didn't discontinue you! | Good things last. I'm staying for the next era.
+pingwin: Cousin! Birds are dinosaurs! | Please, not in front of people. Oh, very well… cousin.
+pingwin: White everywhere! Is the Ice Age back? | Proper weather at last. May I have this dance?
+chomik: A wheel! With a house inside! Who invented it? | No idea, I just run here! Patter-patter-patter!
+chomik: I saved a leaf for later. It fossilized. | Mmph! Should've kept it in your cheek!
+lis: Footprints! I've discovered a new species! | An old one. Me, yesterday, with an egg. Don't ask.
+lis: Bury this sock! In a million years, a museum! | So I take one of each pair. The other is for science.
+jez: Spines on your back! Are you a little Stegosaurus? | Huff. Or you're a big hedgehog.
+jez: I'd pet you, but my arms are too short. | Hm. Ideal length. Stay.
+wiewiorka: Bury it deep! In a million years someone will find it! | It'll be me! I sure won't by spring!
+wiewiorka: I see three squirrels at once! | I'm here! And here! And there! The fastest one is me!
+sowa: Did I really go extinct? The books say so. | Not entirely. Birds are dinosaurs. Welcome to the family.
+sowa: I got an F in history! | You filled the whole page with “Been there, saw it.”
+papuga: You've got feathers like my Uncle Velociraptor! | Was Uncle a star too? So it runs in the family!
+papuga: Rawr! Do you speak dinosaur? | Rawr! Fluently! And no accent! Rawr, rawr!
+zaba: Were frogs here before dinosaurs? | Ribbit. Who do you think saved your spot by the pond?
+zaba: I stepped in a puddle. I think it was your pond. | It was a pond. Now it's a lake. The court thanks you.
+kaczka: That beak! I had a friend with one just like it! | A captain from a dinosaur family?! Hoist a new flag!
+kaczka: One step of mine and look, a puddle! Like it? | Deep, round, no sharks. The fleet stays the night!
+swinka: Rawr! That means “hi,” not “run”! | Wheek! That means “hi,” but from the tunnel!
+swinka: You're hopping! Earthquake?! | That's my happy hop! The earthquake's probably you! Wheek!
+koala: I slept through 66 million years. | Impressive… What's your secret? Left side or right?
+koala: Asteroid! Oh, just a snowball. | Wake me… for the next one.
+szop: I'm looking for something from my era. A souvenir. | Got a rock. Original, Triassic, barely used.
+szop: My tire's gone! It rolled this way! | A tire? No. But I have a swing, round, rubber.
+wydra: I know that pebble! It lay by me in the Jurassic! | Really?! Then say hi and pass, game's still on!
+wydra: My back is one big staircase. Want a slide? | Slalom between the plates! Three, two, one, wheee!
+aksolotl: You look like you're from another era too! | Which one? Can you get back from it for supper?
+aksolotl: What's that? What for? Why? | Hey, those are my questions! And why do you like them?
+krowka: Such horns! Is Triceratops your family? | Moo, did he like grass? If so, he's surely a cousin.
+krowka: In my day there was hardly any grass! | Moo?! So what did you chew, you poor things? Sit, eat!
+kapibara: I'm a dinosaur! Doesn't that surprise you? | A bit. But there happens to be lots of room beside me.
+kapibara: How long do we sit in warm water? An era? | An era's fine. I've got no plans.
+slon: Where I'm from you'd be about average. | Oh my! I've never been average before! How fun!
+slon: You have a trunk, I have short arms. Pass me a leaf? | Toot! The very top one. I remember you like those.
+hipopotam: Big, round, from the water. Are you a dinosaur? | Bloop! I'm a river doughnut! Splash!
+hipopotam: Will we both fit in this tub? | We did! Only the tub didn't!
+tygrys: Rawr! That's how a dinosaur says hi. A tiger? | Grrr! Great, we can scare in two languages!
+tygrys: Can we hide from the asteroid in your box? | Only your nose fit. The nose is safe!
+lew: King of the beasts? So I have a boss? | Rrr! You do! Only… could you bow a bit lower?
+lew: Rawr! Your turn. Who's louder? | Rrr… ahem. You're louder, but I have more feeling!
+lampart: Are you sneaking? Back home we all just stomped. | I noticed. My branch has only just stopped swaying.
+lampart: Been looking all day! Where are you? | On your back. Between the third and fourth plate.
+zebra: Who colored you in so nicely? | Nature, darling. Never once went over the lines.
+zebra: I've got plates, you've got stripes. Play something? | Lovely! My stripes for the music, your plates for the cymbals!
+zyrafa: That neck! Is Diplodocus your cousin? | Ate from the top shelf? Definitely family!
+zyrafa: Check the sky, is anything coming? | One little fern-shaped cloud. You may sleep.
+nosorozec: Can you see me? I'm two steps in front of you! | I see a mountain. It talks? Good day, mountain!
+nosorozec: Stop! You're running straight at the window! | That's a window? Took it for a meadow. Nice wallpaper!
+malpka: A banana! What is this yellow invention? | A phone! Hello? For you. The Jurassic wants its tire!
+malpka: Show me how I look when I stomp! | Ooh! Stomp, stomp, rawr! And teeny little arms, like so!
+krokodyl: I know that smile! Riverbank, the Cretaceous! | Snap! Got it from Grandpa. Only the teeth are new.
+krokodyl: Everyone went to the museum, but you stayed. | Someone had to mind the river. Welcome home.
+pandka: I knew a dinosaur with a striped red tail! | And nobody told me?! What was his name? Fluffy?
+pandka: Paws up? Mine don't go any higher. | Tiny and terrifying! Come scare leaves with me!
+leniwiec: In the museum I stood by a sloth big as an elephant! | Great-grandpa. No rush about shrinking.
+leniwiec: How long have you been smiling like that? | Since your day. Nearly done.
+alpaka: What's this fluff? We wore scales. | Wool, darling. Scales went out with the Cretaceous.
+alpaka: Would you knit me a sweater? With room for plates. | And itty-bitty sleeves… I see it! A whole collection!
+kangur: Big legs, small arms, thick tail… Cousin?! | Teammate! Same build, now you just need the jump!
+kangur: I jumped! Really! A whole fern high! | Bravo! The whole field jumped too! And both goals!
+lemur: Have they invented parties yet? | Ages ago! We were just waiting for a stomper like you!
+lemur: All I can do is stomp, stomp, stomp. | Pal, that's bass! Best since the Jurassic!
+surykatka: You stand on two legs! Like a T. rex! | Attention! I have short arms too and command respect!
+surykatka: Is the horizon clear? | No idea! You've been blocking it all day!
+renifer: You fly through the sky?! What about asteroids? | I steer around. Snowmen on the runway are worse!
+renifer: I haven't had a present in 66 million years! | Jingle! That big a backlog?! I'll need a bigger sleigh!
+foka: I can't clap, my hands don't meet. | Clap, clap! That's on your behalf! And clap, that one's for you!
+foka: I'll hit the ball with my tail! Mind the spikes! | Ooh! The ball went “psss”! Your point anyway!
+misio: The museum talked about mammoths. Is that you? | Just a bear. But at supper I hear there's no difference.
+misio: You sleep till spring? I slept through several eras. | No breakfast at all?! I couldn't.
+fenek: I'm stomping very softly. Can you hear it? | Since the Cretaceous.
+fenek: Digging in sand! Looking for fossils? | Digging a den. But here's a Jurassic shell. It says it knows you.
+smok: Wings, scales, tail! A storybook dinosaur! | And you're a dragon, only for real! Hic! Hug me!
+smok: Warm up my fern? Last hot one was in the Cretaceous. | Hic! Medium, crispy edges. Enjoy!
+dino: You too?! I thought I was the only one left! | Rawr! Me too! Come here, cousin!
+dino: Let's hug! One, two… can you reach? | No. You? Me neither. Let's bump noses.
+jednorozec: They say I'm not around anymore. | And that I never was! So who's shining here? Us!
+jednorozec: One horn? Triceratops had three. | Three is a crowd. A star performs solo.
+kucyk: You have light little hooves, I have heavy feet. | Super! You'll be the super heavyweight champ!
+kucyk: Everyone always passes me in races. | I'll give you a head start! Will 66 million years do?
+owieczka: Don't be scared. I'm big, but I only eat ferns. | Baa… I'll fetch a leaf. Big or very big?
+owieczka: Will you ring your bell till I fall asleep? | Jingle. Very softly, so no little star falls down.
+bobr: That was a ginkgo! I knew it as a little stick! | I only trimmed it. Old wood deserves respect.
+bobr: A flat tail! Did I step on it? | Factory flat. And you could rake leaves with yours.
+kurczak: You're the smallest dinosaur I know! | Peep?! I'm a dinosaur?! Rawr! I mean: peep!
+kurczak: I'll show you how to stomp. Stomp! | Stomp! Peep! Did it shake? Because I did!
+mysz: In my day mammals were tiny like you. | Pip. And now we have passwords for everything.
+mysz: People keep stroking that gray block. Is it an egg? | It's a computer mouse. We share a name. Don't try to hatch it!
+
+[glodny]
+I haven't eaten since the Cretaceous! Fine, since breakfast. It feels longer.
+Thunder in my tummy. Or a volcano. No, it's the tummy.
+Do ferns grow around here? My whole belly wants to know.
+
+[czestuje]
+Here, this is for you! Eat it before it fossilizes.
+I'd hand it to you, but my arms stop short. Take it!
+Old Jurassic recipe: half for me, half for you.
+
+[dziekuje]
+So yummy! Best day in 66 million years!
+Crunch! A taste of childhood! And that was really long ago.
+Rawr, thank you! Next era it's my treat.
+
+[odmawia]
+No, thank you. My food has to grow on a twig.
+Ooh, a new invention! I'll admire it but not try it.
+No, thank you. My stomach never left the Jurassic.
+
+[co_traci]
+Don't want it? In a million years you'll be digging for it!
+You're missing the taste of the whole Jurassic! With chalk for dessert!
+Such a shame! Whole herds used to fight over this!
+
+[do_zabawy]
+Playtime! Warning, my arms have a short range!
+We play on three! One, two, Triassic!
+Let's go wild! Earth's survived so much, it'll survive us!
+
+[goni]
+Stomp, stomp, stomp! The nose is catching up, the tail's just leaving!
+Slow down a bit! I can't reach, I'll have to catch you with my tummy!
+
+[ucieka]
+Running away! Last time an asteroid chased me, you're nicer!
+Rawr, hee hee! My tail doesn't know we're fleeing yet!
+
+[walka]
+Battle of the giants! I'm a giant and you're a giant too!
+Rawr! I fight with no arms, they don't reach anyway!
+I push, you push, and the earthquake sensors go wild! Ready, go!
+
+[wygrana]
+I won! Please make a plaster cast of my foot as a souvenir!
+Dinosaurs are back in the game! One to nothing, rawr!
+
+[przegrana]
+I feel like an excavation. Please dust me with a soft brush.
+I lost! Give me a moment. A normal one, not geological.
+
+[zazdrosc]
+Hello, nobody petted me for the whole Mesozoic!
+My arms are too short to pet myself. Just hinting!
+I'm standing here like a museum exhibit. Please DO touch!
+
+[lubi]
+I have lots of years to compare. The ones with you are best.
+If my arms were longer, they'd go around you twice.
+Stay a whole era, okay? I like having you here.
+
+[nie_lubi]
+There was more room in the Jurassic. Just mentioning it.
+I'm not mad. I'll just stand one era away.
+I know many species. You're the tail-stepping kind.
+
+[spi_razem]
+I'll lie beside you. Spiky on the back, soft on the belly.
+Good night. If anything falls from the sky, nudge me.

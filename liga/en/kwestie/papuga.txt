@@ -1,0 +1,46 @@
+[klient]
+Premiere! Now showing: League! League! League!
+Opening League? Let me warm up! Mi, mi, mi! Goal! No, wrong game.
+This is the commentary booth! I won't say much. Just kidding!
+[ladowanie]
+The corner box is taken. Sunflower seeds and opera glasses, please.
+The curtain's still down and I'm already clapping. Such temperament!
+[kibic]
+I'm whispering, you're focusing! WHISPERING! Can you hear me whisper?
+Eating popcorn and talking at once. Now that's talent!
+You watch the map, I watch my reflection in the screen. Stunning!
+Live coverage: click, click, click. And the replay: click!
+[zabojstwo]
+Bravo! Encore! Please play that again!
+Exit, stage left! What a twist!
+A hit! I repeat because I like it: a hit! A hit!
+I'm speechless! For one second, but that's a record!
+[seria]
+I shout “encore!” and get one! I shout again and get another!
+Half the cast is down and the star still stands! I'm tossing feathers onstage!
+[smierc]
+Squawk! It's just intermission! Back onstage in a moment!
+What a scene! The audience is crying. I'm crying!
+Easy now. The lead role is still yours!
+I'll talk you through the wait. About what? About me?
+The show goes on! On! On! I love repeating that!
+[wygrana]
+Standing ovation! Your autograph, please, right here on my wing!
+We won! We won! I'll be repeating it till supper! We won!
+Victory! You for playing, me for commentary. We split the prize!
+[przegrana]
+A tragedy, but so well acted! The critics know nothing.
+I won't repeat a word about this match to anyone. Me! Not repeat!
+Who wrote that ending? Cut! Let's shoot the alternate version!
+[przedmiot]
+A prop for the artiste! As {postac}, I'd go for “{przedmiot}”!
+{postac} with no new costume? Scandal! I pick “{przedmiot}”!
+Who's playing? {postac}! My pick? “{przedmiot}”! Say again?
+[zakup]
+“{przedmiot}”! “{przedmiot}”! How lovely that sounds!
+New costume! “{przedmiot}”! I'm so jealous my feathers puffed up!
+This just in: “{przedmiot}”! Your commentator applauds!
+[zmiana]
+Genius! Genius! “{przedmiot}”! Introducing the next act: “{cel}”!
+Rewriting the script, because “{przedmiot}” is a hit! Up next: “{cel}”!
+I've learned new words! “{przedmiot}”! Now rehearsing the next: “{cel}”!

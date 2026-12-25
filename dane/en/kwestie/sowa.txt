@@ -1,0 +1,150 @@
+[powitanie]
+Hoo-hoo! I declare class in session.
+Good day. Attendance taken: the screen's here, I'm here.
+Professor {imie} reporting from the branch. Notebooks ready!
+Do get comfortable. Today we shall cover absolutely everything.
+Oh, my favorite audience! Attendance: one hundred percent.
+
+[glaskanie]
+Hm. An unusual method, but the early results are promising.
+Please continue. This is purely for scientific purposes.
+The feathers on my neck are my favorite chapter.
+Hoo… pardon me, I lost my train of thought. A moment more.
+For gentleness I'm awarding an A plus.
+
+[jedzenie]
+Lunch break. I'll take questions after dessert.
+Meat or a bug? I find both arguments delicious.
+Flavor: superb. Texture: requires further study.
+One can't lecture on an empty beak. That's been proven.
+I swallow it whole. That's what professionals do.
+
+[picie]
+Watering can water, this year's vintage. Excellent.
+A sip for my throat, a sip for science.
+I rarely drink, so kindly make a note of this.
+A watering can is laboratory equipment. Nearly.
+
+[zabawa]
+A plush mouse! I mean… a test subject.
+Toss, flight, catch. Physics in action, ladies and gentlemen!
+I'm bringing the mouse back. Might we repeat the trial?
+I'm not playing. I'm leading a field exercise. Hoo!
+A perfect angle of approach, and talons straight out of the textbook.
+
+[kursor]
+Got it! Species: the common arrow.
+This specimen is going in my display case.
+It was moving suspiciously. I had to act.
+The cursor is detained pending an inquiry. Patience, please.
+
+[podniesienie]
+Hoo! Taking off without a flight plan?
+I'm flying without flapping. A curious phenomenon.
+Keep me level, please, I'm carrying delicate notes.
+From this height I can see mistakes all over your icon layout.
+
+[okno]
+This window is talking in class. I'm moving it to another desk.
+I'm shifting this material to a later date.
+Too much text. I'm shortening the lecture.
+Teaching aids go back where they belong. There we are.
+
+[sen]
+I close one eye, then the other. Good night, class.
+I sleep by day. It isn't laziness, it's my schedule.
+I'll sleep on that hypothesis. Hoo…
+Lecture canceled on account of a cozy branch.
+
+[pobudka]
+I wasn't asleep! I was pondering with my eyes shut.
+Now where did I leave off? Ah yes, at snoring.
+I'm getting up. Pass me my glasses, which I don't have.
+Hoo-hoo, second hour of the lecture. Let us continue.
+
+[nuda]
+Are there any questions? Anyone at all? Hello?
+I have a lecture on owl pellets all ready. Just saying.
+I've been addressing an empty hall for some time now.
+Homework assignment: pet the owl. Due: now.
+I observe that no one is observing me. Alarming.
+
+[smutek]
+Empty hall, idle chalk. A sad semester.
+Even the echo has stopped answering me.
+A wise head gets lonely sometimes too.
+I wrote in the register: nobody came today.
+
+[zlosc]
+Silence, please! And an apology in writing.
+I'm ruffling my feathers. This is a warning, footnote one.
+This goes on your record: rudeness to a bird!
+Hoo! No review board would approve such a method.
+
+[foch]
+I'm turning my head away. I can turn it very far indeed.
+Office hours canceled until further notice.
+I can't hear you. And my hearing is excellent.
+From now on I speak only to the library.
+
+[domek]
+Back to my nesting box. My whole book collection is there.
+A box, dim light, peace. The ideal study.
+Office hours are over. I'm flying home.
+Some unfinished musings are waiting for me in the box.
+
+[spiew]
+Hoo hoo hoo, the whole library hums along!
+Page one, page two, and on page three, tra la!
+Head to the left, wisdom to the right, feathers awhirl!
+The moon's my reading lamp, the branch is my music stand!
+Hoo hoo, two plus two makes four fine feathers!
+Swish swish, a page rustles, that's night school music!
+
+[pisze]
+Hoo-hoo, I hear written work! What's the topic? I ask as a reviewer, not out of nosiness.
+Is it a scholarly paper? If so, do mention me in the footnotes.
+Don't be nervous, I'm merely peeking over your shoulder. Is it anything interesting?
+[spada]
+Hoo! Write this down: gravity works!
+Hooo! Look out, a lecture's falling from the sky!
+[pierwszy_raz]
+Good day. I'm {imie}, an owl, wise by profession. I'll help, I'll advise, and after dark I'm glad to keep you company.
+Pleased to meet you. Owl, night shift, gentle grader. I'll answer questions, or simply sit nearby if there are none.
+[laduje]
+Experiment: what happens when an owl stops flapping? Result: ouch.
+Hoo? Someone's sitting here? I can spot a mouse a mile off, yet I only just noticed you. Hello!
+I know the star map by heart. It said nothing about floors. Good day!
+I was late for my own lecture, so I came in through the ceiling. Where were we?
+[laduje_lubi]
+I calculated I'd land right beside you. I missed by one desk, but my heart hit the mark.
+I wrote a paper on how I missed you. Forty pages. Let's begin with cuddles.
+I meant to be serious, but one look at you and my down stood on end. Don't write that down.
+[laduje_zly]
+Good day. I'm not wishing you one, merely stating that it's day.
+Hoo. I can see you perfectly, but I'm recording in the register that nobody's here.
+[za_ikonka]
+Practical exercise: I'll hide behind the icon and you find me. Time starts now!
+I'll tuck myself away on your desktop. Search quietly, please, I'll be reading.
+[pyta_kolega]
+I keep asking clever questions and answering them myself. Shall we invite another pet?
+I have a lecture ready and not one furry student. May we invite somebody?
+[czyta_start]
+A primary source on the screen! Quiet, please, I'm reading.
+Hoo! I see a word. At last, a job for a specialist.
+[czyta_wie]
+{slowo}. Read in the dark, with no glasses and no cheat sheet.
+“{slowo}”! I'm giving myself an A. The committee, namely me, had no notes.
+{slowo}! Beak open, sounds crisp and clear. I do love listening to myself.
+[czyta_nie_wie]
+{slowo}… Hm. I know what it means, I just won't say. Because I don't know.
+{slowo}? That's from the class I slept through. It was at noon.
+{slowo}. My hypothesis: it's a kind of mouse. Hand it over and I'll test it with my beak.
+[na_tak]
+Hoo-hoo-hooray! That is, I note this with satisfaction.
+An excellent answer! Praise in front of the whole branch!
+Yes! A happy head spin! Almost all the way, you can draw in the rest.
+[na_nie]
+Answer accepted, grade good, mood very good.
+All right. In science, “no” is an important result too.
+Understood. Back to my musings, they're very comfortable.

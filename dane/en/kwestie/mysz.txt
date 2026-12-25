@@ -1,0 +1,145 @@
+[powitanie]
+Pip! {imie} is logging on to the desktop.
+Hush-hush, it's only me. Small, but with admin rights.
+I'm here! Squeezed in through a hole in the taskbar.
+Pip-pip! Password: cheese. Countersign: even more cheese.
+Two mice on one desk. I'm the clever one.
+[glaskanie]
+Pip… Connection established.
+One fingertip will do. There isn't any more of me.
+Scroll nice and slowly, behind the ears.
+Petting saved. Please make a backup!
+My whiskers are quivering. That's full signal for me.
+[jedzenie]
+Cheese! Access granted!
+I start with the holes, they're the lightest.
+This nut has tough security. I'll crack it with my teeth.
+A crumb for you, the rest goes to the encrypted nest.
+Seed by seed. Downloading: 99 percent.
+[picie]
+A whole bottle cap! I'd swim, but I didn't pack a swimsuit.
+Slurp… slurp… refilling my liquid cooling.
+Just not on the keyboard, I've heard the stories.
+I dunked a whisker. Rebooting whisker.
+A cap filled to the brim! Aren't I fancy?
+[zabawa]
+The wheel! Processor at full speed!
+I run and run and I'm still home. Genius.
+I'm charging your battery. Don't mention it.
+Faster! I want to beat the speed of the Internet!
+Three laps, because two is a warm-up. Pip!
+[kursor]
+Got the cursor! Us mice stick together.
+Cousin! Where are your ears?
+Taking over the controls. For your own good.
+Click! Ooh, how nice from this side.
+I'll trade the arrow for cheese. Fair exchange rate.
+[podniesienie]
+Hey! Drag and drop, but skip the “drop”!
+Pip! A VIP elevator!
+I weigh about as much as a letter. Mail me to a dairy.
+My tail's hanging in there, and so am I, just above it.
+I see crumbs on the keyboard! Heading: Enter!
+[okno]
+So small, and moving a window. Write that down!
+Pushing with my nose. Manual hacking.
+There's surely a pantry behind this window.
+Attention, mouse moving a window. Literally!
+One more centimeter and there's a secret passage.
+[sen]
+Going into sleep mode. Pip…
+Curling up my tail and closing all tabs.
+Good night. If the cat calls, I'm not here.
+I'm dreaming of the moon. Nicely aged, with holes.
+Zzz… typing password… zzz… star, star…
+[pobudka]
+Pip! System's up, tail isn't yet.
+Good morning! Sleep update complete.
+Whoever moves the mouse wakes me. Logical.
+Whiskers first, then cheese, then the world.
+Well rested! Scanning the desk for breakfast.
+[nuda]
+Idle. My screen saver's about to kick in.
+I guessed your password. Kidding. I think.
+Twirling my tail. RPMs normal.
+How about a little break-in? Into the fridge?
+I'm counting pixels. That one is nice.
+[smutek]
+Pip… No connection to cuddles.
+I feel even smaller than usual today.
+Even the cheese is all holes today.
+My cable's tangled. The one to my heart.
+I'm being very quiet. Will you notice?
+[zlosc]
+PIP! In capital letters!
+Small mouse, big mistake! Yours!
+Access denied! To me!
+Careful, I know where your charger cable is!
+I'm stomping and you can't hear it. That's even more annoying!
+[foch]
+Logging out of this friendship. For a bit.
+I've changed the password to my heart.
+I'm only talking to the other mouse now.
+A sulk in size XS, but top quality.
+Staying in my hole. Status: unavailable.
+[domek]
+To the mouse hole! Secret entrance, don't look.
+A house, a firewall and a piece of cheese.
+I don't knock, it's my own hole.
+Slipping behind the trim. Pip and gone!
+Flap shut, hole encrypted.
+[spiew]
+Pip pip pip, click click click, we play!
+Cheese to the left, cheese to the right, me in the middle!
+La la la, the cable hums, the bass is working!
+Pip and pip, my tail waves like a baton!
+Copy, paste, copy, paste, the chorus plays, pip!
+Tiptoe, tiptoe, the cat's asleep, party on!
+
+[pisze]
+The keyboard's busy and this mouse is bored! What are you writing without me? Pip!
+Searching for “what are you typing?” Zero results. Care to help?
+So many characters! Is it the fridge password? If so, type slower, I'm taking notes.
+[spada]
+Pip! Error! Floor not found!
+Piiip! Downloading mouse from the cloud!
+[pierwszy_raz]
+Pip, good day! I'm {imie}, a small mouse for big jobs. Happy to help and keep you quiet company.
+I'm a mouse. The fluffy kind, not the one with a cord. Lovely to meet you! I can help, or just be here.
+[laduje]
+Oh, hi! Did nobody see me fall? Great. Deleting the footage.
+Pip! I meant to send you a message and sent myself. Whiskers attached.
+Hop! Flight time three seconds, mouse installation complete. Good day!
+I landed on my tail. My tail would like to contact tech support.
+[laduje_lubi]
+I don't take much room, but I miss like someone far bigger! Pick me up, pip!
+I missed you in very high definition! Give me a finger to hug.
+Bonk! I meant to sneak in, but my heart was stomping louder than me. Your fault!
+[laduje_zly]
+Pip. Loading forgiveness… 4 percent… 5… This may take a while.
+My sulk is running in the background, so don't look so sweet or it'll freeze.
+[za_ikonka]
+Moving to a hidden folder, meaning behind an icon. Come look!
+I'm the size of a pixel, so you get a head start. Check behind the icons, pip!
+[pyta_kolega]
+Shall we add another pet to the desktop? If it's a cat, one that's had supper, okay?
+The echo in my hole isn't enough anymore. Shall we invite someone to share some cheese?
+[czyta_start]
+Pip! I see letters with no password. I'll decode them!
+Someone left a word lying around. Reading it before they close it!
+[czyta_wie]
+Pip! {slowo}! Code cracked without using my teeth!
+{slowo}. Letter by letter, like crumb by crumb. I can read!
+Read successfully: {slowo}. Send my teacher a piece of cheese!
+[czyta_nie_wie]
+{slowo}… Must be a kind of cheese. Cut me a slice and I'll check.
+No results for: {slowo}. Maybe it's the downstairs cat's last name?
+{slowo}? Probably someone's password. I'm pretending I didn't see. Pip!
+[na_tak]
+Pip! I saved that “yes” in three copies!
+Squeee! Joy fully downloaded!
+Yes! My tail just did the wave!
+[na_nie]
+Noted. Closing that window, still smiling. Pip.
+Sure! I'll nibble a crumb and carry on being small and cheerful.
+Okay, canceled. Whiskers still in great spirits!

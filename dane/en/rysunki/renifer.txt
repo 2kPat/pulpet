@@ -1,0 +1,67 @@
+[rysunek]
+domek: A hangar with curtains! I taxi in and report from the window: all's well.
+namiot: A tent! Just like Lapland, minus the campfire and an uncle with stories. Going in!
+podest: A runway! I hop up, sit at the end and wait for tower clearance.
+schody: Boarding stairs are in place! Up to the very top I go, click, click, click.
+lozko: A bed! The captain has mandatory rest. Lights out, snrrr…
+krzeslo: A chair, meaning the pilot's seat! Seat back upright, captain seated.
+chmura: A cloud! Soft landing, no turbulence. I lie here sending the ground my regards.
+jablko: An apple! Captain eats first, then crew. There's no crew, so it's all mine.
+marchewka: A carrot, like the one left out on Christmas Eve! Crunch, you're on the nice list.
+ryba: A fish from under the ice? I ordered moss! Oh well, on board you eat what's served: lines.
+kosc: A bone? A dog's lost luggage. Inspection found only crayon, so I'm eating it.
+lody: Ice cream! In Lapland we eat it to warm up. One more scoop and the scarf comes off!
+tort: A cake! It'd overload the sleigh, so I'll take it on myself. Literally, yum!
+grzyb: A mushroom! Up north you give up the window seat for one. Crunch, worth it!
+pilka: Ball on the runway! I nudge it with my nose, straight it rolls, jingle, goal!
+balon: A balloon! One tap and it rose with no run-up. Who taught it that?!
+slonce: The sun! After polar night I greet it like a movie star. Warming my antlers.
+ksiezyc: The moon! We pass every December, always in a rush. Yaaawn, good evening.
+serce: A heart! My nose lit up and I'm not controlling it at all.
+gwiazda: A star! I usually navigate by them, today I'll make a wish. A flight with you!
+kwiatek: A flower! Our summer is short, so I'm sniffing enough for the whole year.
+drzewo: A tree! I rest in the shade. The branches and antlers sort out who's who.
+choinka: A holiday tree! My department! Bell, hooves and we dance, even if it's July!
+balwan: A snowman! A flight controller with a broom! I hop hello, jingle, jingle!
+buzka: A smiley! If the crew is smiling, so is the captain. Wide, right up to the antlers!
+ludzik: A passport photo? It checks out, that's you! Welcome aboard, jingle!
+kotek: Cat on board! A warm welcome. The bell hangs high and there it stays.
+prezent: A present! Usually I only deliver them. Just once I'd love to peek inside!
+auto: A car! A sleigh that pulls itself. So what am I supposed to do? Sit? Vroom!
+duch: A ghost! A passenger with no ticket and no legs! Evacuate, hooves in action!
+parasol: An umbrella! Flights suspended until the rain stops. Under it, antlers nearly dry.
+spirala: A spiral! I'm in a tailspin! Tower, please stop the ground…
+strzalka: An arrow! Course confirmed, full gallop! Jingle, jingle, clear the runway!
+blyskawica: Lightning! I'm coming down and ducking! Antlers are not a lightning rod!
+pudelko: Cargo hold open! I hop into the box as a special delivery. Jingle!
+klatka: Tower, another hangar, please! This one has bars and my antlers suddenly feel unwell.
+[rysuje]
+Plotting a flight path? The captain watches and won't interrupt. Jingle, softly.
+Crayon in motion, visibility good, destination unknown. Awaiting your announcement.
+[nie_wiem]
+Tower, captain here. Something on radar and no idea what. Help?
+Is it a sleigh after a very hard landing? I ask because I know the subject.
+I've checked every map of Lapland and nothing like it. What land is this?
+[zmazane]
+The drawing has vanished from radar. A minute's silence and one sad jingle.
+[uwieziony]
+Tower, I'm stuck! A line on every heading, no clearance to depart!
+The airport's closed with me inside. The passengers are getting restless!
+A line all around like a snowdrift. Antlers snagging, hooves clicking, no way out.
+[prosi]
+Request runway clearance by hammer. One good bonk will do. Jingle!
+Got an eraser? Plow me a gap in the line, about antler width.
+[wolny]
+Runway clear! My thanks to the ground crew, your next flight is free!
+Jingle, jingle, I'm free! My nose is beaming with gratitude like a lighthouse!
+[zepsute]
+The drawing crashed! The air accident board found the cause: hammer.
+It's coming down like snow off a roof! Pity, but the view is almost festive.
+[mlotek]
+A hammer to the antlers? The bell's lower down! Captain intact, dignity due for service!
+[sciana]
+Obstacle on course! I gain altitude and step up onto the line, click, click.
+
+[napis]
+A sign on the runway! Relaying to crew: “{co}.” Taxiing around it.
+The arrivals board says “{co}.” Folks, I think that's us! Jingle!

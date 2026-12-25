@@ -1,0 +1,76 @@
+[rysunek]
+domek: A house is just a burrow on top of the ground! Hop inside, only my ears sticking out.
+namiot: A burrow you can roll up! I'm in the tent, listening to what rustles in the bushes.
+podest: Up onto the little shelf! I'm on watch, you can see the whole meadow from here.
+schody: Hop, hop, hop up the stairs! At the top I sit up tall, one ought to look around.
+lozko: A tiny bed! Flop on my side! One ear sleeps, the other's on duty.
+krzeslo: I sit nicely on the little chair, but my back feet stay ready to spring.
+chmura: A cloud of pure fluff! I lie on it and feel like I'm in a giant's tail.
+jablko: Munch, munch, apple! I only skip the seeds, Mom taught me that.
+marchewka: A carrot! It's drawn, so eating it is fine even on a plain Tuesday! Crunch!
+ryba: A fish? I'm a greens bunny! I'll nibble the lines and pretend it's swimming dill.
+kosc: A bone? Those don't grow in meadows! I'll test-nibble one line. Phew, plain pencil.
+lody: Ice cream freezes my front teeth! I only nibble the lines, nearly as crunchy as hay.
+tort: Cake! With dill? No? Then I'll just crunch the lines, candles scare me a bit.
+grzyb: A mushroom! Mom says if you don't know it, don't eat it. I know crayon, so crunch!
+pilka: I nose the ball and hop after it! Wait… or is it chasing me?
+balon: I touched the balloon and boing, up to the sky! Even I can't jump that high!
+slonce: Sunshine! I spread out flat as a pancake, only my ears stay upright.
+ksiezyc: They say a rabbit lives on the moon! Hi, cousin! Aaah… and good night.
+serce: A heart! My ears go soft, my paws, all of me. Even my nose stopped keeping watch!
+gwiazda: Dear star, an endless meadow, please, and dill right up to my ears!
+kwiatek: Sniff, sniff, a flower! I won't eat it. I won't. But oh, how it smells!
+drzewo: There's shade under the tree and burrow room between the roots! I sit and plan.
+choinka: Hop left, hop right, a little circle! Holiday tree, are your needles crunchable?
+balwan: A snowman! I'm doing twist jumps! And he's got a carrot for a nose, lucky him!
+buzka: That face is cheerful, so we're safe! I show my front teeth, that's my smile.
+ludzik: That little person looks like you, so I'm not scared! I'll say hi with my nose.
+kotek: A kitty! Short ears, but decent whiskers. Hi! You don't chase rabbits, do you?
+prezent: A present! Hay inside? Leaves? My nose is about to fly off with curiosity!
+auto: Vroom, hop, vroom! I'm driving, and I give way to every snail.
+duch: Thump! Thump! Thump! Ghost on the horizon! Everybody underground, me first!
+parasol: An umbrella like a giant burdock leaf! Ears go under first, they get wet first.
+spirala: My eyes ran the whole spiral and now the meadow's spinning! Paws, stand straight!
+strzalka: The arrow shows the escape route? I won't ask from what, I'm already hopping!
+blyskawica: Lightning! Ears down, curl up, vanish in the grass. Where is the grass?!
+pudelko: A burrow with corners! Hop in, two little laps and a happy flop!
+klatka: Oh, bars! My ears say: about-face! Hop, hop, I prefer a meadow with no fence.
+
+[rysuje]
+Something's moving on the screen! Oh, it's you drawing. Phew. My nose stays on guard.
+Draw away, I'll sit here quiet as can be! My ears are getting longer with curiosity!
+
+[nie_wiem]
+Sniff, sniff… Smells like nothing from the meadow. Do I fear it or munch it?
+Is it lettuce? Please let it be lettuce! Or at least cabbage!
+I've hopped around it three times and still don't know. Whisper it in my ear?
+
+[zmazane]
+Poof, the drawing's gone! Did it run to its burrow, or am I the one who should hide?
+
+[uwieziony]
+I'm trapped! A burrow has three exits and these lines have none! I counted!
+Oh no, no, no! Wherever I hop, there's a line! Thump! I declare an alarm!
+Shut in! I tried digging under with my paws, but a screen is awfully hard!
+
+[prosi]
+The hammer! One-two and the fence is gone, right? I'll turn away and count to carrot!
+An eraser hole will do, one rabbit wide! My nose is already waiting there!
+
+[wolny]
+Hop, hop, freedom! A twist jump just for you! Thank you!
+I feel wind in my ears again! Thanks, you get half my carrot! The bigger half!
+
+[zepsute]
+Crash! I jumped a mile! The drawing's in crumbs and I'm nearly in the bushes!
+Oh no, smashed! Who'll clean up all those little lines? May I crunch them?
+
+[mlotek]
+Hey, foreheads are for stroking, not hammering! Only I'm allowed to thump around here!
+
+[sciana]
+A fence across the path? Boing, right to the top! Jumping's been in my paws since birth!
+
+[napis]
+I sniffed every letter: “{co}”! Area secure, hopping permitted.
+Oh my, “{co}”! Such big letters, I could hide behind the first one.

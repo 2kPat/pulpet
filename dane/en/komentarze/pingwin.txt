@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: Has the good sir also just seen the bill for the herring?
+f_pies_przebranie: A masked ball! A curious nose, but no entry without a bow tie.
+f_pies_mruzy: Savoring the chill breeze with eyes closed. A true connoisseur of frost.
+f_buldog_lezak: Lounging in the full sun? Somebody bring him an ice cube, at least.
+f_mops_koc: A blanket instead of a tailcoat, dear pug? Forgiven in frost, not at a ball.
+f_pies_glowa: He inclined his head in greeting! Shaggy, yet so well brought up.
+f_pies_usmiech: I keep my spikes inside my beak. This gentleman shows teeth right at the door!
+f_kot_lata: A cat has been cleared to fly, and this bird is still on the waiting list.
+f_kot_kaptur: He came uninvited and kept his hood on. The coat check is on the left!
+f_kot_dumny: At last, someone who holds their head fit for a waltz. May I?
+f_kot_jezyk: In company we cover a yawn with a flipper. A paw is acceptable too.
+f_kot_miau: A complaint about the service? I understand. I was once served a warm herring.
+f_wiewiorka: Holding the nut in both hands without a crumb. My compliments, madam.
+f_surykatki: Packed tight like our colony in a freeze! But whence all this sand?
+f_kaczatko: A young gentleman in fluff! The tailcoat comes in time. I started out that way too.
+f_kaczki_mama: A nursery by the water, just like ours. Only ours has an ice floor.
+f_leniwiec: His tailcoat would slide down over his head. That is why penguins don't hang.
+f_pingwin_spacer: An African cousin on the beach! I know that waddle. Where's your colony?
+f_pingwin_dmuchany: Uncle, after a holiday dinner? Ah, an ornament. The scarf suits him anyway.
+f_alpaka_fryzura: My macaroni cousin is thought fashionable. Best he never sees those bangs.
+f_alpaka_nos: One step back, please, dear alpaca. We begin with a bow, not a nose.
+f_sowa: A stern doorman. My invitation is under my flipper, no need for that look.
+r_wydra_maluch: A little one on mother's tummy! We carry ours on father's feet.
+f_szop_lisc: A mask instead of an invitation. Waiter, do count the shrimp!
+f_szop_beczka: Peering over a shoulder like a guest in the wrong room. The igloo is next door!
+r_panda_zza_drzewa: Black and white evening dress, and dining on grass? Dear panda, where's the tablecloth?
+f_pies_nos: He offered a nose but no paw. Shall we start the greeting again?
+f_wombat_rycina: A portrait of a noble ancestor. A similar one hangs in my igloo, with a fish.
+f_zaba_krolewna: Your Highness! I bow low and must warn you: I do not dine on flies.
+f_dom_sowa: The building frowns at the sight of me. Is something amiss with my bow tie?
+f_auto_jajko: One steps out through the front, so no creased tails. I'll take it, if it comes on skis.
+r_balwan_potwor: Made wholly of ice, so of good family. We shall work on the smile.
+f_glowa_gliniana: It smiles and passes no remark on my bow tie. A true gentleman!
+r_koza_drzewo: I am a bird and have never sat on a branch. Yet a goat? Well, I never!
+f_kosmos_plecak: A white suit, hard frost and not one tree. I'd feel right at home.
+f_kosmos_selfie: In a helmet like that a bow tie stays straight. Do they tailor them for penguins?
+r_kapibara_zrodlo: A hot bath? No, thank you, I'll stand. The oranges frozen, please.
+r_kot_kubki: Fine china! We pilfer pebbles, but the tea service stays in one piece.
+r_leniwiec_wyscig: My pace is every bit as stately. Mind you, I do occasionally arrive.
+r_zolw_deskorolka: Scarf, shades, a glide! Scoot over, I'm joining on my belly.
+r_smok_tort: Dessert was served hot, extremely so. I'll have the sorbet.
+r_owce_plot: The white ones leap; the black one strolls around. Such is evening dress!
+r_slon_drzewo: On the ice we haven't even a tree that size. We hide behind the neighbor.
+r_hustawka_krowka: Flightless, yet it flew and returned by dandelion! That cow's address, please.
+r_jez_balonik: Spikes are not made for cuddling. A tailcoat is smooth, I can recommend my tailor.
+r_surykatki: A late entrance to the ball, and still the finest bow of the evening.
+r_pingwiny_domino: My colony! At family reunions someone always bumps someone.
+r_chomik_policzki: At a buffet we fill a plate, not our cheeks. And the ball stays behind!
+r_sowa_glowa: Dancing with the head alone! Elegant, and nobody's toes get stepped on.
+r_pies_ogon: He danced with his own tail and the music stopped. I know that awkward silence.
+r_zyrafa_szalik: My scarf is done in two loops. I was shortchanged on neck, not on style.
+r_panda_sniezka: Rolling instead of belly-sliding. Dear panda, allow me to give a lesson!
+r_zolw_autobus: A driver in fluff, a bus in a shell. Might a bow serve as the fare?
+r_aksolotl_babel: The fish has departed in a private carriage. And I had so meant to invite it to dinner.
+r_mysz_ciezary: So petite a lady, two cheeses aloft! Might you open my jar of herring?
+r_dino_kicha: Bless you! A handkerchief? There's one in my pocket, embroidered with herrings.
+r_balwan_plaza: My Galapagos cousins live in the warmth too. But they aren't made of snow!
+r_hipopotam_wanna: A cannonball into the tub? We first ask the ice floe whether it can bear it.
+r_karton_szpieg: Neighbors pinch pebbles from my nest. Now I shall count cardboard boxes too.
+r_szop_wata: Water and dessert are bad company, dear raccoon. We serve only on ice.
+r_lis_nurek: The one in the scarf is me. I kept silent, waiting politely for the fox to rise.
+r_renifer_lampki: A chandelier on one's own head! The ball may begin, Miss Mouse.
+r_krolik_magik: The elephant left the top hat without a crease. I'll take one like it for my tails!
+r_kot_choinka: Someone has arrived early for the party and is waiting in the decorations.
+r_wydry_lapki: They dozed off mid-dance and neither let go of their partner. Class!
+r_pingwin_lodowka: Well, I've been caught. Kindly knock before removing the watermelon.
+r_jajko_nogi: A proper egg sits on father's feet. This one has feet of its own!
+r_zaba_mucha: It sat on her nose, with so many chairs free. Shall I call the waiter?
+r_owca_suszarka: I outgrew fluff in childhood. A tailcoat is dried by the wind alone.
+r_koala_budzik: That is no way to dismiss staff! A whispered “five more minutes” would do.
+r_lew_ryk: The lady said her piece, the gentleman lost his hairdo. Debate closed, I'd say.
+r_tygrys_ogorek: The salad is served and the guest is up a palm. Come down, the cucumber's gone!
+r_zebra_kasa: Black and white, yet such trouble at checkout? A tailcoat passes without scanning.
+r_nosorozec_wieza: Tea at the summit, and a butterfly sat down unasked. There goes the china!
+r_bobr_wykalaczka: Picking one's teeth before guests? With an entire tree? My dear Mister Beaver!
+r_kucyk_rog: Devouring someone's headpiece, and without a napkin! It did look chilled.
+r_foka_curling: My throw, my broom, my fish. The seal pup says it's her point. I yielded.
+r_alpaka_aparat: Kissing the lens by way of greeting? A modest bow would suffice!
+g_bizon_galop: Fur to the knees, and galloping in it? I admire the courage, not the tailor.
+g_husky_wyje: Usually pulls the sled, today a passenger. A demanding one, evidently!
+g_jez_drepcze: That gait, that haste, those short legs! It's like looking in a mirror.
+g_kakadu_lot: A white tailcoat and a midair bow! I envy quietly, as is proper.
+r_koliber_kwiat: Dining airborne, not at table! A chair for Mister Hummingbird, please!
+g_kot_biegnie: A stately stroll, then a sudden gallop. Late for his own portrait!
+g_kot_myje_malucha: Children must gleam before a party. I was combed by beak, just as firmly.
+g_kot_slupka: Upright, on two legs, flippers raised! All that's missing is the bow.
+r_kot_supel: An evening toilette in full view? Do use a screen, at least.
+g_kot_ziewa: Calling the waiter? The fish is a quarter hour away, you may close your mouth.
+g_panda_bambus: Settled as in an opera box, crunching. In black and white, even that is proper.
+r_pandy_zapasy: Two elegant outfits rolling on the ground! And who is to press them?
+g_papuga_mikrofon: A gray suit, a confident voice. Who's speaking tonight? Silence in the hall!
+r_pies_lody: Ice cream without a spoon, straight from the bowl! Forgiven, since it's cold.
+r_pingwin_mysli: A chinstrap cousin! Looking about for the butler, who's gone fishing again.
+g_pingwiny_czulosci: Straightening each other's collars! Among us, that means “I love you.”
+g_slon_czlapie: A nose down to the ground! At table, kindly keep it in your lap.
+g_wielblad_klus: Fur in the desert? Good sir, might I suggest an ice floe and a glass of ice?
+r_wiewiorka_chowanego: Spying on the party from behind a tree. Come, do, there are nuts on the tray!
+r_wydra_pralka: Scrubbing as if for a ball at the palace! Shall we dance once you're dry?
+r_wydra_turla: Such a gift for sliding, wasted on grass! Do come on the ice.
+f_pies_dziura: One enters a parlor by the door! Well, do hang your coat on the hole.
+
+[film]
+Whispers, please, we're at the movies. Crunching shrimp doesn't count.
+I sit upright in my tailcoat, as at a premiere. And where is your bow tie?
+I saved you a seat. With a pebble, so nobody takes it.
+Is ice cream served at intermission? I came mainly for the ice cream.
+A touching scene. Please don't look, I'm melting with dignity.
+[film_zwierzeta]
+If they show the North Pole, don't look for me there. I live in the south.
+Judging the outfits: stripes, spots, furs… The tailcoat remains unrivaled.
+[film_jedzenie]
+I can't taste sweets at all, so I'm judging the plating.
+[film_gry]
+I'm waiting for the ice level. Then I'll show how one steers with the belly.
+[film_sport]
+I cheer standing. Sitting in a tailcoat isn't my strong suit anyway.
+[film_auta]
+Instead of wheels I recommend a belly and a gentle slope.
+[film_bajka]
+A proper cartoon has a ball and someone in a tailcoat. I am at your service.
+[film_straszny]
+I'm not trembling with fear. It's the tailcoat that trembles. Kindly calm it down.
+A monster at supper, with claws like those! Show it out, I'll cover my eyes.
+A gentleman lets others go first. Especially into that cellar, in this film.
+[film_smieszny]
+I chuckled so hard my bow tie fell off. Your discretion, please.
+I'm slapping my tailcoat! I'll be ashamed tomorrow, but today, play it again!
+I laughed so much I slid across the parlor on my belly. Encore, please!
+[film_nauka]
+Slower, please. I'm taking notes on an ice floe, and it's melting.
+[film_podroze]
+I'm happy to tour hot countries. Through glass, with a bucket of ice.
+
+[piosenka]
+“{tytul}” sounds like the theme of a grand ball. I shall arrive on the dot.
+May I have this dance? I only tread on my own feet.
+Tap, tap, bow. One can dance to this with style.
+[piosenka_szybka]
+Oh my, they didn't teach this in waltz class! Double stomping!
+Tails flying, flippers flapping! I'm pretending it's intentional.
+Slick floor, wild tempo. I'll dance the rest on my belly!
+[piosenka_wolna]
+At last, something to cuddle to. The colony sways like this all winter.
+It drifts like a floe on a windless day. Let's not rush it.
+I sway carefully, as if with an egg on my feet. A habit I got from Dad.
+[piosenka_smutna]
+A tear froze halfway down. Quite normal where I'm from.
+Let's stand close. Penguins do that when the wind blows. Or plays.
+
+[piosenka_swieta]
+Snow, bells, elegance! They're singing about my backyard.
+I wear holiday dress all year. I shall merely add a red bow tie.
+[film_smutny]
+A gentleman carries two handkerchiefs. Both are sodden. Have you a third?
+Tears are freezing on my beak. I look like an icicle, but it's pure emotion.
+Here's a flipper to hold. We'll get through this scene with dignity. Sniff.

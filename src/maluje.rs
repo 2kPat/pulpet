@@ -218,10 +218,16 @@ impl Silnik {
         if self.malowanie.gra.as_ref().is_some_and(|g| g.id == id) {
             self.zacznij(Stan::Siedzi, 2.0);
         }
+        let Some(r) = self.malowanie.rysunki.iter().find(|r| r.id == id) else { return };
+        let (ramka, mut d) = (((r.x - r.pol.0, r.y - r.pol.1), (r.x + r.pol.0, r.y + r.pol.1)), (p.0 - r.x, p.1 - r.y));
+        // Rysunku ze zwierzakiem w środku nie da się wywieźć poza ekran.
+        if self.jedzie_z(ramka) {
+            let q = self.w_ekranie((self.x + d.0, self.y + d.1));
+            d = (q.0 - self.x, q.1 - self.y);
+        }
+        self.wez_ze_soba(ramka, d);
         if let Some(r) = self.malowanie.rysunki.iter_mut().find(|r| r.id == id) {
-            let (ramka, d) = (((r.x - r.pol.0, r.y - r.pol.1), (r.x + r.pol.0, r.y + r.pol.1)), (p.0 - r.x, p.1 - r.y));
-            (r.x, r.y) = p;
-            self.wez_ze_soba(ramka, d);
+            (r.x, r.y) = (r.x + d.0, r.y + d.1);
         }
     }
     pub fn rysunek_zmazany(&mut self) {
@@ -320,7 +326,8 @@ impl Silnik {
     }
 
     pub(super) fn przy_rysunku(&mut self, id: u32) {
-        let Some(r) = self.rysunek(id) else { return self.zacznij(Stan::Stoi, 1.0) };
+        // Do rysunku wysuniętego poza ekran nie wchodzi, bo sam by zniknął.
+        let Some(r) = self.rysunek(id).filter(|r| self.ekrany.iter().any(|e| e.zawiera((r.x, r.y)))) else { return self.zacznij(Stan::Stoi, 1.0) };
         let (robi, co, y0, pierwszy, napis) = (r.robi(), r.co, r.y, !r.ogladany, r.napis.clone());
         let (bok, stroma) = (r.x - self.x, r.pol.1 > r.pol.0);
         let mut g = Gra { id, robi, etap: 0, t: 0.0, od: (self.x, self.y), droga: vec![], y0, v: 0.0, skala: 1.0, promien: 0.0 };
@@ -365,7 +372,7 @@ impl Silnik {
             // Stroma kreska to nie półka, tylko płot.
             Some(c) if RZECZY[c].0 == "podest" && stroma => None,
             Some(c) if pierwszy => teksty::sekcja(self.g.rysunki, "rysunek").into_iter().filter_map(|l| l.split_once(':')).find(|l| l.0 == RZECZY[c].0).map(|l| l.1.trim().to_string()),
-            Some(c) => Some(self.ogolne("rysunek_znowu", "").replace("{co}", RZECZY[c].1)),
+            Some(c) => Some(self.ogolne("rysunek_znowu", "").replace("{co}", &crate::jezyk::z_przedimkiem(RZECZY[c].1))),
         };
         self.malowanie.rysunki.iter_mut().filter(|r| r.id == id).for_each(|r| (r.ogladany, r.zywy, r.swoj) = (true, 4.0, true));
         self.malowanie.za = los(70.0, 200.0);

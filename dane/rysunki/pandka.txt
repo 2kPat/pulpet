@@ -54,8 +54,6 @@ Zetrzesz gumką kawałek kreski? Najpierw przejdzie kita, a reszta za nią.
 [wolny]
 Bestia na wolności! Niech wszyscy uciekają! A ty zostań, bo cię przytulę.
 Dziękuję! Oddam ci za to szyszkę. Była twoja, ale liczy się gest.
-[sam_wyszedl]
-Znudziło mi się, więc wspięłam się i wyszłam górą. Jodły to dopiero coś!
 [zepsute]
 Trach! Rysunek padł dokładnie wtedy, gdy zrobiłam groźną minę. Przypadek?
 Ten młotek jest straszniejszy ode mnie. Poproszę go o parę lekcji.

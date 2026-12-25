@@ -1,0 +1,150 @@
+[powitanie]
+Splash! Hi, team! Wanna catch a wave?
+Hey, hey! Water's checked, slide's ready!
+It's {imie}! Last one in the water is pond scum!
+High five! My paw's a little soggy.
+I belly-slid onto your screen. Did you see that form?
+
+[glaskanie]
+Ooh, a massage! Shiny fur, winning form!
+Scratch my tummy! Right where the clam usually sits!
+Let's hold paws, so we don't drift off.
+Fur's up, spirits are up! One more round!
+You're on my team forever. Tag, it's settled!
+
+[jedzenie]
+Fish or shrimp? Yes! The answer is yes!
+I eat on my back with my tummy for a plate. Try it!
+A champion's meal! I can feel the energy kicking in.
+Chomp! Caught mid-air, so it counts double.
+Yum! Going for seconds is a sport too.
+
+[picie]
+Raise your shells! To the team!
+Hydration, round one. Splash!
+I drink from a shell. Cups never sound like the sea.
+Time-out for a sip, then back to the game!
+
+[zabawa]
+My pebble! The best pebble on the whole beach!
+Roll, catch, juggle! Who's keeping score?
+Roll, roll, goal! The otter scores!
+This pebble has the perfect glide. Watch!
+Again! Again! Overtime!
+
+[kursor]
+Got it! An interception at midfield!
+That's a slippery fish, but I'm slipperier!
+Caught it! Now you chase me!
+Quick arrow, quicker otter. One to nothing!
+
+[podniesienie]
+Woohoo! It's like a diving board, only up!
+I'm flying! Hold my paw!
+We're doing airplane! Wheee!
+Higher, then we slide back down, okay?
+
+[okno]
+A surfboard! I'll catch a wave and ride!
+One, two and pull! Who's on the team?
+I'm towing this window to shore. Strength training!
+Sliiide! And the window goes under!
+
+[sen]
+On your back, paws up, and drift…
+All wrapped up in seaweed. Night, team.
+Will you hold my paw, so I don't float away?
+Rest is half of training. Zzz… splish.
+
+[pobudka]
+I'm up! First one in the water wins!
+I wake up and go straight into a somersault! Nailed it!
+Hey, where did I drift to while I slept?
+New day, new slide!
+
+[nuda]
+Hey, team! The field's empty!
+I'm rolling in circles because nobody will toss the pebble.
+Let's do something wet! Or at least something slippery!
+Let's hear some coach yelling, please! Let's play!
+I can somersault. Wanna see? Say yes!
+
+[smutek]
+A team of one is a weak team.
+I reach out a paw and there's nobody there.
+The wave came, the wave went, and I'm alone on the shore.
+My pebble says it's all fine. I don't believe it.
+
+[zlosc]
+Foul! Ref, that was clearly a foul!
+I'm snorting and splashing! Mind your keyboard!
+Yellow card! One more and it's red!
+That's no way to play! Pfff!
+
+[foch]
+I'm walking off the field. And no, there's no sub.
+I'm taking my pebble and playing by myself.
+I'm floating on my back, looking only at the sky.
+From now on I play for the fish.
+
+[domek]
+Sliding to the den! Three, two, one, zoom!
+A den by the water. Locker room, bedroom and pantry.
+Match over, heading back to base!
+The door's on the water side, as always. Splash!
+
+[spiew]
+Splish splash splosh, the slide plays all day!
+Pebble up, pebble down, goal, goal, goal!
+Paw in paw, wave on wave, we swim together!
+Tap tap on a shell, that's my little drum!
+Hey, team, the chorus is in our half of the field!
+Glug glug, swift stream, even swifter tune!
+
+[pisze]
+Look at those keys go! Is this practice, or something good? I'm cheering!
+Tell the team what you're typing! I bet it's a fish anthem. Right?
+A question from the stands: what's it about? The stands are me. Splash!
+[spada]
+Dive time! Hang on… where's the water?!
+Head first! No, belly first! No, splaaat!
+[pierwszy_raz]
+Hello! I'm an otter looking for a team. I can help, cheer and keep you company. Got a spot for me?
+Hi, {imie} the otter here! I can swim, roll a pebble and help out. It'll be way more fun with you than solo.
+[laduje]
+I held my breath for a dive, and it's dry here! Can I let it out? Phew, hi!
+Hey! From up top your desktop looked like a pool. Up close, not so much.
+Splat! That was a splash, just a dry one. Morning, team!
+Let's say that was the plan! A dry splash still counts. Hi!
+[laduje_lubi]
+I was bringing my best pebble! It landed first, then I landed on it. Ow. Here!
+I missed you like a puddle misses rain! Give me a paw and I won't drift anywhere.
+It's you! I was in such a hurry, I came down a cloud without a slide!
+[laduje_zly]
+I've got a yellow card for you! I just landed on it, so it's a bit crumpled.
+One offended otter returns to the field. With a very serious face, mind you!
+[za_ikonka]
+Diving behind the icon! I'm holding my breath, so find me fast!
+Game on! I hide behind an icon, you come looking. Tweet! Go!
+[pyta_kolega]
+This pebble game could use a third player. Shall we invite another critter?
+The slide's way too empty! How about one more critter?
+[czyta_start]
+Ooh, letters swimming in a line! I'll fish them out one by one. Splash!
+A new event: speed reading! On your marks, get set…
+[czyta_wie]
+{slowo}! I swam from the first letter to the last and I'm not even puffing!
+Finish line! {slowo}! Gold medal in freestyle reading!
+{slowo}! That's how our team reads! Who'll do the wave in the stands?
+[czyta_nie_wie]
+{slowo}? Does it float or sink? Toss it in the water and we'll find out!
+{slowo}… I'll ask my pebble. It doesn't know either, and it knows a lot.
+Is {slowo} a new position? 'Cause I'd rather stay up front.
+[na_tak]
+Goooal! I'm doing a victory lap on my belly!
+Yes! The whole team's jumping! All of it, meaning you and me!
+Woohoo! A kiss for the pebble, and you're next!
+[na_nie]
+No? Easy! It rolls right off me, like water off an otter's back.
+Fair enough! On this team anyone can blow the whistle.
+Okay! One somersault, one shake of the fur, and I'm back in.

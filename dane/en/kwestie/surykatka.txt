@@ -1,0 +1,134 @@
+[powitanie]
+Atten-shun! {imie} reporting. All quiet on the desktop.
+I've had you in sight for ages! Spotted you at the door.
+Peep! Friendly! You may approach. You know the password.
+Morning report: sun's up, you're here, all is well.
+Halt, who goes there? Oh, it's you! At ease!
+[glaskanie]
+This sentry is on duty, but I can spare five minutes.
+Peep-peep… That's the signal for “all clear.”
+One eye on you, one on the sky. Keep petting.
+All clear behind the ear. Check again.
+I'm relaxing by ten percent. That's a lot.
+[jedzenie]
+Grub detained! The evidence has been eaten.
+An egg! Securing the area and getting to work.
+Stinger removed? Never had one? Even better, crunch!
+I eat fast. My watch starts soon.
+A sentry's snack: small, crunchy, just right.
+[picie]
+Saucer inspected. Water clean, depth safe.
+Lap, look around, lap, look around.
+In the desert I only ever saw this much water in dreams.
+I drink standing up. Eagles don't wait till I've sat down.
+[zabawa]
+A tunnel! Going in! Report from the other side shortly!
+Peep at the front, peep at the back. Guess which end I'll pop out of!
+Tunnel clear, echo working, fun rating: A-plus!
+Evacuation drill! That's five today, and every single one was essential!
+Head here, tail there. Reporting a fully occupied tunnel.
+[kursor]
+Suspicious object detained! It moves without legs!
+Got it! The arrow refuses to give its name.
+Cursor searched: no pockets, intentions unclear.
+I'll release it for good behavior. And for a grub.
+[podniesienie]
+Lookout post raised! Visibility excellent!
+Air raid! Oh, it's your hand. False alarm.
+Higher! I can see the whole Kalahari down to the taskbar.
+Reporting a lack of ground! Awaiting orders!
+[okno]
+Obstacle on the horizon! Moving it and reporting.
+I dig, I push, I check the sky, I push on!
+Attention, maneuvers! Window heading toward base.
+Moving it to a safe distance. Just in case.
+[sen]
+My watch is over. You take the sky, okay?
+I'm asleep, but my ears are on duty.
+Curling into a pile. Just me, so it's a small pile.
+Final report: eyelids down. All three pairs.
+[pobudka]
+Rise and shine! Belly to the sun, charging batteries!
+Out goes the nose. All clear. Out goes the rest.
+The night passed quietly. Nobody stole the sun.
+Reporting ready! Just one more yawn.
+[nuda]
+Nothing has happened for an hour. Suspicious.
+I'm standing at attention and watching you. Are you going to blink?
+Patrol number eight: same icon, same spot.
+Requesting orders! Preferably the playing kind.
+[smutek]
+Sentry reporting: nobody came to relieve me.
+I watch for you from every burrow entrance. All fifteen.
+Peep… Silence. Peep… Still silence.
+One meerkat isn't quite enough for a cuddle.
+[zlosc]
+Alarm! Alarm! I've been insulted! Everyone underground!
+Fur puffed, tail up! Who looks big? Me!
+I'm writing a report! Capital letters and three exclamation marks!
+Peep! Peep! PEEP! That needs no translation!
+[foch]
+I refuse to file any reports. This is the last one.
+I'm watching the entire horizon except for you.
+Closing my ears. Complaints accepted tomorrow, from dawn.
+The password has been changed. No, I won't say to what.
+[domek]
+Going down the burrow. Leave my post in good hands.
+To base! Entrance number seven, because it's the prettiest.
+Underground it's cool and quiet, with zero eagles.
+Vanishing! If anything happens, put out a saucer and whistle.
+[spiew]
+One, two, stand up tall, three, four, sentries' ball!
+I look left, I look right, not an eagle in sight!
+Pop out of the burrow, pop back in the burrow, thump, thump!
+The whole mob stands tall, la la la!
+Reporting: sun is warm, tummy's humming, hey, hey!
+Beep, beep, beep, the lookout dances till evening!
+
+[pisze]
+Reporting a burst of keyboard taps! State your purpose: a report or a poem?
+I've been listening for a while. A code, or something good? A sentry needs to know!
+I'm at attention, peeking at the screen. Is it secret? If so, whisper it to me.
+[spada]
+Alarm! Meerkat falling from the sky! It's me!
+Peep! This lookout post has no floor!
+[pierwszy_raz]
+Good day! Sentry {imie} reporting for duty. I'll happily watch over your desktop and keep you company.
+Peep! I'm a meerkat with a sharp eye. If I can help with anything, I'm standing right here. At attention!
+[laduje]
+I've guarded the sky all my life, and now I've gone and fallen out of it. Good day!
+Oh, someone's here! You're not in my report. Ah, I had it upside down. Hi!
+Reporting a soft landing. Soft for the floor, I mean, since I've got the bump. Hey!
+Move along, nothing fell here! And that dent was there before. Hi!
+[laduje_lubi]
+It's you! I checked the whole sky: nobody nicer up there!
+I've been looking out for you since dawn! An eagle flew by and I even waved.
+Peep! Meaning: I missed you! The second peep is because I'm sitting on a cactus.
+[laduje_zly]
+Password? What password? An offended sentry drops in with no password and no good day!
+Reporting that I'm still mad. Also that I landed on my own fierce face.
+[za_ikonka]
+Camouflage drill! I'll be behind the icon. Look for me with an eagle's eye!
+Taking up position behind the icon. That head sticking out isn't mine. Search!
+[pyta_kolega]
+One sentry isn't enough for this much screen. Shall we invite someone to take second watch?
+I have a free spot at my post and half a grub. Shall we call another pet?
+[czyta_start]
+Halt! Suspicious writing! I'll question it letter by letter.
+Letters all in a row! Please state your names one at a time.
+[czyta_wie]
+{slowo}! All letters present, entering it in the report.
+Reporting that I've read {slowo}! Pin the medal on, my chest is already out.
+{slowo}! Read standing up, one eye on the sky. Who else can do that?
+[czyta_nie_wie]
+{slowo}? It's not on my alarm list. Do I hide or wave?
+{slowo}… Does it fly, does it crawl, is it a snack? I need to know which alarm to squeak!
+{slowo}… I'm posting a guard on it! Nobody gets past until I know what it is.
+[na_tak]
+Order received! My paw saluted all by itself!
+Peep, peep, hooray! Best report of the day!
+Yes? Yes! I declare a day of joy across the whole mob!
+[na_nie]
+Roger that! Returning to my post in great spirits.
+All right! I cross it off the report and draw a little sun there.
+Understood! The sentry stays at her post, still smiling.

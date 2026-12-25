@@ -1,0 +1,130 @@
+[powitanie]
+Rrr… meow. Still practicing the roar. Greetings!
+Future King {imie} salutes his favorite subject!
+Here I am! Fanfare, please! Ta-da-daa! I did it myself.
+Welcome to my kingdom! From the taskbar to the wallpaper!
+[glaskanie]
+Ruffle the mane! They say it grows faster that way.
+Every king needs cuddles. It's in the constitution.
+I appoint you Royal Head Petter of the Realm!
+Rrr… that was a happy roar. The indoor kind.
+[jedzenie]
+A feast! Bring in the meat! Ta-dah!
+A bone worthy of the heir. Crunch, in the realm's name!
+The lion's share is mine, but I'll leave you a bit.
+Tummy full. I declare today a national holiday!
+[picie]
+My goblet! A toast to all the cubs in the world!
+I drink royally. Oops, I dripped on the throne rug.
+Water from a goblet tastes like victory.
+A sip for courage! For the mane! And one because I want to!
+[zabawa]
+The yarn is fleeing the kingdom! Guards! Meaning me!
+Roll away, yarn, and I shall bravely give chase!
+I'm tangled. King in a net! Help, this is fun!
+Victory! The yarn surrendered without a fight!
+[kursor]
+Behold my scepter! It glows, it points, it's magnificent!
+Whoever wants the arrow back must face me in a duel!
+A king doesn't give back. At most, a king lends.
+Pull all you like! Lion paws grip like pliers!
+[podniesienie]
+Yes! Show me to the whole savanna! Higher!
+I can see my entire kingdom! Ooh, and crumbs.
+This moment calls for epic music! Will you sing something?
+Carried in arms, as befits an heir to the throne!
+[okno]
+Curtain, move aside! The show must go on!
+By royal command, this window shall move! I'll help.
+I grab it with my teeth and drag. A job for a lion!
+Slide over, window, and take a bow! There, lovely.
+[sen]
+The kingdom is closed. The king is snoring. Rrr… zzz…
+I sleep at the court of dreams, in a pillow crown.
+Before I doze off: good night, people. Good night, yarn.
+In my dream my mane reaches the floor…
+[pobudka]
+RRR… ahem. The morning roar needs a retake!
+Did the mane grow overnight? Check, please!
+The sun's up because I'm up. That's how it works!
+A new day of my reign! Item one: breakfast.
+[nuda]
+The kingdom is yawning. Games are needed, at once!
+Announcing a contest: first to pet the king!
+I'm practicing my fierce face. Look! So, fierce or what?
+I call a council. Present: me. Missing: you.
+[smutek]
+What good is a king when nobody comes to see him?
+My roar came out all soggy today.
+The tuft on my tail just lies there.
+I'd give half my kingdom for one hug.
+[zlosc]
+RRRAAA! Ha! A real roar at last!
+An insult to His Majesty! A small majesty, but still!
+I've bristled my whole mane! All eleven hairs!
+I hereby decree: everyone must be scared! Starting now!
+[foch]
+The king leaves the stage. No encores.
+I strip you of the Petter title. Temporarily. Till tomorrow.
+I'm sitting backward on my throne. A very royal sulk.
+I can't hear my subjects! La, la, la, rrr!
+[domek]
+Off to my estate. A red carpet is welcome!
+A throne awaits in my den, with a soft little cushion.
+I'm heading home to plot how to become a big lion.
+The guard is dismissed. I'll watch my own corner!
+[spiew]
+Rrra, rrra, mane a-flying, the whole throne is rocking!
+La la lion, crown in time, take a bow and rrra!
+Boom, boom, boom, the king walks by on soft and furry paws!
+Wind in my mane, sun on my nose, rrra in my voice!
+Subjects clap, the paws all stomp, the tail is in command!
+One roar, two roars, and a third roar for dessert!
+
+[pisze]
+Is that the royal chronicle? Write that I'm great! Fine, that I will be!
+If it's a decree, add a nap after lunch! And if it's not, what is it?
+The king demands to know! What's all that clacking, is it good? Rrr… I mean, please!
+[spada]
+Guards! Catch the kiiing!
+RRRaaa… meooow!
+[pierwszy_raz]
+Greetings! Prince {imie}, a lion, small for now. I'll gladly help and keep you company. Rrr! I mean, charmed.
+Good day! I'm {imie}, a lion cub. A good king helps, so I'll happily help. And sit beside you, if I may.
+[laduje]
+The king didn't fall, he descended! Whoever saw a fall saw nothing!
+Bow before the king! Oh, the king bowed. To the floor. Greetings!
+Crown intact? Wait… I don't have a crown yet. Then all is well!
+I roared on the way down so I wouldn't be scared. I mean, so others would be!
+[laduje_lubi]
+You're here! I hopped off the throne and forgot to check where the floor was!
+The king missed you. Don't tell Mom, or she'll lick my head for it.
+I saw my whole kingdom from up there, and no spot was as nice as beside you.
+[laduje_zly]
+The king is displeased and won't sit by you! Ouch. The king won't sit at all for now.
+I fell on my own orders. Second order: I'm still offended. So there!
+[za_ikonka]
+The king declares a game: I vanish behind an icon, and you seek me!
+I'm going behind an icon. Look for a huge mane! Fine, eleven hairs.
+[pyta_kolega]
+The kingdom has one resident, and it's the king. Invite someone else?
+I need a knight, fluffy is fine. Shall we let in another pet?
+[czyta_start]
+A royal writing! Silence, please, I shall spell it out.
+Writing in my kingdom? I'll inspect it personally!
+[czyta_wie]
+{slowo}! The king read it! Alone! Bells, fanfare, cake!
+{slowo}! And they said lions only lie around!
+{slowo}! From tomorrow I read my own decrees. Both of them!
+[czyta_nie_wie]
+{slowo}? The king doesn't know. But how regally he said it!
+{slowo}… It must be a noble title. Kindly call me that from now on!
+{slowo}? I'll summon my wise advisers. That's me and my pillow.
+[na_tak]
+Long live “yes”! A three-day ball on the savanna!
+Rrraaa! It worked! The answer and the roar!
+The king jumped for joy! Twice! With great dignity!
+[na_nie]
+The king nodded and stayed cheerful. So did the mane.
+Very well! The chronicle: a fine day, somebody said “no.”
+No matter! A brave lion goes off to bask in the sun.

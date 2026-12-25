@@ -1,0 +1,56 @@
+[klient]
+Mmm… opening night! A box seat and soft lighting, please.
+League? One moment, these are not my match-day bangs.
+First, pick a skin. The outfit is half the victory, trust an expert.
+
+[ladowanie]
+Legs folded, fleece spread. This corner of the screen just got prettier.
+Checking the portraits before the match. Nice hair. Mine's nicer.
+
+[kibic]
+I eat popcorn one kernel at a time. A lady never rushes.
+Practicing my fan pose: neck to the side, pensive gaze. Well?
+I like that stroll through the bushes. I'll use it on the runway.
+Ivory popcorn. It looks divine against my fleece.
+
+[zabojstwo]
+Mmm! I usually see that much grace only in the mirror.
+Defeated, and not one of our curls moved!
+Ravishing! For a moment I wasn't thinking about myself.
+That was elegant. I bow with my whole neck.
+
+[seria]
+I'm tossing you one of my own curls! Do have it framed!
+One after another, like on the runway! My bangs are standing up. Leave them!
+
+[smierc]
+The screen's gone gray. Gray happens to suit us.
+Mmm… I'll hum you something until we're back.
+A quick restyle and it's back to the runway.
+We trip in the Andes too. Gracefully, of course.
+Neck up high. From up there, every fall looks tiny.
+
+[wygrana]
+Victory! A photo together: my left side and your score.
+Mmm-mmm-magnificent! I've been humming this since minute one.
+A win! I'll walk home on rose petals. Or on hay, if it's spread evenly.
+
+[przegrana]
+A loss is like a bad haircut. It grows out, even prettier than before.
+We lost, but with class. I didn't spit once, though I was tempted.
+Lean on my fleece. It soaks up sorrows and doesn't bite.
+
+[przedmiot]
+{postac}? I'm matching “{przedmiot}” to my fleece. It works.
+As {postac} I'd take “{przedmiot}.” Don't wrap it, I'll wear it out.
+Toured the whole store and sighed just once: “{przedmiot}.” {postac} has taste too.
+
+[zakup]
+Mmm, “{przedmiot}.” With an accessory like that, we'll get in anywhere.
+“{przedmiot}”! Let me fix my bangs so I don't look underdressed.
+New in the wardrobe: “{przedmiot}.” I flutter my lashes in approval.
+
+[zmiana]
+“{przedmiot}”? A bold look, I approve. To complete it, I see “{cel}.”
+Mmm, “{przedmiot}.” I'm redoing the whole collection. Grand finale: “{cel}.”
+Fashion loves surprises. “{przedmiot}” today, “{cel}” next season.

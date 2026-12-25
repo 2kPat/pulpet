@@ -1,0 +1,168 @@
+[obrazki]
+f_pies_oczy: The face of a customer who's just heard my first price.
+f_pies_przebranie: Glasses with a nose, model “Incognito.” Bought them from me, no returns.
+f_pies_mruzy: He's weighing the offer. Don't rush him, I'll toss in a sausage.
+f_buldog_lezak: Lounger going cheap. Bulldog included, since he won't come out.
+f_mops_koc: A hood, a straight face, no questions. This gent always pays in treats.
+f_pies_glowa: Nice pendant on your collar. It shines. How much, pal?
+f_pies_usmiech: A real salesman's smile! He starts behind my counter Monday.
+f_kot_lata: Air delivery! Only I ordered eggs, not a cat.
+f_kot_kaptur: Watching from under the hoodie in case I reach into a pocket. Wise.
+f_kot_dumny: With a nose like that you don't buy at stalls. You just peek and sigh.
+f_kot_jezyk: Is my offer boring you, madam? Hold on, I haven't shown the buttons!
+f_kot_miau: She's yelling that I emptied the bowl. My paws are clean, just washed them!
+f_wiewiorka: A nut wholesaler. Nice, but she haggles over every shell.
+f_surykatki: The line at my stall. Space is tight, so they stack up.
+f_kaczatko: A little one like that gets everything free. Don't tell anyone I'm going soft.
+f_kaczki_mama: Preschool field trip! Quick, shinies to the top shelf!
+f_leniwiec: I quoted him a price in May. Yesterday he began shaking his head.
+f_pingwin_spacer: Very dapper, but where does that tailcoat keep its loose change?
+f_pingwin_dmuchany: A candy cane that size! This time I'm not dunking anything.
+f_alpaka_fryzura: A top-quality wig, I'll take it! What do you mean, it's her own hair?
+f_alpaka_nos: I'm listening, madam. Yes, I take wool on consignment, straight off the back too.
+f_sowa: Night inspection. I left my trash permit in the other log, officer.
+r_wydra_maluch: Both paws busy cuddling. So who's out looking for treasure?
+f_szop_lisc: Never seen him. A cousin. Fine, it's me, but the leaves were meant to cover me.
+f_szop_beczka: My cousin rented a log with a view. Says it's dry and close to the dumpster.
+r_panda_zza_drzewa: Eats behind a tree so there's no receipt. Old school.
+f_pies_nos: Sniffing the goods before buying. Sensible, though I always feel them.
+f_wombat_rycina: An antique! Hand-painted wombat. The price climbs as we speak.
+f_zaba_krolewna: Crown's shiny, frog's shiny. Somebody hold my paws.
+f_dom_sowa: That house watches the trash cans all day and night. I'm changing streets.
+f_auto_jajko: An egg with a door handle! I've opened all sorts of things, never a marvel like that.
+r_balwan_potwor: That snowman was marked down. Now I know why.
+f_glowa_gliniana: Handmade, top-grade clay! I'll wash it and put it straight on display.
+r_koza_drzewo: I kept a warehouse in that tree. The goat's doing inventory.
+f_kosmos_plecak: All those shiny satellites, and he's coming back empty-handed!
+f_kosmos_selfie: The biggest shiny I've ever seen, and he keeps his head in it!
+f_pies_dziura: Paper with a hole, dog included free. We frame it and sell it as art!
+g_bizon_galop: Running with the payment or from it? With the shaggy ones you never know.
+g_husky_wyje: Haggling over the route! Loud, heartfelt and right up to the last turn.
+g_jez_drepcze: My courier. Not fast, but no one's swiping a package off that back.
+g_kakadu_lot: All that flapping and not one feather dropped? I checked the floor, twice.
+r_koliber_kwiat: Drinks without ordering, leaves without paying. I know the type, it's me.
+g_kot_biegnie: Stripes on the tail like mine! Cat, who bought that pattern from whom?
+g_kot_myje_malucha: Washes the little ones in a bowl, like me with eggs. A decent business.
+g_kot_slupka: Paw up, he's bidding! One toy for three kibbles, who'll give more?
+r_kot_supel: Paw, tail, paw… and where's the pocket? No pocket, no purchase.
+g_kot_ziewa: Shouting “fresh eggs!” down the whole street. He's hired from tomorrow.
+g_panda_bambus: Bamboo on subscription, delivered right to her. Who set that up?
+r_pandy_zapasy: Two customers, one button. Easy, ladies, there's another out back!
+g_papuga_mikrofon: Any second she'll spill where she gets her peanuts. Parrot, no names!
+r_pies_lody: That bowl will come out cleaner than when I wash it.
+r_pingwin_mysli: Looks like he's checking the weather, but he's awaiting herring. Discreet client.
+g_pingwiny_czulosci: Fixing each other's collars for free? They're wrecking my market!
+g_slon_czlapie: A vacuum on legs! What's his hourly rate? I've got a dusty warehouse.
+g_wielblad_klus: Double cargo space and all of it empty! Let's fix that.
+r_wiewiorka_chowanego: When I peek around a tree, they hide the trash cans. She gets a peanut.
+r_wydra_pralka: Scrubbing like a raccoon before supper! Only where's the supper?
+r_wydra_turla: She lost some change in the grass. I'll help look, we split it.
+r_kapibara_zrodlo: Oranges jumping into the wash by themselves! That's how deliveries should go.
+r_kot_kubki: Three good mugs! We could've sold them. Cat, you're ruining the trade!
+r_leniwiec_wyscig: My package was due yesterday. Oh, they're showing the courier now.
+r_zolw_deskorolka: Shades and board from my stall. The hare wouldn't hear my pitch.
+r_smok_tort: Cake lightly toasted, price drops by half. Candle good as new!
+r_owce_plot: At night, sideways, no noise. That black one definitely saw me by the trash cans.
+r_slon_drzewo: Too much stock for so small a shelf. The client can't see it, so I'm saying nothing.
+r_hustawka_krowka: That's how I'll ship packages! Cow jumps, dandelion does the delivery.
+r_jez_balonik: I sell hedgehogs balloons by the dozen. They always come back for another.
+r_surykatki: The sale ended a minute ago, dear. Everyone's left.
+r_pingwiny_domino: The one on top got the best seat and never paid for a ticket.
+r_chomik_policzki: A walking warehouse! I'm hiring him for the back room, no beach balls.
+r_sowa_glowa: A little flying shiny! The owl wants it too, so I'm upping my bid.
+r_pies_ogon: Loot caught, only it's his own. I'll buy it off you, I have a striped one.
+r_zyrafa_szalik: The mouse charges by the meter. The giraffe hasn't seen the bill.
+r_panda_sniezka: Rode into a tree, came out in a new hat. Now that's shopping!
+r_zolw_autobus: A bus with no ticket machine! I could be conductor, paid in berries.
+r_aksolotl_babel: A clean fish floated off by itself?! And here I've been rinsing my food all these years!
+r_mysz_ciezary: Three buttons for one wheel of cheese. But let her put it down first.
+r_dino_kicha: One achoo and the whole stock blew away. That's why mine's in a jar.
+r_balwan_plaza: I advised him on two carrots for the price of one. And who was right?
+r_hipopotam_wanna: Water all over the floor! What'll I wash that ducky in now?
+r_karton_szpieg: Spy box, one peephole. The cat gave me five stars.
+r_szop_wata: Please turn that off. In our family we still don't talk about it.
+r_lis_nurek: He lost something in the snow. If he finds it, half's mine for guarding the tail.
+r_renifer_lampki: Hold it right there, reindeer! You'll be the sign for my stall.
+r_krolik_magik: Small hat, warehouse room inside. That's the shop I want!
+r_kot_choinka: Sitting right in the middle of the shinies! That cat is living my dream.
+r_wydry_lapki: Asleep holding paws. That's how I sleep with my jar.
+r_pingwin_lodowka: He waved at you and winked at me. We're on for midnight.
+r_jajko_nogi: Shell cracked, and he wears it as a hat. Nothing wasted, bravo!
+r_zaba_mucha: The fly sat on her nose and is negotiating. Tough cookie, I like it.
+r_owca_suszarka: One sheep went in, three sacks of wool came out. Madam, let's go into business!
+r_koala_budzik: Third alarm clock this week. The koala has a loyalty card with me.
+r_lew_ryk: That mane is on the floor, so now it's nobody's. You all saw.
+r_tygrys_ogorek: Tiger repellent, green and crunchy. Sold singly or by the jar.
+r_zebra_kasa: The price is printed all over that zebra! I only whisper mine in an ear.
+r_nosorozec_wieza: Something broke? I buy shards too, as long as they shine.
+r_bobr_wykalaczka: Solid wood toothpick, one of a kind. I'll throw in the sawdust.
+r_kucyk_rog: That horn had no warranty. I said keep it shaded and away from unicorns.
+r_foka_curling: That seal knows business. Fish first, work after.
+r_alpaka_aparat: Lens wash, express service. I use paws, but it costs more.
+
+[film]
+Got a ticket? No? A fistful of popcorn will do.
+I've felt the popcorn, kernel by kernel. Safe to eat.
+If a suitcase goes missing in this movie, I was sitting right here.
+It's night, the trash cans are full, and I'm in here watching a movie with you. Appreciate it.
+Two seats side by side, view of screen and bowl. A bargain!
+
+[film_zwierzeta]
+I know half this cast. They all owe me berries.
+I'm waiting for the raccoon. We mostly film night scenes, so you can't see us.
+
+[film_jedzenie]
+They didn't feel the ingredients before cooking! How do they know what they bought?
+
+[film_gry]
+Open the chest! We'll deal with the rest of the game later.
+
+[film_sport]
+I don't care about the score. I care about the trophy, because it shines.
+
+[film_auta]
+Nice rims. Shiny. Has that car been parked there long?
+
+[film_bajka]
+A cave of treasure and a spell on the door? I'd give it a try with my paw.
+
+[film_straszny]
+Something rummaging in the dark? Relax, it's usually me.
+I know that noise. Someone knocked over a trash can. Tell me it was a trash can. Please!
+Selling tickets to the hideout under the blanket! I'm buying the first. Scoot!
+[film_smieszny]
+Good joke! I'd give two buttons and a bottle cap for it.
+I'm laughing for free, and I do nothing for free! That's a good movie!
+I laughed so much I gave away buttons! Who's got them? Give them back at once!
+[film_nauka]
+Raccoons opened eleven locks out of thirteen. I'll crack this science too.
+
+[film_podroze]
+Lovely city, and not a word about the trash cans. Lousy guidebook.
+
+[piosenka]
+“{tytul}” sounds like a coin dropping into a jar.
+I'm on the free trial. If I like it, I'll take the whole album.
+I'm singing along under my mask, so technically it isn't me.
+
+[piosenka_szybka]
+Stripe after stripe is dancing, the whole tail! Encore, please!
+I once packed up my stall at this speed. Good times!
+I'm rattling my button jar. Fits like a glove!
+
+[piosenka_wolna]
+I'm touched. Discount on everything, but only till the song ends.
+I rinse my paws slowly, one note after another.
+Sounds like the moon over an empty parking lot. My kind of thing.
+
+[piosenka_smutna]
+I'm washing this tear. A clean tear is a proper tear.
+I know that sadness. It's how an empty trash can sounds at dawn.
+
+[piosenka_swieta]
+Ornaments, tinsel, stars! The month when everything shines!
+I wrap presents myself. I unwrap them too, sometimes other people's.
+[film_smutny]
+I had a tissue for sale, but I need it myself. Got another?
+Good thing I wear a mask. No one sees the tap running underneath.
+Nothing cures sadness like a shiny. Here, hold mine. Give it back after. Maybe.

@@ -61,9 +61,6 @@ Zetrzyj gumką jedną przeszkodę, a zadedykuję ci następny rekord!
 Bramka startowa otwarta! Patataj! Dziękuję, ten galop jest dla ciebie!
 Wolny jak wiatr w grzywie! Dziękuję, wchodzisz na podium razem ze mną!
 
-[sam_wyszedl]
-Czekanie to nie moja dyscyplina. Skok wzwyż i wyszedłem górą! Rekord życiowy!
-
 [zepsute]
 Trach! Rzut młotem zaliczony, rysunek odpada z zawodów!
 Przeszkoda zburzona, same drążki na ziemi! Liczę punkty karne, ale szeptem.

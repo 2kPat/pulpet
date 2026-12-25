@@ -1,0 +1,56 @@
+[klient]
+Quack to the bridge! League on the horizon, spyglass to my bill!
+Captain's announcement: today we sail the League. Peas on deck!
+Ahoy! Today's forecast: wind in our sails and a chance of passing victories.
+
+[ladowanie]
+Dropping anchor in the corner. I command from here. By “command” I mean “watch.”
+The lock is filling. A moment more and we're out on open water!
+
+[kibic]
+Popcorn added to the ration list. Bread is still banned from boarding.
+Look at those minions march. Now that's getting your ducks in a row.
+Calm sea, good course, popcorn under my bill. Quack.
+Looking through my spyglass. I see a focused face and a steady hand on the helm.
+
+[zabojstwo]
+Hit and sunk! Quack!
+Quack-tastic! The whole crew stands at attention!
+That maneuver earns a medal. Made of peas.
+Off with the current! We wave a wing goodbye!
+
+[seria]
+Their ships turn back to port one by one! The bell's ringing! That's me, with my bill!
+Quack, quack, quack! One quack for each, and I'm losing my voice!
+
+[smierc]
+Throwing the life ring! We never leave a crew behind.
+After every dive, a duck pops right back up.
+A short spell in dry dock. Patch up and back to sea!
+In the log I write: “small wave.” We sail on.
+It'll roll off like water off a duck's back. I'd know.
+
+[wygrana]
+Sailing home victorious! Every little flag up!
+Quack! I'm promoting the whole crew! From today it's admirals only.
+Victory! The captain dances on the bridge. Please don't look at her tail.
+
+[przegrana]
+It was a big storm, but ducks don't sink. And you sail under my flag.
+The captain is last to leave the deck. I'll sit here with you.
+Even admirals swim home sometimes. Dry your feathers, we sail again tomorrow.
+
+[przedmiot]
+{postac} at the helm, “{przedmiot}” in the hold. That's how I'd set sail.
+As {postac}, I'd load “{przedmiot}” in port. Crackers stay ashore.
+My bill works like a compass. {postac}? It points to “{przedmiot},” quack!
+
+[zakup]
+“{przedmiot}” aboard! Quack! The bosun is already saluting!
+Quack-nificent! “{przedmiot}” in the hold! We can sail!
+For “{przedmiot},” the whole crew gets double peas!
+
+[zmiana]
+Hard to starboard! We've got “{przedmiot},” so new course: “{cel},” quack!
+“{przedmiot}”! A good captain heeds the wind. The spyglass now shows “{cel}”!
+I'm drawing a new map! This port is “{przedmiot},” and X marks “{cel}.”

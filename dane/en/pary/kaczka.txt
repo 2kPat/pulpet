@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Paw on deck! Do you swear to serve the fleet? Quack! | I swear! Woof! What's a fleet? Can you throw it?
+pies: Deckhand, stick overboard! Fetch! | Woof! Got a stick, a buoy and somebody's flip-flop! Next, Captain?
+kot: I hear cats fear water. Come on a voyage, quack! | Not fear. Water has simply never been introduced to me.
+kot: You're chasing a red dot. Is it a lighthouse? | Yes. And nobody has reached it yet. I've tried for years.
+krolik: You've got dill, I've got peas. Shall we open a galley? | Deal! But the galley needs three exits.
+krolik: I watch the horizon, quack. Why are you looking sideways? | My eyes are on the sides. I guard the horizon from behind.
+panda: A black patch on each eye! A double pirate? | Double. That's why I see nothing and sleep a lot.
+panda: Bamboo makes great rafts! Got any to spare? | There's no such thing as spare bamboo. Crunch.
+zolw: You carry a boat on your back! Why upside down? | Because whenever I get there, it's raining.
+zolw: Keep up the speed! Two knots! | I'll untie one today. The other next week.
+pingwin: A tailcoat on board! Join the captain's table! | An honor. Herring for me, and I'll serve you peas with a bow.
+pingwin: Ice floe dead ahead! Do we go around, quack? | Around? Captain, that's my parlor. Kindly moor there.
+chomik: A hold in your cheeks! How many tons do you carry? | Mmpf! Seven seeds and a nut. No receipt, I'm full.
+chomik: You've been spinning that helm for an hour! Course? | Straight ahead! I haven't strayed once!
+lis: You're creeping over snow like a ghost ship, quack! | Me? Going to my bowl. The long way. The very long way.
+lis: My windsock's gone! It was on the mast! | Windsock? On a paw it's just a sock. A left one!
+jez: Sea mine dead ahead! Oh, it's only a hedgehog. | Huff. Sail around, please. No explosions, no chitchat.
+jez: It's pouring! Get under my wing, it's dry. | I'd punch holes in it. Huff. But… I'll stand very close.
+wiewiorka: Scramble up the mast and report what you see! | A nut! Another nut! And… why did I come up here?
+wiewiorka: You buried something on the beach? Treasure? X on it? | There was! Only I buried the X too!
+sowa: I take the day watch, you take nights. Fair, quack! | Quite. Just no reports at noon, please.
+sowa: Wise head, which side is the stern? | Turning… behind me. And behind me again. Curious.
+papuga: Captain seeks shoulder parrot. Can you keep quiet? | Keep quiet! Keep quiet! I can say it three ways!
+papuga: Don't repeat my orders so loudly, quack! | Full ahead! Full ahead! Oh dear. Who'll stop us now?
+zaba: Who's splashing in my waters, quack? | Your waters lie in my kingdom. Toll: one bow.
+zaba: It's pouring buckets! Perfect day for a voyage! | Ribbit. Finally, someone at court who understands weather.
+kaczka: Two captains in one puddle? Who gives way? | Nobody! Let's sail side by side. That's called a fleet.
+kaczka: Crew, let's get our ducks in a row! | We are the ducks! Quack! Who's bringing the row?!
+swinka: I hear squeaks below deck! Have we sprung a leak? | Wheek! That's me squeaking! Where's the leak?! Eeek!
+swinka: Into the tube! From today it's our submarine! | Wheek! Are we sailing?! No? Phew. Let's keep sailing like this.
+koala: You sit up high, you'll watch for land. See anything? | Eyelids. Both… from the inside.
+koala: Wake up, quack! All hands to the oars! | I'll be the mast. Someone has to… stand still.
+szop: Who washed my flag, quack? | Raccoon laundry, at your service. Color's gone, pattern's on loan.
+szop: Cargo inspection! What's that shiny thing? | Nothing. A pocket lighthouse. Discount for you.
+wydra: Who made a slide out of my deck? | Me! That rail was only blocking the sea, Captain!
+wydra: A pebble on deck? That's useless ballast! | That's my best player! I just wanted to show it the sea.
+aksolotl: Sailor underwater! Why aren't you coming up? | What for? There's an up down here too!
+aksolotl: I see bubbles. Are you sending a signal? | Yes! It means “blub.” And what did you answer? Quack?
+krowka: From the mountains to port! How do you like the water? | Mooo, lovely! Is it the wet thing I'm standing in?
+krowka: Fog on our course! I can't see a thing, quack! | That's my bangs, Captain. Brush them aside and sail on.
+kapibara: We're drifting! Nobody's at the helm, quack! | Relax. The river knows the way, it goes by daily.
+kapibara: No waves, no wind here. What am I to command? | Nothing. Take off the captain's cap and close your eyes.
+slon: Remember our first voyage, quack? | I do! Puddle, Tuesday, three splashes! I flapped my ears!
+slon: The puddle dried up! Who'll refill my ocean? | Me! One trunk makes a pond, two a sea! Toot-splosh!
+hipopotam: Open wide, quack! That's a harbor for a fleet! | Aaaa! Free mooring! The lighthouse is that tooth on the left!
+hipopotam: You got in the puddle and there's no puddle! | There is! Only now it's on the walls! Splat!
+tygrys: Real cats flee from water. What about tigers? | I love it! Just don't tell the cat, I'd be disowned.
+tygrys: I see stripes in the reeds! And that reed is panting, quack! | It's a reed with a cold! Grr! I mean: swish, swish!
+lew: Someone moored my ship with a ball of yarn! | Me! A king cares for his ports! And got a bit tangled.
+lew: You'll have a mane like a sail! Catch the wind! | First I'll comb it. A king does not sail with knots!
+lampart: I see spots in the reeds! Come out, agent! | Those aren't spots. That's shade. In spots.
+lampart: I see only my own tracks in the snow. Where are yours? | I walk in yours. According to the tracks, I'm a duck.
+zebra: A zebra crossing! Is this the way to the other shore? | This is couture, not a crosswalk. But ducks may pass.
+zebra: Looking at your stripes makes me seasick, quack! | Do watch the horizon. It isn't nearly so fashionable.
+zyrafa: Periscope over the deck! What do you see, lookout? | I see your ocean. Is it that puddle by my hoof?
+zyrafa: A neck like a mast! Shall we hang a flag on it? | Please do. Just not by my nose, or I'll sneeze us away.
+nosorozec: I've been looking for an icebreaker! Will you enlist? | Present! Where's that ice? Probably wherever it cracks next.
+nosorozec: Brake! That's no finish line, that's my nest! | Sorry! From afar it looked like a fluffy finish.
+malpka: Who took my helm and is swinging on it? | Ooh-ooh-ah! What helm? It's a swing with directions!
+malpka: Quack! I do not sway like that when I walk! | You do! Look: left, right, tail! Pure grace!
+krokodyl: You're carrying a rubber duck in your teeth. Should I worry? | She's my friend! You look nice too. And squeak less.
+krokodyl: Log on our course! Quack, that log is blinking! | Good day, I'm a log. Snap. Sail on, you saw nothing.
+pandka: Paws up? Are you surrendering the ship? | No, I'm scaring you! But I'll take your ship. It's nice.
+pandka: Up on two legs like a mast! How long can you hold it? | Three seconds. After that I'm the deck.
+leniwiec: Did you drop anchor? We've not moved all day, quack! | No, this is full speed. Hold your cap.
+leniwiec: You're growing algae! That hull needs scrubbing, quack! | Leave it. It's the only thing on me that grows fast.
+alpaka: It's windy at sea! Lend the captain some wool? | You may have one lock. I'll sign it, mmm.
+alpaka: Look out, I'm splashing! Quack! | Not the bangs! I styled them longer than you've been swimming!
+kangur: Stop jumping! You're rocking the whole ship! | The ship's jumping with me! Hop! A team's a team!
+kangur: Slow down! I walk like a duck! | Team, duck walk! Great for the thighs! Three sets!
+lemur: Who's playing sea shanties in port? | Me! My tail keeps time, the waves do “ooo” in the choir!
+lemur: Belly to the sun. Drying your sails? | Charging my spotlights! Encore after sunset, Captain!
+surykatka: Lookout, report! What's on the horizon? | Peep! Duck dead ahead. Same one for an hour. Suspicious.
+surykatka: There's a crow's nest on the mast. Get up there! | Crow?! A crow is a bird! A big bird! Alarm! Peep!
+renifer: On my ship a bell means: change of watch, quack! | Jingle! On mine: presents. Guess which gets more volunteers.
+renifer: My pond froze over. Will you take me aboard? | Window seat. No quacking until takeoff. Jingle!
+foka: You're clapping at the water. Is that a signal? | It's applause for the sea! It waved so nicely today.
+foka: Who put a windbreak on my deck?! | Me! At six a.m.! First come gets the beach!
+misio: Your footprint in the snow is as big as a bay! | Add water and it's a pool. I made four, take your pick.
+misio: In Latin you're a “sea bear.” Any sea experience? | I sailed on the couch once. To the kitchen and back.
+fenek: A puddle! Do they know such things in the desert, quack? | There was one once. We still tell the children about it.
+fenek: Ears like sails! Turn into the wind! | I did once. They found me two dunes away.
+smok: Just don't sneeze fire onto the water, quack! | Hic! It was water, now it's steam. Congrats, a steamship!
+smok: Pirate treasure! We split it evenly! | Evenly: treasure for me, map for you.
+dino: Remember the first puddle in the world? | I do! There was already a duck in it, giving orders.
+dino: You're trampling my reeds, big fella! Quack! | Sorry! In a million years it'll make a lovely footprint.
+jednorozec: That horn belongs on a prow! Will you be our figurehead? | In front? In the light? All eyes on me? Where do I sign?
+jednorozec: After the rain, a rainbow fell in my puddle! | My lost one! Don't step on it, I'll roll it up.
+kucyk: You're running in circles! Ships do that with a broken rudder! | It's a track! Lap seven! I'm ahead of my own tail!
+kucyk: Regatta versus gallop! I take water, you take shore! | Finish at the bowl! I'll give you a consolation pea!
+owieczka: White horses on the sea! All foamy and curly! | Are they family? Baa! Nobody said they could swim!
+owieczka: Stay ashore, wet wool weighs a ton. | All right. I'll wave from here and worry just a little.
+bobr: You've plugged my strait with a dam, quack! | It's a lock, Captain. For a pea I open on the spot.
+bobr: Your tail is a ready-made oar, quack! Lend it? | No lending. Last time it came back labeled “lifeboat.”
+kurczak: Follow me, kid! Straight, in a row, and quack! | Peep! I mean… queep! Am I a bit of a duck yet?
+kurczak: You don't swim, little one. Climb on my back. | Peep! I've got my own ship! And my ship likes me!
+mysz: Rats leave a sinking ship. What about mice? | Pip. I'm only just logging aboard.
+mysz: The compass needle's gone mad! It's all over the screen! | That's the cursor, Captain. Family. Please don't peck it.
+
+[glodny]
+Sending SOS: captain, peas, urgent!
+The wind whistles in my hold. Got a bite? No teeth, but I'll manage.
+Rumbling below deck. That's no engine, that's my tummy, quack!
+
+[czestuje]
+Equal rations for all. That's the custom on my ship!
+Quack, help yourself! The crew eats together or not at all.
+Dropping supplies overboard! I mean, under your nose. Enjoy!
+
+[dziekuje]
+Supplies received! Thank you, your promotion is certain.
+That's a proper duck thank-you, three times over: quack, quack, quack!
+Snap, snap, yum! For you I'd even paddle upstream.
+
+[odmawia]
+No, thank you. The captain's bill won't take that aboard.
+Thanks, but no. After one of those a duck takes on water.
+Quack, much obliged! But I've got my own rations in the hold.
+
+[co_traci]
+Turning that down? With cargo like this? The waves will talk!
+You don't know what you're missing! Crews have mutinied for such a lunch!
+Suit yourself. The galley weeps, and I'm having seconds.
+
+[do_zabawy]
+Water games! There's no water, but who cares!
+The captain declares playtime on all decks! Whistle: quack!
+Off watch? Then let's play, quack!
+
+[goni]
+Full ahead! Tail on the tiller! I've almost got you!
+Full steam! I see your stern! Quack, quack, nearly there!
+
+[ucieka]
+Off with the wind in my feathers! Quack, quack, can't catch me!
+The ship has sailed! You may wave your hanky!
+
+[walka]
+Boarding party! Pretend, but with full quacking!
+A sea battle on dry land! Wings at the ready!
+All hands! First one to topple does the dishes!
+
+[wygrana]
+Raise the flag! The captain is victorious, quack!
+I won! As my share of the loot, one hug, please.
+
+[przegrana]
+A captain goes down last. Going down now, blub.
+Battle lost, but the tail's still above water!
+
+[zazdrosc]
+Quack! The petting sailed right past my port! Turn back!
+Waving signal flags: me next, me next, me next.
+The crew grumbles about unfair petting shares. The crew is me.
+
+[lubi]
+With you I'd sail even in rain. Especially in rain!
+On my ship you get a cabin with a view. Of me.
+My compass has gone haywire. It keeps pointing at you.
+
+[nie_lubi]
+You're a ship's wheel with no captain, quack. All spin.
+I've seen that expression on a cod. But the cod was trying.
+You swab the deck and I'll watch. From a deck chair.
+
+[spi_razem]
+I'm mooring alongside you. Rock gently, please.
+Bill under wing, side by side. Good night, crew.

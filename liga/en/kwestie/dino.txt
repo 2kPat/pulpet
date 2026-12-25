@@ -1,0 +1,56 @@
+[klient]
+Rawr! In the Jurassic we only played hide-and-seek. With an Allosaurus. I was very quiet.
+This game's over ten years old? Where I'm from, we call that “just now.”
+Rawr, the league! How many hands does it take? Mine are mostly pretend.
+
+[ladowanie]
+Waiting in the corner. I'm good at it, I waited 150 million years.
+It loads faster than a glacier! I'll barely have time to unroll a fern.
+
+[kibic]
+Pebbles that go puff and taste great! Where was this popcorn in my day?
+My arms reach the bucket but not my mouth. I'm eating with my nose.
+I'm sitting on my tail, and it has spikes. Hence the good posture.
+I'm saving one popcorn for the paleontologists. Let them have some joy too.
+
+[zabojstwo]
+Rawr! I'd clap, but my hands don't meet!
+Dead on, like a meteorite! Only this time I'm glad.
+That one will go down in history. I should know, I'm from there.
+Got them! The plates on my back are still ringing!
+
+[seria]
+Rawr, rawr, RAWR! A whole era in three seconds!
+What's going on?! Last time it was this busy, the Cretaceous was ending!
+
+[smierc]
+Extinct for a few seconds? That doesn't even count.
+I was gone 66 million years. And look, here I am!
+I checked the sky. No meteorite, we play on.
+Rawr… In my language that means: I'm right here.
+No biggie. I've seen whole eras of worse Mondays.
+
+[wygrana]
+A win! Quick, somebody cover it in amber!
+Rawr! We'll hang this score in a museum, right beside my uncle.
+This time their Nexus went extinct and we didn't. What a nice change!
+
+[przegrana]
+It's not the end of the world. I know, I've seen one.
+We'll bury this match in sand. In a few eras it'll be priceless.
+Have a fern. After the last disaster I started with one too.
+
+[przedmiot]
+We had no stores in the Jurassic! As {postac} I'm grabbing “{przedmiot}” at once.
+I painted it on the cave wall: {postac} and “{przedmiot}.” What a nice couple.
+My brain is tiny, but I know this: {postac} and “{przedmiot}.” Rawr!
+
+[zakup]
+“{przedmiot}”! Rawr! In my day we just had rocks!
+“{przedmiot}”! Paleontologists will go wild when they dig that up!
+“{przedmiot}”! I'm wagging my tail with joy! Mind the spikes!
+
+[zmiana]
+“{przedmiot}”! That's evolution: the plan changes too. Next, “{cel}”!
+Rawr, “{przedmiot}”! I adapt, I'm not going extinct twice! Next, “{cel}”!
+My old plan is prehistory! “{przedmiot}” in my paw, “{cel}” on the horizon!

@@ -1,0 +1,76 @@
+[rysunek]
+domek: This house will be my dressing room! In I go, blowing fans kisses from the window!
+namiot: A tent! Lemurs are off to a festival! Packing my tail, a banana, and good vibes!
+podest: Why, it's a stage! Hop on the boards and sit on the edge. Let the crowd go wild!
+schody: The star's grand staircase entrance! Step, tail, step, tail, finale at the top!
+lozko: After thirty encores I've earned a bed. Lights… tail under nose… zzz…
+krzeslo: A front-row seat! I sit down and applaud myself!
+chmura: Who switched on the smoke machine? I'm lounging on a cloud like in a music video!
+jablko: Intermission! I bite the apple in waltz time: crunch-pa-pa, crunch-pa-pa!
+marchewka: I sing into the carrot like a mic, and then the mic vanishes. Yum!
+ryba: A fish? Mom would never allow it! I'll eat just the lines, but to a wavy beat!
+kosc: A bone makes a perfect drumstick! I only crunch the lines. Boom, tss, boom!
+lody: A star must guard the throat, so I lick only the lines off the ice cream. La, brr!
+tort: I was supposed to jump out of this cake in the finale, but I ate the lines in act one!
+grzyb: Mister Mushroom in a hat, dapper as a cabaret act! I nibble crayon and applaud!
+pilka: I push the ball, spin, clap! It rolls straight into the spotlights!
+balon: I barely touched the balloon and it soared! That's how you open a party! Confetti?
+slonce: The sun! Finally, a proper spotlight! Belly ready for tanning!
+ksiezyc: The moon is a disco ball that only plays lullabies. Aaah, la, la…
+serce: A heart from a fan? From you? My stripes went all blurry!
+gwiazda: A star knows a star! Here's to many encores and nonstop sunshine!
+kwiatek: The audience threw me a flower! Sniff, bow, thank you, thank you!
+drzewo: Great acoustics under this tree! I sit in the shade and warm up: mi-mi-mi!
+choinka: Dear tree, are those sequins just for me? Let's dance, one, two, three!
+balwan: I leap, I clap, I whirl! The snowman stands stiff, but what a cool style!
+buzka: I've mastered that face! Even the back row gets that smile from me!
+ludzik: I'm hanging your portrait in my dressing room! Welcome to the VIP list!
+kotek: A kitty! With whiskers like that you must sing. A duet, or straight to a band?
+prezent: A gift from admirers! Drumroll! May I unwrap it? May I, may I, may I?
+auto: The star's limo pulls away from the stage door! I steer and wave my tail!
+duch: Aaa! A phantom at the opera! Show's off, even my black stripes turned pale!
+parasol: Let's play a rainy-day song! Tail under the umbrella, me too, and hum!
+spirala: So many twirls on this spiral that I've got twenty-six stripes! Whoa, I need to sit.
+strzalka: The arrow shows where the dancing is! I'm running, the crowd's already stomping!
+blyskawica: Who ordered special effects?! Lightning! I'm wrapped in my tail and staying in!
+pudelko: A private box for one star! I sit in it, my tail dances outside. Bravo me!
+klatka: I wear stripes on my tail, not all around me! Not going in that cage, la, la, la!
+
+[rysuje]
+Line up, line down, and I'm swaying along! What's this piece called?
+Shh, the orchestra's tuning the pencil! Premiere's soon, my feet won't keep still!
+
+[nie_wiem]
+Beautiful! Marvelous! Bravo, encore! Um… who can tell me what I'm applauding?
+Name that tune: is it a snake? A bridge? My tail? Hum me the chorus!
+Curtain's up and I don't know what's playing! Will you reveal the title?
+
+[zmazane]
+The scenery vanished in an instant! Applause, and we await the next drawing!
+
+[uwieziony]
+Oh no, I'm trapped! Three thousand fans are waiting past that line!
+A fenced-off dance floor with only me inside! And nobody knows the way out!
+A drama in three acts! Act one: a lemur, a line, and no exit!
+
+[prosi]
+A hammer for percussion! One boom on the line and I'm back on tour!
+I sing a ballad of freedom! Chorus: eraser, eraser, rub that line away!
+
+[wolny]
+The big comeback! Thank you! This song is for you, la, la, la!
+Free and grateful! Tail up! You've got a backstage pass for life!
+
+[zepsute]
+Ka-boom! A rock finale! All that's left of the drawing is lines and an echo!
+The set's in pieces! No matter, I'll tiptoe-dance between the bits!
+
+[mlotek]
+Hey, that's no gong, that's my head! Though the hammer hit a perfect C, I'll admit!
+
+[sciana]
+A line? No, a riser for the soloist! Up I hop and bow to both sides!
+
+[napis]
+Lyrics for my new song: “{co}”! La, la, la! I know the chorus by heart already!
+A neon sign over my stage! It says “{co}”! Lights, tail, clap!

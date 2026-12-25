@@ -1,0 +1,76 @@
+[rysunek]
+domek: A storybook house, because I'm in it! I peek out and wave to the doubters.
+namiot: A tent! I light up my horn and tell a scary story: nobody was looking.
+podest: A stage! I hop up, sit down and await my ovation. I've got all day.
+schody: A grand staircase! I'm at the top and my mane is still two steps behind.
+lozko: A bed! I can't feel any peas, and the canopy arrives tomorrow. Good night.
+krzeslo: A chair? Let's say throne. First I settle, then the glitter settles.
+chmura: A cloud! I recline on it like in a picture. All that's missing is a rainbow, stage left.
+jablko: An apple! Poisoned, like in the tale? Too bad, it's too pretty. Crunch!
+marchewka: A carrot! It looks like a little horn. I munch and feel slightly odd.
+ryba: A goldfish? I'll eat only the lines, one doesn't mess with wishes.
+kosc: A bone? I'm a cupcake creature. I'll nibble the outline, for drama.
+lody: Ice cream! A cone like mine, only edible! I lick and check mine's still there.
+tort: A cake! In my honor, don't deny it! I'll start with the sprinkles.
+grzyb: A mushroom! In fairy tales a gnome lives there. I knock, apologize and eat the lines.
+pilka: A ball! I roll it with my hoof. Horn held high, for obvious reasons.
+balon: A balloon! Gently… with my nose… and off it flew in one piece! My triumph of the year!
+slonce: The sun! I bask, and we split the shining half and half. Roughly.
+ksiezyc: The moon! It has horns too, yet nobody asks if it exists. Aaah, yawn…
+serce: A heart! Legends don't cry. They merely condense into glitter.
+gwiazda: A star! I wish for everyone to believe. In me, and in themselves too.
+kwiatek: A flower thrown onstage! I sniff it, take a bow and act surprised.
+drzewo: A tree! An enchanted forest, the cozy edition. I show up better in the shade.
+choinka: A Christmas tree! All that sparkle and not a speck from me? I'll dance and fix that!
+balwan: A snowman! Move the carrot to his forehead and we have a unicorn! Hop, hop!
+buzka: A face rehearsing its stage smile! Mine's identical, plus a twinkle. Ting!
+ludzik: It's you, my audience! Welcome! I'll sign in the top left corner.
+kotek: Good day, cat! The one with the boots, or another? Fairy tales are a small business.
+prezent: A present! I'm pretending not to look. I'm looking. Will there be a fanfare?
+auto: A car! A coach with no horses, and rightly so. I hop in, horn through the roof!
+duch: A ghost! I'm fleeing, but artistically! Since when are fairy tales allowed to be scary?!
+parasol: An umbrella! I take cover. Don't move the horn… don't move… phew, in one piece.
+spirala: A spiral! My horn's twisted too, but this sends my whole mane spinning.
+strzalka: An arrow! Is the rainbow's end that way? I'm galloping! Camera, follow me!
+blyskawica: Lightning! Take cover! I have a lightning rod on my forehead, and that's a problem!
+pudelko: Collector's edition! Unicorn in original box, please do not unwrap.
+klatka: A cage? Stars have dressing rooms, not bars! My agent will never agree.
+
+[rysuje]
+Oh, a masterpiece is being born! I hold my breath, and so does the glitter.
+Silence in the house! A line takes the stage. I wonder whom it will play?
+
+[nie_wiem]
+Does that thing even exist? People ask that about me too, so I sympathize.
+An enchanted teapot? A dragon minus the dragon? A hint from backstage, please!
+I don't recognize it, but I'm applauding just in case. What's the title?
+
+[zmazane]
+Curtain! The drawing has left the stage and I'm staying for an encore.
+
+[uwieziony]
+A legend locked up! In fairy tales a wicked witch does this. Where is she?
+Oh no, a trap! A drama in one act, starring: me!
+No tower, no dragon, and here I am awaiting rescue. But look how nicely I'm lit!
+
+[prosi]
+A hammer will do instead of a sword! One tap and the tale ends happily.
+Or an eraser! With a flourish, please, the audience is holding its breath.
+
+[wolny]
+Free! Fanfare, glitter, tears! Thank you, I'll name a rainbow after you!
+The spell is broken! Thank you! I'm galloping a victory lap, flowers welcome!
+
+[zepsute]
+The set has been destroyed! Right in the middle of my monologue!
+The drawing is in pieces… A moment of silence. Fine, that's plenty, eyes on me.
+
+[mlotek]
+No tapping on the legend, please! Glitter's flying and my horn is ringing in A major!
+
+[sciana]
+A line in my path? A platform for the star! Up I go.
+
+[napis]
+“{co}”! These words deserve neon, glitter and a red carpet.
+I light it with my horn and see “{co}.” The crayon gets my autograph!

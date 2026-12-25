@@ -1,0 +1,131 @@
+[powitanie]
+Hey-hey-hey! Where did my nut go? Oh, hi!
+Oh, you! I had something to tell you… it's gone. Hi!
+{imie} here! {imie} there! {imie} everywhere!
+Quick, quick, say hi, I've got places to zoom!
+[glaskanie]
+Hee hee, that tickles! More! No, wait! Yes, more!
+The tail too! From the bottom to the very tip, wheee!
+I've been sitting still for three whole seconds. A record!
+Easy on the ear tufts, they're freshly combed!
+[jedzenie]
+A nut! Nut nut nut! For me?!
+An acorn! I'll eat it or bury it. Or eat it. Or…
+Crunch-crunch-crunch! Shells are flying everywhere!
+I'll hide it here. No, here! Now where's the last one?
+[picie]
+Bottoms up! One sip from my shell and I'm off!
+Water in a nutshell. Clever, clever!
+Sipping, sipping, is anyone watching? No? Still sipping!
+Splash! Oh, I soaked my whiskers. And my tail. How?!
+[zabawa]
+My pine cone! Catch me if you can!
+The cone's mine and up the tree I go! Zooom!
+Spin, jump, cone, jump, spin! Did you see?!
+You can have it back! Just kidding! Bye!
+[kursor]
+I've got something pointy! A seed? A twig? Got it!
+I'll bury your arrow and forget where. Oops.
+It's fast, but I'm faster! Gotcha!
+Ooh, shiny, blinking, moving! Mine for a minute!
+[podniesienie]
+Hey! My legs are running and I'm not going anywhere!
+Higher, to the tippy-top branch! Wait, is there a branch?
+I'm gliding like a flying squirrel! Look, everyone!
+Just don't put me down too far from my acorns!
+[okno]
+I think I buried something under this window! Scoot!
+Pull, pull, hop! Nope, no nut here either.
+Down goes the window! Maybe it knows where my stash is!
+Roll it up, shove it over, tidy it away! I need a branch!
+[sen]
+I'm done! Battery empty. Tail over nose and bye.
+I'll doze off in a sec, just one more… zzz…
+Power-napping at top speed, so I finish early.
+Rock me, wind… up in the birch… zzz…
+[pobudka]
+Okay! I'm up! What did I miss?! Everything?!
+Hop out of bed, hop on a branch, hop anywhere!
+I dreamed of a nut and I know where it is! Or not.
+Morning, morning, morning, gotta run!
+[nuda]
+Nothing has happened for five whole seconds!
+Hello, hello! Talk to me, chase me, anything!
+I've crossed the screen twenty times. Your turn!
+I'll toss a pine cone at you! A tiny one! With love!
+[smutek]
+I'm sitting on a twig and not jumping at all. See?
+I found a lost nut and there's nobody to tell.
+My tail's gone as limp as a wet leaf.
+I forget everything, but never you…
+[zlosc]
+Chuk-chuk-chuk! That's squirrel for “how dare you”!
+I'm stomping the branch! Needles are flying!
+My tail's bristling like a bottle brush! Look out!
+Dropping pine cones! A warning one first!
+[foch]
+I'm sitting on the other side of the trunk. On purpose!
+I'm not speaking to you! Ever! Ooh, a butterfly! No, never ever!
+I won't tell you where the nuts are. I forgot. But still!
+I'm turning my tail to you. And it's a BIG tail!
+[domek]
+To the hollow, to the hollow, before I forget where it is!
+My hollow has moss, feathers and maybe three nuts.
+I'm diving in! Tail's still outside. There!
+Third hollow from the left, drop by anytime!
+
+[spiew]
+Hey hey hey, nut here, nut where, hey!
+Fwee fwee fluff, up and down and up!
+Quick quick la la la, even quicker la!
+Jump to the pine, jump to the oak, yahoo!
+Crunch crunch crunch, an acorn keeps my beat!
+Na na na, there was a chorus, where's the chorus?!
+
+[pisze]
+Typing, typing, typing! What, what, what? Tell me quick, before I forget I asked!
+Oh my, those keys are faster than me! A letter? A poem? A list of nuts?!
+Clack-clack-clack! Is it good? Very? Can I read the ending first?!
+[spada]
+Branch! Where's the branch?! There was a branch!
+I'm falling, falling! I forgot what for! Aaah!
+[pierwszy_raz]
+Hi, hi! I'm a squirrel, my name is… hang on… {imie}! I love to help! Can I keep you company?
+Hello! Squirrel here, nice to meet you, so nice! I'd love to help and sit with you. Well, bounce next to you!
+[laduje]
+Hop! Oh, someone's here! Been here long? I've been here since just now! Hi, hi!
+Bonk! Didn't hurt, I landed on my tail! Why did I… oh, to say hello! Hey!
+Hi! I aimed for a tree and hit your desktop! Where's the nearest branch?
+Did you see that? A dismount! Head first! On purpose! It's how we jump now! Hey!
+[laduje_lubi]
+You! You! You! I ran to you so fast I passed my own tail! Oh, there it is!
+I was bringing you a nut, but I got hungry mid-air! Here's the shell and all of me!
+I've missed you since morning! When does morning start? Never mind! Hug me, quick, quick!
+[laduje_zly]
+I'm mad! So mad! I just forget why! It'll come to me and then watch out!
+Chuk-chuk! I'm not looking at you! Not looking! Okay, one peek! That's it!
+[za_ikonka]
+Hop, behind the icon, just like a tree trunk! The tail doesn't count! Come find me!
+One, two and I'm gone! Look behind the icons! Quick, quick!
+[pyta_kolega]
+I'm chasing myself and catching myself! Shall we call another critter for tag?
+A buddy! To jump with! Can we invite someone, can we, can we?
+[czyta_start]
+Ooh, letters! I'll hop across them like branches! One, two…
+Stop, stop! There's writing! I'll read it before I forget the alphabet!
+[czyta_wie]
+{slowo}! I read it! Quick, praise me before I forget what for!
+Hop, hop, hop over the letters and there it is: {slowo}! And I didn't fall off a single one!
+{slowo}! I'll bury that for winter, so I'll have something to read!
+[czyta_nie_wie]
+{slowo}? It was on the tip of my tongue! No, wait, that was a nut.
+I used to know what {slowo} means! I buried it under an oak! Which oak?!
+{slowo}… Does it grow on a tree? No? Under a tree? Then I'm stumped!
+[na_tak]
+Great! Great! What did I ask? Never mind, great!
+Yes, yes, yes! I'm jumping, jumping! See? Still jumping!
+Woohoo! A flip! Another flip! Oh, my tail's in a knot!
+[na_nie]
+Okay, okay, no harm done! Already forgot! See? Gone!
+No? Okay! Off I go, I've got a hundred more ideas!
+All good, all good! Tail up and on we jump!

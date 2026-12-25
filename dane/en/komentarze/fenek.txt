@@ -1,0 +1,168 @@
+[obrazki]
+f_pies_oczy: I look like that too when someone nearby opens a bag of chips.
+f_pies_przebranie: New nose, glasses, same old ears. You can't disguise ears, I've tried.
+f_pies_mruzy: Sandstorm? Where I'm from, that's how everybody squints in one.
+f_buldog_lezak: He snores so hard I can hear it through the photo.
+f_mops_koc: Wrapped up like a desert traveler. I'm putting the mint tea on for you, sir.
+f_pies_glowa: Catching a signal with one ear. Raise both, pal, and you'll pick up Algiers!
+f_pies_usmiech: Little ears and such a big smile! With me, it's the other way around.
+f_kot_lata: Gliding on ears that small? And I've been waiting for a breeze all day!
+f_kot_kaptur: A hood! The one garment I'll never fit into.
+f_kot_dumny: She has to look to see who's on the roof. I just listen. One pigeon.
+f_kot_jezyk: A yawn like that carries seven dunes. My whiskers trembled.
+f_kot_miau: Not so loud, please! Just think “meow” and I'll come running.
+f_wiewiorka: Crunch, crunch, crunch. I can't hear myself think over her.
+f_surykatki: Friends from the other end of Africa! They have sand and dens too, just economy-size ears.
+f_kaczatko: It's swimming in the stuff we serve in tiny little glasses.
+f_kaczki_mama: The last one in line whispers, “Are we there yet?” Trust me, I have the ears.
+f_leniwiec: Shh… you can hear him blink. I think he started yesterday.
+f_pingwin_spacer: A penguin on sand! Doesn't it burn your feet, sir? I have fur soles.
+f_pingwin_dmuchany: Red earmuffs! Ask if they come in fennec size. In a whisper.
+f_alpaka_fryzura: There are ears under that mop somewhere. I hear them calling for air.
+f_alpaka_nos: The spitting image of my neighbor the camel. He just left his hump at home.
+f_sowa: She lives in a burrow too, like me. I'll knock in a whisper.
+r_wydra_maluch: I hear one splash and two little hearts. Sweetest sound of the week.
+f_szop_lisc: That leaf's been rustling for 15 minutes, Mr. Raccoon. You can't sneak up on me.
+f_szop_beczka: Nice echo in that trunk. I hear every chomp twice.
+r_panda_zza_drzewa: She's hiding and thinks nobody can hear the munching. We can, ma'am.
+f_pies_nos: He has that nose, I have these ears. Together we could even find the remote.
+f_wombat_rycina: Ears the size of dates! I bet he still hasn't heard that the painting's done.
+f_zaba_krolewna: Green and shiny, like it just rained. In the Sahara she'd be a legend.
+f_dom_sowa: Huge eyes, but they never got around to the ears. That's half a job!
+f_auto_jajko: Cute little car! But where are the ear holes?
+r_balwan_potwor: All that gnashing and frosty crunching. My ears want to go home to the dune.
+f_glowa_gliniana: That's my face at noon, when it's roasting up top and cool in the den.
+r_koza_drzewo: In Morocco goats climb trees every day. Tea, neighbor?
+f_kosmos_plecak: No sound at all in space? With my ears, I'd be out of a job.
+f_kosmos_selfie: One helmet for the head, two for the ears. My space suit would be expensive.
+f_pies_dziura: The paper ripped so loudly I ran over from the far end of the desktop.
+g_bizon_galop: Put your ear to the desk. He stomps so hard, you can still hear it a hundred years later.
+g_husky_wyje: A whisper will do, pal! Your singing makes my ears fold up.
+g_jez_drepcze: Tap, tap, tap on the leaves. Tiny legs, and he's as loud as a whole caravan.
+g_kakadu_lot: The pictures are silent, yet those wings still whoosh in my ears.
+r_koliber_kwiat: He flaps so fast I hear one long note. An F, I think.
+g_kot_biegnie: Soft paws, quiet step. Even I had to prick up both ears.
+g_kot_myje_malucha: Starting with the ears! In my family, bath time never got past the ears before dark.
+g_kot_slupka: Standing up tall, ten out of ten! My ears would tip me over backward.
+r_kot_supel: He folded himself into a cube. When I try it, my ears always stick out.
+g_kot_ziewa: He opened his mouth wider than my ears. Well, almost.
+g_panda_bambus: That bamboo is so loud! She's having a picnic, and I've got a sawmill in my head.
+r_pandy_zapasy: After wrestling like that on a dune, you have to dig each other out.
+g_papuga_mikrofon: A microphone? No need. I heard her back in the dressing room.
+r_pies_lody: Slurp, slurp, slurp. In the Sahara, that ice cream would be tea by now.
+r_pingwin_mysli: Listening to the wind, but with what? I can't see a single ear.
+g_pingwiny_czulosci: They're whispering sweet nothings. I'm not eavesdropping. It just falls into my ears.
+g_slon_czlapie: Finally, someone with decent ears! Always nice to meet a colleague.
+g_wielblad_klus: Two humps? Ours only have one. This must be the extra-long bus!
+r_wiewiorka_chowanego: She's very quiet, but I hear her heart tapping on the bark. Left side of the trunk.
+r_wydra_pralka: Glug, splash, bubble! Just like my teapot when it's happy.
+r_wydra_turla: She rolls in grass, I roll in sand. We both call it a bath.
+r_kapibara_zrodlo: Plip, plop, plup. Each orange has its own pitch, listen!
+r_kot_kubki: Three clanks! Warn me, cat, I need time to fold my ears.
+r_leniwiec_wyscig: I made tea four times before he took one step. I'm still cheering.
+r_zolw_deskorolka: Those wheels need oil. They've been squeaking since the turn. Classy scarf, though.
+r_smok_tort: Hot as noon in the Sahara! Finally, somebody warmed up this party.
+r_owce_plot: I count by ear: tap, tap, tap. I can't hear the black one, so I can't fall asleep.
+r_slon_drzewo: His ears stick out on both sides. That's why I always lose hide-and-seek too.
+r_hustawka_krowka: I weigh a kilo and a bit. A cow like that would launch me straight to the oasis.
+r_jez_balonik: It popped! Oh my, it's still ringing. It's louder in the left ear.
+r_surykatki: The little one missed the signal. I'd lend her an ear. I've got extra.
+r_pingwiny_domino: Where I'm from, it snows once in a blue moon. Nobody told me it knocks you over!
+r_chomik_policzki: He stores food in his cheeks. I could use my ears! Hand me an egg, let's test it.
+r_sowa_glowa: Why turn your whole head? I just swivel an ear.
+r_pies_ogon: I tried chasing my own ears like that. You get even dizzier.
+r_zyrafa_szalik: If there's any yarn left over, I'll take two ear warmers, please.
+r_panda_sniezka: I slide down dunes like that too. But I don't make a snowball, I just fill up with sand.
+r_zolw_autobus: We could use a Dune to Oasis line. The camels are always late.
+r_aksolotl_babel: The fish is yelling something, but the bubble muffles it. It's either “help” or “hooray.”
+r_mysz_ciezary: I heard the cheese grunt. The mouse didn't even squeak!
+r_dino_kicha: I heard that “achoo” coming at the “ah.” I had just enough time to grab my ears.
+r_balwan_plaza: He's made of snow, lounging in the sun, and I'm panting in the shade. How?!
+r_hipopotam_wanna: A whole tubful of water on the floor! Where I'm from, that's a year of rain.
+r_karton_szpieg: That box is purring. The dog can't hear it, and it's not my business.
+r_szop_wata: Fsss… and the cotton candy's gone. Our puddles disappear the same way.
+r_lis_nurek: My cousins up north! They go headfirst into snow, we go headfirst into sand.
+r_renifer_lampki: I can hear the lights. The third one from the left is buzzing. It's about to burn out.
+r_krolik_magik: A rabbit with ears like that, and he didn't hear the elephant in his hat? For shame!
+r_kot_choinka: The needles whispered someone was in there. But does anybody listen to the fennec?
+r_wydry_lapki: I sleep buried in sand, so I don't drift away. I'd still like a paw to hold.
+r_pingwin_lodowka: A den with air conditioning and watermelon! And I have to fan myself with my ears.
+r_jajko_nogi: Somebody was chirping softly in there. I heard him long before he hit the rock.
+r_zaba_mucha: It's buzzing right on her nose! To me that sounds like a helicopter.
+r_owca_suszarka: It roars like a sandstorm, but with fluff instead of sand.
+r_koala_budzik: I'm with the paw on this one. I hear the alarm when it's still taking a breath.
+r_lew_ryk: Such a big roar from such a little guy! My ears flapped like two flags.
+r_tygrys_ogorek: That cucumber was put down very loudly. Did the tiger really not hear?
+r_zebra_kasa: Beep! Beep! Wrong price, both times. I can tell by the tone. Flip her over!
+r_nosorozec_wieza: Let the cups fall, save the teapot! The teapot!
+r_bobr_wykalaczka: I heard “vrrrr” and suddenly the forest got a lot sunnier.
+r_kucyk_rog: An ice cream horn! In my desert, it would stay a horn for four seconds.
+r_foka_curling: They sweep and sweep, and nothing. Then one fish goes splat, and the seal is all ears.
+r_alpaka_aparat: A slurp across the whole screen! I wiped off my own ear without thinking.
+
+[film]
+Turn it down by half. And half again. There, now it's perfect.
+Someone's rustling a wrapper. Oh, it's you. Do share!
+I brewed mint tea for the show. I only slurp during loud scenes.
+I can hear the director breathing behind the camera. No, really, listen.
+I'll sit in the back so my ears don't block anyone.
+
+[film_zwierzeta]
+I'm comparing everybody's ears on the screen. So far I'm winning.
+If there's a desert, I'll wave to Mom.
+
+[film_jedzenie]
+It's sizzling! I could eat just the sound.
+
+[film_gry]
+Someone's coming from the left, behind a rock. I can hear footsteps. I just don't know the buttons.
+
+[film_sport]
+A whistle! Ow, my ears. Keep playing, just use hand signals.
+
+[film_auta]
+You'll never get up a dune in that. Ask any camel.
+
+[film_bajka]
+Grandma told me stories in a whisper, three dunes away. I heard every word.
+
+[film_straszny]
+I'm covering my eyes with my ears. There's enough left over for yours.
+Something crunched! Something crunched! Oh, it's me. Eating a cookie.
+That ghost has a cold. I could hear it right away. He's a lot less scary now!
+[film_smieszny]
+Your laugh carries all the way to my den. Don't stop!
+Ha, ha! My ears are flapping with laughter! At least it gives you a nice breeze!
+Hee hee! A man in the background told the best joke, very quietly.
+[film_nauka]
+I'm taking notes in the sand. Here's hoping it's not windy today.
+
+[film_podroze]
+It's pretty there, but so green. Where are the real dunes?
+
+[piosenka]
+“{tytul}” sounds like the wind on the seventh dune. That means it's beautiful.
+My left ear does the melody, my right ear does the words. Teamwork.
+I can hear every single string. The third one is the sweetest.
+
+[piosenka_szybka]
+I'm stomping so hard, sand is pouring off the desktop!
+My ears are clapping on their own! Hop, hop, over the dunes!
+The teapot's bouncing to the chorus, and there's mint flying everywhere!
+
+[piosenka_wolna]
+So much quiet between the notes. Someone's finally singing for my ears.
+It sways like a caravan at sunset.
+I'm pouring more mint tea and folding one ear. The other one gets to listen.
+
+[piosenka_smutna]
+Such big ears, and such a sad song to fill them. Sniff.
+In the desert, a tear is a treasure. This song can have one of mine.
+
+[piosenka_swieta]
+I heard these jingle bells back in November, three streets away.
+I'd decorate a palm tree instead. Will you help me with the lights?
+[film_smutny]
+I heard that tear hit the carpet. Pass me a tissue, mine's already soaked.
+Take one of my ears as a blanket. I'll wipe my nose on the other one.
+Sniff. In the desert, we don't waste a drop. Let's go cry on the cactus.

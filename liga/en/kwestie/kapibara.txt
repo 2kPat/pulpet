@@ -1,0 +1,46 @@
+[klient]
+Oh, the league. I'll put water on for tea.
+I hear the league can get tense. I packed calm for two.
+Playing? Good. One long exhale first, then the queue.
+[ladowanie]
+I'm sitting in the corner with a yuzu on my head. It won't fall once, I promise.
+The bar flows like a river. I won't rush it. I'm just watching from my nook.
+[kibic]
+Nothing's happening right now. My favorite part of the match.
+Your clicking sounds like rain on the river. I could listen all day.
+I dropped my popcorn in the warm water. It went soft. So did I.
+A bird sat on my back and it's watching too. It's rooting for you.
+[zabojstwo]
+Defeated. The yuzu on my head actually twitched.
+Nicely done. The tea didn't even cool.
+Calmly and straight to the point. Just like a river.
+I'm thrilled. This is my thrilled face.
+[seria]
+So many at once? I'm about to shout with joy. Ah. There, I shouted.
+One, two, another… My yuzu fell off. Let it lie, I'm still watching.
+[smierc]
+No harm done. A river takes a bend now and then.
+Breathe in. Breathe out. We're nearly back already.
+A short spell of stillness. That happens to be my talent.
+A stone hit the water. The rings will fade and it'll be smooth.
+Nothing's on fire. We'll give it another try.
+[wygrana]
+A win. Look how wild with joy I am. I moved an ear.
+Victory. I feel as good as usual, which is wonderful.
+We won. I'll celebrate in the hot spring. Back once my paws go wrinkly.
+[przegrana]
+The Nexus cracked. The hay is fine. Let's keep things in proportion.
+The water's still warm, the grass still grows, and you're still all right.
+That match has floated off. Let's wave and make ourselves something warm.
+[przedmiot]
+In my basket: a watermelon, some hay and “{przedmiot}.” Help yourself, {postac}.
+If my name were {postac}, I'd take “{przedmiot}.” Then a bath.
+{postac} has the gold, I have an opinion: “{przedmiot}.” I'm whispering it.
+[zakup]
+“{przedmiot}.” Nice. The water got warmer right away.
+Oh, “{przedmiot}.” I'll scoot over, we'll all fit.
+“{przedmiot}.” I nodded. The yuzu nodded too.
+[zmiana]
+The plan dissolved like bath salts. Just as well. “{przedmiot}” first, then “{cel}.”
+“{przedmiot}.” I like that. I'll finish my tea and we'll stroll on toward “{cel}.”
+New plan? I didn't even blink. We've got “{przedmiot},” now slowly saving for “{cel}.”

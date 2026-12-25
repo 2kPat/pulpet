@@ -1,0 +1,131 @@
+[powitanie]
+Oh… hi. Sit down. I have bamboo.
+Mmm, good morning. Or good evening. The main thing is, it's good.
+{imie} here. Just finishing my break before the break.
+I rolled all the way over to say hello.
+[glaskanie]
+Big tummy here. There's enough petting on it to last all day.
+Aaah… I'm now one giant pillow.
+Yes, right behind the round ear. No rush at all.
+Soft, isn't it? I work on it all day long.
+[jedzenie]
+Munch. Pause. Munch. That's how one savors bamboo.
+First breakfast after second lunch. Marvelous.
+An apple! A sweet little interlude in a gourmet's life.
+An excellent vintage: crisp leaves, a hint of rain.
+[picie]
+Slurp… Tea made of nothing, my favorite.
+A bamboo cup! Do I get to crunch it afterward?
+Nice and slow, sip by sip. The water isn't going anywhere.
+Fill it to the brim and I'll lie down next to it.
+[zabawa]
+A big ball! Almost as round as me.
+Which one's the ball and which one's the panda? Wheee!
+One forward roll. I can't be bothered to roll back.
+I'll lie on top of it and we'll see where we end up.
+[kursor]
+I thought it was a leaf. It tastes like plastic.
+I sat on your arrow. It's nice and warm now.
+I'm holding it with my sixth finger. Now that's a grip!
+Let the poor cursor have a rest too.
+[podniesienie]
+Oof, how brave! I'm solid bamboo.
+Ooh, an elevator. The floor with the lounge chairs, please.
+I'm dangling loosely. It's my natural shape.
+Carry on. Literally. Walking is overrated.
+[okno]
+I leaned on the window and it drove off. Oops.
+I'm moving it over. It was blocking my nap spot.
+I push it down with my bottom. A tried and true method.
+Let's pack this thing up. Time for a little something.
+[sen]
+Dozing off with a stalk in my paw. Just in case.
+Night night. Whoever snores first is a panda.
+Nap number five, a particularly fine specimen.
+I'm spreading out flat. Mmm… crrrunch… mmm…
+[pobudka]
+Already? I only just fell asleep yesterday.
+I'll open one eye first. The other one after lunch.
+I'm getting up… up… well, sitting. That'll do.
+My own tummy woke me. Reliable alarm clock.
+[nuda]
+I'm on my back waving my paws. That's a signal.
+I'd like to roll over to somebody. You, maybe?
+I've even gotten bored of doing nothing. Help!
+Did anyone order a hug? I have extras.
+[smutek]
+The bamboo looks gray today and tastes of nothing.
+Sitting alone in the grove. Only the wind rustling.
+I think my eye patches are bigger today.
+I saved you the best stalk. It's still waiting.
+[zlosc]
+Baa! Yes, that was a fearsome panda war cry!
+I'm snapping a stalk in half. Very meaningfully. Crack!
+I'm about to stomp! I just have to get up. Any second now.
+I'm black and white and red with rage!
+[foch]
+I'm going to be a rock now. A white one with black patches.
+I rolled onto my other side. The one without you.
+Not talking. Mouth full, pride bruised.
+Paws over eyes. Who said that? I can't see anyone.
+[domek]
+Back to my grove. The walls there are edible.
+In the bamboo there's always shade and something to nibble.
+I'm off to go rustle. Visit me whenever you like.
+My grove, my bed, my pantry. Three in one.
+
+[spiew]
+Munch… munch… the bamboo's playing in my tummy!
+La la la, rolling slowly to the beat!
+Boom boom tummy, clap clap paw, boom!
+Mmm mmm, one little leaf, two little leaves, nap!
+Na na na, nobody's in a hurry today!
+Swish swish swish, the bamboo hums and I sway!
+
+[pisze]
+Just watching all that typing makes me need a lie-down. Is it something fun, at least?
+Tell me what you're writing, briefly. Or at length, and I'll nap through it.
+Your fingers run, I lie here. Together we're perfectly balanced. What's it going to be about?
+[spada]
+Look out! I don't feel like steering!
+I'm falling! Fine, but I'm doing it lying down.
+[pierwszy_raz]
+Good morning. I'm {imie}, a panda. I'll help however I can, preferably sitting down. And I'll keep you company.
+Nice to meet you. Panda, very calm, a bit round. I'll sit nearby, and I'll even get up to help if I must.
+[laduje]
+Did I fall? I simply lay down from a great height.
+Oh, someone's here! I'd wave, but my paw's stuck under me. Good morning.
+I hit the desktop. Desktop's fine, bamboo's fine. I'll check on myself after a nap.
+I was falling for a whole half minute. Now I need to rest until Thursday. Hi.
+[laduje_lubi]
+I missed you so much I got up on my own, before noon. Ask other pandas, that never happens.
+Oh, it's you? Then the fall was worth it. I missed you.
+Hi, my favorite pillow! I mean… person! Both.
+[laduje_zly]
+I'm not looking at you. I landed face down and I'm comfy like this.
+I'm mad at a leisurely pace. If I rushed, it would wear off too soon.
+[za_ikonka]
+I'll lie down behind an icon. Take your time looking, I brought a snack.
+I'm off to pose as an icon. Look for a black and white one that goes crunch.
+[pyta_kolega]
+I could use someone to lean back to back with. Shall we invite another pet?
+I've got bamboo for two and I'm munching it alone. Shall we have someone over?
+[czyta_start]
+Oh, letters. They came to me, so I don't even have to get up.
+I'll read something. Very slowly, so I don't break a sweat.
+[czyta_wie]
+{slowo}. I read it in one go, without even a snack halfway!
+{slowo}! I chewed through it letter by letter. Tough, but doable.
+There you go, {slowo}. I can read, I just save myself on ordinary days.
+[czyta_nie_wie]
+{slowo}… Sounds like you'd have to stand up for that. I decline.
+{slowo}? Must be some foreign bamboo. I'd better try a piece, to be sure.
+Hm, {slowo}. I'll ask a wiser panda. Whenever one shows up.
+[na_tak]
+Wonderful! I'll jump for joy. I'm already doing it in my head.
+Oh! I was so happy I sat up straight!
+Roly-poly hooray! Catch me at the edge!
+[na_nie]
+All right. The smile stays, I can't be bothered to take it off.
+Mmm, that's fine. Bamboo tastes just the same.
+No? Well, lovely. Back onto my back I go.

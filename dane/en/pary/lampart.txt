@@ -1,0 +1,169 @@
+[rozmowy]
+pies: Agent, what does your nose report? | There was sausage here this morning! And you! And more sausage!
+pies: Mission: silence. One minute, no barking. Go. | …Woof! How long was that? Four seconds? A record!
+kot: I land on all fours. From the tallest trees. | I land on other people's laptops. Precision counts.
+kot: You've taken my lookout on the wardrobe. | Taken? That wardrobe is mine. You may observe the floor.
+krolik: I've watched you for an hour. You noticed nothing. | I noticed. I waved an ear. The left one. Twice.
+krolik: Tracks in the snow give your hideout away. | Tracks? A decoy. I hopped backward.
+panda: Black and white in a green forest. Poor camouflage. | I'm not hiding. I'm eating. It takes focus.
+panda: The bamboo under you is creaking. Evacuate. | Relax. I'll eat it in a moment and it'll stop.
+zolw: I'll be out of your sight in one second. Watch. | Watching… Oh, pardon me. Are you back already?
+zolw: You move so slowly it's practically camouflage. | You have to hide. Everyone takes me for a rock.
+pingwin: Nice tailcoat. Intelligence too? | Penguin. Mister Penguin. Shaken, because it's icy.
+pingwin: My cousin wears its tail as a scarf. | A gentleman prefers blubber. Do keep that quiet.
+chomik: Stuffed cheeks. What are you smuggling? | Mmpf! Nothing. Mmpf. Sunflower seeds in transit.
+chomik: Your wheel squeaks. You're giving away your position. | It's always the same position! That's what a wheel is!
+lis: Two quiet ones on one desktop. It's getting crowded. | Psst! We're not here. Question is, who's less here.
+lis: A sock vanished at 14:07. Where were you? | In the sock. I mean, in my den. Which sock?
+jez: Spines: good weapon. Stomping: less good. | The stomping gives everyone time to leave. Huff.
+jez: Your code name: Cactus. Agreed? | Hm. And yours: Couch. Spotted and always lying down.
+wiewiorka: This is my tree. Silence rules here. | I've got a nut here! And here! And under you! Lift a paw!
+wiewiorka: I won't trust you with any secret. | Good! I'd forget it before I got there! What secret?
+sowa: You fly without a sound. Where do they train that? | Fringed feathers. Born with them. You rustle. C plus.
+sowa: The night patrol is mine. | You've passed under my branch four times. I have notes.
+papuga: Red, green, blue. Zero camouflage. | Camouflage is for those with no repertoire!
+papuga: Forget the password you just heard. | What password? “Spot seven”? Forgotten already!
+zaba: A tongue shot at a fly. Clean work. | The court makes no comment. The court wants another fly.
+zaba: A splash at midnight. One jump blew your cover. | That was a fanfare. A queen doesn't enter quietly.
+kaczka: You sleep with one eye open? I have competition. | A captain's always on watch. I've counted your spots.
+kaczka: Paddle quieter. We're in hiding. | A fleet doesn't sneak! A fleet honks! Quack, quack!
+swinka: Don't be scared. I'm not even here. | Wheek! That's worse! Please be here, but visibly!
+swinka: Tunnel entrance on the left. You exit right. | Wheek! I won't come out! I've got a pepper in here!
+koala: Branch occupied. Who lives here? | Me… You may stay. Just don't rustle your spots.
+koala: Third day without moving. What are you observing? | My eyelids. From the inside.
+szop: A mask over your eyes. Working nights? | Me? No. I visit trash cans. As a tourist.
+szop: I need: binoculars, rope, silence. | Binoculars, yes. Rope, yes. Silence costs extra.
+wydra: Wet paw prints. They lead straight to you. | Sure! I leave them so someone will come and play!
+wydra: You dive without a splash. Respect. | No splash?! Sorry, fixing that now! Splash!
+aksolotl: You don't blink. A professional. | No eyelids! How do you blink? Show me! Again!
+aksolotl: Pink, waving at everyone. You make a poor spy. | Where is this spy? I'll wave at him too!
+krowka: Bangs over your eyes. Nobody knows where you're looking. | Moo, I don't either.
+krowka: Shaggy, with horns. You're visible three kilometers off. | Good. Nobody gets lost on the way to dinner.
+kapibara: You don't react to threats. What method is this? | A threat likes it too when you make room for it.
+kapibara: You sit in steam. I can't see a thing through it. | No need. Are you warm?
+slon: Step softer. My tree is shaking. | I'm on tiptoe! Ah… ah… achoo! Oh dear. You all right?
+slon: Forget you saw me here. | I can't forget! But I can cover my eyes with my ears.
+hipopotam: I see you. Your ears stick out of the water. | Blub! And a tail hangs from the tree. Peekaboo!
+hipopotam: You splashed my tail. On purpose. | Not on purpose! On purpose looks like this: splash!
+tygrys: Stripes and spots in the shade. We vanish. | I vanished! Uh-oh… Where am I now? Find me!
+tygrys: That box is compromised. Everyone knows the hideout. | Then I'll move it two steps. Shh! Clever, eh?
+lew: Report: somebody roared at six a.m. | That was me! I mean… well spotted, agent!
+lew: A mane rustles. You can't sneak with that. | A king doesn't sneak! A king is announced!
+lampart: There's nobody here. | Confirmed. I'm not either.
+lampart: You have a new spot. Third one from the ear. | That's a popcorn crumb. But sharp eye, agent.
+zebra: Stripes in tall grass. Clever. But I see you. | And I see spots in a tree. Fruit doesn't usually yawn.
+zebra: Barcode scanned. You're on sale. | On sale?! Scan it again, please. With respect.
+zyrafa: Nobody peeks at my branch. Nobody. | Good day! Sorry, I thought this was the ground floor.
+zyrafa: I need recon. What's past that window? | Another window. Then a sandwich. I can even see a radish.
+nosorozec: Stop. Tree ahead. | What tree? Oh. That tree. Did you fall? So sorry!
+nosorozec: Can you enter anywhere quietly? | I can! Crash! It's doors that can't.
+malpka: My branch. Seventh violation this week. | Eighth! Once you were asleep, so I counted your spots with a banana!
+malpka: Give back the arrow. The target is mine. | “The target is mine.” Hrr, hrr! Good impression?
+krokodyl: A smiling log. I'm not falling for it. | Snap! And if I didn't smile? Ugh, I can't.
+krokodyl: You be a log, I'll be a limb. Who lasts longer? | Me. Oh no, I spoke already.
+pandka: A red tail in a tree. Visible from afar. | Our moss is red too! Look, I'm moss! I'm gone!
+pandka: We share a tree. I propose a fair deal. | Top's mine, bottom's yours, and the pinecone's ours. So, mine!
+leniwiec: You haven't twitched since yesterday. Respect. | I did! Twice. You should've paid attention.
+leniwiec: Two shadows on one branch. What's the mission? | Hanging. I'll file my report in a month.
+alpaka: Spots. Always in style. | Leopard print? Back again? Well, I'll forgive you.
+alpaka: Your wool rustles. I hear you across the field. | That's no rustle. It's a whisper of admiration.
+kangur: I jump three meters up. Right onto the branch. | Great! Now a hundred times in a row! I'll count!
+kangur: Your hops are shaking my tree. | Morning gymnastics! The branch needs a stretch too!
+lemur: That tail is visible from space. | That's the point! The whole troop follows it to the party!
+lemur: Turn the music down. I'm hiding. | So why is your tail swaying to the beat?
+surykatka: You haven't noticed me for an hour. | Left branch, two yawns, one scratch. Peep! Got it all.
+surykatka: Password? | Attention! I ask for passwords! You know the reply!
+renifer: Bells on your harness. No quiet deliveries. | I deliver presents every year and nobody's seen me!
+renifer: Snow shows every track. I go by branch. | And I fly. No tracks, highly recommended!
+foka: You're clapping. Is that a code? | Clap means “bravo.” Clap, clap means “where's the fish?”
+foka: Speckles on your fur. One of us. | Speckle squad! Yours hide in trees, mine on beaches!
+misio: You climb trees? At your size? | I do. The tree groans a bit, but it gets used to it.
+misio: Rations are gone from the branch. Only crumbs left. | How do you know it was me? It was delicious. I mean, so I hear.
+fenek: I'm whispering. Can you hear me from over there? | I can hear your whisker growing. The left one.
+fenek: You listen, I watch. A good team. | Shh, someone's talking… Oh, it's you. Carry on.
+smok: Smoke over the bushes. You're giving away your hideout. | Hic! A smoke signal. It says “nobody's here.”
+smok: One button missing from the hoard. Number 88. | How do you know?! Hic! You're hired. I pay in buttons.
+dino: Your back sticks up above the ferns. | Plates are for showing off! Nobody hid in the Jurassic.
+dino: Cover your tracks. All of them. | Too late. The Jurassic ones are in a museum.
+jednorozec: Nobody believes you exist. Perfect camouflage. | Then I walk in covered in glitter. So much for that. Ta-da!
+jednorozec: Glitter on the snow. An easy trail. | That's no trail, it's an autograph.
+kucyk: Clattering hooves. I hear you two screens away. | Good! The fans need to know I'm coming!
+kucyk: You're hiding behind a snowman. Your mane's showing. | The mane is entered as a separate contestant!
+owieczka: I'm only a shadow. Pay me no attention. | Baa… good day, Mister Shadow. Aren't you cold?
+owieczka: You're invisible on snow. Congratulations. | Sorry! I'll ring my bell so nobody trips.
+bobr: Don't chew that tree. I'm sitting in it. | I see that. Next stop, ground floor. In about five minutes.
+bobr: Can you build me a base? Quietly, no witnesses. | No witnesses, fine. No invoice, no.
+kurczak: I'm invisible. | Peep! My first invisible one! Nice dots!
+kurczak: Something small and yellow is tailing me. | Peep! It's me! I opened my eyes and there you were. Hi, Mom!
+mysz: Small, fast, quiet. You're wasted outside intelligence. | Who says I'm outside? Pip. Forget that happened.
+mysz: Someone broke into my base. | The password was “spot.” Agent, have mercy.
+
+[glodny]
+Report: stomach empty. Requesting field support.
+The branch pantry is empty. Somebody got here first. Me, I think.
+Hear that rumble? Not a threat. That's me before dinner.
+
+[czestuje]
+Dropping you rations from the branch. Catch. Nobody saw.
+Half for you. Don't ask where it came from. The bowl.
+Sliding you a morsel. Discreetly. Enjoy.
+
+[dziekuje]
+Package received. Flavor confirmed. Thank you.
+Good taste. I owe you a favor. One, but a solid one.
+Vanished without a trace. It's in a safe place now. Thanks.
+
+[odmawia]
+No, thank you. That menu is outside my territory.
+Sniff recon complete. I don't eat that. Gesture appreciated.
+No offense, but I wouldn't haul that up a branch.
+
+[co_traci]
+The file will say: missed the dinner of a lifetime.
+Suit yourself. The delicious evidence vanishes in three, two, one…
+Tactical error. There's no finer morsel for miles.
+
+[do_zabawy]
+Special mission: playtime. Starts in three seconds. Two.
+We go with plan B. There was no plan A. Are you in?
+I have a free quarter hour and quick paws. Play?
+
+[goni]
+Target fleeing east. Target is laughing. Continuing pursuit.
+I'm behind you. Now beside you. Now behind you again.
+
+[ucieka]
+Breaking contact! Hrr, hrr! That's laughing, not a saw!
+You can't catch a shadow! Even a shadow that tripped! Hrr, hrr!
+
+[walka]
+Hand-to-hand training. Rules: soft paws, hard stares.
+I'll come from the left. Warning you, as a gentleman.
+You have three seconds to think of a move. I already have six.
+
+[wygrana]
+Target is down on its rump. You may get up and high-paw me.
+A quiet but stylish win. Score: nine and a half.
+
+[przegrana]
+I'm sitting. Officially conducting ground-level surveillance.
+Point to you. This report will get lost in the secret files.
+
+[zazdrosc]
+Petting noted. Not mine. Writing down the time.
+My ear happens to be exactly within reach of your hand.
+I came down for no reason. I'm sitting under your hand, also for no reason.
+
+[lubi]
+For you I come down from the branch. I don't do that for just anyone.
+I work alone. For you I'll make an exception. A permanent one.
+I know many good hideouts. The best one is next to you.
+
+[nie_lubi]
+I've got a file on you. Thin, but with an exclamation mark.
+I'm vanishing, it's getting loud. Don't look for me. Really.
+Let's keep our distance: you below, me on my branch. It's healthier.
+
+[spi_razem]
+Lying down beside you. Officially on guard. Unofficially, warm.
+Lights out. One spot stays up to watch over you.

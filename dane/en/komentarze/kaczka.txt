@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: A deckhand makes those eyes the first time he sees a duck on the bridge.
+f_pies_przebranie: A pirate with a fake nose! To board my ship, show a bill.
+f_pies_mruzy: Dozing on watch with his head up. We do it honestly, with one eye.
+f_buldog_lezak: Sun deck taken, chin hanging over the rail. Don't wake him before port!
+f_mops_koc: A castaway fished from a puddle. He's got a blanket, now he's waiting for peas.
+f_pies_glowa: Listing to one side, the cargo of fluff has shifted! Right the ship!
+f_pies_usmiech: I strain water through my bill. Wonder what he strains with those bottom teeth.
+f_kot_lata: A mallard was once met six kilometers up. Nobody has reported a cat!
+f_kot_kaptur: A sea dog in a storm hood! Oh, it's a cat. Afraid of morning dew.
+f_kot_dumny: An admiral's face, yet she wouldn't get wet for a medal.
+f_kot_jezyk: Cargo hatch open, tongue on deck. Shut that hatch before it rains in!
+f_kot_miau: Alarm siren in working order. Cause: bottom of bowl showing. I know that signal.
+f_wiewiorka: Tail like a sail, rations in paw. What a waste of a sailor, up in a tree.
+f_surykatki: A crow's nest full of lookouts. Which of you can see a pond? Report!
+f_kaczatko: One of ours! Straight course, dry down, fierce face. Auntie is proud, quack!
+f_kaczki_mama: Counting Mom's crew: one, two, three, number four's in the grass again. Typical!
+f_leniwiec: A boat upside down is an accident, but the sloth calls it a vacation.
+f_pingwin_spacer: He waddles like me. You can tell a sailor on land by the walk!
+f_pingwin_dmuchany: A candy cane for a hook and a striped scarf. Sweetest pirate on these waters!
+f_alpaka_fryzura: What does she oil that with? Rain rolls off me, in there it'd stay a week.
+f_alpaka_nos: Put that nose on a prow and no fog can scare us. A living figurehead!
+f_sowa: Night watch reporting with a stern face. Relax, owl, the pond is ours.
+r_wydra_maluch: Mom is raft, bed and life jacket in one. The captain salutes.
+f_szop_lisc: That masked one was lurking by the reeds. Guard the peas!
+f_szop_beczka: A stowaway in the ration barrel! Come out or swab the deck!
+r_panda_zza_drzewa: The cook's helper sneaking lettuce behind the mast. I see you, black-and-white!
+f_pies_nos: A nose like an icebreaker! You go first, sailor, and I'll follow.
+f_wombat_rycina: An old map from the land of wombats. The treasure is round and sits in the grass.
+f_zaba_krolewna: Queen of the pond? Since when? On my pond the tail rules, not the crown.
+f_dom_sowa: A lighthouse with eyebrows! Yellow lights, course visible, quack.
+f_auto_jajko: Nice little boat, only someone screwed wheels onto it. Launch it!
+r_balwan_potwor: Haunting with no crew and no ship? That's no monster, it's a castaway. Get him a blanket!
+f_glowa_gliniana: He could steer with that nose instead of an oar. To the reeds, helmsman!
+r_koza_drzewo: A goat up the mast! Who said she could eat the sails?
+f_kosmos_plecak: Man overboard! Over the side of the whole planet. Throw the ring!
+f_kosmos_selfie: The whole ship shows in his visor. The captain's checking for leaks.
+r_kapibara_zrodlo: Too much cargo on the bow, so over it goes! The ship, though, never budged.
+r_kot_kubki: Three mugs overboard! Sailor cat, that was the whole mess-hall set!
+r_leniwiec_wyscig: Snail ahead, finish on the horizon, no wind. I've sailed regattas like that.
+r_zolw_deskorolka: Scarf flying like a flag, hare left in the wake. What a voyage!
+r_smok_tort: Fire on deck! Quack, buckets! Spare the candle, it's pretty.
+r_owce_plot: Ducks sleep with one eye, so we only count half the sheep.
+r_slon_drzewo: Wipe your spyglass, mouse! His hull sticks out both sides of the mast.
+r_hustawka_krowka: Catapult works! The yellow aviator came back by dandelion, not a feather lost.
+r_jez_balonik: Quack, what a bang! On my ship the cannon only fires peas.
+r_surykatki: Number three answered roll call after the all-clear. Penalty: scrub the burrow!
+r_pingwiny_domino: A wave swept the whole crew! The smallest one saved himself onto the bridge.
+r_chomik_policzki: Overloaded hold! The melon still fit, the beach ball sank the ship.
+r_sowa_glowa: A rotating periscope! My eyes are on the sides, nothing needs turning.
+r_pies_ogon: Caught his own mooring line and now he's stuck in port. What next, sailor?
+r_zyrafa_szalik: That was meant to be rope for my mast! The giraffe took it as a scarf.
+r_panda_sniezka: No rudder, no brakes, straight into a fir tree! And off she sails again!
+r_zolw_autobus: Those are mine! Three aboard, number four running! Captain turtle, full astern!
+r_aksolotl_babel: The first fish in a bubble submarine. Course: the surface!
+r_mysz_ciezary: Just the strongman I need to weigh anchor! Wages paid in cheese.
+r_dino_kicha: One sneeze and he sailed astern! Cheap engine, no sail needed.
+r_balwan_plaza: Boarded from the air! Carrot lost, but Captain Snowman had a spare.
+r_hipopotam_wanna: A rubber cousin on a hippo's head! Finest bridge I've ever seen.
+r_karton_szpieg: A cardboard ship under a false flag! Tail astern, bone in the hold.
+r_szop_wata: I dunk my food too, but my peas have never dissolved!
+r_lis_nurek: Tail up, head under. That fox eats like a duck! Who taught him?
+r_renifer_lampki: Running lights on the antlers, red one on the bow. Fit for night sailing!
+r_krolik_magik: Hat capacity: one elephant. I need a captain's hat like that!
+r_kot_choinka: The cat climbed the mast and rammed the star. Navigation needs work.
+r_wydry_lapki: Side by side so the current won't part them. That's how love moors, quack.
+r_pingwin_lodowka: A penguin in the fridge? That shelf is for lettuce, not lodgers!
+r_jajko_nogi: A launch on dry land! Hull cracked as planned, helmet on, forward!
+r_zaba_mucha: My pond neighbor missed! I'd have scooped that fly mid-air with my bill.
+r_owca_suszarka: That's why I oil myself instead of blow-drying. The sheep turned into a cloud.
+r_koala_budzik: Ship's bell, flattened! The koala is off the morning watch.
+r_lew_ryk: I'm hiring that little one as a foghorn! The lion lost all his rigging.
+r_tygrys_ogorek: Cat up the mast! See land? No? Come down, the cucumber went below deck.
+r_zebra_kasa: Customs check in port! Striped goods only pass keel up.
+r_nosorozec_wieza: A whole storm from one butterfly! On a ship, we tie the cups down.
+r_bobr_wykalaczka: I ordered a mast from him and got a toothpick. Complaint, quack!
+r_kucyk_rog: A waffle-cone bowsprit! Pretty, but it didn't survive meeting a unicorn.
+r_foka_curling: A seal only comes into port for fish. The tugboat with the broom can go home!
+r_alpaka_aparat: Fog all over the lens! No, it's a tongue. Quack, we sail from memory!
+g_bizon_galop: A shaggy tanker at full power! Clear the lane, quack!
+g_husky_wyje: Complaints about the route? I did say to turn at the pond!
+g_jez_drepcze: Wet out, and not a drop of oil on those spines! Course: under a leaf, kid!
+g_kakadu_lot: Sailing over that grid like a sea chart. White sails, wind in the tail!
+r_koliber_kwiat: Dropped anchor in midair! I can only hold still on water.
+g_kot_biegnie: From a walk to a gallop because it started to drizzle. I know cats, there's no other reason.
+g_kot_myje_malucha: Scrubbing the crew from an early age! Just drop them in the pond.
+g_kot_slupka: Signaling with his paws like flags. It reads: toss… me… that… string.
+r_kot_supel: I know every sailor's knot, but I've never tied one out of a cat!
+g_kot_ziewa: A sailboat and full crew could sail into that yawn! Close the harbor!
+g_panda_bambus: Eating a mast twig by twig! Who let her into the shipyard?
+r_pandy_zapasy: Two barges collided on the grass and neither gives way. Quack, sound the horn!
+g_papuga_mikrofon: The radio works! Parrot, relay to all ships: quack!
+r_pies_lody: Diving into his bowl like me into duckweed. He just forgot to stick his rear up!
+r_pingwin_mysli: Standing on the shore, thinking it over. The water won't jump in for him!
+g_pingwiny_czulosci: Preening each other! With us every duck oils its own tail.
+g_slon_czlapie: Gangway creaking, a whole ship coming ashore! Trunk at the bow, tail astern.
+g_wielblad_klus: Ship of the desert on high seas! Two masts and not a drop of water.
+r_wiewiorka_chowanego: Lookout on the mast reports: no nuts on the horizon.
+r_wydra_pralka: Who's rocking my pond like that? Otter, your waves are reaching the nest!
+r_wydra_turla: Otter run aground! No, she's waving her paws, so she's moored here by choice.
+f_pies_dziura: A hole in the hull! And a dog in the hole! Plug it while we're still dry!
+
+[film]
+I'm sitting at the stern of the couch, keeping this story on course.
+Watch report: plot picking up speed, crumbs on deck.
+I can see the screen and the snack bowl at once. Side-mounted eyes are a treasure.
+Quack… sorry. I got emotional, and with ducks you can hear it.
+When's the water coming? A good movie has at least a puddle in the middle.
+[film_zwierzeta]
+Checking for blue patches on wings. I'll know my own people at once.
+Background ducks never make the credits, yet without us the pond is empty.
+[film_jedzenie]
+Put the bun down, peas on deck! Ducks shouldn't be fed bread.
+[film_gry]
+Where's the “splash into water” button? I don't play without it.
+[film_sport]
+Coaches, get them webbed toes! It always works for me.
+[film_auta]
+Fast, shiny and it doesn't float. The captain sticks to her own tail.
+[film_bajka]
+In stories the duckling grows into a swan. And what's wrong with a duck?
+[film_straszny]
+One eye closed, the other stays on watch. So I'm only half scared.
+Monster on the horizon! Full astern, quack! Why isn't the couch moving?!
+Goosebumps? On a duck?! This movie must be really scary!
+[film_smieszny]
+Quack, quack, quack! That's our laugh. And our alarm. And our good morning.
+I'm laughing so hard my tail's bouncing! Somebody hold it!
+Quack, ha, ha! All that laughing and I've lost my course and my bowl!
+[film_nauka]
+Noting it in the ship's log. Will they cover quack echoes too?
+[film_podroze]
+Ducks see the world from above with no luggage. I recommend the airline.
+
+[piosenka]
+“{tytul}” would make a fine ship's name. Who's bringing the paint?
+I'm swaying to the beat. It's not dancing, I just walk like this.
+This chorus is one “quack” short. I'll add it now.
+[piosenka_szybka]
+Full ahead! My tail keeps the beat on its own!
+Webbed feet slapping the deck: flap, flap, flap!
+A storm in the speakers! The crew's dancing, hold the rail!
+[piosenka_wolna]
+Drifting with my head under my wing. Wake me at the reeds.
+Calm as a pond at dawn, before anyone quacks.
+Wave to port, wave to starboard… even the pea in my bowl is rocking.
+[piosenka_smutna]
+Things usually roll off my back. This one soaked right in.
+Quack… A soft quack. The sad kind.
+
+[piosenka_swieta]
+The pond froze over, but my feet never do. Ice dancing!
+Northern ducks fly in for winter. Let's play this to welcome them!
+[film_smutny]
+Hanky on deck! The captain's bill is wet!
+Quaaa… We've sailed into the sad part. Hold my wing.
+Chins up, crew! After every storm somebody finds a pea.

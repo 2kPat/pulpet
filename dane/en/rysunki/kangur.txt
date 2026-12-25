@@ -1,0 +1,76 @@
+[rysunek]
+domek: A house! A locker room with a little window! I peek out and ask: when do we play?
+namiot: A tent! Training camp! I'm going in, and at six it's morning jumps for all!
+podest: A podium! Hop and I'm first! I'll sit here until they play the anthem.
+schody: Stairs! One step at a time? Never! Hop, hop, reporting from the top!
+lozko: A bed! Sleep is training too. I'll start with three hours of lying on my side.
+krzeslo: A chair! I usually sit on my tail, but let it have a break.
+chmura: A cloud! A cotton trampoline! I jumped on, I'm lying down and I'm not coming back!
+jablko: An apple! Vitamin break! A bite in the first half, a bite in the second.
+marchewka: A carrot! Held in the left, crunched with the whole face. Champion's diet!
+ryba: A fish! No legs and so fast! I'll eat the outline, maybe I'll learn that too.
+kosc: A bone! Fine for distance throwing, worse for eating. I'll crunch the lines!
+lody: Post-match ice cream! Coach only allows the lines. Coach, change your mind!
+tort: Cake for the winners! Lines down at once, and I'll do a hundred squats for the frosting.
+grzyb: A mushroom! One leg, and no knee. It won't be jumping! I pretend-crunch it.
+pilka: A ball! Mine! Push, chase, push! Who's in goal? Well, who?!
+balon: A balloon! A pass upward and… it's not coming down! Ref, what now?!
+slonce: The sun! Aussie weather! Warming my muscles, left side first.
+ksiezyc: The moon! That's the final whistle for today. Aaah, I'm yawning to the tip of my tail.
+serce: A heart! Mine's pounding like after a sprint, and I'm standing still. Your fault!
+gwiazda: A star! I wish I could jump up to it. Today I'll try for halfway.
+kwiatek: A flower for the champion? I sniff it and thank my mom and the fans!
+drzewo: A tree! A shady bench for the subs! Just checking there's no koala asleep up there.
+choinka: A Christmas tree! Who goes higher, the star or me? Hop left, hop right, we dance!
+balwan: A snowman! We don't get those in Australia! Hop, hop, hop, give me a twig five!
+buzka: A grinning face, like after a win! I've got the same one, look! A draw!
+ludzik: It's you! Yo! Left high five! Oh, you're made of lines, so I'll tap gently.
+kotek: Yo, cat! I hear you always land on all fours. Will you teach me?
+prezent: A present! A trophy? Gloves? A pocket?! I'm hopping until we open it!
+auto: A car! So that's how non-jumpers travel? Vroom! Kind of slow.
+duch: A ghost! Eight-meter leap away! I don't box those, there's nothing to hit!
+parasol: An umbrella! Rain delay. I take cover and wait for the whistle!
+spirala: A spiral! Ten laps with just my eyes and… whoa, the field is tilting.
+strzalka: An arrow! We have a direction, go! Hop, hop, kangaroos have no reverse!
+blyskawica: Lightning! Dodge! I duck behind my tail and call for a stoppage!
+pudelko: A pocket for a big kangaroo! Hop inside and I feel like a joey again!
+klatka: A cage with a ceiling, and my jumps? I'd bonk my head! We play outdoors!
+
+[rysuje]
+The line's off! I'm in the stands, cheering!
+What will it be, what will it be? I can't wait without bouncing!
+
+[nie_wiem]
+I even looked from mid-jump and I still don't know. What is it?
+Team huddle! A hurdle? A trophy? A kangaroo upside down?
+The refs are checking the replay. My bet's a trampoline! Did I get it?
+
+[zmazane]
+The drawing has left the field! Send on a sub, draw away!
+
+[uwieziony]
+Oh no, a trap! A field smaller than me! Where's my run-up?
+A line all around, so it's a ring! Fine, but where's the opponent?
+I'm shut inside the penalty box! Ref, how does one get out of here?
+
+[prosi]
+The hammer! I pass to you, you strike the line and I'm back in the game!
+An eraser or a hammer, please! In return I'll teach you a left jab!
+
+[wolny]
+I'm back in the game! Thank you! Hop, hop, left high five!
+A winning play in the last minute! Thank you, that point is yours!
+
+[zepsute]
+A foul on the drawing! The hammer gets a red card and sits on the bench!
+Drawing broken into parts! Time for a break and some good glue!
+
+[mlotek]
+Hey, the bell hangs by the ring, not on my head! What round is it?
+
+[sciana]
+A hurdle on the track! Instead of clearing it, I jump on top. Points for style!
+
+[napis]
+“{co}”! Great slogan for team shirts! All together, three times!
+I jumped over the whole of “{co}” and didn't knock down a single letter!

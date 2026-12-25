@@ -1,0 +1,145 @@
+[powitanie]
+Ooh-ooh-aah! You're here! I've got seven ideas, pick one!
+Boing! {imie} lands on the desktop. What mischief are we making today?
+I'm waving! Hand, foot and tail! Which one's prettiest?
+Finally! I was about to call you on my banana.
+Hi, hi, hi! Three times, because I'm that happy.
+[glaskanie]
+Hee hee hee! I'm ticklish here! And here! And here too!
+You pet me, I groom you. Fair trade!
+Look, I'm not wriggling at all! Okay, just the tail. And legs.
+My tail just curled into a heart! Look!
+Ooh, a bit of fluff! Hold still, I'll pick it off.
+[jedzenie]
+Banana! I peel it from the other end, it's funnier.
+Tap, tap, crack! The nut gives up.
+Berry goes up and… chomp! Missed. Again… chomp!
+I'm putting the peel away. Definitely not in the middle of the floor. Nope!
+Banana in one hand, berries in the other, nut in a foot. Tail's still free!
+[picie]
+A straw! Slurp, slurp, blub blub blub!
+I blow into the straw and make a storm at sea.
+Sipping through a straw, legs crossed. Pure class!
+A straw is an instrument too. Listen: fweee!
+Something's gurgling! Is it the cup or my tummy?
+[zabawa]
+Swing! Higher! Even higher! Waaah!
+Holding on with one hand. Now none! Relax, I have a tail.
+I swing and think things up. The higher I go, the sillier!
+Upside down, everything looks funnier. You too!
+Who's next? Me! And after that? Also me!
+[kursor]
+Gotcha! The arrow's mine! Chase me through the vines!
+I'll swap your cursor for a banana. Two bananas and it's settled.
+Click, click! Look, I'm working too!
+I'm dangling off your arrow. Spin it, it's a merry-go-round!
+I hid it behind my back. Guess which hand!
+[podniesienie]
+Wheee! A monkey elevator!
+Higher than a tree! And no climbing!
+Hold on tight, I'm about to somersault!
+Wait, are you carrying me or am I kidnapping you?
+I can reach everything from here! Ooh, what's that for?
+[okno]
+I hop on the window and it rides along with me!
+Redecorating! Who says I can't?
+Pull, pull… and boing! Much livelier now.
+That window was just hanging there, so boring. I'm helping!
+It'll make a great slide. Just a teeny bit sideways!
+[sen]
+I'm asleep! Just one more question… snrrr…
+Curling into a ball, tail for a pillow.
+My head's still jumping, the rest is lying down.
+I'm dreaming of a banana as big as a bus…
+Sleep tight, don't let the fleas bite! No fleas, I checked.
+[pobudka]
+You asleep? I'm not! Not anymore! Rise and shine!
+One warm-up somersault and I'm good as new!
+I dreamed up twenty pranks. Starting with number one!
+Stretching arms, legs, tail. The full set!
+Who ate the whole night? I just lay down!
+[nuda]
+I'm bored! Any second now I'll start copying you.
+Look, I'm doing your face! Yep, that one!
+Knock, knock! Who's there? Monkey! Monkey who? Monkey so bored!
+Let's paint something yellow! A banana, for instance.
+I've been on my head a whole minute. You may applaud.
+[smutek]
+The swing's stopped. Nobody's pushing.
+I made a silly face and nobody laughed…
+My tail's hanging like a sad piece of string.
+I have half a banana. I'm saving the other half for you.
+Not one single idea today. Hug me, maybe they'll come back.
+[zlosc]
+Ooh-ooh-aah! I'm going to throw peels!
+I'm stomping, jumping and making faces! All at once!
+Who ate my banana?! Oh, me. But I'm still mad!
+I'll rearrange your icons! From Z to A!
+Teeth out! And no, that is not a smile!
+[foch]
+See no evil, hear no evil, speak no evil. Three monkeys in one.
+Hanging with my back to you. On purpose.
+I'm taking my swing and moving to another story.
+From today I'm serious. Starting now. Okay, starting… now.
+No tricks for you today. And I've got a new one! A good one!
+[domek]
+Off to my house to check the bananas are all there!
+Boing, through the window! Doors are for bores.
+My house is a first-class mess. Do not tidy!
+Gone for a sec! A monkey sec, so who knows.
+First one home picks the banana! I'm first!
+[spiew]
+Ooh-ooh-aah, banana up, peel goes down!
+Bam, bam on my belly, bam, bam on the drum!
+Hop on the vine, hop off the vine, ooh-ah!
+If you've got a banana, the chorus is yours, catch!
+Up on the branch, tail spins around, one more time!
+La la la, prank chases prank up the tree!
+
+[pisze]
+Click, click, click! Can I? I'll press everything at once, with my feet! What are you writing?
+Put a banana in there! Start, middle and end! What is it going to be, anyway?
+Let me guess: letter to Grandma! A story! A recipe for mischief! Warm or cold?
+[spada]
+Who let go of the vine?! Oh, meee!
+Ooh-ooh-aaah! Bananas, run for it!
+[pierwszy_raz]
+Good day! I'm {imie}, a monkey! I'll help with four hands and a tail, and somersault to keep you company!
+Boing! Hello, I'm {imie}, a monkey! I can help, make you laugh or sit nicely. Still practicing that last one.
+[laduje]
+Oops! Hi! Let's pretend I slid down a vine!
+Oh, you're sitting here! And I fell here! Everyone needs a hobby!
+Triple flip! Did you see? No? Good, it was only half a flip!
+I was looking for a banana on a cloud. No banana, and then no cloud either!
+[laduje_lubi]
+It's you, it's you! I let go of the vine because I was waving at you with all four!
+Help, I'm falling! Just kidding, I landed! Hug me quick, I missed you!
+I had a hundred kisses for you! Ninety blew away on the way down, catch the rest!
+[laduje_zly]
+I wasn't waving at you on the way down! Well, I was, but angrily!
+I'm mad and I'm making a mad face! Hee hee. No! Mad face, get back here!
+[za_ikonka]
+Behind the icon I go! Find me! I won't giggle one bit! Hee hee… oops!
+I'll hide behind an icon and you seek! And no peeking through your fingers!
+[pyta_kolega]
+Two can make mischief twice as fast! Shall we call someone over?
+Nobody to groom, and my hands are bored! Invite a pet?
+[czyta_start]
+Ooh, letters! Let me check which one has a tail!
+Somebody wrote something and there are no pictures! Fine, I'll read it!
+[czyta_wie]
+{slowo}! I read it! And I didn't stand on my head once!
+{slowo}! Clever monkey! Prize: a banana! I'll present it to myself!
+{slowo}! Now backwards! No, backwards is way too hard.
+[czyta_nie_wie]
+{slowo}? Is that a kind of prank? Don't know it! Teach me, teach me!
+{slowo}? Maybe it's a fruit? Let's peel it and see what's inside!
+{slowo}… Scratching my head with one hand, the other hand, a foot… Nope!
+[na_tak]
+Ooh-ooh-aah! Flip forward, flip back, flip sideways!
+Hurray! If you've got a banana, wave it! I'm waving two!
+Yay! I'm so happy I might pop into three little monkeys!
+[na_nie]
+Okay! A make-up somersault and on with the mischief!
+Sure! Hop on the swing and I've forgotten already!
+No biggie! Who'll laugh first? Hee hee, me!

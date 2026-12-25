@@ -622,8 +622,8 @@ impl Program {
     }
     pub fn ile(&self, co: Czego) -> String {
         match co {
-            Pamieci => format!("{:.1} GB", self.pamiec_gb).replace('.', ","),
-            Dysku => format!("{:.0} MB na sekundę", self.dysk),
+            Pamieci => format!("{} GB", crate::jezyk::ulamek(self.pamiec_gb)),
+            Dysku => crate::jezyk::tf("{1} MB na sekundę", &[&format!("{:.0}", self.dysk)]),
             _ => format!("{:.0}%", self.bierze(co)),
         }
     }

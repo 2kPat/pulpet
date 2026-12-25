@@ -1,0 +1,67 @@
+[rysunek]
+domek: A house, meaning my summer palace! I'm off to greet the crowds from the window.
+namiot: A tent for the royal hunt! I'm going in. Admit the flies one at a time.
+podest: A footbridge for the monarch! Hop, I'm enthroned on a line. Bow, please.
+schody: Palace stairs! I climb with dignity, hop by hop. The top! Fanfare!
+lozko: The royal bed! We'll draw the canopy later. Ribbit… good night.
+krzeslo: A chair? In my presence every chair is a throne. I take my seat!
+chmura: A cloud! Wet and soft, a lily pad in the sky. The court is moving up!
+jablko: The royal orb, sign of power! I'll eat only the crayon, the power stays.
+marchewka: A carrot? The queen's palate knows only flies. I'll sample the lines, ribbit.
+ryba: A fish! My neighbor from the pond?! I'll eat just the crayon and send her an apology.
+kosc: A bone on the royal table? Who hired this cook? I'll finish the crayon, though.
+lody: Ice cream! At last, something colder than me. Tongue out, slurp!
+tort: My coronation cake! Which one is this now? No matter. Snap, and it's gone!
+grzyb: A toadstool! I usually sit under one in the rain. Today my roof is dessert.
+pilka: The golden ball from the tale! I mean, a ball. Rolling it, not looking for a prince!
+balon: A balloon! I touched it and off it flew. I appoint it ambassador to the clouds!
+slonce: The Sun King and the Frog Queen! We bask as equals.
+ksiezyc: The moon! Time for the evening concert. Ribbit… yaaawn… concert canceled.
+serce: A heart! My subjects love me! Ribbit… my crown slid off with emotion.
+gwiazda: A star! I issue my wish as a decree: a fly every day, two on Sunday!
+kwiatek: A flower for the queen! I sniff, accept the tribute and ask where the fly is.
+drzewo: A tree! It wears a crown too, so it's family. I'll sit in my relative's shade.
+choinka: A Christmas tree! I open the court ball! Ribbit left, ribbit right, twirl!
+balwan: A snowman! Ambassador of winter, which I usually sleep through! Hop, hop, welcome!
+buzka: A smiley face! I return it with the widest smile in the pond.
+ludzik: The court portrait! It's you! We'll hang it over the throne, I'll be the first to bow.
+kotek: A cat! Welcome to court. I grant you the title of First Purrer.
+prezent: A present, tribute to the crown! I'll unwrap it myself. Is something buzzing inside?
+auto: A coach with no horses! A car for the queen! Vroom-ribbit, around the pond!
+duch: A ghost! It's not on the guest list! The queen retreats to the pond, ribbit!
+parasol: An umbrella! I adore rain, but my crown rusts. Taking cover.
+spirala: A spiral! Ripples on the water, ripples in my head… Stop the kingdom!
+strzalka: An arrow! The procession heads that way! Queen in front, hop, hop, hop!
+blyskawica: Lightning, unannounced! Ribbit! I cower, but with dignity!
+pudelko: A royal coach! Fine, a box. The queen is seated, harness the snails. Ribbit!
+klatka: A cage for Her Highness? Ribbit! I refuse! My crown would snag on the bars.
+[rysuje]
+Something is taking shape above my pond! Ribbit, I'm peeking from behind a leaf.
+I placed no order, yet the crown grows more curious with every line.
+[nie_wiem]
+An outstanding work, the court is charmed. Now, just between us… what is it?
+Is it a fly? Do say it's a fly. And if not, then what?
+The pond council met and couldn't guess. Please explain in writing. Ribbit?
+[zmazane]
+The drawing vanished faster than a fly! Ribbit! I declare mourning until lunch.
+[uwieziony]
+They've locked up the queen! Ribbit, where are my guards and where is my leaf?!
+A moat all around me, only somebody forgot the water! Outrageous!
+My kingdom has shrunk to one drawing. Ribbit… subjects: zero.
+[prosi]
+I command you to use the hammer! Ribbit, I mean, pretty please. Very pretty please.
+Whoever erases this wall gets half the pond, with a title to match!
+[wolny]
+The queen is free! I thank you and pin on you the Order of the Golden Fly!
+Ribbit, ribbit, hooray! The borders are open! The crown is forever grateful.
+[zepsute]
+Who's hammering my kingdom down?! Ribbit! I signed no permit!
+Crash! A monument in ruins! I'm collecting flies for the restoration fund.
+[mlotek]
+Kindly don't knock on Her Majesty! No bump, but my crown is crooked!
+[sciana]
+A barrier? For the queen? Hop on the line, I can see my subjects better from here!
+
+[napis]
+Hear ye, hear ye: “{co}”! Ribbit! The court may applaud.
+“{co}” on the royal desktop? Ribbit! Such fine writing earns the Order of the Lily.

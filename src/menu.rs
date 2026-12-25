@@ -239,7 +239,7 @@ impl Tresc {
     fn nowa(z: &Silnik, dpi: f32) -> Self {
         let guziki = guziki(z);
         Tresc {
-            imie: if z.ust.imie.trim().is_empty() { z.g.nazwa } else { z.ust.imie.trim() }.into(),
+            imie: if z.ust.imie.trim().is_empty() { t(z.g.nazwa) } else { z.ust.imie.trim() }.into(),
             humor: z.ust.emocje.then(|| z.humor()),
             opcje: false,
             obrazki: guziki[..6].iter().map(|g| obrazek(*g, z, dpi)).collect(),
@@ -312,7 +312,7 @@ impl Tresc {
             } else {
                 pm.draw_pixmap(bx as i32, by as i32, o.as_ref(), &PixmapPaint::default(), Transform::identity(), None);
             }
-            let n = na_szerokosc(&CZCIONKA, g.nazwa(), 13.2 * dpi, (KAFEL.0 - 9.0) * dpi);
+            let n = na_szerokosc(&CZCIONKA, crate::jezyk::t(g.nazwa()), 13.2 * dpi, (KAFEL.0 - 9.0) * dpi);
             let s = na((x, y + 29.0 - w_gore + if wcis { 1.5 } else { 0.0 }));
             wpisz(&mut pm, n.czcionka, &n.uklad, (s.0 - n.w / 2.0, s.1 - n.h / 2.0), |_| TUSZ);
         }
@@ -332,15 +332,15 @@ impl Tresc {
         p.wypelnij(&prostokat(x, 0.0, 13.0, 8.0, 8.0), alfa(miks(0x84928B, ZIELEN, wl), blady));
         // Pod palcem gałka się rozciąga.
         p.wypelnij(&prostokat(x + lerp(-5.0, 5.0, wl), 0.0, if wcis { 7.0 } else { 5.8 }, 5.8, 5.8), 0xFFFFFF);
-        let n = na_szerokosc(&CZCIONKA, o.nazwa(), NAZWA * d, (2.0 * px - BEZ_NAZWY) * d);
+        let n = na_szerokosc(&CZCIONKA, t(o.nazwa()), NAZWA * d, (2.0 * px - BEZ_NAZWY) * d);
         wpisz(pm, n.czcionka, &n.uklad, (cx - (px - 8.0) * d, cy - n.h / 2.0), |_| if da_sie { TUSZ } else { 0xA3AFA9 });
     }
     /// „Reksio · w świetnym humorze”; za długie imię dostaje wielokropek.
     fn naglowek(&self, pm: &mut Pixmap, (cx, cy): P) {
         let d = self.dpi;
-        let (tytul, humor) = if self.opcje { ("Opcje", None) } else { (&*self.imie, self.humor) };
+        let (tytul, humor) = if self.opcje { (t("Opcje"), None) } else { (&*self.imie, self.humor) };
         let jest_humor = humor.is_some();
-        let humor = uloz(&CZCIONKA, &humor.map_or(String::new(), |h| format!("· {h}")), 14.0 * d, f32::MAX);
+        let humor = uloz(&CZCIONKA, &humor.map_or(String::new(), |h| format!("· {}", t(h))), 14.0 * d, f32::MAX);
         let odstep = if jest_humor { 5.0 * d } else { 0.0 };
         let miejsce = (SZER - 28.0) * d - humor.w - odstep;
         let mut znaki: Vec<char> = tytul.chars().collect();
@@ -366,7 +366,7 @@ impl Tresc {
         let d = self.dpi;
         let stan = if let Domek(w) | Cisza(w) = g { Some(w) } else { None };
         let kolko = if stan.is_some() { 16.0 * d } else { 0.0 };
-        let n = na_szerokosc(&CZCIONKA, g.nazwa(), 13.0 * d, szer * d - kolko - 4.0 * d);
+        let n = na_szerokosc(&CZCIONKA, t(g.nazwa()), 13.0 * d, szer * d - kolko - 4.0 * d);
         let mut p = Plotno::nowe(pm, Transform::identity());
         p.wypelnij(&prostokat(cx, cy, szer * d / 2.0, 13.0 * d, 13.0 * d), alfa(if wcis { 0xFFD968 } else { 0xFFEAB0 }, if g == Przewietrz { u.max(0.45) } else { u }));
         let (x, k) = (cx - (n.w + kolko) / 2.0, miks(if stan == Some(true) || g == Przewietrz { TUSZ } else { SZARY }, TUSZ, u));
@@ -592,6 +592,7 @@ impl App {
             return m.zamknij();
         }
         self.zamknij_menu();
+        self.p.z.pokazane(crate::silnik::oprowadza::Krok::Menu);
         // Otwarta w trakcie znikania rośnie od tego, ile jej jeszcze zostało.
         let skad = self.menu.as_ref().filter(|m| m.drugi == d).map_or(0.0, |m| m.otwarcie);
         let k = kursor();
@@ -796,9 +797,24 @@ mod testy {
     #[test]
     fn nazwy_opcji_mieszcza_sie_bez_zmniejszania() {
         for (i, g) in [true, false].into_iter().flat_map(|zima| opcje(&zwierz("pies"), zima).into_iter().take(10).enumerate()) {
-            let (jest, wolne) = (uloz(&CZCIONKA, g.nazwa(), NAZWA, f32::MAX).w, 2.0 * miejsce(true, i).1.0 - BEZ_NAZWY);
-            assert!(jest <= wolne, "{}: {jest} > {wolne}", g.nazwa());
+            for jezyk in ["pl", "en"] {
+                crate::jezyk::ustaw(jezyk);
+                let (jest, wolne) = (uloz(&CZCIONKA, t(g.nazwa()), NAZWA, f32::MAX).w, 2.0 * miejsce(true, i).1.0 - BEZ_NAZWY);
+                assert!(jest <= wolne, "{}: {jest} > {wolne}", t(g.nazwa()));
+            }
         }
+    }
+    #[test]
+    fn po_angielsku_wszystko_ma_nazwe_i_sie_miesci() {
+        crate::jezyk::ustaw("en");
+        let mut z = zwierz("kot");
+        for g in [Nakarm, Przepros, Baw(0), Skoncz, Rysuj, Chowany, Sniezka, DoSiebie, ChodzTu, PokazDomek, Opcje, Przewietrz, Domek(true), Cisza(true), Schowaj, Pokaz, Zakoncz, Wroc, Wszystkie].into_iter().chain(opcje(&z, true)).chain(opcje(&z, false)) {
+            assert_ne!(t(g.nazwa()), g.nazwa(), "brak wpisu");
+            // Kafelek może napis trochę zmniejszyć, ale nie do nieczytelności.
+            assert!(uloz(&CZCIONKA, t(g.nazwa()), 13.2, f32::MAX).w * 0.9 <= KAFEL.0 - 9.0 || matches!(g, Przewietrz | Wszystkie | Przelacz(..)), "{}", t(g.nazwa()));
+        }
+        z.ust.emocje = true;
+        assert_ne!(t(z.humor()), z.humor());
     }
     #[test]
     fn kazda_opcja_przelacza_swoje_i_tylko_swoje() {
@@ -819,11 +835,12 @@ mod testy {
             }
         }
     }
-    /// Karteczki w różnych stanach: `WYJSCIE=folder cargo test podglad_menu -- --ignored`.
+    /// Karteczki w różnych stanach (z `JEZYK=en` po angielsku): `WYJSCIE=folder cargo test podglad_menu -- --ignored`.
     #[test]
     #[ignore]
     fn podglad_menu() {
         let folder = std::env::var("WYJSCIE").unwrap();
+        crate::jezyk::ustaw(&std::env::var("JEZYK").unwrap_or("pl".into()));
         for d in [1.0, 1.5, 2.0] {
             let mut stany = vec![];
             for (i, id) in ["pies", "kot", "pingwin", "slon", "jednorozec", "mysz"].into_iter().enumerate() {

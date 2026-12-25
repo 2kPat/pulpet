@@ -1,0 +1,67 @@
+[rysunek]
+domek: A house! My trunk went in first. The rest of me has to hold its breath.
+namiot: A tent! I spread my ears as a second roof and we camp till morning.
+podest: A little ledge! I sit down carefully… The line held an elephant! Bravo, line!
+schody: One, two, three… I memorized every step and I'm at the very top!
+lozko: An elephant-size bed! Trunk under the pillow and good night.
+krzeslo: A little chair! Mom taught me: test with a foot first, then sit like an elephant.
+chmura: I'm lying on a cloud! Just nobody tell it how much I weigh.
+jablko: An apple! I pick it off the screen with my trunk and crunch it, stem and all.
+marchewka: A carrot! Shorter than my trunk, but much tastier.
+ryba: A fish? Elephants don't eat fish, so I'll just munch the lines. They taste like crayon!
+kosc: A bone? Let's call the puppy! I'll eat the crayon, since that's plant-based.
+lody: Ice cream! The cold goes down my whole trunk, and my trunk is veeery long.
+tort: A cake! Is it someone's birthday? It can't be, I'd have remembered! Yum!
+grzyb: A mushroom! I eat the cap first, it's too small for my head anyway.
+pilka: A ball! Forehead low, trunk aside and toot-toot, we roll!
+balon: A balloon! I touched it with the tip of my trunk and now it's on the ceiling.
+slonce: Sunshine! I spread my ears out flat so they toast evenly.
+ksiezyc: The moon! I remember it from yesterday, it was a bit fatter. Yaaawn…
+serce: A heart? For me? Toot… something got in my eye. And my trunk.
+gwiazda: A star! I have a wish. It starts with “ba” and ends with “nana.”
+kwiatek: A flower! With a nose like this I'll be sniffing it today, tomorrow and part of Thursday.
+drzewo: A tree! I'll sit in its shade and promise not to scratch against it.
+choinka: A holiday tree! I dance carefully, so my ears don't blow off the ornaments.
+balwan: A snowman! Long nose, only his is a carrot. Must be my cousin from up north!
+buzka: A smiley face! I'm making the same one, it's just hard to see behind the trunk.
+ludzik: That's your portrait! I'd know it anywhere. Here's my trunk to say hello!
+kotek: A kitty! Good morning! Don't worry, I watch my step, I won't squash anyone.
+prezent: A present! I can undo the bow with my trunk. May I? May I now?
+auto: A little car! Steering with trunk, honking with trunk, toot-tooot, off we go!
+duch: A ghost! Toot-help! I'm hiding behind my own ear!
+parasol: An umbrella! One ear fits under it. The other can bravely get wet.
+spirala: A spiral curled like my sleeping trunk. Ooh, my head's spinning…
+strzalka: The arrow says that way! I'm running, stomp-stomp-stomp, hold tight, ground!
+blyskawica: Lightning! I cover my eyes with my ears and pretend to be a very small rock.
+pudelko: A little box! I sit inside and my ears make the lid. Nobody will find the elephant!
+klatka: I don't care for these bars. Mom said: don't go in! And I remember everything.
+[rysuje]
+Something's taking shape! I stretch my neck, my trunk and all my curiosity.
+First line memorized, second one too. What's it going to turn into?
+[nie_wiem]
+Searching my memory… searching… I've never seen one of those. What is it?
+Maybe a banana that's been through a lot? Or a banana map? Give me a hint?
+A poke here, a poke there, and still no idea. Do you eat it or sleep in it?
+[zmazane]
+The drawing's gone! No matter, I'll remember it anyway.
+[uwieziony]
+Oh no, a line all around an elephant! My trunk has no room to stretch!
+Toot… I'm stuck! Did someone take me for a banana and save me for later?
+I walk in circles and remember every step. Not one of them led out!
+[prosi]
+Pass the hammer? One tap on the line and the elephant's free. I'll remember it forever!
+I hang my trunk over the line and wave it. An eraser is fine, so is a banana!
+[wolny]
+Toot-toot-tooot! Free elephant! Thank you, I'm trunk-hugging you with all my might!
+My ears fit at my sides again! Thank you, that's something I won't forget.
+[zepsute]
+Bonk, there goes the drawing! Good thing I've got all of it memorized.
+Oh dear, crayon crumbs! I'll gather them with my trunk, if I don't snee… choo!
+[mlotek]
+Knock, knock? That's no door, that's my head! And not a coconut, just so you know!
+[sciana]
+A line in an elephant's way? Foot up, hop, and I'm standing on it!
+
+[napis]
+I run my trunk along the letters and get “{co}.” I can read! Toot-toot-toot!
+It says “{co}.” Memorized! You can erase it and ask me in a year.

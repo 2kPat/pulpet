@@ -1,0 +1,168 @@
+[obrazki]
+f_pies_oczy: I looked just like that when my hairdresser said “only a trim.”
+f_pies_przebranie: Glasses yes, nose absolutely not. With those black bangs, go slimmer, sweetie.
+f_pies_mruzy: He shut his eyes just as I walked in. My fleece can be dazzling.
+f_buldog_lezak: Vacation in red, how daring! Though that cheek could use a hairpin.
+f_mops_koc: Wrapped up to the ears, but that's no alpaca. I can spot these things a mile off.
+f_pies_glowa: Natural wave, good volume. Who does your hair, darling, and are they booking?
+f_pies_usmiech: Bottom teeth on display! In the Andes that's the height of elegance. Every alpaca does it.
+f_kot_lata: Fluff blowing every which way and he couldn't care less. I envy that courage.
+f_kot_kaptur: A bad bangs day. I know the feeling. Hood lower, kitty, nobody saw a thing.
+f_kot_dumny: Chin up, eyes half closed. Well, well, someone's been to my classes!
+f_kot_jezyk: One does not yawn at a photo shoot! Unless one can look that good doing it.
+f_kot_miau: We say “mmm,” mouth closed. The hay arrives just the same.
+f_wiewiorka: A tail styled with volume right to the tip. The nut is merely an accessory.
+f_surykatki: They're sitting like the audience at my show. The top one has the best view.
+f_kaczatko: Honey-toned down! It'll change color as they grow, so enjoy it while it lasts.
+f_kaczki_mama: Mom's back to us, kids all over. Who posed this shot? I'd sit in the middle.
+f_leniwiec: In that position the bangs lift at the roots all by themselves. Noted!
+f_pingwin_spacer: Even stride, straight back, a shadow in trendy blue. Hired for the runway!
+f_pingwin_dmuchany: Green stripes with red earmuffs? Somebody dressed him in the dark.
+f_alpaka_fryzura: I've asked for that cut three seasons running! Cousin, give me the salon's number.
+f_alpaka_nos: Darling, take a step back, it's all nose and our curls are lost!
+f_sowa: Stern eye, polka dot feathers. A fashion critic, I can tell at once.
+r_wydra_maluch: Wet fur, and she's still calm and tender. I'd be hunting for a hairdryer.
+f_szop_lisc: Smoky eyes at midday, and against green? Bold makeup, I respect it.
+f_szop_beczka: A wooden dressing room for one. I'll take it, just add a mirror.
+r_panda_zza_drzewa: Black and white, a classic. And snacking backstage? I do it at my own shows.
+f_pies_nos: You pose for the camera, sunshine, you don't huff on it. Watch me: neck, profile, click.
+f_wombat_rycina: He had his very own painter! All I ever get is phone snapshots.
+f_zaba_krolewna: A crown on a smooth head? It'll slide! On my bangs it would sit perfectly.
+f_dom_sowa: A roof styled like a frown. I'll have one just like it, only in wool.
+f_auto_jajko: Cream and orange, darling! I'll stick my neck out the roof like a star.
+r_balwan_potwor: The green eyes stay, the twig teeth need work. Who sent him out unrehearsed?
+f_glowa_gliniana: Long head, long neck, blissful calm. Someone tried to sculpt my profile.
+r_koza_drzewo: Hooves on bark? My toes have soft little pads, I'll stick to the carpet.
+f_kosmos_plecak: White suit, loose fit. Alpaca lined? If not, my sympathies.
+f_kosmos_selfie: A selfie with his whole face covered! Then why bother with the hair?
+f_pies_dziura: An entrance through paper, hairdo intact! My only way to greet the public from now on.
+r_kapibara_zrodlo: Fruit on her head and not a twitch. That's how one wears a hat, take notes!
+r_kot_kubki: Knocks them off and looks you in the eye. At least I warn people before I spit.
+r_leniwiec_wyscig: One doesn't run on the runway either. He understands, the judges don't.
+r_zolw_deskorolka: Scarf in the wind, shades on. That turtle opens my next show!
+r_smok_tort: He should have spat! I can snuff a candle from three meters and spare the cake.
+r_owce_plot: The white ones jump in bulk, the one in black goes around. Now that's style.
+r_slon_drzewo: That big and wants to hide? Not me, get that tree out from in front of my face!
+r_hustawka_krowka: All that bouncing and the cow's bangs are flawless. We need a serious talk.
+r_jez_balonik: The spiky cut has one drawback. We just heard it.
+r_surykatki: Smooth coats, paws aligned. But nobody helped the littlest one pick out a watch.
+r_pingwiny_domino: All those tailcoats in the snow! Who's going to clean and press them?
+r_chomik_policzki: A watermelon in the cheek ruins the face shape. I eat one straw at a time, and just look at this profile!
+r_sowa_glowa: A full head turn, a profile from every side! I'm practicing from today.
+r_pies_ogon: He flung his tail on like a scarf and looks much better! But why chew it?
+r_zyrafa_szalik: One loop of my wool would do. A long neck needs to breathe, speaking from practice.
+r_panda_sniezka: That snow hat suits her better than an alpaca beret. It stings a little.
+r_zolw_autobus: A duckling on my head would wreck my hair in half a stop. I admire Mr. Turtle.
+r_aksolotl_babel: Pink plumes by the head, gorgeous! And is that fish bubble a handbag?
+r_mysz_ciezary: Paws shaking, whiskers shaking, fur still perfect. Who styled her like that?
+r_dino_kicha: One sneeze and the whole mane goes flying. My worst nightmare, in color!
+r_balwan_plaza: Hat, dark glasses, spare nose. He packed better than I do for a show.
+r_hipopotam_wanna: A duck on top instead of a bun. I've been waiting for someone to dare.
+r_karton_szpieg: Clean lines, natural color, a pocket for the bone. Cardboard is back.
+r_szop_wata: Fluffy things get washed by hand, with care! Should've asked an alpaca.
+r_lis_nurek: The tail came out beautifully and the rest is rightly hidden. Lovely shot.
+r_renifer_lampki: Light right on the face, nose to match the bulbs. That mouse knows her styling!
+r_krolik_magik: Asked for a rabbit, got an elephant. Same thing happened to me at the salon.
+r_kot_choinka: The star fell on someone's head and it wasn't mine? Let's do another take, please.
+r_wydry_lapki: Mmm… Alpacas don't like sleeping apart either. I'll hum them the second verse.
+r_pingwin_lodowka: A hat and scarf, even between the watermelon and the fish. Now that's keeping up standards!
+r_jajko_nogi: Eggshell tipped to one side, like a beret. The young just have it.
+r_zaba_mucha: A fly on the nose is no beauty mark, froggy. Shall I spit? I'm a great shot.
+r_owca_suszarka: That air's too hot, little sheep! Curls need a cool setting and a lot of love.
+r_koala_budzik: Seconded! Beauty sleep is work, and one doesn't interrupt work.
+g_bizon_galop: Volume in front, sleek in back. A daring cut for those days!
+g_husky_wyje: I howl too when someone rolls down the car window and ruins my bangs.
+g_jez_drepcze: Gelled hair, a leaf as accessory, brisk step. He's late for a show!
+g_kakadu_lot: What sleeves! A century ago they knew how to take a runway.
+r_koliber_kwiat: Red backdrop, wings in motion, beak in focus. It's a perfume ad!
+g_kot_biegnie: All those frames and not one bad one! Who shot this? Asking for myself.
+g_kot_myje_malucha: She does the kids' hair with her tongue! My mom only hummed, hence this wave.
+g_kot_slupka: Long silhouette, paws up, a face full of feeling. Modeling material!
+r_kot_supel: Advanced yoga. I can do that very pose with just my neck.
+g_kot_ziewa: Opera, and a little off-key. Kitty, hum through the nose: mmm!
+g_panda_bambus: She eats lying down and her white stays white! I get straw on my chin in a minute.
+r_pandy_zapasy: This is what the Saturday line at my hairdresser looks like.
+g_papuga_mikrofon: They're interviewing her while I stand here combed? Mmm! Slide that mic over.
+r_pies_lody: One takes dessert with the lips, doggy, not the whole head. Watch, after I pin my bangs.
+r_pingwin_mysli: One thin line and a chin to die for. A brilliant trick, I'm borrowing it!
+g_pingwiny_czulosci: Fixing each other's collars before going out. For my neck you'd need a ladder.
+g_slon_czlapie: Baggy pants, bunched fabric, and he walks like a star. Respect!
+g_wielblad_klus: Family from the desert! Our neck, our lips, the humps were his own idea.
+r_wiewiorka_chowanego: She hid everything but her face. Quite right, shame to waste a face like that.
+r_wydra_pralka: Bath, massage and a bark scrub. A spa would charge three carrots for that.
+r_wydra_turla: Darling, after a bath one uses a towel! Grass stains in fur last till fall.
+r_lew_ryk: No hairspray holds against a blast like that! Lion, take a seat in the chair.
+r_tygrys_ogorek: Cucumber goes on the eyes, not behind the back! Who taught that lemur skincare?
+r_zebra_kasa: Stripes are a risk, I've always said. I get admired, not scanned.
+r_nosorozec_wieza: Just like doing my bangs: an hour of work, and then a butterfly lands.
+r_bobr_wykalaczka: I've been there, at the salon. That was supposed to be a light trim too.
+r_kucyk_rog: Clip-ons always melt in the sun. That's why everything of mine is natural.
+r_foka_curling: White on white, gliding without a step, stopping dead center. That's how you open a show!
+r_alpaka_aparat: The mountains were in the background, as they should be. I just cleaned the lens.
+
+[film]
+Mmm, what lighting. Who shot this? I want their number.
+The lead is miscast. I was free, all they had to do was call.
+I'm humming along. That's the highest review I give.
+Quiet now, I'm watching the hairstyles.
+I'm keeping my neck low so you can see. Appreciate it, it's against my nature.
+
+[film_zwierzeta]
+If they show the Andes, wake me. I'll wave to the family.
+Lovely animals, truly. Not everyone can be an alpaca.
+
+[film_jedzenie]
+The dish is fine, but who plated it? I'd like my hay done like that.
+
+[film_gry]
+I'd stay on the hairstyle selection screen. The rest of the game can go on without me.
+
+[film_sport]
+They're all sweaty, poor things. In alpaca jerseys they'd be dry and chic.
+
+[film_auta]
+Gorgeous paint job, but where does the neck go?
+
+[film_bajka]
+Any princess would look more regal beside an alpaca. A small suggestion.
+
+[film_straszny]
+I puffed up with fright, and you know what? Salon-level volume.
+I've dropped my bangs over my eyes and I can't see a thing! Knew they'd come in handy.
+Who's creaking over there?! Come out and introduce yourself, one doesn't scare a lady!
+[film_smieszny]
+I laugh through my nose so my bangs don't bounce. Mm-hm-hm!
+Tee hee! My curls are jiggling like little springs! Boing, boing!
+The laugh is traveling down my neck. Wait, it's about to reach my legs!
+[film_nauka]
+I can donate a fleece sample to research. One strand, autographed.
+
+[film_podroze]
+Pack me on top, please. I crease.
+
+[piosenka]
+“{tytul}” sounds like the music for my runway entrance.
+Mmm, mmm… I've added a harmony, you're welcome.
+With this tune my neck curves into an arch all on its own.
+
+[piosenka_szybka]
+Stop, the curls can't keep up! All right, one more chorus.
+Fluff flying, toes pattering, the runway shaking!
+Neck left, hips right, do take those photos in bursts!
+
+[piosenka_wolna]
+Slow and soft, like being combed from the neck down.
+My mom used to hum tunes like this. Mmmmm…
+Slow motion! That's exactly how I look in a breeze.
+
+[piosenka_smutna]
+Fleece soaks up tears. Do cuddle, I'm very absorbent.
+A tune so sad, my bangs drooped over my eyes.
+
+[piosenka_swieta]
+The holidays are like an alpaca sweater: warm, and a little bit for show.
+No ornaments on my ears, though. Oh all right, one bow.
+[film_smutny]
+Two tissues, please. One for me, one for my lashes.
+Snuggle into my neck. It's soft and long, enough to last the movie.
+Mmm… I'm humming him a lullaby. Hum with me, he'd love to hear it.

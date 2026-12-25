@@ -1,0 +1,168 @@
+[obrazki]
+f_pies_oczy: Oh dear, has he seen a wolf? Please say he hasn't.
+f_pies_przebranie: I remember faces even after two years. Good day, doggy, nice nose.
+f_pies_mruzy: He's shut his eyes, pretending the flock minds itself. I won't tell the shepherd.
+f_buldog_lezak: He dozed off before I got to sheep two. I'm already holding my bell.
+f_mops_koc: What a nice woolly blanket. Excuse me, is that a relative of mine?
+f_pies_glowa: Black curls from ears to paws! Is he really a dog and not my cousin?
+f_pies_usmiech: He showed me his teeth. That's friendly, right? With wolves it isn't.
+f_kot_lata: Usually I'm the one mistaken for a cloud. Kitty, aren't you a bit high?
+f_kot_kaptur: Something soft over the eyes and you can't see much. Me, just before shearing.
+f_kot_dumny: I bowed to this lady, but she's looking higher. I'll bow again.
+f_kot_jezyk: She yawned, so now I have to. Excuse me… baaaaa.
+f_kot_miau: How boldly she asks! I'd apologize three times first, then leave.
+f_wiewiorka: One nut, and so much respect! That's how I nibble my last clover.
+f_surykatki: What a snug, tidy flock! Might there be room at the edge?
+f_kaczatko: Fluff like a lamb's! But why in the water? It'll take a week to dry.
+f_kaczki_mama: I counted your children twice, ma'am. All here, you can rest.
+f_leniwiec: Does he know the grass is down below? I wouldn't like to interfere.
+f_pingwin_spacer: Walking with no flock at all. Can we call him over? Please.
+f_pingwin_dmuchany: So big, yet he looks gentle. A striped scarf, surely from one of us.
+f_alpaka_fryzura: They were shearing her and the power went out, I think. Let's not tell her.
+f_alpaka_nos: Good day, you're curly too! Sorry to be nose to nose like this.
+f_sowa: She's looking at me sternly and I haven't done a thing. Sorry, just in case.
+r_wydra_maluch: Hush, the baby's asleep. I won't say a word. Well, maybe one tiny baa.
+f_szop_lisc: The masked gentleman must be a forest shepherd. Good day, sir, is your flock all here?
+f_szop_beczka: He's hiding because he's shy. I understand, I sit like that behind a hay bale.
+r_panda_zza_drzewa: Please don't be bashful! I also like grazing when nobody counts bites.
+f_pies_nos: Sniffing whether I'm from the flock. I am! Only please don't inhale a curl.
+f_wombat_rycina: Lying so calmly in the grass. I'd share my meadow with him, the better bit.
+f_zaba_krolewna: Forgive me, Your Highness, I came straight from the meadow with hay in my curls.
+f_dom_sowa: This house is frowning. Is it because I didn't wipe my hooves?
+f_auto_jajko: Two little sheep could fit in here, but only after shearing.
+r_balwan_potwor: Teeth of twigs and sad eyes. Perhaps nobody has wished him good day?
+f_glowa_gliniana: The gentleman is dreaming something nice. I'd guess sheep, it's usually us.
+r_koza_drzewo: Cousin, do come down! Grass is tasty too, and you needn't hang on.
+f_kosmos_plecak: They let you out on such a high meadow without a bell? How will they ever find you?
+f_kosmos_selfie: I'm checking that glass for any of the fifty faces I know. I'm afraid we haven't met, sir.
+f_pies_dziura: He came through the paper, he must have missed the bell. He can borrow mine.
+r_kapibara_zrodlo: She didn't want to offend anyone, so she's pretending to be a shelf. I quite understand.
+r_kot_kubki: Three mugs and not one “sorry”! I'll say it for the kitty. Sorry.
+r_leniwiec_wyscig: I'd wait for him at the finish. With something woolly, nights are chilly.
+r_zolw_deskorolka: He passed everyone and never even rang. I always ring, it's around my neck.
+r_smok_tort: He puffed a teeny bit too warm. I'll praise him from afar, I'm wearing wool.
+r_owce_plot: My family at work! And auntie in black is taking the shortcut, as usual.
+r_slon_drzewo: I can see the elephant perfectly, but I won't tell the mouse. He's trying so hard.
+r_hustawka_krowka: Next time I'll sit on it, all right? After shearing I weigh next to nothing.
+r_jez_balonik: Hedgehog, hug me! I've so much wool your spikes will get lost on the way.
+r_surykatki: One was late and feels silly. I'll pop up with her, then two of us will be late.
+r_pingwiny_domino: The whole flock fell over, but together. Together it isn't so scary.
+r_chomik_policzki: He fit a melon and a ball, and I feel shy about a second leaf.
+r_sowa_glowa: I see nearly all around without turning. I'm not saying it to boast.
+r_pies_ogon: He herded his tail into the pen! Now to count it. One, all correct.
+r_zyrafa_szalik: So much wool for one neck! Did anyone ask the lambs if they're cold now?
+r_panda_sniezka: She keeps rolling and getting bigger. That's how a sheep looks just before shearing.
+r_zolw_autobus: Please wait, one's running! The flock rides complete or not at all.
+r_aksolotl_babel: The fish is off like great-grandma's balloon! Nobody asked her either.
+r_mysz_ciezary: If that's sheep's cheese, my auntie did some lifting too. Bravo, mousie!
+r_dino_kicha: Bless you! That fluff in the air isn't me, I checked.
+r_balwan_plaza: The parrot could have asked for the carrot. One polite “may I” would do.
+r_hipopotam_wanna: I'll stand by the door, all right? My wool would drink up the rest of that puddle.
+r_karton_szpieg: Wolf in sheep's clothing, cat in a box… Who do I say good day to now?
+r_szop_wata: It was so fluffy and it melted in the water. That's why I fear baths.
+r_lis_nurek: The fox can't see me from there? Then please don't dig him out just yet.
+r_renifer_lampki: I got tangled in lights once. Too shy to say, so I glowed till morning.
+r_krolik_magik: Is anyone else in that hat? We have spaces in the flock.
+r_kot_choinka: Good day, Mr. Cat in the tree! Shall I hang my little bell on you?
+r_wydry_lapki: Checking the other one's still there. I check on you that way, every five minutes.
+r_pingwin_lodowka: Oh, I didn't know someone lived here! Next time I'll knock with my hoof.
+r_jajko_nogi: Legs already, but no mom yet. Little one, come under my wool for now.
+r_zaba_mucha: She gave the fly a seat on her own nose. What a well-mannered frog!
+r_owca_suszarka: My sister after a bath! Let's gather the fluff, it'll make a little sweater.
+r_koala_budzik: My little bell saw that and hasn't dared make a sound since.
+g_bizon_galop: Lovely curls, sir! Only could you run beside me, not over me?
+g_husky_wyje: Somebody's howling! Oh, just a doggy in a car. You may tell me when to come out from under the bed.
+g_jez_drepcze: He's very busy, I won't keep him. I'll just hold the gate.
+g_kakadu_lot: White and fluffy like me, but airborne. From afar we'd pass for sisters.
+r_koliber_kwiat: Didn't even crush a petal! I apologize to every dandelion before I eat it.
+g_kot_biegnie: Walking, walking, then suddenly running! What did he hear? Should I run too?
+g_kot_myje_malucha: A whole little flock in one bowl. The middle one is always warmest.
+g_kot_slupka: He asks so sweetly with his paws that I'd give him my own bell.
+r_kot_supel: Same with my curls: someone pulls and there's no telling where it ends.
+g_kot_ziewa: Teeth like a lion, tongue pink as a lamb's. I'll look at the tongue.
+g_panda_bambus: Munching, in no hurry at all. May one sit beside her, with one's own hay?
+r_pandy_zapasy: Are they mad or playing? I'm already bringing a peace clover.
+g_papuga_mikrofon: How brave! Before every “baa” I ask three times if I'm disturbing.
+r_pies_lody: He has ice cream on his nose and it's not my place to say. Could you?
+r_pingwin_mysli: He's looking around for his flock. Excuse me, sir, I could be your flock!
+g_pingwiny_czulosci: Tidying each other's feathers. I shouldn't peek, but it's so pretty.
+g_slon_czlapie: He steps slowly so as not to tread on anyone. Thank you, from all the small.
+g_wielblad_klus: Two hills on his back! Our lambs would hop on them till nightfall.
+r_wiewiorka_chowanego: I turn my head so as not to see her. I still do, but I won't tell.
+r_wydra_pralka: So much splashing! After a bath I weigh double and have to be carried.
+r_wydra_turla: After a roll like that I'd pick grass from my curls till Sunday. Tempting, though.
+r_lew_ryk: So tiny, and she answered a lion! I'm still practicing my “baa” in the mirror.
+r_tygrys_ogorek: Scared by a vegetable. To cheer him I'll say I'm scared of a bucket.
+r_zebra_kasa: On that belt I'd pay for myself, just so I don't hold up the line.
+r_nosorozec_wieza: The butterfly sat so lightly, she must feel awful. I'll help gather the mugs.
+r_bobr_wykalaczka: So much soft sawdust! May one lie down, or is it still needed?
+r_kucyk_rog: He was lovely without a horn too. I'll tell him as soon as I dare.
+r_foka_curling: She stopped because nobody said “please.” A fish is a sort of “please” too.
+r_alpaka_aparat: She kissed the glass and left a mark. I'll wipe it with wool before anyone sees.
+
+[film]
+May I sit closer? Watching in a flock is braver.
+I memorize the actors' faces. I'd know them in the street in two years.
+Ting… Sorry, right at the quietest moment.
+I'm watching the film and the door at the same time. Lamb eyes just do that, please don't worry.
+If it gets sad, please wipe your tears on my curls. Very absorbent.
+
+[film_zwierzeta]
+Will all the little animals get back to their flocks? Otherwise I won't sleep a wink.
+I'm counting the sheep on screen, but only to three, so I don't sleep through it.
+
+[film_jedzenie]
+It looks delicious. Could one have the same, only made of clover?
+
+[film_gry]
+Is there a level where you just stand in a meadow? I'd play that.
+
+[film_sport]
+I'm cheering both teams so neither feels bad. Baa! And baa!
+
+[film_auta]
+Please tell them to slow down. There might be a flock around that corner.
+
+[film_bajka]
+Stories sometimes have wolves. May I hold your sleeve, just in case?
+
+[film_straszny]
+I've put my head in my own wool. Please say when.
+I'm counting aloud so I'm not scared: one sheep, two sheep… Who's the third?!
+Mr. Monster, could you be scary a tiny bit more quietly? Baa, thank you so much.
+[film_smieszny]
+I laughed and out came “baa.” Nobody heard, did they?
+Baa-hehe! Sorry to be so loud. Baa-hehe! And sorry again.
+I laughed so much a curl straightened out. Look how long!
+[film_nauka]
+I'm all ears. People call sheep silly, but we just never interrupt.
+
+[film_podroze]
+I'll go anywhere, as long as the whole flock goes. That's you, me and the bell.
+
+[piosenka]
+“{tytul}” sounds like something my mom would hum over the hay.
+Might I add one ting? A tiny one, right at the end.
+My curls are swaying on their own. Please don't look for a moment.
+
+[piosenka_szybka]
+I'm hopping fences to the beat! There are no fences, but I'm hopping.
+My bell can't keep up with my legs. Oh, how lovely!
+Is it proper to frolic like this? Because I'm frolicking.
+
+[piosenka_wolna]
+With this song the sheep count themselves. One… two…
+So soft, as if someone knitted it.
+I'll close my eyes for one verse. Just one, I promise.
+
+[piosenka_smutna]
+Baaa… That was a sad “baa.” Can you hear the difference?
+I'm wearing a whole sweater and this song still gives me shivers.
+
+[piosenka_swieta]
+Ting, ting! Is that the song or me? Both, I think.
+Is anyone cold this holiday? I'm wearing a whole supply of sweaters and I'm glad to share.
+[film_smutny]
+Oh dear, my curls are soaked and we're only halfway. Is there a tissue?
+Please don't worry. I'll lean on you and we'll be sad as a flock. It weighs less that way.
+I'd wrap the hero in wool and take them to a meadow. Is it proper to write to them?

@@ -19,14 +19,32 @@ pub struct Przyjazn {
     pub punkty: u32,
     dzis: u32,
     dzien: u32,
+    /// W ilu różnych dniach był na ekranie, kiedy ostatnio i które takie święto już obchodził.
+    pub dni: u32,
+    ostatnio: u32,
+    uczczone: u32,
+    pub glaski: u32,
+    pub smakolyki: u32,
+    pub zabawy: u32,
 }
-/// Serduszka należą do gatunku, więc oba zwierzaki mają te same; punkty tylko rosną, więc liczy się większy wynik.
+/// Tyle wspólnych dni to okazja; potem co rok.
+const SWIETA: [u32; 8] = [3, 7, 14, 30, 50, 100, 200, 365];
+/// Najwyższy poziom ze wszystkich gatunków: od niego zależy, co jest w szafie.
+pub fn najlepszy(p: &BTreeMap<String, Przyjazn>) -> u32 {
+    p.values().map(Przyjazn::poziom).max().unwrap_or(1)
+}
+/// Serduszka i wspomnienia należą do gatunku, więc oba zwierzaki mają te same; wszystko tylko rośnie, więc liczy się większy wynik.
 pub fn zrownaj(a: &mut BTreeMap<String, Przyjazn>, b: &mut BTreeMap<String, Przyjazn>) {
-    for (gatunek, p) in b.iter().filter(|p| p.1.punkty > 0) {
+    for (gatunek, p) in b.iter().filter(|p| *p.1 != Przyjazn::default()) {
         let q = a.entry(gatunek.clone()).or_default();
         if p.punkty > q.punkty {
-            q.clone_from(p);
+            (q.punkty, q.dzis, q.dzien) = (p.punkty, p.dzis, p.dzien);
         }
+        for (q, p) in [(&mut q.dni, p.dni), (&mut q.ostatnio, p.ostatnio), (&mut q.uczczone, p.uczczone), (&mut q.glaski, p.glaski), (&mut q.smakolyki, p.smakolyki), (&mut q.zabawy, p.zabawy)] {
+            *q = p.max(*q);
+        }
+        // Data z przyszłości to ślad po źle ustawionym zegarze.
+        q.ostatnio = q.ostatnio.min(dzis());
     }
     b.clone_from(a);
 }
@@ -49,6 +67,11 @@ impl Przyjazn {
     pub fn do_nastepnego(&self) -> u32 {
         let n = self.poziom();
         if n == 10 { 0 } else { prog(n + 1) - self.punkty }
+    }
+    /// Okazja, której jeszcze nie obchodzili.
+    fn okazja(&self) -> Option<u32> {
+        let ile = if self.dni >= 365 { self.dni / 365 * 365 } else { SWIETA.into_iter().rfind(|d| *d <= self.dni)? };
+        (ile > self.uczczone).then_some(ile)
     }
     /// Zwraca nowy poziom, jeśli właśnie awansowali.
     fn dodaj(&mut self, ile: u32, dzien: u32) -> Option<u32> {
@@ -87,10 +110,18 @@ pub struct Zabawy {
     pub dzien: u32,
     pub przyjazn: BTreeMap<String, Przyjazn>,
     awans: Option<u32>,
+    /// Przyjaźń sprzed nagród: szafa ma już nowe rzeczy, tylko nikt o nich nie wie.
+    pub pelna_szafa: bool,
 }
 impl Default for Zabawy {
     fn default() -> Self {
-        Zabawy { gra: None, nastepna: 600.0, prezent: 900.0, po_glaskaniu: 0.0, lampki: (0, -9.0), dzien: 0, przyjazn: BTreeMap::new(), awans: None }
+        Zabawy { gra: None, nastepna: 600.0, prezent: 900.0, po_glaskaniu: 0.0, lampki: (0, -9.0), dzien: 0, przyjazn: BTreeMap::new(), awans: None, pelna_szafa: false }
+    }
+}
+
+impl Zabawy {
+    pub(super) fn zapamietaj(&mut self, gatunek: &str, co: impl FnOnce(&mut Przyjazn)) {
+        co(self.przyjazn.entry(gatunek.into()).or_default());
     }
 }
 
@@ -124,13 +155,17 @@ impl Silnik {
             if ktora != OBRAZEK {
                 self.zagraj(ktora);
             } else if !self.wyciagnij_obrazek() {
-                self.mow("Dziś za krawędzią ekranu pusto.");
+                self.mow(crate::jezyk::t("Dziś za krawędzią ekranu pusto."));
             }
         }
     }
     fn zagraj(&mut self, ktora: usize) {
         if ktora == CHOINKA && !(self.choinka() && self.ma_domek()) {
             return;
+        }
+        // Z narysowanego kółka nie ma dokąd uciec i się schować.
+        if ktora == CHOWANY && self.w_pulapce() {
+            return self.powiedz_o_rysunku("prosi");
         }
         self.zabawy.nastepna = self.poza.czas + los(900.0, 2100.0);
         self.wyjdz_z_domku();
@@ -149,11 +184,13 @@ impl Silnik {
                 Gra::Prezent(Paczka { etap: Pak::Wyciaga, t: 0.0, cel: (self.x, self.y), kolor: fastrand::usize(..PAPIERY.len()), co: self.srodek_paczki(), nad: 0.0 })
             }
             _ => {
-                let pulpit = fastrand::bool();
-                if !pulpit {
+                // Po równo: za ikoną pulpitu, za paskiem zadań albo za oknem lub brzegiem ekranu.
+                let gdzie = fastrand::u8(..3);
+                let (pulpit, szuka_paska) = (gdzie == 0, gdzie == 1);
+                if gdzie == 2 {
                     self.rzeknij("chowany_start");
                 }
-                Gra::Chowany(Chowany { pulpit, ikona: None, k: self.kryjowka(&[]), etap: Etap::Zakrywa, t: 0.0, razem: 0.0, gleb: 0.0, wyglada: false, zmiana: 0.0, okna: 0.0, zasieg: (90.0, 150.0) })
+                Gra::Chowany(Chowany { pulpit, szuka_paska, pasek: vec![], przenosi: false, ikona: None, k: self.kryjowka(&[]), etap: Etap::Zakrywa, t: 0.0, razem: 0.0, gleb: 0.0, wyglada: false, zmiana: 0.0, okna: 0.0, zasieg: (90.0, 150.0) })
             }
         };
         self.zacznij(Stan::Zabawa, f32::MAX);
@@ -161,11 +198,8 @@ impl Silnik {
     }
     /// Woła to każda zmiana zajęcia: podniesienie, polecenie z menu, głaskanie.
     pub(super) fn przerwij_zabawe(&mut self) {
-        if let Some(gra) = self.zabawy.gra.take() {
-            if matches!(gra, Gra::Obrazek(_)) {
-                self.zza_krawedzi();
-            }
-            (self.x, self.y) = self.w_ekranie((self.x, self.y));
+        if self.zabawy.gra.take().is_some() {
+            self.zza_krawedzi();
             self.v = (0.0, 0.0);
         }
     }
@@ -185,9 +219,24 @@ impl Silnik {
             }
             let t = self.ogolne("przyjazn", "");
             if !t.is_empty() {
-                self.mow(format!("{t} (poziom {n})"));
+                self.mow(crate::jezyk::tf("{1} (poziom {2})", &[&t, &n]));
+            }
+            // Szafa jest wspólna, więc nagroda przychodzi raz, z pierwszym, kto dojdzie tak wysoko.
+            if self.zabawy.przyjazn.iter().all(|(g, p)| g == self.g.id || p.poziom() < n) && let Some(r) = crate::ubranka::nagroda(n) {
+                self.mow(crate::jezyk::tf("Mam coś dla ciebie! W szafie czeka nowa rzecz: {1}.", &[&crate::jezyk::t(r.nazwa)]));
             }
             return true;
+        }
+        // Świętuje, gdy ktoś to zobaczy.
+        if !self.ust.cisza && !self.ust.ukryty && kursor_zywy {
+            if std::mem::take(&mut self.zabawy.pelna_szafa) {
+                self.serca();
+                self.mow(crate::jezyk::t("Mam coś dla ciebie! W szafie czekają nowe rzeczy w nagrodę za naszą przyjaźń."));
+                return true;
+            }
+            if self.swietuj() {
+                return true;
+            }
         }
         if self.ust.cisza || self.ust.ukryty || !self.ust.sztuczki || !kursor_zywy {
             return false;
@@ -203,11 +252,53 @@ impl Silnik {
         self.zagraj([CHOWANY, KUBKI, CHOINKA, CHOINKA][fastrand::usize(..ile)]);
         true
     }
+    /// Nowy dzień razem na ekranie; wołane co parę sekund.
+    pub fn licz_dzien(&mut self) {
+        let dzis = self.zabawy.dzien;
+        let ostatnio = self.zabawy.przyjazn.get(self.g.id).map_or(0, |p| p.ostatnio);
+        if dzis < ostatnio {
+            // Zegar był ustawiony w przyszłość; bez tego licznik stałby do tamtego dnia.
+            self.zabawy.zapamietaj(self.g.id, |p| p.ostatnio = dzis);
+        } else if dzis > ostatnio && !self.ust.ukryty {
+            self.zabawy.pelna_szafa |= najlepszy(&self.zabawy.przyjazn) >= 2 && self.zabawy.przyjazn.values().all(|p| p.dni == 0);
+            self.zabawy.zapamietaj(self.g.id, |p| (p.dni, p.ostatnio) = (p.dni + 1, dzis));
+        }
+    }
+    /// „Jesteśmy razem już 30 dni!”
+    fn swietuj(&mut self) -> bool {
+        let Some(p) = self.zabawy.przyjazn.get_mut(self.g.id) else { return false };
+        let Some(ile) = p.okazja() else { return false };
+        p.uczczone = ile;
+        self.zacznij(Stan::Trik(Trik::Podskoki), 1.8);
+        for i in 0..14 {
+            self.znak(if i % 2 == 0 { Znak::Gwiazdka } else { Znak::Serce }, los(40.0, 200.0), los(15.0, 110.0));
+        }
+        let ile = ile.to_string();
+        let t = match self.wypowiedz_z_charakterem("razem") {
+            Some(t) => t.replace("{ile}", &ile),
+            None => self.ogolne("razem", &ile),
+        };
+        self.mow(t);
+        true
+    }
+    /// Czasem wraca do tego, co razem robili.
+    pub(super) fn wspomnij(&mut self) -> bool {
+        let Some(p) = self.zabawy.przyjazn.get(self.g.id) else { return false };
+        let co: Vec<_> = [("wspomina_glaski", p.glaski, 20), ("wspomina_smakolyki", p.smakolyki, 10), ("wspomina_zabawy", p.zabawy, 10), ("wspomina_dni", p.dni, 5)].into_iter().filter(|(_, ile, od)| ile >= od).collect();
+        let Some((sekcja, ile, _)) = fastrand::choice(co) else { return false };
+        let t = self.ogolne(sekcja, &ile.to_string());
+        self.mow(t);
+        true
+    }
     /// Głaskanie, karmienie i zabawa zbliżają; głaskanie liczy się raz na pół minuty.
     pub(super) fn zaprzyjaznij(&mut self, ile: u32) {
         // Wspólna zabawa poprawia humor bardziej niż głask.
         if ile > 1 {
             self.udobruchaj(0.5);
+        }
+        // Trójki to jedzenie i aportowanie; te liczą się osobno.
+        if ile != 1 && ile != 3 {
+            self.zabawy.zapamietaj(self.g.id, |p| p.zabawy += 1);
         }
         if ile == 1 {
             if self.poza.czas < self.zabawy.po_glaskaniu {
@@ -332,6 +423,11 @@ enum Etap {
 pub(super) struct Chowany {
     /// Pyta jeszcze, czy na pulpicie są ikony, za którymi da się schować.
     pub(super) pulpit: bool,
+    /// Pyta jeszcze o ikony na pasku zadań; potem miejsca tuż nad nimi.
+    pub(super) szuka_paska: bool,
+    pasek: Vec<P>,
+    /// Daje nura, żeby wyjrzeć nad inną ikoną.
+    przenosi: bool,
     ikona: Option<skrytki::ZaIkona>,
     k: Kryjowka,
     etap: Etap,
@@ -385,6 +481,17 @@ impl Silnik {
         }
         v.swap_remove(fastrand::usize(..v.len()))
     }
+    /// Miejsca nad ikonami paska na dole tego ekranu, na którym stoi.
+    fn nad_paskiem(&self, ikony: Vec<Prostokat>) -> Vec<P> {
+        let (s, e) = (self.s, self.ekran_przy((self.x, self.y)));
+        ikony.into_iter().filter(|r| (e.y1 - 2.0..e.y1 + 100.0).contains(&r.y0)).map(|r| ((r.x0 + r.x1) / 2.0, e.y1 - 1.0)).filter(|p| p.0 > e.x0 + 100.0 * s && p.0 < e.x1 - 100.0 * s).collect()
+    }
+    /// Inna ikona niż ta, za którą siedzi teraz.
+    fn za_paskiem(&self, miejsca: &[P], teraz: f32) -> Kryjowka {
+        let inne: Vec<P> = miejsca.iter().copied().filter(|p| (p.0 - teraz).abs() > 30.0 * self.s).collect();
+        let przed = fastrand::choice(inne).unwrap_or(miejsca[0]);
+        Kryjowka { przed, n: (0.0, 1.0), zaslona: Prostokat { x0: -1e6, y0: przed.1 + 1.0, x1: 1e6, y1: 1e6 }, okno: None }
+    }
     /// Mierzy rysunek raz na zabawę, bo każdy gatunek ma inne uszy, rogi i ogon.
     fn zmierz(&self) -> P {
         let skala = 0.5;
@@ -410,6 +517,8 @@ impl Silnik {
         } else {
             (PRZED_BOKIEM + ogon - 30.0, PRZED_BOKIEM + 12.0, PRZED_BOKIEM + ogon.max(90.0) + 14.0)
         };
+        // Kryjówka bywa przy samej krawędzi, więc wyskakując, od razu wraca cały na ekran.
+        let mut powrot = (0.0, 0.0);
         match g.etap {
             Etap::Zakrywa => {
                 if g.pulpit && let Some(ikony) = if g.t < 1.0 { sw.skrytki(true) } else { Some(vec![]) } {
@@ -423,6 +532,11 @@ impl Silnik {
                         self.powiedz("za_ikonka");
                     }
                 }
+                if g.szuka_paska && let Some(ikony) = if g.t < 1.0 { sw.pasek() } else { Some(vec![]) } {
+                    g.szuka_paska = false;
+                    g.pasek = self.nad_paskiem(ikony);
+                    self.rzeknij(if g.pasek.is_empty() { "chowany_start" } else { "za_paskiem" });
+                }
                 // Zakrywa oczy, buja się w rytm liczenia, na koniec zerka.
                 (c.slupek, c.patrz) = (1.0, (0.2, 0.2));
                 c.zakrywa = (0.12..1.75).contains(&g.t) as u8 as f32;
@@ -430,7 +544,7 @@ impl Silnik {
                 if g.t > 2.0 && g.ikona.is_none() {
                     self.uklad = Uklad::default();
                     g.zasieg = self.zmierz();
-                    g.k = self.kryjowka(&sw.okna());
+                    g.k = if g.pasek.is_empty() { self.kryjowka(&sw.okna()) } else { self.za_paskiem(&g.pasek, self.x) };
                     (g.etap, g.t) = (Etap::Biegnie, 0.0);
                 }
             }
@@ -453,7 +567,9 @@ impl Silnik {
                 // Dymek nad kryjówką zdradziłby, gdzie jest.
                 self.dymek = None;
                 if g.t > 1.1 {
-                    if fastrand::f32() < 0.7 {
+                    if !g.pasek.is_empty() {
+                        g.k = self.za_paskiem(&g.pasek, g.k.przed.0);
+                    } else if fastrand::f32() < 0.7 {
                         g.k = self.kryjowka(&sw.okna());
                     }
                     let boczna = g.k.n.0;
@@ -475,6 +591,7 @@ impl Silnik {
                 if g.zmiana <= 0.0 || (g.wyglada && blisko) {
                     g.wyglada = !g.wyglada && !blisko;
                     g.zmiana = if g.wyglada { los(1.6, 2.8) } else { los(3.0, 7.0) };
+                    g.przenosi = !g.wyglada && !blisko && g.pasek.len() > 1 && fastrand::f32() < 0.6;
                     if !g.wyglada && !blisko && self.dymek.is_none() && fastrand::f32() < 0.45 {
                         self.rzeknij("chowany_szuka");
                     }
@@ -486,6 +603,13 @@ impl Silnik {
                     cel = caly;
                     if g.gleb > caly - 5.0 {
                         (self.kier, self.przod) = (strona, strona);
+                    }
+                }
+                if g.przenosi {
+                    cel = caly;
+                    if g.gleb > caly - 5.0 {
+                        g.przenosi = false;
+                        g.k = self.za_paskiem(&g.pasek, g.k.przed.0);
                     }
                 }
                 let tempo = if cel > g.gleb { 15.0 } else { 6.0 };
@@ -514,14 +638,16 @@ impl Silnik {
                 dojdz(&mut g.gleb, 0.0, 13.0, dt);
                 self.uklad = Uklad { lot: 34.0 * (k * PI).sin(), sy: 1.0 + 0.10 * (k * PI).sin(), ..Default::default() };
                 c.radosc = 1.0;
+                let cel = self.w_ekranie(g.k.przed);
+                powrot = ((cel.0 - g.k.przed.0) * k, (cel.1 - g.k.przed.1) * k);
                 if g.t > 0.42 {
-                    (self.x, self.y) = self.w_ekranie(g.k.przed);
+                    (self.x, self.y) = cel;
                     self.koniec_chowanego(jak);
                 }
             }
         }
         if !matches!(g.etap, Etap::Zakrywa | Etap::Biegnie) && self.stan == Stan::Zabawa {
-            (self.x, self.y) = (g.k.przed.0 + g.k.n.0 * g.gleb * s, g.k.przed.1 + g.k.n.1 * g.gleb * s);
+            (self.x, self.y) = (g.k.przed.0 + g.k.n.0 * g.gleb * s + powrot.0, g.k.przed.1 + g.k.n.1 * g.gleb * s + powrot.1);
             self.v = (0.0, 0.0);
         }
         (0.0, 0.0)
@@ -853,7 +979,7 @@ impl Silnik {
         match g.etap {
             Pak::Wyciaga => {
                 // Zamach: przykuca, potem wyskakuje z paczką zza pleców.
-                self.kier = if self.kursor.0 > self.x { 1.0 } else { -1.0 };
+                self.kier = self.ku(self.kursor.0, self.kier);
                 self.uklad.sy = 1.0 - 0.09 * plynnie(g.t, 0.0, 0.14) * (1.0 - plynnie(g.t, 0.14, 0.3));
                 if g.t > 0.9 {
                     self.uklad = Uklad::default();
@@ -1323,6 +1449,43 @@ mod testy {
     fn widac(z: &Silnik) -> usize {
         z.klatka().pixels().iter().filter(|q| q.alpha() > 200).count()
     }
+    /// Za paskiem zadań: wystaje tylko nad jego krawędzią i wygląda nad różnymi ikonami, a kliknięty daje się znaleźć.
+    #[test]
+    fn chowa_sie_za_paskiem_zadan() {
+        let e = EKRANY[0];
+        let ikony = [700.0, 760.0, 1100.0].map(|x| Prostokat { x0: x, y0: e.y1 + 4.0, x1: x + 44.0, y1: e.y1 + 44.0 });
+        let (mut bylo, mut miejsca) = (0, std::collections::BTreeSet::new());
+        for ziarno in 0..24 {
+            let (mut z, mut sw) = (silnik(), Atrapa::default());
+            sw.pasek = ikony.to_vec();
+            z.ekrany = EKRANY.to_vec();
+            fastrand::seed(ziarno);
+            przez(&mut z, &mut sw, 0.1, (900.0, 500.0));
+            z.zabawa(CHOWANY);
+            if !matches!(&z.zabawy.gra, Some(Gra::Chowany(g)) if g.szuka_paska) {
+                continue;
+            }
+            bylo += 1;
+            for i in 0..34 * 30 {
+                przez(&mut z, &mut sw, 1.0 / 30.0, (100.0, 100.0));
+                if etap(&z) == Some(Etap::Siedzi) {
+                    miejsca.insert(z.x as i32);
+                    if i % 40 != 0 {
+                        continue;
+                    }
+                    // Pod krawędzią paska nie ma ani piksela.
+                    let k = z.klatka();
+                    let dol = (e.y1 - (z.y - (ZIEMIA + MARG[1]) * z.s).round()).max(0.0) as usize * k.width() as usize;
+                    assert!(k.pixels().iter().skip(dol).all(|q| q.alpha() == 0));
+                }
+            }
+            let y = e.y1 - 6.0;
+            assert!(z.klik_zabawy((z.x, y)) && z.dymek.is_some());
+            przez(&mut z, &mut sw, 0.8, (100.0, 100.0));
+            assert!(!z.zabawa_trwa() && z.y <= e.y1);
+        }
+        assert!(bylo > 4 && miejsca.iter().eq(&[722, 782, 1122]), "{bylo} {miejsca:?}");
+    }
     /// Gdy kryjówkę zakryje inne okno, wyskakuje, zamiast siedzieć za czymś, czego nie widać.
     #[test]
     fn wychodzi_zza_zakrytego_okna() {
@@ -1375,10 +1538,19 @@ mod testy {
             przez(&mut z, &mut sw, 0.6, (100.0, 100.0));
             assert!(!z.zabawa_trwa() && z.w_ekranie((z.x, z.y)) == (z.x, z.y), "został na {:?}", (z.x, z.y));
             assert_eq!(z.zabawy.przyjazn["pies"].punkty, 4);
-            // Przerwany poleceniem wraca na ekran.
+            // Przerwany poleceniem jest na ekranie, a rysunek dojeżdża za nim, zamiast przeskoczyć.
             do_kryjowki(&mut z, &mut sw);
+            let widac = |z: &Silnik| (z.x + (z.uklad.dx + z.reszta.dx) * z.s, z.y - (z.uklad.lot + z.reszta.lot) * z.s);
+            let przed = widac(&z);
             z.zabawa(KONIEC);
             assert!(!z.zabawa_trwa() && z.w_ekranie((z.x, z.y)) == (z.x, z.y));
+            przez(&mut z, &mut sw, 1.0 / 60.0, (100.0, 100.0));
+            assert!(odl(przed, widac(&z)) < 40.0 * z.s, "ziarno {ziarno}: {przed:?} -> {:?}", widac(&z));
+            // Tak samo inna zabawa wybrana z menu, gdy siedzi w kryjówce.
+            do_kryjowki(&mut z, &mut sw);
+            z.zabawa(PREZENT);
+            assert!(z.w_ekranie((z.x, z.y)) == (z.x, z.y));
+            z.zabawa(KONIEC);
             // Nikt nie szuka: sam wychodzi.
             do_kryjowki(&mut z, &mut sw);
             przez(&mut z, &mut sw, 41.0, (100.0, 100.0));
@@ -1531,6 +1703,34 @@ mod testy {
         assert!(z.zabawy.awans.is_none());
         assert!(z.dymek.as_ref().is_none_or(|d| d.tekst.ends_with("(poziom 2)")));
         assert!(!z.zabawy.przyjazn.contains_key("kot"));
+    }
+    #[test]
+    fn zegar_z_przyszlosci_nie_zatrzymuje_dni() {
+        let mut z = silnik();
+        let dni = |z: &Silnik| z.zabawy.przyjazn["pies"].dni;
+        for (dzien, ile) in [(20261230, 1), (20261230, 1), (20270102, 2), (20360101, 3), (20270103, 3), (20270104, 4)] {
+            z.zabawy.dzien = dzien;
+            z.licz_dzien();
+            assert_eq!(dni(&z), ile, "{dzien}");
+        }
+        // Przy dwóch zwierzakach drugi pamięta tę samą datę z przyszłości.
+        let przyszly = || BTreeMap::from([("pies".to_string(), Przyjazn { dni: 3, ostatnio: 20990101, ..Default::default() })]);
+        let (mut a, mut b) = (przyszly(), przyszly());
+        zrownaj(&mut a, &mut b);
+        assert!(a["pies"].ostatnio == dzis() && a == b);
+    }
+    #[test]
+    fn dawni_przyjaciele_dowiaduja_sie_o_szafie() {
+        for (punkty, mowi) in [(130, true), (0, false)] {
+            let mut z = silnik();
+            z.zabawy.zapamietaj("pies", |p| p.punkty = punkty);
+            z.zabawy.dzien = 20261225;
+            z.licz_dzien();
+            assert!(!z.sam_sie_bawi(false), "nikt nie patrzy");
+            assert_eq!(z.zabawy.pelna_szafa, mowi);
+            assert_eq!(z.sam_sie_bawi(true), mowi);
+            assert!(!z.zabawy.pelna_szafa && !z.sam_sie_bawi(true), "mówi raz");
+        }
     }
     #[test]
     fn serduszka_nie_gina_gdy_drugi_zmieni_gatunek() {

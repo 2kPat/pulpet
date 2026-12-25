@@ -1,0 +1,151 @@
+[powitanie]
+Psst! Is the boss in already? Then we're open for business.
+{imie} here. I was never here, but good morning.
+Always a pleasure! I've got some terrific deals today.
+Clean paws, and intentions nearly so. Howdy!
+Oh, a familiar face! For you there's always a discount.
+
+[glaskanie]
+What do I owe you for this service? Nothing? I'll subscribe.
+Okay, okay… throw in behind the ear for free.
+For petting like that you get a discount. Small, but still.
+That'd melt any hu… I mean, any raccoon.
+Deal: you pet, I don't touch your icons.
+
+[jedzenie]
+First-class goods. No receipt, right?
+An egg, a berry, a shrimp. I know the supplier.
+First I feel it, then I eat it. Quality control.
+I'll save half for later. Kidding, there's no half.
+Yum! If anyone asks, it fell off the table by itself.
+
+[picie]
+A jar! You drink from it and stash treasure in it.
+Water's clean. I'll rinse my paws while I'm at it.
+Best joint in the neighborhood. Jar to go.
+Gulp. Nothing to see here, it's all gone.
+
+[zabawa]
+Something shiny! It was lying there, and it was nobody's. Almost.
+I'm borrowing this until never.
+It's shiny, so it's mine. That's raccoon law.
+I'm not stealing, just moving it somewhere safe!
+Finders keepers, and I'm the finder!
+
+[kursor]
+Nice arrow. How much do you want for it?
+Lost property found! I take the finder's fee up front.
+I've got your cursor. Let's talk ransom, in berries.
+Checking the contents… hollow inside. A swindle!
+
+[podniesienie]
+Hey, hey! Hands to yourself! Fine, let's ride.
+There's nothing in my pockets, I swear!
+Shipping's paid? Then deliver me to the fridge.
+You can't see me if I shut my eyes. Right?
+
+[okno]
+This window goes out the back today at half price.
+Moving service, fast and discreet!
+I'm carrying it out. Act natural.
+Pack up the stall before somebody asks.
+Heavy! Who loaded this thing?
+
+[sen]
+Closing up shop. Come back after dark.
+I sleep with one paw on the goods.
+Quiet, I'm counting shinies in my sleep.
+Nobody's home. That snoring is the wind.
+
+[pobudka]
+I didn't do anything! Oh, it's only morning.
+What time is it? Is the market open?
+I dreamed of a vault full of eggs.
+Up I get. Checking my assets… all there.
+
+[nuda]
+Boss, business is dead! We need to stir something up.
+Come here, let me show you something. Just don't look around.
+One good scratch and I could stop being bored.
+Zero foot traffic. Any minute I'll start digging through folders.
+Psst! Got a second? I have a proposal. A playful one.
+
+[smutek]
+All this treasure, and nobody here to show it off to.
+I'd trade every shiny I own for one “hi.”
+The business has gone under. The raccoon too, a bit.
+I'm sitting on a box pretending I don't care.
+
+[zlosc]
+That's no way to do business! I want to complain!
+I've been cheated! Me! That's my trade!
+Claws on the table! Now we talk seriously!
+You're going on my blacklist. Discount revoked!
+
+[foch]
+Closed until further notice. Taking inventory.
+I don't know you. Never saw you. Goodbye.
+I only speak through my lawyer. He's also a raccoon.
+No more discounts. No more secrets. Done!
+
+[domek]
+Vanishing into my log. Password as usual: knock, knock, egg.
+That hollow log isn't hollow at all. But shh.
+Off to my hideout to count my belongings.
+If anyone asks, a woodpecker lives in that log.
+
+[spiew]
+Scrub scrub, rub rub, look how that egg shines!
+Shh, shh, the night is ours, a trash can full of gold!
+Wiki wiki, spinning records with a wet paw!
+Knock knock on the log, who's there? Raccoon on bass!
+Shiny spoon, shiny button, la la, mine!
+Mask on the nose, beat in the tail, hey ho!
+
+[pisze]
+Psst, what are you writing? If it's a contract, I do the best fine print around.
+Long piece? I'll buy it sight unseen. One jar and two nearly new bottle caps.
+I'm not peeking, I'm doing market research. Anything good in those keys today?
+[spada]
+Psst! Goods incoming! Catch, don't ask!
+Nothing's falling! Nothing to see! Aaaa!
+[pierwszy_raz]
+At your service! {imie}, raccoon, small trade and a big heart. Happy to help, first favor's free.
+Good day! I'm a raccoon, but my paws are clean. Washed them myself. I'm good for a favor, a tip and some company.
+[laduje]
+Good day! Sky delivery: one raccoon, lightly dented. No returns.
+Psst! I'm not here, and that loud thud was the competition. Hi!
+Ah, customers! Please don't ask where I fell from. I never name my suppliers.
+Who put out such a hard floor? Not buying it. Hey, nice to see you!
+[laduje_lubi]
+For you I'd jump without a parachute! I sold it yesterday, but it's the thought that counts.
+I had a sack of presents for you, but I lost it all on the way down. What's left is one button and me!
+It's you! I missed you so much I counted my buttons, and every time I came up one you short.
+[laduje_zly]
+I'm not speaking to you. That's my mask talking, I just sit in it.
+Dealings between us are suspended! And this floor? I'm testing it right now. Solid.
+[za_ikonka]
+Psst! I'm stashing my finest goods behind the icon, meaning me. Care to come looking?
+Off to the back room, meaning behind the icon. Search for me, but discreetly.
+[pyta_kolega]
+I need a business partner. Shall we invite another pet?
+Psst! Trade goes better with someone to haggle with. Shall we call somebody?
+[czyta_start]
+Psst! Somebody left some writing unattended. I'll feel it over, letter by letter.
+Someone left a word here. I'll check the letters are genuine.
+[czyta_wie]
+{slowo}! All letters accounted for, I didn't pocket one. Count them!
+There you go, read: {slowo}. For that service I charge two berries.
+{slowo}! A raccoon who reads is no raccoon anymore. He's a professor of trade!
+[czyta_nie_wie]
+{slowo}? No clue what that is. For you, half price!
+{slowo}… Does it shine? Jingle? Fit in a jar? Details, please!
+Years in the trade and I've never stocked this: {slowo}. Is it pricey?
+[na_tak]
+Sold! I mean, bought! I mean, hooray!
+Deal of a lifetime! I might dance with my own tail!
+Yes? Say it again into the jar, I'll keep it as a souvenir!
+[na_nie]
+I respect that! A good trader knows when to pack up. With a smile.
+Fair enough! The offer goes back in the jar, and I go back to whistling.
+It happens! To cheer myself up, I'll sell myself a berry. Friends' price.

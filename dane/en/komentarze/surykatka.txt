@@ -1,0 +1,157 @@
+[obrazki]
+f_pies_oczy: Did he spot an eagle?! Where? Don't joke, I'm already at attention!
+f_pies_przebranie: Fake nose, shady glasses, doesn't know the burrow password. No entry.
+f_pies_mruzy: Asleep at his post! So who's watching the sky now? Who?
+f_buldog_lezak: Sleeping out in the open with no lookout! Fine, I'll stand by the lounger.
+f_mops_koc: Bundled to the ears, very serious. That's what coming off the night watch looks like.
+f_pies_glowa: He's listening! A textbook tilt, ear open. I'm taking him on patrol.
+f_pies_usmiech: Puffed up like me when I see a snake. Except I don't smile while I'm doing it.
+f_kot_lata: Attention, cat overhead! I have a squeal for eagles and none at all for cats!
+f_kot_kaptur: Watching from under a hoodie with one eye. A first-rate undercover agent.
+f_kot_dumny: Eyes narrowed, chin to the sun. She knows all about morning battery charging!
+f_kot_jezyk: Yawning that wide? In the Kalahari he'd be crunching sand until supper.
+f_kot_miau: Loud alarm, eyes up. I checked: not an eagle, just an empty bowl.
+f_wiewiorka: Stands up and eats with her paws, almost like us. But why so much tail?
+f_surykatki: The family! Auntie on top, Uncle shoving, and me busy taking the picture.
+f_kaczatko: Alone on open water, far from any burrow. I'm not taking my eyes off it.
+f_kaczki_mama: Mom on lookout, babies in a pile. Regulations followed to the last feather!
+f_leniwiec: Hanging like that, he guards the ground, not the sky. Fine, I'll take the sky.
+f_pingwin_spacer: Walks upright and always ready. Who trained him? Surely not a cat.
+f_pingwin_dmuchany: Hasn't blinked in an hour. A sentry like that is a gem! Or an ornament.
+f_alpaka_fryzura: What a mop! I could dig three entrances in there, plus a spare.
+f_alpaka_nos: Object has closed to zero centimeters! State the password. Or give a kiss.
+f_sowa: That owl lives in a burrow, just like me! Neighbor, how many entrances have you got?
+r_wydra_maluch: Baby asleep on Mom! With us everyone sleeps on everyone, in one pile.
+f_szop_lisc: My eye patches are for the sun. And his? Let him explain himself!
+f_szop_beczka: A burrow with one entrance, and made of wood? I'm not signing off on that.
+r_panda_zza_drzewa: Back to a trunk, paws busy, and who's watching the sky? Fine, I will.
+f_pies_nos: Nose already in the burrow, the rest waiting outside. Inspection or visit?
+f_wombat_rycina: Those claws say he digs burrows! Now here's someone I can talk to.
+f_zaba_krolewna: A crown? Atten-shun! Why wasn't I told about a royal visit?
+f_dom_sowa: A lookout post that does its own looking! I'm ordering one for over my burrow.
+f_auto_jajko: An egg on wheels! I love eggs. Where does one open it?
+r_balwan_potwor: Green eyes, stick teeth, doesn't answer “peep.” Everyone underground!
+f_glowa_gliniana: Eyes shut, so he isn't looking. I'll look for him. It's what I'm for.
+r_koza_drzewo: A perfect lookout! Goat, what do you see to the west? Over!
+f_kosmos_plecak: Finally someone's guarding the sky from the other side. I can go to lunch.
+f_kosmos_selfie: He gets the highest lookout post in the world and takes selfies!
+f_pies_dziura: That entrance isn't on the burrow plan! Who dug it, and why in paper?
+g_bizon_galop: Ground shaking, burrow ceiling crumbling. Who let a bison in here?!
+g_husky_wyje: We only yell that loud when there's an eagle. Who's flying over that car?!
+g_jez_drepcze: Alone in the field, nose down, and who looks up? I'll follow ten steps behind.
+g_kakadu_lot: Wings! Big ones! Oh, they're white and a hundred years old. You can all come out from under the table.
+r_koliber_kwiat: Wings, yes, but the whole thing weighs three grams. We don't even squeal at that.
+g_kot_biegnie: That cat has been running since the nineteenth century. When's his relief coming?
+g_kot_myje_malucha: Nanny washes, pups stay in one hole. Our nursery is just the same!
+g_kot_slupka: Nice upright posture, but why the waving? On watch, paws stay by the tummy!
+r_kot_supel: I searched that knot. One head, four paws, tail present. Count checks out.
+g_kot_ziewa: Yawning like that on the sidewalk? I do it in the burrow, with a cousin on watch.
+g_panda_bambus: Half an hour of eating and no glance back! I peek ten times per grub.
+r_pandy_zapasy: My brothers and I trained like that. Whoever didn't roll down the hole won.
+g_papuga_mikrofon: The witness repeated everything word for word. Twice. A model for the mob!
+r_pies_lody: Suspect has ice cream on his nose and regrets nothing.
+r_pingwin_mysli: Left clear, right clear, up clear. Colleague, we do the same job!
+g_pingwiny_czulosci: A neck check before the watch! We start our day with grooming too.
+g_slon_czlapie: Large object, strolling speed, friendly intent. Let it pass clear of the burrow.
+g_wielblad_klus: A fellow from the desert! Not mine, though. We don't have a single hump.
+r_wiewiorka_chowanego: Head poking out from a trunk means she's on watch. That's no game!
+r_wydra_pralka: All that water and nobody guarding it?! We'd post a whole company there.
+r_wydra_turla: Suspicious movement in the grass! I checked: otter, happy. Stand down.
+r_kapibara_zrodlo: Fruit drop from the sky! Capybara, helmet! Oh, you've got one on already.
+r_kot_kubki: Three broken pieces of evidence, one innocent face. Case closed in one second.
+r_leniwiec_wyscig: I've changed guard six times and he's taken one step. Still watching.
+r_zolw_deskorolka: Object in a shell and shades passed us at high speed! Give chase? Not a chance.
+r_smok_tort: Fire on the cake! Stand back, I'm burying it in sand. Digging fast!
+r_owce_plot: I count them officially. The black one skipped the checkpoint, I saw it all.
+r_slon_drzewo: I can see him from every side! Mouse, you're not getting sentry duty.
+r_hustawka_krowka: Yellow object airborne! Not an eagle. Returning by dandelion, all clear.
+r_jez_balonik: Bang investigated: no eagle, no snake, just a balloon. Stand down!
+r_surykatki: That's our morning drill! And the littlest one is… I won't say who.
+r_pingwiny_domino: Somebody squeaked “duck” and the whole line obeyed. What discipline!
+r_chomik_policzki: Cheek inspection! Egg, cheese, melon… and a beach ball?! Come with me.
+r_sowa_glowa: Nonstop sky watch without a blink. Owl, will you take the night shift?
+r_pies_ogon: The suspect arrested himself. Shortest report of my career.
+r_zyrafa_szalik: A living watchtower! Mouse, that one deserves two scarves.
+r_panda_sniezka: A snowball hit a fir tree and a panda came out. Nobody's going to believe this report.
+r_zolw_autobus: Stop! Three got on, and the family had four. One is running behind!
+r_aksolotl_babel: Fish leaving in a bubble! I don't have a squeal for that either.
+r_mysz_ciezary: Lifting more than she weighs! That's me with sand when I dig.
+r_dino_kicha: I was on watch right behind him. Now I'm standing much farther off. Bless you!
+r_balwan_plaza: Parrot with carrot, heading: palm tree! Victim has a spare. Case closed.
+r_hipopotam_wanna: Splashed out all the water?! In the desert, Grandma would be having a serious talk with him.
+r_karton_szpieg: Moves, stops, moves. Model sneaking! But why toward the bone?
+r_szop_wata: Food gets wiped on sand, not dunked. Dry, crunchy, and nothing disappears.
+r_lis_nurek: Burrows are dug with paws, fox. A head is only for checking if they're taken.
+r_renifer_lampki: Flashing red, green and blue. I don't know that code!
+r_krolik_magik: An elephant lived in a hole that small? Show me the second exit!
+r_kot_choinka: A sentry up a tree, eyes wide open. But who issued that helmet?
+r_wydry_lapki: One sleeps, one takes roll call. So touching my whiskers are wobbling.
+r_pingwin_lodowka: Cold storage burrow: one penguin, melon, fish. All correct, close it.
+r_jajko_nogi: My breakfast's running off! Oh, it's a child. Sorry, run along, little one!
+r_zaba_mucha: Bugs are caught with paws and teeth. I teach pups, I can take a frog too.
+r_owca_suszarka: Puffing up to look huge! Where did she learn our anti-jackal trick?
+r_koala_budzik: Silencing the alarm in your sleep? In my unit that's three extra watches in a row!
+r_lew_ryk: Tiny, and didn't back down from a lion. She sleeps in the middle tonight!
+r_tygrys_ogorek: Ambushed from behind with a cucumber! That's why my cousin and I always stand back to back.
+r_zebra_kasa: Papers only checked out upside down. A proper inspection, take notes.
+r_nosorozec_wieza: A butterfly came in to land and nobody squeaked! I would have.
+r_bobr_wykalaczka: A tree fell and nobody sounded the alarm! Beaver, who's on watch here?
+r_kucyk_rog: One horn reported missing! Culprit has cone crumbs on his chin and isn't even hiding.
+r_foka_curling: Seal refused to go farther. A fish was called in, situation under control.
+r_alpaka_aparat: Camera one shows nothing but tongue. Send somebody with a cloth.
+
+[film]
+You watch, I'll guard the door. I'll only peek once. Or six times.
+Who's sitting with their back to the window? Swap, I need a view of the sky.
+I'm logging who comes in and who leaves. So far I trust nobody.
+I'm standing up, the view's better. Relax, I'm too short to block yours.
+Popcorn secured. I secured half of it in my tummy.
+[film_zwierzeta]
+Look for little posts in the background. If one of them turns its head, it's family!
+If a wing shadow flickers by, say so at once. Even if it's only a movie.
+[film_jedzenie]
+Looks pretty, but I don't see a single grub. Who planned this menu?
+[film_gry]
+There's someone around that corner. There always is. Trust your sentry.
+[film_sport]
+We have races too, always to the nearest burrow. Whoever hears “peep” sets the record.
+[film_auta]
+I've taken down the license plates. Just in case, drive on.
+[film_bajka]
+In our burrow, whoever comes off watch tells the story. Sit closer, it's warmer.
+[film_straszny]
+I'm not scared! I'm just standing near the burrow entrance. Fine, in it.
+Behind you! Hey, you in the movie! Five minutes of squealing and no reaction!
+Who goes into a basement with only one exit?! Even our pups know better!
+[film_smieszny]
+I'm laughing with one eye. The other's on duty.
+Peep-hee-hee! The mob wants to know what alarm that is. I tell them: laughter.
+I'm leaving my post, I'm laughing too hard to stand up straight!
+[film_nauka]
+Lesson one at our school is scorpions. This one, at least, doesn't pinch.
+[film_podroze]
+Nice neighborhood! I already know where I'd dig the first entrance.
+
+[piosenka]
+I'm logging “{tytul}” in my report as a very pleasant phenomenon.
+Paw tapping, tail propping, eyes guarding. You can dance on watch!
+Peep, peep… That's no alarm, that's my backing choir.
+[piosenka_szybka]
+Everybody out of the burrows! This is not a drill, it's a dance!
+Up, down, up, down! I pop out of the hole every other beat!
+My paws last went this fast digging entrance number nine!
+[piosenka_wolna]
+It's so calm here. I even sat down, and I never sit on duty.
+With a tune like this, the whole mob curls into one warm ball.
+Take the watch for one song? I'd like to close my eyes.
+[piosenka_smutna]
+Leaving my post for a moment. I need to listen and sniffle.
+Alarm! Sad song on the horizon! Stick together.
+
+[piosenka_swieta]
+Bells from the sky? Relax, that sleigh has a pass. I issued it myself.
+I'm standing guard by the tree. No one touches the presents. Except me.
+[film_smutny]
+Those aren't tears, that's Kalahari sand. Very wet sand. Got a tissue?
+When we're sad, the whole mob piles into one big cuddle. Come on, let's make a little one for two.
+My eyes are for watching, not crying. But that scene… Take the watch, sniff.

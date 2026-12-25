@@ -61,9 +61,6 @@ Miau. Gumka, kreska, zetrzeć. Król powtarza prośbę najwyżej czternaście ra
 Nareszcie. W nagrodę wolno ci podrapać mnie za uchem. Dwa razy.
 Wolny! Dziękuję. Teraz usiądę w przejściu i zastanowię się, czy wychodzić.
 
-[sam_wyszedl]
-Służba zawiodła, więc wyszedłem górą. Z gracją, której nikt nie docenił.
-
 [zepsute]
 Rozbite w drobny mak, i to nie przeze mnie! Przyznaję, zazdroszczę.
 Rzeczy niszczy się łapką, strącając ze stołu. A nie młotkiem. Zero finezji.
