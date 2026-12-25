@@ -820,6 +820,11 @@ I meant to tidy up and made icon salad. Sorry! Want me to put them back where th
 The icons moved by themselves! Okay, it was me, sorry. Want me to put them back?
 Goodness, what a messy desktop. And it's my mess. Sorry! Want me to put the icons back?
 I had a great time, the icons less so. Sorry! Want me to carry them back to their spots?
+[pyta_zapamietac]
+Okay, they can stay. Should I remember the desktop like this from now on?
+Sure, hands off! Want me to save this as the new desktop layout?
+So it actually turned out nice! Should I remember it this way?
+Okay, leaving them! Just tell me: should I remember the whole desktop the way it is now?
 [slowo_jedzenie]
 {slowo}! Just reading that made my tummy rumble.
 {slowo}… Even the letters look tasty. May I lick the screen?

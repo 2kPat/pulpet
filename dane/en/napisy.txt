@@ -108,7 +108,11 @@ Czasem przeciągnie albo zwinie otwarte okno.	Sometimes drags or minimizes an op
 Przeciągnij	Drag
 Zminimalizuj	Minimize
 Rusza ikonami	Moves icons
-Przestawia ikony na pulpicie. Zawsze da się je odłożyć.	Rearranges desktop icons. You can always put them back.
+Przestawia ikony na pulpicie. Pamięta, gdzie stały, i odkłada wszystkie jednym kliknięciem, także przestawione przez Windows. Twoje zmiany zapamiętuje sam, a po dużych porządkach kliknij „Zapamiętaj układ”.	Moves desktop icons around. It remembers where they were and puts them all back in one click, even ones Windows moved. It learns your own changes by itself; after a big cleanup, click “Save layout”.
+Zapamiętaj układ	Save layout
+Nie widzę teraz pulpitu. Spróbuj jeszcze raz za chwilę.	I can't see the desktop right now. Try again in a moment.
+Zapamiętane! Ikon: {1}. Gdy się rozjadą, kliknij mnie prawym i wybierz „Odłóż ikony”.	Saved! Icons: {1}. If they wander off, right-click me and choose “Put icons back”.
+Dobrze, pamiętam po staremu. Gdy zmienisz zdanie, kliknij mnie prawym i wybierz „Odłóż ikony”.	Okay, I'll remember the old spots. If you change your mind, right-click me and choose “Put icons back”.
 Przesuń jedną	Move one
 Odłóż na miejsce	Put back
 Psoci też w czasie gry	Mischief during games too
@@ -946,6 +950,7 @@ Nie widzę ikony, którą da się przesunąć, nie rozpychając innych.	I can't 
 Wszystkie ikony są na swoich miejscach.	All the icons are where they belong.
 Gotowe! Ikony są tam, gdzie były.	Done! The icons are back where they were.
 Nie dam rady odłożyć teraz ikon: {1}. Jeśli zmieniły się monitory, spróbuj po powrocie do starych.	Icons I can't put back right now: {1}. If your monitors changed, try again with the old ones.
+Windows sam układa teraz ikony. Żeby stały po Twojemu, kliknij prawym na pulpicie, wybierz „Widok” i wyłącz autorozmieszczanie.	Windows is arranging the icons itself right now. To place them your way, right-click the desktop, choose “View” and turn off auto arrange.
 Na swoje miejsca wróciło ikon: {1}. Uparło się i zostało: {2}. Spróbuj jeszcze raz za chwilę.	Icons moved back: {1}. Too stubborn to budge: {2}. Try again in a moment.
 Na dysku C zostało {1} GB ({2}%). Pamięć zajęta w {3}%.{4} Komputer działa od {5} godz. {6} min.	Drive C has {1} GB free ({2}%). Memory in use: {3}%.{4} The computer has been on for {5} h {6} min.
 Odliczam {1} min. Dam znać!	Counting down {1} min. I'll let you know!
@@ -975,6 +980,7 @@ Chodź tu	Come here
 Pokaż domek	Show house
 Opcje	Options
 Przewietrz komputer	Air out the computer
+Odłóż ikony	Put icons back
 Domek	House
 Cisza	Quiet
 Schowaj	Hide

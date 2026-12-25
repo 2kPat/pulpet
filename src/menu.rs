@@ -22,8 +22,9 @@ const NAZWA: f32 = 12.1;
 const BRZEG: f32 = 10.0;
 const GORA: f32 = 38.0;
 const DOL: f32 = 40.0;
-/// Szeroki guzik „Przewietrz komputer” między kafelkami a dolnym wierszem.
+/// Guziki „Przewietrz komputer” i „Odłóż ikony” między kafelkami a dolnym wierszem.
 const PASEK: f32 = 34.0;
+const PRZEWIETRZ: f32 = 164.0;
 const SZER: f32 = 2.0 * BRZEG + 3.0 * KAFEL.0 + 2.0 * ODSTEP;
 const WYS: f32 = GORA + 2.0 * KAFEL.1 + ODSTEP + PASEK + DOL;
 /// Bok rysunku na kafelku.
@@ -54,6 +55,7 @@ pub(super) enum Guzik {
     PokazDomek,
     Opcje,
     Przewietrz,
+    OdlozIkony,
     Domek(bool),
     Cisza(bool),
     Schowaj,
@@ -80,6 +82,7 @@ impl Guzik {
             PokazDomek => "Pokaż domek",
             Opcje => "Opcje",
             Przewietrz => "Przewietrz komputer",
+            OdlozIkony => "Odłóż ikony",
             Domek(_) => "Domek",
             Cisza(_) => "Cisza",
             Schowaj => "Schowaj",
@@ -174,7 +177,7 @@ fn opcje(z: &Silnik, zima: bool) -> Vec<Guzik> {
         Przelacz(o, wl, da_sie)
     }).chain([Wroc, Wszystkie]).collect()
 }
-/// Sześć kafelków, szeroki pasek i mały wiersz. Kafelek ustępuje temu, co jest teraz ważniejsze.
+/// Sześć kafelków, pasek z dwoma guzikami i mały wiersz. Kafelek ustępuje temu, co jest teraz ważniejsze.
 fn guziki(z: &Silnik) -> Vec<Guzik> {
     // Kropka lasera jest za mała na rysunek, więc kot dostaje kłębek.
     let zabawka = z.g.zabawki.iter().position(|(r, _)| *r != Rzecz::Laser).unwrap_or(0);
@@ -186,6 +189,7 @@ fn guziki(z: &Silnik) -> Vec<Guzik> {
         if !z.ust.domek { PokazDomek } else if z.w_domku() { ChodzTu } else { DoSiebie },
         Opcje,
         Przewietrz,
+        OdlozIkony,
         Domek(z.ust.domek),
         Cisza(z.ust.cisza),
         if z.ust.ukryty { Pokaz } else { Schowaj },
@@ -209,11 +213,13 @@ fn miejsce(opcje: bool, i: usize) -> (P, P) {
         let (kx, ky) = KAFEL;
         return ((BRZEG + kx * (kol + 0.5) + ODSTEP * kol, GORA + ky * (rzad + 0.5) + ODSTEP * rzad), (kx / 2.0, ky / 2.0));
     }
-    if i == 6 {
-        return ((SZER / 2.0, WYS - DOL - PASEK / 2.0 + 2.0), (SZER / 2.0 - BRZEG, 15.0));
+    if i < 8 {
+        // „Przewietrz komputer” to dłuższa nazwa.
+        let (x, szer) = if i == 6 { (BRZEG, PRZEWIETRZ) } else { (BRZEG + PRZEWIETRZ + ODSTEP, SZER - 2.0 * BRZEG - PRZEWIETRZ - ODSTEP) };
+        return ((x + szer / 2.0, WYS - DOL - PASEK / 2.0 + 2.0), (szer / 2.0, 15.0));
     }
     let szer = (SZER - 2.0 * BRZEG) / 4.0;
-    ((BRZEG + szer * (i as f32 - 6.5), WYS - DOL / 2.0 + 1.0), (szer / 2.0, 15.0))
+    ((BRZEG + szer * (i as f32 - 7.5), WYS - DOL / 2.0 + 1.0), (szer / 2.0, 15.0))
 }
 /// Lewy górny róg okienka `w`×`h`, położenie ogonka i czy karteczka wisi pod celem. `cel` to punkt nad głową i pod łapkami.
 fn uloz_na_ekranie((w, h): P, cel: (P, P), e: &Prostokat) -> (P, f32, bool) {
@@ -368,8 +374,8 @@ impl Tresc {
         let kolko = if stan.is_some() { 16.0 * d } else { 0.0 };
         let n = na_szerokosc(&CZCIONKA, t(g.nazwa()), 13.0 * d, szer * d - kolko - 4.0 * d);
         let mut p = Plotno::nowe(pm, Transform::identity());
-        p.wypelnij(&prostokat(cx, cy, szer * d / 2.0, 13.0 * d, 13.0 * d), alfa(if wcis { 0xFFD968 } else { 0xFFEAB0 }, if g == Przewietrz { u.max(0.45) } else { u }));
-        let (x, k) = (cx - (n.w + kolko) / 2.0, miks(if stan == Some(true) || g == Przewietrz { TUSZ } else { SZARY }, TUSZ, u));
+        p.wypelnij(&prostokat(cx, cy, szer * d / 2.0, 13.0 * d, 13.0 * d), alfa(if wcis { 0xFFD968 } else { 0xFFEAB0 }, if matches!(g, Przewietrz | OdlozIkony) { u.max(0.45) } else { u }));
+        let (x, k) = (cx - (n.w + kolko) / 2.0, miks(if stan == Some(true) || matches!(g, Przewietrz | OdlozIkony) { TUSZ } else { SZARY }, TUSZ, u));
         if let Some(wl) = stan {
             p.przesun(x + 5.5 * d, cy);
             p.skaluj(d, d, 0.0, 0.0);
@@ -724,6 +730,7 @@ impl App {
             DoSiebie => self.wykonaj(d, Polecenie::DoDomku, 0),
             ChodzTu => self.wykonaj(d, Polecenie::Zawolaj, 0),
             Przewietrz => self.wykonaj(d, Polecenie::Przewietrz, 0),
+            OdlozIkony => self.wykonaj(d, Polecenie::IkonyNaMiejsce, 0),
             Wszystkie => { uruchom_siebie(&["--okno"]); }
             Opcje | Wroc => {}
             Przelacz(o, wl, _) => self.zmien(d, |u| o.ustaw(u, !wl)),
@@ -786,10 +793,10 @@ mod testy {
     #[test]
     fn kafelki_ustepuja_temu_co_wazniejsze() {
         let mut z = zwierz("kot");
-        assert_eq!(guziki(&z), [Nakarm, Baw(1), Rysuj, Chowany, DoSiebie, Opcje, Przewietrz, Domek(true), Cisza(false), Schowaj, Zakoncz]);
+        assert_eq!(guziki(&z), [Nakarm, Baw(1), Rysuj, Chowany, DoSiebie, Opcje, Przewietrz, OdlozIkony, Domek(true), Cisza(false), Schowaj, Zakoncz]);
         z.zima = true;
         (z.ust.domek, z.ust.cisza, z.ust.ukryty) = (false, true, true);
-        assert_eq!(guziki(&z)[3..], [Sniezka, PokazDomek, Opcje, Przewietrz, Domek(false), Cisza(true), Pokaz, Zakoncz]);
+        assert_eq!(guziki(&z)[3..], [Sniezka, PokazDomek, Opcje, Przewietrz, OdlozIkony, Domek(false), Cisza(true), Pokaz, Zakoncz]);
         z.zdenerwuj();
         z.zabawa(zabawy::PREZENT);
         assert_eq!(guziki(&z)[..2], [Przepros, Skoncz]);
@@ -808,10 +815,10 @@ mod testy {
     fn po_angielsku_wszystko_ma_nazwe_i_sie_miesci() {
         crate::jezyk::ustaw("en");
         let mut z = zwierz("kot");
-        for g in [Nakarm, Przepros, Baw(0), Skoncz, Rysuj, Chowany, Sniezka, DoSiebie, ChodzTu, PokazDomek, Opcje, Przewietrz, Domek(true), Cisza(true), Schowaj, Pokaz, Zakoncz, Wroc, Wszystkie].into_iter().chain(opcje(&z, true)).chain(opcje(&z, false)) {
+        for g in [Nakarm, Przepros, Baw(0), Skoncz, Rysuj, Chowany, Sniezka, DoSiebie, ChodzTu, PokazDomek, Opcje, Przewietrz, OdlozIkony, Domek(true), Cisza(true), Schowaj, Pokaz, Zakoncz, Wroc, Wszystkie].into_iter().chain(opcje(&z, true)).chain(opcje(&z, false)) {
             assert_ne!(t(g.nazwa()), g.nazwa(), "brak wpisu");
             // Kafelek może napis trochę zmniejszyć, ale nie do nieczytelności.
-            assert!(uloz(&CZCIONKA, t(g.nazwa()), 13.2, f32::MAX).w * 0.9 <= KAFEL.0 - 9.0 || matches!(g, Przewietrz | Wszystkie | Przelacz(..)), "{}", t(g.nazwa()));
+            assert!(uloz(&CZCIONKA, t(g.nazwa()), 13.2, f32::MAX).w * 0.9 <= KAFEL.0 - 9.0 || matches!(g, Przewietrz | OdlozIkony | Wszystkie | Przelacz(..)), "{}", t(g.nazwa()));
         }
         z.ust.emocje = true;
         assert_ne!(t(z.humor()), z.humor());
@@ -857,7 +864,7 @@ mod testy {
                 (t.ogonek, t.pod) = ([0.5, 0.2, 0.7, 0.5, 0.95, 0.5][i], i == 3);
                 let mut u = [0.0; 12];
                 let wcis = match i { 1 => Some(4), _ => None };
-                u[[0, 4, 1, 8, 5, 6][i]] = 1.0;
+                u[[0, 4, 1, 9, 5, 7][i]] = 1.0;
                 if i == 0 { u[6] = 1.0 }
                 stany.push(t.maluj(&u, wcis, &[0.0; 12], 1.0));
             }

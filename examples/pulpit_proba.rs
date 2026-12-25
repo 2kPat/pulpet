@@ -1,5 +1,6 @@
 //! Próba ręczna na prawdziwym pulpicie: stawia ikony na zajętych miejscach, tak jak robił to zwierzak, i sprawdza,
 //! czy sprzątanie oddaje CAŁY układ. Nie wypisuje nazw. Zawsze kończy pełnym przywróceniem.
+//! Z argumentem `ulozenie` sprawdza zapamiętywanie całego pulpitu: rozrzuca, zapomina, co ruszył, i układa z zapisu.
 //! Z argumentem `jedna` przesuwa tylko jedną ikonę na wolne miejsce obok i sprawdza też odpowiedź „Nie”.
 use zwierzak::{pulpit::Pulpit, silnik::Swiat};
 fn main() {
@@ -21,7 +22,7 @@ fn main() {
         czekaj();
         println!("coś doszło: {}, psot: {}, ruszonych: {}", p.rozlicz(), p.psoty, p.ruszone.len());
         println!("zmieniło miejsce: {}", ile(&start, &miejsca(&mut p)));
-        p.niech_zostanie();
+        p.nie_pytaj();
         println!("„Tak” po wcześniejszym „Nie”: {:?}, zmienione dalej: {}", p.ikony_na_miejsce(false), ile(&start, &miejsca(&mut p)));
         println!("z menu: {:?}", p.ikony_na_miejsce(true));
         czekaj();
@@ -29,6 +30,10 @@ fn main() {
         return;
     }
     let zle = |a: &[(i32, i32)], b: &[(i32, i32)]| a.iter().zip(b).filter(|(a, b)| a != b).count();
+    let ulozenie = std::env::args().nth(1).as_deref() == Some("ulozenie");
+    if ulozenie {
+        println!("zapamiętane: {}", p.zapamietaj_ulozenie());
+    }
     for (kto, na) in [(0, 1), (start.len() - 1, 2), (3, start.len() / 2)] {
         let i = p.ikony();
         let cel = i[na].srodek;
@@ -37,7 +42,13 @@ fn main() {
     }
     let po = miejsca(&mut p);
     println!("ruszone ręką zwierzaka: 3, a miejsce zmieniło: {}", zle(&start, &po));
-    println!("(wróciło, nie wróciło) = {:?}", p.ikony_na_miejsce(true));
+    if ulozenie {
+        let zapis = serde_json::to_string(&p.zapamietane).unwrap();
+        p = Pulpit::nowy(vec![], vec![], serde_json::from_str(&zapis).unwrap(), 0);
+        println!("z zapisu: {:?}", p.odloz_wszystko());
+    } else {
+        println!("(wróciło, nie wróciło) = {:?}", p.ikony_na_miejsce(true));
+    }
     czekaj();
     println!("nie na swoim miejscu po sprzątaniu: {}", zle(&start, &miejsca(&mut p)));
 }
