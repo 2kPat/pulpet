@@ -1816,6 +1816,10 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
                 z_app(|a| a.wykonaj(wp.0 & polecenia::DRUGIEMU != 0, p, lp.0 as usize));
             }
         }
+        // Menedżer zadań albo instalator prosi okno o zamknięcie. Domyślnie znikłoby tylko ono, a domek i dymek zostałyby zamrożone.
+        WM_CLOSE => {
+            z_app(|a| a.wykonaj(false, Polecenie::Zakoncz, 0));
+        }
         WM_ZASOBNIK => match lp.0 as u32 {
             WM_LBUTTONUP => {
                 if z_app(|a| a.pokaz_zwierzaka()) == Some(false) {
@@ -1965,8 +1969,11 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
         }
         WM_QUERYENDSESSION => {
             z_app(|a| {
-                a.pulpit.rozlicz_teraz();
-                a.zapisz_pamiec();
+                // Pamięć należy już do nowej wersji.
+                if !a.przekazany() {
+                    a.pulpit.rozlicz_teraz();
+                    a.zapisz_pamiec();
+                }
             });
             return LRESULT(1);
         }
