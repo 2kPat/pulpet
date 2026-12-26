@@ -65,3 +65,13 @@ A fence made of one line? Henhouses have taller ones. Up and over!
 [napis]
 Code cracked! It says “{co}.” Ha, ha, nothing gets past me.
 Nice sign, that “{co}.” I'll carry it off tonight, letter by letter, unnoticed.
+[tor]
+An obstacle course? Looks just like my route to other people's socks.
+Obstacles! Great, I was due for some getaway practice.
+Someone thinks these barriers will stop me? Adorable.
+A course just for a fox? I smell a trick, but I'm jumping!
+[tor_meta]
+Finish! The whole route done, and no witnesses to any stumbles.
+Obstacles completely outfoxed, and my tail isn't even ruffled.
+Phew… Keep the medal. Two mismatched socks will do nicely.
+Too easy. Next time, add a henhouse. Just for the scenery!

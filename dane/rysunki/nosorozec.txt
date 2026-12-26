@@ -65,3 +65,13 @@ Kreska! Tym razem ją widzę! Nie taranuję, grzecznie wchodzę na wierzch.
 [napis]
 Podchodzę bliżej, jeszcze bliżej… „{co}”! Ups, przepraszam, rozmazuję nosem!
 Chrum! Znak drogowy „{co}”? Takiego nie znam, więc na wszelki wypadek hamuję!
+[tor]
+Tor przeszkód dla mnie? Myślałem, że to ja jestem przeszkodą!
+Widzę przeszkody! Naprawdę widzę! Skaczę, zanim się rozmażą!
+Mam skakać nad przeszkodami, a nie przez sam środek? Ambitnie!
+Hop, hop przez cały tor! Czołg włącza tryb piórka!
+[tor_meta]
+Meta! I wszystko dalej stoi! Niech ktoś to sfotografuje!
+Uff, fuch… Dwie tony sportowca poproszą o wannę wody.
+Żadnej przeszkody na rogu! To mój najschludniejszy dzień w życiu!
+Koniec toru?! Świetnie! A gdzie ja zostawiłem hamulce?

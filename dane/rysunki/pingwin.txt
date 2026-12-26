@@ -65,3 +65,13 @@ Próg na środku salonu? Unoszę poły fraka i wstępuję na kreskę.
 [napis]
 „{co}”. Cóż za kaligrafia! Każę to sobie wyhaftować na muszce.
 Odczytuję uroczyście: „{co}”. Szanowni państwo, oklaski dla kredki!
+[tor]
+Tor przeszkód? We fraku? Cóż, sport wymaga poświęceń.
+Widzę przeszkody. Wypada się przedstawić, zanim którąś przeskoczę.
+Tyle skakania! Poprawiam muszkę i udaję rumaka z bardzo dobrego domu.
+Skoki przez przeszkody! Koledzy z kry w życiu w to nie uwierzą.
+[tor_meta]
+Meta! Frak zziajany, godność prawie nietknięta.
+Puchar poproszę z lodem. Ostatecznie może być sam lód.
+Uff… Proszę przez chwilę nie patrzeć. Dżentelmen sapie.
+Ukłon dla publiczności, drugi dla przeszkód. Dzielnie mnie zniosły.

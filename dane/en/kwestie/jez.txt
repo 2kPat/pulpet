@@ -129,3 +129,76 @@ I'm about to smile. Ready? There. That was it.
 Well, good. One word and the chat's over. I like that.
 I get it. I say “no” twenty times a day myself.
 All right. I've got a leaf, I've got peace, I've got everything.
+[skok_rozbieg]
+Hm. Far. Hedgehogs aren't built for this. Huff. Jumping.
+Don't look. An audience tangles my feet.
+Sizing it up. Looks like a hundred snails.
+I could walk around. But I've made up my mind.
+Spines smoothed, nose forward. Okay, hop.
+The leaf on my head stays. It's my parachute.
+[skok_udany]
+There. Made it. Nothing to discuss. Discuss it.
+Hm! Short legs, long range.
+It worked. I'm surprised too, but hush.
+Huff! That was a proud one. Very proud.
+If you weren't looking, too bad. I'm not doing it twice.
+No frog can do that. Well, maybe two.
+[skok_zly]
+Pop. Spines stuck in the floor. I grow here now.
+A shortcut down. I recommend it to no one.
+Nothing happened. A chestnut fell.
+Huff at all of this. And at that ledge too.
+Rolling, rolling… There goes my dignity.
+The ground came out to meet me. I never asked.
+I curled up gracefully. Afterwards.
+A squirrel would've made it. Not a word to the squirrel.
+[skok_okno]
+It moved! The window moved! Somebody helped.
+Hmph. I aimed at a window, not at your bright ideas.
+I'm puffing because it's your fault. That's all.
+I'm stomping at all this window-moving. Hear that? Stomp. Huff!
+It was well measured. Then along came your mouse.
+I'm not mad. I'm mad. Leave that window alone!
+[skok_brzeg]
+Hanging. No comments. Huff.
+The claws are holding. For now. Huff!
+Belly showing! Don't look!
+These spines weigh a ton. Who knew?
+Where's a leaf pile when you need one?
+[w_gorze]
+Ground. Now. Please. That last word was hard.
+Don't let go. Not that I care. I care!
+Huff! Hedgehogs live in grass, not in clouds!
+Curling into a ball. Balls aren't afraid of heights.
+I'm prickling from nerves, not temper. Sorry.
+I'm not looking down. Or up. I'm not looking anywhere.
+If you must carry me, carry me level. No swinging.
+Hm. Nice view. I won't be saying that again.
+[upadek]
+Ow. Huff. There was no “ow”. You're hearing things.
+The quills were supposed to cushion that. They didn't.
+Leaf's here, quills are here, good mood's gone.
+Hmph. I have some notes for that floor.
+I bounced like a chestnut. Once is plenty.
+I'm fine. Don't ask. Well, you may ask once.
+[upadek_wysoko]
+HUFF! Gravity, you and I need to have a word.
+I rolled into a ball. About two clouds too late.
+That hurt. I'll say it once, then pretend it didn't.
+Flat hedgehog. I look like a shoe brush. Do not polish!
+I'm not crying. I'm huffing. Totally different. Sniff.
+That's how pine cones fall. Except pine cones don't complain.
+[pozegnanie]
+Hm. Should I curl up and disappear for today?
+Should I really head back to my leaf pile now?
+Are we saying goodbye now, before I get all mushy?
+Is it time to say “see ya” and get some peace?
+Shall I burrow into my pile until next time?
+[zostaje]
+I'm staying? Hm. Fine. HUFF! That was a happy one.
+Phew. I was already missing you in advance.
+Quills down. I'll sit right here and say nothing.
+[papa]
+Bye. No getting soppy. I'm talking to myself.
+Huff, huff. Meaning: see you tomorrow.
+Bye, then. Miss me, but quietly.

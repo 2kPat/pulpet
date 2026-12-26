@@ -32,7 +32,8 @@ impl Silnik {
         let (s, (x, y)) = (self.s, self.domek);
         let domek = |bok: f32| if self.ma_domek() { bok * s * 1.6 } else { 0.0 };
         let lewy = x - domek(if self.zima || self.choinka() { OS + self.lewy_domku() } else { OS }) - 60.0 * s;
-        self.w_ekranie((if lewy < self.ekran_przy(self.domek).x0 + 60.0 * s { x + domek(BOK - OS) + 60.0 * s } else { lewy }, y + 4.0))
+        let p = self.w_ekranie((if lewy < self.ekran_przy(self.domek).x0 + 60.0 * s { x + domek(BOK - OS) + 60.0 * s } else { lewy }, y + 4.0));
+        self.na_ziemi(p)
     }
     pub(super) fn krok_nieba(&mut self, dt: f32, za: f32, cel: P, gora: f32, c: &mut Cele) {
         let (s, t) = (self.s, self.t - za);
@@ -92,7 +93,7 @@ impl Silnik {
         }
     }
     /// Kłęby kurzu (zimą śniegu) spod łapek i gwiazdki nad głową.
-    fn pyl(&mut self) {
+    pub(super) fn pyl(&mut self) {
         for i in 0..12 {
             let bok = if i % 2 == 0 { -1.0 } else { 1.0 };
             let znak = if self.zima { Znak::Snieg } else { Znak::Okruch(0xD9CDBB) };

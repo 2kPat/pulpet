@@ -131,7 +131,7 @@ impl Okno {
         let (u, d) = (&mut self.u, self.dziala);
         let mut co = None;
         grupa(ui, jezyk::t("Rysowanie"), false, |ui| {
-            let opis = jezyk::t("Ołówek, gumka i młotek w pudełku. Zwierzak zgaduje, co powstało, i się tym bawi, a przez kreski nie przejdzie. Narysuj kółko wokół niego!");
+            let opis = jezyk::t("Ołówek, gumka i młotek w pudełku. Zwierzak zgaduje, co powstało, i się tym bawi, a przez kreski nie przejdzie. Narysuj kółko wokół niego albo kilka przeszkód w rzędzie!");
             wiersz(ui, d, &mut co, &mut u.przybornik, jezyk::t("Przybornik na ekranie"), opis, &[(jezyk::t("Rysuj"), Polecenie::Rysuj, 0), (jezyk::t("Zmaż rysunki"), Polecenie::Zmaz, 0)]);
         });
         if let Some(r) = co {

@@ -133,3 +133,76 @@ Piątka! Druga piątka! I jeszcze jedna dla ogona!
 Jasne! Gramy dalej, bez gwizdka.
 Nie ma sprawy! Dwa podskoki i humor jak nowy.
 Przyjmuję! Dobry zawodnik nie kłóci się z sędzią.
+[skok_rozbieg]
+O, długi dystans! Nareszcie coś dla zawodowca!
+Rozciągam łydki. Trzy, dwa… jeszcze lewa łydka.
+Trener mówi: dasz radę! Trener to ja, więc wierzę.
+Cisza na trybunach. Teraz idzie próba na medal.
+Ogon napięty, uszy w tył, oczy na tamtą stronę!
+Rozgrzewka zrobiona, rywal stoi naprzeciwko. To to okno!
+[skok_udany]
+Gooool! Znaczy: doskoczyłem! Jedno i drugie!
+Osiem metrów i jeszcze kawałek gratis!
+Widzisz te nogi? Trening czyni kangura!
+Tłum szaleje! Tłum to ja, ale szaleje porządnie.
+O wąsik! Dobrze, że wąsiki też trenowałem.
+Lądowanie telemarkiem! Sędziowie, dajcie dziesiątki.
+[skok_zly]
+Falstart! Dałem falstart w połowie lotu.
+To był przysiad. Bardzo głęboki, z dużym zjazdem.
+Słabszy dzień lewej nogi. Prawej też, prawdę mówiąc.
+Podłoga prowadzi, ale to dopiero pierwsza połowa!
+Zabrakło mi jednego hopa. Takiego w powietrzu.
+Powtórka! Pierwszy mecz był na rozgrzewkę.
+Trener kręci głową. Zawodnik udaje, że nie widzi.
+Nowa technika: najpierw w dół, potem się zobaczy!
+[skok_okno]
+Spalony! Ktoś przestawił bramkę w trakcie akcji!
+Sędzia! Człowiek ruszył boisko!
+Gdyby okno stało w miejscu, byłby rekord świata. Twoja wina!
+Nieczysta gra! Widziałem tę myszkę!
+Trener zapisuje ci dziesięć przysiadów. Za to okno!
+Żółta kartka dla ciebie. Skacze się do nieruchomego!
+[skok_brzeg]
+Podciągnięcia! Raz… raz… dalej raz!
+Wiszę! Ogon, rób coś!
+To też ćwiczenie, na ramiona!
+Kibicuj! Głośno, bo się zsuwam!
+Nie puszczam! Mam uchwyt mistrza!
+[w_gorze]
+Wyżej! To mój najdłuższy wyskok w karierze!
+Czy to się liczy do rekordu? Powiedz, że się liczy!
+Nogi biegną w powietrzu. Darmowy trening!
+Widzę całe boisko! Stąd lepiej widać taktykę.
+Z ziemi skaczę wyżej! No, prawie. Odstaw, to pokażę.
+Trzymasz jak bramkarz? Powiedz, że jak dobry bramkarz!
+Odrobinę mi się kręci w głowie. Sportowo się kręci!
+Jeszcze raz w górę! Czuję się jak piłka na karnym.
+[upadek]
+Auć! Dobra, rozgrzewkę mamy z głowy.
+Oj, kolano! Rozruszać, rozskakać i po bólu.
+Bęc na ogon. W końcu od czegoś jest ten amortyzator!
+Łup! Ta podłoga trenuje na twardo. Szacunek.
+Ała. Trener mówi: nie mazać się. Dobrze, trenerze…
+To była robinsonada. Tylko piłki zabrakło.
+[upadek_wysoko]
+Masażysta! Nosze! Albo chociaż zimny kompres i marchewka!
+Leżę na deskach. Sędzio, licz powoli, najlepiej do stu.
+Aaauu… To było jak wszystkie zakwasy świata naraz.
+Twardziel zaciska zęby… Zacisnąłem. Dalej boli.
+Jestem płaski jak mata. Brzuszki rób gdzie indziej!
+Rekord skoku w dół! Zapisz, zanim się rozkleję.
+[pozegnanie]
+Gwizdek końcowy? Na pewno schodzę z boiska?
+Chowamy rękawice i kończymy na dziś?
+Czy trener ma pozbierać piłki i iść do szatni?
+Ostatnia piątka i rozchodzimy się do domów?
+Na pewno żegnamy kapitana drużyny?
+[zostaje]
+Dogrywka! Hop, hop, uwielbiam dogrywki!
+Zostaję! Trzy podskoki radości, licz ze mną!
+Uff! A już mi nogi miękły w drodze do szatni.
+[papa]
+Hop i pa! Rozciągaj się!
+Cześć, drużyno! Kicam do domu.
+Pa! Pij wodę, to polecenie!

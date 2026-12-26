@@ -129,3 +129,76 @@ Enormous joy. This is as far as my neck goes.
 I understand. A tortoise knows how to wait, and even how to forget what for.
 Very well. No harm done. It wasn't done very calmly.
 So be it. The wind turns back sometimes too, and still blows nicely.
+[skok_rozbieg]
+It's far. A wise one would turn back. I'll think first.
+Every great journey begins with a single hop.
+Building up speed. Come back in an hour, it'll show.
+A gap is merely a road without a road. Hm. Jumping.
+A century of caution and one moment of madness. Here it comes.
+Tuck in the tail, stretch the neck, wave goodbye to good sense.
+[skok_udany]
+I've arrived. The rest of me will hear about it tonight.
+Who said turtles can't fly? I believe it was me.
+Goal reached. I wonder what the rush was.
+That was so fast, the thought of jumping is still on the other window.
+A hare would be jealous. My regards to the hare.
+Shell accounted for, wits still arriving. Lovely leap!
+[skok_zly]
+All roads lead to the ground eventually. Mine took the direct one.
+I fell. Wisdom is knowing to lie there a while.
+I didn't make it. But what does it truly mean to “make it”?
+The shell took it calmly. I'm still thinking it over.
+The ground begged me to visit and I couldn't say no.
+Not enough momentum. I only get some once a decade.
+Lying on my back, watching my life go by. Not bad.
+Slow and steady wins. Sometimes by way of the basement.
+[skok_okno]
+The target moved. Targets shouldn't. Your hand rushed it.
+I was drifting calmly, then the window drifted off. Because of you.
+It shifted. A turtle wouldn't do that, so it was a human.
+I spent a week calculating, you changed the plan in a second.
+All things flow, say philosophers. No need to help them with a mouse.
+I weighed the blame carefully. It sits on your side of the screen.
+[skok_brzeg]
+Hanging. I've got time. Arms don't.
+Holding on to life and frame.
+Shell pulls. Philosophy won't.
+Slowly upward… or not at all.
+A truly suspended moment.
+[w_gorze]
+Don't drop me. Wisdom doesn't travel well when shaken.
+So high. I've never pondered from this side of the sky.
+I carry my house, but I never asked for a basement this deep.
+Hold tight. I'm afraid of heights and have lots of free time.
+From up here troubles look small. So does my puddle, sadly.
+Birds live like this all day? When do they think?
+I'll tuck my head in. A philosopher needn't see everything.
+Put me down when you're done. Before winter, ideally.
+[upadek]
+Clunk. My shell says it's a trifle.
+Ouch. I'll think that over properly this evening.
+Flop. The ground is interesting up close, too.
+Oh. The earth, as usual, was right where I left it.
+The shell passed the test. I need a retake.
+I'll dust myself off. Please set aside an hour.
+[upadek_wysoko]
+Owww… That was a very hard truth.
+Sages say pain is just an impression. It sure made one.
+The shell held up. My dignity is lying somewhere else.
+I've gone inside. I'll come out when the ringing stops.
+The ground taught me a lesson. Very bluntly.
+I bounced only once, but very thoughtfully.
+[pozegnanie]
+Is this where our road together ends for today?
+Are we parting right now, without a week to ponder it?
+Should I tuck in my head and tell you “bye”?
+Do I swim off to my little island and stay there today?
+Pondered, weighed, and we're really saying goodbye?
+[zostaje]
+Good. I hadn't even managed to turn around.
+A wise choice. I say that with complete objectivity.
+I'm staying. Full joy will arrive by sundown.
+[papa]
+Farewell. And don't rush anywhere.
+See you. I'll wait. I'm good at it.
+Bye. Travel well, and travel slowly.

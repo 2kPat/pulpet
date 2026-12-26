@@ -74,3 +74,13 @@ Reef dead ahead! I won't go around, I climb the line, waddle, waddle, and survey
 [napis]
 Quack! “{co}” on the horizon! I enter it in the log and salute with a wing.
 The ship's name is ready: “{co}”! Now all we need is the ship.
+[tor]
+An obstacle course? From up top, it's just a scenic route. Takeoff!
+Barriers off the bow! Wings up the mast, we're going over!
+We're told to jump those? Nobody said a word against flying!
+Quack! So many obstacles, and clear skies above. The captain picks the skies.
+[tor_meta]
+Finish! Not one obstacle so much as brushed the captain's tail.
+Mission complete! Medal on my wing, brass band on the deck. Quack!
+Phew, quack… I flapped like a windmill in a gale.
+Docking at the finish! Next time, I'd like a course with waves.

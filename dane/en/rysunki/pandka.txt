@@ -65,3 +65,13 @@ A line? To me that's a branch! Up I go, tail balancing, face ready.
 [napis]
 Grrr! “{co}”! That's my scariest voice. Any goosebumps? Not even one?
 I sniffed “{co}” all over. It doesn't bite. Neither do I, but keep that quiet!
+[tor]
+An obstacle course! Paws up! Let it tremble!
+Jumping over obstacles? This ninja has been waiting behind her own tail.
+I see the whole course! Tail balanced, claws tucked in, go!
+Jumps, and everyone's watching? Oh… scary face on, and leap.
+[tor_meta]
+Finish! All obstacles defeated, and not one even squeaked!
+Phew… This is fierce beast breathing. I am not out of breath.
+A blueberry medal, please. One proud second, then I eat it.
+That was secret ninja style. So secret I don't understand it.

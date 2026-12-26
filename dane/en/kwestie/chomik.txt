@@ -129,3 +129,76 @@ Oh my! I'm so happy my cheeks have grown!
 That's fine! I keep a seed in my cheek for moments like this.
 Okay! One checkmark in the “no” column, and I'm smiling again.
 Noted! Back to counting. Where was I… one!
+[skok_rozbieg]
+As far as the big seed sack. I checked the paperwork.
+Cheeks emptied to save weight. Well, mostly emptied.
+Approving my own business trip to that window. Jumping!
+Quiet in the storeroom, please. The manager is taking off.
+Leaving a deputy in charge of the storeroom. It's a walnut.
+Takeoff form stamped. Now there's just the jumping part…
+[skok_udany]
+Got it! That goes in the log in gold letters.
+Cargo delivered in full, cheeks and all!
+Squeak! Department record, and I'm the department!
+I need a witness signature, or the storeroom won't believe it.
+Phew, my heart is rattling like the wheel.
+That jump earns a bonus. Payable in sunflower seeds.
+[skok_zly]
+Poof! Good thing I'm round.
+Package returned to sender. The sender is me.
+I dropped my spare seed. That's the part that stings.
+Taking inventory of the floor. It was overdue.
+Cheeks too heavy. Blame the walnut.
+The manager has visited the ground floor. On business.
+Nothing hurts, but the report will be embarrassing.
+Jump cancelled for inventory reasons. After the fact.
+[skok_okno]
+My shelf ran away! I mean the window. Because of you!
+Filing a complaint: destination moved during delivery.
+Manager in midair, shelves wandering off. Honestly!
+My math was fine. It was your hand.
+Mmph! The window was supposed to wait, not stroll!
+That relocation earns me one walnut.
+[skok_brzeg]
+All my tiny claws are on duty!
+Hanging like a sack of millet!
+Freight elevator, please!
+Squeak! Stock clerk overboard!
+Feet looking for a shelf. No shelf.
+[w_gorze]
+Please don't drop me, the seeds will crack.
+I'm scared of heights. It's item one in the log.
+It's so high! I can't even see the pantry.
+Please don't breathe too hard. I weigh about as much as a letter.
+Eyes shut, counting seeds. One, two, aaah…
+No tossing, this is fragile cargo!
+Altitude: very. Manager's courage: out of stock.
+I'll give you a seed if you put me on the desk.
+[upadek]
+Ouch! Cheeks took the hit. That's what they're for.
+Phew. Seeds recounted, all still on board.
+Hop and plop! Round things land soft.
+Fluffing my fur. Cargo's fine too.
+Oof! A business trip down, minus the elevator.
+Bonk! Noted: floor is hard, inspected in person.
+[upadek_wysoko]
+Owww… I'm a pancake with sunflower seed filling.
+Filing a report: it hurt, and it hurt in both cheeks.
+The manager is down. Visitors will be seen flat on my back.
+I was round and now I'm flat. Somebody inflate me.
+Please don't sweep me up! I'm not a dust bunny, I'm the manager.
+Mmmpf… A flight like that calls for hazard pay in sunflower seeds.
+[pozegnanie]
+Are we closing the warehouse for today and saying bye?
+Shall I write in the ledger: end of shift, goodbye?
+Are we really switching off the pantry light and seeing the manager out?
+Should the manager hand in the keys and head home?
+Last seed stashed. Is it bye-bye time already?
+[zostaje]
+Hooray! I'm opening a fresh bag of seeds for this!
+Phew! I'd started writing “the end”. Crossed it out and ate the page!
+I'm staying! Unpacking my suitcases, I mean my cheeks.
+[papa]
+Warehouse closed. Bye-bye!
+Bye! I'll save you the fattest seed.
+Till tomorrow! Keys go in my cheek.

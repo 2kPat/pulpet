@@ -482,7 +482,9 @@ impl App {
             return;
         }
         let mut razem = v.clone();
-        let stare: Vec<_> = self.silniki().flat_map(|z| z.zabierz_ruszone(&v, 26.0 * dpi)).collect();
+        let mut stare = self.p.z.zabierz_ruszone(&v, 26.0 * dpi);
+        let ile_p = stare.len();
+        stare.extend(self.drugi.iter_mut().flat_map(|d| d.z.zabierz_ruszone(&v, 26.0 * dpi)));
         razem.extend(stare.iter().flat_map(|r| r.na_ekranie()));
         // Najpierw to, co da się przeczytać, a dopiero z reszty rysunki.
         for (kreski, slowo) in pismo::wyjmij_slowa(&mut razem, dpi) {
@@ -491,10 +493,7 @@ impl App {
         }
         let mut gotowe = self.p.z.malowanie.rozpoznaj(&razem, dpi);
         rysunek::oddaj_resztki(&mut gotowe, &razem, &stare.iter().flat_map(|r| r.na_ekranie()).collect::<Vec<_>>());
-        for (kreski, co) in gotowe {
-            let (a, b) = rysunek::ramka(&kreski);
-            self.blizszy(((a.0 + b.0) / 2.0, b.1)).dodaj_dorysowany(kreski, co, &stare);
-        }
+        self.p.z.rozdaj_rysunki(self.drugi.as_mut().map(|d| &mut d.z), gotowe, &stare, ile_p);
         self.uzgodnij_kreski();
         // Najpierw gotowe rysunki, potem znikają kreski z płachty: nic nie mruga.
         let pelny = self.pelny_ekran;

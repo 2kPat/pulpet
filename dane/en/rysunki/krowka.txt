@@ -74,3 +74,13 @@ A fence in the middle of the hill! One hoof, two hoof, and I'm up like a mountai
 [napis]
 I part my bangs and read: “{co}.” Mooo, worth the parting!
 There's writing on my hill: “{co}”! I'll chew it over once more tonight.
+[tor]
+Moo, an obstacle course! Brushing my bangs aside so I don't miss one.
+Obstacles on my pasture! The shepherd says go around, and I say hop!
+These obstacles are for me? Oh my, the whole valley will shake!
+So much jumping ahead! I feel like a little calf again!
+[tor_meta]
+Moo, finished! Not one obstacle got hurt, and neither did my hooves!
+I'm huffing like a bellows. A milk can of water, honey, a big one!
+A course like that earns me a new bell. Let the whole pasture hear it!
+Next course across the whole pasture, please, right up to the hut.

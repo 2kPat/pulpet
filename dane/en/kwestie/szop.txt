@@ -149,3 +149,76 @@ Yes? Say it again into the jar, I'll keep it as a souvenir!
 I respect that! A good trader knows when to pack up. With a smile.
 Fair enough! The offer goes back in the jar, and I go back to whistling.
 It happens! To cheer myself up, I'll sell myself a berry. Friends' price.
+[skok_rozbieg]
+Something ownerless over there. Off to adopt it!
+Psst, taking bets on whether I make it. Pay in berries.
+Far? I've run farther with an armful of eggs.
+Boss is watching? Then it's the premium jump.
+Paws washed, tail fluffed, ready for takeoff.
+The competition wouldn't jump that. So I will!
+[skok_udany]
+Delivery on time, goods undamaged!
+I usually charge for a jump like that. Today it's free.
+So who's the king of break-ins… I mean, leaps?
+Clean job, not a single paw print!
+If only my aunt saw this, the one who called me too round!
+Now accepting applause, tips and shiny things.
+[skok_zly]
+Special offer: watch a fall for the price of one egg.
+I popped down for stock. Fast? Time is money.
+That floor stepped right in front of me. My witness: me.
+My tail was overloaded with teaspoons. Not a word.
+Filing a complaint against gravity! Totally unfair competition.
+Nobody was here, nothing fell, move along.
+Ooh, a penny! See, falling paid off.
+I'd like to buy your silence on this. For a bottle cap.
+[skok_okno]
+I had dibs on that window! Who outbid me?
+It moved by itself, did it? Then whose mouse is that?
+Here's your bill: one fall, payable in shrimp.
+The deal was clear: I jump, the window stays.
+Neat trick with that window. Teach me?
+Trade sabotage! I demand a discount from the floor and you.
+[skok_brzeg]
+Gripping tighter than someone else's spoon!
+Grabby paws were a great purchase.
+Psst! Toss me something soft.
+Dangling. Prices unchanged.
+Lend me a ladder. I'll return it, raccoon's honor.
+[w_gorze]
+Higher! Maybe there are cookies on the top shelf.
+If anything drops out of my fur, it wasn't mine.
+I can see every bin with the lid off. Wonderful!
+I'm not paying the fare, this ride was your idea.
+If you drop me, I'm insured. By myself.
+Hold my middle, the tail is fragile merchandise.
+From here I can see where everyone hides shinies. Hmm…
+I'm not scared, I'm appraising the view.
+[upadek]
+Ow! Merchandise okay? Good, so's the salesman.
+Thud! Tested that floor: very sturdy, I'll take two.
+Oh, my tail. Mark it down, slightly dented.
+Dusting off. Whatever fell out is nobody's, so it's mine.
+Ouch! A free bruise, and I didn't even ask.
+Plop. Nobody fell. And there's a fee for staring.
+[upadek_wysoko]
+Owww… Gravity, free to a good home. Careful, it bites!
+I'm laid out like a market stall after a windstorm.
+All four paws are filing for a refund at once.
+Psst… that hurt something awful. Not a word to the competition.
+I got flattened. Now I fit through any crack. Business!
+One bandage, please. No, two! And a discount for the pain.
+[pozegnanie]
+Are we closing shop, and I head to my tree trunk?
+One last deal for today and then goodbye?
+Should I fold up the stall and slip into the shadows?
+You're sure this raccoon should make himself scarce?
+Do we shake paws and go our separate ways?
+[zostaje]
+Good choice! I don't do returns anyway.
+Open for business again! Everything's half a berry today.
+Phew. I almost had to return those borrowed spoons.
+[papa]
+Bye! No receipts.
+Poof. I was never here!
+See ya! Drop your change in the jar.

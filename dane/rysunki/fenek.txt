@@ -74,3 +74,13 @@ Kreska? Dla mnie to wydma, tylko chudsza. Wdrapuję się, uszy trzymają pion.
 [napis]
 Kredka szurała, ja nasłuchiwałem i wyszło „{co}”. Ładnie brzmi w obu uszach!
 „{co}”… Szepnąłem to do wydmy, a echo poprosiło o bis.
+[tor]
+Tor przeszkód! Uszy złożone, piasek strzepnięty, pędzę!
+Przeszkody jak wydmy, jedna za drugą! Karawana może popatrzeć.
+Ten tor do mnie szepcze: no chodź, uszatku! Słyszałem, już lecę!
+Tor do skakania! Wstaw wodę na miętę, wrócę, zanim zabulgocze.
+[tor_meta]
+Meta! Słyszę oklaski! A, to moje uszy klaszczą z radości.
+Sapię tak, że echo z wydm pyta, czy wszystko w porządku.
+Wszystko przeskoczone! Medal powieś mi na większym uchu.
+Bułka z piaskiem! Pociągnij tor aż za trzecią wydmę.

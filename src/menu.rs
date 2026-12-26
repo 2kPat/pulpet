@@ -737,7 +737,7 @@ impl App {
             PokazDomek | Domek(_) => self.zmien(d, |u| u.domek = !u.domek),
             Cisza(_) => self.zmien(d, |u| u.cisza = !u.cisza),
             Schowaj | Pokaz => self.zmien(d, |u| u.ukryty = !u.ukryty),
-            Zakoncz => self.wykonaj(false, Polecenie::Zakoncz, 0),
+            Zakoncz => self.wykonaj(false, Polecenie::Zakoncz, 1),
         }
     }
 }

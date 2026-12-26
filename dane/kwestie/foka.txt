@@ -132,3 +132,76 @@ Hurra! Aż mi się wąsy wyprostowały!
 Dobrze! Fala przyszła, fala poszła, a foka dalej wesoła.
 Nic nie szkodzi! Obrócę się na drugi bok i już mi wesoło.
 Ouu, jasne! Klask na zgodę i płyniemy dalej!
+[skok_rozbieg]
+Ouu, kawał drogi! Brzuszek mówi „poleżmy”, ja mówię „lećmy”.
+Wyobrażam sobie, że tam leży śledź. Ouu!
+Płetwy rozgrzane, wąsy pod wiatr. Zaraz frunę!
+Na plaży nazywają mnie latającą kluską. Zaraz zobaczysz czemu.
+Klask na odwagę, klask na rozpęd i lecę!
+Biorę wdech jak przed nurkowaniem i hop.
+[skok_udany]
+Klask, klask! Ja to zrobiłam, ja!
+Leciałam jak delfin! No dobrze, jak pulchny delfin.
+Brawa dla brzuszka, to on amortyzował.
+Ouu! Medal poproszę, najlepiej w kształcie rybki.
+Sto procent foki dotarło na miejsce. A to dużo foki!
+Klaszczę, zanim ktoś mnie uprzedzi!
+[skok_zly]
+Plask! Dziesięć punktów za plask, zero za skok.
+Spadłam na warstwę ochronną. Po to ją mam!
+Odbiłam się od podłogi jak piłka plażowa. Dwa razy!
+Ouu, odturlało mnie trochę za wcześnie.
+Zeszłam się tylko poopalać. Tu jest najlepsza plaża.
+Płetwy to jednak nie skrzydła. Notuję na piasku.
+Trzy śledzie na śniadanie to chyba o dwa za dużo na loty.
+Nic nie szkodzi, brzuszek mówi, że to było miękko.
+[skok_okno]
+Ej! Moja kra odpłynęła w trakcie lotu!
+Ouu, to twoja ręka narobiła fali pod oknem.
+Celowałam w okienko, a ktoś zrobił z niego ponton.
+Za ten plask należą mi się rybne przeprosiny!
+Foka w powietrzu, okno w ruchu. Kto to tak zgrał?
+Prawie doleciałam. Przez ciebie tylko prawie!
+[skok_brzeg]
+Płetwa się ślizga!
+Wiszę jak mokry ręcznik!
+Ouu, wąsami też się trzymam!
+Nie klaszczcie, bo odruchowo odpowiem!
+Niech ktoś podstawi ponton!
+[w_gorze]
+Tylko mnie nie upuść, Bałtyk jest daleko!
+Ouu, latam! Mewy, patrzcie i płaczcie!
+Trochę mi się kręci w wąsach od tej wysokości.
+Uważaj, foki są śliskie. Zwłaszcza zdenerwowane.
+Wyżej! Może zobaczę latarnię na Helu!
+Pływam świetnie, latam fatalnie. Ostrożnie!
+Huśtasz jak na falach. Jeszcze, ale łagodnie!
+Na dole żadnego dmuchanego banana? To trzymaj mocniej!
+[upadek]
+Plask! Spokojnie, brzuszek wziął wszystko na siebie.
+Ouu, twardy ten piasek. Kto go tak ubił?
+Klap! Dobrze, że mam wbudowany materac.
+Auć, płetwa! Podmuchasz? Morska bryza zawsze pomaga.
+Pac! Zupełnie jak mokry klapek rzucony na pomost.
+Ouu… Wąsy mam pogięte jak po sztormie.
+[upadek_wysoko]
+Ouuu! Rozlałam się jak kałuża po przypływie.
+To był plask stulecia! Jeszcze raz! Albo… w przyszłym tygodniu.
+Nawet moje sadełko mówi, że to była przesada.
+Jestem płaska jak flądra. Flądro, już cię rozumiem!
+Ouu… Widzę gwiazdy. A nie, rozgwiazdy. I tańczą!
+Bardzo bolało. Poproszę śledzia na okład. Od środka.
+[pozegnanie]
+Zwijamy parawan i żegnamy się na dziś?
+Czy foka ma odpłynąć do domu?
+Ouu… to naprawdę koniec plażowania?
+Ostatni klask i chlup do morza?
+Na pewno chcesz pomachać foce na do widzenia?
+[zostaje]
+Hurra! Rozstawiam parawan od nowa!
+Klask, klask! Zostaję i od razu się rozpycham!
+Ouu, co za ulga. Aż mi wąsy zmiękły.
+[papa]
+Pa, pa! I chlup do wody!
+Ouu, paaa! Pozdrów mewy.
+Odpływam. Zostaw mi śledzika!

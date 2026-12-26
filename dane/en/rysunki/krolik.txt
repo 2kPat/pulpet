@@ -74,3 +74,13 @@ A fence across the path? Boing, right to the top! Jumping's been in my paws sinc
 [napis]
 I sniffed every letter: “{co}”! Area secure, hopping permitted.
 Oh my, “{co}”! Such big letters, I could hide behind the first one.
+[tor]
+Jumping over obstacles? Hop, hop, that's exactly my line of work!
+An obstacle course? Ears up, nose on the finish, tail right behind!
+So many jumps! Like escaping a fox, minus the fox. It IS minus, right?
+I see obstacles! My back feet are thumping, they can't wait.
+[tor_meta]
+Finish! Every jump cleared and I didn't hide a single time!
+Phew, my heart's thumping like it wants its own medal.
+Champion of the burrow here! Dill for the winner, the whole bunch!
+I want another go! Just one flop first. Okay, two flops.

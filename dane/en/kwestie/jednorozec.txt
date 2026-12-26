@@ -144,3 +144,76 @@ Marvelous! The rainbow just gained an eighth color!
 No matter! I leave the stage with a little dance step.
 Fine! A legend doesn't fret, it dulls the mane.
 Understood. Horn up and I shine on!
+[skok_rozbieg]
+The star is preparing a big number. Kindly hold your breath!
+Far? Legends don't know that word. Well, they've heard it.
+Checking the light… Perfect. This is my legendary side.
+Horn on target, hooves on the line, audience in their seats!
+Stand by for an arc like a rainbow. Only faster.
+Don't look yet! Okay, now. All eyes on me!
+[skok_udany]
+Ta-da! Please repeat that on the evening news.
+I left a glitter trail in the air. Free for the audience.
+Four hooves down, and every one of them gorgeous!
+Kindly throw the flowers at my better side.
+Autographs later, admiration first. No pushing!
+I'm applauding myself, since I do it most beautifully.
+[skok_zly]
+The falling scene. I played it boldly, didn't I?
+Gravity has zero respect for legends.
+A dramatic pause. On the floor, for the acoustics.
+Please cut that from the footage. And from your memory.
+The rainbow ran out early. Somebody's skimping on color!
+There's an audience down here too, so I joined my public.
+My glitter made it farther than I did. Traitor.
+Dress rehearsal! Opening night is in a moment.
+[skok_okno]
+Who moved the scenery in the middle of my act?!
+The jump was flawless. The window walked off set, thanks to you!
+Technical failure! Meaning the window person.
+Kindly leave the set alone while the star is airborne!
+Is someone bothered by my sparkle? You, for instance?
+I expect an apology with trumpets. And a cupcake.
+[skok_brzeg]
+Dangling gracefully! No looking from below!
+Hanging by one hoof! A drama in three acts!
+Is my mane okay? Say it's okay!
+The curtain hasn't fallen yet! Neither have I!
+Help! Elegantly, please!
+[w_gorze]
+High? Hardly. Stars live higher. In theory.
+Not the least bit scared. The glitter is shaking, not me.
+Hold me like a crystal trophy, meaning tightly!
+From this height even the farthest icons can see me shine.
+No dropping. You can't sweep up a legend with a dustpan.
+I'm smiling, but inside I'm clenching every hoof.
+Who switched off the floor? That wasn't in the script!
+Set me down before I turn pale in front of my public.
+[upadek]
+Ouch! The legend sat down a bit too fast.
+Poof! Relax, that's just a cloud of glitter.
+Oops! Let me fix my mane, and the show goes on.
+Splat! The splits on all four hooves. So graceful!
+Ow… Gently, I'm a limited edition.
+One moment, wiping my horn. It got dusty.
+[upadek_wysoko]
+Owww! I'm seeing stars and not one wants an autograph.
+I'm stuck flat like a unicorn sticker. Peel me off, please.
+That hurt legendarily. There will be ballads about it.
+Gravity, this was supposed to be my solo!
+Fetch my dresser, my hairstylist and someone with a pillow!
+I'm fainting, and this time for real… Well, mostly for show.
+[pozegnanie]
+Is that my last bow for today, and down goes the curtain?
+Are we really waving off a star in full sparkle?
+Shall I gallop past the rainbow and say “adieu”?
+Are we ending the show and thanking the lead, meaning me?
+Shall I toss some farewell glitter and really vanish?
+[zostaje]
+I'm staying! Glitter incoming, no sneezing!
+Oh! I'm so relieved my horn just got brighter.
+Curtain up! On with act two!
+[papa]
+Adieu! Keep the glitter as a souvenir.
+Curtain! That was fabulous.
+Bye! Till the next sparkle.

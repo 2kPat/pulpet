@@ -65,3 +65,13 @@ Kreska na drodze? Jedna noga, druga, trzecia… czwarta! Stoję na niej cała!
 [napis]
 Nawet z mojej wysokości widać wyraźnie: „{co}”. Śliczne!
 Schylam się, schylam… jest! „{co}”. Warto było zjechać głową na parter.
+[tor]
+Tor przeszkód! Z góry widzę aż do mety. Ruszam!
+Ojej, przeszkody! Nogi, słuchajcie: po kolei i bez supełków.
+Tor dla mnie? Rozmarzyłam się nad nim, a kopytka już pobiegły.
+Skakać przez to wszystko? Dobrze, szyja idzie przodem.
+[tor_meta]
+Meta! Głowa czeka tu od dawna, a nogi właśnie dobiegły.
+Wszystko przeskoczone! Aż mi się łaty zarumieniły z dumy.
+Medal? Na mojej szyi zmieści się cała kolekcja!
+Dorysuj jeszcze kawałek, proszę! Kopytka dopiero się rozkręciły!

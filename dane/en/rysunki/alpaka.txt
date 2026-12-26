@@ -74,3 +74,13 @@ A line across my runway? I'll step up onto it. I look better up high anyway.
 [napis]
 Mmm… “{co}.” That crayon has style, nearly as much as my bangs.
 “{co}” on the desktop! I'll stand beside it, darling, so it looks more expensive.
+[tor]
+Mmm… an obstacle course? Fine, once my bangs are pinned.
+Obstacles on the runway! Mmm… a fashion show with thrills!
+I see the course, darling. I'll jump with my good side showing.
+Jumps? With this hairdo? Fine, but I'll take the hairspray up front.
+[tor_meta]
+Finish line! My bangs survived, so the win counts.
+Make my winner's wreath out of hay. Jewelry and dinner in one.
+Phew… Fleece all there, curls all there. Only my breath is missing.
+Whole course done! Next time, I'd love a red carpet.

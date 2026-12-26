@@ -2,7 +2,7 @@
 //! O grze wie tylko tyle, że jej okno jest na wierzchu: nie czyta jej obrazu ani pamięci, a wszystkie kliknięcia przechodzą do gry.
 use super::*;
 use crate::{
-    komputer,
+    komputer::{self, Czego, Kandydat},
     silnik::{Ikona, Okno},
 };
 
@@ -36,8 +36,12 @@ pub(super) struct Gry {
     trwa: Option<(isize, f32)>,
     /// Skończyła się gra na tyle długa, że warto zapytać, czy oglądać następne.
     po_grze: bool,
+    /// Przy tej grze mógłby siedzieć w rogu.
+    siadalby: bool,
     /// W tej grze już wspomniał, że coś w tle zajmuje komputer.
     wspomnial: bool,
+    /// Programy w tle, które przeszkadzały w tej grze, i w ilu pomiarach. Tylko w pamięci.
+    przeszkadzalo: Vec<(Kandydat, Czego, u32)>,
     koniec: Option<Instant>,
 }
 impl Gry {
@@ -53,12 +57,33 @@ impl Gry {
     pub fn okienka(&self) -> impl Iterator<Item = &Okienko> {
         self.kibic.iter().flat_map(|k| [&k.kto.zw, &k.kto.rz, &k.kto.dym])
     }
-    /// Pytanie o pomoc już padło; o tej samej grze nie wspomina drugi raz.
-    pub fn zapomnij(&mut self) {
-        self.wspomnial = false;
+    /// Ktoś właśnie gra, także gdy zwierzak przy tym nie siedzi.
+    pub fn na_wierzchu(&self) -> bool {
+        self.trwa.is_some_and(|t| t.0 == unsafe { GetForegroundWindow() }.0 as isize)
+    }
+    fn zapisz_przeszkode(&mut self, kto: Kandydat, co: Czego) {
+        match self.przeszkadzalo.iter_mut().find(|x| x.0.sciezka == kto.sciezka) {
+            Some(x) => *x = (kto, co, x.2 + 1),
+            None => self.przeszkadzalo.push((kto, co, 1)),
+        }
+    }
+    /// Kto najdłużej przeszkadzał w grze, która skończyła się przed chwilą. Jeden pomiar to mógł być przypadek.
+    pub fn przeszkoda(&self) -> Option<&(Kandydat, Czego, u32)> {
+        self.przeszkoda_do(900)
+    }
+    fn przeszkoda_do(&self, sekund: u64) -> Option<&(Kandydat, Czego, u32)> {
+        let swieze = self.trwa.is_none() && self.koniec.is_some_and(|k| k.elapsed().as_secs() < sekund);
+        self.przeszkadzalo.iter().filter(|x| swieze && x.2 >= 2).max_by_key(|x| x.2)
+    }
+    pub fn wez_przeszkode(&mut self) -> Option<(Kandydat, Czego)> {
+        // Pytanie mogło paść w ostatniej chwili i jeszcze wisieć.
+        let x = self.przeszkoda_do(960).map(|x| (x.0.clone(), x.1))?;
+        self.przeszkadzalo.retain(|q| q.0.sciezka != x.0.sciezka);
+        Some(x)
     }
     pub fn po_grze(&mut self) -> bool {
-        std::mem::take(&mut self.po_grze)
+        // Po godzinie „to była gra!” nie miałoby już sensu.
+        std::mem::take(&mut self.po_grze) && self.koniec.is_some_and(|k| k.elapsed().as_secs() < 900)
     }
 }
 
@@ -91,7 +116,7 @@ impl Kibic {
         let mut u = z.ust.clone();
         (u.lapie_kursor, u.rusza_okna, u.rusza_ikony, u.sztuczki, u.obrazki, u.ciekawostki, u.zarty) = (false, false, false, false, false, false, false);
         (u.emocje, u.slucha, u.oglada, u.napisy, u.slowa, u.domek, u.snieg, u.dzwieki) = (false, false, true, false, false, false, false, false);
-        (u.gadanie_min, u.rozmiar) = (0, u.rozmiar.min(120));
+        (u.gadanie_min, u.rozmiar, u.grawitacja) = (0, u.rozmiar.min(120), false);
         let mut s = Silnik::nowy(u, z.worki.clone(), dpi, (ekran.x0 + 10.0, ekran.y1 - 2.0), (ekran.x0, ekran.y1));
         (s.seans.bez_uwag, s.seans.podspiewuje) = (true, true);
         s.ogladaj_tutaj(miejsce(&ekran, s.s));
@@ -122,16 +147,26 @@ impl App {
         // Przy League of Legends siada kto inny i ma własne ustawienia.
         // Gra na wyłączność mogłaby się zwinąć, gdy coś wejdzie nad nią.
         let wolno = !liga && stan_ekranu() != QUNS_RUNNING_D3D_FULL_SCREEN;
-        let gra = prawie_caly_ekran(h).filter(|_| self.gry.znane.1 && wolno);
+        // Co przeszkadza, zapamiętuje w każdej grze, także tam, gdzie nie siada.
+        let gra = prawie_caly_ekran(h).filter(|_| self.gry.znane.1);
         match (&mut self.gry.trwa, gra) {
             (Some((okno, czas)), Some(_)) if *okno == h.0 as isize => *czas += dt,
-            (_, Some(_)) => (self.gry.trwa, self.gry.wspomnial) = (Some((h.0 as isize, 0.0)), false),
+            (_, Some(_)) => {
+                // Nowe okno tej samej gry albo druga gra obok to wciąż jedno granie.
+                if self.gry.trwa.replace((h.0 as isize, 0.0)).is_none() {
+                    self.gry.wspomnial = false;
+                    self.gry.przeszkadzalo.clear();
+                }
+            }
             // Przełączenie na inne okno to jeszcze nie koniec gry.
             (Some((okno, czas)), None) if !unsafe { IsWindow(Some(HWND(*okno as *mut c_void))) }.as_bool() => {
-                self.gry.po_grze = *czas > if std::env::var_os("ZWIERZAK_PROBA").is_some() { 3.0 } else { 300.0 };
+                self.gry.po_grze = self.gry.siadalby && *czas > if std::env::var_os("ZWIERZAK_PROBA").is_some() { 3.0 } else { 300.0 };
                 (self.gry.trwa, self.gry.koniec) = (None, Some(Instant::now()));
             }
             _ => {}
+        }
+        if gra.is_some() {
+            self.gry.siadalby = wolno;
         }
         let u = &self.p.z.ust;
         let moze = u.oglada_gry && !u.ukryty && !u.cisza && wolno;
@@ -171,20 +206,39 @@ impl App {
         k.kto.pokaz(dt, we.kursor, false, None);
     }
     /// Coś w tle zajmuje komputer w czasie gry: mówi o tym raz, bez przycisków, a pomoc proponuje dopiero po grze.
-    pub(super) fn ciezko_w_grze(&mut self, jest: bool) {
+    pub(super) fn ciezko_w_grze(&mut self, kto: Vec<(Kandydat, Czego)>) {
+        for (k, co) in kto {
+            self.gry.zapisz_przeszkode(k, co);
+        }
+        // Obiecuje pomoc po grze dopiero wtedy, gdy na pewno będzie miał o czym mówić.
+        let wolno = self.pamiec.nie_pytaj.get("pyta_po_grze").is_none_or(|k| *k <= teraz());
+        let jest = wolno && self.gry.przeszkadzalo.iter().any(|x| x.2 >= 2);
         if jest && !std::mem::replace(&mut self.gry.wspomnial, true) && let Some(k) = &mut self.gry.kibic {
             k.mow("gra_ciezko");
         }
-    }
-    /// Gra skończyła się przed chwilą, a w jej czasie coś w tle przeszkadzało.
-    pub(super) fn sapal_w_grze(&self) -> bool {
-        self.gry.wspomnial && self.gry.trwa.is_none() && self.gry.koniec.is_some_and(|k| k.elapsed().as_secs() < 600)
     }
 }
 
 #[cfg(test)]
 mod testy {
-    use super::zajmuje;
+    use super::*;
+    #[test]
+    fn pamieta_kto_najdluzej_przeszkadzal() {
+        let k = |s: &str| Kandydat { program: Default::default(), sciezka: s.into(), na_wierzchu: false };
+        let mut g = Gry { trwa: Some((1, 0.0)), ..Default::default() };
+        g.zapisz_przeszkode(k("raz"), Czego::Procesora);
+        for _ in 0..3 {
+            g.zapisz_przeszkode(k("czesto"), Czego::Pamieci);
+        }
+        assert!(g.przeszkoda().is_none(), "w trakcie gry nie zagaduje");
+        (g.trwa, g.koniec) = (None, Some(Instant::now()));
+        assert_eq!(g.wez_przeszkode().map(|x| (x.0.sciezka, x.1)), Some(("czesto".into(), Czego::Pamieci)));
+        assert!(g.wez_przeszkode().is_none(), "o jednej grze mówi raz");
+        // Zajęcie się jednym nie kasuje drugiego, ale jeden pomiar to za mało.
+        assert!(g.przeszkoda().is_none());
+        g.zapisz_przeszkode(k("raz"), Czego::Procesora);
+        assert_eq!(g.przeszkoda().unwrap().0.sciezka, "raz");
+    }
     #[test]
     fn prawie_caly_ekran_to_nie_male_okno() {
         assert!(zajmuje((1920, 1080), (1920, 1080)) && zajmuje((1920, 1009), (1920, 1080)));

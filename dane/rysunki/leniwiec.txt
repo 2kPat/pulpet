@@ -74,3 +74,13 @@ O, kreska! Ani drgnie, od razu ją polubiłem. Wejdę na nią, mam cały dzień.
 [napis]
 Przeczytałem „{co}” w całości! Zajęło mi to tylko jedno popołudnie.
 Zaczynam czytać… „{co}”… i skończone. Na ten tydzień wystarczy mi lektury.
+[tor]
+Tor przeszkód? Wchodzę w to! Powolutku, ale wchodzę.
+Tor do skakania… Dziś pierwszy skok, a o mecie porozmawiamy latem.
+Przeszkody w rzędzie! Mój ulubiony sport, o ile sędzia ma czas.
+Mam to przeskoczyć? Już unoszę łapę. Nadal unoszę. Prawie!
+[tor_meta]
+Meta! Pędziłem tak, że moje glony mają chorobę lokomocyjną.
+Cały tor za mną! Proszę odwiesić mnie na gałąź i nie budzić.
+Uff… Zadyszka dotrze za godzinę. Duma zaraz po niej.
+Medal wieszać powoli, żebym zdążył nacieszyć się każdą chwilą.

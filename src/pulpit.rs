@@ -222,8 +222,23 @@ impl Swiat for Pulpit {
         }
         wynik
     }
+    fn okno(&mut self, id: isize) -> Option<Okno> {
+        let (h, mut r) = (hwnd(id), RECT::default());
+        unsafe {
+            if !IsWindowVisible(h).as_bool() || IsIconic(h).as_bool() || DwmGetWindowAttribute(h, DWMWA_EXTENDED_FRAME_BOUNDS, &mut r as *mut _ as *mut c_void, 16).is_err() {
+                return None;
+            }
+            let r = Prostokat { x0: r.left as f32, y0: r.top as f32, x1: r.right as f32, y1: r.bottom as f32 };
+            Some(Okno { id, r, powiekszone: IsZoomed(h).as_bool(), aktywne: h == GetForegroundWindow() })
+        }
+    }
     fn ustaw_okno(&mut self, id: isize, x: f32, y: f32) {
-        let (dx, dy) = self.ramki.get(&id).copied().unwrap_or_default();
+        // Okna, którego nie było w ostatnim spisie, też nie wolno przesunąć o szerokość niewidocznej ramki.
+        let (dx, dy) = self.ramki.get(&id).copied().unwrap_or_else(|| {
+            let (mut r, mut w) = (RECT::default(), RECT::default());
+            let zna = unsafe { GetWindowRect(hwnd(id), &mut w).is_ok() && DwmGetWindowAttribute(hwnd(id), DWMWA_EXTENDED_FRAME_BOUNDS, &mut r as *mut _ as *mut c_void, 16).is_ok() };
+            if zna { (r.left - w.left, r.top - w.top) } else { (0, 0) }
+        });
         let f = SWP_NOSIZE | SWP_NOZORDER | SWP_NOACTIVATE | SWP_ASYNCWINDOWPOS;
         let _ = unsafe { SetWindowPos(hwnd(id), None, x as i32 - dx, y as i32 - dy, 0, 0, f) };
     }

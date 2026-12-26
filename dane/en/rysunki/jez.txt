@@ -74,3 +74,13 @@ A line across my path. I puff and climb. No going around, I have my pride.
 [napis]
 “{co}.” Hm. I read it twice. Don't spread it around that I like it.
 Huff. Someone wrote “{co}” here. I'll go around so my spines don't scratch it.
+[tor]
+Obstacle course. Hm. Hedgehogs aren't horses. Fine, I'll jump.
+Obstacles. One after another. Huff. Just no spectators.
+All this to jump over. Huff. I only came out for a leaf.
+I see those obstacles. I don't jump for fun. Well, a little.
+[tor_meta]
+Finish. I'm puffing. Not from effort. On principle.
+Cleared. No big deal. Tap, tap! All right, a slightly big deal.
+A medal? Unnecessary. Put it by my leaf. Where people can see it.
+Course over. I'm curling up and I'm not home until March.

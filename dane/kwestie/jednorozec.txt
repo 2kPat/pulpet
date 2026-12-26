@@ -144,3 +144,76 @@ Cudownie! Tęczy właśnie przybył ósmy kolor!
 Nic nie szkodzi! Schodzę ze sceny tanecznym krokiem.
 Dobrze! Legenda się nie martwi, od tego matowieje grzywa.
 Rozumiem. Róg do góry i świecę dalej!
+[skok_rozbieg]
+Gwiazda szykuje wielki numer. Proszę wstrzymać oddech!
+Daleko? Legendy nie znają tego słowa. No, słyszały.
+Sprawdzam światło… Dobre. To mój legendarny profil.
+Róg na cel, kopytka na start, publiczność na miejsca!
+Uwaga, będzie łuk jak tęcza. Tylko szybszy.
+Jeszcze nie patrz! Dobrze, już. Wszystkie oczy na mnie!
+[skok_udany]
+Ta-dam! Proszę to powtórzyć w wiadomościach.
+Zostawiłem w powietrzu smugę brokatu. To gratis dla widzów.
+Lądowanie na cztery kopytka, a każde z osobna zachwyca!
+Kwiaty proszę rzucać pod mój lepszy profil.
+Autografy później, najpierw zachwyty. Nie pchać się!
+Sam sobie biję brawo, bo robię to najpiękniej.
+[skok_zly]
+Scena upadku. Zagrałem ją brawurowo, prawda?
+Grawitacja nie ma za grosz szacunku dla legend.
+Dramatyczna pauza. Na podłodze, bo tu lepsza akustyka.
+Proszę wyciąć to z nagrania. I z pamięci.
+Tęcza się skończyła przed czasem. Ktoś oszczędza na kolorach!
+Na dole też jest widownia, więc zszedłem do ludzi.
+Brokat poleciał dalej niż ja. Zdrajca.
+Próba generalna! Premiera będzie za chwilę.
+[skok_okno]
+Kto przestawił scenografię w środku mojego numeru?!
+Skok był idealny. To okno zeszło z planu, przez ciebie!
+Technika zawiodła! Czyli człowiek od okien.
+Proszę nie ruszać dekoracji, gdy gwiazda fruwa!
+Czyżby komuś przeszkadzał mój blask? Na przykład tobie?
+Oczekuję przeprosin z fanfarami. I babeczki.
+[skok_brzeg]
+Dyndam z wdziękiem! Nie zaglądać od dołu!
+Trzymam się jednym kopytkiem. Dramat w trzech aktach!
+Grzywa w porządku? Powiedz, że w porządku!
+Kurtyna jeszcze nie opadła! Ja też nie!
+Pomocy! Byle elegancko!
+[w_gorze]
+Wysoko? Skądże. Gwiazdy mieszkają wyżej. Teoretycznie.
+Nie boję się ani trochę. To brokat drży, nie ja.
+Trzymaj mnie jak puchar z kryształu, czyli mocno!
+Z tej wysokości mój blask widzą już najdalsze ikony.
+Tylko bez upuszczania. Legendy się nie zbiera zmiotką.
+Uśmiecham się, ale w środku ściskam wszystkie kopytka.
+Kto wyłączył podłogę? Nie było tego w scenariuszu!
+Proszę mnie odstawić, zanim zblednę na scenie.
+[upadek]
+Auć! Legenda usiadła trochę za szybko.
+Puf! Spokojnie, to tylko chmura brokatu.
+Ups! Poprawiam grzywę i gramy dalej.
+Pac! Szpagat na cztery kopytka. Ale z gracją!
+Au… Delikatniej, jestem edycją limitowaną.
+Chwileczkę, przecieram róg. Zakurzył się.
+[upadek_wysoko]
+Auuu! Widzę gwiazdy i żadna nie prosi o autograf.
+Leżę jak naklejka z jednorożcem. Proszę mnie odkleić.
+To bolało legendarnie. Będą o tym śpiewać ballady.
+Grawitacjo, to miał być mój solowy występ!
+Wezwijcie garderobianą, fryzjera i kogoś z poduszką!
+Omdlewam, i tym razem nie na niby… No, trochę na niby.
+[pozegnanie]
+Czy to ostatni ukłon na dziś i spuszczamy kurtynę?
+Naprawdę żegnamy gwiazdę, i to w pełnym blasku?
+Mam odgalopować za tęczę i powiedzieć „adieu”?
+Kończymy spektakl i żegnamy główną rolę, czyli mnie?
+Sypnąć pożegnalnym brokatem i naprawdę zniknąć?
+[zostaje]
+Zostaję! Sypię brokatem, proszę nie kichać!
+Ach! Z ulgi aż mi róg pojaśniał.
+Kurtyna w górę! Zaczynamy drugi akt!
+[papa]
+Adieu! Brokat zostaje na pamiątkę.
+Kurtyna! To było bajeczne.
+Pa! Do następnego błysku.

@@ -875,6 +875,11 @@ Komputer od paru minut ciężko sapie. Zobaczyć, co go tak męczy?
 Uf, aż mi ciepło pod łapkami! Komputer pracuje pełną parą. Sprawdzić dlaczego?
 Coś mocno zajmuje komputer, i to już od dłuższej chwili. Poszukać, co to takiego?
 Słyszysz, jak szumi? Mogę zajrzeć, co tak zapracowało komputer. Zajrzeć?
+[pyta_po_grze]
+W czasie gry coś w tle zajmowało komputer: {program}, {ile}. Zajrzeć tam teraz?
+Pamiętam, co przeszkadzało w grze: {program}, {ile}. Sprawdzić komputer?
+Mam winowajcę z ostatniej gry: {program}, {ile}. Zajmiemy się tym?
+Gra miała w tle konkurencję: {program}, {ile}. Przewietrzyć przed następną?
 [pyta_gry]
 Ale to była gra! Czy następnym razem mogę siedzieć w rogu ekranu i oglądać?
 Fajnie się grało? Przy następnej grze chętnie usiądę w rogu z popcornem. Mogę?
@@ -892,24 +897,69 @@ Czysto, lekko i przewiewnie! Nie ma tu dla mnie roboty.
 Sprawdzone! Komputerowi nic nie dolega, więc nic nie zmieniam.
 [pomoc_pamiec]
 {program} trzyma {ile} pamięci, a wolnej już brakuje. Zamknąć ten program?
-Najwięcej pamięci zajmuje {program}: {ile}. Zamknąć, żeby zrobiło się luźniej?
+{program} zajmuje dużo pamięci: {ile}. Zamknąć, żeby zrobiło się luźniej?
 Pamięć pęka w szwach, a {program} ma z niej {ile}. Zamknąć go?
 Brakuje wolnej pamięci. {program} zajmuje {ile}. Potrzebujesz go teraz, czy zamknąć?
+[pomoc_po_grze]
+W czasie gry {program} w tle to było {ile}. Zamknąć ten program przed następną?
+W tle podczas gry: {program}, {ile}. Zamknąć, zanim zagrasz znowu?
+Następna gra może pójść lżej bez tego: {program}, {ile} w tle. Zamknąć?
+Przed następną grą warto zamknąć {program}, bo w tle to było {ile}. Zamykamy?
+[pomoc_po_grze_karty]
+W czasie gry {program} to było {ile}. Może wystarczy zamknąć zbędne strony. Zamknąć cały program?
+{program} w tle gry: {ile}. Możesz zamknąć tylko zbędne strony. A może od razu całość?
+Przed następną grą zamknij zbędne strony, bo {program} to było {ile}. Zamknąć cały program?
+Otwarte strony też męczą w grze: {program}, {ile}. Zamknąć je wszystkie razem z programem?
+[pomoc_przegladarka]
+{program} zajmuje {ile}. Zwykle wystarczy zamknąć zbędne strony. Zamknąć mimo to cały program?
+{program}: {ile}, pewnie przez otwarte strony. Jeśli żadna nie jest potrzebna, zamknąć całość?
+Otwarte strony swoje ważą: {program}, {ile}. Możesz zamknąć tylko zbędne. A może wszystkie?
+Lżej będzie już bez zbędnych stron, bo {program} zajmuje {ile}. Zamknąć od razu cały program?
+[pomoc_winny_karty]
+Najwięcej zajmuje {program}: {ile}. Zamknij strony, których nie potrzebujesz.
+{program} bierze najwięcej: {ile}. Całości nie zamykam, ale zbędne strony możesz zamknąć śmiało.
+Winowajca to {program}: {ile}. Każda zamknięta strona trochę pomoże.
+Na pierwszym miejscu jest {program}: {ile}. Zostaw tylko strony, których teraz używasz.
+[pomoc_winny_dzwiek]
+Najwięcej zajmuje {program}: {ile}. Słychać tam dźwięk, więc nie zamykam. Zrób to, gdy skończysz.
+Winowajca to {program}: {ile}. Używa teraz dźwięku albo mikrofonu, więc tylko o tym mówię.
+{program} bierze najwięcej: {ile}. Może trwa tam rozmowa, więc zamknij dopiero po niej.
+Na pierwszym miejscu jest {program}: {ile}. Coś tam gra, więc nie przerywam.
+[pomoc_winny_windows]
+Najwięcej zajmuje sam Windows: {ile}. Może coś aktualizuje albo sprawdza. Zwykle samo mija.
+Winowajca to Windows: {ile}. Pewnie ma swoje porządki, więc daj mu chwilę.
+Tym razem najwięcej bierze Windows: {ile}. Jeśli to trwa długo, uruchom komputer ponownie.
+To Windows ma teraz tyle roboty: {ile}. Nie ruszam go, niech spokojnie skończy.
+[pomoc_winny_zostaw]
+Najwięcej zajmuje {program}: {ile}. Ja tego nie zamykam, decyzja należy do ciebie.
+Winowajca to {program}: {ile}. Może robi coś ważnego, więc najpierw tam zajrzyj.
+{program} bierze najwięcej: {ile}. Wolę tego nie ruszać, ale warto o tym wiedzieć.
+Na pierwszym miejscu jest {program}: {ile}. Nie zamykam, żeby niczego nie zepsuć.
+[pomoc_winny_wiele]
+Nie ma jednego winowajcy, dużo programów bierze po trochu. Zamknij te, których nie używasz.
+Szukam i szukam, a tu same drobiazgi. Razem jest ich sporo, więc zamknij, co zbędne.
+Nikt nie bierze szczególnie dużo, ale razem robi się ciasno. Zamknij zbędne programy.
+Winnych jest wielu, każdy po trochu. Może pomóc ponowne uruchomienie komputera.
+[pomoc_winny_po_grze]
+W czasie gry {program} to było {ile}. Teraz tego nie ruszam, ale zamknij to przed następną.
+Pamiętam z gry: {program}, {ile}. Widzę, że to teraz w użyciu, więc zamknij, gdy skończysz.
+W tle gry siedział sobie winowajca: {program}, {ile}. Teraz nie przerywam. Zajmij się nim później.
+Zanim znowu zagrasz, zamknij {program}. W czasie gry to było {ile}. Teraz nie przeszkadzam.
 [pomoc_procesor]
-{program} zajmuje {ile} procesora i przez to wszystko zwalnia. Zamknąć ten program?
+{program} zajmuje {ile} procesora, a ten ma już pełno pracy. Zamknąć ten program?
 Procesor ledwo zipie, a {ile} zabiera mu {program}. Zamknąć go?
-Najwięcej pracy daje procesorowi {program}: {ile}. Zamknąć, żeby odetchnął?
+{program} daje procesorowi sporo pracy: {ile}. Zamknąć, żeby odetchnął?
 {program} goni procesor na {ile}. Potrzebujesz go teraz, czy zamknąć?
 [pomoc_karta]
 {program} zajmuje {ile} karty graficznej. Zamknąć ten program, żeby obraz był płynniejszy?
 Karta graficzna ma pełne ręce roboty, a {ile} zabiera jej {program}. Zamknąć go?
-Najmocniej kartę graficzną męczy {program}: {ile}. Zamknąć, żeby miała lżej?
+{program} męczy kartę graficzną: {ile}. Zamknąć, żeby miała lżej?
 {program} trzyma kartę graficzną na {ile}. Potrzebujesz go teraz, czy zamknąć?
 [pomoc_praca_dysku]
 Dysk nie nadąża, a {program} przerzuca {ile}. Zamknąć ten program?
-{program} męczy dysk: {ile}. Zamknąć, żeby reszta działała szybciej?
-Najwięcej dysku używa {program}: {ile}. Zamknąć go?
-Dysk cały czas mieli, głównie przez {program}: {ile}. Potrzebujesz go teraz, czy zamknąć?
+{program} męczy dysk: {ile}. Zamknąć, żeby dysk odetchnął?
+{program} ciągle korzysta z dysku: {ile}. Zamknąć go?
+Dysk cały czas mieli, a {program} dokłada mu {ile}. Potrzebujesz go teraz, czy zamknąć?
 [pomoc_pewnosc]
 Na pewno zamknąć {program}? Zapisz w nim najpierw wszystko, co ważne.
 Dopytam dla pewności: czy w {program} wszystko jest zapisane i mogę zamykać?
@@ -935,6 +985,11 @@ Komputer ma trochę ciężko, ale tego akurat nie umiem bezpiecznie poprawić.
 Przy wykrzykniku jest ciasno, ale nie mam teraz dobrej rady. Niczego nie ruszam.
 Nie wszystko jest idealnie, ale nic tu nie zamknę ani nie zmienię bez ryzyka.
 Coś komputer męczy, ale nic, co warto teraz zamykać. Zostawiam, jak jest.
+[pomoc_wiem]
+Już wiem, co męczy komputer. Zaraz powiem.
+Są winowajcy! Chwila, przedstawię ich po kolei.
+Komputer ma ciężko, ale wiem dlaczego. Posłuchaj.
+Wszystko sprawdzone i widać, kto tu najwięcej zajmuje.
 [pomoc_niezapisane]
 W {program} widzę niezapisany plik, więc go nie ruszam. Zapisz go i zamknij program, kiedy zechcesz.
 Stop! W {program} coś nie jest zapisane. Najpierw to zapisz, ja nic nie zamykam.
@@ -1100,3 +1155,89 @@ Wspólne dni: {ile}. Znam już twój pulpit jak własny domek.
 {ile} dni razem, a ja wciąż lubię patrzeć, jak klikasz.
 Tyle dni razem! Dokładnie {ile}. Mam to zapisane w sercu i w pliku.
 Za nami {ile} dni. Przed nami, mam nadzieję, dużo więcej.
+[pyta_grawitacja]
+Umiem chodzić po oknach i spadać z nich na pupę! Włączyć grawitację?
+Trochę tu za lekko. Może włączymy grawitację?
+Z grawitacją skaczę z okna na okno! Spróbujemy?
+A gdyby tu wszystko spadało, ja też? Włączyć grawitację?
+Sekret: mam wbudowaną grawitację. Czeka na jedno „tak”. Włączamy?
+[pyta_pelny_ekran]
+Gdy włączasz coś na pełnym ekranie, znikam. Mam wtedy zostawać z tobą?
+Film na cały ekran i beze mnie? Mam odtąd zostawać na wierzchu?
+Na pełnym ekranie zawsze mnie nie ma. Zmienimy to?
+Chcesz mnie widzieć też wtedy, gdy coś zajmuje cały ekran?
+[pyta_psoci_w_grze]
+Kiedy grasz, nudzę się elegancko. Mogę wtedy czasem złapać kursor albo ruszyć oknem?
+Przy grach na cały ekran siedzę cichutko. Mogę tam też łapać kursor i ruszać oknami?
+W czasie gry trzymam łapki z dala od kursora. Pozwolisz mi go czasem porwać?
+Gdy grasz, udaję aniołka. Mogę też w grze psocić z kursorem i oknami?
+[pyta_przybornik]
+Masz ochotę coś narysować? Mogę wyłożyć ołówek, gumkę i młotek. Wyjąć?
+Narysuj mi domek, a do niego wejdę! Wyjąć przybory do rysowania?
+Mam pudełko z kredkami i nikt w nim nie grzebie. Postawić je na ekranie?
+Umiem skakać po narysowanym torze przeszkód! Wyłożyć ołówek?
+[pyta_czyta]
+Znam już kilka liter! Mogę czasem pytać o słowo przy kursorze? Niczego nie zapisuję.
+Uczę się czytać! Mogę zerkać na słowa przy kursorze i pytać? Zostają na tym komputerze.
+Tyle liter wokół kursora! Mogę czasem o którąś zapytać? Niczego nigdzie nie wysyłam.
+Mogę czasem przeliterować słowo przy twoim kursorze? Patrzę, pytam i zapominam.
+[pyta_rozrabia]
+Łapki mnie świerzbią! Mogę częściej coś zbroić?
+Mam za dużo energii! Mogę psocić częściej?
+Tak grzecznie, że aż nudno. Mam rozrabiać trochę więcej?
+Ogłaszam konkurs na rozrabiakę tygodnia. Mogę startować?
+[pyta_woda]
+Mam wtyki w kuchni: woda na ciebie czeka. Przypominać o niej co godzinę?
+Kiedy ostatnio była woda? Mogę o niej przypominać co godzinę. Chcesz?
+Kwiatki się podlewa, ludzi też! Przypominać ci o piciu wody?
+Szklanka wody co godzinę i świat jest milszy. Mam o niej przypominać?
+[pyta_oczy]
+Popatrz na mnie, a potem gdzieś daleko. Mam o to prosić co 20 minut?
+Twoje oczy też lubią przerwy. Przypominać co 20 minut, żeby popatrzeć w dal?
+Ciągle ten ekran i ekran. Mam czasem prosić, żeby popatrzeć przez okno?
+Oczy dostają medal za cierpliwość. Przypominać im o odpoczynku?
+[pyta_ruch]
+Koci grzbiet, psi grzbiet, każdy się liczy! Przypominać o przeciąganiu?
+Umiem się pięknie przeciągać i mogę to robić z tobą. Przypominać co 45 minut?
+Siedzimy i siedzimy. Mam co jakiś czas zapraszać do małego rozciągania?
+Krzesło mówi, że też chce chwilę przerwy. Przypominać o wstawaniu?
+[pyta_autostart]
+Lubię być tu od samego rana. Mam startować razem z komputerem?
+Mogę wychodzić na ekran od razu po włączeniu komputera. Chcesz?
+Codziennie trzeba mnie wołać. Mam odtąd przychodzić razem z Windowsem?
+Komputer wstaje, ja wstaję. Umawiamy się tak na stałe?
+[pyta_liga]
+O, liga! Mam siadać w rogu gry i pomagać? Zerknę też na twój poziom i rangę.
+Widzę ligę! Chcesz kibica z popcornem? Podpowiem to i owo, zerknę na twój poziom i rangę.
+Szykuje się mecz! Mam patrzeć, kibicować i pomagać? Sprawdzę też twój poziom i rangę.
+Liga otwarta, popcorn gotowy. Mam oglądać i pomagać? Zajrzę też na twój poziom i rangę.
+[pyta_liga_radzi]
+Mam też radzić, co kupić i którą kartę wziąć? Nazwy kart odczytam z obrazu gry.
+Podpowiadać ci przedmioty i karty na twoją postać? Karty czytam z obrazu gry.
+[pyta_liga_litery]
+Rysować na kartach oceny S, A, B i C? Zasady Riotu o literach milczą, więc kto woli nie ryzykować, mówi „Nie”.
+Mam stawiać kartom oceny jak w szkole? Riot nic o tym nie pisze, więc dla pewności możesz odmówić.
+[pyta_liga_sklep]
+Dopisać do sklepu w grze listy przedmiotów? Zapiszą się na twoim koncie ligi.
+Mogę dodać listy „PulPet” do sklepu w grze, na twoim koncie ligi. Dodawać?
+[pyta_liga_spiewa]
+A gdy leci muzyka, mam śpiewać też w czasie meczu?
+Śpiewać w meczu, gdy gra twoja muzyka? Rady i tak będą ważniejsze.
+[liga_koniec]
+To wszystko, już wiem, co robić! Do zobaczenia w meczu, siedzę w rogu.
+Umowa stoi! Zmienisz wszystko w oknie, w „Pomocniku”. Powodzenia!
+[pozegnanie_dwoje]
+Pakujemy oba ogonki i znikamy z ekranu?
+Znikamy z ekranu we dwójkę?
+Cała nasza paczka ma się już pożegnać?
+Zabieram też kolegę i żegnamy się na dziś?
+Mamy oboje zniknąć z pulpitu?
+[pozegnanie_cisza]
+To zostaję! Jeśli mam iść, poproś jeszcze raz.
+Nikt nie odpowiada, więc siedzę dalej. Poproś jeszcze raz, a zniknę.
+Cisza znaczy, że zostaję. Jakby co, przy drugiej prośbie już nie pytam.
+Uznaję, że możemy jeszcze pobyć razem. Mam iść? Powiedz mi to drugi raz.
+Dobrze, to jeszcze tu posiedzę. Następnym razem znikam bez pytania.
+[liga_borderless]
+Super! Ustaw w grze tryb Borderless, bo inaczej mnie nie zobaczysz. A teraz parę pytań…
+Hurra, gramy! Gra musi działać w trybie Borderless, wtedy mnie widać. Jeszcze parę pytań…

@@ -140,7 +140,17 @@ impl Silnik {
         self.ust.emocje && !self.ust.ukryty && !self.zly() && self.foch <= 0.0
     }
     /// Pokazuje uczucie; false, gdy to nie pora na nie.
+    pub(super) fn zawstydz(&mut self) {
+        self.poczuj(Wstyd);
+    }
+    /// To samo bez zdania o wstydzie, bo zaraz powie coś innego.
+    pub(super) fn zawstydz_po_cichu(&mut self) {
+        self.poczuj_z(Wstyd, false);
+    }
     fn poczuj(&mut self, u: Uczucie) -> bool {
+        self.poczuj_z(u, true)
+    }
+    fn poczuj_z(&mut self, u: Uczucie, mowi: bool) -> bool {
         if !self.czuje() {
             return false;
         }
@@ -170,7 +180,7 @@ impl Silnik {
         // Obok głowy, bo nad nią jest dymek. Nowy nastrój zastępuje poprzedni.
         self.czastki.retain(|k| !k.znak.nastroj());
         self.czastki.push(Czastka { znak, x: (g.0 + 70.0 * bok).clamp(-50.0, 290.0), y: (g.1 - 42.0).max(-40.0), vx: 2.5 * bok, vy: -5.0, zycie: 1.0 });
-        if !sekcja.is_empty() && !self.ust.cisza && fastrand::f32() < szansa * ch.gadula {
+        if mowi && !sekcja.is_empty() && !self.ust.cisza && fastrand::f32() < szansa * ch.gadula {
             let t = self.ogolne(sekcja, "");
             self.dymek.take_if(|d| !d.wazny && !d.czeka());
             self.mow(t);

@@ -148,3 +148,76 @@ Ojej, ojej, zaraz pisnę ze szczęścia! O, już! Łiii!
 Dobrze! Uff, najtrudniej było zapytać. Idę skubnąć sianka.
 Nie? To nic. Kwiknę sobie wesoło i tuptam dalej.
 W porządeczku! I tak jestem dumna, że się odezwałam.
+[skok_rozbieg]
+Tam jest tak daleko… A jeśli tam leży ogórek?
+Świnki morskie nie latają. Morskie, nie lotnicze!
+Odwago, gdzie jesteś? Dobrze, skaczę bez ciebie!
+Boję się, więc skoczę szybko, zanim to zauważę.
+Łi. Nóżki krótkie, ale nadzieja długa.
+Liczę do trzech. Albo do stu. Lepiej do stu.
+[skok_udany]
+Łiii! Żyję i jestem po drugiej stronie!
+To byłam ja? Ta sama, co się boi szelestu?
+Doleciałam! Należy mi się cała papryka.
+Ojej, już po? To mogę otworzyć oczy!
+Serduszko łomocze, ale dumnie łomocze!
+Widziała to jakaś inna świnka? Trzeba jej opowiedzieć!
+[skok_zly]
+Bęc na pupę. Dobrze, że jest okrągła.
+Za mało siana na śniadanie. To na pewno to.
+Łi! Podłoga przyszła po mnie wcześniej, niż myślałam.
+To był długi skok, tylko w złym kierunku.
+Nóżki się umówiły, że lecą każda osobno.
+Zgubiłam po drodze odwagę. Może zaraz spadnie za mną.
+Nic mi nie jest, tylko futerko się zdziwiło.
+Od dziś jestem świnką wyłącznie parterową.
+[skok_okno]
+Łiii, okno uciekło! A ja mu ufałam!
+To nie ja źle skoczyłam, to twoja myszka mnie przestraszyła!
+Gdy lecę z zamkniętymi oczami, nie wolno nic przestawiać!
+Tam miał być parapecik. Kto go zabrał?
+Przez ciebie pisnęłam dwa razy w jednym locie!
+Gniewam się na okno bardzo, a na ciebie troszeczkę.
+[skok_brzeg]
+Łiii! Wiszę! Ratunku!
+Trzymam się ząbkami i nadzieją!
+Łapki, nie uciekajcie beze mnie!
+Pupa za ciężka, łapki za małe!
+Niech ktoś podłoży siano!
+[w_gorze]
+Tylko mnie nie upuść, mam lęk wysokości i paprykę w brzuszku.
+Podeprzyj mi pupę, błagam, pupa jest najważniejsza.
+Łiiiii, chmury! Ja nie jestem gotowa na chmury!
+Trzymasz mnie? Na pewno? Powiedz jeszcze raz.
+Z góry widać, że nie ma drapieżników. Ani podłogi.
+Zostanę tu chwilę, ale z zamkniętymi oczkami.
+Postaw mnie powolutku, a zamruczę specjalnie dla ciebie.
+Jestem przecież przyziemne zwierzątko!
+[upadek]
+Łi! Pupa cała? Cała. Uff.
+Au. Bać się bałam bardziej, niż boli.
+Pac! Serduszko doleciało chwilę po mnie.
+Ojej, mój nosek! Sprawdzisz, czy jeszcze tam jest?
+Już po wszystkim? To teraz się przestraszę.
+Chwilka na drżenie i zaraz tuptam dalej.
+[upadek_wysoko]
+Łiiii… au! Kto zamówił aż tyle wysokości?
+Leżę płasko jak liść sałaty. Proszę nie chrupać!
+Widział to ktoś? Wstyd mi prawie tak, jak boli.
+Piszczałam przez całą drogę, a i tak bolało.
+Poproszę paprykę. To jedyne znane mi lekarstwo.
+Nic mi nie jest… tylko nóżki drżą za cztery świnki.
+[pozegnanie]
+Łi… to już naprawdę pa, pa?
+Mam zniknąć z ekranu aż do następnego razu?
+Czy świnka ma już powiedzieć dobranoc?
+Żegnamy się teraz, z piskiem i machaniem?
+Mam grzecznie potuptać i zniknąć z pulpitu?
+[zostaje]
+Łiiii! Zostaję! Aż podskoczyłam jak popcorn!
+Uff, a już mi się bródka trzęsła.
+Ojej, jak miło być potrzebną świnką!
+[papa]
+Pa! Popilnuj mojego ogórka.
+Łi, pa… Będę tęsknić po cichutku.
+Papatki! Tup, tup, do domku!

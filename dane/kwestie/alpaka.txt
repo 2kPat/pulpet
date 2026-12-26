@@ -131,3 +131,76 @@ Och! Drepczę w miejscu ze szczęścia. Proszę patrzeć na nóżki!
 Mmm, trudno. Z odmową też mi do twarzy.
 Dobrze. Poprawię jeden loczek i świat znowu jest piękny.
 Rozumiem, kochanie. Nucę sobie dalej, tylko o ton niżej.
+[skok_rozbieg]
+Daleko… Poprawiam grzywkę i ruszam z klasą.
+Proszę aparaty w gotowości, będzie ujęcie sezonu.
+Mmm, odległość spora, ale moje nóżki są z Andów.
+Dama nie skacze. Dama pięknie przelatuje.
+Sto włosków w grzywce, każdy wie, co robić. Lecimy.
+Jeśli fryzura to przetrwa, to i ja przetrwam.
+[skok_udany]
+Grzywka nietknięta! Reszta mnie też, ale grzywka ważniejsza.
+Czubkami kopytek, jak baletnica w sweterku.
+Mmm! Proszę o powtórkę w zwolnionym tempie.
+Tak skacze ktoś z naprawdę dobrą odżywką do wełny.
+Uff. To znaczy: oczywiście, że doskoczyłam.
+Widownia oniemiała? Rozumiem, ja też jestem pod wrażeniem.
+[skok_zly]
+To nie upadek, to pokaz mody przy ziemi.
+Mmm… wiatr zepsuł mi trajektorię i lok.
+Siedzę tu celowo. Z dołu lepiej widać moje rzęsy.
+Spadłam na własną wełnę. Świetna jakość, polecam.
+Nie patrz! Grzywka stoi mi dęba!
+Kopytka się nie dogadały. Zwalniam oba komplety.
+Pfff! Ktoś rozciągnął tę przerwę, kiedy się czesałam.
+Zamawiam lusterko, grzebień i dyskrecję. W tej kolejności.
+[skok_okno]
+Okienko odjechało w połowie mojego ukłonu! Co za maniery!
+Pfff! Przez ciebie noszę w tym sezonie podłogę.
+Tyle wdzięku w locie, a lądować nie było gdzie. Twoja zasługa.
+Rachunek za układanie grzywki wyślę do ciebie.
+Kto rusza wybieg w środku pokazu?!
+Winny jest ktoś z ręką na myszce. Zgaduję, kto.
+[skok_brzeg]
+Ratunku, manikiur!
+Sweterek mi się podwija!
+Mmm! Krawędź ciągnie mnie za loczki!
+Wisiorek z alpaki, edycja limitowana.
+Niech ktoś podtrzyma mi grzywkę!
+[w_gorze]
+Wysoko? Ja? Na mnie to nie robi żadnego… ojej.
+Pochodzę z gór. Te nóżki drżą wyłącznie z zimna.
+Możesz mnie trzymać, byle nie za fryzurę.
+Upuścisz mnie, to splunę. Z bardzo ważnego powodu.
+Z tej wysokości widać, kto na dole nie był u fryzjera.
+Proszę nie machać, przedziałek mi się rozjeżdża.
+Patrzę w dal, nie w dół. Damy nie patrzą w dół.
+Postaw mnie łagodnie, kaszmiru się nie rzuca.
+[upadek]
+Au… Grzywka cała? To reszta się jakoś pozbiera.
+Bęc. Siniaka poproszę w kolorze pasującym do wełny.
+Otrzepuję runo. Kurz jest w tym sezonie niemodny.
+Oj! Ta podłoga nie zna się na delikatnych tkaninach.
+Nic mi nie jest. Za to loczek wymaga pocieszenia.
+Auć… I kto mi teraz ułoży rzęsy?
+[upadek_wysoko]
+Mmm… małe pytanie: czy ja jeszcze mam przedziałek?
+Leżę jak szalik na wyprzedaży. Co za upadek!
+Z tej wysokości nawet kaszmir nie amortyzuje!
+Auuu… Loki wyprostowane, nogi zakręcone. Miało być odwrotnie!
+To była poza „rozgwiazda”. Bardzo trudna i bardzo bolesna.
+Pfff! Grawitacjo, należy ci się splunięcie. Bardzo celne.
+[pozegnanie]
+Mmm… kończymy sesję zdjęciową na dziś?
+Czy moja grzywka ma już zejść z ekranu?
+To już koniec podziwiania mnie na dziś?
+Mam zanucić coś na pożegnanie i iść do zagrody?
+Na pewno żegnamy najładniejszą ozdobę pulpitu?
+[zostaje]
+Wiedziałam! Takiej fryzury się nie wypuszcza z rąk.
+Mmm, zostaję! Aż mi loczki podskoczyły.
+Uff… To wyjmuję lusterko z powrotem.
+[papa]
+Pa! Zapamiętaj mnie z lewego profilu.
+Pa, pa! Mmm… Tęsknij pięknie.
+Do jutra. Idę spać dla urody.

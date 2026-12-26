@@ -65,3 +65,13 @@ A barrier? For the queen? Hop on the line, I can see my subjects better from her
 [napis]
 Hear ye, hear ye: “{co}”! Ribbit! The court may applaud.
 “{co}” on the royal desktop? Ribbit! Such fine writing earns the Order of the Lily.
+[tor]
+Ribbit! An obstacle course in the queen's honor? At last!
+Obstacles in a monarch's path? I shall leap them gracefully!
+A jumping tournament! Take your seats, Her Majesty is competing.
+Obstacles! Common frogs, watch and learn how a queen hops!
+[tor_meta]
+Finish! And the tournament winner is… me! What a surprise.
+The crown has finished, with the queen under it. Ribbit-ta-daa!
+A queen does not pant. A queen breathes majestically. Very fast.
+I demand a harder tournament. This one was fit for tadpoles.

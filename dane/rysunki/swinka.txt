@@ -65,3 +65,13 @@ Kreska zagradza drogę! Wdrapuję się, łi, nie patrz… Udało się, stoję!
 [napis]
 Podchodzę cichutko, czytam: „{co}”. Uff, nie gryzie! Łiii!
 Przeczytałam „{co}” całkiem sama i nawet nie pisnęłam! No, raz. Łi.
+[tor]
+Tor przeszkód?! Łiii! A on na pewno nie gryzie?
+Przeszkody… Dobrze, skaczę, zanim dotrze do mnie, że się boję.
+Widzę tor! Za ostatnią przeszkodą czeka ogórek. Tak sobie wmawiam!
+Łi… tyle skakania? Załatwię to metodą na popcorn!
+[tor_meta]
+Meta! Przeskoczyłam wszystko i piszczałam tylko od startu do końca!
+Łiii! Świnka sportowa! A dawniej bałam się nawet słomki!
+Uff, nóżki już stoją, a serduszko dalej biegnie. Ktoś je złapie?
+Za taką dzielność należy mi się papryka. Cała, a nie pasek!

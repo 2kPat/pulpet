@@ -133,3 +133,76 @@ High five! Another high five! And one for the tail!
 Sure! We play on, no whistle.
 No problem! Two hops and I'm good as new.
 Accepted! A good player doesn't argue with the ref.
+[skok_rozbieg]
+Ooh, long distance! Finally something for a pro!
+Stretching my calves. Three, two… wait, the left one too.
+Coach says you've got this! I'm the coach, so I believe it.
+Quiet in the stands. This attempt is for the medal.
+Tail tight, ears back, eyes on the other side!
+Warm-up done, opponent straight ahead. It's that window!
+[skok_udany]
+Gooool! I mean, I made it! Same thing!
+Twenty-five feet and a little extra on the house!
+See these legs? Practice makes kangaroo!
+The crowd goes wild! I'm the crowd, but it's really wild.
+By a whisker! Good thing I've been training my whiskers.
+Stuck the landing! Judges, give me tens.
+[skok_zly]
+False start! I false-started halfway through the air.
+That was a squat. A very deep one with a long ride down.
+Off day for the left leg. The right one too, to be honest.
+The floor's in the lead, but it's only the first half!
+I was one hop short. The midair kind.
+Rematch! The first game was just a warm-up.
+Coach is shaking his head. Athlete pretends not to see.
+New technique: go down first, figure out the rest later!
+[skok_okno]
+Offside! Somebody moved the goal mid-play!
+Ref! The human moved the field!
+With a window that stayed put, that's a world record. Your fault!
+Dirty play! I saw that mouse!
+Coach is giving you ten squats. That's for the window!
+Yellow card for you. You jump at things that hold still!
+[skok_brzeg]
+Pull-ups! One… one… still one!
+Hanging on! Tail, do something!
+This counts as arm day!
+Cheer for me! Loud, I'm slipping!
+Not letting go! Champion grip!
+[w_gorze]
+Higher! This is the longest jump of my career!
+Does this count as a record? Say it counts!
+Legs running in midair. Free workout!
+I can see the whole field! Great view of the tactics.
+I jump higher from the ground! Almost. Put me down, watch.
+Holding me like a goalie? Say it's a good goalie!
+My head's spinning a little. In a sporty way!
+Toss me up again! I feel like a ball on a penalty kick.
+[upadek]
+Ouch! Okay, that's the warm-up done.
+Oh, my knee! Walk it off, hop it off, all better.
+Bonk, tail first. That's what the shock absorber is for!
+Thud! This floor trains hard. Respect.
+Ow. Coach says no whining. Okay, Coach…
+That was a diving save. We just forgot the ball.
+[upadek_wysoko]
+Medic! Stretcher! Or at least an ice pack and a carrot!
+I'm down on the canvas. Count slowly, ref, up to a hundred.
+Aaaow… That was every sore muscle in the world at once.
+Tough guys grit their teeth… Gritted. Still hurts.
+I'm as flat as a gym mat. Do your sit-ups elsewhere!
+Record jump downward! Write it down before I get weepy.
+[pozegnanie]
+Final whistle? Am I really leaving the field?
+Gloves off, and we're done for today?
+Should Coach pick up the balls and hit the locker room?
+One last high five and we all head home?
+Are we really saying goodbye to the team captain?
+[zostaje]
+Overtime! Hop, hop, I love overtime!
+I'm staying! Three happy hops, count with me!
+Phew! My legs were turning to noodles on the way out.
+[papa]
+Hop and bye! Remember to stretch!
+See ya, team! Hopping home.
+Bye! Drink water, that's an order!

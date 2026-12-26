@@ -27,6 +27,7 @@ const REPOZYTORIUM: &str = "pulpet";
 const PLIK: &str = "PulPet.exe";
 pub const WERSJA: &str = env!("CARGO_PKG_VERSION");
 
+const ROBOCZE: &str = "PulPet-aktualizacja";
 const NOWY: &str = "PulPet-nowy.exe";
 const STARY: &str = "PulPet-stary.exe";
 /// Więcej niż to nie jest naszym programem.
@@ -45,9 +46,13 @@ pub fn pilnuj() {
     std::thread::spawn(|| {
         sleep(Duration::from_secs(60));
         // Poprzednia wersja już się zakończyła; jeśli nie, zniknie przy następnym starcie.
-        for p in fs::read_dir(ustawienia::folder()).into_iter().flatten().flatten().filter(|p| p.file_name().to_string_lossy().ends_with(STARY)) {
+        if ustawienia::posprzataj() {
+            crate::polecenia::wyslij(crate::polecenia::Polecenie::Przeladuj, 0);
+        }
+        for p in fs::read_dir(robocze()).into_iter().flatten().flatten().filter(|p| p.file_name().to_string_lossy().ends_with(STARY)) {
             let _ = fs::remove_file(p.path());
         }
+        usun_puste(&robocze());
         while dostepne() {
             let brak_sieci = Ustawienia::wczytaj().aktualizacje && sprawdz(|_| ()).is_err_and(|e| w_obu(BRAK_SIECI).contains(&e.as_str()));
             sleep(Duration::from_secs(if brak_sieci { 3600 } else { 24 * 3600 }));
@@ -61,9 +66,26 @@ pub fn sprawdz(mow: impl Fn(String)) -> Result<Option<String>, String> {
         api: format!("https://api.github.com/repos/{WLASCICIEL}/{REPOZYTORIUM}/releases/latest"),
         pliki: format!("https://github.com/{WLASCICIEL}/{REPOZYTORIUM}/releases/download/"),
         exe: std::env::current_exe().map_err(|e| tf("Nie wiadomo, gdzie leży program: {1}", &[&e]))?,
-        dane: ustawienia::folder(),
+        dane: robocze(),
+        blokada: ustawienia::folder().join("aktualizacja.blokada"),
     };
-    zaktualizuj(&m, WERSJA, uruchamia_sie, mow)
+    let wynik = zaktualizuj(&m, WERSJA, uruchamia_sie, mow);
+    usun_puste(&m.dane);
+    wynik
+}
+/// Folder obok programu jest potrzebny tylko na czas aktualizacji; z plikami w środku nie da się go usunąć.
+fn usun_puste(f: &Path) {
+    if f.ends_with(ROBOCZE) {
+        let _ = fs::remove_dir(f);
+    }
+}
+
+/// Gdzie leży pobrany i poprzedni program. Działającego nie da się przenieść na inny dysk, wtedy folder jest obok niego.
+fn robocze() -> PathBuf {
+    let (dane, exe) = (ustawienia::folder(), std::env::current_exe().unwrap_or_default());
+    // Prawdziwe ścieżki, bo folder z danymi może być przekierowany na inny dysk.
+    let dysk = |p: &Path| fs::canonicalize(p).ok().and_then(|p| Some(p.components().next()?.as_os_str().to_owned()));
+    if dysk(&dane) == dysk(&exe) { dane } else { exe.with_file_name(ROBOCZE) }
 }
 
 struct Miejsce {
@@ -72,13 +94,15 @@ struct Miejsce {
     pliki: String,
     exe: PathBuf,
     dane: PathBuf,
+    blokada: PathBuf,
 }
 
 fn zaktualizuj(m: &Miejsce, moja: &str, proba: fn(&Path, &str) -> bool, mow: impl Fn(String)) -> Result<Option<String>, String> {
-    let zapis = |e: io::Error| tf("Nie da się zapisać nowej wersji obok programu: {1}", &[&e]);
+    let zapis = |e: io::Error| tf("Nie da się zapisać nowej wersji: {1}", &[&e]);
     fs::create_dir_all(&m.dane).map_err(zapis)?;
+    fs::create_dir_all(m.blokada.parent().unwrap_or(&m.dane)).map_err(zapis)?;
     // Zwierzak i jego okno to dwa procesy; aktualizuje naraz tylko jeden.
-    let blokada = File::create(m.dane.join("aktualizacja.blokada")).map_err(zapis)?;
+    let blokada = File::create(&m.blokada).map_err(zapis)?;
     if blokada.try_lock().is_err() {
         return Err(t("Aktualizacja już trwa.").into());
     }
@@ -97,6 +121,8 @@ fn zaktualizuj(m: &Miejsce, moja: &str, proba: fn(&Path, &str) -> bool, mow: imp
         return Err(t("Pobrany plik jest uszkodzony, zostaje obecna wersja.").into());
     }
     let nowy = m.dane.join(NOWY);
+    // Drugi proces mógł w tym czasie posprzątać pusty folder.
+    fs::create_dir_all(&m.dane).map_err(zapis)?;
     let wynik = zapisz(&nowy, &bajty).map_err(zapis).and_then(|_| {
         if !proba(&nowy, &wersja) {
             return Err(t("Nowa wersja nie uruchamia się na tym komputerze, zostaje obecna.").into());
@@ -200,7 +226,7 @@ fn podmien(exe: &Path, nowy: &Path, stary: &Path) -> io::Result<()> {
     })
 }
 /// Antywirus i indeksowanie trzymają świeży plik przez chwilę.
-fn uparcie(f: impl Fn() -> io::Result<()>) -> io::Result<()> {
+pub(crate) fn uparcie(f: impl Fn() -> io::Result<()>) -> io::Result<()> {
     for _ in 0..15 {
         if f().is_ok() {
             return Ok(());
@@ -363,7 +389,7 @@ mod testy {
         fs::create_dir_all(&f).unwrap();
         let nowy = program("nowy");
         let adres = serwer(tag, skrot_z_sieci.unwrap_or(&skrot(&nowy)), nowy, uciety);
-        let m = Miejsce { api: format!("{adres}/api"), pliki: format!("{adres}/plik"), exe: f.join("PulPet.exe"), dane: f.join("PulPet-dane") };
+        let m = Miejsce { api: format!("{adres}/api"), pliki: format!("{adres}/plik"), exe: f.join("PulPet.exe"), dane: f.join("PulPet-dane"), blokada: f.join("aktualizacja.blokada") };
         fs::write(&m.exe, program("stary")).unwrap();
         let wynik = zaktualizuj(&m, "1.0.0", if rusza { |_, w| w == "1.2.0" } else { |_, _| false }, |_| ());
         let zostalo = String::from_utf8_lossy(&fs::read(&m.exe).unwrap()[0x80..]).into_owned();

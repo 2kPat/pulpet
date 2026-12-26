@@ -129,3 +129,76 @@ Hurra! Zapamiętam to „tak” i schowam za lewym uchem!
 Dobrze! Już o tym zapomniałem, a to u słonia rzadkość!
 Nic nie szkodzi! Pomacham uszami i polecę dalej. Pieszo.
 Jasne! Trąbka prosta, uszy wesołe, idziemy dalej.
+[skok_rozbieg]
+Ojej, daleko! Zawiążę supełek na trąbie, żeby się o nią nie potknąć.
+Słonie podobno nie skaczą. Zaraz im pokażę!
+Uszy na boki, będą moimi skrzydłami.
+Pamiętam, jak się skacze. Raz widziałem żabę!
+Trąbka do przodu, pupa za nią. Lecimy!
+Tru-tu! Uwaga tam, nadlatuje mały słoń!
+[skok_udany]
+Udało się! Zapamiętam ten skok do końca życia!
+Nie było widać? Zapamiętam i opowiem ze szczegółami.
+Byłem lekki jak piórko! Tylko szyby trochę zadźwięczały.
+Tru-tu-tu! Mama nigdy mi nie uwierzy!
+Przybij trąbkę! To znaczy: piątkę!
+Aż mi uszy klaszczą same z siebie!
+[skok_zly]
+Bęc! Spokojnie, mam bardzo miękką pupę.
+Uszy się nie rozłożyły. Następnym razem sprawdzę przed lotem.
+Żaba robiła to inaczej. Muszę ją zapytać jak.
+Potknąłem się o trąbę. W powietrzu! To nowa sztuczka.
+Leżę tu celowo i liczę chmurki. Jedna… A nie, to kursor.
+To łup było takie głośne, że sam się go przestraszyłem!
+To przez wczorajszego banana. Był wyjątkowo ciężki.
+Trąba zaplątała mi się w ucho. Poza tym świetnie!
+[skok_okno]
+Ej, okienko mi uciekło! Widziałem, kto je ruszał!
+Pamiętam dokładnie, gdzie stało. A teraz stoi gdzie indziej!
+Celowałem sercem i trąbą, a ktoś zabrał mi okno spod nóg.
+To przez ciebie bęc. Wybaczę za jedno przytulenie.
+Skoczyłem w okno, a trafiłem w nic. Nic jest bardzo twarde!
+Halo, moje lądowisko! Kto je przeprowadził?
+[skok_brzeg]
+Trzymam się trąbką! Długo tak nie dam rady.
+Uszka, to wasza wielka chwila!
+Jedna noga tu, trzy nie wiadomo gdzie.
+Podłogo, jeszcze chwileczkę!
+Uwaga na dole, słoń na włosku!
+[w_gorze]
+Trzymaj mnie obiema rękami. Albo trzema, jak masz.
+Z tej wysokości nawet mysz mnie nie przestraszy. Chyba.
+Brzuszek mi się kręci jak pralka. Przytul mnie bliżej.
+Pamiętaj: słonia bardzo trudno złapać w locie.
+Stąd moja piłka wygląda jak groszek!
+Tylko mnie nie upuść, bo potem będę to pamiętał sto lat.
+Wiem, że jestem słodki, ale nie machaj mną!
+Czy możemy już wrócić? Podłoga za mną tęskni.
+[upadek]
+Auć! Trąbka pomasuje, trąbka wie gdzie.
+Bum! Przepraszam wszystkich, którzy mieszkają pod spodem.
+Oj, przy lądowaniu nadepnąłem sobie na ucho.
+Ała… Zapamiętam: podłoga jest twarda.
+Klap! Zdmuchuję kurz trąbą i kicham.
+Tru… Będzie guzek. Malutki, jak na słonia.
+[upadek_wysoko]
+TRUUU! To bolało! Będę to pamiętał do późnej starości!
+Jestem płaski jak szary kocyk z trąbką.
+Trąbka zwinęła mi się w precelek. Proszę rozwinąć.
+Ojej, ojej… Trzeba podmuchać na całego słonia.
+Auuu… Chyba mam teraz pupę w kształcie podłogi.
+Buuu… Poproszę przytulenie w słoniowym rozmiarze.
+[pozegnanie]
+Mam spakować uszy i iść do domu?
+Czy to pora na pożegnalne trąbienie?
+Czy mam pomachać uchem i sobie pójść?
+Na pewno wyłączamy dziś słonika?
+To już koniec naszej zabawy na dzisiaj?
+[zostaje]
+Tru-tu-tu! Zostaję! Uszy same mi klaszczą!
+Ojej, jak dobrze! Daj, uściskam cię trąbką!
+Uff… Z radości oddam ci banana. No, połówkę.
+[papa]
+Pa, pa! Nie zapomnę cię!
+Tru-tu! Macham uchem!
+Do jutra. Pamiętam drogę!

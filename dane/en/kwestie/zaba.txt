@@ -148,3 +148,76 @@ Yes? Sound the trumpets! No trumpets? Then I will: ribbit-ta-daa!
 The queen takes it gracefully. Just look at all this grace!
 So be it. It was duly noted on a leaf, and the leaf floated off.
 Ribbit, oh well! I'm off to bow nicely to someone. Possibly myself.
+[skok_rozbieg]
+A royal leap requires royal silence. Ribbit!
+So far… Could someone slide a lily pad over? No? Fine.
+Make way, Her Highness is winding up.
+These royal legs are for something. Observe.
+The royal surveyor declared it far. The royal surveyor is fired.
+Crown jammed on, legs coiled, dignity at normal levels.
+[skok_udany]
+Ribbit! That's how nobility jumps. Green nobility.
+Put it in the chronicles: I made it, and gracefully.
+Not one drop of dignity spilled!
+A velvet-cushion landing. Applaud, subjects!
+The whole pond will be croaking about this till sunrise.
+A leap like that deserves its own fanfare. Rib-rib-ribbiiit!
+[skok_zly]
+I have descended to the common folk. In person. Be grateful.
+Where was the red carpet?! It was meant to reach the other side!
+Ribbit… The crown tipped me. Too much majesty up front.
+It's protocol: up first, then down with dignity.
+Floor inspection complete. The floor is hard. Outrageous!
+The queen is gathering her legs. No assistance required!
+I was checking down here for a prince. None. Heading back.
+That was a dress rehearsal for the fall of an empire. Flawless!
+[skok_okno]
+A coup! Someone has kidnapped the royal landing pad!
+Who let that window leave without permission? You?
+I aimed like a queen, then the palace moved house. Your doing!
+Hands off the windows while the monarch is airborne!
+To the dungeon with that mouse! Once I dig a dungeon.
+Ribbit! I'm owed an apology and three plump flies.
+[skok_brzeg]
+Royal audience suspended. So am I.
+Fetch the queen a lily ladder!
+Sticky toes, don't fail the crown!
+Ribbit… rib-help!
+I kick with dignity.
+[w_gorze]
+Ribbit! Careful, you're carrying the head of the pond, plus legs!
+Higher, please, I wish to inspect my borders.
+No dropping. Finding the crown afterward takes hours.
+Does this royal carriage have handrails? Just curious.
+I'm afraid of heights, but my subjects mustn't know.
+From here my pond looks like a puddle. Tell no one.
+I hover above the nation. It suits me.
+Hold me and you get the Order of the Lily. Drop me and it's revoked!
+[upadek]
+Ow! Who allowed a floor to be harder than a lily pad?
+Splat! Hold the fanfare. That was not my curtsy.
+Ribbit… Crown askew, but dignity upright.
+That floor didn't curtsy, it smacked me!
+No matter. A ruler dusts off and keeps ruling.
+Blow on this paw! With all due respect!
+[upadek_wysoko]
+Owww! A fall worthy of an entire dynasty!
+I got stamped flat like a seal on a decree.
+Were the subjects watching? I hope they all blinked.
+Queens don't croak from pain. Croooak… Well, almost.
+I hereby abolish gravity. Effective immediately!
+I ache from my crown to my webbed toes. Outrageous!
+[pozegnanie]
+Could this be the end of today's audience?
+Is the Queen to leave the desktop and retire to her chambers?
+Do we bid Her Highness farewell and shut the palace?
+Shall I croak my goodbyes and return to the pond?
+Do we roll up the red carpet, and the Queen vanishes?
+[zostaje]
+Ribbit! Wise choice. I award you the Honorary Leaf!
+I'm keeping the throne! The pond can wait.
+Phew… I mean, naturally. The court rejoices!
+[papa]
+Adieu, my people! Ribbit!
+Hop to the pond! Till we croak again.
+You are graciously dismissed. Ribbit, ribbit!

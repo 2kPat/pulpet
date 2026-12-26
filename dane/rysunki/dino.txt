@@ -74,3 +74,13 @@ Nowe pasmo górskie na trasie! Tup, tup pod górę i stoję na kresce!
 [napis]
 Malowidło naskalne! Odczytuję: „{co}”. Naukowcy będą to badać latami!
 Rawr! „{co}”! Tak ładnych śladów nie zostawił nawet mój wujek w błocie.
+[tor]
+Rawr, tor przeszkód! Czyli ewolucja wymyśliła jednak coś fajnego!
+Przeszkody do skakania! Za moich czasów mówiło się na to „droga”.
+Mam to przeskoczyć? Dobrze, że skacze się nogami, bo z rączek marny pożytek.
+Widzę tor! Ogon pokona go chwilę po mnie, ale pokona!
+[tor_meta]
+Meta! Kto mówił, że mój gatunek nie ma przyszłości?!
+Medal na szyję poproszę. Sam nie założę, rączki kończą się za wcześnie.
+Uff… sapię jak wulkan po bardzo udanym wybuchu.
+Teraz tor na miarę jury! Z paprocią na mecie, dla motywacji.

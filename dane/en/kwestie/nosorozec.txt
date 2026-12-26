@@ -143,3 +143,76 @@ Vroom! My engine whistled with joy!
 Okay! Turning around. That'll take me about half the desktop.
 That's fine! It bounced off my armor. Didn't hurt a bit.
 Sure, got it! I'll stand here and pretend to be a wardrobe.
+[skok_rozbieg]
+Far or near? My horn says medium. My horn knows nothing.
+Fair warning: I'm leaving my brakes on this side!
+Target spotted! It's that blurry blob, right?
+Two tons going airborne. Cross your fingers and hold the vases.
+I squint, count to three, and fly like a tank with one feather.
+Stomp, stomp… Warming up the engine. It's now or after my nap!
+[skok_udany]
+Got it! And it's even the window I was aiming for!
+Did you see that? The tank can fly!
+Thud, and I'm standing. Nothing broke, I checked twice.
+Counted my feet: four. And all on the right side!
+I aimed by ear and look at that, bull's-eye!
+I hear it was nothing but a soft whoosh. And then the boom at the end.
+[skok_zly]
+Oops. I thought that ledge was closer. A lot closer.
+That wasn't a fall, I was testing how sturdy the floor is.
+I saw two windows and jumped for the one that isn't there.
+Kaboom! Armor's fine, pride's a little dented.
+Great speed, but the direction was more of a suggestion.
+Not enough speed. Or too many apples.
+I meant to park one floor up. Ended up in the garage.
+Sorry, floor! I didn't see you rushing up like that.
+[skok_okno]
+Hey, the window ran off! And I could barely see it to begin with!
+My aim was fine, the target went for a walk. Who took it out?
+You don't take a wall away from a charging rhino! A window, I mean.
+This is on you! A moving target is two mysteries at once for me.
+The window drove off, and I've got no turn signal or brakes.
+Next time please holler, “Look out, moving it!”
+[skok_brzeg]
+Dangling! Horn's holding, the rest objects.
+Help, two tons on one toe!
+Thick skin, thin grip!
+I'm not giving up yet! Yet…
+Hang in there, little window.
+[w_gorze]
+Just don't drop me, the floor will never forgive us!
+High up? I can't see the bottom, so it's almost fine.
+You're holding me with one mouse? That is one mighty mouse!
+Is there any parking up here? A cloud would do.
+I trust you with all of me, and that's a whole lot of me.
+Everything's even blurrier from up here. How charming!
+If your arm gets tired, give me about a week's notice.
+Rhinos don't have wings. I checked by eye, so don't quote me.
+[upadek]
+Whump! Who parked a floor in my way?
+Oops. My armor didn't even notice. Almost.
+Boom! Horn's fine, furniture too. Success!
+Ouch, my rump! The one spot with no armor.
+Did something shake? Relax, I just sat down.
+I'm up! I think. Which way is up?
+[upadek_wysoko]
+Owww! That hurt right through all the armor.
+I'm lying flat. Please don't mistake me for a parking lot.
+I think I left a me-shaped dent in the floor.
+I see stars! First time I've ever seen anything this clearly!
+Two tons came down and two tons are saying: ouch.
+Ouch… Hug me? Just steer around the horn.
+[pozegnanie]
+Should I park, turn off the lights and say bye?
+Is it time to switch off the engine and say goodbye?
+Is the tank rolling into the garage for the night?
+Say goodbye and leave without knocking anything over?
+Is it time for one last stomp and bye-bye?
+[zostaje]
+Hooray! Stomp! Oops, something fell!
+Phew! I'm so relieved my armor went soft.
+I'm staying! I'll watch out for the vases. Most of them.
+[papa]
+Bye! Leaving on tiptoe. Crash!
+Bye-bye! A hug, but a gentle one.
+See ya! Engine off.

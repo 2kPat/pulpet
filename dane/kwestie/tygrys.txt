@@ -128,3 +128,76 @@ Wiedziałem! Tygrysie wąsy nigdy się nie mylą!
 Dobrze! Dzielny łowca przyjmuje to z podniesionym ogonem.
 Nie? Nic nie szkodzi, idę skradać się za własnym cieniem.
 Grr… to znaczy: w porządku! Grr było z przyzwyczajenia.
+[skok_rozbieg]
+Daleko… Tygrys się nie boi. Tygrys tylko dokładnie mierzy.
+Karton mówił, że nie dam rady. Karton jeszcze zobaczy! Grr!
+Ogon, trzymaj równowagę. Liczę na ciebie, kolego!
+Łowca przyczaja się do wielkiego skoku. Proszę nie kichać!
+Jak doskoczę, należy mi się dodatkowy pasek.
+Pupa się kręci, wąsy celują… zaraz nastąpi Skok!
+[skok_udany]
+Grrraa! Widziała to dżungla? Widział karton?
+Doleciałem! I wcale nie zamknąłem oczu. Prawie wcale.
+Tyle przestrzeni, a tygrys jeden i wystarczył!
+Skok zaliczony. Zamawiam order w paski!
+Skok bez jednego drżenia! Wąsy się nie liczą.
+Sam sobie zaraz pogratuluję: brawo, ja! Dziękuję, ja!
+[skok_zly]
+Polowałem na podłogę. Upolowana!
+Zdradziecki wiatr! Dmuchnął mi w wąsy i zmylił kurs.
+Sprawdzałem, czy na dole nie czai się wróg. Czysto!
+To był skok ćwiczebny. Ten prawdziwy jest dużo groźniejszy.
+Ogon skoczył za późno. Porozmawiam z nim.
+Ojej. Czy karton mógłby mnie teraz na chwilę przykryć?
+W połowie lotu przypomniała mi się rybka i przepadło…
+Tygrys nie spada. Tygrys atakuje z góry, tylko bez celu!
+[skok_okno]
+Okno się mnie przestraszyło! A ty mu pomagasz w ucieczce!
+Wąsy wymierzyły wszystko! Tylko twojej ręki nie przewidziały!
+Grr! Łowca potrzebuje nieruchomego celu, człowieku!
+Okno w nogi, tygrys w dół. Czyjaś myszka ma winną minę!
+Zapisuję w dzienniku wyprawy: człowiek podstawił mi pustkę.
+Kto rusza dżunglę w środku skoku? Należy mi się przeprosinowa rybka!
+[skok_brzeg]
+Pazurki, trzymajcie! Wszystkie, które mam!
+Wiszę… To taki groźny sposób leżenia.
+Grrr-ratunku! Znaczy: świetny widok!
+Tylne łapy, gdzie jesteście? Do góry!
+Trzymam się! Ogon dopinguje.
+[w_gorze]
+Tylko mnie nie upuść! To rozkaz groźnego tygrysa. I prośba.
+Uważaj, mam lęk wysokości. Bardzo mały, jak mój karton.
+Ryczę, bo jestem odważny. Na pewno nie ze strachu. Raaau!
+Kto wykopał taką przepaść pod moimi łapami?
+Nikomu ani słowa, że piszczałem. Dżungla ma dobre uszy.
+Orły tak codziennie? Wolę je podziwiać z dywanu.
+Zrobię teraz groźną minę, a ty udawaj, że nie drży.
+Jeszcze kawałeczek niżej i znów będę straszny.
+[upadek]
+Auć! To znaczy: grrr! Nie, jednak auć.
+Pac! Miękkie łapy, twarda podłoga. Nierówna walka.
+Oj. Podłoga zaatakowała pierwsza!
+Bęc! Sprawdzam paski. Żaden się nie odkleił.
+Auć! Wąs mi się zgiął. Ale groźnie się zgiął!
+Otrzepuję futro i groźnie patrzę na ziemię.
+[upadek_wysoko]
+Grrrauuu! Od tego łupnięcia aż mi się paski wyprostowały.
+To nic. Łowca tylko poleży i cichutko pomiauczy.
+Auu… Czy karton przyjmie obolałego bohatera?
+Ziemio, to bolało! Masz u mnie ostatnią szansę.
+Nikt nie patrzy? To sobie zapiszczę. Iiii!
+Łapy w cztery strony, ogon w piątą. Zaraz się pozbieram.
+[pozegnanie]
+Grr… na pewno kończymy dzisiejszą wyprawę?
+Mam zabrać karton i wracać do dżungli?
+Czy łowca ma już zakończyć polowanie?
+Żegnasz groźnego tygrysa, tak na serio?
+Zamykam klapki kartonu i mówimy sobie pa?
+[zostaje]
+Grrraa! Zostaję! Karton, rozpakowujemy się!
+Wiedziałem! To znaczy: trochę się bałem. Hura!
+Pfrrr! Wracam pilnować cię przed kurzem.
+[papa]
+Grr-pa! Dżungla na mnie zaczeka.
+Pa! Nie oddawaj nikomu mojego kartonu.
+Pfrrr… do następnej wyprawy!

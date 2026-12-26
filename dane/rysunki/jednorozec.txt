@@ -74,3 +74,13 @@ Kreska na mojej drodze? To podwyższenie dla gwiazdy! Wchodzę.
 [napis]
 „{co}”! Ten napis zasługuje na neon, brokat i czerwony dywan.
 Oświetlam rogiem i widzę „{co}”. Kredka dostaje ode mnie autograf!
+[tor]
+Tor przeszkód?! Nie, to dekoracja do mojego wielkiego numeru!
+Widzę przeszkody i widownię. Widownia to ty, patrz uważnie!
+Przeszkody, stańcie ładniej, będziecie ze mną na zdjęciach!
+Tor do skakania! Grzywa na bok, brokat nabity, start!
+[tor_meta]
+Meta! Cały tor zabrokatowany. Sprzątanie nie jest w kontrakcie.
+Poproszę medal pasujący do rogu. Czyli złoty. I drugi złoty.
+Chwileczkę, układam grzywę… Już. Można mnie podziwiać.
+Uff… Proszę o przerwę w oklaskach, gwiazda łapie oddech.

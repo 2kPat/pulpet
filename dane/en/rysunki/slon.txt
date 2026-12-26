@@ -65,3 +65,13 @@ A line in an elephant's way? Foot up, hop, and I'm standing on it!
 [napis]
 I run my trunk along the letters and get “{co}.” I can read! Toot-toot-toot!
 It says “{co}.” Memorized! You can erase it and ask me in a year.
+[tor]
+An obstacle course! An elephant with ballerina grace steps up. Toot!
+Oh my, obstacles! I'll flip my trunk over my back so it won't tangle.
+So much jumping! Ears out wide, they're almost wings.
+A course for an elephant? Trunk checks the way first, the rest follows!
+[tor_meta]
+Finish! And my trunk never once got under my feet!
+Phew, I'm puffing through my whole trunk. That's one long puff.
+A medal, please! I won't lose it, and if I do, I'll remember where.
+Will you draw a harder course? I've memorized this whole one.

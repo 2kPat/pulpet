@@ -129,3 +129,76 @@ Zaraz się uśmiechnę. Uwaga. Już. Po wszystkim.
 No i dobrze. Jedno słowo i po rozmowie. Lubię to.
 Rozumiem. Sam mówię „nie” dwadzieścia razy dziennie.
 W porządku. Mam liść, mam spokój, mam wszystko.
+[skok_rozbieg]
+Hm. Daleko. Jeże nie są od skakania. Fuk. Skaczę.
+Nie patrz. Przy widowni nóżki mi się plączą.
+Przymierzam się. Na oko sto ślimaków.
+Mógłbym obejść dookoła. Ale się uparłem.
+Kolce ułożone, nosek przed siebie. No to hyc.
+Liść na głowie zostaje. Będzie za spadochron.
+[skok_udany]
+No. Doskoczyłem. Nie ma o czym mówić. Mów.
+Hm! Krótkie nóżki, długi zasięg.
+Udało się. Sam jestem zdziwiony, ale cicho.
+Fuk! To było dumne. Bardzo dumne.
+Jak ktoś nie patrzył, to trudno. Drugi raz nie skaczę.
+Żadna żaba tak nie umie. No, może dwie.
+[skok_zly]
+Pyk. Kolce wbite. Teraz tu rosnę.
+Skrót na dół. Nikomu nie polecam.
+Nic nie było. To kasztan spadł.
+Fuk na to wszystko. I na tamtą krawędź też.
+Toczę się, toczę… No i po godności.
+Grunt wyszedł mi na spotkanie. Nie prosiłem.
+Zwinąłem się z gracją. Po fakcie.
+Wiewiórka by doskoczyła. Ani słowa wiewiórce.
+[skok_okno]
+Ruszyło się! Okno się ruszyło! Ktoś tu pomógł.
+Hmpf. Celowałem w okno, a nie w twoje pomysły.
+Sapię, bo to twoja wina. I tyle.
+Tupię na to przesuwanie okien. Słychać? Tup. Fuk!
+Było dobrze wymierzone. Potem przyszła twoja myszka.
+Nie gniewam się. Gniewam się. Zostaw to okno!
+[skok_brzeg]
+Wiszę. Nie komentuj. Fuk.
+Pazurki trzymają. Na razie. Fuk!
+Brzuszek na wierzchu! Nie patrzeć!
+Kolce ciążą. Nie myślałem, że aż tak.
+Gdzie te liście, kiedy są potrzebne?
+[w_gorze]
+Na ziemię. Teraz. Proszę. To ostatnie było trudne.
+Tylko nie puszczaj. Nie, żeby mi zależało. Zależy!
+Fuk! Jeże żyją w trawie, nie w chmurach!
+Zwijam się w kulkę. Kulka nie ma lęku wysokości.
+Kłuję ze strachu, nie ze złości. Przepraszam.
+Nie patrzę w dół. W górę też nie. Nigdzie nie patrzę.
+Skoro już niesiesz, to równo. I bez machania.
+Hm. Ładnie stąd. Nie powiem tego drugi raz.
+[upadek]
+Au. Fuk. Nie było żadnego „au”, przesłyszało ci się.
+Kolce miały zamortyzować. Nie zamortyzowały.
+Liść na miejscu, kolce na miejscu, humor odleciał.
+Hmpf. Do tej podłogi mam kilka uwag.
+Odbiłem się jak kasztan. Raz mi wystarczy.
+Nic mi nie jest. Nie dopytuj. No, raz możesz.
+[upadek_wysoko]
+FUK! Grawitacja, ty i ja musimy sobie porozmawiać.
+Zwinąłem się w kulkę. Jakieś dwie chmury za późno.
+To bolało. Mówię raz, a potem udaję, że wcale.
+Płaski jeż. Wyglądam jak szczotka do butów. Nie czyścić!
+Nie płaczę. Sapię. To zupełnie co innego. Chlip.
+Tak spadają szyszki. Tyle że szyszki nie mają pretensji.
+[pozegnanie]
+Hm. Mam się zwinąć i zniknąć na dziś?
+Naprawdę mam już wracać pod swoje liście?
+Żegnamy się już, zanim się rozczulę?
+Czy to pora powiedzieć „cześć” i mieć spokój?
+Zakopuję się w stercie aż do następnego razu?
+[zostaje]
+Zostaję? Hm. No dobrze. FUK! To było radosne.
+Uff. A już zaczynałem tęsknić na zapas.
+Kolce położone. Siadam obok i nic nie mówię.
+[papa]
+Pa. Tylko bez rozklejania się. To do mnie.
+Fuk, fuk. To znaczy: do jutra.
+No pa. Tęsknij, byle po cichu.

@@ -129,3 +129,76 @@ Woohoo! A flip! Another flip! Oh, my tail's in a knot!
 Okay, okay, no harm done! Already forgot! See? Gone!
 No? Okay! Off I go, I've got a hundred more ideas!
 All good, all good! Tail up and on we jump!
+[skok_rozbieg]
+Far, far, super far! But I think there's a nut over there!
+Tail ready, paws ready, brain… brain's off running somewhere!
+Wait, I was about to do something… Oh, jump! Jumping!
+That gap is two pine trees wide. Or three! Oh boy.
+Measuring, measuring, measuring, and I forgot what I'm measuring!
+Hold my acorn! Actually no, it's coming with me.
+[skok_udany]
+Woohoo! I'm on the other side! Which side was I on before?
+And the tail? The tail?! It steered like a champion!
+I made it, I made it! I have to do that fourteen more times!
+Boing, and here I am! Faster than my own thoughts!
+Park record! Nobody measured? Too bad, it's a record!
+Phew, phew! Can't believe it, can't believe it! Okay, I believe it!
+[skok_zly]
+Oh! I just remembered I buried a nut down here!
+Bonk! Relax, I landed on the fluffiest part of me.
+Halfway across I saw a butterfly, and that was that!
+The branch moved! Okay, there was no branch.
+My tail opened like a parachute, just a tiny bit late!
+I jumped too fast! The window didn't have time to come over!
+Sightseeing! There's cool stuff down here too! Ooh, lint!
+Don't look, don't look! I'm being a pinecone!
+[skok_okno]
+Hey! The window ran out from under my paws! Who's pushing it?!
+I aimed at the window and it left! It was your mouse, admit it!
+Walking trees! Nobody can jump like this, human!
+My window got hidden like a winter nut! That's your work!
+Chk-chk! No rearranging landing spots while I'm airborne!
+I was so close! Then whoosh, nothing! You owe me a peanut!
+[skok_brzeg]
+Hanging! By one claw! No, three!
+Paws, don't let go! Not even a second!
+Dingle-dangle, I'll climb right up!
+Up we go! Come on! Pretty please, up!
+Tail, this is no time to swing!
+[w_gorze]
+Ooh, so high! Can I see all my hiding spots from here?
+Higher, higher! Maybe hazelnuts grow on clouds!
+Don't let go! Ever! Unless there's a hammock full of nuts!
+Same view as a treetop, but the tree wiggles less.
+I'm flying! I declare myself a bird! A very fluffy one!
+Don't drop me, I've got a nut in my cheek and it'll spill!
+I forgot if I'm scared! Am I scared? I think I'm scared!
+While I'm up here, I'll look for a treehouse with a balcony!
+[upadek]
+Thump! Already up! See? Already!
+Ow, ow, ow! Oh, it stopped! Onward!
+Oof! My tail broke the fall! Thanks, tail!
+Downward hop! I do upward ones too! Wanna see? Watch!
+Fluffing my fur and… Wait, why am I here?
+Plop! I dropped a nut! Oh wait, just the shell.
+[upadek_wysoko]
+Ooowww! That hurt! What was I saying? Right, it hurt!
+I'm flat as a pressed leaf! Just don't stick me in a book!
+That bonk was so big I remembered where three nuts are!
+Stars, stars, so many! I'll bury a few for winter!
+I've been lying still for two whole seconds! Personal record!
+Oh, oh! Even the very tip of my tail hurts!
+[pozegnanie]
+Are we saying “bye”? Like, for real for real?
+Should I scoot to my tree hole and not come back today?
+Wait, wait! Are you really switching me off?
+No more jumping, and now it's really goodbye?
+I stash the acorns, curl up my tail and vanish, deal?
+[zostaje]
+Hooray! I'm staying! What do we do? Everything!
+Phew! I was already packing. One nut. I managed to lose it!
+Woohoo! I'm so happy I'm running three ways at once!
+[papa]
+Bye, bye, bye! Gotta zoom! Ciao!
+Till tomorrow! I won't forget! Probably!
+Guard my acorns! Bye!

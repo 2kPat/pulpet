@@ -74,3 +74,13 @@ Kreska zatarasowała dostawę! Wdrapuję się razem z towarem w buzi, hop!
 [napis]
 Przyjmuję na stan napis „{co}”. Sztuk: jeden. Do policzka się nie zmieści!
 Nowa etykieta w magazynie: „{co}”! Zaraz sprawdzę, na której to półce.
+[tor]
+Tor przeszkód! Kurier spiżarni rusza, towar w lewym policzku!
+Kto zastawił mi korytarz w magazynie? Trudno, kierownik skacze!
+Każda przeszkoda to pozycja w spisie. Przeskakuję i liczę!
+Tup, tup, hop! Ten tor to kołowrotek, który wreszcie gdzieś prowadzi!
+[tor_meta]
+Meta! Stan po trasie: jeden chomik, zasapany, ale kompletny.
+Wszystkie przeszkody zaliczone! Gdzie mam przybić pieczątkę?
+Uff… Za takie nadgodziny należy się słonecznik. Podwójny!
+Medal? Chętnie, o ile wejdzie do policzka.

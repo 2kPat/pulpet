@@ -54,7 +54,7 @@ Powiedz jedną	Tell me one
 Czasem rzuci sucharem.	Drops a dad joke now and then.
 Opowiedz	Tell a joke
 Pytania	Questions
-Czasem coś proponuje: zabawę, przerwę, porządek po sobie. Odpowiadasz w dymku „Tak” albo „Nie”.	Sometimes suggests a game, a break or tidying up after itself. You answer “Yes” or “No” in the bubble.
+Czasem coś proponuje: zabawę, przerwę albo włączenie czegoś nowego. Odpowiadasz w dymku „Tak” albo „Nie”.	Sometimes it suggests something: a game, a break or turning on something new. You answer “Yes” or “No” in the bubble.
 Czyta słowa z ekranu	Reads words on screen
 Czasem zauważa słowo przy kursorze i pyta, co znaczy. Robi to na tym komputerze, niczego nie zapisuje ani nie wysyła.	Sometimes notices a word near the cursor and asks what it means. Works on this computer; nothing is saved or sent.
 Zapytaj o jedno	Ask about one
@@ -127,6 +127,8 @@ Idź do siebie	Go home
 Idź spać	Go to sleep
 Chodzi po całym ekranie	Walks all over the screen
 Wyłącz, a zostanie przy dolnej krawędzi.	Turn off to keep it at the bottom edge.
+Grawitacja	Gravity
+Chodzi po pasku zadań i po oknach, przeskakuje z jednego na drugie, a gdy podłoga się skończy, spada. Zabawki i jedzenie też.	Walks on the taskbar and on top of windows, hops from one to another and falls when the floor runs out. Toys and food fall too.
 Zawołaj	Call over
 Pokazuj na pełnym ekranie	Show in full screen
 Gdy wyłączone, znika na czas filmu albo gry i sam wraca.	When off, it leaves during a movie or game and comes back on its own.
@@ -139,6 +141,16 @@ Windows nie pozwolił tego zmienić: {1}	Windows didn't allow this change: {1}
 Teraz jest wersja {1}. Nowe pobiera z GitHuba, najwyżej raz dziennie.	You have version {1}. New ones come from GitHub, once a day at most.
 Sprawdź teraz	Check now
 Aktualizuj automatycznie	Update automatically
+Dane PulPeta	PulPet data
+Otwórz folder	Open folder
+Usuń dane	Delete data
+Usuń i wyłącz PulPeta	Delete and quit PulPet
+Ustawienia i pamięć zwierzaka są tylko na tym komputerze.	Your pet's settings and memories are stored only on this computer.
+Ustawienia i pamięć zwierzaka są w folderze obok programu.	Your pet's settings and memories are in a folder next to the program.
+Usuwam…	Deleting…
+Na pewno? Zwierzak zapomni przyjaźń, stroje, ustawienia, przypomnienia, nauczone rysunki i układ ikon. Znikną też zapisane naklejki. Sam program zostanie. Tego nie da się cofnąć.	Are you sure? Your pet will forget your friendship, outfits, settings, reminders, learned drawings and icon layout. Saved stickers will be deleted too. The program itself will stay. This can't be undone.
+Zwierzak nie chce się wyłączyć. Spróbuj jeszcze raz za chwilę.	Your pet won't quit. Try again in a moment.
+Nie wszystko dało się usunąć: {1}	Some data couldn't be deleted: {1}
 To najnowsza wersja: {1}.	You have the latest version: {1}.
 Wersja {1} już jest. Za chwilę wszystko samo się przełączy.	Version {1} is here. Everything will switch over in a moment.
 Pilnuje	Looks after
@@ -216,7 +228,7 @@ Ubieranie choinki	Tree trimming
 Poprawi bombkę i przełączy lampki. Klikaj też samą choinkę.	Fixes an ornament and switches the lights. Click the tree itself, too.
 Najpierw wypuść mnie na ekran.	Let me out on the screen first.
 Rysowanie	Drawing
-Ołówek, gumka i młotek w pudełku. Zwierzak zgaduje, co powstało, i się tym bawi, a przez kreski nie przejdzie. Narysuj kółko wokół niego!	A pencil, an eraser and a hammer in a box. Your pet guesses what you drew and plays with it, but can't cross the lines. Draw a circle around it!
+Ołówek, gumka i młotek w pudełku. Zwierzak zgaduje, co powstało, i się tym bawi, a przez kreski nie przejdzie. Narysuj kółko wokół niego albo kilka przeszkód w rzędzie!	A pencil, an eraser and a hammer in a box. Your pet guesses what you drew and plays with it, but can't cross the lines. Draw a circle around it, or a row of obstacles!
 Przybornik na ekranie	Drawing toolbox on screen
 Rysuj	Draw
 Zmaż rysunki	Erase drawings
@@ -704,7 +716,7 @@ GitHub odpowiedział błędem {1}. Spróbuj później.	GitHub returned error {1}
 Adres bez szyfrowania.	The address isn't encrypted.
 Odpowiedź jest podejrzanie duża.	The response is suspiciously large.
 Nie wiadomo, gdzie leży program: {1}	Can't tell where the program is: {1}
-Nie da się zapisać nowej wersji obok programu: {1}	Can't save the new version next to the program: {1}
+Nie da się zapisać nowej wersji: {1}	Can't save the new version: {1}
 Aktualizacja już trwa.	An update is already in progress.
 Sprawdzam, czy jest nowa wersja…	Checking for a new version…
 Nowe wydanie prowadzi pod obcy adres, zostaje obecna wersja.	The new release points to an unknown address, so you'll stay on this version.
@@ -1030,6 +1042,12 @@ nie wiadomo	unknown
 w porządku	all good
 {1} do sprawdzenia	{1} to check
 Wolna pamięć	Free memory
+Praca dysku	Disk activity
+dużo naraz	many at once
+{1} pamięci	{1} of memory
+{1} procesora	{1} of the processor
+{1} karty graficznej	{1} of the graphics card
+{1} na dysku	{1} on the disk
 z {1} na {2} GB	from {1} to {2} GB
 z {1} na {2}%	from {1} to {2}%
 dalej działa w tle	still running
@@ -1143,6 +1161,9 @@ albo	or
 Biorę środkową	I'd take the middle one
 Biorę tę z lewej	I'd take the left one
 Biorę tę z prawej	I'd take the right one
+Pod {1} biorę środkową	For {1} I'd take the middle one
+Pod {1} biorę tę z lewej	For {1} I'd take the left one
+Pod {1} biorę tę z prawej	For {1} I'd take the right one
 Mam na oku „{1}”, ale plecak jest pełny. Najpierw sprzedaję coś małego.	I've got my eye on “{1}”, but the backpack is full. I'd sell something small first.
 Teraz biorę „{1}”. Złota wystarczy na całość.	Now I'd buy “{1}”. There's enough gold for all of it.
 Teraz biorę „{1}”. To część przedmiotu „{2}”, do całości brakuje {3} złota.	Now I'd buy “{1}”. It's part of “{2}”, which needs {3} more gold.
@@ -1176,3 +1197,15 @@ Mam teraz siedzieć cicho. Wyłącz ciszę albo pokaż mnie na ekranie, a chętn
 Psoci częściej	More pranks
 Tak jak w trybie „Rozrabiaka”.	Just like in “Troublemaker” mode.
 Teraz siedzę cicho przy grze. Kliknij jeszcze raz, jak skończymy!	I'm keeping quiet during the game. Click again when we're done!
+Włączone! Teraz wszystko spada, ja też. Wyłączysz to w oknie, w „Zachowaniu”.	It's on! Now everything falls, me included. You can turn it off in my window, under “Behavior”.
+Proszę bardzo, przybornik już leży na ekranie! Schowasz go w oknie, w „Zabawach”.	Here you go, the toolbox is on the screen! You can put it away in my window, under “Games”.
+Super! Czytam tylko na tym komputerze i niczego nie zapisuję. Wyłączysz to w oknie, w „Zachowaniu”.	Great! I only read on this computer and I don't save anything. You can turn it off in my window, under “Behavior”.
+Dobrze, przypomnę co godzinę. Zmienisz to w oknie, w „Pomocniku”.	OK, I'll remind you every hour. You can change this in my window, under “Helper”.
+Dobrze, przypomnę co 20 minut. Zmienisz to w oknie, w „Pomocniku”.	OK, I'll remind you every 20 minutes. You can change this in my window, under “Helper”.
+Dobrze, przypomnę co 45 minut. Zmienisz to w oknie, w „Pomocniku”.	OK, I'll remind you every 45 minutes. You can change this in my window, under “Helper”.
+Załatwione! Od teraz witam cię po każdym włączeniu komputera. Zmienisz to w oknie, w „Zachowaniu”.	Done! From now on I'll greet you whenever the computer starts. You can change this in my window, under “Behavior”.
+Zrobione! Wyłączysz to w oknie, w „Zachowaniu”.	Done! You can turn it off in my window, under “Behavior”.
+Dobrze, bez list. Jakby co, włączysz je w oknie, w „Pomocniku”.	OK, no lists. If you change your mind, turn them on in my window, under “Helper”.
+Zrobione! Wyłączysz to w oknie, w „Pomocniku”.	Done! You can turn it off in my window, under “Helper”.
+Dobrze! A jeśli nie chcesz takich pytań, wyłączysz je w oknie, w „Zachowaniu”.	OK! And if you don't want questions like this, turn them off in my window, under “Behavior”.
+Jeśli zwierzak pyta, czy na pewno, kliknij u niego „Tak” albo ten przycisk jeszcze raz.	If your pet asks whether you're sure, click “Yes” there or this button again.

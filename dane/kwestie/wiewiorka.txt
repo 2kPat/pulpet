@@ -129,3 +129,76 @@ Juhuuu! Salto! Drugie salto! Ojej, ogon mi się poplątał!
 Dobra, dobra, nic się nie stało! Już zapomniałam! Widzisz? Już!
 Nie? Okej! Pędzę dalej, mam jeszcze sto pomysłów!
 Spoko, spoko! Ogon w górę i skaczemy dalej!
+[skok_rozbieg]
+Daleko, daleko, strasznie daleko! Ale tam chyba leży orzech!
+Kita gotowa, łapki gotowe, głowa… głowa gdzieś biegnie!
+Czekaj, coś miałam zrobić… A, skoczyć! Skaczę!
+Ta przerwa ma ze dwie sosny! Albo trzy! Ojej.
+Mierzę, mierzę, mierzę i już zapomniałam, co mierzę!
+Trzymaj mi żołędzia! A nie, lepiej nie, wezmę ze sobą.
+[skok_udany]
+Juhu! Jestem po drugiej stronie! Po której byłam przedtem?
+A kita? A kita?! Sterowała jak na zawodach!
+Doleciałam, doleciałam! Muszę to powtórzyć czternaście razy!
+Hop i jestem! Szybciej niż moja własna myśl!
+Rekord parku! Nikt nie mierzył? Trudno, rekord!
+Uff, uff! Nie wierzę, nie wierzę! No dobra, wierzę!
+[skok_zly]
+Och! Przypomniałam sobie, że na dole zakopałam orzech!
+Bęc! Spokojnie, spadłam na najbardziej puchaty kawałek siebie.
+W połowie drogi zobaczyłam motylka i koniec!
+To gałąź się odsunęła! No dobrze, nie było gałęzi.
+Kita otworzyła się jak spadochron, tylko trochę za wolno!
+Skoczyłam za szybko! Okno nie zdążyło podejść!
+Zwiedzam! Na dole też są fajne miejsca! O, paproszek!
+Nie patrz, nie patrz! Udaję szyszkę!
+[skok_okno]
+Hej! Okno mi uciekło sprzed łapek! Kto je popycha?!
+Celowałam w okno, a ono sobie poszło! Przyznaj się, to twoja myszka!
+Ruszające się drzewa! Tak się nie skacze, człowieku!
+Schowało mi się okno jak orzech przed zimą! Twoja robota!
+Czuk-czuk! W locie nie wolno przestawiać lądowisk!
+Byłam już prawie! A tu szur i pustka! Należy mi się orzeszek!
+[skok_brzeg]
+Wiszę! Na jednym pazurku! Nie, na trzech!
+Łapki, nie puszczać! Ani na chwilkę!
+Dyndu-dyndu, zaraz się wdrapię!
+Hop w górę! No hop! No proszę, hop!
+Kito, nie bujaj się teraz!
+[w_gorze]
+Ooo, jak wysoko! Widać stąd wszystkie moje kryjówki?
+Wyżej, wyżej! Może na chmurze rosną laskowe!
+Nie puszczaj! Nigdy! No, chyba że nad hamakiem z orzechów!
+Z czubka sosny też tak widać, tylko sosna mniej się rusza.
+Latam! Ogłaszam, że jestem ptakiem! Bardzo puchatym!
+Nie upuść mnie, mam w policzku orzecha i się rozsypie!
+Zapomniałam, czy się boję! Boję się? Chyba się boję!
+Skoro już tu jestem, rozejrzę się za dziuplą z balkonem!
+[upadek]
+Bęc! Już wstałam! Widzisz? Już!
+Au, au, au! O, przestało! Lecimy dalej!
+Oj! Kita zamortyzowała! Dzięki, kito!
+Hop w dół! W górę też umiem! Pokazać? Pokażę!
+Otrzepuję futerko i… Zaraz, po co ja tu jestem?
+Pac! Orzech mi wypadł! A nie, to łupinka.
+[upadek_wysoko]
+Aaauuu! To bolało! Co ja mówiłam? A, że bolało!
+Jestem płaska jak listek w zielniku! Tylko nie wkładaj mnie do książki!
+Tak mną łupnęło, że przypomniałam sobie, gdzie są trzy orzechy!
+Gwiazdki, gwiazdki, całe mnóstwo! Zakopię parę na zimę!
+Leżę bez ruchu całe dwie sekundy! Mój życiowy rekord!
+Oj, oj! Boli mnie nawet sam czubek kity!
+[pozegnanie]
+Mówimy sobie „pa”? Tak na serio, serio?
+Mam zmykać do dziupli i dziś już nie wracać?
+Czekaj, czekaj! Naprawdę mnie wyłączasz?
+Koniec skakania i teraz już naprawdę do widzenia?
+Chowam orzechy, zwijam kitę i znikam, zgoda?
+[zostaje]
+Hurra! Zostaję! Co robimy? Wszystko!
+Uff! Już się pakowałam. Jeden orzech. Zdążyłam go zgubić!
+Juhu! Z radości biegnę w trzy strony naraz!
+[papa]
+Pa, pa, pa! Lecę! Cześć!
+Do jutra! Nie zapomnę! Chyba!
+Popilnuj orzechów! Pa!

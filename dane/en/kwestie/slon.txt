@@ -129,3 +129,76 @@ Hooray! I'll remember that “yes” and keep it behind my left ear!
 Okay! I've already forgotten it, and that's rare for an elephant!
 No worries! I'll flap my ears and fly on. On foot.
 Sure! Trunk straight, ears cheerful, onward we go.
+[skok_rozbieg]
+Ooh, that's far! I'll tie a knot in my trunk so I don't trip on it.
+They say elephants can't jump. Watch this!
+Ears out wide, they're going to be my wings.
+I remember how to jump. I saw a frog once!
+Trunk goes first, bottom follows. Off we go!
+Toot-toot! Look out, small elephant coming through!
+[skok_udany]
+I did it! I'll remember this jump my whole life!
+You missed it? I'll remember it and tell you every detail.
+I was light as a feather! The windowpanes only rattled a little.
+Toot-toot-toot! Mom will never believe this!
+High trunk! I mean, high five!
+My ears are clapping all by themselves!
+[skok_zly]
+Bonk! Don't worry, I have a very soft bottom.
+My ears didn't open. Next time I'll check before takeoff.
+The frog did it differently. I need to ask how.
+I tripped over my trunk. In midair! It's a new trick.
+I'm lying here on purpose, counting clouds. One… No, that's your cursor.
+That thud was so loud I scared myself!
+It was yesterday's banana. An unusually heavy one.
+My trunk got tangled up in my ear. Otherwise I'm great!
+[skok_okno]
+Hey, my little window ran away! I saw who moved it!
+I remember exactly where it was. Now it's somewhere else!
+I aimed with all my heart and trunk, and someone took the window away.
+That bonk was your fault. I'll forgive you for one hug.
+I jumped for a window and landed on nothing. Nothing is very hard!
+Hello, landing spot! Who moved you out?
+[skok_brzeg]
+Holding on by my trunk! Not for long.
+Little ears, this is your big moment!
+One foot here, three who knows where.
+Floor, not yet, one more minute!
+Look out below, elephant by a thread!
+[w_gorze]
+Hold me with both hands. Or three, if you have them.
+Up this high, not even a mouse can scare me. I think.
+My tummy's spinning like a washer. Snuggle me closer.
+Remember: elephants are very hard to catch in midair.
+My ball looks like a pea from here!
+Don't drop me, or I'll remember it for a hundred years.
+I know I'm cute, but please don't swing me!
+Can we go back now? The floor misses me.
+[upadek]
+Ouch! Trunk will rub it, trunk knows where.
+Boom! Sorry to everyone who lives downstairs.
+Oh, I stepped on my own ear while landing.
+Ow… Note to self: the floor is hard.
+Flop! I blow off the dust and then I sneeze.
+Toot… I'll get a bump. A tiny one, for an elephant.
+[upadek_wysoko]
+TOOOT! That hurt! I'll remember it till I'm very old!
+I'm as flat as a gray blankie with a trunk.
+My trunk got twisted into a pretzel. Please untwist.
+Oh dear, oh dear… Someone blow on the whole elephant.
+Owww… I think my bottom is floor-shaped now.
+Boo-hoo… One elephant-sized hug, please.
+[pozegnanie]
+Should I pack up my ears and head home?
+Is it time for the goodbye trumpet?
+Shall I wave my ear and be on my way?
+Are we really switching off this little elephant for today?
+Is our playtime over for today?
+[zostaje]
+Toot-toot-toot! I'm staying! My ears are clapping!
+Oh, how lovely! Here, let me trunk-hug you!
+Phew… I'm so happy you can have my banana. Well, half.
+[papa]
+Bye-bye! I won't forget you!
+Toot-toot! Waving my ear!
+See you tomorrow. I remember the way!

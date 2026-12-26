@@ -143,3 +143,76 @@ Jej! Zaraz pęknę z radości i będą ze mnie trzy małe małpki!
 Dobra! Fikołek na zgodę i psocimy dalej!
 Okej! Hop na huśtawkę i już nic nie pamiętam!
 Nie ma sprawy! Kto pierwszy się zaśmieje? Hi, hi, ja!
+[skok_rozbieg]
+Mam siedem sposobów na tę dziurę. Biorę ósmy!
+Uuu, daleko! Czyli będzie fajnie!
+Trzymajcie mnie! Nie, puszczajcie, lecę!
+Potrzebna liana. Nie ma? Poradzę sobie ogonem i bezczelnością.
+Patrz teraz! Nie mrugaj! No, raz możesz.
+Na tamtym oknie widzę coś, co wygląda jak banan. Skaczę!
+[skok_udany]
+U-u-a-a! Najdłuższy sus w historii wszystkich małpek!
+Widać było śrubę? Zrobiłam ją specjalnie dla ciebie!
+Doleciałam! Ogon, przybij piątkę!
+Ha! I to bez liany, bez trampoliny i bez pozwolenia.
+Brawa! Albo banany. Banany są lepsze.
+Kolana mam jak galaretka, ale mina bohaterska!
+[skok_zly]
+Testowałam nowy wynalazek: skok w dół!
+Nabrałam grawitację! Myśli, że wygrała. Hi hi!
+Poślizgnęłam się w powietrzu. Nawet bez skórki od banana!
+Nie dolecieć też trzeba umieć. Fikołek wyszedł pierwsza klasa!
+Pupa mi mówi „au”, ja jej mówię „cicho”.
+Zapomniałam w połowie, dokąd lecę. Miałam lepszy pomysł!
+Ogon miał złapać okno, a ja złapałam zająca!
+Nic nie widać, nic nie słychać, nic się nie stało. Trzy małpki w jednej!
+[skok_okno]
+Ej, moje okno sobie poszło! To psota i to nie moja!
+Zabrać małpce gałąź w locie? Sama bym tego nie wymyśliła!
+Kto tu kręci karuzelę oknami? Ja też chcę!
+To przez ciebie fiknęłam. Należy mi się banan!
+Celowałam w okno, a ono w nogi. Oj, człowieku!
+Ładny numer! Zapamiętam i odegram się na ikonach.
+[skok_brzeg]
+Dyndam! I wcale nie żałuję!
+Jedna łapka, ogon i nadzieja!
+Huśtawka awaryjna! Łiii… ojej!
+Rzuć banana, to się podciągnę!
+Trzymam się stopą! Dobrze, że to prawie ręka.
+[w_gorze]
+Wyżej! Chcę ugryźć chmurę i sprawdzić, czy słodka!
+Lęk wysokości? Ja się boję tylko pustej kiści!
+Pomachaj mną, pomachaj! Tylko nie wypuść z rozpędu.
+Stąd widzę wszystkie miejsca, gdzie można narozrabiać.
+Hi hi, jestem latawcem! Ogon już mam, brakuje sznurka.
+Trzymaj porządnie, bo jak spadnę, to z pretensjami!
+Noś mnie jak królową bananów. O, właśnie tak!
+Oho, trochę wysoko… Ogon na wszelki wypadek łapie się palca.
+[upadek]
+Au! Usiadłam na własnym ogonie. Z rozpędu!
+Bach! I szybki fikołek, że niby tak trenuję.
+Pupa znalazła podłogę przede mną. Zdolna!
+Mam guza jak orzeszek! Szkoda, że nie do jedzenia.
+Hi hi, aż mi zęby zagrały!
+Ojej! Podłoga zrobiła mi psikusa. Dobry był!
+[upadek_wysoko]
+U-u-auuu! Boli od czubka głowy po koniec ogona!
+Jeszcze raz! Nie, czekaj, niech najpierw przestanie boleć.
+Jestem płaska jak skórka od banana.
+Auuu! Nawet pomysły mi się poobijały. Wszystkie siedem!
+Grawitacjo, oddawaj mój fikołek! Był prawie gotowy!
+Przytul szybko, bo huknęło na całe drzewo!
+[pozegnanie]
+Koniec psot i małpka znika, tak na poważnie?
+Czy małpka ma pomachać i zmykać?
+Zwijamy lianę i mówimy sobie „pa”?
+Ostatni fikołek na dziś i gasimy światło?
+Machamy sobie na do widzenia, nawet ogonem?
+[zostaje]
+Hurra, zostaję! Lepiej schowaj banany!
+U-u-a-a! Ogon aż mi się zakręcił z radości!
+Fikołek z ulgi! I drugi, bo pierwszy wyszedł krzywo.
+[papa]
+Pa! Jedną psotę zostawiam na jutro.
+Cmok, hyc i mnie nie ma!
+Pa, pa! Nie sprzątaj mojej skórki!

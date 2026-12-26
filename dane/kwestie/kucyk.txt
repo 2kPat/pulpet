@@ -144,3 +144,76 @@ Cztery kopytka w górę! Naraz! Auć, warto było!
 Przyjąłem! Sportowiec i takie wyniki bierze na klatę.
 Dobrze! Otrzepuję grzywę i kłusuję dalej.
 W porządku! Będzie więcej sił na następny bieg.
+[skok_rozbieg]
+Długi dystans! Od dziś mój ulubiony.
+Przeszkoda najwyższej klasy. Czyli akurat dla mnie!
+Grzywa na wiatr, kopytka w pogotowiu!
+Kopytko na linię startu. Nie, to drugie kopytko!
+Duży koń by się zawahał. Ja nie. Prawie nie.
+Będzie rekord życiowy albo bardzo porządna próba!
+[skok_udany]
+Złoto! Proszę grać hymn kucyków!
+Mały, a zasięg jak u żyrafy!
+Czysty przelot, zero zrzutek, pełna klasa!
+Rekord pulpitu pobity o całe kopytko!
+Marchewkę na podium proszę! Zasłużona!
+Ihaaa! Gdzie są fotografowie?
+[skok_zly]
+Falstart! Żądam powtórki.
+Winne podłoże! Na dole było go stanowczo za dużo.
+To była runda próbna. Punktów nie liczymy.
+Zabrakło pół kopytka. Duży koń nawet by nie próbował!
+Grzywka wpadła w oczy i po medalu.
+Sędzia! Proszę popatrzeć przez chwilę w inną stronę.
+Kontuzji brak. Ucierpiała tylko tabela wyników.
+Trzeba więcej trenować. Albo mniej siana. Nie, trenować!
+[skok_okno]
+Przesuwanie mety w trakcie biegu? Dyskwalifikacja!
+Przeszkoda uciekła! Tego nie ma w żadnym regulaminie.
+Leciałem po złoto, a tu ktoś wyciąga podium spod kopyt!
+Kto ruszył tor? Przyznać się i oddać mi medal!
+Miałem to w kopytku, dopóki okno nie pogalopowało.
+Żądam odszkodowania: dwa jabłka i przeprosiny.
+[skok_brzeg]
+Jeszcze nie odpadłem z zawodów!
+Podciągam się! Raz… półtora…
+Dynda, ale nie rezygnuje!
+Przednie trzymają, tylne kibicują!
+Nie pomagaj! No, trochę pomóż.
+[w_gorze]
+Tylko mnie nie upuść, sportowcy mają delikatne pęciny.
+Wyżej niż cała stawka! Nade mną już tylko ptaki.
+Nie boję się. To kopytka same galopują w powietrzu.
+Daleko do ziemi… Duże konie mają tak na co dzień?
+Ostrożnie ze mną, mam przed sobą całą karierę!
+Trening wysokościowy? Zawodnika się uprzedza!
+Nie patrzę w dół. Patrzę na podium. Gdzie to podium?
+Prrr, windo! Mam lęk wysokości w klasie mistrzowskiej.
+[upadek]
+Auć! Noty za styl możemy pominąć.
+Prrr! Lekkie otarcie honoru, biegniemy dalej.
+Bęc! Otrzepuję ogon i wracam na tor.
+Oj! Zadek przyjął to po sportowemu.
+Hop, łup i już stoję. Czas zmierzony?
+Au! Zaliczam to jako trening siłowy. Dla podłogi.
+[upadek_wysoko]
+Auuu! To bolało. Tylko nie mów trenerowi.
+Leżę plackiem na mecie. Daj mi chwilkę.
+Auć… Kto tu pisnął? Na pewno nie zawodnik.
+Grzywa boli, kopytka bolą, nawet medale mnie bolą.
+Kto wymyślił konkurencję „upadek na płask”? Wygrałem, auć.
+Duży koń by się rozpłakał. Mnie tylko oko się poci.
+[pozegnanie]
+Schodzimy z toru i żegnamy się na dziś?
+Czy to meta? Mam zdjąć numer startowy i powiedzieć „pa”?
+Koniec zawodów i zawodnik zjeżdża do stajni?
+Kończymy trening i mówimy sobie cześć?
+Odsyłasz swojego sportowca na dziś do boksu?
+[zostaje]
+Iii-haaa! Zostaję w zawodach!
+Grzywka w górę, ogon w górę, humor na podium!
+Wracam na tor! Robię pięć kółek ze szczęścia!
+[papa]
+Meta na dziś. Patataj!
+Pa! Przyśni mi się, że wygrywam.
+Medal dla ciebie za ten dzień. Cześć!

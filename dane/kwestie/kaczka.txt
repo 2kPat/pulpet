@@ -148,3 +148,56 @@ Kwa! Tańczę na pokładzie, proszę uważać na kuper!
 Przyjęłam! Mały zwrot przez rufę i płyniemy dalej!
 Nie szkodzi! Po kaczce wszystko spływa.
 Rozkaz to rozkaz! Kapitan idzie na sałatę.
+[skok_rozbieg]
+Kurs na tamtą wyspę! Skrzydła postawione, odbijamy!
+Daleki rejs przede mną. Sprawdzam wiatr kuprem.
+Załoga, trzymać się! Kapitan przechodzi na tryb lotny.
+Pas startowy krótki, ambicje długie. Kwa, ruszam!
+Luneta mówi: daleko. Skrzydła mówią: drobiazg.
+Gdybym zabłądziła, proszę nie ruszać mojego groszku!
+[skok_udany]
+Przybiłam do brzegu! Cumy rzucone, kwa!
+Lot wzorowy! Przyznaję sobie order z liścia sałaty.
+Ani kropli na piórach. Podejrzanie sucho jak na rejs!
+Taki ślizg pokazują w szkole kaczek na pierwszej lekcji!
+Port osiągnięty bez mapy i bez kompasu!
+Kapitan na miejscu. Orkiestra może grać.
+[skok_okno]
+Port mi odpłynął! Kto go odwiązał?!
+Przez ciebie robię drugie kółko nad zatoką. Kwa!
+Celem było okno, a nie pościg za oknem!
+Ruchome lądowisko? Tego nie ma w regulaminie żeglugi.
+Proszę nie holować mojej przystani, kiedy jestem w locie!
+Kto ruszył port, ten szoruje dziś pokład. Czyli ty.
+[w_gorze]
+Wyżej! Jeszcze nie widzę końca pulpitu!
+A tobie się nie kręci w głowie tam przy myszce?
+Awansowałam na bocianie gniazdo. Widzę ląd!
+Puścić? Proszę bardzo, mam skrzydła. Tylko z gracją.
+Kapitan chwilowo oddaje ster. Nie na długo!
+Z góry twoje ikony wyglądają jak boje w porcie.
+Kwa, ale wiatr! Dmuchnij jeszcze pod skrzydło.
+Tylko nie łaskocz w kuper, bo zgubię kurs!
+[umiem_latac]
+Kwa! I tak umiem latać. Kapitan ma na to papiery!
+Grawitacjo, proszę zapisać: jeden zero dla kaczki.
+A skrzydła to niby po co? Do ozdoby?
+Spokojnie, to tylko wodowanie. Chwilowo bez wody.
+Podchodzę do lądowania… i jestem. Oklaski, załogo!
+Flota, piechota i lotnictwo w jednym kuprze!
+Spadać? Ja? Kapitan najwyżej obniża lot.
+Wysoko? Świetnie, zdążyłam obejrzeć cały port!
+[pozegnanie]
+Czy to rozkaz: zejść z pokładu na ląd?
+Rzucamy cumy i naprawdę się żegnamy?
+Zamykamy dziennik pokładowy na dziś?
+Koniec rejsu i cała załoga do domu?
+Mam odpłynąć za horyzont, aż do następnego razu?
+[zostaje]
+Kurs bez zmian! Zostaję na pokładzie, kwa!
+Odwołać szalupy! Rejs trwa dalej.
+Uff, już smutek zalewał mi ładownię.
+[papa]
+Ahoj! Bez odbioru do następnego rejsu.
+Kwa, pa! Możesz mi pomachać z nabrzeża.
+Stopy wody pod kilem! Kapitan schodzi.

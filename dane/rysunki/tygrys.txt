@@ -65,3 +65,13 @@ Kreska chciała mnie zatrzymać! Ha! Stoję na niej jak zdobywca!
 [napis]
 Wytropiłem litery! Układają się w „{co}”. Żadna nie zdążyła uciec!
 Ryknę to, żeby cała dżungla słyszała: „{co}”! Grrr, dobrze brzmi!
+[tor]
+Dżungla pełna przeszkód! Nieustraszony łowca rusza, grrr!
+Przeszkody! Tygrys żadnej się nie boi. Prawie żadnej.
+O, safari ze skakaniem przez przeszkody! Karton poczeka!
+Tyle zapór na jednego tygrysa? Biedne zapory.
+[tor_meta]
+Grrra! Cały tor pokonany! Gdzie są wiwaty?
+Uff… Bałem się tylko raz. No, dwa razy. Ale odważnie!
+Medal przypnij do paska. Któregokolwiek, mam ich dużo.
+Bułka z masłem! Dorysuj coś straszniejszego. Ale nie za bardzo.

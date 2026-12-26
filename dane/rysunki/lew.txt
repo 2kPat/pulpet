@@ -74,3 +74,13 @@ Mur na mojej drodze? Wchodzę na szczyt i ogłaszam go wieżą królewską!
 [napis]
 Ogłaszam całemu królestwu: „{co}”! Fanfary! Tra-ta-ta!
 Od dziś „{co}” to hasło do mojego zamku! Straże, zapamiętać! Straże to też ja!
+[tor]
+Tor przeszkód! Najpierw ryk na postrach. RRR! Widać, jak drgnął?
+Kto ustawił przeszkody w moim królestwie? I czemu dopiero teraz?!
+Tor do skakania! Mama mówiła, że król musi trenować łapki.
+Przeszkody między mną a tronem? Do ataku! To znaczy: hop!
+[tor_meta]
+Koniec toru! Mianuję się Wielkim Płotkarzem Sawanny! RRRA!
+Uff… Królewskie łapki ogłosiły strajk. Rozpatrzę po drzemce.
+Poproszę złoto. Medal, puchar, korona… Wszystko przymierzę!
+Tor zdobyty i przyłączony do królestwa! Narysuj nowe ziemie.

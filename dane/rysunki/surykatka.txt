@@ -65,3 +65,13 @@ Zapora z kreski na trasie patrolu! Wchodzę, sprawdzam niebo, czysto!
 [napis]
 Przechwycono wiadomość! Treść: „{co}”. Nadawca: kredka. Pip, bez odbioru!
 Hasło dnia brzmi „{co}”. Bez niego nikogo nie wpuszczam na pulpit!
+[tor]
+Alarm! Tor przeszkód na terytorium! Strażniczka wkracza!
+Przeszkody w szeregu! Baczność, będę przez was skakać.
+Poligon z przeszkodami! Ćwiczenia zaczynam na trzy… pip!
+Melduję tor do pokonania. Posiłków nie trzeba, dam radę!
+[tor_meta]
+Melduję: tor pokonany, orłów po drodze nie stwierdzono!
+Meta zdobyta! Wbijam tu flagę i stawiam wartę.
+Uff, pip… Strażniczka prosi o pięć minut na „spocznij”.
+Poproszę order! I trudniejszy poligon na jutrzejszą zmianę.

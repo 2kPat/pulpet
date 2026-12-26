@@ -132,3 +132,76 @@ Tak? Tak! Ogłaszam w całej kolonii dzień radości!
 Przyjęłam! Wracam na posterunek w świetnym humorze.
 Dobrze! Wykreślam z raportu i rysuję w tym miejscu słoneczko.
 Zrozumiałam! Strażniczka stoi dalej i dalej się uśmiecha.
+[skok_rozbieg]
+Meldunek: przed strażniczką duża przepaść. Ruszam!
+Niebo czyste, orłów brak. Można skakać.
+Cel namierzony. Nie spuszczam go z oka!
+Pilnujcie mi nieba, idę w powietrze.
+Pip! Ogłaszam ćwiczenia z dalekich skoków!
+Jeśli nie wrócę za minutę, proszę poczekać dwie.
+[skok_udany]
+Melduję zdobycie nowego posterunku!
+Stąd widać więcej. Czemu nie skoczyłam wcześniej?
+Pip, pip! Cała kolonia powinna to widzieć!
+Wylądowałam na stojąco i nawet się nie zachwiałam!
+Medal za ten skok przyjmę w postaci robaczka.
+Uff. Serce stoi na baczność i ja też.
+[skok_zly]
+Melduję, że dół jest zabezpieczony. Sama sprawdziłam.
+Skok wykonany w połowie. Druga połowa poszła pionowo.
+W raporcie napiszę: odwrót taktyczny, wysoce udany.
+Ogon źle zameldował odległość. Dostanie upomnienie.
+Orła nie było, a i tak mnie coś ściągnęło w dół!
+Strażniczka otrzepuje godność. To chwilę potrwa.
+Zmieniam posterunek na niższy. Z powodów kadrowych.
+Nic mi nie jest! Ucierpiała tylko postawa na baczność.
+[skok_okno]
+Alarm! Posterunek zmienił pozycję bez rozkazu!
+Widziałam twoją rękę! Zeznanie spisane, podpis proszony.
+Człowiek przy sterach, strażniczka w dole. Wniosek prosty.
+Kto przesuwa cel w trakcie manewrów? Ty przesuwasz!
+Celowałam bezbłędnie. To okno zdezerterowało przez ciebie.
+Do raportu: sabotaż. Kara: dwa robaczki.
+[skok_brzeg]
+Pełnię wartę w zwisie!
+Posiłki! Potrzebne posiłki!
+Łapki meldują, że chcą urlopu!
+Ogonem szukam gruntu. Nie ma!
+Pip! Posterunek się chwieje!
+[w_gorze]
+Najlepsza wieża obserwacyjna w mojej karierze!
+Trzymaj stabilnie, liczę orły.
+Wyżej niż orzeł? Tego regulamin nie przewiduje!
+Ogon drży. Od wiatru, tak proszę zapisać.
+Widzę całe terytorium! Kosz też pod kontrolą.
+Nie puszczaj bez pisemnego rozkazu!
+Jeśli coś nas porwie, to ja krzyczę pierwsza.
+Z góry nory nie widać. To mnie trochę niepokoi.
+[upadek]
+Au! Melduję bliski kontakt z podłożem.
+Bęc. Straty własne: jeden rozczochrany ogonek.
+Otrzepuję futerko i z powrotem na baczność!
+Pip! Atak od dołu! Tego nie było na ćwiczeniach.
+Alarm odwołany, to tylko ja klapnęłam.
+Nic mi nie jest. Sprawdzone, przeliczone, podpisane.
+[upadek_wysoko]
+PIP! Proszę zapisać wielkimi literami: BARDZO bolało!
+Leżę płasko. To jest baczność w wersji poziomej.
+Jedno oko płacze, drugie dalej pilnuje nieba.
+Rysopis sprawcy: niewidzialny, ciągnie w dół. Grawitacja!
+Proszę o zmiennika i poduszkę. Najpierw poduszkę!
+Z takiej wysokości schodzi się po drabinie. Do regulaminu!
+[pozegnanie]
+Czy strażniczka ma zejść z posterunku?
+Mam oddać lornetkę i odmaszerować?
+Mam zakończyć wartę i zniknąć w norze?
+Czy to rozkaz: koniec służby na dziś?
+Pulpit bezpieczny, więc mówimy sobie pa?
+[zostaje]
+Pip, pip! Rozkaz pozostania przyjęty z radością!
+Uff! Wracam na wartę i aż się prężę z dumy.
+Alarm radości! Wszyscy z nor, zostaję!
+[papa]
+Koniec meldunku. Pip!
+Schodzę z warty. Uważaj na orły!
+Do jutra! Pulpit jest w dobrych rękach.

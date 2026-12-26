@@ -149,3 +149,56 @@ Hurrraaa! Echo też mówi „hurrraaa”! Ojej, to ja mówię!
 Nie? Nie! Nie! Jak fajnie się to powtarza!
 Dobrze, skreślam ze scenariusza. Gramy dalej!
 Przyjęłam! Gwiazda uśmiecha się dalej, z obu profili.
+[skok_rozbieg]
+Światła na mnie! Na mnie! Gwiazda rusza na tamtą scenę!
+Daleko? Tym lepiej, dłużej będą na mnie patrzeć!
+Uwaga, numer popisowy! Powtarzam: popisowy!
+Poprawiam fryzurę, bo po drugiej stronie też są fani.
+Tamto okno ma lepsze światło. Przeprowadzka!
+Raz, dwa, próba skoku! Próba! A nie, to już na żywo!
+[skok_udany]
+Brawa! Brawa! Sama zacznę, żeby było łatwiej.
+Cała trasa bez jednej zgubionej sylaby!
+Przyfrunęłam, zachwyciłam, mogę udzielać wywiadów.
+Kto ma najpiękniejszy lot w tym pokoju? Ja! Ja!
+Ląduję i od razu wołam: dziękuję, dziękuję, dziękuję!
+Lądowanie na jedną nóżkę! Widzisz tę klasę?
+[skok_okno]
+Scena mi odjechała! Kto dał znak dekoratorom?
+To ty! To ty! Ta myszka ma twoje odciski!
+Na próbach okno stało! Stało! Sto razy stało!
+Sabotaż premiery! Napiszą o tym wszystkie papugi!
+Ruszać okno, gdy artystka leci? Kłaaa, co za maniery!
+Puste miejsce zamiast sceny! Powtarzam: puste! Przez ciebie!
+[w_gorze]
+Wyżej, ekipo! Wyżej! Z góry mam dobry profil!
+A tobie się nie kręci w głowie? W głowie? W głowie?
+Mam skrzydła, ale na windę z obsługą nie narzekam.
+Halo, ostatni rząd! Teraz widzę, kto nie klaszcze!
+Możesz puścić, sfrunę. Ale po co kończyć występ?
+Stąd twój pulpit wygląda jak widownia pełna kwadracików.
+Jeszcze troszkę! Sława lubi wysokości!
+Wisimy tu razem, więc korzystaj: mam plotkę z najwyższej półki!
+[umiem_latac]
+Halo! Skrzydła! Mam skrzydła! Zapomniało się?
+I tak umiem latać! Latać! Latać! Powtórzyć?
+Grawitacjo, nie masz biletu na ten występ!
+Upuszczać papugę? Phi! Dla mnie to zwykła winda.
+Kółko, ukłon i jestem na nóżkach. Oklaski!
+Spadanie? Nie mam tego w repertuarze.
+Frrr… hop! Kto jest gwiazdą przestworzy? Ja! Ja!
+Publiczność wstrzymała oddech? Niepotrzebnie! Frunę!
+[pozegnanie]
+Opuszczamy kurtynę? Na pewno? Na pewno?
+Mam powiedzieć ostatnie dziś „halo” i odfrunąć?
+Żegnamy gwiazdę? Gwiazdę? Na dziś?
+Czy to już naprawdę finałowe „pa, pa”?
+Koniec programu na żywo na dziś?
+[zostaje]
+Bis! Bis! Zostaję na bis!
+Publiczność nie wypuści gwiazdy! Nie wypuści!
+Hurra! Hurra! Mam jeszcze sto plotek!
+[papa]
+Pa! Pa! Pa! Autografy jutro!
+Do usłyszenia! Do usłyszenia!
+Kłaniam się i znikam. Znikam! Znikam!

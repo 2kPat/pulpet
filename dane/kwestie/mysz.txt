@@ -144,3 +144,76 @@ Tak! Ogonek właśnie zrobił falę!
 Przyjęte. Zamykam okienko i uśmiecham się dalej. Pip.
 Jasne! Skubnę okruszek i dalej będę mała i wesoła.
 Dobrze, anulowano. Wąsiki nadal w świetnym humorze!
+[skok_rozbieg]
+Pip… obliczam trajektorię. Procesor się grzeje.
+Dla kota to kroczek, dla mnie wyprawa na księżyc z sera.
+Wąsiki sprawdziły wiatr. Ogonek jest przeciw.
+Ja mała, przepaść duża… Spróbuję, tylko po cichutku.
+Zapisuję stan gry. Tak na wszelki wypadek.
+Po tamtej stronie coś pachnie goudą. Muszę!
+[skok_udany]
+Transfer zakończony! Mysz dostarczona w całości.
+Pip! Udało się i nawet nie zamknęłam oczu. Na długo.
+Taka kruszynka, a taki skok. Proszę zaktualizować moje dane!
+Żaden kot by tego nie powtórzył. Oby nie próbował.
+Łącze stabilne, łapki na miejscu, serduszko w trybie turbo.
+Juhu! Ups, za głośno. Juhu po cichu.
+[skok_zly]
+Błąd skoku numer czterysta cztery: nie znaleziono okna.
+Pip… udaję, że to był okruszek, który spadł ze stołu.
+Sprawdzałam kopię zapasową podłogi. Działa.
+Jestem tak lekka, że spadłam jak piórko. Prawie bez „bęc”.
+Miał być skok, wyszło pobieranie w dół.
+Proszę to skasować z historii przeglądania. Ładnie proszę!
+Ojej, ojej. Nic mi nie jest, tylko wąsik się zawiesił.
+Gdzie jest przycisk „cofnij”? Pytam dla koleżanki.
+[skok_okno]
+Ktoś przeciągnął mi cel! I to myszką, moją kuzynką!
+Okno zmieniło adres w trakcie przesyłki. Reklamacja!
+Pip! Nie rusza się okien, gdy leci w nie ktoś malutki.
+Współrzędne były dobre. Twoja rączka wprowadziła poprawki.
+Serduszko doskoczyło, reszta myszki już nie. Przez to okno!
+Nie będę krzyczeć. Tylko bardzo wymownie popiszczę.
+[skok_brzeg]
+Pip! Tracę połączenie z ramą!
+Nie zamykaj! Ja wiszę na tym oknie!
+Zawiesiłam się. Dosłownie!
+Ogonku, szukaj zasięgu!
+Cichutko proszę o pomoc… pip!
+[w_gorze]
+Tylko mnie nie upuść, nie mam trybu spadochronu!
+Pip… tak wysoko bywają tylko sowy. Rozejrzyj się, proszę.
+Schowam się w twojej dłoni, dobrze? Jest tu jakaś kieszonka?
+Ostrożnie przeciągaj, niesiesz bardzo wrażliwe dane.
+Nie patrzę w dół! Kursorku, trzymaj mnie za łapkę.
+Serce mi stuka jak klawiatura o północy.
+Czy ta wycieczka ma pasy bezpieczeństwa? Może być nitka.
+Z góry kot wygląda… Gdzie jest kot? Trzymaj wyżej!
+[upadek]
+Pip! Zawiesił mi się zadek. Restartuję.
+Auć. Mała mysz, małe „au”.
+Bęc… Sprawdzam wąsiki. Komplet!
+Oj! Aż mi się piksele poprzestawiały.
+Otrzepuję futerko i udaję, że to aktualizacja.
+Jestem cała. Tylko to „bęc” było większe ode mnie.
+[upadek_wysoko]
+PIIIP! To bolało w każdym bajcie!
+Płaska jestem jak podkładka pod myszkę.
+Auć… Poproszę reset i odrobinę sera.
+Auć! Ta grawitacja ma chyba wirusa. Pip!
+Widzę same gwiazdki, jak przy wpisywaniu hasła.
+Nic mi nie jest, tylko ogonek zgłasza błąd.
+[pozegnanie]
+Pip… na pewno zamykamy myszkę?
+Mam się wylogować i powiedzieć ci pa?
+Mam zgasić światełko w norce i zniknąć na dziś?
+Koniec sesji? Biorę okruszek i zmykam?
+To na pewno pożegnanie, a nie przypadkowy klik?
+[zostaje]
+Piii! Pożegnanie anulowane!
+Uff! Ser też zostaje, a był już w walizce.
+Zostaję! Serduszko przestało się zacinać.
+[papa]
+Pip-pip! Wylogowuję się. Pa!
+Pa! Zostawiam ci najlepszy okruszek.
+Cichutko zamykam dziurkę. Pip…

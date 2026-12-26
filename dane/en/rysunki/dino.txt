@@ -74,3 +74,13 @@ A new mountain range on the route! Stomp, stomp uphill and I'm on the line!
 [napis]
 A rock painting! Deciphering: “{co}.” Scientists will study this for years!
 Rawr! “{co}”! Not even my uncle left marks that pretty in the mud.
+[tor]
+Rawr, an obstacle course! So evolution did come up with something fun!
+Things to jump over! In my day, we just called that a sidewalk.
+Jump over all that? Good thing you jump with legs. These arms are no help.
+I see the course! My tail will finish a bit after me, but it'll finish!
+[tor_meta]
+Finish! Now who said my species had no future?!
+Medal around my neck, please. My arms run out way too early.
+Phew… I'm puffing like a volcano after a really great eruption.
+Now a Jurassic-sized course! With a fern at the end, for motivation.

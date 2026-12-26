@@ -65,3 +65,13 @@ Płot z kreski? Na płotach się znam. Wskakuję i wypatruję okazji.
 [napis]
 Szyld „{co}”? Biorę! Powieszę nad sklepikiem i klienci sami przyjdą.
 Ręcznie pisane „{co}”, jedyny egzemplarz! Kto da więcej? Ja daję jagodę.
+[tor]
+Skoki przez przeszkody? Moja specjalność, co noc ćwiczę na cudzych płotach.
+O, tor! Na końcu leży coś cennego, prawda? Pędzę!
+Przeszkody! Upycham łyżeczki głębiej w futro i ruszam.
+Taki tor to dla mnie zwykły powrót ze śmietnika. Hop, hop!
+[tor_meta]
+Meta! Zgubionych łyżeczek po drodze: zero. Sukces!
+Sapię, ale za odgłosy nie doliczam. Promocja!
+Gdzie nagroda? Medal sprawdzę ząbkiem, czy nie z kapsla.
+Drobiazg! Postaw trudniejszy tor, to pogadamy o stawce.

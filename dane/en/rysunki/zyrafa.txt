@@ -65,3 +65,13 @@ A line in the way? One leg, two, three… four! I'm standing on it, all of me!
 [napis]
 Even from my height I can clearly see: “{co}.” Lovely!
 Bending down, down… there! “{co}.” That was worth the ride down to the ground floor.
+[tor]
+An obstacle course! From up here I can see the finish. Off I go!
+Oh my, obstacles! Legs, listen: one at a time and no knots.
+A course for me? I was daydreaming about it and my hooves just left.
+Jump over all of that? All right, neck goes first.
+[tor_meta]
+Finish! My head's been here for ages, and my legs just arrived.
+All jumped! Even my spots are blushing with pride.
+A medal? My neck has room for the whole collection!
+Draw a little more, please! My hooves are just getting started!

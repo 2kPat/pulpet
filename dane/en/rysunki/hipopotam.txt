@@ -74,3 +74,13 @@ A little fence? Tummy first, then legs, oof… And I'm standing on the line!
 [napis]
 Aaam… No, I won't eat it! I'll read it first: “{co}.” Tasty letters!
 I said “{co}” underwater and it came out as three beautiful bubbles!
+[tor]
+An obstacle course?! Hmph. Nobody consulted the belly.
+Obstacles in a row and not one elevator? Outrageous. Fine, I'll jump.
+I jump ALL of that? Fine, but there'd better be a watermelon at the end!
+I see the course! Hold your mugs and the floor, heavyweight starting.
+[tor_meta]
+Finish! Hmph, nothing to it. I'll just lie here for an hour.
+Course conquered, floor in one piece. Not sure which makes me prouder.
+Puff… Where's my trophy? Make it big enough to bathe in.
+Easy. Next course, I want a puddle behind every obstacle.

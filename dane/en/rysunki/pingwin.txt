@@ -65,3 +65,13 @@ A threshold in mid-parlor? I lift my tails and step up onto the line.
 [napis]
 “{co}.” What calligraphy! I shall have it embroidered on my bow tie.
 I hereby read aloud: “{co}.” Ladies and gentlemen, applause for the crayon!
+[tor]
+An obstacle course? In a tailcoat? Well, sport demands sacrifice.
+I see obstacles. One ought to introduce oneself before leaping over them.
+So much jumping! I straighten my bow tie and pose as a very well-bred stallion.
+Jumping over things! The chaps on the ice floe will never believe it.
+[tor_meta]
+Finish! Tailcoat winded, dignity very nearly intact.
+A trophy with ice, please. In a pinch, just the ice.
+Phew… Kindly look away for a moment. A gentleman is panting.
+A bow to the audience, another to the obstacles. They bore me bravely.

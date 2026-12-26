@@ -144,3 +144,76 @@ Oh, how wonderful! I'm happy from my hooves to my horns!
 That's okay! From up here, it looks like nothing big.
 All right. I'm nodding to show I understand. It'll take a while.
 That's all right, I'll go nibble a leaf. That'll be nice too.
+[skok_rozbieg]
+Oh my, that's far. Even for someone with a neck like this.
+My neck is nearly there already. Now for the rest…
+Listen up, all four legs: we're flying together.
+I'll close my eyes and think of the acacia over there.
+Little cloud, give me a gentle push when I go.
+Hooves in place, deep breath. It takes a while to reach my lungs…
+[skok_udany]
+Oh! I made it! My knees can hardly believe it.
+I floated like a cloud. A very long cloud.
+My head got here a moment ago, and here comes my tail.
+I'm so happy my little horns are tingling!
+Legs this long, and not a single knot!
+My heart is still riding up my neck. Wonderful!
+[skok_zly]
+My front legs made it. My back legs had other ideas.
+Oh dear… now I see the world at daisy height.
+I got lost gazing at a leaf-shaped cloud.
+I folded up like a lawn chair. One moment while I unfold.
+My neck wanted farther, my hooves preferred lower.
+I'm so embarrassed I'm blushing for six whole feet.
+I sat down. Very low. Very unexpectedly.
+I think I measured the gap with my head in the clouds.
+[skok_okno]
+Oh, the little window wandered off! Did someone take its hand?
+I saw it from up high, then someone slid it away. Not nice…
+Your mouse plucked that window like a leaf. Leaves are my thing!
+My mind drifts off sometimes too, but windows shouldn't.
+I aimed with my whole neck while you rearranged the furniture!
+You owe me a sorry-leaf. Maybe two, it was a long flight.
+[skok_brzeg]
+I'm hanging, toes nearly down…
+Oh my, oh my, my hooves!
+Holding on by my chin!
+Neck, save the rest of us!
+Cloud, lend me a corner!
+[w_gorze]
+I'm usually the one looking down. This is too much!
+Please don't drop me. I have a lot of parts to fold back up.
+My head says “lovely,” my knees say “down.”
+Hello, cloud! I've never seen you from the side.
+My legs dangle like four noodles. Hold on to me, okay?
+Since my feet vanished below, I feel a bit odd.
+A bit more and I could pet a star. Only a bit!
+Carry me like a bouquet. Neck side up.
+[upadek]
+Oh my! My legs folded up like an umbrella.
+Ow… My knees say that was not very nice.
+Flop! I've never sat down that fast before.
+Oof! Dusting off my spots, one by one.
+Bump… Luckily my head hasn't heard yet.
+Ding! Just my little horns. No harm done.
+[upadek_wysoko]
+Owww… My whole neck hurts, and that's a lot of hurting.
+I'm stretched out like a tailor's measuring tape.
+Oh dear… A bandage, please. And then another yard of bandage.
+Little clouds are circling my head. Or is my head circling?
+Did anyone see? It's a bit embarrassing lying here in a knot.
+Oww… Dear cloud, next time please float a bit lower.
+[pozegnanie]
+Is it time to bend down and say “bye” to each other?
+Are we really saying goodbye for today?
+Should I fold up my neck and disappear until next time?
+Shall I wave my ears goodbye and go?
+Shall I munch one last leaf and say “see you”?
+[zostaje]
+Oh, how lovely! My neck just grew with relief.
+Hooray… I'm bending down to give you a hug.
+I'm staying! My heart is heading back where it belongs.
+[papa]
+Bye! I'll tell the clouds you said hi.
+Good night. Nodding to you from up high.
+Goodbye… Off I go, with long strides.

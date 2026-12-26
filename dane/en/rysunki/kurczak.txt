@@ -74,3 +74,13 @@ A line's in my way and won't let me by! Hop, hop, up top! Good day, line!
 [napis]
 The first thing I ever read: “{co}”! Peep! I'm zero and I can already do it!
 I peck it letter by letter: “{co}”! Peep! I think I'm full from reading!
+[tor]
+Peep! Obstacles in a row, staring at me! I jump those? ME?!
+An obstacle course! How does this go again? Foot, foot… oh right, hop!
+So many things to jump! I can say “hop,” so I'll say it at each one!
+I see the course! My legs are short, but I've got a whole two!
+[tor_meta]
+Finish! Peep! Do I get a rooster comb now?
+Whole course! And I couldn't even crack my shell on the first tap!
+Phew, peep, phew… I had no idea so much puffing fit inside me.
+Again! But watch me the whole time! The whole, whole time!

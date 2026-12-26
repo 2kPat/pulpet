@@ -74,3 +74,13 @@ An obstacle on course! Approach, leap, and I'm up on the line! Nothing down!
 [napis]
 Somebody hung a banner: “{co}”! It's coming on my victory lap. Clip-clop!
 The announcer yells “{co}”! The crowd rises and I take a bow, mane first!
+[tor]
+Show jumping! Finally, something for a real athlete! Clippety-clop!
+An obstacle course! Mane to the wind, fans, to your seats!
+I see obstacles! Announcer, give me a nice introduction!
+Step aside, big horses! This jumping course is just my size!
+[tor_meta]
+Finish! What's my time? Say it slowly, I'm puffing.
+Zero faults! Kindly pin the ribbon on my mane.
+That's it? Draw them taller! But first, an apple.
+Whole course done! Victory lap coming through, don't stop me!

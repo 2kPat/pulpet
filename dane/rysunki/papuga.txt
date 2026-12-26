@@ -65,3 +65,13 @@ Kreska na środku sceny? Znakomicie, podwyższenie dla mnie! Wchodzę!
 [napis]
 Powtarzam za napisem: „{co}”! Mogę tak do wieczora, tylko poproszę o brawa!
 Plakat! Plakat! A na nim „{co}”! Pięknie! Tylko gdzie moje zdjęcie?
+[tor]
+Tor przeszkód? Przefrunę nad nim z piruetem i autografem!
+Przeszkody na scenie! Gwiazda nie skacze, gwiazda przelatuje!
+Tor! Tor! Powtarzam: tor! Skrzydła w ruch i proszę patrzeć na mnie!
+Piechurzy skaczą, artyści fruwają. Kłaaa, z drogi, przeszkody!
+[tor_meta]
+Górą! Wszystko górą! Brawa! Brawa! Jeszcze raz brawa!
+Uff, tyle machania! Zabrakło mi tchu w pół sło…
+Puchar za lot nad przeszkodami! Duży, żeby dało się do niego śpiewać!
+Że skrzydłami to nie sztuka? Sztuka! Sztuka! W dodatku moja!

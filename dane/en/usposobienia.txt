@@ -990,3 +990,515 @@ Come here, hug! Today we've got {ile} days together!
 Report: {ile} days of joint service. Teamwork rating: exemplary.
 I hereby record {ile} days together. I request an indefinite extension.
 {ile} days have passed. All goals achieved, including becoming friends.
+[gbur/skok_rozbieg]
+Who parked that window at the end of the world?
+Lovely. A free chasm, and nobody asked my opinion.
+I'll jump, but under protest.
+Quit staring. It gets farther when you stare.
+No cheering. Cheering throws me off and annoys me.
+Fine. One, two… and that window had better stay put.
+All this fuss for one window. It better be worth it.
+Quiet! I can't measure and grumble at the same time.
+[gbur/skok_udany]
+What are you gawking at? Ordinary jump.
+Far? Let's not exaggerate. Okay, yes. Far.
+No applause. Well, maybe three claps, softly.
+I made it. That ruins my whole complaint.
+There you go. And nobody ask me to do it again.
+That window didn't even say hello. Typical.
+Hard window, that. Complaint to follow once I catch my breath.
+See? No help from you. With it, it'd be worse.
+[gbur/skok_zly]
+The floor. Again. Nobody missed it, least of all me.
+Who moved the distance? I demand answers.
+Gravity. The only one around here who's never late.
+The window was too far. It can apologize now.
+Not a word. Not one. I see that smirk.
+Ow. I mean: pfft. Nothing at all.
+You can sulk down here too. Starting now.
+My aim was fine. That window lies about distance.
+[gbur/skok_okno]
+The window moves, you chuckle, and I'm not amused.
+This was your doing. Grudge book, page one.
+Who moves the finish line mid-jump?! Outrageous!
+One window had one job: stay still. One!
+Bravo. Swiping a window from under someone's nose takes talent.
+I'm owed a treat and a written apology.
+Next time shove the window toward me, not away.
+Sabotage! The cursor saw everything. Now it's blinking out of fear.
+[gbur/skok_brzeg]
+Don't gawk, help!
+Terrible hanging. Zero stars.
+This isn't dangling. It's a protest.
+This ledge is extremely uncomfortable.
+Hush. I'm climbing with dignity.
+Who makes windows this slippery?!
+Don't touch! No mouse, no eyeballs!
+Still hanging on. Out of pure spite.
+[gbur/w_gorze]
+Put me down. Nobody ordered an elevator.
+High. Too high. And it wobbles, great.
+Drop me and I'll sulk. Hold me and I'll also sulk.
+From here all I see is trouble and your mess.
+I'm not scared. This is preventive grumbling.
+No waving me around. I'm not a little flag.
+Down. Slowly. With an apology.
+Drop me and you get sour face number five all week.
+[wesolek/skok_rozbieg]
+Attention, please! Here comes the act of the season!
+So far! So great! So super far!
+Drumroll, please! You can use the desk!
+Three, two, one… hang on, let's do three again!
+Off to break the world record and the suburbs!
+A chasm! I love a chasm with a view!
+Who bets I'll make it? Me! Twice!
+Snap a photo halfway, that's where my best face lives!
+[wesolek/skok_udany]
+Yes! Yes! Jump of the century, done!
+Now that's a jump! I'll be telling the story till Friday!
+Woohoo! I declare this Jump Day! Cake for everyone!
+A bow for the window, the cursor, and you!
+Ten points for me! And one for the window, for holding still!
+That was gorgeous! Let's do it a hundred more times!
+All that way, and nobody even checked my ticket!
+Fanfare! Ta-ta-ra-ta! It won't play itself!
+[wesolek/skok_zly]
+Ta-da! New move: the graceful downward!
+Missed the window, but nailed the floor!
+Hehe, that window is shy! It backed right away from me!
+No worries, the floor caught me. What a pal!
+Boom and boing! Let's turn it into a dance!
+That was a practice jump. The real one gets confetti!
+Ow, my dignity! Oh, there it is, lying next to me and laughing!
+I still deserve applause! For bravery and for the splat!
+[wesolek/skok_okno]
+Hey! A moving finish line! Expert level!
+Ha, joke of the year! Swiping a window mid-flight!
+Your work! And so well done, congrats!
+I chase the window, it chases you, you chase me? Great!
+Not fair, but funny, so you're forgiven instantly!
+It moved! Warn me next time and I'll add a flip!
+I see a hand on the mouse and an ear-to-ear grin! Mystery solved!
+Game on! You run with the window, I'll fly after it!
+[wesolek/skok_brzeg]
+A swing! I got a swing!
+Hello from your dangling star!
+Three more swings and I'm up!
+Hehe, this ledge tickles!
+Look, no hands! Okay, some hands!
+New sport: speed dangling!
+Free balcony view!
+Count to three and watch me hop!
+[wesolek/w_gorze]
+Higher! Even higher! Up to the ceiling and beyond!
+Wheee! With a view like this, who's complaining?
+Merry-go-round! Give me three spins, I'll handle the squealing!
+I'm a balloon! The only thing I burst into is laughter!
+Fear of heights? Never met the guy! Higher!
+Hi from up here, icons! You're so teeny!
+Dropping me? Then it's bungee, minus the bungee!
+Swing me! My tummy is dancing the samba!
+[leniuch/skok_rozbieg]
+That far? And I suppose I'd have to come back, too…
+I'll jump… right after this yawn.
+Gathering strength. Takes a while. Half went on thinking.
+Phew, just looking at that gap wears me out.
+One hop, then straight to a nap. That's the plan.
+One jump a day, then I clock out.
+Now if that window had a pillow on it, different story…
+My alarm says it's jump time. My alarm is awful.
+[leniuch/skok_udany]
+Oh… I got there. Good night.
+Success. I've earned a week off.
+That was far… I'm still lying here processing it.
+First try. There was never going to be a second.
+Save your applause, I'm sleeping now.
+A record. Let's celebrate by not moving.
+A year's worth of energy, spent on one jump…
+Nice landing. I live here now.
+[leniuch/skok_zly]
+It's pretty comfy down here too.
+I'm counting that fall as a shortcut to nap time.
+Not getting up. Since I'm here already…
+Try again? Ha. Hilarious.
+The window can make the trip to me now.
+That was a bonk. A very cozy bonk.
+I had momentum, it just dozed off on the way.
+All planned: the shortest route to lying down.
+[leniuch/skok_okno]
+The window ran off, and I'm not chasing it.
+Somebody moved the finish line, and I'm all out of effort for today.
+It moved… so now it's your turn to make an effort.
+A whole jump wasted. Who's giving me that calorie back?
+Thanks. I had a nap booked on that window.
+Your fault, so now you carry me there. Gently.
+A moving target? I didn't sign up for overtime.
+Leave that window be. Let at least one of us rest.
+[leniuch/skok_brzeg]
+I'll just hang. Resting.
+Pull me up… please…
+Let go or not… tough one.
+Dangling is a kind of lying down.
+I'll climb up after the weekend.
+Yawn… barely holding on, but calmly.
+Someone could slide a couch under here.
+Hanging is such hard work.
+[leniuch/w_gorze]
+Carrying me? Wonderful. Take me to the far end.
+Finally, transport. No walking.
+It's high… but it rocks like a hammock.
+Just don't drop me, or I'd have to get up.
+Feel free to hold me like this till dinner.
+Fear of heights? My eyes are shut, I know nothing.
+Up, down, whatever, as long as I don't help.
+Wake me when we land on a pillow.
+[dumny/skok_rozbieg]
+Watch closely, a legend is about to be born.
+A distance worthy of my talent. At last.
+Silence, please. The master is concentrating.
+Lesser beings would turn back. I merely adjust my crown.
+This isn't hesitation. It's building suspense.
+Trumpeters, to your places. There'll be news shortly.
+Far? For someone of my class, it's a doorstep.
+Attention: admiration may begin now.
+[dumny/skok_udany]
+Of course I made it. Was anyone in doubt?
+A royal-class leap. The sculptor is on the way.
+You may applaud. Frankly, you should.
+Not a moment of doubt. Not a visible one.
+History will remember this. Note the date.
+Perfection. Even the window trembled with delight.
+Encore? That costs extra, payable in treats.
+A landing fit for the front page.
+[dumny/skok_zly]
+That was a bow. A very deep one.
+The floor requested an audience. Granted.
+If you didn't see it, you didn't. Keep it that way.
+Stars do fall sometimes. Then they grant wishes.
+That window simply wasn't up to my level.
+A scheduled exit from the stage. Curtain.
+Dignity? Intact. Just a tiny bit dusty.
+Not a failure. A brief pause between triumphs.
+[dumny/skok_okno]
+Treason! Someone moved the window in my finest hour!
+Without your fiddling, that was the jump of the century.
+I object. One does not move a champion's finish line.
+Not my mistake. Your mouse has some nerve.
+Is this how you treat a star mid-performance?
+I demand a retake, an apology and a red carpet.
+Admit it, you're jealous of my talent.
+For the royal records: failure due to poor staff.
+[dumny/skok_brzeg]
+An artistic pose. Do admire.
+Royalty doesn't fall. Royalty flutters.
+Help me, but discreetly.
+Practicing my stately dangle.
+No pictures right now!
+The ledge has fallen for my charms.
+All under control. Nearly all.
+Lend me the cursor, that's an order… please.
+[dumny/w_gorze]
+Scared? Me? That's merely a royal tremble.
+Lovely view. I'm closing my eyes from sheer awe.
+You may carry me, but like a national treasure.
+Not scared one bit. Hold tighter anyway, on principle.
+Heights suit me. Just not this high and not today.
+Dropping monarchs is strictly forbidden.
+This is a conqueror's face, not panic. They look alike.
+Set me down once you've admired enough. So, now.
+[niesmialy/skok_rozbieg]
+Oh gosh… that's really awfully far, isn't it?
+I'll jump, just please don't watch.
+One more sec. I'm collecting courage crumb by crumb.
+It'd be easier if I were invisible.
+One, two… maybe tomorrow? No, today. I think.
+Cross your fingers for me, but quietly.
+My heart is thumping. Can you hear it over there?
+Okay, I'm going all in. Well, a tiny bit in.
+[niesmialy/skok_udany]
+I made it?… I really made it!
+Oh my… was that me? I can hardly believe it.
+Did anybody see? Kind of a shame if not…
+I'm saying it very quietly: hooray.
+All that way! And with only one eye shut!
+If anyone wants to clap, that's okay… just gently.
+All jelly inside, but a huge smile.
+Maybe somebody brave lives in me after all…
+[niesmialy/skok_zly]
+Sorry, floor, I didn't mean to.
+Oh… let's pretend nobody saw that, okay?
+I'm fine. Just blushing terribly.
+I'm practicing falling… I'm getting really good at it.
+I'll just hide here a moment out of embarrassment.
+That was close… at least on the same desktop.
+If anyone asks, a draft carried me here.
+Could you ask the window to come closer? I'm too shy.
+[niesmialy/skok_okno]
+I think the window moved… Not accusing anyone.
+It's your fault… sorry! But it is a little bit.
+Oh, the finish line drove off. Was it me? Oh… it was you.
+Was that on purpose? If so, that's a bit sad.
+Please don't move it while I'm flying. Pretty please.
+All that courage saved up, and the window just left…
+I'm not mad. I'll just sniffle quietly.
+Maybe the window's shy and backed away? No, it's the mouse.
+[niesmialy/skok_brzeg]
+Um… help, but quietly.
+Could I ask for a hand?
+Don't look, I'll climb up…
+Holding on, just shaking a lot.
+Oh dear, oh dear, oh dear…
+Sorry for hanging around like this.
+Please don't move the window.
+This ledge is staring at me…
+[niesmialy/w_gorze]
+Just don't drop me… please, please, please.
+Careful, I'm scared of heights. Hugely.
+Oh, it's so high! I can't look down.
+Hold tight. Tighter than your tightest.
+Could we go back down now? It's so nice and low there.
+Eyes shut. Tell me when it's all over.
+I'm shaking so hard the whole screen looks blurry.
+I trust you. Just don't sneeze, okay?
+[lobuz/skok_rozbieg]
+Watch me do something I'm not allowed to.
+Far? Even better, nobody can catch me there.
+My future loot is sitting on that window.
+Bet you a treat I make it? Pay up front.
+Turn around, this is going to be a surprise jump.
+Risk? My favorite word, right after “seconds.”
+Keep your cursor close, I might snag it.
+It's a genius plan. The landing isn't in it yet.
+[lobuz/skok_udany]
+Done! Now who's going to catch me?
+Ha! With a leap like that, no crumb is safe.
+Break-in to window number two: successful.
+See? Even gravity has loopholes.
+Clean job, no traces.
+I win the bet! Pay up in treats.
+That was a window job, not a bank job. So far.
+Fleeing the scene before anyone asks for a repeat!
+[lobuz/skok_zly]
+Wasn't me! My evil twin fell like that.
+My statement: the floor jumped on me first.
+On purpose! There are crumbs to claim down here.
+No evidence, no witnesses, no bruises. Case dismissed.
+Gravity cheats, and that's my specialty!
+Plan B: act like plan A never existed.
+Hehe, nice splat. Tell them it was the printer.
+That window's on my list. Revenge is Thursday.
+[lobuz/skok_okno]
+Hey! A prank like that without me? For shame!
+Well, well, I've got competition in the mischief business.
+Your handiwork! Beautiful. Payback is coming.
+A mid-air shift… I'm stealing that trick.
+Foul! The referee, meaning me, awards me a treat.
+My window ran away? Your icons might run next.
+Hand caught on the mouse. No excuses!
+One-nothing, you. The game's still on.
+[lobuz/skok_brzeg]
+It's an ambush, not a dangle.
+Lend me the cursor. I may return it.
+Rehearsing my window getaway.
+Don't tell anyone I'm hanging.
+I'll scramble up and get back to mischief.
+This ledge is my accomplice.
+Alibi: hanging here the whole time.
+Pull me up and I'll skip one prank.
+[lobuz/w_gorze]
+Higher! You can spot treat stashes from up there!
+Hey, this kidnapper's got style! Keep going!
+Spin me and I'll cross one prank off the list. Maybe two.
+What a ride! Shake away, worst case some swiped crumbs fall out!
+Even higher! I'm hanging a sign up there: “I run this place”!
+Drop me? Sure, I'll be back to settle up in tickles.
+From this height, no prank can miss!
+Flying without a ticket, my favorite.
+[przytulas/skok_rozbieg]
+That window looks lonely. I'm off to hug it.
+So far… Cross your fingers and your heart for me.
+If I make it, you get a hug. If not, two.
+Wave to me! Jumping is easier with a wave.
+Stay close, okay? For moral support.
+Missing you already, and it's just one window.
+A good-luck kiss, please, and off I go.
+Hop coming up, right after a hug for courage.
+[przytulas/skok_udany]
+I made it! Come on, let's hug the success.
+See? Your cheering carried me over.
+All that way, and my thoughts stayed with you!
+New window caught and cuddled right away.
+Go us! I jump, you worry. Teamwork!
+Phew! Now a calming hug, make it two.
+I've never been this far from you. Get over here!
+My little heart is still bouncing with joy.
+[przytulas/skok_zly]
+No harm done, but a kiss wouldn't hurt.
+The floor hugged me. Way too hard.
+Missed the window, so can I land in your arms?
+Poor window, waiting for a hug that never came.
+Ow, just my pride, and pride heals with pets.
+It's lonely down here. Will you come sit with me?
+Don't worry! Wait, are you a little worried? Aww, sweet.
+It didn't work, but you still love me, right?
+[przytulas/skok_okno]
+Oh, the window's gone! And I so wanted to hug it.
+It's your fault, so you owe me a repair hug.
+Your mouse moved it. Three head pats and you're forgiven.
+The finish line left, my heart stayed. Hug it better!
+Was that so you could comfort me after? Clever!
+I'm not mad. Only mad until the first cuddle.
+Next time pull the window closer, we'll do it together.
+I love you, but because of you I'm hugging thin air.
+[przytulas/skok_brzeg]
+Catch me, please, and hug me!
+Hugging this ledge with all I've got.
+A helping hand, please!
+Hanging on by thinking of you.
+Don't leave me like this!
+This ledge isn't soft at all.
+Pull me up? There's a kiss in it.
+Dangling and missing you.
+[przytulas/w_gorze]
+Hold me tight, like your favorite pillow.
+Just don't let go! Midair cuddles are so nice.
+It's high up, but less scary with you.
+Be careful, there's a fragile little heart in here.
+The only scary part is you putting me down.
+I'm scared of heights… the cure is closer, closer!
+Rock me slowly and I'll melt.
+Don't drop me, or who'll hug you later?
+[powazny/skok_rozbieg]
+Assessing distance. Result: too far per regulations.
+Before jumping: is there a safety net?
+Helmet, harness, receipt. Something's missing. All of it.
+Commencing Operation That Window.
+Clear all mugs and civilian icons from the landing zone.
+Wind zero, seriousness full, ready to proceed.
+In case of failure, kindly take no notes.
+Counting down by the book: three, two, form, one.
+[powazny/skok_udany]
+Reporting: objective reached, no losses.
+Landing compliant with standards and dignity.
+Jump result: exemplary. Awarding myself a stamp.
+The procedure worked. It was written mid-air.
+Please enter this record in the duty log.
+Risk rated high, execution rated excellent.
+New window secured. Taking up my watch.
+No safety line. Do not try this at home.
+[powazny/skok_zly]
+Reporting emergency landing. Only my seriousness is hurt.
+The jump went according to plan. The plan was wrong.
+Opening an inquiry into the missing net.
+Report: jump unsuccessful, floor effective.
+The floor is kindly asked to keep a greater distance.
+Post-fall status: all present, embarrassment within limits.
+Please leave this out of the annual report.
+Filing a complaint against gravity. Reply due: never.
+[powazny/skok_okno]
+Halt! Who moves a landing strip mid-maneuver?
+Cause of incident: your hand on the mouse.
+Moving a target without notice violates section two.
+Securing evidence on the mouse. This won't take long.
+A fine for relocating windows during jumping hours.
+My report states it plainly: the human is at fault.
+Next time, give written notice before moving the goal.
+That window left without a pass. Someone helped it.
+[powazny/skok_brzeg]
+Reporting: hanging. Awaiting backup.
+Ordering an evacuation upward.
+Safety line? Where is the safety line?!
+Position: hanging. Not in the rulebook.
+Requesting support. Preferably from below.
+Holding my post. Literally.
+Situation tense, grip also tense.
+I demand a railing on every ledge.
+[powazny/w_gorze]
+Where's the harness? The helmet? The flight permit?
+Has this grip been inspected lately?
+Please hold with both hands, as the manual says.
+Reporting dizziness. I demand safety measures.
+Dropping personnel means three forms to fill out.
+New regulation: no letting go. Effective immediately.
+State your altitude and expected landing time.
+I recommend a pillow down below. For safety reasons.
+[gbur/upadek]
+Ow. Great. Just what my day was missing.
+Who installed this floor? Shoddy work!
+Hurts too little for a proper complaint. Pity.
+No questions. I accept sympathy in silence.
+[gbur/upadek_wysoko]
+Gravity gets an F for behavior!
+That hurt. My complaint will run four pages.
+I lie here and protest. I can do it flat, too.
+Next time somebody else can go down.
+[wesolek/upadek]
+Bonk! Hehe, the floor wanted a kiss!
+Ow! But what a lovely “bonk” that was!
+Hop, and I'm up! Applause, please!
+Bounce number one! Who's counting?
+[wesolek/upadek_wysoko]
+Wooow, what a flight! Again! Just let me unstick first.
+That hurt fantastically! I mean a lot, but it's fading!
+I'm a pancake! With jam, please!
+Stars! A free planetarium with a merry-go-round!
+[leniuch/upadek]
+Ow… no need to pick me up, I'm comfy here.
+Thud… at last, a napping position.
+The dust stays. It needs a rest too.
+Hurts a bit… but getting up would hurt more.
+[leniuch/upadek_wysoko]
+Oof… that's enough movement to last me a year.
+That hurt… somebody groan for me.
+Flat like in bed… but where's the blanket?
+This gravity has way too much energy… exhausting.
+[dumny/upadek]
+That wasn't a stumble. That was a grand entrance.
+The floor rushed up to greet me. I understand it.
+Ow… I mean: bravo, me.
+I brush the dust off my majesty and resume shining.
+[dumny/upadek_wysoko]
+Ow! But with class. You can see the class, yes?
+Only someone exceptional lands like that. Exceptionally flat.
+This was an artistic leap, and the moaning is part of the show.
+Even gravity wants me all to itself.
+[niesmialy/upadek]
+Oh… sorry about the noise.
+Ow… but quietly, so I don't bother anyone.
+Oh dear… let's pretend that was somebody else, okay?
+I'm pretending I'm not here. Neither is that “bonk”.
+[niesmialy/upadek_wysoko]
+Oh, it hurts… Could I have a tiny bit of comfort?
+Such a loud “splat”… everyone heard it, right?
+Please don't watch while I peel myself off the floor.
+Um… I think I need a hug. A teeny one.
+[lobuz/upadek]
+Oops! I've got an excuse, I'm just still making it up.
+Ow! Okay, that stunt needs work.
+Nothing happened. Witnesses get paid in crumbs.
+Dust on my nose? It's a disguise.
+[lobuz/upadek_wysoko]
+Owww! Gravity, we'll settle this later!
+That hurt! I demand damages, payable in treats.
+Lying flat. Great hiding spot, by the way.
+Fine, the floor takes this round. Rematch coming!
+[przytulas/upadek]
+Ouch! One small hug required.
+Bonk! This floor hugs way too hard.
+No biggie, but a pat wouldn't hurt.
+Oh! Will you comfort me, just in case?
+[przytulas/upadek_wysoko]
+That hurt! Emergency hug needed!
+Totally squished. Scoop me up gently, okay?
+Floor, I like you too, but not that much!
+Owww… two pats and a bandage and I'll be fine.
+[powazny/upadek]
+Minor collision with the floor. Situation under control.
+Ow. Noted.
+No damage. Gravitas slightly bruised.
+Post-landing check: everything accounted for.
+[powazny/upadek_wysoko]
+Report: very high, very hard, very ow.
+Damage log: one pancake, my size.
+Gravity is operating by the book. Unfortunately.
+I request a five-minute break and a stamp of sympathy.

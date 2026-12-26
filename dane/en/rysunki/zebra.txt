@@ -65,3 +65,13 @@ There's a stripe lying in my path! I step on it proudly, like a red carpet.
 [napis]
 “{co},” written in crayon. A relaxed cut, very “in” this season!
 I'll underline “{co}” with my hoof. There, now it has a stripe of its own!
+[tor]
+Obstacles, one after another? Those are stripes in 3D!
+I see the course. Expect stylish leaping, and please don't blink!
+A jumping course with no rider? Quite right, stars perform solo!
+So many hops? One on black, one on white, and it's choreography!
+[tor_meta]
+Finish! I will only accept a winner's rosette in stripes.
+Whole course and my mane never budged. Then again, it never does.
+Phew, pbbt… Panting is out of style, but I make it look good.
+A clear round! No saddle, and not a single wrinkle in my stripes.

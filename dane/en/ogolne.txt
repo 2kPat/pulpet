@@ -875,6 +875,11 @@ The computer's been huffing and puffing for minutes. Want to see what's wearing 
 Phew, it's warm down here! The computer's working flat out. Want me to check why?
 Something's been keeping the computer very busy for a while. Want me to find out what it is?
 Hear that whirring? Something is keeping the computer busy. Want me to take a look?
+[pyta_po_grze]
+During the game, something in the background kept the computer busy: {program}, {ile}. Take a look?
+I remember what got in the game's way: {program}, {ile}. Want me to check the computer?
+I've got the culprit from your last game: {program}, {ile}. Shall we deal with it?
+The game had some competition: {program}, {ile}. Want me to tidy up before the next one?
 [pyta_gry]
 What a game! Next time, may I sit in the corner of the screen and watch?
 Was that fun? Next game, I'd love to sit in the corner with popcorn. May I?
@@ -892,24 +897,69 @@ Clean, light and breezy! No work for me here.
 All checked! The computer's perfectly well, so I'm changing nothing.
 [pomoc_pamiec]
 {program} is holding {ile} of memory and we're running out. Want me to close it?
-The biggest memory user is {program}: {ile}. Want me to close it to make some room?
+{program} takes a lot of memory: {ile}. Want me to close it to make some room?
 Memory's bursting at the seams, and {program} has {ile} of it. Want me to close it?
 Free memory is short. {program} takes {ile}. Still need it, or should I close it?
+[pomoc_po_grze]
+During the game {program} took {ile} in the background. Close it before the next one?
+Behind the game: {program}, {ile}. Want me to close it before you play again?
+Your next game may run lighter without this: {program}, {ile} in the background. Close it?
+Before the next game it's worth closing {program}, which took {ile}. Shall I?
+[pomoc_po_grze_karty]
+During the game {program} took {ile}. Closing spare tabs may be enough. Close the whole program?
+{program} behind the game: {ile}. You can close just the spare tabs. Or shall I close it all?
+Before the next game, close spare tabs, since {program} took {ile}. Close the whole program?
+Open tabs weigh on games too: {program}, {ile}. Close them all along with the program?
+[pomoc_przegladarka]
+{program} takes {ile}. Closing spare tabs is usually enough. Close the whole program anyway?
+{program}: {ile}, probably all those open tabs. If you need none of them, close it all?
+Open tabs add up: {program}, {ile}. You can close just the spare ones. Or close them all?
+Closing spare tabs already helps, {program} takes {ile}. Want me to close the whole program?
+[pomoc_winny_karty]
+The biggest user is {program}: {ile}. Close the tabs you don't need.
+{program} takes the most: {ile}. I won't close it all, but you can safely drop spare tabs.
+The culprit is {program}: {ile}. Every tab you close helps a little.
+In first place we have {program}: {ile}. Keep only the tabs you're using now.
+[pomoc_winny_dzwiek]
+The biggest user is {program}: {ile}. There's sound in it, so I'm not closing it. Do it when you're done.
+The culprit is {program}: {ile}. It's using sound or the mic now, so I'm only telling you.
+{program} takes the most: {ile}. There may be a call going on, so close it afterwards.
+In first place we have {program}: {ile}. Something's playing there, so I won't interrupt.
+[pomoc_winny_windows]
+The biggest user is Windows itself: {ile}. Maybe it's updating or checking. It usually passes.
+The culprit is Windows: {ile}. Probably doing its own chores, so give it a moment.
+This time Windows takes the most: {ile}. If it goes on for long, restart the computer.
+It's Windows with all that work: {ile}. I'll let it finish in peace.
+[pomoc_winny_zostaw]
+The biggest user is {program}: {ile}. I won't close this one, the decision is yours.
+The culprit is {program}: {ile}. It may be doing something important, so look there first.
+{program} takes the most: {ile}. I'd rather leave it alone, but it's good to know.
+In first place we have {program}: {ile}. I'm not closing it, so nothing gets broken.
+[pomoc_winny_wiele]
+There's no single culprit, many programs take a little each. Close the ones you don't use.
+I keep looking and it's all small stuff. Together it adds up, so close what you don't need.
+Nobody takes that much, but together it gets cramped. Close any spare programs.
+There are many culprits, a little each. Restarting the computer may help.
+[pomoc_winny_po_grze]
+During the game {program} took {ile}. I'm leaving it for now, but close it before the next one.
+I remember from the game: {program}, {ile}. It's in use now, so close it when you're done.
+A culprit was hiding behind the game: {program}, {ile}. I won't interrupt now. See to it later.
+Before you play again, close {program}. During the game it took {ile}. I won't disturb it now.
 [pomoc_procesor]
-{program} is taking {ile} of the processor and slowing everything down. Want me to close it?
+{program} is taking {ile} of the processor, which has its paws full. Want me to close it?
 The processor's wheezing, and {program} takes {ile} of it. Want me to close it?
-The processor's hardest job is {program}: {ile}. Want me to close it so it can breathe?
+{program} gives the processor plenty of work: {ile}. Want me to close it so it can breathe?
 {program} is running the processor at {ile}. Still need it, or should I close it?
 [pomoc_karta]
 {program} is using {ile} of the graphics card. Want me to close it for a smoother picture?
 The graphics card is swamped, and {program} takes {ile} of it. Want me to close it?
-The graphics card's toughest load is {program}: {ile}. Want me to close it to lighten things up?
+{program} is tiring the graphics card: {ile}. Want me to close it to lighten things up?
 {program} holds the graphics card at {ile}. Still need it, or should I close it?
 [pomoc_praca_dysku]
 The disk can't keep up, and {program} is moving {ile}. Want me to close it?
-{program} is wearing out the disk: {ile}. Want me to close it so the rest runs faster?
-The biggest disk user is {program}: {ile}. Want me to close it?
-The disk keeps churning, mostly because of {program}: {ile}. Still need it, or should I close it?
+{program} is wearing out the disk: {ile}. Want me to close it so the disk can rest?
+{program} keeps using the disk: {ile}. Want me to close it?
+The disk keeps churning, and {program} adds {ile}. Still need it, or should I close it?
 [pomoc_pewnosc]
 Sure you want to close {program}? Save anything important in it first.
 Just to be sure: is everything in {program} saved, so I can close it?
@@ -935,6 +985,11 @@ The computer's struggling a bit, but this is one thing I can't safely fix.
 The exclamation mark means things are tight, but I have no good tip. Hands off.
 Not all is perfect, but I can't close or change anything here without risk.
 Something's taxing the computer, but nothing worth closing now. I'm leaving it be.
+[pomoc_wiem]
+Now I know what's tiring the computer. Let me tell you.
+We have culprits! Hold on, I'll introduce them one by one.
+The computer is struggling, but I know why. Listen up.
+All checked, and I can see who takes the most here.
 [pomoc_niezapisane]
 There's an unsaved file in {program}, so hands off. Save and close it anytime.
 Stop! Something in {program} isn't saved. Save it first, I'm not closing anything.
@@ -1100,3 +1155,89 @@ Days together: {ile}. I know your desktop like my own home.
 {ile} days together and I still like watching you click.
 So many days together! Exactly {ile}. It's saved in my heart and in a file.
 {ile} days behind us. Many more ahead, I hope.
+[pyta_grawitacja]
+I can walk on windows and fall off them onto my bottom! Turn on gravity?
+It's a bit too floaty in here. Shall we turn on gravity?
+With gravity I jump from window to window! Want to try it?
+What if everything here could fall, me included? Turn on gravity?
+A secret: I've got gravity built in. It's waiting for one “yes”. Turn it on?
+[pyta_pelny_ekran]
+When you open something full screen, I disappear. Should I stay with you instead?
+A full-screen movie without me? Should I stay on top from now on?
+I'm never around in full screen. Shall we change that?
+Want to see me even when something takes up the whole screen?
+[pyta_psoci_w_grze]
+While you play, I'm elegantly bored. May I grab the cursor or nudge a window sometimes?
+During full-screen games I'm quiet as a mouse. May I grab the cursor and move windows there too?
+While you play, I keep my paws off the cursor. Will you let me steal it now and then?
+When you play, I act like an angel. May I mess with the cursor and windows in games too?
+[pyta_przybornik]
+Feel like drawing? I can bring out a pencil, an eraser and a hammer. Shall I?
+Draw me a house and I'll walk right in! Shall I bring out the drawing kit?
+I've got a box of crayons and nobody's using it. Put it on the screen?
+I can jump over an obstacle course you draw! Shall I bring out the pencil?
+[pyta_czyta]
+I already know a few letters! May I sometimes ask about a word near the cursor? I save nothing.
+I'm learning to read! May I peek at words near the cursor and ask? They stay on this computer.
+So many letters around the cursor! May I ask about one sometimes? I never send anything anywhere.
+May I sometimes spell out a word near your cursor? I look, I ask and I forget.
+[pyta_rozrabia]
+My paws are itching for mischief! May I act up more often?
+I've got too much energy! May I play more pranks?
+So well-behaved it's getting boring. Should I cause a bit more trouble?
+I'm announcing a Troublemaker of the Week contest. May I enter?
+[pyta_woda]
+I've got friends in the kitchen: your water's waiting. Remind you every hour?
+When did you last have some water? I can remind you every hour. Want that?
+Flowers need watering, and so do people! Shall I remind you to drink water?
+A glass of water an hour makes the world nicer. Should I remind you?
+[pyta_oczy]
+Look at me, then somewhere far away. Should I ask you that every 20 minutes?
+Your eyes like breaks too. Remind you every 20 minutes to look into the distance?
+Screen, screen, always the screen. Should I sometimes ask you to look out the window?
+Your eyes deserve a medal for patience. Shall I remind them to rest?
+[pyta_ruch]
+Cat stretch, dog stretch, they all count! Shall I remind you to stretch?
+I'm great at stretching, and I can do it with you. Remind you every 45 minutes?
+We sit and we sit. Should I invite you to a little stretch now and then?
+The chair says it wants a break too. Shall I remind you to get up?
+[pyta_autostart]
+I like being here first thing in the morning. Should I start with the computer?
+I can pop up as soon as the computer starts. Want that?
+You have to call me every day. Should I come along with Windows from now on?
+The computer wakes up, I wake up. Shall we make that a regular thing?
+[pyta_liga]
+Ooh, League! Should I sit in the corner of the game and help? I'll peek at your level and rank too.
+I see League! Want a fan with popcorn? I'll give some tips and peek at your level and rank.
+Match coming up! Shall I watch, cheer and help? I'll check your level and rank too.
+League's open, popcorn's ready. Should I watch and help? I'll look at your level and rank too.
+[pyta_liga_radzi]
+Should I also suggest what to buy and which card to take? I read card names from the game picture.
+Want tips on items and cards for your champion? I read the cards from the game picture.
+[pyta_liga_litery]
+Shall I grade the cards S, A, B or C? Riot's rules don't mention letters, so say “No” to be safe.
+Should I grade the cards like at school? Riot says nothing about it, so you can refuse to be safe.
+[pyta_liga_sklep]
+Add item lists to the in-game shop? They'll be saved on your League account.
+I can add “PulPet” lists to the in-game shop, on your League account. Shall I?
+[pyta_liga_spiewa]
+And when music's playing, should I sing during matches too?
+Sing during matches when your music's on? Tips will still come first.
+[liga_koniec]
+That's all, I know what to do! See you in the match, I'll be in the corner.
+It's a deal! Change anything in my window, under “Helper”. Good luck!
+[pozegnanie_dwoje]
+Do we pack up both our tails and leave the screen?
+Should both of us leave the screen?
+Is our whole gang saying goodbye now?
+Shall I take my buddy along, and we say goodbye for today?
+Should the two of us disappear from the desktop?
+[pozegnanie_cisza]
+Then I'm staying! If you want me to go, just ask once more.
+No answer, so I'm sitting tight. Ask me again and I'm gone.
+Silence means I stay. If not, ask again and I won't check twice.
+I'll take it we can hang out a bit longer. Should I go? Tell me one more time.
+OK, I'll sit here a while longer. Next time I'll leave without asking.
+[liga_borderless]
+Great! Set the game to Borderless mode, or you won't see me. Now a few questions…
+Yay, game time! The game has to run in Borderless mode for you to see me. A few more questions…

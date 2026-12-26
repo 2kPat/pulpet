@@ -199,7 +199,7 @@ impl Silnik {
             let ocena = |n: f32, y: f32| {
                 let brzeg = if n > 0.0 { e.x1 } else { e.x0 };
                 let na_domku = self.ust.domek && (brzeg - d.0).abs() < w + 350.0 * s && y > d.1 - 300.0 * s && y - wys < d.1;
-                (!self.ust.caly_ekran && y < dol - 20.0) as u8 * 2 + na_domku as u8
+                ((!self.ust.caly_ekran || self.ust.grawitacja) && y < dol - 20.0) as u8 * 2 + na_domku as u8
             };
             let boki = [-1.0, 1.0].into_iter().filter_map(|n| {
                 let dobre = wysokosci.iter().filter(|y| **y >= e.y0 + wys && **y <= dol && zewnetrzna(&ekrany, e, n, **y, wys));

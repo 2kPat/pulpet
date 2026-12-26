@@ -74,3 +74,13 @@ Kreska w poprzek wybiegu? Wchodzę na nią. Z góry i tak wyglądam lepiej.
 [napis]
 Mmm… „{co}”. Ta kredka ma styl, prawie taki jak moja grzywka.
 „{co}” na pulpicie! Stanę obok, skarbie, to napis będzie wyglądał drożej.
+[tor]
+Mmm… tor przeszkód? Dobrze, tylko najpierw przypnę grzywkę.
+Przeszkody na wybiegu! Mmm… pokaz mody z atrakcjami!
+Widzę tor, skarbie. Będę skakać tak, żeby było widać lepszy profil.
+Przeszkody? Z taką fryzurą? Dobrze, ale lakier poproszę zawczasu.
+[tor_meta]
+Meta! Grzywka przetrwała, czyli zwycięstwo się liczy.
+Wieniec zwyciężczyni poproszę z sianka. Ozdoba i kolacja w jednym.
+Uff… Wełna w komplecie, loczki w komplecie, tylko tchu mi brakuje.
+Cały tor za mną! Na następnym poproszę o czerwony dywan.

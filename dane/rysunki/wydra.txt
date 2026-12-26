@@ -65,3 +65,13 @@ Płotek na trasie! Wskakuję na kreskę i łapię równowagę jak na desce!
 [napis]
 Drużyno, nowy okrzyk! Raz, dwa, trzy: „{co}”! Jeszcze głośniej, plusk!
 Ślizgam się wzdłuż liter i na mecie wychodzi „{co}”! Punkt dla kredki!
+[tor]
+Tor przeszkód! Prawdziwe zawody! Już stoję na starcie!
+Przeszkody! Jak slalom w rzece, tylko ktoś spuścił wodę. Daję nura górą!
+Widzę tor do skakania. Gwizdek, łapki, ogon, jazda!
+Konkurencja: skoki przez zapory! Drużyno, patrz na technikę!
+[tor_meta]
+Meta! Fikołek zwycięstwa, drugi fikołek dla rezerwowych!
+Leżę na pleckach i sapię. Gratulacje można kłaść na brzuszku.
+Złoty medal! Albo złota rybka. Jednak wolę rybkę.
+Dogrywka! Tym razem ze stoperem i głośnym dopingiem!

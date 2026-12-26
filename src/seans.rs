@@ -159,7 +159,7 @@ pub struct Seans {
     nowe: f32,
     proby: u8,
     /// Siada tam, gdzie go postawiono.
-    na_miejscu: bool,
+    pub(super) na_miejscu: bool,
     film: Option<Film>,
     od_zerkniecia: f32,
     /// Co było słychać ostatnio, także w czasie pauzy.
@@ -205,6 +205,10 @@ impl Seans {
     }
     fn slucha(&self) -> bool {
         self.co == Some(Co::Muzyka) || self.podspiewuje && self.gra.as_ref().is_some_and(|g| g.co == Co::Muzyka)
+    }
+    /// Słuchawki założone na prośbę grają też wtedy, gdy żadnej muzyki jeszcze nie wykryto.
+    fn ucichlo(&self) -> bool {
+        self.gra.is_none() && (self.reczny.is_none() || self.bylo)
     }
 }
 
@@ -407,6 +411,10 @@ impl Silnik {
         if s.spiew.is_some_and(|(nr, ..)| self.dymek.as_ref().is_none_or(|d| d.nr != nr)) {
             s.spiew = None;
         }
+        // Muzyka ucichła albo zdjął słuchawki, więc nie nuci dalej sam.
+        if s.spiew.is_some() && (!slucha || s.ucichlo()) && let Some(d) = &mut self.dymek {
+            d.zostalo = d.zostalo.min(GASNIE);
+        }
         if ocen {
             self.ocen_piosenke();
         }
@@ -459,7 +467,7 @@ impl Silnik {
                 (_, Some(p)) => self.x < p.0,
                 _ => (x(0.2) - self.x).abs() < (x(0.8) - self.x).abs(),
             };
-            let cel = self.w_ekranie((if lewy { x(0.2) } else { x(0.8) }, r.y1 - 8.0 * self.s));
+            let cel = self.na_ziemi(self.w_ekranie((if lewy { x(0.2) } else { x(0.8) }, r.y1 - 8.0 * self.s)));
             if odl(cel, (self.x, self.y)) > 60.0 * self.s {
                 return self.zacznij(Stan::Idzie { cel, bieg: true, po: Po::Film }, 12.0);
             }
@@ -1057,6 +1065,9 @@ impl Silnik {
         if s.do_napisu > 0.0 || self.foch > 0.0 {
             return;
         }
+        if s.ucichlo() {
+            return;
+        }
         s.do_napisu = los(20.0, 42.0);
         s.napisow = s.napisow.wrapping_add(1);
         // Najpierw mówi, co o niej myśli, potem śpiewa, a czasem znowu coś wtrąci.
@@ -1163,7 +1174,7 @@ impl Silnik {
         if self.dymek.as_ref().is_some_and(|d| d.slowa()) {
             return Some(self.seans.linijka.0);
         }
-        let (_, takt, slow) = self.seans.spiew?;
+        let (_, takt, slow) = self.seans.spiew.filter(|(nr, ..)| self.dymek.as_ref().is_some_and(|d| d.nr == *nr))?;
         Some(((self.seans.takt - takt).floor() + 1.0).clamp(0.0, slow as f32) as usize)
     }
 
@@ -1662,6 +1673,36 @@ mod testy {
     }
     fn widac(z: &Silnik) -> &str {
         z.dymek.as_ref().map_or("", |d| &d.tekst)
+    }
+    #[test]
+    fn nutka_gasnie_razem_z_muzyka() {
+        let (mut z, mut sw) = (silnik(), Atrapa::default());
+        for i in 0..60 * 60 {
+            z.seans.gra = gra(Co::Muzyka, "Kubek");
+            z.seans.rytm = Some(Rytm { tempo: 2.0, faza: (i as f32 / 30.0).fract() });
+            z.seans.do_napisu = z.seans.do_napisu.min(0.2);
+            przez(&mut z, &mut sw, 1.0 / 60.0, (0.0, 0.0));
+            if z.wybrzmialo().is_some_and(|n| n > 0) {
+                break;
+            }
+        }
+        assert!(z.wybrzmialo().is_some(), "nuci");
+        let nucil = z.nr_dymka;
+        (z.seans.gra, z.seans.rytm) = (None, None);
+        przez(&mut z, &mut sw, 1.0, (0.0, 0.0));
+        assert!(z.dymek.as_ref().is_none_or(|d| d.nr != nucil), "nuci bez muzyki");
+        // Ani nie zaczyna nucić, zanim zdejmie słuchawki.
+        for _ in 0..240 {
+            z.seans.do_napisu = 0.0;
+            przez(&mut z, &mut sw, 1.0 / 60.0, (0.0, 0.0));
+            assert_eq!(z.wybrzmialo(), None);
+        }
+        // Zwykła odzywka już nigdy nie wygląda jak piosenka, ani od razu, ani gdy zdejmie słuchawki.
+        for _ in 0..5 {
+            z.mow_teraz("Miła ręka.".into());
+            assert_eq!(z.wybrzmialo(), None);
+            przez(&mut z, &mut sw, 3.0, (0.0, 0.0));
+        }
     }
     #[test]
     fn spiewa_prawdziwe_slowa() {

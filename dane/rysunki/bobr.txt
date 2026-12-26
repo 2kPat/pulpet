@@ -74,3 +74,13 @@ Ej, to kask, nie gwóźdź! Stukamy w deski, nie w majstra!
 [napis]
 Odbiór napisu „{co}”: literki stoją, nic się nie chwieje. Podbijam!
 Szyld „{co}” zamontowany jak trzeba. Sprawdziłem ogonem, nie odpadnie.
+[tor]
+Tor przeszkód! Mierzę ogonem, liczę w pamięci, wychodzi: skaczemy.
+Przeszkody w rządku, a żadnej nie wolno obgryźć? Trudno, przeskoczę.
+Przeszkody na budowie! Kask dociągnięty, ogon odbezpieczony, ruszam.
+Ktoś postawił konstrukcję do skakania! Sprawdzę, czy wytrzyma bobra.
+[tor_meta]
+Tor odebrany! Wszystko stoi, ja też, choć sapię jak stara piła.
+Meta! Żadnej usterki, żadnej drzazgi. Klap ogonem na pieczątkę!
+Robota skończona. Należy mi się medal z porządnego dębu.
+Fuszerka to nie była. Teraz poproszę tor z kładką nad wodą.

@@ -65,3 +65,13 @@ A line in my path. I don't go around, I climb. The summit's ahead and there's ti
 [napis]
 I've read it: “{co}.” I'll understand it by spring, there's no rush.
 Someone left “{co}” here. I'll walk around it and say what I think on Tuesday.
+[tor]
+An obstacle course. For a turtle. Somebody truly believes in me.
+Obstacles one after another, like weekdays. I'll start with Monday.
+A course ahead. Taking my house with me. Who knows when I'll be back.
+Jumping at my age? Why not. The course can wait while I ponder.
+[tor_meta]
+Finish. And still within the week! I'm impressed with myself.
+Phew… I must slow down. That pace is not for my generation.
+A medal? I accept. My shell happens to have a free spot.
+Too quick for any deep thought. Draw the next one to last all summer.

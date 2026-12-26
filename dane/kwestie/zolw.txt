@@ -129,3 +129,76 @@ Ogromna radość. Aż wyciągnąłem szyję do samego końca.
 Rozumiem. Żółw umie czekać, a nawet zapomnieć, na co.
 Dobrze. Nic się nie stało, i to całkiem spokojnie.
 Niech będzie. Wiatr też czasem zawraca, a ładnie wieje.
+[skok_rozbieg]
+Daleko. Mędrzec by zawrócił. Ja najpierw pomyślę.
+Każda wielka podróż zaczyna się od jednego podskoku.
+Rozpędzam się. Wróć za godzinę, będzie widać.
+Przepaść jest tylko drogą bez drogi. Hm. Skaczę.
+Sto lat ostrożności i jedna chwila szaleństwa. Właśnie nadchodzi.
+Chowam ogonek, wysuwam szyję i żegnam rozsądek.
+[skok_udany]
+Doleciałem. Reszta mnie dowie się o tym wieczorem.
+Kto mówił, że żółwie nie latają? Chyba ja.
+Cel osiągnięty. Ciekawe, po co się tak spieszyłem.
+Poszło tak szybko, że myśl o skoku została na tamtym oknie.
+Zając by pozazdrościł. Pozdrawiam zająca.
+Skorupa na miejscu, rozum dojeżdża. Piękny skok!
+[skok_zly]
+Każda droga prowadzi w końcu na ziemię. Moja prowadziła od razu.
+Upadłem. Mądrość polega na tym, żeby poleżeć.
+Nie doleciałem. Ale co to właściwie znaczy „dolecieć”?
+Skorupa przyjęła to ze spokojem. Ja jeszcze się zastanawiam.
+Ziemia tak nalegała na spotkanie, że nie umiałem odmówić.
+Zabrakło mi rozpędu. Mam go tylko raz na dekadę.
+Leżę brzuchem do góry i oglądam swoje życie. Niezłe.
+Powoli do celu. Czasem przez parter.
+[skok_okno]
+Cel się poruszył. Cele nie powinny. Twoja ręka je popędziła.
+Płynąłem w powietrzu spokojnie, aż okno odpłynęło. Przez ciebie.
+Przesunęło się. Żółw by tak nie zrobił, więc to człowiek.
+Liczyłem lot cały tydzień, a tu zmiana planów w sekundę. Czyja?
+Wszystko płynie, mówią mędrcy. Nie trzeba temu pomagać myszką.
+Winę rozważyłem dokładnie. Wyszło, że leży po twojej stronie ekranu.
+[skok_brzeg]
+Wiszę. Mam czas. Łapy mniej.
+Trzymam się życia i ramy.
+Skorupa ciągnie. Filozofia nie.
+Powolutku w górę… albo wcale.
+Oto chwila zawieszenia.
+[w_gorze]
+Tylko mnie nie upuść. Mądrość źle znosi wstrząsy.
+Wysoko. Z tej strony nieba jeszcze nie rozmyślałem.
+Dom mam na plecach. O taką przepaść pod domem nie prosiłem.
+Trzymaj mocno. Mam lęk wysokości i dużo wolnego czasu.
+Z góry kłopoty są małe. Kałuża też, a to szkoda.
+Ptaki tak całe życie? Kiedy one mają czas pomyśleć?
+Schowam głowę. Filozof nie musi wszystkiego widzieć.
+Postaw mnie, gdy skończysz. Byle przed zimą.
+[upadek]
+Stuk. Skorupa mówi, że to drobiazg.
+Auć. Przemyślę to dokładniej wieczorem.
+Klap. Z bliska ziemia też jest ciekawa.
+Oj. Grunt, jak zwykle, był na swoim miejscu.
+Pancerz zdał egzamin. Ja mam poprawkę.
+Otrzepię się. Proszę na to zarezerwować godzinę.
+[upadek_wysoko]
+Aaau… To była bardzo twarda prawda.
+Mędrcy mówią, że ból to wrażenie. Zrobił na mnie duże.
+Skorupa wytrzymała. Godność leży osobno.
+Schowałem się do środka. Wyjdę, gdy przestanie dzwonić.
+Ziemia udzieliła mi lekcji. Bardzo dosadnej.
+Odbiłem się tylko raz, za to z namysłem.
+[pozegnanie]
+Kończymy na dziś naszą wspólną drogę?
+Żegnamy się już teraz, bez tygodnia namysłu?
+Mam schować głowę i powiedzieć ci „pa”?
+Mam płynąć na wysepkę i już dziś nie wracać?
+Przemyślane, rozważone i na pewno się żegnamy?
+[zostaje]
+Dobrze. Nawet nie zdążyłem się odwrócić.
+Mądry wybór. Mówię to zupełnie bezstronnie.
+Zostaję. Pełna radość dotrze o zmierzchu.
+[papa]
+Bywaj. I nigdzie się nie spiesz.
+Do zobaczenia. Poczekam, umiem.
+Pa. Szerokiej i bardzo powolnej drogi.

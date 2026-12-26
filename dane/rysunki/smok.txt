@@ -65,3 +65,13 @@ Kreska w poprzek? Wdrapuję się pazurami i już stoję na murach zamku.
 [napis]
 Tajemne runy! Odczytałem: „{co}”. Skarbiec się nie otworzył, próbuję dalej.
 Wpisuję do skarbca: jeden napis „{co}”, stan idealny, lekko kredkowy.
+[tor]
+Tor przeszkód? Niech rycerze skaczą, smok leci pierwszą klasą. Hik!
+Przeszkody w rzędzie! Skrzydła, koniec ozdabiania pleców, do pracy!
+Skakać przez przeszkody? W smoczym regulaminie stoi „górą”.
+Widzę tor! Skrzydła rozgrzane, ogień wyłączony. Chyba wyłączony.
+[tor_meta]
+Meta! I żadna przeszkoda się nie pali. No, jedna lekko dymi.
+Puchar proszę złoty i z pokrywką, żeby kapsle nie uciekły.
+Uff, hik… Od machania skrzydłami dymi mi z uszu.
+Po takim locie należy mi się licencja pilota. Kto podpisze?

@@ -74,3 +74,13 @@ Ooh, a line! It doesn't budge. I liked it at once. I'll climb on, I've got all d
 [napis]
 I read all of “{co}”! It only took me one afternoon.
 Starting to read… “{co}”… and done. That's my reading for the week.
+[tor]
+An obstacle course? I'm in! Slowly, but I'm in.
+A jumping course… First jump today, and we'll discuss the finish in summer.
+A row of obstacles! My favorite sport, if the judge has time.
+I jump over that? Lifting a paw. Still lifting. Almost!
+[tor_meta]
+Finish! I went so fast my algae got motion sick.
+Whole course done! Kindly put me back on my branch and don't wake me.
+Phew… The panting arrives in an hour. Pride follows right after.
+Hang that medal slowly, so I can enjoy every moment.

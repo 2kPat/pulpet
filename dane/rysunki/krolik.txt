@@ -74,3 +74,13 @@ Płotek na ścieżce? Hyc na samą górę! Skakanie mam w łapkach od urodzenia!
 [napis]
 Obwąchałem każdą literkę: „{co}”! Teren bezpieczny, można tu kicać.
 Ojej, „{co}”! Takie duże literki, że schowam się za pierwszą.
+[tor]
+Skakanie przez przeszkody? Kic, kic, to dokładnie mój zawód!
+Tor przeszkód? Uszy na baczność, nosek na metę, ogonek za mną!
+Tyle hopek! Jak ucieczka przed lisem, tylko bez lisa. Bez, prawda?
+Widzę przeszkody! Tylne łapki aż tupią, tak się nie mogą doczekać.
+[tor_meta]
+Meta! Wszystko przeskoczone i ani razu się po drodze nie schowałem!
+Uff, serduszko tupie, jakby samo chciało dostać medal.
+Mistrz nory na mecie! Koperek dla zwycięzcy, najlepiej cały pęczek!
+Chcę jeszcze raz! Tylko najpierw jeden flop. No, dwa flopy.

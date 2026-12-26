@@ -74,3 +74,13 @@ A line's blocking the delivery route! I'm climbing over with the goods in my mou
 [napis]
 Adding the sign “{co}” to stock. Quantity: one. It won't fit in my cheek!
 New label in the storeroom: “{co}”! I'll go check which shelf it belongs on.
+[tor]
+An obstacle course! Pantry courier heading out, cargo in my left cheek!
+Who blocked my warehouse aisle? Fine, the manager will jump!
+Every obstacle is an item in my inventory. I'll jump and count!
+Tap, tap, hop! This course is a hamster wheel that finally goes somewhere!
+[tor_meta]
+Finish line! Post-route count: one hamster, winded but complete.
+All obstacles cleared! Where do I put my official stamp?
+Phew… Overtime like that pays in sunflower seeds. Double!
+A medal? Gladly, as long as it fits in my cheek.

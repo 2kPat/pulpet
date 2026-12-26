@@ -144,3 +144,76 @@ Tak! Grzywa stoi mi z zachwytu! Zawsze stoi, ale teraz bardziej!
 Dobrze! Raz biały pasek, raz czarny, takie życie zebry.
 Nie? Przyjmuję to z gracją i obrotem na jednym kopytku.
 Nic się nie stało! Paski na miejscu, uśmiech też.
+[skok_rozbieg]
+Odległość duża, ale fryzura wytrzyma. Chyba.
+Projekt odważny: dużo powietrza, mało podłogi. Biorę!
+Ustawiam kopytka w stylową pozę. Teraz albo w przyszłym sezonie!
+Skok to tylko dodatek. Zobaczmy, czy pasuje do pasków.
+Prężę grzywę, chowam brzuszek i celuję.
+Modelka na wybiegu, a wybieg kończy się przepaścią. Iha!
+[skok_udany]
+Iha! I co, który pasek nie zachwycił?
+Doskoczyłam, a grzywa ani drgnęła!
+To się nazywa linia lotu! Klasyczna i ponadczasowa.
+Cztery kopytka równo, jak w katalogu.
+Ufff… Paski z ogona dolatują w komplecie.
+Zdjęcia proszę robić teraz, póki wyglądam zwycięsko!
+[skok_zly]
+W tym sezonie nosi się krótsze skoki. Taki trend.
+Zgubiłam po drodze rytm: czarny, biały, bęc!
+Poziome paski skracają. Widocznie skok też.
+Siedzę na dole i wyglądam tu zaskakująco dobrze.
+Kopytko mi się zagapiło na własne odbicie…
+Celem była podłoga, najmodniejszy dodatek roku. Phrr!
+To nie upadek, to nowy krój: zebra w rozsypce.
+Z tego profilu proszę mnie nie fotografować.
+[skok_okno]
+Ktoś mi zwinął wybieg spod kopytek! Ciekawe kto?
+To okno uciekło w trakcie pokazu. Kto tu organizuje?
+Celowałam w sam środek! Potem ktoś pociągnął za ramkę.
+Paski widziały wszystko. To twoja myszka!
+Phrr! Ta ramka mi nie pasuje. Zwłaszcza gdy jej nie ma!
+Zepsuta kompozycja i zepsuty skok. Przyjmę przeprosiny w jabłkach.
+[skok_brzeg]
+Wiszę pionowo. Paski wyszczuplają!
+Ratunku, to nie jest moja poza!
+Kopytka bez palców! Kto to projektował?
+Grzywa w porządku, reszta dynda.
+Czarna noga w górę, biała w górę…
+[w_gorze]
+Iii! Niżej, proszę, ja jestem przejściem naziemnym!
+Konie nie latają. Konie w paski tym bardziej!
+Trzymaj równo, żeby mi się wzór nie rozciągnął.
+Iha! Wysokie obcasy to rozumiem, ale żeby aż tak?
+Z tej wysokości kratka wygląda jak paski. Jest dobrze.
+Zawrót głowy! Nawet paski mi falują.
+Udaję, że to sesja zdjęciowa. Uśmiech i nie upuszczaj!
+Cztery kopytka, a żadne nie ma na czym stanąć. Okropność!
+[upadek]
+Au! Paski mi się przesunęły, ale już wracają.
+Klap! Kurz na białych paskach? Tragedia!
+Oj… To kolano przestało pasować do kompletu.
+Bęc. Siniak na czarnym pasku, czyli nie widać.
+Ała, kopytko! Teraz drugie też chce być obite, do pary.
+Phrr! Kto projektował tę podłogę? Zero wzoru!
+[upadek_wysoko]
+Auuu! Jestem płaska jak pasy na jezdni.
+Bolało na czarno i na biało, dokładnie po równo.
+Leżę jak rozsypane klawisze. Niech ktoś mnie nastroi.
+Grawitacjo, tak się nie traktuje kreacji! Phrr!
+Proszę mnie ułożyć: czarny, biały, czarny, biały… i au.
+Potrzebuję kompresu. W paski, jeśli można.
+[pozegnanie]
+Koniec pokazu i schodzę z wybiegu?
+Mam zabrać wszystkie paski do domu?
+Ostatnia poza i zebra znika z ekranu?
+Na pewno żegnamy dziś styl i szyk?
+Zamykamy przejście dla zebr do jutra?
+[zostaje]
+Iha! Zostaję! Bez pasków byłoby tu strasznie łyso.
+Cudownie! Pokaz trwa dalej!
+Uff! A kto by tu pilnował dobrego gustu?
+[papa]
+Pa! Noś się modnie!
+Iha, paaa! Schodzę w wielkim stylu.
+Do następnego sezonu!

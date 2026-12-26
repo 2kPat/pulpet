@@ -65,3 +65,13 @@ Kreska na drodze? Obchodzić za daleko. Wejdę na nią i od razu usiądę.
 [napis]
 Mmm… „{co}”. Czytało się bez wstawania, więc daję pięć bambusów na pięć.
 Oparłam się o napis „{co}”. Miękki nie jest, ale plecy trzyma. Chrup.
+[tor]
+Tor przeszkód? A ja miałam dziś w planach leżenie…
+Tyle przeszkód między mną a drzemką! Skaczę pod protestem.
+Trening z przeszkodami? Nie da się na siedząco? No to hop.
+Jeśli za tymi przeszkodami rośnie bambus, to już biegnę.
+[tor_meta]
+Meta… Zaliczone na stojąco, świętowane na leżąco.
+Wszystko przeskoczone! Zapisz datę, bo prędko tego nie powtórzę.
+Zamiast medalu poproszę łodyżkę bambusa na wstążce.
+Uff, uff… Następny tor poproszę na płasko. Najlepiej narysuj łóżko.

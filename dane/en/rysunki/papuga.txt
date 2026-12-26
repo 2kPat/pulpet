@@ -65,3 +65,13 @@ A line across the stage? Splendid, a platform for me! Up I go!
 [napis]
 I'm quoting the sign: “{co}”! I can go till evening, just give me some applause!
 A poster! A poster! And it says “{co}”! Gorgeous! But where's my photo?
+[tor]
+An obstacle course? I'll flutter over with a spin and an autograph!
+Obstacles on my stage! A star doesn't jump, a star flies over!
+Course! Course! I repeat: course! Wings up, all eyes on me!
+Walkers jump, artists fly. Squawk, out of my way, obstacles!
+[tor_meta]
+Over the top! All of it! Bravo! Bravo! Once more, bravo!
+Phew, so much flapping! I ran out of breath mid-wo…
+A trophy for flying over obstacles! A big one I can sing into!
+Wings don't count, you say? It's art! Art! And it's mine!

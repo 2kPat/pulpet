@@ -65,3 +65,13 @@ A line's blocking the way! I climb up, wheek, don't look… Done, I'm standing!
 [napis]
 I creep up and read: “{co}.” Phew, it doesn't bite! Wheek!
 I read “{co}” all by myself and didn't even squeak! Well, once. Wheek.
+[tor]
+An obstacle course?! Wheek! Are we sure it doesn't bite?
+Obstacles… Okay, jumping before it sinks in that I'm scared.
+I see the course! There's a cucumber past the last jump. That's what I tell myself!
+Eep… that much jumping? I'll popcorn my way through!
+[tor_meta]
+Finish! I jumped it all and only squeaked from start to finish!
+Wheek! A sporty guinea pig! I used to be scared of a straw!
+Phew, my feet stopped but my heart's still running. Can someone catch it?
+Bravery like that deserves a bell pepper. A whole one, not a strip!

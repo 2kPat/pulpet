@@ -65,3 +65,13 @@ Kreska na drodze słonia? Noga w górę, hop i już na niej stoję!
 [napis]
 Wodzę trąbką po literkach i wychodzi „{co}”. Umiem czytać! Tru-tu-tu!
 Napisane jest „{co}”. Zapamiętałem! Możesz zetrzeć i zapytać mnie za rok.
+[tor]
+Tor przeszkód! Słoń z gracją baletnicy rusza do akcji. Tru-tu!
+Ojej, przeszkody! Zarzucam trąbę na plecy, żeby się nie plątała.
+Tyle skakania! Uszy szeroko na boki, to prawie skrzydła.
+Tor dla słonia? Najpierw trąba sprawdzi drogę, potem reszta!
+[tor_meta]
+Meta! A trąba ani razu nie wlazła mi pod nogi!
+Uff, sapię przez całą trąbę. To bardzo długie sapanie.
+Poproszę medal! Nie zgubię go, a jak zgubię, będę pamiętał gdzie.
+Narysujesz trudniejszy tor? Ten już zapamiętałem cały.

@@ -74,3 +74,13 @@ A line in my path? A platform for the star! Up I go.
 [napis]
 “{co}”! These words deserve neon, glitter and a red carpet.
 I light it with my horn and see “{co}.” The crayon gets my autograph!
+[tor]
+An obstacle course?! No, darling, that's the set for my big number!
+I see obstacles and an audience. You're the audience. Watch closely!
+Obstacles, stand up straight, you are going to be in my photos!
+A jumping course! Mane swept, glitter loaded, go!
+[tor_meta]
+Finish! Whole course glittered. Cleanup is not in my contract.
+A medal to match my horn, please. So, gold. And a second gold.
+One moment, fixing my mane… There. You may now admire me.
+Phew… Please hold the applause, the star is catching a breath.

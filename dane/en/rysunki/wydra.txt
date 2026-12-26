@@ -65,3 +65,13 @@ A hurdle on the course! I hop on the line and balance like on a board!
 [napis]
 New team cheer! One, two, three: “{co}”! Even louder, splash!
 I slide along the letters and at the finish it spells “{co}”! One point for the crayon!
+[tor]
+An obstacle course! A real competition! I'm already at the start!
+Obstacles! Like a river slalom, but someone drained it. Diving over!
+I see a jumping course. Whistle, paws, tail, go!
+Today's event: barrier jumping! Team, watch my technique!
+[tor_meta]
+Finish! One victory roll for me, one for the bench!
+Flat on my back, puffing. Pile the congratulations on my tummy.
+A gold medal! Or a goldfish. Actually, make it the fish.
+Overtime! This time with a stopwatch and loud cheering!

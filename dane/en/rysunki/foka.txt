@@ -74,3 +74,13 @@ A line like a breakwater! I suck in my tummy going up, phew, and there's my sea 
 [napis]
 Clap, clap! “{co}”! Just like writing in the sand, only the waves won't wash it off!
 I sounded out “{co}” from start to finish! That earns me a reading fish.
+[tor]
+An obstacle course on my beach! Belly, sunbathing time is over!
+Obstacles, just like at the seal show! So where's my fish for every jump?
+All that jumping on one belly? Ooh! Flippers to the start!
+Clap, clap, a course for a seal! Move your towels, I'm coming through!
+[tor_meta]
+Finish! Clap, clap! One whole bucket of herring, please.
+All cleared, and the entire belly made it! Phew… flop.
+Medal on my neck, ball on my nose, you may take pictures!
+Again? Draw more, just let me dry my whiskers first.

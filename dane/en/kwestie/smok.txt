@@ -144,3 +144,56 @@ Rrraaa! That was a happy roar, no need to hide!
 All right. Dragons live a long time and hardly worry about anything.
 No problem! My little flame burns on.
 That's fine! I'll go check whether my button is still round.
+[skok_rozbieg]
+Far? For a dragon that's one flap. Okay, four.
+I see something shiny over there. Wings, get to work!
+Warming up my wings. There may be some sparks.
+Flying to that tower. No princess-napping this time.
+Please hide your papers, a dragon with hiccups is taking off.
+One, two, hic… start over. One, two, three!
+[skok_udany]
+Made it, and nothing's even on fire!
+Legends will sing of this flight. Briefly, but with feeling.
+Master of the skies! Filing that in my hoard under M.
+Turns out wings aren't just decoration. Who knew!
+A landing on four paws and one puff of smoke. Gorgeous.
+A flight like that earns a cupcake. Dragon law.
+[skok_okno]
+Who stole my landing spot? Dragons steal, not people!
+My tower ran away! In fairy tales towers stay put!
+I got so cross I singed my tail. See what that window did?
+The window dodged me! Somebody here is on the knights' side.
+New hoard entry: one grievance, the culprit has two hands.
+Next time I want a window with brakes. And no helpers.
+[w_gorze]
+Higher! Maybe someone left a coin in the clouds.
+Aren't you getting dizzy? Because I'm not, not one bit.
+I can see three bottle caps and no knights. Lovely!
+Let go if you like. I have wings, they're just slow starters.
+So this is how coat-of-arms dragons feel! Hold me grandly.
+I hope that knight who said I have short legs sees this!
+My hoard looks even bigger from up here. Almost two buttons.
+Careful, I'm so thrilled some fire might slip out. Hic!
+[umiem_latac]
+I can fly, you know. Hic! Okay, glide.
+Oh wow, wings! They actually work!
+Gravity tried to kidnap me. Dragons do the kidnapping!
+Three flaps and a soft landing on the tail. Dragon style.
+Soft, steady, and nothing got scorched. Almost nothing.
+From this high? That's my usual cupcake run.
+Drop me again! I'm getting the hang of it!
+Let the knights write it down: the dragon flies, gracefully!
+[pozegnanie]
+Do we lock the treasure vault and say bye?
+Should I put out my little flame for today?
+Are you sending the dragon back to the cave, for sure?
+Is treasure-guard duty over for today, for certain?
+Hic… is it really time to say goodbye?
+[zostaje]
+Hooray! Hic! The flame stays lit!
+Wonderful! You're going in my treasure vault again.
+Phew, there was already a tear sizzling in my nose.
+[papa]
+Bye! Keep an eye on my bottle caps. Hic!
+Off to nap on my hoard. Good night!
+Puff! A smoke heart to say goodbye.

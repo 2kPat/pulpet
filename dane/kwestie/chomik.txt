@@ -129,3 +129,76 @@ O rety! Z radości aż mi policzki urosły!
 Nie szkodzi! Na takie chwile mam pestkę w policzku.
 Dobrze! Wpisuję ptaszka w rubryce „nie” i już się uśmiecham.
 Przyjąłem! Wracam do liczenia. Na czym to ja… jeden!
+[skok_rozbieg]
+Daleko jak stąd do worka z ziarnem. Sprawdziłem w papierach.
+Policzki puste, żeby nie ciążyły. No, prawie puste.
+Wypisuję sobie delegację na tamto okno. Skaczę!
+Proszę o ciszę w magazynie, kierownik startuje.
+Zostawiam w magazynie zastępcę. Zastępcą jest orzech.
+Pieczątka na start przybita. Teraz trzeba tylko skoczyć…
+[skok_udany]
+Mam to! Wpisuję do rejestru złotymi literami.
+Towar dostarczony w całości, razem z policzkami!
+Pii! Rekord działu, a w dziale tylko ja!
+Proszę o podpis świadka, bo w magazynie nie uwierzą.
+Uff, serduszko mi terkocze jak kołowrotek.
+To był skok na premię. Premia w słoneczniku.
+[skok_zly]
+Puf! Na szczęście jestem okrągły.
+Przesyłka zwrócona do nadawcy. Nadawca to ja.
+Zapasowa pestka wypadła. O to mam żal najbardziej.
+Robię inwentaryzację podłogi. Od dawna zaległa.
+Policzki za ciężkie. Sprawka orzecha.
+Kierownik zszedł na parter. Służbowo.
+Nic nie boli, tylko sprawozdanie będzie wstydliwe.
+Skok odwołany z przyczyn magazynowych. Już po fakcie.
+[skok_okno]
+Regał mi uciekł! To znaczy okno. Przez ciebie!
+Składam reklamację: cel przestawiony w trakcie dostawy.
+Kierownik w locie, a półki się rozjeżdżają. No wiesz co!
+To nie mój błąd w rachunkach, tylko twoja ręka.
+Mmpf! Okno miało czekać, nie spacerować!
+Za tę przeprowadzkę należy mi się orzech.
+[skok_brzeg]
+Wszystkie pazurki na dyżurze!
+Wiszę jak woreczek z prosem!
+Proszę o windę towarową!
+Pii! Magazynier za burtą!
+Nóżki szukają półki. Brak półki.
+[w_gorze]
+Tylko mnie nie upuść, pestki się potłuką.
+Mam lęk wysokości. Zapisany w rejestrze, punkt pierwszy.
+Jak tu wysoko! Spiżarni nawet nie widać.
+Proszę nie oddychać za mocno. Ważę tyle co list.
+Zamykam oczy i liczę ziarenka. Jeden, dwa, aaa…
+Żadnych podrzutów, ładunek delikatny!
+Wysokość: bardzo. Odwaga kierownika: brak na stanie.
+Dam ci słonecznik, tylko odstaw mnie na blat.
+[upadek]
+Auć! Policzki zamortyzowały. Od tego są.
+Uff. Pestki przeliczone, wszystkie na pokładzie.
+Hyc i puc! Okrągłe rzeczy lądują miękko.
+Otrzepuję futerko. Towar też cały.
+Oj! Zjazd służbowy, tylko bez windy.
+Stuk! Notuję: podłoga twarda, sprawdzona osobiście.
+[upadek_wysoko]
+Auuu… Leżę jak naleśnik z nadzieniem z pestek.
+Sporządzam protokół: bolało, i to w obu policzkach.
+Kierownik leży. Interesantów przyjmuję na płasko.
+Z okrągłego zrobiłem się płaski. Trzeba mnie nadmuchać.
+Proszę mnie nie zamiatać! To nie kłaczek, to kierownik.
+Mmmpf… Za taki lot należy mi się dodatek w słoneczniku.
+[pozegnanie]
+Zamykamy magazyn na dziś i mówimy sobie pa?
+Mam wpisać do rejestru: koniec zmiany, do widzenia?
+Naprawdę gasimy światło w spiżarni i żegnamy kierownika?
+Czy kierownik ma oddać klucze i iść do domu?
+Ostatnia pestka schowana. To już pora na pa pa?
+[zostaje]
+Hurra! Z tej okazji otwieram nową paczkę pestek!
+Uff! Już pisałem „koniec”. Skreślam, zamazuję, zjadam kartkę!
+Zostaję! Rozpakowuję walizkę, czyli policzki.
+[papa]
+Magazyn zamknięty. Pa pa!
+Pa! Odłożę ci najgrubszą pestkę.
+Do jutra! Klucze biorę do policzka.

@@ -74,3 +74,13 @@ Someone built a dam out of a line! I haul my tummy up it, the tail can follow.
 [napis]
 I can read! Here goes: “{co}”! Ducky is so proud of me.
 “{co}”! I said it fiercely, through my teeth, and it still came out sweet.
+[tor]
+An obstacle course! Hop on my back, ducky, it's going to be bouncy!
+Obstacles? I won't eat a single one, just jump them. Promise!
+All that jumping on such short legs? Tail, help me out!
+Snap! An obstacle race? Teeth brushed, smile ready, go!
+[tor_meta]
+Finish! Ducky's fine, I'm fine, and my tail is just arriving.
+Phew… I'm panting with my whole jaw. Every tooth is showing!
+A medal for me, a teeny medal for ducky. Quack!
+All jumped! Now I'm soaking my belly until the weekend.

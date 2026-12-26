@@ -65,3 +65,13 @@ Kreska na drodze. Nie omijam, wchodzę. Szczyt przede mną, czasu dość.
 [napis]
 Przeczytałem: „{co}”. Zrozumiem do wiosny, nie ma pośpiechu.
 Ktoś zostawił tu „{co}”. Obejdę to dookoła i we wtorek powiem, co myślę.
+[tor]
+Tor przeszkód. Dla żółwia. Ktoś we mnie naprawdę wierzy.
+Przeszkody jedna za drugą, jak dni tygodnia. Zacznę od poniedziałku.
+Tor przede mną. Zabieram dom i ruszam, kto wie, kiedy wrócę.
+Skakać w moim wieku? Czemu nie. Tor poczeka, aż to przemyślę.
+[tor_meta]
+Meta. I to jeszcze w tym tygodniu! Sam jestem pod wrażeniem.
+Uff… Muszę zwolnić. Takie tempo nie jest dla mojego rocznika.
+Medal? Przyjmę. Na skorupie jest akurat wolne miejsce.
+Poszło za szybko na przemyślenia. Narysuj dłuższy, na całe lato.

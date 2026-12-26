@@ -128,3 +128,76 @@ Hrr-hrr. To mruczenie zwycięstwa. Wyjątkowo nie jest tajne.
 Przyjąłem. Bez odbioru i bez żalu.
 Rozumiem. Wracam na gałąź, widoki nadal świetne.
 Jasne. Plan B to drzemka. Lubię plan B.
+[skok_rozbieg]
+Cel namierzony. Dystans: zuchwały.
+Nie mrugaj, bo przegapisz całą operację.
+Liczę cętki na odwagę… Siedem. Wystarczy.
+Operacja „Długi Sus” rozpoczęta.
+Ogon ustawia celownik. Trzy, dwa…
+Inni poszliby dookoła. Agent nie chodzi dookoła.
+[skok_udany]
+Misja wykonana. Jedyny świadek: ty.
+Ani szelestu. Okno nie wie, że na nim siedzę.
+Cztery łapy na celu, wszystkie cętki na miejscu.
+Daleko było? Nie zauważyłem. No, zauważyłem.
+Czyste wejście. Do akt, ze złotą pieczątką!
+Obrót w locie dorzuciłem gratis.
+[skok_zly]
+Zmiana planu. Agent bada teraz niższe piętra.
+Łapa chybiła o wąs. Jeden, ale za to długi.
+Żadnego nagrania z tej chwili nie ma i nie było.
+Zwiad parteru zakończony. Teren twardy.
+Ta przepaść miała lepsze szkolenie ode mnie.
+To dywersja. Bardzo przekonująco odegrana.
+Pewien agent spadł. Nazwiska nie podajemy.
+Spadanie po cichu też wymaga talentu. Słychać było?
+[skok_okno]
+Cel zmienił pozycję. Ktoś tu pracuje dla przeciwnika.
+Ruszać okno w środku akcji? Tak robią podwójni agenci.
+Miałem je na celowniku, póki ktoś nie chwycił myszki.
+Ślady prowadzą prosto do twojej dłoni.
+Raport: zawinił człowiek. Dowód: gdzie jest okno?
+Następnym razem podaj hasło, zanim cokolwiek ruszysz.
+[skok_brzeg]
+Trzymam się jednym pazurem. Styl.
+Dyskretny zwis operacyjny.
+To nie gałąź. Stanowczo za ślisko!
+Ogon, balansuj. To rozkaz.
+Proszę nie spisywać raportu.
+[w_gorze]
+Wyżej. Stąd widać dopiero pół terenu.
+Świetny punkt obserwacyjny. Jeszcze kocyk i zostaję.
+Przepaść? Z mojej gałęzi to zwykły poranny widok.
+Trzymaj pewnie. Nie z obawy. Z procedury.
+Wyżej, śmiało. Nie widziałem jeszcze dachu tego ekranu.
+W razie czego spadam na łapy. Ale nie sprawdzajmy.
+Widzę stąd bałagan na pulpicie. Utajnię to.
+Agent nie ma lęku wysokości. Ma wzmożoną ostrożność.
+[upadek]
+Cztery łapy. No, trzy i nos.
+Au. To była ta twarda część planu.
+Ćśś. To stuknął ktoś zupełnie inny.
+Przewrót taktyczny. Wykonany bez zarzutu.
+Otrzepuję cętki i nazywam to zwiadem.
+Hm. Ziemia bliżej, niż podawały akta.
+[upadek_wysoko]
+Au… Agent musi chwilę poleżeć. W ścisłej tajemnicy.
+Rozpłaszczony? Skądże. To kamuflaż na podłogę.
+Cętki mi się pomieszały. Policz, czy komplet.
+Bolało. Więcej nie powiem nawet na przesłuchaniu.
+Spadłem na cztery łapy. Każda pojechała gdzie indziej.
+Ogon zgłasza sprzeciw. Stanowczo i z bólem.
+[pozegnanie]
+Czy to koniec misji i agent ma zniknąć?
+Odwołujemy patrol i żegnamy się na dziś?
+Mam przejść do ukrycia aż do następnego razu?
+Zamykamy dzisiejsze akta i agent znika?
+Czy dobrze odczytuję: to rozkaz pożegnania?
+[zostaje]
+Misja przedłużona. Cętki przyjęły to z zachwytem.
+Dobrze. Nie pokażę, jak mi ulżyło. Hrr-hrr.
+Zostaję. Właśnie zagrzałem sobie gałąź.
+[papa]
+Znikam bez śladu. No, została jedna cętka.
+Hasło na jutro: mrr. Bez odbioru.
+Do akt: to był dobry dzień. Pa.

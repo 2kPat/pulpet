@@ -74,3 +74,13 @@ Płotek? Najpierw brzuszek, potem nóżki, uff… I stoję na kresce!
 [napis]
 Aaam… Nie, nie zjem! Najpierw przeczytam: „{co}”. Smakowite literki!
 Powiedziałem „{co}” pod wodą i wyszły z tego trzy piękne bąbelki!
+[tor]
+Tor przeszkód?! Hmpf. Brzuszka nikt nie pytał o zdanie.
+Przeszkody w rządku i ani jednej windy? Skandal. No dobra, skaczę.
+Mam to wszystko przeskoczyć? Dobra, ale na końcu ma stać arbuz!
+Widzę tor! Trzymajcie kubki i podłogę, startuje waga ciężka.
+[tor_meta]
+Meta! Hmpf, nic takiego. Tylko poleżę z godzinkę.
+Tor pokonany, podłoga cała. Nie wiem, z czego jestem bardziej dumny.
+Puff… Gdzie puchar? Ma być taki, żebym się w nim wykąpał.
+Łatwizna. Następny tor proszę z kałużą za każdą przeszkodą.

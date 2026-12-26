@@ -74,3 +74,13 @@ A line in my way! Who lives up there? I'm going up to ask!
 [napis]
 Bloop! I read “{co}”! Who taught the crayon to talk?
 “{co}”… Will those letters grow some more, or are they all grown up?
+[tor]
+An obstacle course! What's at the end? I'll go ask!
+Obstacles all in a row! Does each one want to be jumped over?
+Obstacles! My four feet are already arguing over who jumps first!
+Ooh, a jumping course! Can this make me grow up? I hope not!
+[tor_meta]
+The finish! I jumped all of it? Which frog lent me those legs?
+Blub… phew… blub… Can gills get out of breath too?
+A medal! Does it taste like shrimp? I'll just lick it!
+Over already? Can you draw a course that never ends?

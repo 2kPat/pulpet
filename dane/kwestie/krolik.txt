@@ -129,3 +129,76 @@ Nosek mi tańczy ze szczęścia! Widzisz? W prawo i w lewo!
 Dobrze! Kic w bok i już myślę o koniczynie.
 W porządku! Uszy dalej stoją, humor też.
 Nie? To nie! Schrupię listek i po wszystkim.
+[skok_rozbieg]
+Daleko… Nosek liczy, serduszko tupie.
+Tylne łapki mówią „tak”. Uszy pytają: na pewno?
+Zamknę oczy i… nie, z otwartymi bezpieczniej.
+Po drugiej stronie na pewno rośnie koperek. Na pewno!
+Nosek niucha wiatr… Pachnie odwagą. Skaczę!
+Jakby co, powiedz marchewce, że ją lubię.
+[skok_udany]
+Doleciałem! Uszy, słyszycie? Doleciałem!
+Fiku! Największe kic w dziejach nory!
+Serduszko jeszcze leci, ale łapki już stoją.
+Zając z sąsiedniej łąki zzielenieje z zazdrości!
+Ani razu nie pisnąłem. No, raz. Tyci.
+Należy mi się listek. Duży, z ogonkiem!
+[skok_zly]
+Hyc i pac. Nosek cały, duma trochę pognieciona.
+Łapki skoczyły, a ja się w połowie rozmyśliłem.
+Ćwiczyłem kic w głąb. Wyszło bardzo głęboko.
+Za dużo marchewki na śniadanie. Pupa przeważyła.
+Myję wąsik. Jestem bardzo zajęty i nic nie spadło.
+Poślizgnąłem się na niczym. Nic jest okropnie śliskie!
+Ja tylko do norki! Norki są na dole, prawda?
+Od dziś robię tylko małe kic. Bardzo małe. Przy ziemi.
+[skok_okno]
+Moje lądowisko właśnie kicnęło w bok!
+Kto ruszył okno? Serce mało mi przez uszy nie wyskoczyło!
+Było tu przed chwilą! Nosek pamięta dokładnie.
+Uciekające okna to dla królika stanowczo za dużo wrażeń.
+To nie łapki zawiniły, tylko twoja myszka. TUP!
+Przesuwasz mi świat w pół kica? Oj, obrażę się.
+[skok_brzeg]
+Łapki, nie puszczajcie! Proszę!
+Dyndam. Nie patrzę w dół. Nie patrzę!
+Uszami też bym się złapał!
+Wdrapię się… za chwilkę… uff…
+Ratuj, tylko powolutku i bez huku!
+[w_gorze]
+Tylko mnie nie upuść! Króliki nie mają spadochronów.
+Uważaj, mam lęk wysokości od czubków uszu po ogonek.
+Gdzie trawa? Kto schował trawę tak daleko?
+Serce wali mi szybciej niż tylne łapki.
+Jastrzębie robią to codziennie? Dziwaki!
+Trzymaj obiema rękami. Masz może trzecią?
+Widzę stąd koniczynę. Chcę do niej. Teraz. Delikatnie.
+Nie patrzę! Powiedz mi, kiedy zacznie się ziemia.
+[upadek]
+Aj! Nosek jest? Uszy są? Uff, komplet.
+Pac na pupkę. Dobrze, że z tyłu mam puszek.
+Oj… Już myślałem, że to lis mnie trącił.
+Bęc! Otrzepuję ogonek i wcale się nie trzęsę.
+Ała, łapka. Poliżę i będzie jak nowa.
+Łup! Spokojnie, serduszko, to tylko podłoga.
+[upadek_wysoko]
+Czy… czy ktoś to widział? Powiedz, że nikt.
+Leżę plackiem, a uszy jeszcze w to nie wierzą.
+Uszy mam związane w kokardkę, a w głowie dzwoneczki.
+Poleżę bez ruchu. Może ból mnie nie zauważy.
+Oj… Boli mnie wszystko. Nawet tam, gdzie mam sam puszek.
+Potrzebuję norki, kocyka i bardzo dużo ciszy.
+[pozegnanie]
+Mam już wykicać z ekranu na dziś?
+Żegnamy się… tak naprawdę?
+Czy to pora, żebym schował uszy i zniknął?
+Mówimy sobie dobranoc i znikam w norze?
+Naprawdę kończymy wspólne kicanie na dziś?
+[zostaje]
+Fiku! Zostaję! Kicam w kółko z radości!
+Uff… Uszy same mi wstały.
+To dobrze, bo jeszcze nie wszystko obwąchałem.
+[papa]
+Pa, pa… Kic i już mnie nie ma.
+Do zobaczenia. Uważaj na lisy!
+Cześć! Koperek biorę na drogę.

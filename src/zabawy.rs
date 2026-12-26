@@ -381,7 +381,13 @@ impl Silnik {
         ((k.0 - self.x) / self.s + OS, (k.1 - self.y) / self.s + ZIEMIA)
     }
     /// Bieg do celu; na miejscu zwraca None.
-    pub(super) fn biegnij(&self, cel: P, c: &mut Cele) -> Option<P> {
+    pub(super) fn biegnij(&mut self, cel: P, c: &mut Cele) -> Option<P> {
+        let cel = if self.ust.grawitacja && !self.postac().lata() {
+            let Some(cel) = self.biegnie_po_ziemi(cel, c) else { return Some((0.0, 0.0)) };
+            cel
+        } else {
+            cel
+        };
         let (d, s) = (odl((self.x, self.y), cel), self.s);
         let v = 330.0 * self.g.tempo.max(0.75) * (s / 0.625).clamp(0.7, 1.6);
         // Długie hamowanie: przy krótszym rozpęd wyniósłby go za cel, nawet za krawędź ekranu.
@@ -742,7 +748,7 @@ impl Silnik {
                 // Kubki muszą się zmieścić na ekranie po obu stronach.
                 let e = self.ekran_przy((self.x, self.y));
                 let (b, d) = (130.0 * s, 30.0 * s);
-                let cel = (self.x.clamp(e.x0 + b, (e.x1 - b).max(e.x0 + b)), self.y.clamp(e.y0 + 165.0 * s, (e.y1 - d).max(e.y0 + 165.0 * s)));
+                let cel = (self.x.clamp(e.x0 + b, (e.x1 - b).max(e.x0 + b)), self.na_ziemi((self.x, self.y)).1.clamp(e.y0 + 165.0 * s, (e.y1 - d).max(e.y0 + 165.0 * s)));
                 match self.biegnij(cel, c).filter(|_| g.t < 6.0) {
                     Some(v) => {
                         c.siad = 0.0;
@@ -988,7 +994,7 @@ impl Silnik {
                     let b = (PRZED_LAPKI + 40.0) * s;
                     let (dx, dy) = (self.kursor.0 - self.kier * 150.0 * s - self.x, self.kursor.1 + 60.0 * s - self.y);
                     let k = (300.0 * s / dx.hypot(dy).max(1.0)).min(1.0);
-                    let cel = self.w_ekranie((self.x + dx * k, self.y + dy * k));
+                    let cel = self.na_ziemi(self.w_ekranie((self.x + dx * k, self.y + dy * k)));
                     g.cel = (cel.0.clamp(e.x0 + b, (e.x1 - b).max(e.x0 + b)), cel.1);
                     na(g, Pak::Niesie);
                 }

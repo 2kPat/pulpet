@@ -127,3 +127,76 @@ A splendid answer! Let us clink flippers, elegantly!
 Naturally. I accept with a bow and without slipping.
 I quite understand. The bow tie didn't so much as twitch.
 Thank you for your candor. I shall waddle gracefully onward.
+[skok_rozbieg]
+A considerable distance. Kindly hold my top hat.
+Straightening my bow tie, for if one leaps, one leaps in style.
+Allow me: a leap across the ballroom, without the orchestra.
+On my belly this would be a breeze. Alas, no ice.
+Ahem. A gentleman never hesitates longer than fifteen minutes.
+Flippers back, beak forward, dignity stays somewhere inside.
+[skok_udany]
+There you are! And they said a tailcoat isn't sportswear.
+A landing worthy of a bow, so I shall take one.
+Not one feather stepped out of line!
+I fully expected that. For about a second.
+Back at the colony, this would earn me a golden pebble.
+Autographs by flipper, one at a time, no shoving.
+[skok_zly]
+I've popped down to the ground floor on an urgent matter.
+Do consider that a very deep bow.
+I attempted flight. Nature stood by its earlier opinion.
+The tailcoat restricted me. Next time I jump in a tuxedo.
+No ice underfoot, so all that technique went to waste.
+Ah, what an unfortunate outbreak of gravity.
+If everyone would look elsewhere, my bow tie needs attention.
+The calculations were flawless, the execution let us down.
+[skok_okno]
+Moving the landing spot on a guest in midair? Simply not done!
+That window left the party without a goodbye. With whose help?
+I daresay your mouse had a little tail in this.
+I had a reservation, and someone rearranged the tables!
+I object to windows on the move! Particularly during my flight.
+I await an apology. It may arrive in the form of a shrimp.
+[skok_brzeg]
+I shall just hang about here.
+Butler! A ladder!
+My tailcoat is creasing. This is serious!
+Merely calisthenics. Frantic ones.
+Discreet assistance, please!
+[w_gorze]
+Heights don't impress me. Just kindly don't let go.
+I assure you I'm not scared. The bow tie is trembling, not I.
+Kindly don't mistake me for a seagull. I don't belong up here!
+Do set me down whenever you see fit. Meaning now.
+Admiring the view. With eyes shut, it's more refined.
+Should I be dropped, I'll file a complaint in a lovely envelope.
+Hold me by the coat, but don't crease the lapels!
+Perfectly calm. Do move that hand even more calmly.
+[upadek]
+I took the liberty of sitting down. Rather abruptly.
+Ow. Do pardon that rather inelegant noise.
+Tailcoat brushed. Dignity still slightly creased.
+Splat! That is no way to enter a ballroom.
+A floor without ice! A scandalous lack of glide.
+No help needed, thank you. Well, perhaps a little.
+[upadek_wysoko]
+Owww! No etiquette book covers this!
+Penguin, flat edition. My tailcoat now serves as a tablecloth.
+A gentleman groans only in an undertone. Oh, oh, oh.
+My wings are purely ceremonial. The ceremony went badly.
+An ice pack, please. A whole iceberg will do.
+I challenge gravity to a duel! The moment I can stand.
+[pozegnanie]
+Is this where I take a bow and depart?
+Are we declaring tonight's ball over?
+Shall I take off my bow tie and say good night?
+Are we truly saying farewell, bow and all?
+Have I your leave to retire to my igloo?
+[zostaje]
+Splendid! I'll hang up my top hat and stay.
+What a relief! I'll save the farewell bow for later.
+I'm staying! Do accept this pebble with my gratitude.
+[papa]
+My compliments. Until the next ball!
+A bow, a spin, and I glide away!
+Adieu! My regards to the herring.

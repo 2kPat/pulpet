@@ -128,3 +128,76 @@ Wyborna odpowiedź! Stuknijmy się płetwami, byle elegancko!
 Naturalnie. Przyjmuję z ukłonem i bez poślizgu.
 Rozumiem w zupełności. Muszka ani drgnęła.
 Dziękuję za szczerość. Podrepczę sobie z wdziękiem dalej.
+[skok_rozbieg]
+Dystans znaczny. Proszę przytrzymać mój cylinder.
+Poprawiam muszkę, bo jeśli skakać, to elegancko.
+Państwo pozwolą: skok przez salę balową bez orkiestry.
+Na brzuchu pokonałbym to w mig. Niestety brak lodu.
+Ekhm. Dżentelmen nie waha się dłużej niż kwadrans.
+Płetwy do tyłu, dziób do przodu, godność zostaje w środku.
+[skok_udany]
+Proszę bardzo! A mówili, że frak nie jest do sportu.
+Lądowanie godne ukłonu, więc się kłaniam.
+Ani jedno piórko nie wyszło z szeregu!
+Spodziewałem się tego. Od jakiejś sekundy.
+W kolonii przyznano by mi za to złoty kamyk.
+Autografy rozdaję płetwą, po kolei, bez pchania się.
+[skok_zly]
+Zszedłem na parter w sprawie niecierpiącej zwłoki.
+Proszę uznać to za bardzo głęboki ukłon.
+Próbowałem lecieć. Natura podtrzymała swoje zdanie.
+Frak mnie krępował. Następnym razem skaczę w smokingu.
+Pod stopami brakowało lodu, cała technika na nic.
+Ach, cóż za niefortunny zbieg grawitacji.
+Zechcą państwo patrzeć w inną stronę, poprawiam muszkę.
+Obliczenia były bez zarzutu, zawiodło wykonanie.
+[skok_okno]
+Przesuwać lądowisko gościowi w locie? To się nie godzi!
+Okno opuściło przyjęcie bez pożegnania. Z czyją pomocą?
+Śmiem twierdzić, że twoja myszka maczała w tym ogonek.
+Miałem miejsce zarezerwowane, a ktoś przestawił stoliki!
+Wypraszam sobie ruchome okna! Zwłaszcza w trakcie mojego lotu.
+Czekam na przeprosiny. Mogą być w postaci krewetki.
+[skok_brzeg]
+Pozwolę sobie tu powisieć.
+Kamerdyner! Drabinę!
+Frak się marszczy, a to już poważne!
+To tylko gimnastyka. Nerwowa.
+Proszę o dyskretną pomoc!
+[w_gorze]
+Wysokość nie robi na mnie wrażenia. Proszę tylko nie puszczać.
+Ależ ja się nie boję. To muszka drży, nie ja.
+Proszę nie mylić mnie z mewą. Mnie tu być nie powinno!
+Zechciej mnie odstawić, gdy tylko uznasz to za stosowne. Czyli już.
+Podziwiam widoki. Z zamkniętymi oczami, tak wytworniej.
+Jeśli spadnę, złożę skargę w bardzo ładnej kopercie.
+Trzymaj mnie za frak, tylko bez gniecenia klap!
+Pełen spokój. Proszę jeszcze spokojniej ruszać tą ręką.
+[upadek]
+Pozwoliłem sobie usiąść. Dość gwałtownie.
+Au. Proszę wybaczyć ten mało elegancki dźwięk.
+Frak otrzepany. Honor nadal lekko pognieciony.
+Klap! Tak się nie wchodzi na salony.
+Podłoga bez lodu! Skandaliczny brak poślizgu.
+Dziękuję, wstanę bez pomocy. No, może z małą.
+[upadek_wysoko]
+Auuu! Tego nie ma w żadnym podręczniku dobrych manier!
+Pingwin w wersji płaskiej. Frak robi teraz za obrus.
+Dżentelmen jęczy wyłącznie półgłosem. Ojojoj.
+Moje skrzydła są od parady. Parada się nie udała.
+Poproszę okład z lodu. Może być cała góra.
+Wyzywam grawitację na pojedynek! Jak tylko wstanę.
+[pozegnanie]
+Czy to chwila, w której kłaniam się i wychodzę?
+Uznajemy dzisiejszy bal za zakończony?
+Mam już zdjąć muszkę i powiedzieć dobranoc?
+Naprawdę się żegnamy, z ukłonem i całą resztą?
+Czy wolno mi oddalić się do igloo?
+[zostaje]
+Cudownie! Odwieszam cylinder i zostaję.
+Co za ulga! Ukłon pożegnalny schowam na później.
+Zostaję! Proszę przyjąć kamyk w dowód wdzięczności.
+[papa]
+Moje uszanowanie. Do następnego balu!
+Ukłon, obrót i odpływam z klasą!
+Adieu! Proszę pozdrowić śledzie.

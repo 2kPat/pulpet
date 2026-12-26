@@ -1,5 +1,5 @@
 [rysunek]
-domek: A house? Call it a summer residence. I'll go in and survey my subjects from the window.
+domek: A house? Let's call it my summer home. I'll go in and survey my subjects from the window.
 namiot: A ruler in a tent… Very well, one night, but serve breakfast at the flap.
 podest: A shelf of suitable height. I sit. From here all is mine, and so is the rest.
 schody: Stairs lead up, and up belongs to me. Kindly do not overtake.
@@ -74,3 +74,13 @@ A wall on the royal road? I'll walk up it. Cats only travel high anyway.
 [napis]
 “{co}.” The king has read it, the king has nodded. Display it in the palace.
 Who dared write “{co}” without my seal? Oh, very well, here's my paw print.
+[tor]
+An obstacle course for a king? Well, since the court asks so nicely…
+Someone has cluttered my stroll. Observe how disdainfully I leap.
+Jump over all that? Very well, but strictly of my own free will.
+These roadblocks did not even bow. I shall leap them without a greeting.
+[tor_meta]
+Done? I shall yawn, so no one suspects I cared.
+Course conquered. The court may bring in the tuna.
+I am not panting. I am airing my mouth with dignity.
+The next course shall be grander, with a pillow at the finish.

@@ -148,3 +148,76 @@ Juhu! Kamyk dostaje buziaka, a ty następnego!
 Nie? Luzik! Spływa po mnie jak woda po futrze.
 Jasna sprawa! W tej drużynie każdy może gwizdnąć.
 Okej! Fikołek, otrzepuję futro i wracam do gry.
+[skok_rozbieg]
+Skok w dal, finał! Trybuny, proszę o ciszę!
+Kto zmierzy odległość? Ja mówię: na złoty medal!
+Rozgrzewka łapek, strzepnięcie ogona i jedziemy!
+Drużyno, trzymaj kciuki. Ja trzymam kamyk!
+Daleko jak na drugi brzeg. Lubię takie zawody!
+Wąsy zaczesane do tyłu, mniejszy opór. Start!
+[skok_udany]
+Tak! Nowy rekord zatoki!
+Widzieli sędziowie? Lot prosty, łapki złączone, ogon mistrzowski!
+Doleciałam i nawet futro mam suche. Sensacja!
+Skok, ślizg, meta! Poproszę rybkę zamiast medalu!
+Jeszcze raz taki i przechodzę do kadry!
+Przybij łapkę! Ten punkt jest dla naszej drużyny!
+[skok_zly]
+Remis! Jeden punkt dla mnie, jeden dla podłogi.
+Chciałam zanurkować. Tylko woda nie przyszła na mecz.
+Boisko okazało się dłuższe, niż było w regulaminie!
+Sędzio, poślizgnęłam się na powietrzu!
+To nowa dyscyplina: skoki w dół na czas. Wygrałam!
+Plask i po zawodach. Spokojnie, mam futro z amortyzacją.
+Trener kazał lądować miękko. Trener to kamyk, co on wie!
+Drużyno, głowa do góry! Moja też zaraz wstanie.
+[skok_okno]
+Walkower! Okno uciekło z zawodów przed końcem!
+Okno odpłynęło! Kto robi tu fale, hm?
+Sędzia! Widać było rękę na myszce!
+Basen mi odjechał w połowie skoku! Kto wyciągnął korek?
+Żółta kartka dla człowieka za ruchome lądowisko!
+Chcę powtórki! Ta zjeżdżalnia miała stać w miejscu!
+[skok_brzeg]
+Wiszę na łapkach, gra się toczy!
+Ćwiczę na drążku. Tak to nazwijmy.
+Śliskie łapki, śliskie okno, ojej!
+Kamyczku, kibicuj głośniej!
+Dogrywka na krawędzi!
+[w_gorze]
+Uuu, wysoka fala! Tylko mnie nie puszczaj, płynę na sucho!
+Wyżej! Z tej trampoliny będzie salto!
+Trzymaj za łapkę, to zasada numer jeden w naszej drużynie.
+Gdyby na dole był basen, już bym skakała. Jest basen?
+Widok jak z wieży ratownika. Nikt nie tonie, melduję!
+Nie upuść kapitanki! Rezerwowych nie mamy.
+Kręcę ogonem jak sterem, a i tak płyniemy, gdzie chcesz.
+Skoki do wody bez wody to zły pomysł. Trzymaj!
+[upadek]
+Aua! Sędzia, ta podłoga faulowała!
+Plask na sucho. Za styl daję sobie dwa na dziesięć.
+Otrzepuję futro i wracam na boisko!
+Uff, siniak w barwach drużyny. Może być.
+Przerwa techniczna na jedno porządne „oj”!
+Poślizg bez wody? Nie polecam tej dyscypliny.
+[upadek_wysoko]
+Oooj… Skok bez basenu i nawet bez oklasków.
+Płaska jak deska surfingowa. Tylko fali brak.
+Proszę o zmianę! Mój brzuch schodzi z boiska.
+Gwiazdki ścigają się w kółko. Kibicuję tej żółtej!
+Jeszcze raz! Nie, żartuję. Najpierw materac.
+Grawitacja gra za ostro! Czerwona kartka!
+[pozegnanie]
+Drużyna do domu i żegnamy się na dziś?
+Mam zwinąć ręcznik i zniknąć z ekranu?
+Kończymy mecz i płyniemy każde do siebie?
+Naprawdę mam odpłynąć z ekranu?
+Piąteczka na pożegnanie i znikam z ekranu?
+[zostaje]
+Gramy dalej! Kto ostatni w wodzie, ten kamyk!
+Juhu! Wracam do pierwszego składu!
+Uff, kamyk aż podskoczył. A ja razem z nim!
+[papa]
+Plusk! Do następnego meczu!
+Pa! Piątka, żółwik, chlup!
+Do szatni ślizgiem! Trzymaj się!

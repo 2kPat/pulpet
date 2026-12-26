@@ -65,3 +65,13 @@ A line in my path. Bears don't go around, they go over. Oof… and I'm up.
 [napis]
 I read “{co}.” It's like alphabet soup, now I'm hungry.
 There's a sign saying “{co}” and nobody's hugged it yet. On my way.
+[tor]
+An obstacle course? Is there a buffet at the end? Okay, running!
+That's a lot of jumping! Good thing I had second breakfast.
+I see obstacles. This bear bounces like a ball, just one that's had lunch.
+A course for a bear! Stomp, stomp, hop. Keep the pancakes warm!
+[tor_meta]
+Done? I'll take the chocolate medal, gold wrapper and all.
+I've stopped at the finish. My tummy is still going.
+All jumped! First one to congratulate me gets a bear hug.
+A harder course? Sure, after a nap. Wake me in spring.

@@ -133,3 +133,76 @@ Zwycięstwo pandki! Wszyscy mogą przestać się bać!
 Dobrze! Dzielna ze mnie panda, nawet nie fuknęłam.
 Przyjęte po mistrzowsku. Ninja ani mrugnęła.
 Nie szkodzi! Zawinę się w kitę i pochichoczę sama do siebie.
+[skok_rozbieg]
+Drżyj, przepaści! Nadchodzi groźna pandka!
+Daleko, ale robię minę, od której odległość się kurczy.
+Kita za sterem, łapki w gotowości. Ninja nie pęka!
+Nie patrz, bo speszona groźna panda lata krzywo.
+Gdyby co, to ja wcale się nie boję. Tylko troszeczkę.
+Najpierw postraszę tamtą krawędź, żeby się nie odsuwała.
+[skok_udany]
+Jest! Zdobyłam to okno w imieniu rudych!
+Lot drapieżnika, lądowanie puszku. Mój styl.
+Łapki w górę! Tym razem na wiwat!
+Kita doleciała w komplecie, pierścień w pierścień!
+Krawędź zadrżała ze strachu. A może to ja. Nie, krawędź!
+Możesz zacząć się mnie bać. Widać, do czego jestem zdolna!
+[skok_zly]
+To był atak z góry na podłogę. Podłoga pokonana!
+Ojej. Ninja schodzi niżej, żeby lepiej się skradać.
+Kita miała hamować, a ona mi pomachała. Zdrajczyni w paski!
+Groźna pandka odpoczywa. Omijać szerokim łukiem!
+Miałam groźną minę do samego końca, to się liczy.
+Zobaczyłam na dole szyszkę i zmieniłam plany. No, prawie.
+Fuk! Ta przepaść urosła, kiedy mrugałam!
+Niech to zostanie między nami, podłogą a kitą.
+[skok_okno]
+Hej! Moja zdobycz uciekła w locie! Kto ją spłoszył?
+Grr, to przez ciebie! Okna same nie chodzą na spacery.
+Stało tu i się mnie bało. Skąd nagle taka odwaga?
+Podstęp! Człowiek rozbraja ninja ruchem myszki!
+Skaczę ja, rusza się okno. Umawialiśmy się inaczej!
+Żądam jagody za przesunięcie mi lądowiska.
+[skok_brzeg]
+Trzymam się! Groźnie się trzymam!
+Łapki w górę… dosłownie i na długo.
+Kito, ratuj!
+Ani słowa. Ja tak ćwiczę.
+Fałszywy kciuku, nie zawiedź!
+[w_gorze]
+Tylko mnie nie upuść, a obiecuję już nie straszyć. Do jutra.
+To nie drżenie, to groźne wibrowanie!
+Wyżej niż najwyższa gałąź… Tam przynajmniej jest za co złapać.
+Drżyjcie, doliny! Ja już zaczęłam, żeby było sprawiedliwie.
+Łapki w górę! Ojej, lepiej w dół, do trzymania.
+Puść mnie, a fuknę! Nie, nie puszczaj, fuknę tak czy siak!
+Zawijam się w kitę i udaję, że to gniazdko na ziemi.
+Groźna mina zacina się na wysokości. Proszę o parter!
+[upadek]
+Au! Kto tu podłożył podłogę? Niech drży!
+Pac! To był przewrót ninja. Prawie cały.
+Oj, pupa… Groźnej minie nic się nie stało.
+Sprawdzam łapki: do straszenia nadają się obie.
+Uff, kita podłożyła się w samą porę.
+Auć! Fuk na podłogę! Niech wie, z kim zadarła.
+[upadek_wysoko]
+Auuu! Nie patrz, groźne bestie płaczą bez świadków.
+Leżę płasko i groźnie. Kto podejdzie, ten musi pogłaskać!
+Ta wysokość mnie pokonała. Żądam rewanżu na leżąco!
+Czy moja reputacja też spadła? Ktoś to widział?
+Bolało! Nawet fałszywy kciuk boli jak prawdziwy.
+Udaję liść na ziemi. Długo poudaję, bo wszystko boli.
+[pozegnanie]
+Mam zwinąć kitę i zniknąć z ekranu?
+Żegnasz groźną pandkę… tak na serio?
+Czy ninja ma teraz zniknąć bez śladu?
+Koniec straszenia i pandka zmyka do domu?
+To już ten moment, kiedy macham łapką i idę?
+[zostaje]
+Juhu! Łapki w górę, tym razem ze szczęścia!
+Zostaję! Kita się cieszy, ale robi to groźnie!
+Mądra decyzja. Dzisiaj cię oszczędzę!
+[papa]
+Pa! Tęsknij i drżyj!
+Ninja znika. Puf!
+Papatki! Szyszkę biorę ze sobą.

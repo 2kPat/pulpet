@@ -144,3 +144,76 @@ Brum! Silnik aż zagwizdał z radości!
 Dobra! Zawracam. To mi zajmie jakieś pół pulpitu.
 W porządku! Odbiło się od pancerza, nic nie boli.
 Jasne, rozumiem! Postoję sobie i poudaję szafę.
+[skok_rozbieg]
+Daleko czy blisko? Róg mówi, że średnio. Róg się nie zna.
+Uprzedzam: hamulce zostawiam po tej stronie!
+Widzę cel! To ta rozmazana plama, prawda?
+Dwie tony w powietrze. Proszę trzymać kciuki i wazony.
+Mrużę oczy, liczę do trzech i lecę jak czołg z piórkiem.
+Tup, tup… Rozgrzewam silnik. Teraz albo po drzemce!
+[skok_udany]
+Trafiłem! W dodatku w to okno, w które chciałem!
+Widzieliście? Czołg umie fruwać!
+Łup i stoję. Nic nie pękło, sprawdziłem dwa razy.
+Policzyłem nogi: cztery. I wszystkie po dobrej stronie!
+Celowałem na słuch i proszę, sam środek!
+Podobno było słychać tylko szum. No i to bum na końcu.
+[skok_zly]
+Ups. Myślałem, że ta krawędź jest bliżej. Dużo bliżej.
+To nie upadek, to sprawdzanie, czy podłoga mocno trzyma.
+Widziałem dwa okna i skoczyłem na to, którego nie ma.
+Łubudu! Pancerz cały, duma lekko wgnieciona.
+Rozpęd miałem świetny, tylko kierunek był umowny.
+Za mało rozpędu. Albo za dużo jabłek.
+Chciałem zaparkować piętro wyżej. Wyszło w garażu.
+Przepraszam, podłogo! Nie zauważyłem, że tak pędzisz do góry.
+[skok_okno]
+Ej, okno uciekło! A ja i tak słabo je widziałem!
+Celowałem dobrze, to cel poszedł na spacer. Kto go wyprowadził?
+Rozpędzonemu nosorożcowi nie zabiera się ściany! Znaczy, okna.
+To twoja wina! Ruszający się cel to dla mnie dwie zagadki naraz.
+Okno odjechało, a ja nie mam kierunkowskazu ani hamulców.
+Następnym razem proszę zawołać: „Uwaga, przesuwam!”.
+[skok_brzeg]
+Wiszę! Róg trzyma, reszta protestuje.
+Pomocy, dwie tony na jednym kopytku!
+Skóra gruba, chwyt cienki!
+Jeszcze się nie poddaję! Jeszcze…
+Okienko, wytrzymaj, proszę.
+[w_gorze]
+Tylko mnie nie upuść, podłoga tego nie wybaczy!
+Wysoko? Nie widzę dołu, więc jest prawie dobrze.
+Trzymasz mnie jedną myszką? Co za siłacz z tej myszki!
+Czy tu można gdzieś zaparkować? Choćby na chmurze?
+Ufam ci w całości, a to jest bardzo dużo całości.
+Stąd wszystko jest jeszcze bardziej rozmazane. Uroczo!
+Jak ci zdrętwieje ręka, uprzedź mnie z tydzień wcześniej.
+Nosorożce nie mają skrzydeł. Sprawdzałem na oko, czyli niedokładnie.
+[upadek]
+Łup! Kto postawił podłogę na mojej drodze?
+Oj. Pancerz nawet tego nie zauważył. Prawie.
+Bum! Róg cały, meble też. Sukces!
+Auć, kuperek! Jedyne miejsce bez zbroi.
+Tąpnęło? Spokojnie, to tylko ja usiadłem.
+Już stoję! Chyba. W którą stronę jest góra?
+[upadek_wysoko]
+Auuu! To bolało nawet przez cały pancerz.
+Leżę na płasko. Proszę mnie nie pomylić z parkingiem.
+Chyba zrobiłem w podłodze dołek w kształcie siebie.
+Widzę gwiazdki! Pierwszy raz widzę coś tak wyraźnie!
+Dwie tony spadły i dwie tony mówią: auć.
+Auć… Przytulisz? Tylko róg trzeba ominąć.
+[pozegnanie]
+Mam zaparkować, zgasić światła i powiedzieć pa?
+Czy to pora wyłączyć silnik i się pożegnać?
+Czołg ma dziś zjechać do garażu na dobranoc?
+Pożegnać się i wyjść, niczego nie przewracając?
+Czy to pora na ostatnie tupnięcie i pa pa?
+[zostaje]
+Hurra! Tup! Ups, coś spadło!
+Uff! Z ulgi aż mi pancerz zmiękł.
+Zostaję! Będę uważał na wazony. Na większość.
+[papa]
+Pa! Wychodzę na paluszkach. Łup!
+Pa pa! Ściskam cię, ale delikatnie.
+Cześć! Silnik stop.

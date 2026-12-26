@@ -65,3 +65,13 @@ Obstacle on course! I gain altitude and step up onto the line, click, click.
 [napis]
 A sign on the runway! Relaying to crew: “{co}.” Taxiing around it.
 The arrivals board says “{co}.” Folks, I think that's us! Jingle!
+[tor]
+Obstacle course on the runway! Captain ready for takeoff, jingle!
+Jumping over obstacles! It's dress rehearsal for the Christmas rooftops.
+So many barriers en route, but the presents must get through! Hooves go, jingle!
+Tower, I see a jumping course. Requesting clearance… Fine, I'll grant it.
+[tor_meta]
+Finish! Crew safe, cargo safe, captain delighted.
+My nose is puffing steam like a North Pole express.
+I'll hang the medal by my bell. They can jingle a duet!
+Too easy for a captain. Throw in a snowdrift and some fog!

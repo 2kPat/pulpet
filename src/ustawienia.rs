@@ -1,7 +1,7 @@
-//! Ustawienia zapisywane przez okno i czytane przez zwierzaka. Pliki leżą obok programu, w `PulPet-dane`.
+//! Ustawienia zapisywane przez okno i czytane przez zwierzaka. Pliki leżą w `%LOCALAPPDATA%\PulPet`, a w wersji przenośnej obok programu, w `PulPet-dane`.
 use crate::szkielet::Stroj;
 use serde::{Deserialize, Serialize};
-use std::{fs, path::{Path, PathBuf}, sync::Mutex};
+use std::{fs, io, path::{Path, PathBuf}, sync::{Mutex, OnceLock, atomic::{AtomicBool, Ordering::Relaxed}}, time::{Duration, SystemTime}};
 
 #[derive(Clone, PartialEq, Debug, Serialize, Deserialize)]
 #[serde(default)]
@@ -28,6 +28,8 @@ pub struct Ustawienia {
     pub rusza_ikony: bool,
     /// false = trzyma się dolnej krawędzi ekranu.
     pub caly_ekran: bool,
+    /// Chodzi po oknach i pasku zadań, a bez podłogi spada.
+    pub grawitacja: bool,
     pub na_pelnym_ekranie: bool,
     /// Psoci też wtedy, gdy na ekranie jest gra albo film.
     pub psoci_w_grze: bool,
@@ -182,6 +184,7 @@ impl Default for Ustawienia {
             rusza_okna: true,
             rusza_ikony: true,
             caly_ekran: true,
+            grawitacja: false,
             na_pelnym_ekranie: false,
             psoci_w_grze: false,
             oglada_gry: false,
@@ -230,9 +233,218 @@ impl Default for Ustawienia {
     }
 }
 
-pub fn folder() -> PathBuf {
+/// Folder w AppData; ustawia go tylko sam program, więc testy i podglądy nie ruszą prawdziwych danych.
+static W_APPDATA: OnceLock<PathBuf> = OnceLock::new();
+/// AppData to tylko prywatna kopia innej aplikacji: niczego tam nie przenosi, bo poza nią nikt by tego nie zobaczył.
+static PRYWATNE: AtomicBool = AtomicBool::new(false);
+pub const STAN: &str = "stan.json";
+/// Taki plik w `PulPet-dane` zostawia dane obok programu, na przykład na pendrivie.
+const PRZENOSNY: &str = "przenosny.txt";
+/// Znak w starym folderze: wszystko z niego jest już w AppData i można go usunąć.
+const PRZENIESIONE: &str = "przeniesione.txt";
+/// Dane innej kopii programu, odłożone przed nadpisaniem.
+const ODLOZONE: &str = "poprzednie-";
+
+/// Program z pendrive'a: dane trzyma obok siebie i niczego nie dopisuje do Windows.
+pub fn przenosny() -> bool {
+    obok().join(PRZENOSNY).exists()
+}
+/// Od teraz dane są w AppData. Gdy nie da się tam pisać, zostają obok programu.
+pub fn uzyj_appdata() {
+    // Próbna kopia dostaje własne miejsce.
+    let zmienna = if std::env::var_os("ZWIERZAK_PROBA").is_some() { "ZWIERZAK_DANE" } else { "LOCALAPPDATA" };
+    let Some(appdata) = std::env::var_os(zmienna).map(PathBuf::from).filter(|f| f.is_absolute()) else { return };
+    let f = appdata.join("PulPet");
+    if przenosny() {
+        return;
+    }
+    let znak = f.join(format!("miejsce-{}.tmp", std::process::id()));
+    if fs::create_dir_all(&f).and_then(|_| fs::write(&znak, "")).is_err() {
+        return;
+    }
+    // Program ze Sklepu i wszystko, co uruchomi, pisze naprawdę w `Packages`, choć widzi zwykłą ścieżkę.
+    let paczki = fs::read_dir(appdata.join("Packages")).into_iter().flatten().flatten();
+    let prywatne = !crate::autostart::mozliwy() || paczki.into_iter().any(|p| p.path().join(r"LocalCache\Local\PulPet").join(znak.file_name().unwrap()).exists());
+    let _ = fs::remove_file(znak);
+    PRYWATNE.store(prywatne, Relaxed);
+    let _ = W_APPDATA.set(f);
+}
+fn obok() -> PathBuf {
     let exe = std::env::current_exe().unwrap_or_default();
     exe.parent().map(PathBuf::from).unwrap_or_default().join("PulPet-dane")
+}
+pub fn folder() -> PathBuf {
+    miejsce(obok(), W_APPDATA.get())
+}
+/// Czy dane leżą w folderze obok programu, a nie w AppData.
+pub fn obok_programu() -> bool {
+    folder() == obok()
+}
+fn ma_dane(f: &Path) -> bool {
+    [PLIK, STAN].iter().any(|n| f.join(n).exists())
+}
+/// Dopóki działa jeszcze poprzednia wersja, dane są obok programu; po przeprowadzce okno samo zagląda już do AppData.
+fn miejsce(obok: PathBuf, nowe: Option<&PathBuf>) -> PathBuf {
+    match nowe {
+        Some(n) if !obok.join(PRZENOSNY).exists() && (n.join(STAN).exists() || obok.join(PRZENIESIONE).exists() || !ma_dane(&obok)) => n.clone(),
+        _ => obok,
+    }
+}
+/// Gdzie czekają na siebie dwa starty naraz: tam, gdzie dane będą, a nie tam, gdzie jeszcze są.
+pub fn folder_startu() -> PathBuf {
+    W_APPDATA.get().cloned().unwrap_or_else(obok)
+}
+/// Przeprowadzka z `PulPet-dane` do AppData.
+pub fn przenies() {
+    let Some(nowe) = W_APPDATA.get().filter(|_| !PRYWATNE.load(Relaxed)) else { return };
+    // Program pobrany na nowo gdzie indziej bierze dane tego, który startuje z Windowsem, i niczego mu nie zabiera.
+    // Próbna kopia nie sięga do prawdziwego autostartu.
+    let inny = || crate::autostart::program().filter(|_| std::env::var_os("ZWIERZAK_PROBA").is_none()).and_then(|p| Some(p.parent()?.join("PulPet-dane"))).filter(|f| ma_dane(f) && !f.join(PRZENOSNY).exists() && !nowe.join(STAN).exists());
+    let wynik = if ma_dane(&obok()) { przenies_dane(&obok(), nowe, true) } else { inny().map_or(Ok(()), |f| {
+        przenies_dane(&f, nowe, false)?;
+        // Od teraz z Windowsem startuje ten program, inaczej jutro wróciłby zwierzak ze starego folderu.
+        crate::autostart::ustaw(true).map_err(io::Error::other)
+    }) };
+    if let Err(e) = wynik {
+        eprintln!("Dane zostają obok programu: {e}");
+    }
+}
+fn zmieniony(f: &Path) -> Option<SystemTime> {
+    fs::metadata(f).ok()?.modified().ok()
+}
+fn czytelny(f: &Path) -> bool {
+    fs::read(f).is_ok_and(|b| serde_json::from_slice::<serde_json::Value>(&b).is_ok())
+}
+fn przenies_dane(stare: &Path, nowe: &Path, zabierz: bool) -> io::Result<()> {
+    let znak = stare.join(PRZENIESIONE);
+    // Plik zajęty przez chwilę, na przykład przez antywirusa, to nie to samo co uszkodzony.
+    if nowe.join(STAN).exists() {
+        crate::aktualizacje::uparcie(|| fs::read(nowe.join(STAN)).map(|_| ()))?;
+    }
+    let (stary, nowy) = (zmieniony(&stare.join(STAN)), zmieniony(&nowe.join(STAN)).filter(|_| czytelny(&nowe.join(STAN))));
+    // Obie kopie mają dane: wygrywa zwierzak, który ostatnio był na ekranie. Zegary plików bywają niedokładne o dwie sekundy.
+    let po_co = match (stary, nowy) {
+        // Brak albo uszkodzony stan: oryginał, jeśli jeszcze jest, przenosi się od nowa, choćby miał już znak.
+        (_, None) => true,
+        (None, Some(_)) => false,
+        (Some(s), Some(n)) => s > n + Duration::from_secs(2),
+    };
+    if !po_co || stare.join(PRZENOSNY).exists() {
+        return Ok(());
+    }
+    fs::create_dir_all(nowe)?;
+    if nowe.join(STAN).exists() {
+        let sekunda = SystemTime::now().duration_since(SystemTime::UNIX_EPOCH).map_or(0, |d| d.as_secs());
+        kopiuj(nowe, &nowe.join(format!("{ODLOZONE}{sekunda}")), |n| n != "liga")?;
+    }
+    kopiuj(stare, nowe, |n| n != PLIK && n != STAN)?;
+    // Stan na samym końcu: dopiero on mówi, że przeprowadzka się udała, a przerwana zacznie się od nowa.
+    let ostatnie = [PLIK, STAN].into_iter().filter(|n| stare.join(n).exists());
+    let tmp = |n: &str| nowe.join(format!("{n}.przenoszony.tmp"));
+    ostatnie.clone().try_for_each(|n| skopiuj(&stare.join(n), &tmp(n)))?;
+    ostatnie.clone().try_for_each(|n| fs::rename(tmp(n), nowe.join(n)))?;
+    if zabierz { fs::write(znak, format!("PulPet: {}\r\n", nowe.display())) } else { Ok(()) }
+}
+/// Kopia trafia na dysk od razu, żeby nagły brak prądu nie zostawił pustych plików. Data zostaje taka jak w oryginale.
+fn skopiuj(z: &Path, na: &Path) -> io::Result<()> {
+    // Kopia pliku „tylko do odczytu” też byłaby tylko do odczytu.
+    let odblokuj = || {
+        if let Ok(mut p) = fs::metadata(na).map(|m| m.permissions()) && p.readonly() {
+            #[allow(clippy::permissions_set_readonly_false)]
+            p.set_readonly(false);
+            let _ = fs::set_permissions(na, p);
+        }
+    };
+    odblokuj();
+    fs::copy(z, na)?;
+    odblokuj();
+    fs::File::options().write(true).open(na)?.sync_all()
+}
+/// Pliki i foldery, które robi PulPet; w jego folderze może też leżeć coś cudzego.
+fn nasze(nazwa: &str) -> bool {
+    ["ustawienia.", "stan.", "rysunki.", "miejsce-", ODLOZONE].iter().any(|p| nazwa.starts_with(p)) || ["naklejki", "liga"].contains(&nazwa) || na_miejscu(nazwa)
+}
+/// Blokady i program przed podmianą należą do miejsca, w którym leżą.
+fn na_miejscu(nazwa: &str) -> bool {
+    nazwa.ends_with(".blokada") || nazwa.ends_with("PulPet-stary.exe") || nazwa == "PulPet-nowy.exe"
+}
+fn kopiuj(z: &Path, na: &Path, ktore: impl Fn(&str) -> bool) -> io::Result<()> {
+    for p in fs::read_dir(z)? {
+        let p = p?;
+        let nazwa = p.file_name().to_string_lossy().into_owned();
+        if nasze(&nazwa) && !na_miejscu(&nazwa) && !nazwa.starts_with(ODLOZONE) && !nazwa.ends_with(".tmp") && ktore(&nazwa) {
+            fs::create_dir_all(na)?;
+            kopiuj_calosc(&p.path(), &na.join(nazwa))?;
+        }
+    }
+    Ok(())
+}
+fn kopiuj_calosc(z: &Path, na: &Path) -> io::Result<()> {
+    if !z.is_dir() {
+        return skopiuj(z, na);
+    }
+    fs::create_dir_all(na)?;
+    fs::read_dir(z)?.try_for_each(|p| {
+        let p = p?;
+        kopiuj_calosc(&p.path(), &na.join(p.file_name()))
+    })
+}
+/// Usuwa z folderu to, co należy do PulPeta, i zwraca pierwszy błąd. Zaczyna od programów: tego z otwartego okna
+/// nie da się usunąć i bez `mimo_bledow` reszta wtedy zostaje.
+fn oproznij(f: &Path, mimo_bledow: bool) -> io::Result<()> {
+    let mut lista: Vec<_> = fs::read_dir(f)?.flatten().filter(|p| nasze(&p.file_name().to_string_lossy())).map(|p| p.path()).collect();
+    lista.sort_by_key(|p| p.extension().is_none_or(|e| e != "exe"));
+    let mut wynik = Ok(());
+    for p in lista {
+        let w = crate::aktualizacje::uparcie(|| if p.is_dir() { fs::remove_dir_all(&p) } else { fs::remove_file(&p) });
+        if w.is_err() && !mimo_bledow {
+            return w;
+        }
+        wynik = wynik.and(w);
+    }
+    wynik
+}
+/// Minutę po starcie starej wersji już nie ma, więc przeniesiony folder obok programu może zniknąć.
+/// Zwraca, czy przy okazji zmieniły się ustawienia.
+pub fn posprzataj() -> bool {
+    W_APPDATA.get().filter(|_| !PRYWATNE.load(Relaxed)).is_some_and(|nowe| posprzataj_folder(&obok(), nowe))
+}
+fn posprzataj_folder(stare: &Path, nowe: &Path) -> bool {
+    let znak = stare.join(PRZENIESIONE);
+    // Oryginał znika dopiero wtedy, gdy kopia na pewno da się odczytać i jest co najmniej tak samo świeża.
+    let cala = czytelny(&nowe.join(STAN)) && zmieniony(&stare.join(STAN)) <= zmieniony(&nowe.join(STAN));
+    if !znak.exists() || !cala || stare.join(PRZENOSNY).exists() {
+        return false;
+    }
+    // Otwarte okno starej wersji mogło jeszcze przed chwilą zapisać ustawienia albo naklejkę.
+    let (plik, tmp) = (stare.join(PLIK), nowe.join(format!("{PLIK}.przenoszony.tmp")));
+    let zmienione = czytelny(&plik) && zmieniony(&plik) > zmieniony(&nowe.join(PLIK));
+    if zmienione && skopiuj(&plik, &tmp).and_then(|_| fs::rename(&tmp, nowe.join(PLIK))).is_err() {
+        return false;
+    }
+    for p in fs::read_dir(stare.join("naklejki")).into_iter().flatten().flatten() {
+        let cel = nowe.join("naklejki").join(p.file_name());
+        if !cel.exists() && kopiuj_calosc(&p.path(), &cel).is_err() {
+            return zmienione;
+        }
+    }
+    // Znak znika ostatni, żeby przerwane sprzątanie dokończył następny start.
+    if oproznij(stare, false).is_ok() && fs::remove_file(znak).is_ok() {
+        let _ = fs::remove_dir(stare);
+    }
+    zmienione
+}
+/// Usuwa wszystko, co PulPet o kimś pamięta. Zwierzak musi być już wyłączony, bo inaczej zapisałby się od nowa.
+pub fn usun_wszystko() -> io::Result<()> {
+    let foldery = W_APPDATA.get().cloned().into_iter().chain([obok()]).filter(|f| f.is_dir());
+    foldery.fold(Ok(()), |w, f| w.and(usun_z(&f)))
+}
+fn usun_z(f: &Path) -> io::Result<()> {
+    let wynik = oproznij(f, true);
+    let _ = fs::remove_file(f.join(PRZENIESIONE));
+    // Cudze pliki i `przenosny.txt` zostają, a wtedy zostaje też folder.
+    let _ = fs::remove_dir(f);
+    wynik
 }
 /// Czyta plik JSON z folderu danych; brak albo uszkodzony plik daje wartości domyślne.
 pub fn wczytaj<T: Default + for<'a> Deserialize<'a>>(nazwa: &str) -> T {
@@ -366,6 +578,104 @@ impl Ustawienia {
 mod testy {
     use super::*;
 
+    /// Stary folder z danymi i puste miejsce w AppData.
+    fn przeprowadzka(nazwa: &str) -> (PathBuf, PathBuf, PathBuf) {
+        let f = std::env::temp_dir().join(format!("zwierzak-test-{}-{nazwa}", std::process::id()));
+        let (stare, nowe) = (f.join("PulPet-dane"), f.join("AppData"));
+        fs::create_dir_all(stare.join("naklejki")).unwrap();
+        let tylko_odczyt = stare.join("naklejki/kot-1.png");
+        fs::write(&tylko_odczyt, "png").unwrap();
+        let mut p = fs::metadata(&tylko_odczyt).unwrap().permissions();
+        p.set_readonly(true);
+        fs::set_permissions(tylko_odczyt, p).unwrap();
+        for (n, co) in [(PLIK, "\"u1\""), (STAN, "\"s1\""), ("naklejki/pies-1.png", "png"), ("start.blokada", ""), ("PulPet-stary.exe", "exe")] {
+            fs::write(stare.join(n), co).unwrap();
+        }
+        (f, stare, nowe)
+    }
+    fn tresc(f: &Path, n: &str) -> String {
+        fs::read_to_string(f.join(n)).unwrap_or_default().replace('"', "")
+    }
+    fn postarz(f: &Path, sekundy: u64) {
+        fs::File::options().write(true).open(f).unwrap().set_modified(SystemTime::now() - Duration::from_secs(sekundy)).unwrap();
+    }
+    #[test]
+    fn dane_przenosza_sie_raz_i_w_calosci() {
+        let (f, stare, nowe) = przeprowadzka("raz");
+        assert_eq!(miejsce(stare.clone(), None), stare, "testy i podglądy nie ruszają AppData");
+        // Przed przeprowadzką, choć okno zdążyło już założyć folder w AppData, liczą się stare dane.
+        fs::create_dir_all(&nowe).unwrap();
+        fs::write(nowe.join(PLIK), "domyślne").unwrap();
+        assert_eq!(miejsce(stare.clone(), Some(&nowe)), stare);
+        przenies_dane(&stare, &nowe, true).unwrap();
+        assert_eq!(miejsce(stare.clone(), Some(&nowe)), nowe);
+        assert_eq!([PLIK, STAN, "naklejki/pies-1.png"].map(|n| tresc(&nowe, n)), ["u1", "s1", "png"]);
+        assert!(!nowe.join("PulPet-stary.exe").exists() && !nowe.join("start.blokada").exists());
+        // Następny start niczego już nie cofa.
+        fs::write(nowe.join(STAN), "\"s2\"").unwrap();
+        postarz(&stare.join(STAN), 60);
+        przenies_dane(&stare, &nowe, true).unwrap();
+        assert_eq!(tresc(&nowe, STAN), "s2");
+        // Naklejka i ustawienia zapisane w ostatniej chwili przez stare okno nie giną, a cudzy plik zostaje, gdzie był.
+        fs::write(stare.join("naklejki/lis-1.png"), "png2").unwrap();
+        fs::write(stare.join("notatki.txt"), "moje").unwrap();
+        fs::write(stare.join(PLIK), "\"u2\"").unwrap();
+        postarz(&nowe.join(PLIK), 30);
+        assert!(posprzataj_folder(&stare, &nowe) && tresc(&nowe, PLIK) == "u2");
+        assert!(tresc(&nowe, "naklejki/lis-1.png") == "png2" && tresc(&stare, "notatki.txt") == "moje" && !ma_dane(&stare));
+        assert_eq!(miejsce(stare, Some(&nowe)), nowe);
+        fs::remove_dir_all(f).unwrap();
+    }
+    #[test]
+    fn z_dwoch_kopii_wygrywa_ostatnio_uzywana() {
+        let (f, stare, nowe) = przeprowadzka("dwie-kopie");
+        fs::create_dir_all(&nowe).unwrap();
+        fs::write(nowe.join(STAN), "\"inna\"").unwrap();
+        fs::write(nowe.join("rysunki.txt"), "dom").unwrap();
+        postarz(&stare.join(STAN), 9000);
+        przenies_dane(&stare, &nowe, true).unwrap();
+        assert!(!posprzataj_folder(&stare, &nowe));
+        assert_eq!((tresc(&nowe, STAN), tresc(&stare, STAN)), ("inna".into(), "s1".into()), "nieprzeniesionych nie wolno usunąć");
+        // Teraz to stara kopia była ostatnio na ekranie, nawet jeśli raz już się przeniosła. Tamte dane zostają odłożone.
+        postarz(&nowe.join(STAN), 9900);
+        fs::write(stare.join(PRZENIESIONE), "").unwrap();
+        posprzataj_folder(&stare, &nowe);
+        przenies_dane(&stare, &nowe, true).unwrap();
+        let odlozone = fs::read_dir(&nowe).unwrap().flatten().find(|p| p.file_name().to_string_lossy().starts_with(ODLOZONE)).unwrap().path();
+        assert_eq!([tresc(&nowe, STAN), tresc(&odlozone, STAN), tresc(&odlozone, "rysunki.txt")], ["s1", "inna", "dom"]);
+        fs::remove_dir_all(f).unwrap();
+    }
+    #[test]
+    fn uszkodzona_kopia_nie_zabiera_oryginalu() {
+        let (f, stare, nowe) = przeprowadzka("prad");
+        przenies_dane(&stare, &nowe, true).unwrap();
+        fs::write(nowe.join(STAN), "").unwrap();
+        posprzataj_folder(&stare, &nowe);
+        assert_eq!(tresc(&stare, STAN), "s1");
+        // Następny start bierze dane z oryginału, zanim zdąży zapisać się nowy, pusty zwierzak.
+        przenies_dane(&stare, &nowe, true).unwrap();
+        assert_eq!(tresc(&nowe, STAN), "s1");
+        fs::remove_dir_all(f).unwrap();
+    }
+    #[test]
+    fn wersja_przenosna_zostaje_obok_programu() {
+        let (f, stare, nowe) = przeprowadzka("pendrive");
+        fs::write(stare.join(PRZENOSNY), "").unwrap();
+        przenies_dane(&stare, &nowe, true).unwrap();
+        posprzataj_folder(&stare, &nowe);
+        assert!(!nowe.exists() && tresc(&stare, STAN) == "s1");
+        assert_eq!(miejsce(stare.clone(), Some(&nowe)), stare);
+        fs::write(stare.join("notatki.txt"), "moje").unwrap();
+        // Jeden zajęty plik nie zatrzymuje usuwania reszty.
+        use std::os::windows::fs::OpenOptionsExt;
+        let zajety = fs::File::options().read(true).share_mode(1).open(stare.join("PulPet-stary.exe")).unwrap();
+        assert!(usun_z(&stare).is_err() && !ma_dane(&stare));
+        drop(zajety);
+        usun_z(&stare).unwrap();
+        let zostalo: Vec<_> = fs::read_dir(&stare).unwrap().flatten().map(|p| p.file_name().into_string().unwrap()).collect();
+        assert_eq!(zostalo, ["notatki.txt", PRZENOSNY]);
+        fs::remove_dir_all(f).unwrap();
+    }
     #[test]
     fn tryby_ustawiaja_i_rozpoznaja_sie() {
         let mut u = Ustawienia { glosnosc: 15, czyta: true, snieg: false, ..Default::default() };

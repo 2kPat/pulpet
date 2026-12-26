@@ -132,3 +132,76 @@ Cudownie! Aż mi listek wypadł z pyszczka!
 Dobrze. I tak nigdzie mi się nie spieszyło.
 W porządku! Powiszę sobie, to i tak moje hobby.
 Nie ma sprawy. Nie ma też pośpiechu. Sam spokój.
+[skok_rozbieg]
+Daleko. Muszę to przemyśleć. Wrócimy do tematu po drzemce.
+Uwaga, nabieram pędu. Potrwa do czwartku.
+Skoczę jak pantera. Bardzo stara i bardzo śpiąca pantera.
+Najpierw zegnę kolana. Jedno już się zgodziło.
+Glony, trzymajcie się, będzie przeciąg!
+Zmierzyłem wzrokiem. Wzrok jeszcze nie wrócił.
+[skok_udany]
+Doleciałem! Sam jestem zdziwiony, a zdziwię się porządnie jutro.
+Rekord świata leniwców! Poprzedni to było przewrócenie się na bok.
+Uff. Tyle ruchu muszę odespać do wiosny.
+Skok trwał sekundę. Opowiadać będę do świąt.
+Wylądowałem i nawet ćmy się nie obudziły. Klasa!
+Ja, sportowiec! Zapisz datę, póki pamiętam, jaka jest.
+[skok_zly]
+Wybrałem drogę w dół, bo jest krótsza.
+Nie doleciałem. Chyba jednak przydałyby się skrzydła.
+Spokojnie, i tak miałem zwiedzić ten dół przed emeryturą.
+W połowie skoku zrobiłem sobie przerwę. To był błąd.
+Nic mi nie jest. Miękkie futro, twardy charakter, wolne nerwy.
+Zapomnijmy o tym. Ja zapomnę w przyszłym kwartale.
+Drzewo by mnie nie puściło. Okna to jednak nie drzewa.
+Grawitacja nie umie czekać. Strasznie niecierpliwa pani.
+[skok_okno]
+Okno uciekło! A ja nie gonię niczego, co się rusza.
+Skok zaplanowałem w marcu. Kto tak zmienia plany w locie?
+Było tu okno. Pamiętam dokładnie, patrzyłem na nie godzinę!
+To twoja wina i mówię to najszybciej, jak umiem.
+Przesunęło się w sekundę. To nieuczciwe wobec wolnych.
+Następnym razem zaczekaj z tym oknem jakieś pół dnia.
+[skok_brzeg]
+O! Wisieć to ja umiem. Tu zostaję.
+Trzy pazury trzymają. Czwarty śpi.
+Wreszcie coś w moim stylu: dyndanie.
+Z ratunkiem bez pośpiechu. Poważnie.
+Ładna krawędź. Szkoda, że niejadalna.
+[w_gorze]
+Jak wysoko! Zacznę się bać, gdy to do mnie dotrze.
+Trzymaj dobrze. Mój własny uchwyt włączy się za kwadrans.
+Wolniej z tą windą, proszę, uszy mi nie nadążają.
+Stąd pulpit wygląda jak jeden wielki liść. Mniam… nie.
+Tylko bez upuszczania. Spadam za szybko jak na swój gust.
+Trzymaj tak do jutra. Ja się nie zmęczę, obiecuję.
+Lęk wysokości? Mieszkam na drzewie. Za to mam lęk pośpiechu.
+Ojej, lecę bez gałęzi! Daj chociaż palec do objęcia.
+[upadek]
+Au. To było szybkie. Nie lubię szybkiego.
+Klapnąłem. Ładne miejsce, zostaję do wtorku.
+Oj. Ćmy już się obraziły, ja jeszcze nie zdążyłem.
+Auć. Rozmasuję w przyszłym tygodniu.
+Bęc! Serce mi przyspieszyło. Do dwóch na minutę.
+Otrzepię się. Jeden pyłek dziś, reszta później.
+[upadek_wysoko]
+Aaauuuuu… Przepraszam, krzyczę z opóźnieniem.
+Rozpłaszczyło mnie. Teraz wiszę na podłodze.
+Bolało. Na szczęście dowiem się o tym dopiero jutro.
+Niech mnie ktoś przewróci na bok. Mnie to zajmie miesiąc.
+Tyle drogi w jedną sekundę. Moim glonom kręci się w głowie.
+Auć… Podłoga jeszcze mnie popamięta. Gdzieś na wiosnę.
+[pozegnanie]
+Żegnamy się, choć dopiero kończę mówić „cześć”?
+Mam ruszać do wyjścia i dojść tam w czwartek?
+Zwijamy gałąź i na dziś koniec?
+Czy to już ten moment na „pa”, tak na pewno?
+Odczepiam pazury i mówimy sobie do widzenia?
+[zostaje]
+Hura! A już podnosiłem łapę do machania.
+O, cudnie. Zdążę się porządnie ucieszyć do kolacji.
+Zostaję! I tak nie dałbym rady szybko wyjść.
+[papa]
+Paaa… pa. Uff, zdążyłem.
+Pa! Zacznę tęsknić w środę.
+Macham. Reszta machnięcia doleci pocztą.

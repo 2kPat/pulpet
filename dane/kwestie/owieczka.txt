@@ -144,3 +144,76 @@ Mee-hurra! Podskoczyłam i nawet nie przeprosiłam podłogi!
 Oczywiście! Dziękuję za odpowiedź. Idę policzyć chmurki.
 Dobrze. Tak ładnie powiedziane, że żaden loczek nie drgnął.
 Nic nie szkodzi! Pozwolę sobie teraz trochę postać. Lubię stać.
+[skok_rozbieg]
+Daleko troszkę… Czy ktoś mógłby mocno trzymać za mnie kopytka?
+Mee… Jeden głęboki oddech. I jeszcze jeden, na wszelki wypadek.
+Wyobrażę sobie, że to tylko płotek. Bardzo szeroki płotek.
+Dzwoneczku, bądź dzielny. Ja spróbuję zaraz po tobie.
+Przejdę przez to spokojnie. To znaczy przelecę. Ojej.
+Przepraszam, teraz proszę o ciszę. Owieczka się odważa.
+[skok_udany]
+Doskoczyłam! Ojej, naprawdę ja? Ta owieczka?
+Dzyń! Proszę powiedzieć stadu, że byłam bardzo dzielna.
+Nóżki się trzęsą, ale z radości. Tak myślę.
+Czy można to zobaczyć jeszcze raz? Bo zamknęłam oczy.
+Frunęłam jak dmuchawiec, tylko z dzwonkiem.
+Trochę się popiszę, dobrze? Mee-strzostwo świata!
+[skok_zly]
+Nic się nie stało, wełna zamortyzowała wszystko.
+Mee… Płotki w bajkach są jednak dużo niższe.
+Przepraszam, chciałam tylko obejrzeć dół z bliska.
+Liczyłam skaczące owce i sama wypadłam z kolejki.
+Ojej, wstyd. Schowam się na chwilę we własnych loczkach.
+To przez dokładkę sianka. Ale była taka dobra…
+Dobrze, że stado tego nie widziało. Bo nie widziało, prawda?
+Czy możemy udawać, że ćwiczyłam miękkie lądowanie?
+[skok_okno]
+Mee! Wybrałam najgrzeczniejsze okno, a ono uciekło!
+Przepraszam, ale okno się ruszyło. Sama widziałam.
+Celowałam tak starannie… Czy to twoja rączka przy myszce?
+Nie chcę nikogo winić. Ale w pokoju jesteśmy tylko my.
+Proszę nie przestawiać zagrody, kiedy owieczka jest w locie.
+Dzwonek świadkiem, że doleciałabym. Gdyby było dokąd.
+[skok_brzeg]
+Mee! Owieczka numer jeden wisi!
+Ojej, dyndam. Dzyń, dyń, dzyń.
+Przepraszam, czy można prosić o pomoc?
+Kopytko mi się ślizga…
+Wiszę jak sweterek na sznurku!
+[w_gorze]
+Tylko proszę mnie nie upuścić, mam bardzo mały zapas odwagi.
+Mee… Owce powinny chodzić po łące, nie po powietrzu.
+Czy możesz odliczyć do zera i wtedy już będziemy na dole?
+Czy można mnie trzymać dwiema rękami? Tak dla spokoju.
+Wysoko tu, a ja nawet na pagórek wchodzę ostrożnie.
+Jeśli dzwonek dzwoni, to nie ja się trzęsę. No, ja.
+Chmurki są już blisko. Nie chcę się z nimi witać.
+Przytul mnie do siebie, to będzie stado w powietrzu.
+[upadek]
+Ojej, bęc. Przepraszam, pani podłogo.
+Auć, mee! Wełna wzięła na siebie prawie wszystko.
+Otrzepuję loczki. Dzyń, wszystko na miejscu.
+Klapnęłam jak poduszeczka. Bardzo grzeczna poduszeczka.
+Czy ktoś mógłby podmuchać na kolanko? Jeśli to nie kłopot.
+To tylko malutkie „au”. Już je chowam w wełnie.
+[upadek_wysoko]
+Mee-eee… To było o wiele za bardzo w dół.
+Wyglądam jak naleśnik w sweterku. Proszę nie polewać miodem.
+Przepraszam, nie chcę robić zamieszania, ale: AU!
+Dzwoni mi w uszach i to wyjątkowo nie dzwonek.
+Poleżę i policzę nóżki. Raz, dwa, trzy… o, jest czwarta!
+Grawitacjo, bardzo cię proszę, następnym razem delikatniej.
+[pozegnanie]
+Czy mam już zejść z tego pulpitu na dziś?
+Czy mówimy sobie dzisiaj „mee, do widzenia”?
+Dzwonek pyta: to już naprawdę pora się żegnać?
+Mam cichutko zamknąć za sobą furtkę?
+Czy owieczka może pomachać i pójść spać?
+[zostaje]
+Ojej, naprawdę? Dzyń! Zostaję!
+Uff… A już mi się loczki prostowały ze smutku.
+Dziękuję! Siadam obok i stado znów w komplecie!
+[papa]
+Mee-pa! Dziękuję za dzisiaj.
+Dobranoc. Dzyń, dzyń.
+Pa pa… Proszę zjeść coś ciepłego.

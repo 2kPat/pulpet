@@ -199,7 +199,7 @@ pub fn lista(b: &Baza, postac: &str, mapa: u32) -> Vec<u32> {
 }
 
 /// Sposoby grania, które gracze nazywają tak samo w każdym języku.
-const STYLE: [(&str, fn(u32, &Rzecz) -> bool); 7] = [
+pub(super) const STYLE: [(&str, fn(u32, &Rzecz) -> bool); 7] = [
     ("AP", |_, r| r.tag("SpellDamage") && !r.tag("Damage") && !r.leczy),
     ("On-Hit", |nr, _| [3124, 3153, 6672, 3302, 3091, 3115].contains(&(nr % 10_000))),
     ("Crit", |_, r| r.tag("CriticalStrike")),

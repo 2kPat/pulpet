@@ -74,3 +74,13 @@ Rafa na kursie! Nie opływam, włażę na kreskę, człap, człap, i lustruję w
 [napis]
 Kwa! Na horyzoncie „{co}”! Wpisuję do dziennika i salutuję skrzydłem.
 Nazwa statku już jest: „{co}”! Teraz brakuje tylko statku.
+[tor]
+Tor przeszkód? Z góry to zwykła trasa widokowa. Kwa, startuję!
+Zapory na kursie! Skrzydła na maszt, bierzemy je górą!
+Każą skakać przez przeszkody? O zakazie latania nic nie było!
+Kwa! Tyle przeszkód, a nad nimi czyste niebo. Kapitan wybiera niebo.
+[tor_meta]
+Meta! Żadna przeszkoda nawet nie musnęła kapitańskiego kupra.
+Zadanie wykonane! Order na skrzydło, orkiestra na pokład. Kwa!
+Uff, kwa… Namachałam się jak wiatrak podczas sztormu.
+Cumuję na mecie! Następnym razem poproszę tor z falami.

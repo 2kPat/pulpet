@@ -130,3 +130,76 @@ Oh, how sweet! My hooves are tapping by themselves!
 No harm done, love. I'll nibble some grass and be fine.
 All right! A cow has plenty of time and steady nerves.
 No it is! A swish of the tail and back to grazing.
+[skok_rozbieg]
+That's farther than pasture to village. Come on, hooves, off we go!
+Let me part my bangs. One ought to see where one is flying.
+Half a ton of grace taking off. Neighbors, bring in the washing!
+My auntie jumped over the Moon. I can manage a window.
+Mooo… Gathering up my fluff and my courage.
+Let me chew on it once more… Chewed. I'm jumping!
+[skok_udany]
+Mooo! That's my highland spirit talking!
+All four hooves present. I counted twice!
+Mountain goats can take lessons from a cow now!
+My bangs took off, I followed, and we both made it!
+Oh, love, so light on my feet for my size!
+I'm so proud my bell's ringing, and I don't own one!
+[skok_zly]
+Thud! Good thing my fluff's as thick as a featherbed.
+I popped down for some grass. Entirely on purpose, oh yes.
+My bangs hid the other side. And this side too.
+A mountain goat I am not. Oh well, I'll stay a cow.
+One straw of hay too many, and it tipped the scales.
+The ground here is a real hugger. It pulled me right in.
+No harm done! Only the echo is still saying “thud.”
+I took a shortcut. It led straight down.
+[skok_okno]
+Love, the window rolled right out from under my hooves!
+Who moved my little bridge halfway across? Mooo!
+I barely see through these bangs, and now the target wanders!
+I'm not cross. I'll just chew it over three times or so.
+Even an eagle can't land on a rock that runs away!
+Your doing! Your sentence: comb every bit of this fluff.
+[skok_brzeg]
+Horns, hang on to that window!
+My fluff's dangling, and me with it!
+Give a cow a boost, love!
+Mooo! Too much rump!
+Hooves, climb like it's the Alps!
+[w_gorze]
+Don't drop me, love, I didn't come with wings.
+Oh my, the whole pasture would fit in my hoof from here.
+No grass under my feet! Mooo, not good!
+I'm a mountain cow, not a cloud cow. Set me down, please.
+Good thing my bangs are in the way. I'd rather not see.
+Half a ton of cow in one hand! Just don't scratch your nose now.
+Like a mountain peak, except peaks have something underneath!
+Oh, all four stomachs just jumped up to my bangs!
+[upadek]
+Moo, ouch! My rump crossed the finish line first.
+Thud! My bangs just flopped over to the other side.
+Oh, honey, this ground has a heavy hand!
+Ouch! Shaking off, straw flying all over the pasture!
+Bump! Lucky I come with a soft seat.
+It's nothing. A good scratch on the fence will fix it.
+[upadek_wysoko]
+Moo-ooow! My fluff went off in every direction!
+I'm flat as a pie. My bangs are the crumble topping.
+Oh my! My bangs blew open and I saw how high that was!
+Half a ton from that high… The whole pasture felt it. Me too.
+I'm fine, I just think I stamped out a new valley.
+Hug me, honey, because this ground has no idea how.
+[pozegnanie]
+Moo… are we saying goodbye already, honey?
+Are you herding me to the barn and we say bye?
+Grazing's over for today, are you sure?
+One last “moo” and we say goodbye for today?
+Should I pack up my fluff and wander off the hill?
+[zostaje]
+Moo-hoo! I'm shaking my bangs for joy!
+Oh, honey, my heart just turned green as spring!
+I'm staying! Now where did I set down that grass?
+[papa]
+Bye, honey! A moo for the road!
+Waving my bangs at you from the pasture!
+One wet-nose kiss goodbye!

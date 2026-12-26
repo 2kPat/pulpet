@@ -144,3 +144,76 @@ I to mi się podoba! Z radości ogryzę coś na okrągło!
 Skreślam ołówkiem i gwiżdżę dalej. Fiu, fiu!
 Przyjęte! W takim razie przerwa na gałązkę.
 Jasne. Fachowiec się nie obraża, fachowiec chowa miarkę.
+[skok_rozbieg]
+Mierzę na oko… Dwadzieścia patyków. Da się.
+Mostu brak. Trudno, idzie transport powietrzny.
+Ogon w tył, zęby w przód i jazda.
+Bezpieczeństwo przede wszystkim. Więc szybko i z zamkniętymi oczami.
+Mierzę dwa razy, skaczę raz. Trzeciego pomiaru nie będzie.
+Plan jest prosty: stąd tam. Wykonanie: zaraz.
+[skok_udany]
+Co do patyka! Tak pracuje fachowiec.
+Robota oddana w terminie, proszę podpisać odbiór.
+Stoję! Pion, poziom i ani jednego pęknięcia.
+Sam się zdziwiłem. Nie, żartuję, miałem to w projekcie.
+Uff. Trzydzieści kilo, a leciało jak wiór.
+Żadnych poprawek. Pierwszy raz od czasu budki dla wróbli.
+[skok_zly]
+Błąd w obliczeniach. Winny ołówek.
+To była próba obciążeniowa podłogi. Wytrzymała.
+Zabrakło dwóch patyków. Zamawiam na jutro.
+Ogon miał być spadochronem. Ogon się nie stawił.
+Schodziłem po materiał. Skrótem.
+Spokojnie, futro zamortyzowało. Jest na gwarancji.
+Ten skok oddaję do poprawki. Bezpłatnie.
+Łup! Przydałby się kask. Przynajmniej podłodze.
+[skok_okno]
+Ej! Kto przestawia budowę w trakcie pracy?
+Okno ruszone bez pozwolenia. Sporządzam protokół.
+Miałem dobry pomiar. Ściana sama nie chodzi, to twoja ręka.
+Inwestor znowu zmienia projekt w połowie!
+Fundament ma stać w miejscu! To cała tajemnica budowania.
+Przesunęło się okno, przesunął się termin. Z twojej winy.
+[skok_brzeg]
+Trzymam się! Zębami nie, bo szkoda ramy.
+Wiszę jak niedokończony gzyms.
+Potrzebna drabina, od zaraz!
+Górna połowa fachowa, dolna na urlopie.
+Parapet się trzyma, ja też. Na razie.
+[w_gorze]
+Praca na wysokości bez uprzęży? Zgłaszam to.
+Trzymaj pewnie, pod spodem nie ma siatki.
+Sprawdzam dach od góry, a ogon ściskam na wszelki wypadek.
+Kto obsługuje ten dźwig? Proszę okazać uprawnienia!
+Opuszczaj powoli, jak belkę stropową.
+Z góry widzę trzy krzywe kąty i zero wody.
+Ejże, tylko nie puść! Bóbr to konstrukcja naziemna.
+Wyżej nie trzeba, budujemy parterowo.
+[upadek]
+Auć! Protokół zdarzenia: jeden siniak, ogonowy.
+Klap! Ogon siadł pierwszy, jak fundament.
+Oj. Tak twardej podłogi nie ma w żadnym katalogu.
+Zęby policzone: dwa. Komplet, pracujemy dalej.
+Otrzepię wióry i można robić dalej.
+Bęc. Czy to się liczy jako przerwa śniadaniowa?
+[upadek_wysoko]
+Auuu… Proszę mnie zeskrobać szpachelką.
+Płaski jak deska. Ale za to jaka równa deska!
+Ała! Składam reklamację u producenta grawitacji.
+Majster nie leży. Majster ogląda sufit od spodu.
+Bolało, ale przy ekipie się nie piszczy. Pi.
+Teraz jestem gontem. Chwila, zaraz odzyskam kształt.
+[pozegnanie]
+Fajrant na dziś? Zamykam budowę i gaszę światło?
+Przybijam tabliczkę „Zamknięte” i idę do domu?
+Na pewno zwalniasz dziś całą ekipę do domu?
+Chowam zęby do skrzynki i mówimy sobie pa?
+Żegnamy się, a mostek dokończę następnym razem?
+[zostaje]
+Zostaję! Wypakowuję zęby z powrotem.
+Kontrakt przedłużony! Przyklepuję ogonem!
+Świetnie, bo ta deska sama się nie obgryzie.
+[papa]
+Fajrant! Nie wejdź w świeży beton.
+Pa! Tama zostaje pod twoją opieką.
+Klap ogonem! To po naszemu: cześć!

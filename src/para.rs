@@ -50,6 +50,18 @@ impl Silnik {
     pub fn wolny(&self) -> bool {
         self.rzecz.is_none() && self.wolny_przy_zabawce()
     }
+    /// Można go o coś zapytać albo dostać od niego pytanie; przy piosence też, byle nie w środku tańca z zabawką czy jedzenia.
+    pub fn moze_pytac(&self) -> bool {
+        self.wolny()
+            || self.seans.co() == Some(crate::media::Co::Muzyka)
+                && matches!(self.stan, Stan::Stoi | Stan::Siedzi | Stan::Idzie { po: Po::Nic, .. })
+                && self.foch <= 0.0
+                && !self.zly()
+                && self.dymek.as_ref().is_none_or(|d| d.slowa())
+                && self.kolejka.is_empty()
+                && self.rzecz.is_none()
+                && !(self.ust.cisza || self.ust.ukryty || self.byl_nieobecny)
+    }
     /// To samo, ale obok może leżeć odłożona zabawka.
     fn wolny_przy_zabawce(&self) -> bool {
         // Kto chwilę pospał w domku, da się obudzić.
@@ -100,6 +112,7 @@ impl Silnik {
         self.dl = self.t + 0.6;
     }
     fn idz_w_parze(&mut self, cel: P, bieg: bool) {
+        let cel = self.na_dole(cel);
         match &mut self.stan {
             Stan::Idzie { cel: c, bieg: b, po: Po::Para } if *b == bieg => *c = cel,
             _ => self.zacznij(Stan::Idzie { cel, bieg, po: Po::Para }, 20.0),
@@ -391,7 +404,7 @@ impl Para {
                         cel = z[k].w_ekranie((srodek.0 - kier * bok, srodek.1));
                     }
                     z[k].idz_w_parze(cel, odleglosc > 420.0 * s);
-                    if (srodek.0 - on.0).abs() > 30.0 * s || daleko {
+                    if (srodek.0 - on.0).abs() > 30.0 * s || daleko || z[o].na_dole(on).1 - on.1 > 30.0 * s {
                         z[o].idz_w_parze(srodek, daleko);
                     }
                 }

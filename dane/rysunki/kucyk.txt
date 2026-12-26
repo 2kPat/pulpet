@@ -74,3 +74,13 @@ Przeszkoda na trasie! Najazd, wskok i stoję na kresce! Bez zrzutki!
 [napis]
 Ktoś wywiesił transparent „{co}”! Biorę go na rundę honorową. Patataj!
 Komentator krzyczy: „{co}”! Trybuny wstają, a ja kłaniam się grzywą!
+[tor]
+Parkur! Nareszcie coś dla prawdziwego sportowca! Patataj!
+Tor przeszkód! Grzywa na wiatr, kibice na miejsca!
+Widzę przeszkody! Komentatorze, proszę mnie ładnie przedstawić!
+Duże konie, z drogi! Ten parkur jest skrojony na mnie!
+[tor_meta]
+Meta! Jaki mam czas? Mów powoli, bo sapię.
+Zero punktów karnych! Rozetkę proszę przypiąć do grzywy.
+Koniec? Dorysuj wyższe! Tylko najpierw jabłko.
+Cały tor za mną! Biegnę rundę honorową, nie zatrzymywać!

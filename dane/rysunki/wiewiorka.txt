@@ -65,3 +65,13 @@ Kreska w poprzek! Hop na kreskę! Świetna gałąź! Biegnę po niej dalej!
 [napis]
 Literka, hop, literka, hop! „{co}”! Przeczytałam! Jeszcze raz, jeszcze raz!
 „{co}”! Zakopię ten napis na zimę! Nie da się? To poskaczę obok!
+[tor]
+Tor przeszkód, tor przeszkód! Pierwsza! Jestem pierwsza! Biegnę!
+Tyle do przeskoczenia! Hop, hop, jak po gałęziach! Już lecę, już lecę!
+Przeszkody! A na końcu orzech? Nie mów! Sama sprawdzę!
+Skaczemy przez to?! Skaczemy! Gdzie start? Za późno, biegnę!
+[tor_meta]
+Meta! Już?! To można od początku? Można? Można?
+Przeskoczone! Wszystko! Chyba! Coś po drodze było? Nie wiem!
+Uff, uff, spod łapek się kurzy! Kto wygrał? Ja? JA!
+Medal! Da się schrupać? Nie? To zakopię i zapomnę gdzie!

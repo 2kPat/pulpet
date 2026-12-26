@@ -144,3 +144,76 @@ Chlup ze szczęścia! Ogon mi chlapie na wszystkie strony!
 Nic nie szkodzi! Zęby dalej na wierzchu, znaczy: uśmiecham się.
 Dobrze! Idę poleżeć na brzuszku, to też świetne zajęcie.
 Kłap i po sprawie! Kaczuszka też mówi, że w porządku.
+[skok_rozbieg]
+Wielka woda… a, nie, wielkie powietrze. Też popłynę!
+Kaczuszko, trzymaj się mocno. Będzie daleko!
+Biorę wdech aż po sam koniec ogona.
+Zęby policzone, łapki też. Można startować!
+Uwaga, startuje latająca kłoda!
+Mama mówiła, że krokodyle nie skaczą. Mama nie patrzy.
+[skok_udany]
+Kłap! Doleciałem cały, od nosa po ogon!
+Widziała to kaczuszka? Kwak! Mówi, że widziała!
+Krokodyle nie latają? To co to właśnie było?
+Kaczuszka prosi o powtórkę. Ja proszę o drzemkę.
+Z wrażenia wyszczerzył mi się dodatkowy rząd zębów.
+Gładko jak wślizg do rzeki! Aż sam chcę bis.
+[skok_zly]
+Plask! Kto zabrał wodę spod spodu?
+Chciałem tylko zanurkować. Podłoga nie chciała.
+Odbiłem się od ogona, a ogon miał inne zdanie.
+Nic mi nie jest! Łuski robią za kask na całe ciało.
+Teraz jestem kłodą. Kłody nie skaczą, więc nie spudłowałem.
+Tyle ogona i ani centymetra rozsądku.
+Kaczuszka dała mi za to dwa punkty. Na dziesięć!
+Na płasko, brzuszkiem! Takie „plum”, tylko na sucho.
+[skok_okno]
+Hej! Brzeg mi odpłynął!
+Okno zrobiło unik! Z twoją drobną pomocą.
+Przez to przesuwanie mam obity brzuszek. Przeproś go.
+Kto bawił się moim mostem? Kaczuszka wszystko widziała!
+Kłoda w powietrzu nie skręca, a okno skręciło!
+Za karę drapiesz mnie pod brodą. Dwa razy!
+[skok_brzeg]
+Uwaga, wisząca kłoda!
+Ogon dynda, uśmiech został!
+Ratunku! Ale groźnie: RATUNKU!
+Łapki za krótkie! Kto to tak wymierzył?
+Kaczuszko, ciągnij! Raz, dwa!
+[w_gorze]
+Tylko mnie nie upuść, pod łuskami jestem bardzo delikatny.
+Gdzie tu jest woda? Bez wody to ja się tak wysoko nie bawię.
+Trzymaj całego, razem z ogonem. Ogon też się boi.
+Oj, wysoko… Zamykam oczy i udaję kłodę w chmurach.
+Krokodyle to zwierzęta przypodłogowe. Naprawdę, sprawdź!
+Nie gryzę, słowo! Tylko mnie nie puszczaj!
+Ze strachu się uśmiecham. Zęby same wychodzą.
+Upuścisz mnie, to kaczuszka będzie bardzo zawiedziona.
+[upadek]
+Łup! Ta podłoga gryzie mocniej ode mnie.
+Au! Najpierw ogon, potem reszta krokodyla.
+Kłap! Sprawdzam zęby. Dalej mam ich za dużo.
+Ojej, prosto na brzuszek. Ten miękki, na szczęście.
+Oj! Dobrze, że na łuskach nie widać siniaków.
+Kaczuszko, dmuchnij tutaj. O, już lepiej.
+[upadek_wysoko]
+Rozpłaszczyło mnie jak deskę. Deskę z zębami.
+Bolało aż po ostatni ząbek. A trochę ich mam!
+Straszny krokodyl nie płacze. Oczy mu się tylko moczą.
+Z takiej wysokości należy mi się głęboka rzeka!
+Auuu! Kto podmucha na ogon, dostanie uśmiech. Cały!
+Widzę kaczuszki. Dużo kaczuszek. Latają w kółko.
+[pozegnanie]
+Kaczuszka pyta: to już naprawdę pa, pa?
+Żegnamy się, ze wszystkimi zębami i ogonem?
+Czy krokodyl ma dać nura i zniknąć na dziś?
+Pora na ostatnie kłap i koniec na dzisiaj?
+Mam zabrać kaczuszkę i odpłynąć do jutra?
+[zostaje]
+Zostaję! Uśmiech sięga mi teraz aż do ogona.
+Kaczuszko, rozpakuj ręcznik! Nigdzie nie płyniemy!
+Uff! Łezka już się szykowała. A tu taki kłap!
+[papa]
+Kłap, pa! To było czułe kłap.
+Bul, bul… macham ogonem spod wody!
+Pa! Kaczuszka macha, ja mam krótkie łapki.

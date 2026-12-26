@@ -133,3 +133,76 @@ Splendid! Even my antlers are smiling, you just can't tell!
 Roger that. Changing course, good mood holding altitude!
 Copy! We fly on, lovely weather.
 No problem. Up north we have a special word for that: okay.
+[skok_rozbieg]
+Captain speaking. Long flight ahead, no sleigh.
+Tower, requesting clearance for one very big jump!
+Checking the wind with my nose. It's going our way. I think.
+That window looks like a rooftop. Rooftops are my specialty.
+Jingle! Crew, please fasten your sleigh bells.
+Counting down: three, two, one… hold on, sneeze!
+[skok_udany]
+Textbook landing! A round of applause for the crew.
+Antlers landed first, the rest of me right on schedule!
+A jump like that with no sleigh? That goes in the flight log.
+Jingle, jingle! Even Santa would whistle at that one.
+Phew, I made it on jingle power alone.
+Captain reports: not a single snowdrift on the way!
+[skok_zly]
+Backup landing. The airport downstairs is lovely too.
+Tower, scratch my last message. I'm one floor lower.
+Dress rehearsal for Christmas Eve. Heavy on the rehearsal.
+Blame the fog. A small private one, right over my nose.
+My antlers weigh more than usual today. New twigs.
+I usually fly with eight buddies. Solo just isn't the same!
+Please remain seated, this is only a layover.
+The black box says just one thing: bonk.
+[skok_okno]
+Someone moved the airport in the middle of my landing!
+Tower! Meaning you! The runway was supposed to stay put!
+I aimed for that window and it took off without me. Who cleared it?
+A moving chimney! Even Santa doesn't deliver to those.
+Whoever moves my runway goes straight on the naughty list.
+My flight was perfect. The destination changed its schedule.
+[skok_brzeg]
+Hanging like a stocking by the fireplace!
+The captain is holding course. And the edge.
+Jingle! Send a ladder to the cockpit.
+Hooves searching for snow. No snow!
+Antler hooked! Finally good for something.
+[w_gorze]
+The captain prefers flying when he holds the reins.
+Cruising altitude! No turbulence, please.
+Stay calm. I fly for a living. Just don't let go.
+I can see the North Pole! No, wait, that's a white icon.
+Is this a charter flight? I'd like to see the itinerary.
+Hold me level, or the snow will slide right off my antlers.
+Pilots aren't allowed to squeal, so I'm just jingling.
+I do this every night in December, but then I have a sleigh.
+[upadek]
+Bumpy touchdown. Please remain calm.
+Ow! Right on my rump, and no snow underneath.
+Jingle! All fine, only the bell is complaining.
+Ow, hooves! I can feel all four at once.
+Reporting: antlers intact. One branch slightly sideways.
+Oof. Landing without a sleigh is so much pointier.
+[upadek_wysoko]
+Owww… Tower, send a blanket and lots of carrots.
+The whole reindeer landed at once. Ouch!
+Owww… My nose is glowing red, this time because it hurts.
+Captains don't blubber. Captains merely sniffle.
+We thank you for your patience. The captain needs a moment to groan.
+Send the rescue sleigh. With a cushion for my rump!
+[pozegnanie]
+Should the Captain end the flight and cut engines?
+One last jingle for today, and the Captain flies off?
+Are we cancelling all flights and saying goodbye?
+Shall I head back north until next time?
+Last stop, and we say our goodbyes?
+[zostaje]
+Flight extended! Kindly refasten your seatbelts.
+Jingle, jingle! I'm staying, nose on full beam!
+Phew. It would've been a shame to leave such a cozy airport.
+[papa]
+Thank you for flying with me. Jingle!
+Taking off! A carrot for the road.
+Bye! I'll send a postcard from the Pole.

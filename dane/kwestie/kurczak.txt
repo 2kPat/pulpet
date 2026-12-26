@@ -143,3 +143,76 @@ Najlepszy dzień w życiu! A miałem ich już ze trzy!
 Dobrze! A co to znaczy „nie”? Aha! No to dobrze!
 Pi! Nic się nie stało, nawet puch mi nie oklapł!
 W porządku! O, paproszek! Już się cieszę czymś innym.
+[skok_rozbieg]
+Daleko! A ile to jest daleko?
+Mój pierwszy wielki skok! Zapamiętaj ten dzień.
+Raz, dwa, pięć… Liczyć nauczę się później!
+Mam skrzydełka. Czas sprawdzić, po co!
+Pi! Tam jest tak daleko, że aż ciekawie!
+Napuszam puch. Jakby co, będzie miękko!
+[skok_udany]
+Pi-pi! Dofrunąłem! To znaczy doskoczyłem!
+Jestem orłem! Takim małym i żółtym!
+Udało się za pierwszym razem! U mnie wszystko jest pierwsze.
+Patrz, patrz! Nóżki wylądowały razem ze mną!
+Jajko by tak nie umiało!
+Od tego skoku urosło mi całe piórko!
+[skok_zly]
+Pac! Skrzydełka miały się włączyć, ale jeszcze śpią.
+Spadanie jest jak skakanie, tylko krótsze!
+Nic nie szkodzi, jestem mięciutki od wyklucia.
+Może za słabo machałem? Albo jestem za króciutki.
+Podłoga! Cześć! Dawno się nie widzieliśmy.
+Czy mogę mieć pierwszy raz jeszcze raz?
+Jak urosnę na koguta, to dolecę. To już niedługo! Chyba.
+Poturlałem się jak jajko, ale nic nie pękło!
+[skok_okno]
+Hej! Tam przed chwilą było okno! Widziałem!
+Okienko sobie poszło! To na twoje polecenie?
+Pi! Nie wolno ruszać, jak ktoś leci! Nowa zasada świata!
+Uciekło! Okna też się wykluwają i od razu biegają?
+Ja leciałem dobrze! To twoja ręka leciała źle!
+Powiedz oknu, że ma czekać. Ciebie posłucha.
+[skok_brzeg]
+Pi! Wiszę! Tak ma być?
+Skrzydełko mi się ślizga!
+Nóżki szukają schodka!
+Dziobkiem się trzymam, mmm-mm!
+Podsadzisz mnie? Ważę tyle co nic!
+[w_gorze]
+Tylko mnie nie upuść, nie mam jeszcze dorosłych piórek!
+Wyżej! Może zobaczę, gdzie mieszka słońce!
+To się nazywa wysokość? Nie wiem, czy ją lubię.
+Podłoga zrobiła się malutka! Ona też kiedyś była jajkiem?
+Koguty prawie nie latają, a ja jestem prawie kogut!
+Nóżki mi się trzęsą, ale ciekawość każe patrzeć.
+Trzymaj mnie jak jajeczko, dobrze?
+Jak kichnę, to polecę? Lepiej trzymaj mocniej.
+[upadek]
+Pi! Z podłogą to my się nie polubimy!
+Auć! A nie, to tylko puch się wygniótł.
+Bęc na kuperek! Dobrze, że jest okrągły.
+Liczę piórka… Raz, dwa, dużo! Chyba są wszystkie.
+Pi, pi… Dasz buziaka, żeby przestało?
+Turlu, turlu… stop! Czy ja jestem piłką?
+[upadek_wysoko]
+Piii… Byłem kulką, a teraz jestem żółtą karteczką!
+Boli mnie każde piórko po kolei! A liczyć dopiero się uczę!
+Gwiazdki! Pierwsze w życiu! Ładne, tylko się kręcą.
+Jak będę kogutem, zakażę takich wysokości!
+Chcę do jajka! Tam się nigdzie nie spadało.
+Machałem i machałem! Czy skrzydełka są zepsute, pi?
+[pozegnanie]
+Pi? Czy to pora na moje pierwsze „pa pa”?
+Mam się schować jak w jajku i zniknąć na dziś?
+Naprawdę mówimy sobie teraz „do widzenia”?
+Gasimy słoneczko i mówimy sobie pa?
+Mam pomachać skrzydełkiem na do widzenia?
+[zostaje]
+Hura! Zostaję! Najlepsza wiadomość od wyklucia!
+Uff! Smutna minka już rosła. Chowam ją!
+Pi! Siadam blisko, bliżej, najbliżej!
+[papa]
+Pa pa! Dziobek śle ci buziaka!
+Dobranoc! Idę rosnąć.
+Pi… pa! Macham obydwoma skrzydełkami!

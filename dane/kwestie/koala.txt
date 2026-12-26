@@ -149,3 +149,76 @@ O, jak miło… Cieszę się całym futrem, nawet tym w uszach.
 Dobrze… I tak właśnie szykowałem się do drzemki.
 W porządku. Smucenie się to za dużo zachodu.
 Nie to nie… Mniej roboty, więcej leżenia. Same plusy.
+[skok_rozbieg]
+Daleko… A nie dałoby się tamtego okna przyciągnąć?
+Skaczę… zaraz… po małej przerwie przed skokiem.
+To będzie mój ruch roku. Proszę patrzeć uważnie.
+Budzę nogi. Lewa wstała, prawa prosi o pięć minut.
+Na tamtej gałęzi lepiej się śpi. Więc… trudno, lecę.
+Raz… dwa… ziew… dwa i pół…
+[skok_udany]
+Doleciałem… i ani razu nie zasnąłem po drodze!
+Doskoczyłem. Proszę to liczyć jako ruch za cały tydzień.
+Ojej, ale pęd. Aż mi uszy się obudziły.
+Sport zaliczony. Wolne mam do wiosny.
+Złapałem okno jak pień. Instynkt!
+Jestem mistrzem. Obudźcie mnie na dekorację.
+[skok_zly]
+Zapomniałem dolecieć… Zdarza się najlepszym śpiochom.
+O, podłoga. To ja się tu od razu położę.
+Spadłem, ale pupa spała dalej. Zazdroszczę jej.
+Skakałem przez sen. Na jawie bym trafił.
+Tak daleko to się jeździ autobusem, nie skacze…
+Spadałem powoli. Sam nie wiem, czemu tak szybko.
+Uff… obudziłem się w połowie. Stąd te kłopoty.
+Zabrakło kawałeczka… Resztę dolecę jutro.
+[skok_okno]
+Ej… gałąź uciekła. Kto ją ciągnął? Ty?
+Celowałem raz, porządnie. Powtórka to już twoja wina…
+Przez ciebie muszę się znowu wspinać. Znowu!
+Drzewo nigdy mi tak nie zrobiło. Przez tyle drzemek!
+Ktoś tu rusza meblami, kiedy ja lecę… wstyd.
+Żeby było jasne… łapki sięgały. To okno nie poczekało.
+[skok_brzeg]
+Wiszę… to akurat umiem.
+Trzymam. Mogę tak do wtorku.
+Zdrzemnę się tu. Żartuję… chyba.
+Kciuki, nie zawiedźcie!
+Zawołaj jakieś drzewo… szybko.
+[w_gorze]
+Wysoko… dobrze, że mam zamknięte oczy.
+Tylko nie puszczaj, bo się jeszcze obudzę na dole!
+Trzymam twój kursor jak eukaliptus. Nie oddam.
+Lubię drzewa, a tu nie ma ani jednego. Ratunku… pomału.
+Na gałęzi się nie boję. Na myszce już tak.
+Nie bujaj… ze strachu robię się senny.
+Jak mnie odstawisz, obiecuję nic nie robić. Jak zwykle.
+Serce mi przyspieszyło. Tak do normalnego tempa…
+[upadek]
+Auć… Dobrze, że futro mam grube.
+Bum… I po drzemce. Nieładnie.
+Oj… Wylądowałem na czymś miękkim. Na sobie.
+Au. Głośniej powiem, jak odpocznę.
+Ups… A ja nawet nie zdążyłem się obudzić.
+Pac… Uszy na miejscu. Można spać dalej.
+[upadek_wysoko]
+Auuu… Żaden budzik nie obudził mnie tak porządnie.
+Jestem płaski jak liść. Zaokrąglę się po drzemce.
+To bolało… Proszę o tydzień wolnego. Od czego, wymyślę później.
+Kto schował drzewo? Tu miała być gałąź. Albo chociaż pierzyna.
+Leżę płasko. Pozycja świetna, tylko dojazd do niej fatalny.
+Boli mnie aż po same… ziew… pazurki.
+[pozegnanie]
+Ziew… To już? Mówimy sobie dobranoc i pa?
+Gasimy koalę na dzisiaj?
+Ostatni listek, ostatni ziew i żegnamy się?
+Zwinąć się na gałęzi i zniknąć do następnego razu?
+Żegnamy się… tak na pewno, na pewno?
+[zostaje]
+Och, jak dobrze. Nie muszę się nigdzie ruszać.
+Hura… Z radości posiedzę. Bardzo mocno.
+Zostaję! Przytulę cię porządnie, jak pień.
+[papa]
+Pa… Śpij dobrze. Ja już zacząłem.
+Do jutra… albo pojutrza, zobaczymy.
+Dobranoc… Zostawiam ci listek.

@@ -74,3 +74,13 @@ A wall in the middle of the road? Up I climb, and I'll check the level too.
 [napis]
 Inspecting the sign “{co}”: letters standing, nothing wobbles. Stamped!
 The “{co}” sign is properly installed. Tested it with my tail, it won't fall off.
+[tor]
+Obstacle course! Measured it by tail, did the math: we jump.
+Obstacles in a row, and I can't gnaw a single one? Fine, I'll jump.
+Obstacles on the job site! Hard hat tight, tail unlocked, here I go.
+Somebody built a jumping structure! Let's see if it's beaver-proof.
+[tor_meta]
+Course approved! Everything's standing, me too, though I wheeze like a rusty saw.
+Finish! No defects, no splinters. Tail slap for the official stamp!
+Job's done. I've earned a medal made of solid oak.
+Nothing shoddy about that. Now build me one with a footbridge over water.

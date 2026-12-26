@@ -131,3 +131,76 @@ My tail is standing at attention. That is feline joy.
 Well. I had planned to lie on the windowsill anyway.
 I accept this with dignity. I have a whole trunk of it.
 Pity. I'll knock something small off the table and feel better.
+[skok_rozbieg]
+A distance worthy of a king. Silence at court, please.
+I'm wiggling my rear. Not a dance. Calculations.
+That windowsill looks like mine. I shall go and confirm it.
+My whiskers have plotted the route. They are very sure of themselves.
+Take notes, chronicler. A flight like this comes once a dynasty.
+A chasm? To a cat, it's just a gap between furniture.
+[skok_udany]
+I made it, naturally. The court may breathe again.
+Four paws, not a single thud, pure majesty.
+You see? The windowsill came out to greet me.
+My heart is pounding? That's applause from the inside.
+Not one hair out of place. You may count them.
+This leap belongs on a tapestry. Order a large frame.
+[skok_zly]
+Outrageous! That floor had no right to be there.
+Cats do not fall. Cats pay surprise visits downstairs.
+That window stood one whisker farther than promised.
+The tail is to blame. It is banished until after snack time.
+I'm licking my paw with a face that says nothing just happened.
+I wished to inspect the floor up close. It's mediocre.
+Strike this incident from the royal records! The whole page!
+Missed? Me? Somebody fetch a better gravity.
+[skok_okno]
+The window fled from under my paws. It had help.
+Sabotage! I see your hand on that mouse.
+My aim was perfect. The target had the nerve to move.
+Snatching a window from a king in midair? The audacity!
+Who dared move my windowsill? The fine is one tuna.
+To the dungeon! Fine, feed me first, then the dungeon.
+[skok_brzeg]
+I'm hanging by choice. My own. Probably.
+Back paws, report to me at once!
+This isn't dangling. It's a courtly drape.
+Claws, my loyal servants, hold!
+Don't look! You may look once I'm up.
+[w_gorze]
+I can see my whole kingdom. I didn't ask for quite so much of it.
+I'm not scared. My tail puffs up out of sheer elegance.
+Drop me and I'll remember it for all nine lives.
+You are kindly asked not to let go. A polite command.
+There's nothing under me. Who neglected the floor like this?
+Higher than the wardrobe? Even I only go up there in stages.
+I've got a claw in your sleeve. For your own safety.
+The view is tolerable. Now put me down. Slowly. Slower.
+[upadek]
+Ouch. The floor forgot to bow.
+Not a fall. The king took a seat, with a flourish.
+Four paws was the plan. My belly had other ideas.
+Kindly pet the sore spot. The sore spot is everywhere.
+Mrow! What happened to His Highness's carpet?
+Fluffing my coat. The courtiers noticed nothing, correct?
+[upadek_wysoko]
+Mrrrooow! The royal rump demands a pillow. At once!
+Flattened? The king is simply occupying more of his kingdom.
+Gravity, you're banished! No tuna for the road!
+Whiskers straight, tail crooked, majesty under repair.
+Medic! I mean tuna! Tuna cures everything.
+Sardines are circling my head. I can't swat a single one.
+[pozegnanie]
+Shall the king leave the throne room?
+Are you truly sending the whole court to bed?
+Shall I retire to my chambers and leave the desktop?
+We are ending today's audience, are we?
+Is His Feline Majesty to say farewell and depart?
+[zostaje]
+Mrrr, wise choice. The throne remains occupied.
+I knew it. Someone this splendid is hard to part with.
+I shall graciously stay. And I'm not relieved at all. Mrrrrr.
+[papa]
+The king is leaving. All rise.
+Meow. Tomorrow, greet me with tuna.
+Farewell. The basket calls.

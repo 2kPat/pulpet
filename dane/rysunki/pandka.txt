@@ -65,3 +65,13 @@ Kreska? Dla mnie to gałąź! Wchodzę, kita łapie równowagę, mina gotowa.
 [napis]
 Grrr! „{co}”! Mówię to najgroźniejszym głosem. I jak, są ciarki? Ani jednej?
 Obwąchałam „{co}” z każdej strony. Nie gryzie. Ja też nie, ale cicho sza!
+[tor]
+Tor przeszkód! Łapki w górę, niech drży!
+Skoki przez przeszkody? Ninja tylko na to czekała za własną kitą.
+Widzę cały tor! Kita wyważona, pazurki schowane, start!
+Przeszkody, a wszyscy patrzą? Oj… robię groźną minę i skaczę.
+[tor_meta]
+Meta! Wszystkie przeszkody pokonane i żadna nawet nie pisnęła!
+Uff… To groźne dyszenie bestii, a nie żadna zadyszka.
+Medal z jagody poproszę. Ponoszę go dumnie sekundę i zjem.
+To był tajny styl ninja. Tak tajny, że sama go nie rozumiem.

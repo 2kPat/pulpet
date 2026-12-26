@@ -132,3 +132,76 @@ Yes? Yes! I declare a day of joy across the whole mob!
 Roger that! Returning to my post in great spirits.
 All right! I cross it off the report and draw a little sun there.
 Understood! The sentry stays at her post, still smiling.
+[skok_rozbieg]
+Report: large canyon ahead of this sentry. Moving out!
+Sky clear, no eagles. Permission to jump.
+Target spotted. I'm not taking my eyes off it!
+Watch the sky for me, I'm going airborne.
+Pip! Announcing a long-jump drill!
+If I'm not back in one minute, please wait two.
+[skok_udany]
+Reporting: new lookout post captured!
+You can see more from here. Why didn't I jump sooner?
+Pip, pip! The whole mob should have seen that!
+Landed standing tall, without even a wobble.
+I'll accept my medal for that jump in the form of a grub.
+Phew. My heart is standing at attention and so am I.
+[skok_zly]
+Reporting that the bottom is secure. Checked it myself.
+Jump half completed. The other half went straight down.
+My report will say: tactical retreat, highly successful.
+My tail misreported the distance. It's getting a warning.
+There was no eagle, yet something still pulled me down!
+The sentry is dusting off her dignity. This may take a moment.
+Relocating to a lower post. Staffing reasons.
+I'm fine! Only my standing at attention got hurt.
+[skok_okno]
+Alarm! The post changed position without orders!
+I saw your hand! Statement taken, please sign here.
+Human at the controls, sentry on the floor. Simple case.
+Who moves the target during maneuvers? You do!
+My aim was flawless. That window deserted because of you.
+For the record: sabotage. The fine is two grubs.
+[skok_brzeg]
+Standing guard, hanging edition!
+Backup! Send backup!
+Paws reporting: requesting leave!
+Tail searching for ground. None!
+Pip! This post is wobbling!
+[w_gorze]
+Best watchtower of my entire career!
+Hold steady, I'm counting eagles.
+Higher than an eagle? That's not in the rulebook!
+Tail is trembling. From the wind, write that down.
+I can see the whole territory! Recycle bin under control.
+No letting go without a written order!
+If something snatches us, I get to yell first.
+I can't see the burrow from here. That worries me a bit.
+[upadek]
+Ow! Reporting close contact with the ground.
+Thump. Own losses: one very messy tail.
+Dusting off my fur and straight back to attention!
+Peep! Attack from below! We never drilled for that.
+Cancel the alarm, it's only me going splat.
+I'm fine. Checked, counted and signed.
+[upadek_wysoko]
+PEEP! Write this in capitals: it REALLY hurt!
+Lying flat. This is standing at attention, sideways edition.
+One eye is crying, the other is still watching the sky.
+Suspect description: invisible, pulls downward. Gravity!
+Send a relief guard and a pillow. Pillow first!
+Heights like that call for a ladder. Into the rulebook!
+[pozegnanie]
+Should this sentry leave her post?
+Shall I hand in my binoculars and march off?
+Shall I end my watch and vanish down the burrow?
+Is that an order: off duty for today?
+The desktop is secure, so do we say bye?
+[zostaje]
+Peep, peep! Order to stay received with joy!
+Phew! Back on watch, standing extra tall with pride.
+Joy alert! Everybody out of the burrows, I'm staying!
+[papa]
+End of report. Peep!
+Going off watch. Mind the eagles!
+Till tomorrow! The desktop's in good hands.

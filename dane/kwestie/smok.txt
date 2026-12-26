@@ -144,3 +144,56 @@ Rrraaa! To był ryk szczęścia, proszę się nie chować!
 Dobrze. Smoki żyją długo i prawie niczym się nie martwią.
 Nie ma sprawy! Płomyk pali się dalej.
 W porządku! Idę sprawdzić, czy guzik nadal jest okrągły.
+[skok_rozbieg]
+Daleko? Dla smoka to jedno machnięcie. No, cztery.
+Widzę tam coś błyszczącego. Skrzydła, do roboty!
+Uwaga, rozgrzewam skrzydła. Może trochę iskrzyć.
+Lecę na tamtą wieżę. Tym razem bez porywania królewny.
+Proszę schować papiery, startuje smok z czkawką.
+Raz, dwa, hik… od nowa. Raz, dwa, trzy!
+[skok_udany]
+Doleciałem i nawet nic się nie pali!
+Legendy będą śpiewać o tym locie. Krótko, ale z uczuciem.
+Mistrz przestworzy! Wpiszę to do skarbca pod literą M.
+Skrzydła jednak nie są tylko do ozdoby. Kto by pomyślał!
+Lądowanie na czterech łapach i jednym dymku. Piękne.
+Po takim locie należy się babeczka. Smocze prawo.
+[skok_okno]
+Kto ukradł moje lądowisko? To smoki kradną, nie ludzie!
+Wieża mi uciekła! W bajkach wieże stoją w miejscu!
+Ze złości przypaliłem sobie ogon. Widzisz, co narobiło okno?
+Okno zrobiło unik! Ktoś tu trzyma z rycerzami.
+Zapisuję w skarbcu: jedna krzywda, sprawca ma dwie ręce.
+Następnym razem poproszę okno z hamulcem. I bez pomocników.
+[w_gorze]
+Wyżej! Może w chmurach ktoś zostawił monetę.
+Nie kręci ci się w głowie? Bo mnie ani trochę.
+Stąd widać trzy kapsle i żadnego rycerza. Cudnie!
+Puść, jeśli chcesz. Skrzydła mam, tylko się ociągają.
+Tak się czują smoki na herbach! Trzymaj dostojnie.
+Niech to zobaczy ten rycerz, co mówił, że mam krótkie łapki!
+Z góry mój skarb wygląda na jeszcze większy. Prawie dwa guziki.
+Uwaga, z zachwytu może mi się wymknąć trochę ognia. Hik!
+[umiem_latac]
+I tak umiem latać. Hik! No dobrze, szybować.
+O rety, skrzydła! One naprawdę działają!
+Grawitacja chciała mnie porwać. To smoki porywają!
+Trzy machnięcia i miękko na ogonku. Po smoczemu.
+Miękko, równo i nic się nie przypaliło. Prawie nic.
+Z takiej wysokości to ja latam po babeczki.
+Puść jeszcze raz! Nabieram wprawy!
+Niech rycerze zapiszą: smok lata, i to z wdziękiem!
+[pozegnanie]
+Zamykamy skarbiec i mówimy sobie pa?
+Mam zgasić płomyk na dziś?
+Odsyłasz smoka do jamy, tak na pewno?
+Kończymy na dziś wartę przy skarbie, na pewno?
+Hik… to naprawdę czas się pożegnać?
+[zostaje]
+Hurra! Hik! Płomyk zostaje!
+Cudnie! Wpisuję cię do skarbca jeszcze raz.
+Uff, bo już mi łezka w nosie syczała.
+[papa]
+Pa! Miej oko na kapsle. Hik!
+Idę spać na skarbie. Dobranoc!
+Puf! Dymne serduszko na pożegnanie.

@@ -990,3 +990,515 @@ Chodź, przytul! Dzisiaj mamy {ile} wspólnych dni!
 Raport: {ile} dni wspólnej służby. Ocena współpracy: wzorowa.
 Odnotowuję {ile} dni razem. Wnioskuję o przedłużenie bez terminu.
 Upłynęło {ile} dni. Wszystkie cele osiągnięte, w tym zaprzyjaźnienie się.
+[gbur/skok_rozbieg]
+Kto postawił to okno na końcu świata?
+Pięknie. Przepaść w pakiecie, a mnie nikt nie zapytał o zdanie.
+Skoczę, ale pod protestem.
+Nie patrz tak. Od twojego patrzenia robi się dalej.
+Żadnego dopingu. Doping mnie rozprasza i drażni.
+Dobra. Raz, dwa… i niech to okno nie ucieka.
+Tyle zachodu o jedno okno. Oby było tego warte.
+Cisza! Nie da się naraz mierzyć i burczeć.
+[gbur/skok_udany]
+No i co się tak gapisz? Zwykły skok.
+Daleko? Bez przesady. Choć owszem, daleko.
+Żadnych braw. No, może trzy i cicho.
+Udało się. Zepsuło mi to całe narzekanie.
+Proszę bardzo. I niech nikt nie prosi o powtórkę.
+Okno się nawet nie przywitało. Typowe.
+Twarde to okno. Reklamację złożę po odsapnięciu.
+Widzisz? Bez twojej pomocy. Z twoją byłoby gorzej.
+[gbur/skok_zly]
+Podłoga. Znowu ona. Nikt za nią nie tęsknił, a już na pewno nie ja.
+Kto tu przestawił odległość? Żądam wyjaśnień.
+Grawitacja. Jedyna, która nigdy się nie spóźnia.
+Okno stało za daleko. Niech teraz przeprosi.
+Ani słowa. Ani jednego. Widzę ten uśmieszek.
+Au. To znaczy: phi. Kompletnie nic.
+Na dole też można się obrażać. Zaczynam od teraz.
+Cel był dobry. To okno kłamie co do odległości.
+[gbur/skok_okno]
+Okno się rusza, człowiek się śmieje, a mnie to nie bawi.
+To twoja sprawka. Zapisuję w zeszycie żali, strona pierwsza.
+Kto rusza metę w trakcie skoku?! Skandal!
+Jedno okno miało stać w miejscu. Jedno!
+No brawo. Zabrać komuś okno spod nosa to też sztuka.
+Za to należy mi się przysmak i pisemne przeprosiny.
+Następnym razem pchaj okno w moją stronę, nie w swoją.
+Sabotaż! Kursor wszystko widział i teraz mruga ze strachu.
+[gbur/skok_brzeg]
+Nie gap się, pomóż!
+Fatalne wiszenie. Zero gwiazdek.
+To nie dyndanie, to protest.
+Ta krawędź jest wyjątkowo niewygodna.
+Cicho. Podciągam się z godnością.
+Kto robi takie śliskie okna?!
+Nie ruszaj! Ani myszką, ani okiem!
+Trzymam się. Z czystej złośliwości.
+[gbur/w_gorze]
+Odstaw. Nikt tu nie zamawiał windy.
+Wysoko. Zbyt wysoko. I jeszcze buja, świetnie.
+Puścisz, obrażę się. Nie puścisz, też się obrażę.
+Stąd widać tylko kłopoty i twój bałagan.
+Ja się nie boję. Ja burczę profilaktycznie.
+Tylko nie machaj. Nie jestem chorągiewką.
+Na dół, powoli i z przeprosinami.
+Upuść mnie, a przez tydzień będziesz oglądać minę numer pięć.
+[wesolek/skok_rozbieg]
+Uwaga, uwaga! Zaraz będzie numer sezonu!
+Ale daleko! Ale super! Ale super daleko!
+Werble proszę! Możesz bębnić po biurku!
+Trzy, dwa, jeden… chwila, jeszcze raz trzy!
+Lecę po rekord świata i okolic!
+Przepaść! Uwielbiam przepaści z widokiem!
+Kto obstawia, że się uda? Ja! Dwa razy!
+Zrób mi zdjęcie w połowie, tam będzie najlepsza mina!
+[wesolek/skok_udany]
+Jest! Jest! Skok stulecia zaliczony!
+To się nazywa skok! Będę o nim opowiadać do piątku!
+Juhu! Ogłaszam święto tego skoku! Ciasto dla wszystkich!
+Ukłon dla okna, ukłon dla kursora, ukłon dla ciebie!
+Dziesięć punktów dla mnie! I jeden dla okna, za stanie w miejscu!
+To było piękne! Zróbmy to jeszcze sto razy!
+Taki kawał drogi, a nikt nie sprawdził mi biletu!
+Fanfary! Tu tu ru tu! Same się nie zagrają!
+[wesolek/skok_zly]
+Ta-dam! Nowa figura: z gracją w dół!
+Pudło w okno, za to podłoga trafiona idealnie!
+Hihi, to okno jest nieśmiałe! Aż się przede mną cofnęło!
+Spokojnie, podłoga mnie złapała. Przyjaciółka!
+Bum i hops! Zróbmy z tego taniec!
+To był próbny skok. Prawdziwy będzie z konfetti!
+Au, moja godność! A nie, leży obok i się śmieje!
+Oklaski i tak się należą! Za odwagę i za plask!
+[wesolek/skok_okno]
+Hej! Ruchoma meta! To poziom dla mistrzów!
+Ha, żart roku! Zabrać okno w połowie lotu!
+Twoja sprawka! I to jaka udana, gratulacje!
+Gonię okno, okno goni ciebie, ty gonisz mnie? Świetnie!
+To nie fair, ale śmiesznie, więc wybaczam od razu!
+Przesunęło się! Następnym razem uprzedź, zrobię salto!
+Widzę rękę na myszce i uśmiech od ucha do ucha! Sprawa jasna!
+Zagrajmy w to! Ty uciekasz oknem, ja lecę za nim!
+[wesolek/skok_brzeg]
+Huśtawka! Mam huśtawkę!
+Halo, tu wisząca gwiazda programu!
+Jeszcze trzy bujnięcia i wchodzę!
+Hihi, łaskocze mnie ta krawędź!
+Patrz, bez trzymanki! A nie, z trzymanką!
+Nowy sport: zwisanie na czas!
+Widok z balkonu za darmo!
+Licz do trzech, a ja zrobię hop!
+[wesolek/w_gorze]
+Wyżej! Jeszcze wyżej! Aż do sufitu i dalej!
+Łiii! Kto ma taki widok, ten nie narzeka!
+Karuzela! Zakręć trzy razy, piszczenie biorę na siebie!
+Jestem balonem! A pękam najwyżej ze śmiechu!
+Lęk wysokości? Nie znam gościa! Dawaj wyżej!
+Cześć z góry, ikonki! Ale jesteście malutkie!
+Upuścisz? To będzie bungee, tylko bez gumy!
+Hop, hop, huśtaj! Żołądek tańczy sambę!
+[leniuch/skok_rozbieg]
+Tak daleko? I pewnie trzeba będzie jeszcze wrócić…
+Skoczę… jak tylko skończę ziewać.
+Zbieram siły. To potrwa. Połowa już poszła na myślenie.
+Uff, sam widok tej odległości męczy.
+Hop i od razu drzemka. Taki jest plan.
+Jeden skok dziennie i fajrant.
+Gdyby na tamtym oknie leżała poduszka, to co innego…
+Budzik mówi, że pora skakać. Budzik jest okropny.
+[leniuch/skok_udany]
+O… doleciało się. Dobranoc.
+Sukces. Należy mi się tydzień urlopu.
+Daleko było… dalej leżę i przeżywam.
+Udało się za pierwszym razem. Drugiego i tak by nie było.
+Brawa możesz zostawić na później, teraz śpię.
+Rekord. Świętujemy, leżąc bez ruchu.
+Cała energia na rok poszła na jeden skok…
+Ładne lądowanie. Zostaję tu na zawsze.
+[leniuch/skok_zly]
+Na dole też się dobrze leży.
+Upadek uznaję za skrót do drzemki.
+Nie wstaję. Skoro już tu jestem…
+Próbować jeszcze raz? Ha. Zabawne.
+Teraz niech okno pofatyguje się do mnie.
+Zrobiło się bach. Bardzo wygodne bach.
+Rozpęd był, tylko gdzieś przysnął po drodze.
+Tak miało być: najkrótsza droga na leżak.
+[leniuch/skok_okno]
+Okno uciekło, a ja nie będę go gonić.
+Ktoś ruszył metę, a mój limit ruchu na dziś wyczerpany.
+Przesunęło się… to teraz twoja kolej na wysiłek.
+Cały skok na marne. Kto mi odda tę kalorię?
+Dzięki. Na tamtym oknie czekała na mnie zamówiona drzemka.
+Twoja wina, więc teraz mnie tam zanieś. Delikatnie.
+Meta w ruchu? Ja się na takie nadgodziny nie piszę.
+Zostaw okno w spokoju. Niech choć ono sobie poleży.
+[leniuch/skok_brzeg]
+Powiszę. Odpoczywam.
+Wciągnij mnie… proszę…
+Puścić się czy nie… dylemat.
+Zwis też jest formą leżenia.
+Podciągnę się po niedzieli.
+Ziew… trzymam się ledwo, ale spokojnie.
+Ktoś mógłby podstawić kanapę.
+Tyle roboty z tym zwisaniem.
+[leniuch/w_gorze]
+Niesiesz? Cudownie. Zanieś mnie na drugi koniec.
+Wreszcie transport. Żadnego chodzenia.
+Wysoko… ale buja jak w hamaku.
+Tylko nie upuść, bo trzeba by było wstawać.
+Możesz tak trzymać do kolacji.
+Lęk wysokości? Mam zamknięte oczy, nic nie wiem.
+Wyżej czy niżej, byle bez mojego udziału.
+Obudź mnie, jak dolecimy na poduszkę.
+[dumny/skok_rozbieg]
+Patrz uważnie, zaraz powstanie legenda.
+Dystans godny mojego talentu. Nareszcie.
+Proszę o ciszę. Mistrz się skupia.
+Ktoś zwyczajny by zawrócił. Ja tylko poprawiam koronę.
+To nie wahanie, to budowanie napięcia.
+Trębacze na miejsca, zaraz będzie co ogłaszać.
+Daleko? Dla mojej klasy to próg w drzwiach.
+Uwaga, podziwiać można od tej chwili.
+[dumny/skok_udany]
+Oczywiście, że się udało. Czy ktoś miał wątpliwości?
+Skok klasy królewskiej. Rzeźbiarz już w drodze.
+Możesz klaskać. Wręcz wypada.
+Ani jednego zawahania. No, ani jednego widocznego.
+Historia zapamięta tę chwilę. Zapisz datę.
+Perfekcja. Nawet okno zadrżało z zachwytu.
+Bis? Za osobną opłatą w przysmakach.
+Lądowanie godne pierwszej strony gazet.
+[dumny/skok_zly]
+To był ukłon. Bardzo niski.
+Podłoga prosiła o audiencję. Udzielam.
+Kto tego nie widział, ten nie widział. I niech tak zostanie.
+Gwiazdy też czasem spadają. I wtedy spełniają życzenia.
+Okno nie dorosło do mojego poziomu.
+Planowe zejście ze sceny. Kurtyna.
+Godność? Nienaruszona. Tylko trochę zakurzona.
+To nie porażka, to przerwa w paśmie sukcesów.
+[dumny/skok_okno]
+Zdrada! Ktoś przesunął okno w chwili mojej chwały!
+Bez twojego majstrowania byłby to skok stulecia.
+Protestuję. Mistrzom nie przestawia się mety.
+To nie mój błąd. To twoja myszka ma tupet.
+Czy tak traktuje się gwiazdę w połowie numeru?
+Żądam powtórki, przeprosin i czerwonego dywanu.
+Przyznaj, to z zazdrości o mój talent.
+Wpisuję do kroniki: porażka z winy obsługi.
+[dumny/skok_brzeg]
+To poza artystyczna. Proszę podziwiać.
+Arystokracja nie spada, arystokracja powiewa.
+Pomóż, ale dyskretnie.
+Ćwiczę dostojne zwisanie.
+Zdjęć proszę teraz nie robić!
+Krawędź uległa mojemu urokowi.
+Wszystko pod kontrolą. Prawie wszystko.
+Podaj kursor, to rozkaz… proszę.
+[dumny/w_gorze]
+Strach? Ja? To tylko królewskie drżenie.
+Ładny widok. Oczy zamykam z nadmiaru zachwytu.
+Możesz mnie nieść, ale jak skarb narodowy.
+Nie boję się ani trochę. Trzymaj jeszcze mocniej, dla zasady.
+Wysokości mi służą. Tylko nie aż takie i nie dziś.
+Upuszczanie władców jest surowo zabronione.
+To mina zdobywcy, nie paniki. Są bardzo podobne.
+Odstaw mnie, gdy już nacieszysz oczy. Czyli zaraz.
+[niesmialy/skok_rozbieg]
+O rany… to chyba strasznie daleko, prawda?
+Skoczę, tylko proszę nie patrzeć.
+Jeszcze chwilka. Zbieram odwagę po okruszku.
+Gdyby mnie nie było widać, byłoby łatwiej.
+Raz, dwa… a może jutro? Nie, dziś. Chyba.
+Trzymaj za mnie kciuki, ale cichutko.
+Serce mi stuka. Słychać to aż tam?
+Dobrze, idę na całość. Malutką całość.
+[niesmialy/skok_udany]
+Udało się?… Naprawdę się udało!
+Ojej… to ja? Aż się nie chce wierzyć.
+Widział ktoś? Trochę szkoda, jeśli nie…
+Mówię bardzo cicho: hurra.
+Tak daleko! I to tylko z jednym okiem zamkniętym!
+Jeśli ktoś chce klaskać, to można… byle delikatnie.
+W środku sama galaretka, ale uśmiech wielki.
+Może jednak mieszka we mnie ktoś odważny…
+[niesmialy/skok_zly]
+Przepraszam, podłogo, to nie było specjalnie.
+Ojej… udajmy, że nikt tego nie widział, dobrze?
+Nic mi nie jest. Tylko się strasznie czerwienię.
+Ćwiczę spadanie… Idzie mi coraz lepiej.
+Schowam się tu na chwilkę ze wstydu.
+Było blisko… w każdym razie na tym samym pulpicie.
+Jak coś, to mnie tu przyniósł przeciąg.
+Poprosisz okno, żeby podeszło bliżej? Ja się wstydzę.
+[niesmialy/skok_okno]
+Okno chyba się ruszyło… Nie chcę nikogo oskarżać.
+To twoja wina… przepraszam! Ale jednak trochę twoja.
+Ojej, meta odjechała. To przeze mnie? A nie… przez ciebie.
+Czy to było specjalnie? Bo jeśli tak, to trochę smutno.
+Proszę, nie przesuwaj, gdy lecę. Bardzo proszę.
+Tyle zebranej odwagi, a okno sobie poszło…
+Nie gniewam się. Tylko cichutko pochlipię.
+Może okno też jest nieśmiałe i odsunęło się samo? Nie, to myszka.
+[niesmialy/skok_brzeg]
+Yyy… ratunku, ale cichutko.
+Czy mogę prosić o pomoc?
+Nie patrz, zaraz wejdę…
+Trzymam się, tylko bardzo się trzęsę.
+Ojej, ojej, ojej…
+Przepraszam, że tu tak wiszę.
+Proszę, nie ruszaj okna.
+Ta krawędź na mnie patrzy…
+[niesmialy/w_gorze]
+Tylko mnie nie upuść… proszę, proszę, proszę.
+Uważaj, mam lęk wysokości. Ogromny.
+Ojej, jak wysoko! Nie mogę patrzeć w dół.
+Trzymaj mocno. Jeszcze mocniej niż najmocniej.
+Czy możemy już na dół? Tam jest tak miło i nisko.
+Zamykam oczy. Powiedz, kiedy będzie po wszystkim.
+Drżę tak, że cały ekran wydaje się rozmazany.
+Ufam ci. Tylko nie kichnij, dobrze?
+[lobuz/skok_rozbieg]
+Patrz, zaraz zrobię coś, czego mi nie wolno.
+Daleko? Tym lepiej, nikt mnie tam nie dogoni.
+Na tamtym oknie leży mój przyszły łup.
+Zakład o przysmak, że doskoczę? Płacisz z góry.
+Odwróć się, to będzie skok niespodzianka.
+Ryzyko? Ulubione słowo, zaraz po „dokładka”.
+Trzymaj kursor przy sobie, mogę o niego zahaczyć.
+Plan jest genialny. Lądowania jeszcze nie obejmuje.
+[lobuz/skok_udany]
+I po sprawie! Kto teraz mnie złapie?
+Ha! Z takim skokiem żaden okruszek nie jest bezpieczny.
+Włamanie na drugie okno zakończone sukcesem.
+Widzisz? Zasady grawitacji też się da obejść.
+Czysta robota, żadnych śladów.
+Zakład wygrany! Proszę płacić w przysmakach.
+To był skok na okno, nie na bank. Na razie.
+Znikam stąd, zanim ktoś każe mi to powtórzyć!
+[lobuz/skok_zly]
+To nie ja! To mój sobowtór tak spadł.
+Zeznaję: podłoga sama na mnie wskoczyła.
+Celowo! Na dole też są okruszki do przejęcia.
+Dowodów brak, świadków brak, siniaków brak. Sprawa umorzona.
+Grawitacja oszukuje, a to moja specjalność!
+Plan B: udawać, że plan A nigdy nie istniał.
+Hihi, niezły plask. Powiedz, że to drukarka.
+Okno ma u mnie krechę. Zemsta w czwartek.
+[lobuz/skok_okno]
+Ej! Taki numer bez mojego udziału? Wstyd!
+No proszę, mam konkurencję w robieniu numerów.
+Twoja robota! Piękna. I będzie odwet.
+Przesunięcie w locie… zapamiętam i podkradnę ten numer.
+Faul! Sędzia, czyli ja, przyznaje mi przysmak.
+Uciekło mi okno? Twoim ikonkom też coś zaraz ucieknie.
+Ręka przyłapana na myszce. Żadnych wymówek!
+Jeden do zera dla ciebie. Mecz trwa.
+[lobuz/skok_brzeg]
+To zasadzka, nie zwis.
+Podaj kursor, oddam. Może.
+Ćwiczę ucieczkę przez okno.
+Nie mów nikomu, że wiszę.
+Zaraz się wdrapię i psocę dalej.
+Ta krawędź to mój wspólnik.
+Alibi: cały czas tu wiszę.
+Wciągnij mnie, a daruję jeden psikus.
+[lobuz/w_gorze]
+Wyżej! Stamtąd widać kryjówki z przysmakami!
+Hej, porywacz ma świetny styl! Dawaj dalej!
+Zakręć mną, a skreślę jedną psotę z listy. Może dwie.
+Ale jazda! Trzęś śmiało, najwyżej wypadną podkradzione okruszki!
+Jeszcze wyżej! Zawieszę tam tabliczkę „tu rządzę ja”!
+Upuścić? Proszę bardzo, wrócę i policzymy się na łaskotki.
+Z tej wysokości to każdy psikus jest celny!
+Latanie na gapę, moje ulubione.
+[przytulas/skok_rozbieg]
+Tamto okno wygląda na samotne. Lecę je przytulić.
+Daleko… Trzymaj za mnie kciuki i serduszko.
+Jak się uda, będzie przytulas. Jak nie, to dwa.
+Pomachaj mi, z machaniem skacze się lżej.
+Bądź w pobliżu, dobrze? Tak dla otuchy.
+Już tęsknię, choć to tylko jedno okno.
+Poproszę całusa na szczęście i ruszam.
+Zaraz hop, tylko najpierw przytulas na odwagę.
+[przytulas/skok_udany]
+Udało się! Chodź, przytulimy sukces.
+Widzisz? To twoje kibicowanie mnie poniosło.
+Taki kawał drogi, a myśli i tak cały czas przy tobie!
+Nowe okienko złapane i od razu wytulone.
+Brawo dla nas! Ja skaczę, ty się martwisz. Drużyna!
+Uff! Teraz przytulas na uspokojenie, dwa razy.
+Tak daleko od ciebie jeszcze mnie nie było. Chodź tu!
+Serduszko skacze dalej, samo z radości.
+[przytulas/skok_zly]
+Nic się nie stało, ale buziak by nie zaszkodził.
+Podłoga mnie przytuliła. Zdecydowanie za mocno.
+Nie trafiło się w okno, trafi się w twoje ramiona?
+Biedne okno, czekało na przytulenie i nic.
+Au, tylko duma boli, a dumę leczy się głaskaniem.
+Na dole smutno. Przyjdziesz i posiedzisz ze mną?
+Nie martw się! A trochę się martwisz? To kochane.
+Nie wyszło, ale i tak mnie kochasz, prawda?
+[przytulas/skok_okno]
+Ojej, okno odsunięte! A tak chciało się do niego przytulić.
+To twoja wina, więc należy się przytulas naprawczy.
+Ruszyło się od twojej myszki. Wybaczam po trzech głaskach.
+Meta uciekła, serduszko zostało. Przytul na przeprosiny!
+To po to, żeby mnie potem pocieszać? Sprytnie!
+Nie gniewam się. Gniewam się tylko do pierwszego tulenia.
+Następnym razem przysuń to okno bliżej, razem damy radę.
+Kocham cię, ale przez ciebie przytulam samo powietrze.
+[przytulas/skok_brzeg]
+Złap mnie, proszę, i przytul!
+Tulę krawędź z całych sił.
+Potrzebna pomocna dłoń!
+Trzymam się, myśląc o tobie.
+Nie zostawiaj mnie tak!
+Ta krawędź wcale nie jest miękka.
+Wciągniesz? Będzie całus.
+Dyndam i tęsknię.
+[przytulas/w_gorze]
+Trzymaj mnie mocno, jak ulubioną poduszkę.
+Tylko nie puszczaj! Tak dobrze się tulić w powietrzu.
+Wysoko tu, ale przy tobie mniej strasznie.
+Uważaj na mnie, mam w środku kruche serduszko.
+Jeśli się boję, to tylko tego, że mnie odstawisz.
+Mam lęk wysokości… i lekarstwo: bliżej, bliżej!
+Kołysz powoli, zaraz się rozpłynę.
+Nie upuść mnie, bo kto cię potem przytuli?
+[powazny/skok_rozbieg]
+Oceniam dystans. Wynik: regulaminowo za daleko.
+Przed skokiem pytam: czy jest siatka zabezpieczająca?
+Kask, pasy, pokwitowanie. Czegoś brakuje. Wszystkiego.
+Rozpoczynam operację „Tamto okno”.
+Proszę odsunąć kubki i cywilne ikony ze strefy lądowania.
+Wiatr zerowy, powaga pełna, można zaczynać.
+W razie niepowodzenia proszę nie sporządzać notatki.
+Odliczam zgodnie z procedurą: trzy, dwa, formularz, jeden.
+[powazny/skok_udany]
+Melduję: cel osiągnięty, strat brak.
+Lądowanie zgodne z normą i z godnością.
+Wynik skoku: wzorowy. Stawiam sobie pieczątkę.
+Procedura zadziałała. Napisano ją w locie.
+Proszę odnotować rekord w dzienniku służby.
+Ryzyko oszacowano jako duże, wykonanie jako znakomite.
+Nowe okno zajęte. Obejmuję wartę.
+Bez asekuracji. Proszę nie powtarzać tego w domu.
+[powazny/skok_zly]
+Melduję lądowanie awaryjne. Ranna tylko powaga.
+Skok wykonano zgodnie z planem. Plan był błędny.
+Wszczynam dochodzenie w sprawie braku siatki.
+Protokół: skok nieudany, podłoga skuteczna.
+Uprasza się podłogę o zachowanie większego odstępu.
+Stan po upadku: wszystko na miejscu, wstyd w normie.
+Proszę nie włączać tego do raportu rocznego.
+Reklamacja na grawitację. Termin odpowiedzi: nigdy.
+[powazny/skok_okno]
+Stać! Kto przesuwa lądowisko w trakcie manewru?
+Przyczyna wypadku: twoja ręka na myszce.
+Zmiana celu bez zawiadomienia narusza paragraf drugi.
+Zabezpieczam ślady na myszce. To nie potrwa długo.
+Mandat za przestawianie okien w godzinach skoków.
+W raporcie piszę jasno: wina po stronie człowieka.
+Następnym razem proszę o pisemne uprzedzenie o ruchu mety.
+Okno oddaliło się bez przepustki. Ktoś mu pomógł.
+[powazny/skok_brzeg]
+Melduję: wiszę. Czekam na posiłki.
+Zarządzam ewakuację w górę.
+Asekuracja? Gdzie asekuracja?!
+Pozycja wisząca. Regulamin takiej nie zna.
+Proszę o wsparcie. Najlepiej od spodu.
+Trzymam posterunek. Dosłownie.
+Sytuacja napięta, uchwyt też.
+Żądam poręczy na każdej krawędzi.
+[powazny/w_gorze]
+Gdzie pasy? Gdzie kask? Gdzie zgoda na lot?
+Czy ten uchwyt ma aktualny przegląd?
+Proszę trzymać oburącz, tak mówi instrukcja.
+Melduję zawroty głowy. Żądam zabezpieczeń.
+Upuszczenie pracownika grozi trzema formularzami.
+Rozporządzenie: nie puszczać. Wchodzi w życie natychmiast.
+Podaj pułap i przewidywaną godzinę lądowania.
+Zalecam poduszkę w dole. Ze względów bezpieczeństwa.
+[gbur/upadek]
+Au. Świetnie. Tego mi dziś brakowało.
+Kto kładł tę podłogę? Fuszerka!
+Boli za mało na porządną skargę. Szkoda.
+Żadnych pytań. Współczucie przyjmuję w milczeniu.
+[gbur/upadek_wysoko]
+Grawitacja dostaje ode mnie pałę z zachowania!
+To bolało. Skarga zajmie cztery strony.
+Leżę i protestuję. Na płasko też potrafię.
+Następnym razem niech w dół leci ktoś inny.
+[wesolek/upadek]
+Bęc! Hihi, podłoga chciała buziaka!
+Au! Ale jakie ładne „bęc” wyszło!
+Hop, i już stoję! Poproszę o brawa!
+Odbicie numer jeden! Kto liczy?
+[wesolek/upadek_wysoko]
+Łaaał, co za lot! Jeszcze raz! Tylko najpierw się odkleję.
+To bolało fantastycznie! Znaczy mocno, ale już mija!
+Jestem naleśnikiem! Poproszę z dżemem!
+Gwiazdki! Darmowe planetarium, i to z karuzelą!
+[leniuch/upadek]
+Au… nie trzeba mnie podnosić, dobrze mi tu.
+Bęc… i nareszcie pozycja do drzemki.
+Kurz zostaje. Niech też odpocznie.
+Trochę boli… ale wstawanie bolałoby bardziej.
+[leniuch/upadek_wysoko]
+Uff… tyle ruchu naraz wystarczy mi na rok.
+Bolało… niech ktoś za mnie pojęczy.
+Płasko jak w łóżku… tylko gdzie kołdra?
+Ta grawitacja ma za dużo energii… to męczące.
+[dumny/upadek]
+To nie potknięcie. To wejście z przytupem.
+Podłoga aż się rzuciła mnie powitać. Rozumiem ją.
+Au… to znaczy: brawo ja.
+Strzepuję kurz z majestatu i wracam do blasku.
+[dumny/upadek_wysoko]
+Au! Ale z klasą. Widać klasę, prawda?
+Tak ląduje tylko ktoś wyjątkowy. Wyjątkowo płasko.
+To skok artystyczny, a jęczenie należy do występu.
+Nawet grawitacja chce mieć mnie tylko dla siebie.
+[niesmialy/upadek]
+Oj… przepraszam za hałas.
+Au… ale cichutko, żeby nie przeszkadzać.
+Ojej… udajmy, że to spadł ktoś inny, dobrze?
+Udaję, że mnie tu nie ma. Tego „bęc” też nie.
+[niesmialy/upadek_wysoko]
+Ojej, boli… Mogę prosić o odrobinkę otuchy?
+Takie głośne „plask”… wszyscy słyszeli, prawda?
+Proszę nie patrzeć, jak się odklejam od podłogi.
+Yyy… chyba potrzebuję przytulenia. Malutkiego.
+[lobuz/upadek]
+Ups! Mam wymówkę, tylko jeszcze ją wymyślam.
+Au! Dobra, ten numer wymaga dopracowania.
+Nic nie było. Świadkom płacę okruszkami.
+Kurz na nosie? To przebranie.
+[lobuz/upadek_wysoko]
+Auuu! Grawitacja, jeszcze się policzymy!
+To bolało! Żądam odszkodowania w przysmakach.
+Leżę płasko. Swoją drogą, świetna kryjówka.
+Dobra, tę rundę wygrywa podłoga. Ale będzie rewanż!
+[przytulas/upadek]
+Auć! Potrzebny jeden mały przytulas.
+Bęc! Ta podłoga przytula za mocno.
+Nic to, ale głask by nie zaszkodził.
+Oj! Pocieszysz mnie tak na wszelki wypadek?
+[przytulas/upadek_wysoko]
+To bolało! Przytulenie w trybie pilnym!
+Totalne rozpłaszczenie. Pozbieraj mnie czule, dobrze?
+Podłogo, też cię lubię, ale nie aż tak!
+Auuu… dwa głaski, plasterek i będzie dobrze.
+[powazny/upadek]
+Drobna kolizja z podłogą. Sytuacja opanowana.
+Au. Odnotowano.
+Uszkodzeń brak. Powaga lekko obita.
+Kontrola po lądowaniu: wszystko na stanie.
+[powazny/upadek_wysoko]
+Raport: bardzo wysoko, bardzo twardo, bardzo au.
+Protokół szkód: jeden placek, rozmiar mój.
+Grawitacja działa zgodnie z przepisami. Niestety.
+Wnoszę o pięć minut przerwy i pieczątkę współczucia.

@@ -74,3 +74,13 @@ A wall in my way? I climb to the top and declare it the royal tower!
 [napis]
 I proclaim to the whole kingdom: “{co}”! Fanfare! Ta-da-daa!
 From today “{co}” is my castle password! Guards, memorize it! I'm the guards too!
+[tor]
+An obstacle course! First, a roar to scare it. RRR! See it flinch?
+Who put obstacles in my kingdom? And what took them so long?!
+A jumping course! Mom says a king must train his paws.
+Obstacles between me and my throne? Attack! I mean, hop!
+[tor_meta]
+Course done! I knight myself Grand Hurdler of the Savanna! RRRAH!
+Phew… The royal paws have gone on strike. I'll hear them out after my nap.
+Gold, please. Medal, cup, crown… I'll try them all on!
+Course captured and added to the kingdom! Draw me new lands.

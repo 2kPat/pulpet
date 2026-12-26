@@ -144,3 +144,76 @@ Ojej, jak cudownie! Cieszę się od kopytek aż po różki!
 Nie szkodzi! Z góry widać, że to nic wielkiego.
 W porządku. Kiwam głową, że rozumiem. To chwilę potrwa.
 Dobrze, to poskubię sobie listek. Też będzie miło.
+[skok_rozbieg]
+Ojej, to daleko. Nawet dla kogoś z taką szyją.
+Szyja już prawie tam jest. Teraz reszta…
+Cztery nogi, zapamiętajcie: lecimy wszystkie razem.
+Zamknę oczka i pomyślę o akacji po tamtej stronie.
+Chmurko, popchnij mnie leciutko, gdy ruszę.
+Układam kopytka, nabieram powietrza. Długo to idzie do płuc…
+[skok_udany]
+Och! Doskoczyłam! Kolana same nie mogą uwierzyć.
+Frunęłam jak obłoczek. Bardzo długi obłoczek.
+Głowa dotarła przed chwilą, a teraz i ogonek.
+Z radości aż mi rożki zadrżały!
+Takie nogi, a ani jednego supełka!
+Serduszko jeszcze jedzie po szyi w górę. Cudownie!
+[skok_zly]
+Przednie nogi doleciały, tylne były innego zdania.
+Ojej… teraz oglądam świat z poziomu stokrotki.
+Zapatrzyłam się na chmurę w kształcie listka.
+Złożyłam się jak leżaczek. Daj chwilę, rozłożę się.
+Szyja chciała dalej, a kopytka wolały niżej.
+Tak mi wstyd, że rumienię się przez całe dwa metry.
+Usiadłam. Bardzo nisko. Bardzo niespodziewanie.
+Chyba mierzyłam odległość z głową w chmurach.
+[skok_okno]
+Ojej, okienko sobie poszło! Ktoś je wziął za rękę?
+Widziałam je z góry, a potem ktoś je odsunął. Nieładnie…
+Twoja myszka zerwała to okno jak listek. A listki są moje!
+Ja też czasem odpływam myślami, ale okna nie powinny.
+Celowałam całą szyją, a ty robisz mi przemeblowanie!
+Należy mi się listek na przeprosiny. Może dwa, bo leciałam długo.
+[skok_brzeg]
+Wiszę, a nogi prawie sięgają ziemi…
+Ojej, ojej, moje kopytka!
+Trzymam się brodą!
+Szyjo, ratuj resztę!
+Chmurko, podaj różek!
+[w_gorze]
+Zwykle to ja patrzę z góry. Tak wysoko to już przesada!
+Proszę, nie upuść mnie. Mam dużo do poskładania.
+Głowa mówi „ładnie”, kolana mówią „na dół”.
+Cześć, chmurko! Pierwszy raz widzę cię od boku.
+Nogi mi dyndają jak cztery nitki makaronu. Trzymaj, dobrze?
+Odkąd stopy zniknęły w dole, czuję się nieswojo.
+Jeszcze troszkę i pogłaszczę gwiazdkę. Ale tylko troszkę!
+Trzymaj mnie jak bukiet. Szyją do góry.
+[upadek]
+Ojej! Nogi złożyły mi się jak parasolka.
+Au… Kolanka mówią, że to było nieładne.
+Klap! Tak szybko jeszcze nie siadałam.
+Oj! Otrzepuję łaty, jedna po drugiej.
+Bęc… Dobrze, że głowa jeszcze o tym nie wie.
+Dzyń! To tylko moje rożki. Nic się nie stało.
+[upadek_wysoko]
+Auuu… Boli mnie cała szyja, a to bardzo dużo bolenia.
+Leżę rozwinięta jak miarka krawiecka.
+Ojej… Poproszę plasterek. A potem jeszcze metr plasterka.
+Chmurki kręcą mi się nad głową. A może to głowa się kręci?
+Czy ktoś widział? Trochę mi wstyd tak leżeć w supełku.
+Auu… Chmurko, następnym razem płyń trochę niżej.
+[pozegnanie]
+Czy to już pora schylić się i powiedzieć sobie „pa”?
+Naprawdę żegnamy się na dzisiaj?
+Mam złożyć szyję i zniknąć do następnego razu?
+Pomachać ci uszami na do widzenia i pójść?
+Schrupać ostatni listek i powiedzieć „do zobaczenia”?
+[zostaje]
+Och, jak dobrze! Aż mi szyja urosła z ulgi.
+Hurra… Schylam się, żeby cię przytulić.
+Zostaję! Serduszko już wraca na swoje miejsce.
+[papa]
+Pa! Pozdrowię od ciebie chmury.
+Dobranoc. Kiwam ci z wysoka.
+Do widzenia… Idę długimi krokami.

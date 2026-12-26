@@ -74,3 +74,13 @@ Płotek na trasie! Zamiast przeskoczyć, wskakuję na niego. Punkty za styl!
 [napis]
 „{co}”! Świetne hasło na koszulki! Drużyno, powtarzamy trzy razy!
 Przeskoczyłem cały napis „{co}” i nie strąciłem ani jednej literki!
+[tor]
+Tor przeszkód! Trener woła zawodnika na start! Obaj to ja!
+Tyle do przeskoczenia! Lewa łydka, prawa łydka, ogon i lecę!
+Przeszkody! Ktoś mi tu zbudował siłownię pod chmurką!
+Bieg przez płotki bez biegania, same hopy! Moja dyscyplina!
+[tor_meta]
+Tor zaliczony! Ogon, piątka! Nie masz rąk? Trudno, piątka!
+Zadyszka? To rozgrzewka płuc! Jedziemy z powtórką!
+Medal na szyję! Hymn może być nucony, byle głośno!
+Taki tor to śniadanie mistrza. Narysuj obiad!

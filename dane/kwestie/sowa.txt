@@ -148,3 +148,56 @@ Tak! Kółko głową z radości! Prawie całe, resztę proszę dorysować.
 Odpowiedź przyjęta, ocena dobra, humor bardzo dobry.
 Dobrze. W nauce „nie” też jest ważnym wynikiem.
 Rozumiem. Wracam do rozmyślań, są bardzo wygodne.
+[skok_rozbieg]
+Proszę notować: za chwilę lot poglądowy.
+Obliczam trajektorię. Hu… wynik zadowalający.
+Spora odległość. Dobrze, że mam dyplom z machania.
+Uwaga, studenci, pierwsza ławka może poczuć przeciąg.
+Sprawdzę tezę, że sowy latają bezszelestnie.
+Przenoszę katedrę na tamto okno. Proszę nie wstawać.
+[skok_udany]
+Jak w podręczniku. Zresztą sama go napisałam.
+Bezbłędnie. Nawet piórko nie zmieniło miejsca.
+Hipoteza potwierdzona: jestem znakomita.
+Taki przelot zasługuje na przypis i brawa.
+Doleciałam. Przez moment martwiłam się tylko naukowo.
+Kto uważał, ten widział wzór na lot idealny.
+[skok_okno]
+Ktoś przesunął pomoc naukową w trakcie doświadczenia!
+Gałąź, która odjeżdża? Tego nie było w programie.
+Moje obliczenia były dobre. Twoja ręka była w nich błędem.
+Pała z zachowania! Okien nie rusza się podczas przelotu.
+Celowałam w okno, a trafiłam w pustkę. Proszę się wytłumaczyć.
+Badanie unieważnione. Przyczyna: człowiek przy myszce.
+[w_gorze]
+Z góry widać wszystko. Na przykład bałagan w ikonach.
+Wysokość to moje biuro. Twoje raczej nie, prawda?
+Proszę się nie martwić, w razie czego pofrunę sama.
+Nie kręci ci się w głowie? Ja moją kręcę zawodowo.
+Wycieczka terenowa? Nikt mi nie podpisał zgody.
+Wyżej poproszę. Tu wciąż słychać ostatnią ławkę.
+Mam teraz ruchomą katedrę, więc wykład trwa dalej.
+Ciekawe. Lecę bez wysiłku. Mogłabym tak przywyknąć.
+[umiem_latac]
+I tak umiem latać. Zdałam to z wyróżnieniem.
+Grawitacjo, siadaj. Trójka z minusem, za przewidywalność.
+Badanie: upuszczona sowa. Wynik: sowa ziewa i szybuje.
+Dwa machnięcia i miękki przysiad. Notatki nawet nie drgnęły.
+Spadanie to temat dla kamieni. Ja specjalizuję się w szybowaniu.
+Cicho, miękko, z gracją. Proszę to przepisać do zeszytu.
+Proszę zachować spokój, to był pokaz dla pierwszego roku.
+Biedna grawitacja. Znowu nie doczytała o skrzydłach.
+[pozegnanie]
+Czy ogłaszamy koniec zajęć i żegnamy się?
+Mam zamknąć dziennik i pożegnać audytorium?
+Proszę o potwierdzenie: wyłączamy dziś panią profesor?
+Naprawdę gasimy lampkę nad księgami i mówimy „pa”?
+Koniec wykładu i pani profesor odlatuje?
+[zostaje]
+Hu-hu! Wracamy do wykładu. Od samego początku!
+Znakomicie. Przyznaję, piórka mi się nastroszyły z nerwów.
+Frekwencja uratowana! Stawiam ci szóstkę.
+[papa]
+Dzwonek! Do zobaczenia.
+Hu, pa! Praca domowa: wyspać się.
+Dobranoc państwu. Odlatuję.

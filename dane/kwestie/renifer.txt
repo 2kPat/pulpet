@@ -133,3 +133,76 @@ Wspaniale! Nawet poroże się uśmiecha, tylko tego nie widać!
 Zrozumiałem. Zmieniam kurs, humor zostaje na wysokości!
 Przyjąłem! Lecimy dalej, pogoda ładna.
 W porządku. Na północy mamy na to specjalne słowo: okej.
+[skok_rozbieg]
+Tu kapitan. Przed nami długi lot bez sań.
+Wieża, proszę o zgodę na bardzo daleki skok!
+Sprawdzam wiatr nosem. Wieje w dobrą stronę. Chyba.
+Tamto okno wygląda jak dach. Dachy to moja specjalność.
+Dzyń! Proszę załogi o zapięcie dzwonków.
+Odliczam: trzy, dwa, jeden… chwila, kichnięcie!
+[skok_udany]
+Lądowanie wzorowe! Proszę o oklaski dla załogi.
+Poroże doleciało pierwsze, reszta punktualnie za nim!
+Taki skok bez sań? Wpisuję do dziennika lotów.
+Dzyń, dzyń! Święty Mikołaj by gwizdnął z podziwu.
+Uff, dociągnąłem na samych dzwoneczkach.
+Kapitan melduje: ani jednej zaspy po drodze!
+[skok_zly]
+Lądowanie zapasowe. Na dole też jest ładne lotnisko.
+Wieża, odwołuję poprzedni komunikat. Jestem piętro niżej.
+To była próba generalna przed Wigilią. Bardzo generalna.
+Winna mgła. Mała, prywatna, tylko przed moim nosem.
+Poroże ważyło dziś więcej niż zwykle. Nowe gałązki.
+Zwykle latam z ośmioma kolegami. Samemu to nie to samo!
+Proszę zostać na miejscach, to tylko międzylądowanie.
+Czarna skrzynka mówi tylko jedno: bęc.
+[skok_okno]
+Ktoś przestawił lotnisko w trakcie lądowania!
+Wieża! To znaczy ty! Pas miał stać w miejscu!
+Celowałem w okno, a ono odleciało beze mnie. Kto dał mu zgodę na start?
+Ruchomy komin! Nawet Mikołaj takich nie obsługuje.
+Kto rusza pas startowy, ten trafia na listę niegrzecznych.
+Mój lot był idealny. To cel zmienił rozkład jazdy.
+[skok_brzeg]
+Wiszę jak skarpeta nad kominkiem!
+Kapitan trzyma się kursu. I krawędzi.
+Dzyń! Proszę o drabinę na pokład.
+Kopytka szukają śniegu. Brak śniegu!
+Poroże zaczepione! Nareszcie się przydało.
+[w_gorze]
+Kapitan woli latać, kiedy sam trzyma stery.
+Wysokość przelotowa! Proszę tylko bez turbulencji.
+Spokojnie. Latam zawodowo. Tylko nie puszczaj.
+Stąd widać biegun północny! A nie, to biała ikonka.
+Czy to lot czarterowy? Poproszę plan podróży.
+Trzymaj równo, bo mi się śnieg z poroża osypie.
+Regulamin zabrania pilotom piszczeć, więc tylko dzwonię.
+W grudniu robię to co noc, ale wtedy mam sanie.
+[upadek]
+Twarde przyziemienie. Proszę zachować spokój.
+Au! Prosto na zadek, i to bez śniegu pod spodem.
+Dzyń! Nic się nie stało, tylko dzwonek protestuje.
+Au, kopytka! Czuję wszystkie cztery naraz.
+Melduję: poroże w komplecie. Jedna gałązka trochę w bok.
+Oj. Bez sań ląduje się jakoś bardziej kanciasto.
+[upadek_wysoko]
+Auuu… Wieża, przyślijcie koc i dużo marchewki.
+Wylądował cały renifer naraz. Bolało!
+Auuu… Nos świeci na czerwono, tym razem z bólu.
+Kapitan się nie maże. Kapitan tylko pociąga nosem.
+Prosimy o cierpliwość. Kapitan musi sobie pojęczeć.
+Proszę o sanie ratunkowe. Z poduszką pod zadek!
+[pozegnanie]
+Kapitan ma zakończyć lot i zgasić silniki?
+Ostatnie „dzyń” na dzisiaj i kapitan odlatuje?
+Odwołujemy dalsze loty i żegnamy się?
+Mam zawrócić na północ, aż do następnego razu?
+Ostatni przystanek i mówimy sobie do widzenia?
+[zostaje]
+Lot przedłużony! Proszę z powrotem zapiąć pasy.
+Dzyń, dzyń! Zostaję, nos świeci pełną mocą!
+Uff. Żal byłoby opuszczać takie miłe lotnisko.
+[papa]
+Dziękujemy za wspólny lot. Dzyń!
+Odlatuję! Marchewkę biorę na drogę.
+Pa! Przyślę ci kartkę z bieguna.

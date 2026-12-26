@@ -65,3 +65,13 @@ A fence made of one line? I know fences. Up I jump to scout for bargains.
 [napis]
 A sign saying “{co}”? Sold! I'll hang it over the shop and customers will flock.
 Handwritten “{co},” one of a kind! Who'll give more? I'm bidding a berry.
+[tor]
+Jumping obstacles? My specialty. I practice nightly on other folks' fences.
+Ooh, a course! There's something valuable at the end, right? Zoom!
+Obstacles! Stuffing my spoons deeper into my fur and off I go.
+For me, this course is just the commute home from the trash can. Hop, hop!
+[tor_meta]
+Finish! Spoons lost along the way: zero. Success!
+I'm panting, but the sound effects are free. Special offer!
+Where's my prize? I'll bite the medal to check it's not a bottle cap.
+Child's play! Put up a harder course and we'll talk about my rate.

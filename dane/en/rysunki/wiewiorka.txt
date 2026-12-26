@@ -65,3 +65,13 @@ A line in my way! Hop on the line! Great branch! I'll run right along it!
 [napis]
 Letter, hop, letter, hop! “{co}”! I read it! Again, again!
 “{co}”! I'll bury these words for winter! Can't? Then I'll bounce next to them!
+[tor]
+Obstacle course, obstacle course! First! I'm going first! Running!
+So much to jump! Hop, hop, just like branches! On my way, on my way!
+Jumps! And a nut at the end? Don't tell me! I'll check!
+We're jumping those?! We're jumping! Where's the start? Too late, gone!
+[tor_meta]
+Finish! Already?! So can we go from the top? Can we? Can we?
+Jumped! All of it! I think! Was there something on the way? No idea!
+Phew, phew, my paws kicked up dust! Who won? Me? ME!
+A medal! Can you crunch it? No? I'll bury it and forget where!

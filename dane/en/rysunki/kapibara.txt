@@ -74,3 +74,13 @@ There's a line in the way. I won't argue with it, I'll simply walk up it.
 [napis]
 Someone left “{co}” here. I read it slowly, letter by letter. That was nice.
 “{co}.” I'll sit by those words and we'll watch the sunset together.
+[tor]
+An obstacle course. I'll look at it a while, then jump. No rush.
+All these obstacles. Good thing I can take them one at a time.
+Hold on, little tangerine. There's some jumping ahead.
+The obstacles are waiting for me so patiently. We'll get along.
+[tor_meta]
+Finish. I'll sit right here until autumn.
+All jumped, and the tangerine didn't even wobble.
+I'm panting. It's a rare sound, so listen while it lasts.
+I'll gladly take the medal. It'll make a nice coaster for my tea.

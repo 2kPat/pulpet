@@ -148,3 +148,76 @@ Hooray. I'm saying it softly, but from the bottom of my belly.
 All right. The river flows either way.
 I understand. We'll just sit, and that'll be lovely too.
 That's fine. The tangerine didn't even wobble.
+[skok_rozbieg]
+That's far. I'll sit a while, then maybe jump.
+First a breath. And another. All right, off I go.
+That window looks comfy. Worth the effort.
+I rarely jump. Please remember this day.
+Tangerine on my head, peace in my heart. Here goes.
+Even a river does a waterfall sometimes. I'll try.
+[skok_udany]
+I'm here. Didn't even break a sweat.
+One jump like that per season is plenty.
+It was far. Luckily, I didn't notice.
+Tangerine still on my head. That's success.
+I'm proud of myself. On the inside, lying down.
+The frogs ask how I did it. No idea. It just happened.
+[skok_zly]
+I'm lower now. It's nice here too.
+Splash. Except someone forgot the water.
+That window can wait. So can I.
+I didn't fall. I sat down from a great height.
+Gravity just wanted a cuddle too.
+Came up short. Short things can be lovely.
+Breathe in. Breathe out. My bottom took it calmly.
+The tangerine flew farther. I'm happy for its success.
+[skok_okno]
+The window left. Someone helped it. Guess who.
+I'm not upset. But that was your handiwork.
+I aimed at a calm spot. It stopped being calm. Thanks to you.
+Next time float it toward me, not away from me.
+It moved. No blame here, just a teeny bit of blame.
+Who moves the shore while a capybara is crossing the sky?
+[skok_brzeg]
+Hanging. I'll wait until it passes.
+Oh. I'm holding on. That works too.
+My paws are working. That's new.
+Calmly dangling. A little help?
+Dangling like a tea bag. I'm steeping.
+[w_gorze]
+High up. No matter, just be gentle.
+Hold me like a full cup of tea. Don't spill anything.
+Floating like steam off a hot spring. Only heavier.
+Not scared. I closed my eyes for a whole other reason.
+Please don't let go. There's no hot spring down there.
+From up here all troubles look tiny.
+Since you're carrying me, head toward warm water.
+The tangerine is afraid of heights. I'm just supporting it.
+[upadek]
+Bump. Well, since I'm sitting, I'll sit.
+Ouch. I say this with total calm.
+My bottom just met the ground. How friendly of it.
+The tangerine is fine. So nothing happened.
+I'll dust myself off. Someday. After a nap.
+Oh, that's firm. Next time I'd like some moss.
+[upadek_wysoko]
+Ow. That's a two-cups-of-tea kind of ache.
+I'm flat as a pond. Please don't skip stones on me.
+That hurt. I accept it. I won't love it, but I accept it.
+It hurts. I breathe. It hurts less. I keep breathing.
+The trip was so long I fit in a nap. Ow.
+Oof… I've sat in worse places. On a crocodile, for one.
+[pozegnanie]
+Is this the moment where we say bye?
+Are we done sitting together for today?
+Should I really take my tangerine and go?
+Do I roll up my blanket and we say goodnight?
+Let me ask calmly: are we really saying goodbye?
+[zostaje]
+Good. I didn't feel like getting up anyway.
+Lovely. The tangerine exhaled too.
+Scoot over a little, then. I'm settling in all over again.
+[papa]
+Float gently. Bye.
+Bye. And one long, slow breath.
+Keeping the spot beside me warm.

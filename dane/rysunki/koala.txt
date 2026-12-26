@@ -74,3 +74,13 @@ Kreska na drodze… obejść za daleko. Wdrapię się, choć to żaden eukaliptu
 [napis]
 „{co}”… przeczytałem całe. Na dziś koniec lektury.
 Czytałem… ziewnąłem… doczytałem: „{co}”. Warto było otworzyć oko.
+[tor]
+Tor przeszkód… dla mnie? To chyba pomyłka w adresie.
+O, przeszkody… Przeskoczę je, póki akurat nie śpię.
+Tyle hopek, a między nimi ani jednej poduszki… Kto to projektował?
+Skoki przez przeszkody? Dobrze… tylko budź mnie przed każdą.
+[tor_meta]
+Meta… czyli tu wolno się położyć? Bo już leżę.
+Cały tor! Sport na ten rok odrobiony… i jeszcze na przyszły.
+Ziew… sapię i śpię jednocześnie. Rekord wielozadaniowości.
+Poproszę pluszowy medal… Taki do położenia pod głowę.

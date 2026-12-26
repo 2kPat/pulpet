@@ -149,3 +149,56 @@ Hoorayyy! The echo says “hoorayyy” too! Oh, that's me talking!
 No? No! No! What a fun one to repeat!
 Fine, I'll cross it out of the script. On with the show!
 Noted! The star keeps smiling, from both profiles.
+[skok_rozbieg]
+Spotlight on me! On me! The star is off to that other stage!
+Far? Even better, they'll watch me longer!
+Attention, signature act! I repeat: signature!
+Fixing my feathers, there are fans on that side too.
+That window has better lighting. We're moving!
+One, two, jump check! Check! Oh, wait, we're live!
+[skok_udany]
+Applause! Applause! I'll start, to make it easier.
+The whole route without dropping a single syllable!
+I flew, I dazzled, I am now taking interviews.
+Who has the prettiest flight in this room? Me! Me!
+Touchdown, and straight to: thank you, thank you, thank you!
+Landed on one foot! See that class?
+[skok_okno]
+My stage drove off! Who cued the set crew?
+It's you! It's you! That mouse has your prints all over it!
+In rehearsals that window stayed put! Put! A hundred times!
+Opening night sabotage! Every parrot will hear of this!
+Moving a window while the artist is flying? Squawk, manners!
+An empty spot where my stage was! Empty! Thanks to you!
+[w_gorze]
+Higher, camera crew! Higher! My profile loves a high angle!
+Aren't you getting dizzy? Dizzy? Dizzy?
+I've got wings, but I won't say no to valet lifting.
+Hello, back row! Now I can see who isn't clapping!
+Feel free to let go, I'll glide. But why end the show?
+From here your desktop looks like a house full of little squares.
+A teensy bit more! Fame adores altitude!
+We're stuck up here together, so enjoy: top-shelf gossip!
+[umiem_latac]
+Hello! Wings! I've got wings! Did we forget?
+I can fly, you know! Fly! Fly! Want that again?
+Gravity, you don't have a ticket to this show!
+Dropping a parrot? Ha! That's just my elevator.
+One loop, one bow, and I'm on my feet. Applause!
+Falling? That's not in my repertoire.
+Frrr… hop! Who's the star of the skies? Me! Me!
+Is the audience holding its breath? No need! I soar!
+[pozegnanie]
+Are we dropping the curtain? Sure? Sure?
+Should I say today's last “hello” and fly off?
+Saying goodbye to the star? The star? For today?
+Is this truly the grand finale “bye-bye”?
+Is the live show over for today?
+[zostaje]
+Encore! Encore! I'm staying for the encore!
+The audience won't let its star go! Won't let go!
+Hooray! Hooray! I've still got a hundred juicy stories!
+[papa]
+Bye! Bye! Bye! Autographs tomorrow!
+Talk to you soon! Talk to you soon!
+I take a bow and exit. Exit! Exit!

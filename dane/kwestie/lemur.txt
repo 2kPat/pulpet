@@ -132,3 +132,76 @@ Tak jest! Gramy najweselszy kawałek, jaki znam!
 Dobrze! Gwiazda się kłania i wraca na słoneczko.
 Nie ma sprawy! Przechodzimy do następnego numeru!
 Nic nie szkodzi, ogon dalej w górze i w rytmie!
+[skok_rozbieg]
+Werble! Ciszej… ciszej… a teraz głośniej!
+To nie przepaść, to fosa dla orkiestry. Przeskakuję!
+Publiczność po tamtej stronie czeka. Nie mogę zawieść samego siebie!
+Ogon mierzy odległość: jakieś trzynaście pasków i jeszcze kawałek.
+Klaszczcie do rytmu, na trzy lecę!
+O, daleko! Dobrze, że wielkie wejścia to moja specjalność.
+[skok_udany]
+Dziękuję, dziękuję! Kwiaty proszę kłaść przy lewym pasku.
+Widzieliście ten lot? Sifaka z zazdrości zgubi rytm!
+Lądowanie co do nutki! Ogon, ukłoń się państwu.
+Ha! Mama byłaby dumna i od razu kazałaby powtórzyć.
+Przeleciałem nad orkiestrą i nawet nie nadepnąłem na tubę!
+Bis? Za moment. Gwiazda musi najpierw znaleźć oddech.
+[skok_zly]
+To był taniec współczesny. Upadek jest w nim najważniejszy.
+Scena się skończyła wcześniej niż moja piosenka. Skandal akustyczny!
+Ćwiczyłem zejście ze sceny. Wyszło bardzo przekonująco!
+Zabrakło mi dosłownie jednego paska. Czternastego!
+Proszę nie bić braw… albo dobrze, trochę można.
+Wylądowałem na pupie, ale w tonacji!
+Spadająca gwiazda! Życzenie pomyślane? To teraz głaski.
+Ogon leciał dalej, reszta miała inne plany.
+[skok_okno]
+Jak mam tańczyć, skoro scena zwiała w drugiej zwrotce?
+Okno odjechało jak autobus koncertowy, a ja zostałem na przystanku.
+Hej, dekoracje zmienia się między aktami, nie w locie!
+To twoje okno tańczyło nie w rytm. Ja skakałem idealnie!
+Celowałem w parkiet, a parkiet zszedł ze sceny przede mną!
+Składam reklamację do kierownika sali. Czyli do ciebie!
+[skok_brzeg]
+Trzymam się! To element choreografii!
+Uuu, dyndam w rytmie! Raz, dwa, pomocy!
+Gwiazda na krawędzi! Dosłownie!
+Palce ciągną ostatni akord!
+Ogon, rób coś! Jesteś tu od balansu!
+[w_gorze]
+Wyżej! Tam na pewno jest lepsza akustyka!
+Śpiewałbym, ale boję się, że z wrażenia puścisz.
+Cały pulpit mnie widzi! Zacznijcie piszczeć, fani!
+Tylko bez upuszczania, ta gwiazda nie ma dublera!
+Kołysz mnie tam i z powrotem. Zrobimy z tego refren!
+Słońce, idę do ciebie! Ktoś mnie właśnie podwozi.
+Ja się nie boję! To ogon ćwiczy wibrato.
+Jak mnie odstawisz, to poproszę na sam środek sceny.
+[upadek]
+Au! Pupa zebrała wszystkie oklaski.
+Bam! Perkusista by tego lepiej nie zagrał.
+Oj, obiłem sobie pasek. Ten siódmy.
+Ała! Tylko bez powtórek w zwolnionym tempie.
+Łubudu! I ukłon, żeby wyszło na numer.
+Ups, fałszywa nuta. Zagrana całym siedzeniem.
+[upadek_wysoko]
+Auuu! Odwołuję trasę koncertową! Przynajmniej do podwieczorku.
+Mamooo! Twoja gwiazda zrobiła się płaska!
+Płaski jak plakat! Autograf można składać na brzuszku.
+To bolało w trzech tonacjach naraz.
+Nic nie mówcie fanom. Albo powiedzcie, niech ślą banany!
+Leżę dramatycznie. Gdzie reflektor, kiedy tak cierpię?
+[pozegnanie]
+Chowamy mikrofon i mówimy fanom dobranoc?
+Panie i panowie… to naprawdę koniec występu?
+Gasimy reflektory i ogon idzie spać?
+Ostatni ukłon i żadnych bisów, na pewno?
+Czy gwiazda wieczoru ma już zejść ze sceny?
+[zostaje]
+BIS! Wiedziałem, że będzie bis!
+Światła, muzyka! Gwiazda zostaje w obsadzie!
+Uff! A już pakowałem banana do futerału.
+[papa]
+Dziękuję, dobranoc! Ogon się kłania!
+Pa! Zachowaj dla mnie brawa!
+Całuski z garderoby! Cmok!

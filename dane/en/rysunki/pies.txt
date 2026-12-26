@@ -65,3 +65,13 @@ A line in my way! Sniff it? Go around? Nope, hop on top! Hooray!
 [napis]
 Woof, writing! “{co}”! Best I've seen all day! Can I carry it to my doghouse?!
 I'm reading it out loud: “{co}”! So, good dog?! Does reading earn a treat?!
+[tor]
+AN OBSTACLE COURSE?! For me?! Woof, woof, I can't take it!
+Obstacles! Watch, watch, I'm off before you can say “hop”!
+Woof! Obstacles to jump! Is there a treat at the end? Who cares, I'm going!
+So many things to jump over! My tail started without me!
+[tor_meta]
+Finish! Again! Again! Again! Woof!
+Course done! Tongue down to the floor, happiness up to my ears!
+Jumped everything, with only one sniff break!
+Is the medal for chewing? Just asking, already chewing.

@@ -74,3 +74,13 @@ Mur na królewskiej drodze? Wejdę na niego. Koty i tak chodzą tylko górą.
 [napis]
 „{co}”. Król przeczytał, król skinął głową. Można wywiesić w pałacu.
 Kto śmiał napisać „{co}” bez mojej pieczęci? No dobrze, przybijam łapkę.
+[tor]
+Tor przeszkód dla króla? Cóż, skoro dwór tak ładnie prosi…
+Ktoś zastawił mi trasę spaceru. Patrz, z jakim lekceważeniem to przeskoczę.
+Przeskakiwać to wszystko? Dobrze, ale wyłącznie z własnej woli.
+Te zawalidrogi nawet się nie ukłoniły. Przeskoczę je bez pozdrowienia.
+[tor_meta]
+Koniec? Ziewam, żeby nikt nie pomyślał, że mi zależało.
+Tor pokonany. Dwór może wnieść tuńczyka.
+Ja nie sapię. To dostojne wietrzenie pyszczka.
+Następny tor ma być godniejszy i z poduszką na mecie.

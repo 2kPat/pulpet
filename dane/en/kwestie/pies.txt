@@ -135,3 +135,76 @@ Best answer in the world! Here, let me lick it!
 Alright! That's great too! Everything is great!
 Okay! Still wagging, no harm done!
 No? That's a nice word too! It's almost “nose”!
+[skok_rozbieg]
+I see it! It's far! I'm jumping! Watching? Watch, watch!
+There's gotta be a ball over there. Or at least a ball smell!
+Tongue out, heart thumping, I'm as ready as I'll ever be!
+The longest jump of my life! I say that every time!
+Nose says “far,” tail says “go”! I'm with the tail!
+If I make it, will you say “good boy”? Then here I go!
+[skok_udany]
+Did you see?! Tell me you saw!
+I'm a flying dog! The neighbors will never believe it!
+Woof! All in one piece and ridiculously pleased with myself!
+A jump like that comes with a treat, right?
+Again! Only this time throw something ahead of me!
+I caught that window with all four paws at once!
+[skok_zly]
+Ha ha, I fell! That was great! No, it wasn't. Yes, it was!
+That wasn't a miss, it was a fetch! I brought myself down here.
+I was chasing a fly! There was no fly? Then I was chasing in advance!
+Ears do not work as wings. Tested it, woof.
+Oh boy. Good dog, terrible kangaroo.
+The “hop” was gorgeous. The “plop” went somewhere else.
+It's the tail's fault, it wagged the wrong way!
+I'll shake it off and act like I just got back from a walk.
+[skok_okno]
+Ooh, are we playing runaway window? Love it! But I fell!
+You tossed the target like a stick, and I really went after it!
+Woof! I saw that hand! That's the scratching hand!
+That was your fault, but I already forgave you. See?
+The window did a fake-out. Who taught it that, huh?
+Next time say “stay” before you move it!
+[skok_brzeg]
+Gripping it like my best stick!
+Dangling! Tail still wagging!
+Gimme a paw! I mean a hand!
+Claws, don't quit!
+My ears aren't helping…
+[w_gorze]
+Gosh, that's high! You've got me, right? Right?
+My legs are running in the air and getting nowhere!
+I can see my bowl! Empty! Carry me over to fill it!
+I'm not scared, 'cause it's you. Okay, a bit, but it's you!
+Tail's going like a propeller. Soon I'll hold myself up!
+Higher! No, this is just right. Yep, right here!
+If you let go, who's gonna bring you the ball?
+I'll lick your hand so you get a better grip!
+[upadek]
+Ouch! No worries, I carry spare joy!
+Woof! Fastest “sit” of my career!
+Oof, my tummy! Now it needs a good scratch.
+Shaking it off! Watch out, flying fluff!
+Splat! Oh, this floor smells interesting! I'll stay a sec!
+Ow! Does the tail work? It works! Wag!
+[upadek_wysoko]
+Owww! I'm flat as the mat by the front door.
+That hurt! Less now. Hardly at all. Again?
+Oh boy… Urgent scratches needed. It's the only cure.
+Owww! Who threw the floor? I do the fetching around here!
+I see stars! And I can't fetch a single one!
+My ears are still flying, the rest of the dog has landed.
+[pozegnanie]
+Should I leave the screen and say bye-bye for today?
+Are we really saying “goodbye, puppy”?
+Should I give you my paw goodbye and trot off?
+Playtime's over, ball goes away, see you later?
+Is this the moment I wag goodbye?
+[zostaje]
+I'm staying! I'm staying! Where's my ball?!
+Phew! My ears had drooped, now they're propellers!
+Woof! The best “no” of my whole life!
+[papa]
+Bye! I'll be wagging in my sleep!
+Bye! I love you with my whole tail!
+Woof woof! That's dog for: see you tomorrow!

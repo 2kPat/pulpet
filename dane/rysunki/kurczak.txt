@@ -74,3 +74,13 @@ Kreska stoi i mnie nie puszcza! Hop, hop na górę! Dzień dobry, kresko!
 [napis]
 Moje pierwsze czytanie w życiu: „{co}”! Pi! Mam zero lat i już umiem!
 Dziobię literkę po literce: „{co}”! Pi! Chyba najadłem się czytaniem!
+[tor]
+Pi! Przeszkody stoją w rządku i patrzą! Mam je przeskoczyć? Ja?!
+Tor przeszkód! Jak to się robiło? Nóżka, nóżka… aha, hop!
+Tyle przeszkód! Umiem mówić „hop”, więc powiem to przy każdej!
+Widzę tor! Nóżki mam krótkie, ale za to aż dwie!
+[tor_meta]
+Meta! Pi! Czy teraz wyrośnie mi grzebień jak u koguta?
+Cały tor! A skorupki nie umiałem otworzyć za pierwszym stuknięciem!
+Uff, pi, uff… Nie wiedziałem, że mieści się we mnie tyle sapania.
+Jeszcze raz! Tylko patrz na mnie cały czas! Cały, cały!

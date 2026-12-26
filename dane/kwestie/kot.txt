@@ -131,3 +131,76 @@ Ogon stanął mi na baczność. Tak wygląda kocia radość.
 Cóż. I tak miałem w planach leżenie na parapecie.
 Przyjmuję to z godnością. Godności mam cały kufer.
 Trudno. Zrzucę coś małego ze stołu i już mi wesoło.
+[skok_rozbieg]
+Odległość godna króla. Proszę o ciszę na dworze.
+Kręcę kuperkiem. To nie taniec, to obliczenia.
+Tamten parapet wygląda na mój. Zaraz to potwierdzę.
+Wąsy wyliczyły trasę. Są bardzo pewne siebie.
+Notuj, kronikarzu. Taki lot zdarza się raz na dynastię.
+Przepaść? Dla kota to zwykła przerwa między meblami.
+[skok_udany]
+Trafiłem, rzecz jasna. Dwór może odetchnąć.
+Cztery łapy, ani jednego tąpnięcia, sam majestat.
+Proszę, parapet aż wyszedł mi na spotkanie.
+Serce mi wali? To oklaski od środka.
+Ani jeden włosek nie zmienił miejsca. Możesz policzyć.
+Ten skok trafi na gobelin. Zamów dużą ramę.
+[skok_zly]
+Skandal! Podłoga nie miała prawa tu być.
+Koty nie spadają. Koty niespodziewanie odwiedzają parter.
+To okno stało o wąs dalej, niż obiecywało.
+Ogon zawinił. Zostaje wygnany do końca podwieczorku.
+Liżę łapkę z taką miną, że nic się przed chwilą nie stało.
+Chciałem zobaczyć podłogę z bliska. Jest przeciętna.
+Wymazać ten incydent z kronik! Razem z całą stroną!
+Chybiłem? Ja? Proszę sprowadzić lepszą grawitację.
+[skok_okno]
+Okno uciekło mi spod łap. Ktoś mu w tym pomógł.
+Sabotaż! Widzę twoją dłoń na myszce.
+Celowałem idealnie. To cel miał czelność się ruszyć.
+Zabierać okno królowi w locie? Zuchwałość!
+Kto śmiał ruszyć mój parapet? Kara: jeden tuńczyk.
+Do lochu! No dobrze, najpierw mnie nakarm, potem do lochu.
+[skok_brzeg]
+Wiszę z wyboru. Z własnego. Chyba.
+Tylne łapy, natychmiast do mnie!
+To nie dyndanie. To zwis dworski.
+Pazurki, wierna służbo, trzymać!
+Nie patrz! Spojrzysz, jak już wejdę.
+[w_gorze]
+Stąd widać całe królestwo. Nie prosiłem o aż tyle.
+Nie boję się. Ogon puszy mi się z czystej elegancji.
+Upuść mnie, a będę to pamiętać przez dziewięć żywotów.
+Uprasza się o niepuszczanie. To rozkaz, choć uprzejmy.
+Pode mną nic nie ma. Kto tak zaniedbał podłogę?
+Wyżej niż szafa? Tam nawet ja wchodzę tylko na raty.
+Trzymam cię pazurkiem za rękaw. Dla twojego bezpieczeństwa.
+Widok znośny. Teraz odstaw mnie. Powoli. Jeszcze wolniej.
+[upadek]
+Auć. Podłoga zapomniała się ukłonić.
+To nie upadek. Król zasiadł, tylko z rozmachem.
+Cztery łapy były w planie. Brzuch miał inne zdanie.
+Proszę pogłaskać obolałe miejsce. Obolałe jest wszystko.
+Mrau! Gdzie się podział dywan dla jego wysokości?
+Otrzepuję futro. Dworzanie niczego nie zauważyli, prawda?
+[upadek_wysoko]
+Mrrraaau! Królewski zadek żąda poduszki. Natychmiast!
+Rozpłaszczony? Król po prostu zajmuje więcej królestwa.
+Grawitacjo, wylatujesz z dworu! Bez tuńczyka na drogę!
+Wąsy proste, ogon krzywy, majestat w naprawie.
+Medyka! To znaczy tuńczyka! Tuńczyk leczy wszystko.
+Sardynki krążą mi nad głową. Żadnej nie mogę pacnąć.
+[pozegnanie]
+Czy król ma opuścić salę tronową?
+Naprawdę odprawiasz cały dwór na spoczynek?
+Mam się udać do komnat i zniknąć z pulpitu?
+Kończymy dzisiejszą audiencję, na pewno?
+Czy Jego Kocia Mość ma się pożegnać i wyjść?
+[zostaje]
+Mrrr, słuszna decyzja. Tron zostaje zajęty.
+Wiedziałem. Z kimś tak wspaniałym trudno się rozstać.
+Łaskawie zostaję. I wcale mi nie ulżyło. Mrrrrr.
+[papa]
+Król wychodzi. Proszę wstać.
+Miau. Jutro witać mnie tuńczykiem.
+Żegnam. Koszyk wzywa.

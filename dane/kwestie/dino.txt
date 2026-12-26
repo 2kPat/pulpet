@@ -144,3 +144,76 @@ Hura! Przybij piątkę! Niżej. Jeszcze niżej. O, tu!
 Dobra! Jako dinozaur przeżyłem już gorsze rzeczy.
 Rawr, nie ma sprawy. Idę poskubać paproć.
 W porządku! Odpowiedź przyjęta i odciśnięta w błocie.
+[skok_rozbieg]
+Daleko! Moi przodkowie po prostu robili duży krok.
+Rączki do tyłu! Tyle, ile ich jest. Zaraz hop!
+Skaczę pierwszy raz od jakichś 66 milionów lat!
+Trzymaj kciuki. Ja nie dosięgam swoich.
+Ogon mierzy odległość i mówi: odważnie!
+Szyja w przód, brzuszek w górę, rozum zostaje tutaj.
+[skok_udany]
+Ewolucja właśnie przyspieszyła. O jakieś pół okna!
+Latałem! Pterodaktyl może się schować.
+Rawr! Cała jura bije mi brawo!
+Ani jednego krateru! Robię się subtelny.
+Ogon dojechał chwilę później. Komplet!
+Ale skok! Wyryjcie to komuś w skale.
+[skok_zly]
+Bum! Krater malutki, proszę się nie martwić.
+Miał być lot ptaka. Wyszedł lot kamienia.
+Teraz wiem, czemu dinozaury chodziły piechotą.
+Rączkami machałem z całej siły. Nie pomogło.
+Zostawiam piękny odcisk w podłodze. Dla naukowców.
+Kość ogonowa za ciężka. To u nas rodzinne.
+Schodziłem sprawdzić, czy są tu paprocie. Nie ma.
+Cały jestem! Skamieliną zostanę kiedy indziej.
+[skok_okno]
+Hej, kontynent mi odpłynął spod łapek!
+To okno ruszyło szybciej niż płyty tektoniczne. Twoja sprawka?
+Planowałem ten lot od kredy, a ty mi ruszasz okno! Rawr!
+Kto zmienił epokę, kiedy byłem w powietrzu?
+Przez ciebie wyginął mi cały skok.
+Winię ssaki. Zwłaszcza te z myszką.
+[skok_brzeg]
+Rączki! Akurat teraz takie krótkie!
+Wiszę jak szkielet w muzeum!
+Ogon ciągnie w dół!
+Ratunku, mam tylko po dwa paluszki!
+Wiszę i powoli kamienieję!
+[w_gorze]
+Tylko mnie nie upuść, drugiego wyginięcia nie chcę!
+Ooo, tak widział świat diplodok!
+Wyżej! Sprawdzę, czy nie leci jakiś meteoryt!
+Trochę mi słabo. Za moich czasów nie było wind.
+Trzymaj pod brzuszek, rączki do trzymania się nie nadają.
+Pterodaktyle mówiły, że to fajne. Kłamały czy nie?
+Z góry paproć wygląda jak szczypiorek!
+Rawr, czyli „ostrożnie, proszę”. Bardzo proszę.
+[upadek]
+Auć! Kto tu położył taką twardą epokę?
+Bęc na brzuszek. Rączki miały pomóc, ale nie zdążyły.
+Klap, klap, otrzepuję płyty. Żadna nie odpadła!
+Spokojnie, to tylko malutkie trzęsienie dinozaura.
+Ziemia dalej twarda. Od jury nic nie poprawili.
+Rawr… To było „au” po dinozaurzemu.
+[upadek_wysoko]
+Auć, ale płasko! Zrobiło się ze mnie malowidło naskalne!
+Rawr, bolało! Ogon też krzyknął, tylko z opóźnieniem.
+Jak meteoryty to znoszą? I to bez poduszki!
+Gdzie są pterodaktyle, kiedy dinozaur potrzebuje taksówki?
+Auuu… Kto wynalazł spadanie? Proszę to odwynaleźć!
+Przetrwałem tyle epok, to i podłogę przetrwam. Auuu…
+[pozegnanie]
+Mam już wracać do swojej epoki?
+Czy to ta chwila, kiedy macham ci krótką rączką?
+Zostawiam ostatni ślad łapy i znikam na dziś?
+Mam spakować paproć i pomaszerować do jaskini?
+Ryczymy sobie „rawr” na do widzenia?
+[zostaje]
+Hura! Jedno wyginięcie mniej!
+RAWR! Ogon już merda, zaraz dojedzie do końca!
+Uff! To pokażesz mi jeszcze, co to jest ten internet?
+[papa]
+Rawr, rawr! To znaczy: pa!
+Macham obiema rączkami. Widać?
+Pa! Wrócę jeszcze przed następną erą.

@@ -74,3 +74,13 @@ Blokada drogi. Narysowana. Wchodzę na nią i przejmuję kontrolę nad okolicą.
 [napis]
 Przejąłem wiadomość. Treść: „{co}”. Zapamiętałem. Pulpitu nie zjem, za duży.
 Napis w terenie: „{co}”. Hasło czy odzew? Wolę nie pytać głośno.
+[tor]
+Tor przeszkód. Egzamin na agenta. Zdaję od ręki.
+Przeszkody w szeregu. Zasadzka? Przejdę im nad głowami.
+Psst. Widzę tor do skakania. Włącz stoper, tylko dyskretnie.
+Nowe rozkazy: pokonać tor, nie hałasować, nie zostawić śladów.
+[tor_meta]
+Meta. Czas przejścia jest tajny. Ale możesz być pod wrażeniem.
+Cały tor za mną. Żadna przeszkoda mnie nie usłyszała.
+To nie zadyszka. Testuję nowy, głośny sposób oddychania.
+Trening zaliczony. Następny tor po ciemku i z laserami, proszę.

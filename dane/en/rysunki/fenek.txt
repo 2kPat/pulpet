@@ -74,3 +74,13 @@ A line? To me it's just a skinny dune. I'm climbing up, and my ears are keeping 
 [napis]
 The crayon scratched, I listened, and out came “{co}.” Sounds nice in both ears!
 “{co}”… I whispered it to a dune and the echo asked for an encore.
+[tor]
+An obstacle course! Ears folded, sand shaken off, zoom!
+Obstacles like dunes, one after another! The caravan may watch.
+This course is whispering: come on, Big Ears! I heard that, coming!
+A jumping course! Put the mint tea on, I'll be back before it bubbles.
+[tor_meta]
+Finish! I hear applause! Oh, that's my own ears clapping.
+I'm panting so hard the dune echo is asking if I'm okay.
+All jumped! You may hang the medal on my bigger ear.
+Piece of sandcake! Stretch the course out past the third dune.

@@ -128,3 +128,76 @@ I knew it! Tiger whiskers are never wrong!
 Okay! A brave hunter takes it with his tail held high.
 No? No matter, I'll go stalk my own shadow.
 Grr… I mean: all right! The grr was out of habit.
+[skok_rozbieg]
+That's far… A tiger isn't scared. A tiger just measures carefully.
+My box said I couldn't do it. Just watch me, box! Grr!
+Tail, keep me balanced. I'm counting on you, buddy!
+The hunter crouches for a mighty leap. No sneezing, please!
+If I make it, I want one extra stripe.
+Rump wiggling, whiskers aiming… here comes the Pounce!
+[skok_udany]
+Grrraa! Did the jungle see that? Did the box?
+Made it! And I didn't shut my eyes. Hardly at all.
+All that empty air, and one tiger was plenty!
+Leap complete. I'll take a medal with stripes!
+A leap without a single tremble! Whiskers don't count.
+Allow me to congratulate myself: go, me! Why, thank you, me!
+[skok_zly]
+I was hunting the floor. Got it!
+Sneaky wind! It blew up my whiskers and wrecked my course.
+Just checking for enemies down here. All clear!
+That was the practice leap. The real one is much scarier.
+My tail jumped late. We're going to have a talk.
+Oh dear. Could a box please cover me for a minute?
+Halfway there I remembered a fish, and that was that…
+Tigers don't fall. They ambush from above, just with no target!
+[skok_okno]
+The window got scared of me! And you're helping it escape!
+My whiskers had it all measured! All except your hand!
+Grr! A hunter needs a target that holds still, human!
+Window bolts, tiger drops. Somebody's mouse looks guilty!
+Expedition log: the human served me a slice of nothing.
+Who moves the jungle mid-pounce? You owe me a sorry-fish!
+[skok_brzeg]
+Claws, hold on! Every single one of you!
+Hanging… It's a fierce way of lying down.
+Grrr-help! I mean, great view!
+Back paws, where are you? Get up here!
+Holding on! The tail is cheering.
+[w_gorze]
+Don't drop me! That's a fierce tiger's order. And a please.
+Careful, I'm afraid of heights. Just a tiny bit, box-sized.
+I'm roaring because I'm brave. Definitely not scared. Raaar!
+Who dug that big drop right under my paws?
+Not a word about me squeaking. The jungle has good ears.
+Eagles do this daily? I'd rather admire them from a rug.
+I'll make a fierce face now. You pretend it's not wobbling.
+A little lower and I'll be terrifying again.
+[upadek]
+Ouch! I mean, grrr! No, definitely ouch.
+Splat! Soft paws, hard floor. Not a fair fight.
+Oh. The floor attacked first!
+Bonk! Checking my stripes. None came unstuck.
+Ow! My whisker bent. But it bent fiercely!
+Shaking out my fur and glaring at the ground.
+[upadek_wysoko]
+Grrr-owww! That thud knocked my stripes straight.
+It's nothing. A hunter just lies here and mews quietly.
+Owww… Does my box take in sore heroes?
+Ground, that hurt! You get one last chance with me.
+Nobody's looking? Then I'll squeak. Eeee!
+Paws going four ways, tail a fifth. I'll collect myself soon.
+[pozegnanie]
+Grr… are we really ending today's expedition?
+Should I take my box and head back to the jungle?
+Should the hunter call off the hunt now?
+You're saying goodbye to a fearsome tiger, seriously?
+Do I close the box flaps and we say bye?
+[zostaje]
+Grrrah! I'm staying! Box, we're unpacking!
+I knew it! I mean, I was a tiny bit scared. Hooray!
+Pfrrr! Back to guarding you from dust bunnies.
+[papa]
+Grr-bye! The jungle will wait for me.
+Bye! Don't give my box to anyone.
+Pfrrr… until the next adventure!

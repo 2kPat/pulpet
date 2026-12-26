@@ -143,3 +143,76 @@ Yes! My tail just did the wave!
 Noted. Closing that window, still smiling. Pip.
 Sure! I'll nibble a crumb and carry on being small and cheerful.
 Okay, canceled. Whiskers still in great spirits!
+[skok_rozbieg]
+Squeak… computing trajectory. My processor's warming up.
+One step for a cat, a trip to the cheese moon for me.
+Whiskers have checked the wind. My tail votes no.
+Small me, big gap… I'll try, very quietly.
+Saving my game. Just in case.
+Something over there smells like gouda. I must!
+[skok_udany]
+Transfer complete! One mouse delivered in full.
+Squeak! I did it and didn't even shut my eyes. For long.
+Such a crumb, such a leap. Please update my file!
+No cat could copy that. Please don't let one try.
+Connection stable, paws present, heart in turbo mode.
+Woo-hoo! Oops, too loud. A quiet woo-hoo.
+[skok_zly]
+Jump error four oh four: window not found.
+Squeak… I'm just a crumb that fell off the table.
+I was testing the backup floor. It works.
+I'm so light I fell like a feather. Barely a “bonk.”
+It was meant to be a jump, it turned into a download.
+Please clear that from the browsing history. Pretty please!
+Oh dear, oh dear. I'm fine, just one whisker froze.
+Where's the “undo” button? Asking for a friend.
+[skok_okno]
+Someone dragged my target away! With a mouse, my own cousin!
+The window changed address mid-delivery. I want a refund!
+Squeak! No moving windows with somebody tiny flying at them.
+My coordinates were right. Your hand made some edits.
+My heart made it across. The rest of me didn't, thanks to you!
+I won't yell. I'll just squeak very meaningfully.
+[skok_brzeg]
+Squeak! Losing connection to the frame!
+Don't close it! I'm on this window!
+I'm hung up. Literally!
+Tail, find me a signal!
+Quietly requesting help… squeak!
+[w_gorze]
+Don't drop me, I have no parachute mode!
+Squeak… only owls come up this high. Keep a lookout, please.
+Can I hide in your hand? Is there a little pocket?
+Drag gently, you're carrying very sensitive data.
+Not looking down! Little cursor, hold my paw.
+My heart's clacking like a keyboard at midnight.
+Does this ride have a seat belt? A bit of string would do.
+From up here the cat looks… Where's the cat? Hold me higher!
+[upadek]
+Pip! My rump froze. Rebooting.
+Ouch. Tiny mouse, tiny “ow.”
+Plop… Checking whiskers. All accounted for!
+Oh! That scrambled my pixels.
+Fluffing my fur and pretending it was an update.
+I'm in one piece. That “plop” was just bigger than me.
+[upadek_wysoko]
+SQUEEEAK! That hurt in every single byte!
+I'm as flat as a mouse pad.
+Ouch… One reset and a nibble of cheese, please.
+Ouch! I think this gravity has a virus. Pip!
+All I see is little stars, like a password field.
+I'm fine, but my tail is reporting an error.
+[pozegnanie]
+Pip… are we really closing the mouse?
+Should I log off and tell you bye?
+Do I turn off the night-light in my mousehole and vanish for today?
+End of session? I take my crumb and scurry off?
+This is a real goodbye, not an accidental click?
+[zostaje]
+Squee! Goodbye canceled!
+Phew! The cheese stays too, and it was already packed.
+I'm staying! My little heart stopped glitching.
+[papa]
+Pip-pip! Logging off. Bye!
+Bye! I'm leaving you my best crumb.
+Quietly closing my mousehole. Pip…

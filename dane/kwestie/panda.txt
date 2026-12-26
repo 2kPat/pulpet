@@ -129,3 +129,76 @@ Turlu-turlu, hurra! Łap mnie przy krawędzi!
 Dobrze. Uśmiech zostaje, bo nie chce mi się go zdejmować.
 Mmm, w porządku. Bambus smakuje tak samo.
 Nie? No i ładnie. Kładę się z powrotem na plecki.
+[skok_rozbieg]
+To daleko. A tak ładnie mi się siedziało…
+Dobrze, skoczę. Ale potem należy mi się tydzień leżenia.
+Mierzę odległość w bambusach. Wychodzi: za dużo.
+Czy ta przepaść nie mogłaby być trochę leniwsza i węższa?
+Po drugiej stronie czeka przekąska. Tak sobie wmawiam.
+Raz… dwa… przerwa na chrupnięcie… trzy.
+[skok_udany]
+Doleciałam! Proszę to zapisać, bo drugi raz nie będzie.
+Kto by pomyślał, że taka okrągła, a tak daleko.
+Spaliłam całe śniadanie. Trzeba natychmiast uzupełnić.
+Jeden sus i cel osiągnięty. Po co chodzić na raty?
+Wylądowałam od razu w pozycji siedzącej. Mistrzostwo!
+To był mój roczny trening. Ładnie wyszedł.
+[skok_zly]
+Na dole też jest ładnie. Zostaję.
+Po co się wspinać, skoro podłoga sama mnie zaprasza?
+Panda to nie ptak. Panda to bardziej pączek.
+Brzuszek przyjął uderzenie. Od tego go hoduję.
+Krótszy skok, wcześniejsza drzemka. Sprytnie, co?
+To przez bambus. Zjadłam go tuż przed startem.
+Ups. Nogi chciały leżeć i nie zapytały mnie o zdanie.
+Skok był świetny, tylko odległość niepotrzebnie taka długa.
+[skok_okno]
+Okno sobie poszło? Ja nawet nie mam siły go gonić.
+Jeden skok w tym tygodniu i akurat ktoś przestawia cel!
+To przez ciebie. Za karę poproszę dwie łodyżki.
+Stało tu przed chwilą. Potem twoja myszka coś kombinowała.
+Leciałam na odpoczynek, a trafiłam w puste miejsce. Twoja zasługa.
+Leciałam prosto, a okno skręciło. Kto tu ma prawo jazdy?
+[skok_brzeg]
+Wiszę. Zdrzemnę się, póki trzymam.
+Łapka mówi, że zaraz ma przerwę.
+Trzeba było pominąć trzecie śniadanie…
+Podciąganie? Nie znam takiego słowa.
+Poduszkę na dół, szybko!
+[w_gorze]
+Trzymaj porządnie, jestem delikatna jak bardzo duży pierożek.
+Niesienie jest miłe. Upuszczanie już mniej.
+Wysoko tu. Nie ma nawet o co się oprzeć plecami.
+Zamknę oczy i uznam, że leżę na chmurce.
+Nie machaj mną, bo śniadanie jeszcze nie znalazło miejsca.
+Lęk wysokości? Mam tylko lęk przed wstawaniem. No, teraz oba.
+Skoro już mnie nosisz, to noś do wieczora. Chodzenie jest przereklamowane.
+Postaw mnie, proszę, na czymś niskim i miękkim.
+[upadek]
+Oj. No trudno, tutaj też można poleżeć.
+Bum. Dobrze, że jestem cała wyściełana.
+Au… To chyba znak, że pora na przerwę.
+Klapnęłam. Na szczęście tą miękką częścią.
+Au… Brzuszek się rozkołysał i już chce mi się spać.
+Uff. Bambus cały? No to wszystko w porządku.
+[upadek_wysoko]
+Auuu… Nie wstaję do odwołania. Czyli jak zwykle.
+Rozlałam się po podłodze jak ciasto na naleśniki.
+Brzuszek zrobił „plask”, a reszta się dołączyła.
+Po co ten pośpiech, grawitacjo? To bolało.
+Poproszę okład z młodych listków. Potem go zjem.
+Auuu… Proszę mnie doturlać do bambusa.
+[pozegnanie]
+Ostatnie chrupnięcie i żegnamy się na dziś?
+Mam się teraz wyturlać do domu, tak na serio?
+Czy to pożegnanie, takie z machaniem łapką?
+Kończymy na dziś i panda znika z pulpitu?
+Zamykamy zagajnik do następnego razu?
+[zostaje]
+O, jak dobrze. Nawet nie muszę się ruszać!
+Zostaję! Już przyklejam się pupą do pulpitu.
+Uff. Pakowanie bambusa to byłaby męka.
+[papa]
+Pa… ziew… turlam się po cichutku.
+Do jutra. Albo do po obiedzie.
+Pa! Listek zostawiam. Nie zjedz od razu.

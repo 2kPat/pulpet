@@ -164,7 +164,7 @@ pub struct Przeszkody {
 }
 
 impl Silnik {
-    fn stojace(&self) -> impl Iterator<Item = &Rysunek> {
+    pub(super) fn stojace(&self) -> impl Iterator<Item = &Rysunek> {
         self.malowanie.rysunki.iter().chain(&self.przeszkody.obce).filter(|r| r.stoi())
     }
     pub fn w_pulapce(&self) -> bool {
@@ -172,6 +172,7 @@ impl Silnik {
     }
     pub(super) fn krok_przeszkod(&mut self, dt: f32) {
         self.przeszkody.za_komentarz -= dt;
+        self.krok_dojscia_na_tor();
         if let Some((t, co)) = &mut self.przeszkody.za_chwile {
             *t -= dt;
             if *t <= 0.0 {
@@ -198,7 +199,7 @@ impl Silnik {
                 (self.x, self.y) = przed;
                 self.v = (0.0, 0.0);
                 // Szedł do rysunku, w którym siedzi: zamiast dreptać przy kresce, wraca do czekania.
-                if matches!(self.stan, Stan::Idzie { .. }) {
+                if matches!(self.stan, Stan::Idzie { .. } | Stan::Tor) {
                     self.zacznij(Stan::Pulapka, f32::MAX);
                 }
             }
@@ -272,7 +273,7 @@ impl Silnik {
     /// Wywoływane, gdy przybyło kresek, ubyło ich albo zmieniły miejsce.
     pub fn kreski_zmienione(&mut self) {
         let byl = self.w_pulapce();
-        if self.trzymany() || self.w_domku() || self.ust.ukryty && !byl || self.stan == Stan::Rysunek && !byl {
+        if self.trzymany() || self.w_domku() || self.ust.ukryty && !byl || matches!(self.stan, Stan::Rysunek | Stan::Tor) && !byl {
             return;
         }
         // Siedział na kresce, której już nie ma: spada.

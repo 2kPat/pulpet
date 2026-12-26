@@ -65,3 +65,13 @@ Płotek z kreski? Przy kurnikach bywały wyższe. Hop na górę!
 [napis]
 Szyfr złamany! To znaczy „{co}”. Cha, cha, przede mną nic się nie ukryje.
 Ładny ten napis „{co}”. Wyniosę go nocą, litera po literze, nikt nie zauważy.
+[tor]
+Tor przeszkód? Tak samo wygląda moja droga po cudze skarpetki.
+Przeszkody! Świetnie, akurat miałem potrenować ucieczki.
+Ktoś myśli, że te zapory mnie zatrzymają? Urocze.
+Tor specjalnie dla lisa? Węszę podstęp, ale skaczę!
+[tor_meta]
+Meta! Cała trasa za mną i ani jednego świadka potknięć.
+Przeszkody wystrychnięte na dudka, a kita nawet się nie zmierzwiła.
+Uff… Medal możesz zatrzymać. Wystarczą mi dwie skarpetki nie do pary.
+Za łatwo poszło. Następnym razem dorysuj kurnik. Dla widoku!

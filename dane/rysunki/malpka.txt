@@ -65,3 +65,13 @@ Kreska na drodze? To przecież drabinka! Raz, dwa i siedzę na szczycie!
 [napis]
 Wiszę głową w dół i widzę „{co}”! Hi hi, tak też się da!
 Huśtawka z liter! „{co}”! Bujam się na pierwszej, a zeskakuję z ostatniej!
+[tor]
+Tor przeszkód! Biorę go skokiem, fikołkiem i odrobiną bezczelności!
+U-u-a-a! Przeszkody! Plac zabaw i nikt mi nie powiedział?!
+Skaczę przez cały tor! Ogon obiecuje nie zahaczyć. Ogon kłamie.
+Przeszkody po kolei? Dobra, ale jedną biorę tyłem, dla sportu!
+[tor_meta]
+Meta! Cały tor i jeszcze salto w gratisie!
+Poproszę puchar! Będzie idealny na skórki od bananów.
+Uff, uff… Ogon sapie najgłośniej, a tylko dyndał!
+Za łatwe! Dorysuj lianę, obręcz i coś, co się przewraca!

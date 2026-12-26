@@ -149,3 +149,76 @@ Tak? Powiedz to jeszcze raz do słoika, zachowam na pamiątkę!
 Szanuję! Dobry handlarz wie, kiedy zwinąć stragan. Z uśmiechem.
 Nie to nie! Oferta wraca do słoika, a ja do pogwizdywania.
 Bywa! Na pocieszenie sprzedam sobie jagodę. Po znajomości.
+[skok_rozbieg]
+Tam leży coś bezpańskiego. Lecę zaopiekować!
+Psst, przyjmuję zakłady, czy doskoczę. Wpłaty w jagodach.
+Daleko? Uciekałem dalej z pełnym naręczem jajek.
+Szefostwo patrzy? To będzie skok w wersji premium.
+Łapki umyte, ogon napuszony, można lecieć.
+Konkurencja by nie skoczyła. Dlatego ja skoczę!
+[skok_udany]
+Dostawa na czas, towar nieuszkodzony!
+Za taki skok zwykle biorę opłatę. Dziś gratis.
+I kto tu jest królem włamów… znaczy, skoków?
+Czysta robota, żadnych śladów łapek!
+Szkoda, że nie widzi tego ciotka, co mówiła, że jestem za okrągły!
+Przyjmuję brawa, napiwki i błyskotki.
+[skok_zly]
+Promocja: oglądasz upadek, płacisz tylko jedno jajko.
+Zszedłem po towar. Że szybko? Czas to pieniądz.
+Ta podłoga sama się podstawiła. Mam świadka: siebie.
+Ogon był przeładowany łyżeczkami. Ani słowa.
+Reklamacja na grawitację! Zupełnie nieuczciwa konkurencja.
+Nikogo tu nie było, nic nie spadło, proszę się rozejść.
+O, grosik! Widzisz, opłacało się spaść.
+Kupię od ciebie milczenie w tej sprawie. Za kapsel.
+[skok_okno]
+Miałem to okno zaklepane! Kto dał więcej?
+Przesunęło się samo, tak? A ta myszka to czyja?
+Wystawiam rachunek: jeden upadek, płatne w krewetkach.
+Umowa była jasna: ja skaczę, okno stoi.
+Niezły trik z tym oknem. Nauczysz mnie?
+To sabotaż handlowy! Żądam zniżki od podłogi i od ciebie.
+[skok_brzeg]
+Trzymam mocniej niż cudzą łyżeczkę!
+Łapki chwytne to był dobry zakup.
+Psst! Rzuć coś miękkiego.
+Dyndam. Cennik bez zmian.
+Pożycz drabinę. Oddam, słowo szopa.
+[w_gorze]
+Wyżej! Może na górnej półce ktoś chowa ciastka.
+Jak coś wypadnie mi z futra, to nie było moje.
+Stąd widać wszystkie niezamknięte kosze. Cudo!
+Za transport nie płacę, to była twoja inicjatywa.
+Jak puścisz, mam ubezpieczenie. U siebie samego.
+Trzymaj za środek, ogon jest towarem delikatnym.
+Stąd widać, kto gdzie chowa błyskotki. Ciekawe…
+Ja się nie boję, ja wyceniam widok.
+[upadek]
+Au! Towar cały? Dobra, sprzedawca też.
+Łup! Sprawdziłem podłogę: solidna, biorę dwie.
+Oj, ogon. Trzeba go przecenić, bo lekko obity.
+Otrzepuję się. Co wypadło, to niczyje, czyli moje.
+Ała! Siniak gratis, a nawet nie prosiłem.
+Pac. Nikt nie spadł. A za gapienie się jest opłata.
+[upadek_wysoko]
+Auuu… Oddam grawitację w dobre ręce. Uwaga, gryzie!
+Leżę rozłożony jak stragan po wichurze.
+Wszystkie cztery łapki składają reklamację naraz.
+Psst… okropnie bolało. Ani słowa konkurencji.
+Spłaszczyłem się. Teraz wcisnę się w każdą szparę. Interes!
+Poproszę plasterek. Nie, dwa! I rabat za ból.
+[pozegnanie]
+Zamykamy interes i idę do pnia?
+Ostatnia transakcja na dziś i do widzenia?
+Mam zwinąć stragan i zniknąć w mroku?
+Na pewno szop ma się ulotnić?
+Przybijamy łapkę i każdy w swoją stronę?
+[zostaje]
+Dobry wybór! Zwrotów i tak nie przyjmuję.
+Otwieramy z powrotem! Dziś wszystko za pół jagody.
+Uff. A już miałem oddawać pożyczone łyżeczki.
+[papa]
+Pa! Paragonu nie wydaję.
+Znikam. Mnie tu nie było!
+Cześć! Drobne wrzuć do słoika.

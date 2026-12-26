@@ -1,5 +1,6 @@
 //! Dane do podpowiedzi, pobierane w całości raz na dobę, więc nikt nie widzi, kim się gra.
 //! Karty i przedmioty: AramHex (github.com/czgreat/aramhex-data, CC BY-NC 4.0). Nazwy: Data Dragon i CommunityDragon.
+use super::linie;
 use crate::{
     aktualizacje::{Blad, pobierz, skrot},
     jezyk::{t, tf},
@@ -192,6 +193,9 @@ pub struct Baza {
     pub karty: HashMap<u32, HashMap<u32, f32>>,
     /// To samo średnio dla wszystkich postaci, gdy o tej jednej nic nie wiadomo.
     pub karty_ogolnie: HashMap<u32, f32>,
+    /// Co zwykle kupuje postać i w jakim stylu lepiej działa karta.
+    pub style_postaci: HashMap<u32, linie::Styl>,
+    pub style_kart: HashMap<u32, linie::Styl>,
     /// Trójki przedmiotów, od których zaczyna się budowanie, i ich ocena.
     pub rdzenie: HashMap<u32, Vec<(Vec<u32>, f32)>>,
     /// Przedmiot, ocena i jaka część graczy go kupuje.
@@ -357,6 +361,7 @@ pub fn zbuduj(wez: &dyn Fn(&str) -> Option<Vec<u8>>) -> Option<Baza> {
     let w_sklepie = |i: &String| przedmioty.data.get(i).is_some_and(|p| p.gold.purchasable);
     let zlozone: std::collections::HashSet<String> = przedmioty.data.iter().filter(|(_, p)| p.into.iter().any(w_sklepie)).map(|(i, _)| i.clone()).collect();
     let przemiany = przedmioty.data.iter().filter(|(_, p)| !p.gold.purchasable).filter_map(|(i, p)| Some((i.parse().ok()?, p.przed?))).collect();
+    let gry: HashMap<(u32, u32), f32> = karty.iter().flat_map(|(k, v)| v.iter().map(|(a, l)| ((*k, *a), l.games))).collect();
     let karty: HashMap<u32, HashMap<u32, f32>> = karty.into_iter().map(|(k, v)| (k, v.into_iter().map(|(a, l)| (a, l.ocena(srednia(&k)) - srednia(&k))).collect())).collect();
     let mut suma: HashMap<u32, (f32, f32)> = HashMap::new();
     for (nr, o) in karty.values().flatten() {
@@ -364,7 +369,7 @@ pub fn zbuduj(wez: &dyn Fn(&str) -> Option<Vec<u8>>) -> Option<Baza> {
         *s = (s.0 + o, s.1 + 1.0);
     }
     let nr = |v: &[String]| v.iter().filter_map(|x| x.parse().ok()).collect::<Vec<u32>>();
-    Some(Baza {
+    let mut b = Baza {
         karty,
         karty_ogolnie: suma.into_iter().map(|(nr, s)| (nr, s.0 / s.1)).collect(),
         rdzenie: rdzenie.into_iter().map(|(k, v)| (k, v.iter().map(|r| (nr(&r.items), r.ile.ocena(srednia(&k)))).collect())).collect(),
@@ -417,7 +422,11 @@ pub fn zbuduj(wez: &dyn Fn(&str) -> Option<Vec<u8>>) -> Option<Baza> {
             .collect(),
         nazwy_kart: nazwy_kart.into_iter().map(|n| Karta { nr: n.id, nazwa: n.nazwa }).collect(),
         przemiany,
-    })
+        ..Default::default()
+    };
+    b.style_postaci = b.polecane.iter().filter_map(|(k, v)| Some((*k, linie::styl(&b.rzeczy, v.iter().map(|p| (p.0, p.2)))?))).collect();
+    b.style_kart = b.karty_ogolnie.keys().map(|nr| (*nr, linie::pociag(&b.style_postaci.iter().filter_map(|(k, s)| Some((*s, *b.karty.get(k)?.get(nr)?, gry[&(*k, *nr)]))).collect::<Vec<_>>()))).collect();
+    Some(b)
 }
 impl Baza {
     /// Ten sam przedmiot w sklepie na tej mapie; Arena ma własne numery.

@@ -65,3 +65,13 @@ A line barrier on my patrol route! Up I go, check the sky, all clear!
 [napis]
 Message intercepted! It reads: “{co}.” Sender: a crayon. Peep, over and out!
 Password of the day is “{co}.” Nobody gets on the desktop without it!
+[tor]
+Alert! Obstacle course in our territory! Sentry moving in!
+Obstacles, fall in line! Attention, I'm going to jump over you.
+A training ground full of obstacles! Drill starts on three… pip!
+Reporting a course to conquer. No backup needed, I've got this!
+[tor_meta]
+Reporting: course conquered, zero eagles sighted along the way!
+Finish line captured! Planting my flag and posting a guard.
+Phew, pip… Sentry requests five minutes of “at ease.”
+One medal, please! And a tougher training ground for tomorrow's shift.

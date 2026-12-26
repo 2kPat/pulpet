@@ -74,3 +74,13 @@ A hurdle on the track! Instead of clearing it, I jump on top. Points for style!
 [napis]
 “{co}”! Great slogan for team shirts! All together, three times!
 I jumped over the whole of “{co}” and didn't knock down a single letter!
+[tor]
+An obstacle course! Coach calls the athlete to the start! I'm both!
+So much to jump over! Left calf, right calf, tail, and I'm off!
+Obstacles! Somebody built me an outdoor gym!
+A hurdle race with no running, only hopping! My event!
+[tor_meta]
+Course cleared! Tail, high five! No hands? Too bad, high five!
+Out of breath? That's a lung warm-up! Bring on the rematch!
+Medal around my neck! You can hum the anthem, just do it loud!
+That course was a champion's breakfast. Now draw me lunch!

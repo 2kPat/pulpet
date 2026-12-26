@@ -237,7 +237,7 @@ impl Widz {
         for mut u in wyglad.into_iter().flatten() {
             (u.lapie_kursor, u.rusza_okna, u.rusza_ikony, u.sztuczki, u.obrazki, u.ciekawostki, u.zarty) = (false, false, false, false, false, false, false);
             (u.emocje, u.slucha, u.oglada, u.napisy, u.slowa, u.domek, u.snieg, u.dzwieki) = (false, false, true, false, false, false, false, false);
-            (u.gadanie_min, u.rozmiar) = (0, u.rozmiar.min(120));
+            (u.gadanie_min, u.rozmiar, u.grawitacja) = (0, u.rozmiar.min(120), false);
             let nr = kto.len();
             // Wbiega zza lewej krawędzi i siada w rogu; drugi obok pierwszego.
             let mut s = Silnik::nowy(u, z.worki.clone(), dpi, (ekran.x0 + 10.0, ekran.y1 - 2.0), (ekran.x0, ekran.y1));
@@ -684,13 +684,14 @@ fn kafelek(p: &Pozycja, przed: String, cena: String) -> Przedmiot {
 }
 /// Karty do wyboru jednym spojrzeniem: ich oceny w tej samej kolejności co w grze, a ta wybrana w ramce.
 pub fn o_kartach(w: &Wybor) -> Box<Karta> {
-    let ktora = match w.karta.1 {
-        "środkowa" => "Biorę środkową",
-        "z lewej" => "Biorę tę z lewej",
-        _ => "Biorę tę z prawej",
+    let (ktora, pod_linie) = match w.karta.1 {
+        "środkowa" => ("Biorę środkową", "Pod {1} biorę środkową"),
+        "z lewej" => ("Biorę tę z lewej", "Pod {1} biorę tę z lewej"),
+        _ => ("Biorę tę z prawej", "Pod {1} biorę tę z prawej"),
     };
+    let tekst = w.pod.as_ref().map_or_else(|| t(ktora).into(), |p| tf(pod_linie, &[p]));
     let wybrana = w.oceny.iter().position(|o| o.0 == w.karta.0).unwrap_or(0);
-    Box::new(Karta { tekst: t(ktora).into(), oceny: w.oceny.clone(), wybrana, ..Default::default() })
+    Box::new(Karta { tekst, oceny: w.oceny.clone(), wybrana, ..Default::default() })
 }
 pub fn pytany(r: &Rada) -> String {
     match &r.kup {

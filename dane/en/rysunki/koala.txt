@@ -74,3 +74,13 @@ A line in my way… too far to go around. I'll scramble up, though it's no gum t
 [napis]
 “{co}”… I read the whole thing. That's all the reading for today.
 I read… I yawned… I finished: “{co}.” Worth opening an eye for.
+[tor]
+An obstacle course… for me? I think it went to the wrong address.
+Oh, obstacles… I'll hop them while I happen to be awake.
+All these jumps and not one pillow in between… Who designed this?
+Jumping over things? Okay… just wake me before each one.
+[tor_meta]
+Finish… so lying down is allowed here? Because I already am.
+The whole course! That's this year's exercise… and next year's.
+Yawn… panting and snoozing at once. A multitasking record.
+A plush medal, please… The kind that goes under my head.

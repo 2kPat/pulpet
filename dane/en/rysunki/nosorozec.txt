@@ -65,3 +65,13 @@ A line! I see it this time! No ramming, I'll climb politely over the top.
 [napis]
 Closer, closer still… “{co}”! Oops, sorry, I'm smudging it with my nose!
 Snort! A road sign saying “{co}”? Don't know that one, so I'm braking to be safe!
+[tor]
+An obstacle course for me? I thought I was the obstacle!
+I see obstacles! I really see them! Jumping before they go blurry!
+I go over the obstacles, not straight through the middle? Ambitious!
+Hop, hop, down the whole course! The tank is switching to feather mode!
+[tor_meta]
+Finish! And everything's still standing! Somebody take a picture!
+Phew, huff… Two tons of athlete would like a bathtub of water.
+Not one obstacle on my horn! This is the tidiest day of my life!
+End of the course?! Great! Now where did I leave my brakes?

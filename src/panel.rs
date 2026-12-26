@@ -192,6 +192,10 @@ pub struct Okno {
     dziala: bool,
     wypuszczono: Option<Instant>,
     komunikat: Option<(String, f64)>,
+    /// Kliknięto „Usuń dane” i okno czeka na potwierdzenie.
+    usuwa: bool,
+    /// Usuwanie w toku; zwraca, co poszło nie tak.
+    usuwanie: Option<std::thread::JoinHandle<String>>,
     /// None, gdy z tego miejsca nie da się tego ustawić.
     pub autostart: Option<bool>,
     /// Co słychać w sprawie aktualizacji i czy sprawdzanie jeszcze trwa.
@@ -260,6 +264,8 @@ impl Okno {
             lacze,
             wypuszczono: None,
             komunikat: None,
+            usuwa: false,
+            usuwanie: None,
             autostart: autostart::mozliwy().then(autostart::wlaczony),
             aktualizacja: Default::default(),
             bez_ruchu: ruch_wylaczony(),
@@ -295,6 +301,12 @@ impl eframe::App for Okno {
     /// Działa też przy zminimalizowanym oknie.
     fn logic(&mut self, ctx: &egui::Context, _: &mut eframe::Frame) {
         ctx.request_repaint_after(Duration::from_secs(2));
+        if self.usuwanie.as_ref().is_some_and(|w| w.is_finished()) && let Some(Ok(blad)) = self.usuwanie.take().map(|w| w.join()) {
+            self.powiedz(ctx.time(), blad);
+        }
+        if self.usuwanie.is_some() {
+            return;
+        }
         let co_ile = if self.wypuszczono.is_some() { 200 } else { 2000 };
         if self.sprawdzono.elapsed() < Duration::from_millis(co_ile) {
             return;
@@ -311,6 +323,8 @@ impl eframe::App for Okno {
             jezyk::ustaw(&u.jezyk);
             self.pokaz(u, self.ktory);
         }
+        // Na start z Windowsem można się też zgodzić w dymku.
+        self.autostart = autostart::mozliwy().then(autostart::wlaczony);
         self.odswiez_przyjazn();
         let zajety = ctx.text_edit_focused() || !self.nowe_tekst.is_empty();
         if !zajety && jest_nowa_wersja(&self.exe, self.exe_czas) {
@@ -365,6 +379,9 @@ impl eframe::App for Okno {
     }
 
     fn on_exit(&mut self, _: Option<&eframe::glow::Context>) {
+        if let Some(w) = self.usuwanie.take() {
+            let _ = w.join();
+        }
         if self.u != self.zapisane {
             self.zapisz(0.0);
         }
@@ -374,6 +391,9 @@ impl eframe::App for Okno {
 // ---------- Zachowanie okna ----------
 impl Okno {
     fn zapisz(&mut self, t: f64) {
+        if self.usuwanie.is_some() {
+            return;
+        }
         self.u.imie = self.u.imie.trim().to_owned();
         self.zapisane = self.u.clone();
         if let Err(e) = self.calosc().zapisz() {
@@ -425,6 +445,9 @@ impl Okno {
     }
 
     fn wypusc(&mut self, t: f64) {
+        if self.usuwanie.is_some() {
+            return;
+        }
         match Command::new(&self.exe).arg("--zwierzak").spawn() {
             Ok(_) => {
                 self.wypuszczono = Some(Instant::now());
@@ -675,8 +698,11 @@ impl Okno {
         } else if self.dziala {
             let tu = r.with_min_x(r.right() - 142.0);
             if ui.scope_builder(UiBuilder::new().max_rect(tu), |ui| guzik_szer(ui, t("Zabierz z ekranu"), false, tu.width(), tu.height())).inner.clicked() {
-                (self.lacze.wyslij)(false, Polecenie::Zakoncz, 0);
-                self.dziala = false;
+                (self.lacze.wyslij)(false, Polecenie::Zakoncz, 1);
+                // Widoczny najpierw zapyta, czy na pewno.
+                if !self.u.ukryty {
+                    self.powiedz(ui.ctx().time(), t("Jeśli zwierzak pyta, czy na pewno, kliknij u niego „Tak” albo ten przycisk jeszcze raz.").into());
+                }
             }
         }
         ui.add_space(8.0);
@@ -954,6 +980,7 @@ impl Okno {
             obwodka(ui, &w, pole.expand2(vec2(5.0, -4.0)));
             if w.clicked() {
                 self.karta = i;
+                self.usuwa = false;
             }
         }
     }
@@ -1193,7 +1220,7 @@ impl Okno {
             minuty(ui, &mut u.gadanie_min, 4, &[1, 2, 3, 4, 5, 10, 15, 20, 30, 45, 60], t("Zagaduje"), t("Co jakiś czas sam odzywa się w dymku. Gdy długo piszesz, spyta o czym. Nie widzi, jakie to klawisze."));
             wiersz(ui, d, &mut co, &mut u.ciekawostki, t("Ciekawostki"), t("Opowiada prawdziwe rzeczy o swoim gatunku."), &[(t("Powiedz jedną"), Ciekawostka, 0)]);
             wiersz(ui, d, &mut co, &mut u.zarty, t("Żarty"), t("Czasem rzuci sucharem."), &[(t("Opowiedz"), Zart, 0)]);
-            wiersz(ui, d, &mut co, &mut u.pytania, t("Pytania"), t("Czasem coś proponuje: zabawę, przerwę, porządek po sobie. Odpowiadasz w dymku „Tak” albo „Nie”."), &[]);
+            wiersz(ui, d, &mut co, &mut u.pytania, t("Pytania"), t("Czasem coś proponuje: zabawę, przerwę albo włączenie czegoś nowego. Odpowiadasz w dymku „Tak” albo „Nie”."), &[]);
             wiersz(ui, d, &mut co, &mut u.czyta, t("Czyta słowa z ekranu"), t("Czasem zauważa słowo przy kursorze i pyta, co znaczy. Robi to na tym komputerze, niczego nie zapisuje ani nie wysyła."), &[(t("Zapytaj o jedno"), Czytaj, 0)]);
             suwak(ui, &mut u.dzwieki, &mut u.glosnosc, t("Dźwięki"), t("Odzywa się głównie wtedy, gdy się nim zajmujesz."));
             ui.add_enabled_ui(u.dzwieki, |ui| wiersz(ui, d, &mut co, &mut u.ustepuje, t("Milknie, gdy coś gra"), t("Nie wydaje dźwięków, gdy słychać film, muzykę albo rozmowę w innym programie."), &[]));
@@ -1235,6 +1262,7 @@ impl Okno {
             wiersz(ui, d, &mut co, &mut u.cisza, t("Cisza i spokój"), t("Siedzi albo śpi, nie zagaduje i nie psoci."), &[]);
             wiersz(ui, d, &mut co, &mut u.domek, t("Domek na ekranie"), &domek, &[(t("Idź do siebie"), DoDomku, 0), (t("Idź spać"), Spij, 0)]);
             wiersz(ui, d, &mut co, &mut u.caly_ekran, t("Chodzi po całym ekranie"), t("Wyłącz, a zostanie przy dolnej krawędzi."), &[(t("Zawołaj"), Zawolaj, 0)]);
+            wiersz(ui, d, &mut co, &mut u.grawitacja, t("Grawitacja"), t("Chodzi po pasku zadań i po oknach, przeskakuje z jednego na drugie, a gdy podłoga się skończy, spada. Zabawki i jedzenie też."), &[]);
             wiersz(ui, d, &mut co, &mut u.na_pelnym_ekranie, t("Pokazuj na pełnym ekranie"), t("Gdy wyłączone, znika na czas filmu albo gry i sam wraca."), &[]);
         });
         grupa(ui, t("Program"), false, |ui| {
@@ -1243,6 +1271,7 @@ impl Okno {
             if aktualizacje::dostepne() {
                 self.aktualizacje(ui);
             }
+            self.dane(ui);
         });
         if let Some(r) = co {
             self.kaz(ui.ctx().time(), r);
@@ -1277,6 +1306,69 @@ impl Okno {
         ui.add_space(4.0);
     }
 
+    fn dane(&mut self, ui: &mut Ui) {
+        let trwa = self.usuwanie.is_some();
+        let przyciski = if self.usuwa { [t("Usuń i wyłącz PulPeta"), t("Zostaw")] } else { [t("Otwórz folder"), t("Usuń dane")] };
+        let opis = if trwa {
+            t("Usuwam…")
+        } else if self.usuwa {
+            t("Na pewno? Zwierzak zapomni przyjaźń, stroje, ustawienia, przypomnienia, nauczone rysunki i układ ikon. Znikną też zapisane naklejki. Sam program zostanie. Tego nie da się cofnąć.")
+        } else if ustawienia::obok_programu() {
+            t("Ustawienia i pamięć zwierzaka są w folderze obok programu.")
+        } else {
+            t("Ustawienia i pamięć zwierzaka są tylko na tym komputerze.")
+        };
+        // Zwierzak w drodze na ekran zapisałby się od nowa, a przerwana aktualizacja zostawiłaby bałagan.
+        let mozna = !trwa && self.wypuszczono.is_none() && !self.aktualizacja.lock().unwrap().1;
+        ui.horizontal(|ui| {
+            ui.spacing_mut().item_spacing.x = 10.0;
+            let szer: f32 = przyciski.iter().map(|p| napis(ui, p, 15.0, false, TUSZ, f32::INFINITY).size().x + 38.0).sum();
+            let g = napis(ui, opis, 14.0, false, CICHY, ui.available_width() - szer - 60.0);
+            let (r, _) = ui.allocate_exact_size(vec2(ui.available_width() - szer, (g.size().y + 24.0).max(52.0)), Sense::hover());
+            let gora = r.center().y - (g.size().y + 22.0) / 2.0;
+            ui.painter().text(pos2(r.left() + 60.0, gora), Align2::LEFT_TOP, t("Dane PulPeta"), czcionka(16.0, false), TUSZ);
+            ui.painter().galley(pos2(r.left() + 60.0, gora + 22.0), g, CICHY);
+            let pierwszy = ui.add_enabled_ui(!self.usuwa || mozna, |ui| guzik(ui, przyciski[0], false)).inner.clicked();
+            let drugi = ui.add_enabled_ui(self.usuwa || mozna, |ui| guzik(ui, przyciski[1], false)).inner.clicked();
+            match (self.usuwa, pierwszy, drugi) {
+                (false, true, _) => {
+                    let _ = Command::new("explorer").arg(ustawienia::folder()).spawn();
+                }
+                (true, true, _) => self.usun_dane(ui.ctx()),
+                (_, _, true) => self.usuwa = !self.usuwa,
+                _ => {}
+            }
+        });
+        ui.add_space(4.0);
+    }
+    /// W tle, bo zwierzak zapisuje się przy wyłączaniu i trzeba na niego poczekać. Po udanym usunięciu kończy też okno.
+    fn usun_dane(&mut self, ctx: &egui::Context) {
+        self.usuwa = false;
+        let (wyslij, dziala, autostart, ctx) = (self.lacze.wyslij, self.lacze.dziala, self.autostart == Some(true), ctx.clone());
+        self.usuwanie = Some(std::thread::spawn(move || {
+            wyslij(false, Polecenie::Zakoncz, 0);
+            let start = Instant::now();
+            while dziala() && start.elapsed() < Duration::from_secs(6) {
+                std::thread::sleep(Duration::from_millis(100));
+            }
+            // Okno zwierzaka znika chwilę przed końcem programu.
+            std::thread::sleep(Duration::from_millis(500));
+            let blad = if dziala() {
+                t("Zwierzak nie chce się wyłączyć. Spróbuj jeszcze raz za chwilę.").into()
+            } else if let Err(e) = ustawienia::usun_wszystko() {
+                tf("Nie wszystko dało się usunąć: {1}", &[&e])
+            } else {
+                if autostart {
+                    let _ = autostart::ustaw(false);
+                }
+                // Zwykłe zamknięcie okna zapisałoby ustawienia od nowa.
+                std::process::exit(0)
+            };
+            ctx.request_repaint();
+            blad
+        }));
+    }
+
     fn aktualizacje(&mut self, ui: &mut Ui) {
         let (wiesc, trwa) = self.aktualizacja.lock().unwrap().clone();
         let opis = if wiesc.is_empty() { tf("Teraz jest wersja {1}. Nowe pobiera z GitHuba, najwyżej raz dziennie.", &[&WERSJA]) } else { wiesc };
@@ -1284,7 +1376,7 @@ impl Okno {
             ui.spacing_mut().item_spacing.x = 10.0;
             let guzik_szer = napis(ui, t("Sprawdź teraz"), 15.0, false, TUSZ, f32::INFINITY).size().x + 38.0;
             przelacznik(ui, &mut self.u.aktualizacje, t("Aktualizuj automatycznie"), &opis, ui.available_width() - guzik_szer);
-            if ui.add_enabled_ui(!trwa, |ui| guzik(ui, t("Sprawdź teraz"), false)).inner.clicked() {
+            if ui.add_enabled_ui(!trwa && self.usuwanie.is_none(), |ui| guzik(ui, t("Sprawdź teraz"), false)).inner.clicked() {
                 let (stan, ctx) = (self.aktualizacja.clone(), ui.ctx().clone());
                 let mow = move |co: String, trwa| {
                     *stan.lock().unwrap() = (co, trwa);

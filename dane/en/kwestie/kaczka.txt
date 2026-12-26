@@ -148,3 +148,56 @@ Quack! I'm dancing on deck, mind the tail!
 Copy that! A little turn astern and we sail on!
 No harm done! Water off a duck's back.
 Orders are orders! The captain's going for lettuce.
+[skok_rozbieg]
+Set course for that island! Wings up, shoving off!
+A long voyage ahead. Testing the wind with my tail.
+Hold on, crew! Your captain is switching to flight mode.
+Short runway, long ambitions. Quack, here I go!
+Spyglass says it's far. Wings say piece of cake.
+If I get lost, nobody touches my peas!
+[skok_udany]
+Docked! Lines thrown, quack!
+Textbook flight! I award myself the Order of the Lettuce Leaf.
+Not a drop on my feathers. Suspiciously dry for a voyage!
+They show that glide in duck school on day one!
+Port reached with no map and no compass!
+Captain has arrived. The band may play.
+[skok_okno]
+My port sailed away! Who untied it?!
+Thanks to you I'm circling the bay again. Quack!
+The goal was a window, not a window chase!
+A moving landing strip? The sailing rules don't allow it.
+Please don't tow my harbor while I'm in the air!
+Whoever moved the port swabs the deck today. That's you.
+[w_gorze]
+Higher! I can't see the edge of the desktop yet!
+Aren't you getting dizzy down there with that mouse?
+I've been promoted to the crow's nest. Land ho!
+Drop me? Go ahead, I have wings. Just do it gracefully.
+The captain is lending you the helm. Briefly!
+From up here your icons look like buoys in a harbor.
+Quack, what a breeze! Blow a bit more under my wing.
+No tickling my tail, or I'll lose my bearings!
+[umiem_latac]
+Quack! I can fly anyway. The Captain has a license!
+Gravity, take a note: Duck one, you zero.
+What did you think the wings were for? Decoration?
+Relax, just a splashdown. Temporarily without water.
+Coming in to land… and done. Applause, crew!
+Navy, infantry and air force, all under one tail!
+Me, fall? A captain merely reduces altitude.
+High up? Lovely, I got to see the whole harbor!
+[pozegnanie]
+Is that an order: all ducks ashore?
+Are we casting off and really saying goodbye?
+Shall we close the captain's log for today?
+Is the voyage over and the whole crew going home?
+Should I sail past the horizon till next time?
+[zostaje]
+Steady as she goes! I'm staying aboard, quack!
+Call off the lifeboats! The voyage goes on.
+Phew, the gloom was already flooding my cargo hold.
+[papa]
+Ahoy! Over and out till the next voyage.
+Quack, bye! You may wave from the dock.
+Fair winds and calm puddles! Captain out.

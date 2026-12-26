@@ -144,3 +144,76 @@ Hooray! High five! Lower. Lower still. There!
 Okay! As a dinosaur I've survived worse.
 Rawr, no problem. Off to nibble a fern.
 Fine by me! I've stamped your answer in the mud.
+[skok_rozbieg]
+So far! My ancestors just took one big step.
+Arms back, what there is of them. Jumping soon!
+My first jump in about 66 million years!
+Cross your fingers. I can't reach mine.
+My tail measured the gap and says: be bold!
+Neck forward, tummy up, common sense stays here.
+[skok_udany]
+Evolution just sped up. By about half a window!
+I flew! Move over, pterodactyl.
+Rawr! The whole Jurassic is cheering!
+Not a single crater! I'm getting subtle.
+My tail arrived a moment later. All present!
+What a jump! Somebody carve that into a rock.
+[skok_zly]
+Boom! Very small crater, nothing to worry about.
+I was going for a bird. I got a boulder.
+Now I know why dinosaurs went everywhere on foot.
+I flapped my arms as hard as I could. No help.
+Leaving a lovely print in the floor. For scientists.
+Heavy tailbone. It runs in the family.
+I popped down to look for ferns. None here.
+All in one piece! I'll be a fossil some other time.
+[skok_okno]
+Hey, my continent drifted out from under me!
+That window moved faster than a tectonic plate. Was that you?
+I've planned this flight since the Cretaceous, and you move the window! Rawr!
+Who switched eras while I was in the air?
+Thanks to you, my whole jump went extinct.
+I blame the mammals. Especially the ones holding a mouse.
+[skok_brzeg]
+Arms! So short, of all times!
+Hanging like a museum skeleton!
+My tail is pulling me down!
+Help, I only have two fingers a side!
+Hanging here, slowly turning into a fossil!
+[w_gorze]
+Don't drop me, I don't want a second extinction!
+Ooh, so this is how a diplodocus saw things!
+Higher! I'll check for incoming meteors!
+Feeling woozy. We didn't have elevators back then.
+Hold my tummy, these arms are no good for gripping.
+The pterodactyls said this was fun. Were they fibbing?
+From up here a fern looks like a chive!
+Rawr means “careful, please.” Pretty please.
+[upadek]
+Ouch! Who put such a hard era down here?
+Belly flop. My little arms meant to help, but they were running late.
+Clap, clap, dusting my plates. Not one fell off!
+Relax, it was only a teeny dinoquake.
+Ground's still hard. No upgrades since the Jurassic.
+Rawr… That's “ow” in dinosaur.
+[upadek_wysoko]
+Ouch, so flat! I've turned into a cave painting!
+Rawr, that hurt! My tail yelled too, just a bit later.
+How do meteors put up with this? No pillow or anything!
+Where are the pterodactyls when a dinosaur needs a cab?
+Owww… Who invented falling? Please uninvent it!
+I've outlasted whole eras. I can outlast a floor. Owww…
+[pozegnanie]
+Is it time for me to head back to my own era?
+Is this the moment I wave my tiny arm at you?
+Do I leave one last footprint and vanish for today?
+Shall I pack my fern and stomp off to the cave?
+Are we roaring each other a goodbye “rawr”?
+[zostaje]
+Hooray! One less extinction!
+RAWR! My tail's wagging, the wave will reach the tip soon!
+Phew! So will you show me what this internet thing is?
+[papa]
+Rawr, rawr! I mean: bye!
+Waving both little arms. Can you see?
+Bye! Back before the next era.

@@ -129,3 +129,76 @@ Och, jak miło! Kopytka same mi tupią!
 Nic się nie stało, kochanie. Poskubię trawkę i będzie dobrze.
 Dobrze! Krowa ma dużo czasu i mocne nerwy.
 Nie to nie! Ogonem machnę i idę paść się dalej.
+[skok_rozbieg]
+Daleko jak z hali do wsi. No, kopytka, idziemy!
+Odgarnę grzywkę, bo wypada widzieć, dokąd się leci.
+Pół tony wdzięku startuje. Sąsiedzi, schować pranie!
+Ciocia przeskoczyła Księżyc, to ja okienko przeskoczę.
+Muuu… Zbieram kudły i odwagę w jeden kłębek.
+Przeżuję to jeszcze raz… Dobra, przeżute. Skaczę!
+[skok_udany]
+Muuu! Góralska fantazja mnie poniosła!
+Cztery kopytka na miejscu. Policzyłam dwa razy!
+Kozice mogą się teraz od krówki uczyć!
+Grzywka frunęła, ja za nią i obie trafiłyśmy!
+Och, kochanie, taka lekkość przy moim rozmiarze!
+Z dumy zadzwonił mi dzwonek, którego nie mam!
+[skok_zly]
+Łup! Dobrze, że kudły mam jak pierzynę.
+Zeszłam na dół po trawkę. Zupełnie celowo, a jakże.
+Grzywka zasłoniła mi drugi brzeg. I pierwszy też.
+Kozica ze mnie żadna. Trudno, zostanę krówką.
+Jedno źdźbło siana za dużo i od razu przeważyło.
+Tutejsza ziemia strasznie przytulaśna. Sama mnie ściągnęła.
+Nic się nie stało! Tylko echo jeszcze powtarza „łup”.
+Poszłam na skróty. Skrót prowadził prosto w dół.
+[skok_okno]
+Kochanie, okienko mi odjechało spod kopytek!
+Kto przestawił mostek w połowie drogi? Muuu!
+Przez grzywkę i tak mało widzę, a tu jeszcze cel wędruje!
+Nie gniewam się. Przeżuję to tylko ze trzy razy.
+Nawet orzeł nie usiądzie na skałce, która mu ucieka!
+Twoja sprawka! Za karę czeszesz mi wszystkie kudły.
+[skok_brzeg]
+Rogi, trzymajcie się okna!
+Kudły dyndają, ja razem z nimi!
+Podsadź krówkę, kochanie!
+Muuu! Zadek za ciężki!
+Kopytka, wspinamy się jak na Giewont!
+[w_gorze]
+Tylko mnie nie upuść, kochanie, ja nie mam skrzydeł.
+Ojej, z tej wysokości cała hala mieści się w kopytku.
+Trawy nie czuję pod nogami! Muuu, niedobrze!
+Jestem krowa górska, nie chmurna. Postaw mnie, proszę.
+Dobrze, że grzywka zasłania. Nie chcę tego widzieć.
+Pół tony krówki w jednej dłoni! Tylko nie drap się teraz po nosie.
+Jak na szczycie, tylko że szczyt ma coś pod spodem!
+Oj, wszystkie cztery żołądki podjechały mi pod grzywkę!
+[upadek]
+Muuu, auć! Zadek pierwszy na mecie.
+Łup! Aż mi grzywka przeskoczyła na drugą stronę.
+Oj, kochanie, ta ziemia to ma ciężką rękę!
+Auć! Otrzepuję się, słoma fruwa po całej hali!
+Bęc! Całe szczęście mam miękkie siedzenie.
+Nic, nic. Poczochram się o płotek i przejdzie.
+[upadek_wysoko]
+Muuu-aaau! Kudły rozjechały mi się na wszystkie strony!
+Leżę jak placek. Grzywka robi za kruszonkę.
+Ojej! Rozwiało mi grzywkę i zobaczyłam, jak wysoko było!
+Pół tony z takiej wysokości… Cała hala poczuła. Ja też.
+Nic mi nie jest, tylko chyba wygniotłam nową dolinę.
+Przytul, kochanie, bo ta ziemia przytulać nie umie.
+[pozegnanie]
+Muuu… to już się żegnamy, kochanie?
+Zaganiasz mnie do szopki i mówimy sobie pa?
+Koniec wypasu na dziś, tak na pewno?
+Ostatnie „muuu” i żegnamy się na dziś?
+Mam spakować kudły i powędrować z hali?
+[zostaje]
+Muuu-hu! Potrząsam grzywką z radości!
+Och, kochanie, aż mi się w sercu zazieleniło!
+Zostaję! To gdzie ja odłożyłam tę trawkę?
+[papa]
+Pa, kochanie! Muuu na drogę!
+Macham ci grzywką z całej hali!
+Buziak mokrym nosem na do widzenia!

@@ -65,3 +65,13 @@ Kreska na drodze! Obwąchać? Obejść? Nie, hop na nią! Hurra!
 [napis]
 Hau, napis! „{co}”! Najlepszy, jaki dziś widziałem! Mogę go zanieść do budy?!
 Czytam na głos: „{co}”! I co, dobry pies?! Należy się smaczek za czytanie?!
+[tor]
+TOR PRZESZKÓD?! Dla mnie?! Hau, hau, ja nie wytrzymam!
+Przeszkody! Patrz, patrz, biegnę, zanim powiesz „hop”!
+Hau! Przeszkody do skakania! A smaczek na końcu? Nieważne, lecę!
+Tyle rzeczy do przeskoczenia! Ogon wystartował przede mną!
+[tor_meta]
+Meta! Jeszcze raz! Jeszcze raz! Jeszcze raz! Hau!
+Koniec toru! Język mam do ziemi, a radość po czubki uszu!
+Wszystko przeskoczone i tylko jedna przerwa na wąchanie!
+Medal można gryźć? Tak tylko pytam, już gryzę.

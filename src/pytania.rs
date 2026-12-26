@@ -1,6 +1,9 @@
 //! Pytania, na które odpowiada się przyciskiem „Tak” albo „Nie”: kiedy je zadać i co zrobić potem. Moduł jest częścią `okna.rs`.
 use super::*;
 use crate::{pulpit::DOSC_PSOT, relacje, rzeczy::Zabawa};
+#[path = "nowosci.rs"]
+pub(super) mod nowosci;
+use nowosci::Nowosc;
 
 #[derive(Clone, Copy, PartialEq, Debug)]
 enum Pyta {
@@ -24,10 +27,16 @@ enum Pyta {
     Kubki,
     /// Czy zobaczyć, co męczy komputer.
     Komputer,
+    /// To samo, ale o programie, który męczył w czasie gry.
+    PoGrze,
     /// Czy siadać przy grach na cały ekran.
     Gry,
     /// Ostatni krok oprowadzania: czy otworzyć okno, w którym się go zmienia i ubiera.
     Okno,
+    /// Czy włączyć coś, co jest domyślnie wyłączone.
+    Wlaczyc(Nowosc),
+    /// Czy na pewno zakończyć.
+    Pozegnanie,
 }
 use Pyta::*;
 impl Pyta {
@@ -36,7 +45,7 @@ impl Pyta {
         match self {
             Ikony => ("pyta_ikony", 0),
             Zapamietac => ("pyta_zapamietac", 0),
-            Kolega => ("pyta_kolega", 7),
+            Kolega => ("pyta_kolega", 30),
             Chowany => ("pyta_chowany", 2),
             Zabawka(_) => ("pyta_zabawka", 2),
             Jedzenie => ("pyta_jedzenie", 2),
@@ -51,8 +60,11 @@ impl Pyta {
             Obrazek => ("pyta_obrazek", 2),
             Kubki => ("pyta_kubki", 2),
             Komputer => ("pyta_komputer", 3),
+            PoGrze => ("pyta_po_grze", 3),
             Gry => ("pyta_gry", 60),
             Okno => ("pokaz_okno", 0),
+            Wlaczyc(n) => n.opis(),
+            Pozegnanie => ("pozegnanie", 0),
         }
     }
 }
@@ -81,7 +93,6 @@ impl App {
         let mut v = vec![Jedzenie, Chowany, Kubki, Drzemka, Rysunek];
         v.extend(z.g.zabawki.iter().enumerate().filter(|(_, q)| q.1 == Zabawa::Aport).map(|(i, _)| Zabawka(i)).take(1));
         for (co, mozna) in [
-            (Kolega, u.drugi.is_none()),
             (Balwan, z.zima && u.sniezy() && u.zabawy_na_sniegu && z.ma_domek() && z.balwan < 1.0),
             (Snieg, z.zima && z.pokrywy.iter().any(|w| w.srednia() > 0.6)),
             // Kto ma włączone przypomnienia o ruchu albo coś odlicza, poradził sobie bez pytania.
@@ -97,13 +108,25 @@ impl App {
     }
     pub(super) fn krok_pytan(&mut self, dt: f32, bezczynny: f32) {
         self.sprawdz_slowo();
+        self.krok_pozegnania(dt);
         let q = &mut self.pytania;
         q.przy_komputerze = if bezczynny > 300.0 { 0.0 } else { q.przy_komputerze + dt };
         // Bez odpowiedzi temat na dziś zamknięty.
-        q.teraz.take_if(|q| self.p.z.dymek.as_ref().is_none_or(|d| d.nr != q.1));
+        if let Some((Pozegnanie, _)) = q.teraz.take_if(|q| self.p.z.dymek.as_ref().is_none_or(|d| d.nr != q.1)) {
+            self.zostaje_bez_odpowiedzi();
+        }
         // Pyta tylko, gdy ktoś jest przy komputerze i jest mu wolno.
         let (z, u) = (&self.p.z, &self.p.z.ust);
-        if u.cisza || u.ukryty || self.pelny_ekran || z.grzeczny || bezczynny > 60.0 || q.teraz.is_some() || self.pomoc.is_some() || self.drugi.as_ref().is_some_and(|d| d.z.dymek.is_some()) || self.przekazany() || self.rysuje() || MENU.load(Relaxed) || !z.wolny() {
+        if u.cisza || u.ukryty || self.pelny_ekran || self.caly_ekran || z.grzeczny || bezczynny > 60.0 {
+            return;
+        }
+        // Te zegary idą też, gdy zwierzak chodzi albo coś robi: inaczej pytałby dwa razy rzadziej.
+        self.pytania.do_czytania -= dt;
+        if u.pytania {
+            self.pytania.za -= dt;
+            self.nowosci.krok(dt);
+        }
+        if self.pytania.teraz.is_some() || self.pomoc.is_some() || self.drugi.as_ref().is_some_and(|d| d.z.dymek.is_some()) || self.przekazany() || self.rysuje() || MENU.load(Relaxed) || !z.moze_pytac() {
             return;
         }
         if self.p.z.oprowadza() {
@@ -112,21 +135,25 @@ impl App {
             }
             return;
         }
-        (self.pytania.za, self.pytania.do_czytania) = (self.pytania.za - dt, self.pytania.do_czytania - dt);
-        if u.czyta && self.pytania.do_czytania <= 0.0 && crate::czyta::umie() {
+        if u.czyta && self.pytania.do_czytania <= 0.0 && z.wolny() && crate::czyta::umie() {
             return self.poczytaj(false);
         }
         if !u.pytania {
             return;
         }
+        if let Some(co) = self.nowosc(dt) {
+            return self.zadaj(co);
+        }
+        let u = &self.p.z.ust;
         let czas = teraz();
         let wolno = |p: &Pyta| self.pamiec.nie_pytaj.get(p.opis().0).is_none_or(|k| *k <= czas);
         let co = if self.pulpit.psoty > 0 && wolno(&Ikony) && (self.pulpit.psoty >= DOSC_PSOT || fastrand::u8(..100) == 0) {
             Some(Ikony)
-        } else if (self.dlugo_sapie() || self.sapal_w_grze()) && u.czuwa && wolno(&Komputer) {
+        } else if self.gry.przeszkoda().is_some() && u.czuwa && wolno(&PoGrze) {
+            Some(PoGrze)
+        } else if self.dlugo_sapie() && u.czuwa && wolno(&Komputer) {
             Some(Komputer)
-        } else if !u.oglada_gry && !self.pamiec.nie_pytaj.contains_key(Gry.opis().0) && self.gry.po_grze() {
-            // Raz, po pierwszej dłuższej grze.
+        } else if !u.oglada_gry && wolno(&Gry) && self.gry.po_grze() {
             Some(Gry)
         } else if self.pytania.za <= 0.0 {
             fastrand::choice(self.propozycje().into_iter().filter(wolno).collect::<Vec<_>>())
@@ -143,16 +170,35 @@ impl App {
         }
     }
     fn zadaj(&mut self, co: Pyta) {
-        self.pytania.za = 60.0 * (45 + fastrand::u32(..60)) as f32;
-        let sekcja = co.opis().0;
-        if co == Komputer {
-            self.gry.zapomnij();
+        let z_gry = self.gry.przeszkoda().filter(|_| co == PoGrze).map(|(k, c, _)| (k.sciezka.clone(), k.program.ile_czego(*c)));
+        if z_gry.as_ref().is_some_and(|z| !crate::komputer::ma_okno(&z.0)) {
+            // Zamknięty razem z grą, więc nie ma o czym mówić.
+            self.gry.wez_przeszkode();
+            return;
         }
-        // Pominięte ikony: spyta jeszcze raz za parę godzin, resztę dopiero jutro.
-        self.pamiec.nie_pytaj.insert(sekcja.into(), teraz() + if co == Ikony { 4 * 3600 } else { 20 * 3600 });
+        if co == PoGrze && z_gry.is_none() {
+            return;
+        }
+        // Po propozycji włączenia czegoś zwykłe pytanie też ma chwilę poczekać, ale nie znika.
+        self.pytania.za = if matches!(co, Wlaczyc(_) | Kolega) { self.pytania.za.max(720.0) } else { 60.0 * (45 + fastrand::u32(..60)) as f32 };
+        self.odsun_nowosci();
+        let sekcja = co.opis().0;
+        // Pominięte ikony: spyta jeszcze raz za parę godzin, resztę dopiero jutro. Każda gra to osobna sprawa, byle nie co kwadrans.
+        let godzin = match co {
+            Ikony => 4,
+            PoGrze => 1,
+            Wlaczyc(_) | Kolega => {
+                let razy = self.pamiec.pominiete.entry(sekcja.into()).or_default();
+                *razy = razy.saturating_add(1);
+                if let Wlaczyc(n) = co { n.przerwa(*razy) } else if *razy > 2 { 14 * 24 } else { 44 }
+            }
+            _ => 20,
+        };
+        self.pamiec.nie_pytaj.insert(sekcja.into(), teraz() + godzin * 3600);
         let z = &mut self.p.z;
         let tekst = match co {
             Kolega => z.wypowiedz(sekcja).into(),
+            PoGrze if let Some((sciezka, ile)) = z_gry => z.ogolne(sekcja, &ile).replace("{program}", &crate::komputer::nazwa(&sciezka)),
             Zabawka(i) => z.ogolne(sekcja, "").replace("{rzecz}", &crate::jezyk::z_przedimkiem(z.g.zabawki[i].0.nazwa())),
             _ => z.ogolne(sekcja, ""),
         };
@@ -211,6 +257,10 @@ impl App {
         if self.klik_pomocy(k) {
             return;
         }
+        // Drugie kliknięcie w „Zakończ” nie trafia w przycisk, który dopiero co wyskoczył pod kursorem.
+        if self.p.z.dymek.as_ref().is_some_and(|d| d.pyta && d.wiek < 0.35) {
+            return;
+        }
         let guzik = self.p.dym.guzik(k, self.p.dpi);
         self.p.z.dymek = None;
         if let (Some((co, _)), Some(tak)) = (self.pytania.teraz.take(), guzik) {
@@ -228,10 +278,21 @@ impl App {
             }
             return;
         }
+        self.pamiec.pominiete.remove(sekcja);
+        match co {
+            Pozegnanie => return self.odpowiedz_na_pozegnanie(tak),
+            Wlaczyc(n) => return self.odpowiedz_na_nowosc(n, tak),
+            _ => {}
+        }
         z.odpowiedziano(tak || co == Cisza);
         if !tak {
             if dni > 0 {
                 self.pamiec.nie_pytaj.insert(sekcja.into(), teraz() + dni * 86400);
+            }
+            if co == PoGrze {
+                // Kto nie chce pomocy po grze, nie chce też za chwilę pytania, czy komputerowi nie ciężko.
+                let do_kiedy = self.pamiec.nie_pytaj.entry("pyta_komputer".into()).or_default();
+                *do_kiedy = (*do_kiedy).max(teraz() + 20 * 3600);
             }
             if co == Ikony {
                 // Samo „Nie” to jeszcze nie zgoda na nowe miejsca, więc o nią pyta osobno. Bez odpowiedzi pamięta po staremu.
@@ -251,17 +312,27 @@ impl App {
             Ikony => (Po::IkonyNaMiejsce, 1),
             Zapamietac => (Po::ZapamietajIkony, 0),
             Kolega => {
-                z.powiedz("na_tak");
                 let kto = relacje::towarzysz(z.g.id);
-                return self.zmien(false, |u| u.zapros(kto));
+                if self.zmienione(false, |u| u.zapros(kto)) {
+                    // Odesłany potem kolega nie wraca zaraz jako nowa propozycja.
+                    self.pamiec.nie_pytaj.insert(sekcja.into(), teraz() + 180 * 86400);
+                    self.p.z.powiedz("na_tak");
+                }
+                return self.zapisz_pamiec();
             }
-            Komputer => return self.przewietrz(),
+            Komputer | PoGrze => return self.przewietrz(),
             Gry => {
-                self.zmien(false, |u| u.oglada_gry = true);
+                if !self.zmienione(false, |u| u.oglada_gry = true) {
+                    return;
+                }
+                self.pamiec.nie_pytaj.insert(sekcja.into(), teraz() + 180 * 86400);
+                self.zapisz_pamiec();
                 return self.p.z.mow(t("Super! Przy następnej grze siadam w rogu. Wyłączysz to w oknie, w „Zachowaniu”."));
             }
             Cisza => {
-                self.zmien(false, |u| u.gadanie_min = 10);
+                if !self.zmienione(false, |u| u.gadanie_min = 10) {
+                    return;
+                }
                 return self.p.z.mow(t("Dobrze, od teraz będzie tu trochę ciszej. Zmienisz to w oknie, w „Zachowaniu”."));
             }
             Chowany => (Po::Zabawa, zabawy::CHOWANY),
@@ -276,7 +347,7 @@ impl App {
             Ciekawostka => (Po::Ciekawostka, 0),
             Rysunek => (Po::Rysuj, 0),
             Drzemka => (Po::Spij, 0),
-            Okno => return,
+            Okno | Wlaczyc(_) | Pozegnanie => return,
         };
         if matches!(co, Zabawka(_) | Jedzenie | Balwan | Snieg | Rysunek | Drzemka) {
             z.powiedz("na_tak");

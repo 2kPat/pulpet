@@ -128,3 +128,76 @@ Król podskoczył z radości! Dwa razy! Bardzo dostojnie!
 Król skinął głową i nie stracił humoru. Grzywa też nie.
 Dobrze! Zapiszę w kronice: był piękny dzień, padło „nie”.
 Nic to! Dzielny lew idzie się wygrzać na słońcu.
+[skok_rozbieg]
+Poddani, odsunąć się! Następca tronu będzie fruwał!
+Duża przepaść. Ale moja odwaga jest większa. O włos z grzywy.
+Najpierw groźna mina, żeby ta dziura się przestraszyła.
+Tamta kraina też należy do mnie. Idę ją objąć!
+Kuperek w górę, nos przy ziemi, jak uczyła mama.
+Zapisać w kronice: książę nie zawahał się ani razu. Prawie.
+[skok_udany]
+Widzieliście?! Od dziś nazywać mnie Lwem Skrzydlatym!
+Jeden sus i granice królestwa poszerzone!
+Grzywa urosła od tego lotu. Czuję, że o jeden włos!
+RRRA! Taki skok zasługuje na pomnik. Ze mną na górze.
+Nawet dorosłe lwy tak nie umieją. Znaczy, chyba. Nie pytałem.
+Uff… to znaczy: oczywiście! Nigdy w siebie nie wątpiłem.
+[skok_zly]
+To był królewski przegląd dolnych prowincji.
+Ogłaszam, że podłoga sama rzuciła mi się do łap. Z uwielbienia!
+Kto się zaśmieje, ten myje mi grzywę przez tydzień!
+Król wylądował na brzuszku. Brzuszek milczy z godnością.
+Kto zatwierdził taką szeroką przepaść? Nie ja! Żądam śledztwa!
+Trąby miały grać przy lądowaniu. Dobrze, że zaspały.
+Miau… Tego nie było. Proszę zapisać: ryk bojowy.
+Na portretach przodków nikt nie leży na brzuchu. Będę pierwszy!
+[skok_okno]
+Kto śmie przesuwać ziemie królewskie w czasie przelotu?!
+Okno uciekło przed majestatem. Winny trzyma myszkę!
+Tak się nie traktuje monarchy w powietrzu!
+Skok był doskonały. Zawiódł czynnik ludzki, czyli ty.
+Za to grozi surowa kara: pięć minut czochrania grzywy!
+Wydaję dekret: podczas moich lotów okna stoją na baczność!
+[skok_brzeg]
+Straż! Książę wisi!
+Król nie dynda. Król zwisa dostojnie.
+Pazurki, w imieniu korony, trzymać!
+Niech nikt nie patrzy, jak macham nóżkami!
+Rrr! Wciągam się siłą woli!
+[w_gorze]
+Wyżej! Niech całe królestwo podziwia swego pana!
+Wcale się nie boję. Trzymam się ciebie z uprzejmości.
+Ostrożnie, niesiesz przyszłość monarchii!
+Stąd wyglądam na ogromnego, prawda? Powiedz, że tak.
+Upuścić księcia to obraza majestatu. Uprzedzam grzecznie.
+Łapy mi się pocą z… z potęgi. Tak się pocą królowie.
+Odstaw mnie, gdy każę. Czyli… już. Proszę. Miau.
+Jak na skale nad sawanną! Brakuje tylko chóru.
+[upadek]
+Miau! Znaczy RRR! To był okrzyk bojowy.
+Au! Kuperek przyjął cios za całe królestwo.
+Otrzepuję grzywę. Jedenaście włosów, zgadza się.
+Łup! Następnym razem proszę rozłożyć dywan.
+Oj! Ten tron stał niżej, niż myślałem.
+Kto tak twardo wita następcę tronu?!
+[upadek_wysoko]
+Auuu! Chcę do mamy… To znaczy: wezwać nadwornego medyka!
+Auć! Dzisiejsze panowanie odbędzie się na leżąco.
+Nie płaczę! To grzywa weszła mi do oka.
+Król zaciska kły i mówi tylko: auć. Auć! AUĆ!
+Ta podłoga zostanie wygnana z królestwa. Jak tylko wstanę.
+Rozpłaszczony, lecz nadal majestatyczny. Głównie wszerz.
+[pozegnanie]
+Czy król ma zejść z tronu i pożegnać swój lud?
+Naprawdę zamykamy dziś królestwo?
+Mam wydać ostatni ryk na dzisiaj i powiedzieć „pa”?
+Mam odłożyć koronę na poduszkę i się pożegnać?
+Książę rusza do jaskini i na dziś mówi pa?
+[zostaje]
+Rrraaa! Pożegnanie odwołane! Panuję dalej!
+Uff! Wcale się nie bałem. Tylko grzywa trochę.
+Ogłaszam nowe święto: Dzień, w Którym Zostałem!
+[papa]
+Król idzie spać. Rrr… pa!
+Bywaj, mój ulubiony ludu!
+Do jutra! Popilnuj mi tronu.

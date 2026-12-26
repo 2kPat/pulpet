@@ -143,3 +143,76 @@ Best day of my life! And I've had about three!
 Okay! What does “no” mean? Aha! Then okay!
 Peep! No harm done, my fluff didn't even droop!
 All right! Ooh, a speck! I'm already happy about something else.
+[skok_rozbieg]
+That's far! How much is far?
+My first big jump! Remember this day.
+One, two, five… I'll learn counting later!
+I've got little wings. Time to find out why!
+Peep! It's so far over there, it's exciting!
+Fluffing up. Just in case, it'll be soft!
+[skok_udany]
+Peep-peep! I flew it! I mean I jumped it!
+I'm an eagle! A small yellow one!
+I did it on my first try! With me, everything's a first.
+Look, look! My feet landed right along with me!
+An egg could never do that!
+That jump grew me a whole new feather!
+[skok_zly]
+Plop! My wings were meant to switch on, but they're asleep.
+Falling is just like jumping, only shorter!
+No worries, I've been squishy ever since I hatched.
+Did I flap too softly? Or am I just too short?
+Floor! Hi! Long time no see.
+May I have my first time again?
+When I grow into a rooster, I'll make it. Any day now! Maybe.
+I rolled like an egg, but nothing cracked!
+[skok_okno]
+Hey! There was a window there a second ago! I saw it!
+The window walked off! Did you tell it to?
+Peep! No moving things while someone's flying! New world rule!
+It ran away! Do windows hatch and start running too?
+I flew it right! Your hand flew it wrong!
+Tell the window to wait. It listens to you.
+[skok_brzeg]
+Peep! I'm hanging! Is that right?
+My little wing is slipping!
+My feet want a stair step!
+Holding with my beak, mmm-mm!
+Boost me? I weigh next to nothing!
+[w_gorze]
+Don't drop me, I don't have my grown-up feathers yet!
+Higher! Maybe I'll see where the sun lives!
+So this is called height? Not sure I like it.
+The floor got so tiny! Was it an egg once too?
+Roosters hardly fly, and I'm hardly a rooster!
+My legs are shaking, but I'm too curious not to look.
+Hold me like a little egg, okay?
+If I sneeze, will I fly off? Better hold tighter.
+[upadek]
+Peep! That floor and I are not going to be friends!
+Ouch! Oh, wait, only my fluff got squished.
+Bonk, right on the bottom! Good thing it's round.
+Counting feathers… One, two, lots! I think they're all here.
+Peep, peep… Kiss it better?
+Roly, roly… stop! Am I a ball?
+[upadek_wysoko]
+Peeep… I was a little ball, and now I'm a yellow sticky note!
+Every feather hurts, one by one! And I'm still learning to count!
+Stars! My first ever! Pretty, but they keep spinning.
+When I'm a rooster, I'm banning heights like that!
+I want my egg back! Nobody fell anywhere in there.
+I flapped and flapped! Are my wings out of order, peep?
+[pozegnanie]
+Peep? Is it time for my very first “bye-bye”?
+Should I tuck myself in like an egg and disappear for today?
+Are we really saying “see you” right now?
+Do we turn off the sunshine and say bye?
+Shall I flap my wing goodbye?
+[zostaje]
+Hooray! I'm staying! Best news since I hatched!
+Phew! A sad face was growing. Putting it away!
+Peep! Sitting close, closer, closest!
+[papa]
+Bye-bye! My beak is blowing you a kiss!
+Night night! Off to grow.
+Peep… bye! Flapping both wings!

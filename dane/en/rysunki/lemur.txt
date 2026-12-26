@@ -74,3 +74,13 @@ A line? No, a riser for the soloist! Up I hop and bow to both sides!
 [napis]
 Lyrics for my new song: “{co}”! La, la, la! I know the chorus by heart already!
 A neon sign over my stage! It says “{co}”! Lights, tail, clap!
+[tor]
+An obstacle course! That's my new dance routine. Music, please!
+Obstacles in a row? Spotlight on me, I'm jumping with a twirl!
+These obstacles are my dance floor! Tail, you sing backup!
+Audience, sit down! Tonight, the grand obstacle-jumping revue!
+[tor_meta]
+Finish! A bow, another bow, and a third, by popular demand.
+I'm panting in rhythm, so this totally counts as a song.
+Course conquered! A medal, flowers, and my own dressing room, please.
+Encore? Draw a harder number, I know this one by heart!

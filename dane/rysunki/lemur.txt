@@ -74,3 +74,13 @@ Kreska? Nie, podwyższenie dla solisty! Wskakuję i kłaniam się w obie strony!
 [napis]
 Mam słowa do nowej piosenki: „{co}”! La, la, la! Refren już umiem na pamięć!
 Neon nad moją sceną! Świeci na nim „{co}”! Światła, ogon, klask!
+[tor]
+Tor przeszkód! To mój nowy układ taneczny. Muzyka, proszę!
+Przeszkody w rządku? Światła na mnie, skaczę z piruetem!
+Te przeszkody to dla mnie parkiet! Ogon robi chórki!
+Publiczność, siadać! Dziś wielka rewia skakania przez przeszkody!
+[tor_meta]
+Meta! Ukłon, drugi ukłon i trzeci, bo publiczność nalega.
+Sapię do rytmu, więc ta zadyszka liczy się jako piosenka.
+Tor pokonany! Poproszę medal, kwiaty i własną garderobę.
+Bis? Dorysuj trudniejszy numer, ten mam już w małym palcu!

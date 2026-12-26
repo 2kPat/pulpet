@@ -20,7 +20,7 @@ use windows::{
 };
 
 /// Próbna kopia widzi tylko programy testowe i udawany ekran, więc nie może zamknąć ani przestawić niczego prawdziwego.
-fn proba() -> bool {
+pub fn proba() -> bool {
     std::env::var_os("ZWIERZAK_PROBA").is_some()
 }
 
@@ -43,7 +43,7 @@ pub struct Pomiar {
     pub procesor: f32,
     /// None = Windows nie podaje obciążenia tej karty.
     pub karta: Option<f32>,
-    /// Przez jaką część czasu dysk był zajęty.
+    /// Przez jaką część czasu był zajęty dysk z Windowsem. Kopiowanie na pendrive nie spowalnia całego komputera.
     pub dysk: Option<f32>,
     /// Zajęte i razem, w GB.
     pub pamiec: (f32, f32),
@@ -57,6 +57,7 @@ struct Proces {
     pamiec: i64,
     /// Numer procesu, który go uruchomił.
     rodzic: u32,
+    start: i64,
 }
 
 /// Procesy z jednego zapytania do Windows; żadnego nie trzeba otwierać.
@@ -80,7 +81,7 @@ fn procesy() -> HashMap<u32, Proces> {
         let liczba = |o: usize| unsafe { *(p.add(o) as *const i64) };
         let (nastepny, nazwa) = unsafe { (*(p as *const u32), &*(p.add(56) as *const UNICODE_STRING)) };
         let exe = if nazwa.Buffer.is_null() { String::new() } else { String::from_utf16_lossy(unsafe { std::slice::from_raw_parts(nazwa.Buffer.0, nazwa.Length as usize / 2) }).to_lowercase() };
-        wynik.insert(liczba(80) as u32, Proces { exe, czas: liczba(40) + liczba(48), bajty: liczba(232) + liczba(240), pamiec: liczba(8), rodzic: liczba(88) as u32 });
+        wynik.insert(liczba(80) as u32, Proces { exe, czas: liczba(40) + liczba(48), bajty: liczba(232) + liczba(240), pamiec: liczba(8), rodzic: liczba(88) as u32, start: liczba(32) });
         if nastepny == 0 {
             return wynik;
         }
@@ -103,33 +104,33 @@ impl Liczniki {
             }
             // Brak któregoś licznika to nie błąd: potem po prostu nie poda liczby.
             PdhAddEnglishCounterW(l.pytanie, w!(r"\GPU Engine(*engtype_3D)\Utilization Percentage"), 0, &mut l.karta);
-            PdhAddEnglishCounterW(l.pytanie, w!(r"\PhysicalDisk(_Total)\% Idle Time"), 0, &mut l.dysk);
+            PdhAddEnglishCounterW(l.pytanie, w!(r"\PhysicalDisk(*)\% Idle Time"), 0, &mut l.dysk);
             PdhCollectQueryData(l.pytanie);
         }
         Some(l)
     }
-    /// Silniki karty: proces, silnik i procent.
-    fn karta(&self) -> Option<Vec<(u32, String, f32)>> {
+    /// Licznik z gwiazdką: nazwa i wartość każdej pozycji.
+    fn wszystkie(licznik: PDH_HCOUNTER) -> Vec<(String, f32)> {
         let (mut n, mut ile) = (0, 0);
         unsafe {
-            PdhGetFormattedCounterArrayW(self.karta, PDH_FMT_DOUBLE, &mut n, &mut ile, None);
+            PdhGetFormattedCounterArrayW(licznik, PDH_FMT_DOUBLE, &mut n, &mut ile, None);
             let mut b = vec![0u64; n as usize / 8 + 1];
             let p = b.as_mut_ptr() as *mut PDH_FMT_COUNTERVALUE_ITEM_W;
-            if n == 0 || PdhGetFormattedCounterArrayW(self.karta, PDH_FMT_DOUBLE, &mut n, &mut ile, Some(p)) != 0 {
-                return None;
+            if n == 0 || PdhGetFormattedCounterArrayW(licznik, PDH_FMT_DOUBLE, &mut n, &mut ile, Some(p)) != 0 {
+                return vec![];
             }
-            Some(std::slice::from_raw_parts(p, ile as usize).iter().filter_map(|i| silnik_karty(&i.szName.to_string().ok()?, i.FmtValue.Anonymous.doubleValue as f32)).collect())
+            std::slice::from_raw_parts(p, ile as usize).iter().filter(|i| i.FmtValue.CStatus <= PDH_CSTATUS_NEW_DATA).filter_map(|i| Some((i.szName.to_string().ok()?, i.FmtValue.Anonymous.doubleValue as f32))).collect()
         }
-    }
-    fn dysk(&self) -> Option<f32> {
-        let mut v = PDH_FMT_COUNTERVALUE::default();
-        unsafe { (PdhGetFormattedCounterValue(self.dysk, PDH_FMT_DOUBLE, None, &mut v) == 0).then(|| (100.0 - v.Anonymous.doubleValue as f32).clamp(0.0, 100.0)) }
     }
 }
 impl Drop for Liczniki {
     fn drop(&mut self) {
         unsafe { PdhCloseQuery(self.pytanie) };
     }
+}
+/// Pozycje licznika to „0 C: D:”, „1 E:” i „_Total”; średnia ze wszystkich ukryłaby jeden zapchany dysk obok wolnego.
+fn zajety_dysk(bezczynne: &[(String, f32)], litera: &str) -> Option<f32> {
+    bezczynne.iter().find(|d| d.0.split(' ').any(|l| l.eq_ignore_ascii_case(litera))).map(|d| (100.0 - d.1).clamp(0.0, 100.0))
 }
 /// Z „pid_12_luid_0x0_0xAB_phys_0_eng_0_engtype_3D” proces i silnik.
 fn silnik_karty(nazwa: &str, ile: f32) -> Option<(u32, String, f32)> {
@@ -153,10 +154,11 @@ impl Miernik {
         }
         let mut m = MEMORYSTATUSEX { dwLength: size_of::<MEMORYSTATUSEX>() as u32, ..Default::default() };
         let _ = unsafe { GlobalMemoryStatusEx(&mut m) };
-        let karta = self.liczniki.as_ref().and_then(Liczniki::karta).unwrap_or_default();
+        let wszystkie = |co: fn(&Liczniki) -> PDH_HCOUNTER| self.liczniki.as_ref().map_or(vec![], |l| Liczniki::wszystkie(co(l)));
+        let karta: Vec<_> = wszystkie(|l| l.karta).into_iter().filter_map(|(n, ile)| silnik_karty(&n, ile)).collect();
         let rdzenie = std::thread::available_parallelism().map_or(1, |n| n.get());
         let mut p = policz(&self.przed.1, &po.1, (po.0 - self.przed.0).as_secs_f32(), rdzenie, &karta);
-        p.dysk = self.liczniki.as_ref().and_then(Liczniki::dysk);
+        p.dysk = zajety_dysk(&wszystkie(|l| l.dysk), &std::env::var("SystemDrive").unwrap_or("C:".into()));
         p.pamiec = ((m.ullTotalPhys - m.ullAvailPhys) as f32 / GB, m.ullTotalPhys as f32 / GB);
         if proba() {
             // Udawany laptop z 8 GB, w którym resztę zajmuje program testowy.
@@ -169,6 +171,17 @@ impl Miernik {
 const GB: f32 = (1u64 << 30) as f32;
 const UDAWANY: &str = "udawany";
 
+/// Strony w oknach Teams, Outlooka i wielu innych programów pokazuje osobny proces; liczy się temu, kto go uruchomił.
+fn czyj(pid: u32, procesy: &HashMap<u32, Proces>) -> Option<&Proces> {
+    let mut p = procesy.get(&pid)?;
+    // Rodzic młodszy od dziecka to ktoś inny pod starym numerem; każdy krok idzie do starszego, więc pętla się kończy.
+    while p.exe == "msedgewebview2.exe"
+        && let Some(r) = procesy.get(&p.rodzic).filter(|r| r.start < p.start)
+    {
+        p = r;
+    }
+    Some(p)
+}
 fn policz(przed: &HashMap<u32, Proces>, po: &HashMap<u32, Proces>, sekund: f32, rdzenie: usize, karta: &[(u32, String, f32)]) -> Pomiar {
     let caly = sekund.max(0.001) * 1e7 * rdzenie as f32;
     let mut programy: HashMap<&str, Program> = HashMap::new();
@@ -181,7 +194,8 @@ fn policz(przed: &HashMap<u32, Proces>, po: &HashMap<u32, Proces>, sekund: f32, 
             bezczynny = procesor;
             continue;
         }
-        let q = programy.entry(&p.exe).or_insert_with(|| Program { exe: p.exe.clone(), ..Default::default() });
+        let exe = czyj(*pid, po).map_or(&p.exe, |c| &c.exe);
+        let q = programy.entry(exe).or_insert_with(|| Program { exe: exe.clone(), ..Default::default() });
         q.pidy.push(*pid);
         q.procesor += procesor;
         q.pamiec_gb += p.pamiec as f32 / GB;
@@ -191,7 +205,7 @@ fn policz(przed: &HashMap<u32, Proces>, po: &HashMap<u32, Proces>, sekund: f32, 
     let mut silniki: HashMap<&str, f32> = HashMap::new();
     for (pid, silnik, ile) in karta {
         *silniki.entry(silnik).or_default() += ile;
-        if let Some(q) = po.get(pid).and_then(|p| programy.get_mut(p.exe.as_str())) {
+        if let Some(q) = czyj(*pid, po).and_then(|p| programy.get_mut(p.exe.as_str())) {
             q.karta = (q.karta + ile).min(100.0);
         }
     }
@@ -271,17 +285,22 @@ fn okna() -> Vec<(HWND, u32, bool)> {
     let _ = unsafe { EnumWindows(Some(zbierz), LPARAM(&mut v as *mut _ as isize)) };
     v
 }
+/// Okno, w którym ktoś teraz pracuje, i jego proces.
+fn aktywne(okna: &[(HWND, u32, bool)]) -> (HWND, u32) {
+    let (h, ja, mut pid) = (unsafe { GetForegroundWindow() }, sciezka(std::process::id()), 0);
+    let nasze = |pid| sciezka(pid) == ja;
+    unsafe { GetWindowThreadProcessId(h, Some(&mut pid)) };
+    // Kliknięcie w zwierzaka albo jego okno zabiera pierwszeństwo programowi, w którym ktoś pracuje; ten jest zaraz pod spodem.
+    if nasze(pid) { okna.iter().find(|o| o.2 && !nasze(o.1)).map_or((h, pid), |o| (o.0, o.1)) } else { (h, pid) }
+}
+/// Ktoś siedzi w tym programie.
+pub fn w_uzyciu(cel: &str) -> bool {
+    sciezka(aktywne(&okna()).1).is_some_and(|s| s == cel)
+}
 /// Programy z oknem, które da się zamknąć krzyżykiem. Bez tych, które właśnie grają albo słuchają mikrofonu.
 pub fn do_zamkniecia(p: &Pomiar) -> Vec<Kandydat> {
     let (gry, zajete, okna) = (znane_gry(), z_dzwiekiem(), okna());
-    let (mut aktywne, mut wynik) = (unsafe { GetForegroundWindow() }, Vec::<Kandydat>::new());
-    // Kliknięcie w zwierzaka albo jego okno zabiera pierwszeństwo programowi, w którym ktoś pracuje; ten jest zaraz pod spodem.
-    let (ja, mut pid) = (sciezka(std::process::id()), 0);
-    let nasze = |pid| sciezka(pid) == ja;
-    unsafe { GetWindowThreadProcessId(aktywne, Some(&mut pid)) };
-    if nasze(pid) {
-        aktywne = okna.iter().find(|o| o.2 && !nasze(o.1)).map_or(aktywne, |o| o.0);
-    }
+    let (aktywne, mut wynik) = (aktywne(&okna).0, Vec::<Kandydat>::new());
     for (h, pid, widac) in okna {
         if let Some(k) = wynik.iter_mut().find(|k| k.program.pidy.contains(&pid)) {
             k.na_wierzchu |= h == aktywne;
@@ -291,7 +310,8 @@ pub fn do_zamkniecia(p: &Pomiar) -> Vec<Kandydat> {
         if !widac || pid == std::process::id() || program.pidy.iter().any(|p| zajete.contains(p)) || proba() && !program.exe.contains(UDAWANY) {
             continue;
         }
-        if let Some(sciezka) = sciezka(pid).filter(|s| wolno_zamknac(s, &gry)) {
+        // Okno procesu, który tylko pokazuje strony, nie prowadzi do właściwego programu.
+        if let Some(sciezka) = sciezka(pid).filter(|s| plik(s) == program.exe && wolno_zamknac(s, &gry)) {
             wynik.push(Kandydat { program: program.clone(), sciezka, na_wierzchu: h == aktywne });
         }
     }
@@ -605,10 +625,22 @@ impl Pomiar {
     }
     /// Od tego progu człowiek zaczyna to czuć.
     pub fn brakuje(&self, co: Czego) -> bool {
-        self.zajete(co) >= if co == Procesora { 70.0 } else { 85.0 }
+        // Przy dużej pamięci 85% to wciąż mnóstwo wolnego miejsca.
+        self.zajete(co) >= if co == Procesora { 70.0 } else { 85.0 } && (co != Pamieci || self.pamiec.1 - self.pamiec.0 < 4.0)
     }
     pub fn ciezko(&self) -> bool {
         [Pamieci, Procesora, Karty, Dysku].into_iter().any(|c| self.brakuje(c))
+    }
+}
+impl Pomiar {
+    /// Od ilu program naprawdę się liczy.
+    fn warto(&self, co: Czego) -> f32 {
+        match co {
+            Pamieci => (self.pamiec.1 * 0.08).clamp(0.7, 2.0),
+            Procesora | Karty => 15.0,
+            // Wolny dysk zapycha już parę megabajtów na sekundę, więc liczy się udział w całym ruchu.
+            Dysku => (self.programy.iter().map(|p| p.dysk).sum::<f32>() * 0.3).max(0.5),
+        }
     }
 }
 impl Program {
@@ -623,21 +655,27 @@ impl Program {
     pub fn ile(&self, co: Czego) -> String {
         match co {
             Pamieci => format!("{} GB", crate::jezyk::ulamek(self.pamiec_gb)),
-            Dysku => crate::jezyk::tf("{1} MB na sekundę", &[&format!("{:.0}", self.dysk)]),
+            Dysku => crate::jezyk::tf("{1} MB na sekundę", &[&format!("{:.0}", self.dysk.max(1.0))]),
             _ => format!("{:.0}%", self.bierze(co)),
         }
+    }
+    /// To samo ze słowem, o co chodzi: „6,0 GB pamięci”.
+    pub fn ile_czego(&self, co: Czego) -> String {
+        let wzor = match co {
+            Pamieci => "{1} pamięci",
+            Procesora => "{1} procesora",
+            Karty => "{1} karty graficznej",
+            Dysku => "{1} na dysku",
+        };
+        crate::jezyk::tf(wzor, &[&self.ile(co)])
     }
 }
 /// Najwyżej dwa programy, których zamknięcie naprawdę coś zwolni, i czego jest przez nie za mało.
 pub fn kogo_zamknac(p: &Pomiar, kandydaci: &[Kandydat]) -> Vec<(Kandydat, Czego)> {
     let mut v: Vec<(Kandydat, Czego)> = vec![];
     for co in [Pamieci, Procesora, Karty, Dysku].into_iter().filter(|c| p.brakuje(*c)) {
-        let warto = match co {
-            Pamieci => (p.pamiec.1 * 0.08).max(0.7),
-            Procesora | Karty => 15.0,
-            Dysku => 10.0,
-        };
-        let chetni = kandydaci.iter().filter(|k| k.program.bierze(co) >= warto && !v.iter().any(|x| x.0.sciezka == k.sciezka));
+        // Przeglądarki, w której ktoś teraz siedzi, nie proponuje: wystarczy zamknąć zbędne karty i mówi o tym `winny`.
+        let chetni = kandydaci.iter().filter(|k| k.program.bierze(co) >= p.warto(co) && !(k.na_wierzchu && przegladarka(&k.sciezka)) && !v.iter().any(|x| x.0.sciezka == k.sciezka));
         // Ten, w którym ktoś teraz pracuje, dopiero gdy nie ma innego.
         if let Some(k) = chetni.max_by(|a, b| b.na_wierzchu.cmp(&a.na_wierzchu).then(a.program.bierze(co).total_cmp(&b.program.bierze(co)))) {
             v.push((k.clone(), co));
@@ -647,11 +685,63 @@ pub fn kogo_zamknac(p: &Pomiar, kandydaci: &[Kandydat]) -> Vec<(Kandydat, Czego)
     v
 }
 
+/// Dlaczego o największego nie pyta, tylko o nim mówi.
+#[derive(Clone, Copy, PartialEq, Debug)]
+pub enum Czemu {
+    Karty,
+    Dzwiek,
+    Windows,
+    Zostaw,
+    /// Nikt nie bierze dużo, ale razem jest ciasno.
+    Wiele,
+    /// Męczył w czasie gry, a teraz ktoś z niego korzysta.
+    PoGrze,
+}
+#[derive(Clone, Debug)]
+pub struct Winny {
+    pub nazwa: String,
+    pub ile: String,
+    pub czemu: Czemu,
+}
+/// Czego brakuje i kto bierze tego najwięcej, jeśli to nie ten, o którego i tak zapyta.
+fn niezapytani<'a>(p: &'a Pomiar, pytam: &[(Kandydat, Czego)]) -> Vec<(Czego, &'a Program)> {
+    let mut v: Vec<(Czego, &Program)> = vec![];
+    for co in [Pamieci, Procesora, Karty, Dysku].into_iter().filter(|c| p.brakuje(*c)) {
+        // Ścisk w pamięci to skutek, a nie program.
+        let licza_sie = p.programy.iter().filter(|q| q.exe != "memory compression" && (!proba() || q.exe.contains("udawan")));
+        let kto = licza_sie.filter(|q| q.bierze(co) >= p.warto(co)).max_by(|a, b| a.bierze(co).total_cmp(&b.bierze(co)));
+        v.extend(kto.filter(|k| !pytam.iter().any(|x| x.0.program.exe == k.exe) && !v.iter().any(|x| x.1.exe == k.exe)).map(|k| (co, k)));
+    }
+    v
+}
+/// Najwięksi, których nie zaproponuje do zamknięcia; bez nich „w porządku” byłoby nieprawdą.
+pub fn winni(p: &Pomiar, pytam: &[(Kandydat, Czego)]) -> Vec<Winny> {
+    let mut v: Vec<Winny> = niezapytani(p, pytam).into_iter().map(|(co, kto)| winny(co, kto)).collect();
+    // Windows to wiele procesów, ale mówi o nim raz.
+    v.dedup_by(|b, a| a.nazwa == b.nazwa);
+    v.truncate(2);
+    if v.is_empty() && pytam.is_empty() && p.ciezko() { vec![Winny { nazwa: String::new(), ile: String::new(), czemu: Czemu::Wiele }] } else { v }
+}
+fn winny(co: Czego, kto: &Program) -> Winny {
+    let s = kto.pidy.iter().find_map(|pid| sciezka(*pid).filter(|s| plik(s) == kto.exe));
+    let czemu = match &s {
+        _ if ["system", "registry", "secure system"].contains(&kto.exe.as_str()) => Czemu::Windows,
+        // W wierszu poleceń działa zwykle czyjś skrypt.
+        Some(s) if bez_dysku(s).starts_with(r"\windows\") && !["cmd.exe", "powershell.exe"].contains(&kto.exe.as_str()) => Czemu::Windows,
+        // Dysku nie męczą otwarte strony, tylko raczej pobieranie.
+        Some(s) if przegladarka(s) && co != Dysku => Czemu::Karty,
+        _ if z_dzwiekiem().iter().any(|pid| kto.pidy.contains(pid)) => Czemu::Dzwiek,
+        _ => Czemu::Zostaw,
+    };
+    let nazwa = if czemu == Czemu::Windows { "Windows".into() } else { s.map_or_else(|| kto.exe.trim_end_matches(".exe").into(), |s| nazwa(&s)) };
+    Winny { nazwa, ile: kto.ile_czego(co), czemu }
+}
+
 #[cfg(test)]
 mod testy {
     use super::*;
     fn proces(exe: &str, czas: i64, pamiec: i64) -> Proces {
-        Proces { exe: exe.into(), czas, bajty: 0, pamiec, rodzic: 0 }
+        Proces { exe: exe.into(), czas, bajty: 0, pamiec, rodzic: 0, start: 0 }
     }
     fn kandydat(exe: &str, pamiec_gb: f32, procesor: f32, na_wierzchu: bool) -> Kandydat {
         Kandydat { program: Program { exe: exe.into(), pamiec_gb, procesor, ..Default::default() }, sciezka: format!(r"\Device\HarddiskVolume3\{exe}"), na_wierzchu }
@@ -711,6 +801,55 @@ mod testy {
         assert!(kogo_zamknac(&p(15.9, 99.0), &k[2..]).is_empty(), "mały nic nie da");
     }
     #[test]
+    fn duza_pamiec_nie_alarmuje_za_wczesnie() {
+        let brak = |zajete, razem| Pomiar { pamiec: (zajete, razem), ..Default::default() }.brakuje(Pamieci);
+        assert!(brak(7.0, 8.0) && brak(14.0, 16.0) && brak(61.0, 64.0));
+        assert!(!brak(6.0, 8.0) && !brak(55.0, 64.0) && !brak(28.0, 32.0 + 0.1));
+    }
+    #[test]
+    fn zapchany_dysk_nie_chowa_sie_za_wolnym() {
+        let d = [("0 D:".to_string(), 99.0), ("1 C: E:".to_string(), 2.0), ("_Total".to_string(), 50.0)];
+        assert_eq!((zajety_dysk(&d, "C:"), zajety_dysk(&d, "F:")), (Some(98.0), None));
+        // Trzy megabajty na sekundę wystarczą, gdy to prawie cały ruch na zapchanym dysku.
+        let mut k = kandydat("wolny.exe", 0.1, 0.0, false);
+        k.program.dysk = 3.0;
+        let p = Pomiar { pamiec: (4.0, 16.0), dysk: Some(98.0), programy: vec![k.program.clone(), Program { exe: "inny.exe".into(), dysk: 1.0, ..Default::default() }], ..Default::default() };
+        assert_eq!(kogo_zamknac(&p, &[k])[0].1, Dysku);
+    }
+    #[test]
+    fn strony_licza_sie_programowi_ktory_je_pokazuje() {
+        let p = |exe, gb: i64, rodzic, start| Proces { rodzic, start, ..proces(exe, 0, gb << 30) };
+        let po = HashMap::from([(1, p("teams.exe", 1, 0, 10)), (2, p("msedgewebview2.exe", 1, 1, 20)), (3, p("msedgewebview2.exe", 2, 2, 30)), (4, p("nowy.exe", 1, 0, 90)), (5, p("msedgewebview2.exe", 1, 4, 50))]);
+        let w = policz(&HashMap::new(), &po, 1.0, 1, &[(3, "x".into(), 30.0)]);
+        let ile = |exe: &str| w.programy.iter().find(|q| q.exe == exe).map(|q| (q.pamiec_gb, q.karta, q.pidy.len()));
+        assert_eq!(ile("teams.exe"), Some((4.0, 30.0, 3)));
+        // Pod numerem rodzica jest już ktoś młodszy.
+        assert_eq!((ile("nowy.exe"), ile("msedgewebview2.exe")), (Some((1.0, 0.0, 1)), Some((1.0, 0.0, 1))));
+    }
+    #[test]
+    fn mowi_o_najwiekszym_gdy_o_niego_nie_pyta() {
+        let k = [kandydat("chrome.exe", 6.0, 0.0, true), kandydat("sredni.exe", 2.0, 0.0, false)];
+        let p = |v: &[&Kandydat]| Pomiar { pamiec: (15.0, 16.0), programy: v.iter().map(|k| k.program.clone()).collect(), ..Default::default() };
+        // Pyta o program w tle, ale nie udaje, że to on bierze najwięcej.
+        let duzo = p(&[&k[0], &k[1]]);
+        let pytam = kogo_zamknac(&duzo, &k);
+        assert_eq!(pytam.iter().map(|x| x.0.program.exe.as_str()).collect::<Vec<_>>(), ["sredni.exe"]);
+        let kogo = |p: &Pomiar, pytam: &[_]| niezapytani(p, pytam).into_iter().map(|x| x.1.exe.clone()).collect::<Vec<_>>();
+        assert_eq!(kogo(&duzo, &pytam), ["chrome.exe"]);
+        // Przeglądarki, w której ktoś siedzi, nie zamyka nawet, gdy jest jedyna.
+        assert!(kogo_zamknac(&p(&[&k[0]]), &k[..1]).is_empty());
+        assert!(winni(&p(&[&k[1]]), &pytam).is_empty(), "o największego już pyta");
+        assert_eq!(winni(&p(&[]), &[])[0].czemu, Czemu::Wiele, "same drobiazgi");
+        // Pamięć zajmują drobiazgi, ale procesor ma jednego winnego i to jego trzeba nazwać.
+        let oba = Pomiar { procesor: 95.0, programy: vec![Program { exe: "antywirus.exe".into(), procesor: 60.0, ..Default::default() }], ..p(&[]) };
+        assert_eq!((kogo(&oba, &[]), winni(&oba, &[]).len()), (vec!["antywirus.exe".to_string()], 1));
+        let windows = Pomiar { procesor: 95.0, programy: vec![Program { exe: "registry".into(), pamiec_gb: 5.0, ..Default::default() }, Program { exe: "system".into(), procesor: 60.0, ..Default::default() }], ..p(&[]) };
+        assert_eq!((kogo(&windows, &[]).len(), winni(&windows, &[]).len()), (2, 1), "o Windowsie mówi raz");
+        let ogromny = Pomiar { pamiec: (62.0, 64.0), ..duzo.clone() };
+        assert_eq!(kogo_zamknac(&ogromny, &k).len(), 1, "dwa gigabajty liczą się i w dużym komputerze");
+        assert!(winni(&Pomiar { pamiec: (4.0, 16.0), ..duzo }, &[]).is_empty(), "niczego nie brakuje");
+    }
+    #[test]
     fn poznaje_niezapisany_plik() {
         for t in ["*Bez tytułu — Notatnik", "● main.rs - projekt - Visual Studio Code", "plakat.psd @ 100% (RGB/8) *", "praca.docx* - Edytor", "notes.txt • - Sublime Text", "scena.blend (Unsaved) - Blender"] {
             assert!(znak_niezapisania(t), "{t}");
@@ -742,6 +881,9 @@ mod testy {
         let t = Instant::now();
         let k = do_zamkniecia(&p);
         println!("do zamknięcia {} w {:?}, z ładną nazwą {}", k.len(), t.elapsed(), k.iter().filter(|k| nazwa(&k.sciezka).to_lowercase() != k.program.exe.trim_end_matches(".exe")).count());
+        // Udaje brak wszystkiego naraz, żeby sprawdzić, czy zawsze ktoś jest nazwany.
+        let ciasno = Pomiar { pamiec: (p.pamiec.1 - 1.0, p.pamiec.1), ..p.clone() };
+        println!("winny przy ciasnej pamięci: {:?}", winni(&ciasno, &kogo_zamknac(&ciasno, &k)).iter().map(|w| (w.czemu, w.ile.clone(), !w.nazwa.is_empty())).collect::<Vec<_>>());
         println!("ekrany {:?}, oszczędza {}, na starcie {}, gier {}", ekrany().iter().map(|e| (e.teraz, e.umie)).collect::<Vec<_>>(), oszczedza_prad(), na_starcie(), znane_gry().len());
         assert!(p.programy.len() > 10 && p.pamiec.1 > 1.0 && (0.0..=100.0).contains(&p.procesor));
     }

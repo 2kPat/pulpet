@@ -74,3 +74,13 @@ Kreska w poprzek drogi. Sapię i włażę. Omijać nie będę, mam swoją dumę.
 [napis]
 „{co}”. Hm. Przeczytałem dwa razy. Nie rozgłaszaj, że mi się podoba.
 Fuk. Ktoś tu napisał „{co}”. Obejdę bokiem, żeby nie porysować kolcami.
+[tor]
+Tor przeszkód. Hm. Jeże to nie konie. No dobrze, skaczę.
+Przeszkody. Jedna za drugą. Fuk. Byle bez kibiców.
+Tyle tego do przeskoczenia. Fuk. A wyszedłem tylko po liść.
+Widzę te przeszkody. Nie skaczę dla zabawy. No, trochę.
+[tor_meta]
+Meta. Sapię. Nie ze zmęczenia, tylko z zasady.
+Przeskoczone. Nic wielkiego. Tup, tup! No dobrze, trochę wielkiego.
+Medal? Zbędny. Połóż koło liścia. Tak, żeby było widać.
+Koniec toru. Zwijam się i do marca nie ma mnie dla nikogo.

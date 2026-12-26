@@ -42,7 +42,7 @@ use windows::{
 };
 
 const WM_ZASOBNIK: u32 = WM_APP + 2;
-const PLIK_STANU: &str = "stan.json";
+const PLIK_STANU: &str = ustawienia::STAN;
 
 /// To, co zwierzak pamięta między uruchomieniami i przekazuje swojej nowszej wersji.
 #[derive(Default, Serialize, Deserialize)]
@@ -62,6 +62,10 @@ struct Pamiec {
     psoty: u8,
     /// Do kiedy (sekundy UTC) nie zadawać danego pytania.
     nie_pytaj: std::collections::BTreeMap<String, u64>,
+    /// Ile razy z rzędu ktoś pominął daną propozycję.
+    pominiete: std::collections::BTreeMap<String, u8>,
+    /// O które rzeczy w lidze ma jeszcze zapytać (sekcje z tekstami).
+    po_kolei: Vec<String>,
     swieta_dnia: u16,
     domek_zwiniety: bool,
     /// Ostatnio uruchomiona wersja; po aktualizacji zwierzak się nią pochwali.
@@ -536,6 +540,7 @@ struct App {
     czas_pokryw: f32,
     pulpit: Pulpit,
     pytania: pytania::Pytania,
+    nowosci: pytania::nowosci::Nowosci,
     /// Trwa „Przewietrz komputer”.
     pomoc: Option<pomoc_komputera::Pomoc>,
     gry: gra::Gry,
@@ -546,6 +551,8 @@ struct App {
     co2s: f32,
     ekrany: Vec<Prostokat>,
     pelny_ekran: bool,
+    /// Coś zajmuje cały ekran, nawet gdy zwierzak ma zgodę na nim zostać.
+    caly_ekran: bool,
     chwyt: Option<Chwyt>,
     przybornik: Option<Przybornik>,
     /// Karteczka pod prawym przyciskiem.
@@ -590,12 +597,13 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
         // Wątki w tle czytają tekst i słuchają dźwięku; bez tego Windows zwalnia te moduły po końcu każdego wątku.
         let _ = CoIncrementMTAUsage();
         // Dwa szybkie kliknięcia w program to nadal jeden zwierzak: drugi start czeka, aż pierwszy będzie na ekranie.
-        let _ = std::fs::create_dir_all(ustawienia::folder());
-        let start = std::fs::File::create(ustawienia::folder().join("start.blokada")).ok().filter(|f| f.lock().is_ok());
+        let _ = std::fs::create_dir_all(ustawienia::folder_startu());
+        let start = std::fs::File::create(ustawienia::folder_startu().join("start.blokada")).ok().filter(|f| f.lock().is_ok());
         let stary = FindWindowW(klasa(), None).ok();
         if stary.is_some() && !przejmij {
             return Ok(());
         }
+        ustawienia::przenies();
         let kursor = LoadCursorW(None, IDC_HAND)?;
         let modul = GetModuleHandleW(None)?.into();
         for k in [klasa(), w!("ZwierzakDodatek")] {
@@ -645,6 +653,7 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
             czas_pokryw: 0.0,
             pulpit: Pulpit::nowy(std::mem::take(&mut pamiec.ruszone), std::mem::take(&mut pamiec.ruszone_ikony), std::mem::take(&mut pamiec.ulozenia), pamiec.psoty),
             pytania: Default::default(),
+            nowosci: Default::default(),
             pomoc: None,
             gry: Default::default(),
             sapie: (0, 0),
@@ -653,6 +662,7 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
             co2s: 0.0,
             ekrany,
             pelny_ekran: false,
+            caly_ekran: false,
             chwyt: None,
             przybornik: None,
             menu: None,
@@ -857,6 +867,7 @@ impl App {
         }
         for z in [Some(&mut self.p.z), self.drugi.as_mut().map(|d| &mut d.z)].into_iter().flatten() {
             if pelny {
+                z.wyprostuj(&mut self.pulpit);
                 z.tempo_klatek = 0.25;
             } else {
                 if MENU.load(Relaxed) {
@@ -1085,6 +1096,9 @@ impl App {
         let Some(u) = self.p.z.ust.dla_drugiego() else {
             if self.drugi.is_some() {
                 self.zapisz_pamiec();
+                if let Some(d) = &mut self.drugi {
+                    d.z.wyprostuj(&mut self.pulpit);
+                }
                 (self.drugi, self.chwyt) = (None, None);
                 self.p.z.zostan_sam();
             }
@@ -1239,6 +1253,8 @@ impl App {
         }
         let stan = stan_ekranu();
         let zajety = zajety(stan);
+        // Na ukrytym pulpicie z próbami Windows zawsze zgłasza pełny ekran.
+        self.caly_ekran = zajety && !self.rysuje() && !crate::komputer::proba();
         // Program, który w League of Legends sam rusza myszą, wygląda jak oszustwo, więc przy tej grze nigdy jej nie dotyka.
         let liga = unsafe { FindWindowW(w!("RiotWindowClass"), None) }.is_ok();
         self.pulpit.nie_rusza_myszy = liga;
@@ -1314,7 +1330,8 @@ impl App {
         }
         let u = &self.p.z.ust;
         for (i, (co, min)) in [("woda", u.woda_min), ("oczy", u.oczy_min), ("ruch", u.ruch_min)].into_iter().enumerate() {
-            self.aktywny_s[i] += dt;
+            // Czas liczy się od włączenia, a nie od rana.
+            self.aktywny_s[i] = if min > 0 { self.aktywny_s[i] + dt } else { 0.0 };
             if min > 0 && self.aktywny_s[i] > min as f32 * 60.0 {
                 self.aktywny_s[i] = 0.0;
                 let t = self.p.z.ogolne(co, "");
@@ -1411,7 +1428,7 @@ impl App {
     fn sprawdz_nowa_wersje(&mut self) {
         let Some(nowy) = czas_exe() else { return };
         let zapisany = nowy.elapsed().is_ok_and(|d| d.as_secs() >= 1);
-        if Some(nowy) != self.exe && zapisany && self.chwyt.is_none() && !self.rysuje() && self.menu.is_none() && self.pomoc.is_none() {
+        if Some(nowy) != self.exe && zapisany && self.chwyt.is_none() && !self.rysuje() && self.menu.is_none() && self.pomoc.is_none() && !self.nowosci.konczy() {
             self.exe = Some(nowy);
             self.zapisz_pamiec();
             self.przekazany = uruchom_siebie(&["--zwierzak", "--przejmij"]).then(Instant::now);
@@ -1586,7 +1603,12 @@ impl App {
                     }
                 });
             }
+            // Kliknięte w menu albo w oknie (1), a nie polecenie od nowszej wersji (0).
+            Zakoncz if arg == 1 && self.pozegnaj() => {}
             Zakoncz => unsafe {
+                for z in [Some(&mut self.p.z), self.drugi.as_mut().map(|d| &mut d.z)].into_iter().flatten() {
+                    z.wyprostuj(&mut self.pulpit);
+                }
                 if !self.przekazany() {
                     self.pulpit.rozlicz_teraz();
                     self.pulpit.spojrz_teraz();
@@ -1608,12 +1630,18 @@ impl App {
         byl
     }
     fn zmien(&mut self, drugi: bool, f: impl FnOnce(&mut Ustawienia)) {
+        self.zmienione(drugi, f);
+    }
+    /// To samo; `false`, gdy nie dało się zapisać i zwierzak właśnie o tym mówi.
+    fn zmienione(&mut self, drugi: bool, f: impl FnOnce(&mut Ustawienia)) -> bool {
         let mut u = self.p.z.ust.clone();
         u.zmien(drugi, f);
         if let Err(e) = u.zapisz() {
-            return self.p.z.mow(tf("Nie mogę zapisać ustawień: {1}", &[&e]));
+            self.p.z.mow(tf("Nie mogę zapisać ustawień: {1}", &[&e]));
+            return false;
         }
         self.wykonaj(false, Polecenie::Przeladuj, 0);
+        true
     }
 }
 
@@ -1705,7 +1733,7 @@ fn menu_zasobnika(h: HWND) {
         m.dodaj(&mut l, t("Okno zwierzaka…"), false, Co::Okno);
         m.dodaj(&mut l, t("Cisza i spokój"), u.cisza, Co::Zmien(|u| u.cisza = !u.cisza));
         m.kreska();
-        m.dodaj(&mut l, t("Zakończ"), false, Co::P(Polecenie::Zakoncz, 0));
+        m.dodaj(&mut l, t("Zakończ"), false, Co::P(Polecenie::Zakoncz, 1));
         m
     }) else { return };
     wybierz(h, false, m, l);

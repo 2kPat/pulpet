@@ -129,3 +129,76 @@ Ha! Best plan all month, and perfectly legal!
 No problem, I've got twenty spare plans.
 Okay, okay. Backing away slowly, with a smile.
 Got it! A smart fox knows when to go pick berries.
+[skok_rozbieg]
+Hang on, calculating. Wind, tail, distance and escape route.
+Something over there is unguarded. My nose just knows!
+Plan A: make it. I haven't stolen a plan B yet.
+Don't look, this jump is top secret.
+Ears back, tail on the rudder… Operation Flyover!
+My uncle jumped farther than this. Or so he fibbed.
+[skok_udany]
+Smooth! Like a sock out of a laundry basket.
+A sly fox knows every shortcut. Even through thin air!
+Made it over without one clink. A true professional.
+My reward in berries, please. Payable up front, meaning now.
+Ha! Remember that leap, it's going in my biography.
+Pfft, easy. My heart's only pounding for decoration.
+[skok_zly]
+Just checking for socks down here. None.
+It's a decoy. Now nobody knows where I'm really going.
+My tail was supposed to steer. It's fired.
+I have an alibi: at the time of the fall I was elsewhere.
+It looked closer from up there. Somebody shortchanged me half a tail.
+I tripped over some air. Somebody left it lying around!
+The jump was just a cover. Under the cover was a floor.
+Step four of the plan: look innocent on the floor.
+[skok_okno]
+Hey, I'm the window thief here! Who swiped my landing spot?
+The vanishing window trick? You've been learning from me, and fast!
+That window bolted. You're in on it, I can tell by your mouse.
+My ransom for a ruined jump: two pets and one egg.
+You don't pull that on your own partner in crime!
+My aim was perfect. The target grew legs, and you look far too innocent!
+[skok_brzeg]
+Hanging! Act like I'm stealing the ledge.
+Sticky berry paws, don't fail me!
+Psst… gimme a paw, nobody's looking.
+Operation Dangle is running long.
+No tickling or I let go!
+[w_gorze]
+A free ride way up here. What's the catch?
+I usually escape through a hole in the fence. Up here there's no fence!
+I'll confess everything, just hold tighter!
+I can see where I buried the berries. Don't look!
+Foxes sleep in dens. This is the exact opposite of a den!
+You're swinging me and secrets are falling out of my fur.
+A pretty slick kidnapping. Gently, though, the goods are fluffy!
+Drop me off by a sock and I won't tell a soul.
+[upadek]
+Ouch! Who put the floor on lookout duty?
+Thud! That floor plays dirty, and I should know.
+Shaking out my tail. Only one sock fell out.
+My nose says this was the tail's idea. No comment from the tail.
+In my version of events, none of that happened.
+Psst, got a bandage for your partner? Chickens on it, ideally.
+[upadek_wysoko]
+Oof… My wits are splattered all over the place.
+That hurt! I'll testify right now: gravity started it.
+Gravity swiped my breath. A real pro, I'll give it that.
+I'm as flat as a sock under a mattress.
+I see three tails and none of them will help me up.
+I'm lying here to guard the floor. Somebody might steal it.
+[pozegnanie]
+Shall I perform my famous vanishing act?
+Are we wrapping up today's caper and heading to our dens?
+Should I really slip out the back way?
+Are we parting before I spill where the berries are buried?
+Time for me to cover my tracks and vanish for the night?
+[zostaje]
+Ha! I knew our partnership would survive!
+Phew, putting the sock away. It was going to be a keepsake.
+I'm staying! The back door can wait.
+[papa]
+Vanishing! Socks are all counted.
+Bye! Not a word about the berries.
+Psst… tomorrow. Same password.

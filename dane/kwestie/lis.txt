@@ -129,3 +129,76 @@ Ha! Najlepszy plan od miesiąca, i to całkiem legalny!
 Nie szkodzi, mam w zapasie jeszcze dwadzieścia planów.
 Dobrze, dobrze. Wycofuję się tyłem i z uśmiechem.
 Rozumiem! Spryciarz wie, kiedy iść na jagody.
+[skok_rozbieg]
+Chwila, liczę. Wiatr, kita, odległość i droga ucieczki.
+Po tamtej stronie leży coś niepilnowanego. Czuję to nosem!
+Plan A: doskoczyć. Planu B jeszcze nie ukradłem.
+Nie patrz, to skok ściśle tajny.
+Uszy po sobie, ogon za ster… Akcja „Przelot”!
+Mój wujek skakał dalej. Tak przynajmniej zmyślał.
+[skok_udany]
+Gładko! Jak skarpetka z kosza na pranie.
+Chytry lis zna wszystkie skróty. Nawet przez powietrze!
+Przeleciałem i nawet nie brzęknąłem. Zawodowstwo.
+Poproszę o nagrodę w jagodach. Płatne z góry, czyli teraz.
+Ha! Zapamiętaj ten sus, pójdzie do mojej biografii.
+Phi, łatwizna. A serce wali mi tylko dla ozdoby.
+[skok_zly]
+Sprawdzałem, czy pod spodem nie ma skarpetek. Nie ma.
+To zmyłka. Teraz nikt nie wie, dokąd naprawdę idę.
+Kita miała sterować. Od dziś jest zwolniona.
+Mam alibi: w chwili upadku byłem gdzie indziej.
+Z góry wyglądało na bliżej. Ktoś mnie okantował o pół kity.
+Potknąłem się o powietrze. Ktoś je tu zostawił!
+Skok był tylko przykrywką. Pod przykrywką była podłoga.
+Element planu numer cztery: wyglądać niewinnie na podłodze.
+[skok_okno]
+Ej, to ja tu kradnę okna! Kto podprowadził moje lądowisko?
+Sztuczka ze znikającym oknem? Uczysz się ode mnie, i to szybko!
+Okno czmychnęło. Maczasz w tym palce, widzę po myszce.
+Żądam okupu za zepsuty skok: dwa głaski i jedno jajko.
+Takiego numeru nie robi się wspólnikowi!
+Celowałem idealnie. Cel dostał nóg, a ty masz za niewinną minę!
+[skok_brzeg]
+Wiszę! Udawaj, że kradnę gzyms.
+Łapki lepkie od jagód, trzymają!
+Psst… podaj łapę, nikt nie patrzy.
+Akcja „Dyndanie” trochę się przeciąga.
+Tylko nie łaskocz, bo puszczę!
+[w_gorze]
+Darmowa podwózka na wysokości. Gdzie jest haczyk?
+Zwykle uciekam dziurą w płocie. Tu nawet płotu nie ma!
+Zeznam wszystko, tylko trzymaj mocniej!
+Stąd widać, gdzie zakopałem jagody. Nie patrz tam!
+Lisy śpią w norach. To jest dokładna odwrotność nory!
+Kołyszesz mną, a mnie wypadają sekrety z futra.
+Całkiem zgrabne porwanie. Tylko delikatnie, towar puszysty!
+Odstaw mnie koło skarpetki, a nic nikomu nie powiem.
+[upadek]
+Auć! Kto postawił tu podłogę na czatach?
+Łup! Ta podłoga gra nieczysto, a ja się na tym znam.
+Otrzepuję kitę. Wypadła z niej tylko jedna skarpetka.
+Nos mówi, że to był pomysł kity. Kita milczy.
+W mojej wersji zdarzeń nic takiego nie zaszło.
+Psst, masz plasterek dla wspólnika? Może być w kurki.
+[upadek_wysoko]
+Ojoj… Spryt mi się rozjechał na wszystkie strony.
+To bolało! Zeznaję od razu: grawitacja zaczęła.
+Grawitacja zwinęła mi oddech. Zawodowiec, nie ma co.
+Leżę płasko jak skarpetka pod materacem.
+Widzę trzy kity i żadna nie chce mi pomóc wstać.
+Leżę, bo pilnuję podłogi. Ktoś mógłby ją ukraść.
+[pozegnanie]
+Mam wykonać swój słynny numer ze znikaniem?
+Zamykamy dzisiejszą akcję i rozchodzimy się po norach?
+Naprawdę mam się wymknąć tylnym wyjściem?
+Żegnamy się, zanim zdradzę, gdzie zakopałem jagody?
+Mam już zatrzeć ślady i zniknąć na noc?
+[zostaje]
+Ha! Wiedziałem, że nasza spółka przetrwa!
+Uff, chowam skarpetkę. Miała być na pamiątkę.
+Zostaję! Tylne wyjście może poczekać.
+[papa]
+Znikam! Skarpetki policzone.
+Pa! O jagodach ani słowa.
+Psst… do jutra. Hasło bez zmian.

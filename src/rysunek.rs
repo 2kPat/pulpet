@@ -143,8 +143,13 @@ fn roznica(a: &Chmura, b: &Chmura) -> f32 {
     (strona(a, b) + strona(b, a)) / (2 * N) as f32
 }
 
+/// Które z tych kształtów mają wśród reszty podobny do siebie, niezależnie od wielkości.
+pub fn podobne(v: &[&[P]], prog: f32) -> Vec<bool> {
+    let c: Vec<_> = v.iter().map(|k| chmura(std::iter::once(*k))).collect();
+    (0..c.len()).map(|i| (0..c.len()).any(|j| i != j && c[i].as_ref().zip(c[j].as_ref()).is_some_and(|(a, b)| roznica(a, b) < prog))).collect()
+}
 /// Wiersz pliku: `nazwa x,y x,y … | x,y …`.
-fn wczytaj_wiersz(l: &str) -> Option<(usize, Vec<Vec<P>>)> {
+pub fn wczytaj_wiersz(l: &str) -> Option<(usize, Vec<Vec<P>>)> {
     let (n, r) = l.trim().split_once(char::is_whitespace)?;
     let nr = RZECZY.iter().position(|r| r.0 == n)?;
     let kreski: Option<Vec<Vec<P>>> = r.split('|').map(|k| k.split_whitespace().map(|q| q.split_once(',').and_then(|(x, y)| Some((x.parse().ok().filter(|v: &f32| v.is_finite())?, y.parse().ok().filter(|v: &f32| v.is_finite())?)))).collect::<Option<Vec<P>>>().filter(|k| !k.is_empty())).collect();
@@ -266,7 +271,13 @@ pub fn rzadki(kreski: &[Kreska], dpi: f32, przerwa: f32) -> Vec<Vec<usize>> {
 /// Czy to, co Windows odczytał z kresek, jest słowem. Z rysunków wychodzą mu najwyżej dwa znaki, więc krótsze tylko z listy.
 pub fn czy_slowo(t: &str) -> bool {
     let (litery, znaki) = (t.chars().filter(|c| c.is_alphanumeric()).count(), t.chars().filter(|c| !c.is_whitespace()).count());
-    litery >= 3 && litery * 10 >= znaki * 7 || ["ok", "gg", "no", "hi", "xd", "yo", "ja", "ty", "my"].contains(&t.trim().to_lowercase().as_str())
+    // Płotki w rzędzie Windows czyta jako „lIl1”.
+    let kreski = t.chars().all(|c| "lI1i|!. ".contains(c));
+    // „AAAA”, „XXX” i „mmmm” to raczej namiociki, krzyżaki i płotki.
+    let mut znaki_slowa = t.chars().filter(|c| c.is_alphanumeric()).flat_map(char::to_lowercase);
+    let jedna = litery >= 3 && znaki_slowa.next().is_some_and(|p| !"oz".contains(p) && znaki_slowa.all(|c| c == p));
+    // „#” to drabinka.
+    !kreski && !jedna && !t.contains('#') && litery >= 3 && litery * 10 >= znaki * 7 || ["ok", "gg", "no", "hi", "xd", "yo", "ja", "ty", "my"].contains(&t.trim().to_lowercase().as_str())
 }
 /// Gotowe rysunki z tego, co powstało na kartce: osobno domek, osobno słońce nad nim.
 pub fn podziel(w: &Wzorce, kreski: &[Kreska], dpi: f32) -> Vec<(Vec<Kreska>, Option<usize>)> {
@@ -562,6 +573,20 @@ impl Rysunek {
         }
         (y < f32::MAX).then_some(y)
     }
+    /// Na jakiej wysokości ekranu da się stanąć na tym rysunku w punkcie `x`, nie wyżej niż `od`. Bok pionowej kreski to nie półka: nad
+    /// półką musi być `luz`.
+    pub fn polka(&self, x: f32, pol: f32, od: f32, luz: f32) -> Option<f32> {
+        if (x - self.x).abs() > self.pol.0 + pol || self.y + self.pol.1 < od {
+            return None;
+        }
+        let mut y = vec![];
+        for k in &self.kreski {
+            rowno(&k.p, 3.0, |p, _| if (p.0 + self.x - x).abs() <= pol { y.push(p.1 + self.y) });
+        }
+        y.sort_by(f32::total_cmp);
+        let nad = |i: usize| i == 0 || y[i] - y[i - 1] > luz;
+        (0..y.len()).find(|i| y[*i] >= od && nad(*i)).map(|i| y[i])
+    }
     /// Najwyższy punkt kresek między `a` i `b`, względem środka.
     pub fn szczyt(&self, a: f32, b: f32) -> Option<P> {
         let mut w: Option<P> = None;
@@ -808,7 +833,7 @@ mod testy {
             l(400.0, &[(0.0, 0.0), (0.0, 200.0), (200.0, 200.0), (200.0, 0.0), (0.0, 0.0)]), l(400.0, &[(80.0, 200.0), (80.0, 120.0), (120.0, 120.0), (120.0, 200.0)])];
         let v = rzadki(&k, 1.0, 0.8);
         assert_eq!(v.into_iter().map(|mut g| { g.sort(); g }).collect::<Vec<_>>(), [vec![0, 1, 2, 3, 4], vec![5, 6]]);
-        assert!(czy_slowo("HEJ") && czy_slowo("ok") && czy_slowo("Żaba 2") && !czy_slowo("8-8") && !czy_slowo("/.'") && !czy_slowo("As"));
+        assert!(czy_slowo("HEJ") && czy_slowo("ok") && czy_slowo("Żaba 2") && !czy_slowo("8-8") && !czy_slowo("/.'") && !czy_slowo("As") && !czy_slowo("lIl1") && !czy_slowo("| I l l"));
     }
     #[test]
     fn kwadrat_to_nie_dom() {

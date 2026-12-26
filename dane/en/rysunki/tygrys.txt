@@ -65,3 +65,13 @@ A line tried to stop me! Ha! I stand on it like a conqueror!
 [napis]
 I've tracked down letters! They spell “{co}.” Not one had time to run!
 I'll roar it so the whole jungle hears: “{co}”! Grrr, sounds good!
+[tor]
+A jungle full of obstacles! The fearless hunter sets out, grrr!
+Obstacles! A tiger fears none of them. Almost none.
+Ooh, a safari with obstacles to leap! The cardboard box can wait!
+All those barriers against one tiger? Poor barriers.
+[tor_meta]
+Grrrah! Whole course conquered! Where's the cheering?
+Phew… I was only scared once. Okay, twice. But bravely!
+Pin the medal on my stripe. Any stripe, I have plenty.
+Piece of cake! Draw something scarier. But not too scary.

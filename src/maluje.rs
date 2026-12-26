@@ -6,7 +6,7 @@ use crate::{
 };
 
 /// Więcej rysunków naraz tylko by przeszkadzało; najstarszy znika.
-const NAJWIECEJ: usize = 8;
+const NAJWIECEJ: usize = 16;
 
 /// Na takie słowo odpowiada tym samym.
 const POWITANIA: [&str; 10] = ["hej", "hejka", "cześć", "czesc", "siema", "siemka", "witaj", "elo", "hi", "hello"];
@@ -31,15 +31,52 @@ pub struct Malowanie {
     skala: f32,
     /// Ile sekund do powrotu do rysunku z własnej woli.
     za: f32,
+    /// To samo dla toru i ile razy już go pokonał: za każdym razem ma na niego mniejszą ochotę.
+    tor_za: f32,
+    torow: usize,
+    /// Ile razy z rzędu coś mu przerwało ten sam tor.
+    przerwane: (u32, u8),
 }
 impl Default for Malowanie {
     fn default() -> Self {
-        Malowanie { rysunki: vec![], kartka: false, w_reku: false, wersja: 0, kolejka: vec![], nr: 0, gra: None, wzorce: None, swoje: String::new(), skala: 1.0, za: 0.0 }
+        Malowanie { rysunki: vec![], kartka: false, w_reku: false, wersja: 0, kolejka: vec![], nr: 0, gra: None, wzorce: None, swoje: String::new(), skala: 1.0, za: 0.0, tor_za: 0.0, torow: 0, przerwane: (0, 0) }
     }
 }
 impl Malowanie {
+    /// Przez tyle sekund sam z siebie do rysunków nie wraca.
+    pub(super) fn odpocznij(&mut self, sekund: f32) {
+        self.za = sekund;
+    }
+    /// Siedzi w tym rysunku albo właśnie się nim zajmuje.
+    pub(super) fn bawi_sie(&self, id: u32) -> bool {
+        self.gra.as_ref().is_some_and(|g| g.id == id)
+    }
     pub(super) fn skala(&self) -> f32 {
         self.skala
+    }
+    /// Przerwany tor: wróci na niego, gdy skończy to, co mu przerwało. Po trzech razach już tylko z własnej woli.
+    pub(super) fn wroc_na_tor(&mut self, ids: &[u32]) {
+        self.przerwane = (self.wersja, if self.przerwane.0 == self.wersja { self.przerwane.1 + 1 } else { 1 });
+        if self.przerwane.1 > 3 {
+            return self.po_torze(ids);
+        }
+        if let Some(id) = ids.iter().find(|i| self.rysunki.iter().any(|r| r.id == **i && !r.znika)) && !self.kolejka.contains(id) {
+            self.kolejka.push(*id);
+        }
+    }
+    #[cfg(test)]
+    pub(super) fn kolejka_pusta(&self) -> bool {
+        self.kolejka.is_empty()
+    }
+    #[cfg(test)]
+    pub(super) fn kolejka_czysc(&mut self) {
+        self.kolejka.clear();
+    }
+    /// Zna już ten tor; wróci na niego sam za 3, 10, a potem co 30 minut.
+    pub(super) fn po_torze(&mut self, ids: &[u32]) {
+        self.rysunki.iter_mut().filter(|r| ids.contains(&r.id)).for_each(|r| r.ogladany = true);
+        self.tor_za = [180.0, 600.0, 1800.0][self.torow.min(2)] * los(0.8, 1.2);
+        (self.torow, self.przerwane.1) = (self.torow + 1, 0);
     }
     pub fn rozpoznaj(&mut self, kreski: &[Kreska], dpi: f32) -> Vec<(Vec<Kreska>, Option<usize>)> {
         rysunek::podziel(self.wzorce(), kreski, dpi)
@@ -115,6 +152,9 @@ struct Gra {
     promien: f32,
 }
 
+/// Tyle sekund przykuca, zanim się odbije.
+pub(super) const ZAMACH: f32 = 0.16;
+
 impl Silnik {
     /// Auto i kraty klatki mają być narysowane nad zwierzakiem, bo ten siedzi w środku. W domku wygląda przez drzwi, więc kreski są za nim.
     pub fn nad_glowa(&self) -> Option<u32> {
@@ -183,6 +223,7 @@ impl Silnik {
         let m = &mut self.malowanie;
         m.kartka = false;
         m.wersja += 1;
+        m.torow = 0;
         for r in nowe {
             m.nr += 1;
             m.rysunki.push(Rysunek { id: m.nr, ..r });
@@ -191,6 +232,22 @@ impl Silnik {
         let nadmiar = m.rysunki.len().saturating_sub(NAJWIECEJ);
         m.rysunki[..nadmiar].iter_mut().for_each(|r| r.znika = true);
         self.obejrzyj();
+    }
+    /// Rysunki, którymi zajmie się drugi zwierzak.
+    pub fn oddaj_rysunki(&mut self, ids: &[u32]) -> Vec<Rysunek> {
+        let m = &mut self.malowanie;
+        let v: Vec<_> = m.rysunki.extract_if(.., |r| ids.contains(&r.id)).collect();
+        if !v.is_empty() {
+            m.wersja += 1;
+            m.kolejka.retain(|k| !ids.contains(k));
+            if m.gra.as_ref().is_some_and(|g| ids.contains(&g.id)) || matches!(self.stan, Stan::Idzie { po: Po::Rysunek(id), .. } if ids.contains(&id)) {
+                self.zacznij(Stan::Siedzi, 1.0);
+            }
+        }
+        v
+    }
+    pub fn przyjmij_rysunki(&mut self, v: Vec<Rysunek>) {
+        self.dodaj(v);
     }
     /// Kliknięty rysunek: chodź tu i pobaw się nim.
     pub fn klik_rysunku(&mut self, id: u32) {
@@ -217,6 +274,9 @@ impl Silnik {
     pub fn przesun_rysunek(&mut self, id: u32, p: P) {
         if self.malowanie.gra.as_ref().is_some_and(|g| g.id == id) {
             self.zacznij(Stan::Siedzi, 2.0);
+        }
+        if self.tor.as_ref().is_some_and(|t| t.ma(id)) {
+            self.zacznij(Stan::Laduje, 0.8);
         }
         let Some(r) = self.malowanie.rysunki.iter().find(|r| r.id == id) else { return };
         let (ramka, mut d) = (((r.x - r.pol.0, r.y - r.pol.1), (r.x + r.pol.0, r.y + r.pol.1)), (p.0 - r.x, p.1 - r.y));
@@ -251,6 +311,12 @@ impl Silnik {
     pub(super) fn nastepny_rysunek(&mut self) -> bool {
         while !self.malowanie.kolejka.is_empty() {
             let id = self.malowanie.kolejka.remove(0);
+            if self.rysunek(id).is_some() && self.rusz_na_tor(id) {
+                let t = self.tor.take();
+                self.malowanie.kolejka.retain(|k| t.as_ref().is_none_or(|t| !t.ma(*k)));
+                self.tor = t;
+                return true;
+            }
             if let Some(cel) = self.rysunek(id).map(|r| self.przed_rysunkiem(r)) {
                 self.zacznij(Stan::Idzie { cel, bieg: odl(cel, (self.x, self.y)) > 260.0 * self.s, po: Po::Rysunek(id) }, 25.0);
                 return true;
@@ -260,12 +326,15 @@ impl Silnik {
     }
     /// Czasem sam wraca do domku albo na półkę, którą ktoś mu narysował.
     pub(super) fn wroc_do_rysunku(&mut self) -> bool {
-        if self.malowanie.za > 0.0 || self.zly() || fastrand::f32() > 0.35 {
+        if self.ust.cisza || self.ust.ukryty || self.zly() || fastrand::f32() > 0.35 {
             return false;
         }
         let wraca = |r: &&Rysunek| r.ogladany && r.stoi() && matches!(r.robi(), Some(Robi::Wchodzi | Robi::Wskakuje | Robi::Wspina | Robi::Spi | Robi::Chowa | Robi::Jedzie));
-        let ids: Vec<u32> = self.malowanie.rysunki.iter().filter(wraca).map(|r| r.id).collect();
-        let Some(id) = fastrand::choice(ids) else { return false };
+        // Na tor przeszkód też ma ochotę wracać, czasem zamiast do domku; półka z toru to nie osobna zabawka.
+        let tor = self.znany_tor();
+        let ids: Vec<u32> = if self.malowanie.za > 0.0 { vec![] } else { self.malowanie.rysunki.iter().filter(wraca).map(|r| r.id).filter(|id| !tor.contains(id)).collect() };
+        let tor = tor.first().copied().filter(|_| self.malowanie.tor_za <= 0.0 && (ids.is_empty() || fastrand::bool()));
+        let Some(id) = tor.or_else(|| fastrand::choice(ids)) else { return false };
         self.malowanie.kolejka.push(id);
         self.nastepny_rysunek()
     }
@@ -415,6 +484,7 @@ impl Silnik {
         let (x, y) = (self.x, self.y - 50.0 * self.s);
         let m = &mut self.malowanie;
         m.za -= dt;
+        m.tor_za -= dt;
         let gra = m.gra.as_ref().map(|g| g.id);
         for r in &mut m.rysunki {
             // Wyszedł, więc następnym razem w środku nie musi już być z własnej woli.
@@ -443,9 +513,10 @@ impl Silnik {
 
     /// Zamach, skok łukiem i przeciągnięcie w locie; true, gdy wylądował.
     pub(super) fn skok(&mut self, od: P, na: P, t: f32, dl: f32) -> bool {
-        const ZAMACH: f32 = 0.16;
+        self.skok_lukiem(od, na, t, dl, 34.0 * self.s + 0.3 * (na.1 - od.1).abs())
+    }
+    pub(super) fn skok_lukiem(&mut self, od: P, na: P, t: f32, dl: f32, luk: f32) -> bool {
         let k = ((t - ZAMACH) / dl).clamp(0.0, 1.0);
-        let luk = 34.0 * self.s + 0.3 * (na.1 - od.1).abs();
         (self.x, self.y) = (lerp(od.0, na.0, k), lerp(od.1, na.1, k) - luk * 4.0 * k * (1.0 - k));
         if (na.0 - od.0).abs() > 6.0 {
             self.kier = (na.0 - od.0).signum();
@@ -900,7 +971,7 @@ mod testy {
             przez(&mut z, &mut sw, 1.0 / 60.0, (700.0 + (i % 300) as f32, 500.0));
             assert!(matches!(z.stan, Stan::Siedzi | Stan::Czuje(_) | Stan::Smutny | Stan::Ignoruje | Stan::Trik(Trik::Odruch)), "{:?}", z.stan);
         }
-        for _ in 0..12 {
+        for _ in 0..NAJWIECEJ + 4 {
             narysuj(&mut z, "serce", (600.0, 500.0));
         }
         przez(&mut z, &mut sw, 1.0, (100.0, 100.0));

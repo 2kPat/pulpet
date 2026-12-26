@@ -4,6 +4,7 @@
 //! Nie zagląda do pamięci gry, niczego w niej nie klika i nie rusza myszą. Procentów wygranych nie pokazuje nigdy, bo Riot na to nie pozwala; z bazy zostaje wybór i ocena S, A, B albo C.
 pub mod dane;
 pub mod karty;
+mod linie;
 pub mod rady;
 mod sklep;
 
@@ -63,6 +64,8 @@ pub struct Wybor {
     pub karta: (String, &'static str),
     /// Wszystkie nazwy i oceny od lewej do prawej; karta bez danych nie ma litery.
     pub oceny: Vec<(String, Option<char>)>,
+    /// Linia gracza, pod którą są te oceny, np. „AP”.
+    pub pod: Option<String>,
 }
 /// Ocena karty na tle wszystkich kart tej postaci.
 fn litera(wszystkie: &std::collections::HashMap<u32, f32>, ta: f32) -> char {
@@ -179,6 +182,15 @@ fn port() -> u16 {
 fn klasa_gry() -> HSTRING {
     let probna = if cfg!(debug_assertions) { std::env::var("PULPET_LIGA_KLASA").ok() } else { None };
     HSTRING::from(probna.unwrap_or("RiotWindowClass".into()))
+}
+/// Program ligi ma naraz kilkanaście okien o tej nazwie, więc liczy się tylko to, czy jest jakiekolwiek.
+fn klient_otwarty() -> bool {
+    let probny = cfg!(debug_assertions) && std::env::var_os("PULPET_LIGA_KLIENT").is_some();
+    probny || okno(&HSTRING::from("RCLIENT"), w!("League of Legends")).is_some()
+}
+/// Otwarty jest sam program ligi, bez meczu. Patrzy tylko, czy takie okno istnieje, więc wolno o to pytać także bez zgody na oglądanie.
+pub fn w_poczekalni() -> bool {
+    klient_otwarty() && okno(&klasa_gry(), PCWSTR::null()).is_none()
 }
 fn okno(klasa: &HSTRING, tytul: PCWSTR) -> Option<HWND> {
     unsafe { FindWindowW(klasa, tytul) }.ok().filter(|h| !h.is_invalid())
@@ -300,6 +312,8 @@ pub struct Sedzia {
     cel: Option<u32>,
     /// Lista, którą poszedł gracz; bez niej wybiera zwierzak.
     droga: Option<usize>,
+    /// Lista z tej drogi; pod nią ocenia karty.
+    pub linia: Option<rady::Zestaw>,
     /// Cel wskazany przez gracza, a nie wyliczony.
     wprost: Option<u32>,
     /// Wybór kliknięciem widać już w dymku, więc rada o nim nic nie mówi.
@@ -510,6 +524,7 @@ impl Sedzia {
         let Some(b) = baza else { return };
         let cel = self.cel.take().or(if let Teraz::Rada(r, _) = &self.teraz { Some(r.nr) } else { None });
         let s = Sytuacja { droga: self.droga, wprost: cel.is_some() && cel == self.wprost, questy: self.questy, sprzedane: self.sprzedane.clone(), ..sytuacja(m, ja, cel) };
+        self.linia = self.droga.and_then(|i| rady::zestawy(b, &s.postac, s.mapa).into_iter().nth(i));
         let Some(rada) = rady::przedmiot(b, &s) else {
             self.teraz = if rady::pelny(b, &s) { Teraz::Pelny } else { Teraz::BezDanych };
             return;
@@ -554,20 +569,25 @@ fn sytuacja(m: &Mecz, ja: &Gracz, cel: Option<u32>) -> Sytuacja {
     }
 }
 
-/// Najlepsza z kart na ekranie; karta nieznana u tej postaci dostaje średnią z innych.
-pub fn wybierz(b: &Baza, nr: u32, na_ekranie: &[karty::Widoczna]) -> Option<Wybor> {
-    let oceny = b.karty.get(&nr)?;
-    let ocena = |i: usize| oceny.get(&b.nazwy_kart[i].nr).or_else(|| b.karty_ogolnie.get(&b.nazwy_kart[i].nr)).copied();
+/// Najlepsza z kart na ekranie, dla linii gracza, jeśli już ją wybrał; karta nieznana u tej postaci dostaje średnią z innych.
+pub fn wybierz(b: &Baza, nr: u32, linia: Option<&rady::Zestaw>, na_ekranie: &[karty::Widoczna]) -> Option<Wybor> {
+    let swoje = b.karty.get(&nr)?;
+    let zmiana = linia.and_then(|z| linie::zmiana(b, nr, &z.rzeczy));
+    let ta = |k: u32| Some(swoje.get(&k).or_else(|| b.karty_ogolnie.get(&k))? + zmiana.as_ref().map_or(0.0, |z| z(k)));
+    let oceny = &swoje.keys().filter_map(|k| Some((*k, ta(*k)?))).collect();
+    let ocena = |i: usize| ta(b.nazwy_kart[i].nr);
     let najlepsza = na_ekranie.iter().filter_map(|(i, gdzie)| Some((ocena(*i)?, i, gdzie))).max_by(|a, b| a.0.total_cmp(&b.0))?;
     let oceny = na_ekranie.iter().map(|(i, _)| (b.nazwy_kart[*i].nazwa.clone(), ocena(*i).map(|o| litera(oceny, o)))).collect();
-    Some(Wybor { karta: (b.nazwy_kart[*najlepsza.1].nazwa.clone(), najlepsza.2), oceny })
+    let pod = linia.filter(|z| zmiana.is_some() && z.styl != "Mix" && !(z.styl == "AD" && linie::styl(&b.rzeczy, z.rzeczy.iter().map(|i| (*i, 1.0))).is_some_and(|s| linie::ap(&s) > 0.4))).map(|z| rady::nazwa(z.styl, None).0);
+    Some(Wybor { karta: (b.nazwy_kart[*najlepsza.1].nazwa.clone(), najlepsza.2), oceny, pod })
 }
 /// Czy karty zmieniły się tak, że trzeba odezwać się od nowa; `dlugo` to ile sekund odczyt jest taki sam.
 fn inne_karty(widzi: &[karty::Widoczna], teraz: &[karty::Widoczna], dlugo: f32, mowi: &Option<Wybor>, wybor: &Option<Wybor>) -> bool {
     let karta = |w: &Option<Wybor>| w.as_ref().map(|w| w.karta.clone());
     let same_znane = teraz.iter().all(|k| widzi.contains(k));
     // Trzy karty mówią same za siebie; gdy widać dwie, upewnia się, że trzeciej naprawdę nie odczyta. Zasłoniętej myszą daje więcej czasu.
-    teraz != widzi && (teraz.len() == 3 || dlugo >= if same_znane { 5.0 } else { 2.0 }) && !(same_znane && karta(mowi) == karta(wybor))
+    // Te same karty, a odpowiedź inna: gracz zmienił linię zakupem albo kliknięciem tuż przed kartami.
+    teraz == widzi && wybor != mowi || teraz != widzi && (teraz.len() == 3 || dlugo >= if same_znane { 5.0 } else { 2.0 }) && !(same_znane && karta(mowi) == karta(wybor))
 }
 
 // ---------- Konto: poziom i ranga ----------
@@ -808,9 +828,7 @@ pub fn pilnuj() {
                 }
                 continue;
             }
-            // Program ligi ma naraz kilkanaście okien o tej nazwie, więc liczy się tylko to, czy jest jakiekolwiek.
-            let probny = cfg!(debug_assertions) && std::env::var_os("PULPET_LIGA_KLIENT").is_some();
-            if !probny && okno(&HSTRING::from("RCLIENT"), w!("League of Legends")).is_none() {
+            if !klient_otwarty() {
                 if klient.take().is_some() {
                     zmien(|w| w.lista = None);
                 }
@@ -929,7 +947,7 @@ fn mecz(gra: HWND, mut baza: Option<Baza>, lista: Option<Lista>) {
                 znaczki = karty::znaczki(obraz, &v);
                 teraz = v.into_iter().map(|k| k.0).collect();
             }
-            let wybor = wybierz(b, sedzia.nr_postaci, &teraz);
+            let wybor = wybierz(b, sedzia.nr_postaci, sedzia.linia.as_ref(), &teraz);
             for (z, o) in znaczki.iter_mut().zip(wybor.iter().flat_map(|w| &w.oceny)) {
                 z.litera = o.1;
             }

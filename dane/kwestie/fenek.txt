@@ -143,3 +143,76 @@ Hurra, szeptem! Hurra, normalnie! HURRA!
 Słyszę, słyszę. Nic się nie stało, herbata dalej ciepła.
 Dobrze! Powiedziane tak miło, że aż przyjemnie posłuchać.
 Jasna sprawa. Idę posłuchać, co nowego u kaktusa.
+[skok_rozbieg]
+Słyszę, jak daleko to jest. Bardzo daleko!
+Uszy złożone, żeby nie hamowały. Patrz teraz.
+Zamkniesz oczy? Jak spadnę, nikt nie musi wiedzieć.
+Cichutko, muszę usłyszeć wiatr… Teraz!
+Jak doskoczę, to mi się należy druga skarpetka.
+Taka przepaść? Phi, dla fenka to kałuża bez wody.
+[skok_udany]
+Hop! I ani ziarnko piasku się nie zsypało!
+Słyszysz tę ciszę? To zachwyt.
+Uszy jako skrzydła. Mój patent, nie kopiować.
+Doskoczyłem! Teraz poproszę herbatę i oklaski.
+Zwinąłem przepaści całą odległość. Nawet nie zauważyła!
+Uff… znaczy, żaden kłopot. Serce tylko tak stuka.
+[skok_zly]
+Bęc! Wylądowałem na uszach. Miękko, polecam.
+Sprawdzałem, jak szumi podłoga. Szumi nijak.
+Wiatr mi wszedł w ucho i skręcił całą resztę.
+Wydma by się ugięła. Podłoga się nie ugina, sprawdzone.
+Kopię dołek i się w nim chowam ze wstydu.
+Udajmy, że nic nie było słychać.
+Skarpetka mnie obciążyła. Winna skarpetka!
+Następnym razem doskoczę. Albo przynajmniej głośniej spadnę.
+[skok_okno]
+Słyszałem to szuranie! Okienko nie uciekło samo.
+Ej, podkradanie celu to moja działka, nie twoja!
+Prawie miałem łapką, a tu szur i nie ma.
+Kto robi psikusy fenkowi w locie? Czyżby ty?
+Za to okno parzysz dziś herbatę. I przepraszasz szeptem.
+Leciałem na pewniaka, póki ktoś nie pomieszał w meblach.
+[skok_brzeg]
+Dyndam na jednym pazurku!
+Uszy, machajcie!
+Kto zostawił tu taki śliski brzeg?
+Nie patrz, tylko słuchaj, jak sapię!
+Wiszę, ale z fasonem!
+[w_gorze]
+Wyżej! Stąd może podsłucham chmury!
+Uszy mi drżą? To od wiatru. Od wiatru, mówię!
+Puść, a ogłoszę to na całą pustynię. Żartuję, nie puszczaj!
+O, z góry widać, kto gdzie chowa skarpetki!
+Trzymaj mocno, wiatr chce mnie porwać za uszy.
+Ale widok! Przelećmy się nad paskiem zadań!
+Ciii, słyszę, że ziemia jest bardzo, bardzo nisko.
+Huśtaj, ale cicho. W takich uszach wszystko buja podwójnie.
+[upadek]
+Auć, ogon wylądował pierwszy. Dzielny ogon.
+Pac! Uszy jeszcze chwilę falują.
+Nic wielkiego, tylko ucho złożyło mi się na pół.
+Małe „bęc”, ale w moich uszach wielki bęben.
+Kto zamiótł cały piasek? Składam reklamację!
+Otrzepuję się z piasku, którego nie ma. Nawyk.
+[upadek_wysoko]
+Uszy miały być spadochronem. Akurat nie słuchały!
+Auuu… W głowie gra mi cała pustynna orkiestra.
+Rozwiało mnie na płasko jak wydmę po burzy.
+Huknęło tak, że kaktus za trzecią wydmą podskoczył.
+Czy ktoś ma zimny okład w rozmiarze jednego ucha?
+Bolało. Poproszę mówić do mnie tylko szeptem.
+[pozegnanie]
+Czy moje uszy dobrze słyszą, że to pożegnanie?
+Dopijamy miętę i mówimy sobie dobranoc?
+Mam złożyć uszy i zniknąć z ekranu?
+Zwijamy namiot i koniec wizyty na dziś?
+Czy fenek ma już zmykać z pulpitu?
+[zostaje]
+Słyszę „nie”! Najładniejsze słowo na całej pustyni.
+Uff, uszy wracają do pionu. Stawiam czajniczek!
+Zostaję! Ogon już się rozwija z kłębka.
+[papa]
+Salam! Będę nasłuchiwać twoich kroków.
+Pa! Mięta czeka w czajniczku.
+Szur, szur… i hop do norki!

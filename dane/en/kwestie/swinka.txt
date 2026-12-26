@@ -148,3 +148,76 @@ Oh my, oh my, I'm going to squeal with joy! There! Wheeek!
 Okay! Phew, the asking was the worst bit. Off to nibble some hay.
 No? Never mind. I'll give a cheery squeak and patter on.
 All righty! I'm proud I spoke up anyway.
+[skok_rozbieg]
+It's so far over there… but what if there's a cucumber?
+Guinea pigs don't fly. Ever met a guinea pilot?
+Courage, where are you? Fine, I'm jumping without you!
+I'm scared, so I'll jump fast, before I notice.
+Eek. Short legs, but long hopes.
+I'll count to three. Or a hundred. Better a hundred.
+[skok_udany]
+Wheee! I'm alive and on the other side!
+Was that me? The same one who's scared of rustling?
+I made it! I've earned a whole bell pepper.
+Oh, it's over? Then I can open my eyes!
+My heart is pounding, but it's a proud pounding!
+Did another guinea pig see that? Someone has to tell her!
+[skok_zly]
+Plop on my bottom. Good thing it's round.
+Not enough hay at breakfast. That's definitely it.
+Eek! The floor came to get me sooner than I expected.
+It was a long jump, just in the wrong direction.
+My legs all agreed to fly off separately.
+I dropped my courage on the way. Maybe it'll land right behind me.
+I'm fine, only my fur is surprised.
+From today on, I'm strictly a ground-floor pig.
+[skok_okno]
+Eeek, the window ran away! And I trusted it!
+I didn't jump badly, your mouse pointer scared me!
+When I fly with my eyes shut, nothing is allowed to move!
+There was supposed to be a ledge there. Who took it?
+Because of you I squeaked twice in one flight!
+I'm very cross with the window, and a teeny bit with you.
+[skok_brzeg]
+Eeek! I'm dangling! Help!
+Holding on with my teeth and hope!
+Paws, don't leave without me!
+Bottom too heavy, paws too small!
+Somebody put some hay under me!
+[w_gorze]
+Don't drop me, I hate heights and I'm full of pepper.
+Please hold my bottom, the bottom matters most.
+Wheeek, clouds! I am not ready for clouds!
+Have you got me? Sure? Say it again.
+No predators to be seen from up here. No floor either.
+I'll stay a while, but with my little eyes shut.
+Set me down slowly and I'll purr just for you.
+I'm a very down-to-earth animal, you know!
+[upadek]
+Eep! Bottom still in one piece? Yes. Phew.
+Ow. The scare was way bigger than the sore.
+Thump! My heart landed a second after me.
+Oh, my nose! Could you check it's still there?
+All over already? Okay, now I'll get scared.
+One moment to tremble, then I'll pitter-patter on.
+[upadek_wysoko]
+Eeeek… ow! Who ordered that much height?
+I'm flat as a lettuce leaf. No nibbling, please!
+Did anyone see? I'm nearly as embarrassed as sore.
+I squeaked the whole way down and it still hurt.
+Bell pepper, please. It's the only cure I know.
+I'm fine… my legs are just shaking for four piggies.
+[pozegnanie]
+Eep… is this really bye-bye?
+Should I vanish from the screen until next time?
+Should this piggy say good night now?
+Is it goodbye now, with squeaks and waving?
+Shall I pitter-patter away and leave the desktop?
+[zostaje]
+Wheee! I'm staying! I popcorned right up!
+Phew, my chin had already started to wobble.
+Oh, how nice to be a wanted guinea pig!
+[papa]
+Bye! Please guard my cucumber.
+Eep, bye… I'll miss you very quietly.
+Toodle-oo! Pit, pat, home I go!

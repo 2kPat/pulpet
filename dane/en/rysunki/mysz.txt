@@ -65,3 +65,13 @@ A firewall in my path? I climb the line like a cable. Pip, conquered!
 [napis]
 Scanning the desktop… Found “{co}.” No viruses, sadly no crumbs either. Pip!
 Saving “{co}” in my hole, three copies. One in case of cat.
+[tor]
+Squeak! Obstacle course detected. Launching the “hop” app.
+A jumping course! It's a maze, only over the top. Whiskers, ready!
+Obstacles in order, like a to-do list. I'll check them off by jumping!
+All these obstacles for one mouse? Squeak, plugging in my second battery!
+[tor_meta]
+Level complete! Quick, save the game, I can't believe it myself!
+Finish! Processor overheating, tail requesting a tiny fan.
+I accept my prize in cheese. Instant transfer, squeak!
+I jumped it all! Load a harder level, please.

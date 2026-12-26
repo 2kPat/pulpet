@@ -148,3 +148,76 @@ Tak? Niech zagrają trąbki! Nie ma trąbek? To ja: kum-tu-ruu!
 Królowa przyjmuje to z wdziękiem. Popatrz, jaki wdzięk!
 Niech tak będzie. Zapisano na liściu i liść odpłynął.
 Kum, trudno! Idę się komuś ładnie ukłonić. Może sobie.
+[skok_rozbieg]
+Królewski skok wymaga królewskiej ciszy. Kum!
+Daleko… Czy ktoś mógłby podsunąć tu lilię? Nie? Dobrze.
+Proszę się rozstąpić, Jej Wysokość bierze zamach.
+Od czegoś mam te królewskie nóżki. Proszę patrzeć.
+Nadworny mierniczy orzekł: daleko. Zwalniam mierniczego.
+Korona dociśnięta, łapki sprężone, dostojność w normie.
+[skok_udany]
+Kum! Tak skacze arystokracja z zielonym rodowodem.
+Proszę zapisać w kronikach: doskoczyłam, i to z gracją.
+Ani kropelka godności nie uroniona!
+Lądowanie miękkie jak na aksamitnej poduszce. Brawa, poddani!
+Cały staw będzie o tym kumkał do rana.
+Taki skok powinien mieć własną fanfarę. Kum-kum-kuuum!
+[skok_zly]
+Zeszłam do ludu. Osobiście. Proszę to docenić.
+Gdzie był dywan?! Miał sięgać od okna do okna!
+Kum… Korona przeważyła. Zbyt dużo majestatu na przodzie.
+Taki był protokół: najpierw w górę, potem dostojnie w dół.
+Inspekcja podłogi zakończona. Podłoga twarda, skandal!
+Królowa zbiera swoje łapki. Proszę nie pomagać!
+Szukałam na dole księcia. Nie ma. Wracam.
+To była próba generalna upadku imperium. Udana!
+[skok_okno]
+Zamach stanu! Ktoś porwał królowej lądowisko!
+Kto kazał temu oknu odejść bez pozwolenia? Ty?
+Celowałam po królewsku, a pałac się przeprowadził. Za twoją sprawą!
+Ręce precz od okien, gdy monarchini jest w locie!
+Do lochu z tą myszką! Jak tylko wykopię loch.
+Kum! Należą mi się przeprosiny i trzy tłuste muchy.
+[skok_brzeg]
+Audiencja zawieszona. Ja też.
+Podać królowej drabinkę z lilii!
+Przyssawki, nie zawiedźcie korony!
+Kum… kum… ratum!
+Wierzgam z godnością.
+[w_gorze]
+Kum! Ostrożnie, niesiesz głowę stawu i całą resztę żaby!
+Wyżej proszę, chcę obejrzeć granice królestwa.
+Tylko bez upuszczania. Korony się potem szuka godzinami.
+Czy ta lektyka ma poręcze? Pytam tak, z ciekawości.
+Mam lęk wysokości, ale nie przyznaję się poddanym.
+Stąd mój staw wygląda jak kałuża. Nie mów nikomu.
+Unoszę się nad narodem. Bardzo mi z tym do twarzy.
+Za trzymanie nadaję Order Lilii. Za puszczenie odbieram!
+[upadek]
+Au! Kto pozwolił, żeby podłoga była twardsza od liścia?
+Plask! Fanfary proszę wstrzymać. To jeszcze nie był ukłon.
+Kum… Korona na bakier, ale godność w pionie.
+Podłoga nie dygnęła, tylko mnie palnęła!
+Nic to. Władczyni otrzepuje łapki i panuje dalej.
+Podmuchać na łapkę! Z należytym szacunkiem!
+[upadek_wysoko]
+Auuu! To był upadek godny całej dynastii!
+Przyklepało mnie jak pieczęć na dekrecie.
+Czy poddani patrzyli? Oby wszyscy akurat mrugnęli.
+Królowe nie kumkają z bólu. Kuuum… No, prawie.
+Znoszę grawitację dekretem. Ze skutkiem natychmiastowym!
+Boli mnie od korony po błonki między palcami. Skandal!
+[pozegnanie]
+Czyżby to koniec audiencji na dziś?
+Czy królowa ma opuścić pulpit i udać się do siebie?
+Żegnamy Jej Wysokość i zamykamy pałac?
+Mam kumknąć na pożegnanie i wracać do stawu?
+Zwijamy czerwony dywan i królowa znika?
+[zostaje]
+Kum! Mądra decyzja. Nadaję honorowy liść!
+Zostaję na tronie! Staw poczeka.
+Uff… to znaczy: oczywiście. Dwór świętuje!
+[papa]
+Adieu, mój ludu! Kum!
+Hop do stawu! Do miłego kum.
+Żegnam łaskawie. Rechu, rechu!

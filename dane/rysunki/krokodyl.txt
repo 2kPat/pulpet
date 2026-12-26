@@ -74,3 +74,13 @@ Ktoś postawił tamę z kreski! Wciągam na nią brzuszek, ogon dojdzie późnie
 [napis]
 Umiem czytać! Proszę bardzo: „{co}”! Kaczuszka jest ze mnie dumna.
 „{co}”! Powiedziałem to groźnie, przez zęby, a i tak wyszło milutko.
+[tor]
+Tor przeszkód! Kaczuszko, właź na grzbiet, będzie hopsanie!
+Przeszkody? Nie zjem ani jednej, tylko przeskoczę. Słowo!
+Tyle skakania na takie krótkie łapki? Ogonie, pomagaj!
+Kłap! Bieg z przeszkodami? Zęby umyte, uśmiech gotowy, start!
+[tor_meta]
+Meta! Kaczuszka cała, ja cały, ogon właśnie dojeżdża.
+Uff… Dyszę całą paszczą. Widać wszystkie zęby naraz!
+Dla mnie medal, dla kaczuszki medalik. Kwa!
+Przeskoczone! Teraz moczę brzuszek do końca tygodnia.

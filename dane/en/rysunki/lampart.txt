@@ -74,3 +74,13 @@ Roadblock. Hand-drawn. I climb on top and take control of the area.
 [napis]
 Message intercepted: “{co}.” Memorized. I won't eat the desktop, too big.
 Writing in the field: “{co}.” Password or reply? Better not ask out loud.
+[tor]
+Obstacle course. The agent exam. I'll pass it cold.
+Obstacles in formation. An ambush? I'll go right over their heads.
+Psst. I see a jumping course. Start the stopwatch, discreetly.
+New orders: clear the course, make no noise, leave no prints.
+[tor_meta]
+Finish. My time is classified. You may still be impressed.
+Whole course behind me. Not one obstacle heard me coming.
+That isn't panting. I'm testing a new, loud way of breathing.
+Drill passed. Next one in the dark, with lasers, please.

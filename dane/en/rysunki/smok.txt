@@ -65,3 +65,13 @@ A line across my way? I claw my way up, and now I'm on the castle walls.
 [napis]
 Secret runes! I deciphered them: “{co}.” The treasury didn't open, I'll keep trying.
 Into the treasury: one inscription, “{co},” mint condition, slightly crayoned.
+[tor]
+An obstacle course? Knights can jump. Dragons fly first class. Hic!
+Obstacles in a row! Wings, enough decorating my back, time to work!
+Jump those? The dragon rulebook says “over,” and that's that.
+I see the course! Wings warmed up, fire off. I think it's off.
+[tor_meta]
+Finish! And no obstacle's on fire. Well, one is smoking a little.
+A gold trophy with a lid, please, so my bottle caps can't escape.
+Phew, hic… All that flapping has smoke coming out of my ears.
+After a flight like that, I deserve a pilot's license. Who's signing?

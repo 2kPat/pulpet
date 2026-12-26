@@ -236,6 +236,7 @@ impl Zycie {
             16 => u.sztuczki = !u.sztuczki,
             17 => u.lapie_kursor = !u.lapie_kursor,
             18 => u.opad = n,
+            19 | 20 => u.grawitacja = !u.grawitacja,
             _ => (u.oglada, u.slucha) = (czy(0.8), czy(0.8)),
         });
         co
@@ -418,7 +419,7 @@ fn nie_zacina_sie() {
         let mut s = Zycie::nowe();
         let g: Vec<_> = gatunki::gotowe().collect();
         s.zmien(false, |u| {
-            (u.gatunek, u.rozmiar, u.drugi) = (g[n as usize % g.len()].id.into(), 140, None);
+            (u.gatunek, u.rozmiar, u.drugi, u.grawitacja) = (g[n as usize % g.len()].id.into(), 140, None, std::env::var("GRAWITACJA").map_or(n % 2 == 1, |v| v == "1"));
             if n % 3 == 2 {
                 u.zapros(g[fastrand::usize(..g.len())].id);
             }
@@ -426,7 +427,7 @@ fn nie_zacina_sie() {
         s.z[0].ustaw_zime(n % 2 == 0);
         let dt = 1.0 / 60.0;
         let (mut obroty, mut stare) = (VecDeque::<f32>::new(), (s.z[0].x, s.z[0].y, s.z[0].kier, s.z[0].stan));
-        let mut stary = (stare.0, stare.1);
+        let (mut stary, mut na) = ((stare.0, stare.1), None::<(isize, Prostokat)>);
         // Skąd i kiedy zaczął iść.
         let (mut droga, mut najdalej) = ((0.0f32, stare.0, stare.1), 0.0f32);
         for i in 0..kroki {
@@ -460,9 +461,10 @@ fn nie_zacina_sie() {
             s.lewy = false;
             let z = &s.z[0];
             if let Some((zn, od, d)) = std::env::var("SLEDZ").ok().and_then(|v| { let q: Vec<u64> = v.split(',').map(|x| x.parse().unwrap()).collect(); Some((q[0], q[1] as u32, q[2] as u32)) })
-                && zn == n && (od..d).contains(&i) && i % 6 == 0
+                && zn == n && (od..d).contains(&i) && (d - od <= 60 || i % 6 == 0)
             {
-                println!("{i} ({:.0},{:.0}) v({:.0},{:.0}) t{:.1} para {} {:?} | {}", z.x, z.y, z.v.0, z.v.1, z.t, z.para, z.stan, z.gdzie_skacze());
+                println!("{i} ({:.0},{:.0}) v({:.0},{:.0}) t{:.1} para {} {:?} | {}", z.x, z.y, z.v.0, z.v.1, z.t, z.para, z.stan, z.tor.as_ref().map_or_else(|| z.gdzie_skacze(), |t| t.gdzie()));
+                if let Some(r) = &z.rzecz { println!("   {:?} ({:.0},{:.0}) z{:.0} v{:?} w_rece {} na {:?}", r.r, r.x, r.y, r.z, r.v, r.w_rece, z.graw.na); }
             }
             let nazwa = |st: &Stan| format!("{st:?}").split(['(', ' ', '{']).next().unwrap().to_string();
             let po = match z.stan { Stan::Idzie { po, .. } => format!(" po {}", format!("{po:?}").split(['(', ' ', '{']).next().unwrap()), _ => String::new() };
@@ -489,7 +491,10 @@ fn nie_zacina_sie() {
             stary = widac;
             // Za krawędzią okna zmienia kryjówkę, gdy go nie widać.
             let w_grze = z.stan == Stan::Zabawa && stare.3 == Stan::Zabawa;
-            if skok > 60.0 * z.s.max(0.5) && !w_grze && !matches!(z.stan, Stan::TrzymaKursor { .. }) && !matches!(z.stan, Stan::Trzymany | Stan::Laduje | Stan::ZNieba { .. } | Stan::WDomku) && !matches!(stare.3, Stan::WDomku | Stan::ZNieba { .. }) {
+            // Z oknem jedzie tak szybko, jak ono.
+            let z_oknem = z.graw.na.zip(na).is_some_and(|(a, b)| a.0 == b.0 && a.1 != b.1);
+            na = z.graw.na;
+            if skok > 60.0 * z.s.max(0.5) && !z_oknem && !w_grze && !matches!(z.stan, Stan::TrzymaKursor { .. }) && !matches!(z.stan, Stan::Trzymany | Stan::Laduje | Stan::ZNieba { .. } | Stan::WDomku) && !matches!(stare.3, Stan::WDomku | Stan::ZNieba { .. }) {
                 zglos("przeskok", skok);
             }
             if matches!(z.stan, Stan::Idzie { .. }) {

@@ -135,3 +135,76 @@ Najlepsza odpowiedź świata! Daj, poliżę ją!
 Dobra! I tak jest super! Wszystko jest super!
 Okej! Merdam dalej, nic się nie stało!
 Nie? To też ładne słowo! Prawie jak „nieś”!
+[skok_rozbieg]
+Widzę! Daleko! Skaczę! Patrzysz? Patrz, patrz!
+Tam na pewno leży piłka. Albo chociaż zapach piłki!
+Język na wierzchu, serce wali, lepiej już nie będzie!
+Najdalszy skok w moim życiu! Tak mówię przy każdym!
+Nos mówi „daleko”, ogon mówi „dawaj”! Słucham ogona!
+Jak doskoczę, to powiesz „dobry pies”? To lecę!
+[skok_udany]
+Widać było?! Powiedz, że było widać!
+Jestem psem, który lata! Sąsiedzi nie uwierzą!
+Hau! Cały, zdrowy i strasznie z siebie zadowolony!
+Za taki skok to chyba jest smaczek, prawda?
+Jeszcze raz! Tylko tym razem rzuć coś przede mną!
+Złapałem to okno wszystkimi czterema łapami naraz!
+[skok_zly]
+Ha, ha, spadłem! To było super! Nie, nie było. Było!
+To nie pudło, to aport! Przyniosłem na dół siebie.
+Goniłem muchę! Nie było muchy? To goniłem na zapas!
+Uszy nie zadziałały jako skrzydła. Sprawdzone, hau.
+Ojejku. Dobry pies, tylko kiepski kangur.
+„Hop” wyszło pięknie. Tylko „siup” gdzieś uciekło.
+To przez ten ogon, merdał w przeciwną stronę!
+Otrzepię się i udaję, że właśnie wróciłem ze spaceru.
+[skok_okno]
+O, bawimy się w uciekające okno? Uwielbiam! Ale spadłem!
+Rzucasz cel jak patyk, a ja naprawdę za nim poleciałem!
+Hau! Widziałem tę rękę! To ta od drapania!
+To twoja wina, ale już ci wybaczyłem. Już! Widzisz?
+Okno zrobiło zwód! Kto je tego nauczył, co?
+Następnym razem powiedz „zostań”, zanim je przesuniesz!
+[skok_brzeg]
+Trzymam jak najlepszy patyk!
+Dyndam! Ogon dalej merda!
+Daj łapę! No, rękę!
+Pazurki, trzymajcie!
+Uszy mi nie pomagają…
+[w_gorze]
+Jejku, jak wysoko! Trzymasz, prawda? Trzymasz?
+Łapy mi biegną w powietrzu i nigdzie nie dobiegają!
+Stąd widać miskę! Pusta! Zanieś mnie ją napełnić!
+Nie boję się, bo to ty. No, troszeczkę, ale to ty!
+Ogon robi śmigło. Zaraz sam się utrzymam!
+Wyżej! Nie, jednak tak w sam raz. O, w sam raz!
+Jak mnie puścisz, to kto ci przyniesie piłkę?
+Poliżę cię po ręce, żeby się lepiej trzymało!
+[upadek]
+Auć! Spokojnie, mam zapasową radość!
+Hau! Najszybsze „siad” w mojej karierze!
+Oj, brzuszek! Teraz trzeba go podrapać.
+Otrzepuję się! Uwaga, lecą kudły!
+Pac! O, ta podłoga ciekawie pachnie! Zostanę chwilę!
+Au! Ogon działa? Działa! Merd!
+[upadek_wysoko]
+Auuu! Leżę płasko jak wycieraczka pod drzwiami.
+To bolało! Ale już mniej. Już prawie wcale. Jeszcze raz?
+Ojej… Pilnie potrzebne drapanie. To jedyne lekarstwo.
+Auuu! Kto rzucił podłogą? Przecież to ja aportuję!
+Widzę gwiazdki! I żadnej nie mogę przynieść!
+Uszy jeszcze lecą, a reszta psa już leży.
+[pozegnanie]
+Mam zniknąć z ekranu i powiedzieć ci dziś pa pa?
+Naprawdę mówimy sobie „do widzenia, piesku”?
+Mam dać łapę na pożegnanie i sobie pójść?
+Koniec zabawy, chowamy piłkę i do zobaczenia?
+Czy to ten moment, gdy merdam na pożegnanie?
+[zostaje]
+Zostaję! Zostaję! Gdzie moja piłka?!
+Uff! Już mi uszy klapnęły, a teraz są jak śmigła!
+Hau! Najlepsze „nie” w całym moim życiu!
+[papa]
+Pa! Będę merdać przez sen!
+Pa! Kocham cię całym ogonem!
+Hau, hau! To po psiemu: do jutra!

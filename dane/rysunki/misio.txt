@@ -65,3 +65,13 @@ Kreska na drodze. Miś nie obchodzi, miś wchodzi. Uff… i już na górze.
 [napis]
 Miś przeczytał „{co}”. Literki jak z rosołu, od razu zrobiło się głodno.
 Stoi tu napis „{co}” i nikt go jeszcze nie przytulił. Miś już idzie.
+[tor]
+Tor przeszkód? A na końcu jest bufet? Dobrze, biegnę!
+Tyle skakania! Dobrze, że było drugie śniadanie.
+Widzę przeszkody. Miś skacze jak piłka, tylko taka po obiedzie.
+Tor dla misia! Tup, tup, hop. Trzymaj naleśniki w cieple!
+[tor_meta]
+Koniec? Medal poproszę z czekolady, w złotym papierku.
+Ja już na mecie, a brzuszek jeszcze się kołysze.
+Wszystko przeskoczone! Kto pierwszy pogratuluje, dostaje przytulasa.
+Trudniejszy tor? Chętnie, po drzemce. Obudź mnie na wiosnę.

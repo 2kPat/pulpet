@@ -65,3 +65,13 @@ Zapora na trasie? Wspinam się po kresce jak po kablu. Pip, zdobyta!
 [napis]
 Skanuję pulpit… Wykryto „{co}”. Wirusów brak, okruszków niestety też. Pip!
 Zapisuję „{co}” w norce, w trzech kopiach. Jedna na wypadek kota.
+[tor]
+Pip! Wykryto tor przeszkód. Uruchamiam program „hop”.
+Tor do skakania! To taki labirynt, tylko górą. Wąsiki na start!
+Przeszkody po kolei jak lista zadań. Odhaczam skokami!
+Tyle przeszkód na jedną myszkę? Pip, podłączam drugą bateryjkę!
+[tor_meta]
+Poziom ukończony! Szybko, proszę zapisać grę, bo sama nie wierzę!
+Meta! Procesor przegrzany, ogonek prosi o wiatraczek.
+Nagrodę przyjmuję w serze. Przelew natychmiastowy, pip!
+Przeskoczyłam wszystko! Wczytaj trudniejszy poziom, proszę.

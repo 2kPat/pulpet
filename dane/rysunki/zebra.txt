@@ -65,3 +65,13 @@ Na mojej drodze leży pasek! Wchodzę na niego dumnie, jak na dywan.
 [napis]
 „{co}”, napisane kredką. Krój swobodny, bardzo modny w tym sezonie!
 Rysuję kopytkiem kreskę pod „{co}”. Teraz ten napis też ma swój pasek!
+[tor]
+Przeszkody jedna za drugą? Toż to paski w trzech wymiarach!
+Widzę tor. Skoki będą z klasą, proszę nie mrugać!
+Parkur bez jeźdźca? I słusznie, gwiazdy występują solo!
+Tyle hopek? Raz na czarno, raz na biało i mamy choreografię!
+[tor_meta]
+Meta! Rozetę dla zwyciężczyni przyjmę wyłącznie w paski.
+Cały tor, a grzywa ani drgnęła. Zresztą ona nigdy nie drga.
+Uff, phrr… Zadyszka wyszła z mody, ale mnie jest w niej do twarzy.
+Czysty przejazd! Ani siodła, ani jednej zmarszczki na paskach.

@@ -65,3 +65,13 @@ A fence of one line! If you're counting sheep to fall asleep, here you go: one. 
 [napis]
 Do I see right? “{co}”? How lovely! Ting, my bell thinks so too.
 I stood quietly by the words “{co}.” May I be the period at the end?
+[tor]
+Oh my, obstacles! Usually I just count the sheep jumping over them.
+Is this course for me? Thank you, I'll try not to let you down.
+So much to jump! Jingle, my bell is crossing its fingers.
+Excuse me, dear obstacles, I'm about to hop over. Please hold still.
+[tor_meta]
+Finish! All of me made it across! Pinch me on a curl.
+Baa… phew… baa. Sorry for panting so close to you.
+Do I get a medal? A daisy would make me just as happy.
+A harder course, please. Just one curl harder.

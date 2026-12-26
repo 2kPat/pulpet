@@ -129,3 +129,76 @@ Aaaa! Cieszę się całą paszczą!
 Bul. Też dobrze. Zrobię sobie bąbelka.
 Kluski się nie obrażają. Kluski się turlają!
 Dobrze, dobrze! Pomoczę sobie nóżki i już mi wesoło.
+[skok_rozbieg]
+Daleko… Dobra, wciągam brzuszek. Na tyle, ile się da.
+Kto te okna tak rozstawił? Hmpf. Dobra, skaczę!
+Kluska na start! Proszę trzymać kciuki i meble.
+Hmpf. Zmierzyłem paszczą: to jakieś dwie balie stąd.
+W wodzie bym to przepłynął. Na sucho muszę fruwać.
+Cisza! Ciężki hipopotam się skupia.
+[skok_udany]
+No i proszę! Kto mówił, że kluski nie latają?
+Cały na miejscu, nawet zadek zdążył!
+Lekko jak mydełko w wannie! No, jak bardzo duże mydełko.
+Ha! Należy mi się arbuz za styl.
+Brzuszek jeszcze się kołysze, ale reszta stoi dumnie!
+Balet! Czysty balet wagi ciężkiej. Gdzie moja spódniczka?
+[skok_zly]
+Plask. I cały hipopotam rozlany po podłodze.
+Nurkowanie na sucho! Nowa dyscyplina, jeden zawodnik.
+Gdyby tu była balia, byłby piękny skok do wody.
+Nie pytaj. I nie chichocz! Widzę to!
+Brzuszek uznał, że woli na dół. Kłóć się z nim.
+Fukam na tamto okno. Specjalnie stało tak daleko!
+Śmieszne? Poczekaj, znajdę wodę i będzie CHLUST!
+Krater? Jaki krater? Tu od początku było wklęsłe.
+[skok_okno]
+Kto ruszył okno?! Proszę zajrzeć w paszczę, tak wygląda złość!
+Już czułem to okno pod brzuszkiem, a ono dało nura w bok!
+Bul! Wracaj z tym oknem! Hipopotam już wystartował!
+Hmpf. Ładnie to tak, zabierać okno spod pupy?
+To twoja wina i mój guz na godności!
+Następnym razem gwizdnij, zanim przestawisz mi pomost!
+[skok_brzeg]
+Krawędzi, nie pękaj! Razem damy radę!
+Trzymam się paszczą! Nie ka mi mófić!
+Pupa ciągnie w dół! Pupo, przestań!
+Trzymam się! Śliski, ale uparty!
+Podsadź mi pupę! Obiema rękami!
+[w_gorze]
+Postaw! Hipopotam to nie balonik!
+Hmpf! W powietrzu nie ma się w co chlapnąć!
+Tylko nie puszczaj, bo zrobię dziurę w pulpicie!
+Hmpf, wysoko. Brzuszek mówi, że mu się to nie podoba.
+Trzymaj oburącz. Jedną ręką to można rybkę.
+Z góry moja balia wygląda jak filiżanka. Ratunku!
+Huśtasz? Uprzedzam, brzuszek potem huśta się dalej sam!
+Na dół, ale powoli! Z naciskiem na powoli!
+[upadek]
+Plask! Dobrze, że zderzak mam wbudowany.
+Auć, prosto w zadek. Czyli w amortyzator.
+Hmpf! Kto tu zapomniał nalać wody?
+Bęc! Fale jeszcze mi chodzą po brzuszku.
+Hmpf, podłoga mnie pacnęła. Bez pytania!
+Nic to. Kluska się odbiła i dalej jest kluską.
+[upadek_wysoko]
+Auuu… Była kluska, a jest płat lasagne.
+Hmpf! Grawitacjo, chodź tu, to cię ochlapię!
+To bolało! Jestem zły, obolały i w dodatku suchy!
+Hmpf! Auć. Boli mnie nawet to „hmpf”.
+Rozwałkowało mnie! Wejdę teraz pod drzwiami.
+Uff… Cały jestem, tylko echo „plask” jeszcze krąży.
+[pozegnanie]
+Bul… naprawdę wyciągamy korek i kończymy na dziś?
+Wylewamy wodę z balii i mówimy sobie pa?
+Mam pozbierać bąbelki i człapać do wyjścia?
+Koniec kąpieli? Naprawdę mam sięgać po ręcznik?
+Zakręcamy kran i hipopotam znika z ekranu?
+[zostaje]
+Hura! Zostaję! Uwaga, idzie fala!
+Uff! Korek wraca na swoje miejsce!
+Bul, bul, bul! To po hipciemu: ale się cieszę!
+[papa]
+Chlup na do widzenia! Pa!
+Bul, bul. To znaczy: pa, pa.
+Pa! Zostaw mi pestkę z arbuza.

@@ -74,3 +74,13 @@ Płotek na środku hali! Kopytko, drugie kopytko i stoję na nim jak kozica!
 [napis]
 Odgarniam grzywkę i czytam: „{co}”. Muuu, warto było odgarniać!
 Na mojej hali stoi napis „{co}”! Wieczorem przeżuję go sobie jeszcze raz.
+[tor]
+Muuu, tor przeszkód! Odgarniam grzywkę, żeby żadnej nie przegapić.
+Przeszkody na hali! Baca mówi, żeby obejść, a ja hyc!
+To dla mnie te przeszkody? Oj, zatrzęsie się cała dolina!
+Tyle skakania przede mną! Czuję się znów jak małe cielątko!
+[tor_meta]
+Muuu, meta! Żadna przeszkoda nie ucierpiała, moje kopytka też nie!
+Sapię jak miech w kuźni. Poproszę kankę wody, kochanie, byle dużą!
+Po takim torze należy mi się nowy dzwonek. Niech cała hala słyszy!
+Następny tor poproszę przez całą halę, aż po bacówkę.

@@ -28,10 +28,14 @@ mod skrytki;
 pub mod maluje;
 #[path = "przeszkody.rs"]
 pub mod przeszkody;
+#[path = "tor.rs"]
+mod tor;
 #[path = "jazda.rs"]
 mod jazda;
 #[path = "niebo.rs"]
 mod niebo;
+#[path = "grawitacja.rs"]
+mod grawitacja;
 #[path = "literuje.rs"]
 mod literuje;
 #[path = "oprowadza.rs"]
@@ -83,6 +87,10 @@ pub struct Skrytka {
 pub trait Swiat {
     /// Od wierzchu do spodu.
     fn okna(&mut self) -> Vec<Okno>;
+    /// Jedno okno; `None`, gdy znikło albo jest zwinięte.
+    fn okno(&mut self, id: isize) -> Option<Okno> {
+        self.okna().into_iter().find(|o| o.id == id)
+    }
     fn ustaw_okno(&mut self, id: isize, x: f32, y: f32);
     fn minimalizuj(&mut self, id: isize);
     fn ikony(&mut self) -> Vec<Ikona>;
@@ -163,6 +171,8 @@ enum Po {
     Para,
     /// Do rysunku o tym numerze.
     Rysunek(u32),
+    /// Na start narysowanego toru przeszkód.
+    Tor,
 }
 #[derive(Clone, Copy, PartialEq, Debug)]
 enum Stan {
@@ -208,6 +218,8 @@ enum Stan {
     Para(para::Gest),
     /// Bawi się rysunkiem; szczegóły trzyma `malowanie`.
     Rysunek,
+    /// Skacze po narysowanym torze przeszkód.
+    Tor,
     /// Zamknięty w narysowanym kółku; szczegóły trzyma `przeszkody`.
     Pulapka,
 }
@@ -337,6 +349,9 @@ pub struct Silnik {
     pub budowle: Vec<zima::Budowla>,
     pub malowanie: maluje::Malowanie,
     pub przeszkody: przeszkody::Przeszkody,
+    /// Tor przeszkód, na który idzie albo po którym skacze.
+    tor: Option<tor::Tor>,
+    graw: grawitacja::Grawitacja,
     /// Rozpad bałwana przy domku 0..1; 0 = nie trwa.
     rozpad: f32,
     /// Ile razy z rzędu ktoś go rozwalił i ile sekund temu ostatnio.
@@ -474,6 +489,8 @@ impl Silnik {
             budowle: vec![],
             malowanie: Default::default(),
             przeszkody: Default::default(),
+            tor: None,
+            graw: Default::default(),
             rozpad: 0.0,
             zburzenia: 0,
             od_zburzenia: 1e6,
@@ -674,7 +691,11 @@ impl Silnik {
         if s != Stan::Rysunek {
             self.przerwij_rysunek();
         }
+        if !matches!(s, Stan::Tor | Stan::Idzie { po: Po::Tor, .. }) && let Some(t) = self.tor.take() {
+            self.malowanie.wroc_na_tor(t.ids());
+        }
         (self.przeszkody.przeskok, self.przeszkody.skoki) = (None, (0, (f32::MAX, 0.0)));
+        self.graw.bez_skoku();
         self.przerwij_figure();
         // Przerwane lepienie nie zostawia połowy bałwana.
         if self.stan == Stan::Lepi && s != Stan::Lepi {
@@ -693,7 +714,7 @@ impl Silnik {
         self.w_locie = self.postac().lata() && matches!(s, Stan::Idzie { cel, bieg, .. } if {
             // W łyżwach i na rolkach woli jechać, więc leci tylko naprawdę daleko.
             let buty = self.ust.stroj.do_jazdy();
-            bieg && !buty || odl((self.x, self.y), cel) > if buty { 600.0 } else { 230.0 } * self.s
+            bieg && !buty || odl((self.x, self.y), cel) > if buty { 600.0 } else { 230.0 } * self.s || self.trzeba_podfrunac(cel)
         });
     }
     /// Zostawia w spokoju okna, ikony i kursor.
@@ -1136,6 +1157,10 @@ impl Silnik {
     pub fn zapytaj(&mut self, tekst: String) -> u32 {
         self.wyjdz_z_domku();
         self.zacznij(Stan::Siedzi, CZAS_NA_ODPOWIEDZ);
+        // Przyciski należą do nowego pytania, a nie do tego, co akurat wisi; przerwane przypomnienie wraca po nim.
+        if let Some(d) = self.dymek.take().filter(|d| d.wazny && !d.czeka()) {
+            self.kolejka.insert(0, (d.tekst, true));
+        }
         self.mow(tekst);
         if let Some(d) = &mut self.dymek {
             (d.zostalo, d.pyta) = (CZAS_NA_ODPOWIEDZ, true);
@@ -1152,17 +1177,25 @@ impl Silnik {
         // Wrzucony ręką nie wchodzi z własnej woli.
         self.malowanie.rysunki.iter_mut().for_each(|r| r.swoj = false);
         self.zacznij(Stan::Trzymany, f32::MAX);
+        let nr = self.nr_dymka;
         self.powiedz("podniesienie");
+        // Dymka, który już wisiał, na przykład przypomnienia, lęk wysokości nie zastąpi.
+        self.graw.podniesiony(if self.nr_dymka == nr { 0 } else { self.nr_dymka });
     }
     pub fn pusc(&mut self) {
         if self.trzymany() {
             let max = 1400.0;
             self.v = (self.v_kursora.0.clamp(-max, max) * 0.7, self.v_kursora.1.clamp(-max, max) * 0.7);
             // Wisiał nad ziemią, więc zanim siądzie na łapki, chwilę spada.
-            self.y += SPADEK * self.s;
-            self.poprzedni.0.lot += SPADEK;
+            if !self.ust.grawitacja {
+                self.y += SPADEK * self.s;
+                self.poprzedni.0.lot += SPADEK;
+            }
             self.postawiony();
             self.zacznij(Stan::Laduje, 0.7);
+            if self.ust.grawitacja {
+                self.rzucony();
+            }
         }
     }
     /// Ruch kursora nad zwierzakiem bez wciśniętego przycisku.
@@ -1239,6 +1272,9 @@ impl Silnik {
         p
     }
     fn gdziekolwiek(&self) -> P {
+        if self.ust.grawitacja {
+            return self.cel_na_ziemi();
+        }
         let e = if self.ekrany.len() > 1 && fastrand::f32() < 0.12 { *fastrand::choice(&self.ekrany).unwrap() } else { self.ekran_przy((self.x, self.y)) };
         let y = if self.ust.caly_ekran { los(e.y0, e.y1) } else { e.y1 };
         // Raczej krótkie spacery niż ciągłe bieganie od ściany do ściany.
@@ -1268,6 +1304,10 @@ impl Silnik {
             self.zza_ikony();
             self.zabierz_obrazek();
             self.ekrany.clone_from(&we.ekrany);
+            // Trasa mogła właśnie zniknąć z ekranu.
+            if self.tor.is_some() {
+                self.zacznij(Stan::Siedzi, 1.0);
+            }
         }
         let ruch_kursora = odl(we.kursor, self.kursor);
         self.kursor_stoi = if ruch_kursora > 1.0 { 0.0 } else { self.kursor_stoi + dt };
@@ -1319,7 +1359,11 @@ impl Silnik {
         }
         self.krok_pokazu(dt);
         let przed = (self.x, self.y);
-        let c = self.krok_stanu(dt, we, sw);
+        self.graw.wcisniety = we.lewy;
+        let c = match self.krok_grawitacji(dt, sw) {
+            Some(c) => c,
+            None => self.krok_stanu(dt, we, sw),
+        };
         self.wygladz_uklad(dt);
         self.pilnuj_kresek(przed, dt);
         self.krok_pozy(dt, c);
@@ -1358,7 +1402,7 @@ impl Silnik {
             Stan::Zabawa => self.tempo_skrytki().unwrap_or(0.016),
             _ => 0.016,
         };
-        if self.malowanie.rysunki.iter().any(|r| r.rozpad.is_some() || r.znika) {
+        if self.w_ruchu_przez_ciezar() || self.malowanie.rysunki.iter().any(|r| r.rozpad.is_some() || r.znika) {
             self.tempo_klatek = 0.016;
         }
     }
@@ -1370,12 +1414,14 @@ impl Silnik {
 
     /// Różnica między ostatnim układem poprzedniego stanu a pierwszym nowego rozkłada się na kilka klatek.
     fn wygladz_uklad(&mut self, dt: f32) {
+        let spada = self.spada();
         let (r, u, (przed, stan)) = (&mut self.reszta, self.uklad, self.poprzedni);
         let k = (-15.0 * dt).exp();
         for q in [&mut r.dx, &mut r.lot, &mut r.obrot, &mut r.sx, &mut r.sy] {
             *q *= k;
         }
-        if self.t <= dt || stan != self.stan {
+        // Gdy spada, zegar stoi, więc `t` nie mówi, że to nowy stan.
+        if self.t <= dt && !spada || stan != self.stan {
             r.dx += przed.dx - u.dx;
             r.lot += przed.lot - u.lot;
             // Pełny obrót to ta sama poza.
@@ -1419,6 +1465,7 @@ impl Silnik {
             }
             self.oberwij(p.0);
         }
+        let ziemia = self.ziemia_rzeczy();
         let Some((r, e)) = self.rzecz.as_mut().zip(ekran) else { return };
         r.wiek += dt;
         if r.rozprysk > 0.0 {
@@ -1442,7 +1489,24 @@ impl Silnik {
             (r.x, r.y) = if r.r.duza() { (kursor.0, kursor.1 + 60.0 * s) } else { kursor };
         } else {
             r.x += r.v.0 * dt;
-            r.y += r.v.1 * dt;
+            if let Some(ziemia) = ziemia {
+                // Spada, odbija się i zostaje na podłodze.
+                if r.y < ziemia - 1.0 || r.v.1 < 0.0 {
+                    r.v.1 += 2200.0 * s * dt;
+                    r.y += r.v.1 * dt;
+                    if r.y >= ziemia {
+                        r.y = ziemia;
+                        r.v.1 = if r.v.1 > 300.0 * s && !r.r.duza() { -0.42 * r.v.1 } else { 0.0 };
+                        if r.r == Rzecz::Sniezka && r.zabawa.is_none() {
+                            r.rozprysk = 0.01;
+                        }
+                    }
+                } else {
+                    r.v.1 = 0.0;
+                }
+            } else {
+                r.y += r.v.1 * dt;
+            }
             r.z = (r.z + r.v.2 * dt).max(0.0);
             r.v.2 -= 900.0 * dt;
             if r.z <= 0.0 && r.v.2 < 0.0 {
@@ -1456,7 +1520,7 @@ impl Silnik {
             // Na styku monitorów nie ma ściany.
             let wolne = [(-m, 0.0), (m, 0.0), (0.0, -m), (0.0, m)].iter().all(|d| self.ekrany.iter().any(|q| q.zawiera((r.x + d.0, r.y + d.1))));
             for (boczna, p, v, a, b) in [(true, &mut r.x, &mut r.v.0, e.x0 + m, e.x1 - m), (false, &mut r.y, &mut r.v.1, e.y0 + m, e.y1 - m)] {
-                if !wolne && (*p < a || *p > b) {
+                if !wolne && (boczna || ziemia.is_none()) && (*p < a || *p > b) {
                     *p = p.clamp(a, b.max(a));
                     if !sniezka || r.zabawa.is_some() {
                         *v = -*v * 0.7;
@@ -1711,12 +1775,30 @@ impl Silnik {
                     _ => {}
                 }
                 let cel = if po == Po::Domek { cel } else { self.w_ekranie(cel) };
-                if self.przeskakuje(cel, po, dt, &mut c) {
+                let cel = if !self.ust.grawitacja || self.w_locie || self.przeszkody.przeskok.is_some() {
+                    cel
+                } else {
+                    // To, po co idzie, może wisieć w powietrzu.
+                    let dokladnie = matches!(po, Po::Kursor | Po::Przytul | Po::Ciagnij(..) | Po::Minimalizuj(_) | Po::Domek | Po::Rysunek(_) | Po::Odsniez(_) | Po::Film);
+                    let Some(cel) = self.po_ziemi(cel, dokladnie, &mut c) else {
+                        self.dl += dt;
+                        return c;
+                    };
+                    cel
+                };
+                // Z grawitacją staje na podłodze, a nie co do piksela w celu, więc nie skacze o te parę pikseli.
+                let juz = self.ust.grawitacja && self.przeszkody.przeskok.is_none() && odl((self.x, self.y), cel) < 9.0 * self.s + 3.0;
+                if !juz && self.przeskakuje(cel, po, dt, &mut c) {
                     self.dl += dt;
                     self.przerwij_figure();
                     return c;
                 }
                 let d = odl((self.x, self.y), cel);
+                // Jedzenie wylądowało wysoko nad nim: popatrzy chwilę w górę i odpuści, zamiast tuptać pod spodem.
+                if juz && po == Po::Rzecz && !self.w_locie && self.rzecz.as_ref().is_some_and(|r| self.y - r.y > 150.0 * self.s && r.v.0.hypot(r.v.1) < 60.0) {
+                    self.dl = self.dl.min(self.t + 0.8);
+                    c.patrz = (0.2, -1.0);
+                }
                 let predkosc = if self.w_locie { 260.0 } else if bieg { 300.0 } else { 88.0 * self.poza.typ.chod().tempo } * self.g.tempo * (self.s / 0.625).clamp(0.7, 1.6);
                 // Im szybciej biegnie, tym wcześniej hamuje, więc nie przelatuje celu i nie musi zawracać.
                 let (predkosc, hamulec) = if self.jedzie() {
@@ -1866,6 +1948,7 @@ impl Silnik {
                     self.kier = bok.signum();
                 }
                 let cel = self.w_ekranie((self.kursor.0 - self.kier * 30.0 * self.s, self.kursor.1 + 40.0 * self.s));
+                let cel = if self.ust.grawitacja { self.za_kropka(cel) } else { cel };
                 let d = odl((self.x, self.y), cel);
                 let k = (d / (40.0 * self.s)).min(1.0) * 380.0 * self.g.tempo / d.max(0.01);
                 cel_v = ((cel.0 - self.x) * k, (cel.1 - self.y) * k);
@@ -1894,6 +1977,7 @@ impl Silnik {
                 let w = (self.v_kursora.0 * 0.045).clamp(-34.0, 34.0);
                 dojdz(&mut self.uklad.obrot, w + (self.t * 6.0).sin() * 3.0, 9.0, dt);
                 self.v = (0.0, 0.0);
+                self.trzymany_wysoko(&mut c, dt);
                 if !we.lewy {
                     self.pusc();
                 }
@@ -1930,7 +2014,10 @@ impl Silnik {
                 self.x += dx * 0.22;
                 self.y += dy * 0.22;
                 let tempo = 1.0 - 0.8 * (szarpniecie / 12.0).min(1.0);
+                // Z grawitacją ucieka po ziemi, a z powietrza spada razem z kursorem.
+                let v = if self.ust.grawitacja { (v.0.hypot(v.1.min(0.0)).max(120.0).copysign(v.0), self.ciezar(v.1, dt)) } else { v };
                 let p = self.w_ekranie((self.x + v.0 * tempo * dt, self.y + v.1 * tempo * dt));
+                let p = if self.ust.grawitacja { (p.0, p.1.min(self.na_ziemi((p.0, self.y)).1)) } else { p };
                 let v = (if (p.0 - self.x).abs() < 0.01 { -v.0 } else { v.0 }, if (p.1 - self.y).abs() < 0.01 { -v.1 } else { v.1 });
                 (self.x, self.y) = p;
                 self.v = (0.0, 0.0);
@@ -1988,6 +2075,7 @@ impl Silnik {
                 droga += krok;
                 self.x += kier * krok;
                 c.ruch = 0.5 + 0.9 * sila;
+                c.wisi = 0.7 * self.wisi_na_czyms() as u8 as f32;
                 self.przebieraj(przodem * kier * krok);
                 if krok > 0.0 {
                     if fastrand::f32() < dt * 7.0 {
@@ -2153,6 +2241,7 @@ impl Silnik {
             }
             Stan::Zabawa => cel_v = self.krok_zabawy(dt, sw, &mut c),
             Stan::Rysunek => cel_v = self.krok_rysunku(dt, &mut c),
+            Stan::Tor => self.krok_toru(dt, &mut c),
             Stan::Pulapka => cel_v = self.krok_pulapki(dt, &mut c),
             Stan::Oglada => self.krok_ogladania(dt, &mut c),
             Stan::Czuje(u) => cel_v = self.krok_uczucia(u, dt, &mut c),
@@ -2227,7 +2316,7 @@ impl Silnik {
         // Rzucony i zaczepiony w locie też wraca cały na ekran, cokolwiek teraz robi. W chowanego i z nieba wystaje celowo.
         if !matches!(self.stan, Stan::Trzymany | Stan::WDomku | Stan::Ciagnie { .. } | Stan::Zabawa | Stan::ZNieba { .. } | Stan::Laduje)
             // Ci sami dążą do celu na ekranie, a po drodze przechodzą przez styk monitorów, w którym `w_ekranie` by ich zatrzymał.
-            && !matches!(self.stan, Stan::Idzie { .. } | Stan::Laser | Stan::Toczy { .. } | Stan::Odsnieza { .. } | Stan::Rysunek)
+            && !matches!(self.stan, Stan::Idzie { .. } | Stan::Laser | Stan::Toczy { .. } | Stan::Odsnieza { .. } | Stan::Rysunek | Stan::Tor)
         {
             let p = self.w_ekranie((self.x, self.y));
             if odl(p, (self.x, self.y)) > 8.0 {
@@ -2261,8 +2350,11 @@ impl Silnik {
         let kier = if self.x <= p.0 { 1.0 } else { -1.0 };
         // Przy krawędzi ekranu nie ma tam miejsca, więc podchodzi z drugiej strony; na styku monitorów bywa, że z żadnej, i wtedy staje najbliżej, jak się da.
         let [tu, tam] = [kier, -kier].map(|k| p.0 - k * z_boku * self.s);
-        let miesci = |x: f32| (self.w_ekranie((x, p.1)).0 - x).abs() < 1.0;
-        (if !miesci(tu) && miesci(tam) { tam } else { tu }, p.1 + 14.0 * self.s)
+        let miesci = |x: f32| (self.w_ekranie((x, p.1)).0 - x).abs() < 1.0 && self.obok_na_tym_samym(x, p);
+        let nad = if self.obok_na_tym_samym(tu, p) { tu } else { p.0 };
+        let x = if miesci(tu) { tu } else if miesci(tam) { tam } else { nad };
+        // Pochyła kreska bywa obok wyżej niż pod samą rzeczą.
+        (x, if self.ust.grawitacja { self.na_ziemi((x, p.1)).1 } else { p.1 + 14.0 * self.s })
     }
 
     fn doszedl(&mut self, po: Po, sw: &mut dyn Swiat) {
@@ -2270,6 +2362,7 @@ impl Silnik {
             Po::Nic => self.zacznij(Stan::Stoi, los(0.8, 2.5)),
             Po::Para => self.zacznij(Stan::Para(para::Gest::Stoi), 0.6),
             Po::Rysunek(id) => self.przy_rysunku(id),
+            Po::Tor => self.zacznij(Stan::Tor, f32::MAX),
             Po::Zaczepka => {
                 self.zacznij(Stan::Trik(Trik::Podskoki), 1.2);
                 self.kier = if self.kursor.0 > self.x { 1.0 } else { -1.0 };
@@ -2345,6 +2438,10 @@ impl Silnik {
             Po::Rzecz => {
                 let _ = sw;
                 let Some(r) = &mut self.rzecz else { return };
+                // Jeszcze spada z góry: czeka na nią na dole.
+                if self.ust.grawitacja && r.y < self.y - 60.0 * self.s {
+                    return;
+                }
                 if r.r == Rzecz::Sniezka {
                     if r.rozprysk <= 0.0 && r.zabawa.is_some() {
                         self.kier = if r.x > self.x { 1.0 } else { -1.0 };
@@ -2509,7 +2606,7 @@ impl Silnik {
         });
         let mut wynik = Pixmap::new(pm.width(), pm.height()).unwrap();
         self.rysuj_slad(&mut Plotno::nowe(&mut wynik, Transform::from_row(s, 0.0, 0.0, s, MARG[0] * s, MARG[1] * s)));
-        if !matches!(self.stan, Stan::Trzymany | Stan::ZNieba { .. }) {
+        if !matches!(self.stan, Stan::Trzymany | Stan::ZNieba { .. }) && !self.nad_ziemia() {
             // Skacząc w głąb ekranu, odrywa się od swojego cienia.
             let c = (6.0 * self.glebia() - 5.0).max(0.0) / (1.0 + u.lot.max(0.0) / 60.0);
             let x = OS + k.cien_x(z) * u.sx.signum();
@@ -2729,6 +2826,44 @@ mod testy {
         }
         assert!(najwiecej >= 24, "{najwiecej}");
         assert_eq!(iskry(&z), 0);
+    }
+    /// „Tak” należy do pytania, które widać: ani stare pytanie, ani przypomnienie nie dostaje cudzych przycisków.
+    #[test]
+    fn nowe_pytanie_zastepuje_to_co_wisi() {
+        for co in ["pytanie", "przypomnienie", "gadanie", "nic"] {
+            let (mut z, mut sw) = (silnik(), Atrapa::default());
+            przez(&mut z, &mut sw, 20.0, (400.0, 500.0));
+            z.dymek = None;
+            z.kolejka.clear();
+            match co {
+                "pytanie" => _ = z.zapytaj("Włączyć grawitację?".into()),
+                "przypomnienie" => z.przypomnij("Zadzwoń do mamy".into()),
+                "gadanie" => z.mow("Ładny dzień"),
+                _ => {}
+            }
+            przez(&mut z, &mut sw, 0.4, (400.0, 500.0));
+            let nr = z.zapytaj("Mam już iść?".into());
+            let d = z.dymek.as_ref().unwrap();
+            assert!(d.tekst == "Mam już iść?" && d.pyta && d.nr == nr, "{co}: {}", d.tekst);
+            assert_eq!(z.kolejka.iter().any(|k| k.0 == "Zadzwoń do mamy" && k.1), co == "przypomnienie", "{co}");
+            assert!(!z.kolejka.iter().any(|k| k.0.contains("grawitację")), "{co}");
+        }
+    }
+    /// Kto cały dzień słucha muzyki, też dostaje pytania; w filmie nikt nie przeszkadza.
+    #[test]
+    fn przy_muzyce_mozna_pytac() {
+        for co in [crate::media::Co::Muzyka, crate::media::Co::Film] {
+            let (mut z, mut sw) = (silnik(), Atrapa::default());
+            z.ust.gadanie_min = 3;
+            z.seans.gra = Some(crate::media::Gra { co, tytul: "Coś".into(), wykonawca: String::new(), okno: 0 });
+            przez(&mut z, &mut sw, 30.0, (400.0, 500.0));
+            let mut mozna = 0;
+            for _ in 0..600 {
+                przez(&mut z, &mut sw, 1.0, (400.0, 500.0));
+                mozna += z.moze_pytac() as u32;
+            }
+            assert!(if co == crate::media::Co::Muzyka { mozna > 60 } else { mozna == 0 }, "{co:?}: {mozna} z 600 s");
+        }
     }
     #[test]
     fn przypomnienia_nie_przepadaja() {

@@ -148,3 +148,76 @@ Macham z radości wszystkimi łapkami naraz! Ojej, przewracam się!
 Dobrze! A wiesz, że „nie” pod wodą to „bul”? Od razu weselej!
 Bul, rozumiem! Idę popatrzeć na bąbelek. Ma dziś ładny kształt.
 Nie? Ojej, a ja i tak się uśmiecham! Widzisz, jak to działa?
+[skok_rozbieg]
+Ojej, a ile to jest daleko? Sprawdzę łapkami!
+Czy po drugiej stronie też jest dzisiaj? Lecę zobaczyć!
+Skrzelka w tył, uśmiech w przód… Bul!
+A jak się skacze bez wody? Zaraz się dowiem!
+A czy przepaść ma dno? A czy dno ma imię? Sprawdzę!
+Nabieram bąbelków na drogę. Raz, dwa, trzy…
+[skok_udany]
+Jestem po drugiej stronie! A czy to już inny kraj?
+Widać było? Płynąłem po niczym i ani razu nie zmokłem!
+Bul, bul, hura! Mam w sobie ukrytą żabę?
+O, wszystkie cztery łapki przyleciały razem ze mną!
+Skoczyłem tak daleko, że prawie dorosłem. Na szczęście prawie.
+Hihi! Skrzelka mi jeszcze fruwają z dumy.
+[skok_zly]
+Plask! Kto przesunął cel tak daleko od początku?
+Spadłem na brzuszek. A czy brzuszek też odrasta? Żartuję, cały!
+O, podłoga! A od kiedy ona tu mieszka?
+Ojej! A czy spadanie to takie pływanie w dół?
+Leciałem jak bąbelek, tyle że w złą stronę.
+Nic mi nie jest! Jestem z galaretki, galaretka się odbija.
+Zwiedzam dno pulpitu. Nie ma tu ani jednego kamyka!
+Pół skoku mi wyszło ślicznie! A gdzie się kupuje drugie pół?
+[skok_okno]
+Hej! A od kiedy okienka mają nogi?
+Celowałem w okno, a ono poszło na spacer. Z kim?
+Bul! Kto to przesunął? A czemu? A mogę też?
+To przez ciebie mam podłogę zamiast okienka. Ale się uśmiecham.
+Czy ono uciekło samo, czy miało pomocną rękę?
+Okienko gra ze mną w berka? To ja teraz gonię!
+[skok_brzeg]
+Trzymam się paluszkami! Ośmioma! Chyba!
+Dyndam! Czy tak czuje się glon?
+Bul! Łapka mi się rozciąga. Jak kisiel!
+O, stąd widać mój ogonek! Cześć!
+Wiszę i się dziwię. Głównie się dziwię.
+[w_gorze]
+Ojej, gdzie się podziała cała podłoga?
+Czy wysoko to to samo, co głęboko, tylko do góry nogami?
+Tylko mnie nie upuść, w powietrzu nie umiem bulgotać!
+Wyżej! A czy tam mieszkają chmurki-krewetki?
+Skrzelka mi się nastroszyły! To strach czy przeciąg?
+Trzymaj delikatnie! A gdybym się wyślizgnął, to złapiesz?
+O, na dole wszystko zmalało! A ja też zmalałem?
+A jak mnie postawisz, to powoli? Obiecujesz na bąbelek?
+[upadek]
+Plask! Czy pod wodą zamiast „au” mówi się „bul”?
+Ojej, klapnąłem! A podłodze nic się nie stało?
+Liczę łapki: cztery. Żadnej nie trzeba dorabiać!
+Hihi, podłoga połaskotała mnie całego naraz.
+Ups. A to się liczy jako fikołek?
+Au… a nie, to tylko zdziwienie. Duże.
+[upadek_wysoko]
+Łaaa, ale długie to „w dół”! A będzie drugie?
+Jestem płaski, a uśmiech mam teraz na całą szerokość!
+Au, au! Co się wgniotło, to sobie odrośnie.
+Auć! A czy grawitacja kiedyś śpi?
+Cały się trzęsę jak galaretka. Hihi, jeszcze!
+To bolało. A dokąd idzie ból, jak już sobie pójdzie?
+[pozegnanie]
+Czy to już czas na wielkie „pa, pa”?
+Mam już odpłynąć z ekranu na dziś?
+Wyłączamy aksolotla, uśmiech i całą resztę?
+Koniec zabawy na dziś, razem z bąbelkami?
+Czy to prawdziwe pa, z machaniem i bąbelkiem?
+[zostaje]
+Hura, zostaję! A co teraz? A potem co?
+Bul, bul, ulga! Skrzelka aż mi zatańczyły.
+Dalej razem! Uśmiech mi urósł o dwa paluszki.
+[papa]
+Pa, pa! A dokąd idzie to „pa, pa”?
+Bul! Płynę tyłem, żeby dłużej machać!
+Pa! Obiecuję nie dorosnąć do jutra!

@@ -74,3 +74,13 @@ Kreska stoi na drodze. Nie spieram się z nią, po prostu na nią wejdę.
 [napis]
 Ktoś zostawił tu „{co}”. Przeczytałam powoli, literka po literce. Miło było.
 „{co}”. Usiądę przy tym napisie i popatrzymy razem na zachód słońca.
+[tor]
+Tor przeszkód. Popatrzę na niego chwilę i poskaczę. Bez nerwów.
+Tyle przeszkód. Dobrze, że można je brać po jednej.
+Mandarynko, trzymaj się. Przed nami trochę skakania.
+Przeszkody czekają na mnie cierpliwie. Polubimy się.
+[tor_meta]
+Meta. Tu sobie usiądę i posiedzę do jesieni.
+Wszystko przeskoczone, a mandarynka nawet nie drgnęła.
+Sapię. To rzadki dźwięk, posłuchaj, póki trwa.
+Medal chętnie przyjmę. Będzie podstawką pod czarkę.

@@ -143,3 +143,76 @@ Baa-hurray! I jumped and didn't even apologize to the floor!
 Of course! Thank you for answering. I'll go count clouds.
 Very well. So nicely said that not one curl flinched.
 No harm at all! I'll just stand a while, if I may. I like standing.
+[skok_rozbieg]
+It's a teensy bit far… Could someone cross my hooves for me?
+Baa… One deep breath. And one more, just in case.
+I'll pretend it's only a fence. A very wide fence.
+Be brave, little bell. I'll try right after you.
+I'll walk through this calmly. I mean, fly through it. Oh dear.
+Excuse me, quiet please. A lamb is gathering her courage.
+[skok_udany]
+I made it! Oh my, really me? This lamb right here?
+Ding! Please tell the flock I was terribly brave.
+My legs are shaking, but it's from joy. I think.
+Could we see that again? My eyes were shut.
+I drifted like a dandelion puff, only with a bell.
+May I show off a little? Baa-rilliant!
+[skok_zly]
+No harm done, the wool caught absolutely everything.
+Baa… Fences in bedtime stories are much lower.
+Excuse me, I just wanted a closer look at the bottom.
+I was counting jumping sheep and fell out of line myself.
+How embarrassing. I'll hide in my own curls for a minute.
+Blame my second helping of hay. It was so good, though…
+Good thing the flock missed that. They did miss it, right?
+Could we pretend I was practicing soft landings?
+[skok_okno]
+Baa! I picked the best-behaved window, and it ran off!
+I'm sorry, but the window moved. I saw it myself.
+I aimed so carefully… Is that your hand on the mouse?
+I don't want to blame anyone. But it's just the two of us here.
+Please don't rearrange the pen while a lamb is in flight.
+My bell is my witness, I'd have made it. If there'd been anywhere to land.
+[skok_brzeg]
+Baa! Sheep number one is hanging!
+Oh dear, I'm dangling. Ding, dong, ding.
+Excuse me, may I have some help?
+My hoof is slipping…
+I'm a sweater on a clothesline!
+[w_gorze]
+Please don't drop me, I packed only a tiny bit of courage.
+Baa… Sheep belong on grass, not on air.
+Could you count down to zero and have us on the ground by then?
+Could you hold me with both hands? Just for my nerves.
+It's so high, and I'm careful even on molehills.
+If my bell is ringing, that isn't me shaking. Fine, it's me.
+The clouds are getting close. I'd rather not say hello.
+Snuggle me close, and we'll be a flock in midair.
+[upadek]
+Oh my, bump. Pardon me, Mrs. Floor.
+Ouch, baa! My wool kindly took most of it.
+Shaking out my curls. Ting, everything's in place.
+I plopped like a cushion. A very polite cushion.
+Might someone blow on my knee? If it's no trouble.
+It's just a teeny “ow”. I'm tucking it into my wool.
+[upadek_wysoko]
+Baa-aaa… That was far too much downward.
+I look like a pancake in a sweater. No honey, please.
+Sorry, I don't want to make a fuss, but: OW!
+My ears are ringing, and for once it isn't my bell.
+I'll lie here counting legs. One, two, three… oh, there's four!
+Dear gravity, a bit gentler next time, if you'd be so kind.
+[pozegnanie]
+Should I leave this desktop for today?
+Are we saying “baa-bye” for today?
+My bell is asking: is it really goodbye time?
+Shall I quietly close the little gate behind me?
+May this lamb wave and go to bed?
+[zostaje]
+Oh my, really? Ting! I'm staying!
+Phew… My curls were going straight with sadness.
+Thank you! Sitting close, and the flock is whole again!
+[papa]
+Baa-bye! Thank you for today.
+Good night. Ting, ting.
+Bye-bye… Please eat something warm.

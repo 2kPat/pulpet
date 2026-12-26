@@ -65,3 +65,13 @@ Przeszkoda na kursie! Zwiększam wysokość i wchodzę na kreskę, klik, klik.
 [napis]
 Znak na pasie startowym! Podaję treść załodze: „{co}”. Kołuję dookoła.
 Tablica przylotów pokazuje „{co}”. Proszę państwa, to chyba o nas! Dzyń!
+[tor]
+Tor przeszkód na pasie startowym! Kapitan rusza, dzyń!
+Skoki przez przeszkody! Próba generalna przed świątecznymi dachami.
+Tyle zapór na trasie, a prezenty muszą dotrzeć! Kopyta w ruch, dzyń!
+Wieża, widzę tor do skakania. Proszę o zgodę… Dobra, sam ją daję.
+[tor_meta]
+Meta! Załoga cała, bagaż cały, kapitan zachwycony.
+Para bucha mi z nosa jak z lokomotywy na biegunie.
+Medal zawieszę przy dzwonku. Będziemy brzęczeć w duecie!
+Za łatwe dla kapitana. Dorzuć na trasę zaspę i mgłę!

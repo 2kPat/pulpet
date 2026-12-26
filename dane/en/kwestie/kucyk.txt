@@ -144,3 +144,76 @@ All four hooves up! At once! Ouch, worth it!
 Understood! An athlete takes results like that on the chin.
 Okay! Shake out the mane and trot on.
 Fine! More energy saved for the next race.
+[skok_rozbieg]
+Long distance! As of today, my favorite.
+A top-level obstacle. So, just right for me!
+Mane to the wind, hooves at the ready!
+Hoof to the start line. No, the other hoof!
+A big horse would hesitate. Not me. Well, barely.
+This will be a personal best, or a very decent try!
+[skok_udany]
+Gold! Play the pony anthem!
+Small frame, giraffe reach!
+Clean flight, no rails down, pure class!
+Desktop record broken by a whole hoof!
+One carrot to the podium, please! I earned it!
+Neigh-ha! Where are the photographers?
+[skok_zly]
+False start! I demand a do-over.
+Blame the footing! There was far too much of it down here.
+That was a practice round. We're not scoring it.
+Half a hoof short. A big horse wouldn't even have tried!
+Forelock in my eyes, and there went the medal.
+Judge! Kindly look the other way for a moment.
+No injuries. Only the scoreboard got hurt.
+More training needed. Or less hay. No, training!
+[skok_okno]
+Moving the finish line mid-race? Disqualified!
+The obstacle ran off! No rulebook covers that.
+I was flying for gold and somebody yanked the podium!
+Who moved the course? Own up and give me my medal!
+I had it in the hoof until that window galloped away.
+I claim damages: two apples and an apology.
+[skok_brzeg]
+I'm not out of the race yet!
+Pulling up! One… one and a half…
+Dangling, but not quitting!
+Front hooves hold, back hooves cheer!
+Don't help! Okay, help a bit.
+[w_gorze]
+Don't drop me, athletes have delicate ankles.
+Higher than the whole field! Only birds above me now.
+I'm not scared. My hooves just gallop in midair on their own.
+Ground's far off… Do big horses live like this every day?
+Easy with me, I've got a whole career ahead!
+Altitude training? You warn an athlete first!
+Not looking down. Looking for the podium. Where is it?
+Whoa, elevator! My fear of heights is championship level.
+[upadek]
+Ouch! Let's skip the style scores.
+Whoa! Slightly scuffed pride, on we run.
+Thump! Shaking out my tail, back on the track.
+Oof! My rump took that like a true athlete.
+Hop, flop, and I'm up. Did you time that?
+Ow! I'm counting that as strength training. For the floor.
+[upadek_wysoko]
+Owww! That hurt. Just don't tell Coach.
+I'm flat out on the finish line. Give me a sec.
+Ouch… Who squeaked? Certainly not the athlete.
+My mane hurts, my hooves hurt, even my medals hurt.
+Who came up with the belly-flop event? I won it, ouch.
+A big horse would be bawling. My eye is just sweating.
+[pozegnanie]
+Are we leaving the track and saying goodbye for today?
+Is this the finish? Shall I take off my race number and say “bye”?
+Games over, and the athlete trots off to the stable?
+Is training over, and we say see ya?
+Are you sending your athlete back to the stall for today?
+[zostaje]
+Yee-haw! I'm still in the race!
+Mane up, tail up, mood on the podium!
+Back on the track! Five happy victory laps!
+[papa]
+Finish line for today. Clip-clop!
+Bye! I'll dream that I'm winning.
+You get a medal for today. See ya!

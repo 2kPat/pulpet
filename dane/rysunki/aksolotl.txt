@@ -74,3 +74,13 @@ Kreska na drodze! A kto mieszka na górze? Wchodzę zapytać!
 [napis]
 Bul! Przeczytałem „{co}”! A kto nauczył kredkę mówić?
 „{co}”… A czy te literki jeszcze urosną, czy już są dorosłe?
+[tor]
+Tor przeszkód! A co jest na końcu? Lecę zapytać!
+Przeszkody w rządku! Czy każda chce, żeby ją przeskoczyć?
+Przeszkody! Cztery łapki już się kłócą, która skoczy pierwsza!
+Ojej, tor do skakania! A można od tego dorosnąć? Oby nie!
+[tor_meta]
+Meta! Wszystko przeskoczone? To która żaba pożyczyła mi nogi?
+Bul… uff… bul… Czy skrzelka też mogą dostać zadyszki?
+Medal! Czy smakuje jak krewetka? Tylko poliżę!
+Już koniec? A umiesz narysować tor, który się nie kończy?

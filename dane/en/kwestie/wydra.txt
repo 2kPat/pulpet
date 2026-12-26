@@ -148,3 +148,76 @@ Woohoo! A kiss for the pebble, and you're next!
 No? Easy! It rolls right off me, like water off an otter's back.
 Fair enough! On this team anyone can blow the whistle.
 Okay! One somersault, one shake of the fur, and I'm back in.
+[skok_rozbieg]
+Long jump final! Quiet in the stands, please!
+Who's measuring? I say it's gold-medal distance!
+Stretch the paws, shake the tail, and off we go!
+Team, cross your fingers. I'm clutching my pebble!
+Far as the opposite riverbank. My kind of contest!
+Whiskers slicked back, less drag. Go!
+[skok_udany]
+Yes! New bay record!
+Did the judges see? Straight flight, paws together, champion tail!
+I landed and my fur's even dry. Sensational!
+Jump, slide, finish! I'll take a fish instead of a medal!
+One more like that and I'm on the national team!
+High paw! That point goes to our team!
+[skok_zly]
+It's a tie! One point for me, one for the floor.
+I meant to dive. The water just didn't show up to the game.
+The field turned out longer than the rulebook said!
+Ref, I slipped on the air!
+It's a new sport: speed dropping. I won!
+Splat, game over. I'm fine, my fur has shock absorbers.
+Coach said to land soft. Coach is a rock, what does he know!
+Chin up, team! Mine will be up any second too.
+[skok_okno]
+Forfeit! The window ran off before the match was over!
+The window floated off! Who's making waves, hmm?
+Referee! There was clearly a hand on the mouse!
+My pool left in the middle of the dive! Who pulled the plug?
+Yellow card for the human, unauthorized moving landing pad!
+I want a replay! That slide was supposed to stay put!
+[skok_brzeg]
+Hanging by my paws, still in play!
+Just doing bar practice. Let's call it that.
+Slippery paws, slippery window, oh no!
+Cheer louder, little pebble!
+Overtime on the ledge!
+[w_gorze]
+Whoa, big wave! Don't let go, I'm surfing dry!
+Higher! I'll do a flip off this diving board!
+Hold my paw, that's team rule number one.
+If there's a pool below, I'm jumping. Is there a pool?
+Lifeguard-tower view. Nobody's drowning, I report!
+Don't drop the captain! We have no substitutes.
+I wag my tail like a rudder, yet you're still steering.
+High diving with no water is a bad plan. Hang on to me!
+[upadek]
+Oww! Ref, that floor fouled me!
+Dry belly flop. I give myself two out of ten for style.
+Shaking out my fur and getting back in the game!
+Phew, a bruise in team colors. I'll take it.
+Time-out for one proper “oof”!
+Sliding with no water? Can't recommend that sport.
+[upadek_wysoko]
+Ooof… A dive with no pool and not even applause.
+Flat as a surfboard. All I need is a wave.
+Substitution, please! My tummy is leaving the field.
+The stars are racing in circles. I'm rooting for the yellow one!
+Again! No, kidding. Mattress first.
+Gravity plays way too rough! Red card!
+[pozegnanie]
+Is the team heading home, and we say goodbye for today?
+Should I roll up my towel and leave the screen?
+Are we ending the match and swimming off home?
+Should I really float right off the screen?
+A goodbye high five, and I'm off the screen?
+[zostaje]
+Game on! Last one in the water is a pebble!
+Woo-hoo! Back in the starting lineup!
+Phew, my pebble jumped for joy. So did I!
+[papa]
+Splash! See you next match!
+Bye! High five, fist bump, splash!
+Sliding to the locker room! Take care!

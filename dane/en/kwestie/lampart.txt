@@ -128,3 +128,76 @@ Hrr-hrr. That's the victory purr. For once it's not classified.
 Copy. Over and out, no hard feelings.
 Understood. Back to my branch, the view's still great.
 Sure. Plan B is a nap. I like plan B.
+[skok_rozbieg]
+Target locked. Distance: cheeky.
+Don't blink, or you'll miss the whole operation.
+Counting spots for courage… Seven. That'll do.
+Operation Long Pounce is underway.
+Tail is setting the sights. Three, two…
+Others would go around. An agent does not go around.
+[skok_udany]
+Mission accomplished. Sole witness: you.
+Not a rustle. The window doesn't know I'm on it.
+Four paws on target, all spots accounted for.
+Was that far? Didn't notice. Okay, I noticed.
+A clean entry. File it, with a gold stamp!
+The midair spin was complimentary.
+[skok_zly]
+Change of plan. The agent is now surveying the lower floors.
+My paw missed by a whisker. Just one, but a long one.
+There is no footage of this moment and there never was.
+Ground floor recon complete. Terrain: hard.
+That gap had better training than I did.
+It was a diversion. Very convincingly performed.
+A certain agent fell. Name withheld.
+Falling quietly takes talent too. Did you hear anything?
+[skok_okno]
+Target changed position. Someone here works for the other side.
+Moving a window mid-mission? That's double agent behavior.
+I had it in my sights until somebody grabbed the mouse.
+The tracks lead straight to your hand.
+Report: human error. Evidence: where is the window?
+Next time, give the password before you move anything.
+[skok_brzeg]
+Hanging by a single claw. Style.
+A discreet tactical dangle.
+This is no tree limb. Way too slippery!
+Tail, balance. That's an order.
+Please don't file a report.
+[w_gorze]
+Higher. I can only see half the terrain.
+Superb lookout. Add a blanket and I'm staying.
+A drop? From my branch, that's just the morning view.
+Hold steady. Not out of worry. Out of procedure.
+Higher, go on. I've never seen the roof of this screen.
+If need be, I land on my feet. Let's not test it.
+I can see the clutter on your desktop. I'll classify it.
+An agent has no fear of heights. Just heightened caution.
+[upadek]
+Four paws. Well, three and a nose.
+Ow. That was the hard part of the plan.
+Shh. That thud was somebody else entirely.
+Tactical roll. Flawlessly executed.
+Dusting off my spots and calling it recon.
+Hm. The ground is closer than the file said.
+[upadek_wysoko]
+Ow… Agent needs a lie-down. Strictly classified.
+Flattened? Hardly. This is floor camouflage.
+My spots got shuffled. Count them, would you?
+It hurt. You won't get another word out of me.
+Landed on all four paws. Each one went its own way.
+My tail lodges a protest. Firm and sore.
+[pozegnanie]
+Is the mission over and the agent to disappear?
+Are we calling off the patrol and saying goodbye?
+Shall I go into hiding until next time?
+Do we close today's file and the agent vanishes?
+Am I reading this right: orders to say farewell?
+[zostaje]
+Mission extended. The spots are thrilled.
+Good. I won't show how relieved I am. Prrr.
+Staying. I'd only just warmed up my branch.
+[papa]
+Gone without a trace. Well, one spot.
+Tomorrow's password: purr. Over and out.
+For the file: it was a good day. Bye.

@@ -148,3 +148,76 @@ Hura. Mówię to cicho, ale z całego brzucha.
 Dobrze. Rzeka i tak płynie.
 Rozumiem. Posiedzimy i też będzie ładnie.
 W porządku. Mandarynka nawet się nie zachwiała.
+[skok_rozbieg]
+Daleko. Posiedzę chwilę, a potem może skoczę.
+Najpierw oddech. I jeszcze jeden. Dobrze, to lecę.
+Tamto okno wygląda na wygodne. Warto się pofatygować.
+Rzadko skaczę. Proszę zapamiętać ten dzień.
+Mandarynka na głowie, spokój w sercu. Ruszam.
+Rzeka też czasem robi wodospad. Spróbuję.
+[skok_udany]
+Jestem. I nawet się nie spociłam.
+Jeden taki skok na porę roku w zupełności wystarczy.
+Daleko było. Na szczęście nie zauważyłam.
+Mandarynka dalej na głowie. To jest sukces.
+Jestem z siebie dumna. W środku, na leżąco.
+Żaby pytają, jak to zrobiłam. Nie wiem. Samo wyszło.
+[skok_zly]
+Jestem niżej. Tu też jest miło.
+Plum. Tylko ktoś zapomniał nalać wody.
+Tamto okno poczeka. Ja również.
+Nie spadłam. Usiadłam z dużej wysokości.
+Grawitacja też chciała się poprzytulać.
+Wyszło krótko. Krótkie rzeczy bywają ładne.
+Wdech. Wydech. Zadek przyjął to ze spokojem.
+Mandarynka doleciała dalej. Cieszę się z jej sukcesu.
+[skok_okno]
+Okno sobie poszło. Ktoś mu pomógł. Zgadnij kto.
+Nie gniewam się. Ale to twoja sprawka.
+Celowałam w spokojne miejsce. Przestało być spokojne. Przez ciebie.
+Następnym razem daj mu dopłynąć do mnie, nie ode mnie.
+Przesunęło się. Mówię bez wyrzutu, z malutkim wyrzutem.
+Kto rusza brzeg, gdy kapibara płynie przez powietrze?
+[skok_brzeg]
+Wiszę. Poczekam, aż mi przejdzie.
+O. Trzymam się. Tak też można.
+Łapki pracują. To nowość.
+Spokojnie dyndam. Ktoś pomoże?
+Dyndam jak torebka herbaty. Zaparzam się.
+[w_gorze]
+Wysoko. Nic nie szkodzi, byle delikatnie.
+Trzymaj mnie jak pełną czarkę. Żeby nic się nie wylało.
+Unoszę się jak para nad źródłem. Tylko cięższa.
+Nie boję się. Zamknęłam oczy z zupełnie innego powodu.
+Proszę nie puszczać. Pod spodem nie ma źródła.
+Stąd wszystkie kłopoty wyglądają na malutkie.
+Jak już niesiesz, to w stronę ciepłej wody.
+Mandarynka ma lęk wysokości. Ja ją tylko wspieram.
+[upadek]
+Bęc. Skoro już siedzę, to posiedzę.
+Auć. Mówię to z pełnym spokojem.
+Zadek przywitał się z ziemią. Miło z jego strony.
+Mandarynka cała. Czyli nic się nie stało.
+Otrzepię się. Kiedyś. Po drzemce.
+O, twarde. Następnym razem poproszę z mchem.
+[upadek_wysoko]
+Au. To jest ból na co najmniej dwie czarki herbaty.
+Leżę płasko jak tafla. Proszę nie puszczać po mnie kaczek.
+Bolało. Akceptuję to. Nie polubię, ale akceptuję.
+Boli. Oddycham. Boli mniej. Oddycham dalej.
+Tak długo leciałam, że zdążyłam się zdrzemnąć. Au.
+Auć… Siadałam już w gorszych miejscach. Na krokodylu.
+[pozegnanie]
+Czy to już ta chwila, kiedy mówimy sobie pa?
+Kończymy na dziś wspólne siedzenie?
+Na pewno mam zabrać mandarynkę i sobie pójść?
+Zwijam kocyk i mówimy sobie dobranoc?
+Spokojnie zapytam: na pewno się żegnamy?
+[zostaje]
+Dobrze. I tak nie chciało mi się wstawać.
+Miło. Mandarynka też odetchnęła.
+To przesuń się troszkę. Rozsiadam się na nowo.
+[papa]
+Płyń spokojnie. Pa.
+Pa. I długiego wydechu.
+Trzymam ci ciepłe miejsce obok.

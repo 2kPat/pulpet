@@ -144,3 +144,76 @@ Mru! Oto poza radości: łapy szeroko i brzuch do przodu!
 Dobrze. Miś ma grubą skórę, a na niej jeszcze futro.
 Nie to nie. Mruczeć można przy każdej odpowiedzi.
 W porządku! Usiądę tu i będę dalej okrągły.
+[skok_rozbieg]
+Daleko… Ale tam może stać lodówka.
+Wciągam brzuszek. Każdy gram się liczy.
+Ktoś mnie na końcu przytuli? To skaczę!
+Miś nie jest ptakiem. Miś jest za to bardzo zdeterminowany.
+Życz mi szczęścia. Albo kanapki, to prawie to samo.
+Raz, dwa, miodek… i hop!
+[skok_udany]
+Doleciałem! Cały miś, w jednym kawałku i z okruszkami.
+Kto powiedział, że pulpety nie latają?
+Taki wyczyn liczy się za dwa podwieczorki!
+Dobre okno, kochane okno. Chodź, niech cię przytulę.
+Widzisz? Pod tym futrem siedzi sportowiec. Głęboko.
+Skoczyłem jak kozica! Bardzo okrągła kozica.
+[skok_zly]
+Obiad mnie przeważył. I drugi obiad też.
+Odbiłem się dwa razy! Kto jeszcze tak umie?
+Z góry wypatrzyłem okruszek. Przecież nie mógł tak leżeć.
+Bęc! Nic się nie stało, podłoga też cała.
+Miał być sus, wyszło ciasto drożdżowe rzucone na stolnicę.
+Chyba usiądę tu i poudaję, że to piknik.
+Zabrakło mi jednej łyżeczki miodu na rozpęd.
+Nie patrz tak. Lepiej przytul, to przejdzie mi wstyd.
+[skok_okno]
+Okienko mi odpłynęło jak kra! Kto wiosłował?
+Skoczyłem prosto w objęcia okna, a okno się rozmyśliło!
+Kto zabrał talerz, kiedy pulpet był już w drodze?
+Teraz musisz mnie przytulić. Takie są skutki.
+Nie gniewam się, ale naleśnik w ramach przeprosin by nie zaszkodził.
+Ładnie to tak? Miś zaufał, a okno uciekło!
+[skok_brzeg]
+Wiszę jak szynka w spiżarni!
+Łapki, trzymajcie cały ten obiad!
+Ratunku, brzuszek ciągnie w dół!
+Jak tak dalej powiszę, będzie ze mnie długi miś.
+Podsadź mnie, proszę… ostrożnie, łaskocze!
+[w_gorze]
+Tylko mnie nie upuść, mam w środku podwieczorek!
+Wysoko… Trzymaj mnie przytulnie, to nie będę się bał.
+Czuję się jak balonik. Najedzony po same uszka.
+Chętnie z tobą podróżuję, byle trasa szła przez kuchnię.
+Miś woli mieć coś pod piętami. Najchętniej kocyk.
+Nie bujaj, bo mi się jagódki w brzuszku mieszają.
+Twoja rączka musi być bardzo silna. Albo bardzo odważna.
+Zamknąłem oczy. Powiedz, kiedy będzie znowu nisko.
+[upadek]
+Bęc! Dobrze, że mam poduszkę wszytą w brzuszek.
+Auć, zadek. Poproszę jagódkę na pocieszenie.
+Ups! Klapnąłem jak pierożek na talerz.
+Oj! Aż mi w brzuszku zachlupotało.
+Kolanko boli. Jeden przytulas i przejdzie.
+Pac! O, wytrzęsło mi z futra zapomniane ciasteczko.
+[upadek_wysoko]
+Ojojoj… Miś rozsmarował się jak miód po kromce.
+Boli od uszek po piętki, a to kawał drogi.
+Nie wstaję. Naleśniki proszę dostarczać prosto tutaj.
+Grawitacjo, prosiłem o miód, a nie o podłogę!
+Auuu… Od tej wysokości zgłodniałem. I trochę mnie boli.
+Auuu… Poproszę okład. Z dżemu.
+[pozegnanie]
+Mam zniknąć z ekranu jak miś na zimę?
+Jeszcze jeden przytulas i na dziś koniec?
+Żegnamy się i miś idzie chrapać?
+Zwijam kocyk i na pewno mówimy sobie papa?
+Czy miś ma spakować jagódki i zniknąć z pulpitu?
+[zostaje]
+Hurra! Chodź, należy ci się misiowy uścisk!
+Zostaję! To trzeba uczcić małą przekąską.
+Mru! Z radości burczy mi w brzuszku. To dobre burczenie.
+[papa]
+Pa, pa! Ściskam całym misiem!
+Dobranoc. Idę coś schrupać.
+Paaa… Mru. Wracam do miodku.

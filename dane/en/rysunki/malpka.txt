@@ -65,3 +65,13 @@ A line in my way? That's a ladder! One, two, and I'm on top!
 [napis]
 Hanging head down, I can see “{co}”! Hee hee, works this way too!
 A swing made of letters! “{co}”! I swing on the first and leap off the last!
+[tor]
+Obstacle course! I'll tackle it with jumps, flips and a dash of sass!
+Ooh-ooh-ah! Obstacles! A playground and nobody told me?!
+I'm jumping the whole course! My tail promises not to snag. My tail is lying.
+Obstacles one by one? Fine, but I'm doing one backward, for sport!
+[tor_meta]
+Finish! The whole course, plus a free somersault!
+Trophy, please! It'll be perfect for banana peels.
+Phew, phew… My tail's panting the loudest, and it just dangled!
+Too easy! Draw me a vine, a hoop and something that tips over!

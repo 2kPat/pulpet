@@ -65,3 +65,13 @@ Szlaban? Dla królowej? Hop na kreskę, stąd lepiej widać poddanych!
 [napis]
 Ogłaszam wszem i wobec: „{co}”! Kum! Dwór może bić brawo.
 „{co}” na królewskim pulpicie? Kum! Za takie pismo nadaję Order Lilii.
+[tor]
+Kum! Tor przeszkód ku czci królowej? Nareszcie!
+Przeszkody na drodze monarchini? Przeskoczę je z gracją!
+Turniej skoków! Proszę zająć miejsca, Jej Wysokość startuje.
+Przeszkody! Żaby z ludu, uczcie się, jak hopsa królowa!
+[tor_meta]
+Meta! Turniej wygrywa… ja! Cóż za niespodzianka.
+Korona na mecie, królowa pod koroną. Kum-tu-ruu!
+Królowa nie sapie. Królowa majestatycznie oddycha. Bardzo szybko.
+Żądam trudniejszego turnieju. Ten był dobry dla kijanek.

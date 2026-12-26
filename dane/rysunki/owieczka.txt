@@ -65,3 +65,13 @@ Płotek z kreseczki! Kto liczy owce do snu, proszę: jedna. Hop na górę!
 [napis]
 Czy dobrze widzę? „{co}”? Jak ślicznie! Dzyń, dzwonek też tak uważa.
 Stanęłam cichutko przy napisie „{co}”. Czy mogę być kropką na końcu?
+[tor]
+Ojej, przeszkody! Zwykle tylko liczę owce, które przez nie skaczą.
+Czy ten tor jest dla mnie? Dziękuję, postaram się nie zawieść.
+Tyle do przeskoczenia! Dzyń, dzwonek już trzyma kciuki.
+Przepraszam, drogie przeszkody, zaraz nad wami hopnę. Proszę się nie ruszać.
+[tor_meta]
+Meta! Cała ja po drugiej stronie! Uszczypnij mnie w loczek.
+Mee… uff… mee. Przepraszam, że sapię tak blisko.
+Czy należy mi się medal? Stokrotka też mnie bardzo ucieszy.
+Poproszę trudniejszy tor. Tylko o jeden loczek trudniejszy.
