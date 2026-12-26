@@ -54,7 +54,7 @@ Powiedz jedną	Tell me one
 Czasem rzuci sucharem.	Drops a dad joke now and then.
 Opowiedz	Tell a joke
 Pytania	Questions
-Czasem coś proponuje: zabawę, przerwę albo włączenie czegoś nowego. Odpowiadasz w dymku „Tak” albo „Nie”.	Sometimes it suggests something: a game, a break or turning on something new. You answer “Yes” or “No” in the bubble.
+Czasem coś proponuje: zabawę, przerwę albo włączenie czegoś nowego. Odpowiadasz przyciskiem w dymku.	Sometimes it suggests something: a game, a break or turning on something new. Answer with a button in the bubble.
 Czyta słowa z ekranu	Reads words on screen
 Czasem zauważa słowo przy kursorze i pyta, co znaczy. Robi to na tym komputerze, niczego nie zapisuje ani nie wysyła.	Sometimes notices a word near the cursor and asks what it means. Works on this computer; nothing is saved or sent.
 Zapytaj o jedno	Ask about one
@@ -1209,3 +1209,10 @@ Dobrze, bez list. Jakby co, włączysz je w oknie, w „Pomocniku”.	OK, no lis
 Zrobione! Wyłączysz to w oknie, w „Pomocniku”.	Done! You can turn it off in my window, under “Helper”.
 Dobrze! A jeśli nie chcesz takich pytań, wyłączysz je w oknie, w „Zachowaniu”.	OK! And if you don't want questions like this, turn them off in my window, under “Behavior”.
 Jeśli zwierzak pyta, czy na pewno, kliknij u niego „Tak” albo ten przycisk jeszcze raz.	If your pet asks whether you're sure, click “Yes” there or this button again.
+Włącz śnieg	Let it snow
+Nie włączaj	No snow
+Hurra, pada! Ile ma sypać, ustawisz w oknie, w „Zachowaniu”.	Hooray, it's snowing! Set how much in my window, under “Behavior”.
+Masz śnieżkę! Rzuć nią we mnie, a ja ci oddam.	Here's a snowball! Throw it at me and I'll throw one back.
+Toczę wielką kulę! Patrz, jak rośnie!	I'm rolling a giant snowball! Watch it grow!
+Otwieram okno! Moje imię wpiszesz po prawej, pod moim obrazkiem.	Opening my window! Type my name on the right, under my picture.
+Otwieram szafę! Ubranka są w oknie po prawej.	Opening the wardrobe! The clothes are in my window, on the right.

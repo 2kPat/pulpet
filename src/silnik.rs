@@ -312,12 +312,19 @@ pub struct Dymek {
     pub pyta: bool,
     /// Zamiast „Tak” i „Nie” są „Zostaw” i „Zamknij”.
     pub pewnosc: bool,
+    /// Inne napisy na przyciskach niż „Tak” i „Nie”.
+    pub napisy: Option<crate::dymek::Napisy>,
     /// Co właśnie sprawdza przy komputerze i co z tego wyszło.
     pub lista: Vec<crate::dymek::lista::Wiersz>,
     /// Literowane słowo: tyle liter już widać.
     pub litery: Option<usize>,
 }
+/// Przyciski pod pytaniem, czy włączyć śnieg.
+pub const WLACZ_SNIEG: crate::dymek::Napisy = ["Włącz śnieg", "Nie włączaj"];
 impl Dymek {
+    pub fn guziki(&self) -> crate::dymek::Napisy {
+        self.napisy.unwrap_or(if self.pewnosc { crate::dymek::PEWNOSC } else { crate::dymek::TAK_NIE })
+    }
     /// Ktoś ma to przeczytać albo kliknąć, więc zwierzak nie ucieka i nie zagaduje.
     pub fn czeka(&self) -> bool {
         self.pyta || !self.lista.is_empty()
@@ -2863,6 +2870,24 @@ mod testy {
                 mozna += z.moze_pytac() as u32;
             }
             assert!(if co == crate::media::Co::Muzyka { mozna > 60 } else { mozna == 0 }, "{co:?}: {mozna} z 600 s");
+        }
+    }
+    #[test]
+    fn dopytuje_takze_w_tancu_i_na_filmie() {
+        for co in [crate::media::Co::Muzyka, crate::media::Co::Film] {
+            let (mut z, mut sw) = (silnik(), Atrapa::default());
+            z.seans.gra = Some(crate::media::Gra { co, tytul: "Coś".into(), wykonawca: String::new(), okno: 0 });
+            przez(&mut z, &mut sw, 60.0, (400.0, 500.0));
+            z.mow("Jeszcze parę pytań…");
+            // Zaraz po tym, jak zniknie dymek, a nie po całym tańcu albo filmie.
+            let po = (0..40).find(|_| {
+                przez(&mut z, &mut sw, 1.0, (400.0, 500.0));
+                z.moze_dopytac()
+            });
+            assert!(po.is_some_and(|s| s < 12), "{co:?}: po {po:?} s, {:?}", z.stan);
+            let nr = z.zapytaj("Radzić?".into());
+            przez(&mut z, &mut sw, 20.0, (400.0, 500.0));
+            assert!(z.dymek.as_ref().is_some_and(|d| d.nr == nr && d.pyta), "{co:?}: pytanie zniknęło, {:?}", z.stan);
         }
     }
     #[test]

@@ -29,6 +29,8 @@ impl Swiat for Pusto {
     fn ustaw_kursor(&mut self, _: P) {}
 }
 
+/// Sceny są na całą szerokość strony, więc rysują się większe niż na pulpicie.
+const K: f32 = 1.5;
 fn scena(gdzie: &str, co: &str) {
     let muzyka = co == "muzyka";
     let ids = if muzyka { ["lis", "chomik", "smok", "krowka"] } else { ["pies", "slon", "zaba", "papuga"] };
@@ -37,10 +39,10 @@ fn scena(gdzie: &str, co: &str) {
         .iter()
         .map(|id| {
             let ust = Ustawienia { gatunek: (*id).into(), ciekawostki: false, zarty: false, lapie_kursor: false, snieg: false, ..Default::default() };
-            Silnik::nowy(ust, Default::default(), 1.55, (1000.0, 1300.0), (3800.0, 1380.0))
+            Silnik::nowy(ust, Default::default(), 1.55 * K, (1000.0, 1300.0), (3800.0, 1380.0))
         })
         .collect();
-    let (w, h, ziemia) = (1600u32, 470u32, 440.0);
+    let (w, h, ziemia) = ((1600.0 * K) as u32, (470.0 * K) as u32, 440.0 * K);
     let mut takt = 0.0f32;
     for n in 0..(60 * 60 + 8 * 60) {
         takt += 1.0 / 30.0;
@@ -59,7 +61,7 @@ fn scena(gdzie: &str, co: &str) {
         let mut kl = Pixmap::new(w, h).unwrap();
         for (i, z) in stado.iter_mut().enumerate() {
             let k = z.klatka();
-            kl.draw_pixmap((230.0 + i as f32 * 380.0 - (OS + MARG[0]) * z.s) as i32, (ziemia - (zwierzak::plotno::ZIEMIA + MARG[1]) * z.s) as i32, k.as_ref(), &PixmapPaint::default(), Transform::identity(), None);
+            kl.draw_pixmap(((230.0 + i as f32 * 380.0) * K - (OS + MARG[0]) * z.s) as i32, (ziemia - (zwierzak::plotno::ZIEMIA + MARG[1]) * z.s) as i32, k.as_ref(), &PixmapPaint::default(), Transform::identity(), None);
         }
         kl.save_png(format!("{gdzie}/{co}-{:03}.png", (n - od) / 4)).unwrap();
     }

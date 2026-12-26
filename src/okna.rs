@@ -114,8 +114,8 @@ pub struct Okienko {
 }
 impl Okienko {
     /// Przycisk „Tak” albo „Nie” pod kursorem, gdy to dymek z pytaniem.
-    fn guzik(&self, k: P, dpi: f32) -> Option<bool> {
-        dymek::guzik((self.w as f32, self.wys as f32), dpi, (k.0 - self.x as f32, k.1 - self.y as f32))
+    fn guzik(&self, k: P, dpi: f32, d: &crate::silnik::Dymek) -> Option<bool> {
+        dymek::guzik((self.w as f32, self.wys as f32), dpi, (k.0 - self.x as f32, k.1 - self.y as f32), d.guziki())
     }
     pub fn nowe(klasa: PCWSTR, tytul: PCWSTR) -> windows::core::Result<Self> {
         unsafe {
@@ -496,12 +496,12 @@ impl Zwierz {
         // Ogonek celuje w czubek głowy; dymek mieści się w całości na ekranie zwierzaka.
         // Najbliższy, bo w chowanego zwierzak siedzi za krawędzią ekranu.
         let e = self.z.miejsce_dymka();
-        let nr = (d.nr, d.litery.or_else(|| self.z.wybrzmialo()), self.dym.guzik(kursor(), self.dpi).filter(|_| d.pyta));
+        let nr = (d.nr, d.litery.or_else(|| self.z.wybrzmialo()), self.dym.guzik(kursor(), self.dpi, d).filter(|_| d.pyta));
         if self.dym_nr != nr || self.dym_obraz.is_none() {
             self.dym_nr = nr;
             let rysuj = |ogonek: f32| match &d.karta {
                 Some(k) => dymek::rysuj_karte(k, self.dpi, ogonek),
-                None if d.pyta => dymek::rysuj_pytanie(&d.tekst, self.dpi, ogonek, nr.2, d.pewnosc),
+                None if d.pyta => dymek::rysuj_pytanie(&d.tekst, self.dpi, ogonek, nr.2, d.guziki()),
                 None if !d.lista.is_empty() => dymek::lista::rysuj_liste(&d.tekst, &d.lista, self.dpi, ogonek),
                 None if d.litery.is_some() => dymek::rysuj_litery(&d.tekst, self.dpi, ogonek, nr.1.unwrap_or(0)),
                 None if d.slowa() => dymek::rysuj_slowa(&d.tekst, self.dpi, ogonek, nr.1),
@@ -1485,6 +1485,10 @@ impl App {
                 let Some(u) = Ustawienia::sprobuj() else { return };
                 crate::jezyk::ustaw(&u.jezyk);
                 let para = self.zapamietaj_pare();
+                // Kto właśnie sam wyłączył śnieg, nie chce zaraz słyszeć, że by się przydał.
+                if self.p.z.ust.sniezy() && !u.sniezy() {
+                    self.nie_wlaczaj_sniegu();
+                }
                 self.p.z.przeladuj(u, self.p.dpi);
                 #[cfg(feature = "liga")]
                 self.oddaj_widza();
@@ -1872,7 +1876,7 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
                 } else if h == a.p.dym.h && a.za_wczesny_klik() {
                     None
                 } else if h == a.p.dym.h && let Some(d) = a.p.z.dymek.as_ref().filter(|d| d.pyta) {
-                    Some(Chwyt::Pytanie { nr: d.nr, guzik: a.p.dym.guzik(k, a.p.dpi) })
+                    Some(Chwyt::Pytanie { nr: d.nr, guzik: a.p.dym.guzik(k, a.p.dpi, d) })
                 } else {
                     // Kliknięty dymek znika, a słowa piosenki milkną u obu: co druga linijka nie miałaby sensu.
                     let d = a.chwyt_drugiego;
@@ -1936,7 +1940,7 @@ unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> 
                     Some(Chwyt::Rysunek { .. }) => kto.z.malowanie.wersja += 1,
                     Some(Chwyt::Budowla { .. }) => {}
                     Some(Chwyt::Pytanie { nr, guzik }) => {
-                        if a.p.z.dymek.as_ref().is_some_and(|d| d.nr == nr) && a.p.dym.guzik(k, a.p.dpi) == guzik {
+                        if a.p.z.dymek.as_ref().is_some_and(|d| d.nr == nr && a.p.dym.guzik(k, a.p.dpi, d) == guzik) {
                             a.klik_pytania(k);
                         }
                     }

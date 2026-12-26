@@ -413,7 +413,7 @@ impl App {
     pub(super) fn klik_pomocy(&mut self, k: P) -> bool {
         let Some(d) = self.p.z.dymek.as_ref().filter(|d| self.pomoc.as_ref().is_some_and(|p| p.nr == d.nr)) else { return false };
         // W pytaniu „na pewno?” z lewej strony, tam gdzie przed chwilą było „Tak”, jest „Zostaw”.
-        let tak = self.p.dym.guzik(k, self.p.dpi).map(|lewy| lewy != d.pewnosc);
+        let tak = self.p.dym.guzik(k, self.p.dpi, d).map(|lewy| lewy != d.pewnosc);
         // Klik obok przycisków niczego nie rozstrzyga; tylko próbę ekranu cofa, bo ten mógł się rozjechać.
         if tak.is_none() && self.pomoc.as_ref().is_some_and(|p| matches!(p.krok, Krok::Pyta { .. })) {
             return true;
@@ -628,9 +628,9 @@ mod testy {
         let wynik = porownaj(&p(14.1, 71.0, vec![]), &p(8.3, 24.0, vec![program("a.exe", 1.0)]), &[("a.exe".into(), "Discord".into(), Czego::Dysku)]).1;
         let obrazy = [
             dymek::lista::rysuj_liste(&zdanie("pomoc_winny_karty", 0, &kto.ile_czego(Czego::Pamieci)), &wiersze, 1.5, 0.5),
-            dymek::rysuj_pytanie(&zdanie("pomoc_przegladarka", 0, &kto.ile_czego(Czego::Pamieci)), 1.5, 0.5, None, false),
-            dymek::rysuj_pytanie(&zdanie("pomoc_po_grze", 0, &kto.ile_czego(Czego::Pamieci)), 1.5, 0.5, None, false),
-            dymek::rysuj_pytanie(&zdanie("pomoc_pewnosc", 0, ""), 1.5, 0.5, None, true),
+            dymek::rysuj_pytanie(&zdanie("pomoc_przegladarka", 0, &kto.ile_czego(Czego::Pamieci)), 1.5, 0.5, None, dymek::TAK_NIE),
+            dymek::rysuj_pytanie(&zdanie("pomoc_po_grze", 0, &kto.ile_czego(Czego::Pamieci)), 1.5, 0.5, None, dymek::TAK_NIE),
+            dymek::rysuj_pytanie(&zdanie("pomoc_pewnosc", 0, ""), 1.5, 0.5, None, dymek::PEWNOSC),
             dymek::lista::rysuj_liste(&zdanie("pomoc_wynik", 0, ""), &wynik, 1.5, 0.5),
             dymek::rysuj(t("Mierzę, ile to dało…"), 1.5, 0.5, None),
         ];

@@ -73,7 +73,7 @@ fn main() {
     let b = Poza { czas: 0.4, patrz: (0.2, 0.0), ..Default::default() };
     let siad = Poza { siad: 1.0, ..b };
     let tyl = Poza { siad: 1.0, tyl: 1.0, ..b };
-    let pyta = |t: &'static str| move |o: f32| dymek::rysuj_pytanie(t, D, o, None, false);
+    let pyta = |t: &'static str| move |o: f32| dymek::rysuj_pytanie(t, D, o, None, dymek::TAK_NIE);
     let mowi = |t: &'static str| move |o: f32| dymek::rysuj(t, D, o, None);
     let lista = |t: &'static str, w: Vec<Wiersz>| move |o: f32| rysuj_liste(t, &w, D, o);
     let mut pierwsza = tlo(false);
@@ -86,7 +86,7 @@ fn main() {
             w(Uwaga, "Procesor", "71%"), w(Dobrze, "Karta graficzna", "12%"), w(Uwaga, "Pamięć", "14 z 16 GB"), w(Dobrze, "Wolne na dysku C", "212 GB"), w(Teraz, "Ekran", ""), w(Czeka, "Programy", ""),
         ]))),
         ("3. Pyta o jedną rzecz naraz", "najwyżej trzy pytania, każde z powodem", scena(g, siad, false, 320.0, false, pyta("Google Chrome trzyma 6,0 GB pamięci, a wolnej już brakuje. Zamknąć ten program?"))),
-        ("4. Przed zamknięciem pyta drugi raz", "tam, gdzie było „Tak”, jest teraz „Zostaw”", scena(g, siad, false, 320.0, false, |o| dymek::rysuj_pytanie("Na pewno zamknąć Google Chrome? Zapisz w nim najpierw wszystko, co ważne.", D, o, None, true))),
+        ("4. Przed zamknięciem pyta drugi raz", "tam, gdzie było „Tak”, jest teraz „Zostaw”", scena(g, siad, false, 320.0, false, |o| dymek::rysuj_pytanie("Na pewno zamknąć Google Chrome? Zapisz w nim najpierw wszystko, co ważne.", D, o, None, dymek::PEWNOSC))),
         ("5. Mierzy przed i po", "mówi prawdę, także gdy wyszło mało", scena(g, Poza { radosc: 1.0, ..b }, false, 320.0, false, lista("Przewietrzone! Tyle to dało:", vec![
             w(Dobrze, "Pamięć", "z 14,1 na 8,3 GB"), w(Dobrze, "Procesor", "z 71 na 24%"), w(Dobrze, "Ekran", "z 60 na 165 Hz"),
         ]))),

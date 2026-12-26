@@ -62,6 +62,17 @@ impl Silnik {
                 && self.rzecz.is_none()
                 && !(self.ust.cisza || self.ust.ukryty || self.byl_nieobecny)
     }
+    /// Dalszy ciąg zaczętej rozmowy: nie czeka, aż skończy się taniec albo film, bo ktoś już usłyszał, że będą następne pytania.
+    /// W drodze na film jeszcze nie: zatrzymany parę razy usiadłby byle gdzie.
+    pub fn moze_dopytac(&self) -> bool {
+        (matches!(self.stan, Stan::Stoi | Stan::Siedzi | Stan::Smutny | Stan::WDomku | Stan::Oglada | Stan::Tanczy(_) | Stan::Czuje(_) | Stan::Idzie { po: Po::Nic, .. }))
+            && self.foch <= 0.0
+            && !self.zly()
+            && self.dymek.as_ref().is_none_or(|d| d.slowa())
+            && self.kolejka.is_empty()
+            && self.rzecz.as_ref().is_none_or(|r| !r.w_rece)
+            && !(self.ust.cisza || self.ust.ukryty || self.byl_nieobecny)
+    }
     /// To samo, ale obok może leżeć odłożona zabawka.
     fn wolny_przy_zabawce(&self) -> bool {
         // Kto chwilę pospał w domku, da się obudzić.
@@ -247,7 +258,7 @@ pub struct Para {
     t: f32,
     do_sceny: f32,
     /// Scena, o którą poprosił człowiek.
-    na_prosbe: Option<usize>,
+    na_prosbe: Option<(usize, usize)>,
     /// Od kiedy czekają, aż oba będą wolne.
     czekaja: f32,
     /// Od kiedy stoją jeden na drugim.
@@ -283,7 +294,11 @@ impl Para {
     }
     /// Wspólna zabawa z menu: numer z `SCENY`.
     pub fn popros(&mut self, co: usize) {
-        self.na_prosbe = Some(co);
+        self.popros_od(fastrand::usize(..2), co);
+    }
+    /// To samo, ale zaczyna `kto`: ten, który o to pytał.
+    pub fn popros_od(&mut self, kto: usize, co: usize) {
+        self.na_prosbe = Some((kto, co));
     }
     /// Człowiek pogłaskał jednego; drugi może się poczuć pominięty.
     pub fn poglaskany(&mut self, kto: usize) {
@@ -621,8 +636,8 @@ impl Para {
     /// Wybiera następną scenę, jeśli oba mają czas.
     fn moze_cos(&mut self, z: &mut [&mut Silnik; 2], dt: f32) {
         self.do_sceny -= dt;
-        if let Some(co) = self.na_prosbe.take() {
-            self.kroki = self.scena(z, fastrand::usize(..2), co).into();
+        if let Some((kto, co)) = self.na_prosbe.take() {
+            self.kroki = self.scena(z, kto, co).into();
             return;
         }
         // Mają na coś ochotę, ale jeden kończy swoje sprawy: drugi chwilę poczeka, zamiast iść w swoją stronę.

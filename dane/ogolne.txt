@@ -723,6 +723,319 @@ Ja toczę kule, ty pilnujesz marchewki, bo mogę ją zjeść. Lepimy bałwana?
 Śniegu jest akurat na jednego pana z miotłą. Zrobimy razem bałwana?
 Przydałby się tu ktoś, kto stoi i nic nie psuje. Ulepimy bałwana?
 
+[pyta_zabawa_w_sniegu]
+Pada śnieg, a my się jeszcze nie bawimy? Idziemy razem?
+Mam zimne łapki i gorące serce do zabawy. Idziemy w śnieg?
+Śnieżka sama się nie rzuci, a kula sama się nie utoczy. Pobawisz się ze mną w śniegu?
+Zima jest po to, żeby się wytarzać w białym. Robimy śnieżną zabawę?
+Ten śnieg aż się prosi o psoty. Wyskoczymy na chwilę się pobawić?
+
+[pyta_wlacz_snieg]
+Fajnie by było, gdyby tu padał śnieg. Włączymy go?
+Zima za oknem, a na pulpicie sucho jak latem. Sypniemy trochę śniegu?
+Marzy mi się bałwan, ale nie mam z czego go ulepić. Może niech popada?
+Mam język na wierzchu i czekam na pierwszy płatek. Dasz trochę śniegu?
+Umiem lepić kule, tylko chmury mi ktoś wyłączył. Niech znowu pada?
+
+[pyta_picie]
+W gardle mam pustynię. Nalejesz mi czegoś do picia?
+Moje naczynie pokazuje dno, a dno pokazuje mnie. Dolejesz coś?
+Zdrowie tego pulpitu! Tylko czym je wypić? Dasz mi się napić?
+Od gadania zasycha w gardle, a ja gadam sporo. Podasz mi picie?
+
+[pyta_sztuczka]
+Mam w zanadrzu pewien numer, wart co najmniej jednego klaśnięcia. Pokazać?
+Łapki mnie świerzbią, żeby się popisać. Chcesz zobaczyć sztuczkę?
+Uwaga, uwaga, zaraz mały pokaz bez biletów! Zaczynać?
+Ćwiczę to od rana i prawie się nie przewracam. Pokazać ci?
+
+[pyta_prezent]
+Chowam za plecami coś z kokardką. Chcesz zajrzeć?
+Bez okazji też wolno dawać prezenty, prawda? Przynieść ci jeden?
+Jest paczka, jest wstążka, brakuje tylko kogoś do rozpakowania. Otworzysz?
+Mam niespodziankę i ledwo trzymam język za zębami! Dać ci ją?
+
+[pyta_choinka]
+Choinka trochę się nudzi w tym kącie. Pobawimy się bombkami?
+Jedna bombka aż prosi, żeby ją leciutko pacnąć. Mogę?
+Lampki, igły, błysk! Podejść do choinki i coś tam nabroić?
+Obiecuję nie wchodzić na czubek choinki. Mogę się przy niej pobawić?
+
+[pyta_glaskanie]
+Mam na plecach miejsce, do którego nie sięgam. Podrapiesz?
+Poziom głasków spadł do czerwonego. Dostanę chociaż jednego?
+Lekarz pulpitowy przepisał mi jednego głaska dziennie. Zaaplikujesz?
+Futerko, piórka czy łuski, każdy lubi być głaskany. Pogłaszczesz mnie?
+
+[pyta_stan]
+Przyłożyć ucho do komputera i powiedzieć ci, jak się miewa?
+Mogę sprawdzić, ile miejsca zostało na dysku i czy pamięć nie pęka. Zerknąć?
+Czas na mały przegląd twojej maszyny, bez białego fartucha. Robimy?
+Coś tu cicho szumi. Sprawdzić, czy komputer ma się dobrze?
+
+[pyta_kino]
+Popcorn gotowy, miejsce zajęte, brakuje tylko filmu. Siadamy razem?
+Może seans? Ty włączasz coś fajnego, ja pilnuję popcornu. Wchodzisz w to?
+W kinie Pulpit są dziś dwa wolne miejsca, twoje i moje. Oglądamy coś?
+Już słyszę szelest popcornu. Zrobimy sobie małe kino?
+
+[pyta_domek]
+Domek stoi pusty i pewnie za mną tęskni. Iść sprawdzić, co u niego?
+Chyba w domku zostało zapalone światło. Skoczyć tam na chwilę?
+Wołają mnie poduszki z mojego domku. Mogę do nich pójść?
+Mam ochotę posiedzieć u siebie i popatrzeć przez próg. Wracać do domku?
+
+[pyta_imie]
+Wszyscy mają imiona, nawet foldery. Nadasz mi jakieś?
+Gdy mnie wołasz, to jak mam wiedzieć, że to do mnie? Wymyślisz mi imię?
+Na wizytówce mam tylko nazwę gatunku, trochę wstyd. Dasz mi imię?
+Mogę być Kluskiem, Prezesem albo kimś zupełnie innym. Nazwiesz mnie?
+
+[pyta_ubranko]
+Stoję tu tak, jak mnie natura stworzyła. Ubierzesz mnie w coś?
+W szafie wisi tyle ubranek i żadne nie jest na mnie. Wybierzesz mi coś?
+Mam dziś nastrój na kapelusz. Albo pelerynę! Zajrzymy do szafy?
+Nigdy nie wiadomo, kiedy trafi się bal. Przymierzymy jakieś ubranko?
+
+[pyta_berek]
+Kolega patrzy na mnie, jakby chciał się ścigać. Zagramy z nim w berka?
+We dwoje na jednym pulpicie, a nikt nikogo nie goni? Zaczynamy berka?
+Mam dziś energię za dwoje. Mogę pogonić za kolegą?
+Kto pierwszy przy krawędzi ekranu, ten mistrz! Puścisz nas w berka?
+
+[pyta_zapasy]
+Czas ustalić, kto tu jest silniejszy. Oczywiście na niby. Możemy?
+Zapasy na niby, zero siniaków, dużo sapania. Będziesz sędzią?
+Podobno kolega umie mnie przewrócić. Ha! Dasz nam się posiłować?
+W lewym narożniku ja, w prawym też ktoś uroczy. Zaczynamy walkę na niby?
+
+[pyta_przytulcie]
+Kolega wygląda, jakby potrzebował przytulasa. Mogę mu dać jednego?
+Dwa zwierzaki, jeden przytulas, prosta matematyka. Liczymy?
+Zrobiło mi się miło i chcę się tym podzielić. Przytulić kolegę?
+Od samego patrzenia nikt się jeszcze nie ogrzał. Możemy się z kolegą przytulić?
+
+[pyta_pogadajcie]
+Mam świeżą plotkę o koszu na pulpicie. Mogę ją opowiedzieć koledze?
+Kolega coś długo milczy. Iść z nim pogadać?
+Dwoje na pulpicie, a słychać tylko wentylator. Pogadać trochę z kolegą?
+Muszę z kimś omówić sprawę okruszków. Zawołać kolegę na pogawędkę?
+
+[pyta_r_dzien]
+Tak tylko pytam z dołu ekranu: masz dziś dobry dzień?
+Z twojego klikania trudno to wyczytać. Dobrze ci dziś idzie?
+Prowadzę mały dziennik pulpitu. Zapisać, że dziś jest fajnie?
+
+[r_dzien_tak]
+To zapisuję w dzienniku: „dzień udany”. I rysuję obok słoneczko!
+Od razu cieplej się zrobiło w tym rogu ekranu!
+Wspaniale! Cieszę się razem z tobą, aż mi się nóżki plączą.
+
+[r_dzien_nie]
+Oj. To siadam bliżej i nigdzie się nie wybieram.
+Takie dni też się kończą, wiesz? A ja dalej tu będę.
+Przesyłam ci przytulasa przez szybkę monitora. Mocnego.
+
+[pyta_r_lubisz]
+Pytanie bardzo poważne, proszę się skupić. Lubisz mnie?
+Kursor twierdzi, że lubisz go bardziej niż mnie. Ale mnie też lubisz?
+Na skali od listka do całego lasu: lubisz mnie choć na drzewko?
+
+[r_lubisz_tak]
+Czuję to od pierwszego kliknięcia! Ja ciebie też!
+Serduszko robi mi teraz fikołki. Nie przeszkadzać!
+Zapisane, podpisane, nie do cofnięcia!
+
+[r_lubisz_nie]
+Nic nie szkodzi, poczekam. Siedzieć i uroczo wyglądać umiem najlepiej.
+Aha. To udaję, że nie słyszę, i pytam znowu za parę dni.
+Hmm, pewnie palec się omsknął na ten zły przycisk.
+
+[pyta_r_brzuszek]
+Kontrola brzuszków! Masz dziś w środku coś pysznego?
+Słyszę burczenie i to chyba nie moje. Jest po jedzeniu?
+Ja tu dostaję smakołyki, a ty? Coś dobrego już było?
+
+[r_brzuszek_tak]
+Kontrola zaliczona! Pieczątka w kształcie okruszka.
+I bardzo dobrze! Pełny brzuszek to spokojna głowa.
+A zostało coś dla mnie? Pytam z czystej ciekawości.
+
+[r_brzuszek_nie]
+To raz-dwa po coś dobrego! Popilnuję kursora.
+Alarm pustego brzuszka! Kuchnia jest tam, gdzie nie ma ekranu.
+Oj, to trzeba naprawić. Zjedz coś, a ja tu grzecznie poczekam.
+
+[pyta_r_pizza]
+Sprawa dzieli cały pulpit. Ananas na pizzy: pasuje?
+Muszę to wiedzieć, zanim zostaniemy przyjaciółmi. Pizza z ananasem jest dobra?
+Foldery się o to pokłóciły. Dajesz ananasa na pizzę?
+
+[r_pizza_tak]
+Odważnie! Zamawiam plasterek i siadam po twojej stronie.
+Słodkie ze słonym, tak jak ja: uroczy i trochę bezczelny.
+Zapisuję: drużyna Ananas. Kosz się obraził.
+
+[r_pizza_nie]
+Rozumiem. Ananasa zjem osobno, na deser.
+Klasyka! Ser, sos i zero owocowych niespodzianek.
+Drużyna Bez Ananasa ma nowego kapitana. To ty!
+
+[pyta_r_potwor]
+Coś zaszurało pod biurkiem. Sprawdzić, czy nie ma tam potwora?
+Potwory lubią ciemne kąty i kable. Zajrzeć pod twoje biurko?
+Mam dziś odwagę, rzadko się zdarza. Poszukać potworów?
+
+[r_potwor_tak]
+Sprawdzone! Trzy kłaczki, jeden okruszek i zero potworów.
+Był jeden, ale mały i zgubiony. Zna już drogę do szafy.
+Czysto! Chociaż ten zwinięty kabel patrzył na mnie dziwnie.
+
+[r_potwor_nie]
+Uff. Moja odwaga i tak się właśnie skończyła.
+Racja, niech potwór sobie śpi. Też miał ciężki dzień.
+Dobrze, ale nogi trzymaj na wszelki wypadek wyżej.
+
+[pyta_r_sekret]
+Pssst. Znam sekret tego pulpitu. Chcesz posłuchać?
+Kosz mi coś powiedział i kazał nie powtarzać. Powtórzyć?
+Mam sekret i zaraz pęknę. Mogę ci go zdradzić?
+
+[r_sekret_tak]
+Gdy nie patrzysz, kursor ćwiczy piruety. Niezbyt mu wychodzą.
+Folder „Nowy folder” wcale nie jest nowy. Ciii.
+Zegar w rogu czasem ziewa. Dlatego ostatnia minuta tak się dłuży.
+Ikony w nocy grają w chowanego. Ta z lewej zawsze oszukuje.
+Tapeta tylko udaje, że się nie rusza. Wczoraj do mnie mrugnęła.
+
+[r_sekret_nie]
+Dobrze. Połykam go. Smakuje jak tajemnica z miętą.
+Szkoda, był bardzo dobry. Teraz znamy go tylko ja i kosz.
+Szanuję to. Niektóre sekrety lubią ciszę.
+
+[pyta_r_kosmos]
+Buduję rakietę z pustych folderów. Polecisz ze mną w kosmos?
+Na Księżycu podobno nie ma reklam. Lecimy?
+Mam dwa bilety na Marsa, oba narysowane kredką. Chcesz jeden?
+
+[r_kosmos_tak]
+Trzy, dwa, jeden... Zapomniało mi się o paliwie. Jutro start!
+Bierz kapcie, ja biorę kanapki. Spotykamy się przy ikonce kosza!
+Załoga skompletowana! Ty sterujesz, ja macham przez okienko.
+
+[r_kosmos_nie]
+Też dobrze. Tu mamy tapetę, a tam same dziury.
+To wyślę ci pocztówkę. Będzie na niej dużo czarnego.
+Słusznie, w kosmosie nikt nie słyszy, jak ktoś chrupie.
+
+[pyta_r_kursor]
+Obserwuję ten kursor od dawna. Myślisz, że mnie lubi?
+Kursor ciągle ucieka. Czy to znaczy, że chce się bawić?
+Mam zaprosić kursor na moje urodziny?
+
+[r_kursor_tak]
+Hura! Upiekę mu coś małego, w kształcie strzałki.
+To postanowione, jesteśmy najlepszymi kumplami. On jeszcze nie wie.
+Super! Od dziś macham mu przy każdym kliknięciu.
+
+[r_kursor_nie]
+Hmm. To ja będę udawać, że wcale na niego nie patrzę.
+Nieśmiały pewnie. Dam mu trochę czasu.
+No trudno. Ty mi wystarczysz, i to z zapasem.
+
+[pyta_r_sen]
+Mnie się spało jak kamykowi na poduszce. A ty masz za sobą dobrą noc?
+Liczę dziś ziewnięcia w tym pokoju. Dobrze ci się spało?
+Śniły mi się ciepłe procesory. A tobie smacznie się spało?
+
+[r_sen_tak]
+Czyli mamy dziś moc! Tylko ostrożnie, żeby się nie wylała.
+Pięknie! Poduszka dostaje ode mnie medal.
+To widać, klikasz dziś jak wyspana gwiazda.
+
+[r_sen_nie]
+To dziś bez wielkich wyczynów. Małe kroczki i ciepła herbata.
+Oj. Dziś kładziemy się wcześniej, dobrze? Ja też dam przykład.
+Chętnie pożyczę ci moją drzemkę, ale jest w rozmiarze zwierzaka.
+
+[pyta_r_poniedzialek]
+Ankieta z dołu ekranu: lubisz poniedziałki?
+Poniedziałek prosi o drugą szansę. Dajemy mu?
+Poniedziałek przyszedł z kwiatami i przeprasza. Wybaczamy mu?
+
+[r_poniedzialek_tak]
+Jest nas już dwoje! To prawie tłum.
+Zapisane wielkimi literami i z odciskiem łapki.
+Poniedziałek się wzruszył i obiecał być krótszy.
+
+[r_poniedzialek_nie]
+Rozumiem. Kalendarz to twarda sztuka.
+Uczciwie. Przekażę to dalej, do środy.
+Też mam mieszane uczucia. Wszystkie dni pachną podobnie.
+
+[pyta_r_trudne]
+Masz dziś przed sobą coś trudnego?
+Widzę zmarszczone czoło z daleka. Ciężkie zadanie na dziś?
+Czeka cię dziś coś, przy czym mam głośno kibicować?
+
+[r_trudne_tak]
+To dzielimy to na kawałki jak ciasto. Pierwszy kęs i już mniej!
+Mam pompony! No dobrze, to kłaczki. Ale kibicuję z całych sił!
+Dasz radę. A jak nie dziś, to jutro, ja i tak będę tu siedzieć.
+
+[r_trudne_nie]
+Idealnie! To dziś trenujemy leniuchowanie. Ja prowadzę zajęcia.
+Lekki dzień! Takie trzeba łapać i mocno przytulać.
+To odkładam pompony. Ale leżą pod ręką.
+
+[pyta_r_mile]
+Mam na języku coś miłego o tobie. Powiedzieć?
+Rozdaję dziś komplementy, zostało kilka. Chcesz jeden?
+Masz ochotę usłyszeć coś dobrego bez żadnego powodu?
+
+[r_mile_tak]
+Z tobą nawet zwykły wtorek wygląda na przygodę.
+Masz najładniejszy sposób klikania na całym pulpicie.
+Gdyby dawali medale za cierpliwość do mnie, twoja szuflada byłaby pełna.
+Robisz więcej, niż ci się wydaje. Widzę to stąd, z dołu.
+Ze wszystkich ekranów na świecie najbardziej lubię twój.
+
+[r_mile_nie]
+Skromność też jest miła. Ojej, i komplement sam mi się wymknął!
+Dobrze, schowam na gorszy dzień. Nie psuje się.
+W porządku. Wymyślę coś lepszego i wrócę.
+
+[pyta_r_wrozba]
+Umiem wróżyć z okruszków na klawiaturze. Powróżyć ci?
+Patrzę w szklaną kulę, czyli w lampkę monitora. Powiedzieć, co widzę?
+Ciasteczko z wróżbą zjedzone, ale kartkę pamiętam. Przeczytać?
+
+[r_wrozba_tak]
+Widzę... widzę... że wkrótce ktoś poprosi cię o smakołyk. To ja.
+Czeka cię coś miłego, a do tego mała przerwa. Gwiazdy są zgodne.
+Dziś znajdzie się coś, czego już nie szukasz. Może skarpetka.
+Wróżba mówi „tak”. Nie wiem na co, ale brzmi pewnie.
+
+[r_wrozba_nie]
+Słusznie, niespodzianki lepiej smakują bez zapowiedzi.
+To zjadam tę wróżbę. Przyszłość jest chrupiąca.
+W porządku. Zdradzę tylko, że będzie dobrze.
+
+[pyta_r_deszcz]
+Załóżmy, że zaraz lunie. Idziemy skakać po kałużach?
+Kałuża to mały basen za darmo. Lubisz deszcz?
+Mam kalosze i wielką ochotę na plusk. Lubisz spacery w deszczu?
+
+[r_deszcz_tak]
+To jesteśmy z jednej chmury! Kalosze na wszystkie łapki!
+Plum, plum, plum! Już ćwiczę odgłosy.
+Świetnie! Ty trzymasz parasol, ja sprawdzam głębokość.
+
+[r_deszcz_nie]
+Drużyna Sucho i Ciepło! Mam już swój kącik.
+Rozumiem, nikt nie lubi mokrych skarpetek.
+To chmury odwołane. Zostaje słońce i leżenie.
+
 [pyta_snieg]
 Zrobiło się tu biało jak w lodówce. Posprzątać śnieg z ekranu?
 Ładny ten śnieg, tylko gdzie się podział pulpit? Odgarnąć zaspy?

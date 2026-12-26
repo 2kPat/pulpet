@@ -53,8 +53,8 @@ fn main() {
             }
         }
     }
-    for (i, (t, nad)) in [("Oj, przepraszam! Poniosło mnie i poprzestawiały się ikonki. Odłożyć je na miejsce?", None), ("Zaprosimy na pulpit jakiegoś kolegę?", Some(true))].into_iter().enumerate() {
-        wstaw(&dymek::rysuj_pytanie(t, 1.0, 0.5, nad), 20.0 + 400.0 * i as f32, 1190.0);
+    for (i, (t, nad, napisy)) in [("Oj, przepraszam! Poniosło mnie i poprzestawiały się ikonki. Odłożyć je na miejsce?", None, dymek::TAK_NIE), ("Zima za oknem, a na pulpicie sucho jak latem. Sypniemy trochę śniegu?", Some(true), zwierzak::silnik::WLACZ_SNIEG)].into_iter().enumerate() {
+        wstaw(&dymek::rysuj_pytanie(t, 1.0, 0.5, nad, napisy), 20.0 + 400.0 * i as f32, 1190.0);
     }
     pm.save_png(plik).unwrap();
 }

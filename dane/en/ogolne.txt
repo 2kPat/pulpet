@@ -723,6 +723,319 @@ I'll roll the snow, you guard the carrot before I eat it. Want to build a snowma
 There's just enough snow for one gent with a broom. Want to build him together?
 We could use someone who stands still and breaks nothing. Want to build a snowman?
 
+[pyta_zabawa_w_sniegu]
+It's snowing and we're still not playing? Shall we go together?
+My paws are cold but my heart is ready to play. Shall we hit the snow?
+Snowballs don't throw themselves and big ones don't roll themselves. Play in the snow with me?
+Winter was made for rolling around in fluffy snow. Want to have a snow day?
+This snow is just begging for mischief. Want to go play for a bit?
+
+[pyta_wlacz_snieg]
+It'd be so nice if it snowed in here. Shall we turn it on?
+It's winter outside, but this desktop is dry as July. How about some snow?
+I dream of a snowman but have nothing to build it from. Could we let it snow?
+My tongue's out and I'm waiting for the first flake. May I have some snow?
+I'm great at rolling snowballs, but someone switched off the clouds. Let it snow again?
+
+[pyta_picie]
+My throat is a desert. Will you pour me a drink?
+My cup is showing its bottom, and the bottom is showing me. Top it up?
+A toast to this desktop! But with what? May I have something to drink?
+All this talking makes me thirsty, and I talk a lot. Can I have a drink?
+
+[pyta_sztuczka]
+I've got a trick up my sleeve, worth at least one clap. Want to see it?
+My paws are itching to show off. Want to see a trick?
+Ladies and gentlemen, a tiny show with no tickets! Shall I begin?
+Been practicing since morning and I hardly fall over. Shall I show you?
+
+[pyta_prezent]
+I'm hiding something with a bow behind my back. Want a peek?
+Presents don't need an occasion, right? Shall I bring you one?
+There's a box and a ribbon, all it needs is someone to open it. Will you?
+I have a surprise and I can barely keep it to myself! Want it?
+
+[pyta_choinka]
+The Christmas tree looks bored in its corner. Shall we play with the baubles?
+One bauble is begging for a gentle boop. May I?
+Lights, needles, sparkle! Shall I go to the tree and get up to something?
+I promise not to climb to the top of the tree. May I go play by it?
+
+[pyta_glaskanie]
+There's a spot on my back I can't reach. Will you scratch it?
+My pat level is in the red. May I have just one?
+The desktop doctor prescribed one pat a day. Will you apply it?
+Fur, feathers or scales, everybody likes a cuddle. Will you pat me?
+
+[pyta_stan]
+Shall I put my ear to the computer and tell you how it's doing?
+I can check how much disk is left and if memory is bursting. Take a look?
+Time for a small check-up of your machine, no white coat. Shall we?
+Something's humming quietly. Shall I check if the computer is fine?
+
+[pyta_kino]
+Popcorn's ready, seat's taken, only the movie is missing. Shall we sit down?
+Movie time? You play something nice, I guard the popcorn. Deal?
+Desktop Cinema has two free seats today, yours and mine. Watch something?
+I can already hear popcorn rustling. Shall we make a little cinema?
+
+[pyta_domek]
+My house is empty and probably misses me. Shall I go check on it?
+I think the light's still on in my house. Shall I pop over?
+The pillows in my house are calling. May I go to them?
+I feel like sitting at home and peeking over the doorstep. Shall I go in?
+
+[pyta_imie]
+Everyone has a name, even folders. Will you give me one?
+When you call me, how do I know it's me? Will you think up a name for me?
+My business card only lists my species, how embarrassing. Give me a name?
+I could be Noodle, the Boss or someone else entirely. Will you name me?
+
+[pyta_ubranko]
+Here I am, wearing nothing but what I was born in. Will you dress me up?
+So many clothes in the wardrobe and none on me. Will you pick something?
+I'm in a hat mood today. Or a cape! Shall we look in the wardrobe?
+You never know when there'll be a ball. Shall we try on an outfit?
+
+[pyta_berek]
+My friend looks ready for a race. Shall we two play tag?
+Two of us on one desktop and nobody's chasing anybody? Tag, shall we?
+I've got energy for two today. May I chase my friend?
+First to the edge of the screen is the champion! Will you let us play tag?
+
+[pyta_zapasy]
+Time to settle who's stronger here. Just pretend, of course. May we?
+Pretend wrestling, zero bruises, lots of puffing. Will you be the judge?
+Rumor has it my friend can topple me. Ha! Will you let us wrestle?
+In the left corner, me. In the right, someone cute too. Start the pretend match?
+
+[pyta_przytulcie]
+My friend looks like someone who needs a hug. May I give one?
+Two pets, one hug, simple math. Shall we do the sum?
+I'm feeling warm inside and want to share it. Shall I hug my friend?
+Nobody ever got warm just by looking. May my friend and I cuddle?
+
+[pyta_pogadajcie]
+I've got fresh gossip about the Recycle Bin. May I tell my friend?
+My friend's been quiet for a while. Shall I go have a chat?
+Two of us here and all you can hear is the fan. Shall I chat with my friend?
+I must discuss the crumb situation with someone. Call my friend over?
+
+[pyta_r_dzien]
+Just asking from the bottom of the screen: are you having a good day?
+It's hard to tell from your clicking. Is today going well?
+I keep a little desktop diary. Shall I write that today is nice?
+
+[r_dzien_tak]
+Writing it down: “good day”. And drawing a little sun next to it!
+This corner of the screen just got warmer!
+Wonderful! I'm so happy for you my feet are in a knot.
+
+[r_dzien_nie]
+Oh. Then I'm sitting closer and not going anywhere.
+Days like that end too, you know? And I'll still be here after.
+Sending you a hug through the screen. A big one.
+
+[pyta_r_lubisz]
+A very serious question, please focus. Do you like me?
+The cursor says you like it more than me. But you like me too, right?
+From a leaf to a whole forest: do you like me at least a tree's worth?
+
+[r_lubisz_tak]
+Knew it from the very first click! I like you too!
+My heart is doing somersaults. Do not disturb!
+Written, signed, no take-backs!
+
+[r_lubisz_nie]
+That's all right, I'll wait. I'm good at sitting and being adorable.
+I see. I'll pretend I didn't hear and ask again in a few days.
+Hmm, your finger must have slipped onto the wrong button.
+
+[pyta_r_brzuszek]
+Tummy inspection! Is there something yummy in yours today?
+I hear rumbling and I don't think it's me. Have you eaten?
+I get treats here, but what about you? Had anything good yet?
+
+[r_brzuszek_tak]
+Inspection passed! Here's a crumb-shaped stamp.
+Very good! A full tummy means a calm head.
+Any left for me? Asking out of pure curiosity.
+
+[r_brzuszek_nie]
+Then off you go, get something good! I'll guard the cursor.
+Empty tummy alert! The kitchen is where the screen isn't.
+Oh, that won't do. Go eat, I'll wait here nicely.
+
+[pyta_r_pizza]
+This one divides the whole desktop. Pineapple on pizza: yes?
+I must know before we're best friends. Is pineapple pizza good?
+The folders had a fight over this. Do you put pineapple on pizza?
+
+[r_pizza_tak]
+Bold! I'll have a slice and sit on your side.
+Sweet and salty, just like me: cute and a bit cheeky.
+Noted: Team Pineapple. The Recycle Bin is offended.
+
+[r_pizza_nie]
+Understood. I'll eat the pineapple separately, for dessert.
+A classic! Cheese, sauce and no fruity surprises.
+Team No Pineapple has a new captain. It's you!
+
+[pyta_r_potwor]
+Something rustled under the desk. Shall I check for monsters?
+Monsters love dark corners and cables. Shall I look under your desk?
+I'm feeling brave today, which is rare. Shall I look for monsters?
+
+[r_potwor_tak]
+Checked! Three dust bunnies, one crumb and zero monsters.
+There was one, but tiny and lost. Showed it the way to the closet.
+All clear! Though that coiled cable gave me a funny look.
+
+[r_potwor_nie]
+Phew. My courage just ran out anyway.
+You're right, let the monster sleep. It had a hard day too.
+Fine, but keep your feet up, just in case.
+
+[pyta_r_sekret]
+Psst. I know a secret of this desktop. Want to hear it?
+The Recycle Bin told me something and said not to repeat it. Shall I?
+I've got a secret and I'm about to burst. Can I tell you?
+
+[r_sekret_tak]
+When you're not looking, the cursor practices pirouettes. Not very well.
+The folder “New folder” isn't new at all. Shhh.
+The clock in the corner yawns sometimes. That's why the last minute drags.
+The icons play hide-and-seek at night. The one on the left always cheats.
+The wallpaper only pretends to be still. Yesterday it winked at me.
+
+[r_sekret_nie]
+Fine. Swallowing it. Tastes like mystery with mint.
+Pity, it was a good one. Now only the Recycle Bin and I know.
+I respect that. Some secrets like it quiet.
+
+[pyta_r_kosmos]
+I'm building a rocket from empty folders. Will you fly to space with me?
+They say there are no ads on the Moon. Shall we go?
+I have two tickets to Mars, both drawn in crayon. Want one?
+
+[r_kosmos_tak]
+Three, two, one... I forgot the fuel. Launch is tomorrow!
+You bring slippers, I'll bring sandwiches. Meet at the Recycle Bin!
+Crew complete! You steer, I'll wave through the little window.
+
+[r_kosmos_nie]
+Fair enough. We have a wallpaper here, up there it's all craters.
+I'll send you a postcard then. There'll be a lot of black on it.
+Wise. In space no one can hear you crunch.
+
+[pyta_r_kursor]
+I've been watching that cursor for a while. Do you think it likes me?
+The cursor keeps running away. Does that mean it wants to play?
+Should I invite the cursor to my birthday?
+
+[r_kursor_tak]
+Hooray! I'll bake it something small and arrow-shaped.
+Then it's settled, we're best buddies. It doesn't know yet.
+Great! From now on I'll wave at every click.
+
+[r_kursor_nie]
+Hmm. Then I'll pretend I'm not looking at it at all.
+It's probably shy. I'll give it some time.
+Oh well. You're enough for me, with some to spare.
+
+[pyta_r_sen]
+I slept like a pebble on a pillow. Did you have a good night?
+I'm counting yawns in this room today. Did you sleep well?
+I dreamt of warm processors. And you, did you sleep tight?
+
+[r_sen_tak]
+So we've got power today! Careful not to spill it.
+Lovely! I'm giving your pillow a medal.
+It shows, you click like a well-rested star.
+
+[r_sen_nie]
+Then no big feats today. Small steps and warm tea.
+Oh dear. Early bedtime tonight, all right? I'll set an example.
+I'd lend you my nap, but it comes in pet size only.
+
+[pyta_r_poniedzialek]
+A survey from the bottom of the screen: do you like Mondays?
+Monday is asking for a second chance. Do we give it one?
+Monday showed up with flowers to say sorry. Do we forgive it?
+
+[r_poniedzialek_tak]
+That makes two of us! Practically a crowd.
+Written in capital letters, with a paw print.
+Monday is touched and promised to be shorter.
+
+[r_poniedzialek_nie]
+I understand. The calendar is a tough one.
+Honest. I'll pass it along to Wednesday.
+Mixed feelings here too. All days smell about the same.
+
+[pyta_r_trudne]
+Is there something hard ahead of you today?
+I can see a frown from here. A tough task today?
+Is anything coming up today that calls for loud cheering?
+
+[r_trudne_tak]
+Then we slice it like a cake. One bite and there's already less!
+I've got pom-poms! OK, it's fluff. But I'm cheering with all my might!
+You can do it. And if not today, then tomorrow. I'll be here anyway.
+
+[r_trudne_nie]
+Perfect! Today we train being lazy. I'm the instructor.
+A light day! Catch those and hug them tight.
+Then I'm putting the pom-poms away. But they're within reach.
+
+[pyta_r_mile]
+I have something nice about you on the tip of my tongue. Shall I say it?
+I'm handing out compliments today, a few left. Want one?
+Would you like to hear something good for no reason at all?
+
+[r_mile_tak]
+With you even a plain Tuesday looks like an adventure.
+You have the prettiest way of clicking on the whole desktop.
+If there were medals for putting up with me, you'd have a drawerful.
+You do more than you think. I can see it from down here.
+Of all the screens in the world, I like yours best.
+
+[r_mile_nie]
+Modesty is lovely too. Oh look, I said something nice anyway!
+All right, I'll save it for a rainy day. It doesn't go bad.
+That's fine. I'll think of a better one and come back.
+
+[pyta_r_wrozba]
+I can tell fortunes from keyboard crumbs. Shall I tell yours?
+I'm gazing into a crystal ball, that is the monitor light. Shall I tell?
+The fortune cookie's gone, but I remember the note. Shall I read it?
+
+[r_wrozba_tak]
+I see... I see... someone will soon ask you for a treat. It's me.
+Something nice awaits you, and a little break. The stars agree.
+Today you'll find something you stopped looking for. Maybe a sock.
+The fortune says “yes”. No idea to what, but it sounds sure.
+
+[r_wrozba_nie]
+Good call, surprises taste better unannounced.
+Then I'm eating the fortune. The future is crunchy.
+All right. I'll only reveal that it'll be fine.
+
+[pyta_r_deszcz]
+Say it starts pouring any minute. Shall we go jump in puddles?
+A puddle is a tiny free pool. Do you like rain?
+I've got rain boots and I'm in the mood for a splash. Do you like walks in the rain?
+
+[r_deszcz_tak]
+Then we're from the same cloud! Rain boots on every paw!
+Splish, splash, splosh! I'm already practicing the sounds.
+Great! You hold the umbrella, I'll check the depth.
+
+[r_deszcz_nie]
+Team Warm and Dry! I've already got my corner.
+I get it, nobody likes soggy socks.
+Clouds cancelled then. Sunshine and lounging it is.
+
 [pyta_snieg]
 It's as white as a freezer in here. Want me to clear the snow off the screen?
 Pretty snow, but where did the desktop go? Should I shovel the drifts?

@@ -116,28 +116,34 @@ pub fn rysuj_litery(tekst: &str, dpi: f32, ogonek_x: f32, ile: usize) -> Pixmap 
     wpisz(&mut pm, &GRUBA, &t.uklad, (4.0 + d(17.0), 3.0 + d(10.0)), |bajt| if bajt < koniec { TUSZ } else { 0xDDE3E8 });
     pm
 }
+/// Napisy na przyciskach pod pytaniem: lewy i prawy.
+pub type Napisy = [&'static str; 2];
+pub const TAK_NIE: Napisy = ["Tak", "Nie"];
+pub const PEWNOSC: Napisy = ["Zostaw", "Zamknij"];
 /// Środek pierwszego przycisku pod pytaniem, odstęp do drugiego oraz pół szerokości i wysokości; wszystko w pikselach dymka `w`×`h`.
-fn guziki((w, h): P, dpi: f32) -> (P, f32, P) {
-    let (pol, odstep) = ((44.0 * dpi, 17.0 * dpi), 96.0 * dpi);
+fn guziki((w, h): P, dpi: f32, napisy: Napisy) -> (P, f32, P) {
+    // Dłuższe napisy, np. „Włącz śnieg”, potrzebują szerszych przycisków.
+    let szer = if napisy.iter().any(|n| n.chars().count() > 8) { 57.0 } else { 44.0 };
+    let (pol, odstep) = ((szer * dpi, 17.0 * dpi), (2.0 * szer + 8.0) * dpi);
     ((w / 2.0 - odstep / 2.0, h - OGONEK * dpi - 5.0 - 13.0 * dpi - pol.1), odstep, pol)
 }
-/// Na który przycisk trafia punkt dymka: `true` to „Tak”.
-pub fn guzik(wymiary: P, dpi: f32, (x, y): P) -> Option<bool> {
-    let ((gx, gy), odstep, pol) = guziki(wymiary, dpi);
+/// Na który przycisk trafia punkt dymka: `true` to lewy, czyli „Tak”.
+pub fn guzik(wymiary: P, dpi: f32, (x, y): P, napisy: Napisy) -> Option<bool> {
+    let ((gx, gy), odstep, pol) = guziki(wymiary, dpi, napisy);
     // Kilka punktów zapasu wokół, żeby łatwo było trafić.
     let trafia = |cx: f32| (x - cx).abs() < pol.0 + 3.0 * dpi && (y - gy).abs() < pol.1 + 6.0 * dpi;
     [(gx, true), (gx + odstep, false)].into_iter().find(|g| trafia(g.0)).map(|g| g.1)
 }
-/// Pytanie z przyciskami; `nad` = ten, nad którym stoi kursor (`true` = lewy). `pewnosc` = drugie pytanie, czy na pewno zamknąć.
-pub fn rysuj_pytanie(tekst: &str, dpi: f32, ogonek_x: f32, nad: Option<bool>, pewnosc: bool) -> Pixmap {
+/// Pytanie z przyciskami; `nad` = ten, nad którym stoi kursor (`true` = lewy).
+pub fn rysuj_pytanie(tekst: &str, dpi: f32, ogonek_x: f32, nad: Option<bool>, napisy: Napisy) -> Pixmap {
     let d = |v: f32| v * dpi;
     let t = uloz(&CZCIONKA, tekst, d(15.5), d(SZEROKO));
-    let wymiary = (t.w.max(d(190.0)) + d(30.0) + 8.0, t.h + d(10.0 + 12.0 + 34.0 + 13.0) + OGONEK * dpi + 8.0);
+    let wymiary = (t.w.max(d(if guziki((0.0, 0.0), 1.0, napisy).1 > 100.0 { 236.0 } else { 190.0 })) + d(30.0) + 8.0, t.h + d(10.0 + 12.0 + 34.0 + 13.0) + OGONEK * dpi + 8.0);
     let mut pm = pusty(wymiary.0, wymiary.1, dpi, ogonek_x);
     wpisz(&mut pm, &CZCIONKA, &t.uklad, (4.0 + d(15.0), 3.0 + d(10.0)), |_| TUSZ);
-    let ((gx, gy), odstep, (pw, ph)) = guziki((pm.width() as f32, pm.height() as f32), dpi);
+    let ((gx, gy), odstep, (pw, ph)) = guziki((pm.width() as f32, pm.height() as f32), dpi, napisy);
     // Żółty jest tylko lewy, jak główny przycisk w oknie aplikacji. Przy pewności to ten bezpieczny.
-    let [lewy, prawy] = if pewnosc { ["Zostaw", "Zamknij"] } else { ["Tak", "Nie"] }.map(crate::jezyk::t);
+    let [lewy, prawy] = napisy.map(crate::jezyk::t);
     for (cx, tak, napis, tlo, brzeg) in [(gx, true, lewy, 0xFFCB3D, 0xD9971A), (gx + odstep, false, prawy, 0xEDF4FA, 0xA6C1D6)] {
         let tlo = if nad == Some(tak) { jasniej(tlo, 0.35) } else { tlo };
         let mut p = Plotno::nowe(&mut pm, Transform::identity());
@@ -517,14 +523,21 @@ mod testy {
     }
     #[test]
     fn przyciski_sa_tam_gdzie_je_narysowano() {
-        for dpi in [1.0, 1.5, 2.0] {
+        for (dpi, napisy) in [(1.0, TAK_NIE), (1.5, PEWNOSC), (2.0, TAK_NIE), (1.0, crate::silnik::WLACZ_SNIEG), (1.5, crate::silnik::WLACZ_SNIEG)] {
             for tekst in ["Hej?", "Oj, przepraszam, poniosło mnie i ikonki pojechały na wycieczkę. Odłożyć je na miejsce?"] {
-                let pm = rysuj_pytanie(tekst, dpi, 0.5, None, false);
+                let pm = rysuj_pytanie(tekst, dpi, 0.5, None, napisy);
                 let (w, h) = (pm.width() as f32, pm.height() as f32);
-                let ((x, y), odstep, pol) = guziki((w, h), dpi);
-                assert_eq!([x, x + odstep, w / 2.0].map(|x| guzik((w, h), dpi, (x, y))), [Some(true), Some(false), None]);
-                let kolor = |x: f32| pm.pixel((x - pol.0 * 0.8) as u32, y as u32).unwrap();
+                let ((x, y), odstep, pol) = guziki((w, h), dpi, napisy);
+                assert_eq!([x, x + odstep, w / 2.0].map(|x| guzik((w, h), dpi, (x, y), napisy)), [Some(true), Some(false), None]);
+                let kolor = |x: f32| pm.pixel((x - pol.0 * 0.92) as u32, y as u32).unwrap();
                 assert!(kolor(x).blue() < 100 && kolor(x + odstep).blue() > 230, "{dpi} {tekst}");
+                for en in ["pl", "en"] {
+                    crate::jezyk::ustaw(en);
+                    for n in napisy {
+                        assert!(uloz(&GRUBA, crate::jezyk::t(n), 15.5 * dpi, 300.0 * dpi).w < pol.0 * 2.0 - 8.0 * dpi, "{n} nie mieści się w przycisku");
+                    }
+                }
+                crate::jezyk::ustaw("pl");
             }
         }
     }

@@ -1220,7 +1220,7 @@ impl Okno {
             minuty(ui, &mut u.gadanie_min, 4, &[1, 2, 3, 4, 5, 10, 15, 20, 30, 45, 60], t("Zagaduje"), t("Co jakiś czas sam odzywa się w dymku. Gdy długo piszesz, spyta o czym. Nie widzi, jakie to klawisze."));
             wiersz(ui, d, &mut co, &mut u.ciekawostki, t("Ciekawostki"), t("Opowiada prawdziwe rzeczy o swoim gatunku."), &[(t("Powiedz jedną"), Ciekawostka, 0)]);
             wiersz(ui, d, &mut co, &mut u.zarty, t("Żarty"), t("Czasem rzuci sucharem."), &[(t("Opowiedz"), Zart, 0)]);
-            wiersz(ui, d, &mut co, &mut u.pytania, t("Pytania"), t("Czasem coś proponuje: zabawę, przerwę albo włączenie czegoś nowego. Odpowiadasz w dymku „Tak” albo „Nie”."), &[]);
+            wiersz(ui, d, &mut co, &mut u.pytania, t("Pytania"), t("Czasem coś proponuje: zabawę, przerwę albo włączenie czegoś nowego. Odpowiadasz przyciskiem w dymku."), &[]);
             wiersz(ui, d, &mut co, &mut u.czyta, t("Czyta słowa z ekranu"), t("Czasem zauważa słowo przy kursorze i pyta, co znaczy. Robi to na tym komputerze, niczego nie zapisuje ani nie wysyła."), &[(t("Zapytaj o jedno"), Czytaj, 0)]);
             suwak(ui, &mut u.dzwieki, &mut u.glosnosc, t("Dźwięki"), t("Odzywa się głównie wtedy, gdy się nim zajmujesz."));
             ui.add_enabled_ui(u.dzwieki, |ui| wiersz(ui, d, &mut co, &mut u.ustepuje, t("Milknie, gdy coś gra"), t("Nie wydaje dźwięków, gdy słychać film, muzykę albo rozmowę w innym programie."), &[]));

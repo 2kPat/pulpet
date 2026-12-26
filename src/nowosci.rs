@@ -14,6 +14,7 @@ pub(super) enum Nowosc {
     Oczy,
     Ruch,
     Autostart,
+    PadaSnieg,
     #[cfg(feature = "liga")]
     Liga,
     #[cfg(feature = "liga")]
@@ -26,7 +27,7 @@ pub(super) enum Nowosc {
     LigaSpiewa,
 }
 use Nowosc::*;
-const ZWYKLE: [Nowosc; 10] = [Grawitacja, PelnyEkran, PsociWGrze, Przybornik, Czyta, Rozrabia, Woda, Oczy, Ruch, Autostart];
+const ZWYKLE: [Nowosc; 11] = [Grawitacja, PelnyEkran, PsociWGrze, Przybornik, Czyta, Rozrabia, Woda, Oczy, Ruch, Autostart, PadaSnieg];
 /// Po zgodzie na ligę pyta o każdą z tych rzeczy osobno, w tej kolejności.
 #[cfg(feature = "liga")]
 const W_LIDZE: [Nowosc; 4] = [LigaRadzi, LigaLitery, LigaSklep, LigaSpiewa];
@@ -45,6 +46,7 @@ impl Nowosc {
             Oczy => ("pyta_oczy", 60),
             Ruch => ("pyta_ruch", 60),
             Autostart => ("pyta_autostart", 60),
+            PadaSnieg => ("pyta_wlacz_snieg", 14),
             #[cfg(feature = "liga")]
             Liga => ("pyta_liga", 45),
             #[cfg(feature = "liga")]
@@ -57,13 +59,14 @@ impl Nowosc {
             LigaSpiewa => ("pyta_liga_spiewa", 365),
         }
     }
-    /// Po ilu godzinach wraca pytanie zostawione bez odpowiedzi. W środku rozmowy o lidze niedługo, bo inaczej reszta utknie.
-    pub fn przerwa(self, pominiete: u8) -> u64 {
+    /// Po ilu sekundach wraca pytanie zostawione bez odpowiedzi. W środku rozmowy o lidze niedługo, bo reszta na nie czeka.
+    #[cfg_attr(not(feature = "liga"), allow(unused_variables))]
+    pub fn przerwa(self, pominiete: u8, w_rozmowie: bool) -> u64 {
         #[cfg(feature = "liga")]
-        if W_LIDZE.contains(&self) && pominiete < 4 {
-            return 1;
+        if w_rozmowie && W_LIDZE.contains(&self) && pominiete < 5 {
+            return [120, 120, 600, 3600, 3600][pominiete as usize];
         }
-        if pominiete > 2 { 14 * 24 } else { 44 }
+        if pominiete > 2 { 14 * 86400 } else { 44 * 3600 }
     }
     /// Jest wyłączone i na tym komputerze da się włączyć.
     fn do_wlaczenia(self, u: &Ustawienia) -> bool {
@@ -80,6 +83,7 @@ impl Nowosc {
             Ruch => u.ruch_min == 0,
             // Próbna kopia też nie dopisuje się do Windows.
             Autostart => !crate::komputer::proba() && crate::autostart::warto(),
+            PadaSnieg => crate::panel::zima() && !u.sniezy(),
             #[cfg(feature = "liga")]
             Liga => !u.liga_oglada,
             #[cfg(feature = "liga")]
@@ -115,6 +119,12 @@ impl Nowosc {
             Oczy => u.oczy_min = 20 * tak as u32,
             Ruch => u.ruch_min = 45 * tak as u32,
             Autostart => {}
+            PadaSnieg => {
+                u.snieg = tak;
+                if tak && u.gestosc_opadu() == 0.0 {
+                    u.opad = Ustawienia::default().opad;
+                }
+            }
             #[cfg(feature = "liga")]
             Liga => {
                 u.liga_oglada = tak;
@@ -145,6 +155,7 @@ impl Nowosc {
             Oczy => "Dobrze, przypomnę co 20 minut. Zmienisz to w oknie, w „Pomocniku”.",
             Ruch => "Dobrze, przypomnę co 45 minut. Zmienisz to w oknie, w „Pomocniku”.",
             Autostart => "Załatwione! Od teraz witam cię po każdym włączeniu komputera. Zmienisz to w oknie, w „Zachowaniu”.",
+            PadaSnieg => "Hurra, pada! Ile ma sypać, ustawisz w oknie, w „Zachowaniu”.",
             #[cfg(feature = "liga")]
             Liga | LigaRadzi | LigaLitery | LigaSklep | LigaSpiewa => "Zrobione! Wyłączysz to w oknie, w „Pomocniku”.",
             _ => "Zrobione! Wyłączysz to w oknie, w „Zachowaniu”.",
@@ -153,7 +164,7 @@ impl Nowosc {
 }
 
 /// Próbna kopia nie czeka minutami.
-fn minuty(n: u32) -> f32 {
+pub(super) fn minuty(n: u32) -> f32 {
     n as f32 * if crate::komputer::proba() { 1.0 } else { 60.0 }
 }
 
@@ -253,11 +264,10 @@ impl App {
         }
         *jest
     }
-    /// O co zapytać teraz z rzeczy, które ktoś ma wyłączone.
-    #[cfg_attr(not(feature = "liga"), allow(unused_variables))]
-    pub(super) fn nowosc(&mut self, dt: f32) -> Option<Pyta> {
+    /// Następne pytanie o ligę, gdy otwarty jest jej program.
+    #[cfg(feature = "liga")]
+    pub(super) fn o_lige(&mut self, dt: f32) -> Option<Pyta> {
         let czas = teraz();
-        #[cfg(feature = "liga")]
         if self.przy_lidze(dt) {
             let u = &self.p.z.ust;
             self.pamiec.po_kolei.retain(|k| !W_LIDZE.into_iter().any(|n| n.opis().0 == k && n.juz_dziala(u)));
@@ -274,6 +284,11 @@ impl App {
                 return Some(Wlaczyc(n));
             }
         }
+        None
+    }
+    /// O co zapytać teraz z rzeczy, które ktoś ma wyłączone.
+    pub(super) fn nowosc(&mut self) -> Option<Pyta> {
+        let czas = teraz();
         if self.nowosci.za > 0.0 {
             return None;
         }
@@ -283,6 +298,11 @@ impl App {
         v.extend(u.drugi.is_none().then_some(Kolega));
         v.retain(|p| self.pamiec.nie_pytaj.get(p.opis().0).is_none_or(|k| *k <= czas));
         fastrand::choice(v)
+    }
+    pub(in super::super) fn nie_wlaczaj_sniegu(&mut self) {
+        let (sekcja, dni) = PadaSnieg.opis();
+        let k = self.pamiec.nie_pytaj.entry(sekcja.into()).or_default();
+        *k = (*k).max(teraz() + dni * 86400);
     }
     /// Pytanie dopiero co padło, więc następna propozycja nie może wyskoczyć zaraz po nim.
     pub(super) fn odsun_nowosci(&mut self) {
@@ -310,6 +330,7 @@ impl App {
             let kolejka: Vec<Nowosc> = W_LIDZE.into_iter().filter(|n| *n != LigaSpiewa || n.do_wlaczenia(u)).collect();
             for k in &kolejka {
                 self.pamiec.nie_pytaj.remove(k.opis().0);
+                self.pamiec.pominiete.remove(k.opis().0);
             }
             self.pamiec.po_kolei = kolejka.iter().map(|k| k.opis().0.into()).collect();
             self.p.z.odpowiedziano(true);
@@ -374,6 +395,13 @@ mod testy {
                 assert!(n.do_wlaczenia(&u), "{n:?}");
             }
         }
+        // Obojętnie, jak ktoś wyłączył śnieg: zgoda ma go naprawdę włączyć, a suwaka nie ruszać bez potrzeby.
+        for (snieg, opad, po) in [(false, 3, 3), (true, 0, 2), (false, 0, 2)] {
+            let mut u = Ustawienia { snieg, opad, ..Default::default() };
+            assert!(!u.sniezy());
+            PadaSnieg.ustaw(&mut u, true);
+            assert!(u.sniezy() && u.opad == po);
+        }
         crate::jezyk::ustaw("pl");
     }
 }
@@ -390,6 +418,8 @@ mod testy_ligi {
         (u.slowa, u.slucha, u.napisy) = (true, true, true);
         Liga.ustaw(&mut u, true);
         assert!(!u.liga_spiewa);
+        // Przeoczone pytanie wraca po chwili, bo następne czekają za nim.
+        assert!(W_LIDZE.iter().all(|n| n.przerwa(1, true) <= 120 && n.przerwa(9, true) > 86400 && n.przerwa(1, false) > 86400) && Liga.przerwa(1, true) > 86400);
         LigaRadzi.ustaw(&mut u, true);
         assert!(LigaRadzi.juz_dziala(&u) && !LigaLitery.juz_dziala(&u));
     }
