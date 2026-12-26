@@ -83,7 +83,11 @@ impl Malowanie {
     }
     fn wzorce(&mut self) -> &Wzorce {
         let swoje = &self.swoje;
-        self.wzorce.get_or_insert_with(|| Wzorce::wczytaj(&format!("{}\n{swoje}", *rysunek::WBUDOWANE)))
+        self.wzorce.get_or_insert_with(|| {
+            let mut w = Wzorce::wczytaj(&rysunek::WBUDOWANE);
+            w.doczytaj(swoje);
+            w
+        })
     }
     /// „To jest…”: od teraz pozna taki rysunek sam. Zwraca wiersz do zapamiętania na dysku.
     pub fn naucz(&mut self, id: u32, co: usize) -> Option<String> {
@@ -186,7 +190,7 @@ impl Silnik {
             r.przelicz();
             r.zmiana_sprawdzona = r.zmiana;
             // Z nadgryzionego gumką słowa nie robi się rysunek.
-            r.co = if r.napis.take().is_some() { None } else { rysunek::zgadnij(self.malowanie.wzorce(), &r.kreski).0 };
+            r.co = if r.napis.take().is_some() { None } else { rysunek::co_to(self.malowanie.wzorce(), &r.kreski, 1.0).0 };
             r.nazwany = false;
             self.malowanie.rysunki.insert(nr, r);
         }

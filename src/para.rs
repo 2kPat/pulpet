@@ -123,7 +123,10 @@ impl Silnik {
         self.dl = self.t + 0.6;
     }
     fn idz_w_parze(&mut self, cel: P, bieg: bool) {
-        let cel = self.na_dole(cel);
+        self.goni_w_parze(self.na_dole(cel), bieg);
+    }
+    /// To samo, ale w berku można biegać też po oknach.
+    fn goni_w_parze(&mut self, cel: P, bieg: bool) {
         match &mut self.stan {
             Stan::Idzie { cel: c, bieg: b, po: Po::Para } if *b == bieg => *c = cel,
             _ => self.zacznij(Stan::Idzie { cel, bieg, po: Po::Para }, 20.0),
@@ -271,6 +274,8 @@ pub struct Para {
     cel: P,
     /// Berek: przy tylu pikselach pyszczki się stykają.
     zetkniecie: f32,
+    /// W tym berku jest po czym biegać: raz zauważone okna liczą się do końca rundy.
+    sa_okna: bool,
 }
 
 /// Przy tylu pikselach między środkami najdłuższe miejsca (pyszczek, trąba, uszy) akurat się stykają.
@@ -284,7 +289,7 @@ fn stoja_blisko(a: &Silnik, b: &Silnik) -> bool {
 
 impl Para {
     pub fn nowa(relacja: f32) -> Self {
-        Para { relacja, kroki: VecDeque::new(), t: 0.0, do_sceny: 6.0, na_prosbe: None, czekaja: 0.0, ciasno: 0.0, jadl: [(None, 999.0); 2], zazdrosny: None, po_zazdrosci: 0.0, cel: (0.0, 0.0), zetkniecie: 0.0 }
+        Para { relacja, kroki: VecDeque::new(), t: 0.0, do_sceny: 6.0, na_prosbe: None, czekaja: 0.0, ciasno: 0.0, jadl: [(None, 999.0); 2], zazdrosny: None, po_zazdrosci: 0.0, cel: (0.0, 0.0), zetkniecie: 0.0, sa_okna: false }
     }
     pub fn klucz(a: &str, b: &str) -> String {
         if a < b { format!("{a}+{b}") } else { format!("{b}+{a}") }
@@ -454,7 +459,17 @@ impl Para {
                 let (goni, ucieka) = ((z[k].x, z[k].y), (z[o].x, z[o].y));
                 let strona = if goni.0 < ucieka.0 { 1.0 } else { -1.0 };
                 let czeka = z[o].stoi_w_parze() && !start;
-                if self.t > 5.0 || odleglosc > if czeka { 220.0 } else { 400.0 } * s {
+                if start {
+                    (self.zetkniecie, self.sa_okna) = (zetkniecie(&z, 0.0, 0.0), false);
+                }
+                let ucieczki = z[o].ucieczki(self.zetkniecie);
+                self.sa_okna |= !ucieczki.is_empty();
+                // Gdy jest po czym biegać, ucieka dłużej i odpoczywa dopiero na oknie.
+                let (dlugo, odpocznie) = if self.sa_okna { (6.0, z[o].na_jakims_oknie()) } else { (0.0, true) };
+                let w_locie = z.iter().any(|z| z.w_powietrzu());
+                if z[o].w_powietrzu() {
+                    // Skoku nie przerywa.
+                } else if self.t > 5.0 + dlugo || odpocznie && odleglosc > if czeka { 220.0 } else { 400.0 } * s {
                     // Daleko uciekł: staje i podskakuje, a po chwili daje się złapać.
                     z[o].gest(Gest::Cieszy);
                 } else {
@@ -462,14 +477,19 @@ impl Para {
                         // Z kilku losowych miejsc wybiera to najdalej od goniącego, najchętniej nie przez niego.
                         let cele = (0..6).map(|_| z[o].w_ekranie((ucieka.0 + los(-600.0, 600.0) * s, ucieka.1 + los(-180.0, 180.0) * s)));
                         let ocena = |p: P| odl(p, goni) - if (p.0 - ucieka.0) * strona < 0.0 { 400.0 * s } else { 0.0 };
-                        self.cel = cele.max_by(|p, q| ocena(*p).total_cmp(&ocena(*q))).unwrap();
+                        // Okna są ciekawsze niż podłoga.
+                        let cele: Vec<_> = if ucieczki.is_empty() || fastrand::f32() < 0.2 { cele.map(|p| z[o].na_ziemi(p)).collect() } else { ucieczki };
+                        self.cel = cele.into_iter().max_by(|p, q| ocena(*p).total_cmp(&ocena(*q))).unwrap();
                     }
-                    z[o].idz_w_parze(self.cel, true);
+                    z[o].goni_w_parze(self.cel, true);
                 }
-                let przy_nim = (ucieka.0 - strona * self.zetkniecie, ucieka.1 + 2.0);
+                // Obok uciekającego może już nie być okna, wtedy podchodzi z drugiej strony.
+                let obok = |k: f32| (ucieka.0 - k * strona * self.zetkniecie, ucieka.1 + 2.0);
+                let na_rowni = |p: P| z[k].na_ziemi(p).1 - ucieka.1 < 40.0 * s;
+                let przy_nim = if na_rowni(obok(1.0)) || !na_rowni(obok(-1.0)) { obok(1.0) } else { obok(-1.0) };
                 // Gdy drugi stoi tuż za stykiem monitorów, bliżej się nie da.
                 let blizej_nie = odleglosc < self.zetkniecie + 70.0 * s && odl(goni, z[k].w_ekranie(przy_nim)) < 12.0 * s;
-                let zlapany = self.t > 1.6 && (odleglosc < self.zetkniecie + 14.0 * s || blizej_nie) || self.t > 15.0;
+                let zlapany = !w_locie && self.t > 1.6 && (odleglosc < self.zetkniecie + 14.0 * s || blizej_nie) || self.t > 15.0 + dlugo;
                 if zlapany || self.t > 2.7 && self.t - dt <= 2.7 {
                     // Dwa dymki naraz by na siebie zachodziły, więc jeden milknie, zanim odezwie się drugi.
                     for d in z.iter_mut().filter_map(|z| z.dymek.as_mut()) {
@@ -477,7 +497,6 @@ impl Para {
                     }
                 }
                 if start {
-                    self.zetkniecie = zetkniecie(&z, 0.0, 0.0);
                     let t = z[k].kwestia("goni");
                     z[k].mow(t);
                 } else if self.t > 3.0 && self.t - dt <= 3.0 {
@@ -486,10 +505,11 @@ impl Para {
                 }
                 if self.t < 0.7 {
                     z[k].gest(Gest::Czai);
-                } else {
+                } else if !z[k].w_powietrzu() {
                     // Dużo szybszy najpierw się tylko skrada, inaczej zabawa trwałaby sekundę. Staje obok, nie na drugim.
                     let bieg = z[k].g.tempo < 1.9 * z[o].g.tempo || self.t > 4.0;
-                    z[k].idz_w_parze(przy_nim, bieg);
+                    let cel = z[k].na_ziemi(przy_nim);
+                    z[k].goni_w_parze(cel, bieg);
                 }
                 if zlapany {
                     let g = if k == 0 { [Gest::Cieszy, Gest::Klap] } else { [Gest::Klap, Gest::Cieszy] };

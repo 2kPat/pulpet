@@ -159,14 +159,24 @@ pub fn zapisz_wiersz(nr: usize, kreski: &[Kreska]) -> String {
     let k: Vec<String> = kreski.iter().map(|k| k.p.iter().map(|p| format!("{:.0},{:.0}", p.0, p.1)).collect::<Vec<_>>().join(" ")).collect();
     format!("{} {}", RZECZY[nr].0, k.join(" | "))
 }
-pub struct Wzorce(Vec<(usize, Chmura)>);
+/// Wzorce i numer, od którego zaczynają się te, których ktoś nauczył sam.
+pub struct Wzorce(Vec<(usize, Chmura)>, usize);
 impl Wzorce {
     pub fn wczytaj(tekst: &str) -> Self {
-        let mut w = Wzorce(vec![]);
-        for (nr, k) in tekst.lines().filter_map(wczytaj_wiersz) {
-            w.dopisz(nr, k.iter().map(|k| k.as_slice()));
-        }
+        let mut w = Wzorce(vec![], 0);
+        w.doczytaj(tekst);
+        w.1 = w.0.len();
         w
+    }
+    /// Dokłada to, czego ktoś nauczył sam.
+    pub fn doczytaj(&mut self, tekst: &str) {
+        for (nr, k) in tekst.lines().filter_map(wczytaj_wiersz) {
+            self.dopisz(nr, k.iter().map(|k| k.as_slice()));
+        }
+    }
+    /// Najbliższy z nauczonych, jeśli w ogóle pasuje.
+    fn nauczony(&self, c: &Chmura) -> Option<(usize, f32)> {
+        self.0[self.1..].iter().map(|(n, w)| (*n, roznica(c, w))).filter(|n| n.1 < PROG).min_by(|a, b| a.1.total_cmp(&b.1))
     }
     pub fn dodaj(&mut self, nr: usize, kreski: &[Kreska]) {
         self.dopisz(nr, kreski.iter().map(|k| k.p.as_slice()));
@@ -279,15 +289,46 @@ pub fn czy_slowo(t: &str) -> bool {
     // „#” to drabinka.
     !kreski && !jedna && !t.contains('#') && litery >= 3 && litery * 10 >= znaki * 7 || ["ok", "gg", "no", "hi", "xd", "yo", "ja", "ty", "my"].contains(&t.trim().to_lowercase().as_str())
 }
+/// Zamalowane kółko: kreska obok kreski, więc widać plamę, a nie wzór, i nic nie wystaje poza koło.
+fn kulka(kreski: &[Kreska], dpi: f32) -> bool {
+    let (a, b) = ramka(kreski);
+    let (w, h) = (b.0 - a.0, b.1 - a.1);
+    let (sx, sy) = ((a.0 + b.0) / 2.0, (a.1 + b.1) / 2.0);
+    let wystaje = |p: &P| ((p.0 - sx) / w * 2.0).hypot((p.1 - sy) / h * 2.0) > 1.18;
+    let (ile, poza) = kreski.iter().flat_map(|k| &k.p).fold((0, 0), |(i, n), p| (i + 1, n + wystaje(p) as usize));
+    let tusz = kreski.iter().map(|k| dlugosc(&k.p)).sum::<f32>();
+    // Większe musi być naprawdę okrągłe, bo serce, gwiazda i domek też bywają zamalowane.
+    let mut zasieg = [0.0f32; 16];
+    let odcinki = kreski.iter().flat_map(|k| k.p.windows(2)).flat_map(|o| (0..=8).map(|i| lerp_p(o[0], o[1], i as f32 / 8.0)));
+    for p in odcinki {
+        let (x, y) = ((p.0 - sx) / w * 2.0, (p.1 - sy) / h * 2.0);
+        let k = (y.atan2(x) / std::f32::consts::TAU * 16.0).rem_euclid(16.0) as usize % 16;
+        zasieg[k] = zasieg[k].max(x.hypot(y));
+    }
+    let okragle = w.max(h) <= 26.0 * dpi || zasieg.iter().filter(|z| **z < 0.75).count() <= 1;
+    okragle && w.min(h) > 5.0 * dpi && w.max(h) < 1.4 * w.min(h) && w * h * 0.785 < 5.5 * dpi * tusz && poza * 12 <= ile
+}
+/// Co to jest, razem z zamalowaną kulką; to, czego ktoś nauczył sam, ma pierwszeństwo.
+pub fn co_to(w: &Wzorce, v: &[Kreska], dpi: f32) -> (Option<usize>, f32) {
+    let z = zgadnij(w, v);
+    if !kulka(v, dpi) {
+        return z;
+    }
+    match chmura(v.iter().map(|k| k.p.as_slice())).and_then(|c| w.nauczony(&c)) {
+        Some((n, d)) => (Some(n), d),
+        None => (RZECZY.iter().position(|r| r.0 == "pilka"), z.1),
+    }
+}
 /// Gotowe rysunki z tego, co powstało na kartce: osobno domek, osobno słońce nad nim.
 pub fn podziel(w: &Wzorce, kreski: &[Kreska], dpi: f32) -> Vec<(Vec<Kreska>, Option<usize>)> {
-    // Przypadkowe kliknięcie obok to nie rysunek.
+    // Przypadkowe kliknięcie albo drgnięcie ręki to nie rysunek, ale mała zamalowana kulka już tak: liczy się, ile kreski w nią poszło.
     let znaczace = |v: &[Kreska]| {
         let (a, b) = ramka(v);
-        (b.0 - a.0).max(b.1 - a.1) > 26.0 * dpi
+        let duzy = (b.0 - a.0).max(b.1 - a.1);
+        duzy > 26.0 * dpi || duzy > 6.0 * dpi && v.iter().map(|k| dlugosc(&k.p)).sum::<f32>() > 26.0 * dpi
     };
     let wybierz = |ii: &[usize]| ii.iter().map(|i| kreski[*i].clone()).collect::<Vec<_>>();
-    let czesci: Vec<_> = grupy(kreski, 26.0 * dpi).iter().map(|g| wybierz(g)).filter(|v| znaczace(v)).map(|v| (zgadnij(w, &v), v)).collect();
+    let czesci: Vec<_> = grupy(kreski, 26.0 * dpi).iter().map(|g| wybierz(g)).filter(|v| znaczace(v)).map(|v| (co_to(w, &v, dpi), v)).collect();
     if czesci.len() > 1 {
         // Buźka bez obrysu albo promienie dalej od słońca: całość mówi więcej niż kawałki.
         let (co, d) = zgadnij(w, kreski);
@@ -714,6 +755,54 @@ mod testy {
         }).collect()
     }
     /// Po turlaniu rysunek jest obrócony i nadgryziony: gumka trafia tam, gdzie widać, a ślady ugryzień się nie przesuwają.
+    /// Zamalowana kulka: zygzak od góry do dołu, zygzak z obrysem albo kółka coraz większe.
+    fn zamalowana(d: f32, jak: u8, x: f32) -> Vec<Kreska> {
+        let r = d / 2.0;
+        let k = |p: Vec<P>| Kreska { p: p.into_iter().map(|p| (p.0 + x, p.1 + 300.0)).collect(), kolor: 0 };
+        let obrys = || k((0..=24).map(|i| i as f32 / 24.0 * std::f32::consts::TAU).map(|a| (r * a.cos(), r * a.sin())).collect());
+        let ile = (d / 3.0).max(4.0) as i32;
+        let zygzak = || k((0..=ile).flat_map(|i| {
+            let y = -r + d * i as f32 / ile as f32;
+            let w = (r * r - y * y).max(0.0).sqrt();
+            if i % 2 == 0 { [(-w, y), (w, y)] } else { [(w, y), (-w, y)] }
+        }).collect());
+        match jak {
+            0 => vec![zygzak()],
+            1 => vec![obrys(), zygzak()],
+            2 => vec![k((0..=(ile * 12)).map(|i| (i as f32 / 24.0 * std::f32::consts::TAU, r * i as f32 / (ile * 12) as f32)).map(|(a, r)| (r * a.cos(), r * a.sin())).collect())],
+            _ => vec![obrys()],
+        }
+    }
+    #[test]
+    fn mala_kulka_zostaje_i_jest_pilka() {
+        let w = Wzorce::wczytaj(&WBUDOWANE);
+        for d in [10.0, 14.0, 20.0, 30.0, 50.0, 90.0] {
+            for jak in 0..4 {
+                let v = podziel(&w, &zamalowana(d, jak, 300.0), 1.0);
+                let co: Vec<_> = v.iter().map(|v| v.1.map(|n| RZECZY[n].0)).collect();
+                eprintln!("{d} {jak} {co:?}");
+                assert!(d > 40.0 && jak == 3 || co == [Some("pilka")], "{d} {jak}: {co:?}");
+            }
+        }
+        // Zamalowane serce i gwiazda to nie piłka, a nauczone zamalowane jabłko zostaje jabłkiem.
+        let zamaluj = |r: &dyn Fn(f32) -> f32| {
+            let brzeg: Vec<P> = (0..=60).map(|i| i as f32 / 60.0 * std::f32::consts::TAU).map(|a| (300.0 + r(a) * a.sin(), 300.0 - r(a) * a.cos())).collect();
+            let srodek = brzeg.iter().flat_map(|p| [(300.0, 300.0), *p]).collect();
+            vec![Kreska { p: brzeg.clone(), kolor: 0 }, Kreska { p: srodek, kolor: 0 }]
+        };
+        for d in [35.0, 60.0] {
+            let gwiazda = zamaluj(&|a| d * if (a * 5.0 / std::f32::consts::TAU).fract().min(1.0 - (a * 5.0 / std::f32::consts::TAU).fract()) < 0.25 { 0.5 } else { 0.22 });
+            assert_ne!(co_to(&w, &gwiazda, 1.0).0.map(|n| RZECZY[n].0), Some("pilka"), "gwiazda {d}");
+        }
+        let mut w = w;
+        let jablko = RZECZY.iter().position(|r| r.0 == "jablko").unwrap();
+        w.dodaj(jablko, &zamalowana(60.0, 1, 300.0));
+        assert_eq!(co_to(&w, &zamalowana(50.0, 1, 100.0), 1.0).0, Some(jablko));
+        // Samo kliknięcie i drgnięcie ręki to dalej nie rysunek.
+        for p in [vec![(5.0, 5.0)], vec![(5.0, 5.0), (15.0, 12.0), (19.0, 14.0)]] {
+            assert!(podziel(&w, &[Kreska { p, kolor: 0 }], 1.0).is_empty());
+        }
+    }
     #[test]
     fn gumka_na_obroconym_i_nadgryzionym() {
         let nowy = || Rysunek::nowy(1, vec![Kreska { p: (0..=60).map(|i| (100.0 + 10.0 * i as f32, 300.0)).collect(), kolor: 0 }], None);

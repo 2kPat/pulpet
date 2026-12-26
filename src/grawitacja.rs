@@ -114,9 +114,9 @@ impl Silnik {
         let mut w = (e.y1 - 2.0, None);
         for (i, o) in self.graw.okna.iter().enumerate() {
             let (r, y) = (o.r, o.r.y0);
-            // Krawędź musi być widać w tym miejscu, a nad nią musi się zmieścić zwierzak.
+            // Krawędź musi być widać w tym miejscu, a nad nią musi się zmieścić zwierzak; tyle samo miejsca zostawia `w_ekranie`.
             let widac = || !self.graw.okna[..i].iter().any(|n| n.r.zawiera((p.0.clamp(r.x0, (r.x1 - 1.0).max(r.x0)), y + 4.0)));
-            if !o.powiekszone && (r.x0 - 6.0 * s..=r.x1 + 6.0 * s).contains(&p.0) && y >= od && y < w.0 - 20.0 * s && y > e.y0 + 120.0 * s && widac() {
+            if !o.powiekszone && (r.x0 - 6.0 * s..=r.x1 + 6.0 * s).contains(&p.0) && y >= od && y < w.0 - 20.0 * s && y >= e.y0 + 150.0 * s && widac() {
                 w = (y, Some(o.id));
             }
         }
@@ -139,13 +139,28 @@ impl Silnik {
     pub(super) fn na_dole(&self, p: P) -> P {
         (p.0, if self.ust.grawitacja { self.ekran_przy(p).y1 - 2.0 } else { p.1 })
     }
-    /// Skąd się odbić i gdzie wylądować, żeby dostać się na sąsiednie okno. `None`: za daleko, za wysoko albo to to samo okno.
-    fn przerwa(&self, id: isize) -> Option<(P, P)> {
+    /// Lewy i prawy koniec widocznej krawędzi, na której stoi, i okno, które ją tam zasłania. `None`: krawędź naprawdę się kończy.
+    fn widoczny(&self) -> Option<[(f32, Option<isize>); 2]> {
+        let (id, r) = self.graw.na?;
+        let nr = self.graw.okna.iter().position(|o| o.id == id)?;
+        let mut w = [(r.x0, None), (r.x1, None)];
+        for o in self.graw.okna[..nr].iter().filter(|o| (o.r.y0..o.r.y1).contains(&(r.y0 + 4.0))) {
+            if o.r.x0 > self.x && o.r.x0 < w[1].0 {
+                w[1] = (o.r.x0, Some(o.id));
+            } else if o.r.x1 <= self.x && o.r.x1 > w[0].0 {
+                w[0] = (o.r.x1, Some(o.id));
+            }
+        }
+        Some(w)
+    }
+    /// Skąd się odbić i gdzie wylądować, żeby dostać się na sąsiednie okno, idąc w stronę `ku`. `None`: za daleko, za wysoko albo nie tędy.
+    fn przerwa(&self, id: isize, ku: f32) -> Option<(P, P)> {
         let (tu, r) = self.graw.na.filter(|n| n.0 != id)?;
+        let [lewy, prawy] = self.widoczny()?.map(|w| w.0);
         let (s, q) = (self.s, self.graw.okna.iter().find(|o| o.id == id)?.r);
         let brzeg = 20.0 * s;
-        // Okna obok siebie, a nie jedno nad drugim: tam wystarczy zwykły skok w górę albo w dół.
-        let (skad, dokad) = if q.x0 > r.x1 - 2.0 * brzeg { (r.x1 - brzeg, q.x0 + 2.0 * brzeg) } else if q.x1 < r.x0 + 2.0 * brzeg { (r.x0 + brzeg, q.x1 - 2.0 * brzeg) } else { return None };
+        // Tamto stoi obok, zasłania dalszą część tej krawędzi albo wystaje spod niej. Nad tym, po czym chodzi, wystarczy zwykły skok w górę.
+        let (skad, dokad) = if ku > prawy { (prawy - brzeg, q.x0.max(prawy) + 2.0 * brzeg) } else if ku < lewy { (lewy + brzeg, q.x1.min(lewy) - 2.0 * brzeg) } else { return None };
         let na = |x: f32, r: Prostokat, id| (r.x0..r.x1).contains(&x) && self.podloga_od((x, r.y0), f32::MIN).1 == Some(id);
         ((dokad - skad).abs() - 60.0 * s < (PRZERWA * s).max(200.0) && (q.y0 - r.y0).abs() < (STOPIEN * s).max(150.0) && na(skad, r, tu) && na(dokad, q, id)).then_some(((skad, r.y0), (dokad, q.y0)))
     }
@@ -153,7 +168,14 @@ impl Silnik {
     pub(super) fn cel_na_ziemi(&self) -> P {
         let (s, e) = (self.s, self.ekran_przy((self.x, self.y)));
         let okna: Vec<_> = self.graw.okna.iter().filter(|o| o.r.x1 - o.r.x0 > 140.0 * s && e.zawiera(((o.r.x0 + o.r.x1) / 2.0, o.r.y0))).collect();
-        if self.ust.caly_ekran && fastrand::f32() < if self.postac().lata() { 0.45 } else { 0.3 } && let Some(o) = fastrand::choice(okna) {
+        // Kto stoi na oknie, najchętniej przeskakuje na sąsiednie. Nie musi przy tym chodzić po całym ekranie.
+        let obok: Vec<_> = self.graw.okna.iter().flat_map(|o| [f32::MIN, f32::MAX].map(|ku| self.przerwa(o.id, ku).filter(|p| self.w_ekranie(p.1) == p.1))).flatten().collect();
+        if fastrand::f32() < 0.75 && let Some((_, p)) = fastrand::choice(&obok) {
+            return *p;
+        }
+        // Na dalsze musiałby najpierw zejść na dół.
+        let daleko = if self.postac().lata() { 0.45 } else if self.graw.na.is_some() { 0.1 } else { 0.3 };
+        if self.ust.caly_ekran && fastrand::f32() < daleko && let Some(o) = fastrand::choice(okna) {
             let x = los(o.r.x0 + 40.0 * s, o.r.x1 - 40.0 * s);
             let (y, id) = self.podloga_od((x, o.r.y0), f32::MIN);
             if id == Some(o.id) {
@@ -164,18 +186,37 @@ impl Silnik {
         if self.ust.caly_ekran && self.postac().lata() && fastrand::f32() < 0.2 {
             return self.w_ekranie((self.x + los(-600.0, 600.0), los(e.y0 + 0.2 * (e.y1 - e.y0), self.y.max(e.y0 + 0.4 * (e.y1 - e.y0)))));
         }
-        // Na sąsiednie okno ma ochotę częściej niż na dalekie.
-        if self.ust.caly_ekran && fastrand::f32() < 0.35 && let Some((_, p)) = fastrand::choice(self.graw.okna.iter().filter_map(|o| self.przerwa(o.id)).collect::<Vec<_>>()) {
-            return p;
-        }
-        let obok = self.x + los(-420.0, 420.0);
-        let x = match self.graw.na {
-            Some((_, r)) if fastrand::f32() < 0.7 => obok.clamp(r.x0 + 25.0 * s, (r.x1 - 25.0 * s).max(r.x0 + 25.0 * s)),
-            Some((_, r)) => if obok < self.x { r.x0 - 70.0 * s } else { r.x1 + 70.0 * s },
-            None if fastrand::f32() < 0.7 => obok,
+        let x = self.x + los(-420.0, 420.0);
+        let x = match self.widoczny() {
+            Some([lewy, prawy]) => {
+                // W przepaść schodzi rzadko, tylko tam, gdzie okno naprawdę się kończy i nie ma dokąd skoczyć.
+                let kresy: Vec<_> = [(lewy, -70.0), (prawy, 70.0)].into_iter().filter(|(k, _)| k.1.is_none() && obok.is_empty()).map(|(k, d)| k.0 + d * s).collect();
+                let w_dol = fastrand::choice(kresy).filter(|_| fastrand::f32() < 0.12);
+                w_dol.unwrap_or(x.clamp(lewy.0 + 25.0 * s, (prawy.0 - 25.0 * s).max(lewy.0 + 25.0 * s)))
+            }
+            None if fastrand::f32() < 0.7 => x,
             None => los(e.x0, e.x1),
         };
         self.na_ziemi(self.w_ekranie((x.clamp(e.x0, e.x1), self.y)))
+    }
+
+    /// Miejsca na oknach w pobliżu, na które można uciec w berku. `obok`: tyle miejsca z boku potrzebuje ten, kto goni.
+    pub(super) fn ucieczki(&self, obok: f32) -> Vec<P> {
+        let (s, e) = (self.s, self.ekran_przy((self.x, self.y)));
+        let brzeg = obok.max(80.0 * s) + 30.0 * s;
+        let na = |o: &Okno| {
+            let p = (los(o.r.x0 + brzeg, o.r.x1 - brzeg), o.r.y0);
+            let blisko = (p.0 - self.x).abs() < 900.0 * s && (p.1 - self.y).abs() < 1200.0 * s;
+            (blisko && e.zawiera(p) && self.w_ekranie(p) == p && self.podloga_od(p, f32::MIN).1 == Some(o.id)).then_some(p)
+        };
+        self.graw.okna.iter().filter(|o| self.ust.grawitacja && o.r.x1 - o.r.x0 > 2.0 * brzeg + 40.0 * s).filter_map(na).collect()
+    }
+
+    pub(super) fn w_powietrzu(&self) -> bool {
+        self.ust.grawitacja && (self.graw.skok.is_some() || self.spada() || self.w_locie)
+    }
+    pub(super) fn na_jakims_oknie(&self) -> bool {
+        self.graw.na.is_some()
     }
 
     // ---------- Droga ----------
@@ -218,13 +259,22 @@ impl Silnik {
             return Some(cel);
         }
         // Na okno obok przeskakuje z krawędzi na krawędź.
-        if let Some((id, (skad, dokad))) = self.podloga_od(cel, f32::MIN).1.filter(|_| !dokladnie).and_then(|id| Some((id, self.przerwa(id)?))) {
+        if let Some((id, (skad, dokad))) = self.podloga_od(cel, f32::MIN).1.filter(|_| !dokladnie).and_then(|id| Some((id, self.przerwa(id, cel.0)?))) {
             if (skad.0 - self.x).abs() > 6.0 * s && (skad.0 - self.x) * (dokad.0 - skad.0) > 0.0 {
                 // Do krawędzi podchodzi bez zwalniania.
                 return Some((skad.0 + 30.0 * s * (dokad.0 - skad.0).signum(), self.y));
             }
             self.na_sasiednie(id, (skad, dokad));
             return None;
+        }
+        if let Some(w) = self.widoczny() {
+            let kier = dx.signum();
+            let (kres, czym) = w[(kier > 0.0) as usize];
+            // Do tego, co wisi tuż obok i wyżej, skacze prosto.
+            let tuz = dx.abs() <= SUS * s && dy < -12.0 * s;
+            if let Some(id) = czym && !tuz && (cel.0 - kres) * kier > 0.0 {
+                return self.do_zaslony(id, cel, (kres, kier));
+            }
         }
         if dy.abs() < 12.0 * s {
             return Some(cel);
@@ -248,9 +298,45 @@ impl Silnik {
         self.liczy_skoki();
         None
     }
+    /// Dalszą część krawędzi zasłania inne okno: to stopień, a gdy jest za wysokie, ściana.
+    fn do_zaslony(&mut self, id: isize, cel: P, (kres, kier): (f32, f32)) -> Option<P> {
+        let s = self.s;
+        // Po to, co leży niżej, nie ma po co się wspinać.
+        let nizej = cel.1 - self.y > LUZ * s;
+        let sus = self.przerwa(id, cel.0).filter(|_| !nizej);
+        if (kres - self.x) * kier > 27.0 * s {
+            return Some((kres + 30.0 * s * kier, self.y));
+        }
+        if let Some(p) = sus {
+            self.na_sasiednie(id, p);
+        } else if !nizej && matches!(self.stan, Stan::Idzie { po: Po::Nic, .. }) {
+            self.v = (0.0, 0.0);
+            self.zacznij(Stan::Siedzi, los(2.0, 5.0));
+        } else {
+            self.zeskocz((cel.0 - self.x).clamp(-150.0 * s, 150.0 * s));
+            self.liczy_skoki();
+        }
+        None
+    }
+    /// Ktoś wyjął na wierzch inne okno i zasłonił krawędź pod łapkami: wskakuje na nie, jeśli nie jest za wysokie.
+    fn na_zaslone(&mut self) -> bool {
+        let (s, x, y) = (self.s, self.x, self.y);
+        if !self.graw.stal || self.graw.na.is_none() || !matches!(self.stan, Stan::Stoi | Stan::Siedzi | Stan::Idzie { po: Po::Nic, .. }) {
+            return false;
+        }
+        let Some(o) = self.graw.okna.iter().find(|o| o.r.zawiera((x, y + 4.0))) else { return false };
+        let (id, r) = (o.id, o.r);
+        let cel = (x.clamp(r.x0 + 40.0 * s, (r.x1 - 40.0 * s).max(r.x0 + 40.0 * s)), r.y0);
+        if self.graw.na.is_some_and(|n| n.0 == id) || y - r.y0 > (STOPIEN * s).max(150.0) || self.podloga_od(cel, f32::MIN).1 != Some(id) {
+            return false;
+        }
+        self.zacznij(Stan::Idzie { cel, bieg: true, po: Po::Nic }, 4.0);
+        true
+    }
     /// Kto skacze i skacze, a nie dochodzi, odpuszcza.
     fn liczy_skoki(&mut self) {
-        self.graw.skokow += 1;
+        // Pościg w berku ma własny koniec.
+        self.graw.skokow += !matches!(self.stan, Stan::Idzie { po: Po::Para, .. }) as u32;
         if self.graw.skokow > 6 && matches!(self.stan, Stan::Idzie { .. }) {
             self.v = (0.0, 0.0);
             self.zacznij(Stan::Siedzi, los(4.0, 7.0));
@@ -353,6 +439,9 @@ impl Silnik {
             }
             let r = id.and_then(|id| self.graw.okna.iter().find(|o| o.id == id));
             (self.graw.na, self.graw.stal) = (r.map(|o| (o.id, o.r)), true);
+            return None;
+        }
+        if self.na_zaslone() {
             return None;
         }
         // Zsunął się albo ktoś zabrał mu okno spod łapek. Kto wisiał na czymś w powietrzu, spada od razu.
@@ -661,6 +750,162 @@ mod testy {
         }
         assert!(na_gorze, "nie wskoczył: {:?}", (z.x, z.y));
     }
+    /// Ile razy w 10 minut sam przeskakuje między dwoma oknami obok siebie, ile razy ląduje na samym dole i po ilu sekundach pierwszy przeskok.
+    /// Z dołu wraca od razu na okno, jakby ktoś go tam odłożył.
+    fn przeskoki(id: &str, caly_ekran: bool, ziarno: u64) -> (u32, u32, f32) {
+        let (mut z, mut b) = na_oknie(id);
+        // Za myszką i do domku schodzi celowo, a tu liczą się same spacery.
+        (z.ust.caly_ekran, z.ust.lapie_kursor, z.ust.domek) = (caly_ekran, false, false);
+        b.okna.push(okno(2, 1230.0, 480.0, 1700.0));
+        z.zacznij(Stan::Siedzi, 3.0);
+        fastrand::seed(ziarno);
+        let (mut na, mut ile, mut spadl, mut pierwszy) = (1, 0, 0, 600.0f32);
+        let (mut skad, mut spadal) = (std::collections::BTreeMap::<String, u32>::new(), false);
+        for i in 0..600 * 60 {
+            krok(&mut z, &mut b, (100.0 + (i / 600 % 2) as f32, 100.0), false);
+            if z.graw.spadek.is_some() && !spadal {
+                *skad.entry(format!("{:?} {:?}", z.graw.po_skoku, z.stan).split(['(', '{']).take(2).collect::<String>() + if matches!(z.stan, Stan::Idzie { po: Po::Nic, .. }) { "spacer" } else { "" }).or_default() += 1;
+            }
+            spadal = z.graw.spadek.is_some();
+            if z.y > DOL - 1.0 && !z.spada() {
+                (z.x, z.y, na, spadl) = (850.0, 500.0, 1, spadl + 1);
+                z.zacznij(Stan::Siedzi, 3.0);
+            }
+            if let Some((id, _)) = z.graw.na && id != na && z.graw.skok.is_none() {
+                (na, ile) = (id, ile + 1);
+                pierwszy = pierwszy.min(i as f32 / 60.0);
+            }
+        }
+        if std::env::var_os("SKAD").is_some() {
+            eprintln!("  {skad:?}");
+        }
+        (ile, spadl, pierwszy)
+    }
+    #[test]
+    fn ganiaja_sie_po_oknach() {
+        let (mut na_oknach, mut zlapani) = (0, 0);
+        for ziarno in 0..18 {
+            // Co trzeci raz okna są daleko i w połowie zasłonięte, a co trzeci raz ucieka ptak.
+            let mut z = ["pies", if ziarno % 3 == 1 { "papuga" } else { "kot" }].map(|g| na_oknie(g).0);
+            let mut b = Biurko { okna: vec![okno(1, 300.0, 560.0, 800.0), okno(2, 900.0, 480.0, 1400.0)], kursor: None };
+            if ziarno % 3 == 2 {
+                b.okna = vec![okno(3, 1300.0, 200.0, 1900.0), okno(2, 1000.0, 520.0, 1900.0)];
+            }
+            for (z, x) in z.iter_mut().zip([600.0, 1000.0]) {
+                (z.x, z.y) = (x, DOL);
+                z.zacznij(Stan::Stoi, 1.0);
+            }
+            fastrand::seed(ziarno);
+            let mut p = para::Para::nowa(0.5);
+            p.popros(1);
+            let (mut trwala, mut obaj, mut zmian, mut stany) = (false, 0, 0, [Stan::Stoi; 2]);
+            for _ in 0..70 * 60 {
+                for z in &mut z {
+                    krok(z, &mut b, (60.0, 60.0), false);
+                }
+                let [k, l] = &mut z;
+                p.krok([k, l], 1.0 / 60.0);
+                trwala |= p.trwa();
+                // Nie drga: stan nie przeskakuje co klatkę.
+                let teraz = z.each_ref().map(|z| z.stan);
+                zmian += (0..2).filter(|i| std::mem::discriminant(&teraz[*i]) != std::mem::discriminant(&stany[*i])).count();
+                stany = teraz;
+                obaj += z.iter().all(|z| z.graw.na.is_some()) as u32;
+                if trwala && !p.trwa() {
+                    break;
+                }
+            }
+            assert!(trwala && !p.trwa(), "ziarno {ziarno}: berek nie ma końca, {:?}", z.each_ref().map(|z| (z.x, z.y, z.stan)));
+            assert!(zmian < 60, "ziarno {ziarno}: drga, {zmian} zmian");
+            na_oknach += (obaj > 0) as u32;
+            zlapani += (odl((z[0].x, z[0].y), (z[1].x, z[1].y)) < 260.0) as u32;
+        }
+        assert!(na_oknach >= 9 && zlapani >= 15, "na oknach {na_oknach}, złapani {zlapani} z 18");
+    }
+    #[test]
+    fn woli_przeskoczyc_niz_spasc() {
+        // Także wtedy, gdy nie chodzi po całym ekranie.
+        for c in [true, false] {
+            let w: Vec<_> = (0..4).map(|n| przeskoki(["kot", "pies"][n as usize % 2], c, n)).collect();
+            let (ile, spadl) = (w.iter().map(|w| w.0).sum::<u32>(), w.iter().map(|w| w.1).sum::<u32>());
+            assert!(ile >= 35 && spadl <= ile / 3 && w.iter().map(|w| w.2).sum::<f32>() < 400.0, "cały ekran {c}: przeskoki {ile}, na dół {spadl}");
+        }
+    }
+    #[test]
+    fn okno_na_oknie_to_stopien_albo_sciana() {
+        // Niskie: wchodzi na nie i schodzi po drugiej stronie na to samo okno. Za wysokie: nie wchodzi w nie i nie spada.
+        for (y0, stopien) in [(380.0, true), (130.0, false)] {
+            let (mut z, mut b) = na_oknie("pies");
+            z.graw.los_na_probe = Some(skoki::Los::Trafi);
+            b.okna = vec![okno(2, 950.0, y0, 1250.0), okno(1, 600.0, 500.0, 1700.0)];
+            przez(&mut z, &mut b, 0.5);
+            z.zacznij(Stan::Idzie { cel: (1500.0, 500.0), bieg: false, po: Po::Nic }, 20.0);
+            let (mut najnizej, mut na_drugim) = (0.0f32, false);
+            for _ in 0..if stopien { 12 } else { 4 } * 60 {
+                krok(&mut z, &mut b, (100.0, 100.0), false);
+                najnizej = najnizej.max(z.y);
+                na_drugim |= z.graw.na.is_some_and(|n| n.0 == 2);
+                if (z.x - 1500.0).abs() < 20.0 {
+                    break;
+                }
+            }
+            assert!(najnizej < 515.0 && na_drugim == stopien, "{y0}: {:?} najniżej {najnizej}, na drugim {na_drugim}", (z.x, z.y));
+            assert!(if stopien { z.x > 1450.0 } else { (900.0..950.0).contains(&z.x) }, "{y0}: stoi nie tam, gdzie trzeba: {:?}", (z.x, z.y));
+        }
+    }
+    #[test]
+    fn za_wysokie_okno_omija_dolem() {
+        // Do domku na dole zeskakuje przed oknem od razu, a nie zawisa zdziwiony w jego środku.
+        let (mut z, mut b) = na_oknie("pies");
+        b.okna = vec![okno(2, 950.0, 130.0, 1250.0), okno(1, 600.0, 500.0, 1700.0)];
+        przez(&mut z, &mut b, 0.5);
+        z.zacznij(Stan::Idzie { cel: (1700.0, 1024.0), bieg: false, po: Po::Domek }, 20.0);
+        let mut zawis = false;
+        for _ in 0..6 * 60 {
+            krok(&mut z, &mut b, (100.0, 100.0), false);
+            zawis |= z.graw.spadek.as_ref().is_some_and(|f| matches!(f.etap, Etap::Zawis));
+        }
+        assert!(!zawis && (z.y - DOL).abs() < 1.0, "zawis {zawis} {:?}", (z.x, z.y));
+    }
+    #[test]
+    fn okno_pod_sufitem_nie_zawiesza_go_w_powietrzu() {
+        // Góry okien w całym paśmie tuż pod sufitem, do samego brzegu ekranu.
+        for y0 in (60..120).step_by(4) {
+            let (mut z, mut b) = na_oknie("pies");
+            b.okna[0] = okno(1, 0.0, 250.0, 1900.0);
+            z.y = 250.0;
+            przez(&mut z, &mut b, 0.5);
+            z.zacznij(Stan::Siedzi, 5.0);
+            b.okna.insert(0, okno(2, 500.0, y0 as f32, 1920.0));
+            przez(&mut z, &mut b, 6.0);
+            let podloga = z.podloga_od((z.x, z.y), f32::MIN).0;
+            assert!(z.w_powietrzu() || (z.y - podloga).abs() < 14.0, "góra {y0}: wisi {:?} nad {podloga}", (z.x, z.y));
+        }
+    }
+    #[test]
+    fn wyjete_na_wierzch_okno_nie_zrzuca() {
+        let (mut z, mut b) = na_oknie("pies");
+        przez(&mut z, &mut b, 0.5);
+        z.zacznij(Stan::Siedzi, 1e6);
+        b.okna.insert(0, okno(2, 700.0, 350.0, 1300.0));
+        let mut najnizej = 0.0f32;
+        for _ in 0..3 * 60 {
+            krok(&mut z, &mut b, (100.0, 100.0), false);
+            najnizej = najnizej.max(z.y);
+        }
+        assert!(najnizej < 515.0 && z.graw.na.is_some_and(|n| n.0 == 2), "{:?} {najnizej}", (z.x, z.y));
+    }
+    #[test]
+    #[ignore]
+    fn ile_przeskokow() {
+        for id in ["pies", "kot", "slon", "papuga"] {
+            for c in [true, false] {
+                let w: Vec<_> = (0..12).map(|n| przeskoki(id, c, n)).collect();
+                let n = w.len() as f32;
+                eprintln!("{id} cały ekran {c}: przeskoki {:.1}, na dół {:.1}, pierwszy po {:.0} s", w.iter().map(|w| w.0).sum::<u32>() as f32 / n, w.iter().map(|w| w.1).sum::<u32>() as f32 / n, w.iter().map(|w| w.2).sum::<f32>() / n);
+            }
+        }
+    }
     #[test]
     fn przeskakuje_z_okna_na_okno_obok() {
         // Obok, wyżej, niżej i po lewej: ani razu nie schodzi na dół.
@@ -684,7 +929,7 @@ mod testy {
         let (mut z, mut b) = na_oknie("pies");
         b.okna.push(okno(2, 1650.0, 500.0, 1900.0));
         przez(&mut z, &mut b, 0.5);
-        assert!(z.przerwa(2).is_none() && z.przerwa(1).is_none());
+        assert!(z.przerwa(2, f32::MAX).is_none() && z.przerwa(1, f32::MAX).is_none());
     }
     #[test]
     fn rzucony_leci_lukiem_i_laduje_na_oknie() {

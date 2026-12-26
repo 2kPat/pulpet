@@ -57,12 +57,13 @@ pub(super) struct Bok {
     lapie: Option<(isize, bool)>,
 }
 
-/// Koty i małpy prawie zawsze trafiają, ciężcy i niezdary częściej pudłują.
+/// Koty i małpy prawie zawsze trafiają, ciężcy i niezdary często pudłują.
 fn niezdara(id: &str) -> f32 {
     match id {
-        "kot" => 0.25,
-        "lampart" | "tygrys" | "malpka" | "lemur" | "wiewiorka" | "kangur" | "zaba" | "fenek" | "lew" => 0.5,
-        "slon" | "hipopotam" | "misio" | "panda" | "zolw" | "leniwiec" | "nosorozec" | "kurczak" | "pingwin" | "foka" | "koala" => 1.7,
+        "kot" | "lampart" | "malpka" | "lemur" | "wiewiorka" | "kangur" | "zaba" => 0.2,
+        "tygrys" | "lew" | "fenek" | "lis" | "krolik" | "szop" | "surykatka" | "pandka" | "mysz" | "renifer" | "jednorozec" | "kucyk" | "zebra" => 0.6,
+        "misio" | "panda" | "koala" | "pingwin" | "foka" | "kurczak" | "krowka" | "krokodyl" | "swinka" | "aksolotl" | "bobr" | "kapibara" | "zyrafa" => 1.8,
+        "slon" | "hipopotam" | "nosorozec" | "zolw" | "leniwiec" => 2.7,
         _ => 1.0,
     }
 }
@@ -99,13 +100,18 @@ impl Silnik {
             self.graw.do_opowiesci = (self.ust.gadanie_min as f32 * 36.0).clamp(60.0, 600.0);
         }
     }
+    /// Do gatunku dochodzi rasa: żywe psy skaczą pewniej niż ospałe na krótkich łapkach.
+    fn niezdarnosc(&self) -> f32 {
+        niezdara(self.g.id) / self.charakter().energia.clamp(0.7, 1.4)
+    }
     /// Stoi na krawędzi: odbija się od razu albo najpierw się przygotowuje. Komu się spieszy, ten skacze zwyczajnie.
     pub(super) fn na_sasiednie(&mut self, id: isize, (skad, dokad): (P, P)) {
         let Some(r) = self.graw.okna.iter().find(|o| o.id == id).map(|o| o.r) else { return };
         let s = self.s;
         let dla_zabawy = matches!(self.stan, Stan::Idzie { po: Po::Nic, .. }) && !self.para;
         let daleki = dla_zabawy && (dokad.0 - skad.0).abs() > DALEKO * s;
-        let pech = if dla_zabawy && !self.postac().lata() { PECH * niezdara(self.g.id) * if daleki { 1.4 } else { 1.0 } } else { 0.0 };
+        // Na okno tuż obok nie da się nie trafić.
+        let pech = if dla_zabawy && (dokad.0 - skad.0).abs() > 100.0 * s && !self.postac().lata() { PECH * self.niezdarnosc() * if daleki { 1.4 } else { 1.0 } } else { 0.0 };
         let los = match fastrand::f32() {
             p if p >= pech => Los::Trafi,
             // Kto nie ma łapek do trzymania, od razu spada.
@@ -134,7 +140,7 @@ impl Silnik {
         let (s, dt) = (self.s, self.graw.dt);
         // Rozpędzony już nie wyhamuje.
         if q.faza != Faza::Biegnie {
-            let Some((skad, dokad)) = self.przerwa(q.id) else {
+            let Some((skad, dokad)) = self.przerwa(q.id, if q.dokad.0 > q.skad.0 { f32::MAX } else { f32::MIN }) else {
                 (self.graw.sus, self.uklad) = (None, Uklad::default());
                 return false;
             };
@@ -541,15 +547,17 @@ mod testy {
     /// Okno znika w trakcie rozbiegu: spada na ziemię i z niej nie skacze jak z procy.
     #[test]
     fn okno_znika_w_rozbiegu() {
+        let mut rozbiegow = 0;
         for n in 0..12 {
             let (mut z, mut b) = przed_skokiem("pies", Los::Trafi);
             fastrand::seed(n);
             for _ in 0..60 * 20 {
                 krok(&mut z, &mut b, (100.0, 100.0), false);
-                if z.graw.sus.is_some_and(|q| q.faza == Faza::Biegnie) { break; }
+                if z.graw.sus.is_some_and(|q| q.faza == Faza::Biegnie) || z.graw.na.is_some_and(|n| n.0 == 2) { break; }
             }
             // Czasem skacze z przysiadu, bez rozbiegu.
             if z.graw.sus.is_none() { continue; }
+            rozbiegow += 1;
             b.minimalizuj(1);
             let mut ziemia = false;
             for _ in 0..60 * 8 {
@@ -560,6 +568,7 @@ mod testy {
             }
             assert!(ziemia, "ziarno {n}: {:?}", (z.x, z.y));
         }
+        assert!(rozbiegow > 1, "tylko {rozbiegow}");
     }
     /// Aż wyląduje i coś zrobi; zwraca, czy wisiał na krawędzi.
     fn do_konca(z: &mut Silnik, b: &mut Biurko, mut co: impl FnMut(&mut Silnik, &mut Biurko)) -> bool {
