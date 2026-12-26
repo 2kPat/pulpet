@@ -189,6 +189,10 @@ impl Silnik {
         let x = self.x + los(-420.0, 420.0);
         let x = match self.widoczny() {
             Some([lewy, prawy]) => {
+                // Z obu stron za wysokie okna: zeskakuje, zamiast siedzieć między nimi bez końca.
+                if lewy.1.is_some() && prawy.1.is_some() && obok.is_empty() && fastrand::f32() < 0.2 {
+                    return self.w_ekranie((self.x, e.y1));
+                }
                 // W przepaść schodzi rzadko, tylko tam, gdzie okno naprawdę się kończy i nie ma dokąd skoczyć.
                 let kresy: Vec<_> = [(lewy, -70.0), (prawy, 70.0)].into_iter().filter(|(k, _)| k.1.is_none() && obok.is_empty()).map(|(k, d)| k.0 + d * s).collect();
                 let w_dol = fastrand::choice(kresy).filter(|_| fastrand::f32() < 0.12);
@@ -866,6 +870,38 @@ mod testy {
             zawis |= z.graw.spadek.as_ref().is_some_and(|f| matches!(f.etap, Etap::Zawis));
         }
         assert!(!zawis && (z.y - DOL).abs() < 1.0, "zawis {zawis} {:?}", (z.x, z.y));
+    }
+    #[test]
+    fn spomiedzy_dwoch_wysokich_okien_zeskakuje() {
+        for n in 0..8 {
+            fastrand::seed(n);
+            let (mut z, mut b) = na_oknie(if n % 2 == 0 { "pies" } else { "slon" });
+            (z.ust.caly_ekran, z.ust.pytania) = (false, false);
+            b.okna = vec![okno(2, 300.0, 130.0, 700.0), okno(3, 1000.0, 130.0, 1400.0), okno(1, 500.0, 500.0, 1200.0)];
+            z.zacznij(Stan::Siedzi, 1.0);
+            let zszedl = (0..5 * 60 * 60).any(|_| {
+                krok(&mut z, &mut b, (100.0, 100.0), false);
+                z.y > 900.0
+            });
+            assert!(zszedl, "{n}: {:?}", (z.x, z.y));
+        }
+    }
+    #[test]
+    fn ptak_laduje_na_oknie_nad_soba() {
+        for (n, x) in [850.0, 620.0, 1300.0, 300.0].into_iter().enumerate() {
+            for id in ["papuga", "sowa"] {
+                fastrand::seed(n as u64);
+                let (mut z, mut b) = na_oknie(id);
+                (z.x, z.y, z.graw.na) = (x, DOL, None);
+                b.okna[0] = okno(1, 600.0, 500.0, 1100.0);
+                z.zacznij(Stan::Idzie { cel: (850.0, 500.0), bieg: false, po: Po::Nic }, 20.0);
+                let wyladowal = (0..20 * 60).any(|_| {
+                    krok(&mut z, &mut b, (100.0, 100.0), false);
+                    z.graw.na.is_some_and(|n| n.0 == 1) && !z.w_locie && (z.y - 500.0).abs() < 1.0
+                });
+                assert!(wyladowal, "{id} {x}: {:?}", (z.x, z.y));
+            }
+        }
     }
     #[test]
     fn okno_pod_sufitem_nie_zawiesza_go_w_powietrzu() {

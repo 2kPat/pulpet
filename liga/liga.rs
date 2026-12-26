@@ -349,6 +349,11 @@ impl Sedzia {
         self.droga = droga.or(self.droga);
         (self.cel, self.wprost) = (Some(cel), Some(cel));
     }
+    /// Czy lista wskazana przed meczem jest dla tej postaci: tuż przed startem można się jeszcze zamienić.
+    fn pasuje(&self, (lista, rzecz): (Option<usize>, u32), m: &Mecz, baza: Option<&Baza>) -> bool {
+        let (None, Some(nr), Some(b), Some(ja)) = (&self.byl, lista, baza, m.ja()) else { return true };
+        rady::zestawy(b, &ja.id(), m.game_data.map_number).get(nr).is_some_and(|z| z.rzeczy.first() == Some(&rzecz))
+    }
     /// Droga wskazana kliknięciem, także jeszcze na ekranie ładowania.
     pub fn wskaz(&mut self, droga: (Option<usize>, u32)) {
         // Kliknięcie jest późniejsze niż zakupy, o których jeszcze nie zdążył pomyśleć.
@@ -585,9 +590,9 @@ pub fn wybierz(b: &Baza, nr: u32, linia: Option<&rady::Zestaw>, na_ekranie: &[ka
 fn inne_karty(widzi: &[karty::Widoczna], teraz: &[karty::Widoczna], dlugo: f32, mowi: &Option<Wybor>, wybor: &Option<Wybor>) -> bool {
     let karta = |w: &Option<Wybor>| w.as_ref().map(|w| w.karta.clone());
     let same_znane = teraz.iter().all(|k| widzi.contains(k));
-    // Trzy karty mówią same za siebie; gdy widać dwie, upewnia się, że trzeciej naprawdę nie odczyta. Zasłoniętej myszą daje więcej czasu.
+    // Komplet kart mówi sam za siebie; gdy jednej brakuje, upewnia się, że naprawdę jej nie odczyta. Zasłoniętej myszą daje więcej czasu.
     // Te same karty, a odpowiedź inna: gracz zmienił linię zakupem albo kliknięciem tuż przed kartami.
-    teraz == widzi && wybor != mowi || teraz != widzi && (teraz.len() == 3 || dlugo >= if same_znane { 5.0 } else { 2.0 }) && !(same_znane && karta(mowi) == karta(wybor))
+    teraz == widzi && wybor != mowi || teraz != widzi && (teraz.len() == karty::ile_lezy(teraz) || dlugo >= if same_znane { 5.0 } else { 2.0 }) && !(same_znane && karta(mowi) == karta(wybor))
 }
 
 // ---------- Konto: poziom i ranga ----------
@@ -890,12 +895,12 @@ fn mecz(gra: HWND, mut baza: Option<Baza>, lista: Option<Lista>) {
                 w.laduje = !odpowiada;
                 w.lista.take_if(|_| odpowiada);
             });
-            let mut wybrana = None;
-            zmien(|w| wybrana = w.wybrana.take());
-            if let Some(d) = wybrana {
-                sedzia.wskaz(d);
-            }
             if let Some(m) = odpowiedz.and_then(|b| serde_json::from_slice::<Mecz>(&b).ok()) {
+                let mut wybrana = None;
+                zmien(|w| wybrana = w.wybrana.take_if(|_| m.ja().is_some()));
+                if let Some(d) = wybrana.filter(|d| sedzia.pasuje(*d, &m, baza.as_ref())) {
+                    sedzia.wskaz(d);
+                }
                 for w in sedzia.krok(&m, baza.as_ref().filter(|_| chce & RADZI != 0)) {
                     if chce & OGLADA != 0 || matches!(w, Wiesc::Przedmiot { .. } | Wiesc::Cel { .. }) {
                         powiedz(w);
@@ -941,7 +946,7 @@ fn mecz(gra: HWND, mut baza: Option<Baza>, lista: Option<Lista>) {
             }
             let (mut znaczki, mut teraz) = (vec![], vec![]);
             if let (Some((o, k)), Some(obraz)) = (&oczy, &obraz) {
-                let v = karty::wybor(&karty::czytaj(obraz, o).unwrap_or_default(), k, obraz.w);
+                let v = karty::wybor(&karty::czytaj(obraz, o).unwrap_or_default(), k, obraz);
                 // Tło jest, a nazw nie widać: następnym razem patrzy trochę wyżej albo niżej.
                 pas += v.is_empty() as usize;
                 znaczki = karty::znaczki(obraz, &v);

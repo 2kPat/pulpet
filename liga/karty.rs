@@ -48,7 +48,7 @@ pub fn zdjecie(okno: HWND, pas: usize) -> Option<Obraz> {
             return None;
         }
         // Karty rosną z wysokością okna, więc na szerokim monitorze zajmują mniejszą część.
-        let w = (wy * 3 / 2).min(sz * 9 / 10);
+        let w = (wy * 3 / 2).min(sz);
         let (x, y, h) = (p.x + (sz - w) / 2, p.y + (wy as f32 * PASY[pas % PASY.len()]) as i32, (wy as f32 * WYS_PASA) as i32);
         let ekran = GetDC(None);
         let dc = CreateCompatibleDC(Some(ekran));
@@ -117,7 +117,7 @@ pub fn czytaj(o: &Obraz, oczy: &OcrEngine) -> windows::core::Result<Vec<Napis>> 
     }
     Ok(sklej(v))
 }
-/// Nazwy trzech kart leżą w jednym rzędzie, więc system czyta je jako jedno zdanie; tu dzielą się tam, gdzie jest duża przerwa.
+/// Nazwy kart leżą w jednym rzędzie, więc system czyta je jako jedno zdanie; tu dzielą się tam, gdzie jest duża przerwa.
 fn sklej(mut slowa: Vec<Napis>) -> Vec<Napis> {
     slowa.sort_by(|a, b| a.x0.total_cmp(&b.x0));
     let mut v: Vec<Napis> = vec![];
@@ -215,15 +215,34 @@ fn trafione(napisy: &[Napis], katalog: &Katalog) -> Vec<Tytul> {
 
 /// Karta na ekranie: jej miejsce w katalogu i to, gdzie leży.
 pub type Widoczna = (usize, &'static str);
-fn gdzie(x: f32, szer: i32) -> &'static str {
-    match x / szer as f32 {
-        ..0.4 => "z lewej",
-        0.6.. => "z prawej",
-        _ => "środkowa",
-    }
+/// Zwykle leżą trzy, ale bywają cztery, np. w wydarzeniu z Jhinem.
+const TRZY: [&str; 3] = ["z lewej", "środkowa", "z prawej"];
+const CZTERY: [&str; 4] = ["z lewej", "druga od lewej", "druga od prawej", "z prawej"];
+/// Ile kart leży na stole, skoro widać te.
+pub fn ile_lezy(v: &[Widoczna]) -> usize {
+    if v.iter().any(|k| CZTERY[1..3].contains(&k.1)) { 4 } else { 3 }
 }
-/// Karty od lewej do prawej i środki ich tytułów na zdjęciu o szerokości `szer`. Mniej niż dwie to na pewno nie wybór kart.
-pub fn wybor(napisy: &[Napis], katalog: &Katalog, szer: i32) -> Vec<(Widoczna, P)> {
+/// Rozstaw kart, odczytany ze środków tytułów `xs`: nazwy miejsc, odstęp między kartami i to, jak bardzo coś się nie zgadza.
+/// Karty leżą równo wokół środka ekranu, więc widać z tego także to, której brakuje, bo zasłoniła ją mysz.
+fn rozstaw(o: &Obraz, xs: &[f32]) -> (Vec<&'static str>, f32, f32) {
+    // Odstęp to zwykle jedna trzecia wysokości gry.
+    let zwykle = o.h as f32 / WYS_PASA * 0.33;
+    let mut naj = (vec![], zwykle, f32::MAX);
+    for miejsca in [&TRZY[..], &CZTERY[..]] {
+        for wybor in (0u32..1 << miejsca.len()).filter(|m| m.count_ones() as usize == xs.len() && xs.len() > 1) {
+            let nr: Vec<usize> = (0..miejsca.len()).filter(|i| wybor >> i & 1 == 1).collect();
+            let odstep = (xs[xs.len() - 1] - xs[0]) / (nr[nr.len() - 1] - nr[0]) as f32;
+            let obok = |(x, i): (&f32, &usize)| (x - o.w as f32 / 2.0 - (*i as f32 - (miejsca.len() - 1) as f32 / 2.0) * odstep).abs() / odstep;
+            let blad = xs.iter().zip(&nr).map(obok).fold(0.0, f32::max) + (odstep / zwykle - 1.0).abs();
+            if blad < naj.2 {
+                naj = (nr.iter().map(|i| miejsca[*i]).collect(), odstep, blad);
+            }
+        }
+    }
+    naj
+}
+/// Karty od lewej do prawej i środki ich tytułów na zdjęciu. Mniej niż dwie to na pewno nie wybór kart.
+pub fn wybor(napisy: &[Napis], katalog: &Katalog, o: &Obraz) -> Vec<(Widoczna, P)> {
     let trafione = trafione(napisy, katalog);
     // Nazwa może paść też w opisie, ale tylko tytuły stoją w jednym rzędzie i daleko od siebie.
     let rzad = |t: &Tytul| -> Vec<(P, usize)> {
@@ -234,7 +253,12 @@ pub fn wybor(napisy: &[Napis], katalog: &Katalog, szer: i32) -> Vec<(Widoczna, P
         v
     };
     let v = trafione.iter().map(rzad).max_by_key(|v| v.len()).unwrap_or_default();
-    if (2..=3).contains(&v.len()) { v.into_iter().map(|(p, k)| ((k, gdzie(p.0, szer)), p)).collect() } else { vec![] }
+    let (miejsca, _, blad) = rozstaw(o, &v.iter().map(|k| k.0.0).collect::<Vec<_>>());
+    // Cztery nazwy w nierównych odstępach to nie karty, tylko przypadkowe napisy.
+    if v.len() == 4 && blad > 0.5 {
+        return vec![];
+    }
+    v.into_iter().zip(miejsca).map(|((p, k), gdzie)| ((k, gdzie), p)).collect()
 }
 
 /// Litera przy dolnej ramce karty, w pikselach ekranu.
@@ -251,12 +275,11 @@ pub struct Znaczek {
 }
 /// Znaczki kart bez liter. Ramka karty kończy się 0,77 odstępu między kartami pod jej tytułem, a zaraz niżej jest przycisk wymiany.
 pub fn znaczki(o: &Obraz, v: &[(Widoczna, P)]) -> Vec<Znaczek> {
-    let (Some(a), Some(b)) = (v.first(), v.last()) else { return vec![] };
-    let szer = b.1.0 - a.1.0;
-    // Z dwóch kart nie wiadomo, czy leżą obok siebie, czy brakuje środkowej; karty mają około jednej trzeciej wysokości gry.
-    let zwykle = o.h as f32 / WYS_PASA * 0.33;
-    let odstep = if v.len() == 3 || (szer / 2.0 - zwykle).abs() < (szer - zwykle).abs() { szer / 2.0 } else { szer };
-    // Długi tytuł ma dwa rzędy, więc wysokość bierze się ze środkowego z trzech.
+    if v.is_empty() {
+        return vec![];
+    }
+    let odstep = rozstaw(o, &v.iter().map(|k| k.1.0).collect::<Vec<_>>()).1;
+    // Długi tytuł ma dwa rzędy, więc wysokość bierze się ze środkowego.
     let mut wys: Vec<f32> = v.iter().map(|k| k.1.1).collect();
     wys.sort_by(f32::total_cmp);
     let y = o.y as f32 + wys[(wys.len() - 1) / 2] + 0.72 * odstep;

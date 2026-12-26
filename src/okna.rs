@@ -114,6 +114,12 @@ pub struct Okienko {
 }
 impl Okienko {
     /// Przycisk „Tak” albo „Nie” pod kursorem, gdy to dymek z pytaniem.
+    /// Karta z drogą albo listą pod kursorem.
+    #[cfg(feature = "liga")]
+    fn ktora(&self, dpi: f32, k: &dymek::Karta) -> Option<usize> {
+        let (x, y) = kursor();
+        dymek::ktora(k, dpi, (x - self.x as f32, y - self.y as f32))
+    }
     fn guzik(&self, k: P, dpi: f32, d: &crate::silnik::Dymek) -> Option<bool> {
         dymek::guzik((self.w as f32, self.wys as f32), dpi, (k.0 - self.x as f32, k.1 - self.y as f32), d.guziki())
     }
@@ -240,7 +246,7 @@ impl Drop for Okienko {
 #[path = "../liga/widz.rs"]
 mod widz;
 #[cfg(all(test, feature = "liga"))]
-pub use widz::{karta_listy, karta_rady, lista_zakupow, o_kartach, pytany as pytany_do_testu};
+pub use widz::{karta_listy, karta_rady, lista_zakupow, o_kartach, o_radzie, pytany as pytany_do_testu};
 #[cfg(not(feature = "liga"))]
 impl App {
     fn w_meczu(&self) -> bool {
@@ -316,6 +322,9 @@ struct Zwierz {
     dpi: f32,
     /// Klikać można tylko samego zwierzaka, reszta okienek przepuszcza kliknięcia.
     na_wylot: bool,
+    /// W grze: czy dymek oddaje jej kliknięcia.
+    #[cfg(feature = "liga")]
+    dym_na_wylot: bool,
     /// Ktoś trzyma narzędzie z przybornika.
     pod_narzedziem: bool,
     /// Nad głową wisi menu, więc dymek czeka.
@@ -343,6 +352,8 @@ impl Zwierz {
             dom_kiedy: 0.0,
             dpi,
             na_wylot: false,
+            #[cfg(feature = "liga")]
+            dym_na_wylot: true,
             pod_narzedziem: false,
             pod_menu: false,
             w_glebi: false,
@@ -461,7 +472,7 @@ impl Zwierz {
         let nowe = self.ob.is_none();
         if nowe {
             self.ob = Okienko::nowe(w!("ZwierzakDodatek"), w!("Obrazek")).ok();
-            if let Some(o) = self.ob.as_ref().filter(|_| self.na_wylot || self.pod_narzedziem) {
+            if let Some(o) = self.ob.as_ref().filter(|_| self.pod_narzedziem) {
                 o.na_wylot(true);
             }
         }
@@ -580,6 +591,12 @@ struct App {
     /// Okno gry i lista wskazana w niej kliknięciem.
     #[cfg(feature = "liga")]
     wybrana_lista: (isize, usize),
+    /// Mecz, w którym zwierzak pokazał już drogi do wyboru.
+    #[cfg(feature = "liga")]
+    pytal: isize,
+    /// Listy z poczekalni i ta, którą kliknął gracz; czekają na mecz.
+    #[cfg(feature = "liga")]
+    z_poczekalni: Option<(Vec<crate::liga::Zakupy>, usize)>,
 }
 
 thread_local! {
@@ -682,6 +699,10 @@ pub fn uruchom(przejmij: bool) -> windows::core::Result<()> {
             lista: None,
             #[cfg(feature = "liga")]
             wybrana_lista: (0, 0),
+            #[cfg(feature = "liga")]
+            pytal: 0,
+            #[cfg(feature = "liga")]
+            z_poczekalni: None,
         };
         app.dopasuj_drugiego(stary.is_none(), None);
         app.ustaw_ikone(NIM_ADD);
@@ -1782,7 +1803,11 @@ fn nasluchuj_myszy(okno: HWND, tak: bool) {
 
 unsafe extern "system" fn procedura(h: HWND, m: u32, wp: WPARAM, lp: LPARAM) -> LRESULT {
     #[cfg(feature = "liga")]
-    if (m == WM_LBUTTONDOWN || m == WM_RBUTTONUP) && z_app(|a| a.klik_widza(h)) == Some(true) {
+    if (m == WM_LBUTTONDOWN || m == WM_RBUTTONUP) && z_app(|a| a.klik_widza(h, m == WM_LBUTTONDOWN)) == Some(true) {
+        return LRESULT(0);
+    }
+    #[cfg(feature = "liga")]
+    if m == WM_LBUTTONDOWN && z_app(|a| a.klik_listy(h)) == Some(true) {
         return LRESULT(0);
     }
     if matches!(m, WM_LBUTTONDOWN | WM_LBUTTONUP | WM_MOUSEMOVE | WM_RBUTTONUP | WM_SETCURSOR | WM_CAPTURECHANGED) && z_app(|a| a.mysz_przybornika(h, m, wp)).flatten().is_some() {

@@ -1829,6 +1829,10 @@ impl Silnik {
                     // Przed dojściem, bo to, po co szedł, mogło zniknąć mu sprzed nosa i stałby tak bez końca.
                     self.zacznij(Stan::Siedzi, 2.0);
                 } else if d < 9.0 * self.s + 3.0 || przy_misce {
+                    if self.w_locie && self.ust.grawitacja && !przy_misce {
+                        // Podłoga łapie tylko tuż nad sobą, więc ptak lecący od dołu spadłby spod samej krawędzi okna.
+                        self.y = cel.1;
+                    }
                     self.doszedl(po, sw);
                 }
             }

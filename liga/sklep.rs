@@ -40,12 +40,12 @@ impl Zestawy {
         let blok = |nazwa: &'static str, v: &[u32]| json!({"type": t(nazwa), "hideIfSummonerSpell": "", "showIfSummonerSpell": "", "items": rzeczy(v)});
         let lista = rady::zestawy(b, id, mapa).iter().enumerate().map(|(i, z)| {
             let bloki: Vec<_> = polki(b, id, mapa, z).iter().map(|(nazwa, v)| blok(nazwa, v)).collect();
-            // Ta sama nazwa co w dymku, żeby było wiadomo, która to lista.
-            let (nazwa, _) = rady::nazwa(z.styl, z.inna(b));
-            let dopisek = z.inna(b).map_or(String::new(), |i| format!(", {i}"));
+            let (styl, _) = rady::nazwa(z.styl, None);
+            // Rzecz na początku, bo koniec długiej nazwy gra może uciąć.
+            let nazwa = z.inna(b).map_or(styl.clone(), |i| format!("{i}, {styl}"));
             // Numer postaci w środku, bo po zmianie postaci to już inny zestaw.
             json!({
-                "uid": format!("{NASZE}{nr:08}{mapa:03}{i}"), "title": format!("PulPet: {nazwa}{dopisek} ({})", p.nazwa), "type": "custom", "map": "any", "mode": "any", "sortrank": 0,
+                "uid": format!("{NASZE}{nr:08}{mapa:03}{i}"), "title": format!("PulPet: {nazwa} ({})", p.nazwa), "type": "custom", "map": "any", "mode": "any", "sortrank": 0,
                 "startedFrom": "blank", "associatedChampions": [nr], "associatedMaps": [mapa], "blocks": bloki, "preferredItemSlots": [],
             })
         }).collect::<Vec<_>>();

@@ -173,7 +173,7 @@ impl Silnik {
         }
     }
     /// Gumka skończyła: resztki znikają, a to, co zostało, może być teraz czymś innym. true, gdy jakiś rysunek zniknął cały.
-    pub fn po_gumce(&mut self) -> bool {
+    pub fn po_gumce(&mut self, dpi: f32) -> bool {
         let m = &mut self.malowanie;
         let bylo = m.rysunki.len();
         m.rysunki.retain(|r| !r.kreski.is_empty());
@@ -190,7 +190,7 @@ impl Silnik {
             r.przelicz();
             r.zmiana_sprawdzona = r.zmiana;
             // Z nadgryzionego gumką słowa nie robi się rysunek.
-            r.co = if r.napis.take().is_some() { None } else { rysunek::co_to(self.malowanie.wzorce(), &r.kreski, 1.0).0 };
+            r.co = if r.napis.take().is_some() { None } else { rysunek::co_to(self.malowanie.wzorce(), &r.kreski, dpi).0 };
             r.nazwany = false;
             self.malowanie.rysunki.insert(nr, r);
         }

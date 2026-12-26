@@ -311,7 +311,9 @@ fn kulka(kreski: &[Kreska], dpi: f32) -> bool {
 /// Co to jest, razem z zamalowaną kulką; to, czego ktoś nauczył sam, ma pierwszeństwo.
 pub fn co_to(w: &Wzorce, v: &[Kreska], dpi: f32) -> (Option<usize>, f32) {
     let z = zgadnij(w, v);
-    if !kulka(v, dpi) {
+    // Domek albo buźka podobne do wzorca jak dwie krople wody nie stają się piłką. Kulka malowana w kółko wygląda jak spirala.
+    let pewne = z.0.is_some_and(|n| RZECZY[n].0 != "spirala") && z.1 < 0.7 * PROG;
+    if pewne || !kulka(v, dpi) {
         return z;
     }
     match chmura(v.iter().map(|k| k.p.as_slice())).and_then(|c| w.nauczony(&c)) {
@@ -325,7 +327,9 @@ pub fn podziel(w: &Wzorce, kreski: &[Kreska], dpi: f32) -> Vec<(Vec<Kreska>, Opt
     let znaczace = |v: &[Kreska]| {
         let (a, b) = ramka(v);
         let duzy = (b.0 - a.0).max(b.1 - a.1);
-        duzy > 26.0 * dpi || duzy > 6.0 * dpi && v.iter().map(|k| dlugosc(&k.p)).sum::<f32>() > 26.0 * dpi
+        // Drgnięcie na ukos jest dłuższe niż wyższe czy szersze, a to dalej jedna kreska.
+        let prosto = 1.6 * (b.0 - a.0).hypot(b.1 - a.1);
+        duzy > 26.0 * dpi || duzy > 6.0 * dpi && v.iter().map(|k| dlugosc(&k.p)).sum::<f32>() > prosto.max(26.0 * dpi)
     };
     let wybierz = |ii: &[usize]| ii.iter().map(|i| kreski[*i].clone()).collect::<Vec<_>>();
     let czesci: Vec<_> = grupy(kreski, 26.0 * dpi).iter().map(|g| wybierz(g)).filter(|v| znaczace(v)).map(|v| (co_to(w, &v, dpi), v)).collect();
@@ -799,8 +803,28 @@ mod testy {
         w.dodaj(jablko, &zamalowana(60.0, 1, 300.0));
         assert_eq!(co_to(&w, &zamalowana(50.0, 1, 100.0), 1.0).0, Some(jablko));
         // Samo kliknięcie i drgnięcie ręki to dalej nie rysunek.
-        for p in [vec![(5.0, 5.0)], vec![(5.0, 5.0), (15.0, 12.0), (19.0, 14.0)]] {
+        for p in [vec![(5.0, 5.0)], vec![(5.0, 5.0), (15.0, 12.0), (19.0, 14.0)], vec![(5.0, 5.0), (24.0, 24.0)], vec![(5.0, 5.0), (29.0, 17.0)]] {
             assert!(podziel(&w, &[Kreska { p, kolor: 0 }], 1.0).is_empty());
+        }
+    }
+    #[test]
+    fn maly_domek_to_nie_pilka() {
+        // Każdy wzorzec rozpoznawany bez samego siebie, zmniejszony do kilkudziesięciu punktów.
+        let wiersze: Vec<_> = WBUDOWANE.lines().filter_map(wczytaj_wiersz).collect();
+        for bok in [20.0, 28.0, 40.0] {
+            let (mut sam, mut z_kulka) = (0, 0);
+            for (nr, (co, kreski)) in wiersze.iter().enumerate().step_by(9) {
+                let mut bez = Wzorce(vec![], 0);
+                wiersze.iter().enumerate().filter(|w| w.0 != nr).for_each(|(_, (n, k))| bez.dodaj(*n, &k.iter().map(|p| Kreska { p: p.clone(), kolor: 0 }).collect::<Vec<_>>()));
+                bez.1 = bez.0.len();
+                let v: Vec<_> = kreski.iter().map(|p| Kreska { p: p.clone(), kolor: 0 }).collect();
+                let (a, b) = ramka(&v);
+                let k = bok / (b.0 - a.0).max(b.1 - a.1);
+                let v: Vec<_> = v.iter().map(|q| Kreska { p: q.p.iter().map(|p| ((p.0 - a.0) * k, (p.1 - a.1) * k)).collect(), kolor: 0 }).collect();
+                sam += (zgadnij(&bez, &v).0 == Some(*co)) as u32;
+                z_kulka += (co_to(&bez, &v, 1.0).0 == Some(*co)) as u32;
+            }
+            assert!(z_kulka * 100 >= sam * 85, "{bok}: {sam} {z_kulka}");
         }
     }
     #[test]

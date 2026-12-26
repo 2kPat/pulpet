@@ -201,7 +201,8 @@ impl Silnik {
                 let na_domku = self.ust.domek && (brzeg - d.0).abs() < w + 350.0 * s && y > d.1 - 300.0 * s && y - wys < d.1;
                 ((!self.ust.caly_ekran || self.ust.grawitacja) && y < dol - 20.0) as u8 * 2 + na_domku as u8
             };
-            let boki = [-1.0, 1.0].into_iter().filter_map(|n| {
+            // W rogu gry tylko z lewej, bo z prawej jest minimapa.
+            let boki = [-1.0, 1.0].into_iter().filter(|n| *n < 0.0 || !self.seans.bez_uwag).filter_map(|n| {
                 let dobre = wysokosci.iter().filter(|y| **y >= e.y0 + wys && **y <= dol && zewnetrzna(&ekrany, e, n, **y, wys));
                 dobre.map(|y| (ocena(n, *y), n, *y)).min_by_key(|m| m.0)
             });

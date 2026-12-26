@@ -445,7 +445,8 @@ impl App {
             && b.wybrane == Some(Narzedzie::Gumka)
             && b.plachta.as_mut().is_some_and(|p| std::mem::take(&mut p.trwa))
         {
-            self.starte();
+            let dpi = b.dpi;
+            self.starte(dpi);
         }
         self.oddaj_kreski();
         if n == Some(Narzedzie::Olowek) {
@@ -697,7 +698,7 @@ impl App {
                     let _ = unsafe { ReleaseCapture() };
                 }
                 if trwalo && n == Some(Narzedzie::Gumka) {
-                    self.starte();
+                    self.starte(dpi);
                 }
             }
             WM_SETCURSOR => { unsafe { SetCursor(Some(kursor)) }; }
@@ -722,9 +723,9 @@ impl App {
             z.malowanie.wymaz(a, b, (GUMKA + KREDKA / 2.0) * dpi);
         }
     }
-    fn starte(&mut self) {
+    fn starte(&mut self, dpi: f32) {
         for z in self.silniki() {
-            if z.po_gumce() && !z.w_pulapce() {
+            if z.po_gumce(dpi) && !z.w_pulapce() {
                 z.rysunek_zmazany();
             }
         }

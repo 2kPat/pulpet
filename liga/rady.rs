@@ -309,6 +309,40 @@ pub fn zestawy(b: &Baza, postac: &str, mapa: u32) -> Vec<Zestaw> {
             }
         }
     }
+    // Na niektórych wszyscy kupują to samo, np. Mundo. Druga i trzecia droga powstaje wtedy z rzeczy, które też się na nim sprawdzają.
+    let srednio = czeste.iter().map(|k| k.1 * k.2).sum::<f32>() / czeste.iter().map(|k| k.2).sum::<f32>().max(f32::EPSILON);
+    let nadaje = |k: &&(u32, f32, f32)| {
+        let r = &b.rzeczy[&k.0];
+        // Wojownik na siłę ataku nie ma jednego stylu, ale rzeczy tanka to już nie jego droga.
+        k.2 > 0.02 && k.1 > srednio - 0.06 && !r.buty() && !obca(b, k.0, &glowna) && (swoj.is_some() || !ad(&glowna) || r.tag("Damage"))
+    };
+    // Odpowiedź na tanki albo leczenie nie jest dobrym początkiem.
+    let na_potem = |i: u32| NA_TANKI.contains(&(i % 10_000)) || b.rzeczy[&i].rany;
+    let mut popularne: Vec<_> = czeste.iter().filter(nadaje).collect();
+    popularne.sort_by(|a, b| na_potem(a.0).cmp(&na_potem(b.0)).then(b.2.total_cmp(&a.2)));
+    let mut w_stylu: Vec<_> = popularne.iter().filter(|k| swoj.is_none_or(|s| STYLE[s].1(k.0, &b.rzeczy[&k.0]))).copied().collect();
+    w_stylu.sort_by(|a, b| na_potem(a.0).cmp(&na_potem(b.0)).then(b.1.total_cmp(&a.1)));
+    while v.len() < 3 {
+        // Zaczyna się jak główna lista, bo np. Heartsteel musi rosnąć od początku meczu.
+        let nowe = |skad: &[&(u32, f32, f32)]| {
+            let mut z = vec![glowna[0]];
+            for k in skad {
+                if z.len() < 4 && wejdzie(&z, k.0) && !v.iter().any(|x| x.rzeczy.contains(&k.0)) {
+                    z.push(k.0);
+                }
+            }
+            z
+        };
+        // Gdy w stylu nic już nie zostało, bierze to, co gracze i tak najczęściej kupują.
+        let nowe = Some(nowe(&w_stylu)).filter(|z| z.len() > 2).unwrap_or_else(|| nowe(&popularne));
+        // Jedna inna rzecz to jeszcze nie inna droga.
+        let (Some(pierwsza), true) = (nowe.get(1).copied(), nowe.len() > 2) else { break };
+        let rzeczy = dokoncz(nowe, swoj, &glowna);
+        if rzeczy.len() < 5 {
+            break;
+        }
+        v.push(Zestaw { styl: nazwa(styl(&rzeczy), &rzeczy), inaczej: Some(pierwsza), rzeczy });
+    }
     v
 }
 /// Rzeczy na szczególnych przeciwników: sekcja z powodem i do trzech najlepszych przedmiotów spoza `mam`, pasujących do stylu.
@@ -536,8 +570,8 @@ pub fn drogi(b: &Baza, s: &Sytuacja, moja: &Rada) -> Vec<Droga> {
     let style: Vec<_> = zestawy.iter().enumerate().filter(|(i, z)| Some(*i) != moj && zgodny(z)).map(|(i, z)| (i, z.styl, dalej(z))).collect();
     let mut kolejka: Vec<_> = okazje.chain(style.iter().map(|(i, styl, v)| (Some(*i), *styl, v.clone(), &v[..]))).collect();
     if gotowe.is_empty() {
-        // Z pustym plecakiem wybiera się styl, dopiero potem ważniejsi są przeciwnicy.
-        kolejka.rotate_right(style.len());
+        // Z pustym plecakiem wybiera się styl, potem ważniejsi są przeciwnicy, a na końcu ten sam styl z innymi rzeczami.
+        kolejka.sort_by_key(|k| k.0.map_or(1, |i| if zestawy[i].inaczej.is_some() { 2 } else { 0 }));
     }
     if moja_jaka == styl {
         // Ten sam zestaw w innej kolejności to najmniejsza różnica, więc idzie na koniec.

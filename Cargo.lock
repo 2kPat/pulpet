@@ -3463,7 +3463,7 @@ dependencies = [
 
 [[package]]
 name = "zwierzak"
-version = "1.10.3"
+version = "1.10.4"
 dependencies = [
  "eframe",
  "fastrand",

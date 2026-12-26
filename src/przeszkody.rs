@@ -839,7 +839,7 @@ mod testy {
             z.malowanie.wymaz((800.0, 830.0 + 8.0 * i as f32), (1000.0, 830.0 + 8.0 * i as f32), 20.0);
         }
         przez(&mut z, &mut sw, 2.0, (100.0, 100.0));
-        z.po_gumce();
+        z.po_gumce(1.0);
         assert!(z.malowanie.rysunki.is_empty() && z.stan != Stan::Rysunek);
         // Na schodach: po starciu dołu góra zostaje tam, gdzie była.
         let (mut z, mut sw) = nowy(500.0, 1000.0);
@@ -853,7 +853,7 @@ mod testy {
         }
         assert!(z.stan == Stan::Rysunek);
         z.malowanie.wymaz((600.0, 1000.0), (1100.0, 1000.0), 40.0);
-        z.po_gumce();
+        z.po_gumce(1.0);
         z.kreski_zmienione();
         przez(&mut z, &mut sw, 1.0, (100.0, 100.0));
         let (r, gora) = (&z.malowanie.rysunki[0], |r: &Rysunek| r.y - r.pol.1);
@@ -898,7 +898,7 @@ mod testy {
         let (mut z, mut sw) = nowy(900.0, 1000.0);
         z.dodaj_rysunki(vec![(kreska(&[(300.0, 500.0), (500.0, 505.0), (505.0, 700.0), (300.0, 700.0), (300.0, 500.0)]), Some(0))]);
         assert!(z.malowanie.wymaz((280.0, 640.0), (530.0, 640.0), 90.0));
-        z.po_gumce();
+        z.po_gumce(1.0);
         let r = &z.malowanie.rysunki[0];
         assert!(r.pol.1 < 60.0 && r.co != Some(0), "{:?} {:?}", r.pol, r.co);
         let auto = crate::rysunek::RZECZY.iter().position(|r| r.0 == "auto");
@@ -1087,7 +1087,7 @@ mod testy {
         z.dodaj_rysunki(vec![(kreska(&kw), pudelko)]);
         z.kreski_zmienione();
         assert!(z.w_pulapce() && z.malowanie.wymaz((757.0, 620.0), (757.0, 620.0), 18.0));
-        z.po_gumce();
+        z.po_gumce(1.0);
         z.kreski_zmienione();
         assert!(!z.w_pulapce());
         dodaj(&mut z, kreska(&[(100.0, 200.0), (180.0, 200.0)]));
@@ -1209,7 +1209,7 @@ mod testy {
         }
         assert!(z.w_pulapce(), "{:?} {:?}", z.stan, (z.x, z.y));
         assert!(z.malowanie.wymaz((690.0, 640.0), (725.0, 640.0), 22.0));
-        z.po_gumce();
+        z.po_gumce(1.0);
         z.kreski_zmienione();
         assert!(!z.w_pulapce());
     }
@@ -1246,7 +1246,7 @@ mod testy {
                         (7, Some(id)) => z.przesun_rysunek(id, gdzie),
                         (8, Some(_)) => {
                             z.malowanie.wymaz((gdzie.0, 0.0), (z.x, 1000.0), 24.0);
-                            z.po_gumce();
+                            z.po_gumce(1.0);
                         }
                         (9, Some(id)) => z.klik_rysunku(id),
                         (10, _) => z.poglaszcz(),

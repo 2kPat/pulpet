@@ -200,7 +200,7 @@ pub struct Lista {
 const ZLOTO: u32 = 0xE3A92B;
 fn rysuj_drogi(Karta { tekst, drogi, wybrana, .. }: &Karta, dpi: f32, ogonek_x: f32) -> Pixmap {
     let d = |v: f32| v * dpi;
-    let (szer, przerwa, srodek) = (d(126.0), d(7.0), HorizontalAlign::Center);
+    let (szer, przerwa, srodek) = (d(DROGA), d(PRZERWA), HorizontalAlign::Center);
     let pole = szer - d(12.0);
     let napisy: Vec<_> = drogi
         .iter()
@@ -275,7 +275,9 @@ fn kafel(pm: &mut Pixmap, ksztalt: tiny_skia::Path, wskazany: bool, dpi: f32) {
     p.wypelnij(&ksztalt, if wskazany { 0xFFF7E3 } else { 0xF3F5F4 });
     p.obrysuj(&ksztalt, if wskazany { 1.8 } else { 1.0 } * dpi, if wskazany { alfa(ZLOTO, 1.0) } else { alfa(TUSZ, 0.12) });
 }
-fn rysuj_listy(Karta { tekst, listy, stopka, wybrana, .. }: &Karta, dpi: f32, ogonek_x: f32) -> Pixmap {
+/// Listy ułożone jedna pod drugą: napisy, miejsce ikonek, szerokość paska, zdanie, dopisek, góra pierwszej listy i wysokość jednej.
+type UkladList = (Vec<(Napis, Napis)>, f32, f32, Napis, Napis, f32, f32);
+fn uloz_listy(Karta { tekst, listy, stopka, .. }: &Karta, dpi: f32) -> UkladList {
     let d = |v: f32| v * dpi;
     let napisy: Vec<_> = listy.iter().map(|l| (uloz(&GRUBA, &l.tytul, d(14.5), d(150.0)), uloz(&CZCIONKA, &l.opis, d(12.0), d(150.0)))).collect();
     let od = napisy.iter().map(|n| n.0.w.max(n.1.w)).fold(0.0, f32::max) + d(14.0);
@@ -283,11 +285,30 @@ fn rysuj_listy(Karta { tekst, listy, stopka, wybrana, .. }: &Karta, dpi: f32, og
     let pasek = od + ile * d(38.0) - d(6.0);
     let (zdanie, stopka) = (uloz(&CZCIONKA, tekst, d(15.0), pasek), uloz(&CZCIONKA, stopka, d(12.5), pasek));
     let wiersz = napisy.iter().map(|n| n.0.h + n.1.h + d(6.0)).fold(d(46.0), f32::max);
+    let gora = 3.0 + d(12.0) + zdanie.h + d(8.0);
+    (napisy, od, pasek, zdanie, stopka, gora, wiersz)
+}
+/// Która droga albo lista leży pod punktem dymka.
+pub fn ktora(k: &Karta, dpi: f32, (x, y): P) -> Option<usize> {
+    let (ile, nr) = if k.drogi.is_empty() {
+        let (.., gora, wiersz) = uloz_listy(k, dpi);
+        (k.listy.len(), (y - gora) / wiersz)
+    } else {
+        (k.drogi.len(), (x - 4.0 - 9.0 * dpi) / ((DROGA + PRZERWA) * dpi))
+    };
+    (nr >= 0.0 && nr < ile as f32).then_some(nr as usize)
+}
+/// Szerokość karty z drogą i odstęp między nimi.
+const DROGA: f32 = 126.0;
+const PRZERWA: f32 = 7.0;
+fn rysuj_listy(k: &Karta, dpi: f32, ogonek_x: f32) -> Pixmap {
+    let d = |v: f32| v * dpi;
+    let Karta { listy, wybrana, .. } = k;
+    let (napisy, od, pasek, zdanie, stopka, mut y, wiersz) = uloz_listy(k, dpi);
     let (x0, y0) = (4.0 + d(15.0), 3.0 + d(12.0));
     let wys = zdanie.h + d(8.0) + wiersz * listy.len() as f32 + if stopka.h > 0.0 { stopka.h + d(5.0) } else { 0.0 };
     let mut pm = pusty(x0 + pasek + d(15.0) + 4.0, y0 + wys + d(9.0) + OGONEK * dpi + 5.0, dpi, ogonek_x);
     wpisz(&mut pm, &CZCIONKA, &zdanie.uklad, (x0, y0), |_| TUSZ);
-    let mut y = y0 + zdanie.h + d(8.0);
     for (i, (l, (tytul, opis))) in listy.iter().zip(&napisy).enumerate() {
         if i == *wybrana {
             let tlo = prostokat(x0 + pasek / 2.0, y + wiersz / 2.0, pasek / 2.0 + d(8.0), wiersz / 2.0, d(10.0));

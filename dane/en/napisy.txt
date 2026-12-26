@@ -1150,7 +1150,7 @@ Wybrane: {1}, {2}.	Picked: {1}, {2}.
 Wybrane: {1}.	Picked: {1}.
 „{1}”	“{1}”
 {1}: „{2}”.	{1}: “{2}”.
-Kliknij mnie, żeby zmienić wybór.	Click me to change the pick.
+Kliknij tę, którą wybierasz.	Click the one you want.
 Jest też w sklepie gry.	It's in the game shop too.
 Wszystkie są też w sklepie gry.	They're all in the game shop too.
 brak {1}	need {1}
@@ -1159,9 +1159,13 @@ Plecak pełny. Najpierw sprzedaję coś małego.	Backpack full. I'd sell somethi
 potem	then
 albo	or
 Biorę środkową	I'd take the middle one
+Biorę drugą od lewej	I'd take the second from the left
+Biorę drugą od prawej	I'd take the second from the right
 Biorę tę z lewej	I'd take the left one
 Biorę tę z prawej	I'd take the right one
 Pod {1} biorę środkową	For {1} I'd take the middle one
+Pod {1} biorę drugą od lewej	For {1} I'd take the second from the left
+Pod {1} biorę drugą od prawej	For {1} I'd take the second from the right
 Pod {1} biorę tę z lewej	For {1} I'd take the left one
 Pod {1} biorę tę z prawej	For {1} I'd take the right one
 Mam na oku „{1}”, ale plecak jest pełny. Najpierw sprzedaję coś małego.	I've got my eye on “{1}”, but the backpack is full. I'd sell something small first.

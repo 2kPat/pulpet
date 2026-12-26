@@ -62,14 +62,35 @@ pub(super) struct Widz {
     wybor: Option<(usize, u32, Vec<(Option<usize>, u32)>)>,
     /// Która z list na ekranie ładowania jest wybrana, także po zamknięciu dymka.
     wybrana_lista: usize,
+    /// Wybór drogi pokazuje sam tylko raz na mecz; potem radzi jeden przedmiot, a drogi są po kliknięciu.
+    pytal: bool,
     /// Przedmiot, przy którym powód już padł.
     ostatni_powod: u32,
     /// Mecz się skończył: czy wygraną.
     wynik: Option<bool>,
 }
 
+/// Czy zaraz pod okienkiem zwierzaka leży w tym punkcie gra, a nie np. przeglądarka po Alt+Tab.
+unsafe fn pod_spodem(okienko: HWND, gra: HWND, p: POINT) -> bool {
+    let (mut o, mut r) = (okienko, RECT::default());
+    unsafe {
+        // Limit, bo inne okna mogą w trakcie zmieniać kolejność.
+        for _ in 0..1000 {
+            let Ok(n) = GetWindow(o, GW_HWNDNEXT) else { break };
+            o = n;
+            // Przezroczyste nakładki innych programów, np. Discorda, niczego nie zasłaniają.
+            let (styl, nakladka) = (GetWindowLongPtrW(n, GWL_EXSTYLE) as u32, WS_EX_LAYERED.0 | WS_EX_TOPMOST.0);
+            let lapie = IsWindowVisible(n).as_bool() && styl & (WS_EX_TRANSPARENT.0 | WS_EX_NOACTIVATE.0) == 0 && styl & nakladka != nakladka;
+            if lapie && GetWindowRect(n, &mut r).is_ok() && (r.left..r.right).contains(&p.x) && (r.top..r.bottom).contains(&p.y) && pulpit::cudze_i_widoczne(n) {
+                return n == gra;
+            }
+        }
+    }
+    false
+}
 /// Obszar gry na ekranie; `None`, gdy jest schowana albo zasłonięta w rogu, w którym siedzi zwierzak.
-fn gdzie(okno: isize) -> Option<Prostokat> {
+/// `moje` = okienka zwierzaka z tego rogu: klikalny dymek leży nad grą, ale jej nie zasłania.
+fn gdzie(okno: isize, moje: impl Fn(HWND) -> bool) -> Option<Prostokat> {
     let h = HWND(okno as *mut c_void);
     unsafe {
         let (mut r, mut p) = (RECT::default(), POINT::default());
@@ -77,8 +98,9 @@ fn gdzie(okno: isize) -> Option<Prostokat> {
             return None;
         }
         // Nad głową zwierzaka, bo niżej zasłaniałby grę on sam.
-        let rog = WindowFromPoint(POINT { x: p.x + 60, y: p.y + r.bottom - (300.0 * dpi_w((p.x as f32 + 10.0, p.y as f32 + 10.0))).min(r.bottom as f32 / 2.0) as i32 });
-        (GetForegroundWindow() == h || rog == h).then_some(Prostokat { x0: p.x as f32, y0: p.y as f32, x1: (p.x + r.right) as f32, y1: (p.y + r.bottom) as f32 })
+        let punkt = POINT { x: p.x + 60, y: p.y + r.bottom - (300.0 * dpi_w((p.x as f32 + 10.0, p.y as f32 + 10.0))).min(r.bottom as f32 / 2.0) as i32 };
+        let rog = WindowFromPoint(punkt);
+        (GetForegroundWindow() == h || rog == h || moje(rog) && pod_spodem(rog, h, punkt)).then_some(Prostokat { x0: p.x as f32, y0: p.y as f32, x1: (p.x + r.right) as f32, y1: (p.y + r.bottom) as f32 })
     }
 }
 
@@ -97,8 +119,17 @@ impl App {
         if !u.liga_litery {
             litery.clear();
         }
+        // Lista kliknięta w poczekalni przechodzi do meczu, nawet gdy nikt nie patrzy na ekran ładowania.
+        if okno != 0 && let Some(l) = &lista && let Some((listy, nr)) = self.z_poczekalni.take().filter(|z| z.0 == l.listy) {
+            liga::wybierz_droge((Some(nr), listy[nr].rzeczy[0].nr));
+            self.wybrana_lista = (okno, nr);
+            if let Some(w) = &mut self.widz {
+                w.wybrana_lista = nr;
+            }
+        }
         if zagladaj || okno == 0 {
-            let ekran = gdzie(okno).filter(|_| oglada);
+            let moje = |h| self.widz.as_ref().is_some_and(|w| w.okienka().any(|o| o.h == h));
+            let ekran = gdzie(okno, moje).filter(|_| oglada);
             let ten_sam = |w: &Widz| ekran.is_some_and(|e| w.okno == okno && (e.x0, e.y0, e.x1, e.y1) == (w.ekran.x0, w.ekran.y0, w.ekran.x1, w.ekran.y1));
             if self.widz.as_ref().is_some_and(|w| !ten_sam(w)) {
                 self.oddaj_widza();
@@ -108,6 +139,9 @@ impl App {
                 // Po powrocie do tej samej gry ramka stoi tam, gdzie ją zostawił gracz.
                 if let Some(w) = self.widz.as_mut().filter(|_| self.wybrana_lista.0 == okno) {
                     w.wybrana_lista = self.wybrana_lista.1;
+                }
+                if let Some(w) = &mut self.widz {
+                    w.pytal = self.pytal == okno;
                 }
                 self.pelny_ekran = self.widz.is_some();
                 self.p.z.przestan();
@@ -129,7 +163,7 @@ impl App {
                 for n in wiesci {
                     self.na_pulpicie(n);
                 }
-                self.lista_na_pulpicie(lista);
+                self.lista_na_pulpicie(okno, lista);
             }
         }
     }
@@ -148,8 +182,20 @@ impl App {
         true
     }
     /// Kliknięto zwierzaka w rogu gry.
-    pub(super) fn klik_widza(&mut self, h: HWND) -> bool {
-        self.widz.as_mut().is_some_and(|w| w.klik(h))
+    pub(super) fn klik_widza(&mut self, h: HWND, lewy: bool) -> bool {
+        self.widz.as_mut().is_some_and(|w| w.klik(h, lewy))
+    }
+    /// Kliknięto listę w poczekalni. Obok list dymek zamyka się jak zwykle.
+    pub(super) fn klik_listy(&mut self, h: HWND) -> bool {
+        let p = &mut self.p;
+        let (Some((l, nr)), Some(d)) = (&self.lista, p.z.dymek.as_mut().filter(|_| h == p.dym.h)) else { return false };
+        let Some(k) = d.karta.as_mut().filter(|k| d.nr == *nr && k.listy.len() > 1) else { return false };
+        let Some(i) = p.dym.ktora(p.dpi, k) else { return false };
+        k.wybrana = i;
+        k.tekst = wybrane(k);
+        self.z_poczekalni = Some((l.listy.clone(), i));
+        p.dym_obraz = None;
+        true
     }
     /// Mecz się skończył albo zmieniły się ustawienia; wraca zwykły zwierzak.
     pub(super) fn oddaj_widza(&mut self) {
@@ -157,6 +203,9 @@ impl App {
             // Pamięta, co już opowiedział.
             self.p.z.worki = std::mem::take(&mut w.kto[0].z.worki);
             self.wybrana_lista = (w.okno, w.wybrana_lista);
+            if w.pytal {
+                self.pytal = w.okno;
+            }
             self.pelny_ekran = false;
             // Ekran końcowy szybko znika, więc na pulpicie dodaje jeszcze słowo.
             if let Some(wygrana) = w.wynik {
@@ -165,7 +214,7 @@ impl App {
         }
     }
     /// W poczekalni lista wisi nad zwierzakiem, dopóki trwa wybór postaci; kliknięta znika.
-    fn lista_na_pulpicie(&mut self, lista: Option<Lista>) {
+    fn lista_na_pulpicie(&mut self, okno: isize, lista: Option<Lista>) {
         // Pytanie i „Przewietrz komputer” mają pierwszeństwo; lista pokaże się zaraz po nich.
         if self.pelny_ekran || self.pomoc.is_some() || self.p.z.dymek.as_ref().is_some_and(|d| d.czeka()) || lista.as_ref() == self.lista.as_ref().map(|l| &l.0) {
             return;
@@ -189,8 +238,16 @@ impl App {
         }
         if let Some(l) = lista {
             let t = lista_zakupow(z, &l);
+            // Inne listy, czyli inna postać albo mapa, to wybór od nowa.
+            let wybrana = match &self.z_poczekalni {
+                Some((listy, nr)) if *listy == l.listy => Some(*nr),
+                _ => Some(self.wybrana_lista.1).filter(|nr| okno != 0 && self.wybrana_lista.0 == okno && *nr > 0),
+            };
             let t = wstep.map_or(t.clone(), |w| format!("{w}{}", t.find('\n').map_or("", |i| &t[i..])));
-            let karta = karta_listy(&t, &l);
+            let mut karta = do_wyboru(karta_listy(&t, &l), wybrana.unwrap_or(0));
+            if let Some(k) = karta.as_mut().filter(|k| wybrana.is_some() && !k.listy.is_empty()) {
+                k.tekst = wybrane(k);
+            }
             self.lista = Some((l, z.pokaz_dlugo(t, 90.0)));
             if let Some(d) = &mut z.dymek {
                 d.karta = karta;
@@ -266,6 +323,7 @@ impl Widz {
             po_radzie: None,
             wybor: None,
             wybrana_lista: 0,
+            pytal: false,
             ostatni_powod: 0,
             wynik: None,
         })
@@ -359,12 +417,32 @@ impl Widz {
         let t = self.sekcja(nr, sekcja);
         self.mow(nr, t, Some(dobrze));
     }
-    fn klik(&mut self, h: HWND) -> bool {
+    fn klik(&mut self, h: HWND, lewy: bool) -> bool {
+        // Kliknięty obrazek, albo zwierzak, który go trzyma, od razu daje spokój.
+        if let Some(k) = self.kto.iter_mut().find(|k| k.ob.as_ref().is_some_and(|o| o.h == h || k.zw.h == h)) {
+            odpraw_obrazek(k);
+            return true;
+        }
+        if let Some(nr) = self.kto.iter().position(|k| k.dym.h == h) {
+            // Prawym przyciskiem chodzi się w grze, więc on niczego nie wybiera, tylko zabiera dymek z drogi.
+            if !lewy {
+                self.wybor = None;
+                if let Some(d) = &mut self.kto[nr].z.dymek {
+                    d.zostalo = d.zostalo.min(0.2);
+                }
+                return true;
+            }
+            let k = &self.kto[nr];
+            if let Some(i) = k.z.dymek.as_ref().and_then(|d| k.dym.ktora(k.dpi, d.karta.as_ref()?)) {
+                self.nastepna(nr, Some(i));
+            }
+            return true;
+        }
         let Some(nr) = self.kto.iter().position(|k| k.zw.h == h) else { return false };
         // Przy kartach dymek z radą i tak wisi, dopóki trwa wybór.
         if self.karty.is_none() {
             self.rada = None;
-            if self.nastepna(nr) {
+            if self.nastepna(nr, None) {
                 return true;
             }
             // Na ekranie ładowania nie ma jeszcze czego kupować, ale są listy na cały mecz.
@@ -414,25 +492,23 @@ impl Widz {
     }
     fn o_listach(&mut self, nr: usize, l: &Lista) {
         let t = lista_zakupow(&mut self.kto[nr].z, l);
-        let mut karta = karta_listy(&t, l);
-        if let Some(k) = karta.as_mut().filter(|k| !k.listy.is_empty()) {
-            k.stopka = format!("{} {}", k.stopka, crate::jezyk::t(ZMIANA)).trim_start().into();
-            k.wybrana = self.wybrana_lista;
-        }
+        let karta = do_wyboru(karta_listy(&t, l), self.wybrana_lista);
         self.pokaz_karte(nr, t, karta, l.listy.iter().enumerate().map(|(i, z)| (Some(i), z.rzeczy[0].nr)).collect(), 20.0);
     }
-    /// Kliknięcie, gdy wybór jeszcze wisi, przenosi ramkę na następną kartę, i to ona jest odtąd drogą gracza.
-    fn nastepna(&mut self, nr: usize) -> bool {
+    /// Wisi wybór, w którym można kliknąć kartę.
+    fn wybiera(&self, nr: usize) -> bool {
+        self.wybor.as_ref().is_some_and(|w| w.0 == nr && self.kto[nr].z.dymek.as_ref().is_some_and(|d| d.nr == w.1))
+    }
+    /// Kliknięta karta, a po kliknięciu zwierzaka następna, dostaje ramkę i jest odtąd drogą gracza.
+    fn nastepna(&mut self, nr: usize, ktora: Option<usize>) -> bool {
         let Some((czyj, dymek, cele)) = self.wybor.take() else { return false };
         let Some(mut k) = self.kto[nr].z.dymek.as_mut().filter(|d| (czyj, dymek) == (nr, d.nr)).and_then(|d| d.karta.take()) else { return false };
-        k.wybrana = (k.wybrana + 1) % cele.len();
+        k.wybrana = ktora.unwrap_or(k.wybrana + 1) % cele.len();
         liga::wybierz_droge(cele[k.wybrana]);
         if !k.listy.is_empty() {
             self.wybrana_lista = k.wybrana;
         }
-        let (tytul, opis) = k.drogi.iter().map(|d| (&d.tytul, &d.opis)).chain(k.listy.iter().map(|l| (&l.tytul, &l.opis))).nth(k.wybrana).unwrap();
-        // Dwie listy „inaczej” różnią się tylko opisem.
-        k.tekst = if crate::jezyk::w_obu("{1} inaczej").iter().any(|w| tytul.ends_with(&w[3..])) { tf("Wybrane: {1}, {2}.", &[tytul, opis]) } else { tf("Wybrane: {1}.", &[tytul]) };
+        k.tekst = wybrane(&k);
         let sekund = if k.listy.is_empty() { 9.0 } else { 20.0 };
         self.pokaz_karte(nr, k.tekst.clone(), Some(k), cele, sekund);
         if let Some(d) = &mut self.kto[nr].z.dymek {
@@ -519,7 +595,10 @@ impl Widz {
         // Powód raz na przedmiot, nie przy każdej jego części.
         let powod = r.powod.filter(|_| std::mem::replace(&mut self.ostatni_powod, r.nr) != r.nr).map(|p| self.sekcja(0, p)).unwrap_or_default();
         let t = format!("{} {powod}", self.zdanie_o_przedmiocie(&postac, r));
-        self.pokaz_drogi(0, t, karta_rady(r, drogi, &powod), drogi);
+        let pytal = self.pytal;
+        self.pytal |= drogi.len() > 1;
+        let (drogi, karta) = o_radzie(r, drogi, &powod, pytal);
+        self.pokaz_drogi(0, t, karta, drogi);
         self.po_radzie = Some((postac, 0.0));
     }
     fn zdanie_o_przedmiocie(&mut self, postac: &str, r: &Rada) -> String {
@@ -541,6 +620,8 @@ impl Widz {
             if let Some(l) = lista.filter(|_| laduje) {
                 // Potem przychodzi czas na ciekawostki, a listy wracają po kliknięciu.
                 self.o_listach(0, &l);
+                // Listy do wyboru to już to samo pytanie.
+                self.pytal |= l.listy.len() > 1;
                 self.lista = Some(l);
             } else if laduje {
                 let t = self.sekcja(0, "ladowanie");
@@ -549,8 +630,10 @@ impl Widz {
         }
         if karty != self.karty && self.wynik.is_none() {
             if let Some(w) = &karty {
-                // Rada, której nie dało się doczytać, wraca po wyborze karty.
-                self.rada = self.rada.take().or(self.po_radzie.take().filter(|r| r.1 < 4.0));
+                // Rada, której nie dało się doczytać, wraca po wyborze karty, i to z tym samym wyborem dróg.
+                let ucieta = self.po_radzie.take().filter(|r| r.1 < 4.0);
+                self.pytal &= ucieta.is_none() || self.wybor.is_none();
+                self.rada = self.rada.take().or(ucieta);
                 // Wisi, dopóki wiszą karty.
                 let k = o_kartach(w);
                 self.pokaz_karte(0, tf("{1}: „{2}”.", &[&k.tekst, &w.karta.0]), Some(k), vec![], 60.0);
@@ -577,8 +660,12 @@ impl Widz {
         for t in [self.plan.as_mut().map(|p| &mut p.1), self.rada.as_mut().map(|r| &mut r.1), self.po_radzie.as_mut().map(|r| &mut r.1)].into_iter().flatten() {
             *t += dt;
         }
-        if self.karty.is_some() && let Some(d) = &mut self.kto[0].z.dymek {
-            d.zostalo = d.zostalo.max(2.0);
+        if self.karty.is_some() {
+            // Obrazek nie może leżeć na kartach, także gdy zwierzak dopiero po niego sięgał.
+            self.kto.iter_mut().for_each(odpraw_obrazek);
+            if let Some(d) = &mut self.kto[0].z.dymek {
+                d.zostalo = d.zostalo.max(2.0);
+            }
         }
         let cicho = self.cicho();
         if cicho && let Some((postac, czeka)) = self.rada.take() {
@@ -618,13 +705,40 @@ impl Widz {
         }
         self.krok_liter(dt);
         let glowy: Vec<P> = self.kto.iter_mut().map(|k| k.glowa()).collect();
-        for (nr, k) in self.kto.iter_mut().enumerate() {
+        for nr in 0..self.kto.len() {
+            // Tylko dymek z wyborem przyjmuje kliknięcia; każdy inny oddaje je grze.
+            let na_wylot = !self.wybiera(nr);
+            let k = &mut self.kto[nr];
+            if std::mem::replace(&mut k.dym_na_wylot, na_wylot) != na_wylot {
+                k.dym.na_wylot(na_wylot);
+            }
             k.pokaz(dt, we.kursor, false, glowy.get(1 - nr.min(1)).copied().filter(|_| glowy.len() > 1));
         }
     }
 }
+/// Zwierzak odkopuje obrazek, a kliknięcia od razu wracają do gry.
+fn odpraw_obrazek(k: &mut Zwierz) {
+    if let Some(o) = &k.ob {
+        o.na_wylot(true);
+        k.z.klik_obrazka();
+    }
+}
 /// Podpowiedź, jak pójść inną drogą.
-const ZMIANA: &str = "Kliknij mnie, żeby zmienić wybór.";
+const ZMIANA: &str = "Kliknij tę, którą wybierasz.";
+/// Zdanie po kliknięciu drogi albo listy.
+fn wybrane(k: &Karta) -> String {
+    let (tytul, opis) = k.drogi.iter().map(|d| (&d.tytul, &d.opis)).chain(k.listy.iter().map(|l| (&l.tytul, &l.opis))).nth(k.wybrana).unwrap();
+    // Dwie listy „inaczej” różnią się tylko opisem.
+    if crate::jezyk::w_obu("{1} inaczej").iter().any(|w| tytul.ends_with(&w[3..])) { tf("Wybrane: {1}, {2}.", &[tytul, opis]) } else { tf("Wybrane: {1}.", &[tytul]) }
+}
+/// Kilka list z ramką na wybranej i podpowiedzią, że można je klikać.
+fn do_wyboru(mut karta: Option<Box<Karta>>, wybrana: usize) -> Option<Box<Karta>> {
+    if let Some(k) = karta.as_mut().filter(|k| !k.listy.is_empty()) {
+        k.stopka = format!("{} {}", k.stopka, t(ZMIANA)).trim_start().into();
+        k.wybrana = wybrana.min(k.listy.len() - 1);
+    }
+    karta
+}
 fn o_sklepie(l: &Lista) -> &'static str {
     match l.listy.len() {
         _ if !l.w_sklepie => "",
@@ -676,6 +790,15 @@ pub fn karta_rady(r: &Rada, drogi: &[Droga], powod: &str) -> Option<Box<Karta>> 
     let wiersze = [(&r.potem, "potem"), (&r.albo, "albo")].into_iter().filter_map(|(p, przed)| Some(reszta(p.as_ref()?, t(przed)))).collect();
     Some(Box::new(Karta { tekst: tekst.into(), duzy: Some(duzy), wiersze, ..Default::default() }))
 }
+/// Rada, z którą zwierzak odzywa się sam. Gdy o drogę już pytał, dymek jest mały: jeden przedmiot, bez wyboru i dopisków.
+pub fn o_radzie<'a>(r: &Rada, drogi: &'a [Droga], powod: &str, pytal: bool) -> (&'a [Droga], Option<Box<Karta>>) {
+    let drogi = if pytal { drogi.get(..1).unwrap_or_default() } else { drogi };
+    let mut karta = karta_rady(r, drogi, powod);
+    if let Some(k) = karta.as_mut().filter(|_| pytal) {
+        k.wiersze.clear();
+    }
+    (drogi, karta)
+}
 fn obrazek(p: &Pozycja) -> Option<tiny_skia::Pixmap> {
     p.ikona.as_ref()?.wczytaj()
 }
@@ -686,6 +809,8 @@ fn kafelek(p: &Pozycja, przed: String, cena: String) -> Przedmiot {
 pub fn o_kartach(w: &Wybor) -> Box<Karta> {
     let (ktora, pod_linie) = match w.karta.1 {
         "środkowa" => ("Biorę środkową", "Pod {1} biorę środkową"),
+        "druga od lewej" => ("Biorę drugą od lewej", "Pod {1} biorę drugą od lewej"),
+        "druga od prawej" => ("Biorę drugą od prawej", "Pod {1} biorę drugą od prawej"),
         "z lewej" => ("Biorę tę z lewej", "Pod {1} biorę tę z lewej"),
         _ => ("Biorę tę z prawej", "Pod {1} biorę tę z prawej"),
     };
